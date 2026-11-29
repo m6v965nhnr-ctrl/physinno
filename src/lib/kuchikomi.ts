@@ -22,7 +22,7 @@ export const KUCHIKOMI_SITE: GuideSite = {
   brand: "リハ職の本音",
   href: "/kuchikomi",
   register: KUCHIKOMI_REGISTER,
-  blurb: "が運営しています。",
+  blurb: "が運営しています。アカウントはアプリと共通で、1つのアカウントで両方使えます。",
   audience: "理学療法士・作業療法士・言語聴覚士・学生",
   links: [{ href: "/kuchikomi", label: "施設を探す" }],
   footerLinks: [

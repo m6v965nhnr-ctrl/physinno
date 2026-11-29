@@ -71,6 +71,10 @@ export default function KuchikomiRegister() {
     <div className="mx-auto max-w-md px-5 py-8">
       <h1 className="text-2xl font-bold text-gray-900">無料会員登録</h1>
       <p className="mt-2 text-sm leading-7 text-gray-700">無料・約1分で登録できます。登録のあと、そのまま口コミを書けます。</p>
+      <p className="mt-3 rounded-2xl bg-gray-100 px-4 py-2.5 text-xs leading-5 text-gray-700">
+        <b>アカウントは、アプリの「Re:light」と共通です。</b><br />
+        同じメールアドレスとパスワードで、Re:light もそのまま使えます。
+      </p>
       <form onSubmit={submit} className="mt-6 space-y-5">
         <fieldset>
           <legend className="mb-2 text-sm font-bold text-gray-900">職種（自己申告）</legend>
