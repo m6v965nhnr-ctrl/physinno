@@ -48,10 +48,19 @@ async function listType([category, type]: Kind): Promise<Row[]> {
   // 深いページを OFFSET で取ると、匿名ロールの3秒の制限を超える（約3万件目で3.6秒）。id の続きから取る
   let last: string | null = null;
   for (let n = 0; n < 60; n++) {
-    let q = supabasePublic.from("hospitals").select("id, created_at").eq("facility_category", category);
-    q = type === null ? q.is("facility_type", null) : q.eq("facility_type", type);
-    if (last) q = q.gt("id", last);
-    const { data, error } = await q.order("id").limit(1000);
+    const after: string | null = last;
+    const page = () => {
+      let q = supabasePublic.from("hospitals").select("id, created_at").eq("facility_category", category);
+      q = type === null ? q.is("facility_type", null) : q.eq("facility_type", type);
+      if (after) q = q.gt("id", after);
+      return q.order("id").limit(1000);
+    };
+    let { data, error } = await page();
+    // DBが冷えていると一時的に時間切れになる。1回の失敗で公開(ビルド)全体が止まらないよう、少し待ってやり直す
+    for (let retry = 1; error && retry <= 3; retry++) {
+      await new Promise((r) => setTimeout(r, retry * 2000));
+      ({ data, error } = await page());
+    }
     if (error) throw new Error(`sitemap: ${category}/${type}: ${error.message}`); // 一部が欠けた形で出さない（再生成のときに、やり直す）
     if (!data || data.length === 0) break;
     out.push(...(data as Row[]));
