@@ -3,7 +3,7 @@ import Link from "next/link";
 // 論文検索サイトの、共通の枠（ヘッダー・フッター）。Re:lightの「入口」であることは、小さく示す
 const REGISTER = "/register?type=pt&utm_source=paper-site&utm_medium=web&utm_campaign=paper-search";
 
-type Site = { brand: string; href: string; register: string; blurb: string; links: { href: string; label: string }[]; note?: string; audience?: string; actions?: React.ReactNode; footerLinks?: { href: string; label: string }[] };
+type Site = { brand: string; href: string; register: string; blurb: string; links: { href: string; label: string }[]; note?: string; audience?: string; actions?: React.ReactNode; footerLinks?: { href: string; label: string }[]; tabs?: { href: string; label: string; current?: boolean }[] };
 
 // フッターの共通リンク（サイトごとのリンクと重なるものは、1回だけ出す）
 const COMMON_LINKS = [
@@ -51,6 +51,15 @@ export default function PaperSiteFrame({ children, site = PAPER_SITE }: { childr
             )}
           </nav>
         </div>
+        {site.tabs && (
+          <nav className="mx-auto flex max-w-4xl px-5" aria-label="サイトの切り替え">
+            {site.tabs.map((t) => (
+              <Link key={t.href} href={t.href} aria-current={t.current ? "page" : undefined} className={`flex h-9 flex-1 items-center justify-center border-b-2 text-xs font-bold ${t.current ? "border-gray-900 text-gray-900" : "border-transparent text-gray-500 hover:text-gray-900"}`}>
+                {t.label}
+              </Link>
+            ))}
+          </nav>
+        )}
       </header>
       <main className="flex-1">{children}</main>
       {/* フッターは短くする。リンクの押せる高さ（32px）は残す */}

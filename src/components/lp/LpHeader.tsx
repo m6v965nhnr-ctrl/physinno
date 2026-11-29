@@ -9,6 +9,7 @@ const MENU = [
   { href: "/teachers", label: "教員の方へ" },
   { href: "/for-general", label: "一般の方へ" },
   { href: "/for-org", label: "病院・施設・法人の方へ" },
+  { href: "/kuchikomi", label: "リハ職の本音（職場の口コミ）" },
 ];
 
 // ホームページの上の帯。Re:light の横の3本バーで、4つの入口を開く
