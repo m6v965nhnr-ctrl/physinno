@@ -7,6 +7,8 @@ import { HOSPITAL_COLUMNS } from "@/lib/hospitalColumns";
 import { listCitiesByPrefecture } from "@/lib/hospitals";
 import { FACILITY_CATEGORIES, typesOf } from "@/lib/facilityTypes";
 import { PREFECTURES } from "@/lib/prefectures";
+import { facilityPart, nameWords } from "@/lib/facilityName";
+import AddFacility from "@/components/kuchikomi/AddFacility";
 import { HOSPITAL_TYPE, KIND_EVENT, listReviewedHospitals, type ReviewedHospital } from "@/lib/kuchikomi";
 import { INPUT_CLASS, PRIMARY_BUTTON_CLASS, chipClass } from "@/lib/ui";
 import StarRating from "@/components/StarRating";
@@ -72,23 +74,32 @@ export default function FacilitySearch({ mode: linkMode = "read" }: { mode?: "re
     }
 
     setBusy(true);
-    let q = supabase
-      .from("hospitals")
-      .select(HOSPITAL_COLUMNS)
-      .order("facility_type", { ascending: true, nullsFirst: true })
-      .order("name")
-      .limit(30);
-    if (kw) q = q.ilike("name", `%${kw.replace(/[%,]/g, " ")}%`);
-    if (c.prefecture) q = q.eq("prefecture", c.prefecture);
-    if (c.mode === "filter") {
-      if (c.city) q = q.eq("city", c.city);
-      if (c.category) q = q.eq("facility_category", c.category);
-      if (c.category && c.ftype === HOSPITAL_TYPE) q = q.is("facility_type", null);
-      else if (c.category && c.ftype) q = q.eq("facility_type", c.ftype);
-    }
-    let { data, error } = await q;
-    // 冷えているときの一時的な失敗は、1回だけ、やり直す
-    if (error) ({ data, error } = await q);
+    const query = (words: string[]) => {
+      let q = supabase
+        .from("hospitals")
+        .select(HOSPITAL_COLUMNS)
+        .order("facility_type", { ascending: true, nullsFirst: true })
+        .order("name")
+        .limit(30);
+      for (const w of words) q = q.ilike("name", `%${w}%`);
+      if (c.prefecture) q = q.eq("prefecture", c.prefecture);
+      if (c.mode === "filter") {
+        if (c.city) q = q.eq("city", c.city);
+        if (c.category) q = q.eq("facility_category", c.category);
+        if (c.category && c.ftype === HOSPITAL_TYPE) q = q.is("facility_type", null);
+        else if (c.category && c.ftype) q = q.eq("facility_type", c.ftype);
+      }
+      return q;
+    };
+    const run = async (words: string[]) => {
+      const r = await query(words);
+      // 冷えているときの一時的な失敗は、1回だけ、やり直す
+      return r.error ? await query(words) : r;
+    };
+    let { data, error } = await run(nameWords(kw));
+    // 法人名から続けて入力した場合（登録名の途中に空白がある）は、施設名の部分で、もう一度探す
+    const tail = !error && !data?.length ? facilityPart(kw) : null;
+    if (tail) ({ data, error } = await run([tail]));
     setBusy(false);
     if (error) {
       setFailed(true);
@@ -212,6 +223,13 @@ export default function FacilitySearch({ mode: linkMode = "read" }: { mode?: "re
           })}
           {rows.length >= 30 && <li className="px-1 text-xs text-gray-500">上位30件を表示しています。条件を絞ると、見つけやすくなります。</li>}
         </ul>
+      )}
+      {/* 書く画面で、探したあと: 見つからない人が、そこでやめないように */}
+      {linkMode === "write" && rows && <AddFacility initialName={mode === "name" ? keyword : ""} initialPrefecture={prefecture} />}
+      {linkMode === "read" && rows && rows.length === 0 && (
+        <p className="mt-2 text-sm text-gray-600">
+          職場が見つからない場合は、<Link href="/kuchikomi/write" className="font-bold underline">口コミを書く画面</Link>から追加できます。
+        </p>
       )}
     </div>
   );
