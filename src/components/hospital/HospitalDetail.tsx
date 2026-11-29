@@ -214,9 +214,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
       setProfessions(Object.fromEntries(((data ?? []) as { review_id: string; profession: string | null }[]).map((x) => [x.review_id, x.profession])));
     });
     getIncomeByAge(id).then(setIncomeByAge);
-    supabase.rpc("get_hospital_review_numbers", { p_hospital: id }).then(({ data }) => {
-      setReviewNums(Object.fromEntries(((data ?? []) as { kind: string; n: number | string; avg_value: number | string }[]).map((r) => [r.kind, { n: Number(r.n), v: Number(r.avg_value) }])));
-    });
+    loadReviewNums();
     supabase.rpc("get_hospital_review_stats", { p_hospital: id }).then(({ data }) => {
       const row = (Array.isArray(data) ? data[0] : data) as Record<string, number | string | null> | undefined;
       if (!row) return;
@@ -317,6 +315,13 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     window.location.reload();
   }
 
+  // 年収・残業などの平均（件数がそろった項目だけ、DBが返す）
+  function loadReviewNums() {
+    supabase.rpc("get_hospital_review_numbers", { p_hospital: id }).then(({ data }) => {
+      setReviewNums(Object.fromEntries(((data ?? []) as { kind: string; n: number | string; avg_value: number | string }[]).map((r) => [r.kind, { n: Number(r.n), v: Number(r.avg_value) }])));
+    });
+  }
+
   async function handleToggleFollow() {
     if (!userId) {
       notify("ログインしてください");
@@ -378,6 +383,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         }),
     });
     getIncomeByAge(id).then(setIncomeByAge);
+    loadReviewNums();
     listReviewTopics(id).then(setTopics);
     setReviewModalOpen(false);
     setReviews(await listHospitalReviews(id));
@@ -987,7 +993,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         </section>
         )}
 
-        {tab === "top" && <IncomeByAgeChart data={incomeByAge} />}
+        {tab === "top" && <IncomeByAgeChart data={incomeByAge} overall={reviewNums?.annual_income} />}
 
         {tab === "recruit" && (
         <section className="mt-3 rounded-3xl border border-gray-100 bg-white p-4 sm:mt-5 sm:p-6">
