@@ -25,11 +25,6 @@ export const KUCHIKOMI_SITE: GuideSite = {
   blurb: "が運営しています。アカウントはアプリと共通で、1つのアカウントで両方使えます。",
   audience: "理学療法士・作業療法士・言語聴覚士・学生",
   links: [{ href: "/kuchikomi", label: "施設を探す" }],
-  // サイトの切り替え。アプリの Re:light へ、ここから移れる
-  tabs: [
-    { href: "/kuchikomi", label: "リハ職の本音", current: true },
-    { href: "/", label: "Re:light（アプリ）" },
-  ],
   footerLinks: [
     { href: "/kuchikomi", label: "施設を探す" },
     { href: "/kuchikomi/write", label: "口コミを書く" },

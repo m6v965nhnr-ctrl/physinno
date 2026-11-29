@@ -1,7 +1,7 @@
 // 職場環境の口コミ（6項目・各1〜10点）の平均を、六角形のレーダーチャートで表示する。
 // 外部のグラフライブラリは使わず、SVGだけで描く。
 
-const SIZE_W = 340;
+const SIZE_W = 380; // 7項目だと左右の項目名が端に寄るので、余白をとる
 const SIZE_H = 300;
 const CX = SIZE_W / 2;
 const CY = 150;
@@ -102,7 +102,8 @@ export default function ReviewRadarChart({
             fontSize={11}
             fill="#374151"
           >
-            <tspan>{item.label}</tspan>
+            {/* 図の中は短い名前（かっこの中は省く。読み上げ用の説明には、全部入る） */}
+            <tspan>{item.label.split("（")[0]}</tspan>
             <tspan x={p.x} dy={13} fontWeight={600} fill="#059669">
               {item.value.toFixed(1)}
             </tspan>
