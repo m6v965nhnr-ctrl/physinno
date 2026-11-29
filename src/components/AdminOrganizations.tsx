@@ -1,5 +1,6 @@
 "use client";
 
+import { webUrl } from "@/lib/webUrl";
 import { useCallback, useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
@@ -36,7 +37,7 @@ export default function AdminOrganizations() {
             <li key={r.id} className="rounded-xl bg-gray-50 p-3 text-xs">
               <p className="text-sm font-semibold">{r.name}　<span className="font-normal text-gray-500">{ORG_STATUS_LABEL[r.status].split("（")[0]}</span></p>
               <p className="mt-0.5 text-gray-600">{r.facility_category}{r.facility_type ? `・${r.facility_type}` : ""}　{r.prefecture ?? ""}　登録者：{r.owner_name ?? "（名前なし）"}</p>
-              {r.website && <a href={r.website} target="_blank" rel="noopener noreferrer" className="break-all underline">{r.website}</a>}
+              {r.website && <a href={webUrl(r.website)} target="_blank" rel="noopener noreferrer" className="break-all underline">{r.website}</a>}
               {r.hospital_id ? (
                 <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 px-2 py-1.5 text-amber-900">
                   ⚠ 職場ページとのひもづけ：<a href={`/hospitals/${r.hospital_id}`} target="_blank" rel="noopener noreferrer" className="underline">{r.hospital_name ?? "（名前なし）"}</a>

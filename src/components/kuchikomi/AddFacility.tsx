@@ -63,7 +63,7 @@ export default function AddFacility({ initialName, initialPrefecture }: { initia
     const { hospital, error } = await createHospital({ name: clean, prefecture, city, facilityCategory: category, facilityType: type || undefined, createdBy: data.user.id });
     if (error || !hospital) {
       setBusy(false);
-      notify("追加できませんでした。もう一度お試しください");
+      notify(error?.includes("上限") ? "施設の追加は、1日5件までです。明日またお試しください" : "追加できませんでした。もう一度お試しください");
       return;
     }
     router.push(`/kuchikomi/${hospital.id}/write`);

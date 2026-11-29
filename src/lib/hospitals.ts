@@ -252,6 +252,7 @@ export type ReviewExtra = {
   monthly_overtime_hours: number | null;
   annual_holidays: number | null;
   age_band: number | null;
+  hide_profession: boolean; // 職種を表示しない（人数が少ない職場は、職種で誰か分かることがある）
 };
 
 export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
@@ -261,6 +262,7 @@ export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
   monthly_overtime_hours: null,
   annual_holidays: null,
   age_band: null,
+  hide_profession: false,
 };
 
 export type RecruitFilters = {
@@ -521,6 +523,12 @@ export async function upsertHospitalReview({
     if (ins.error) return ins.error.message.includes("check") ? "分類ごとのコメントは、5文字以上で書いてください" : ins.error.message;
   }
   return null;
+}
+
+// 自分の口コミの「職種を非公開」の設定（本人の行だけ読める。編集で開くときに使う）
+export async function getMyHideProfession(hospitalId: string, userId: string): Promise<boolean> {
+  const { data } = await supabase.from("hospital_reviews").select("hide_profession").eq("hospital_id", hospitalId).eq("user_id", userId).maybeSingle();
+  return !!(data as { hide_profession?: boolean } | null)?.hide_profession;
 }
 
 // 自分の口コミを削除する（分類コメント・一言は、DBで一緒に消える）

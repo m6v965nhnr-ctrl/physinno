@@ -1,5 +1,6 @@
 "use client";
 
+import { webUrl } from "@/lib/webUrl";
 import { getLocalUser } from "@/lib/authUser";
 import HospitalRecruitCard from "@/components/HospitalRecruitCard";
 import { useEffect, useState } from "react";
@@ -21,6 +22,7 @@ import {
   AXIS_NOTE_PREFIX,
   topicLabel,
   deleteHospitalReview,
+  getMyHideProfession,
   REVIEW_TOPIC_OTHER,
   listReviewTopics,
   type ReviewTopic,
@@ -269,6 +271,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         setOverallScore(mine.overall_score);
         setExtra({
           women_friendly: mine.women_friendly ?? null,
+          hide_profession: false,
           employment_type: mine.employment_type ?? null,
           annual_income: mine.annual_income ?? null,
           monthly_overtime_hours: mine.monthly_overtime_hours ?? null,
@@ -282,6 +285,9 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         });
         setComment(mine.comment ?? "");
         setIsAnonymous(mine.is_anonymous);
+        // 職種の非公開の設定は、本人の行から読む（読み終わる前の保存で、公開に戻らないよう、ここで待つ）
+        const hideProfession = await getMyHideProfession(id, user!.id);
+        setExtra((p) => ({ ...p, hide_profession: hideProfession }));
       }
     }
 
@@ -556,7 +562,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           <div className="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-2">
             {hospital.website && hospital.website_status !== "dead" ? (
               <a
-                href={hospital.website.startsWith("http") ? hospital.website : `https://${hospital.website}`}
+                href={webUrl(hospital.website)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 rounded-full border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50"
@@ -833,6 +839,9 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                     総合 {r.overall_score} / 10
                   </p>
                   <span className="flex items-center gap-1.5">
+                    {professions[r.id] === "hidden" && (
+                      <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">職種非公開</span>
+                    )}
                     {isProfession(professions[r.id]) && (
                       <span className="rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-semibold text-gray-700">{PROFESSION_LABEL[professions[r.id] as Profession]}</span>
                     )}

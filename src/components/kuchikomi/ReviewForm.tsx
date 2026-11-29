@@ -8,6 +8,7 @@ import { canPostWorkplaceReview, clearProfessionCache, getMyAccountType, getMyPr
 import {
   EMPTY_REVIEW_EXTRA,
   deleteHospitalReview,
+  getMyHideProfession,
   listHospitalReviews,
   listReviewTopics,
   upsertHospitalReview,
@@ -65,7 +66,9 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
         setOverallScore(mine.overall_score);
         setComment(mine.comment ?? "");
         setIsAnonymous(mine.is_anonymous);
-        setExtra({ women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band });
+        const hideProfession = await getMyHideProfession(hospitalId, uid);
+        if (!alive) return;
+        setExtra({ hide_profession: hideProfession, women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band });
         setExtraText({ annual_income: mine.annual_income?.toString() ?? "", monthly_overtime_hours: mine.monthly_overtime_hours?.toString() ?? "", annual_holidays: mine.annual_holidays?.toString() ?? "" });
       }
       setTopicInputs(Object.fromEntries(topics.filter((t) => t.is_mine).map((t) => [t.category, t.body])));

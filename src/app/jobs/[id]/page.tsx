@@ -1,5 +1,6 @@
 "use client";
 
+import { webUrl } from "@/lib/webUrl";
 import { use, useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
@@ -68,7 +69,7 @@ export default function JobDetailPage({ params }: { params: Promise<{ id: string
             </div>
             {org.description && <p className="mt-2 whitespace-pre-wrap text-sm text-gray-700">{org.description}</p>}
             {org.website ? (
-              <a href={org.website} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block rounded-full bg-black px-5 py-2 text-sm font-semibold text-white">公式サイトで、応募・問い合わせ</a>
+              <a href={webUrl(org.website)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block rounded-full bg-black px-5 py-2 text-sm font-semibold text-white">公式サイトで、応募・問い合わせ</a>
             ) : (
               <p className="mt-3 text-xs text-gray-500">公式サイトは未掲載です。応募・問い合わせの方法は、組織にご確認ください。</p>
             )}

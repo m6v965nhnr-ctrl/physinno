@@ -171,6 +171,13 @@ export default function ReviewFields(p: ReviewFieldsProps) {
         <input type="checkbox" checked={p.isAnonymous} onChange={(e) => p.setIsAnonymous(e.target.checked)} />
         匿名で投稿する
       </label>
+      <label className="flex items-start gap-2 px-1 text-xs leading-5 text-gray-600">
+        <input type="checkbox" checked={p.extra.hide_profession} onChange={(e) => p.setExtra((x) => ({ ...x, hide_profession: e.target.checked }))} className="mt-1" />
+        <span>
+          職種を隠して投稿する
+          <span className="block text-[11px] leading-4 text-gray-500">人数が少ない職場では、職種で誰か分かることがあります。チェックすると、口コミにPT・OT・STが出ません。</span>
+        </span>
+      </label>
     </>
   );
 }
