@@ -154,9 +154,10 @@ const HIDE: Record<Audience, string[]> = {
 
 export function LpFooter({ audience = "all" }: { audience?: Audience }) {
   const hide = HIDE[audience];
+  // 下の余白(pb-24)は、スマホの画面下に固定するボタンに隠れないため
   return (
-      <footer className="bg-white px-6 py-8 pb-24 text-center text-xs text-gray-600 md:pb-8">
-        <div className="flex flex-wrap items-center justify-center gap-4">
+      <footer className="bg-white px-6 pb-24 pt-3 text-center text-xs leading-[1.6] text-gray-600 md:pb-3">
+        <div className="flex flex-wrap items-center justify-center gap-x-4 [&>a]:inline-flex [&>a]:min-h-8 [&>a]:items-center">
           <Link href="/for-pt" className="hover:text-gray-900">理学療法士の方へ</Link>
           <Link href="/for-students" className="hover:text-gray-900">学生の方へ</Link>
           <Link href="/for-general" className="hover:text-gray-900">一般の方へ</Link>
@@ -174,7 +175,7 @@ export function LpFooter({ audience = "all" }: { audience?: Audience }) {
           {!hide.includes("/terms") && <Link href="/terms" className="hover:text-gray-900">利用規約</Link>}
           {!hide.includes("/privacy") && <Link href="/privacy" className="hover:text-gray-900">プライバシーポリシー</Link>}
         </div>
-        <p className="mt-3">© {new Date().getFullYear()} Re:light</p>
+        <p className="mt-1">© {new Date().getFullYear()} Re:light</p>
       </footer>
   );
 }

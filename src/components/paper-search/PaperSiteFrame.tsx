@@ -29,8 +29,6 @@ const PAPER_SITE: Site = {
 
 // 論文検索サイト・認定PTガイドなど、アプリの外から来た人向けの公開ページの共通の枠
 export default function PaperSiteFrame({ children, site = PAPER_SITE }: { children: React.ReactNode; site?: Site }) {
-  // 専用のフッターを持つサイト（リハ職の本音）は、下を短くする。押す場所の高さ（32px）は残す
-  const compact = !!site.footerLinks;
   return (
     // フッターは、ページが短くても、画面の一番下に付くようにする（main が余白を埋める）
     <div className="flex min-h-screen flex-col bg-[#f6fbfc] text-gray-900">
@@ -55,18 +53,19 @@ export default function PaperSiteFrame({ children, site = PAPER_SITE }: { childr
         </div>
       </header>
       <main className="flex-1">{children}</main>
-      <footer className={`border-t border-gray-200 bg-white px-5 text-center text-xs text-gray-600 ${compact ? "py-3 leading-[1.6]" : "py-8 leading-6"}`}>
+      {/* フッターは短くする。リンクの押せる高さ（32px）は残す */}
+      <footer className="border-t border-gray-200 bg-white px-5 py-3 text-center text-xs leading-[1.6] text-gray-600">
         <p>
           このサイトは、{site.audience ?? "理学療法士・理学療法学生"}のための無料アプリ
           <Link href="/" className="mx-1 font-bold underline">Re:light</Link>
           {site.blurb}
         </p>
-        <div className={`flex flex-wrap items-center justify-center ${compact ? "mt-1 gap-x-4" : "mt-3 gap-4"}`}>
+        <div className="mt-1 flex flex-wrap items-center justify-center gap-x-4">
           {(site.footerLinks ?? [...site.links, ...COMMON_LINKS.filter((c) => !site.links.some((l) => l.href === c.href))]).map((l) => (
-            <Link key={l.href} href={l.href} className={compact ? "inline-flex min-h-8 items-center" : undefined}>{l.label}</Link>
+            <Link key={l.href} href={l.href} className="inline-flex min-h-8 items-center">{l.label}</Link>
           ))}
         </div>
-        <p className={compact ? "mt-1" : "mt-3"}>{site.note ?? "個人情報や、患者さんが特定される情報は、入れないでください。（論文検索の検索語は、外部の論文サイトと翻訳のサービスに送られます）"}</p>
+        <p className="mt-1">{site.note ?? "個人情報や、患者さんが特定される情報は、入れないでください。（論文検索の検索語は、外部の論文サイトと翻訳のサービスに送られます）"}</p>
       </footer>
     </div>
   );
