@@ -287,6 +287,7 @@
 - 口コミを書ける人は、DBで `is_rehab_pro`（PT、または職種がOT/ST）に絞る（`hospital_reviews` のINSERT/UPDATEのRLS）。各口コミには、投稿者の職種を表示する（`get_hospital_review_professions`。氏名などは出さない）。
 - **口コミを集める導線**: `/kuchikomi/write`（登録→職種→施設検索→投稿画面。勤務先がプロフィールにあれば1タップ）、サイトのメニューに「口コミを書く」、PTホームの案内（`WorkplaceReviewPrompt`。勤務先が分かれば、その施設の投稿画面へ）、投稿後に「同じ職場の方に共有」（`shareContent`）。未実施: 登録者へのメール依頼、SNSでの呼びかけ、投稿の少ない施設への通知。
 - **単体サイトとして完結（2026-11-29）**: アカウントとデータは Re:light と共通で、画面は `/kuchikomi/*` の中で完結する。`register`（職種・名前・メール・パスワード・同意）→`welcome`（リハ職としての経験年数。認証のユーザー情報 `rehab_experience_years` に保存。口コミには表示しない）→施設を探す/元の施設→投稿。`login`・`forgot-password`・`mypage`（自分の口コミ・ログアウト・退会）。ヘッダーは `KuchikomiHeaderActions`。`/register?from=kuchikomi` は転送。施設ページの kuchikomi 版は、アプリへのリンク（PTプロフィール・採用担当）を出さない。パスワード再設定メールの行き先 `/reset-password` と、口コミトップ本文の地域一覧・就活ガイドへのリンクは、Re:light の画面のまま。
+- **口コミの入力欄（2026-11-29）**: 入力欄は `components/ReviewFields.tsx` の1か所（アプリの職場ページと本音で共用。必須の確認は `validateReview`）。点数は7項目（`women_friendly` 列を「男女平等」として使う。以前の回答も含める）。各点数の一言は `hospital_review_topics` に `一言:<項目>` で保存。必須: 年齢・年収・月の残業・分類コメント3項目以上（5文字以上）。雇用形態・年間休日は任意。分類「女性の働きやすさ」は「男女平等・育児との両立」に読み替え。編集画面から削除できる。1件ごとの年収は本人にだけ返す（20261219_review_income_private.sql）。
 - 2026-11-17時点の口コミは全体で2件（2施設）。口コミが集まるまでは、「書く」への導線がサイトの中心。
 
 ## 施設データの取り込み（2026-10-25 に実施した方法）

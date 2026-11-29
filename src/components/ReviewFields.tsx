@@ -1,0 +1,176 @@
+"use client";
+
+// 口コミの入力欄。アプリの職場ページと「リハ職の本音」の投稿画面で、同じものを使う
+import { useState } from "react";
+import {
+  AGE_BANDS,
+  AXIS_NOTE_PREFIX,
+  EMPLOYMENT_TYPES,
+  GENDER_HINT,
+  MIN_TOPIC_CHARS,
+  MIN_TOPICS,
+  REVIEW_SCORE_KEYS,
+  REVIEW_SCORE_LABEL,
+  REVIEW_TOPICS,
+  type ReviewAxis,
+  type ReviewExtra,
+} from "@/lib/hospitals";
+
+type Texts = { annual_income: string; monthly_overtime_hours: string; annual_holidays: string };
+
+export type ReviewFieldsProps = {
+  scores: Record<ReviewAxis, number>;
+  setScores: React.Dispatch<React.SetStateAction<Record<ReviewAxis, number>>>;
+  overallScore: number;
+  setOverallScore: (n: number) => void;
+  extra: ReviewExtra;
+  setExtra: React.Dispatch<React.SetStateAction<ReviewExtra>>;
+  extraText: Texts;
+  setExtraText: React.Dispatch<React.SetStateAction<Texts>>;
+  comment: string;
+  setComment: (s: string) => void;
+  isAnonymous: boolean;
+  setIsAnonymous: (b: boolean) => void;
+  topicInputs: Record<string, string>;
+  setTopicInputs: React.Dispatch<React.SetStateAction<Record<string, string>>>;
+};
+
+const NUMBERS = [
+  ["annual_income", "年収（万円）", "例：450", 100, 3000, true],
+  ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300, true],
+  ["annual_holidays", "年間休日（日）", "例：120", 50, 200, false],
+] as const;
+
+const filled = (inputs: Record<string, string>) => REVIEW_TOPICS.filter((t) => (inputs[t.key] ?? "").trim().length >= MIN_TOPIC_CHARS).length;
+
+// 投稿の前の確認。足りないものがあれば、その説明を返す
+export function validateReview(extra: ReviewExtra, extraText: Texts, topicInputs: Record<string, string>): { error: string } | { error: null; extra: ReviewExtra } {
+  if (!extra.age_band) return { error: "年齢を選んでください" };
+  const parsed: Record<string, number | null> = {};
+  for (const [k, label, , lo, hi, required] of NUMBERS) {
+    const raw = extraText[k].trim();
+    if (raw === "") {
+      if (required) return { error: `${label}を入れてください` };
+      parsed[k] = null;
+      continue;
+    }
+    const n = Math.round(Number(raw));
+    if (!Number.isFinite(n) || n < lo || n > hi) return { error: `${label}は ${lo}〜${hi} の数字で入れてください` };
+    parsed[k] = n;
+  }
+  // 短すぎるコメントは保存できないので、先に止める（保存の途中で失敗させない）
+  const short = Object.entries(topicInputs).find(([, v]) => v.trim() !== "" && v.trim().length < MIN_TOPIC_CHARS);
+  if (short) {
+    const name = short[0].startsWith(AXIS_NOTE_PREFIX) ? "各点数の一言" : `「${short[0]}」`;
+    return { error: `${name}は、${MIN_TOPIC_CHARS}文字以上で書くか、空にしてください` };
+  }
+  const n = filled(topicInputs);
+  if (n < MIN_TOPICS) return { error: `「項目ごとに書く」を、あと${MIN_TOPICS - n}項目書いてください（1項目${MIN_TOPIC_CHARS}文字以上）` };
+  return { error: null, extra: { ...extra, ...parsed, women_friendly: extra.women_friendly ?? 5 } };
+}
+
+const LINE = "w-full rounded-lg border border-gray-200 bg-white px-3 py-1 text-sm leading-5 outline-none focus:border-gray-400";
+
+export default function ReviewFields(p: ReviewFieldsProps) {
+  const done = filled(p.topicInputs);
+  // 10項目の欄を全部並べると縦に長いので、選んだ項目の欄だけを開く（書いてある項目は、いつも開く）
+  const [opened, setOpened] = useState<string[]>([]);
+  const isOpen = (key: string) => opened.includes(key) || !!(p.topicInputs[key] ?? "");
+  return (
+    <>
+      <div className="space-y-1.5">
+        {REVIEW_SCORE_KEYS.map((key) => {
+          const value = key === "women_friendly" ? (p.extra.women_friendly ?? 5) : p.scores[key];
+          const label = REVIEW_SCORE_LABEL[key];
+          const note = AXIS_NOTE_PREFIX + key;
+          return (
+            <div key={key}>
+              <div className="flex items-baseline justify-between gap-2 text-sm">
+                <span className="text-gray-800">
+                  {label}
+                  {key === "women_friendly" && <span className="ml-1.5 text-[11px] text-gray-500">{GENDER_HINT}</span>}
+                </span>
+                <span className="shrink-0 font-semibold text-gray-900">{value} / 10</span>
+              </div>
+              <input
+                type="range"
+                min={1}
+                max={10}
+                value={value}
+                aria-label={label}
+                className="block w-full"
+                onChange={(e) => {
+                  const n = Number(e.target.value);
+                  if (key === "women_friendly") p.setExtra((x) => ({ ...x, women_friendly: n }));
+                  else p.setScores((x) => ({ ...x, [key]: n }));
+                }}
+              />
+              <input aria-label={`${label}の一言（任意）`} maxLength={200} placeholder="一言（任意）" value={p.topicInputs[note] ?? ""} onChange={(e) => p.setTopicInputs((x) => ({ ...x, [note]: e.target.value }))} className={LINE} />
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="border-t border-gray-200 pt-2">
+        <div className="flex items-baseline justify-between text-sm">
+          <span className="font-semibold text-gray-900">総合点</span>
+          <span className="font-semibold text-gray-900">{p.overallScore} / 10</span>
+        </div>
+        <input type="range" min={1} max={10} value={p.overallScore} onChange={(e) => p.setOverallScore(Number(e.target.value))} className="w-full" aria-label="総合点" />
+        <input aria-label="全体の感想（任意）" value={p.comment} onChange={(e) => p.setComment(e.target.value)} placeholder="全体の感想（任意）" className={LINE} />
+      </div>
+
+      <div className="space-y-1.5 border-t border-gray-200 pt-2">
+        <select aria-label="年齢（必須）" value={p.extra.age_band ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, age_band: e.target.value ? Number(e.target.value) : null }))} className={LINE}>
+          <option value="">年齢（必須）：選んでください</option>
+          {AGE_BANDS.map((b) => (
+            <option key={b.value} value={b.value}>年齢：{b.label}</option>
+          ))}
+        </select>
+        <div className="grid grid-cols-3 items-end gap-1.5">
+          {NUMBERS.map(([k, label, ph, lo, hi, required]) => (
+            <label key={k} className="block min-w-0">
+              <span className="block text-[11px] leading-4 text-gray-600">{label}<br /><span className={required ? "text-red-600" : "text-gray-400"}>{required ? "必須" : "任意"}</span></span>
+              <input aria-label={`${label}${required ? "（必須）" : "（任意）"}`} inputMode="numeric" placeholder={ph} title={`${lo}〜${hi}`} value={p.extraText[k]} onChange={(e) => p.setExtraText((x) => ({ ...x, [k]: e.target.value }))} className={LINE} />
+            </label>
+          ))}
+        </div>
+        <select aria-label="雇用形態（任意）" value={p.extra.employment_type ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, employment_type: e.target.value || null }))} className={LINE}>
+          <option value="">雇用形態（任意）：答えない</option>
+          {EMPLOYMENT_TYPES.map((t) => (
+            <option key={t} value={t}>{t}</option>
+          ))}
+        </select>
+        <p className="text-[11px] leading-4 text-gray-500">年齢と1件ごとの年収は、ほかの人には見えません。年収は、平均などの集計にして表示します。</p>
+      </div>
+
+      <div className="border-t border-gray-200 pt-2">
+        <p className="text-sm font-semibold text-gray-900">
+          項目ごとに書く（{MIN_TOPICS}項目以上が必須）
+          <span role="status" className={`ml-2 text-xs ${done >= MIN_TOPICS ? "text-gray-500" : "text-red-600"}`}>{done} / {MIN_TOPICS}</span>
+        </p>
+        <p className="text-[11px] leading-4 text-gray-500">書きやすい項目を押して、1項目{MIN_TOPIC_CHARS}文字以上で。個人名や患者さんの情報は書かないでください。</p>
+        <div className="mt-1.5 flex flex-wrap gap-1.5">
+          {REVIEW_TOPICS.map((t) => (
+            <button key={t.key} type="button" aria-pressed={isOpen(t.key)} onClick={() => setOpened((o) => (o.includes(t.key) ? o.filter((k) => k !== t.key) : [...o, t.key]))} className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${isOpen(t.key) ? "border-transparent bg-relight-gradient" : "border-gray-300 bg-white text-gray-800"}`}>
+              {isOpen(t.key) ? "" : "＋ "}{t.key}
+            </button>
+          ))}
+        </div>
+        <div className="mt-1.5 space-y-1.5">
+          {REVIEW_TOPICS.filter((t) => isOpen(t.key)).map((t) => (
+            <label key={t.key} className="block">
+              <span className="text-xs font-semibold text-gray-700">{t.key}</span>
+              <textarea aria-label={t.key} rows={2} maxLength={1000} placeholder={t.hint} value={p.topicInputs[t.key] ?? ""} onChange={(e) => p.setTopicInputs((x) => ({ ...x, [t.key]: e.target.value }))} onFocus={() => setOpened((o) => (o.includes(t.key) ? o : [...o, t.key]))} className={`${LINE} block [field-sizing:content]`} />
+            </label>
+          ))}
+        </div>
+      </div>
+
+      <label className="flex items-center gap-2 px-1 text-xs text-gray-600">
+        <input type="checkbox" checked={p.isAnonymous} onChange={(e) => p.setIsAnonymous(e.target.checked)} />
+        匿名で投稿する
+      </label>
+    </>
+  );
+}

@@ -164,6 +164,17 @@ export const REVIEW_AXIS_LABEL: Record<ReviewAxis, string> = {
   openness: "風通しの良さ",
 };
 
+// 入力と表示で使う点数の項目。「男女平等」は、以前の「女性の働きやすさ」の列(women_friendly)をそのまま使う
+export const REVIEW_SCORE_KEYS = [...REVIEW_AXES, "women_friendly"] as const;
+export const REVIEW_SCORE_LABEL: Record<(typeof REVIEW_SCORE_KEYS)[number], string> = { ...REVIEW_AXIS_LABEL, women_friendly: "男女平等" };
+export const GENDER_HINT = "性別で不利がないか（役割・昇進・産休や育休）";
+// 各点数の下の「一言」は、分類コメントの表に「一言:項目」という分類で保存する
+export const AXIS_NOTE_PREFIX = "一言:";
+export function topicLabel(category: string): string {
+  if (!category.startsWith(AXIS_NOTE_PREFIX)) return category;
+  return `${REVIEW_SCORE_LABEL[category.slice(AXIS_NOTE_PREFIX.length) as keyof typeof REVIEW_SCORE_LABEL] ?? "点数"}の一言`;
+}
+
 // 投稿者(user_id)は匿名・記名にかかわらずクライアントへ返さない。
 // 自分の口コミかどうかだけ is_mine で分かる
 export type HospitalReview = {
@@ -216,18 +227,22 @@ export const REVIEW_TOPICS: { key: string; hint: string }[] = [
   { key: "残業・休暇", hint: "残業の多さ、有給の取りやすさ、休日" },
   { key: "給与・待遇", hint: "給与・賞与・手当、昇給、福利厚生" },
   { key: "人間関係・雰囲気", hint: "リハ科内の雰囲気、他職種との連携、相談しやすさ" },
-  { key: "女性の働きやすさ", hint: "産休・育休、時短、復職、ライフイベントとの両立" },
+  { key: "男女平等・育児との両立", hint: "産休・育休（男性も）、時短、復職、昇進や役割の差" },
   { key: "設備・リハ環境", hint: "リハ室の広さ、機器、物理療法・歩行訓練の設備" },
   { key: "キャリア・成長", hint: "認定・専門、研究、役職、他部署への異動" },
   { key: "入職理由とギャップ", hint: "入職した理由と、入ってからの違い。辞めたいと思った理由" },
 ];
 export const REVIEW_TOPIC_OTHER = "その他・全体";
+export const MIN_TOPICS = 3; // 投稿に必要な、分類コメントの数
+export const MIN_TOPIC_CHARS = 5; // DBの決まり(check)と同じ
+// 分類名を変える前に書かれたコメントは、新しい名前で出す
+export const normalizeTopic = <T extends { category: string }>(t: T): T => (t.category === "女性の働きやすさ" ? { ...t, category: "男女平等・育児との両立" } : t);
 
 export type ReviewTopic = { id: string; review_id: string; category: string; body: string; created_at: string; is_mine: boolean };
 
 export async function listReviewTopics(hospitalId: string): Promise<ReviewTopic[]> {
   const { data } = await supabase.rpc("get_hospital_review_topics", { p_hospital: hospitalId });
-  return (data ?? []) as ReviewTopic[];
+  return ((data ?? []) as ReviewTopic[]).map(normalizeTopic);
 }
 
 export type ReviewExtra = {
@@ -499,13 +514,20 @@ export async function upsertHospitalReview({
   if (del.error) return del.error.message;
   const rows = Object.entries(topics)
     .map(([category, body]) => ({ category, body: body.trim() }))
-    .filter((t) => t.body && REVIEW_TOPICS.some((x) => x.key === t.category))
+    .filter((t) => t.body && (REVIEW_TOPICS.some((x) => x.key === t.category) || REVIEW_SCORE_KEYS.some((k) => AXIS_NOTE_PREFIX + k === t.category)))
     .map((t) => ({ review_id: data.id, hospital_id: hospitalId, user_id: userId, ...t }));
   if (rows.length) {
     const ins = await supabase.from("hospital_review_topics").insert(rows);
     if (ins.error) return ins.error.message.includes("check") ? "分類ごとのコメントは、5文字以上で書いてください" : ins.error.message;
   }
   return null;
+}
+
+// 自分の口コミを削除する（分類コメント・一言は、DBで一緒に消える）
+export async function deleteHospitalReview(hospitalId: string, userId: string): Promise<string | null> {
+  const { data, error } = await supabase.from("hospital_reviews").delete().eq("hospital_id", hospitalId).eq("user_id", userId).select("id");
+  if (error) return error.message;
+  return data?.length ? null : "削除できる口コミが見つかりませんでした";
 }
 
 export async function listDiseaseRatios(hospitalId: string): Promise<DiseaseRatio[]> {

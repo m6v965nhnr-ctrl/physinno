@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ldJson } from "@/lib/jsonLd";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { KUCHIKOMI_REGISTER, FREE_REVIEW_LIMIT, listReviewedHospitals } from "@/lib/kuchikomi";
-import { REVIEW_AXES, REVIEW_AXIS_LABEL, REVIEW_TOPICS } from "@/lib/hospitals";
+import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL, REVIEW_TOPICS } from "@/lib/hospitals";
 import { REGIONS } from "@/lib/prefectures";
 import { FACILITY_AREA_TYPES } from "@/lib/hospitalAreas";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
@@ -17,7 +17,7 @@ export const revalidate = 86400;
 const TITLE = "リハ職の本音｜理学療法士・作業療法士・言語聴覚士の職場口コミ・病院の評判";
 // 説明文は、検索結果で切れないよう、約110字までに収める
 const DESCRIPTION =
-  "理学療法士・作業療法士・言語聴覚士の職場口コミ。教育体制・残業・給与・人間関係を、6項目の評価と分類ごとの声で。全国約14.6万の病院・施設から検索。各施設3件まで登録なしで読めます。";
+  "理学療法士・作業療法士・言語聴覚士の職場口コミ。教育体制・残業・給与・人間関係を、7項目の評価と分類ごとの声で。全国約14.6万の病院・施設から検索。各施設3件まで登録なしで読めます。";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -56,7 +56,7 @@ const FAQS = [
   { q: "作業療法士・言語聴覚士でも使えますか？", a: `はい。理学療法士・作業療法士・言語聴覚士のどなたでも、読むことも、書くこともできます。各施設の新しい口コミ${FREE_REVIEW_LIMIT}件までは、登録なしで読めます。すべての口コミを読む・書くには、無料登録（ログイン）が必要です。登録のとき、職種を選べます。` },
   { q: "口コミは、誰が書いていますか？", a: "理学療法士・作業療法士・言語聴覚士として登録した方（職種は自己申告）です。各口コミに、投稿した人の職種が表示されます。匿名での投稿もできます。投稿者の氏名などは、ほかの利用者には表示されません。" },
   { q: "登録しなくても読めますか？", a: `各施設の新しい口コミ${FREE_REVIEW_LIMIT}件までは、登録なしで読めます。それ以降は、無料登録（ログイン）で、すべての口コミと分類ごとのコメントを読めます。` },
-  { q: "どんな項目が分かりますか？", a: `職場環境・教育体制・給与満足度・残業の少なさ・有休消化率・風通しの良さの${REVIEW_AXES.length}項目（10点満点）に加えて、教育・研修、症例・患者層、残業・休暇、人間関係、女性の働きやすさなど${REVIEW_TOPICS.length}分類のコメントと、年収・残業時間・年間休日などの数字（回答があるもの）を確認できます。` },
+  { q: "どんな項目が分かりますか？", a: `職場環境・教育体制・給与満足度・残業の少なさ・有休消化率・風通しの良さ・男女平等の${REVIEW_SCORE_KEYS.length}項目（10点満点）に加えて、教育・研修、症例・患者層、残業・休暇、人間関係、男女平等・育児との両立など${REVIEW_TOPICS.length}分類のコメントと、年収・残業時間・年間休日などの数字（回答があるもの）を確認できます。` },
   { q: "口コミのない施設もありますか？", a: "全国約14.6万件の病院・施設を検索できますが、口コミが付いている施設は、まだ一部です。口コミのない施設のページからも、匿名で口コミを書けます（無料・約1分で登録できます）。" },
   { q: "口コミは、信じてよいですか？", a: "1人の感想は、その人の立場や時期に左右されます。複数の口コミの傾向を見て、病院見学や募集要項で確かめるのがおすすめです。事実と異なる口コミや、権利を侵害する口コミは、通報できます。" },
   { q: "施設の関係者です。口コミを削除・訂正してほしいです。", a: "運営へのメッセージから、削除・訂正を申し出られます。内容を確認して対応します。" },
@@ -102,7 +102,7 @@ export default async function KuchikomiTop() {
           <h1 className="mt-1 text-3xl font-black leading-tight tracking-tight text-gray-900 sm:text-5xl">リハ職の本音</h1>
           <p className="mt-1 text-base font-black leading-snug text-gray-900 sm:text-xl">職場の本当のところが、分かる。</p>
           <p className="mt-1.5 text-xs font-bold leading-6 text-gray-900 sm:text-sm">
-            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。6項目の評価と、分類ごとの声で。
+            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。7項目の評価と、分類ごとの声で。
           </p>
           <ul className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-bold text-gray-900">
             <li className="rounded-full bg-white/60 px-2.5 py-1">登録なしで{FREE_REVIEW_LIMIT}件まで読める</li>
@@ -185,10 +185,10 @@ export default async function KuchikomiTop() {
           </p>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
             <div className="rounded-3xl border border-gray-100 bg-white p-5">
-              <h3 className="text-base font-bold text-gray-900">6項目の評価（10点満点）</h3>
+              <h3 className="text-base font-bold text-gray-900">{REVIEW_SCORE_KEYS.length}項目の評価（10点満点）</h3>
               <ul className="mt-3 flex flex-wrap gap-2">
-                {REVIEW_AXES.map((a) => (
-                  <li key={a} className="rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-800">{REVIEW_AXIS_LABEL[a]}</li>
+                {REVIEW_SCORE_KEYS.map((a) => (
+                  <li key={a} className="rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-800">{REVIEW_SCORE_LABEL[a]}</li>
                 ))}
               </ul>
               <p className="mt-3 text-xs leading-6 text-gray-600">口コミの平均を、レーダーチャートと項目ごとのバーで確認できます。年収・月の残業・年間休日は、回答があるものの平均を出します。</p>

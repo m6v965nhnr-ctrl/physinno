@@ -15,9 +15,12 @@ import {
   DiseaseRatio,
   Hospital,
   HospitalReview,
-  EMPLOYMENT_TYPES,
-  AGE_BANDS,
   REVIEW_TOPICS,
+  REVIEW_SCORE_KEYS,
+  REVIEW_SCORE_LABEL,
+  AXIS_NOTE_PREFIX,
+  topicLabel,
+  deleteHospitalReview,
   REVIEW_TOPIC_OTHER,
   listReviewTopics,
   type ReviewTopic,
@@ -46,6 +49,7 @@ import {
 import { DISEASE_CATEGORIES } from "@/lib/diseaseCategories";
 import DiseaseRatioPieChart from "@/components/DiseaseRatioPieChart";
 import ReviewRadarChart from "@/components/ReviewRadarChart";
+import ReviewFields, { validateReview } from "@/components/ReviewFields";
 import HospitalQuestions, { type HospitalQuestion } from "@/components/HospitalQuestions";
 import IncomeByAgeChart from "@/components/IncomeByAgeChart";
 import OrgPostCard from "@/components/OrgPostCard";
@@ -298,6 +302,21 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
+  async function handleDeleteReview() {
+    if (!userId || submitting) return;
+    if (!(await askConfirm("この口コミを削除します。元に戻せません。よろしいですか？", { okLabel: "削除する", danger: true }))) return;
+    setSubmitting(true);
+    const error = await deleteHospitalReview(id, userId);
+    if (error) {
+      setSubmitting(false);
+      notify(error);
+      return;
+    }
+    notify("口コミを削除しました");
+    // 入力欄に消した内容が残らないよう、読み込み直す
+    window.location.reload();
+  }
+
   async function handleToggleFollow() {
     if (!userId) {
       notify("ログインしてください");
@@ -325,21 +344,10 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
       return;
     }
 
-    const ranges = { annual_income: [100, 3000, "年収"], monthly_overtime_hours: [0, 300, "月の残業"], annual_holidays: [50, 200, "年間休日"] } as const;
-    const parsed: Record<string, number | null> = {};
-    for (const k of Object.keys(ranges) as (keyof typeof ranges)[]) {
-      const raw = extraText[k].trim();
-      if (raw === "") {
-        parsed[k] = null;
-        continue;
-      }
-      const n = Math.round(Number(raw));
-      const [lo, hi, label] = ranges[k];
-      if (!Number.isFinite(n) || n < lo || n > hi) {
-        notify(`${label}は ${lo}〜${hi} の数字で入れてください`);
-        return;
-      }
-      parsed[k] = n;
+    const checked = validateReview(extra, extraText, topicInputs);
+    if (checked.error !== null) {
+      notify(checked.error);
+      return;
     }
 
     setSubmitting(true);
@@ -350,7 +358,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
       overallScore,
       comment,
       isAnonymous,
-      extra: { ...extra, ...parsed },
+      extra: checked.extra,
       topics: topicInputs,
     });
     setSubmitting(false);
@@ -466,7 +474,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
 
   // 数字で答えてもらった項目の平均（少人数で個人が特定されないよう、3件以上そろったものだけ出す）
   const avgOf = (pick: (r: HospitalReview) => number | null | undefined, kind: string) => {
-    if (gated && reviewNums) return reviewNums[kind] ? { avg: reviewNums[kind].v, n: reviewNums[kind].n } : null;
+    if ((gated || kind === "annual_income") && reviewNums) return reviewNums[kind] ? { avg: reviewNums[kind].v, n: reviewNums[kind].n } : null;
     const vals = reviews.map(pick).filter((v): v is number => typeof v === "number");
     return vals.length >= 3 ? { avg: vals.reduce((a, b) => a + b, 0) / vals.length, n: vals.length } : null;
   };
@@ -474,13 +482,12 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     { label: "年収（口コミの平均）", s: avgOf((r) => r.annual_income, "annual_income"), fmt: (v: number) => `${Math.round(v)}万円` },
     { label: "月の残業（平均）", s: avgOf((r) => r.monthly_overtime_hours, "monthly_overtime_hours"), fmt: (v: number) => `${Math.round(v)}時間` },
     { label: "年間休日（平均）", s: avgOf((r) => r.annual_holidays, "annual_holidays"), fmt: (v: number) => `${Math.round(v)}日` },
-    { label: "女性の働きやすさ", s: avgOf((r) => r.women_friendly, "women_friendly"), fmt: (v: number) => `${v.toFixed(1)} / 10` },
   ]
     .filter((x) => x.s)
     .map((x) => ({ label: x.label, value: x.fmt(x.s!.avg), n: x.s!.n }));
 
   // 項目ごとの平均点（レーダーチャート用）
-  const axisAverages = REVIEW_AXES.map((axis) => ({
+  const baseAverages = REVIEW_AXES.map((axis) => ({
     label: REVIEW_AXIS_LABEL[axis],
     value:
       gated && reviewAvgs
@@ -489,6 +496,11 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           ? reviews.reduce((sum, r) => sum + r[axis], 0) / reviews.length
           : 0,
   }));
+
+  // 男女平等は、答えがある口コミだけで平均する（答えがなければ、軸を出さない）
+  const genderScores = reviews.map((r) => r.women_friendly).filter((v): v is number => typeof v === "number");
+  const genderAverage = gated && reviewNums?.women_friendly ? reviewNums.women_friendly.v : genderScores.length ? genderScores.reduce((a, b) => a + b, 0) / genderScores.length : null;
+  const axisAverages = genderAverage == null ? baseAverages : [...baseAverages, { label: REVIEW_SCORE_LABEL.women_friendly, value: genderAverage }];
 
   return (
     <main className={`bg-[#fafafa] px-5 ${variant === "kuchikomi" ? "pb-12 pt-3" : "min-h-screen py-8 pb-28"}`}>
@@ -648,7 +660,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                 参考表示（実際の評価ではありません）
               </p>
               <ReviewRadarChart
-                items={REVIEW_AXES.map((axis) => ({ label: REVIEW_AXIS_LABEL[axis], value: 5 }))}
+                items={REVIEW_SCORE_KEYS.map((k) => ({ label: REVIEW_SCORE_LABEL[k], value: 5 }))}
               />
               <p className="mt-1 text-center text-[11px] leading-5 text-gray-500">
                 まだ口コミがないため、仮に10点満点の5点で描いた形です。口コミが集まると、実際の平均に切り替わります。
@@ -723,7 +735,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
               aria-label="口コミを投稿する"
             >
               <div
-                className="max-h-[85dvh] w-full max-w-lg space-y-4 overflow-y-auto overscroll-contain rounded-t-3xl bg-white p-5 pb-[calc(2rem+env(safe-area-inset-bottom))] sm:rounded-3xl"
+                className="max-h-[85dvh] w-full max-w-lg space-y-3 overflow-y-auto overscroll-contain rounded-t-3xl bg-white p-5 pb-[calc(2rem+env(safe-area-inset-bottom))] sm:rounded-3xl"
                 onClick={(e) => e.stopPropagation()}
               >
               <div className="flex items-center justify-between">
@@ -738,155 +750,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                   ×
                 </button>
               </div>
-              {REVIEW_AXES.map((axis) => (
-                <div key={axis}>
-                  <div className="flex items-center justify-between text-sm">
-                    <span className="text-gray-700">{REVIEW_AXIS_LABEL[axis]}</span>
-                    <span className="font-semibold text-gray-900">{scores[axis]} / 10</span>
-                  </div>
-                  <input
-                    type="range"
-                    min={1}
-                    max={10}
-                    value={scores[axis]}
-                    onChange={(e) =>
-                      setScores((prev) => ({ ...prev, [axis]: Number(e.target.value) }))
-                    }
-                    className="mt-1 w-full"
-                    aria-label={REVIEW_AXIS_LABEL[axis]}
-                  />
-                </div>
-              ))}
-
-              <div className="border-t border-gray-200 pt-3">
-                <div className="flex items-center justify-between text-sm">
-                  <span className="font-semibold text-gray-900">総合点</span>
-                  <span className="font-semibold text-gray-900">{overallScore} / 10</span>
-                </div>
-                <input
-                  type="range"
-                  min={1}
-                  max={10}
-                  value={overallScore}
-                  onChange={(e) => setOverallScore(Number(e.target.value))}
-                  className="mt-1 w-full"
-                  aria-label="総合点"
-                />
-              </div>
-
-              <div className="space-y-2 border-t border-gray-200 pt-3">
-                <p className="text-xs font-semibold text-gray-500">数字で答える（任意。答えた分だけ、平均が出ます）</p>
-                <select
-                  aria-label="女性の働きやすさ"
-                  value={extra.women_friendly ?? ""}
-                  onChange={(e) => setExtra((p) => ({ ...p, women_friendly: e.target.value ? Number(e.target.value) : null }))}
-                  className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm"
-                >
-                  <option value="">女性の働きやすさ：答えない</option>
-                  {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
-                    <option key={n} value={n}>
-                      女性の働きやすさ：{n} / 10
-                    </option>
-                  ))}
-                </select>
-                <select
-                  aria-label="年齢"
-                  value={extra.age_band ?? ""}
-                  onChange={(e) => setExtra((p) => ({ ...p, age_band: e.target.value ? Number(e.target.value) : null }))}
-                  className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm"
-                >
-                  <option value="">年齢：答えない（年収の推移のグラフに使います）</option>
-                  {AGE_BANDS.map((b) => (
-                    <option key={b.value} value={b.value}>
-                      年齢：{b.label}
-                    </option>
-                  ))}
-                </select>
-                <select
-                  aria-label="雇用形態"
-                  value={extra.employment_type ?? ""}
-                  onChange={(e) => setExtra((p) => ({ ...p, employment_type: e.target.value || null }))}
-                  className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm"
-                >
-                  <option value="">雇用形態：答えない</option>
-                  {EMPLOYMENT_TYPES.map((t) => (
-                    <option key={t} value={t}>
-                      {t}
-                    </option>
-                  ))}
-                </select>
-                <div className="grid grid-cols-3 gap-2">
-                  {(
-                    [
-                      ["annual_income", "年収（万円）", "例：450", 100, 3000],
-                      ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300],
-                      ["annual_holidays", "年間休日（日）", "例：120", 50, 200],
-                    ] as const
-                  ).map(([k, label, ph, lo, hi]) => (
-                    <input
-                      key={k}
-                      aria-label={label}
-                      inputMode="numeric"
-                      placeholder={`${label} ${ph}`}
-                      value={extraText[k]}
-                      onChange={(e) => setExtraText((p) => ({ ...p, [k]: e.target.value }))}
-                      title={`${lo}〜${hi}`}
-                      className="min-w-0 rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-xs"
-                    />
-                  ))}
-                </div>
-              </div>
-
-              <details className="rounded-2xl bg-gray-50 px-4 py-2.5 text-xs text-gray-600">
-                <summary className="cursor-pointer font-medium text-gray-700">書き方の例を見る（運営のサンプル）</summary>
-                <p className="mt-2 leading-5">
-                  <span className="font-semibold">これは運営が用意した書き方の例で、実際の病院の評価ではありません。</span>
-                  点数や件数、平均には入りません。
-                </p>
-                <p className="mt-2 rounded-xl bg-white px-3 py-2 leading-5 text-gray-700">
-                  「新人の指導係が決まっていて、最初の3か月は先輩と一緒に担当しました。勉強会は月1回で、症例相談もしやすい雰囲気です。残業は少なめで、休みも取りやすいと感じました。」
-                </p>
-                <p className="mt-2 leading-5">
-                  よかった点・気になった点を、1〜2文だけでも大丈夫です。自由記述は任意で、点数だけの投稿もできます。個人名や患者さんの情報は書かないでください。
-                </p>
-              </details>
-
-              <details className="rounded-2xl border border-gray-200 px-4 py-2.5" open={Object.values(topicInputs).some(Boolean)}>
-                <summary className="cursor-pointer text-sm font-semibold text-gray-800">項目ごとに書く（書きたい項目だけ・任意）</summary>
-                <div className="mt-3 space-y-3">
-                  {REVIEW_TOPICS.map((t) => (
-                    <label key={t.key} className="block">
-                      <span className="text-xs font-semibold text-gray-700">{t.key}</span>
-                      <span className="ml-2 text-[11px] text-gray-400">{t.hint}</span>
-                      <textarea
-                        aria-label={t.key}
-                        rows={2}
-                        maxLength={1000}
-                        value={topicInputs[t.key] ?? ""}
-                        onChange={(e) => setTopicInputs((p) => ({ ...p, [t.key]: e.target.value }))}
-                        className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm outline-none focus:border-gray-400"
-                      />
-                    </label>
-                  ))}
-                </div>
-              </details>
-
-              <textarea aria-label="全体の感想（任意）"
-                value={comment}
-                onChange={(e) => setComment(e.target.value)}
-                placeholder="全体の感想（任意）"
-                rows={3}
-                className="w-full rounded-2xl border border-gray-200 bg-white px-4 py-2.5 text-sm outline-none focus:border-gray-400"
-              />
-
-              <label className="flex items-center gap-2 px-1 text-xs text-gray-600">
-                <input
-                  type="checkbox"
-                  checked={isAnonymous}
-                  onChange={(e) => setIsAnonymous(e.target.checked)}
-                />
-                匿名で投稿する
-              </label>
+              <ReviewFields {...{ scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
 
               <button
                 onClick={handleSubmitReview}
@@ -895,6 +759,11 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
               >
                 {submitting ? "投稿中…" : "この内容で投稿する"}
               </button>
+              {reviews.some((r) => r.is_mine) && (
+                <button type="button" onClick={handleDeleteReview} disabled={submitting} className="w-full rounded-full border border-red-300 bg-white py-2.5 text-sm font-medium text-red-700 disabled:opacity-50">
+                  口コミを削除する
+                </button>
+              )}
               </div>
             </div>
           , document.body)}
@@ -970,21 +839,25 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                 </div>
 
                 <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
-                  {REVIEW_AXES.map((axis) => (
-                    <span key={axis}>
-                      {REVIEW_AXIS_LABEL[axis]} {r[axis]}
+                  {REVIEW_SCORE_KEYS.map((k) => r[k] != null && (
+                    <span key={k}>
+                      {REVIEW_SCORE_LABEL[k]} {r[k]}
                     </span>
                   ))}
                 </div>
 
-                {(r.employment_type || r.annual_income || r.monthly_overtime_hours != null || r.annual_holidays || r.women_friendly) && (
+                {topics.filter((t) => t.review_id === r.id && t.category.startsWith(AXIS_NOTE_PREFIX)).map((t) => (
+                  <p key={t.id} className="mt-1 text-xs leading-5 text-gray-700">
+                    <span className="font-semibold">{topicLabel(t.category)}：</span>{t.body}
+                  </p>
+                ))}
+
+                {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays) && (
                   <p className="mt-2 text-xs text-gray-700">
                     {[
                       r.employment_type,
-                      r.annual_income ? `年収 ${r.annual_income}万円` : null,
                       r.monthly_overtime_hours != null ? `残業 月${r.monthly_overtime_hours}時間` : null,
                       r.annual_holidays ? `年間休日 ${r.annual_holidays}日` : null,
-                      r.women_friendly ? `女性の働きやすさ ${r.women_friendly}/10` : null,
                     ]
                       .filter(Boolean)
                       .join(" ・ ")}

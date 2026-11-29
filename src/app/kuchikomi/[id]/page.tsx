@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ldJson } from "@/lib/jsonLd";
 import { supabasePublic } from "@/lib/supabasePublic";
 import { HOSPITAL_COLUMNS } from "@/lib/hospitalColumns";
-import { REVIEW_AXES, REVIEW_AXIS_LABEL, type Hospital, type HospitalReview, type ReviewTopic } from "@/lib/hospitals";
+import { REVIEW_AXES, REVIEW_AXIS_LABEL, normalizeTopic, topicLabel, type Hospital, type HospitalReview, type ReviewTopic } from "@/lib/hospitals";
 import { SITE_URL } from "@/lib/site";
 import { getReviewStats, listReviewedHospitals } from "@/lib/kuchikomi";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
@@ -139,7 +139,7 @@ export default async function KuchikomiHospitalPage({ params }: Props) {
               <article key={r.id}>
                 <p>総合 {r.overall_score}/10。{r.comment ?? ""}</p>
                 {topics.filter((t) => t.review_id === r.id).map((t) => (
-                  <p key={t.id}>{t.category}: {t.body}</p>
+                  <p key={t.id}>{topicLabel(normalizeTopic(t).category)}: {t.body}</p>
                 ))}
               </article>
             ))}

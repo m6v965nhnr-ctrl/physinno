@@ -8,7 +8,7 @@ import OrgPostCard from "@/components/OrgPostCard";
 import ReviewRadarChart from "@/components/ReviewRadarChart";
 import { Job, JOB_STATUS_LABEL, ORG_STATUS_LABEL, Org } from "@/lib/recruit";
 import { OrgPost } from "@/lib/orgPosts";
-import { REVIEW_AXES, REVIEW_AXIS_LABEL, listHospitalReviews } from "@/lib/hospitals";
+import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL, listHospitalReviews } from "@/lib/hospitals";
 
 // 採用（病院・施設・法人）アカウントのマイページ。
 // 組織の状態・求人の状況・職場ページの評価（レーダーチャート）・投稿したポストをまとめて見る
@@ -52,11 +52,12 @@ export default function OrgMyPage({ org, onLogout }: { org: Org | null; onLogout
         const reviews = await listHospitalReviews(org.hospital_id);
         setReviewCount(reviews.length);
         if (reviews.length > 0) {
+          // 男女平等は、答えがある口コミだけで平均する（答えがなければ、軸を出さない）
           setAxes(
-            REVIEW_AXES.map((axis) => ({
-              label: REVIEW_AXIS_LABEL[axis],
-              value: reviews.reduce((sum, r) => sum + r[axis], 0) / reviews.length,
-            }))
+            REVIEW_SCORE_KEYS.flatMap((k) => {
+              const vals = reviews.map((r) => r[k]).filter((v): v is number => typeof v === "number");
+              return vals.length ? [{ label: REVIEW_SCORE_LABEL[k], value: vals.reduce((a, b) => a + b, 0) / vals.length }] : [];
+            })
           );
         }
       }

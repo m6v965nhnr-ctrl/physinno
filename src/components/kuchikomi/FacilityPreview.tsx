@@ -11,6 +11,7 @@ const SAMPLE: { label: string; value: number }[] = [
   { label: "残業の少なさ", value: 7.0 },
   { label: "有休消化率", value: 7.5 },
   { label: "風通しの良さ", value: 9.0 },
+  { label: "男女平等", value: 8.0 },
 ];
 
 // バーは、4本だけ（縦を短くするため）

@@ -6,18 +6,16 @@ import { useRouter } from "next/navigation";
 import { getLocalUser } from "@/lib/authUser";
 import { canPostWorkplaceReview, clearProfessionCache, getMyAccountType, getMyProfession, type AccountType, type Profession } from "@/lib/account";
 import {
-  AGE_BANDS,
-  EMPLOYMENT_TYPES,
   EMPTY_REVIEW_EXTRA,
-  REVIEW_AXES,
-  REVIEW_AXIS_LABEL,
-  REVIEW_TOPICS,
+  deleteHospitalReview,
   listHospitalReviews,
   listReviewTopics,
   upsertHospitalReview,
   type ReviewAxis,
   type ReviewExtra,
 } from "@/lib/hospitals";
+import ReviewFields, { validateReview } from "@/components/ReviewFields";
+import { askConfirm } from "@/lib/confirm";
 import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
 import { notify } from "@/lib/notify";
 import { shareContent, shareUrl } from "@/lib/share";
@@ -99,24 +97,13 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
 
   async function submit() {
     if (!userId) return;
-    const ranges = { annual_income: [100, 3000, "年収"], monthly_overtime_hours: [0, 300, "月の残業"], annual_holidays: [50, 200, "年間休日"] } as const;
-    const parsed: Record<string, number | null> = {};
-    for (const k of Object.keys(ranges) as (keyof typeof ranges)[]) {
-      const raw = extraText[k].trim();
-      if (raw === "") {
-        parsed[k] = null;
-        continue;
-      }
-      const n = Math.round(Number(raw));
-      const [lo, hi, label] = ranges[k];
-      if (!Number.isFinite(n) || n < lo || n > hi) {
-        notify(`${label}は ${lo}〜${hi} の数字で入れてください`);
-        return;
-      }
-      parsed[k] = n;
+    const checked = validateReview(extra, extraText, topicInputs);
+    if (checked.error !== null) {
+      notify(checked.error);
+      return;
     }
     setSubmitting(true);
-    const error = await upsertHospitalReview({ hospitalId, userId, scores, overallScore, comment, isAnonymous, extra: { ...extra, ...parsed }, topics: topicInputs });
+    const error = await upsertHospitalReview({ hospitalId, userId, scores, overallScore, comment, isAnonymous, extra: checked.extra, topics: topicInputs });
     setSubmitting(false);
     if (error) {
       notify(error);
@@ -131,6 +118,20 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
           url: shareUrl(back, "kuchikomi-after-review", "kuchikomi"),
         }),
     });
+    router.push(back);
+  }
+
+  async function remove() {
+    if (!userId || submitting) return;
+    if (!(await askConfirm("この口コミを削除します。元に戻せません。よろしいですか？", { okLabel: "削除する", danger: true }))) return;
+    setSubmitting(true);
+    const error = await deleteHospitalReview(hospitalId, userId);
+    setSubmitting(false);
+    if (error) {
+      notify(error);
+      return;
+    }
+    notify("口コミを削除しました");
     router.push(back);
   }
 
@@ -176,88 +177,17 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
       )}
 
       {state === "ready" && canPost && (
-        <div className="mt-4 space-y-4">
-          {REVIEW_AXES.map((axis) => (
-            <div key={axis}>
-              <div className="flex items-center justify-between text-sm">
-                <span className="text-gray-700">{REVIEW_AXIS_LABEL[axis]}</span>
-                <span className="font-semibold text-gray-900">{scores[axis]} / 10</span>
-              </div>
-              <input type="range" min={1} max={10} value={scores[axis]} onChange={(e) => setScores((prev) => ({ ...prev, [axis]: Number(e.target.value) }))} className="mt-1 w-full" aria-label={REVIEW_AXIS_LABEL[axis]} />
-            </div>
-          ))}
-
-          <div className="border-t border-gray-200 pt-3">
-            <div className="flex items-center justify-between text-sm">
-              <span className="font-semibold text-gray-900">総合点</span>
-              <span className="font-semibold text-gray-900">{overallScore} / 10</span>
-            </div>
-            <input type="range" min={1} max={10} value={overallScore} onChange={(e) => setOverallScore(Number(e.target.value))} className="mt-1 w-full" aria-label="総合点" />
-          </div>
-
-          <div className="space-y-2 border-t border-gray-200 pt-3">
-            <p className="text-xs font-semibold text-gray-500">数字で答える（任意。答えた分だけ、平均が出ます）</p>
-            <select aria-label="女性の働きやすさ" value={extra.women_friendly ?? ""} onChange={(e) => setExtra((p) => ({ ...p, women_friendly: e.target.value ? Number(e.target.value) : null }))} className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm">
-              <option value="">女性の働きやすさ：答えない</option>
-              {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
-                <option key={n} value={n}>女性の働きやすさ：{n} / 10</option>
-              ))}
-            </select>
-            <select aria-label="年齢" value={extra.age_band ?? ""} onChange={(e) => setExtra((p) => ({ ...p, age_band: e.target.value ? Number(e.target.value) : null }))} className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm">
-              <option value="">年齢：答えない（年収の推移のグラフに使います）</option>
-              {AGE_BANDS.map((b) => (
-                <option key={b.value} value={b.value}>年齢：{b.label}</option>
-              ))}
-            </select>
-            <select aria-label="雇用形態" value={extra.employment_type ?? ""} onChange={(e) => setExtra((p) => ({ ...p, employment_type: e.target.value || null }))} className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm">
-              <option value="">雇用形態：答えない</option>
-              {EMPLOYMENT_TYPES.map((t) => (
-                <option key={t} value={t}>{t}</option>
-              ))}
-            </select>
-            <div className="grid grid-cols-3 gap-2">
-              {(
-                [
-                  ["annual_income", "年収（万円）", "例：450", 100, 3000],
-                  ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300],
-                  ["annual_holidays", "年間休日（日）", "例：120", 50, 200],
-                ] as const
-              ).map(([k, label, ph, lo, hi]) => (
-                <input key={k} aria-label={label} inputMode="numeric" placeholder={`${label} ${ph}`} value={extraText[k]} onChange={(e) => setExtraText((p) => ({ ...p, [k]: e.target.value }))} title={`${lo}〜${hi}`} className="min-w-0 rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-xs" />
-              ))}
-            </div>
-          </div>
-
-          <details className="rounded-2xl bg-gray-50 px-4 py-2.5 text-xs text-gray-600">
-            <summary className="cursor-pointer font-medium text-gray-700">書き方の例を見る（運営のサンプル）</summary>
-            <p className="mt-2 leading-5"><span className="font-semibold">これは運営が用意した書き方の例で、実際の病院の評価ではありません。</span>点数や件数、平均には入りません。</p>
-            <p className="mt-2 rounded-xl bg-white px-3 py-2 leading-5 text-gray-700">「新人の指導係が決まっていて、最初の3か月は先輩と一緒に担当しました。勉強会は月1回で、症例相談もしやすい雰囲気です。残業は少なめで、休みも取りやすいと感じました。」</p>
-            <p className="mt-2 leading-5">よかった点・気になった点を、1〜2文だけでも大丈夫です。自由記述は任意で、点数だけの投稿もできます。個人名や患者さんの情報は書かないでください。</p>
-          </details>
-
-          <details className="rounded-2xl border border-gray-200 px-4 py-2.5" open={Object.values(topicInputs).some(Boolean)}>
-            <summary className="cursor-pointer text-sm font-semibold text-gray-800">項目ごとに書く（書きたい項目だけ・任意）</summary>
-            <div className="mt-3 space-y-3">
-              {REVIEW_TOPICS.map((t) => (
-                <label key={t.key} className="block">
-                  <span className="text-xs font-semibold text-gray-700">{t.key}</span>
-                  <span className="ml-2 text-[11px] text-gray-400">{t.hint}</span>
-                  <textarea aria-label={t.key} rows={2} maxLength={1000} value={topicInputs[t.key] ?? ""} onChange={(e) => setTopicInputs((p) => ({ ...p, [t.key]: e.target.value }))} className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm outline-none focus:border-gray-400" />
-                </label>
-              ))}
-            </div>
-          </details>
-
-          <textarea aria-label="全体の感想（任意）" value={comment} onChange={(e) => setComment(e.target.value)} placeholder="全体の感想（任意）" rows={3} className="w-full rounded-2xl border border-gray-200 bg-white px-4 py-2.5 text-sm outline-none focus:border-gray-400" />
-
-          <label className="flex items-center gap-2 px-1 text-xs text-gray-600">
-            <input type="checkbox" checked={isAnonymous} onChange={(e) => setIsAnonymous(e.target.checked)} />
-            匿名で投稿する
-          </label>
+        <div className="mt-4 space-y-3">
+          <ReviewFields {...{ scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
 
           <button onClick={submit} disabled={submitting} className="w-full rounded-full bg-relight-gradient py-2.5 text-sm font-medium disabled:opacity-50">
             {submitting ? "投稿中…" : "この内容で投稿する"}
           </button>
+          {isEdit && (
+            <button type="button" onClick={remove} disabled={submitting} className="w-full rounded-full border border-red-300 bg-white py-2.5 text-sm font-medium text-red-700 disabled:opacity-50">
+              口コミを削除する
+            </button>
+          )}
         </div>
       )}
     </div>
