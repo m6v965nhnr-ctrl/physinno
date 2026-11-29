@@ -8,6 +8,11 @@ export const FREE_REVIEW_LIMIT = 3;
 // 登録の入口。from=kuchikomi のとき、登録画面は、職種（理学療法士・作業療法士・言語聴覚士）を選ぶ形になる
 export const KUCHIKOMI_REGISTER = "/kuchikomi/register?utm_source=kuchikomi&utm_medium=web&utm_campaign=kuchikomi";
 
+// 「リハ職の本音」の中のパスか。この中にいる人は、Re:light の画面（初回の入力など）へ移さない
+export function isKuchikomiPath(path: string) {
+  return /^\/kuchikomi(\/|\?|$)/.test(path);
+}
+
 // 登録のあとに戻すのは、施設を決めて来た場合だけ（それ以外は、職場を探す画面へ進む）
 export function facilityReturnPath(path: string | null): string | null {
   return path && /^\/kuchikomi\/[0-9a-f-]{36}(\/write)?(\?[\w=&-]*)?$/i.test(path) ? path : null;

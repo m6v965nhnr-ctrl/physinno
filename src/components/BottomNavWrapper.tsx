@@ -12,6 +12,7 @@ import { AccountType, getMyAccountType, isPublicGuestPath, isPublicPaperSitePath
 import { notify } from "@/lib/notify";
 import { useGuestRole } from "@/lib/guestRole";
 import { myOrganization } from "@/lib/recruit";
+import { isKuchikomiPath } from "@/lib/kuchikomi";
 
 type Menu = {
   href: string;
@@ -218,7 +219,7 @@ export default function BottomNavWrapper() {
       let type = await getMyAccountType(userId);
 
       // 卒業予定年を過ぎた学生は、ここでPTに切り替え、プロフィールの入力へ案内する
-      if (type === "student") {
+      if (type === "student" && !isKuchikomiPath(window.location.pathname)) {
         const synced = await syncMyAccountType();
         if (synced === "pt") {
           type = "pt";

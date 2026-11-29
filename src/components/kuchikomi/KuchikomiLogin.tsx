@@ -7,7 +7,7 @@ import { supabase } from "@/lib/supabase";
 import { rememberReturnTo, takeReturnTo } from "@/lib/returnTo";
 import { clearGuestRole } from "@/lib/guestRole";
 import { INPUT_CLASS, PRIMARY_BUTTON_CLASS } from "@/lib/ui";
-import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
+import { KUCHIKOMI_REGISTER, isKuchikomiPath } from "@/lib/kuchikomi";
 
 export default function KuchikomiLogin() {
   const router = useRouter();
@@ -32,7 +32,9 @@ export default function KuchikomiLogin() {
       return;
     }
     clearGuestRole();
-    router.push(takeReturnTo() ?? "/kuchikomi");
+    // 戻り先は本音の中だけ（同じタブで先に見ていた Re:light の画面へは戻さない）
+    const back = takeReturnTo();
+    router.push(back && isKuchikomiPath(back) ? back : "/kuchikomi");
   }
 
   return (

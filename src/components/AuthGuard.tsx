@@ -1,5 +1,6 @@
 "use client";
 
+import { isKuchikomiPath } from "@/lib/kuchikomi";
 import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
@@ -90,7 +91,8 @@ export default function AuthGuard({
       }
 
       // 種類が未設定の人は、設定の画面から先へ進めない（運営のアカウントは対象外）
-      if (!SETUP_EXEMPT_PATHS.includes(pathname)) {
+      // 「リハ職の本音」は単体のサイトなので、Re:light の初回の入力画面へは送らない
+      if (!SETUP_EXEMPT_PATHS.includes(pathname) && !isKuchikomiPath(pathname)) {
         const {
           data: { session: early },
         } = await supabase.auth.getSession();
