@@ -7,7 +7,7 @@ import ReviewForm from "@/components/kuchikomi/ReviewForm";
 type Props = { params: Promise<{ id: string }> };
 
 export const metadata: Metadata = {
-  title: "口コミを投稿する",
+  title: { absolute: "口コミを投稿する｜リハ職の本音" },
   robots: { index: false, follow: false }, // 操作のページ。検索には出さない
 };
 

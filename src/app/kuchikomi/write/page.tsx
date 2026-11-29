@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { SITE_NAME } from "@/lib/site";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import WriteFlow from "@/components/kuchikomi/WriteFlow";
 
@@ -7,11 +6,11 @@ const TITLE = "職場の口コミを書く｜理学療法士・作業療法士�
 const DESCRIPTION = "あなたの職場（以前の職場でも）の口コミを、匿名で書けます。教育体制・残業・給与・人間関係などの6項目の評価と、分類ごとのコメント。これから職場を選ぶ後輩の力になります。";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: `${TITLE}｜リハ職の本音` },
   description: DESCRIPTION,
   alternates: { canonical: "/kuchikomi/write" },
   robots: { index: false, follow: true }, // 操作のページ。検索には出さない
-  openGraph: { title: `${TITLE}｜${SITE_NAME}`, description: DESCRIPTION, url: "/kuchikomi/write" },
+  openGraph: { title: `${TITLE}｜リハ職の本音`, description: DESCRIPTION, url: "/kuchikomi/write" },
 };
 
 export default function KuchikomiWritePage() {

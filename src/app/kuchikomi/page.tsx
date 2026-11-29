@@ -288,7 +288,7 @@ export default async function KuchikomiTop() {
           </ol>
           <div className="mt-5 flex flex-wrap gap-2">
             <Link href={KUCHIKOMI_REGISTER} className="rounded-full bg-relight-gradient px-5 py-2.5 text-sm font-bold">無料で登録する（PT・OT・ST）</Link>
-            <Link href="/login" className="rounded-full border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-800">ログイン</Link>
+            <Link href="/kuchikomi/login" className="rounded-full border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-800">ログイン</Link>
           </div>
         </div>
       </section>
