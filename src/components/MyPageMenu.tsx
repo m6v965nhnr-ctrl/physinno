@@ -91,6 +91,9 @@ export default function MyPageMenu({ onLogout, className = "" }: { onLogout: () 
           <Link role="menuitem" href="/mypage/blocked" className={`${item} border-t border-gray-100`} onClick={() => setOpen(false)}>
             ブロック中のユーザー
           </Link>
+          <Link role="menuitem" href="/mypage/ai-consent" className={`${item} border-t border-gray-100`} onClick={() => setOpen(false)}>
+            AIへの送信の同意
+          </Link>
           {faceOn !== null && (
             <button role="menuitem" type="button" onClick={toggleFace} className={`${item} border-t border-gray-100`}>
               {faceOn ? "Face IDログイン：オン（タップで解除）" : "Face IDログインを設定する"}

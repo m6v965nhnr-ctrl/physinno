@@ -346,6 +346,9 @@ export default function StudentSettingsPage() {
           <Link href="/mypage/blocked" className="block text-gray-400 underline underline-offset-4">
             ブロック中のユーザー
           </Link>
+          <Link href="/mypage/ai-consent" className="block text-gray-400 underline underline-offset-4">
+            AIへの送信の同意
+          </Link>
           <Link href="/mypage/delete-account" className="block text-gray-400 underline underline-offset-4">
             退会する（アカウントの削除）
           </Link>

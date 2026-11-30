@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
+import { ensureAiConsent } from "@/lib/aiConsent";
 import { findPrivacyRisk } from "@/lib/privacyCheck";
 import { useMyAccount } from "@/lib/useMyAccount";
 import { LoadingScreen } from "@/components/states";
@@ -75,6 +76,7 @@ export default function ReportHelperPage() {
 
   async function handleRun() {
     if (!text.trim() || running) return;
+    if (!(await ensureAiConsent())) return;
 
     setRunning(true);
     setStructure(null);

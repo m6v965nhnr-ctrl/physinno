@@ -10,6 +10,7 @@ import { useEffect, useRef, useState, useMemo } from "react";
 import { supabase } from "@/lib/supabase";
 import { usePathname } from "next/navigation";
 import { notify } from "@/lib/notify";
+import { ensureAiConsent } from "@/lib/aiConsent";
 import { markPaperSaved, markPaperSearched } from "@/lib/firstSteps";
 import { PRIMARY_BUTTON_CLASS } from "@/lib/ui";
 import AdvancedSearch from "@/components/papers/AdvancedSearch";
@@ -210,6 +211,8 @@ export default function PaperSearch({ initialQuery: initialQueryProp }: { initia
   async function handleSearch(overrideQuery?: string) {
     const q = (overrideQuery ?? query).trim() || (adv.expert ? adv.pq.trim() : "");
     if (!q || enabledSources.size === 0) return;
+    // AIモードは、送る前に同意を確かめる（断ったら、入力は残して何もしない）
+    if (mode === "ai" && !(await ensureAiConsent())) return;
 
     // 登録なしは、24時間に5回まで（登録すると、制限なし）
     const {

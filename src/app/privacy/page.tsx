@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         <h1 className="mt-8 text-2xl font-semibold tracking-tight text-gray-900">
           プライバシーポリシー
         </h1>
-        <p className="mt-2 text-xs text-gray-400">最終更新日: 2026年10月19日</p>
+        <p className="mt-2 text-xs text-gray-400">最終更新日: 2026年11月30日</p>
 
         <div className="mt-8 space-y-8 text-sm leading-7 text-gray-700">
           <section>
@@ -81,7 +81,8 @@ export default function PrivacyPage() {
               <li>
                 通報の内容（通報者、対象の投稿・コメント・メッセージ・口コミ、理由、コメント）。運営者が、対応のために、通報された対象の内容（通報されたメッセージの本文を含みます）を確認します
               </li>
-              <li>AIモードに入力した質問文</li>
+              <li>AIモードに入力した質問文、実習レポート支援に入力した文章（どちらも保存しません）</li>
+              <li>AIへの送信に同意した日時、「表示しない」にした投稿の記録</li>
             </ul>
             <p className="mt-3 font-medium text-gray-900">自動的に取得される情報</p>
             <ul className="mt-1 list-disc space-y-1 pl-5">
@@ -268,7 +269,7 @@ export default function PrivacyPage() {
                       Google（Gemini API）
                     </td>
                     <td className="px-3 py-2">
-                      AIモードで入力した質問文、直近の会話の履歴、検索で取得した論文のタイトルと要約。臨床アイデアの「AIに相談」で選択・入力した患者さんの状態（年代・性別・時期・主な問題・評価値・目標。選択式と数値のみで、氏名・病院名などは入力できません）。これらは保存しません。氏名やメールアドレス等のアカウント情報は送信しません。
+                      AIモードで入力した質問文、直近の会話の履歴、検索で取得した論文のタイトルと要約。臨床アイデアの「AIに相談」で選択・入力した患者さんの状態（年代・性別・時期・主な問題・評価値・目標。選択式と数値のみで、氏名・病院名などは入力できません）。実習レポート支援に入力した文章。この3つの機能は、同意した場合だけ送信します（同意は「AIへの送信の同意」の画面で取り消せます）。このほか、論文の要旨の翻訳では要旨の文章を、過去問の検索では入力した言葉（関連する言葉を集めるため）を送信します。これらは保存しません。氏名やメールアドレス等のアカウント情報は送信しません。
                       <strong>
                         無料枠の利用のため、Googleの規約により、入力内容がGoogleのサービス改善に利用されたり、人が確認したりする場合があります。
                       </strong>
@@ -302,7 +303,7 @@ export default function PrivacyPage() {
                       MyMemory（翻訳サービス）
                     </td>
                     <td className="px-3 py-2">
-                      日本語と英語の検索語の自動翻訳、論文タイトルの翻訳のために、検索語や論文タイトルを送信
+                      日本語と英語の検索語の自動翻訳、論文タイトルの翻訳のために、検索語や論文タイトルを送信。論文の要旨の翻訳で Gemini が使えないときは、要旨の文章も送信
                     </td>
                   </tr>
                 </tbody>

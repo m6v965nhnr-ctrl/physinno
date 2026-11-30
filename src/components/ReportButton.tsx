@@ -86,7 +86,7 @@ export default function ReportButton({
   async function handleHide() {
     if (
       !(await askConfirm(
-        "この投稿を、あなたの画面に表示しないようにしますか？（相手には伝わりません。元に戻すときは「ブロックした人」の画面から）",
+        "この投稿を、あなたの画面に表示しないようにしますか？（相手には伝わりません。元に戻すときは「ブロック中のユーザー」の画面から）",
         { okLabel: "表示しない" },
       ))
     ) {

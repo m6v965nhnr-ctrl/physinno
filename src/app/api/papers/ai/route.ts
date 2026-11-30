@@ -8,7 +8,7 @@ import {
   generateText,
   getUserFromRequest,
   isGeminiConfigured,
-  takeAiQuota,
+  requireAiConsent, takeAiQuota,
 } from "@/lib/server/gemini";
 
 export const dynamic = "force-dynamic";
@@ -80,6 +80,9 @@ export async function POST(request: Request) {
   }
 
   const history = Array.isArray(body.history) ? body.history : [];
+
+  const noConsent = requireAiConsent(user);
+  if (noConsent) return noConsent;
 
   const limited = await takeAiQuota(request, "papers_ai");
   if (limited) return limited;

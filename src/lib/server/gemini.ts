@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { hasConsentMeta } from "@/lib/aiConsentCheck";
 
 // AIモード用のLLM呼び出し（Google Gemini API・無料枠）。
 // GEMINI_API_KEYが未設定の間はAI機能を無効のまま、既存の検索だけが動く。
@@ -104,6 +105,16 @@ export async function getUserFromRequest(request: Request) {
   );
   const { data } = await client.auth.getUser(token);
   return data.user ?? null;
+}
+
+// 本人が書いた・選んだ内容をAIに送る窓口で呼ぶ。同意の記録がなければ、そのまま返せる Response を返す。
+// 回数に数える前に呼ぶ（断った分は数えない）
+export function requireAiConsent(user: { user_metadata?: unknown }): Response | null {
+  if (hasConsentMeta(user.user_metadata)) return null;
+  return Response.json(
+    { code: "consent_required", error: "AIを使うには、送信への同意が必要です。画面を読み込み直してから、もう一度お試しください" },
+    { status: 403 }
+  );
 }
 
 // AI機能の、1日あたりの使用回数の上限（ユーザーごと・全体）。DBの take_ai_quota で数える。

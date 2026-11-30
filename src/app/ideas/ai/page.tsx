@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
+import { ensureAiConsent } from "@/lib/aiConsent";
 import { CATEGORIES, getTopic, topicsOf } from "@/content/ideas";
 import {
   AGE_BANDS,
@@ -55,6 +56,7 @@ function Inner() {
       notify("年代・時期・目標を選択してください");
       return;
     }
+    if (!(await ensureAiConsent())) return;
     setLoading(true);
     setError(null);
     setResult(null);
