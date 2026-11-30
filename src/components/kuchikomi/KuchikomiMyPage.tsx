@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { getLocalUser } from "@/lib/authUser";
 import { ErrorState } from "@/components/states";
+import QuestionMailSetting from "@/components/kuchikomi/QuestionMailSetting";
 
 type Mine = { id: string; hospital_id: string; overall_score: number; created_at: string; hospital: { name: string } | null };
 
@@ -62,6 +63,7 @@ export default function KuchikomiMyPage() {
         )}
         <Link href="/kuchikomi/write" className="mt-3 inline-block rounded-full bg-relight-gradient px-5 py-2.5 text-sm font-bold">口コミを書く</Link>
       </section>
+      <QuestionMailSetting />
       <section className="rounded-2xl bg-white p-4">
         <p className="break-all text-xs text-gray-500">{email}</p>
         <div className="mt-3 flex items-center justify-between">

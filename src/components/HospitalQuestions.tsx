@@ -4,7 +4,7 @@ import { useState } from "react";
 import { notify } from "@/lib/notify";
 import { askConfirm } from "@/lib/confirm";
 import { supabase } from "@/lib/supabase";
-import type { AccountType } from "@/lib/account";
+import Link from "next/link";
 import ReportButton from "@/components/ReportButton";
 
 export type HospitalAnswer = { id: string; body: string; author_name: string | null; is_worker: boolean; created_at: string; is_mine: boolean };
@@ -15,8 +15,8 @@ const tooMany = (e: unknown) => typeof e === "object" && e !== null && String((e
 const day = (s: string) => new Date(s).toLocaleDateString("ja-JP");
 
 // 職場ページの「質問」タブ。その職場について知りたいことを聞き、働いている人が答える。
-// 働いているかの確認はしない（回答者の自己申告）。読み書きできるのは、ログインしたPTと学生
-export default function HospitalQuestions({ hospitalId, hospitalName, accountType, loggedIn, questions, onChanged }: { hospitalId: string; hospitalName: string; accountType: AccountType | null; loggedIn: boolean; questions: HospitalQuestion[]; onChanged: () => void }) {
+// 働いているかの確認はしない（回答者の自己申告）。読み書きできるのは、ログインしたPT・OT・STと学生
+export default function HospitalQuestions({ hospitalId, hospitalName, canUse, loggedIn, loginHref, questions, onChanged }: { hospitalId: string; hospitalName: string; canUse: boolean; loggedIn: boolean; loginHref: string; questions: HospitalQuestion[]; onChanged: () => void }) {
   const [body, setBody] = useState("");
   const [anon, setAnon] = useState(true);
   const [busy, setBusy] = useState(false);
@@ -24,8 +24,6 @@ export default function HospitalQuestions({ hospitalId, hospitalName, accountTyp
   const [aBody, setABody] = useState("");
   const [aAnon, setAAnon] = useState(true);
   const [aWorker, setAWorker] = useState(false);
-
-  const canUse = accountType === "pt" || accountType === "student";
 
   async function userId() {
     const { data } = await supabase.auth.getUser();
@@ -74,13 +72,15 @@ export default function HospitalQuestions({ hospitalId, hospitalName, accountTyp
 
       {!canUse ? (
         <p className="mt-3 rounded-2xl bg-gray-50 p-4 text-sm leading-6 text-gray-600">
-          {loggedIn ? "質問と答えは、理学療法士と学生のアカウントで読み書きできます。" : "質問と答えは、ログインした理学療法士・学生が読み書きできます。"}
+          {loggedIn ? "質問と答えは、理学療法士・作業療法士・言語聴覚士と学生のアカウントで読み書きできます。" : "質問と答えは、ログインしたリハ職と学生が読み書きできます。"}
+          {!loggedIn && <Link href={loginHref} className="ml-1 font-semibold underline">ログインする</Link>}
         </p>
       ) : (
         <>
           <div className="mt-3 space-y-2">
             <textarea aria-label="質問" rows={3} maxLength={500} value={body} onChange={(e) => setBody(e.target.value)} placeholder="知りたいこと（例：新人の教育は、どんな流れですか？）　※患者さん・個人が特定される情報は書かないでください" className={AREA} />
             <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={anon} onChange={(e) => setAnon(e.target.checked)} />匿名で投稿する</label>
+            <p className="text-[11px] leading-4 text-gray-500">この職場に口コミを書いた人に、お知らせが届きます。まだ口コミがない職場では、あとで口コミを書いた人に届きます。</p>
             <button type="button" onClick={ask} disabled={busy} className="w-full rounded-full bg-relight-gradient py-2.5 text-sm font-semibold text-white disabled:opacity-50">{busy ? "投稿中…" : "質問する"}</button>
           </div>
 

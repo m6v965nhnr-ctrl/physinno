@@ -17,7 +17,7 @@ const SAMPLE: { label: string; value: number }[] = [
 // バーは、4本だけ（縦を短くするため）
 const BARS = [SAMPLE[0], SAMPLE[1], SAMPLE[3], SAMPLE[5]];
 
-const TABS: [string, string][] = [["TOP", ""], ["口コミ", "12"], ["投稿", "0"], ["質問", "0"], ["採用情報", ""]];
+const TABS: [string, string][] = [["TOP", ""], ["口コミ", "12"], ["質問", "0"], ["投稿", "0"], ["採用情報", ""]];
 
 export default function FacilityPreview({ caption = true }: { caption?: boolean }) {
   return (

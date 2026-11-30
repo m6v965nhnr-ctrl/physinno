@@ -9,7 +9,7 @@ import { supabase } from "@/lib/supabase";
 import { ptName } from "@/lib/format";
 import EmailNotificationToggle from "@/components/EmailNotificationToggle";
 
-type NotificationType = "like" | "comment" | "follow" | "endorsement" | "answer" | "scout" | "scout_reply" | "profile_like" | "profile_comment" | "hospital_answer";
+type NotificationType = "like" | "comment" | "follow" | "endorsement" | "answer" | "scout" | "scout_reply" | "profile_like" | "profile_comment" | "hospital_answer" | "workplace_question";
 
 type NotificationRow = {
   id: string;
@@ -51,6 +51,7 @@ const TYPE_LABEL: Record<NotificationType, string> = {
   profile_like: "さんがあなたのプロフィールにいいねしました",
   profile_comment: "さんがあなたのプロフィールに応援コメントしました",
   hospital_answer: "があなたの職場への質問に回答しました",
+  workplace_question: "口コミを書いた職場に、質問が届いています",
 };
 
 const GROUP_TYPE_LABEL: Record<string, string> = {
@@ -243,6 +244,9 @@ export default function NotificationsPage() {
                       <span className="font-medium">
                         ご卒業おめでとうございます！アカウントがPTに切り替わりました。プロフィールを入力しましょう
                       </span>
+                    ) : n.type === "workplace_question" ? (
+                      // 質問した人は出さないので、名前を付けずに表示する
+                      <span className="font-medium">{label}</span>
                     ) : isGroupType ? (
                       <>
                         <span className="font-medium">
@@ -285,7 +289,7 @@ export default function NotificationsPage() {
               );
             }
 
-            if (n.type === "hospital_answer" && n.hospital_id) {
+            if ((n.type === "hospital_answer" || n.type === "workplace_question") && n.hospital_id) {
               return (
                 <Link key={n.id} href={`/hospitals/${n.hospital_id}?tab=questions`}>
                   {body}

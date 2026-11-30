@@ -14,6 +14,8 @@ const KINDS = {
   message: { subject: (a: string) => `${a}さんからメッセージが届きました`, path: "/messages" },
   follow: { subject: (a: string) => `${a}さんにフォローされました`, path: "/notifications" },
   answer: { subject: (a: string) => `${a}さんがあなたの質問に回答しました`, path: "/notifications" },
+  // 口コミを書いた職場への質問。件名にも本文にも、職場の名前と質問した人は入れない
+  workplace_question: { subject: () => "職場についての質問が届いています", path: "/kuchikomi" },
   // しばらく使っていない人へのお知らせ（3週間。1人あたり、60日に1通まで）
   reminder: { subject: () => "しばらくぶりです。こんな機能が使えます", path: "/" },
   // アカウントの種類（PT・学生）が未設定の人への、設定のお願い（運営から。種類が決まれば、対象から外れる）
@@ -55,6 +57,7 @@ export async function POST(request: Request) {
     kind?: string;
     actor?: string;
     account_type?: string;
+    hospital_id?: string;
   } | null;
 
   const to = clean(body?.to, 254);
@@ -118,8 +121,25 @@ export async function POST(request: Request) {
     ];
   };
 
+  // 職場への質問: その職場のページの「質問」へ案内する（IDは形を確かめる）
+  const hospitalId = clean(body?.hospital_id, 36);
+  const questionPath = /^[0-9a-f-]{36}$/i.test(hospitalId) ? `/kuchikomi/${hospitalId}?tab=questions` : "/kuchikomi";
+  const questionBody = [
+    "あなたが口コミを書いた職場に、質問が届いています。",
+    "分かる範囲で答えてもらえると、これから職場を選ぶ人の助けになります。答えは、匿名にできます。",
+    "",
+    `${SITE_URL}${questionPath}${questionPath.includes("?") ? "&" : "?"}utm_source=email&utm_medium=workplace_question`,
+    "（ログインすると、質問を読めます）",
+    "",
+    "――",
+    "リハ職の本音（運営: Re:light）からの自動のお知らせです。質問した人に、あなたの名前やメールアドレスは伝わりません。",
+    `このメールを止めたいときは、マイページでオフにしてください: ${SITE_URL}/kuchikomi/mypage`,
+  ];
+
   const text = (
-    kind === "setup"
+    kind === "workplace_question"
+      ? questionBody
+      : kind === "setup"
       ? [
           ...setupBody(),
           "",
@@ -152,7 +172,7 @@ export async function POST(request: Request) {
       // 名前に「:」を含むため、文字列ではなく {名前, アドレス} で渡す(文字列だと宛先グループの書式と誤解される)
       from: process.env.MAIL_FROM || { name: SITE_NAME, address: user },
       to,
-      subject: `【${SITE_NAME}】${template.subject(actor)}`,
+      subject: `【${kind === "workplace_question" ? "リハ職の本音" : SITE_NAME}】${template.subject(actor)}`,
       text,
     });
   } catch (error) {

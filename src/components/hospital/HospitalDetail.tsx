@@ -604,7 +604,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
 
         {dataReady && (
           <div role="tablist" aria-label="ページの切り替え" className="mt-3 flex overflow-hidden rounded-2xl bg-relight-gradient text-center text-xs font-semibold text-white">
-            {([["top", "TOP", null], ["reviews", "口コミ", reviewCount], ["posts", "投稿", orgPosts.length], ["questions", "質問", questions.length], ["recruit", "採用情報", null]] as const).map(([key, label, n]) => (
+            {([["top", "TOP", null], ["reviews", "口コミ", reviewCount], ["questions", "質問", questions.length], ["posts", "投稿", orgPosts.length], ["recruit", "採用情報", null]] as const).map(([key, label, n]) => (
               <button key={key} type="button" role="tab" aria-selected={tab === key} onClick={() => setTab(key)} className={`flex flex-1 flex-col items-center gap-1 px-1 py-2.5 ${tab === key ? "bg-white text-gray-900" : ""}`}>
                 {n !== null ? (
                   <span className={`flex h-6 min-w-9 items-center justify-center rounded-md border px-1.5 text-[11px] ${tab === key ? "border-gray-400" : "border-white/80"}`}>{n}</span>
@@ -924,7 +924,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         )}
 
         {tab === "questions" && dataReady && (
-          <HospitalQuestions hospitalId={hospital.id} hospitalName={hospital.name} accountType={accountType} loggedIn={!!userId} questions={questions} onChanged={loadQuestions} />
+          <HospitalQuestions hospitalId={hospital.id} hospitalName={hospital.name} canUse={isPt || accountType === "student"} loggedIn={!!userId} loginHref={variant === "kuchikomi" ? `/kuchikomi/login?next=${encodeURIComponent(`${selfPath}?tab=questions`)}` : `/login?next=${encodeURIComponent(`${selfPath}?tab=questions`)}`} questions={questions} onChanged={loadQuestions} />
         )}
 
 
