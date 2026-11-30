@@ -10,6 +10,7 @@ import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import FacilitySearch from "@/components/kuchikomi/FacilitySearch";
 import FacilityPreview from "@/components/kuchikomi/FacilityPreview";
 import FacilityKinds from "@/components/kuchikomi/FacilityKinds";
+import RankingPreview from "@/components/kuchikomi/RankingPreview";
 import StarRating from "@/components/StarRating";
 
 export const revalidate = 86400;
@@ -163,10 +164,8 @@ export default async function KuchikomiTop() {
       {/* ③ 口コミのある施設 */}
       <section className="px-5 pt-10">
         <div className="mx-auto max-w-4xl">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="text-xl font-bold text-gray-900">口コミのある施設</h2>
-            <Link href="/kuchikomi/ranking" className="rounded-full border border-gray-300 bg-white px-4 py-2 text-xs font-bold text-gray-900">項目ごとのランキング →</Link>
-          </div>
+          <RankingPreview />
+          <h2 className="mt-6 text-xl font-bold text-gray-900">口コミのある施設</h2>
           {reviewed.length === 0 ? (
             <div className="mt-3 rounded-3xl border border-dashed border-gray-300 bg-white px-6 py-8 text-center">
               <p className="text-sm font-semibold text-gray-800">口コミは、これから集まります</p>
