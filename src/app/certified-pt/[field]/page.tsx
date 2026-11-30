@@ -33,7 +33,7 @@ export default async function CertifiedFieldPage({ params }: Props) {
 
   const rank = certFieldRank(f);
   const share = ((f.n / CERT_TOTAL) * 100).toFixed(1);
-  const register = `/register?type=pt&utm_source=certified-pt&utm_medium=web&utm_campaign=field-${f.slug}`;
+  const register = `/nintei/register?utm_source=certified-pt&utm_medium=web&utm_campaign=field-${f.slug}&next=%2Fnintei%2Fmypage`;
   const site: GuideSite = {
     brand: "認定理学療法士ガイド",
     href: "/certified-pt",
@@ -79,7 +79,7 @@ export default async function CertifiedFieldPage({ params }: Props) {
 
       <section className="px-5 pb-8">
         <div className="mx-auto max-w-3xl rounded-3xl bg-relight-gradient p-6 shadow-sm">
-          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">Re:light なら</p>
+          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">リハ職の認定ナビなら</p>
           <p className="mt-2 text-[28px] font-black leading-tight text-gray-900 sm:text-4xl">
             「{f.name}」の取得・更新を、
             <br />

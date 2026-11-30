@@ -1,4 +1,4 @@
-import { evaluateRequirements, requirementsFor, fieldsFor, targetName } from "../src/lib/qualificationCatalog.ts";
+import { evaluateRequirements, requirementsFor, fieldsFor, targetName, modesFor, professionOfKind, PROFESSION_KINDS } from "../src/lib/qualificationCatalog.ts";
 import assert from "node:assert/strict";
 const ach = (cat: string, pts: number, on: string) => ({ id: cat+on, user_id: "u", category: cat, title: null, conference_name: null, memo: null, achieved_on: on, is_public: true, created_at: on, points: pts }) as never;
 const base = { field: "脳卒中", cycle_start: "2026-04-01", renewal_years: 5, checklist: {} as Record<string, boolean> };
@@ -24,7 +24,32 @@ ev = evaluateRequirements({ ...base, field: "運動器理学療法", kind: "spec
 ev = evaluateRequirements({ ...base, kind: "specialist", mode: "renew" }, [ach("paper", 0, "2026-05-01")]);
 assert.equal(ev.statuses[0].done, true);
 // 登録: 分野なし／50点
-assert.equal(fieldsFor("registered").length, 0); assert.equal(requirementsFor("registered", "renew", null).points, 50);
-assert.equal(fieldsFor("certified").length, 21); assert.equal(fieldsFor("specialist").length, 13);
+assert.equal(fieldsFor("registered", "acquire").length, 0); assert.equal(requirementsFor("registered", "renew", null).points, 50);
+assert.equal(fieldsFor("certified", "acquire").length, 21); assert.equal(fieldsFor("specialist", "acquire").length, 13);
 assert.equal(targetName("certified", "acquire", "脳卒中"), "認定理学療法士（脳卒中）・取得");
+// 作業療法士・言語聴覚士: すべての種類・目的・分野で、条件が出て、キーが重ならず、根拠のURLがある。点数は自動で数えない
+for (const prof of ["ot", "st"] as const) for (const kind of PROFESSION_KINDS[prof]) for (const mode of modesFor(kind)) {
+  const fields = fieldsFor(kind, mode);
+  for (const field of fields.length ? fields : [null]) {
+    const set = requirementsFor(kind, mode, field);
+    const keys = set.items.map((i) => i.key);
+    assert.ok(keys.length > 0, `${kind} ${mode} ${field}`);
+    assert.equal(new Set(keys).size, keys.length, `key重複 ${kind} ${mode} ${field}`);
+    assert.equal(set.points, null);
+    assert.ok(set.checked);
+    for (const i of set.items) { assert.ok(i.url?.startsWith("http"), `${kind} ${i.key}`); assert.ok(!i.auto); if (i.count) assert.ok(i.count.total > 0); }
+    assert.equal(professionOfKind(kind), prof);
+  }
+}
+assert.deepEqual(modesFor("st_basic"), ["acquire"]);
+assert.equal(fieldsFor("ot_specialist", "acquire").length, 12);
+assert.equal(fieldsFor("st_certified", "renew").length, 6);
+assert.equal(fieldsFor("ot_registered", "renew").length, 0);
+const total = (k: "ot_specialist", f: string) => requirementsFor(k, "acquire", f).items.find((i) => i.key === "cases")?.count?.total;
+assert.equal(total("ot_specialist", "就労支援"), 25); assert.equal(total("ot_specialist", "認知症"), 50);
+assert.equal(requirementsFor("ot_specialist", "acquire", "訪問").items.find((i) => i.key === "case-report")?.count, undefined); // 2と3の記載があるので数を決めない
+// 数を入れ切ると完了。実績のポイントは混ぜない
+const otBase = { field: null, cycle_start: "2026-04-01", renewal_years: 5, kind: "ot_certified" as const, mode: "renew" as const };
+ev = evaluateRequirements({ ...otBase, checklist: { "np-kiso": 25, "np-report": 25, "np-contrib": 25, "np-total": 75 } }, [ach("training", 500, "2026-05-01")]);
+assert.equal(ev.doneCount, 3); assert.equal(ev.total, 5);
 console.log("ok");

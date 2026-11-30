@@ -1,6 +1,6 @@
 import { supabase } from "@/lib/supabase";
 import { listPosts } from "@/lib/posts";
-import { QualificationKind, QualificationMode, evaluateRequirements } from "@/lib/qualificationCatalog";
+import { QualificationKind, QualificationMode, evaluateRequirements, requirementsFor } from "@/lib/qualificationCatalog";
 
 export type AchievementCategory =
   | "conference"
@@ -293,8 +293,9 @@ export function computeQualificationProgress(
 
   const isPoints = target.unit === "points";
 
-  // 登録・認定・専門の「取得」は、条件のうち、いくつ済んだかで数える
-  const acquire = target.kind && target.mode === "acquire" ? evaluateRequirements({ ...target, kind: target.kind, mode: target.mode }, achievements) : null;
+  // 登録・認定・専門の「取得」と、点数をまとめて数えない更新（作業療法士・言語聴覚士）は、条件のうち、いくつ済んだかで数える
+  const byItems = !!target.kind && !!target.mode && (target.mode === "acquire" || requirementsFor(target.kind, target.mode, target.field).points === null);
+  const acquire = byItems ? evaluateRequirements({ ...target, kind: target.kind!, mode: target.mode! }, achievements) : null;
   const required = acquire ? acquire.total : target.required_total;
 
   const value = acquire

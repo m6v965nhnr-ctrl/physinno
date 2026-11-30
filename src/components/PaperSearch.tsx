@@ -8,6 +8,7 @@ import { FREE_LIMIT, FreeUsage, freeUsage, recordFreeUse, waitText } from "@/lib
 import { EVIDENCE_LEVELS, EvidenceLevel } from "@/lib/evidence";
 import { useEffect, useRef, useState, useMemo } from "react";
 import { supabase } from "@/lib/supabase";
+import { usePathname } from "next/navigation";
 import { notify } from "@/lib/notify";
 import { markPaperSaved, markPaperSearched } from "@/lib/firstSteps";
 import { PRIMARY_BUTTON_CLASS } from "@/lib/ui";
@@ -82,10 +83,13 @@ function saveRecentSearch(query: string) {
 // 機能ではなく、まずは要約つきで関連論文を探しやすくする第一段階という位置づけ。
 const AUTO_TRANSLATE_KEY = "relight:paper-auto-translate";
 const FREE_FEATURE = "paper-search";
-const FREE_REGISTER = "/register?type=pt&utm_source=paper-limit&utm_medium=web&utm_campaign=free-limit";
+// 論文検索サイトの中では、そのサイトの登録画面へ。アプリの中からは、アプリの登録画面へ
+const APP_REGISTER = "/register?type=pt&utm_source=paper-limit&utm_medium=web&utm_campaign=free-limit";
+const SITE_REGISTER = "/paper-search/register?utm_source=paper-limit&utm_medium=web&utm_campaign=free-limit";
 
 export default function PaperSearch({ initialQuery: initialQueryProp }: { initialQuery?: string } = {}) {
   const [userId, setUserId] = useState<string | null>(null);
+  const freeRegister = usePathname()?.startsWith("/paper-search") ? SITE_REGISTER : APP_REGISTER;
   // 登録なし（ゲスト）のときだけ、1日5回までの無料枠を数える。null = まだ分からない／登録済み
   const [guestUsage, setGuestUsage] = useState<FreeUsage | null>(null);
   const [view, setView] = useState<"search" | "saved">("search");
@@ -627,14 +631,14 @@ export default function PaperSearch({ initialQuery: initialQueryProp }: { initia
           {guestUsage.left > 0 ? (
             <>
               登録なしの無料検索は、<b>24時間に{FREE_LIMIT}回まで</b>（今日は、あと<b>{guestUsage.left}回</b>）。
-              <Link href={FREE_REGISTER} className="ml-1 font-bold underline">Re:lightに無料登録すると、回数の制限なしで使えます</Link>
+              <Link href={freeRegister} className="ml-1 font-bold underline">無料登録すると、回数の制限なしで使えます</Link>
             </>
           ) : (
             <>
               <b>無料の検索は、{FREE_LIMIT}回まで使いました。</b>
               {guestUsage.resetAt ? `あと${waitText(guestUsage.resetAt)}で、また使えます。` : ""}
-              <span className="block">Re:lightに無料登録すると、<b>回数の制限なし</b>で検索できます（1分）。</span>
-              <Link href={FREE_REGISTER} className="mt-2 inline-block rounded-full bg-gray-900 px-5 py-2 text-sm font-bold text-white">無料で登録して、制限なしで使う</Link>
+              <span className="block">無料登録すると、<b>回数の制限なし</b>で検索できます（1分）。</span>
+              <Link href={freeRegister} className="mt-2 inline-block rounded-full bg-gray-900 px-5 py-2 text-sm font-bold text-white">無料で登録して、制限なしで使う</Link>
             </>
           )}
         </div>

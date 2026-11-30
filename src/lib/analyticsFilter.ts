@@ -9,7 +9,8 @@ export function filterAnalyticsUrl(raw: string): string | null {
   } catch {
     return null;
   }
-  if (!COUNTED.test(url.pathname)) return null;
+  // 単体サイトのマイページは、個人の画面なので送らない
+  if (!COUNTED.test(url.pathname) || url.pathname.includes("/mypage")) return null;
   const kept = new URLSearchParams();
   url.searchParams.forEach((v, k) => {
     if (k.startsWith("utm_")) kept.set(k, v.slice(0, 80));

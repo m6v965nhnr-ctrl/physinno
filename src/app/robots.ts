@@ -29,6 +29,8 @@ export default function robots(): MetadataRoute.Robots {
         "/paper-search/*",
         "/certified-pt",
         "/certified-pt/*",
+        "/nintei",
+        "/nintei/*",
         "/job-hunting",
         "/kuchikomi",
         "/kuchikomi/*",

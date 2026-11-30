@@ -10,6 +10,8 @@ const MENU = [
   { href: "/for-general", label: "一般の方へ" },
   { href: "/for-org", label: "病院・施設・法人の方へ" },
   { href: "/kuchikomi", label: "リハ職の本音（職場の口コミ）" },
+  { href: "/paper-search", label: "リハ職の論文検索" },
+  { href: "/nintei", label: "リハ職の認定ナビ" },
 ];
 
 // ホームページの上の帯。Re:light の横の3本バーで、4つの入口を開く

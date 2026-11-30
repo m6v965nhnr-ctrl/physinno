@@ -248,6 +248,13 @@
 - 公開: `isPublicPaperSitePath`（AuthGuard）・下のメニューなし・sitemap・robots。誘導は、フッター・末尾の「Re:lightを無料で使う」（`utm_source=paper-site`）。
 - 注意: 検索のAPIは、回数制限・キャッシュあり（`docs/OPERATIONS.md`）。テーマを増やすときは、`paperTopics.ts` に足す。`PAPER_TOPICS_UPDATED` を更新する。
 
+## 単体サイト（リハ職の本音・論文検索・認定ナビ）と、OT・STの認定（2026-11-30）
+- Re:light の外に出している3サイトの違いは `src/lib/standaloneSites.ts` に集約。登録・ログイン・左上の3本線メニュー（`components/site/SiteMenu`、Re:light のLPと同じ位置）・退会は共通の部品。**単体サイトの中では、Re:light の画面へ移さない**（`isStandalonePath`、`AuthGuard`・`BottomNavWrapper`）。ログインの戻り先も、そのサイトの中だけ。新しいサイトを足すときは、`SITES`・`CROSS_LINKS`・`account.ts` の `PUBLIC_PAPER_SITE_PATH`・sitemap・robots・e2e・LPのメニュー。アクセス集計は、マイページを送らない。
+- 「リハ職の論文検索」= `/paper-search`（登録 `/paper-search/register`。学生・そのほかも登録できる）。「リハ職の認定ナビ」= `/nintei`（進捗は `/nintei/mypage`。データは Re:light の「実績・資格更新」と同じ）。
+- **認定の条件**: PT は `lib/qualificationCatalog.ts`、OT・ST は `lib/qualificationCatalogOtSt.ts`（2026-11-30に公式の資料で確認。根拠と未確認の点は `リサーチ/2026-11-30_…認定制度.md` の2ファイル）。**公式どうしで食い違う数字は載せない。** OT・STは点数を自動で数えず、本人が数を入れる。**2027年4月以降に全部を見直す**（OTは新制度に一本化、STは新プログラムに完全移行。STの従来制度の申請は2026年度末まで）。種類を足すときは、DBの `qualification_targets_kind_check` も直す。テストは `scripts/qualification.test.mts`。
+- **研修・発表の記録**: OT・STはアカウントが「一般」で投稿できないため、認定ナビは `add_my_achievement`（自分だけに見える実績だけを足すRPC）を使う。「一般」の投稿は、公開や別の種類に変えられない（制限ポリシー `general_posts_stay_private`、`20261227`）。
+- 起動の入口 `/start` は、ロゴが弾んで出る画面（最低0.7秒）。アプリ本体の起動画像（`ios/.../Splash`）は、変えるとアプリの作り直しが必要。
+
 ## 認定理学療法士ガイド（/certified-pt）
 - 登録なしで見られる公開ページ（`isPublicPaperSitePath` に含む。下のナビは出さない）。枠は `PaperSiteFrame` の `site` で差し替え。
 - 内容は日本理学療法士協会の公式ページのみが根拠。ページ内に確認日・出典を明記。制度が変わるので、年1回（8月の申請の前）見直す。根拠: `リサーチ/2026-10-18_認定理学療法士ガイドの根拠.md`（Git管理外）。

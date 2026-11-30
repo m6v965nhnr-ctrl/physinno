@@ -32,7 +32,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "理学療法の論文検索", item: `${SITE_URL}/paper-search` },
+      { "@type": "ListItem", position: 1, name: "リハ職の論文検索", item: `${SITE_URL}/paper-search` },
       { "@type": "ListItem", position: 2, name: "テーマから探す", item: `${SITE_URL}/paper-search/topics` },
       { "@type": "ListItem", position: 3, name: t.ja, item: `${SITE_URL}/paper-search/topics/${t.slug}` },
     ],
@@ -106,9 +106,9 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
         <section className="mt-10 rounded-2xl bg-[var(--lp-g900,#134e5a)] p-6 text-center text-white">
           <h2 className="text-base font-bold text-white">見つけた論文を、保存して、AIで読む</h2>
-          <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-white/85">無料アプリ「Re:light」で、論文の保存・AIでの要約と質問（出典つき）が使えます。</p>
+          <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-white/85">無料登録すると、回数の制限なしで検索でき、論文の保存と、AIでの要約・質問（出典つき）が使えます。</p>
           <Link href={PAPER_SITE_REGISTER} className="mt-4 inline-block rounded-full bg-white px-6 py-3 text-sm font-bold text-gray-900">
-            Re:lightを無料で使う（1分）
+            無料で登録する（1分）
           </Link>
         </section>
         <p className="mt-6 text-center text-xs text-gray-500">最終更新: {PAPER_TOPICS_UPDATED}</p>

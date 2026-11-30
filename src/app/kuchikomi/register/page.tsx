@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
-import KuchikomiRegister from "@/components/kuchikomi/KuchikomiRegister";
+import SiteRegister from "@/components/site/SiteRegister";
 
 export const metadata: Metadata = {
   title: { absolute: "無料会員登録｜リハ職の本音" },
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <KuchikomiFrame>
-      <KuchikomiRegister />
+      <SiteRegister siteKey="kuchikomi" />
     </KuchikomiFrame>
   );
 }

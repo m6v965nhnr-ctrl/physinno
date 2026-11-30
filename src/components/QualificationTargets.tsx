@@ -1,6 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { PROFESSION_LABEL, getMyProfession, type Profession } from "@/lib/account";
+import { chipClass } from "@/lib/ui";
 import Link from "next/link";
 import {
   ACHIEVEMENT_CATEGORIES,
@@ -16,8 +18,13 @@ import {
 } from "@/lib/achievements";
 import QualificationCard from "@/components/QualificationCard";
 import {
+  ASSOCIATION,
   KIND_LABEL,
   MODE_LABEL,
+  PROFESSION_KINDS,
+  fieldLabel,
+  modesFor,
+  professionOfKind,
   QualificationKind,
   QualificationMode,
   fieldsFor,
@@ -27,12 +34,7 @@ import {
 import { notify } from "@/lib/notify";
 import { askConfirm } from "@/lib/confirm";
 
-const QUALIFICATION_EXAMPLES = [
-  "認定理学療法士",
-  "専門理学療法士",
-  "登録理学療法士",
-  "日本理学療法士協会 生涯学習",
-];
+const QUALIFICATION_EXAMPLES = ["院内の研修目標", "学会参加", "3学会合同呼吸療法認定士", "福祉住環境コーディネーター"];
 
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -81,7 +83,9 @@ export default function QualificationTargets({
   targets,
   achievements,
   onChanged,
+  recordHref = (category) => `/posts/create?type=${category}`,
 }: {
+  recordHref?: (category: string) => string; // 実績を記録する画面（単体サイトでは、そのサイトの中の記録欄）
   userId: string;
   targets: QualificationTarget[];
   achievements: Achievement[];
@@ -90,13 +94,22 @@ export default function QualificationTargets({
   const [editingId, setEditingId] = useState<string | "new" | null>(null);
   const [form, setForm] = useState<FormState>(emptyForm());
   const [saving, setSaving] = useState(false);
+  // 職種: 自分の職種を最初に出す。ほかの職種の資格も、切り替えて選べる
+  const [myProfession, setMyProfession] = useState<Profession | null>(null);
+  const [chosenProfession, setChosenProfession] = useState<Profession | null>(null);
+  useEffect(() => {
+    getMyProfession(userId).then(setMyProfession);
+  }, [userId]);
+  const formProfession: Profession = chosenProfession ?? (form.kind && form.kind !== "custom" ? professionOfKind(form.kind) : myProfession ?? "pt");
 
   function startNew() {
+    setChosenProfession(null);
     setForm(emptyForm());
     setEditingId("new");
   }
 
   function startEdit(t: QualificationTarget) {
+    setChosenProfession(null);
     setForm(formFrom(t));
     setEditingId(t.id);
   }
@@ -131,8 +144,8 @@ export default function QualificationTargets({
         notify("数える対象の実績を、1つ以上選択してください");
         return;
       }
-    } else if (fieldsFor(kind as QualificationKind).length > 0 && !form.field) {
-      notify("分野を選んでください");
+    } else if (fieldsFor(kind as QualificationKind, form.mode).length > 0 && !form.field) {
+      notify(`${fieldLabel(kind as QualificationKind)}を選んでください`);
       return;
     }
 
@@ -147,7 +160,7 @@ export default function QualificationTargets({
           requiredTotal: form.mode === "renew" ? set.points ?? set.items.length : set.items.length,
           renewalYears: set.cycleYears,
           cycleStart: form.cycleStart,
-          unit: (form.mode === "renew" ? "points" : "count") as QualificationUnit,
+          unit: (form.mode === "renew" && set.points !== null ? "points" : "count") as QualificationUnit,
           categories: ACHIEVEMENT_CATEGORIES,
           kind,
           field: form.field || null,
@@ -206,9 +219,20 @@ export default function QualificationTargets({
           className="mt-4 space-y-4 rounded-2xl border border-gray-100 p-4"
         >
           <fieldset>
+            <legend className="text-xs text-gray-500">職種</legend>
+            <div className="mt-1 flex flex-wrap gap-2">
+              {(["pt", "ot", "st"] as const).map((p) => (
+                <button key={p} type="button" aria-pressed={formProfession === p} onClick={() => { setChosenProfession(p); setForm({ ...form, kind: form.kind === "custom" ? "custom" : "", field: "" }); }} className={chipClass(formProfession === p)}>
+                  {PROFESSION_LABEL[p]}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset>
             <legend className="text-xs text-gray-500">資格の種類</legend>
             <div className="mt-1 grid grid-cols-2 gap-2">
-              {(["registered", "certified", "specialist"] as QualificationKind[]).map((k) => (
+              {PROFESSION_KINDS[formProfession].map((k) => (
                 <label
                   key={k}
                   className={`cursor-pointer rounded-xl border px-3 py-2 text-sm ${
@@ -220,7 +244,7 @@ export default function QualificationTargets({
                     name="qualification-kind"
                     value={k}
                     checked={form.kind === k}
-                    onChange={() => setForm({ ...form, kind: k, field: "" })}
+                    onChange={() => setForm({ ...form, kind: k, field: "", mode: modesFor(k).includes(form.mode) ? form.mode : "acquire" })}
                     className="mr-2"
                   />
                   {KIND_LABEL[k]}
@@ -246,33 +270,29 @@ export default function QualificationTargets({
 
           {form.kind !== "" && form.kind !== "custom" && (
             <>
-              {fieldsFor(form.kind).length > 0 ? (
+              {fieldsFor(form.kind, form.mode).length > 0 && (
                 <label className="block text-xs text-gray-500">
-                  分野（{KIND_LABEL[form.kind]}の、どの分野？）
+                  {fieldLabel(form.kind)}
                   <select
                     value={form.field}
                     onChange={(e) => setForm({ ...form, field: e.target.value })}
                     className="mt-1 w-full rounded-xl border bg-white px-4 py-2.5 text-sm text-gray-900"
                     required
                   >
-                    <option value="">分野を選ぶ</option>
-                    {fieldsFor(form.kind).map((f) => (
+                    <option value="">選んでください</option>
+                    {fieldsFor(form.kind, form.mode).map((f) => (
                       <option key={f} value={f}>
                         {f}
                       </option>
                     ))}
                   </select>
                 </label>
-              ) : (
-                <p className="rounded-xl bg-gray-50 px-3 py-2 text-xs leading-5 text-gray-600">
-                  登録理学療法士には、分野の区別はありません（認定・専門理学療法士にだけ、分野があります）。
-                </p>
               )}
 
               <fieldset>
                 <legend className="text-xs text-gray-500">目的</legend>
                 <div className="mt-1 grid grid-cols-2 gap-2">
-                  {(["acquire", "renew"] as QualificationMode[]).map((m) => (
+                  {modesFor(form.kind).map((m) => (
                     <label
                       key={m}
                       className={`cursor-pointer rounded-xl border px-3 py-2 text-sm ${
@@ -284,7 +304,7 @@ export default function QualificationTargets({
                         name="qualification-mode"
                         value={m}
                         checked={form.mode === m}
-                        onChange={() => setForm({ ...form, mode: m })}
+                        onChange={() => setForm({ ...form, mode: m, field: fieldsFor(form.kind as QualificationKind, m).includes(form.field) ? form.field : "" })}
                         className="mr-2"
                       />
                       {MODE_LABEL[m]}
@@ -306,7 +326,7 @@ export default function QualificationTargets({
               )}
 
               <p className="text-[11px] leading-5 text-gray-400">
-                日本理学療法士協会の条件をもとに、「あと何をすればいいか」を、マイページに表示します。
+                {ASSOCIATION[formProfession]}の条件をもとに、「あと何をすればいいか」を表示します。
               </p>
             </>
           )}
@@ -319,7 +339,7 @@ export default function QualificationTargets({
               list="qualification-examples"
               value={form.name}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
-              placeholder="例: 認定理学療法士"
+              placeholder="例: 院内の研修目標"
               className="mt-1 w-full rounded-xl border px-4 py-2.5 text-sm text-gray-900"
               required
             />
@@ -453,6 +473,7 @@ export default function QualificationTargets({
                   onEdit={() => startEdit(t)}
                   onDelete={() => handleDelete(t.id)}
                   onChanged={onChanged}
+                  recordHref={recordHref}
                 />
               );
             }
@@ -544,7 +565,7 @@ export default function QualificationTargets({
 
                 <div className="mt-3">
                   <Link
-                    href={`/posts/create?type=${recordCategory}`}
+                    href={recordHref(recordCategory)}
                     className="inline-block rounded-full border border-gray-300 px-3 py-1.5 text-xs text-gray-700 hover:bg-gray-50"
                   >
                     + 研修・実績を記録する

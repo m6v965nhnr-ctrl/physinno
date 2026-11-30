@@ -117,6 +117,21 @@ input[type="datetime-local"]::-webkit-date-and-time-value {
   min-height: 1.25em;
 }
 
+/* 起動画面のロゴ: ばんっと弾んで出る。動きを減らす設定の端末では、そのまま出す */
+@keyframes logo-pop {
+  0% { opacity: 0; transform: scale(0.55); }
+  60% { opacity: 1; transform: scale(1.08); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.animate-logo-pop {
+  animation: logo-pop 0.5s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-logo-pop {
+    animation: none;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #ffffff !important;

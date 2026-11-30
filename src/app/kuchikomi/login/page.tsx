@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
-import KuchikomiLogin from "@/components/kuchikomi/KuchikomiLogin";
+import SiteLogin from "@/components/site/SiteLogin";
 
 export const metadata: Metadata = {
   title: { absolute: "ログイン｜リハ職の本音" },
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <KuchikomiFrame>
-      <KuchikomiLogin />
+      <SiteLogin siteKey="kuchikomi" />
     </KuchikomiFrame>
   );
 }

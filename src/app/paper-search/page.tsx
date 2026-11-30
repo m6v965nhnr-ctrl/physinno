@@ -7,16 +7,16 @@ import PaperSiteFrame, { PAPER_SITE_REGISTER } from "@/components/paper-search/P
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED } from "@/content/paperTopics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const TITLE = "理学療法の論文検索｜日本語で、8サイトまとめて、無料・登録なし";
+const TITLE = "リハ職の論文検索｜理学療法などの論文を、日本語で8サイトまとめて・無料";
 const DESCRIPTION =
-  "理学療法士のための論文検索。日本語で入力すると、英語に自動で翻訳して、PubMed・J-STAGE・CiNiiなど8つの論文サイトを、まとめて検索します。登録不要・無料。新しい順・被引用数順の並べ替え、エビデンスレベルでの絞り込みもできます。";
+  "理学療法士・作業療法士・言語聴覚士のための論文検索。日本語で入力すると、英語に自動で翻訳して、PubMed・J-STAGE・CiNiiなど8つの論文サイトを、まとめて検索します。登録不要・無料。新しい順・被引用数順の並べ替え、エビデンスレベルでの絞り込みもできます。";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/paper-search" },
-  openGraph: { title: `${TITLE}｜${SITE_NAME}`, description: DESCRIPTION, url: "/paper-search" },
-  twitter: { card: "summary_large_image", title: `${TITLE}｜${SITE_NAME}`, description: DESCRIPTION },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/paper-search", siteName: "リハ職の論文検索" },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
 const SITES = [
@@ -37,7 +37,7 @@ const STEPS = [
 ];
 
 const FAQS = [
-  { q: "登録や料金は、必要ですか？", a: "検索は、登録なしで、無料で使えます。論文の保存や、AIでの要約・質問は、無料登録後に、Re:lightで使えます。" },
+  { q: "登録や料金は、必要ですか？", a: "検索は、登録なしで、無料で使えます（回数に上限があります）。無料登録すると、回数の制限がなくなり、論文の保存と、AIでの要約・質問も、このサイトで使えます。" },
   { q: "どのサイトを、検索していますか？", a: "PubMed・J-STAGE・CiNii Research・Semantic Scholar・Europe PMC・OpenAlex・ClinicalTrials.gov・DOAJ の8つです。PEDro・医中誌Web（有料）・Google Scholarは、検索語を入れた外部リンクで開けます。" },
   { q: "日本語で検索しても、英語の論文は、出ますか？", a: "はい。検索語を英語に自動で翻訳して、英語の論文も、あわせて探します。翻訳は、医学用語の用語集を先に使い、足りない部分は機械翻訳で補います。うまく翻訳されないときは、英語で入れ直してください。" },
   { q: "被引用数で、並べ替えられますか？", a: "はい。PubMed・Semantic Scholar・Europe PMC・OpenAlex の論文は、引用された数を取得できます。取得できないサイトの論文は、被引用数順では、後ろに並びます。" },
@@ -50,7 +50,7 @@ export default function PaperSearchLanding() {
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      name: "理学療法の論文検索",
+      name: "リハ職の論文検索",
       url: `${SITE_URL}/paper-search`,
       description: DESCRIPTION,
       applicationCategory: "EducationalApplication",
@@ -72,7 +72,7 @@ export default function PaperSearchLanding() {
         <div className="mx-auto max-w-4xl">
           <p className="text-xs font-bold tracking-[0.14em] text-teal-700">PAPER SEARCH</p>
           <h1 className="mt-2 text-2xl font-bold leading-snug tracking-tight sm:text-4xl">
-            理学療法の論文を、
+            リハビリの論文を、
             <br />
             日本語で、8サイトまとめて。
           </h1>
@@ -90,7 +90,7 @@ export default function PaperSearchLanding() {
         </div>
       </section>
 
-      <section className="px-5 pb-10" aria-label="論文検索">
+      <section id="search" className="scroll-mt-14 px-5 pb-10" aria-label="論文検索">
         <div className="mx-auto max-w-4xl rounded-2xl bg-white p-3 shadow-sm sm:p-5">
           <PaperSearch />
         </div>
@@ -164,11 +164,12 @@ export default function PaperSearchLanding() {
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-xl font-bold text-white">見つけた論文を、保存して、AIで読む</h2>
           <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-white/85">
-            無料アプリ「Re:light」では、論文の保存・AIでの要約と質問（論文を根拠に、出典つき）・臨床アイデア・認定理学療法士の進捗管理が使えます。
+            無料登録すると、回数の制限なしで検索でき、論文の保存と、AIでの要約・質問（論文を根拠に、出典つき）が使えます。認定の取得・更新の進み具合は、「リハ職の認定ナビ」で管理できます。
           </p>
           <Link href={PAPER_SITE_REGISTER} className="mt-5 inline-block rounded-full bg-white px-7 py-3.5 text-sm font-bold text-gray-900">
-            Re:lightを無料で使う（1分）
+            無料で登録する（1分）
           </Link>
+          <Link href="/nintei" className="mt-3 block text-sm font-bold text-white underline">リハ職の認定ナビを見る →</Link>
         </div>
       </section>
 

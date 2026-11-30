@@ -1,0 +1,21 @@
+import type { GuideSite } from "@/components/paper-search/PaperSiteFrame";
+import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
+
+export const NINTEI_SITE: GuideSite = {
+  brand: SITES.nintei.brand,
+  href: "/nintei",
+  register: siteRegisterHref(SITES.nintei),
+  blurb: "が運営しています。アカウントはアプリと共通で、1つのアカウントで使えます。協会の公式のサービスではありません。",
+  audience: "理学療法士・作業療法士・言語聴覚士",
+  links: [],
+  footerLinks: [
+    { href: "/nintei", label: "認定ナビ" },
+    { href: "/certified-pt", label: "認定理学療法士ガイド" },
+    { href: "/paper-search", label: "論文検索" },
+    { href: "/kuchikomi", label: "リハ職の本音" },
+    { href: "/contact", label: "お問い合わせ" },
+    { href: "/terms", label: "利用規約" },
+    { href: "/privacy", label: "プライバシーポリシー" },
+  ],
+  note: "条件は、制度の改定で変わります。申請の前に、必ず協会の最新の案内を確かめてください。",
+};

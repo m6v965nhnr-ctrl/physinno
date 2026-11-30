@@ -26,7 +26,9 @@ export default function QualificationCard({
   onEdit,
   onDelete,
   onChanged,
+  recordHref,
 }: {
+  recordHref: (category: string) => string;
   target: QualificationTarget;
   achievements: Achievement[];
   onEdit: () => void;
@@ -323,14 +325,14 @@ export default function QualificationCard({
           )}
 
           <p className="mt-3 text-[11px] leading-5 text-gray-400 [text-wrap:wrap] [word-break:normal]">
-            協会の公式ページの内容（2026年10月確認）をもとにした目安です。制度は変わることがあるので、申請の前に、協会の最新の案内を確認してください。
+            協会の公式ページの内容（{set.checked ?? "2026年10月"}確認）をもとにした目安です。制度は変わることがあるので、申請の前に、協会の最新の案内を確認してください。
           </p>
         </div>
       )}
 
       <div className="mt-3">
         <Link
-          href="/posts/create?type=training"
+          href={recordHref("training")}
           className="inline-block rounded-full border border-gray-300 px-3 py-1.5 text-xs text-gray-700 hover:bg-gray-50"
         >
           + 研修・実績を記録する

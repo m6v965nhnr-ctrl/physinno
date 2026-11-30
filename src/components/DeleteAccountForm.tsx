@@ -5,13 +5,15 @@ import Link from "next/link";
 import { askConfirm } from "@/lib/confirm";
 import { deleteMyAccount } from "@/lib/accountDeletion";
 import { notify } from "@/lib/notify";
+import { SITES, type SiteKey } from "@/lib/standaloneSites";
 
 const CONFIRM_WORD = "退会する";
 
 // 退会（アカウントの削除）。取り消せないので、内容を読んで、確認の言葉を入力してもらう
-// site="kuchikomi" は、「リハ職の本音」の中で退会するとき（Re:lightの画面へのリンクを出さない）
-export default function DeleteAccountForm({ site = "app" }: { site?: "app" | "kuchikomi" }) {
-  const back = site === "kuchikomi" ? "/kuchikomi/mypage" : "/mypage";
+// site に単体サイトを指定すると、そのサイトの中で退会する（Re:lightの画面へのリンクを出さない）
+export default function DeleteAccountForm({ site = "app" }: { site?: "app" | SiteKey }) {
+  const standalone = site === "app" ? null : SITES[site];
+  const back = standalone ? `${standalone.base}/mypage` : "/mypage";
   const [keepPosts, setKeepPosts] = useState(true);
   const [typed, setTyped] = useState("");
   const [busy, setBusy] = useState(false);
@@ -39,7 +41,7 @@ export default function DeleteAccountForm({ site = "app" }: { site?: "app" | "ku
     }
 
     notify("退会しました。ご利用ありがとうございました");
-    window.location.href = site === "kuchikomi" ? "/kuchikomi" : "/";
+    window.location.href = standalone?.base ?? "/";
   }
 
   const optionClass = (on: boolean) =>

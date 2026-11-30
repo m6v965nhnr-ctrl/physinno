@@ -7,9 +7,10 @@ import { supabase } from "@/lib/supabase";
 import { rememberReturnTo, takeReturnTo } from "@/lib/returnTo";
 import { clearGuestRole } from "@/lib/guestRole";
 import { INPUT_CLASS, PRIMARY_BUTTON_CLASS } from "@/lib/ui";
-import { KUCHIKOMI_REGISTER, isKuchikomiPath } from "@/lib/kuchikomi";
+import { SITES, isPathOfSite, siteRegisterHref, type SiteKey } from "@/lib/standaloneSites";
 
-export default function KuchikomiLogin() {
+export default function SiteLogin({ siteKey }: { siteKey: SiteKey }) {
+  const site = SITES[siteKey];
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -32,9 +33,9 @@ export default function KuchikomiLogin() {
       return;
     }
     clearGuestRole();
-    // 戻り先は本音の中だけ（同じタブで先に見ていた Re:light の画面へは戻さない）
+    // 戻り先は、このサイトの中だけ（同じタブで先に見ていた Re:light の画面へは戻さない）
     const back = takeReturnTo();
-    router.push(back && isKuchikomiPath(back) ? back : "/kuchikomi");
+    router.push(back && isPathOfSite(site, back) ? back : siteKey === "nintei" ? "/nintei/mypage" : site.base);
   }
 
   return (
@@ -48,8 +49,8 @@ export default function KuchikomiLogin() {
         <button type="submit" disabled={loading || !email.trim() || !password} className={PRIMARY_BUTTON_CLASS}>{loading ? "確認中…" : "ログイン"}</button>
       </form>
       <div className="mt-5 space-y-3 text-center text-sm text-gray-600">
-        <p><Link href="/kuchikomi/forgot-password" className="underline">パスワードを忘れた方</Link></p>
-        <p>はじめての方は<Link href={KUCHIKOMI_REGISTER} className="ml-1 font-bold underline">無料会員登録</Link></p>
+        <p><Link href={`${site.base}/forgot-password`} className="underline">パスワードを忘れた方</Link></p>
+        <p>はじめての方は<Link href={siteRegisterHref(site)} className="ml-1 font-bold underline">無料会員登録</Link></p>
       </div>
     </div>
   );

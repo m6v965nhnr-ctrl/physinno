@@ -5,15 +5,36 @@
 //   点数基準: asset/pdf/ninteisenmonkoushintensuukijyun20260401.pdf
 // 制度は年度ごとに見直される（協会は2029年度に抜本改定の予定）。申請の前に、必ず協会の最新の案内を確認する。
 import type { Achievement, AchievementCategory } from "@/lib/achievements";
+import type { Profession } from "@/lib/account";
+import { ACQUIRE_ONLY, OT_ST_LABEL, otStFields, otStRequirements, type OtStKind } from "@/lib/qualificationCatalogOtSt";
 
-export type QualificationKind = "registered" | "certified" | "specialist";
+// kind は、DBの qualification_targets_kind_check と揃える
+type PtKind = "registered" | "certified" | "specialist";
+export type QualificationKind = PtKind | OtStKind;
 export type QualificationMode = "acquire" | "renew";
 
 export const KIND_LABEL: Record<QualificationKind, string> = {
   registered: "登録理学療法士",
   certified: "認定理学療法士",
   specialist: "専門理学療法士",
+  ...OT_ST_LABEL,
 };
+
+export const PROFESSION_KINDS: Record<Profession, QualificationKind[]> = {
+  pt: ["registered", "certified", "specialist"],
+  ot: ["ot_registered", "ot_certified", "ot_specialist"],
+  st: ["st_basic", "st_senmon", "st_certified"],
+};
+
+export const ASSOCIATION: Record<Profession, string> = { pt: "日本理学療法士協会", ot: "日本作業療法士協会", st: "日本言語聴覚士協会" };
+
+export const professionOfKind = (kind: QualificationKind): Profession => (kind.startsWith("ot_") ? "ot" : kind.startsWith("st_") ? "st" : "pt");
+
+export function modesFor(kind: QualificationKind): QualificationMode[] {
+  return (ACQUIRE_ONLY as string[]).includes(kind) ? ["acquire"] : ["acquire", "renew"];
+}
+
+const isPtKind = (kind: QualificationKind): kind is PtKind => professionOfKind(kind) === "pt";
 
 export const MODE_LABEL: Record<QualificationMode, string> = {
   acquire: "取得を目指す",
@@ -61,9 +82,13 @@ export const SPECIALIST_FIELDS = [
   "理学療法教育",
 ] as const;
 
-export function fieldsFor(kind: QualificationKind): readonly string[] {
+export function fieldsFor(kind: QualificationKind, mode: QualificationMode): readonly string[] {
+  if (!isPtKind(kind)) return otStFields(kind, mode);
   return kind === "certified" ? CERTIFIED_FIELDS : kind === "specialist" ? SPECIALIST_FIELDS : [];
 }
+
+// 分野の欄の呼び方（登録作業療法士は、分野ではなく入会した時期で条件が変わる）
+export const fieldLabel = (kind: QualificationKind) => (kind === "ot_registered" ? "入会した時期（条件が変わります）" : kind === "st_certified" ? "領域" : "分野");
 
 // 条件1つ。auto があれば、記録した実績から、自動で数える（なければ、自分でチェックする）
 export type Requirement = {
@@ -88,9 +113,12 @@ export type RequirementSet = {
   points: number | null;
   // 更新サイクルの年数（更新のとき）
   cycleYears: number;
+  // 公式の資料で確認した時期（画面に出す）
+  checked?: string;
 };
 
 export function requirementsFor(kind: QualificationKind, mode: QualificationMode, field: string | null): RequirementSet {
+  if (!isPtKind(kind)) return otStRequirements(kind, mode, field);
   const f = field ? `（${field}）` : "";
 
   if (kind === "registered" && mode === "acquire") {

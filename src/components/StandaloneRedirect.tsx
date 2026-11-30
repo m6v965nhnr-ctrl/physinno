@@ -20,13 +20,18 @@ export default function StandaloneRedirect({ always = false }: { always?: boolea
     router.prefetch("/pts");
     router.prefetch("/mypage");
 
+    // 起動の入口（/start）では、ロゴが出きるまで少しだけ待つ（確認が早いと、一瞬で消えて見えないため）
+    const shown = new Promise((resolve) => setTimeout(resolve, always ? 700 : 0));
+
     supabase.auth.getSession().then(async ({ data: { session } }) => {
       if (!session) {
+        await shown;
         router.replace("/login");
         return;
       }
       const landingPath = landingPathFor(await getMyAccountType(session.user.id));
       router.prefetch(landingPath);
+      await shown;
       router.replace(landingPath);
     });
   }, [router, always]);
