@@ -10,7 +10,11 @@ export const NINTEI_SITE: GuideSite = {
   links: [],
   footerLinks: [
     { href: "/nintei", label: "認定ナビ" },
-    { href: "/certified-pt", label: "認定理学療法士ガイド" },
+    { href: "/certified-pt", label: "認定理学療法士" },
+    { href: "/nintei/guide/certified-ot", label: "認定作業療法士" },
+    { href: "/nintei/guide/specialist-ot", label: "専門作業療法士" },
+    { href: "/nintei/guide/registered-ot", label: "登録作業療法士" },
+    { href: "/nintei/guide/certified-st", label: "認定言語聴覚士" },
     { href: "/paper-search", label: "論文検索" },
     { href: "/kuchikomi", label: "リハ職の本音" },
     { href: "/contact", label: "お問い合わせ" },

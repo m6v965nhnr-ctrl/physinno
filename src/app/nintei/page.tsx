@@ -7,8 +7,8 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 段階と制度の変更は、各協会の公式ページを 2026年11月30日に確認したもの（理学療法士の条件は 2026年10月確認）
 const CHECKED = "2026年11月30日";
-const TITLE = "リハ職の認定ナビ｜理学療法士・作業療法士・言語聴覚士の認定の進み具合を管理";
-const DESCRIPTION = "理学療法士・作業療法士・言語聴覚士の認定の取得と更新を、協会の公開情報をもとにチェックリストで管理。研修や発表を記録して、あと何をすればよいかが分かります。無料。";
+const TITLE = "認定理学療法士・認定作業療法士・認定言語聴覚士の条件と進捗管理｜リハ職の認定ナビ";
+const DESCRIPTION = "PT・OT・STの認定資格の取得と更新の条件を、協会の公開情報をもとにチェックリストで管理。認定・専門の解説、研修や学会発表の記録、あと何をすればよいかの確認まで無料。";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -23,19 +23,19 @@ const TRACKS = [
     job: "理学療法士（PT）",
     stages: "登録理学療法士 → 認定理学療法士 → 専門理学療法士",
     now: "分野を選んで、取得と更新の条件を管理できます。更新の点数は、記録した実績から自動で合計します（条件は2026年10月確認）。",
-    links: [{ href: "/certified-pt", label: "認定理学療法士ガイド" }, { href: "https://www.japanpt.or.jp/pt/lifelonglearning/new/", label: "日本理学療法士協会の公式ページ" }],
+    links: [{ href: "/certified-pt", label: "認定理学療法士の取り方" }, { href: "https://www.japanpt.or.jp/pt/lifelonglearning/new/", label: "日本理学療法士協会の公式ページ" }],
   },
   {
     job: "作業療法士（OT）",
     stages: "登録作業療法士 → 認定作業療法士 → 専門作業療法士（12分野）",
     now: "登録は2027年4月以降に始まります。2026年度末までの生涯教育制度は、2027年度から新しい制度に移ります（認定・専門の制度は変更なし、と協会は案内しています）。ポイントや単位は、自分で数を入れます。",
-    links: [{ href: "https://www.jaot.or.jp/continuing_education/page6724", label: "日本作業療法士協会の公式ページ" }],
+    links: [{ href: "/nintei/guide/certified-ot", label: "認定作業療法士の取り方と更新" }, { href: "/nintei/guide/specialist-ot", label: "専門作業療法士の12分野と条件" }, { href: "/nintei/guide/registered-ot", label: "登録作業療法士の条件" }, { href: "https://www.jaot.or.jp/continuing_education/page6724", label: "日本作業療法士協会の公式ページ" }],
   },
   {
     job: "言語聴覚士（ST）",
     stages: "基礎プログラム → 専門プログラム → 認定言語聴覚士（6領域）",
     now: "2026年度は移行期間で、2027年度から新しいプログラムに完全に移ります。管理できるのは、従来のプログラムと認定の条件です（基礎・専門の従来の要件での申請は2026年度末まで）。新しいプログラムの単位数と、新設の専門言語聴覚士の条件は、まだ載せていません。",
-    links: [{ href: "https://www.japanslht.or.jp/lifelong-learning/", label: "日本言語聴覚士協会の公式ページ" }],
+    links: [{ href: "/nintei/guide/certified-st", label: "認定言語聴覚士の取り方と更新" }, { href: "https://www.japanslht.or.jp/lifelong-learning/", label: "日本言語聴覚士協会の公式ページ" }],
   },
 ];
 
@@ -65,8 +65,10 @@ export default function NinteiTop() {
 
       <section className="px-5 pt-5">
         <div className="mx-auto max-w-3xl rounded-3xl bg-relight-gradient p-5 shadow-sm sm:p-8">
-          <p className="text-[11px] font-bold tracking-[0.14em] text-gray-900/70">PT・OT・STの認定と生涯学習</p>
-          <h1 className="mt-1 text-3xl font-black leading-tight tracking-tight text-gray-900 sm:text-5xl">リハ職の認定ナビ</h1>
+          <h1 className="text-gray-900">
+            <span className="block text-[11px] font-bold tracking-[0.1em] text-gray-900/70">PT・OT・STの認定資格の条件と進捗管理</span>
+            <span className="mt-1 block text-3xl font-black leading-tight tracking-tight sm:text-5xl">リハ職の認定ナビ</span>
+          </h1>
           <p className="mt-2 text-base font-black leading-snug text-gray-900 sm:text-xl">認定まで、あと何をすればいい？</p>
           <p className="mt-1.5 text-sm font-bold leading-6 text-gray-900">資格を選ぶと条件が並びます。済んだものにチェックして、取得と更新を管理できます。</p>
           <div className="mt-4 flex flex-wrap gap-2">

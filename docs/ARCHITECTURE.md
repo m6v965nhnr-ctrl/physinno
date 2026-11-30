@@ -244,7 +244,7 @@
 
 ## 論文検索の入口サイト `/paper-search`（2026-10-18。無料の第一段階）
 - 目的: 「理学療法 論文検索」などで来る人が、登録なしで、その場で悩みを解決できる入口。既存の `PaperSearch`（8サイト・日英同時・被引用数順）を再利用。同じコードの中に、独立した見た目（`PaperSiteFrame`）で作った。独自ドメインは、あとから割り当てる（`リサーチ/2026-10-18_SEO・集客サイト展開の設計案.md`）。
-- ページ: `/paper-search`（検索＋使い方＋8サイト＋FAQ＋JSON-LD）／`/paper-search/topics`（テーマ一覧）／`/paper-search/topics/[slug]`（14テーマ。`src/content/paperTopics.ts`。**検索語・関連語・探し方のコツだけ**。治療の効果などの医学的な主張は書かない）。結果は、`PaperSearch` の `initialQuery` で、その場で検索。
+- ページ: `/paper-search`（検索＋使い方＋8サイト＋FAQ＋JSON-LD）／`/paper-search/topics`（テーマ一覧）／`/paper-search/topics/[slug]`（24テーマ。2026-11-30にOT・ST向けを10件追加。`src/content/paperTopics.ts`。**検索語・関連語・探し方のコツだけ**。治療の効果などの医学的な主張は書かない）。結果は、`PaperSearch` の `initialQuery` で、その場で検索。
 - 公開: `isPublicPaperSitePath`（AuthGuard）・下のメニューなし・sitemap・robots。誘導は、フッター・末尾の「Re:lightを無料で使う」（`utm_source=paper-site`）。
 - 注意: 検索のAPIは、回数制限・キャッシュあり（`docs/OPERATIONS.md`）。テーマを増やすときは、`paperTopics.ts` に足す。`PAPER_TOPICS_UPDATED` を更新する。
 

@@ -2,16 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PaperSiteFrame from "@/components/paper-search/PaperSiteFrame";
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED } from "@/content/paperTopics";
-import { SITE_NAME } from "@/lib/site";
 
-const TITLE = "理学療法の論文を、テーマから探す｜検索語と関連語";
-const DESCRIPTION = "変形性膝関節症・腰痛・脳卒中・COPD・転倒予防など、理学療法でよく探されるテーマごとに、日本語・英語の検索語と、関連する言葉をまとめました。そのまま、8つの論文サイトを、まとめて検索できます。";
+const TITLE = "理学療法・作業療法・言語聴覚の論文をテーマから探す｜リハ職の論文検索";
+const DESCRIPTION = "変形性膝関節症・脳卒中・高次脳機能障害・摂食嚥下障害・失語症など、リハビリでよく探されるテーマごとに、日本語・英語の検索語と、関連する言葉をまとめました。そのまま、8つの論文サイトを、まとめて検索できます。";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/paper-search/topics" },
-  openGraph: { title: `${TITLE}｜${SITE_NAME}`, description: DESCRIPTION, url: "/paper-search/topics" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/paper-search/topics", siteName: "リハ職の論文検索", images: ["/paper-search/opengraph-image"] },
 };
 
 export default function TopicsIndex() {
@@ -20,7 +19,7 @@ export default function TopicsIndex() {
     <PaperSiteFrame>
       <div className="mx-auto max-w-4xl px-5 py-10">
         <Link href="/paper-search" className="text-sm text-gray-500 hover:text-gray-800">← 論文検索</Link>
-        <h1 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">理学療法の論文を、テーマから探す</h1>
+        <h1 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">リハビリの論文を、テーマから探す</h1>
         <p className="mt-3 text-sm leading-7 text-gray-700">テーマを選ぶと、検索語・関連する言葉・探し方のポイントと、その場での検索結果が出ます。</p>
         {areas.map((area) => (
           <section key={area} className="mt-8" aria-labelledby={`a-${area}`}>

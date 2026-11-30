@@ -9,7 +9,7 @@ export type PaperTopic = {
   tip: string; // このテーマの探し方のひとこと
 };
 
-export const PAPER_TOPICS_UPDATED = "2026-10-18";
+export const PAPER_TOPICS_UPDATED = "2026-11-30";
 
 export const PAPER_TOPICS: PaperTopic[] = [
   { slug: "knee-osteoarthritis", ja: "変形性膝関節症", en: "knee osteoarthritis exercise therapy", area: "運動器", related: { ja: ["膝OA", "運動療法", "歩行"], en: ["knee OA", "exercise", "gait"] }, tip: "運動療法を調べるときは、「運動療法」「exercise」を足すと、介入の論文に絞れます。" },
@@ -26,6 +26,18 @@ export const PAPER_TOPICS: PaperTopic[] = [
   { slug: "sarcopenia-frailty", ja: "サルコペニア・フレイル", en: "sarcopenia frailty exercise older adults", area: "高齢者", related: { ja: ["筋力トレーニング", "栄養", "介護予防"], en: ["resistance training", "nutrition", "prevention"] }, tip: "運動と栄養の両方の論文があります。「運動」「栄養」のどちらを探すのか、先に決めます。" },
   { slug: "fall-prevention", ja: "転倒予防", en: "fall prevention older adults exercise", area: "高齢者", related: { ja: ["バランス", "高齢者", "転倒リスク"], en: ["balance training", "fall risk", "community-dwelling"] }, tip: "対象（地域在住・入院中）で、論文の内容が変わります。対象を足して探します。" },
   { slug: "chronic-pain", ja: "慢性疼痛", en: "chronic pain exercise therapy", area: "痛み", related: { ja: ["痛みの教育", "運動療法", "認知行動"], en: ["pain neuroscience education", "cognitive behavioral", "central sensitization"] }, tip: "「痛みの教育（pain neuroscience education）」など、介入の名前で探すと、絞り込めます。" },
+  // 作業療法
+  { slug: "cognitive-rehabilitation", ja: "高次脳機能障害", en: "cognitive rehabilitation brain injury", area: "作業療法", related: { ja: ["注意障害", "記憶障害", "遂行機能"], en: ["attention", "memory", "executive function"] }, tip: "「高次脳機能障害」は日本で使われる呼び方です。英語は、注意・記憶などの症状の名前や、原因（脳損傷・脳卒中）で探します。" },
+  { slug: "dementia-occupational-therapy", ja: "認知症の作業療法", en: "dementia occupational therapy", area: "作業療法", related: { ja: ["認知機能", "生活行為", "家族支援"], en: ["cognitive function", "activities of daily living", "caregiver"] }, tip: "本人への介入と、介護する人への支援の両方の論文があります。「caregiver」を足すと、後者に絞れます。" },
+  { slug: "hand-therapy", ja: "ハンドセラピィ", en: "hand therapy tendon repair rehabilitation", area: "作業療法", related: { ja: ["腱損傷", "骨折後", "装具"], en: ["flexor tendon", "distal radius fracture", "orthosis"] }, tip: "傷めた部位や手術の名前（腱縫合・橈骨遠位端骨折など）で探すと、絞り込めます。" },
+  { slug: "activities-of-daily-living", ja: "日常生活動作（ADL）", en: "activities of daily living occupational therapy", area: "作業療法", related: { ja: ["更衣", "食事", "自立支援"], en: ["ADL", "self-care", "independence"] }, tip: "評価の名前（FIM・Barthel Index）を足すと、効果を数字で示した論文を探しやすくなります。" },
+  { slug: "developmental-occupational-therapy", ja: "発達障害の作業療法", en: "occupational therapy autism sensory integration", area: "作業療法", related: { ja: ["感覚統合", "自閉スペクトラム症", "不器用"], en: ["sensory integration", "autism spectrum disorder", "developmental coordination disorder"] }, tip: "診断名ごとに論文が分かれます。調べたい診断名か、困りごと（協調運動・感覚）で絞ります。" },
+  // 言語聴覚療法
+  { slug: "dysphagia", ja: "摂食嚥下障害", en: "dysphagia rehabilitation", area: "言語聴覚療法", related: { ja: ["嚥下訓練", "誤嚥性肺炎", "食形態"], en: ["swallowing therapy", "aspiration pneumonia", "texture modified diet"] }, tip: "英語は「dysphagia」のほか、「swallowing disorders」「deglutition disorders」でも探せます。原因の病気を足すと絞れます。" },
+  { slug: "aphasia", ja: "失語症", en: "aphasia speech language therapy", area: "言語聴覚療法", related: { ja: ["言語訓練", "呼称", "会話"], en: ["naming", "conversation", "intensive therapy"] }, tip: "訓練の方法の名前や、時期（急性期・慢性期＝acute・chronic）を足すと、読みたい論文に近づきます。" },
+  { slug: "dysarthria", ja: "構音障害", en: "dysarthria speech therapy", area: "言語聴覚療法", related: { ja: ["発話明瞭度", "発声", "神経疾患"], en: ["speech intelligibility", "voice", "Parkinson disease"] }, tip: "成人の運動障害性構音障害（dysarthria）と、小児の構音の問題（speech sound disorder）は、検索語が違います。" },
+  { slug: "stuttering", ja: "吃音", en: "stuttering treatment", area: "言語聴覚療法", related: { ja: ["流暢性", "幼児", "合理的配慮"], en: ["fluency disorder", "preschool children", "quality of life"] }, tip: "幼児と成人で、介入の考え方が違います。対象の年齢を足して探します。" },
+  { slug: "developmental-language-disorder", ja: "言語発達遅滞", en: "developmental language disorder intervention", area: "言語聴覚療法", related: { ja: ["言語発達障害", "語彙", "保護者支援"], en: ["language delay", "vocabulary", "parent-implemented"] }, tip: "英語の呼び名は変わってきています。「developmental language disorder」のほか、以前の「specific language impairment」でも探すと、古い論文も見つかります。" },
 ];
 
 export function getTopic(slug: string) {

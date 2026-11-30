@@ -7,7 +7,7 @@ import PaperSiteFrame, { PAPER_SITE_REGISTER } from "@/components/paper-search/P
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED } from "@/content/paperTopics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const TITLE = "リハ職の論文検索｜理学療法などの論文を、日本語で8サイトまとめて・無料";
+const TITLE = "理学療法・作業療法・言語聴覚の論文検索｜日本語で8サイトまとめて無料｜リハ職の論文検索";
 const DESCRIPTION =
   "理学療法士・作業療法士・言語聴覚士のための論文検索。日本語で入力すると、英語に自動で翻訳して、PubMed・J-STAGE・CiNiiなど8つの論文サイトを、まとめて検索します。登録不要・無料。新しい順・被引用数順の並べ替え、エビデンスレベルでの絞り込みもできます。";
 
@@ -70,11 +70,13 @@ export default function PaperSearchLanding() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
       <section className="px-5 pb-6 pt-10">
         <div className="mx-auto max-w-4xl">
-          <p className="text-xs font-bold tracking-[0.14em] text-teal-700">PAPER SEARCH</p>
-          <h1 className="mt-2 text-2xl font-bold leading-snug tracking-tight sm:text-4xl">
-            リハビリの論文を、
-            <br />
-            日本語で、8サイトまとめて。
+          <h1 className="tracking-tight">
+            <span className="block text-xs font-bold text-teal-700">理学療法・作業療法・言語聴覚の論文検索</span>
+            <span className="mt-2 block text-2xl font-bold leading-snug sm:text-4xl">
+              リハビリの論文を、
+              <br />
+              日本語で、8サイトまとめて。
+            </span>
           </h1>
           <ul className="mt-4 flex flex-wrap gap-2" aria-label="特長">
             {["無料", "登録なし", "すぐ終わる"].map((t) => (

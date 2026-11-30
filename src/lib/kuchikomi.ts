@@ -24,6 +24,8 @@ export const KUCHIKOMI_SITE: GuideSite = {
     { href: "/kuchikomi", label: "施設を探す" },
     { href: "/kuchikomi/write", label: "口コミを書く" },
     { href: "/kuchikomi/ranking", label: "ランキング" },
+    { href: "/paper-search", label: "論文検索" },
+    { href: "/nintei", label: "認定ナビ" },
     { href: "/contact", label: "お問い合わせ" },
     { href: "/terms", label: "利用規約" },
     { href: "/privacy", label: "プライバシーポリシー" },

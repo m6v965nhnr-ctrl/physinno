@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import PaperSearch from "@/components/PaperSearch";
 import PaperSiteFrame, { PAPER_SITE_REGISTER } from "@/components/paper-search/PaperSiteFrame";
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED, getTopic } from "@/content/paperTopics";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
   return PAPER_TOPICS.map((t) => ({ slug: t.slug }));
@@ -14,13 +14,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = getTopic((await params).slug);
   if (!t) return {};
-  const title = `${t.ja}の論文の探し方｜日本語で、8サイトまとめて検索`;
+  const title = `${t.ja}の論文の探し方・検索語｜リハ職の論文検索`;
   const description = `${t.ja}の論文を探すための、日本語・英語の検索語（${t.en}）と、関連する言葉。登録なし・無料で、PubMed・J-STAGEなど8つの論文サイトを、まとめて検索できます。`;
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `/paper-search/topics/${t.slug}` },
-    openGraph: { title: `${title}｜${SITE_NAME}`, description, url: `/paper-search/topics/${t.slug}` },
+    openGraph: { title, description, url: `/paper-search/topics/${t.slug}`, siteName: "リハ職の論文検索", images: ["/paper-search/opengraph-image"] },
   };
 }
 

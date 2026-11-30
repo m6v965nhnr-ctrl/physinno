@@ -6,7 +6,7 @@ const HOST = "relight-1wet.vercel.app";
 const res = await fetch(`https://${HOST}/sitemap.xml`);
 const xml = await res.text();
 const all = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-const urls = all.filter((u) => u.includes("/columns") || /\/(for-|paper-search|kokushi$|hospital-areas|job-hunting|certified-pt)/.test(u) || u === `https://${HOST}/`);
+const urls = all.filter((u) => u.includes("/columns") || /\/(for-|paper-search|nintei|kokushi$|hospital-areas|job-hunting|certified-pt|kuchikomi$|kuchikomi\/ranking)/.test(u) || u === `https://${HOST}/`);
 console.log(`送信するURL: ${urls.length}件`);
 
 const r = await fetch("https://api.indexnow.org/indexnow", {

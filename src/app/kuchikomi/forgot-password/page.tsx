@@ -4,6 +4,7 @@ import ForgotPasswordForm from "@/components/ForgotPasswordForm";
 
 export const metadata: Metadata = {
   title: { absolute: "パスワードの再設定｜リハ職の本音" },
+  alternates: { canonical: "/kuchikomi/forgot-password" },
   robots: { index: false, follow: true }, // 操作のページ。検索には出さない
 };
 

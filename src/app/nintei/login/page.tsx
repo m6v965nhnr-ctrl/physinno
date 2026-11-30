@@ -4,6 +4,7 @@ import SiteLogin from "@/components/site/SiteLogin";
 
 export const metadata: Metadata = {
   title: { absolute: "ログイン｜リハ職の認定ナビ" },
+  alternates: { canonical: "/nintei/login" },
   robots: { index: false, follow: true }, // 操作のページ。検索には出さない
 };
 
