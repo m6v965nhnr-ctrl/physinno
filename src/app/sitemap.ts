@@ -118,7 +118,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // 国家試験の過去問（回ごとの一覧と、1問ずつのページ）
-  const exams = await getPublicExams();
+  // 第48回より前の回は、検索ボットの巡回（サーバーの負荷）を増やさないため、サイトマップに載せない
+  const exams = (await getPublicExams()).filter((e) => e.exam_no >= 49);
   const kokushiEntries: MetadataRoute.Sitemap = exams.flatMap((e) => [
     { url: `${SITE_URL}/kokushi/${e.exam_no}`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.8 },
     ...SESSIONS.flatMap((session) =>

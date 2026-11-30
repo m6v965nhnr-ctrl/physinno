@@ -6,6 +6,7 @@ export type OfficialExam = {
   code: string;
   old?: boolean;
   files?: string[];
+  page?: string;
 };
 
 export const OFFICIAL_EXAMS: OfficialExam[] = [
@@ -22,6 +23,7 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
   { exam_no: 51, date: "2016年2月28日", code: "tp160411-06", old: true },
   { exam_no: 50, date: "2015年2月22日", code: "tp150511-06", old: true },
   { exam_no: 49, date: "2014年2月23日", code: "tp140512-06", files: ["1a", "1b", "1c", "1d", "1e"] },
+  { exam_no: 48, date: "2013年2月24日", code: "tp130422", files: ["06a", "06b", "06c", "06d", "06e"], page: "tp130422-06" },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
@@ -57,5 +59,6 @@ export function officialPdfs(e: OfficialExam) {
 }
 
 export function officialPage(e: OfficialExam) {
+  if (e.page) return `${BASE}/${e.page}.html`;
   return e.old || e.files ? `${BASE}/${e.code}.html` : `${BASE}/${e.code}-08_09.html`;
 }

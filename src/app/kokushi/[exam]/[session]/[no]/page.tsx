@@ -16,7 +16,8 @@ import {
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
 
-export const revalidate = 86400;
+// 過去問はほぼ変わらないので、作り直しは1週間に1回（サーバーの負荷を抑える）
+export const revalidate = 604800;
 
 // 「どのIDがあるか」を返す関数を足さないと、再生成(revalidate)の設定があっても、キャッシュされずに毎回サーバーが組み立てる。空を返せば、最初のアクセスで作って、あとはキャッシュを返す
 export function generateStaticParams() {
