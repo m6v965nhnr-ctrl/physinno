@@ -21,6 +21,7 @@ export default function KuchikomiHeaderActions() {
   const menu = [
     { href: "/kuchikomi", label: "リハ職の本音のトップ" },
     { href: "/kuchikomi/write", label: "口コミを書く" },
+    { href: "/kuchikomi/ranking", label: "項目ごとのランキング" },
     loggedIn ? { href: "/kuchikomi/mypage", label: "マイページ" } : { href: "/kuchikomi/login", label: "ログイン" },
     { href: "/", label: "Re:light（アプリ）" },
   ];

@@ -1,5 +1,6 @@
 import { supabase } from "@/lib/supabase";
 import { HOSPITAL_COLUMNS } from "@/lib/hospitalColumns";
+import type { ReviewExtras } from "@/lib/reviewItems";
 import { DEFAULT_FACILITY_CATEGORY, isValidFacility } from "@/lib/facilityTypes";
 import type { PtProfile } from "@/lib/types";
 
@@ -165,8 +166,8 @@ export const REVIEW_AXIS_LABEL: Record<ReviewAxis, string> = {
 };
 
 // 入力と表示で使う点数の項目。「男女平等」は、以前の「女性の働きやすさ」の列(women_friendly)をそのまま使う
-export const REVIEW_SCORE_KEYS = [...REVIEW_AXES, "women_friendly"] as const;
-export const REVIEW_SCORE_LABEL: Record<(typeof REVIEW_SCORE_KEYS)[number], string> = { ...REVIEW_AXIS_LABEL, women_friendly: "男女平等" };
+export const REVIEW_SCORE_KEYS = [...REVIEW_AXES, "women_friendly", "recommend"] as const;
+export const REVIEW_SCORE_LABEL: Record<(typeof REVIEW_SCORE_KEYS)[number], string> = { ...REVIEW_AXIS_LABEL, women_friendly: "男女平等", recommend: "人に紹介できる" };
 export const GENDER_HINT = "性別で不利がないか（役割・昇進・産休や育休）";
 // 各点数の下の「一言」は、分類コメントの表に「一言:項目」という分類で保存する
 export const AXIS_NOTE_PREFIX = "一言:";
@@ -198,6 +199,11 @@ export type HospitalReview = {
   monthly_overtime_hours: number | null;
   annual_holidays: number | null;
   age_band: number | null; // 自分の口コミだけ入る（編集用）
+  // 追加の項目（別の関数で読んで足す。読めなかったときは undefined のまま＝保存で上書きしない）
+  recommend?: number | null;
+  daily_units_band?: number | null;
+  record_timing?: number | null;
+  type_scores?: Record<string, number>;
 };
 
 // 年収の推移用の年齢の層（5歳ごと）。値は、その層の上限
@@ -253,6 +259,10 @@ export type ReviewExtra = {
   annual_holidays: number | null;
   age_band: number | null;
   hide_profession: boolean; // 職種を表示しない（人数が少ない職場は、職種で誰か分かることがある）
+  recommend?: number | null; // 人に紹介できる（10点）
+  daily_units_band?: number | null;
+  record_timing?: number | null;
+  type_scores?: Record<string, number>; // 施設の種類ごとの項目
 };
 
 export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
@@ -263,6 +273,10 @@ export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
   annual_holidays: null,
   age_band: null,
   hide_profession: false,
+  recommend: null,
+  daily_units_band: null,
+  record_timing: null,
+  type_scores: {},
 };
 
 export type RecruitFilters = {
@@ -469,11 +483,13 @@ export async function unfollowHospital(
 export async function listHospitalReviews(
   hospitalId: string
 ): Promise<HospitalReview[]> {
-  const { data } = await supabase.rpc("get_hospital_reviews", {
-    p_hospital_id: hospitalId,
-  });
+  const [{ data }, { data: extras }] = await Promise.all([
+    supabase.rpc("get_hospital_reviews", { p_hospital_id: hospitalId }),
+    supabase.rpc("get_hospital_review_extras", { p_hospital: hospitalId }),
+  ]);
+  const byId = new Map(((extras ?? []) as ReviewExtras[]).map(({ review_id, ...x }) => [review_id, x]));
 
-  return (data ?? []) as HospitalReview[];
+  return ((data ?? []) as HospitalReview[]).map((r) => ({ ...r, ...byId.get(r.id) }));
 }
 
 // 1人のPTにつき1病院1件まで（既にあれば上書き更新）

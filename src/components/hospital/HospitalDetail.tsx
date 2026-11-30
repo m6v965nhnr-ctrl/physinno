@@ -54,6 +54,8 @@ import ReviewRadarChart from "@/components/ReviewRadarChart";
 import ReviewFields, { validateReview } from "@/components/ReviewFields";
 import HospitalQuestions, { type HospitalQuestion } from "@/components/HospitalQuestions";
 import IncomeByAgeChart from "@/components/IncomeByAgeChart";
+import { ProfessionCompare, RehabNumbers } from "@/components/hospital/ReviewInsights";
+import { TYPE_ITEMS, facilityGroup, getRehabSummary, getScoresByProfession, recordLabel, unitLabel, type GroupScore, type RehabCount } from "@/lib/reviewItems";
 import OrgPostCard from "@/components/OrgPostCard";
 import { listOrgPosts, type OrgPost } from "@/lib/orgPosts";
 import ReviewBars from "@/components/ReviewBars";
@@ -164,6 +166,9 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     else setReviewModalOpen(true);
   };
   const [professions, setProfessions] = useState<Record<string, string | null>>({});
+  const [profFilter, setProfFilter] = useState<Profession | null>(null); // 口コミ一覧の、職種の絞り込み
+  const [rehab, setRehab] = useState<RehabCount[]>([]);
+  const [groupScores, setGroupScores] = useState<GroupScore[]>([]);
 
   // Escキーでモーダルを閉じる
   useEffect(() => {
@@ -217,6 +222,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     });
     getIncomeByAge(id).then(setIncomeByAge);
     loadReviewNums();
+    loadInsights();
     supabase.rpc("get_hospital_review_stats", { p_hospital: id }).then(({ data }) => {
       const row = (Array.isArray(data) ? data[0] : data) as Record<string, number | string | null> | undefined;
       if (!row) return;
@@ -277,6 +283,10 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           monthly_overtime_hours: mine.monthly_overtime_hours ?? null,
           annual_holidays: mine.annual_holidays ?? null,
           age_band: mine.age_band ?? null,
+          recommend: mine.recommend,
+          daily_units_band: mine.daily_units_band,
+          record_timing: mine.record_timing,
+          type_scores: mine.type_scores,
         });
         setExtraText({
           annual_income: mine.annual_income != null ? String(mine.annual_income) : "",
@@ -319,6 +329,12 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     notify("口コミを削除しました");
     // 入力欄に消した内容が残らないよう、読み込み直す
     window.location.reload();
+  }
+
+  // リハ職の数字と、項目ごとの平均（全体・職種別）
+  function loadInsights() {
+    getRehabSummary(id).then(setRehab);
+    getScoresByProfession(id).then(setGroupScores);
   }
 
   // 年収・残業などの平均（件数がそろった項目だけ、DBが返す）
@@ -390,6 +406,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
     });
     getIncomeByAge(id).then(setIncomeByAge);
     loadReviewNums();
+    loadInsights();
     listReviewTopics(id).then(setTopics);
     setReviewModalOpen(false);
     setReviews(await listHospitalReviews(id));
@@ -512,7 +529,24 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
   // 男女平等は、答えがある口コミだけで平均する（答えがなければ、軸を出さない）
   const genderScores = reviews.map((r) => r.women_friendly).filter((v): v is number => typeof v === "number");
   const genderAverage = gated && reviewNums?.women_friendly ? reviewNums.women_friendly.v : genderScores.length ? genderScores.reduce((a, b) => a + b, 0) / genderScores.length : null;
-  const axisAverages = genderAverage == null ? baseAverages : [...baseAverages, { label: REVIEW_SCORE_LABEL.women_friendly, value: genderAverage }];
+  // 「人に紹介できる」と、施設の種類ごとの項目は、全員分の平均（DBで集計）を使う
+  const overallAvg = (key: string) => groupScores.find((g) => g.grp === "all" && g.item === key)?.avg_score;
+  const recommendAverage = overallAvg("recommend");
+  const axisAverages = [
+    ...baseAverages,
+    ...(genderAverage == null ? [] : [{ label: REVIEW_SCORE_LABEL.women_friendly, value: genderAverage }]),
+    ...(recommendAverage == null ? [] : [{ label: REVIEW_SCORE_LABEL.recommend, value: recommendAverage }]),
+  ];
+  const group = facilityGroup(hospital.facility_category, hospital.facility_type);
+  const typeItems = group ? TYPE_ITEMS[group] : [];
+  const typeLabel = Object.fromEntries(typeItems.map((t) => [t.key, t.label]));
+  const typeAverages = typeItems.flatMap((t) => {
+    const v = overallAvg(t.key);
+    return v == null ? [] : [{ label: t.label, value: v }];
+  });
+  const compareItems = [{ key: "overall_score", label: "総合" }, ...REVIEW_SCORE_KEYS.map((k) => ({ key: k, label: REVIEW_SCORE_LABEL[k] })), ...typeItems];
+  const shownReviews = profFilter ? reviews.filter((r) => professions[r.id] === profFilter) : reviews;
+  const filterChoices = (["pt", "ot", "st"] as const).filter((pf) => reviews.some((r) => professions[r.id] === pf));
 
   return (
     <main className={`bg-[#fafafa] px-5 ${variant === "kuchikomi" ? "pb-12 pt-3" : "min-h-screen py-8 pb-28"}`}>
@@ -736,6 +770,20 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
             </dl>
           )}
 
+          {tab === "top" && reviews.length > 0 && (
+            <>
+              {typeAverages.length > 0 && (
+                <div className="mt-4">
+                  <h3 className="text-sm font-semibold text-gray-900">この種類の施設の項目</h3>
+                  <ReviewBars items={typeAverages} />
+                </div>
+              )}
+              <RehabNumbers rows={rehab} />
+              <ProfessionCompare scores={groupScores} items={compareItems} />
+              <Link href="/kuchikomi/ranking" className="mt-3 block text-center text-xs font-semibold text-gray-700 underline">項目ごとのランキングを見る</Link>
+            </>
+          )}
+
           {tab === "top" && reviews.length > 0 && writeCta}
 
           {isPt && reviewModalOpen && typeof document !== "undefined" && createPortal(
@@ -762,7 +810,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                   ×
                 </button>
               </div>
-              <ReviewFields {...{ scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
+              <ReviewFields {...{ group, scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
 
               <button
                 onClick={handleSubmitReview}
@@ -782,6 +830,13 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
 
           {tab !== "reviews" && reviews.length > 0 && (
             <button type="button" onClick={() => setTab("reviews")} className="mt-3 w-full rounded-full border border-gray-300 bg-white py-2 text-sm font-medium text-gray-700">口コミを読む（{reviewCount}件）</button>
+          )}
+
+          {reviews.length > 0 && (
+            <div className="mt-2">
+              <button type="button" onClick={() => setTab("questions")} className="w-full rounded-full border border-gray-900 bg-white py-2 text-sm font-bold text-gray-900">口コミを書いた人に、匿名で質問する</button>
+              <p className="mt-1 text-center text-[11px] leading-4 text-gray-500">お知らせを受け取る設定の人に届きます。返事がないこともあります。</p>
+            </div>
           )}
 
           {tab === "reviews" && (() => {
@@ -832,7 +887,17 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
               から削除・訂正を申し出られます。
             </p>
 
-            {reviews.map((r) => (
+            {filterChoices.length > 0 && (
+              <div role="group" aria-label="職種で絞る" className="flex flex-wrap gap-1.5">
+                {[null, ...filterChoices].map((pf) => (
+                  <button key={pf ?? "all"} type="button" aria-pressed={profFilter === pf} onClick={() => setProfFilter(pf)} className={`rounded-full border px-3 py-1.5 text-xs font-semibold ${profFilter === pf ? "border-transparent bg-relight-gradient" : "border-gray-300 bg-white text-gray-800"}`}>
+                    {pf ? `${PROFESSION_LABEL[pf]}の口コミ` : "すべて"}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {shownReviews.map((r) => (
               <div key={r.id} className="rounded-2xl border border-gray-100 p-4">
                 <div className="flex items-center justify-between">
                   <p className="text-sm font-semibold text-gray-900">
@@ -861,18 +926,28 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                   ))}
                 </div>
 
+                {Object.keys(r.type_scores ?? {}).some((k) => typeLabel[k]) && (
+                  <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
+                    {Object.entries(r.type_scores ?? {}).map(([k, v]) => typeLabel[k] && (
+                      <span key={k}>{typeLabel[k]} {v}</span>
+                    ))}
+                  </div>
+                )}
+
                 {topics.filter((t) => t.review_id === r.id && t.category.startsWith(AXIS_NOTE_PREFIX)).map((t) => (
                   <p key={t.id} className="mt-1 text-xs leading-5 text-gray-700">
                     <span className="font-semibold">{topicLabel(t.category)}：</span>{t.body}
                   </p>
                 ))}
 
-                {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays) && (
+                {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays || r.daily_units_band || r.record_timing) && (
                   <p className="mt-2 text-xs text-gray-700">
                     {[
                       r.employment_type,
                       r.monthly_overtime_hours != null ? `残業 月${r.monthly_overtime_hours}時間` : null,
                       r.annual_holidays ? `年間休日 ${r.annual_holidays}日` : null,
+                      r.daily_units_band ? `1日 ${unitLabel(r.daily_units_band)}` : null,
+                      r.record_timing ? `記録: ${recordLabel(r.record_timing)}` : null,
                     ]
                       .filter(Boolean)
                       .join(" ・ ")}

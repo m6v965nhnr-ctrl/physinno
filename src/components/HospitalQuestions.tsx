@@ -12,6 +12,14 @@ export type HospitalQuestion = { id: string; body: string; author_name: string |
 
 const AREA = "w-full rounded-2xl border border-gray-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-gray-900";
 const tooMany = (e: unknown) => typeof e === "object" && e !== null && String((e as { message?: string }).message).includes("too_many");
+// 押すと、入力欄に入る質問の例（そのまま投稿も、書き足しもできる）
+const EXAMPLES: [string, string][] = [
+  ["単位数", "1日に担当する単位数は、どのくらいですか？"],
+  ["記録の時間", "記録や書類は、勤務時間内に書けていますか？"],
+  ["新人教育", "新人の教育は、どんな流れですか？"],
+  ["休み", "希望の休みや有休は、取りやすいですか？"],
+];
+
 const day = (s: string) => new Date(s).toLocaleDateString("ja-JP");
 
 // 職場ページの「質問」タブ。その職場について知りたいことを聞き、働いている人が答える。
@@ -78,6 +86,12 @@ export default function HospitalQuestions({ hospitalId, hospitalName, canUse, lo
       ) : (
         <>
           <div className="mt-3 space-y-2">
+            <div role="group" aria-label="質問の例" className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] text-gray-500">例を入れる:</span>
+              {EXAMPLES.map(([label, text]) => (
+                <button key={label} type="button" onClick={() => setBody(text)} className="rounded-full border border-gray-300 bg-white px-2.5 py-1 text-xs font-semibold text-gray-800">{label}</button>
+              ))}
+            </div>
             <textarea aria-label="質問" rows={3} maxLength={500} value={body} onChange={(e) => setBody(e.target.value)} placeholder="知りたいこと（例：新人の教育は、どんな流れですか？）　※患者さん・個人が特定される情報は書かないでください" className={AREA} />
             <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={anon} onChange={(e) => setAnon(e.target.checked)} />匿名で投稿する</label>
             <p className="text-[11px] leading-4 text-gray-500">この職場に口コミを書いた人に、お知らせが届きます。まだ口コミがない職場では、あとで口コミを書いた人に届きます。</p>

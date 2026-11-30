@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { supabasePublic } from "@/lib/supabasePublic";
+import { facilityGroup } from "@/lib/reviewItems";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import ReviewForm from "@/components/kuchikomi/ReviewForm";
 
@@ -14,12 +15,12 @@ export const metadata: Metadata = {
 export default async function KuchikomiWriteHospitalPage({ params }: Props) {
   const { id } = await params;
   if (!/^[0-9a-f-]{36}$/i.test(id)) notFound();
-  const { data } = await supabasePublic.from("hospitals").select("id, name").eq("id", id).maybeSingle();
+  const { data } = await supabasePublic.from("hospitals").select("id, name, facility_category, facility_type").eq("id", id).maybeSingle();
   if (!data) notFound();
   return (
     <KuchikomiFrame>
       <div className="mx-auto max-w-2xl px-5 py-8">
-        <ReviewForm hospitalId={data.id as string} hospitalName={data.name as string} />
+        <ReviewForm hospitalId={data.id as string} hospitalName={data.name as string} group={facilityGroup(data.facility_category as string | null, data.facility_type as string | null)} />
       </div>
     </KuchikomiFrame>
   );

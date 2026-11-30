@@ -43,6 +43,7 @@ const PUBLIC_PAGES = [
   ["/certified-pt/orthopaedic", "運動器"],
   ["/kuchikomi", "職場口コミ"],
   ["/kuchikomi/write", "口コミを書く"],
+  ["/kuchikomi/ranking", "項目ごとのランキング"],
   ["/kuchikomi/fdc8d8ba-6269-42f8-bce5-2871a404ef81/write", "口コミを投稿する"],
   ["/register?from=kuchikomi", "作業療法士"],
   ["/hospital-areas", "都道府県"],

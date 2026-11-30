@@ -17,7 +17,7 @@ export const revalidate = 86400;
 const TITLE = "リハ職の本音｜理学療法士・作業療法士・言語聴覚士の職場口コミ・病院の評判";
 // 説明文は、検索結果で切れないよう、約110字までに収める
 const DESCRIPTION =
-  "理学療法士・作業療法士・言語聴覚士の職場口コミ。教育体制・残業・給与・人間関係を、7項目の評価と分類ごとの声で。全国約14.9万の病院・施設から検索。各施設3件まで登録なしで読めます。";
+  "理学療法士・作業療法士・言語聴覚士の職場口コミ。教育体制・残業・給与・人間関係の評価と分類ごとの声。職種別の比較や項目ごとのランキングも。全国約14.9万の施設から検索。";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -43,6 +43,14 @@ const JOBS = [
   },
 ];
 
+const FEATURES: { t: string; d: string; href?: string; link?: string }[] = [
+  { t: "口コミを書いた人に、匿名で質問できる", d: "気になることは、その職場の口コミを書いた人に聞けます。お知らせを受け取る設定の人に届きます（返事がないこともあります）。質問は、ログインして使います。" },
+  { t: "職種ごとに、比べられる", d: "同じ職場でも、PT・OT・STで感じ方は違います。施設のページで、職種ごとの点数を並べて見られます。" },
+  { t: "項目ごとのランキング", d: "教育体制・残業の少なさ・人に紹介できるなど、気になる項目で上位の職場を探せます。", href: "/kuchikomi/ranking", link: "ランキングを見る" },
+  { t: "施設の種類に合った項目と、リハ職の数字", d: "病院・訪問・介護・小児などで、聞く項目が変わります。1日の単位数や、記録が時間内に書けるかも分かります（回答がある施設）。" },
+  { t: "身元を守って書ける", d: "匿名に加えて、職種も隠せます。年齢と1件ごとの年収は、ほかの人には見えません。" },
+];
+
 const CHECKS = [
   { t: "リハ科の人数と、雰囲気", d: "同じ職種の先輩が何人いるか、相談しやすいか。人間関係は、働き続けられるかを左右します。" },
   { t: "教育・研修のしくみ", d: "新人のときの教育担当（プリセプターなど）、勉強会、学会や認定資格の取得への支援があるか。" },
@@ -56,7 +64,7 @@ const FAQS = [
   { q: "作業療法士・言語聴覚士でも使えますか？", a: `はい。理学療法士・作業療法士・言語聴覚士のどなたでも、読むことも、書くこともできます。各施設の新しい口コミ${FREE_REVIEW_LIMIT}件までは、登録なしで読めます。すべての口コミを読む・書くには、無料登録（ログイン）が必要です。登録のとき、職種を選べます。` },
   { q: "口コミは、誰が書いていますか？", a: "理学療法士・作業療法士・言語聴覚士として登録した方（職種は自己申告）です。各口コミには、投稿した人の職種が表示されます（投稿するときに、職種を非公開にすることもできます）。匿名での投稿もできます。投稿者の氏名などは、ほかの利用者には表示されません。" },
   { q: "登録しなくても読めますか？", a: `各施設の新しい口コミ${FREE_REVIEW_LIMIT}件までは、登録なしで読めます。それ以降は、無料登録（ログイン）で、すべての口コミと分類ごとのコメントを読めます。` },
-  { q: "どんな項目が分かりますか？", a: `職場環境・教育体制・給与満足度・残業の少なさ・有休消化率・風通しの良さ・男女平等の${REVIEW_SCORE_KEYS.length}項目（10点満点）に加えて、教育・研修、症例・患者層、残業・休暇、人間関係、男女平等・育児との両立など${REVIEW_TOPICS.length}分類のコメントと、年収・残業時間・年間休日などの数字（回答があるもの）を確認できます。` },
+  { q: "どんな項目が分かりますか？", a: `職場環境・教育体制・給与満足度・残業の少なさ・有休消化率・風通しの良さ・男女平等・人に紹介できるの${REVIEW_SCORE_KEYS.length}項目（10点満点）と、施設の種類ごとの項目に加えて、教育・研修、症例・患者層、残業・休暇、人間関係、男女平等・育児との両立など${REVIEW_TOPICS.length}分類のコメントと、年収・残業時間・年間休日・1日の単位数などの数字（回答があるもの）を確認できます。職種ごとの点数も比べられます。` },
   { q: "口コミのない施設もありますか？", a: "全国約14.9万件の病院・施設を検索できますが、口コミが付いている施設は、まだ一部です。口コミのない施設のページからも、匿名で口コミを書けます（無料・約1分で登録できます）。" },
   { q: "口コミは、信じてよいですか？", a: "1人の感想は、その人の立場や時期に左右されます。複数の口コミの傾向を見て、病院見学や募集要項で確かめるのがおすすめです。事実と異なる口コミや、権利を侵害する口コミは、通報できます。" },
   { q: "施設の関係者です。口コミを削除・訂正してほしいです。", a: "運営へのメッセージから、削除・訂正を申し出られます。内容を確認して対応します。" },
@@ -125,7 +133,7 @@ export default async function KuchikomiTop() {
           <h1 className="mt-1 text-3xl font-black leading-tight tracking-tight text-gray-900 sm:text-5xl">リハ職の本音</h1>
           <p className="mt-1 text-base font-black leading-snug text-gray-900 sm:text-xl">職場の本当のところが、分かる。</p>
           <p className="mt-1.5 text-xs font-bold leading-6 text-gray-900 sm:text-sm">
-            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。7項目の評価と、分類ごとの声で。
+            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。職種ごとの比較と、項目ごとのランキングも。
           </p>
           <ul className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-bold text-gray-900">
             <li className="rounded-full bg-white/60 px-2.5 py-1">登録なしで{FREE_REVIEW_LIMIT}件まで読める</li>
@@ -155,7 +163,10 @@ export default async function KuchikomiTop() {
       {/* ③ 口コミのある施設 */}
       <section className="px-5 pt-10">
         <div className="mx-auto max-w-4xl">
-          <h2 className="text-xl font-bold text-gray-900">口コミのある施設</h2>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xl font-bold text-gray-900">口コミのある施設</h2>
+            <Link href="/kuchikomi/ranking" className="rounded-full border border-gray-300 bg-white px-4 py-2 text-xs font-bold text-gray-900">項目ごとのランキング →</Link>
+          </div>
           {reviewed.length === 0 ? (
             <div className="mt-3 rounded-3xl border border-dashed border-gray-300 bg-white px-6 py-8 text-center">
               <p className="text-sm font-semibold text-gray-800">口コミは、これから集まります</p>
@@ -176,6 +187,22 @@ export default async function KuchikomiTop() {
               )}
             </>
           )}
+        </div>
+      </section>
+
+      {/* リハ職の本音で、できること */}
+      <section className="px-5 pt-12">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-xl font-bold text-gray-900">リハ職の本音で、できること</h2>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+            {FEATURES.map((f) => (
+              <li key={f.t} className="rounded-2xl border border-gray-200 bg-white px-4 py-3">
+                <h3 className="text-sm font-bold text-gray-900">{f.t}</h3>
+                <p className="mt-1 text-xs leading-5 text-gray-700">{f.d}</p>
+                {f.href && <Link href={f.href} className="mt-1 inline-block py-1 text-xs font-bold text-gray-900 underline">{f.link}</Link>}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

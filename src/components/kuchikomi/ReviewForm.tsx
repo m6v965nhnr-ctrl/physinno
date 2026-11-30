@@ -18,13 +18,14 @@ import {
 import ReviewFields, { validateReview } from "@/components/ReviewFields";
 import { askConfirm } from "@/lib/confirm";
 import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
+import type { FacilityGroup } from "@/lib/reviewItems";
 import { notify } from "@/lib/notify";
 import { shareContent, shareUrl } from "@/lib/share";
 import { supabase } from "@/lib/supabase";
 
 // 口コミの投稿画面（職場口コミサイトの中で完結する。×を押すと、口コミサイトの施設ページへ戻る）。
 // 入力欄は、アプリの職場ページの投稿画面と同じ（保存は upsertHospitalReview を共用）
-export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: string; hospitalName: string }) {
+export default function ReviewForm({ hospitalId, hospitalName, group }: { hospitalId: string; hospitalName: string; group: FacilityGroup | null }) {
   const router = useRouter();
   const back = `/kuchikomi/${hospitalId}`;
   const here = `${back}/write`;
@@ -68,7 +69,7 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
         setIsAnonymous(mine.is_anonymous);
         const hideProfession = await getMyHideProfession(hospitalId, uid);
         if (!alive) return;
-        setExtra({ hide_profession: hideProfession, women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band });
+        setExtra({ hide_profession: hideProfession, women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band, recommend: mine.recommend, daily_units_band: mine.daily_units_band, record_timing: mine.record_timing, type_scores: mine.type_scores });
         setExtraText({ annual_income: mine.annual_income?.toString() ?? "", monthly_overtime_hours: mine.monthly_overtime_hours?.toString() ?? "", annual_holidays: mine.annual_holidays?.toString() ?? "" });
       }
       setTopicInputs(Object.fromEntries(topics.filter((t) => t.is_mine).map((t) => [t.category, t.body])));
@@ -181,7 +182,7 @@ export default function ReviewForm({ hospitalId, hospitalName }: { hospitalId: s
 
       {state === "ready" && canPost && (
         <div className="mt-4 space-y-3">
-          <ReviewFields {...{ scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
+          <ReviewFields {...{ group, scores, setScores, overallScore, setOverallScore, extra, setExtra, extraText, setExtraText, comment, setComment, isAnonymous, setIsAnonymous, topicInputs, setTopicInputs }} />
 
           <button onClick={submit} disabled={submitting} className="w-full rounded-full bg-relight-gradient py-2.5 text-sm font-medium disabled:opacity-50">
             {submitting ? "投稿中…" : "この内容で投稿する"}

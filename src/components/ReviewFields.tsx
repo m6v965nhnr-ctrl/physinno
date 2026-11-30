@@ -15,10 +15,12 @@ import {
   type ReviewAxis,
   type ReviewExtra,
 } from "@/lib/hospitals";
+import { RECORD_TIMINGS, TYPE_ITEMS, UNIT_BANDS, type FacilityGroup } from "@/lib/reviewItems";
 
 type Texts = { annual_income: string; monthly_overtime_hours: string; annual_holidays: string };
 
 export type ReviewFieldsProps = {
+  group: FacilityGroup | null; // 施設の種類（種類ごとの項目を出す）
   scores: Record<ReviewAxis, number>;
   setScores: React.Dispatch<React.SetStateAction<Record<ReviewAxis, number>>>;
   overallScore: number;
@@ -66,7 +68,7 @@ export function validateReview(extra: ReviewExtra, extraText: Texts, topicInputs
   }
   const n = filled(topicInputs);
   if (n < MIN_TOPICS) return { error: `「項目ごとに書く」を、あと${MIN_TOPICS - n}項目書いてください（1項目${MIN_TOPIC_CHARS}文字以上）` };
-  return { error: null, extra: { ...extra, ...parsed, women_friendly: extra.women_friendly ?? 5 } };
+  return { error: null, extra: { ...extra, ...parsed, women_friendly: extra.women_friendly ?? 5, recommend: extra.recommend ?? 5 } };
 }
 
 const LINE = "w-full rounded-lg border border-gray-200 bg-white px-3 py-1 text-sm leading-5 outline-none focus:border-gray-400";
@@ -80,7 +82,8 @@ export default function ReviewFields(p: ReviewFieldsProps) {
     <>
       <div className="space-y-1.5">
         {REVIEW_SCORE_KEYS.map((key) => {
-          const value = key === "women_friendly" ? (p.extra.women_friendly ?? 5) : p.scores[key];
+          const fromExtra = key === "women_friendly" || key === "recommend"; // この2つは extra に入れる
+          const value = fromExtra ? (p.extra[key] ?? 5) : p.scores[key];
           const label = REVIEW_SCORE_LABEL[key];
           const note = AXIS_NOTE_PREFIX + key;
           return (
@@ -101,7 +104,7 @@ export default function ReviewFields(p: ReviewFieldsProps) {
                 className="block w-full"
                 onChange={(e) => {
                   const n = Number(e.target.value);
-                  if (key === "women_friendly") p.setExtra((x) => ({ ...x, women_friendly: n }));
+                  if (key === "women_friendly" || key === "recommend") p.setExtra((x) => ({ ...x, [key]: n }));
                   else p.setScores((x) => ({ ...x, [key]: n }));
                 }}
               />
@@ -110,6 +113,38 @@ export default function ReviewFields(p: ReviewFieldsProps) {
           );
         })}
       </div>
+
+      {p.group && (
+        <div className="space-y-1.5 border-t border-gray-200 pt-2">
+          <p className="text-sm font-semibold text-gray-900">この種類の施設の項目<span className="ml-1.5 text-[11px] font-normal text-gray-500">任意・動かすと点が付きます</span></p>
+          {TYPE_ITEMS[p.group].map(({ key, label }) => {
+            const value = p.extra.type_scores?.[key];
+            const set = (n: number | null) =>
+              p.setExtra((x) => {
+                const next = { ...x.type_scores };
+                if (n === null) delete next[key];
+                else next[key] = n;
+                return { ...x, type_scores: next };
+              });
+            return (
+              <div key={key}>
+                <div className="flex items-baseline justify-between gap-2 text-sm">
+                  <span className="text-gray-800">{label}</span>
+                  {value == null ? (
+                    <span className="shrink-0 text-xs text-gray-400">未回答</span>
+                  ) : (
+                    <span className="shrink-0">
+                      <button type="button" onClick={() => set(null)} className="mr-2 text-[11px] text-gray-500 underline">答えない</button>
+                      <span className="font-semibold text-gray-900">{value} / 10</span>
+                    </span>
+                  )}
+                </div>
+                <input type="range" min={1} max={10} value={value ?? 5} aria-label={`${label}（任意）`} className={`block w-full ${value == null ? "opacity-40" : ""}`} onChange={(e) => set(Number(e.target.value))} onPointerUp={(e) => set(Number(e.currentTarget.value))} />
+              </div>
+            );
+          })}
+        </div>
+      )}
 
       <div className="border-t border-gray-200 pt-2">
         <div className="flex items-baseline justify-between text-sm">
@@ -133,6 +168,16 @@ export default function ReviewFields(p: ReviewFieldsProps) {
               <span className="block text-[11px] leading-4 text-gray-600">{label}<br /><span className={required ? "text-red-600" : "text-gray-400"}>{required ? "必須" : "任意"}</span></span>
               <input aria-label={`${label}${required ? "（必須）" : "（任意）"}`} inputMode="numeric" placeholder={ph} title={`${lo}〜${hi}`} value={p.extraText[k]} onChange={(e) => p.setExtraText((x) => ({ ...x, [k]: e.target.value }))} className={LINE} />
             </label>
+          ))}
+        </div>
+        <div className="grid grid-cols-2 gap-1.5">
+          {([["daily_units_band", "1日の単位数", "単位数", UNIT_BANDS], ["record_timing", "記録を書く時間", "記録", RECORD_TIMINGS]] as const).map(([k, label, short, options]) => (
+            <select key={k} aria-label={`${label}（任意）`} value={p.extra[k] ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, [k]: e.target.value ? Number(e.target.value) : null }))} className={`${LINE} min-w-0`}>
+              <option value="">{short}（任意）</option>
+              {options.map((o) => (
+                <option key={o.value} value={o.value}>{o.label}</option>
+              ))}
+            </select>
           ))}
         </div>
         <select aria-label="雇用形態（任意）" value={p.extra.employment_type ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, employment_type: e.target.value || null }))} className={LINE}>

@@ -46,6 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/job-hunting`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/hospital-areas`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/kuchikomi`, lastModified: now, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/kuchikomi/ranking`, lastModified: now, changeFrequency: "daily", priority: 0.7 },
     { url: `${SITE_URL}/facility-areas`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     ...Object.keys(FACILITY_AREA_TYPES).flatMap((t) => [
       { url: `${SITE_URL}/facility-areas/${t}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.5 },
