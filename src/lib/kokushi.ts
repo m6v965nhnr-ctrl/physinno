@@ -44,12 +44,18 @@ export function isSession(value: string): value is "am" | "pm" {
   return value === "am" || value === "pm";
 }
 
+// 9000番台はAI作成のオリジナル問題。公開の「過去問」ページには出さない（先生の確認前の問題もあるため）
+const isOfficialExam = (n: number) => n < 9000;
+
 export async function getPublicExams(): Promise<PublicExam[]> {
   const { data } = await supabasePublic.rpc("quiz_public_exams");
-  return ((data ?? []) as PublicExam[]).map((e) => ({ exam_no: Number(e.exam_no), total: Number(e.total) }));
+  return ((data ?? []) as PublicExam[])
+    .map((e) => ({ exam_no: Number(e.exam_no), total: Number(e.total) }))
+    .filter((e) => isOfficialExam(e.exam_no));
 }
 
 export async function getPublicList(examNo: number): Promise<PublicListItem[]> {
+  if (!isOfficialExam(examNo)) return [];
   const { data } = await supabasePublic.rpc("quiz_public_list", { p_exam: examNo });
   return (data ?? []) as PublicListItem[];
 }
@@ -59,6 +65,7 @@ export async function getPublicQuestion(
   session: "am" | "pm",
   no: number
 ): Promise<PublicQuestion | null> {
+  if (!isOfficialExam(examNo)) return null;
   const { data } = await supabasePublic.rpc("quiz_public_question", {
     p_exam: examNo,
     p_session: session,
