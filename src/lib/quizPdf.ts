@@ -7,6 +7,8 @@ export type OfficialExam = {
   old?: boolean;
   files?: string[];
   page?: string;
+  // 古い回はURLの形がばらばらなので、一覧をそのまま持つ（午前, 午前の別冊, 午後, 午後の別冊, 正答）
+  links?: string[];
 };
 
 export const OFFICIAL_EXAMS: OfficialExam[] = [
@@ -24,11 +26,19 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
   { exam_no: 50, date: "2015年2月22日", code: "tp150511-06", old: true },
   { exam_no: 49, date: "2014年2月23日", code: "tp140512-06", files: ["1a", "1b", "1c", "1d", "1e"] },
   { exam_no: 48, date: "2013年2月24日", code: "tp130422", files: ["06a", "06b", "06c", "06d", "06e"], page: "tp130422-06" },
+  {
+    exam_no: 47, date: "2012年2月26日", code: "tp0420-06", page: "https://www.mhlw.go.jp/topics/2012/04/tp0420-06.html",
+    // 厚労省のファイル名は、別冊の am2 が午後、pm2 が午前
+    links: ["am1", "pm2", "pm1", "am2", ""].map((n) => `https://www.mhlw.go.jp/topics/2012/04/dl/tp_siken_47_rigaku${n && `_${n}`}.pdf`),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
 
+const LABELS = ["午前 問題", "午前 問題（別冊・図）", "午後 問題", "午後 問題（別冊・図）", "正答"];
+
 export function officialPdfs(e: OfficialExam) {
+  if (e.links) return e.links.map((href, i) => ({ label: LABELS[i], href }));
   const f = (name: string) => `${BASE}/dl/${e.code}-${name}.pdf`;
   if (e.files) {
     const [a1, a2, b1, b2, ans] = e.files;
@@ -59,6 +69,6 @@ export function officialPdfs(e: OfficialExam) {
 }
 
 export function officialPage(e: OfficialExam) {
-  if (e.page) return `${BASE}/${e.page}.html`;
+  if (e.page) return e.page.startsWith("http") ? e.page : `${BASE}/${e.page}.html`;
   return e.old || e.files ? `${BASE}/${e.code}.html` : `${BASE}/${e.code}-08_09.html`;
 }
