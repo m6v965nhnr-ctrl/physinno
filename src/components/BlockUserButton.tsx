@@ -5,9 +5,10 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
 import { askConfirm } from "@/lib/confirm";
+import ReportButton from "@/components/ReportButton";
 import { blockUser, unblockUser } from "@/lib/blocks";
 
-// プロフィールなどに置く、ブロック／解除のボタン（自分自身・未ログインには出さない）
+// プロフィールなどに置く、ブロック／解除と、プロフィールの通報（自分自身・未ログインには出さない）
 export default function BlockUserButton({ userId, className = "" }: { userId: string; className?: string }) {
   const [blocked, setBlocked] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
@@ -57,13 +58,16 @@ export default function BlockUserButton({ userId, className = "" }: { userId: st
   }
 
   return (
-    <button
-      type="button"
-      onClick={toggle}
-      disabled={busy}
-      className={`text-xs text-gray-400 underline hover:text-gray-600 disabled:opacity-50 ${className}`}
-    >
-      {blocked ? "ブロックを解除する" : "この人をブロックする"}
-    </button>
+    <div className={`flex flex-wrap items-center gap-3 ${className}`}>
+      <button
+        type="button"
+        onClick={toggle}
+        disabled={busy}
+        className="text-xs text-gray-400 underline hover:text-gray-600 disabled:opacity-50"
+      >
+        {blocked ? "ブロックを解除する" : "この人をブロックする"}
+      </button>
+      <ReportButton targetType="profile" targetId={userId} />
+    </div>
   );
 }

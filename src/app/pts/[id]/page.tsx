@@ -26,6 +26,7 @@ import ProfileSocial from "@/components/ProfileSocial";
 import { AppealSummary, WorkPrefsCard, hasAppeal } from "@/components/AppealSummary";
 import { getWorkPrefs, type WorkPrefs } from "@/lib/ptAppeal";
 import Hideable from "@/components/Hideable";
+import ReportButton from "@/components/ReportButton";
 
 type CaseReport = {
   id: string;
@@ -651,42 +652,47 @@ export default function PTProfile() {
             <div className="mt-4 space-y-3">
 
               {reviews.map((review) => (
-                <div
-                  key={review.id}
-                  className="
-                    rounded-2xl
-                    border
-                    border-gray-100
-                    bg-white
-                    p-5
-                    shadow-[0_2px_12px_rgba(0,0,0,0.03)]
-                  "
-                >
+                <Hideable key={review.id} type="pt_review" id={review.id}>
+                  <div
+                    className="
+                      rounded-2xl
+                      border
+                      border-gray-100
+                      bg-white
+                      p-5
+                      shadow-[0_2px_12px_rgba(0,0,0,0.03)]
+                    "
+                  >
 
-                  <div className="flex items-center justify-between gap-3">
+                    <div className="flex items-center justify-between gap-3">
 
-                    <p className="text-sm tracking-wide">
-                      {"⭐".repeat(
-                        Number(review.rating) || 0
-                      )}
+                      <p className="text-sm tracking-wide">
+                        {"⭐".repeat(
+                          Number(review.rating) || 0
+                        )}
+                      </p>
+
+                      <div className="flex items-center gap-1.5">
+                        {review.is_anonymous && (
+                          <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] font-medium text-gray-500">
+                            匿名
+                          </span>
+                        )}
+                        <ReviewerBadge type={review.reviewer_type} />
+                      </div>
+
+                    </div>
+
+                    <p className="mt-3 whitespace-pre-wrap text-sm leading-6 text-gray-700">
+                      {review.comment}
                     </p>
 
-                    <div className="flex items-center gap-1.5">
-                      {review.is_anonymous && (
-                        <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] font-medium text-gray-500">
-                          匿名
-                        </span>
-                      )}
-                      <ReviewerBadge type={review.reviewer_type} />
+                    <div className="mt-2 text-right">
+                      <ReportButton targetType="pt_review" targetId={review.id} />
                     </div>
 
                   </div>
-
-                  <p className="mt-3 whitespace-pre-wrap text-sm leading-6 text-gray-700">
-                    {review.comment}
-                  </p>
-
-                </div>
+                </Hideable>
               ))}
 
             </div>

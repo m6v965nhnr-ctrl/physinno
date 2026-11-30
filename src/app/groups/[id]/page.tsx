@@ -239,6 +239,12 @@ export default function GroupDetailPage() {
           <p className="mt-1 text-sm text-gray-500">{group.description}</p>
         )}
 
+        {userId && group.owner_id !== userId && (
+          <div className="mt-1">
+            <ReportButton targetType="group" targetId={group.id} authorId={group.owner_id} />
+          </div>
+        )}
+
         {member && (
           <p className="mt-2 text-xs text-gray-400">
             メンバー {members.length}人

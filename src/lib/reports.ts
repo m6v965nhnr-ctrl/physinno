@@ -19,7 +19,11 @@ export type ReportTargetType =
   | "org_post"
   | "hospital_question"
   | "hospital_answer"
-  | "hospital_review_topic";
+  | "hospital_review_topic"
+  | "class_message"
+  | "profile"
+  | "pt_review"
+  | "group";
 
 export type ReportReason =
   | "privacy"
@@ -62,6 +66,10 @@ export const REPORT_TARGET_LABEL: Record<ReportTargetType, string> = {
   hospital_question: "職場への質問",
   hospital_answer: "職場への回答",
   hospital_review_topic: "口コミ（項目ごとのコメント）",
+  class_message: "クラスのメッセージ",
+  profile: "プロフィール",
+  pt_review: "レビュー",
+  group: "グループ",
 };
 
 // 戻り値: エラーメッセージ(成功なら null)

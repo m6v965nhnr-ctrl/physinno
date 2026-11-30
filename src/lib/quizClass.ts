@@ -426,6 +426,7 @@ export type ClassMessage = {
   mine: boolean;
   from_teacher: boolean;
   author: string | null; // 匿名の質問は、書いた本人以外には null
+  author_id: string | null; // 同じく、匿名の質問は本人以外には null（通報の画面からのブロックに使う）
 };
 
 export type ClassRoom = { id: string; name: string; last_at: string | null; last_text: string | null };

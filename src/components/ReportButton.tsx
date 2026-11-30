@@ -21,7 +21,7 @@ import {
 // authorId を渡すと、同じ画面から投稿者をブロックもできる（匿名で投稿者が分からないときは渡さない）。
 // 「表示しない」は、投稿者が分からなくても使える（その1件だけを隠す）。
 // 問題は隠さない（出題から抜け落ちるため）。プロフィールは、ブロックのボタンが別にある。
-const NOT_HIDEABLE: ReportTargetType[] = ["quiz_question"];
+const NOT_HIDEABLE: ReportTargetType[] = ["quiz_question", "profile", "group"];
 export default function ReportButton({
   targetType,
   targetId,

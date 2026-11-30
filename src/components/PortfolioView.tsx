@@ -2,6 +2,7 @@
 
 import { getLocalUser } from "@/lib/authUser";
 import { listPosts } from "@/lib/posts";
+import BlockUserButton from "@/components/BlockUserButton";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
@@ -759,6 +760,9 @@ export default function PortfolioView({
           </MacroSection>
         )}
       </div>
+
+      {/* 他人のポートフォリオを開いたときの、通報とブロック（PDF・印刷には入れない） */}
+      {!embedded && pt?.user_id && <BlockUserButton userId={pt.user_id} className="mx-auto max-w-4xl px-6 pb-10 print:hidden" />}
     </main>
   );
 }

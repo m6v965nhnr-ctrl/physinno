@@ -2,8 +2,10 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { askConfirm } from "@/lib/confirm";
+import ReportButton from "@/components/ReportButton";
 import { notify } from "@/lib/notify";
 import { ClassMessage, deleteClassMessage, listClassMessages, postClassMessage } from "@/lib/quizClass";
+import Hideable from "@/components/Hideable";
 
 const time = (iso: string) => new Date(iso).toLocaleString("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
 
@@ -49,36 +51,39 @@ export default function ClassQuestions({ classId, onCount }: { classId: string; 
       {questions.map((q) => {
         const answers = msgs.filter((a) => a.reply_to === q.id);
         return (
-          <li key={q.id} className="rounded-xl border border-gray-200 p-3">
-            <p className="text-[11px] text-gray-500">
-              {q.anonymous ? "匿名" : q.author} ・ {time(q.created_at)}
-              {answers.length === 0 && <span className="ml-2 font-semibold text-red-600">未回答</span>}
-            </p>
-            <p className="mt-1 whitespace-pre-wrap text-sm leading-6">{q.body}</p>
-            {answers.map((a) => (
-              <div key={a.id} className="mt-2 rounded-lg bg-emerald-50 p-2 text-sm">
-                <p className="text-[10px] text-gray-500">✅ 回答 ・ {time(a.created_at)}</p>
-                <p className="whitespace-pre-wrap leading-6">{a.body}</p>
+          <Hideable key={q.id} type="class_message" id={q.id}>
+            <li className="rounded-xl border border-gray-200 p-3">
+              <p className="text-[11px] text-gray-500">
+                {q.anonymous ? "匿名" : q.author} ・ {time(q.created_at)}
+                {answers.length === 0 && <span className="ml-2 font-semibold text-red-600">未回答</span>}
+              </p>
+              <p className="mt-1 whitespace-pre-wrap text-sm leading-6">{q.body}</p>
+              {answers.map((a) => (
+                <div key={a.id} className="mt-2 rounded-lg bg-emerald-50 p-2 text-sm">
+                  <p className="text-[10px] text-gray-500">✅ 回答 ・ {time(a.created_at)}</p>
+                  <p className="whitespace-pre-wrap leading-6">{a.body}</p>
+                </div>
+              ))}
+              <div className="mt-2 flex gap-2">
+                <textarea
+                  value={drafts[q.id] ?? ""}
+                  onChange={(e) => setDrafts((d) => ({ ...d, [q.id]: e.target.value }))}
+                  rows={2}
+                  maxLength={1000}
+                  placeholder={answers.length ? "回答を、もう一つ追加" : "回答を入力"}
+                  aria-label="回答"
+                  className="min-w-0 flex-1 rounded-xl border border-gray-300 px-3 py-2 text-sm"
+                />
+                <button type="button" onClick={() => reply(q)} disabled={busy === q.id || !(drafts[q.id] ?? "").trim()} className="shrink-0 self-end rounded-full bg-black px-4 py-2 text-xs font-medium text-white disabled:opacity-40">
+                  回答する
+                </button>
               </div>
-            ))}
-            <div className="mt-2 flex gap-2">
-              <textarea
-                value={drafts[q.id] ?? ""}
-                onChange={(e) => setDrafts((d) => ({ ...d, [q.id]: e.target.value }))}
-                rows={2}
-                maxLength={1000}
-                placeholder={answers.length ? "回答を、もう一つ追加" : "回答を入力"}
-                aria-label="回答"
-                className="min-w-0 flex-1 rounded-xl border border-gray-300 px-3 py-2 text-sm"
-              />
-              <button type="button" onClick={() => reply(q)} disabled={busy === q.id || !(drafts[q.id] ?? "").trim()} className="shrink-0 self-end rounded-full bg-black px-4 py-2 text-xs font-medium text-white disabled:opacity-40">
-                回答する
+              <button type="button" onClick={() => remove(q.id)} className="mt-1 text-[10px] text-gray-400 underline">
+                この質問を消す
               </button>
-            </div>
-            <button type="button" onClick={() => remove(q.id)} className="mt-1 text-[10px] text-gray-400 underline">
-              この質問を消す
-            </button>
-          </li>
+              {!q.mine && <ReportButton targetType="class_message" targetId={q.id} authorId={q.author_id} className="ml-3 mt-1 text-[10px]" />}
+            </li>
+          </Hideable>
         );
       })}
     </ul>

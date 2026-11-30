@@ -41,7 +41,11 @@ export default function AdminReports() {
 
   async function act(report: AdminReport, action: "delete" | "resolve" | "dismiss") {
     const confirmText =
-      action === "delete"
+      action === "delete" && report.target_type === "profile"
+        ? "このプロフィールの自己紹介などの文と画像を空にして、通報を対応済みにします（名前とアカウントは残ります）。元に戻せません。よろしいですか？"
+        : action === "delete" && report.target_type === "group"
+        ? "このグループの名前と説明を消して、通報を対応済みにします（グループと会話は残ります）。元に戻せません。よろしいですか？"
+        : action === "delete"
         ? `この${REPORT_TARGET_LABEL[report.target_type]}を削除して、通報を対応済みにします。元に戻せません。よろしいですか？`
         : null;
 
@@ -144,7 +148,7 @@ export default function AdminReports() {
                     onClick={() => act(r, "delete")}
                     className="rounded-full bg-red-600 px-3 py-1.5 text-xs font-medium text-white disabled:opacity-40"
                   >
-                    削除する
+                    {r.target_type === "profile" ? "文と画像を消す" : r.target_type === "group" ? "名前と説明を消す" : "削除する"}
                   </button>
                   <button
                     disabled={busyId === r.id}

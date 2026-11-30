@@ -2,8 +2,10 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { askConfirm } from "@/lib/confirm";
+import ReportButton from "@/components/ReportButton";
 import { notify } from "@/lib/notify";
 import { ClassMessage, deleteClassMessage, listClassMessages, postClassMessage } from "@/lib/quizClass";
+import Hideable from "@/components/Hideable";
 
 const time = (iso: string) => new Date(iso).toLocaleString("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
 
@@ -61,22 +63,26 @@ export default function ClassChat({ classId, height = "h-[60vh]" }: { classId: s
           const q = m.reply_to ? byId.get(m.reply_to) : null;
           const label = m.kind === "question" ? "🙋 先生への質問" : m.kind === "answer" ? "✅ 先生の回答" : m.from_teacher ? "先生" : null;
           return (
-            <div key={m.id} className={`flex ${m.mine ? "justify-end" : "justify-start"}`}>
-              <div className={`max-w-[85%] rounded-2xl px-3 py-2 text-sm leading-6 ${m.kind === "chat" ? (m.mine ? "bg-black text-white" : "bg-white text-gray-900 shadow-sm") : "border border-emerald-200 bg-emerald-50 text-gray-900"}`}>
-                <p className={`text-[10px] ${m.kind === "chat" && m.mine ? "text-white/70" : "text-gray-500"}`}>
-                  {label && <span className="mr-1 font-semibold">{label}</span>}
-                  {m.kind === "question" && m.anonymous && !m.mine ? "匿名" : m.author ?? ""}
-                  {m.kind === "question" && m.anonymous && m.mine ? "（匿名で送信）" : ""} ・ {time(m.created_at)}
-                </p>
-                {q && <p className="mt-1 border-l-2 border-emerald-300 pl-2 text-[11px] text-gray-500">{q.body.slice(0, 60)}{q.body.length > 60 ? "…" : ""}</p>}
-                <p className="whitespace-pre-wrap break-words">{m.body}</p>
-                {m.mine && (
-                  <button type="button" onClick={() => remove(m.id)} className="mt-0.5 text-[10px] underline opacity-60">
-                    消す
-                  </button>
-                )}
+            <Hideable key={m.id} type="class_message" id={m.id}>
+              <div className={`flex ${m.mine ? "justify-end" : "justify-start"}`}>
+                <div className={`max-w-[85%] rounded-2xl px-3 py-2 text-sm leading-6 ${m.kind === "chat" ? (m.mine ? "bg-black text-white" : "bg-white text-gray-900 shadow-sm") : "border border-emerald-200 bg-emerald-50 text-gray-900"}`}>
+                  <p className={`text-[10px] ${m.kind === "chat" && m.mine ? "text-white/70" : "text-gray-500"}`}>
+                    {label && <span className="mr-1 font-semibold">{label}</span>}
+                    {m.kind === "question" && m.anonymous && !m.mine ? "匿名" : m.author ?? ""}
+                    {m.kind === "question" && m.anonymous && m.mine ? "（匿名で送信）" : ""} ・ {time(m.created_at)}
+                  </p>
+                  {q && <p className="mt-1 border-l-2 border-emerald-300 pl-2 text-[11px] text-gray-500">{q.body.slice(0, 60)}{q.body.length > 60 ? "…" : ""}</p>}
+                  <p className="whitespace-pre-wrap break-words">{m.body}</p>
+                  {m.mine ? (
+                    <button type="button" onClick={() => remove(m.id)} className="mt-0.5 text-[10px] underline opacity-60">
+                      消す
+                    </button>
+                  ) : (
+                    <ReportButton targetType="class_message" targetId={m.id} authorId={m.author_id} className="mt-0.5 text-[10px]" />
+                  )}
+                </div>
               </div>
-            </div>
+            </Hideable>
           );
         })}
         <div ref={endRef} />
