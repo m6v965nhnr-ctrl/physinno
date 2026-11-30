@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ldJson } from "@/lib/jsonLd";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { KUCHIKOMI_REGISTER, FREE_REVIEW_LIMIT, listReviewedHospitals } from "@/lib/kuchikomi";
+import { KUCHIKOMI_REGISTER, FREE_REVIEW_LIMIT, listReviewedHospitals, type ReviewedHospital } from "@/lib/kuchikomi";
 import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL, REVIEW_TOPICS } from "@/lib/hospitals";
 import { REGIONS } from "@/lib/prefectures";
 import { FACILITY_AREA_TYPES } from "@/lib/hospitalAreas";
@@ -63,8 +63,31 @@ const FAQS = [
   { q: "学生でも使えますか？", a: "読むことはできます。就職先・実習先の候補を探す学生の方は、就活ガイドもご覧ください。職場の口コミを書けるのは、現役の理学療法士・作業療法士・言語聴覚士です。学生の方は、実習先での経験を、病院ページの「実習生の声」に書けます。" },
 ];
 
+// 最初から見せる件数。それより後は、押すと開く
+const FIRST_REVIEWED = 12;
+
+function FacilityCards({ list }: { list: ReviewedHospital[] }) {
+  return (
+    <ul className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      {list.map((h) => (
+        <li key={h.id}>
+          <Link href={`/kuchikomi/${h.id}`} className="block h-full rounded-2xl border border-gray-200 bg-white px-4 py-3 transition hover:border-gray-400">
+            <span className="block text-sm font-semibold text-gray-900">{h.name}</span>
+            <span className="mt-0.5 block text-xs text-gray-500">{[h.prefecture, h.city].filter(Boolean).join(" ")}</span>
+            <span className="mt-1 flex items-center gap-1.5 text-xs text-gray-700">
+              {h.avg_overall != null && <StarRating score={h.avg_overall} className="text-sm" />}
+              <span>口コミ{h.review_count}件{h.avg_overall != null ? ` ・ ${h.avg_overall.toFixed(1)} / 10` : ""}</span>
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default async function KuchikomiTop() {
-  const reviewed = await listReviewedHospitals(12);
+  // shortcut: 1回に取れるのは1,000施設まで。超えたら、ページ分けか都道府県別への案内にする
+  const reviewed = await listReviewedHospitals(1000);
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -139,20 +162,19 @@ export default async function KuchikomiTop() {
               <p className="mt-2 text-sm leading-6 text-gray-600">あなたの職場の口コミが、これから職場を選ぶ後輩の力になります。施設を探して、匿名で口コミを書いてみませんか（無料・約1分で登録できます）。</p>
             </div>
           ) : (
-            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {reviewed.map((h) => (
-                <li key={h.id}>
-                  <Link href={`/kuchikomi/${h.id}`} className="block h-full rounded-2xl border border-gray-200 bg-white px-4 py-3 transition hover:border-gray-400">
-                    <span className="block text-sm font-semibold text-gray-900">{h.name}</span>
-                    <span className="mt-0.5 block text-xs text-gray-500">{[h.prefecture, h.city].filter(Boolean).join(" ")}</span>
-                    <span className="mt-1 flex items-center gap-1.5 text-xs text-gray-700">
-                      {h.avg_overall != null && <StarRating score={h.avg_overall} className="text-sm" />}
-                      <span>口コミ{h.review_count}件{h.avg_overall != null ? ` ・ ${h.avg_overall.toFixed(1)} / 10` : ""}</span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <>
+              <FacilityCards list={reviewed.slice(0, FIRST_REVIEWED)} />
+              {reviewed.length > FIRST_REVIEWED && (
+                <details className="group mt-2">
+                  <summary className="flex min-h-12 cursor-pointer list-none items-center justify-center gap-2 rounded-2xl border border-gray-200 bg-white px-4 text-sm font-semibold text-gray-900 transition hover:border-gray-400 [&::-webkit-details-marker]:hidden">
+                    <span className="group-open:hidden">口コミのある施設を、すべて見る</span>
+                    <span className="hidden group-open:inline">閉じる</span>
+                    <span aria-hidden="true" className="transition group-open:rotate-180">▼</span>
+                  </summary>
+                  <FacilityCards list={reviewed.slice(FIRST_REVIEWED)} />
+                </details>
+              )}
+            </>
           )}
         </div>
       </section>
