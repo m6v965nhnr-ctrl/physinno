@@ -1,6 +1,8 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import nodemailer from "nodemailer";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { REPORT_REASON_LABEL, REPORT_TARGET_LABEL } from "@/lib/reports";
+import { reportMailLines } from "@/lib/server/reportMail";
 
 // データベース(通知の発生時)から呼ばれる、通知メールの送信口。
 // - 合言葉(NOTIFY_WEBHOOK_SECRET)を知っているデータベースだけが呼べる
@@ -16,6 +18,8 @@ const KINDS = {
   answer: { subject: (a: string) => `${a}さんがあなたの質問に回答しました`, path: "/notifications" },
   // 口コミを書いた職場への質問。件名にも本文にも、職場の名前と質問した人は入れない
   workplace_question: { subject: () => "職場についての質問が届いています", path: "/kuchikomi" },
+  // 通報が届いたことを運営へ。件名にも本文にも、通報の詳しい内容と通報した人は入れない
+  report: { subject: () => "通報が届きました", path: "/admin" },
   // しばらく使っていない人へのお知らせ（3週間。1人あたり、60日に1通まで）
   reminder: { subject: () => "しばらくぶりです。こんな機能が使えます", path: "/" },
   // アカウントの種類（PT・学生）が未設定の人への、設定のお願い（運営から。種類が決まれば、対象から外れる）
@@ -58,6 +62,8 @@ export async function POST(request: Request) {
     actor?: string;
     account_type?: string;
     hospital_id?: string;
+    target_type?: string;
+    reason?: string;
   } | null;
 
   const to = clean(body?.to, 254);
@@ -137,7 +143,9 @@ export async function POST(request: Request) {
   ];
 
   const text = (
-    kind === "workplace_question"
+    kind === "report"
+      ? reportMailLines(clean(body?.target_type, 40), clean(body?.reason, 40), { target: REPORT_TARGET_LABEL, reason: REPORT_REASON_LABEL }, SITE_URL)
+      : kind === "workplace_question"
       ? questionBody
       : kind === "setup"
       ? [
