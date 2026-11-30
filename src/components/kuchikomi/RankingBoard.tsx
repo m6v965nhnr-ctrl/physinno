@@ -18,11 +18,7 @@ export default function RankingBoard() {
   // undefined=読み込み中、null=読み込み失敗。key は、どの条件の結果か（古い結果を出さない）
   const [result, setResult] = useState<{ key: string; rows: RankingRow[] | null }>();
 
-  const items = [
-    { key: "overall_score", label: "総合" },
-    ...REVIEW_SCORE_KEYS.map((k) => ({ key: k as string, label: REVIEW_SCORE_LABEL[k] })),
-    ...(group ? TYPE_ITEMS[group] : []),
-  ];
+  const common = [{ key: "overall_score", label: "総合" }, ...REVIEW_SCORE_KEYS.map((k) => ({ key: k as string, label: REVIEW_SCORE_LABEL[k] }))];
   const key = `${item}|${profession}|${group}`;
   const rows = result?.key === key ? result.rows : undefined;
 
@@ -43,12 +39,7 @@ export default function RankingBoard() {
 
   return (
     <div className="mt-4">
-      <div role="group" aria-label="項目" className="flex flex-wrap gap-1.5">
-        {items.map((i) => (
-          <button key={i.key} type="button" aria-pressed={item === i.key} onClick={() => setItem(i.key)} className={chipClass(item === i.key)}>{i.label}</button>
-        ))}
-      </div>
-      <div className="mt-3 grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-2 gap-2">
         <select aria-label="職種" value={profession ?? ""} onChange={(e) => setProfession((e.target.value || null) as Profession | null)} className={SELECT}>
           <option value="">すべての職種</option>
           {(["pt", "ot", "st"] as const).map((p) => (
@@ -62,7 +53,20 @@ export default function RankingBoard() {
           ))}
         </select>
       </div>
-      {!group && <p className="mt-1.5 text-[11px] text-gray-500">施設の種類を選ぶと、その種類だけの項目も選べます。</p>}
+      {!group && <p className="mt-1.5 text-[11px] text-gray-500">施設の種類を選ぶと、その種類ならではの項目（単位ノルマ・訪問件数など）も選べます。</p>}
+
+      <div className="mt-4">
+        {[{ title: "項目", list: common }, ...(group ? [{ title: `${FACILITY_GROUP_LABEL[group]}ならではの項目`, list: TYPE_ITEMS[group] }] : [])].map((row, n) => (
+          <div key={row.title} className={n > 0 ? "mt-3" : ""}>
+            {n > 0 && <p className="mb-1.5 text-xs font-bold text-gray-700">{row.title}</p>}
+            <div role="group" aria-label={row.title} className="flex flex-wrap gap-1.5">
+              {row.list.map((i) => (
+                <button key={i.key} type="button" aria-pressed={item === i.key} onClick={() => setItem(i.key)} className={chipClass(item === i.key)}>{i.label}</button>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
 
       <div className="mt-4" aria-live="polite">
         {rows === undefined && <p className="text-sm text-gray-500" role="status">読み込み中…</p>}

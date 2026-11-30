@@ -15,7 +15,7 @@ import {
   type ReviewAxis,
   type ReviewExtra,
 } from "@/lib/hospitals";
-import { RECORD_TIMINGS, TYPE_ITEMS, UNIT_BANDS, type FacilityGroup } from "@/lib/reviewItems";
+import { FACILITY_GROUP_LABEL, RECORD_TIMINGS, TYPE_ITEMS, UNIT_BANDS, type FacilityGroup } from "@/lib/reviewItems";
 
 type Texts = { annual_income: string; monthly_overtime_hours: string; annual_holidays: string };
 
@@ -115,9 +115,18 @@ export default function ReviewFields(p: ReviewFieldsProps) {
       </div>
 
       {p.group && (
-        <div className="space-y-1.5 border-t border-gray-200 pt-2">
-          <p className="text-sm font-semibold text-gray-900">この種類の施設の項目<span className="ml-1.5 text-[11px] font-normal text-gray-500">任意・動かすと点が付きます</span></p>
-          {TYPE_ITEMS[p.group].map(({ key, label }) => {
+        <details className="group border-t border-gray-200 pt-2">
+          {/* 全部並べると縦に長いので、押すと開く */}
+          <summary className="flex min-h-10 cursor-pointer list-none items-center justify-between gap-2 rounded-lg border border-gray-300 bg-white px-3 text-sm font-semibold text-gray-900 [&::-webkit-details-marker]:hidden">
+            <span>{FACILITY_GROUP_LABEL[p.group]}ならではの項目<span className="ml-1.5 text-[11px] font-normal text-gray-500">任意</span></span>
+            <span className="flex shrink-0 items-center gap-2 text-xs font-normal text-gray-600">
+              {TYPE_ITEMS[p.group].filter((t) => p.extra.type_scores?.[t.key] != null).length} / {TYPE_ITEMS[p.group].length}
+              <span aria-hidden="true" className="transition group-open:rotate-180">▼</span>
+            </span>
+          </summary>
+          <div className="mt-1.5 space-y-1.5">
+          <p className="text-[11px] leading-4 text-gray-500">分かる項目だけで大丈夫です。動かすと点が付きます。</p>
+          {TYPE_ITEMS[p.group].map(({ key, label, hint }) => {
             const value = p.extra.type_scores?.[key];
             const set = (n: number | null) =>
               p.setExtra((x) => {
@@ -129,7 +138,7 @@ export default function ReviewFields(p: ReviewFieldsProps) {
             return (
               <div key={key}>
                 <div className="flex items-baseline justify-between gap-2 text-sm">
-                  <span className="text-gray-800">{label}</span>
+                  <span className="text-gray-800">{label}{hint && <span className="block text-[11px] leading-4 text-gray-500">{hint}</span>}</span>
                   {value == null ? (
                     <span className="shrink-0 text-xs text-gray-400">未回答</span>
                   ) : (
@@ -143,7 +152,8 @@ export default function ReviewFields(p: ReviewFieldsProps) {
               </div>
             );
           })}
-        </div>
+          </div>
+        </details>
       )}
 
       <div className="border-t border-gray-200 pt-2">

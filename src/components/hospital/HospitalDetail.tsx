@@ -55,7 +55,7 @@ import ReviewFields, { validateReview } from "@/components/ReviewFields";
 import HospitalQuestions, { type HospitalQuestion } from "@/components/HospitalQuestions";
 import IncomeByAgeChart from "@/components/IncomeByAgeChart";
 import { ProfessionCompare, RehabNumbers } from "@/components/hospital/ReviewInsights";
-import { TYPE_ITEMS, facilityGroup, getRehabSummary, getScoresByProfession, recordLabel, unitLabel, type GroupScore, type RehabCount } from "@/lib/reviewItems";
+import { FACILITY_GROUP_LABEL, TYPE_ITEMS, facilityGroup, getRehabSummary, getScoresByProfession, recordLabel, unitLabel, type GroupScore, type RehabCount } from "@/lib/reviewItems";
 import OrgPostCard from "@/components/OrgPostCard";
 import { listOrgPosts, type OrgPost } from "@/lib/orgPosts";
 import ReviewBars from "@/components/ReviewBars";
@@ -774,7 +774,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
             <>
               {typeAverages.length > 0 && (
                 <div className="mt-4">
-                  <h3 className="text-sm font-semibold text-gray-900">この種類の施設の項目</h3>
+                  <h3 className="text-sm font-semibold text-gray-900">{group && FACILITY_GROUP_LABEL[group]}ならではの項目</h3>
                   <ReviewBars items={typeAverages} />
                 </div>
               )}
