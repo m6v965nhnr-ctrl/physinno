@@ -7,6 +7,7 @@ import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
 import { askConfirm } from "@/lib/confirm";
 import { blockUser } from "@/lib/blocks";
+import { hideItem } from "@/lib/hidden";
 import {
   REPORT_REASONS,
   REPORT_REASON_LABEL,
@@ -18,6 +19,9 @@ import {
 
 // 投稿・コメント・メッセージ・口コミを運営へ通報する(削除の申出もここから)。
 // authorId を渡すと、同じ画面から投稿者をブロックもできる（匿名で投稿者が分からないときは渡さない）。
+// 「表示しない」は、投稿者が分からなくても使える（その1件だけを隠す）。
+// 問題は隠さない（出題から抜け落ちるため）。プロフィールは、ブロックのボタンが別にある。
+const NOT_HIDEABLE: ReportTargetType[] = ["quiz_question"];
 export default function ReportButton({
   targetType,
   targetId,
@@ -77,6 +81,24 @@ export default function ReportButton({
     notify("ブロックしました。この人の内容は表示されなくなります");
     // 画面に読み込み済みの内容から、すぐに取り除くため
     setTimeout(() => window.location.reload(), 900);
+  }
+
+  async function handleHide() {
+    if (
+      !(await askConfirm(
+        "この投稿を、あなたの画面に表示しないようにしますか？（相手には伝わりません。元に戻すときは「ブロックした人」の画面から）",
+        { okLabel: "表示しない" },
+      ))
+    ) {
+      return;
+    }
+    const error = await hideItem(targetType, targetId);
+    if (error) {
+      notify(error);
+      return;
+    }
+    setOpen(false);
+    notify("この投稿を表示しないようにしました");
   }
 
   async function handleSubmit(e: React.FormEvent) {
@@ -177,6 +199,16 @@ export default function ReportButton({
               </Link>
               からお願いします。
             </p>
+
+            {!NOT_HIDEABLE.includes(targetType) && (
+              <button
+                type="button"
+                onClick={handleHide}
+                className="mt-3 w-full rounded-full border border-gray-200 py-2 text-sm text-gray-700"
+              >
+                この投稿を表示しない（通報はせずに）
+              </button>
+            )}
 
             {authorId && (
               <button

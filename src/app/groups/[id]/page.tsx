@@ -24,6 +24,7 @@ import { SITE_URL } from "@/lib/site";
 import ReportButton from "@/components/ReportButton";
 import { LoadingScreen } from "@/components/states";
 import { usePolling } from "@/lib/usePolling";
+import Hideable from "@/components/Hideable";
 
 type Profile = {
   user_id: string;
@@ -285,61 +286,62 @@ export default function GroupDetailPage() {
                 const firstOfRun = !previous || previous.user_id !== m.user_id;
 
                 return (
-                  <div
-                    key={m.id}
-                    className={`flex items-start gap-2 ${isMe ? "justify-end" : "justify-start"} ${
-                      firstOfRun ? "mt-3" : "mt-0.5"
-                    }`}
-                  >
-                    {!isMe && (
-                      <div className="w-8 shrink-0">
-                        {firstOfRun && (
-                          <ProfileLink userId={m.user_id} name={name}>
-                            {profile?.profile_image ? (
-                              <img
-                                loading="lazy"
-                                decoding="async"
-                                src={profile.profile_image}
-                                alt={name}
-                                className="h-8 w-8 rounded-full object-cover"
-                              />
-                            ) : (
-                              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 text-[9px] text-gray-500">
-                                PT
-                              </div>
-                            )}
-                          </ProfileLink>
+                  <Hideable key={m.id} type="group_message" id={m.id}>
+                    <div
+                      className={`flex items-start gap-2 ${isMe ? "justify-end" : "justify-start"} ${
+                        firstOfRun ? "mt-3" : "mt-0.5"
+                      }`}
+                    >
+                      {!isMe && (
+                        <div className="w-8 shrink-0">
+                          {firstOfRun && (
+                            <ProfileLink userId={m.user_id} name={name}>
+                              {profile?.profile_image ? (
+                                <img
+                                  loading="lazy"
+                                  decoding="async"
+                                  src={profile.profile_image}
+                                  alt={name}
+                                  className="h-8 w-8 rounded-full object-cover"
+                                />
+                              ) : (
+                                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 text-[9px] text-gray-500">
+                                  PT
+                                </div>
+                              )}
+                            </ProfileLink>
+                          )}
+                        </div>
+                      )}
+
+                      <div className={`flex max-w-[80%] flex-col ${isMe ? "items-end" : "items-start"}`}>
+                        {!isMe && firstOfRun && (
+                          <p className="flex items-center gap-2 text-[11px] text-gray-400">
+                            <ProfileLink userId={m.user_id} name={name}>
+                              {name}
+                            </ProfileLink>
+                          </p>
+                        )}
+                        <div
+                          className={`mt-0.5 whitespace-pre-wrap rounded-2xl px-4 py-2.5 text-sm ${
+                            isMe
+                              ? "bg-relight-gradient text-white"
+                              : "border border-gray-100 bg-white text-gray-900"
+                          }`}
+                        >
+                          {m.content}
+                        </div>
+                        {!isMe && (
+                          <ReportButton
+                            targetType="group_message"
+                            targetId={m.id}
+                            authorId={m.user_id}
+                            className="mt-0.5 px-1 text-[10px]"
+                          />
                         )}
                       </div>
-                    )}
-
-                    <div className={`flex max-w-[80%] flex-col ${isMe ? "items-end" : "items-start"}`}>
-                      {!isMe && firstOfRun && (
-                        <p className="flex items-center gap-2 text-[11px] text-gray-400">
-                          <ProfileLink userId={m.user_id} name={name}>
-                            {name}
-                          </ProfileLink>
-                        </p>
-                      )}
-                      <div
-                        className={`mt-0.5 whitespace-pre-wrap rounded-2xl px-4 py-2.5 text-sm ${
-                          isMe
-                            ? "bg-relight-gradient text-white"
-                            : "border border-gray-100 bg-white text-gray-900"
-                        }`}
-                      >
-                        {m.content}
-                      </div>
-                      {!isMe && (
-                        <ReportButton
-                          targetType="group_message"
-                          targetId={m.id}
-                          authorId={m.user_id}
-                          className="mt-0.5 px-1 text-[10px]"
-                        />
-                      )}
                     </div>
-                  </div>
+                  </Hideable>
                 );
               })}
               <div ref={bottomRef} />

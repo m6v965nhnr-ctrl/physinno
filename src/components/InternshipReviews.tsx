@@ -18,6 +18,7 @@ import {
 import { notify } from "@/lib/notify";
 import { PRACTICUM_TYPES, PRACTICUM_TYPE_LABEL, PracticumType } from "@/lib/student";
 import { askConfirm } from "@/lib/confirm";
+import Hideable from "@/components/Hideable";
 
 const defaultScores = (): Record<InternshipAxis, number> => ({
   guidance: 5,
@@ -180,35 +181,37 @@ export default function InternshipReviews({
 
           <div className="mt-4 space-y-3">
             {reviews.map((r) => (
-              <div key={r.id} className="rounded-2xl border border-gray-100 p-4">
-                <div className="flex items-center justify-between text-xs">
-                  <span className="rounded-full bg-gray-900 px-2.5 py-0.5 text-white">
-                    {PRACTICUM_TYPE_LABEL[r.practicum_type]}
-                    {r.practicum_year ? `（${r.practicum_year}年）` : ""}
-                  </span>
-                  <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">
-                    {r.is_mine ? "あなたの投稿" : "匿名"}
-                  </span>
-                </div>
-
-                <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
-                  {INTERNSHIP_AXES.map((axis) => (
-                    <span key={axis}>
-                      {INTERNSHIP_AXIS_LABEL[axis]} {r[axis]}
+              <Hideable key={r.id} type="internship_review" id={r.id}>
+                <div className="rounded-2xl border border-gray-100 p-4">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="rounded-full bg-gray-900 px-2.5 py-0.5 text-white">
+                      {PRACTICUM_TYPE_LABEL[r.practicum_type]}
+                      {r.practicum_year ? `（${r.practicum_year}年）` : ""}
                     </span>
-                  ))}
-                </div>
-
-                {r.comment && (
-                  <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">{r.comment}</p>
-                )}
-
-                {!r.is_mine && (
-                  <div className="mt-2 text-right">
-                    <ReportButton targetType="internship_review" targetId={r.id} />
+                    <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">
+                      {r.is_mine ? "あなたの投稿" : "匿名"}
+                    </span>
                   </div>
-                )}
-              </div>
+
+                  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
+                    {INTERNSHIP_AXES.map((axis) => (
+                      <span key={axis}>
+                        {INTERNSHIP_AXIS_LABEL[axis]} {r[axis]}
+                      </span>
+                    ))}
+                  </div>
+
+                  {r.comment && (
+                    <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">{r.comment}</p>
+                  )}
+
+                  {!r.is_mine && (
+                    <div className="mt-2 text-right">
+                      <ReportButton targetType="internship_review" targetId={r.id} />
+                    </div>
+                  )}
+                </div>
+              </Hideable>
             ))}
           </div>
         </>

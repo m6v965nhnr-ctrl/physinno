@@ -8,6 +8,7 @@ import { Job, Org, ORG_COLUMNS, fmtDate } from "@/lib/recruit";
 import { EmptyState, ErrorState, LoadingScreen } from "@/components/states";
 import { OrgIcon } from "@/components/OrgIcon";
 import HospitalSearch from "@/components/HospitalSearch";
+import Hideable from "@/components/Hideable";
 
 type JobRow = Job & { org: Org | null };
 
@@ -103,15 +104,17 @@ function WorkplacePageInner() {
             ) : (
               <ul className="space-y-3">
                 {jobs.map((j) => (
-                  <li key={j.id} className="flex items-start gap-3 rounded-2xl border border-gray-100 p-4 shadow-sm">
-                    <OrgIcon org={j.org} fallbackHref={`/jobs/${j.id}`} />
-                    <Link href={`/jobs/${j.id}`} className="min-w-0 flex-1">
-                      <p className="text-xs text-gray-500">{j.org?.name ?? "組織"}・{j.org?.facility_type ?? j.org?.facility_category}</p>
-                      <p className="mt-1 text-base font-semibold">{j.title}</p>
-                      <p className="mt-1 text-xs text-gray-600">{[j.prefecture, j.city].filter(Boolean).join(" ") || "所在地：未掲載"}　{j.employment_type ?? "雇用形態：未掲載"}　{j.salary_text ?? "給与：未掲載"}</p>
-                      <p className="mt-1 text-[11px] text-gray-400">掲載日 {fmtDate(j.published_at)}</p>
-                    </Link>
-                  </li>
+                  <Hideable key={j.id} type="job_posting" id={j.id}>
+                    <li className="flex items-start gap-3 rounded-2xl border border-gray-100 p-4 shadow-sm">
+                      <OrgIcon org={j.org} fallbackHref={`/jobs/${j.id}`} />
+                      <Link href={`/jobs/${j.id}`} className="min-w-0 flex-1">
+                        <p className="text-xs text-gray-500">{j.org?.name ?? "組織"}・{j.org?.facility_type ?? j.org?.facility_category}</p>
+                        <p className="mt-1 text-base font-semibold">{j.title}</p>
+                        <p className="mt-1 text-xs text-gray-600">{[j.prefecture, j.city].filter(Boolean).join(" ") || "所在地：未掲載"}　{j.employment_type ?? "雇用形態：未掲載"}　{j.salary_text ?? "給与：未掲載"}</p>
+                        <p className="mt-1 text-[11px] text-gray-400">掲載日 {fmtDate(j.published_at)}</p>
+                      </Link>
+                    </li>
+                  </Hideable>
                 ))}
               </ul>
             )}

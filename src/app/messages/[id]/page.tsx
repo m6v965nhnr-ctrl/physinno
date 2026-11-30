@@ -12,6 +12,7 @@ import ReportButton from "@/components/ReportButton";
 import { MedicalHistoryEntry, listPublicMedicalHistory } from "@/lib/medicalHistory";
 import { LoadingScreen } from "@/components/states";
 import { usePolling } from "@/lib/usePolling";
+import Hideable from "@/components/Hideable";
 
 type Message = {
   id: string;
@@ -308,60 +309,61 @@ export default function MessagePage() {
               const showIcon = !previousMessage || !previousMine;
 
               return (
-                <div
-                  key={message.id}
-                  className={`flex items-end gap-2 ${
-                    mine ? "justify-end" : "justify-start"
-                  }`}
-                >
-                  {!mine && (
-                    <div className="w-8 shrink-0">
-                      {showIcon && (
-                        <ProfileLink userId={id} name={profile?.full_name}>
-                          {profile?.profile_image ? (
-                            <img loading="lazy" decoding="async"
-                              src={profile.profile_image}
-                              alt={profile.full_name || "PT"}
-                              className="h-8 w-8 rounded-full object-cover"
-                            />
-                          ) : (
-                            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 text-[9px] text-gray-500">
-                              PT
-                            </div>
-                          )}
-                        </ProfileLink>
-                      )}
-                    </div>
-                  )}
-
+                <Hideable key={message.id} type="message" id={message.id}>
                   <div
-                    className={`flex max-w-[75%] flex-col ${
-                      mine ? "items-end" : "items-start"
+                    className={`flex items-end gap-2 ${
+                      mine ? "justify-end" : "justify-start"
                     }`}
                   >
+                    {!mine && (
+                      <div className="w-8 shrink-0">
+                        {showIcon && (
+                          <ProfileLink userId={id} name={profile?.full_name}>
+                            {profile?.profile_image ? (
+                              <img loading="lazy" decoding="async"
+                                src={profile.profile_image}
+                                alt={profile.full_name || "PT"}
+                                className="h-8 w-8 rounded-full object-cover"
+                              />
+                            ) : (
+                              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 text-[9px] text-gray-500">
+                                PT
+                              </div>
+                            )}
+                          </ProfileLink>
+                        )}
+                      </div>
+                    )}
+
                     <div
-                      className={`rounded-2xl px-4 py-2.5 text-sm leading-6 ${
-                        mine
-                          ? "rounded-br-md bg-white text-black border border-gray-200"
-                          : "rounded-bl-md bg-black text-white"
+                      className={`flex max-w-[75%] flex-col ${
+                        mine ? "items-end" : "items-start"
                       }`}
                     >
-                      {message.content}
-                    </div>
+                      <div
+                        className={`rounded-2xl px-4 py-2.5 text-sm leading-6 ${
+                          mine
+                            ? "rounded-br-md bg-white text-black border border-gray-200"
+                            : "rounded-bl-md bg-black text-white"
+                        }`}
+                      >
+                        {message.content}
+                      </div>
 
-                    <span className="mt-0.5 flex items-center gap-2 px-1 text-[9px] text-gray-400">
-                      {formatTime(message.created_at)}
-                      {!mine && (
-                        <ReportButton
-                          targetType="message"
-                          targetId={message.id}
-                          authorId={message.sender_id}
-                          className="text-[10px]"
-                        />
-                      )}
-                    </span>
+                      <span className="mt-0.5 flex items-center gap-2 px-1 text-[9px] text-gray-400">
+                        {formatTime(message.created_at)}
+                        {!mine && (
+                          <ReportButton
+                            targetType="message"
+                            targetId={message.id}
+                            authorId={message.sender_id}
+                            className="text-[10px]"
+                          />
+                        )}
+                      </span>
+                    </div>
                   </div>
-                </div>
+                </Hideable>
               );
             })}
           </div>

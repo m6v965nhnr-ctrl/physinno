@@ -9,6 +9,7 @@ import { useMyAccount } from "@/lib/useMyAccount";
 import { SCOUT_ERROR, ScoutMessage, ScoutRow, rpcResult } from "@/lib/recruit";
 import ReportButton from "@/components/ReportButton";
 import { LoadingScreen } from "@/components/states";
+import Hideable from "@/components/Hideable";
 
 export default function ScoutThreadPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -56,6 +57,7 @@ export default function ScoutThreadPage({ params }: { params: Promise<{ id: stri
     <main className="min-h-screen bg-[#fafafa] px-5 py-8 pb-28">
       <div className="mx-auto max-w-2xl space-y-3">
         <Link href="/scouts" className="text-sm text-gray-400">← スカウト一覧</Link>
+        <Hideable type="scout" id={id}>
         <div className="rounded-2xl bg-white p-4 shadow-sm">
           <p className="text-sm font-semibold">{mineIsPt ? row.org_name : `${row.pt_name} さん`}</p>
           <p className="mt-0.5 text-[11px] text-gray-400">{mineIsPt ? "組織からのスカウト" : "送ったスカウト"}{row.job_title ? `・関連する求人：${row.job_title}` : ""}{row.status === "declined" ? "・辞退済み" : ""}</p>
@@ -81,6 +83,7 @@ export default function ScoutThreadPage({ params }: { params: Promise<{ id: stri
           </div>
         )}
         <div className="text-right"><ReportButton targetType="scout" targetId={id} /></div>
+        </Hideable>
       </div>
     </main>
   );

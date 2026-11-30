@@ -17,6 +17,7 @@ import {
   levelOfReader,
   listPosts,
 } from "@/lib/posts";
+import Hideable from "@/components/Hideable";
 
 type Profile = {
   id: string;
@@ -228,51 +229,52 @@ export default function AcademicCommunityPage() {
                 : (ACHIEVEMENT_CATEGORY_LABEL as Record<string, string>)[post.post_type] ?? "投稿";
 
             return (
-              <Link
-                key={post.id}
-                href={`/posts/${post.id}`}
-                className="block rounded-2xl border border-gray-100 bg-white p-5 transition hover:border-gray-200"
-              >
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">{kind}</span>
-                  {post.disease_category && (
-                    <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-relight-blue">
-                      {post.disease_category}
-                    </span>
-                  )}
-                  {post.target_level !== "all" && (
-                    <span className="rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">
-                      {LEVEL_SHORT[post.target_level]}向け
-                    </span>
-                  )}
-                  {post.restricted && (
-                    <span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
-                      🔒 題名のみ（{VISIBILITY_LABEL[post.visibility]}）
-                    </span>
-                  )}
-                  <span className="text-xs text-gray-400">{post.created_at?.slice(0, 10)}</span>
-                </div>
+              <Hideable key={post.id} type="post" id={post.id}>
+                <Link
+                  href={`/posts/${post.id}`}
+                  className="block rounded-2xl border border-gray-100 bg-white p-5 transition hover:border-gray-200"
+                >
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">{kind}</span>
+                    {post.disease_category && (
+                      <span className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-relight-blue">
+                        {post.disease_category}
+                      </span>
+                    )}
+                    {post.target_level !== "all" && (
+                      <span className="rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">
+                        {LEVEL_SHORT[post.target_level]}向け
+                      </span>
+                    )}
+                    {post.restricted && (
+                      <span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
+                        🔒 題名のみ（{VISIBILITY_LABEL[post.visibility]}）
+                      </span>
+                    )}
+                    <span className="text-xs text-gray-400">{post.created_at?.slice(0, 10)}</span>
+                  </div>
 
-                <p className="mt-2 text-base font-semibold text-gray-900">{post.title || "無題の投稿"}</p>
+                  <p className="mt-2 text-base font-semibold text-gray-900">{post.title || "無題の投稿"}</p>
 
-                {post.content && <p className="mt-1 line-clamp-2 text-sm text-gray-500">{post.content}</p>}
+                  {post.content && <p className="mt-1 line-clamp-2 text-sm text-gray-500">{post.content}</p>}
 
-                <div className="mt-3 flex items-center justify-between">
-                  <p className="text-xs text-gray-400">
-                    {post.is_anonymous && !post.is_mine
-                      ? "匿名のPT"
-                      : profile
-                        ? `${ptNameWithTitle(profile.full_name)}${profile.qualification ? `・${profile.qualification}` : ""}`
-                        : "PT"}
-                  </p>
-
-                  {!post.restricted && (
+                  <div className="mt-3 flex items-center justify-between">
                     <p className="text-xs text-gray-400">
-                      ♡ {post.like_count || 0}　💬 {post.comment_count || 0}
+                      {post.is_anonymous && !post.is_mine
+                        ? "匿名のPT"
+                        : profile
+                          ? `${ptNameWithTitle(profile.full_name)}${profile.qualification ? `・${profile.qualification}` : ""}`
+                          : "PT"}
                     </p>
-                  )}
-                </div>
-              </Link>
+
+                    {!post.restricted && (
+                      <p className="text-xs text-gray-400">
+                        ♡ {post.like_count || 0}　💬 {post.comment_count || 0}
+                      </p>
+                    )}
+                  </div>
+                </Link>
+              </Hideable>
             );
           })}
         </div>

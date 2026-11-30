@@ -6,6 +6,7 @@ import { askConfirm } from "@/lib/confirm";
 import { supabase } from "@/lib/supabase";
 import Link from "next/link";
 import ReportButton from "@/components/ReportButton";
+import Hideable from "@/components/Hideable";
 
 export type HospitalAnswer = { id: string; body: string; author_name: string | null; is_worker: boolean; created_at: string; is_mine: boolean };
 export type HospitalQuestion = { id: string; body: string; author_name: string | null; created_at: string; is_mine: boolean; answers: HospitalAnswer[] };
@@ -103,36 +104,40 @@ export default function HospitalQuestions({ hospitalId, hospitalName, canUse, lo
           ) : (
             <ul className="mt-5 space-y-4">
               {questions.map((q) => (
-                <li key={q.id} className="rounded-2xl border border-gray-100 p-4">
-                  <p className="text-[11px] text-gray-400">{day(q.created_at)}　{q.author_name ?? "匿名"}</p>
-                  <p className="mt-1 whitespace-pre-wrap text-sm font-semibold text-gray-900">Q. {q.body}</p>
-                  {q.answers.length > 0 && (
-                    <ul className="mt-3 space-y-2">
-                      {q.answers.map((a) => (
-                        <li key={a.id} className="rounded-xl bg-gray-50 p-3">
-                          <p className="text-[11px] text-gray-500">
-                            {a.author_name ?? "匿名"}　{day(a.created_at)}
-                            {a.is_worker && <span className="ml-2 rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-gray-700">この職場で働いている（本人の申告）</span>}
-                          </p>
-                          <p className="mt-1 whitespace-pre-wrap text-sm text-gray-800">A. {a.body}</p>
-                          {a.is_mine ? <button type="button" onClick={() => remove("hospital_answers", a.id)} className="mt-1 text-[11px] text-gray-400 underline">削除</button> : <div className="mt-1"><ReportButton targetType="hospital_answer" targetId={a.id} /></div>}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  <div className="mt-2 flex gap-4 text-xs">
-                    <button type="button" onClick={() => setAnswerFor(answerFor === q.id ? null : q.id)} className="font-semibold text-gray-700 underline">{answerFor === q.id ? "閉じる" : "答える"}</button>
-                    {q.is_mine ? <button type="button" onClick={() => remove("hospital_questions", q.id)} className="text-gray-400 underline">質問を削除</button> : <ReportButton targetType="hospital_question" targetId={q.id} />}
-                  </div>
-                  {answerFor === q.id && (
-                    <div className="mt-2 space-y-2">
-                      <textarea aria-label="答え" rows={3} maxLength={1500} value={aBody} onChange={(e) => setABody(e.target.value)} placeholder="知っていること・経験を書いてください" className={AREA} />
-                      <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={aWorker} onChange={(e) => setAWorker(e.target.checked)} />この職場で働いています（自己申告）</label>
-                      <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={aAnon} onChange={(e) => setAAnon(e.target.checked)} />匿名で投稿する</label>
-                      <button type="button" onClick={() => answer(q.id)} disabled={busy} className="w-full rounded-full bg-black py-2.5 text-sm font-semibold text-white disabled:opacity-50">{busy ? "投稿中…" : "答えを投稿する"}</button>
+                <Hideable key={q.id} type="hospital_question" id={q.id}>
+                  <li className="rounded-2xl border border-gray-100 p-4">
+                    <p className="text-[11px] text-gray-400">{day(q.created_at)}　{q.author_name ?? "匿名"}</p>
+                    <p className="mt-1 whitespace-pre-wrap text-sm font-semibold text-gray-900">Q. {q.body}</p>
+                    {q.answers.length > 0 && (
+                      <ul className="mt-3 space-y-2">
+                        {q.answers.map((a) => (
+                          <Hideable key={a.id} type="hospital_answer" id={a.id}>
+                            <li className="rounded-xl bg-gray-50 p-3">
+                              <p className="text-[11px] text-gray-500">
+                                {a.author_name ?? "匿名"}　{day(a.created_at)}
+                                {a.is_worker && <span className="ml-2 rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-gray-700">この職場で働いている（本人の申告）</span>}
+                              </p>
+                              <p className="mt-1 whitespace-pre-wrap text-sm text-gray-800">A. {a.body}</p>
+                              {a.is_mine ? <button type="button" onClick={() => remove("hospital_answers", a.id)} className="mt-1 text-[11px] text-gray-400 underline">削除</button> : <div className="mt-1"><ReportButton targetType="hospital_answer" targetId={a.id} /></div>}
+                            </li>
+                          </Hideable>
+                        ))}
+                      </ul>
+                    )}
+                    <div className="mt-2 flex gap-4 text-xs">
+                      <button type="button" onClick={() => setAnswerFor(answerFor === q.id ? null : q.id)} className="font-semibold text-gray-700 underline">{answerFor === q.id ? "閉じる" : "答える"}</button>
+                      {q.is_mine ? <button type="button" onClick={() => remove("hospital_questions", q.id)} className="text-gray-400 underline">質問を削除</button> : <ReportButton targetType="hospital_question" targetId={q.id} />}
                     </div>
-                  )}
-                </li>
+                    {answerFor === q.id && (
+                      <div className="mt-2 space-y-2">
+                        <textarea aria-label="答え" rows={3} maxLength={1500} value={aBody} onChange={(e) => setABody(e.target.value)} placeholder="知っていること・経験を書いてください" className={AREA} />
+                        <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={aWorker} onChange={(e) => setAWorker(e.target.checked)} />この職場で働いています（自己申告）</label>
+                        <label className="flex items-center gap-2 text-xs text-gray-600"><input type="checkbox" checked={aAnon} onChange={(e) => setAAnon(e.target.checked)} />匿名で投稿する</label>
+                        <button type="button" onClick={() => answer(q.id)} disabled={busy} className="w-full rounded-full bg-black py-2.5 text-sm font-semibold text-white disabled:opacity-50">{busy ? "投稿中…" : "答えを投稿する"}</button>
+                      </div>
+                    )}
+                  </li>
+                </Hideable>
               ))}
             </ul>
           )}

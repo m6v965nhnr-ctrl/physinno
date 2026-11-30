@@ -25,6 +25,7 @@ import {
 } from "@/lib/exams";
 import { askConfirm } from "@/lib/confirm";
 import { LoadingScreen } from "@/components/states";
+import Hideable from "@/components/Hideable";
 
 function formatDate(iso: string) {
   const d = new Date(iso);
@@ -218,54 +219,56 @@ export default function ExamSubjectPage() {
           )}
 
           {notes.map((n) => (
-            <li key={n.id} className="rounded-2xl bg-white p-4 shadow-sm">
-              <div className="flex flex-wrap items-center gap-2 text-[11px]">
-                <span className="rounded-full bg-gray-900 px-2.5 py-0.5 text-white">{n.academic_year}年度</span>
-                <span className="rounded-full bg-gray-100 px-2.5 py-0.5 text-gray-700">
-                  {EXAM_TYPE_LABEL[n.exam_type]}
-                </span>
-                {n.difficulty && (
-                  <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-amber-700">
-                    難易度 {n.difficulty}（{DIFFICULTY_LABEL[n.difficulty]}）
+            <Hideable key={n.id} type="exam_note" id={n.id}>
+              <li className="rounded-2xl bg-white p-4 shadow-sm">
+                <div className="flex flex-wrap items-center gap-2 text-[11px]">
+                  <span className="rounded-full bg-gray-900 px-2.5 py-0.5 text-white">{n.academic_year}年度</span>
+                  <span className="rounded-full bg-gray-100 px-2.5 py-0.5 text-gray-700">
+                    {EXAM_TYPE_LABEL[n.exam_type]}
                   </span>
+                  {n.difficulty && (
+                    <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-amber-700">
+                      難易度 {n.difficulty}（{DIFFICULTY_LABEL[n.difficulty]}）
+                    </span>
+                  )}
+                  <span className="ml-auto text-gray-400">{formatDate(n.created_at)}</span>
+                </div>
+
+                {n.tendency && (
+                  <div className="mt-3">
+                    <p className="text-xs font-semibold text-gray-500">出題の傾向・勉強法</p>
+                    <p className="mt-1 whitespace-pre-wrap text-sm leading-7 text-gray-800">{n.tendency}</p>
+                  </div>
                 )}
-                <span className="ml-auto text-gray-400">{formatDate(n.created_at)}</span>
-              </div>
 
-              {n.tendency && (
-                <div className="mt-3">
-                  <p className="text-xs font-semibold text-gray-500">出題の傾向・勉強法</p>
-                  <p className="mt-1 whitespace-pre-wrap text-sm leading-7 text-gray-800">{n.tendency}</p>
-                </div>
-              )}
+                {n.recalled && (
+                  <div className="mt-3">
+                    <p className="text-xs font-semibold text-gray-500">覚えている出題内容</p>
+                    <p className="mt-1 whitespace-pre-wrap text-sm leading-7 text-gray-800">{n.recalled}</p>
+                  </div>
+                )}
 
-              {n.recalled && (
-                <div className="mt-3">
-                  <p className="text-xs font-semibold text-gray-500">覚えている出題内容</p>
-                  <p className="mt-1 whitespace-pre-wrap text-sm leading-7 text-gray-800">{n.recalled}</p>
-                </div>
-              )}
-
-              {n.file_path && (
-                <button
-                  onClick={() => openFile(n.file_path!)}
-                  className="mt-3 inline-flex max-w-full items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-2 text-xs text-gray-800 hover:bg-gray-50"
-                >
-                  📎 <span className="truncate">{n.file_name || "添付ファイル"}</span>
-                </button>
-              )}
-
-              <div className="mt-3 flex items-center justify-between">
-                <span className="text-[11px] text-gray-400">{n.is_mine ? "あなたの投稿" : "匿名"}</span>
-                {n.is_mine ? (
-                  <button onClick={() => handleDelete(n)} className="text-xs text-gray-400 hover:text-red-500">
-                    削除
+                {n.file_path && (
+                  <button
+                    onClick={() => openFile(n.file_path!)}
+                    className="mt-3 inline-flex max-w-full items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-2 text-xs text-gray-800 hover:bg-gray-50"
+                  >
+                    📎 <span className="truncate">{n.file_name || "添付ファイル"}</span>
                   </button>
-                ) : (
-                  <ReportButton targetType="exam_note" targetId={n.id} />
                 )}
-              </div>
-            </li>
+
+                <div className="mt-3 flex items-center justify-between">
+                  <span className="text-[11px] text-gray-400">{n.is_mine ? "あなたの投稿" : "匿名"}</span>
+                  {n.is_mine ? (
+                    <button onClick={() => handleDelete(n)} className="text-xs text-gray-400 hover:text-red-500">
+                      削除
+                    </button>
+                  ) : (
+                    <ReportButton targetType="exam_note" targetId={n.id} />
+                  )}
+                </div>
+              </li>
+            </Hideable>
           ))}
         </ul>
 

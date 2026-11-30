@@ -21,6 +21,7 @@ import {
   listComments,
   notifyPostAuthor,
 } from "@/lib/posts";
+import Hideable from "@/components/Hideable";
 
 type Post = FeedPost;
 
@@ -371,6 +372,8 @@ export default function PostDetailPage() {
           </div>
         </div>
 
+        <Hideable type="post" id={post.id}>
+
         <div className="border rounded-2xl overflow-hidden">
 
           {/* 投稿者（匿名の投稿は、本人以外には表示しない） */}
@@ -543,12 +546,13 @@ export default function PostDetailPage() {
                 </p>
               ) : (
                 comments.map((item) => (
-                  <CommentItem
-                    key={item.id}
-                    comment={item}
-                    currentUserId={user?.id || ""}
-                    onDelete={deleteComment}
-                  />
+                  <Hideable key={item.id} type="comment" id={item.id}>
+                    <CommentItem
+                      comment={item}
+                      currentUserId={user?.id || ""}
+                      onDelete={deleteComment}
+                    />
+                  </Hideable>
                 ))
               )}
             </div>
@@ -557,6 +561,7 @@ export default function PostDetailPage() {
 
           </div>
         </div>
+        </Hideable>
       </div>
     </main>
   );

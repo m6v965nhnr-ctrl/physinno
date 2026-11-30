@@ -4,15 +4,29 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { BlockedUser, listMyBlocks, unblockUser } from "@/lib/blocks";
 import { notify } from "@/lib/notify";
+import { countHidden, unhideAll } from "@/lib/hidden";
 
 // ブロック中のユーザーの一覧と、解除
 export default function BlockedUsersPage() {
   const [items, setItems] = useState<BlockedUser[] | null>(null);
   const [busyId, setBusyId] = useState("");
 
+  const [hiddenCount, setHiddenCount] = useState(0);
+
   useEffect(() => {
     listMyBlocks().then(setItems);
+    countHidden().then(setHiddenCount);
   }, []);
+
+  async function restoreHidden() {
+    const error = await unhideAll();
+    if (error) {
+      notify(error);
+      return;
+    }
+    setHiddenCount(0);
+    notify("表示しない設定を、すべて元に戻しました");
+  }
 
   async function release(u: BlockedUser) {
     setBusyId(u.user_id);
@@ -58,6 +72,15 @@ export default function BlockedUsersPage() {
               </li>
             ))}
           </ul>
+        )}
+
+        {hiddenCount > 0 && (
+          <div className="mt-6 flex items-center justify-between gap-3 rounded-2xl border border-gray-100 px-4 py-3">
+            <span className="text-sm text-gray-900">表示しない投稿: {hiddenCount}件</span>
+            <button type="button" onClick={restoreHidden} className="shrink-0 rounded-full border border-gray-300 px-4 py-1.5 text-xs text-gray-700">
+              すべて元に戻す
+            </button>
+          </div>
         )}
       </div>
     </main>

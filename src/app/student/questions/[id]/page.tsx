@@ -19,6 +19,7 @@ import {
 } from "@/lib/studentQa";
 import { askConfirm } from "@/lib/confirm";
 import { LoadingScreen } from "@/components/states";
+import Hideable from "@/components/Hideable";
 
 function formatDateTime(iso: string) {
   const d = new Date(iso);
@@ -121,30 +122,32 @@ export default function StudentQuestionPage() {
       </header>
 
       <div className="mx-auto max-w-2xl space-y-4 px-6 py-5">
-        <article className="rounded-2xl bg-white p-5 shadow-sm">
-          <div className="flex items-center gap-2 text-[11px]">
-            <span className="rounded-full bg-gray-900 px-2 py-0.5 text-white">
-              {QUESTION_CATEGORY_LABEL[question.category]}
-            </span>
-            <span className="text-gray-400">{formatDateTime(question.created_at)}</span>
-            <span className="ml-auto text-gray-400">
-              {question.author_name ? `${question.author_name}さん` : "匿名の学生"}
-            </span>
-          </div>
+        <Hideable type="student_question" id={question.id}>
+          <article className="rounded-2xl bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-[11px]">
+              <span className="rounded-full bg-gray-900 px-2 py-0.5 text-white">
+                {QUESTION_CATEGORY_LABEL[question.category]}
+              </span>
+              <span className="text-gray-400">{formatDateTime(question.created_at)}</span>
+              <span className="ml-auto text-gray-400">
+                {question.author_name ? `${question.author_name}さん` : "匿名の学生"}
+              </span>
+            </div>
 
-          <h1 className="mt-3 text-lg font-semibold leading-7 text-gray-900">{question.title}</h1>
-          <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-gray-700">{question.body}</p>
+            <h1 className="mt-3 text-lg font-semibold leading-7 text-gray-900">{question.title}</h1>
+            <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-gray-700">{question.body}</p>
 
-          <div className="mt-4 flex justify-end gap-4">
-            {question.is_mine ? (
-              <button onClick={handleDeleteQuestion} className="text-xs text-gray-400 hover:text-red-500">
-                削除
-              </button>
-            ) : (
-              <ReportButton targetType="student_question" targetId={question.id} authorId={question.author_id} />
-            )}
-          </div>
-        </article>
+            <div className="mt-4 flex justify-end gap-4">
+              {question.is_mine ? (
+                <button onClick={handleDeleteQuestion} className="text-xs text-gray-400 hover:text-red-500">
+                  削除
+                </button>
+              ) : (
+                <ReportButton targetType="student_question" targetId={question.id} authorId={question.author_id} />
+              )}
+            </div>
+          </article>
+        </Hideable>
 
         <section>
           <h2 className="text-sm font-semibold text-gray-900">回答 {answers.length}件</h2>
@@ -157,35 +160,37 @@ export default function StudentQuestionPage() {
             )}
 
             {answers.map((a) => (
-              <li key={a.id} className="rounded-2xl bg-white p-4 shadow-sm">
-                <div className="flex items-center gap-2 text-xs">
-                  {a.is_asker ? (
-                    <span className="rounded-full bg-gray-100 px-2 py-0.5 text-gray-600">質問した学生</span>
-                  ) : (
-                    <>
-                      <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-emerald-700">
-                        {a.author_is_pt ? "現役PT" : "学生"}
-                      </span>
-                      <Link href={`/pts/${a.author_id}`} className="font-medium text-gray-900 underline underline-offset-2">
-                        {a.author_name || "ユーザー"}
-                      </Link>
-                    </>
-                  )}
-                  <span className="ml-auto text-gray-400">{formatDateTime(a.created_at)}</span>
-                </div>
+              <Hideable key={a.id} type="student_answer" id={a.id}>
+                <li className="rounded-2xl bg-white p-4 shadow-sm">
+                  <div className="flex items-center gap-2 text-xs">
+                    {a.is_asker ? (
+                      <span className="rounded-full bg-gray-100 px-2 py-0.5 text-gray-600">質問した学生</span>
+                    ) : (
+                      <>
+                        <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-emerald-700">
+                          {a.author_is_pt ? "現役PT" : "学生"}
+                        </span>
+                        <Link href={`/pts/${a.author_id}`} className="font-medium text-gray-900 underline underline-offset-2">
+                          {a.author_name || "ユーザー"}
+                        </Link>
+                      </>
+                    )}
+                    <span className="ml-auto text-gray-400">{formatDateTime(a.created_at)}</span>
+                  </div>
 
-                <p className="mt-2 whitespace-pre-wrap text-sm leading-7 text-gray-700">{a.body}</p>
+                  <p className="mt-2 whitespace-pre-wrap text-sm leading-7 text-gray-700">{a.body}</p>
 
-                <div className="mt-2 flex justify-end">
-                  {a.is_mine ? (
-                    <button onClick={() => handleDeleteAnswer(a.id)} className="text-xs text-gray-400 hover:text-red-500">
-                      削除
-                    </button>
-                  ) : (
-                    <ReportButton targetType="student_answer" targetId={a.id} authorId={a.author_id} />
-                  )}
-                </div>
-              </li>
+                  <div className="mt-2 flex justify-end">
+                    {a.is_mine ? (
+                      <button onClick={() => handleDeleteAnswer(a.id)} className="text-xs text-gray-400 hover:text-red-500">
+                        削除
+                      </button>
+                    ) : (
+                      <ReportButton targetType="student_answer" targetId={a.id} authorId={a.author_id} />
+                    )}
+                  </div>
+                </li>
+              </Hideable>
             ))}
           </ul>
         </section>

@@ -8,6 +8,7 @@ import { Job, Org, ORG_COLUMNS, fmtDate } from "@/lib/recruit";
 import ReportButton from "@/components/ReportButton";
 import { ErrorState, LoadingScreen } from "@/components/states";
 import { OrgIcon } from "@/components/OrgIcon";
+import Hideable from "@/components/Hideable";
 
 const row = (label: string, v: string | null) => (
   <div className="border-b border-gray-100 py-3 last:border-0">
@@ -39,6 +40,7 @@ export default function JobDetailPage({ params }: { params: Promise<{ id: string
     <main className="min-h-screen bg-[#fafafa] px-5 py-8 pb-28">
       <div className="mx-auto max-w-2xl space-y-4">
         <Link href="/jobs" className="text-sm text-gray-400">← 求人一覧</Link>
+        <Hideable type="job_posting" id={job.id}>
         <div className="rounded-2xl bg-white p-5 shadow-sm">
           <div className="flex items-center gap-2">
             <OrgIcon org={org} size={24} />
@@ -77,6 +79,7 @@ export default function JobDetailPage({ params }: { params: Promise<{ id: string
           </section>
         )}
         <div className="text-right"><ReportButton targetType="job_posting" targetId={job.id} /></div>
+        </Hideable>
       </div>
     </main>
   );

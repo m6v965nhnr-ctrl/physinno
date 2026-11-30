@@ -15,6 +15,7 @@ import {
 } from "@/lib/studentQa";
 import { askConfirm } from "@/lib/confirm";
 import { LoadingScreen } from "@/components/states";
+import Hideable from "@/components/Hideable";
 
 const PAGE_SIZE = 30;
 
@@ -222,32 +223,34 @@ export default function StudentQuestionsPage() {
           )}
 
           {questions.map((q) => (
-            <li key={q.id}>
-              <Link
-                href={`/student/questions/${q.id}`}
-                className="block rounded-2xl bg-white p-4 shadow-sm transition hover:bg-gray-50"
-              >
-                <div className="flex items-center gap-2 text-[11px]">
-                  <span className="rounded-full bg-gray-900 px-2 py-0.5 text-white">
-                    {QUESTION_CATEGORY_LABEL[q.category]}
-                  </span>
-                  <span
-                    className={`rounded-full px-2 py-0.5 ${
-                      q.answer_count > 0 ? "bg-emerald-50 text-emerald-700" : "bg-gray-100 text-gray-500"
-                    }`}
-                  >
-                    {q.answer_count > 0 ? `回答 ${q.answer_count}件` : "回答待ち"}
-                  </span>
-                  {q.is_mine && <span className="text-gray-400">あなたの質問</span>}
-                  <span className="ml-auto text-gray-400">{formatDate(q.created_at)}</span>
-                </div>
-                <p className="mt-2 text-sm font-semibold text-gray-900">{q.title}</p>
-                <p className="mt-1 line-clamp-2 text-xs leading-5 text-gray-500">{q.body_preview}</p>
-                <p className="mt-2 text-[11px] text-gray-400">
-                  {q.author_name ? `${q.author_name}さん` : "匿名の学生"}
-                </p>
-              </Link>
-            </li>
+            <Hideable key={q.id} type="student_question" id={q.id}>
+              <li>
+                <Link
+                  href={`/student/questions/${q.id}`}
+                  className="block rounded-2xl bg-white p-4 shadow-sm transition hover:bg-gray-50"
+                >
+                  <div className="flex items-center gap-2 text-[11px]">
+                    <span className="rounded-full bg-gray-900 px-2 py-0.5 text-white">
+                      {QUESTION_CATEGORY_LABEL[q.category]}
+                    </span>
+                    <span
+                      className={`rounded-full px-2 py-0.5 ${
+                        q.answer_count > 0 ? "bg-emerald-50 text-emerald-700" : "bg-gray-100 text-gray-500"
+                      }`}
+                    >
+                      {q.answer_count > 0 ? `回答 ${q.answer_count}件` : "回答待ち"}
+                    </span>
+                    {q.is_mine && <span className="text-gray-400">あなたの質問</span>}
+                    <span className="ml-auto text-gray-400">{formatDate(q.created_at)}</span>
+                  </div>
+                  <p className="mt-2 text-sm font-semibold text-gray-900">{q.title}</p>
+                  <p className="mt-1 line-clamp-2 text-xs leading-5 text-gray-500">{q.body_preview}</p>
+                  <p className="mt-2 text-[11px] text-gray-400">
+                    {q.author_name ? `${q.author_name}さん` : "匿名の学生"}
+                  </p>
+                </Link>
+              </li>
+            </Hideable>
           ))}
         </ul>
 

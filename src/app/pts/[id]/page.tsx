@@ -25,6 +25,7 @@ import BlockUserButton from "@/components/BlockUserButton";
 import ProfileSocial from "@/components/ProfileSocial";
 import { AppealSummary, WorkPrefsCard, hasAppeal } from "@/components/AppealSummary";
 import { getWorkPrefs, type WorkPrefs } from "@/lib/ptAppeal";
+import Hideable from "@/components/Hideable";
 
 type CaseReport = {
   id: string;
@@ -594,20 +595,21 @@ export default function PTProfile() {
 
             <div className="mt-4 space-y-2">
               {caseReports.map((c) => (
-                <Link
-                  key={c.id}
-                  href={`/posts/${c.id}`}
-                  className="block rounded-2xl border border-gray-100 p-4 transition hover:bg-gray-50"
-                >
-                  <p className="text-sm font-medium text-gray-900">
-                    {c.title || "無題の症例報告"}
-                  </p>
+                <Hideable key={c.id} type="post" id={c.id}>
+                  <Link
+                    href={`/posts/${c.id}`}
+                    className="block rounded-2xl border border-gray-100 p-4 transition hover:bg-gray-50"
+                  >
+                    <p className="text-sm font-medium text-gray-900">
+                      {c.title || "無題の症例報告"}
+                    </p>
 
-                  <p className="mt-1 text-xs text-gray-400">
-                    {c.disease_category ? `${c.disease_category}・` : ""}
-                    {c.created_at?.slice(0, 10)}
-                  </p>
-                </Link>
+                    <p className="mt-1 text-xs text-gray-400">
+                      {c.disease_category ? `${c.disease_category}・` : ""}
+                      {c.created_at?.slice(0, 10)}
+                    </p>
+                  </Link>
+                </Hideable>
               ))}
             </div>
           </section>

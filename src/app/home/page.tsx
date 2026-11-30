@@ -35,6 +35,7 @@ import {
   listPosts,
   notifyPostAuthor,
 } from "@/lib/posts";
+import Hideable from "@/components/Hideable";
 
 type Post = FeedPost;
 
@@ -511,327 +512,329 @@ export default function HomePage() {
               const postCommentCount = commentCounts[post.id] || 0;
 
               return (
-                <article
-                  key={post.id}
-                  className="bg-white border-y"
-                >
-                  {/* 投稿者 */}
-                  <div className="flex items-center gap-3 px-5 py-4">
-                    <AvatarLink profile={hidden ? { user_id: "" } : profile}>
-                      {hidden ? (
-                        <div className="w-11 h-11 rounded-full bg-gray-800 flex items-center justify-center text-xl text-white">
-                          🕶
-                        </div>
-                      ) : profile.profile_image ? (
-                        <img loading="lazy" decoding="async"
-                          src={profile.profile_image}
-                          alt={profile.full_name || ""}
-                          className="w-11 h-11 rounded-full object-cover"
-                        />
-                      ) : (
-                        <div className="w-11 h-11 rounded-full bg-gray-200 flex items-center justify-center text-xl">
-                          👤
-                        </div>
-                      )}
-                    </AvatarLink>
+                <Hideable key={post.id} type="post" id={post.id}>
+                  <article
+                    className="bg-white border-y"
+                  >
+                    {/* 投稿者 */}
+                    <div className="flex items-center gap-3 px-5 py-4">
+                      <AvatarLink profile={hidden ? { user_id: "" } : profile}>
+                        {hidden ? (
+                          <div className="w-11 h-11 rounded-full bg-gray-800 flex items-center justify-center text-xl text-white">
+                            🕶
+                          </div>
+                        ) : profile.profile_image ? (
+                          <img loading="lazy" decoding="async"
+                            src={profile.profile_image}
+                            alt={profile.full_name || ""}
+                            className="w-11 h-11 rounded-full object-cover"
+                          />
+                        ) : (
+                          <div className="w-11 h-11 rounded-full bg-gray-200 flex items-center justify-center text-xl">
+                            👤
+                          </div>
+                        )}
+                      </AvatarLink>
 
-                    <div className="flex-1">
-                      <p className="font-semibold">
-                        {hidden ? "匿名のPT" : ptNameWithTitle(profile.full_name)}
-                      </p>
+                      <div className="flex-1">
+                        <p className="font-semibold">
+                          {hidden ? "匿名のPT" : ptNameWithTitle(profile.full_name)}
+                        </p>
 
-                      <p className="text-xs text-gray-500">
-                        {hidden ? "投稿者は表示されません" : profile.qualification || "理学療法士"}
-                      </p>
+                        <p className="text-xs text-gray-500">
+                          {hidden ? "投稿者は表示されません" : profile.qualification || "理学療法士"}
+                        </p>
 
-                      <p className="mt-1 text-[10px] text-gray-400">
-                        {formatDate(post.created_at)}
-                      </p>
-                    </div>
+                        <p className="mt-1 text-[10px] text-gray-400">
+                          {formatDate(post.created_at)}
+                        </p>
+                      </div>
 
-                    {/* 自分の投稿だけ削除 */}
-                    {post.is_mine && (
-                      <button
-                        onClick={() => deletePost(post.id)}
-                        className="text-xs text-gray-400 hover:text-red-500!"
-                      >
-                        削除
-                      </button>
-                    )}
-                  </div>
-
-                  {/* 公開範囲・対象レベルの表示 */}
-                  {(post.visibility !== "public" ||
-                    post.target_level !== "all" ||
-                    (post.is_anonymous && post.is_mine)) && (
-                    <div className="flex flex-wrap gap-1.5 px-5 pb-2">
-                      {post.visibility !== "public" && (
-                        <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-medium text-amber-700">
-                          {post.visibility === "group" && post.group_name
-                            ? `👥 ${post.group_name}のメンバーだけ`
-                            : `🔒 ${VISIBILITY_LABEL[post.visibility]}`}
-                        </span>
-                      )}
-                      {post.is_anonymous && post.is_mine && (
-                        <span className="rounded-full bg-gray-800 px-2.5 py-0.5 text-[11px] font-medium text-white">
-                          匿名で投稿中（他の人には、あなたの名前が見えません）
-                        </span>
-                      )}
-                      {post.target_level !== "all" && (
-                        <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-medium text-indigo-700">
-                          {LEVEL_SHORT[post.target_level]}向け
-                        </span>
+                      {/* 自分の投稿だけ削除 */}
+                      {post.is_mine && (
+                        <button
+                          onClick={() => deletePost(post.id)}
+                          className="text-xs text-gray-400 hover:text-red-500!"
+                        >
+                          削除
+                        </button>
                       )}
                     </div>
-                  )}
 
-                  {/* 題名だけ公開されている投稿（本文は、公開範囲の人だけが読めます） */}
-                  {post.restricted && (
-                    <div className="px-5 pb-5">
-                      {post.title && <h2 className="mb-2 text-lg font-semibold">{post.title}</h2>}
-                      <div className="rounded-xl bg-gray-50 p-4 text-sm leading-6 text-gray-600">
-                        🔒 本文は、
-                        {post.visibility === "followers"
-                          ? "投稿者をフォローしている人だけが読めます。"
-                          : "投稿者だけが読めます。"}
-                        {post.visibility === "followers" && post.user_id && (
-                          <Link href={`/pts/${profile.id ?? ""}`} className="ml-1 text-blue-600 underline">
-                            プロフィールを見る
-                          </Link>
+                    {/* 公開範囲・対象レベルの表示 */}
+                    {(post.visibility !== "public" ||
+                      post.target_level !== "all" ||
+                      (post.is_anonymous && post.is_mine)) && (
+                      <div className="flex flex-wrap gap-1.5 px-5 pb-2">
+                        {post.visibility !== "public" && (
+                          <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-medium text-amber-700">
+                            {post.visibility === "group" && post.group_name
+                              ? `👥 ${post.group_name}のメンバーだけ`
+                              : `🔒 ${VISIBILITY_LABEL[post.visibility]}`}
+                          </span>
+                        )}
+                        {post.is_anonymous && post.is_mine && (
+                          <span className="rounded-full bg-gray-800 px-2.5 py-0.5 text-[11px] font-medium text-white">
+                            匿名で投稿中（他の人には、あなたの名前が見えません）
+                          </span>
+                        )}
+                        {post.target_level !== "all" && (
+                          <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-medium text-indigo-700">
+                            {LEVEL_SHORT[post.target_level]}向け
+                          </span>
                         )}
                       </div>
-                    </div>
-                  )}
+                    )}
 
-                  {/* 投稿内容 */}
-                  {!post.restricted && (
-                  <div className="px-5 pb-4">
-                    <Link
-                      href={`/posts/${post.id}`}
-                      className="block"
-                    >
-                      {/* 症例報告 */}
-                      {post.post_type === "case" && (
-                        <div className="mb-2 flex items-center gap-2 -ml-2">
-                          <span className="rounded-full bg-blue-50 px-3 py-1 text-sm font-semibold text-blue-600">
-                            症例報告
-                          </span>
-
-                          {post.disease_category && (
-                            <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
-                              {post.disease_category}
-                            </span>
+                    {/* 題名だけ公開されている投稿（本文は、公開範囲の人だけが読めます） */}
+                    {post.restricted && (
+                      <div className="px-5 pb-5">
+                        {post.title && <h2 className="mb-2 text-lg font-semibold">{post.title}</h2>}
+                        <div className="rounded-xl bg-gray-50 p-4 text-sm leading-6 text-gray-600">
+                          🔒 本文は、
+                          {post.visibility === "followers"
+                            ? "投稿者をフォローしている人だけが読めます。"
+                            : "投稿者だけが読めます。"}
+                          {post.visibility === "followers" && post.user_id && (
+                            <Link href={`/pts/${profile.id ?? ""}`} className="ml-1 text-blue-600 underline">
+                              プロフィールを見る
+                            </Link>
                           )}
                         </div>
-                      )}
+                      </div>
+                    )}
 
-                      {/* 実績（学会発表・院内症例発表など） */}
-                      {isAchievementPostType(post.post_type) && (
-                        <div className="mb-2 flex flex-wrap items-center gap-2 -ml-2">
-                          <span className="rounded-full bg-emerald-50 px-3 py-1 text-sm font-semibold text-emerald-600">
-                            {ACHIEVEMENT_CATEGORY_LABEL[post.post_type]}
-                          </span>
-
-                          {post.conference_name && (
-                            <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
-                              {post.conference_name}
-                            </span>
-                          )}
-
-                          {post.disease_category && (
-                            <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
-                              {post.disease_category}
-                            </span>
-                          )}
-                        </div>
-                      )}
-
-                      {/* 通常投稿の疾患分類 */}
-                      {post.post_type === "normal" &&
-                        post.disease_category && (
+                    {/* 投稿内容 */}
+                    {!post.restricted && (
+                    <div className="px-5 pb-4">
+                      <Link
+                        href={`/posts/${post.id}`}
+                        className="block"
+                      >
+                        {/* 症例報告 */}
+                        {post.post_type === "case" && (
                           <div className="mb-2 flex items-center gap-2 -ml-2">
-                            <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
-                              {post.disease_category}
+                            <span className="rounded-full bg-blue-50 px-3 py-1 text-sm font-semibold text-blue-600">
+                              症例報告
                             </span>
+
+                            {post.disease_category && (
+                              <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
+                                {post.disease_category}
+                              </span>
+                            )}
                           </div>
                         )}
 
-                      {post.title && (
-                        <h2 className="font-semibold text-lg mb-2">
-                          {post.title}
-                        </h2>
-                      )}
+                        {/* 実績（学会発表・院内症例発表など） */}
+                        {isAchievementPostType(post.post_type) && (
+                          <div className="mb-2 flex flex-wrap items-center gap-2 -ml-2">
+                            <span className="rounded-full bg-emerald-50 px-3 py-1 text-sm font-semibold text-emerald-600">
+                              {ACHIEVEMENT_CATEGORY_LABEL[post.post_type]}
+                            </span>
 
-                      {post.content && (
-                        <p className="whitespace-pre-wrap leading-7">
-                          {post.content}
-                        </p>
-                      )}
+                            {post.conference_name && (
+                              <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
+                                {post.conference_name}
+                              </span>
+                            )}
 
-                      {/* 写真 */}
-                      <PostMediaVisual urls={postMediaUrls(post)} />
-
-                      {/* 動画 */}
-                      {post.video_url && (
-                        <video
-                          src={post.video_url}
-                          controls
-                          playsInline
-                          className="mt-4 w-full max-h-[600px] rounded-xl"
-                        />
-                      )}
-                    </Link>
-
-                    {/* 添付資料・参考URL */}
-                    {(postMediaUrls(post).some((u) => mediaKind(u) === "pdf") || post.reference_url) && (
-                      <div className="mt-3 space-y-2">
-                        <PostMediaFiles urls={postMediaUrls(post)} compact />
-
-                        {post.reference_url && !safeHttpUrl(post.reference_url) && (
-                          <p className="text-xs leading-5 text-gray-600">参考：{post.reference_url}</p>
+                            {post.disease_category && (
+                              <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
+                                {post.disease_category}
+                              </span>
+                            )}
+                          </div>
                         )}
 
-                        {safeHttpUrl(post.reference_url) && (
-                          <a
-                            href={safeHttpUrl(post.reference_url) ?? undefined}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            onClick={(event) =>
-                              event.stopPropagation()
-                            }
-                            className="block w-fit rounded-lg border bg-gray-50 px-2.5 py-1.5 text-xs text-gray-600 hover:bg-gray-100"
-                          >
-                            🔗 参考URLを開く
-                          </a>
+                        {/* 通常投稿の疾患分類 */}
+                        {post.post_type === "normal" &&
+                          post.disease_category && (
+                            <div className="mb-2 flex items-center gap-2 -ml-2">
+                              <span className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-600">
+                                {post.disease_category}
+                              </span>
+                            </div>
+                          )}
+
+                        {post.title && (
+                          <h2 className="font-semibold text-lg mb-2">
+                            {post.title}
+                          </h2>
                         )}
-                      </div>
-                    )}
-                  </div>
 
-                  )}
+                        {post.content && (
+                          <p className="whitespace-pre-wrap leading-7">
+                            {post.content}
+                          </p>
+                        )}
 
-                  {/* アクション */}
-                  {!post.restricted && (
-                  <div className="px-5 py-3 border-t">
-                    <div className="flex items-center gap-5">
-                      {/* いいね */}
-                      <button
-                        onClick={() => toggleLike(post.id)}
-                        className="flex items-center gap-1 active:scale-95 transition"
-                      >
-                        <span className="text-2xl">
-                          {myLike ? "❤️" : "🤍"}
-                        </span>
+                        {/* 写真 */}
+                        <PostMediaVisual urls={postMediaUrls(post)} />
 
-                        <span className="text-sm">
-                          いいね {postLikes.length}
-                        </span>
-                      </button>
+                        {/* 動画 */}
+                        {post.video_url && (
+                          <video
+                            src={post.video_url}
+                            controls
+                            playsInline
+                            className="mt-4 w-full max-h-[600px] rounded-xl"
+                          />
+                        )}
+                      </Link>
 
-                      {/* コメント */}
-                      <button
-                        onClick={() => loadComments(post.id)}
-                        className="flex items-center gap-1 active:scale-95 transition"
-                      >
-                        <span className="text-2xl">💬</span>
+                      {/* 添付資料・参考URL */}
+                      {(postMediaUrls(post).some((u) => mediaKind(u) === "pdf") || post.reference_url) && (
+                        <div className="mt-3 space-y-2">
+                          <PostMediaFiles urls={postMediaUrls(post)} compact />
 
-                        <span className="text-sm">
-                          コメント {postCommentCount}
-                        </span>
-                      </button>
+                          {post.reference_url && !safeHttpUrl(post.reference_url) && (
+                            <p className="text-xs leading-5 text-gray-600">参考：{post.reference_url}</p>
+                          )}
+
+                          {safeHttpUrl(post.reference_url) && (
+                            <a
+                              href={safeHttpUrl(post.reference_url) ?? undefined}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(event) =>
+                                event.stopPropagation()
+                              }
+                              className="block w-fit rounded-lg border bg-gray-50 px-2.5 py-1.5 text-xs text-gray-600 hover:bg-gray-100"
+                            >
+                              🔗 参考URLを開く
+                            </a>
+                          )}
+                        </div>
+                      )}
                     </div>
 
-                    {/* コメント */}
-                    {comments[post.id] !== undefined && (
-                      <div className="mt-4 space-y-3">
-                        {postComments.length === 0 ? (
-                          <p className="text-sm text-gray-400">
-                            まだコメントはありません
-                          </p>
-                        ) : (
-                          postComments.map((comment) => {
-                            const commentProfile = getProfile(
-                              comment.user_id
-                            );
-                            const authorOfAnon = comment.user_id === null && comment.by_author;
-
-                            return (
-                              <div
-                                key={comment.id}
-                                className="flex items-start gap-3"
-                              >
-                                <ProfileLink userId={authorOfAnon ? null : comment.user_id} name={commentProfile.full_name} className="shrink-0">
-                                  {commentProfile.profile_image ? (
-                                    <img loading="lazy" decoding="async"
-                                      src={commentProfile.profile_image}
-                                      alt=""
-                                      className="w-8 h-8 rounded-full object-cover"
-                                    />
-                                  ) : (
-                                    <div className="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center text-sm">
-                                      {authorOfAnon ? "🕶" : "👤"}
-                                    </div>
-                                  )}
-                                </ProfileLink>
-
-                                <div className="flex-1">
-                                  <div className="flex items-center gap-2">
-                                    <span className="font-semibold text-sm">
-                                      {authorOfAnon
-                                        ? "投稿者（匿名）"
-                                        : ptNameWithTitle(commentProfile.full_name)}
-                                    </span>
-
-                                    {comment.is_mine && (
-                                      <button
-                                        onClick={() =>
-                                          deleteComment(
-                                            post.id,
-                                            comment.id
-                                          )
-                                        }
-                                        className="text-xs text-gray-400 hover:text-red-500!"
-                                      >
-                                        削除
-                                      </button>
-                                    )}
-                                  </div>
-
-                                  <p className="text-sm mt-1">
-                                    {comment.content}
-                                  </p>
-                                </div>
-                              </div>
-                            );
-                          })
-                        )}
-
-                        {/* コメント入力 */}
-                        <div className="flex gap-2">
-                          <input
-                            value={commentText[post.id] || ""}
-                            onChange={(event) =>
-                              setCommentText((prev) => ({
-                                ...prev,
-                                [post.id]: event.target.value,
-                              }))
-                            }
-                            placeholder="コメントを入力…"
-                            className="flex-1 border rounded-full px-4 py-2 text-sm"
-                           aria-label="コメントを入力…"/>
-
-                          <button
-                            onClick={() => addComment(post.id)}
-                            className="px-4 py-2 rounded-full bg-black text-white text-sm"
-                          >
-                            送信
-                          </button>
-                        </div>
-                      </div>
                     )}
-                  </div>
-                  )}
-                </article>
+
+                    {/* アクション */}
+                    {!post.restricted && (
+                    <div className="px-5 py-3 border-t">
+                      <div className="flex items-center gap-5">
+                        {/* いいね */}
+                        <button
+                          onClick={() => toggleLike(post.id)}
+                          className="flex items-center gap-1 active:scale-95 transition"
+                        >
+                          <span className="text-2xl">
+                            {myLike ? "❤️" : "🤍"}
+                          </span>
+
+                          <span className="text-sm">
+                            いいね {postLikes.length}
+                          </span>
+                        </button>
+
+                        {/* コメント */}
+                        <button
+                          onClick={() => loadComments(post.id)}
+                          className="flex items-center gap-1 active:scale-95 transition"
+                        >
+                          <span className="text-2xl">💬</span>
+
+                          <span className="text-sm">
+                            コメント {postCommentCount}
+                          </span>
+                        </button>
+                      </div>
+
+                      {/* コメント */}
+                      {comments[post.id] !== undefined && (
+                        <div className="mt-4 space-y-3">
+                          {postComments.length === 0 ? (
+                            <p className="text-sm text-gray-400">
+                              まだコメントはありません
+                            </p>
+                          ) : (
+                            postComments.map((comment) => {
+                              const commentProfile = getProfile(
+                                comment.user_id
+                              );
+                              const authorOfAnon = comment.user_id === null && comment.by_author;
+
+                              return (
+                                <Hideable key={comment.id} type="comment" id={comment.id}>
+                                  <div
+                                    className="flex items-start gap-3"
+                                  >
+                                    <ProfileLink userId={authorOfAnon ? null : comment.user_id} name={commentProfile.full_name} className="shrink-0">
+                                      {commentProfile.profile_image ? (
+                                        <img loading="lazy" decoding="async"
+                                          src={commentProfile.profile_image}
+                                          alt=""
+                                          className="w-8 h-8 rounded-full object-cover"
+                                        />
+                                      ) : (
+                                        <div className="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center text-sm">
+                                          {authorOfAnon ? "🕶" : "👤"}
+                                        </div>
+                                      )}
+                                    </ProfileLink>
+
+                                    <div className="flex-1">
+                                      <div className="flex items-center gap-2">
+                                        <span className="font-semibold text-sm">
+                                          {authorOfAnon
+                                            ? "投稿者（匿名）"
+                                            : ptNameWithTitle(commentProfile.full_name)}
+                                        </span>
+
+                                        {comment.is_mine && (
+                                          <button
+                                            onClick={() =>
+                                              deleteComment(
+                                                post.id,
+                                                comment.id
+                                              )
+                                            }
+                                            className="text-xs text-gray-400 hover:text-red-500!"
+                                          >
+                                            削除
+                                          </button>
+                                        )}
+                                      </div>
+
+                                      <p className="text-sm mt-1">
+                                        {comment.content}
+                                      </p>
+                                    </div>
+                                  </div>
+                                </Hideable>
+                              );
+                            })
+                          )}
+
+                          {/* コメント入力 */}
+                          <div className="flex gap-2">
+                            <input
+                              value={commentText[post.id] || ""}
+                              onChange={(event) =>
+                                setCommentText((prev) => ({
+                                  ...prev,
+                                  [post.id]: event.target.value,
+                                }))
+                              }
+                              placeholder="コメントを入力…"
+                              className="flex-1 border rounded-full px-4 py-2 text-sm"
+                             aria-label="コメントを入力…"/>
+
+                            <button
+                              onClick={() => addComment(post.id)}
+                              className="px-4 py-2 rounded-full bg-black text-white text-sm"
+                            >
+                              送信
+                            </button>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                    )}
+                  </article>
+                </Hideable>
               );
             })
           )}

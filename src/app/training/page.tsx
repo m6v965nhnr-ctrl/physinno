@@ -20,6 +20,7 @@ import {
   trainingCounts,
 } from "@/lib/training";
 import { askConfirm } from "@/lib/confirm";
+import Hideable from "@/components/Hideable";
 
 export default function TrainingPage() {
   return (
@@ -203,75 +204,77 @@ function TrainingInner() {
           {(items ?? []).map((t) => {
             const r = getRegion(t.region);
             return (
-              <article key={t.id} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
-                  <span className="rounded-full bg-emerald-50 px-2 py-0.5 font-semibold text-emerald-700">
-                    {r?.name ?? t.region}
-                    {t.muscle ? `・${t.muscle}` : ""}
-                  </span>
-                  {t.purpose && <span className="rounded-full bg-cyan-50 px-2 py-0.5 text-cyan-800">{t.purpose}</span>}
-                  {t.body_position && <span className="rounded-full bg-gray-100 px-2 py-0.5 text-gray-600">{t.body_position}</span>}
-                </div>
+              <Hideable key={t.id} type="training_method" id={t.id}>
+                <article className="rounded-2xl border border-gray-200 bg-white p-4">
+                  <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                    <span className="rounded-full bg-emerald-50 px-2 py-0.5 font-semibold text-emerald-700">
+                      {r?.name ?? t.region}
+                      {t.muscle ? `・${t.muscle}` : ""}
+                    </span>
+                    {t.purpose && <span className="rounded-full bg-cyan-50 px-2 py-0.5 text-cyan-800">{t.purpose}</span>}
+                    {t.body_position && <span className="rounded-full bg-gray-100 px-2 py-0.5 text-gray-600">{t.body_position}</span>}
+                  </div>
 
-                <h2 className="mt-2 text-base font-semibold text-gray-900">{t.title}</h2>
-                <p className="mt-1 whitespace-pre-wrap text-sm leading-6 text-gray-800">{t.method}</p>
-                {t.points && (
-                  <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">
-                    <span className="text-[11px] font-semibold text-gray-500">コツ・注意　</span>
-                    {t.points}
+                  <h2 className="mt-2 text-base font-semibold text-gray-900">{t.title}</h2>
+                  <p className="mt-1 whitespace-pre-wrap text-sm leading-6 text-gray-800">{t.method}</p>
+                  {t.points && (
+                    <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">
+                      <span className="text-[11px] font-semibold text-gray-500">コツ・注意　</span>
+                      {t.points}
+                    </p>
+                  )}
+                  {t.equipment && (
+                    <p className="mt-1 text-xs text-gray-500">道具: {t.equipment}</p>
+                  )}
+
+                  <p className="mt-2 text-xs text-gray-400">
+                    {t.author_id ? (
+                      <>
+                        {ptNameWithTitle(t.author_name)}
+                        {t.author_experience !== null ? `（経験${t.author_experience}年）` : ""}
+                      </>
+                    ) : (
+                      "匿名のPT"
+                    )}
                   </p>
-                )}
-                {t.equipment && (
-                  <p className="mt-1 text-xs text-gray-500">道具: {t.equipment}</p>
-                )}
 
-                <p className="mt-2 text-xs text-gray-400">
-                  {t.author_id ? (
-                    <>
-                      {ptNameWithTitle(t.author_name)}
-                      {t.author_experience !== null ? `（経験${t.author_experience}年）` : ""}
-                    </>
-                  ) : (
-                    "匿名のPT"
-                  )}
-                </p>
+                  <div className="mt-3 flex flex-wrap items-center gap-2">
+                    {(["like", "save"] as const).map((k) => {
+                      const on = k === "like" ? t.my_like : t.my_save;
+                      const count = k === "like" ? t.like_count : t.save_count;
+                      return (
+                        <button
+                          key={k}
+                          onClick={() => react(t, k)}
+                          disabled={busy !== null}
+                          aria-pressed={on}
+                          className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                            on ? "border-sky-300 bg-sky-100 text-sky-900" : "border-gray-200 text-gray-600 hover:bg-gray-50"
+                          }`}
+                        >
+                          {k === "like" ? `👍 ${on ? "いいね済み" : "いいね"}` : `🔖 ${on ? "保存済み" : "保存"}`}
+                          {(k === "like" || count > 0) && <span className="ml-1 font-semibold">{count}</span>}
+                        </button>
+                      );
+                    })}
+                    <Link
+                      href={`/pts?mode=papers&q=${encodeURIComponent(`${t.muscle ?? r?.name ?? ""} ${t.title}`)}`}
+                      className="rounded-full border border-gray-200 px-3 py-1.5 text-xs text-gray-600 hover:bg-gray-50"
+                    >
+                      📚 論文を探す
+                    </Link>
+                  </div>
 
-                <div className="mt-3 flex flex-wrap items-center gap-2">
-                  {(["like", "save"] as const).map((k) => {
-                    const on = k === "like" ? t.my_like : t.my_save;
-                    const count = k === "like" ? t.like_count : t.save_count;
-                    return (
-                      <button
-                        key={k}
-                        onClick={() => react(t, k)}
-                        disabled={busy !== null}
-                        aria-pressed={on}
-                        className={`rounded-full border px-3 py-1.5 text-xs transition ${
-                          on ? "border-sky-300 bg-sky-100 text-sky-900" : "border-gray-200 text-gray-600 hover:bg-gray-50"
-                        }`}
-                      >
-                        {k === "like" ? `👍 ${on ? "いいね済み" : "いいね"}` : `🔖 ${on ? "保存済み" : "保存"}`}
-                        {(k === "like" || count > 0) && <span className="ml-1 font-semibold">{count}</span>}
+                  <div className="mt-2 flex items-center justify-between">
+                    <ReportButton targetType="training_method" targetId={t.id} authorId={t.author_id} />
+                    {t.is_mine && (
+                      <button onClick={() => remove(t)} className="text-xs text-gray-400 underline">
+                        削除
                       </button>
-                    );
-                  })}
-                  <Link
-                    href={`/pts?mode=papers&q=${encodeURIComponent(`${t.muscle ?? r?.name ?? ""} ${t.title}`)}`}
-                    className="rounded-full border border-gray-200 px-3 py-1.5 text-xs text-gray-600 hover:bg-gray-50"
-                  >
-                    📚 論文を探す
-                  </Link>
-                </div>
-
-                <div className="mt-2 flex items-center justify-between">
-                  <ReportButton targetType="training_method" targetId={t.id} authorId={t.author_id} />
-                  {t.is_mine && (
-                    <button onClick={() => remove(t)} className="text-xs text-gray-400 underline">
-                      削除
-                    </button>
-                  )}
-                </div>
-              </article>
+                    )}
+                  </div>
+                </article>
+              </Hideable>
             );
           })}
         </div>

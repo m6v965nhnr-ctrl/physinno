@@ -6,6 +6,7 @@ import { supabase } from "@/lib/supabase";
 import { useMyAccount } from "@/lib/useMyAccount";
 import { ScoutRow, fmtDate } from "@/lib/recruit";
 import { EmptyState, ErrorState, LoadingScreen } from "@/components/states";
+import Hideable from "@/components/Hideable";
 
 // スカウトの一覧。PTは届いたスカウト、組織は送ったスカウト（同じ画面）
 export default function ScoutsPage() {
@@ -30,16 +31,18 @@ export default function ScoutsPage() {
         ) : (
           <ul className="space-y-2">
             {rows.map((r) => (
-              <li key={r.id}>
-                <Link href={`/scouts/${r.id}`} className="block rounded-2xl bg-white p-4 shadow-sm">
-                  <div className="flex items-center justify-between gap-2">
-                    <p className="text-sm font-semibold">{r.role === "pt" ? r.org_name : `${r.pt_name} さん`}</p>
-                    <span className="flex shrink-0 items-center gap-1 text-[11px] text-gray-500">{r.status === "declined" && "辞退済み"}{r.unread && <span className="rounded-full bg-red-500 px-2 py-0.5 text-white">未読</span>}</span>
-                  </div>
-                  <p className="mt-0.5 text-[11px] text-gray-400">{r.role === "pt" ? "届いたスカウト" : "送ったスカウト"}{r.job_title ? `・求人：${r.job_title}` : ""}・{fmtDate(r.last_message_at)}</p>
-                  <p className="mt-1 line-clamp-2 text-xs text-gray-600">{r.last_body}</p>
-                </Link>
-              </li>
+              <Hideable key={r.id} type="scout" id={r.id}>
+                <li>
+                  <Link href={`/scouts/${r.id}`} className="block rounded-2xl bg-white p-4 shadow-sm">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="text-sm font-semibold">{r.role === "pt" ? r.org_name : `${r.pt_name} さん`}</p>
+                      <span className="flex shrink-0 items-center gap-1 text-[11px] text-gray-500">{r.status === "declined" && "辞退済み"}{r.unread && <span className="rounded-full bg-red-500 px-2 py-0.5 text-white">未読</span>}</span>
+                    </div>
+                    <p className="mt-0.5 text-[11px] text-gray-400">{r.role === "pt" ? "届いたスカウト" : "送ったスカウト"}{r.job_title ? `・求人：${r.job_title}` : ""}・{fmtDate(r.last_message_at)}</p>
+                    <p className="mt-1 line-clamp-2 text-xs text-gray-600">{r.last_body}</p>
+                  </Link>
+                </li>
+              </Hideable>
             ))}
           </ul>
         )}

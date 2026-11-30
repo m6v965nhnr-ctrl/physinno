@@ -70,6 +70,7 @@ import { LoadingScreen } from "@/components/states";
 import { useHospitalInitial } from "@/app/hospitals/[id]/HospitalInitial";
 import { PROFESSION_LABEL, isProfession, type Profession } from "@/lib/account";
 import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
+import Hideable from "@/components/Hideable";
 
 // 病院は「アカウント」ではなく、PTが作成・フォロー・口コミできる施設ページ。
 // 病院側が自分で運営することは想定していない（PTが自分の勤務先として
@@ -859,13 +860,15 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                   <div className="mt-3 space-y-2">
                     {items.length === 0 && <p className="text-sm text-gray-400">この項目の口コミは、まだありません</p>}
                     {items.map((x) => (
-                      <div key={x.id} className="rounded-2xl border border-gray-100 p-4">
-                        <p className="text-[11px] text-gray-400">{topicCat}　{new Date(x.created_at).toLocaleDateString("ja-JP")}</p>
-                        <p className="mt-1 whitespace-pre-wrap text-sm leading-6 text-gray-700">{x.body}</p>
-                        {userId && topicCat !== REVIEW_TOPIC_OTHER && !(x as ReviewTopic).is_mine && (
-                          <div className="mt-2 text-right"><ReportButton targetType="hospital_review_topic" targetId={x.id} /></div>
-                        )}
-                      </div>
+                      <Hideable key={x.id} type={topicCat === REVIEW_TOPIC_OTHER ? "hospital_review" : "hospital_review_topic"} id={x.id}>
+                        <div className="rounded-2xl border border-gray-100 p-4">
+                          <p className="text-[11px] text-gray-400">{topicCat}　{new Date(x.created_at).toLocaleDateString("ja-JP")}</p>
+                          <p className="mt-1 whitespace-pre-wrap text-sm leading-6 text-gray-700">{x.body}</p>
+                          {userId && topicCat !== REVIEW_TOPIC_OTHER && !(x as ReviewTopic).is_mine && (
+                            <div className="mt-2 text-right"><ReportButton targetType="hospital_review_topic" targetId={x.id} /></div>
+                          )}
+                        </div>
+                      </Hideable>
                     ))}
                   </div>
                 )}
@@ -898,74 +901,76 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
             )}
 
             {shownReviews.map((r) => (
-              <div key={r.id} className="rounded-2xl border border-gray-100 p-4">
-                <div className="flex items-center justify-between">
-                  <p className="text-sm font-semibold text-gray-900">
-                    総合 {r.overall_score} / 10
-                  </p>
-                  <span className="flex items-center gap-1.5">
-                    {professions[r.id] === "hidden" && (
-                      <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">職種非公開</span>
-                    )}
-                    {isProfession(professions[r.id]) && (
-                      <span className="rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-semibold text-gray-700">{PROFESSION_LABEL[professions[r.id] as Profession]}</span>
-                    )}
-                    {r.is_anonymous && (
-                      <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">
-                        匿名
-                      </span>
-                    )}
-                  </span>
-                </div>
-
-                <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
-                  {REVIEW_SCORE_KEYS.map((k) => r[k] != null && (
-                    <span key={k}>
-                      {REVIEW_SCORE_LABEL[k]} {r[k]}
+              <Hideable key={r.id} type="hospital_review" id={r.id}>
+                <div className="rounded-2xl border border-gray-100 p-4">
+                  <div className="flex items-center justify-between">
+                    <p className="text-sm font-semibold text-gray-900">
+                      総合 {r.overall_score} / 10
+                    </p>
+                    <span className="flex items-center gap-1.5">
+                      {professions[r.id] === "hidden" && (
+                        <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">職種非公開</span>
+                      )}
+                      {isProfession(professions[r.id]) && (
+                        <span className="rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-semibold text-gray-700">{PROFESSION_LABEL[professions[r.id] as Profession]}</span>
+                      )}
+                      {r.is_anonymous && (
+                        <span className="rounded-full border border-gray-200 px-2.5 py-0.5 text-[11px] text-gray-500">
+                          匿名
+                        </span>
+                      )}
                     </span>
-                  ))}
-                </div>
+                  </div>
 
-                {Object.keys(r.type_scores ?? {}).some((k) => typeLabel[k]) && (
-                  <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
-                    {Object.entries(r.type_scores ?? {}).map(([k, v]) => typeLabel[k] && (
-                      <span key={k}>{typeLabel[k]} {v}</span>
+                  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
+                    {REVIEW_SCORE_KEYS.map((k) => r[k] != null && (
+                      <span key={k}>
+                        {REVIEW_SCORE_LABEL[k]} {r[k]}
+                      </span>
                     ))}
                   </div>
-                )}
 
-                {topics.filter((t) => t.review_id === r.id && t.category.startsWith(AXIS_NOTE_PREFIX)).map((t) => (
-                  <p key={t.id} className="mt-1 text-xs leading-5 text-gray-700">
-                    <span className="font-semibold">{topicLabel(t.category)}：</span>{t.body}
-                  </p>
-                ))}
+                  {Object.keys(r.type_scores ?? {}).some((k) => typeLabel[k]) && (
+                    <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-gray-500">
+                      {Object.entries(r.type_scores ?? {}).map(([k, v]) => typeLabel[k] && (
+                        <span key={k}>{typeLabel[k]} {v}</span>
+                      ))}
+                    </div>
+                  )}
 
-                {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays || r.daily_units_band || r.record_timing) && (
-                  <p className="mt-2 text-xs text-gray-700">
-                    {[
-                      r.employment_type,
-                      r.monthly_overtime_hours != null ? `残業 月${r.monthly_overtime_hours}時間` : null,
-                      r.annual_holidays ? `年間休日 ${r.annual_holidays}日` : null,
-                      r.daily_units_band ? `1日 ${unitLabel(r.daily_units_band)}` : null,
-                      r.record_timing ? `記録: ${recordLabel(r.record_timing)}` : null,
-                    ]
-                      .filter(Boolean)
-                      .join(" ・ ")}
-                  </p>
-                )}
+                  {topics.filter((t) => t.review_id === r.id && t.category.startsWith(AXIS_NOTE_PREFIX)).map((t) => (
+                    <p key={t.id} className="mt-1 text-xs leading-5 text-gray-700">
+                      <span className="font-semibold">{topicLabel(t.category)}：</span>{t.body}
+                    </p>
+                  ))}
 
-                {r.comment && (
-                  <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">
-                    {r.comment}
-                  </p>
-                )}
+                  {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays || r.daily_units_band || r.record_timing) && (
+                    <p className="mt-2 text-xs text-gray-700">
+                      {[
+                        r.employment_type,
+                        r.monthly_overtime_hours != null ? `残業 月${r.monthly_overtime_hours}時間` : null,
+                        r.annual_holidays ? `年間休日 ${r.annual_holidays}日` : null,
+                        r.daily_units_band ? `1日 ${unitLabel(r.daily_units_band)}` : null,
+                        r.record_timing ? `記録: ${recordLabel(r.record_timing)}` : null,
+                      ]
+                        .filter(Boolean)
+                        .join(" ・ ")}
+                    </p>
+                  )}
 
-                {userId && !r.is_mine && (
-                  <div className="mt-2 text-right">
-                    <ReportButton targetType="hospital_review" targetId={r.id} />
-                  </div>
-                )}
-              </div>
+                  {r.comment && (
+                    <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-gray-700">
+                      {r.comment}
+                    </p>
+                  )}
+
+                  {userId && !r.is_mine && (
+                    <div className="mt-2 text-right">
+                      <ReportButton targetType="hospital_review" targetId={r.id} />
+                    </div>
+                  )}
+                </div>
+              </Hideable>
             ))}
 
             {!userId && gated && (

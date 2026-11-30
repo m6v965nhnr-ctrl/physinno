@@ -7,6 +7,7 @@ import { notify } from "@/lib/notify";
 import { askConfirm } from "@/lib/confirm";
 import { Job, SCOUT_ERROR, myOrganization, rpcResult } from "@/lib/recruit";
 import ReportButton from "@/components/ReportButton";
+import Hideable from "@/components/Hideable";
 
 type Social = { likes: number; liked: boolean; org_can_scout: boolean };
 type Comment = { id: string; body: string; created_at: string; author: string; author_type: string; mine: boolean; can_delete: boolean };
@@ -145,14 +146,16 @@ export default function ProfileSocial({ ptUserId, loggedIn, isSelf, appealQuote 
       {comments.length > 0 && (
         <ul className="space-y-3">
           {comments.map((c) => (
-            <li key={c.id} className="border-t border-gray-100 pt-3 text-sm">
-              <p className="text-xs text-gray-500">{c.author}{c.author_type ? `（${c.author_type}）` : ""}・{new Date(c.created_at).toLocaleDateString("ja-JP")}</p>
-              <p className="mt-1 whitespace-pre-wrap text-gray-800">{c.body}</p>
-              <div className="mt-1 flex items-center gap-3 text-xs">
-                {c.can_delete && <button type="button" onClick={() => remove(c)} className="text-gray-500 underline">削除</button>}
-                {!c.mine && loggedIn && <ReportButton targetType="profile_comment" targetId={c.id} />}
-              </div>
-            </li>
+            <Hideable key={c.id} type="profile_comment" id={c.id}>
+              <li className="border-t border-gray-100 pt-3 text-sm">
+                <p className="text-xs text-gray-500">{c.author}{c.author_type ? `（${c.author_type}）` : ""}・{new Date(c.created_at).toLocaleDateString("ja-JP")}</p>
+                <p className="mt-1 whitespace-pre-wrap text-gray-800">{c.body}</p>
+                <div className="mt-1 flex items-center gap-3 text-xs">
+                  {c.can_delete && <button type="button" onClick={() => remove(c)} className="text-gray-500 underline">削除</button>}
+                  {!c.mine && loggedIn && <ReportButton targetType="profile_comment" targetId={c.id} />}
+                </div>
+              </li>
+            </Hideable>
           ))}
         </ul>
       )}

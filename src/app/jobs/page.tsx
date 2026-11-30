@@ -9,6 +9,7 @@ import { PREFECTURES } from "@/lib/prefectures";
 import { INPUT_CLASS } from "@/lib/ui";
 import { EmptyState, ErrorState, LoadingScreen } from "@/components/states";
 import { OrgIcon } from "@/components/OrgIcon";
+import Hideable from "@/components/Hideable";
 
 type Row = Job & { org: Org | null };
 
@@ -51,15 +52,17 @@ export default function JobsPage() {
         ) : (
           <ul className="space-y-3">
             {rows.map((r) => (
-              <li key={r.id} className="flex items-start gap-3 rounded-2xl bg-white p-4 shadow-sm">
-                <OrgIcon org={r.org} fallbackHref={`/jobs/${r.id}`} />
-                <Link href={`/jobs/${r.id}`} className="min-w-0 flex-1">
-                  <p className="text-xs text-gray-500">{r.org?.name ?? "組織"}・{r.org?.facility_type ?? r.org?.facility_category}</p>
-                  <p className="mt-1 text-base font-semibold">{r.title}</p>
-                  <p className="mt-1 text-xs text-gray-600">{[r.prefecture, r.city].filter(Boolean).join(" ") || "所在地：未掲載"}　{r.employment_type ?? "雇用形態：未掲載"}　{r.salary_text ?? "給与：未掲載"}</p>
-                  <p className="mt-1 text-[11px] text-gray-400">掲載日 {fmtDate(r.published_at)}</p>
-                </Link>
-              </li>
+              <Hideable key={r.id} type="job_posting" id={r.id}>
+                <li className="flex items-start gap-3 rounded-2xl bg-white p-4 shadow-sm">
+                  <OrgIcon org={r.org} fallbackHref={`/jobs/${r.id}`} />
+                  <Link href={`/jobs/${r.id}`} className="min-w-0 flex-1">
+                    <p className="text-xs text-gray-500">{r.org?.name ?? "組織"}・{r.org?.facility_type ?? r.org?.facility_category}</p>
+                    <p className="mt-1 text-base font-semibold">{r.title}</p>
+                    <p className="mt-1 text-xs text-gray-600">{[r.prefecture, r.city].filter(Boolean).join(" ") || "所在地：未掲載"}　{r.employment_type ?? "雇用形態：未掲載"}　{r.salary_text ?? "給与：未掲載"}</p>
+                    <p className="mt-1 text-[11px] text-gray-400">掲載日 {fmtDate(r.published_at)}</p>
+                  </Link>
+                </li>
+              </Hideable>
             ))}
           </ul>
         )}

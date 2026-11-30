@@ -10,6 +10,7 @@ import { ptName } from "@/lib/format";
 import { listMyGroups } from "@/lib/groups";
 import { ClassRoom, listClassRooms } from "@/lib/quizClass";
 import { ScoutRow } from "@/lib/recruit";
+import Hideable from "@/components/Hideable";
 
 type GroupRow = {
   id: string;
@@ -315,28 +316,29 @@ export default function MessagesPage() {
                 key: `s-${s.id}`,
                 at: s.last_message_at,
                 node: (
-                  <Link
-                    key={`s-${s.id}`}
-                    href={`/scouts/${s.id}`}
-                    className={`flex items-center gap-3 border-b border-gray-100 px-4 py-4 transition hover:bg-gray-50 last:border-b-0 ${
-                      s.unread ? "bg-cyan-50/60" : ""
-                    }`}
-                  >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xl">
-                      🏥
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <p className={`truncate text-sm text-gray-900 ${s.unread ? "font-bold" : "font-semibold"}`}>
-                        {s.org_name}
-                        <span className="ml-1 text-[10px] font-normal text-emerald-700">スカウト</span>
-                      </p>
-                      <p className="mt-1 truncate text-xs text-gray-400">
-                        {s.status === "declined" ? "辞退済み" : s.last_body ?? "スカウトが届きました"}
-                      </p>
-                    </div>
-                    {s.unread && <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-red-500" />}
-                    <span className="text-gray-300">→</span>
-                  </Link>
+                  <Hideable key={`s-${s.id}`} type="scout" id={s.id}>
+                    <Link
+                      href={`/scouts/${s.id}`}
+                      className={`flex items-center gap-3 border-b border-gray-100 px-4 py-4 transition hover:bg-gray-50 last:border-b-0 ${
+                        s.unread ? "bg-cyan-50/60" : ""
+                      }`}
+                    >
+                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xl">
+                        🏥
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className={`truncate text-sm text-gray-900 ${s.unread ? "font-bold" : "font-semibold"}`}>
+                          {s.org_name}
+                          <span className="ml-1 text-[10px] font-normal text-emerald-700">スカウト</span>
+                        </p>
+                        <p className="mt-1 truncate text-xs text-gray-400">
+                          {s.status === "declined" ? "辞退済み" : s.last_body ?? "スカウトが届きました"}
+                        </p>
+                      </div>
+                      {s.unread && <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-red-500" />}
+                      <span className="text-gray-300">→</span>
+                    </Link>
+                  </Hideable>
                 ),
               })),
               ...conversations.map((conversation) => {
