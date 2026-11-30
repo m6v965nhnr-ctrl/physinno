@@ -2,7 +2,7 @@
 export const squash = (s: string) => s.replace(/[\s　]/g, "");
 
 // 空白で区切った言葉は、すべてを含むものを探す。
-// ただし、どれも2文字以下なら分けない（検索の索引は3文字からで、分けると約14.6万件を全部調べて時間切れになる）
+// ただし、どれも2文字以下なら分けない（検索の索引は3文字からで、分けると約14.9万件を全部調べて時間切れになる）
 export function nameWords(keyword: string): string[] {
   const words = keyword.replace(/[%,]/g, " ").split(/[\s　]+/).filter(Boolean);
   return words.length > 1 && !words.some((w) => w.length >= 3) ? [words.join("")] : words;

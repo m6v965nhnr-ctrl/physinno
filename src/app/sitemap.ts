@@ -89,7 +89,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  // 病院ページ（厚労省オープンデータ由来を含む約5,000件）も検索から見つけてもらえるようにする
+  // 病院ページ（厚労省オープンデータ由来を含む約7,700件）も検索から見つけてもらえるようにする
   // APIの1回あたりの取得上限(1,000件)を超えるため、ページを分けて取得する
   const hospitals: { id: string; created_at: string | null }[] = [];
   for (let from = 0; from < MAX_HOSPITALS; from += 1000) {

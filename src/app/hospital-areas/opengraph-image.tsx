@@ -5,5 +5,5 @@ export const size = OG_SIZE;
 export const contentType = "image/png";
 
 export default function Image() {
-  return ogCard({ badge: "約5,300病院", title: "病院を都道府県から探す", sub: "実習先・就職先の候補に" });
+  return ogCard({ badge: "約7,700病院", title: "病院を都道府県から探す", sub: "実習先・就職先の候補に" });
 }

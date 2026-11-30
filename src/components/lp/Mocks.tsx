@@ -116,7 +116,7 @@ export function MockHospital() {
     ["風通しの良さ", 9.0],
   ];
   return (
-    <Phone label="病院を探す：約5,000病院と、PTの職場口コミ">
+    <Phone label="病院を探す：約7,700病院と、PTの職場口コミ">
       <p className="text-[11px] font-bold text-gray-900">病院を探す</p>
       <div className="mt-1.5 grid grid-cols-2 gap-1">
         <div className="rounded-lg border border-gray-300 px-2 py-1 text-[9px] text-gray-800">東京都 ▾</div>

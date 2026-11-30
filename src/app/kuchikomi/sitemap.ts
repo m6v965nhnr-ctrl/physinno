@@ -5,7 +5,7 @@ import { listReviewedHospitals } from "@/lib/kuchikomi";
 import { KUCHIKOMI_SITEMAP_CHUNKS } from "@/lib/kuchikomiSitemap";
 
 // 職場口コミサイト（/kuchikomi）の施設ページのサイトマップ（/kuchikomi/sitemap/0.xml 〜）。
-// 施設ページは、全施設（約14.6万件）が検索の対象（noindex にしない）。1ファイルは5万件までなので、種類ごとに4つに分ける。
+// 施設ページは、全施設（約14.9万件）が検索の対象（noindex にしない）。1ファイルは5万件までなので、種類ごとに4つに分ける。
 // 口コミのある施設は、0番に入れる（更新が新しいことを伝える）。種類を足すときは、1ファイルが5万件を超えないように CHUNKS に足す。
 // 注意: robots.ts の kuchikomi のサイトマップ一覧は、CHUNKS の数に合わせて書いている。
 export const revalidate = 86400;

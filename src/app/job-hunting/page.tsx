@@ -116,7 +116,7 @@ export default function JobHuntingGuide() {
             ひと目で管理。
           </p>
           <p className="mt-4 text-base font-bold leading-7 text-gray-900 sm:text-lg">
-            気になる → 見学予約 → 見学済み → 応募 → 面接 → 内定。病院ごとの状況を、一覧で記録できます。約14.6万の病院・施設と、PTの職場の口コミ（6項目）も、同じアプリで見られます。
+            気になる → 見学予約 → 見学済み → 応募 → 面接 → 内定。病院ごとの状況を、一覧で記録できます。約14.9万の病院・施設と、PTの職場の口コミ（6項目）も、同じアプリで見られます。
           </p>
           <ul className="mt-4 space-y-1.5 text-sm font-semibold text-gray-900">
             <li>✓ 病院ページから、「見学したい」をワンタップで記録</li>
@@ -196,7 +196,7 @@ export default function JobHuntingGuide() {
       <section className="px-5 pb-8">
         <div className="mx-auto max-w-3xl">
           <H2>全国の病院を探す</H2>
-          <p className="mt-2 text-sm leading-7 text-gray-700">リハビリテーション科のある病院を、地方ごとに探せます。</p>
+          <p className="mt-2 text-sm leading-7 text-gray-700">病院を、地方ごとに探せます。</p>
           <ul className="mt-4 flex flex-wrap gap-2">
             {REGIONS.map((r) => (
               <li key={r.name}>

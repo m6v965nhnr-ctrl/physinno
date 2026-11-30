@@ -11,7 +11,7 @@ import { pickLpEntrance } from "@/lib/lpEntrance";
 
 const STATS = [
   { big: "完全無料", small: "登録も基本機能も" },
-  { big: "約14.6万", small: "全国の病院・施設を探せる（口コミも）" },
+  { big: "約14.9万", small: "全国の病院・施設を探せる（口コミも）" },
   { big: "8サイト", small: "英語論文も、日本語でまとめて検索" },
   { big: "約2,500問", small: "国試の過去問（第49〜61回）・解説つき" },
 ];

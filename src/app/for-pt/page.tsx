@@ -160,7 +160,7 @@ export default function ForPtPage() {
               <div className="mt-3 md:flex md:items-center md:gap-8">
                 <div className="md:flex-1">
                   <p className="text-sm leading-7 text-gray-700">
-                    全国の病院・施設 約14.6万件（病院・クリニック・老健・訪問看護・デイサービスなど）を、地域から探せます。年収・雇用形態・休日・アクセスでの絞り込みと、現役PTによる口コミ（残業・教育体制・女性の働きやすさなど）を、匿名で投稿・閲覧できます。
+                    全国の病院・施設 約14.9万件（病院・クリニック・老健・訪問看護・デイサービスなど）を、地域から探せます。年収・雇用形態・休日・アクセスでの絞り込みと、現役PTによる口コミ（残業・教育体制・女性の働きやすさなど）を、匿名で投稿・閲覧できます。
                   </p>
                   <Link href="/pts?mode=hospitals" className="mt-4 inline-block text-sm font-bold text-[var(--lp-g700)] underline underline-offset-4">
                     病院を探してみる（登録不要）→

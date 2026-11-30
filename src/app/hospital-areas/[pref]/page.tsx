@@ -66,7 +66,7 @@ export default async function HospitalAreaPage({ params }: Props) {
         <Link href="/hospital-areas" className="text-sm text-gray-500 hover:text-gray-800">← 都道府県の一覧</Link>
         <h1 className="mt-6 text-2xl font-bold leading-snug text-gray-900 sm:text-3xl">{pref}の病院一覧</h1>
         <p className="mt-3 text-sm leading-7 text-gray-700">
-          {pref}の、リハビリテーション科のある病院{hospitals.length}件（{cityNames.length}の市区町村）です。病院の名前から、基本情報・口コミ・採用情報のページへ進めます。
+          {pref}の病院{hospitals.length}件（{cityNames.length}の市区町村）です。病院の名前から、基本情報・口コミ・採用情報のページへ進めます。
         </p>
         {cityNames.length > 1 && (
           <p className="mt-2 text-xs leading-6 text-gray-500">

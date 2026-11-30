@@ -8,7 +8,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 export const revalidate = 86400;
 
 const TITLE = "全国の病院を、都道府県から探す｜理学療法士・学生向け";
-const DESCRIPTION = "全国の病院（約5,300件）を、都道府県ごとに一覧できます。病床数・所在地を確認して、各病院のページで、理学療法士の職場環境の口コミ・採用情報を見られます。実習先や就職先を探す学生にも。";
+const DESCRIPTION = "全国の病院（約7,700件）を、都道府県ごとに一覧できます。病床数・所在地を確認して、各病院のページで、理学療法士の職場環境の口コミ・採用情報を見られます。実習先や就職先を探す学生にも。";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -44,7 +44,7 @@ export default async function HospitalAreasPage() {
         <h1 className="mt-6 text-2xl font-bold leading-snug text-gray-900 text-balance sm:text-3xl"><span className="inline-block">全国の病院を、</span><span className="inline-block">都道府県から探す</span></h1>
         <p className="mt-2 text-sm leading-7 text-gray-700">老健・デイサービス・訪問看護などは<Link href="/facility-areas" className="font-semibold underline">施設の種類から探す</Link>へ。</p>
         <p className="mt-4 text-sm leading-7 text-gray-700">
-          実習先や就職先の候補を探すための、リハビリテーション科のある病院の一覧です。各病院のページでは、基本情報のほか、理学療法士による職場環境の口コミや、採用情報（登録があるもの）を見られます。
+          実習先や就職先の候補を探すための、病院の一覧です。各病院のページでは、基本情報のほか、理学療法士による職場環境の口コミや、採用情報（登録があるもの）を見られます。
         </p>
         <nav aria-label="地方" className="mt-6 flex flex-wrap gap-2">
           {REGIONS.map((r) => (

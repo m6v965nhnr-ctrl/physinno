@@ -7,7 +7,7 @@ import { KUCHIKOMI_SITEMAP_CHUNKS } from "@/lib/kuchikomiSitemap";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      // SEO分析ツール・広告系の巡回は、検索の流入に関係なく、14.6万ページを巡回してCPU・転送量を使うので止める（検索エンジンは対象外）
+      // SEO分析ツール・広告系の巡回は、検索の流入に関係なく、14.9万ページを巡回してCPU・転送量を使うので止める（検索エンジンは対象外）
       { userAgent: ["AhrefsBot", "SemrushBot", "MJ12bot", "DotBot", "BLEXBot", "DataForSeoBot", "PetalBot", "Bytespider", "MegaIndex", "serpstatbot"], disallow: "/" },
       {
       userAgent: "*",
