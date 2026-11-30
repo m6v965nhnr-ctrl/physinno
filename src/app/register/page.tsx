@@ -10,6 +10,7 @@ import { track } from "@vercel/analytics";
 import { graduationYearOptions } from "@/lib/student";
 import { rememberReturnTo, signupFromPath, takeReturnTo } from "@/lib/returnTo";
 import { clearGuestRole } from "@/lib/guestRole";
+import { isNativeApp } from "@/lib/biometric";
 
 type AccountType = "pt" | "general" | "student" | "teacher";
 
@@ -50,6 +51,8 @@ export default function RegisterPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [accountType, setAccountType] = useState<AccountType | null>(null);
+  // iPhoneアプリ（学生版）の中では、学生の登録だけ。サーバーの描画と食い違わないように、あとから決める
+  const [native, setNative] = useState(false);
   const [isOrg, setIsOrg] = useState(false);
   const [orgName, setOrgName] = useState("");
   const isTeacher = accountType === "teacher";
@@ -74,6 +77,11 @@ export default function RegisterPage() {
     }
     if (type === "org") {
       setIsOrg(true);
+    }
+    if (isNativeApp()) {
+      setNative(true);
+      setAccountType("student");
+      setIsOrg(false);
     }
     // 口コミサイトからの古いリンクは、「リハ職の本音」の登録画面へ
     if (params.get("from") === "kuchikomi" && !type) {
@@ -235,12 +243,14 @@ export default function RegisterPage() {
             ? "養成校の教員向けです。クラスとテストをつくって、学生の状況を見られます。"
             : isOrg
             ? "病院・施設・企業の採用担当向けです。登録後に組織の情報を入れると、運営の確認のあと、求人の掲載やPTへのスカウトができます。"
+            : native
+            ? "学生の方の登録です。"
             : "Re:lightをはじめましょう"}
         </p>
 
         <div className="mt-10 space-y-5">
 
-          {!isOrg && (
+          {!isOrg && !native && (
           <div>
             <p className="mb-2 block text-sm font-medium">
               アカウントの種類 <span className="text-xs font-normal text-red-500">（必須）</span>

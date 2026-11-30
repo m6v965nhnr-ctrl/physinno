@@ -9,6 +9,7 @@ import { getAttribution } from "@/lib/attribution";
 import { trackRegistration } from "@/lib/metaPixel";
 import { rememberReturnTo, signupFromPath, takeReturnTo } from "@/lib/returnTo";
 import { clearGuestRole } from "@/lib/guestRole";
+import { isNativeApp } from "@/lib/biometric";
 import { INPUT_CLASS, PRIMARY_BUTTON_CLASS, chipClass } from "@/lib/ui";
 import { facilityReturnPath } from "@/lib/kuchikomi";
 import { SITES, isPathOfSite, type SiteKey } from "@/lib/standaloneSites";
@@ -34,6 +35,11 @@ export default function SiteRegister({ siteKey }: { siteKey: SiteKey }) {
   const [agreed, setAgreed] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+
+  // iPhoneアプリ（学生版）の中の登録は、学生の登録画面にまとめる
+  useEffect(() => {
+    if (isNativeApp()) router.replace("/register");
+  }, [router]);
 
   useEffect(() => {
     rememberReturnTo(new URLSearchParams(window.location.search).get("next"));

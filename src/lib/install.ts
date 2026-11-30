@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { notify } from "@/lib/notify";
+import { isNativeApp } from "@/lib/biometric";
 
 // ホーム画面に追加できる状態か。
 //   installed: すでにアプリとして開いている / ios: 共有メニューから追加（手順を案内）/ android: ボタンで追加 / none: できない・不明
@@ -42,6 +43,8 @@ export function useInstall() {
   const [installEvent, setInstallEvent] = useState<InstallEvent | null>(null);
 
   useEffect(() => {
+    // App Storeのアプリの中では、「ホーム画面に追加」の案内を出さない（mode は null のまま＝何も出ない）
+    if (isNativeApp()) return;
     if (isStandaloneApp()) {
       setMode("installed");
       return;

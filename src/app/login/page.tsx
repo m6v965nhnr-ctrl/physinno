@@ -10,6 +10,7 @@ import { rememberReturnTo, takeReturnTo } from "@/lib/returnTo";
 import { askConfirm } from "@/lib/confirm";
 import { clearGuestRole } from "@/lib/guestRole";
 import {
+  isNativeApp,
   biometricAvailable,
   declinedBiometric,
   hasSavedLogin,
@@ -25,6 +26,9 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   // Face IDで入れるとき（iPhoneアプリで、保存済みのとき）
   const [faceReady, setFaceReady] = useState(false);
+  // iPhoneアプリは、起動するとこの画面になるので、新規登録への入口をここに出す（Webは今のまま）
+  const [native, setNative] = useState(false);
+  useEffect(() => setNative(isNativeApp()), []);
 
   // ゲストとして見ていた画面から来たとき（?next=）は、ログインのあとにそこへ戻す
   useEffect(() => {
@@ -238,6 +242,15 @@ export default function LoginPage() {
           >
             パスワードを忘れた方はこちら
           </Link>
+
+          {native && (
+            <Link
+              href="/register"
+              style={{ textAlign: "center", color: "#222222", fontSize: "14px", fontWeight: 600, textDecoration: "underline" }}
+            >
+              はじめての方は 新規登録
+            </Link>
+          )}
 
           <button
             onClick={() => router.push("/")}
