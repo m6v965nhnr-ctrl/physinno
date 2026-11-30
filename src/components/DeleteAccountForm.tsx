@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { askConfirm } from "@/lib/confirm";
 import { deleteMyAccount } from "@/lib/accountDeletion";
+import { setReminderTime } from "@/lib/dailyReminder";
 import { notify } from "@/lib/notify";
 import { SITES, type SiteKey } from "@/lib/standaloneSites";
 
@@ -39,6 +40,9 @@ export default function DeleteAccountForm({ site = "app" }: { site?: "app" | Sit
       setBusy(false);
       return;
     }
+
+    // 端末に予約した「今日の10問」の通知も止める（アプリの外では何もしない）
+    await setReminderTime(null);
 
     notify("退会しました。ご利用ありがとうございました");
     window.location.href = standalone?.base ?? "/";

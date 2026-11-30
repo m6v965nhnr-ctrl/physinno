@@ -46,6 +46,14 @@ try {
   const regWeb = await open("/register", false);
   check("ブラウザ: /register は4種類から選ぶ（今のまま）", regWeb.radios === 4, String(regWeb.radios));
 
+  // 通知の部品がないアプリ（古い版）で新しいWebが開いても、設定の欄は出ず、エラーもない
+  const noticeApp = await open("/notifications", true);
+  if (noticeApp.url !== "/notifications") console.log(`SKIP  /notifications はログインが必要（${noticeApp.url} に移った）`);
+  else {
+    check("アプリ（通知の部品なし）: 「今日の10問」の欄が出ない", !noticeApp.text.includes("今日の10問"));
+    check("アプリ（通知の部品なし）: エラーがない", noticeApp.errors.length === 0, noticeApp.errors[0]);
+  }
+
   const siteApp = await open("/kuchikomi/register", true);
   check("アプリ: /kuchikomi/register は /register に移る", siteApp.url === "/register", siteApp.url);
   const siteWeb = await open("/kuchikomi/register", false);

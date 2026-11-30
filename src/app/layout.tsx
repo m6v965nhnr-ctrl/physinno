@@ -10,6 +10,7 @@ import MetaPixel from "@/components/MetaPixel";
 import SiteAnalytics from "@/components/SiteAnalytics";
 import UpdateNotifier from "@/components/UpdateNotifier";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
+import NativeBridge from "@/components/NativeBridge";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -74,6 +75,7 @@ export default function RootLayout({
         <ConfirmHost />
         <ErrorReporter />
         <UpdateNotifier />
+        <NativeBridge />
       </body>
     </html>
   );

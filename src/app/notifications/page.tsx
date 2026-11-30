@@ -8,6 +8,7 @@ import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { ptName } from "@/lib/format";
 import EmailNotificationToggle from "@/components/EmailNotificationToggle";
+import DailyQuizReminder from "@/components/DailyQuizReminder";
 
 type NotificationType = "like" | "comment" | "follow" | "endorsement" | "answer" | "scout" | "scout_reply" | "profile_like" | "profile_comment" | "hospital_answer" | "workplace_question";
 
@@ -178,6 +179,7 @@ export default function NotificationsPage() {
 
       <div className="mx-auto max-w-xl px-5 py-6">
         <EmailNotificationToggle />
+        <DailyQuizReminder className="mb-4" />
 
         {loading && (
           <p className="text-center text-sm text-gray-400">読み込み中…</p>

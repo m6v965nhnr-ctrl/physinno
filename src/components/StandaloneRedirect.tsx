@@ -23,17 +23,22 @@ export default function StandaloneRedirect({ always = false }: { always?: boolea
     // 起動の入口（/start）では、ロゴが出きるまで少しだけ待つ（確認が早いと、一瞬で消えて見えないため）
     const shown = new Promise((resolve) => setTimeout(resolve, always ? 700 : 0));
 
+    // 起動の途中で別の画面に移ったとき（アプリで通知を押したときなど）は、あとから上書きしない
+    let left = false;
     supabase.auth.getSession().then(async ({ data: { session } }) => {
       if (!session) {
         await shown;
-        router.replace("/login");
+        if (!left) router.replace("/login");
         return;
       }
       const landingPath = landingPathFor(await getMyAccountType(session.user.id));
       router.prefetch(landingPath);
       await shown;
-      router.replace(landingPath);
+      if (!left) router.replace(landingPath);
     });
+    return () => {
+      left = true;
+    };
   }, [router, always]);
 
   return null;

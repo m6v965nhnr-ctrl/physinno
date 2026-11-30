@@ -18,6 +18,7 @@ import { askConfirm } from "@/lib/confirm";
 import { takeReturnTo } from "@/lib/returnTo";
 import { LoadingScreen } from "@/components/states";
 import { HOME_WIDGET_LABELS, HomeWidgetKey, HomeWidgetVisibility, getHomeWidgetState, setStudentWidgetHidden } from "@/lib/homeWidgets";
+import DailyQuizReminder from "@/components/DailyQuizReminder";
 
 // 学生の設定: 名前・自己紹介(他のユーザーに見える)と、養成校・卒業予定年・国試日(本人だけに表示)
 export default function StudentSettingsPage() {
@@ -305,6 +306,8 @@ export default function StudentSettingsPage() {
             {saving ? "保存中…" : "保存する"}
           </button>
         </form>
+
+        <DailyQuizReminder className="mt-6" />
 
         <section className="mt-6 space-y-3 rounded-2xl border border-gray-100 p-4">
           <h2 className="text-sm font-semibold text-gray-900">ホーム画面に表示するもの</h2>
