@@ -349,7 +349,7 @@ export default function QuizTestBuilderPage() {
 
             {addTab === "official" ? (
               <div className="space-y-3">
-                <p className="text-[11px] leading-5 text-gray-400">過去に実際に出た国試の問題（第46〜61回）を、単元・回・キーワードで探して追加します。</p>
+                <p className="text-[11px] leading-5 text-gray-400">過去に実際に出た国試の問題（第45〜61回）を、単元・回・キーワードで探して追加します。</p>
                 <div className="grid grid-cols-2 gap-2">
                   <select value={fUnit} onChange={(e) => setFUnit(e.target.value)} aria-label="単元" className={selectClass}>
                     <option value="">単元：すべて</option>

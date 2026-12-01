@@ -35,6 +35,10 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
     exam_no: 46, date: "2011年2月27日", code: "tp0414-6", page: "https://www.mhlw.go.jp/topics/2011/04/tp0414-6.html",
     links: ["01", "02", "03", "04", "05"].map((n) => `https://www.mhlw.go.jp/topics/2011/04/dl/tp_siken_46_rigaku_${n}.pdf`),
   },
+  {
+    exam_no: 45, date: "2010年2月28日", code: "tp0414-6", page: "https://www.mhlw.go.jp/topics/2010/04/tp0414-6.html",
+    links: ["01", "02", "03", "04", "05"].map((n) => `https://www.mhlw.go.jp/topics/2010/04/dl/tp_siken_45_rigaku_${n}.pdf`),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
