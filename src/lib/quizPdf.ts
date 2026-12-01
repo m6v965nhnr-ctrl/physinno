@@ -31,6 +31,10 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
     // 厚労省のファイル名は、別冊の am2 が午後、pm2 が午前
     links: ["am1", "pm2", "pm1", "am2", ""].map((n) => `https://www.mhlw.go.jp/topics/2012/04/dl/tp_siken_47_rigaku${n && `_${n}`}.pdf`),
   },
+  {
+    exam_no: 46, date: "2011年2月27日", code: "tp0414-6", page: "https://www.mhlw.go.jp/topics/2011/04/tp0414-6.html",
+    links: ["01", "02", "03", "04", "05"].map((n) => `https://www.mhlw.go.jp/topics/2011/04/dl/tp_siken_46_rigaku_${n}.pdf`),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
