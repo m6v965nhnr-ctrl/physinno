@@ -66,6 +66,12 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>投稿やプロフィールに載せる写真・動画を撮るために使います。</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>投稿する動画の音声を録るために使います。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>投稿やプロフィールに載せる写真・動画を選ぶために使います。</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>Face IDで、すばやく安全にログインするために使います。</string>
 </dict>
