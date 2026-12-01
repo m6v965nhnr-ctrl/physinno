@@ -22,7 +22,8 @@ let budget = 5; // 1回のページ表示で、送るのは5件まで
 
 export function reportClientError(error: unknown, context?: string) {
   try {
-    if (typeof window === "undefined" || budget <= 0) return;
+    // 開発中の画面（localhost）のエラーは、本番の記録に混ぜない
+    if (process.env.NODE_ENV !== "production" || typeof window === "undefined" || budget <= 0) return;
 
     const err = error as { message?: string; stack?: string } | string | null | undefined;
     const message = typeof err === "string" ? err : err?.message || String(err ?? "");
