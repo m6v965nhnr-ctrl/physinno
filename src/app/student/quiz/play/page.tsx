@@ -33,6 +33,7 @@ import RomMmtGuide from "@/components/student/RomMmtGuide";
 import CalcMemo from "@/components/student/CalcMemo";
 import { LoadingScreen } from "@/components/states";
 import ExplanationText from "@/components/ExplanationText";
+import QuizSource from "@/components/student/QuizSource";
 
 type Params = {
   unit: string | null;
@@ -681,6 +682,8 @@ export default function QuizPlayPage() {
                 </p>
               )}
             </div>
+
+            <QuizSource examNo={q.exam_no} />
 
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">

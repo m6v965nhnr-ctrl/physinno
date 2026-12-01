@@ -15,6 +15,7 @@ import {
 } from "@/lib/kokushi";
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
+import QuizSource from "@/components/student/QuizSource";
 
 // 過去問はほぼ変わらないので、作り直しは1週間に1回（サーバーの負荷を抑える）
 export const revalidate = 604800;
@@ -187,9 +188,7 @@ export default async function KokushiQuestionPage({ params }: Props) {
           <KokushiCta compact />
         </div>
 
-        <p className="mt-8 text-xs leading-6 text-gray-500">
-          出典：厚生労働省ホームページ「第{q.exam_no}回理学療法士国家試験の問題及び正答」
-        </p>
+        <QuizSource examNo={q.exam_no} className="mt-8" />
       </div>
     </main>
   );

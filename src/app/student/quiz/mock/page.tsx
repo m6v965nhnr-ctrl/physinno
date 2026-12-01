@@ -22,6 +22,7 @@ import {
 } from "@/lib/quiz";
 import { askConfirm } from "@/lib/confirm";
 import { LoadingScreen } from "@/components/states";
+import QuizSource from "@/components/student/QuizSource";
 
 type Session = "am" | "pm";
 
@@ -246,6 +247,8 @@ export default function MockExamPage() {
               試験をはじめる（{MOCK_MINUTES}分）
             </button>
           )}
+
+          <QuizSource examNo={exam} />
         </div>
       </main>
     );
@@ -481,6 +484,8 @@ export default function MockExamPage() {
             次の問題 →
           </button>
         </div>
+
+        <QuizSource examNo={exam} />
       </div>
     </main>
   );
@@ -610,6 +615,8 @@ function ResultView({
             過去問ドリルに戻る
           </Link>
         </div>
+
+        <QuizSource examNo={exam} />
       </div>
     </main>
   );

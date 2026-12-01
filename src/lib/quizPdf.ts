@@ -80,3 +80,9 @@ export function officialPage(e: OfficialExam) {
   if (e.page) return e.page.startsWith("http") ? e.page : `${BASE}/${e.page}.html`;
   return e.old || e.files ? `${BASE}/${e.code}.html` : `${BASE}/${e.code}-08_09.html`;
 }
+
+// 画面に出す出典。厚労省の利用規約（PDL1.0）は、出典とページのURLを求める。AI作成の問題（9000番台）には出さない
+export function officialCredit(examNo: number): { title: string; url: string } | null {
+  const exam = OFFICIAL_EXAMS.find((e) => e.exam_no === examNo);
+  return exam ? { title: `第${examNo}回理学療法士国家試験の問題及び正答`, url: officialPage(exam) } : null;
+}

@@ -439,7 +439,7 @@ export default function RomMmtGuide({ text, always = false }: { text: string; al
             ))}
           </ol>
 
-          <p className="mt-2 text-[10px] leading-4 text-gray-400">一般的な基準（Daniels &amp; Worthingham、Kendallなど）と、MMTを載せた教科書の要約です（確認日 2026-10-21）。抵抗の部位は、教科書の図と、MMTを解説した複数のサイトに共通する一般的な位置（動かす部分の遠位に、動きと逆向きに加える）です。部位ごとの細かい位置は、教科書で確かめてください。学校・教科書により、書き方に差があります。+ / − の細かい段階は、省いています。</p>
+          <p className="mt-2 text-[10px] leading-4 text-gray-400">一般的な基準（Daniels &amp; Worthingham、Kendallなど）と、MMTを載せた教科書の要約です（確認日 2026-10-21）。抵抗の部位は、教科書の図と、MMTを解説した複数のサイトに共通する一般的な位置（動かす部分の遠位に、動きと逆向きに加える）です。部位ごとの細かい位置は、教科書で確かめてください。学校・教科書により、書き方に差があります。+ / − の細かい段階は、省いています。学習用の要約です。実習や臨床での判断は、教科書と指導者に確認してください。</p>
         </section>
         <section>
           <p className="text-xs font-semibold text-gray-700">ROM：関節可動域の測定</p>
@@ -505,7 +505,7 @@ export default function RomMmtGuide({ text, always = false }: { text: string; al
             ))}
           </ol>
 
-          <p className="mt-2 text-[10px] leading-4 text-gray-400">一般的な基準（Daniels &amp; Worthingham、Kendallなど）と、MMTを載せた教科書の要約です（確認日 2026-10-21）。学校・教科書により、書き方に差があります。+ / − の細かい段階は、省いています。</p>
+          <p className="mt-2 text-[10px] leading-4 text-gray-400">一般的な基準（Daniels &amp; Worthingham、Kendallなど）と、MMTを載せた教科書の要約です（確認日 2026-10-21）。学校・教科書により、書き方に差があります。+ / − の細かい段階は、省いています。学習用の要約です。実習や臨床での判断は、教科書と指導者に確認してください。</p>
         </section>
         </>}
       </div>
