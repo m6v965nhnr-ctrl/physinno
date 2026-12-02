@@ -4,8 +4,10 @@
 export type AnswerScope = "unit" | "exam" | "review" | null;
 
 export function answerScope(p: { mode: string; unit: string | null; exam: number | null; assignment: string | null; keyword: unknown }): AnswerScope {
-  if (p.assignment || p.keyword) return null;
+  if (p.assignment) return null;
+  // キーワードで解いたあとの「間違えた問題だけ、復習する」も、復習の中の解答（キーワード検索そのものは、全体の記録だけ）
   if (p.mode === "wrong") return "review";
+  if (p.keyword) return null;
   if (p.unit) return "unit";
   if (p.exam !== null) return "exam";
   return null;

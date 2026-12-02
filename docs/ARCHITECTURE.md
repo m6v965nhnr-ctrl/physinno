@@ -94,6 +94,8 @@
 - 間違えた問題の解き直し(2026-10-14): `quiz_progress.last_correct is false` の問題だけを出す `mode=wrong`(単元・回で絞れる。ホームの「間違えた問題を復習」、一覧の「前回間違えた問題」)。正解すると `last_correct` が true になり、対象から外れる。0問のときは、一覧に案内の文、`/student/quiz/play` に「いまありません」の画面を出す。
 - 学習の連続日数(20261101_quiz_streak.sql): `quiz_study_days`(user_id, 日本時間の日。本人も直接は読めない)。`quiz_progress` の解答が増えたときのトリガー(`quiz_note_study_day`)が記録する(ブックマークの切り替えでは増えない。通常・模擬試験・課題のどれでも)。RPC `quiz_streak()` が連続日数と今日解いたかを返し、今日まだなら昨日までの連続を返す。表示は `StreakBadge`(学生ホームの一問一答と、一覧の見出し。1日以上のときだけ)。導入前の日は復元できないため、既存ユーザーは最後に解いた日だけ補った。退会は auth.users への CASCADE で消える。
 
+- **記録の分離と復習（2026-12-02、20270106・20270107）**: 解いた記録は3つ。①`quiz_progress`＝全体（どこで解いても入る。一番上の数字・連続日数・先生の画面・ランキングが読む）、②`quiz_progress_scope`＝科目（`unit`）・回（`exam`）の％と棒、③`quiz_review_queue`＝復習の入れ物（一度でも間違えた問題。**復習の中で正解したときだけ消える**）。`quiz_answer(p_question, p_choice, p_scope)` の `p_scope` は、画面の指定から `src/lib/quizScope.ts` の `answerScope` が決める（科目→`unit`、回→`exam`、復習（`mode=wrong`）→`review`、課題・キーワード・範囲なしは `null`）。`quiz_list_questions` の `p_mode='auto'`（おまかせ）は、その範囲の記録で 間違い→未回答→正解済み の順に出す。模擬試験の採点（`quiz_grade`）は、全体の記録と復習の入れ物だけ。今までの記録は、科目に引き継いだ（回は0から）。これらの関数を作り直すときは、`quiz_progress_scope` / `quiz_review_queue` と `p_scope` を落とさないこと。
+
 ## 臨床アイデア（2026-10-08〜）
 - 場所: `/pts` の「臨床アイデア」タブ（PT・学生のみ）と `/ideas`。`/ideas` は `PT_ONLY_PATH_PREFIXES` に入れてあり、一般アカウントは開けない。
 - 疾患の中身（診療報酬の区分 → 疾患 → 評価・編集部のアイデア・注意・参考資料）は、**コードに持つ**（`src/content/ideas/*.ts`。型は `types.ts`、区分は `categories.ts`）。PTの確認・修正は、ファイルの差分で行う。現在: 運動器・呼吸器・脳血管疾患等（神経系）・廃用症候群の各5疾患。心大血管・がん・障害児（者）・難病は「準備中」の枠だけ。
