@@ -74,7 +74,7 @@ const FAQS = [
 ];
 
 // 最初から見せる件数。それより後は、押すと開く
-const FIRST_REVIEWED = 12;
+const FIRST_REVIEWED = 5;
 
 function FacilityCards({ list }: { list: ReviewedHospital[] }) {
   return (
@@ -181,8 +181,7 @@ export default async function KuchikomiTop() {
       {/* ③ 口コミのある施設 */}
       <section id="reviewed" className="scroll-mt-4 px-5 pt-10">
         <div className="mx-auto max-w-4xl">
-          <RankingPreview />
-          <h2 className="mt-6 text-xl font-bold text-gray-900">口コミのある施設</h2>
+          <h2 className="text-xl font-bold text-gray-900">口コミのある施設</h2>
           {reviewed.length === 0 ? (
             <div className="mt-3 rounded-3xl border border-dashed border-gray-300 bg-white px-6 py-8 text-center">
               <p className="text-sm font-semibold text-gray-800">口コミは、これから集まります</p>
@@ -203,6 +202,7 @@ export default async function KuchikomiTop() {
               )}
             </>
           )}
+          <div className="mt-4"><RankingPreview /></div>
         </div>
       </section>
 
