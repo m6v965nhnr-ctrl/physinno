@@ -16,7 +16,6 @@ import { MUSCLE_COLUMNS } from "@/content/muscles/columnsMuscles";
 import { BONE_COLUMNS } from "@/content/muscles/columnsBones";
 import { PT_UNIVERSITIES } from "@/content/schools/pt-universities";
 import { PAPER_TOPICS } from "@/content/paperTopics";
-import { getPublicExams, getPublicList, questionPath } from "@/lib/kokushi";
 
 // 認定ナビ（資格チェックリスト）の更新日。「毎回いま」にすると検索エンジンに信用されないので、中身を直したら、この日付を変える
 const NINTEI_TOP_UPDATED = "2026-12-02"; // 改名・使い方と画面の見本を足した日
@@ -101,19 +100,31 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // 病院ページ（厚労省オープンデータ由来を含む約7,700件）も検索から見つけてもらえるようにする
   // APIの1回あたりの取得上限(1,000件)を超えるため、ページを分けて取得する
+  // OFFSET（range）は深いページほど遅く、本番で statement timeout になって黙って空になったため、idで読み進める（facilities/sitemap.ts と同じ）
   const hospitals: { id: string; created_at: string | null }[] = [];
-  for (let from = 0; from < MAX_HOSPITALS; from += 1000) {
-    const { data } = await supabasePublic
-      .from("hospitals")
-      .select("id, created_at")
-      // 介護施設などを取り込んで件数が多いため、サイトマップは病院だけ（5万URLの上限と重さを避ける）
-      .eq("facility_category", "病院・医療機関")
-      .order("created_at", { ascending: false })
-      .order("id")
-      .range(from, from + 999);
-    if (!data || data.length === 0) break;
-    hospitals.push(...data);
-    if (data.length < 1000) break;
+  let afterId: string | null = null;
+  while (hospitals.length < MAX_HOSPITALS) {
+    let page: { id: string; created_at: string | null }[] | null = null;
+    for (let attempt = 1; attempt <= 3 && !page; attempt++) {
+      let q = supabasePublic
+        .from("hospitals")
+        .select("id, created_at")
+        // 介護施設などを取り込んで件数が多いため、サイトマップは病院だけ（5万URLの上限と重さを避ける）
+        .eq("facility_category", "病院・医療機関")
+        .order("id")
+        .limit(1000);
+      if (afterId) q = q.gt("id", afterId);
+      const { data, error } = await q;
+      if (!error && data) page = data;
+      else {
+        console.error(`sitemap: hospitals fetch failed (attempt ${attempt}): ${error?.message}`);
+        await new Promise((r) => setTimeout(r, attempt * 500));
+      }
+    }
+    if (!page || page.length === 0) break;
+    hospitals.push(...page);
+    afterId = page[page.length - 1].id;
+    if (page.length < 1000) break;
   }
 
   // 本音のページを本命にした施設は、アプリ側のページを載せない（本音側は kuchikomi/sitemap にある）
@@ -124,20 +135,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  // 国家試験の過去問（回ごとの一覧と、1問ずつのページ）。実在する問題だけを載せる（欠番・除外の問題は、404になるため）
-  const exams = (await getPublicExams()).filter((e) => e.exam_no >= 41);
-  const lists = await Promise.all(exams.map((e) => getPublicList(e.exam_no)));
-  const kokushiEntries: MetadataRoute.Sitemap = exams.flatMap((e, i) => [
-    { url: `${SITE_URL}/kokushi/${e.exam_no}`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.8 },
-    ...lists[i]
-      .filter((x) => !x.excluded)
-      .map((x) => ({
-        url: `${SITE_URL}${questionPath(e.exam_no, x.session, x.no)}`,
-        lastModified: now,
-        changeFrequency: "yearly" as const,
-        priority: 0.6,
-      })),
-  ]);
+  // 国家試験の過去問の1問ずつのページは、別のサイトマップ（kokushi/sitemap.ts → /kokushi/sitemap.xml）
 
   // 理学療法士養成校（大学）の、国家試験の合格状況
   const schoolEntries: MetadataRoute.Sitemap = [
@@ -159,5 +157,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...jobEntries, ...staticEntries, ...columnEntries, ...anatomyEntries, ...kokushiEntries, ...schoolEntries, ...ptEntries, ...hospitalEntries];
+  return [...jobEntries, ...staticEntries, ...columnEntries, ...anatomyEntries, ...schoolEntries, ...ptEntries, ...hospitalEntries];
 }
