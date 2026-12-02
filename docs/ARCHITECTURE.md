@@ -376,5 +376,6 @@
 ## 広告（アドセンス）と運営者情報（2026-12-02〜）
 - 広告枠: `src/components/AdSlot.tsx` を、`layout.tsx` の本文の下に1つ（ログイン・登録・運営の画面を除く）。`src/lib/ads.ts` の `ADS_ENABLED` が false の間（環境変数 `NEXT_PUBLIC_ADSENSE_CLIENT` が未設定）は、何も読み込まず、何も表示しない。
 - 広告を始める手順: ① Vercel を Pro にする（Hobby は非商用のみ）② アドセンスに申し込む（ユーザーのGoogleアカウント）③ 承認後、Vercel の環境変数に `NEXT_PUBLIC_ADSENSE_CLIENT`（ca-pub-…）と `NEXT_PUBLIC_ADSENSE_SLOT`（広告ユニット番号）を入れて再デプロイ。`/ads.txt` が自動で出る。プライバシーポリシーの広告の記載（Cookie・外部送信・広告設定の案内）と、運営者情報の広告の説明も、同じスイッチで切り替わる。
+- 状況（2026-12-02）: アドセンスに登録済み・サイトの所有権確認は完了（メタタグ `google-adsense-account` を `layout.tsx` の metadata で出す）。`NEXT_PUBLIC_ADSENSE_CLIENT` は設定済み、`NEXT_PUBLIC_ADSENSE_SLOT` は審査の承認後に設定する。広告は、`NO_AD_PATH`（`src/lib/ads.ts`）以外の、検索に公開している画面だけに出す（ログイン後の画面は除く）。審査の確認事項は `リサーチ/2026-12-02_アドセンス審査の動画.md`。
 - 運営者情報: `/about`（運営者名はプライバシーポリシーと同じ。フッターから入れる）。
-- 病院ページの「同じ地域の病院」: `src/app/hospitals/[id]/NearbyHospitals.tsx`（prefecture+city の索引を使う。ISR のキャッシュは従来どおり）。
+- 病院ページの「同じ地域の病院」: `src/app/hospitals/[id]/NearbyHospitals.tsx`（prefecture+city の索引を使う。ISR のキャッシュは従来どおり）。あわせて「地域の中での位置づけ」（市区町村・都道府県の収録件数と、同じ種類の件数）を、サーバー側の文章で出す。施設ページの見える文章が少ない（約365文字）ことが、審査の「価値の低いコンテンツ」の不安だったための対策。
