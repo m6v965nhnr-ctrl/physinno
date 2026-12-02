@@ -2,8 +2,8 @@
 
 import Script from "next/script";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import { ADS_ENABLED, ADSENSE_CLIENT, ADSENSE_SLOT, NO_AD_PATH } from "@/lib/ads";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { ADS_ENABLED, ADSENSE_CLIENT, ADSENSE_SLOT, NO_AD_PATH, inlineAds } from "@/lib/ads";
 import { isNativeApp } from "@/lib/biometric";
 
 declare global {
@@ -12,14 +12,16 @@ declare global {
   }
 }
 
-// 全ページの下に出る、広告の枠（ログイン・登録・運営の画面を除く）。ID が未設定のときは、何も出さない
+// 全ページの内容の下に出る、広告の枠（ログイン・登録・運営などの画面を除く）。ID が未設定のときは、何も出さない。画面の下に固定する広告（アンカー広告）は、下のバーと重なるので使わない
 export default function AdSlot() {
   const pathname = usePathname();
   // iPhoneアプリの中では、広告を出さない（調べ終わるまでは null で、何も読み込まない）
   const [inApp, setInApp] = useState<boolean | null>(null);
   useEffect(() => setInApp(isNativeApp()), []);
   const allowed = ADS_ENABLED && inApp === false && !NO_AD_PATH.test(pathname);
-  const show = allowed && !!ADSENSE_SLOT;
+  // 画面の中に、広告を直接置いた画面（一問一答・検索）では、この共通の枠は出さない。一問一答は、先生のテストなども、ここでは出さない
+  const hasInline = useSyncExternalStore(inlineAds.subscribe, () => inlineAds.get() > 0, () => false);
+  const show = allowed && !!ADSENSE_SLOT && !hasInline && !/^\/student\/quiz\/play(\/|$)/.test(pathname);
 
   useEffect(() => {
     if (!show) return;

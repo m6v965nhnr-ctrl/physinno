@@ -34,6 +34,7 @@ import CalcMemo from "@/components/student/CalcMemo";
 import { LoadingScreen } from "@/components/states";
 import ExplanationText from "@/components/ExplanationText";
 import QuizSource from "@/components/student/QuizSource";
+import AdUnit from "@/components/AdUnit";
 import { answerScope } from "@/lib/quizScope";
 
 type Params = {
@@ -710,6 +711,9 @@ export default function QuizPlayPage() {
             </div>
           </section>
         )}
+
+        {/* 「答えを見る」の下。解説を開いたあとは、「次の問題へ」の下に、同じ場所のまま移る。先生が出したテストには出さない */}
+        {!isAssignment && <AdUnit className="mt-10" />}
       </div>
     </main>
   );

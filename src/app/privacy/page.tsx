@@ -320,7 +320,7 @@ export default function PrivacyPage() {
                 で、パーソナライズ広告を無効にできます（<a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer" className="underline">aboutads.info</a>
                 からも、第三者配信事業者のCookieによる広告を無効にできます）。詳しくは、Googleの
                 <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer" className="underline">広告に関するポリシー</a>
-                をご覧ください。ログイン・登録の画面、ログイン後のマイページ・メッセージなどの画面、運営の画面には、広告を表示しません。
+                をご覧ください。ログイン・登録の画面、マイページ・メッセージ・運営の画面、先生が出したテストの画面には、広告を表示しません。iPhoneアプリの中にも、広告は表示しません。
               </p>
             )}
             {PIXEL_ENABLED && (

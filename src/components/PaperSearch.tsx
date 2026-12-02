@@ -31,6 +31,7 @@ import {
   translateTitles,
 } from "@/lib/papers";
 
+import AdUnit from "@/components/AdUnit";
 import { ResultCard } from "@/components/papers/ResultCard";
 import { OtherSiteButtons, ResultToolbar } from "@/components/papers/SearchControls";
 
@@ -940,6 +941,9 @@ export default function PaperSearch({ initialQuery: initialQueryProp }: { initia
           📑 保存した論文（{savedPapers.length}）を見る
         </button>
       )}
+
+      {/* 検索の画面の、一番下 */}
+      <AdUnit className="mt-12" />
     </div>
   );
 }
