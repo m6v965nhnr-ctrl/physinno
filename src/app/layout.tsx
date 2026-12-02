@@ -6,6 +6,7 @@ import Toaster from "@/components/Toaster";
 import ConfirmHost from "@/components/ConfirmHost";
 import ErrorReporter from "@/components/ErrorReporter";
 import AdSlot from "@/components/AdSlot";
+import { ADS_ENABLED, ADSENSE_CLIENT } from "@/lib/ads";
 import AttributionCapture from "@/components/AttributionCapture";
 import MetaPixel from "@/components/MetaPixel";
 import InstallGuideDialog from "@/components/InstallGuideDialog";
@@ -43,6 +44,8 @@ export const metadata: Metadata = {
   verification: process.env.GOOGLE_SITE_VERIFICATION
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,
+  // アドセンスの所有権確認（メタタグ方式）。スクリプトは画面の表示後に読み込むため、確認用に静的なタグも出す
+  other: ADS_ENABLED ? { "google-adsense-account": ADSENSE_CLIENT } : undefined,
 };
 
 // ノッチ付き端末で下部ナビが隠れないよう viewport-fit=cover にし、safe-area を各所で考慮する
