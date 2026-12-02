@@ -8,7 +8,7 @@ import { isNativeApp } from "@/lib/biometric";
 // 画面の中の、決めた場所に置く広告（ボタンの下など）。スクリプトの読み込みは AdSlot が行う。
 // iPhoneアプリの中・ID未設定・広告を出さない画面では、何も出さない。置いた画面では、ページ下の共通の枠は出ない
 // 上のボタンと広告の間は、押し間違いを防ぐため、広くあける（className の mt-10 など）
-export default function AdUnit({ className = "" }: { className?: string }) {
+export default function AdUnit({ className = "", extra = false }: { className?: string; extra?: boolean }) {
   const pathname = usePathname();
   const [inApp, setInApp] = useState<boolean | null>(null);
   useEffect(() => setInApp(isNativeApp()), []);
@@ -16,14 +16,17 @@ export default function AdUnit({ className = "" }: { className?: string }) {
 
   useEffect(() => {
     if (!show) return;
-    inlineAds.add();
+    // extra（記事の途中の追加の1つ）は、ページ下の共通の枠を消さない
+    if (!extra) inlineAds.add();
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
     } catch {
       // 広告の読み込みの失敗で、画面を壊さない
     }
-    return () => inlineAds.remove();
-  }, [show]);
+    return () => {
+      if (!extra) inlineAds.remove();
+    };
+  }, [show, extra]);
 
   if (!show) return null;
   return (

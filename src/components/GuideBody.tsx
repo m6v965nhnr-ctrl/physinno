@@ -1,8 +1,11 @@
 import Link from "next/link";
 import type { Guide } from "@/content/guides/types";
+import AdUnit from "@/components/AdUnit";
 
 export default function GuideBody({ guide }: { guide: Guide }) {
   const toc = guide.blocks.flatMap((b, i) => (b.t === "h2" ? [{ id: `s${i}`, text: b.x }] : []));
+  // 長い記事は、真ん中あたりの見出しの前に、広告を1つ足す（ページ下の共通の枠とあわせて2つまで。短い記事には足さない）
+  const midAt = guide.blocks.length >= 16 ? guide.blocks.findIndex((b, i) => b.t === "h2" && i >= guide.blocks.length / 2) : -1;
   return (
     <div className="space-y-4 text-sm leading-7 text-gray-700">
       {guide.verification === "summary" ? (
@@ -26,6 +29,13 @@ export default function GuideBody({ guide }: { guide: Guide }) {
         </nav>
       )}
       {guide.blocks.map((b, i) => {
+        if (b.t === "h2" && i === midAt)
+          return (
+            <div key={i}>
+              <AdUnit extra className="mb-4" />
+              <h2 id={`s${i}`} className="scroll-mt-6 pt-4 text-lg font-bold text-gray-900">{b.x}</h2>
+            </div>
+          );
         if (b.t === "h2") return <h2 key={i} id={`s${i}`} className="scroll-mt-6 pt-4 text-lg font-bold text-gray-900">{b.x}</h2>;
         if (b.t === "h3") return <h3 key={i} className="pt-2 text-base font-semibold text-gray-900">{b.x}</h3>;
         if (b.t === "p") return <p key={i}>{b.x}</p>;
