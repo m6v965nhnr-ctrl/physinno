@@ -16,7 +16,7 @@ import { MUSCLE_COLUMNS } from "@/content/muscles/columnsMuscles";
 import { BONE_COLUMNS } from "@/content/muscles/columnsBones";
 import { PT_UNIVERSITIES } from "@/content/schools/pt-universities";
 import { PAPER_TOPICS } from "@/content/paperTopics";
-import { QUESTIONS_PER_SESSION, SESSIONS, getPublicExams, questionPath } from "@/lib/kokushi";
+import { getPublicExams, getPublicList, questionPath } from "@/lib/kokushi";
 
 // 認定ナビ（資格チェックリスト）の更新日。「毎回いま」にすると検索エンジンに信用されないので、中身を直したら、この日付を変える
 const NINTEI_TOP_UPDATED = "2026-12-02"; // 改名・使い方と画面の見本を足した日
@@ -124,19 +124,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  // 国家試験の過去問（回ごとの一覧と、1問ずつのページ）
-  // 第48回より前の回は、検索ボットの巡回（サーバーの負荷）を増やさないため、サイトマップに載せない
-  const exams = (await getPublicExams()).filter((e) => e.exam_no >= 49);
-  const kokushiEntries: MetadataRoute.Sitemap = exams.flatMap((e) => [
+  // 国家試験の過去問（回ごとの一覧と、1問ずつのページ）。実在する問題だけを載せる（欠番・除外の問題は、404になるため）
+  const exams = (await getPublicExams()).filter((e) => e.exam_no >= 41);
+  const lists = await Promise.all(exams.map((e) => getPublicList(e.exam_no)));
+  const kokushiEntries: MetadataRoute.Sitemap = exams.flatMap((e, i) => [
     { url: `${SITE_URL}/kokushi/${e.exam_no}`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.8 },
-    ...SESSIONS.flatMap((session) =>
-      Array.from({ length: QUESTIONS_PER_SESSION }, (_, i) => ({
-        url: `${SITE_URL}${questionPath(e.exam_no, session, i + 1)}`,
+    ...lists[i]
+      .filter((x) => !x.excluded)
+      .map((x) => ({
+        url: `${SITE_URL}${questionPath(e.exam_no, x.session, x.no)}`,
         lastModified: now,
         changeFrequency: "yearly" as const,
         priority: 0.6,
-      }))
-    ),
+      })),
   ]);
 
   // 理学療法士養成校（大学）の、国家試験の合格状況

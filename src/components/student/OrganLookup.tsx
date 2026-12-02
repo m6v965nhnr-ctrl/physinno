@@ -12,7 +12,7 @@ export default function OrganLookup({ text }: { text: string }) {
   const [openSlug, setOpenSlug] = useState<string | null>(null);
   if (organs.length === 0) return null;
   const d = organs.find((x) => x.slug === openSlug);
-  const fig = d?.figures[0];
+  const figs = d?.figures.slice(0, 2) ?? [];
 
   return (
     <div className="mt-3 rounded-xl bg-gray-50 p-3">
@@ -35,13 +35,13 @@ export default function OrganLookup({ text }: { text: string }) {
       {d && (
         <div className="mt-3 rounded-lg border-l-4 border-teal-500 bg-white p-3 text-gray-900">
           <p className="text-sm font-bold">{short(d.name)}</p>
-          {fig && (
-            <figure className="mt-2">
+          {figs.map((fig) => (
+            <figure key={fig.src} className="mt-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={fig.src} alt={fig.alt} loading="lazy" decoding="async" className="w-full rounded-lg border border-gray-100 bg-white" />
               <figcaption className="mt-1 text-[10px] leading-4 text-gray-400">{fig.caption}</figcaption>
             </figure>
-          )}
+          ))}
           <p className="mt-2 text-sm leading-7">{d.summary.t}</p>
           {d.location.slice(0, 2).map((c) => (
             <p key={c.t} className="mt-1 text-sm leading-7 text-gray-700">{c.t}</p>

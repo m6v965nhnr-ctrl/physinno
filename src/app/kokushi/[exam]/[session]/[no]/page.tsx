@@ -16,6 +16,7 @@ import {
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
 import QuizSource from "@/components/student/QuizSource";
+import RelatedCards from "./RelatedCards";
 
 // 過去問はほぼ変わらないので、作り直しは1週間に1回（サーバーの負荷を抑える）
 export const revalidate = 604800;
@@ -150,6 +151,8 @@ export default async function KokushiQuestionPage({ params }: Props) {
             選択肢を選ぶと、正答が表示されます。解説つきで、1問ずつ解き進める一問一答は、無料登録後に、Re:lightで使えます。
           </p>
         </section>
+
+        <RelatedCards text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
 
         {sameUnit.length > 0 && (
           <section className="mt-4 rounded-2xl border border-gray-100 bg-white p-5" aria-labelledby="same-unit">

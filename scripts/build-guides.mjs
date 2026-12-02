@@ -2,7 +2,9 @@
 import fs from "node:fs";
 import path from "node:path";
 const dir = "src/content/guides/data";
-const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort() : [];
+// 作成中の記事を一時的に外して検証・公開するときだけ使う（GUIDES_HOLD=slug1,slug2）。通常は指定しない
+const hold = new Set((process.env.GUIDES_HOLD ?? "").split(",").filter(Boolean));
+const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json") && !hold.has(f.replace(/\.json$/, ""))).sort() : [];
 const errs = [];
 const guides = files.map((f) => {
   const g = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
