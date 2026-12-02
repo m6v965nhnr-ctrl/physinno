@@ -43,6 +43,13 @@ const FEATURES = [
   { icon: "↕️", title: "新しい順・引用数順、エビデンスレベルで絞る", body: "発表が新しい順、引用数が多い順に並べ替え。エビデンスレベルでの絞り込みもできます（推定を含みます。必ず原文で確かめてください）。", access: "free" },
 ] as const;
 
+const HERO_POINTS = [
+  { icon: "🔤", title: "日本語で入れるだけ", body: "英語に自動で翻訳して、日本語と英語の両方を検索" },
+  { icon: "🔎", title: "8サイトを同時に検索", body: "PubMed・J-STAGE・CiNiiなどを、1回の検索で" },
+  { icon: "🌐", title: "題名も要旨も日本語に", body: "英語の論文を、日本語で選んで読める" },
+  { icon: "💬", title: "AIに聞ける", body: "論文を根拠に、出典つきで答える" },
+] as const;
+
 const STEPS = [
   { title: "日本語で、検索語を入れる", body: "「変形性膝関節症」「脳卒中 歩行」など、いつもの言葉で大丈夫です。英語でも検索できます。" },
   { title: "英語に翻訳して、日英で同時に検索", body: "日本語を、英語に自動で翻訳し、日本語・英語の両方で、8つのサイトを検索します。" },
@@ -84,79 +91,88 @@ export default function PaperSearchLanding() {
   return (
     <PaperSiteFrame>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
-      <section className="px-5 pb-6 pt-10">
+      <section className="bg-[var(--lp-g900,#084c5b)] px-5 pb-9 pt-9 text-white sm:pb-11 sm:pt-12">
         <div className="mx-auto max-w-4xl">
           <h1 className="tracking-tight">
-            <span className="block text-xs font-bold text-teal-700">理学療法・作業療法・言語聴覚の論文検索</span>
-            <span className="mt-2 block text-2xl font-bold leading-snug sm:text-4xl">
+            <span className="block text-xs font-bold text-[var(--lp-g200,#aee6ee)]">理学療法・作業療法・言語聴覚の論文検索</span>
+            <span className="mt-2 block text-3xl font-bold leading-snug text-white sm:text-5xl">
               リハビリの論文を、
               <br />
-              日本語で、8サイトまとめて。
+              <span className="text-[var(--lp-g200,#aee6ee)]">日本語</span>で、<span className="whitespace-nowrap">8サイトまとめて。</span>
             </span>
           </h1>
-          <ul className="mt-4 flex flex-wrap gap-2" aria-label="特長">
-            {["無料", "登録なし", "すぐ終わる"].map((t) => (
-              <li key={t} className="rounded-full bg-teal-50 px-3.5 py-1.5 text-sm font-bold text-teal-800">
-                <span aria-hidden="true">✓ </span>
-                {t}
+          <p className="mt-3 text-sm font-bold text-white sm:text-base">無料。登録なしで、すぐ使えます。</p>
+
+          <ul className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label="4つの特徴">
+            {HERO_POINTS.map((f) => (
+              <li key={f.title} className="rounded-2xl bg-white p-3.5 text-gray-900 shadow-sm sm:p-4">
+                <span aria-hidden="true" className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--lp-g100,#d5f2f6)] text-xl">{f.icon}</span>
+                <p className="mt-2.5 text-[15px] font-bold leading-snug text-[var(--lp-g900,#084c5b)] [text-wrap:balance] sm:text-base">{f.title}</p>
+                <p className="mt-1 text-xs leading-5 text-gray-700 sm:text-[13px]">{f.body}</p>
               </li>
             ))}
           </ul>
-          <ul className="mt-4 max-w-2xl space-y-1.5 text-sm leading-7 text-gray-800" aria-label="主な機能">
-            <li><b>日本語で入れると、英語に自動で翻訳</b>して、日本語・英語の両方を検索</li>
-            <li><b>8つの論文サイトを、同時に</b>検索（PubMed・J-STAGE・CiNiiなど）</li>
-            <li><b>題名も要旨も、日本語に翻訳</b>。AIに聞いて、論文を根拠にした答えも</li>
-          </ul>
+
+          <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+            <a href="#search" className="inline-block rounded-full bg-white px-8 py-3.5 text-base font-bold text-[var(--lp-g900,#084c5b)] shadow-sm">
+              論文を検索する ↓
+            </a>
+            <a href="#features-title" className="text-sm font-bold text-white underline underline-offset-4">
+              できることを、くわしく見る
+            </a>
+          </div>
+          <p className="mt-3 text-xs leading-6 text-white/90">登録なしの検索は、24時間に5回まで。無料登録すると、回数の制限がなくなります。</p>
         </div>
       </section>
 
-      <section id="search" className="scroll-mt-14 px-5 pb-10" aria-label="論文検索">
-        <div className="mx-auto max-w-4xl rounded-2xl bg-white p-3 shadow-sm sm:p-5">
+      <section id="search" className="scroll-mt-14 px-5 pb-10 pt-8" aria-label="論文検索">
+        <h2 className="mx-auto mb-3 max-w-4xl text-xl font-bold text-[var(--lp-g900,#084c5b)]">いま、検索する</h2>
+        <div className="mx-auto max-w-4xl rounded-2xl border border-[var(--lp-g200,#aee6ee)] bg-white p-3 shadow-sm sm:p-5">
           <PaperSearch />
         </div>
       </section>
 
       <section className="px-5 pb-10" aria-labelledby="features-title">
         <div className="mx-auto max-w-4xl">
-          <h2 id="features-title" className="text-xl font-bold">できること</h2>
-          <p className="mt-1 text-sm leading-7 text-gray-600">日本語で調べて、英語の論文まで、最短で。</p>
+          <h2 id="features-title" className="scroll-mt-16 text-2xl font-bold text-[var(--lp-g900,#084c5b)]">できること</h2>
+          <p className="mt-1 text-sm leading-7 text-gray-700">日本語で調べて、英語の論文まで、最短で。</p>
 
-          <div className="mt-4 rounded-2xl border border-teal-200 bg-teal-50/60 p-4 sm:p-5">
-            <p className="text-xs font-bold text-teal-800">たとえば、こう動きます</p>
+          <div className="mt-4 rounded-2xl border-2 border-[var(--lp-g200,#aee6ee)] bg-white p-4 sm:p-5">
+            <p className="text-sm font-bold text-[var(--lp-g900,#084c5b)]">たとえば、こう動きます</p>
             <ol className="mt-3 grid items-stretch gap-2 sm:grid-cols-[1fr_auto_1fr_auto_1fr]">
-              <li className="rounded-xl bg-white p-3">
-                <p className="text-[11px] font-bold text-gray-500">① 日本語で入力</p>
-                <p className="mt-1 text-sm font-bold">{EXAMPLE.ja}</p>
+              <li className="rounded-xl bg-[var(--lp-g50,#eefafc)] p-3">
+                <p className="text-xs font-bold text-[var(--lp-g700,#0b7a90)]">① 日本語で入力</p>
+                <p className="mt-1 text-base font-bold text-gray-900">{EXAMPLE.ja}</p>
               </li>
-              <li aria-hidden="true" className="flex items-center justify-center text-lg text-teal-700"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
-              <li className="rounded-xl bg-white p-3">
-                <p className="text-[11px] font-bold text-gray-500">② 英語に自動で翻訳</p>
-                <p className="mt-1 text-sm font-bold">{EXAMPLE.en}</p>
+              <li aria-hidden="true" className="flex items-center justify-center text-2xl font-bold text-[var(--lp-g700,#0b7a90)]"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
+              <li className="rounded-xl bg-[var(--lp-g50,#eefafc)] p-3">
+                <p className="text-xs font-bold text-[var(--lp-g700,#0b7a90)]">② 英語に自動で翻訳</p>
+                <p className="mt-1 text-base font-bold text-gray-900">{EXAMPLE.en}</p>
               </li>
-              <li aria-hidden="true" className="flex items-center justify-center text-lg text-teal-700"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
-              <li className="rounded-xl bg-white p-3">
-                <p className="text-[11px] font-bold text-gray-500">③ 8サイトを同時に検索</p>
-                <p className="mt-1 text-xs leading-5 text-gray-700">{SITES.map((x) => x.name).join("・")}</p>
+              <li aria-hidden="true" className="flex items-center justify-center text-2xl font-bold text-[var(--lp-g700,#0b7a90)]"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
+              <li className="rounded-xl bg-[var(--lp-g50,#eefafc)] p-3">
+                <p className="text-xs font-bold text-[var(--lp-g700,#0b7a90)]">③ 8サイトを同時に検索</p>
+                <p className="mt-1 text-xs leading-5 text-gray-800">{SITES.map((x) => x.name).join("・")}</p>
               </li>
             </ol>
-            <p className="mt-3 text-xs leading-6 text-gray-600">そのあと、英語の題名を日本語で表示。気になる論文は、要旨を日本語に翻訳したり、AIに質問したりできます。</p>
+            <p className="mt-3 text-sm leading-7 text-gray-800">そのあと、英語の題名を日本語で表示。気になる論文は、要旨を日本語に翻訳したり、AIに質問したりできます。</p>
           </div>
 
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f) => (
-              <li key={f.title} className="flex flex-col rounded-2xl border border-gray-200 bg-white p-4">
+              <li key={f.title} className="flex flex-col rounded-2xl border border-gray-300 bg-white p-4">
                 <div className="flex items-start justify-between gap-2">
                   <span aria-hidden="true" className="text-2xl leading-none">{f.icon}</span>
-                  <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold ${f.access === "free" ? "bg-teal-50 text-teal-800" : "bg-amber-50 text-amber-800"}`}>
+                  <span className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold ${f.access === "free" ? "bg-[var(--lp-g700,#0b7a90)] text-white" : "border border-amber-500 bg-amber-50 text-amber-900"}`}>
                     {f.access === "free" ? "登録なしで使える" : "無料登録で使える"}
                   </span>
                 </div>
-                <h3 className="mt-3 text-base font-bold leading-snug">{f.title}</h3>
-                <p className="mt-1 text-sm leading-7 text-gray-700">{f.body}</p>
+                <h3 className="mt-3 text-base font-bold leading-snug text-[var(--lp-g900,#084c5b)]">{f.title}</h3>
+                <p className="mt-1 text-sm leading-7 text-gray-800">{f.body}</p>
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-xs leading-6 text-gray-500">登録なしの検索は、24時間に5回までです。無料登録すると、回数の制限がなくなり、論文の保存もできます。</p>
+          <p className="mt-3 text-sm leading-7 text-gray-700">登録なしの検索は、24時間に5回までです。無料登録すると、回数の制限がなくなり、論文の保存もできます。</p>
         </div>
       </section>
 

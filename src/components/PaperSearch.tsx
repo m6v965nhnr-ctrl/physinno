@@ -609,7 +609,7 @@ export default function PaperSearch({ initialQuery: initialQueryProp }: { initia
       <button
         onClick={() => handleSearch()}
         disabled={searching || (!query.trim() && !(adv.expert && adv.pq.trim()))}
-        className={`mt-2 ${PRIMARY_BUTTON_CLASS}`}
+        className={`mt-2 ${PRIMARY_BUTTON_CLASS} disabled:opacity-100 disabled:saturate-50`}
       >
         {searching
           ? "検索中…"
