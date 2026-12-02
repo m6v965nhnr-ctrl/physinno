@@ -49,6 +49,16 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
     // a=午前, c=午前の別冊, b=午後, d=午後の別冊, e=理学療法士の正答（hは作業療法士）
     links: ["a", "c", "b", "d", "e"].map((n) => `https://www.mhlw.go.jp/topics/2008/04/dl/tp0418-7${n}.pdf`),
   },
+  {
+    exam_no: 41, date: "2006年3月5日", code: "tp0419-4", page: "https://www.mhlw.go.jp/topics/2006/04/tp0419-4.html",
+    // 午後の別冊はない
+    links: ["tp0419-4-1am", "tp0419-4-1am-betu", "tp0419-4pm", "", "tp0419-4-1-kaitou"].map((n) => (n ? `https://www.mhlw.go.jp/topics/2006/04/dl/${n}.pdf` : "")),
+  },
+  {
+    exam_no: 42, date: "2007年3月4日", code: "tp0427-2", page: "https://www.mhlw.go.jp/topics/2007/04/tp0427-2.html",
+    // a=午前, c=午前の別冊, b=午後, d=理学療法士の正答（午後の別冊はない。eからは作業療法士）
+    links: ["a", "c", "b", "", "d"].map((n) => (n ? `https://www.mhlw.go.jp/topics/2007/04/dl/tp0427-2${n}.pdf` : "")),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
@@ -56,7 +66,8 @@ const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/to
 const LABELS = ["午前 問題", "午前 問題（別冊・図）", "午後 問題", "午後 問題（別冊・図）", "正答"];
 
 export function officialPdfs(e: OfficialExam) {
-  if (e.links) return e.links.map((href, i) => ({ label: LABELS[i], href }));
+  // 空文字は「その資料はない」（午後の別冊がない回）
+  if (e.links) return e.links.flatMap((href, i) => (href ? [{ label: LABELS[i], href }] : []));
   const f = (name: string) => `${BASE}/dl/${e.code}-${name}.pdf`;
   if (e.files) {
     const [a1, a2, b1, b2, ans] = e.files;
