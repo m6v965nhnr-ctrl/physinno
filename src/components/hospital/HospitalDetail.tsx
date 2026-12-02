@@ -645,9 +645,14 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         {/* 検索から来た人が、スクロールせずに「書ける」と分かるように。最初から出し、ログイン済みの人にだけ、読み込みのあと消す */}
         {variant === "kuchikomi" && !userId && (
           <div className="mt-3 rounded-2xl border border-teal-200 bg-teal-50/70 p-3.5">
-            <p className="text-sm font-bold text-gray-900">この職場で働いたことがありますか？</p>
-            <p className="mt-0.5 text-xs leading-5 text-gray-700">あなたの口コミが、これから職場を選ぶ人の判断材料になります。</p>
+            <p className="text-sm font-bold leading-6 text-gray-900">転職や就活で悩むリハ職のために、口コミを書きませんか？</p>
+            <p className="mt-0.5 text-xs leading-5 text-gray-700">
+              {/* 件数は、読み込みが終わってから出す（読み込み前は0件に見えて、口コミのある施設で、嘘になるため） */}
+              {!dataReady ? "" : reviewCount === 0 ? "この職場の口コミは、まだありません。あなたが最初の1件に。" : reviewCount < 10 ? `この職場の口コミは${reviewCount}件。あなたの1件で、実態がもっと見えてきます。` : `この職場の口コミは${reviewCount}件。新しい声が、いまの様子を伝えます。`}
+              あなたの口コミで助かる人がいます。
+            </p>
             {writeCta}
+            <p className="mt-1 text-center text-[11px]"><Link href="/kuchikomi/why-write" className="font-semibold text-gray-700 underline">なぜ口コミが必要？ くわしく見る</Link></p>
           </div>
         )}
 

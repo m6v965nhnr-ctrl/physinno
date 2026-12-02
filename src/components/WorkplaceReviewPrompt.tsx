@@ -66,7 +66,7 @@ export default function WorkplaceReviewPrompt({ userId }: { userId: string }) {
         </button>
       </div>
       <Link href={workplace ? `/hospitals/${workplace.id}?tab=reviews&review=1` : "/kuchikomi/write"} className="mt-3 inline-block text-sm font-semibold text-amber-700 underline">
-        {workplace ? `${workplace.name}の口コミを書く（1分）→` : "口コミを書く →"}
+        {workplace ? `${workplace.name}の口コミを書く →` : "口コミを書く →"}
       </Link>
     </div>
   );

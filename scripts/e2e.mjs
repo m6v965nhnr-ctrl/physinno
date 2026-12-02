@@ -39,6 +39,7 @@ const PUBLIC_PAGES = [
   ["/paper-search", "8サイト"],
   ["/paper-search/topics", "テーマ"],
   ["/certified-pt", "認定理学療法士"],
+  ["/kuchikomi/why-write", "助かります"],
   ["/nintei", "資格チェックリスト"],
   ["/nintei/guide/certified-ot", "認定作業療法士"],
   ["/nintei/guide/registered-pt", "前期研修"],

@@ -23,6 +23,7 @@ export const KUCHIKOMI_SITE: GuideSite = {
   footerLinks: [
     { href: "/kuchikomi", label: "施設を探す" },
     { href: "/kuchikomi/write", label: "口コミを書く" },
+    { href: "/kuchikomi/why-write", label: "口コミを書く理由" },
     { href: "/kuchikomi/ranking", label: "ランキング" },
     { href: "/paper-search", label: "論文検索" },
     { href: "/nintei", label: "資格チェックリスト" },
