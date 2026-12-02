@@ -144,7 +144,7 @@ export default async function KuchikomiTop() {
           <div className="mt-2.5 text-gray-900">
             <p className="text-xs font-black sm:text-sm">リハ職の悩みをリハ職の声で減らしていけます。</p>
             <p className="mt-0.5 text-[11px] font-bold leading-5 text-gray-900/80 sm:text-xs">
-              転職や就活で悩むリハ職を、減らしたい。そのために、働いたことのある人の声を、ひとつずつ集めています。
+              転職や就活で悩むリハ職を、減らしたい。そのために、働いたことのある人の声を、ひとつずつ集めています。匿名で、1分ほどの簡単投稿。
               <Link href="/kuchikomi/why-write" className="ml-1 underline">あなたも、いっしょに →</Link>
             </p>
           </div>
