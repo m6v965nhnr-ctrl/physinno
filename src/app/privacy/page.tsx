@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site";
 import { PIXEL_ENABLED } from "@/lib/metaPixel";
+import { ADS_ENABLED } from "@/lib/ads";
 
 export const metadata: Metadata = {
   title: "プライバシーポリシー",
@@ -100,9 +101,11 @@ export default function PrivacyPage() {
               </li>
             </ul>
             <p className="mt-3">
-              {PIXEL_ENABLED
-                ? "本サービスは、利用者の行動を追跡する解析ツールは使用していません。広告の効果測定のためのMetaの計測ツール（下記7）は、訪問者が同意した場合にのみ読み込みます。"
-                : "本サービスは、広告配信や、利用者の行動の追跡を目的とした解析ツール・トラッキングは使用していません。"}
+              {ADS_ENABLED
+                ? "本サービスは、サイトの運営費をまかなうため、Googleのアドセンスによる広告を表示します（下記7・8）。それ以外の、利用者の行動を追跡する解析ツールは使用していません。"
+                : PIXEL_ENABLED
+                  ? "本サービスは、利用者の行動を追跡する解析ツールは使用していません。広告の効果測定のためのMetaの計測ツール（下記7）は、訪問者が同意した場合にのみ読み込みます。"
+                  : "本サービスは、広告配信や、利用者の行動の追跡を目的とした解析ツール・トラッキングは使用していません。"}
               どのページが何回見られたかを知るためだけに、Cookieを使わず、個人を特定しない形のアクセス集計（Vercel Web Analytics）を、公開ページ（トップ・過去問・論文検索・各ガイド・病院一覧・コラム・リハ職の本音・資格チェックリストなど）で使っています。集計の対象は、閲覧したページのアドレス（検索語などは含めません）、参照元、国・地域、端末とブラウザの種類で、IPアドレスや個人を識別する情報は保存されません。プロフィール・投稿・メッセージ・管理画面・マイページ・施設を指定した口コミの投稿画面など、個人に結びつくページは、集計していません。
             </p>
           </Section>
@@ -309,6 +312,17 @@ export default function PrivacyPage() {
                 </tbody>
               </table>
             </div>
+            {ADS_ENABLED && (
+              <p className="mt-3">
+                <strong>広告の配信（Googleアドセンス）</strong>
+                ：Google LLC（米国）の広告配信サービスです。広告の表示・効果の測定のために、閲覧したページのURL、ブラウザの識別情報（Cookieなど）、IPアドレスなどが、Googleに送信されます。GoogleなどのThird party（第三者配信事業者）が、Cookieを使って、この本サービスや他のサイトに過去にアクセスした情報に基づいて、広告を表示することがあります。広告に使われるCookieによって、Googleとそのパートナーは、本サービスや他のサイトへのアクセス情報に基づいて、利用者に適した広告を表示できます。利用者は、Googleの
+                <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" className="underline">広告設定</a>
+                で、パーソナライズ広告を無効にできます（<a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer" className="underline">aboutads.info</a>
+                からも、第三者配信事業者のCookieによる広告を無効にできます）。詳しくは、Googleの
+                <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer" className="underline">広告に関するポリシー</a>
+                をご覧ください。ログイン・登録の画面と、運営の画面には、広告を表示しません。
+              </p>
+            )}
             {PIXEL_ENABLED && (
               <p className="mt-3">
                 <strong>広告の効果測定（Metaピクセル）</strong>

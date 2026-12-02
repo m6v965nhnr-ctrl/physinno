@@ -5,6 +5,7 @@ import BottomNavWrapper from "@/components/BottomNavWrapper";
 import Toaster from "@/components/Toaster";
 import ConfirmHost from "@/components/ConfirmHost";
 import ErrorReporter from "@/components/ErrorReporter";
+import AdSlot from "@/components/AdSlot";
 import AttributionCapture from "@/components/AttributionCapture";
 import MetaPixel from "@/components/MetaPixel";
 import InstallGuideDialog from "@/components/InstallGuideDialog";
@@ -67,6 +68,8 @@ export default function RootLayout({
         <div id="main-content" tabIndex={-1} className="flex-1 outline-none">
           <AuthGuard>{children}</AuthGuard>
         </div>
+
+        <AdSlot />
 
         <BottomNavWrapper />
         <AttributionCapture />

@@ -172,6 +172,7 @@ export function LpFooter({ audience = "all" }: { audience?: Audience }) {
           {!hide.includes("/evidence-levels") && <Link href="/evidence-levels" className="hover:text-gray-900">エビデンスレベル早見表</Link>}
           {!hide.includes("/columns") && <Link href="/columns" className="hover:text-gray-900">コラム</Link>}
           {!hide.includes("/feedback") && <Link href="/feedback" className="hover:text-gray-900">意見箱</Link>}
+          {!hide.includes("/about") && <Link href="/about" className="hover:text-gray-900">運営者情報</Link>}
           {!hide.includes("/terms") && <Link href="/terms" className="hover:text-gray-900">利用規約</Link>}
           {!hide.includes("/privacy") && <Link href="/privacy" className="hover:text-gray-900">プライバシーポリシー</Link>}
         </div>

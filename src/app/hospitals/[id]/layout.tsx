@@ -7,6 +7,7 @@ import { HOSPITAL_COLUMNS } from "@/lib/hospitalColumns";
 import { getReviewStats as getReviewStatsRpc } from "@/lib/kuchikomi";
 import { PREFER_KUCHIKOMI } from "@/lib/canonicalPilot";
 import { HospitalInitialProvider } from "./HospitalInitial";
+import NearbyHospitals from "./NearbyHospitals";
 
 type Props = { params: Promise<{ id: string }>; children: React.ReactNode };
 
@@ -120,6 +121,7 @@ export default async function HospitalLayout({ params, children }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <HospitalInitialProvider hospital={hospital}>{children}</HospitalInitialProvider>
+      <NearbyHospitals id={hospital.id} prefecture={hospital.prefecture} city={hospital.city} />
     </>
   );
 }
