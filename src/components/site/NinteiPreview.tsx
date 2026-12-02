@@ -21,11 +21,13 @@ const RECORDS = [
   { title: "日本理学療法学術研修大会", category: "conference", on: "2026-06-06" },
 ] as const;
 
-function Frame({ caption, children }: { caption: string; children: React.ReactNode }) {
+// maxHeight: 長い見本は、この高さで切って、下をうすく消す（見本の全部は、登録後の画面で見られる）
+function Frame({ caption, children, maxHeight }: { caption: string; children: React.ReactNode; maxHeight?: number }) {
   return (
     <figure className="mx-auto w-full max-w-sm">
-      <div inert aria-hidden="true" className="pointer-events-none select-none rounded-3xl border border-gray-200 bg-white p-3 shadow-md">
+      <div inert aria-hidden="true" className="pointer-events-none relative select-none overflow-hidden rounded-3xl border border-gray-200 bg-white p-3 shadow-md" style={maxHeight ? { maxHeight } : undefined}>
         {children}
+        {maxHeight && <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white via-white/90 to-transparent" />}
       </div>
       <figcaption className="mt-1.5 text-center text-[11px] leading-4 text-gray-500">{caption}</figcaption>
     </figure>
@@ -71,8 +73,8 @@ export function PickPreview() {
 // ② 条件のチェックリスト（本物の部品）
 export function ChecklistPreview() {
   return (
-    <Frame caption="画面の見本（進み具合はサンプルです）">
-      <QualificationCard target={TARGET} achievements={[]} onEdit={() => {}} onDelete={() => {}} onChanged={() => {}} recordHref={() => "#"} defaultListOpen defaultOpenKey="rinsho" />
+    <Frame caption="画面の見本（一部だけ表示。進み具合はサンプルです）" maxHeight={460}>
+      <QualificationCard target={TARGET} achievements={[]} onEdit={() => {}} onDelete={() => {}} onChanged={() => {}} recordHref={() => "#"} defaultListOpen />
     </Frame>
   );
 }
