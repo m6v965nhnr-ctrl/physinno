@@ -512,31 +512,46 @@ export async function upsertHospitalReview({
   extra?: ReviewExtra;
   topics?: Record<string, string>; // 分類 → コメント（空は保存しない）
 }): Promise<string | null> {
-  const { data, error } = await supabase.from("hospital_reviews").upsert(
-    {
-      hospital_id: hospitalId,
-      user_id: userId,
-      ...scores,
-      overall_score: overallScore,
-      comment: comment?.trim() || null,
-      is_anonymous: isAnonymous,
-      ...extra,
-    },
-    { onConflict: "hospital_id,user_id" }
-  ).select("id").single();
+  const row = {
+    ...scores,
+    overall_score: overallScore,
+    comment: comment?.trim() || null,
+    is_anonymous: isAnonymous,
+    ...extra,
+  };
+
+  // upsert にしない: 上書きのとき、DBは「新しく入れる行」として先に禁止語を調べるので、
+  // 変えていない古いコメントに禁止語があると、点数だけの保存まで断られる。既にあれば update（値が変わった列だけ調べる）
+  const existing = await supabase.from("hospital_reviews").select("id").eq("hospital_id", hospitalId).eq("user_id", userId).maybeSingle();
+  if (existing.error) return existing.error.message;
+  const { data, error } = existing.data
+    ? await supabase.from("hospital_reviews").update(row).eq("id", existing.data.id).select("id").single()
+    : await supabase.from("hospital_reviews").insert({ hospital_id: hospitalId, user_id: userId, ...row }).select("id").single();
 
   if (error || !data) return error ? error.message : "保存できませんでした";
 
-  // 分類ごとのコメントは、いったん消して入れ直す（書き換え・消去に対応）
-  const del = await supabase.from("hospital_review_topics").delete().eq("review_id", data.id);
-  if (del.error) return del.error.message;
-  const rows = Object.entries(topics)
+  // 分類ごとのコメント: 書き換え・追加を先にして、書かれなくなった分類を最後に消す
+  // （途中で断られても、ほかの分類コメントは消えない）
+  const wanted = Object.entries(topics)
     .map(([category, body]) => ({ category, body: body.trim() }))
-    .filter((t) => t.body && (REVIEW_TOPICS.some((x) => x.key === t.category) || REVIEW_SCORE_KEYS.some((k) => AXIS_NOTE_PREFIX + k === t.category)))
-    .map((t) => ({ review_id: data.id, hospital_id: hospitalId, user_id: userId, ...t }));
-  if (rows.length) {
-    const ins = await supabase.from("hospital_review_topics").insert(rows);
-    if (ins.error) return ins.error.message.includes("check") ? "分類ごとのコメントは、5文字以上で書いてください" : ins.error.message;
+    .filter((t) => t.body && (REVIEW_TOPICS.some((x) => x.key === t.category) || REVIEW_SCORE_KEYS.some((k) => AXIS_NOTE_PREFIX + k === t.category)));
+  const current = await supabase.from("hospital_review_topics").select("id, category, body").eq("review_id", data.id);
+  if (current.error) return current.error.message;
+  const byCategory = new Map((current.data ?? []).map((t) => [t.category as string, t]));
+  const fail = (message: string) => (message.includes("check") ? "分類ごとのコメントは、5文字以上で書いてください" : message);
+  for (const t of wanted) {
+    const old = byCategory.get(t.category);
+    if (old && old.body === t.body) continue;
+    const res = old
+      ? await supabase.from("hospital_review_topics").update({ body: t.body }).eq("id", old.id)
+      : await supabase.from("hospital_review_topics").insert({ review_id: data.id, hospital_id: hospitalId, user_id: userId, ...t });
+    if (res.error) return fail(res.error.message);
+  }
+  const keep = new Set(wanted.map((t) => t.category));
+  const stale = (current.data ?? []).filter((t) => !keep.has(t.category as string)).map((t) => t.id as string);
+  if (stale.length) {
+    const del = await supabase.from("hospital_review_topics").delete().in("id", stale);
+    if (del.error) return del.error.message;
   }
   return null;
 }

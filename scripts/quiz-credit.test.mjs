@@ -15,5 +15,5 @@ test("AI作成の問題（9000番台）には、厚労省の出典を出さな�
 });
 
 test("一覧にない回は、URLを作らずに出さない", () => {
-  assert.equal(officialCredit(44), null);
+  assert.equal(officialCredit(40), null);
 });
