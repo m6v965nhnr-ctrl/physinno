@@ -41,6 +41,8 @@ const PUBLIC_PAGES = [
   ["/certified-pt", "認定理学療法士"],
   ["/nintei", "資格チェックリスト"],
   ["/nintei/guide/certified-ot", "認定作業療法士"],
+  ["/nintei/guide/registered-pt", "前期研修"],
+  ["/nintei/guide/specialist-pt", "神経理学療法"],
   ["/nintei/guide/specialist-ot", "福祉用具"],
   ["/nintei/guide/certified-st", "摂食嚥下障害領域"],
   ["/paper-search/topics/aphasia", "失語症"],

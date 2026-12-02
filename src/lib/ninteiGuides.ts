@@ -11,9 +11,13 @@ type Section = {
   hide?: string[]; // 分野で変わる項目は、表にまとめるので、一覧から外す
   table?: boolean; // 専門作業療法士の分野ごとの表を出す
   fields?: boolean; // 分野・領域の一覧を出す
+  noItems?: boolean; // 条件の一覧は出さない（分野の一覧だけの節）
+  points?: boolean; // 更新の点数の目安（何をすると何点か）を出す（認定・専門理学療法士）
 };
 
-export type NinteiGuide = { slug: string; name: string; title: string; h1: string; description: string; lead: string; sections: Section[] };
+// checked: ページに出す確認日（なければ、OT・STの2026年11月30日）。published・modified: 構造化データと、サイトマップの更新日（なければ 2026-11-30）
+export type NinteiGuide = { slug: string; name: string; title: string; h1: string; description: string; lead: string; sections: Section[]; checked?: string; published?: string; modified?: string };
+export const GUIDE_DEFAULT = { checked: "2026年11月30日", date: "2026-11-30" };
 
 export const NINTEI_GUIDES: NinteiGuide[] = [
   {
@@ -66,6 +70,37 @@ export const NINTEI_GUIDES: NinteiGuide[] = [
       { id: "renew", title: "認定言語聴覚士の更新の条件（従来の記載）", kind: "st_certified", mode: "renew" },
       { id: "basic", title: "前提①: 基礎プログラムの修了（従来制度）", kind: "st_basic", mode: "acquire" },
       { id: "senmon", title: "前提②: 専門プログラムの修了（従来制度）", kind: "st_senmon", mode: "acquire" },
+    ],
+  },
+  {
+    slug: "registered-pt",
+    name: "登録理学療法士",
+    title: "登録理学療法士の取り方と更新の条件（前期・後期研修と50ポイント）【2026年12月確認】｜リハ職の資格チェックリスト",
+    h1: "登録理学療法士の取り方と、更新の条件",
+    description: "登録理学療法士の取得（前期研修・後期研修・実地経験）と、5年ごとの更新（50ポイントと更新時研修）の条件を、日本理学療法士協会の公開資料をもとに一覧にしました。根拠のリンクと確認日つき。",
+    lead: "登録理学療法士は、日本理学療法士協会の生涯学習制度の最初の資格で、認定理学療法士・専門理学療法士を目指すときの前提になります。取得（前期・後期研修）と、5年ごとの更新の条件を、1ページにまとめました。2029年度に制度の改定が予定されています。",
+    checked: "2026年12月2日",
+    published: "2026-12-02",
+    modified: "2026-12-02",
+    sections: [
+      { id: "acquire", title: "登録理学療法士の取得の条件（前期・後期研修）", kind: "registered", mode: "acquire" },
+      { id: "renew", title: "登録理学療法士の更新の条件（5年）", kind: "registered", mode: "renew" },
+    ],
+  },
+  {
+    slug: "specialist-pt",
+    name: "専門理学療法士",
+    title: "専門理学療法士の取り方と更新の条件（13分野）【2026年12月確認】｜リハ職の資格チェックリスト",
+    h1: "専門理学療法士の13分野と、取得・更新の条件",
+    description: "専門理学療法士の13分野と、取得（指定研修・学術大会への参加・筆頭発表・原著論文・ポートフォリオ・口頭試問）と、5年ごとの更新（100点と更新時研修）の条件を、日本理学療法士協会の公開資料をもとに一覧にしました。確認日つき。",
+    lead: "専門理学療法士は、登録理学療法士を取得したあとに目指す資格で、認定理学療法士と並ぶ資格です。13分野の一覧と、取得・更新の条件を、1ページにまとめました。分野の名称は、協会の「分野・英語表記・定義」の資料のとおりです。",
+    checked: "2026年12月2日",
+    published: "2026-12-02",
+    modified: "2026-12-02",
+    sections: [
+      { id: "fields", title: "専門理学療法士の13分野", kind: "specialist", mode: "acquire", fields: true, noItems: true },
+      { id: "acquire", title: "専門理学療法士の取得の条件", kind: "specialist", mode: "acquire" },
+      { id: "renew", title: "専門理学療法士の更新の条件（5年）", kind: "specialist", mode: "renew", points: true },
     ],
   },
 ];

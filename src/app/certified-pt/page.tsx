@@ -247,6 +247,10 @@ export default function CertifiedPtGuide() {
             ))}
           </ul>
           <p className="mt-2 text-xs leading-6 text-gray-500">分野ごとの取得者数は、2026年3月31日時点（協会の公表）です。</p>
+          <p className="mt-3 flex flex-wrap gap-x-5 text-sm font-bold">
+            <Link href="/nintei/guide/specialist-pt" className="inline-flex min-h-9 items-center underline">専門理学療法士の取り方と更新の条件 →</Link>
+            <Link href="/nintei/guide/registered-pt" className="inline-flex min-h-9 items-center underline">登録理学療法士の取り方と更新の条件 →</Link>
+          </p>
         </div>
       </section>
 

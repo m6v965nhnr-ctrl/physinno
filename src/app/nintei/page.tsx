@@ -24,7 +24,7 @@ const TRACKS = [
     job: "理学療法士（PT）",
     stages: "登録理学療法士 → 認定理学療法士 → 専門理学療法士",
     now: "分野を選んで、取得と更新の条件を管理できます。更新の点数は、記録した実績から自動で合計します（条件は2026年10月確認）。",
-    links: [{ href: "/certified-pt", label: "認定理学療法士の取り方" }, { href: "https://www.japanpt.or.jp/pt/lifelonglearning/new/", label: "日本理学療法士協会の公式ページ" }],
+    links: [{ href: "/certified-pt", label: "認定理学療法士の取り方" }, { href: "/nintei/guide/specialist-pt", label: "専門理学療法士の13分野と条件" }, { href: "/nintei/guide/registered-pt", label: "登録理学療法士の条件" }, { href: "https://www.japanpt.or.jp/pt/lifelonglearning/new/", label: "日本理学療法士協会の公式ページ" }],
   },
   {
     job: "作業療法士（OT）",

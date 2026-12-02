@@ -5,8 +5,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import NinteiFrame from "@/components/site/NinteiFrame";
 import { ldJson } from "@/lib/jsonLd";
-import { NINTEI_GUIDES, ninteiGuide } from "@/lib/ninteiGuides";
-import { fieldsFor, requirementsFor, type QualificationKind, type RequirementSet } from "@/lib/qualificationCatalog";
+import { GUIDE_DEFAULT, NINTEI_GUIDES, ninteiGuide } from "@/lib/ninteiGuides";
+import { fieldsFor, requirementsFor, type QualificationKind, type RequirementSet, POINT_GUIDE } from "@/lib/qualificationCatalog";
 import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -61,6 +61,24 @@ function Requirements({ set }: { set: RequirementSet }) {
   );
 }
 
+// 認定・専門理学療法士の更新の、点数の目安（協会「更新に関わる点数基準」2026年4月更新）。条件の一覧のあとに出す
+function PointGuide() {
+  return (
+    <div className="mt-4 rounded-2xl border border-gray-200 bg-white p-4">
+      <h3 className="text-sm font-bold text-gray-900">点数の目安（何をすると、何点？）</h3>
+      <ul className="mt-2 divide-y divide-gray-100 text-xs leading-5 text-gray-700">
+        {POINT_GUIDE.map((g) => (
+          <li key={g.label} className="flex justify-between gap-3 py-1.5">
+            <span className="break-words">{g.label}</span>
+            <span className="shrink-0 font-bold text-gray-900">{g.points}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-[11px] leading-5 text-gray-500">協会「認定・専門理学療法士 更新に関わる点数基準」（2026年4月更新）をもとにした目安です。細かい決まり（対象の学会・雑誌など）は、協会の資料で確認してください。登録理学療法士の更新ポイントは、別の数え方です。</p>
+    </div>
+  );
+}
+
 // 専門作業療法士の、分野で変わる部分（事例の数・事例報告の数）を1つの表にする
 function FieldTable() {
   const kind: QualificationKind = "ot_specialist";
@@ -108,7 +126,7 @@ export default async function NinteiGuidePage({ params }: Props) {
   const url = `${SITE_URL}/nintei/guide/${g.slug}`;
   const register = `${siteRegisterHref(SITES.nintei)}&next=%2Fnintei%2Fmypage`;
   const jsonLd = [
-    { "@context": "https://schema.org", "@type": "Article", headline: g.h1, description: g.description, inLanguage: "ja", mainEntityOfPage: url, datePublished: "2026-11-30", dateModified: "2026-11-30", author: { "@type": "Organization", name: SITE_NAME }, publisher: { "@type": "Organization", name: SITE_NAME } },
+    { "@context": "https://schema.org", "@type": "Article", headline: g.h1, description: g.description, inLanguage: "ja", mainEntityOfPage: url, datePublished: g.published ?? GUIDE_DEFAULT.date, dateModified: g.modified ?? GUIDE_DEFAULT.date, author: { "@type": "Organization", name: SITE_NAME }, publisher: { "@type": "Organization", name: SITE_NAME } },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -129,7 +147,7 @@ export default async function NinteiGuidePage({ params }: Props) {
         <h1 className="mt-3 text-2xl font-black leading-snug text-gray-900 sm:text-3xl">{g.h1}</h1>
         <p className="mt-2 text-sm leading-7 text-gray-700">{g.lead}</p>
         <p className="mt-2 rounded-2xl bg-gray-100 px-4 py-2.5 text-xs leading-5 text-gray-700">
-          確認日: 2026年11月30日（協会の公開資料）。このサイトは協会の公式サービスではありません。申請の前に、必ず協会の最新の案内を確認してください。
+          確認日: {g.checked ?? GUIDE_DEFAULT.checked}（協会の公開資料）。このサイトは協会の公式サービスではありません。申請の前に、必ず協会の最新の案内を確認してください。
         </p>
         <ul className="mt-3 flex flex-wrap gap-2 text-xs font-bold">
           {g.sections.map((s) => (
@@ -149,7 +167,8 @@ export default async function NinteiGuidePage({ params }: Props) {
                 ))}
               </ul>
             )}
-            <Requirements set={sectionSet(s)} />
+            {!s.noItems && <Requirements set={sectionSet(s)} />}
+            {s.points && <PointGuide />}
           </section>
         ))}
 

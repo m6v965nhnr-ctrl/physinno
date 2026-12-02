@@ -12,6 +12,8 @@ export const NINTEI_SITE: GuideSite = {
   footerLinks: [
     { href: "/nintei", label: "資格チェックリスト" },
     { href: "/certified-pt", label: "認定理学療法士" },
+    { href: "/nintei/guide/specialist-pt", label: "専門理学療法士" },
+    { href: "/nintei/guide/registered-pt", label: "登録理学療法士" },
     { href: "/nintei/guide/certified-ot", label: "認定作業療法士" },
     { href: "/nintei/guide/specialist-ot", label: "専門作業療法士" },
     { href: "/nintei/guide/registered-ot", label: "登録作業療法士" },
