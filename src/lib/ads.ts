@@ -4,4 +4,4 @@ export const ADSENSE_SLOT = process.env.NEXT_PUBLIC_ADSENSE_SLOT ?? ""; // 広�
 export const ADS_ENABLED = /^ca-pub-\d{10,}$/.test(ADSENSE_CLIENT);
 // 広告を出さない画面（内容のないログイン・登録の画面、運営の画面、ログイン後のアプリの画面）。検索エンジンに公開している画面（robots.ts の許可）にだけ出す
 export const NO_AD_PATH =
-  /\/(login|register|forgot-password|reset-password)$|^\/(setup|admin|home|posts|mypage|profile|messages|following|org|scouts|student|groups|notifications|guest|start)(\/|$)|^\/pts\/[^/]+\/review(\/|$)/;
+  /\/(login|register|forgot-password|reset-password)$|^\/(setup|admin|home|posts|mypage|profile|messages|following|org|scouts|student|groups|notifications|guest|start)(\/|$)|^\/pts\/[^/]+\/review(\/|$)|^\/kuchikomi\/(write|mypage|[^/]+\/write)(\/|$)/;
