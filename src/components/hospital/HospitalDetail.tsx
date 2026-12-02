@@ -135,6 +135,8 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
   // 口コミを書く: アプリはこの画面のモーダル、口コミサイトは、専用の投稿画面（×で口コミサイトに戻る）
   // 口コミを書く入口。書けるのは、登録した人だけ（登録なしでは書けない）。ゲストは、登録のあと、この施設の投稿画面へ進む
   const writeHref = `/kuchikomi/${id}/write`;
+  // 登録していない人は、登録のあと、この施設の投稿画面へ進む
+  const guestWriteHref = `${KUCHIKOMI_REGISTER}&next=${encodeURIComponent(writeHref)}`;
   const writeCta = (
     <div className="mt-3">
       {isPt ? (
@@ -146,7 +148,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         </button>
       ) : (
         <Link
-          href={userId ? writeHref : `${KUCHIKOMI_REGISTER}&next=${encodeURIComponent(writeHref)}`}
+          href={userId ? writeHref : guestWriteHref}
           onClick={() => track("facility_cta", { kind: userId ? "review_other" : "register_review" })}
           className="block w-full rounded-full bg-relight-gradient px-4 py-3 text-center text-sm font-bold text-white"
         >
@@ -637,6 +639,15 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           )}
         </div>
 
+        {/* 検索から来た人が、スクロールせずに「書ける」と分かるように。最初から出し、ログイン済みの人にだけ、読み込みのあと消す */}
+        {variant === "kuchikomi" && !userId && (
+          <div className="mt-3 rounded-2xl border border-teal-200 bg-teal-50/70 p-3.5">
+            <p className="text-sm font-bold text-gray-900">この職場で働いたことがありますか？</p>
+            <p className="mt-0.5 text-xs leading-5 text-gray-700">あなたの口コミが、これから職場を選ぶ人の判断材料になります。</p>
+            {writeCta}
+          </div>
+        )}
+
         {dataReady && (
           <div role="tablist" aria-label="ページの切り替え" className="mt-3 flex overflow-hidden rounded-2xl bg-relight-gradient text-center text-xs font-semibold text-white">
             {([["top", "TOP", null], ["reviews", "口コミ", reviewCount], ["questions", "質問", questions.length], ["posts", "投稿", orgPosts.length], ["recruit", "採用情報", null]] as const).map(([key, label, n]) => (
@@ -693,6 +704,14 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
             ) : accountType === "general" && !myProfession ? (
               <Link href={`/kuchikomi/${id}/write`} className="shrink-0 rounded-full bg-relight-gradient px-4 py-2 text-xs font-medium text-white">
                 職種を選んで、匿名で口コミを書く
+              </Link>
+            ) : !userId ? (
+              <Link
+                href={guestWriteHref}
+                onClick={() => track("facility_cta", { kind: "register_review_card" })}
+                className="shrink-0 rounded-full bg-relight-gradient px-4 py-2 text-xs font-medium text-white"
+              >
+                匿名で口コミを書く
               </Link>
             ) : (
               <span className="text-[11px] text-gray-400">
