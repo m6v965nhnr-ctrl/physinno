@@ -6,6 +6,7 @@ import LpStickyCta from "@/components/lp/LpStickyCta";
 import { BTN_PRIMARY, LpFooter, SECTION_LABEL, SafetySection } from "@/components/lp/LpParts";
 import StandaloneRedirect from "@/components/StandaloneRedirect";
 import { pickLpEntrance } from "@/lib/lpEntrance";
+import { GUIDES } from "@/content/guides/generated";
 
 // トップページ。理学療法士・学生・教員・一般の方、それぞれの専用ページへの入口（内容は、それぞれのページに分けている）
 
@@ -151,7 +152,7 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
             <Link href="/columns/first-year-rehab-basics" className="font-bold text-[var(--lp-g700)] underline underline-offset-4">
               リハの前に知っておくこと総まとめ（安全管理・疾患と手術・評価・制度）
             </Link>
-            をおすすめしています。出典つきで書いたガイド99本の入口になっています。
+            をおすすめしています。出典つきで書いたガイド{GUIDES.length}本の入口になっています。
           </p>
         </div>
       </section>
