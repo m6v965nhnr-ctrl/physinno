@@ -27,16 +27,21 @@ export default function QualificationCard({
   onDelete,
   onChanged,
   recordHref,
+  defaultListOpen = false,
+  defaultOpenKey = "",
 }: {
   recordHref: (category: string) => string;
+  // 見本（認定ナビのトップ）で、条件の一覧と1項目を、最初から開いておくためのもの。ふだんは閉じている
+  defaultListOpen?: boolean;
+  defaultOpenKey?: string;
   target: QualificationTarget;
   achievements: Achievement[];
   onEdit: () => void;
   onDelete: () => void;
   onChanged: () => void;
 }) {
-  const [listOpen, setListOpen] = useState(false);
-  const [openKey, setOpenKey] = useState("");
+  const [listOpen, setListOpen] = useState(defaultListOpen);
+  const [openKey, setOpenKey] = useState(defaultOpenKey);
   const [showGuide, setShowGuide] = useState(false);
   const [busyKey, setBusyKey] = useState("");
 

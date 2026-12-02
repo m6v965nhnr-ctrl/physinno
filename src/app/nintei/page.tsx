@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import NinteiFrame from "@/components/site/NinteiFrame";
+import { ChecklistPreview, PickPreview, RecordPreview } from "@/components/site/NinteiPreview";
 import { ldJson } from "@/lib/jsonLd";
 import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -40,9 +41,9 @@ const TRACKS = [
 ];
 
 const STEPS = [
-  { t: "目指す資格を選ぶ", d: "職種・資格・分野と、取得か更新かを選ぶと、条件の一覧が出ます。" },
-  { t: "済んだものにチェックする", d: "講座の数やポイントは、数を入れます。次にやることが、いちばん上に出ます。" },
-  { t: "研修や発表を記録する", d: "名前と日付を残せます。記録は、自分だけに見えます。" },
+  { t: "目指す資格を選ぶ", d: "職種・資格・分野と、取得か更新かを選ぶと、条件の一覧が出ます。", Preview: PickPreview },
+  { t: "済んだものにチェックする", d: "講座の数やポイントは、数を入れます。次にやることが、いちばん上に出ます。", Preview: ChecklistPreview },
+  { t: "研修や発表を記録する", d: "名前と日付を残せます。記録は、自分だけに見えます。理学療法士の更新では、入れたポイントを自動で合計します。", Preview: RecordPreview },
 ];
 
 const FAQS = [
@@ -70,11 +71,31 @@ export default function NinteiTop() {
             <span className="mt-1 block text-3xl font-black leading-tight tracking-tight sm:text-5xl">リハ職の認定ナビ</span>
           </h1>
           <p className="mt-2 text-base font-black leading-snug text-gray-900 sm:text-xl">認定まで、あと何をすればいい？</p>
-          <p className="mt-1.5 text-sm font-bold leading-6 text-gray-900">資格を選ぶと条件が並びます。済んだものにチェックして、取得と更新を管理できます。</p>
+          <p className="mt-1.5 text-sm font-bold leading-6 text-gray-900">PT・OT・STの認定・専門・登録の条件を、チェックリストにして管理できる無料のサイトです。済んだものにチェックすると、次にやることが分かります。</p>
           <div className="mt-4 flex flex-wrap gap-2">
             <Link href={register} className="rounded-full bg-white px-6 py-3 text-sm font-bold text-gray-900 shadow-md">無料で登録して管理する</Link>
             <Link href="/nintei/mypage" className="rounded-full border border-gray-900/40 px-5 py-3 text-sm font-bold text-gray-900">登録済みの方は、自分の進捗へ</Link>
           </div>
+        </div>
+      </section>
+
+      <section className="px-5 pt-8">
+        <div className="mx-auto max-w-3xl">
+          <h2 className="text-xl font-bold text-gray-900">使い方は3ステップ</h2>
+          <p className="mt-1 text-xs leading-5 text-gray-600">下の画面は見本です。名前・日付・進み具合はサンプルで、条件の中身は実際の一覧です（理学療法士の条件は2026年10月確認）。</p>
+          <ol className="mt-4 space-y-8">
+            {STEPS.map((s, i) => (
+              <li key={s.t} className="grid items-center gap-4 sm:grid-cols-2">
+                <div>
+                  <span aria-hidden="true" className="flex h-8 w-8 items-center justify-center rounded-full bg-relight-gradient text-sm font-bold">{i + 1}</span>
+                  <h3 className="mt-2 text-base font-bold text-gray-900">{s.t}</h3>
+                  <p className="mt-1 text-sm leading-6 text-gray-700">{s.d}</p>
+                </div>
+                <s.Preview />
+              </li>
+            ))}
+          </ol>
+          <Link href={register} className="mt-6 block rounded-full bg-relight-gradient py-3 text-center text-sm font-bold text-gray-900">無料で登録して管理する</Link>
         </div>
       </section>
 
@@ -100,21 +121,6 @@ export default function NinteiTop() {
             ))}
           </ul>
           <p className="mt-2 text-[11px] leading-5 text-gray-500">確認日: {CHECKED}（理学療法士の条件は2026年10月）。このサービスは、協会の公式サービスではありません。</p>
-        </div>
-      </section>
-
-      <section className="px-5 pt-10">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="text-xl font-bold text-gray-900">使い方</h2>
-          <ol className="mt-3 grid gap-2 sm:grid-cols-3">
-            {STEPS.map((s, i) => (
-              <li key={s.t} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <span aria-hidden="true" className="flex h-8 w-8 items-center justify-center rounded-full bg-relight-gradient text-sm font-bold">{i + 1}</span>
-                <h3 className="mt-2 text-sm font-bold text-gray-900">{s.t}</h3>
-                <p className="mt-1 text-xs leading-5 text-gray-700">{s.d}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
