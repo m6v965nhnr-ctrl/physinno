@@ -30,6 +30,19 @@ const SITES = [
   { name: "DOAJ", note: "オープンアクセスの雑誌", url: "https://doaj.org/" },
 ];
 
+// 変換の例は、実際の検索（2026-12-02）の結果。「脳卒中 歩行」のように、一部が日本語のまま残る言葉もある
+const EXAMPLE = { ja: "変形性膝関節症 運動療法", en: "knee osteoarthritis exercise therapy" };
+
+// 特徴。access: 登録なしで使えるか、無料登録が要るか（要旨の翻訳・AI・保存はログインが必要）
+const FEATURES = [
+  { icon: "🔤", title: "日本語で入れるだけ。英語に自動で翻訳", body: "「変形性膝関節症 運動療法」のように、いつもの言葉で入力。英語の検索語に自動で直して、日本語と英語の両方で探します。医学用語の用語集を先に使い、足りない部分は機械翻訳で補います。", access: "free" },
+  { icon: "🔎", title: "8つのサイトを、同時に検索", body: "PubMed・J-STAGE・CiNii Researchなど8サイトを、1回の検索でまとめて探します。サイトごとに開いて、同じ言葉を入れ直す手間がありません。", access: "free" },
+  { icon: "🌐", title: "英語の論文も、題名が日本語で読める", body: "検索結果の英語の題名を、自動で日本語に翻訳して表示します（機械翻訳）。気になる論文を、ひと目で選べます。", access: "free" },
+  { icon: "📄", title: "要旨も、ボタンひとつで日本語に", body: "論文の要旨（アブストラクト）を、「日本語に翻訳」を押すだけで日本語に。長い英文を、最初から読まずに済みます。数値や結論は、原文でも確かめてください。", access: "register" },
+  { icon: "💬", title: "AIに聞くと、論文を根拠に答える", body: "「脳卒中の歩行練習は、効果がある？」と文章で質問すると、AIが論文を探し、見つかった論文の要旨をもとに、出典つきで答えます。続けて質問もできます。使う前に、AIへ送る内容の確認があります。", access: "register" },
+  { icon: "↕️", title: "新しい順・引用数順、エビデンスレベルで絞る", body: "発表が新しい順、引用数が多い順に並べ替え。エビデンスレベルでの絞り込みもできます（推定を含みます。必ず原文で確かめてください）。", access: "free" },
+] as const;
+
 const STEPS = [
   { title: "日本語で、検索語を入れる", body: "「変形性膝関節症」「脳卒中 歩行」など、いつもの言葉で大丈夫です。英語でも検索できます。" },
   { title: "英語に翻訳して、日英で同時に検索", body: "日本語を、英語に自動で翻訳し、日本語・英語の両方で、8つのサイトを検索します。" },
@@ -40,6 +53,8 @@ const FAQS = [
   { q: "登録や料金は、必要ですか？", a: "検索は、登録なしで、無料で使えます（回数に上限があります）。無料登録すると、回数の制限がなくなり、論文の保存と、AIでの要約・質問も、このサイトで使えます。" },
   { q: "どのサイトを、検索していますか？", a: "PubMed・J-STAGE・CiNii Research・Semantic Scholar・Europe PMC・OpenAlex・ClinicalTrials.gov・DOAJ の8つです。PEDro・医中誌Web（有料）・Google Scholarは、検索語を入れた外部リンクで開けます。" },
   { q: "日本語で検索しても、英語の論文は、出ますか？", a: "はい。検索語を英語に自動で翻訳して、英語の論文も、あわせて探します。翻訳は、医学用語の用語集を先に使い、足りない部分は機械翻訳で補います。うまく翻訳されないときは、英語で入れ直してください。" },
+  { q: "論文の要旨も、日本語で読めますか？", a: "はい。検索結果の「日本語に翻訳」を押すと、要旨を日本語に翻訳します（無料登録が必要です）。機械翻訳なので、数値や結論は、原文でも確かめてください。題名は、登録なしでも、自動で日本語に翻訳して表示します。" },
+  { q: "AIは、何をしてくれますか？", a: "「AIモード」で、聞きたいことを文章で入力すると、AIが論文を探し、見つかった論文の要旨をもとに、出典つきで答えます。無料登録が必要で、使う前に、質問がAI事業者（Google）に送られることへの同意をいただきます。患者さんが分かる情報は、入力しないでください。" },
   { q: "被引用数で、並べ替えられますか？", a: "はい。PubMed・Semantic Scholar・Europe PMC・OpenAlex の論文は、引用された数を取得できます。取得できないサイトの論文は、被引用数順では、後ろに並びます。" },
   { q: "エビデンスレベルは、どう決めていますか？", a: "出版タイプ・登録情報で確実に分かるものと、題名・要約の文面から推定するものがあります。推定は、確実ではありません。「確実に判定できたものだけ」に絞る設定もあります。論文は、必ず、原文で確かめてください。" },
   { q: "患者さんの情報を、入れてもよいですか？", a: "入れないでください。検索語は、外部の論文サイトと、翻訳のサービスに、送られます。" },
@@ -57,6 +72,7 @@ export default function PaperSearchLanding() {
       operatingSystem: "Web",
       inLanguage: "ja",
       offers: { "@type": "Offer", price: "0", priceCurrency: "JPY" },
+      featureList: FEATURES.map((f) => f.title),
     },
     {
       "@context": "https://schema.org",
@@ -86,15 +102,61 @@ export default function PaperSearchLanding() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-700">
-            日本語で入れると、英語に翻訳して、日本語と英語の両方で、PubMed・J-STAGE・CiNiiなどを、まとめて検索します。論文探しの時間を、短くします。
-          </p>
+          <ul className="mt-4 max-w-2xl space-y-1.5 text-sm leading-7 text-gray-800" aria-label="主な機能">
+            <li><b>日本語で入れると、英語に自動で翻訳</b>して、日本語・英語の両方を検索</li>
+            <li><b>8つの論文サイトを、同時に</b>検索（PubMed・J-STAGE・CiNiiなど）</li>
+            <li><b>題名も要旨も、日本語に翻訳</b>。AIに聞いて、論文を根拠にした答えも</li>
+          </ul>
         </div>
       </section>
 
       <section id="search" className="scroll-mt-14 px-5 pb-10" aria-label="論文検索">
         <div className="mx-auto max-w-4xl rounded-2xl bg-white p-3 shadow-sm sm:p-5">
           <PaperSearch />
+        </div>
+      </section>
+
+      <section className="px-5 pb-10" aria-labelledby="features-title">
+        <div className="mx-auto max-w-4xl">
+          <h2 id="features-title" className="text-xl font-bold">できること</h2>
+          <p className="mt-1 text-sm leading-7 text-gray-600">日本語で調べて、英語の論文まで、最短で。</p>
+
+          <div className="mt-4 rounded-2xl border border-teal-200 bg-teal-50/60 p-4 sm:p-5">
+            <p className="text-xs font-bold text-teal-800">たとえば、こう動きます</p>
+            <ol className="mt-3 grid items-stretch gap-2 sm:grid-cols-[1fr_auto_1fr_auto_1fr]">
+              <li className="rounded-xl bg-white p-3">
+                <p className="text-[11px] font-bold text-gray-500">① 日本語で入力</p>
+                <p className="mt-1 text-sm font-bold">{EXAMPLE.ja}</p>
+              </li>
+              <li aria-hidden="true" className="flex items-center justify-center text-lg text-teal-700"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
+              <li className="rounded-xl bg-white p-3">
+                <p className="text-[11px] font-bold text-gray-500">② 英語に自動で翻訳</p>
+                <p className="mt-1 text-sm font-bold">{EXAMPLE.en}</p>
+              </li>
+              <li aria-hidden="true" className="flex items-center justify-center text-lg text-teal-700"><span className="sm:hidden">↓</span><span className="hidden sm:inline">→</span></li>
+              <li className="rounded-xl bg-white p-3">
+                <p className="text-[11px] font-bold text-gray-500">③ 8サイトを同時に検索</p>
+                <p className="mt-1 text-xs leading-5 text-gray-700">{SITES.map((x) => x.name).join("・")}</p>
+              </li>
+            </ol>
+            <p className="mt-3 text-xs leading-6 text-gray-600">そのあと、英語の題名を日本語で表示。気になる論文は、要旨を日本語に翻訳したり、AIに質問したりできます。</p>
+          </div>
+
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {FEATURES.map((f) => (
+              <li key={f.title} className="flex flex-col rounded-2xl border border-gray-200 bg-white p-4">
+                <div className="flex items-start justify-between gap-2">
+                  <span aria-hidden="true" className="text-2xl leading-none">{f.icon}</span>
+                  <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-bold ${f.access === "free" ? "bg-teal-50 text-teal-800" : "bg-amber-50 text-amber-800"}`}>
+                    {f.access === "free" ? "登録なしで使える" : "無料登録で使える"}
+                  </span>
+                </div>
+                <h3 className="mt-3 text-base font-bold leading-snug">{f.title}</h3>
+                <p className="mt-1 text-sm leading-7 text-gray-700">{f.body}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs leading-6 text-gray-500">登録なしの検索は、24時間に5回までです。無料登録すると、回数の制限がなくなり、論文の保存もできます。</p>
         </div>
       </section>
 
