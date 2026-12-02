@@ -34,6 +34,7 @@ import CalcMemo from "@/components/student/CalcMemo";
 import { LoadingScreen } from "@/components/states";
 import ExplanationText from "@/components/ExplanationText";
 import QuizSource from "@/components/student/QuizSource";
+import { answerScope } from "@/lib/quizScope";
 
 type Params = {
   unit: string | null;
@@ -199,7 +200,7 @@ export default function QuizPlayPage() {
     setBusy(true);
     const r = params?.assignment
       ? await answerAssignmentQuestion(params.assignment, q.id, choice)
-      : await answerQuestion(q.id, choice);
+      : await answerQuestion(q.id, choice, params ? answerScope(params) : null);
     setBusy(false);
 
     if (!r) {

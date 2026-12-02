@@ -1,15 +1,18 @@
 import { supabase } from "@/lib/supabase";
+import type { AnswerScope } from "@/lib/quizScope";
 
 // 過去問ドリル(理学療法士国家試験の一問一答)。
 // 問題・正答は厚生労働省が公開している国家試験の問題(出典: 厚生労働省ホームページ)。
 // 正答は答え合わせのときにだけサーバーから返る
 
-export type QuizMode = "all" | "unanswered" | "wrong" | "bookmarked";
+// auto: おまかせ（科目・回で、間違い → まだ解いていない → 正解済み の順）。wrong: 復習の入れ物にある問題
+export type QuizMode = "all" | "unanswered" | "wrong" | "bookmarked" | "auto";
 
 export const MODE_LABEL: Record<QuizMode, string> = {
+  auto: "おまかせ",
   all: "すべて",
   unanswered: "まだ解いていない問題",
-  wrong: "前回間違えた問題",
+  wrong: "復習する問題",
   bookmarked: "ブックマークした問題",
 };
 
@@ -72,6 +75,21 @@ export async function listQuizUnits(): Promise<QuizUnit[]> {
 export async function listQuizExams(): Promise<QuizExam[]> {
   const { data } = await supabase.rpc("quiz_list_exams");
   return (data ?? []) as QuizExam[];
+}
+
+// 一番上の「解いた・正解・正答率」用。科目・回とは別の、全体の記録（どこで解いても数える）
+export async function getOverallProgress(): Promise<{ total: number; answered: number; correct: number }> {
+  const { data } = await supabase.rpc("quiz_overall_progress");
+  const row = (data ?? [])[0] as { total: number; answered: number; correct: number } | undefined;
+  return row ?? { total: 0, answered: 0, correct: 0 };
+}
+
+// 復習を科目ごとに解くための、科目ごとの件数（間違いがある科目だけ）
+export type ReviewUnit = { id: string; name: string; field: string; sort: number; wrong: number };
+
+export async function listReviewUnits(): Promise<ReviewUnit[]> {
+  const { data } = await supabase.rpc("quiz_review_units");
+  return (data ?? []) as ReviewUnit[];
 }
 
 // キーワードで絞るとき: keyword が問題文・選択肢にある問題（direct）と、関連語・解説に出てくる問題
@@ -158,8 +176,9 @@ export async function retryOnce<T extends { error: unknown }>(fn: () => PromiseL
   return fn();
 }
 
-export async function answerQuestion(questionId: string, choice: number[]): Promise<QuizReveal | null> {
-  const { data, error } = await retryOnce(() => supabase.rpc("quiz_answer", { p_question: questionId, p_choice: choice }));
+// scope: どの記録に入れるか（科目・回・復習。null は全体の記録だけ）。decide は answerScope（quizScope.ts）
+export async function answerQuestion(questionId: string, choice: number[], scope: AnswerScope = null): Promise<QuizReveal | null> {
+  const { data, error } = await retryOnce(() => supabase.rpc("quiz_answer", { p_question: questionId, p_choice: choice, p_scope: scope }));
   if (error || !data) return null;
   return data as QuizReveal;
 }
