@@ -86,7 +86,7 @@ export default async function HospitalAreaPage({ params }: Props) {
             <ul className="mt-2 divide-y divide-gray-100 rounded-2xl border border-gray-200 bg-white">
               {list.map((h) => (
                 <li key={h.id}>
-                  <Link href={`/hospitals/${h.id}`} className="flex items-center justify-between gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                  <Link href={`/kuchikomi/${h.id}`} className="flex items-center justify-between gap-3 px-4 py-3 text-sm hover:bg-gray-50">
                     <span className="min-w-0 truncate text-gray-900">{h.name}</span>
                     {h.beds_total ? <span className="shrink-0 text-xs text-gray-500">{h.beds_total}床</span> : null}
                   </Link>

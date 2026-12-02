@@ -5,6 +5,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Hospital } from "@/lib/hospitals";
 import { HOSPITAL_COLUMNS } from "@/lib/hospitalColumns";
 import { getReviewStats as getReviewStatsRpc } from "@/lib/kuchikomi";
+import { PREFER_KUCHIKOMI } from "@/lib/canonicalPilot";
 import { HospitalInitialProvider } from "./HospitalInitial";
 
 type Props = { params: Promise<{ id: string }>; children: React.ReactNode };
@@ -40,14 +41,16 @@ export async function generateMetadata({ params }: Pick<Props, "params">): Promi
     ? `${place ? `${place}の` : ""}${hospital.name}で働く理学療法士による、実際の職場環境のリアルな口コミ${stats.count}件（6項目の評価、平均${stats.average.toFixed(1)}/10）。基本情報・疾患比率・採用情報も確認できます。`
     : `${place ? `${place}の` : ""}${hospital.name}の基本情報、疾患比率、採用情報、理学療法士による実際の職場環境のリアルな口コミ（6項目の評価）を確認できます。`;
 
+  // 試験中: 一部の施設は、検索エンジンに、本音のページ（/kuchikomi/[id]）を本命として伝える（lib/canonicalPilot.ts）
+  const main = PREFER_KUCHIKOMI(id) ? `/kuchikomi/${id}` : `/hospitals/${id}`;
   return {
     title,
     description,
-    alternates: { canonical: `/hospitals/${id}` },
+    alternates: { canonical: main },
     openGraph: {
       title: `${title}｜${SITE_NAME}`,
       description,
-      url: `/hospitals/${id}`,
+      url: main,
     },
     twitter: {
       card: "summary_large_image",

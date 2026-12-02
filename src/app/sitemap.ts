@@ -1,4 +1,5 @@
 import { NINTEI_GUIDES } from "@/lib/ninteiGuides";
+import { PREFER_KUCHIKOMI } from "@/lib/canonicalPilot";
 import { PREFECTURES } from "@/lib/prefectures";
 import { FACILITY_AREA_TYPES } from "@/lib/hospitalAreas";
 import { CERT_FIELDS } from "@/content/certifiedFields";
@@ -114,7 +115,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (data.length < 1000) break;
   }
 
-  const hospitalEntries: MetadataRoute.Sitemap = hospitals.map((h) => ({
+  // 本音のページを本命にした施設は、アプリ側のページを載せない（本音側は kuchikomi/sitemap にある）
+  const hospitalEntries: MetadataRoute.Sitemap = hospitals.filter((h) => !PREFER_KUCHIKOMI(h.id)).map((h) => ({
     url: `${SITE_URL}/hospitals/${h.id}`,
     lastModified: h.created_at ? new Date(h.created_at) : now,
     changeFrequency: "monthly",

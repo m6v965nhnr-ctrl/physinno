@@ -86,7 +86,7 @@ export default async function FacilityAreaPrefPage({ params }: Props) {
             <ul className="mt-2 divide-y divide-gray-100 rounded-2xl border border-gray-200 bg-white">
               {items.map((h) => (
                 <li key={h.id}>
-                  <Link href={`/hospitals/${h.id}`} className="flex items-center justify-between gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                  <Link href={`/kuchikomi/${h.id}`} className="flex items-center justify-between gap-3 px-4 py-3 text-sm hover:bg-gray-50">
                     <span className="min-w-0 truncate text-gray-900">{h.name}</span>
                   </Link>
                 </li>
