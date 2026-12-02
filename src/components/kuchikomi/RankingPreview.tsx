@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL } from "@/lib/hospitals";
 import { listReviewRanking, type RankingRow } from "@/lib/reviewItems";
+import { ITEM_ACCENT, RANK_BADGE, RANK_ROW } from "./rankStyle";
 
 const ITEMS = [{ key: "overall_score", label: "総合" }, ...REVIEW_SCORE_KEYS.map((k) => ({ key: k as string, label: REVIEW_SCORE_LABEL[k] }))];
 
@@ -36,19 +37,20 @@ export default function RankingPreview() {
           <div className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {ITEMS.map((item, n) => {
               const rows = lists[n];
+              const accent = ITEM_ACCENT[n % ITEM_ACCENT.length];
               return (
-                <section key={item.key} className="rounded-2xl border border-gray-200 bg-white px-3 py-2">
-                  <h3 className="text-sm font-bold text-gray-900">{item.label}</h3>
+                <section key={item.key} className={`overflow-hidden rounded-2xl border border-t-4 border-gray-200 bg-white pb-2 ${accent.top}`}>
+                  <h3 className={`px-3 py-1.5 text-sm font-bold ${accent.head}`}>{item.label}</h3>
                   {rows === null ? (
                     <p className="py-1 text-xs text-red-600">読み込めませんでした</p>
                   ) : rows.length === 0 ? (
                     <p className="py-1 text-xs text-gray-500">まだ回答がありません</p>
                   ) : (
-                    <ol>
+                    <ol className="mt-1 space-y-0.5 px-1.5">
                       {rows.slice(0, 3).map((r, i) => (
-                        <li key={r.id}>
-                          <Link href={`/kuchikomi/${r.id}`} className="flex min-h-9 items-center gap-2 py-1 text-xs hover:underline">
-                            <span className="w-6 shrink-0 font-black text-gray-900">{i + 1}位</span>
+                        <li key={r.id} className={`rounded-xl ${RANK_ROW[i]}`}>
+                          <Link href={`/kuchikomi/${r.id}`} className="flex min-h-9 items-center gap-2 px-1.5 py-1 text-xs hover:underline">
+                            <span className={`flex h-6 w-9 shrink-0 items-center justify-center rounded-full text-[11px] font-black ${RANK_BADGE[i]}`}>{i + 1}位</span>
                             <span className="min-w-0 flex-1 text-gray-900">{r.name}</span>
                             <span className="shrink-0 text-right leading-4">
                               <span className="block font-bold text-gray-900">{r.avg_score.toFixed(1)}</span>

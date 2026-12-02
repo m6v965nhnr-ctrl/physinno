@@ -7,6 +7,7 @@ import { PROFESSION_LABEL, type Profession } from "@/lib/account";
 import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL } from "@/lib/hospitals";
 import { FACILITY_GROUP_LABEL, TYPE_ITEMS, listReviewRanking, type FacilityGroup, type RankingRow } from "@/lib/reviewItems";
 import { chipClass } from "@/lib/ui";
+import { RANK_BADGE } from "./rankStyle";
 
 const SELECT = "min-h-11 w-full min-w-0 rounded-xl border border-gray-300 bg-white px-3 text-sm text-gray-900";
 const FEW = 3; // これより少ない件数は「参考」と出す
@@ -79,7 +80,7 @@ export default function RankingBoard() {
             {rows.map((r, i) => (
               <li key={r.id}>
                 <Link href={`/kuchikomi/${r.id}`} className="flex gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 transition hover:border-gray-400">
-                  <span className="w-7 shrink-0 text-lg font-black text-gray-900">{i + 1}<span className="sr-only">位</span></span>
+                  <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-black ${i < 3 ? RANK_BADGE[i] : "text-gray-500"}`}>{i + 1}<span className="sr-only">位</span></span>
                   <span className="min-w-0 flex-1">
                     <span className="block text-sm font-semibold text-gray-900">{r.name}</span>
                     <span className="mt-0.5 block text-xs text-gray-500">{[r.prefecture, r.city].filter(Boolean).join(" ")}</span>
