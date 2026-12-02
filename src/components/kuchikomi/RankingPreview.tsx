@@ -39,18 +39,18 @@ export default function RankingPreview() {
               const rows = lists[n];
               const accent = ITEM_ACCENT[n % ITEM_ACCENT.length];
               return (
-                <section key={item.key} className={`overflow-hidden rounded-2xl border border-t-4 border-gray-200 bg-white pb-2 ${accent.top}`}>
-                  <h3 className={`px-3 py-1.5 text-sm font-bold ${accent.head}`}>{item.label}</h3>
+                <section key={item.key} className={`overflow-hidden rounded-2xl border border-t-[3px] border-gray-200 bg-white pb-2 shadow-sm ${accent.top}`}>
+                  <h3 className="px-3 pb-1 pt-2.5 text-sm font-bold tracking-wide text-gray-900">{item.label}</h3>
                   {rows === null ? (
                     <p className="py-1 text-xs text-red-600">読み込めませんでした</p>
                   ) : rows.length === 0 ? (
                     <p className="py-1 text-xs text-gray-500">まだ回答がありません</p>
                   ) : (
-                    <ol className="mt-1 space-y-0.5 px-1.5">
+                    <ol className="space-y-1 px-2">
                       {rows.slice(0, 3).map((r, i) => (
                         <li key={r.id} className={`rounded-xl ${RANK_ROW[i]}`}>
                           <Link href={`/kuchikomi/${r.id}`} className="flex min-h-9 items-center gap-2 px-1.5 py-1 text-xs hover:underline">
-                            <span className={`flex h-6 w-9 shrink-0 items-center justify-center rounded-full text-[11px] font-black ${RANK_BADGE[i]}`}>{i + 1}位</span>
+                            <span className={`flex h-6 w-9 shrink-0 items-center justify-center rounded-full text-[11px] ${RANK_BADGE[i]}`}>{i + 1}位</span>
                             <span className="min-w-0 flex-1 text-gray-900">{r.name}</span>
                             <span className="shrink-0 text-right leading-4">
                               <span className="block font-bold text-gray-900">{r.avg_score.toFixed(1)}</span>

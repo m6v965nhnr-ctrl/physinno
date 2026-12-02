@@ -621,3 +621,34 @@ body::before {
     height: calc(env(safe-area-inset-top) + 1.2rem);
   }
 }
+
+/* ランキングの順位（金・銀・銅）。平らな色ではなく、金属の光沢（グラデーション＋細いハイライト）で、落ち着いた高級感を出す */
+.medal {
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), inset 0 -1px 1px rgba(0, 0, 0, 0.14), 0 1px 2px rgba(40, 30, 10, 0.28);
+}
+.medal-1 {
+  color: #3a2a06;
+  background: linear-gradient(145deg, #f8e7a0 0%, #dcb440 46%, #a87c12 100%);
+}
+.medal-2 {
+  color: #2c3238;
+  background: linear-gradient(145deg, #fbfcfd 0%, #c5cbd2 46%, #8f98a2 100%);
+}
+.medal-3 {
+  color: #3a200e;
+  background: linear-gradient(145deg, #f1d0ac 0%, #cb8d52 46%, #9a5c2a 100%);
+}
+/* 行の背景は、ほとんど白に近い、ごく淡い色（左から、うっすら色が乗る） */
+.rank-row-1 {
+  background: linear-gradient(90deg, #fbf5e1 0%, #fffdf8 75%);
+}
+.rank-row-2 {
+  background: linear-gradient(90deg, #f1f3f5 0%, #fbfbfc 75%);
+}
+.rank-row-3 {
+  background: linear-gradient(90deg, #f8ece0 0%, #fffcf9 75%);
+}
