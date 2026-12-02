@@ -14,7 +14,8 @@ declare global {
 // 全ページの下に出る、広告の枠（ログイン・登録・運営の画面を除く）。ID が未設定のときは、何も出さない
 export default function AdSlot() {
   const pathname = usePathname();
-  const show = ADS_ENABLED && !!ADSENSE_SLOT && !NO_AD_PATH.test(pathname);
+  const allowed = ADS_ENABLED && !NO_AD_PATH.test(pathname);
+  const show = allowed && !!ADSENSE_SLOT;
 
   useEffect(() => {
     if (!show) return;
@@ -25,7 +26,8 @@ export default function AdSlot() {
     }
   }, [pathname, show]);
 
-  if (!ADS_ENABLED) return null;
+  // ログイン後の画面では、スクリプトも読み込まない（shortcut: 公開ページで読み込んだあと、アプリの画面へ移ると、スクリプトは残る。自動広告は、アドセンスの管理画面で、オフのままにする）
+  if (!allowed) return null;
   return (
     <>
       <Script

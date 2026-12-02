@@ -121,7 +121,7 @@ export default async function HospitalLayout({ params, children }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <HospitalInitialProvider hospital={hospital}>{children}</HospitalInitialProvider>
-      <NearbyHospitals id={hospital.id} prefecture={hospital.prefecture} city={hospital.city} />
+      <NearbyHospitals id={hospital.id} prefecture={hospital.prefecture} city={hospital.city} category={hospital.facility_category} type={hospital.facility_type} />
     </>
   );
 }
