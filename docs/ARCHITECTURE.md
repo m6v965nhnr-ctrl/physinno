@@ -370,3 +370,9 @@
 - 作成中のカードが混ざらないよう、`ORGANS_HOLD=slug1,slug2 node scripts/build-organs.mjs` で除外できる。**公開するのは照合済みのカードだけ**（2026-11-25に、照合前の4枚が約10分間出た事故あり）。
 - 使えない出典: StatPearls／NCBI Bookshelf（reCAPTCHA）。OpenStax は archive API で本文が取れる。出典の `org` にライセンス表記は書かない。
 - 範囲（2026-11-25公開）: 神経・筋生理・呼吸・循環・消化・腎泌尿・内分泌・感覚・生殖・血液免疫・神経生理（反射・痛み・睡眠・記憶）・代謝体温運動・口腔腹膜細胞発生・運動学習・関節の構造の100枚（図143枚）。`related` は本文での言及の多さから機械的に足したもの。
+
+## 広告（アドセンス）と運営者情報（2026-12-02〜）
+- 広告枠: `src/components/AdSlot.tsx` を、`layout.tsx` の本文の下に1つ（ログイン・登録・運営の画面を除く）。`src/lib/ads.ts` の `ADS_ENABLED` が false の間（環境変数 `NEXT_PUBLIC_ADSENSE_CLIENT` が未設定）は、何も読み込まず、何も表示しない。
+- 広告を始める手順: ① Vercel を Pro にする（Hobby は非商用のみ）② アドセンスに申し込む（ユーザーのGoogleアカウント）③ 承認後、Vercel の環境変数に `NEXT_PUBLIC_ADSENSE_CLIENT`（ca-pub-…）と `NEXT_PUBLIC_ADSENSE_SLOT`（広告ユニット番号）を入れて再デプロイ。`/ads.txt` が自動で出る。プライバシーポリシーの広告の記載（Cookie・外部送信・広告設定の案内）と、運営者情報の広告の説明も、同じスイッチで切り替わる。
+- 運営者情報: `/about`（運営者名はプライバシーポリシーと同じ。フッターから入れる）。
+- 病院ページの「同じ地域の病院」: `src/app/hospitals/[id]/NearbyHospitals.tsx`（prefecture+city の索引を使う。ISR のキャッシュは従来どおり）。
