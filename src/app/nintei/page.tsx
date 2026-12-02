@@ -83,9 +83,11 @@ export default function NinteiTop() {
         <div className="mx-auto max-w-3xl">
           <h2 className="text-xl font-bold text-gray-900">使い方は3ステップ</h2>
           <p className="mt-1 text-xs leading-5 text-gray-600">下の画面は見本です。名前・日付・進み具合はサンプルで、条件の中身は実際の一覧です（理学療法士の条件は2026年10月確認）。</p>
-          <ol className="mt-4 space-y-8">
+          <p className="mt-2 text-xs font-bold text-gray-700">横にスクロールして、3つの画面を見られます →</p>
+          {/* 横スクロール（スマホは画面の端まで広げ、1枚ずつ止まる）。キーボードでも動かせるよう、フォーカスできる */}
+          <ol tabIndex={0} aria-label="使い方の3ステップ（横にスクロール）" className="-mx-5 mt-3 flex snap-x snap-mandatory items-start gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:px-0">
             {STEPS.map((s, i) => (
-              <li key={s.t} className="grid items-center gap-4 sm:grid-cols-2">
+              <li key={s.t} className="w-[82%] max-w-[340px] shrink-0 snap-center space-y-3 sm:w-[340px] sm:snap-start">
                 <div>
                   <span aria-hidden="true" className="flex h-8 w-8 items-center justify-center rounded-full bg-relight-gradient text-sm font-bold">{i + 1}</span>
                   <h3 className="mt-2 text-base font-bold text-gray-900">{s.t}</h3>
