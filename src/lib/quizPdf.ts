@@ -39,6 +39,11 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
     exam_no: 45, date: "2010年2月28日", code: "tp0414-6", page: "https://www.mhlw.go.jp/topics/2010/04/tp0414-6.html",
     links: ["01", "02", "03", "04", "05"].map((n) => `https://www.mhlw.go.jp/topics/2010/04/dl/tp_siken_45_rigaku_${n}.pdf`),
   },
+  {
+    exam_no: 44, date: "2009年3月1日", code: "tp0422-4", page: "https://www.mhlw.go.jp/topics/2009/04/tp0422-4.html",
+    // a=午前, b=午前の別冊, c=午後, d=午後の別冊, h=理学療法士の正答（eは作業療法士）
+    links: ["a", "b", "c", "d", "h"].map((n) => `https://www.mhlw.go.jp/topics/2009/04/dl/tp0422-4${n}.pdf`),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
