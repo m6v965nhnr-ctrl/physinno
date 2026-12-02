@@ -17,6 +17,10 @@ import { PT_UNIVERSITIES } from "@/content/schools/pt-universities";
 import { PAPER_TOPICS } from "@/content/paperTopics";
 import { QUESTIONS_PER_SESSION, SESSIONS, getPublicExams, questionPath } from "@/lib/kokushi";
 
+// 認定ナビ（資格チェックリスト）の更新日。「毎回いま」にすると検索エンジンに信用されないので、中身を直したら、この日付を変える
+const NINTEI_TOP_UPDATED = "2026-12-02"; // 改名・使い方と画面の見本を足した日
+const NINTEI_GUIDES_UPDATED = "2026-11-30"; // 条件を協会の公開資料で確認した日（ガイドの確認日）
+
 // 1時間ごとに再生成する（新しく登録されたPTのプロフィールもそのうち反映される）
 export const revalidate = 3600;
 
@@ -38,8 +42,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/for-general`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     { url: `${SITE_URL}/teachers`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/for-org`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${SITE_URL}/nintei`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    ...NINTEI_GUIDES.map((g) => ({ url: `${SITE_URL}/nintei/guide/${g.slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: `${SITE_URL}/nintei`, lastModified: NINTEI_TOP_UPDATED, changeFrequency: "monthly", priority: 0.8 },
+    ...NINTEI_GUIDES.map((g) => ({ url: `${SITE_URL}/nintei/guide/${g.slug}`, lastModified: NINTEI_GUIDES_UPDATED, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITE_URL}/paper-search`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/paper-search/topics`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     ...PAPER_TOPICS.map((t) => ({ url: `${SITE_URL}/paper-search/topics/${t.slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 })),

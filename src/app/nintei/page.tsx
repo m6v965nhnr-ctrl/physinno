@@ -71,8 +71,8 @@ export default function NinteiTop() {
             <span className="block text-[11px] font-bold tracking-[0.1em] text-gray-900/70">PT・OT・STの認定資格の条件と進捗管理</span>
             <span className="mt-1 block text-lg font-black leading-none sm:text-2xl">リハ職の</span>
             <span className="block text-3xl font-black leading-tight tracking-tight sm:text-5xl">資格チェックリスト</span>
-            <span className="mt-1 block text-[11px] font-bold tracking-normal text-gray-900/60">旧名：リハ職の認定ナビ</span>
           </h1>
+          <p className="mt-1 text-[11px] font-bold text-gray-900/60">旧名：リハ職の認定ナビ</p>
           <p className="mt-2 text-base font-black leading-snug text-gray-900 sm:text-xl">認定まで、あと何をすればいい？</p>
           <p className="mt-1.5 text-sm font-bold leading-6 text-gray-900">PT・OT・STの認定・専門・登録の条件を、チェックリストにして管理できる無料のサイトです。済んだものにチェックすると、次にやることが分かります。</p>
           <div className="mt-4 flex flex-wrap gap-2">

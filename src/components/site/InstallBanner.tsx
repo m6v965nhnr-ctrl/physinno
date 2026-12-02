@@ -35,7 +35,8 @@ export default function InstallBanner() {
   }
 
   return (
-    <div className="border-b border-[var(--lp-g100,#e0f2f4)] bg-[#e8f7fa]">
+    // data-nosnippet: 全ページの上にある定型文が、検索結果の説明文に使われないようにする
+    <div data-nosnippet className="border-b border-[var(--lp-g100,#e0f2f4)] bg-[#e8f7fa]">
       <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-2 sm:px-5">
         <p className="text-xs font-bold leading-5 text-gray-900">
           <span aria-hidden="true">📲 </span>ホーム画面に追加可能！
