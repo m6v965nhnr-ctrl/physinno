@@ -39,7 +39,7 @@ const PUBLIC_PAGES = [
   ["/paper-search", "8サイト"],
   ["/paper-search/topics", "テーマ"],
   ["/certified-pt", "認定理学療法士"],
-  ["/nintei", "認定ナビ"],
+  ["/nintei", "資格チェックリスト"],
   ["/nintei/guide/certified-ot", "認定作業療法士"],
   ["/nintei/guide/specialist-ot", "福祉用具"],
   ["/nintei/guide/certified-st", "摂食嚥下障害領域"],

@@ -6,7 +6,7 @@ import { ACHIEVEMENT_CATEGORY_LABEL, type QualificationTarget } from "@/lib/achi
 import { KIND_LABEL, MODE_LABEL, PROFESSION_KINDS } from "@/lib/qualificationCatalog";
 import { chipClass } from "@/lib/ui";
 
-// 認定ナビのトップに置く「実際の画面の見本」。操作はできない（inert）。名前・日付・数字はサンプル。
+// 資格チェックリストのトップに置く「実際の画面の見本」。操作はできない（inert）。名前・日付・数字はサンプル。
 // ②は、本物のチェックリスト部品を、サンプルの進み具合で表示している（条件の中身は、実際の一覧）。
 const TARGET: QualificationTarget = {
   id: "sample", user_id: "sample", name: "認定理学療法士（脳卒中）", required_total: 0, renewal_years: 5,

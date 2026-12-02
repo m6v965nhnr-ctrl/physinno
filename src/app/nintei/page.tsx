@@ -8,8 +8,8 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 段階と制度の変更は、各協会の公式ページを 2026年11月30日に確認したもの（理学療法士の条件は 2026年10月確認）
 const CHECKED = "2026年11月30日";
-const TITLE = "認定理学療法士・認定作業療法士・認定言語聴覚士の条件と進捗管理｜リハ職の認定ナビ";
-const DESCRIPTION = "PT・OT・STの認定資格の取得と更新の条件を、協会の公開情報をもとにチェックリストで管理。認定・専門の解説、研修や学会発表の記録、あと何をすればよいかの確認まで無料。";
+const TITLE = "認定理学療法士・認定作業療法士・認定言語聴覚士の条件と進捗管理｜リハ職の資格チェックリスト";
+const DESCRIPTION = "PT・OT・STの認定資格の取得と更新の条件を、協会の公開情報をもとにチェックリストで管理。認定・専門の解説、研修や学会発表の記録、あと何をすればよいかの確認まで無料。（旧名：リハ職の認定ナビ）";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -50,13 +50,14 @@ const FAQS = [
   { q: "無料ですか？", a: "無料です。進み具合を保存するために、会員登録（約1分）が必要です。アカウントは、アプリの「Re:light」と共通です。" },
   { q: "協会の公式サービスですか？", a: "いいえ。各協会の公開情報をもとに、運営が作った目安です。協会の会員ページの記録とは、つながっていません。受講や申請の記録・最終の判定は、協会のページで確認してください。" },
   { q: "条件は正しいですか？", a: `作業療法士と言語聴覚士の条件は${CHECKED}、理学療法士の条件は2026年10月に、協会の公開情報で確認しました。公開の資料どうしで食い違う数字は載せず、協会の手引きを案内しています。制度は変わるので、申請の前に必ず最新の案内を確認してください。間違いに気づいたら、お問い合わせから教えてください。` },
+  { q: "「リハ職の認定ナビ」と、同じサービスですか？", a: "はい、同じサービスです。名前を「リハ職の資格チェックリスト」に変えました。中身は同じで、これまでのアカウントと記録も、そのまま使えます。" },
   { q: "一覧にない資格も管理できますか？", a: "「その他（自分で設定）」で、名前・必要な回数やポイント・期間を決めて管理できます。" },
 ];
 
 export default function NinteiTop() {
   const register = `${siteRegisterHref(SITES.nintei)}&next=%2Fnintei%2Fmypage`;
   const jsonLd = [
-    { "@context": "https://schema.org", "@type": "WebApplication", name: SITES.nintei.brand, url: `${SITE_URL}/nintei`, description: DESCRIPTION, applicationCategory: "EducationalApplication", operatingSystem: "Web", inLanguage: "ja", offers: { "@type": "Offer", price: "0", priceCurrency: "JPY" }, publisher: { "@type": "Organization", name: SITE_NAME } },
+    { "@context": "https://schema.org", "@type": "WebApplication", name: SITES.nintei.brand, alternateName: "リハ職の認定ナビ", url: `${SITE_URL}/nintei`, description: DESCRIPTION, applicationCategory: "EducationalApplication", operatingSystem: "Web", inLanguage: "ja", offers: { "@type": "Offer", price: "0", priceCurrency: "JPY" }, publisher: { "@type": "Organization", name: SITE_NAME } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ];
 
@@ -68,7 +69,9 @@ export default function NinteiTop() {
         <div className="mx-auto max-w-3xl rounded-3xl bg-relight-gradient p-5 shadow-sm sm:p-8">
           <h1 className="text-gray-900">
             <span className="block text-[11px] font-bold tracking-[0.1em] text-gray-900/70">PT・OT・STの認定資格の条件と進捗管理</span>
-            <span className="mt-1 block text-3xl font-black leading-tight tracking-tight sm:text-5xl">リハ職の認定ナビ</span>
+            <span className="mt-1 block text-lg font-black leading-none sm:text-2xl">リハ職の</span>
+            <span className="block text-3xl font-black leading-tight tracking-tight sm:text-5xl">資格チェックリスト</span>
+            <span className="mt-1 block text-[11px] font-bold tracking-normal text-gray-900/60">旧名：リハ職の認定ナビ</span>
           </h1>
           <p className="mt-2 text-base font-black leading-snug text-gray-900 sm:text-xl">認定まで、あと何をすればいい？</p>
           <p className="mt-1.5 text-sm font-bold leading-6 text-gray-900">PT・OT・STの認定・専門・登録の条件を、チェックリストにして管理できる無料のサイトです。済んだものにチェックすると、次にやることが分かります。</p>

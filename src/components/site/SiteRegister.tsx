@@ -22,7 +22,7 @@ const PROFESSIONS = [
 // 論文検索は、学生などの利用も多いので、職種なしも選べる
 const OTHER = { v: "other", label: "学生・そのほか" } as const;
 
-// 単体サイトの会員登録（リハ職の本音・論文検索・認定ナビで共通）。アカウントは Re:light と共通
+// 単体サイトの会員登録（リハ職の本音・論文検索・資格チェックリストで共通）。アカウントは Re:light と共通
 export default function SiteRegister({ siteKey }: { siteKey: SiteKey }) {
   const site = SITES[siteKey];
   const kuchikomi = siteKey === "kuchikomi";
@@ -81,7 +81,7 @@ export default function SiteRegister({ siteKey }: { siteKey: SiteKey }) {
       router.push(next ? `/kuchikomi/welcome?next=${encodeURIComponent(next)}` : "/kuchikomi/welcome");
       return;
     }
-    // 戻り先は、このサイトの中だけ。なければ、認定ナビは自分の進捗へ、論文検索は検索へ
+    // 戻り先は、このサイトの中だけ。なければ、資格チェックリストは自分の進捗へ、論文検索は検索へ
     router.push(back && isPathOfSite(site, back) ? back : siteKey === "nintei" ? "/nintei/mypage" : "/paper-search");
   }
 

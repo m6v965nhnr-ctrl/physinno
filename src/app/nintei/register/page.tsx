@@ -3,7 +3,7 @@ import NinteiFrame from "@/components/site/NinteiFrame";
 import SiteRegister from "@/components/site/SiteRegister";
 
 export const metadata: Metadata = {
-  title: { absolute: "無料会員登録｜リハ職の認定ナビ" },
+  title: { absolute: "無料会員登録｜リハ職の資格チェックリスト" },
   alternates: { canonical: "/nintei/register" },
   robots: { index: false, follow: true }, // 操作のページ。検索には出さない
 };

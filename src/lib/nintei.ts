@@ -3,13 +3,14 @@ import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 
 export const NINTEI_SITE: GuideSite = {
   brand: SITES.nintei.brand,
+  brandShort: "資格チェックリスト", // スマホのヘッダーは幅が足りないので、「リハ職の」を省く
   href: "/nintei",
   register: siteRegisterHref(SITES.nintei),
   blurb: "が運営しています。アカウントはアプリと共通で、1つのアカウントで使えます。協会の公式のサービスではありません。",
   audience: "理学療法士・作業療法士・言語聴覚士",
   links: [],
   footerLinks: [
-    { href: "/nintei", label: "認定ナビ" },
+    { href: "/nintei", label: "資格チェックリスト" },
     { href: "/certified-pt", label: "認定理学療法士" },
     { href: "/nintei/guide/certified-ot", label: "認定作業療法士" },
     { href: "/nintei/guide/specialist-ot", label: "専門作業療法士" },

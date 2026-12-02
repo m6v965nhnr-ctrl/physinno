@@ -8,7 +8,7 @@ import { isNativeApp } from "@/lib/biometric";
 import { useInstall } from "@/lib/install";
 import { openInstallGuide, rememberInstallGuide } from "@/lib/installGuide";
 
-// 単体サイト（本音・論文検索・認定ナビ）の全ページに出す、「ホーム画面に追加可能！」。押すと、アプリのログイン画面へ。
+// 単体サイト（本音・論文検索・資格チェックリスト）の全ページに出す、「ホーム画面に追加可能！」。押すと、アプリのログイン画面へ。
 // ログインしたあと、ホーム画面に追加する案内が出る（InstallGuideDialog）。すでにログインしている人は、その場で案内を開く。
 // ログイン・登録・マイページ・投稿の画面では、邪魔になるので出さない。追加済み・iPhoneアプリの中でも出さない。
 const HIDE = /^\/(?:kuchikomi|nintei|paper-search)\/(?:login|register|forgot-password|welcome|mypage)(?:\/|$)|\/write(?:\/|$)/;

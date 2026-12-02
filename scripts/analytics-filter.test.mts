@@ -15,7 +15,7 @@ for (const p of ["/pts/abc", "/posts/123", "/messages/u1", "/groups/1", "/admin"
 // 公開ページ名の前方一致で、個人のページが通らない
 assert.equal(f(`${B}/kokushix`), null);
 assert.equal(f("not a url"), null);
-// 単体サイト（リハ職の本音・認定ナビ）の公開ページも、数える
+// 単体サイト（リハ職の本音・資格チェックリスト）の公開ページも、数える
 for (const p of ["/kuchikomi", "/kuchikomi/0f1e2d3c-aaaa-bbbb-cccc-000000000000", "/kuchikomi/ranking", "/kuchikomi/register", "/kuchikomi/write", "/nintei", "/nintei/guide/certified-st", "/nintei/register"]) {
   assert.equal(f(`${B}${p}`), `${B}${p}`, p);
 }

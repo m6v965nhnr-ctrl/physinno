@@ -10,7 +10,7 @@ import QualificationTargets from "@/components/QualificationTargets";
 import AchievementQuickForm from "@/components/site/AchievementQuickForm";
 import SiteAccountCard from "@/components/site/SiteAccountCard";
 
-// 「リハ職の認定ナビ」の自分の進捗。目標・記録は、Re:light の「実績・資格更新」と同じデータ
+// 「リハ職の資格チェックリスト」の自分の進捗。目標・記録は、Re:light の「実績・資格更新」と同じデータ
 export default function NinteiMyPage() {
   const router = useRouter();
   const [user, setUser] = useState<{ id: string; email: string } | null>(null);

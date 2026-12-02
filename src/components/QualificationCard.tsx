@@ -31,7 +31,7 @@ export default function QualificationCard({
   defaultOpenKey = "",
 }: {
   recordHref: (category: string) => string;
-  // 見本（認定ナビのトップ）で、条件の一覧と1項目を、最初から開いておくためのもの。ふだんは閉じている
+  // 見本（資格チェックリストのトップ）で、条件の一覧と1項目を、最初から開いておくためのもの。ふだんは閉じている
   defaultListOpen?: boolean;
   defaultOpenKey?: string;
   target: QualificationTarget;

@@ -8,7 +8,7 @@ import { INPUT_CLASS, PRIMARY_BUTTON_CLASS } from "@/lib/ui";
 
 const today = () => new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD（手元の日付）
 
-// 認定ナビの中で、研修・発表などを短く記録する。自分だけに見える記録として保存する（Re:light の実績と同じ場所）
+// 資格チェックリストの中で、研修・発表などを短く記録する。自分だけに見える記録として保存する（Re:light の実績と同じ場所）
 export default function AchievementQuickForm({ onSaved }: { onSaved: () => void }) {
   const [category, setCategory] = useState<AchievementCategory>("training");
   const [title, setTitle] = useState("");

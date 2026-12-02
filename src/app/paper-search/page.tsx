@@ -244,12 +244,12 @@ export default function PaperSearchLanding() {
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-xl font-bold text-white">見つけた論文を、保存して、AIで読む</h2>
           <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-white/85">
-            無料登録すると、回数の制限なしで検索でき、論文の保存と、AIでの要約・質問（論文を根拠に、出典つき）が使えます。認定の取得・更新の進み具合は、「リハ職の認定ナビ」で管理できます。
+            無料登録すると、回数の制限なしで検索でき、論文の保存と、AIでの要約・質問（論文を根拠に、出典つき）が使えます。認定の取得・更新の進み具合は、「リハ職の資格チェックリスト」で管理できます。
           </p>
           <Link href={PAPER_SITE_REGISTER} className="mt-5 inline-block rounded-full bg-white px-7 py-3.5 text-sm font-bold text-gray-900">
             無料で登録する（1分）
           </Link>
-          <Link href="/nintei" className="mt-3 block text-sm font-bold text-white underline">リハ職の認定ナビを見る →</Link>
+          <Link href="/nintei" className="mt-3 block text-sm font-bold text-white underline">リハ職の資格チェックリストを見る →</Link>
         </div>
       </section>
 

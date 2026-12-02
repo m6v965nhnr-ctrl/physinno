@@ -1,4 +1,4 @@
-// Re:light の外に出している単体サイト（リハ職の本音・論文検索・認定ナビ）の違いを、ここにまとめる。
+// Re:light の外に出している単体サイト（リハ職の本音・論文検索・資格チェックリスト）の違いを、ここにまとめる。
 // 登録・ログイン・ヘッダーのメニューは、同じ部品を使う。アカウントとデータは、Re:light と共通
 
 export type SiteKey = "kuchikomi" | "paper" | "nintei";
@@ -35,7 +35,7 @@ export const SITES: Record<SiteKey, StandaloneSite> = {
   nintei: {
     key: "nintei",
     base: "/nintei",
-    brand: "リハ職の認定ナビ",
+    brand: "リハ職の資格チェックリスト",
     utm: "nintei",
     cta: { href: "/nintei/mypage", label: "進捗を見る" },
     menu: [{ href: "/nintei/mypage", label: "自分の進捗" }, { href: "/certified-pt", label: "認定理学療法士ガイド" }],
@@ -47,7 +47,7 @@ export const SITES: Record<SiteKey, StandaloneSite> = {
 export const CROSS_LINKS: { href: string; label: string }[] = [
   { href: "/kuchikomi", label: "リハ職の本音（職場の口コミ）" },
   { href: "/paper-search", label: "リハ職の論文検索" },
-  { href: "/nintei", label: "リハ職の認定ナビ" },
+  { href: "/nintei", label: "リハ職の資格チェックリスト" },
   { href: "/", label: "Re:light（アプリ）" },
 ];
 

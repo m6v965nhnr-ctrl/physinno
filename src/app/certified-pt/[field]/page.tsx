@@ -79,7 +79,7 @@ export default async function CertifiedFieldPage({ params }: Props) {
 
       <section className="px-5 pb-8">
         <div className="mx-auto max-w-3xl rounded-3xl bg-relight-gradient p-6 shadow-sm">
-          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">リハ職の認定ナビなら</p>
+          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">リハ職の資格チェックリストなら</p>
           <p className="mt-2 text-[28px] font-black leading-tight text-gray-900 sm:text-4xl">
             「{f.name}」の取得・更新を、
             <br />

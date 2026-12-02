@@ -112,7 +112,7 @@ export default function CertifiedPtGuide() {
 
       <section className="px-5 pt-6">
         <div className="mx-auto max-w-3xl overflow-hidden rounded-3xl bg-relight-gradient p-6 shadow-sm sm:p-8">
-          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">リハ職の認定ナビなら</p>
+          <p className="text-xs font-bold tracking-[0.14em] text-gray-900/70">リハ職の資格チェックリストなら</p>
           <p className="mt-2 text-[34px] font-black leading-tight tracking-tight text-gray-900 sm:text-5xl">
             認定PTの
             <br />
@@ -294,12 +294,12 @@ export default function CertifiedPtGuide() {
 
       <section className="bg-[var(--lp-g900,#134e5a)] px-5 py-12 text-white">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-xl font-bold text-white">取得・更新の進み具合を、認定ナビで管理する</h2>
+          <h2 className="text-xl font-bold text-white">取得・更新の進み具合を、資格チェックリストで管理する</h2>
           <p className="mx-auto mt-2 max-w-xl text-sm leading-7 text-white/85">
-            「リハ職の認定ナビ」では、資格と分野を選ぶと条件が並び、研修や学会発表の記録が進捗として積み上がります。アカウントは、アプリ「Re:light」と共通です。
+            「リハ職の資格チェックリスト」では、資格と分野を選ぶと条件が並び、研修や学会発表の記録が進捗として積み上がります。アカウントは、アプリ「Re:light」と共通です。
           </p>
           <Link href={REGISTER} className="mt-5 inline-block rounded-full bg-white px-7 py-3.5 text-sm font-bold text-gray-900">
-            認定ナビを無料で使う（1分）
+            資格チェックリストを無料で使う（1分）
           </Link>
         </div>
       </section>
