@@ -171,6 +171,11 @@ export default async function KuchikomiTop() {
           <p className="mt-1 text-sm text-gray-600">施設名で探すか、地域や施設の種類で絞って探せます。口コミがない施設も、匿名で書けます。</p>
           <div className="mt-4"><FacilitySearch /></div>
         </div>
+        <div className="mx-auto mt-3 max-w-4xl">
+          <Link href="/kuchikomi/write" className="block rounded-full bg-relight-gradient px-4 py-3.5 text-center text-sm font-bold text-gray-900 shadow-sm transition hover:opacity-90">
+            約1分で、簡単に口コミを書く！
+          </Link>
+        </div>
       </section>
 
       {/* ③ 口コミのある施設 */}

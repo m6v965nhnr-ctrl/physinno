@@ -199,12 +199,6 @@ export default function FacilitySearch({ mode: linkMode = "read" }: { mode?: "re
         )}
       </form>
 
-      {linkMode === "read" && (
-        <Link href="/kuchikomi/write" className="mt-3 block rounded-full border-2 border-teal-600 bg-white px-4 py-3 text-center text-sm font-bold text-teal-800 transition hover:bg-teal-50">
-          約1分で、簡単に口コミを書く →
-        </Link>
-      )}
-
       {failed && <p role="alert" className="mt-3 text-sm text-red-600">検索できませんでした。もう一度お試しください。</p>}
       {rows && rows.length === 0 && <p className="mt-3 text-sm text-gray-600">見つかりませんでした。条件を変えて、もう一度お試しください。</p>}
       {rows && rows.length > 0 && (
