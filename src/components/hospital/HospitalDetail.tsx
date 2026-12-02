@@ -70,6 +70,7 @@ import { LoadingScreen } from "@/components/states";
 import { useHospitalInitial } from "@/app/hospitals/[id]/HospitalInitial";
 import { PROFESSION_LABEL, isProfession, type Profession } from "@/lib/account";
 import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
+import { useReviewFeedback } from "@/lib/reviewFeedback";
 import Hideable from "@/components/Hideable";
 
 // 病院は「アカウント」ではなく、PTが作成・フォロー・口コミできる施設ページ。
@@ -204,6 +205,8 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
   const [loading, setLoading] = useState(!initialHospital);
   // 在籍PT・口コミ・疾患比率などの取得が終わったか（基本情報は、サーバーから先に出る）
   const [dataReady, setDataReady] = useState(!initialHospital);
+  // 口コミの「参考になった」と閲覧数（口コミの一覧が見えているときだけ数える）
+  const feedback = useReviewFeedback(reviews.map((r) => r.id), tab === "reviews" && dataReady);
 
   async function loadQuestions() {
     const { data } = await supabase.rpc("list_hospital_questions", { p_hospital: id });
@@ -983,11 +986,27 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                     </p>
                   )}
 
-                  {userId && !r.is_mine && (
-                    <div className="mt-2 text-right">
-                      <ReportButton targetType="hospital_review" targetId={r.id} />
-                    </div>
-                  )}
+                  <div className="mt-2 flex items-center justify-between gap-2">
+                    {(() => {
+                      const fb = feedback.state[r.id];
+                      const n = fb?.n ?? 0;
+                      if (r.is_mine || !userId) {
+                        // 自分の口コミと、ログインなしの人には、人数だけを出す（押せるのは、ログイン中の他の人）
+                        return n > 0 ? <span className="text-xs text-gray-500">{n}人の参考になりました</span> : <span />;
+                      }
+                      return (
+                        <button
+                          type="button"
+                          aria-pressed={fb?.marked ?? false}
+                          onClick={() => feedback.toggle(r.id)}
+                          className={`min-h-9 rounded-full border px-3 text-xs font-semibold transition ${fb?.marked ? "border-brand-500 bg-brand-50 text-brand-800" : "border-gray-300 bg-white text-gray-700 hover:border-gray-500"}`}
+                        >
+                          {fb?.marked ? "✓ 参考になった" : "参考になった"}{n > 0 ? `　${n}` : ""}
+                        </button>
+                      );
+                    })()}
+                    {userId && !r.is_mine && <ReportButton targetType="hospital_review" targetId={r.id} />}
+                  </div>
                 </div>
               </Hideable>
             ))}

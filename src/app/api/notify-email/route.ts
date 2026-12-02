@@ -18,6 +18,8 @@ const KINDS = {
   answer: { subject: (a: string) => `${a}さんがあなたの質問に回答しました`, path: "/notifications" },
   // 口コミを書いた職場への質問。件名にも本文にも、職場の名前と質問した人は入れない
   workplace_question: { subject: () => "職場についての質問が届いています", path: "/kuchikomi" },
+  // 口コミを書いてくれた人へのお礼。件名にも本文にも、職場の名前は入れない
+  review_thanks: { subject: () => "口コミを書いてくれて、ありがとうございます", path: "/kuchikomi/mypage" },
   // 通報が届いたことを運営へ。件名にも本文にも、通報の詳しい内容と通報した人は入れない
   report: { subject: () => "通報が届きました", path: "/admin" },
   // しばらく使っていない人へのお知らせ（3週間。1人あたり、60日に1通まで）
@@ -64,6 +66,7 @@ export async function POST(request: Request) {
     hospital_id?: string;
     target_type?: string;
     reason?: string;
+    published_on?: string;
   } | null;
 
   const to = clean(body?.to, 254);
@@ -142,11 +145,29 @@ export async function POST(request: Request) {
     `このメールを止めたいときは、マイページでオフにしてください: ${SITE_URL}/kuchikomi/mypage`,
   ];
 
+  // お礼: 公開日（「12月3日」の形）だけを入れる。職場の名前は入れない
+  const publishedOn = /^\d{1,2}月\d{1,2}日$/.test(clean(body?.published_on, 12)) ? clean(body?.published_on, 12) : "";
+  const thanksPath = /^[0-9a-f-]{36}$/i.test(hospitalId) ? `/kuchikomi/${hospitalId}` : "/kuchikomi";
+  const thanksBody = [
+    "口コミを書いてくださり、ありがとうございます。",
+    publishedOn ? `あなたの口コミは、${publishedOn}から公開されています。` : "あなたの口コミは、公開されています。",
+    "これから職場を選ぶ後輩の、大きな助けになります。",
+    "",
+    `公開された口コミを見る: ${SITE_URL}${thanksPath}?utm_source=email&utm_medium=review_thanks`,
+    `読まれた回数や、「参考になった」の数は、マイページで見られます: ${SITE_URL}/kuchikomi/mypage`,
+    "",
+    "――",
+    "リハ職の本音（運営: Re:light）からの自動のお知らせです。口コミは、あなたの名前を出さずに公開されています（匿名で投稿した場合）。",
+    `このメールを止めたいときは、マイページでオフにしてください: ${SITE_URL}/kuchikomi/mypage`,
+  ];
+
   const text = (
     kind === "report"
       ? reportMailLines(clean(body?.target_type, 40), clean(body?.reason, 40), { target: REPORT_TARGET_LABEL, reason: REPORT_REASON_LABEL }, SITE_URL)
       : kind === "workplace_question"
       ? questionBody
+      : kind === "review_thanks"
+      ? thanksBody
       : kind === "setup"
       ? [
           ...setupBody(),
@@ -180,7 +201,7 @@ export async function POST(request: Request) {
       // 名前に「:」を含むため、文字列ではなく {名前, アドレス} で渡す(文字列だと宛先グループの書式と誤解される)
       from: process.env.MAIL_FROM || { name: SITE_NAME, address: user },
       to,
-      subject: `【${kind === "workplace_question" ? "リハ職の本音" : SITE_NAME}】${template.subject(actor)}`,
+      subject: `【${kind === "workplace_question" || kind === "review_thanks" ? "リハ職の本音" : SITE_NAME}】${template.subject(actor)}`,
       text,
     });
   } catch (error) {

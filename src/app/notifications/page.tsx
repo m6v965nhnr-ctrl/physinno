@@ -10,7 +10,7 @@ import { ptName } from "@/lib/format";
 import EmailNotificationToggle from "@/components/EmailNotificationToggle";
 import DailyQuizReminder from "@/components/DailyQuizReminder";
 
-type NotificationType = "like" | "comment" | "follow" | "endorsement" | "answer" | "scout" | "scout_reply" | "profile_like" | "profile_comment" | "hospital_answer" | "workplace_question";
+type NotificationType = "like" | "comment" | "follow" | "endorsement" | "answer" | "scout" | "scout_reply" | "profile_like" | "profile_comment" | "hospital_answer" | "workplace_question" | "review_helpful";
 
 type NotificationRow = {
   id: string;
@@ -20,6 +20,7 @@ type NotificationRow = {
   group_id: string | null;
   question_id?: string | null;
   hospital_id?: string | null;
+  count?: number | null;
   is_read: boolean;
   created_at: string;
 };
@@ -53,6 +54,7 @@ const TYPE_LABEL: Record<NotificationType, string> = {
   profile_comment: "さんがあなたのプロフィールに応援コメントしました",
   hospital_answer: "があなたの職場への質問に回答しました",
   workplace_question: "口コミを書いた職場に、質問が届いています",
+  review_helpful: "あなたの口コミが、読んだ人の参考になりました",
 };
 
 const GROUP_TYPE_LABEL: Record<string, string> = {
@@ -83,7 +85,7 @@ export default function NotificationsPage() {
 
     const { data } = await supabase
       .from("notifications")
-      .select("id, actor_id, type, post_id, group_id, question_id, hospital_id, is_read, created_at")
+      .select("id, actor_id, type, post_id, group_id, question_id, hospital_id, count, is_read, created_at")
       .eq("user_id", user.id)
       .order("created_at", { ascending: false })
       .limit(50);
@@ -249,6 +251,9 @@ export default function NotificationsPage() {
                     ) : n.type === "workplace_question" ? (
                       // 質問した人は出さないので、名前を付けずに表示する
                       <span className="font-medium">{label}</span>
+                    ) : n.type === "review_helpful" ? (
+                      // 押した人は分からない（名前は付けない）。人数は、その職場のあなたの口コミへの合計
+                      <span className="font-medium">{n.count && n.count > 0 ? `あなたの口コミが、${n.count}人の参考になりました` : label}</span>
                     ) : isGroupType ? (
                       <>
                         <span className="font-medium">
@@ -286,6 +291,14 @@ export default function NotificationsPage() {
             if (isGraduated) {
               return (
                 <Link key={n.id} href="/mypage/edit?welcome=1">
+                  {body}
+                </Link>
+              );
+            }
+
+            if (n.type === "review_helpful" && n.hospital_id) {
+              return (
+                <Link key={n.id} href={`/hospitals/${n.hospital_id}?tab=reviews`}>
                   {body}
                 </Link>
               );

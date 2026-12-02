@@ -157,9 +157,28 @@ for (const [fn, body] of [
   ["set_my_profession", { p_profession: "ot" }],
   ["is_rehab_pro", { p_user: ZERO }],
   ["get_home_widget_visibility", {}],
+  // 口コミの「参考になった」・閲覧数・お礼のメール（匿名は、押せない・自分の数字を読めない・内部の関数も呼べない）
+  ["set_review_helpful", { p_review: ZERO, p_on: true }],
+  ["my_review_stats", {}],
+  ["notify_review_helpful", { p_author: ZERO, p_hospital: ZERO }],
+  ["notify_review_thanks", { p_user: ZERO, p_hospital: ZERO, p_at: "2026-01-01T00:00:00Z" }],
 ]) {
   const r = await req(`/rest/v1/rpc/${fn}`, { method: "POST", body: JSON.stringify(body) });
   check(`匿名は ${fn} を呼べない`, r.status >= 400, `status=${r.status}`);
+}
+
+// 8) 口コミの「参考になった」「閲覧数」の表は、匿名では1行も読めない（読み書きは関数経由だけ）
+for (const t of ["review_helpful", "review_views"]) {
+  const r = await req(`/rest/v1/${t}?select=*&limit=1`);
+  const rows = Array.isArray(r.body) ? r.body.length : 0;
+  check(`匿名は ${t} を読めない`, rows === 0, `status=${r.status} rows=${rows}`);
+}
+// 匿名でも、人数だけは読める（公開の数字）。閲覧数の記録は、存在しない口コミIDなら何も記録しない
+{
+  const r = await req("/rest/v1/rpc/get_review_helpful", { method: "POST", body: JSON.stringify({ p_ids: [ZERO] }) });
+  check("匿名は get_review_helpful で人数を読める（存在しないIDは空）", r.status === 200 && Array.isArray(r.body) && r.body.length === 0, `status=${r.status}`);
+  const v = await req("/rest/v1/rpc/record_review_views", { method: "POST", body: JSON.stringify({ p_ids: [ZERO] }) });
+  check("匿名の record_review_views は、存在しない口コミIDに何も記録しない", v.status < 300, `status=${v.status}`);
 }
 
 console.log(failed ? `\n${failed} 件が失敗` : "\nすべて合格");
