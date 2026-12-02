@@ -206,6 +206,8 @@ export default function ForPtPage() {
               { name: "paper-search", w: 600, h: 1043, alt: "論文を探す画面。PubMedやJ-STAGEなどをまとめて検索できる", caption: "論文を、複数のサイトからまとめて検索" },
               { name: "seminars", w: 600, h: 959, alt: "研修・学会情報の検索画面。開催日が近い順に表示される", caption: "研修・学会情報を、開催日が近い順に" },
               { name: "qualification", w: 600, h: 1030, alt: "資格の目標の画面。認定理学療法士の条件と進み具合", caption: "資格の取得・更新の、条件と進み具合" },
+              { name: "nintei-top", w: 600, h: 1077, alt: "リハ職の認定ナビのトップ画面。PT・OT・STの認定資格を選んで、条件の確認と進み具合の管理ができる", caption: "リハ職の認定ナビ。PT・OT・STの認定を、条件ごとに管理" },
+              { name: "nintei-guide", w: 600, h: 1077, alt: "認定作業療法士の取得と更新の条件のページ。確認日と、協会の公式ページへのリンクがつく", caption: "条件は、確認日と公式の根拠つき（OT・STも）" },
               { name: "hospital-review-form", w: 600, h: 1040, alt: "病院の職場環境の口コミを投稿する画面。給与や残業などを10点満点で答える", caption: "職場環境の口コミは、匿名でも投稿できます" },
             ]}
             note="画面は開発中のものです。表示は、今後変わることがあります。"
@@ -223,6 +225,7 @@ export default function ForPtPage() {
           { href: "/columns", label: "評価・疾患・制度のガイド", body: `${GUIDES.length}本。TUG・BBSなどの基準値を、出典と確認日つきで。` },
           { href: "/paper-search", label: "論文検索ガイド", body: "8つの論文サイトの使い分けと、テーマ別の探し方。" },
           { href: "/certified-pt", label: "認定理学療法士ガイド", body: "分野ごとの認定の条件と、更新に必要なことの整理。" },
+          { href: "/nintei", label: "リハ職の認定ナビ", body: "PT・OT・STの認定資格の条件を並べて、済んだものにチェックして管理。" },
           { href: "/evidence-levels", label: "エビデンスレベル早見表", body: "論文のレベルを、すぐ確かめられる一覧。" },
           { href: "/hospital-areas", label: "病院を都道府県から探す", body: "全国の病院を、地域から。口コミも参考に。" },
         ]}
