@@ -142,7 +142,7 @@ export default async function KuchikomiTop() {
           </p>
           {/* 互助・共助: サイトの目的と、いっしょに作ってほしい気持ちを、上のほうで伝える（口コミを書く理由のページへ）。件数などの数字は出さない */}
           <div className="mt-2.5 text-gray-900">
-            <p className="text-xs font-black sm:text-sm">職場選びの悩みを、リハ職の声で減らしていきます。</p>
+            <p className="text-xs font-black sm:text-sm">リハ職の悩みをリハ職の声で減らしていけます。</p>
             <p className="mt-0.5 text-[11px] font-bold leading-5 text-gray-900/80 sm:text-xs">
               転職や就活で悩むリハ職を、減らしたい。そのために、働いたことのある人の声を、ひとつずつ集めています。
               <Link href="/kuchikomi/why-write" className="ml-1 underline">あなたも、いっしょに →</Link>
