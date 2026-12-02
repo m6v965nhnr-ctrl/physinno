@@ -1,21 +1,22 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRequireQuizAccess } from "@/lib/useQuizAccess";
 import { useRouter } from "next/navigation";
 import StreakBadge from "@/components/student/StreakBadge";
+import ReviewChooser from "@/components/student/ReviewChooser";
 import { OFFICIAL_EXAMS, officialPage, officialPdfs } from "@/lib/quizPdf";
 import {
   MOCK_MINUTES,
   MockSummary,
   QuizExam,
-  QuizMode,
   QuizModeCounts,
   QuizUnit,
   fetchRelatedTerms,
   getMockSummary,
   getModeCounts,
+  getOverallProgress,
   getStreak,
   listQuizExams,
   listQuizUnits,
@@ -30,11 +31,10 @@ function Bar({ answered, total }: { answered: number; total: number }) {
   );
 }
 
-type Setting = "auto" | QuizMode;
 type Tab = "unit" | "exam" | "saved" | "kokushi";
 
 // 勉強（一問一答）。進み具合・今日の10問・近道・科目／回／保存済み／国試（模擬試験・PDF）・キーワード・大学内ランキング・クラスの課題を、1つの画面に。
-// 「出題の設定」（どの問題を・どの順で・何問）は、ここで選んで、下のどこから始めても使われる
+// 科目・回は「おまかせ」（間違い → まだ解いていない → 正解済み の順・最後まで）で始まる。復習は、押すと選べる（ごちゃ混ぜ／科目ごと）
 export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) {
   // 学校コードが必要な設定のとき、所属していない人は、学校コードの画面へ
   const access = useRequireQuizAccess();
@@ -45,16 +45,17 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
   const [counts, setCounts] = useState<QuizModeCounts | null>(null);
   const [streak, setStreak] = useState<{ streak: number; doneToday: boolean } | null>(null);
 
-  const [mode, setMode] = useState<Setting>("auto");
-  const [order, setOrder] = useState<"random" | "seq">("random");
-  const [n, setN] = useState(0); // 0 = 最後まで
+  const [overall, setOverall] = useState<{ total: number; answered: number; correct: number } | null>(null);
+  const [reviewOpen, setReviewOpen] = useState(false);
+  const closeReview = useCallback(() => setReviewOpen(false), []);
   const [tab, setTab] = useState<Tab>("unit");
   const [kokushiSub, setKokushiSub] = useState<"mock" | "pdf">("mock");
   const [keyword, setKeyword] = useState("");
   const [finding, setFinding] = useState(false);
 
   useEffect(() => {
-    Promise.all([listQuizUnits(), listQuizExams(), getModeCounts(null, null), getStreak(), getMockSummary()]).then(([u, e, c, s, m]) => {
+    Promise.all([listQuizUnits(), listQuizExams(), getModeCounts(null, null), getStreak(), getMockSummary(), getOverallProgress()]).then(([u, e, c, s, m, o]) => {
+      setOverall(o);
       setUnits(u);
       setExams(e);
       setCounts(c);
@@ -67,16 +68,14 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
     return <p className="py-16 text-center text-sm text-gray-400">読み込み中…</p>;
   }
 
-  const total = units.reduce((a, u) => a + u.total, 0);
-  const answered = units.reduce((a, u) => a + u.answered, 0);
-  const correct = units.reduce((a, u) => a + u.correct, 0);
+  // 一番上は、どこで解いても数える全体の記録（科目・回の％とは別）
+  const total = overall?.total ?? units.reduce((a, u) => a + u.total, 0);
+  const answered = overall?.answered ?? 0;
+  const correct = overall?.correct ?? 0;
 
-  // 出題の設定を使った、問題の画面へのリンク。「おまかせ」は、まだ解いていない問題があればそれ、なければ全問
-  const href = (extra: string, hasUnanswered: boolean) => {
-    const m: QuizMode = mode === "auto" ? (hasUnanswered ? "unanswered" : "all") : mode;
-    return `/student/quiz/play?${extra}${extra ? "&" : ""}mode=${m}&n=${n}&order=${order}`;
-  };
-  const fixed = (m: QuizMode, count: number) => `/student/quiz/play?mode=${m}&n=${count}&order=random`;
+  // 科目・回の「おまかせ」: 間違い → まだ解いていない → 正解済み。問題番号順で、最後まで
+  const href = (extra: string) => `/student/quiz/play?${extra}&mode=auto&n=0&order=seq`;
+  const fixed = (m: string, count: number) => `/student/quiz/play?mode=${m}&n=${count}&order=random`;
 
   const todayUnanswered = !!counts && counts.unanswered > 0;
   const fields = Array.from(new Set(units.map((u) => u.field)));
@@ -90,7 +89,7 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
     setFinding(false);
     const q = new URLSearchParams({ kw });
     if (related.length > 0) q.set("rel", related.join("|"));
-    router.push(href(q.toString(), false));
+    router.push(`/student/quiz/play?${q.toString()}&mode=all&n=0&order=random`);
   }
 
   const tile = "flex min-h-[3.5rem] flex-col items-center justify-center rounded-xl bg-white px-1 py-2 text-center shadow-sm transition active:scale-[0.98]";
@@ -148,10 +147,10 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
       {/* 近道 */}
       <section className="grid grid-cols-3 gap-1.5" aria-label="近道">
         {counts && counts.wrong > 0 ? (
-          <Link href={fixed("wrong", 0)} className={tile}>
+          <button type="button" onClick={() => setReviewOpen(true)} className={tile}>
             <span className="text-xs font-bold text-gray-900"><span aria-hidden="true">🔁 </span>復習</span>
             <span className="block text-[10px] font-semibold text-red-500">{counts.wrong}問</span>
-          </Link>
+          </button>
         ) : (
           <div className={`${tile} opacity-50`}>
             <span className="text-xs font-bold text-gray-900"><span aria-hidden="true">🔁 </span>復習</span>
@@ -164,38 +163,6 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
         <Link href="/student/quiz/books" className={tile}>
           <span className="text-xs font-bold leading-tight text-gray-900"><span aria-hidden="true">📚 </span>参考書<br />進捗</span>
         </Link>
-      </section>
-
-      {/* 出題の設定（科目・回・全範囲・キーワードから始めるとき、これが使われる） */}
-      <section className="rounded-2xl bg-white p-3 shadow-sm" aria-label="出題の設定">
-        <div className="grid grid-cols-3 gap-2">
-          <label className="block">
-            <span className="mb-1 block text-[10px] font-semibold text-gray-500">問題</span>
-            <select value={mode} onChange={(e) => setMode(e.target.value as Setting)} className="w-full rounded-xl border border-gray-200 bg-white px-2 py-2 text-xs font-medium text-gray-900">
-              <option value="auto">おまかせ</option>
-              <option value="all">すべて</option>
-              <option value="unanswered">まだ解いていない</option>
-              <option value="wrong">間違えた</option>
-              <option value="bookmarked">保存した</option>
-            </select>
-          </label>
-          <label className="block">
-            <span className="mb-1 block text-[10px] font-semibold text-gray-500">順番</span>
-            <select value={order} onChange={(e) => setOrder(e.target.value as "random" | "seq")} className="w-full rounded-xl border border-gray-200 bg-white px-2 py-2 text-xs font-medium text-gray-900">
-              <option value="random">ランダム</option>
-              <option value="seq">問題番号順</option>
-            </select>
-          </label>
-          <label className="block">
-            <span className="mb-1 block text-[10px] font-semibold text-gray-500">問題数</span>
-            <select value={n} onChange={(e) => setN(Number(e.target.value))} className="w-full rounded-xl border border-gray-200 bg-white px-2 py-2 text-xs font-medium text-gray-900">
-              <option value={0}>最後まで</option>
-              <option value={10}>10問</option>
-              <option value={20}>20問</option>
-              <option value={50}>50問</option>
-            </select>
-          </label>
-        </div>
       </section>
 
       {/* 科目・回・保存済み・国試（模擬試験・PDF） */}
@@ -240,7 +207,7 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
                   {list.map((u) => (
                     <Link
                       key={u.id}
-                      href={href(`unit=${u.id}`, u.answered < u.total)}
+                      href={href(`unit=${u.id}`)}
                       className="flex items-center gap-3 px-4 py-2.5 transition active:bg-gray-50"
                     >
                       <span className="min-w-0 flex-1 text-sm font-medium leading-5 text-gray-900">{u.name}</span>
@@ -267,7 +234,7 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
         {tab === "exam" && (
           <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-sm">
             {sortedExams.map((e) => (
-              <Link key={e.exam_no} href={href(`exam=${e.exam_no}`, e.answered < e.total)} className="flex items-center gap-3 px-4 py-3 transition active:bg-gray-50">
+              <Link key={e.exam_no} href={href(`exam=${e.exam_no}`)} className="flex items-center gap-3 px-4 py-3 transition active:bg-gray-50">
                 <span className="min-w-0 flex-1 text-sm font-semibold text-gray-900">第{e.exam_no}回</span>
                 <span className="w-24 shrink-0">
                   <Bar answered={e.answered} total={e.total} />
@@ -426,6 +393,7 @@ export default function StudyHub({ isStudent = true }: { isStudent?: boolean }) 
         問題・正答の出典: 厚生労働省ホームページ（理学療法士国家試験の問題および正答）。画面に表示するにあたり、問題の整形と単元の分類をしています。
         分類や文字の読み取りに誤りがある場合は、問題の画面の「通報」からお知らせください。図の問題は、厚生労働省が公開している図をそのまま表示しています。
       </p>
+      <ReviewChooser open={reviewOpen} onClose={closeReview} total={counts?.wrong ?? 0} />
     </div>
   );
 }
