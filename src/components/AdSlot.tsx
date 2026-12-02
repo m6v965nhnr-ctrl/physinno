@@ -2,8 +2,9 @@
 
 import Script from "next/script";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { ADS_ENABLED, ADSENSE_CLIENT, ADSENSE_SLOT, NO_AD_PATH } from "@/lib/ads";
+import { isNativeApp } from "@/lib/biometric";
 
 declare global {
   interface Window {
@@ -14,7 +15,10 @@ declare global {
 // 全ページの下に出る、広告の枠（ログイン・登録・運営の画面を除く）。ID が未設定のときは、何も出さない
 export default function AdSlot() {
   const pathname = usePathname();
-  const allowed = ADS_ENABLED && !NO_AD_PATH.test(pathname);
+  // iPhoneアプリの中では、広告を出さない（調べ終わるまでは null で、何も読み込まない）
+  const [inApp, setInApp] = useState<boolean | null>(null);
+  useEffect(() => setInApp(isNativeApp()), []);
+  const allowed = ADS_ENABLED && inApp === false && !NO_AD_PATH.test(pathname);
   const show = allowed && !!ADSENSE_SLOT;
 
   useEffect(() => {
@@ -26,7 +30,7 @@ export default function AdSlot() {
     }
   }, [pathname, show]);
 
-  // ログイン後の画面では、スクリプトも読み込まない（shortcut: 公開ページで読み込んだあと、アプリの画面へ移ると、スクリプトは残る。自動広告は、アドセンスの管理画面で、オフのままにする）
+  // ログイン後の画面では、スクリプトも読み込まない（shortcut: 公開ページで読み込んだあと、アプリの画面へ移ると、スクリプトは残る。自動広告は、アドセンスの管理画面で、アンカー広告だけをオンにする）
   if (!allowed) return null;
   return (
     <>
