@@ -44,6 +44,11 @@ export const OFFICIAL_EXAMS: OfficialExam[] = [
     // a=午前, b=午前の別冊, c=午後, d=午後の別冊, h=理学療法士の正答（eは作業療法士）
     links: ["a", "b", "c", "d", "h"].map((n) => `https://www.mhlw.go.jp/topics/2009/04/dl/tp0422-4${n}.pdf`),
   },
+  {
+    exam_no: 43, date: "2008年3月2日", code: "tp0418-7", page: "https://www.mhlw.go.jp/topics/2008/04/tp0418-7.html",
+    // a=午前, c=午前の別冊, b=午後, d=午後の別冊, e=理学療法士の正答（hは作業療法士）
+    links: ["a", "c", "b", "d", "e"].map((n) => `https://www.mhlw.go.jp/topics/2008/04/dl/tp0418-7${n}.pdf`),
+  },
 ];
 
 const BASE = "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics";
