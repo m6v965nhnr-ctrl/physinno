@@ -13,6 +13,7 @@ import FacilityPreview from "@/components/kuchikomi/FacilityPreview";
 import FacilityKinds from "@/components/kuchikomi/FacilityKinds";
 import RankingPreview from "@/components/kuchikomi/RankingPreview";
 import StarRating from "@/components/StarRating";
+import FaqList from "@/components/FaqList";
 
 export const revalidate = 86400;
 
@@ -374,14 +375,7 @@ export default async function KuchikomiTop() {
       <section className="px-5 pt-12">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-xl font-bold text-gray-900">よくある質問</h2>
-          <dl className="mt-3 space-y-3">
-            {FAQS.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-gray-100 bg-white p-4">
-                <dt className="text-sm font-bold text-gray-900">{f.q}</dt>
-                <dd className="mt-1 text-sm leading-6 text-gray-700">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqList faqs={FAQS} className="mt-3" />
         </div>
       </section>
 

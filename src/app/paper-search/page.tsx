@@ -6,6 +6,7 @@ import PaperSearch from "@/components/PaperSearch";
 import PaperSiteFrame, { PAPER_SITE_REGISTER } from "@/components/paper-search/PaperSiteFrame";
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED } from "@/content/paperTopics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import FaqList from "@/components/FaqList";
 
 const TITLE = "理学療法・作業療法・言語聴覚の論文検索｜日本語で8サイトまとめて無料｜リハ職の論文検索";
 const DESCRIPTION =
@@ -229,14 +230,7 @@ export default function PaperSearchLanding() {
       <section className="px-5 pb-10">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-xl font-bold">よくある質問</h2>
-          <dl className="mt-4 space-y-3">
-            {FAQS.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <dt className="text-sm font-bold">{f.q}</dt>
-                <dd className="mt-1 text-sm leading-7 text-gray-700">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqList faqs={FAQS} className="mt-4" />
         </div>
       </section>
 

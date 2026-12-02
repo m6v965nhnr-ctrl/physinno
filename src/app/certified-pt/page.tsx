@@ -4,6 +4,7 @@ import Link from "next/link";
 import PaperSiteFrame, { type GuideSite } from "@/components/paper-search/PaperSiteFrame";
 import { CERT_FIELDS } from "@/content/certifiedFields";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import FaqList from "@/components/FaqList";
 
 // 内容は、日本理学療法士協会の公式ページ（下の「出典」）を、2026-10-18に確認したもの。制度は変わるので、申請前に必ず公式で確かめる
 const CHECKED = "2026年10月18日";
@@ -285,14 +286,7 @@ export default function CertifiedPtGuide() {
       <section className="px-5 pb-10">
         <div className="mx-auto max-w-3xl">
           <H2>よくある質問</H2>
-          <dl className="mt-4 space-y-3">
-            {FAQS.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <dt className="text-sm font-bold">{f.q}</dt>
-                <dd className="mt-1 text-sm leading-7 text-gray-700">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqList faqs={FAQS} className="mt-4" />
         </div>
       </section>
 

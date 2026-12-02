@@ -4,6 +4,7 @@ import Link from "next/link";
 import PaperSiteFrame, { type GuideSite } from "@/components/paper-search/PaperSiteFrame";
 import { REGIONS } from "@/lib/prefectures";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import FaqList from "@/components/FaqList";
 
 const TITLE = "理学療法士の就活ガイド｜病院の選び方・見学・応募の流れ";
 const DESCRIPTION =
@@ -231,14 +232,7 @@ export default function JobHuntingGuide() {
       <section className="px-5 pb-10">
         <div className="mx-auto max-w-3xl">
           <H2>よくある質問</H2>
-          <dl className="mt-4 space-y-3">
-            {FAQS.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <dt className="text-sm font-bold">{f.q}</dt>
-                <dd className="mt-1 text-sm leading-7 text-gray-700">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqList faqs={FAQS} className="mt-4" />
         </div>
       </section>
 

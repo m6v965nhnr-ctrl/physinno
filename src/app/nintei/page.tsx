@@ -5,6 +5,7 @@ import { ChecklistPreview, PickPreview, RecordPreview } from "@/components/site/
 import { ldJson } from "@/lib/jsonLd";
 import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import FaqList from "@/components/FaqList";
 
 // 段階と制度の変更は、各協会の公式ページを 2026年11月30日に確認したもの（理学療法士の条件は 2026年10月確認）
 const CHECKED = "2026年11月30日";
@@ -132,14 +133,7 @@ export default function NinteiTop() {
       <section className="px-5 py-10">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-xl font-bold text-gray-900">よくある質問</h2>
-          <dl className="mt-3 space-y-2">
-            {FAQS.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-gray-200 bg-white p-4">
-                <dt className="text-sm font-bold text-gray-900">{f.q}</dt>
-                <dd className="mt-1 text-sm leading-7 text-gray-700">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
+          <FaqList faqs={FAQS} className="mt-3" />
           <Link href={register} className="mt-4 block rounded-full bg-relight-gradient py-3 text-center text-sm font-bold text-gray-900">無料で登録して管理する</Link>
         </div>
       </section>

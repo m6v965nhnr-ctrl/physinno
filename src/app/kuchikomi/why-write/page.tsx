@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import { ldJson } from "@/lib/jsonLd";
+import FaqList from "@/components/FaqList";
 
 // 「口コミを書いてもらう」ための説明ページ。働いたことのあるPT・OT・STに、「あなたの口コミで助かる人がいる」を伝える。
 // 数字・実在の施設名・実在の人の声は出さない（「たとえば」のイメージは、そう書く）。書く手間も、正直に書く（点数のバー9つが必須。そのほかは、どれか1つ以上）。
@@ -110,14 +111,7 @@ export default function WhyWritePage() {
 
           <section className="mt-10 pb-4">
             <h2 className={H2}>よくある質問</h2>
-            <dl className="mt-2 space-y-2">
-              {FAQS.map((f) => (
-                <div key={f.q} className="rounded-2xl border border-gray-200 bg-white p-4">
-                  <dt className="text-sm font-bold text-gray-900">{f.q}</dt>
-                  <dd className="mt-1 text-sm leading-7 text-gray-700">{f.a}</dd>
-                </div>
-              ))}
-            </dl>
+            <FaqList faqs={FAQS} className="mt-2" />
           </section>
         </div>
       </article>
