@@ -140,14 +140,6 @@ export default async function KuchikomiTop() {
           <p className="mt-1.5 text-xs font-bold leading-6 text-gray-900 sm:text-sm">
             理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。職種ごとの比較と、項目ごとのランキングも。
           </p>
-          {/* 互助・共助: サイトの目的と、いっしょに作ってほしい気持ちを、上のほうで伝える（口コミを書く理由のページへ）。件数などの数字は出さない */}
-          <div className="mt-2.5 text-gray-900">
-            <p className="text-xs font-black sm:text-sm">リハ職の悩みをリハ職の声で減らしていけます。</p>
-            <p className="mt-0.5 text-[11px] font-bold leading-5 text-gray-900/80 sm:text-xs">
-              転職や就活で悩むリハ職を、減らしたい。そのために、働いたことのある人の声を、ひとつずつ集めています。匿名で、1分ほどの簡単投稿。
-              <Link href="/kuchikomi/why-write" className="ml-1 underline">あなたも、いっしょに →</Link>
-            </p>
-          </div>
           {totalReviews > 0 && (
             <a href="#reviewed" className="mt-2.5 flex w-fit max-w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded-2xl bg-white px-3 py-2 text-gray-900 shadow-sm transition hover:shadow">
               <span className="text-xs font-black sm:text-sm">{growing ? "口コミが、続々と増えています" : "口コミが集まっています"}</span>
