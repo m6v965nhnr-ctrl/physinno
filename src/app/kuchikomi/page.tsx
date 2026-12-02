@@ -6,6 +6,7 @@ import { KUCHIKOMI_REGISTER, FREE_REVIEW_LIMIT, listReviewedHospitals, type Revi
 import { REVIEW_SCORE_KEYS, REVIEW_SCORE_LABEL, REVIEW_TOPICS } from "@/lib/hospitals";
 import { REGIONS } from "@/lib/prefectures";
 import { FACILITY_AREA_TYPES } from "@/lib/hospitalAreas";
+import { getReviewTotals } from "@/lib/server/kuchikomiTotals";
 import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import FacilitySearch from "@/components/kuchikomi/FacilitySearch";
 import FacilityPreview from "@/components/kuchikomi/FacilityPreview";
@@ -97,6 +98,9 @@ function FacilityCards({ list }: { list: ReviewedHospital[] }) {
 export default async function KuchikomiTop() {
   // shortcut: 1回に取れるのは1,000施設まで。超えたら、ページ分けか都道府県別への案内にする
   const reviewed = await listReviewedHospitals(1000);
+  // 「増えている」と言えるときだけ言う。数字はすべてDBの実数（ページは1日ごとに作り直す）
+  const { reviews: totalReviews, facilities: totalFacilities, recentFacilities } = await getReviewTotals().catch(() => ({ reviews: 0, facilities: 0, recentFacilities: 0 }));
+  const growing = recentFacilities >= 3;
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -136,6 +140,14 @@ export default async function KuchikomiTop() {
           <p className="mt-1.5 text-xs font-bold leading-6 text-gray-900 sm:text-sm">
             理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。職種ごとの比較と、項目ごとのランキングも。
           </p>
+          {totalReviews > 0 && (
+            <a href="#reviewed" className="mt-2.5 flex w-fit max-w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded-2xl bg-white px-3 py-2 text-gray-900 shadow-sm transition hover:shadow">
+              <span className="text-xs font-black sm:text-sm">{growing ? "口コミが、続々と増えています" : "口コミが集まっています"}</span>
+              <span className="text-[11px] font-bold text-gray-700 sm:text-xs">
+                現在 {totalReviews}件・{totalFacilities}施設{growing ? `（直近7日で、${recentFacilities}施設に新しい口コミ）` : ""}
+              </span>
+            </a>
+          )}
           <ul className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-bold text-gray-900">
             <li className="rounded-full bg-white/60 px-2.5 py-1">登録なしで{FREE_REVIEW_LIMIT}件まで読める</li>
             <li className="rounded-full bg-white/60 px-2.5 py-1">匿名で投稿OK</li>
@@ -162,7 +174,7 @@ export default async function KuchikomiTop() {
       </section>
 
       {/* ③ 口コミのある施設 */}
-      <section className="px-5 pt-10">
+      <section id="reviewed" className="scroll-mt-4 px-5 pt-10">
         <div className="mx-auto max-w-4xl">
           <RankingPreview />
           <h2 className="mt-6 text-xl font-bold text-gray-900">口コミのある施設</h2>

@@ -6,7 +6,7 @@ import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 // 論文検索サイトの、共通の枠（ヘッダー・フッター）。Re:lightの「入口」であることは、小さく示す
 const REGISTER = siteRegisterHref(SITES.paper);
 
-type Site = { brand: string; href: string; register: string; blurb: string; links: { href: string; label: string }[]; note?: string; audience?: string; actions?: React.ReactNode; menu?: React.ReactNode; footerLinks?: { href: string; label: string }[] };
+type Site = { brand: string; href: string; register: string; blurb: string; links: { href: string; label: string }[]; note?: string; audience?: string; actions?: React.ReactNode; menu?: React.ReactNode; badge?: React.ReactNode; footerLinks?: { href: string; label: string }[] };
 
 // フッターの共通リンク（サイトごとのリンクと重なるものは、1回だけ出す）
 const COMMON_LINKS = [
@@ -47,6 +47,7 @@ export default function PaperSiteFrame({ children, site = PAPER_SITE }: { childr
             <Link href={site.href} className="whitespace-nowrap text-sm font-bold tracking-tight text-gray-900 sm:text-base">
               {site.brand}
             </Link>
+            {site.badge}
           </div>
           <nav className={`flex items-center text-sm ${site.actions ? "gap-2" : "gap-3"}`} aria-label="メイン">
             {site.links.map((l) => (
