@@ -4,7 +4,7 @@ import KuchikomiFrame from "@/components/kuchikomi/KuchikomiFrame";
 import { ldJson } from "@/lib/jsonLd";
 
 // 「口コミを書いてもらう」ための説明ページ。働いたことのあるPT・OT・STに、「あなたの口コミで助かる人がいる」を伝える。
-// 数字・実在の施設名・実在の人の声は出さない（「たとえば」のイメージは、そう書く）。書く手間も、正直に書く（年齢・年収・残業・ひとこと3つ以上が必要）。
+// 数字・実在の施設名・実在の人の声は出さない（「たとえば」のイメージは、そう書く）。書く手間も、正直に書く（点数のバー9つが必須。そのほかは、どれか1つ以上）。
 const TITLE = "口コミを書くと、職場選びに悩むリハ職の助けになります｜リハ職の本音";
 const DESCRIPTION = "転職や就活で悩むPT・OT・STが知りたいのは、求人票に載らない職場の実際です。働いたことのあるあなたの口コミが、その助けになります。匿名で書けて、書いたあとも編集・削除できます。";
 
@@ -92,9 +92,8 @@ export default function WhyWritePage() {
           <section className="mt-8">
             <h2 className={H2}>書くのに必要なもの</h2>
             <ol className="mt-2 space-y-2 text-sm leading-7 text-gray-700">
-              <li className="rounded-2xl border border-gray-200 bg-white p-3.5"><b>点数</b>：職場環境・教育体制・給与・残業・有休・風通し・男女平等・人に紹介できる、を選びます。</li>
-              <li className="rounded-2xl border border-gray-200 bg-white p-3.5"><b>年齢（年代）・年収・月の残業</b>を入れます。</li>
-              <li className="rounded-2xl border border-gray-200 bg-white p-3.5"><b>ひとこと</b>を、3項目以上（各5文字以上）。長い文章でなくて大丈夫です。</li>
+              <li className="rounded-2xl border border-gray-200 bg-white p-3.5"><b>点数のバー（9つ）</b>：職場環境・教育体制・給与・残業・有休・風通し・男女平等・人に紹介できる・総合点を、バーを動かして選びます。</li>
+              <li className="rounded-2xl border border-gray-200 bg-white p-3.5"><b>そのほかは、どれか1つ以上</b>：年齢・年収・月の残業・ひとこと・全体の感想などから、書けるものだけで大丈夫です。ひとことを1つ書くだけでも、とても参考になります。</li>
             </ol>
           </section>
 

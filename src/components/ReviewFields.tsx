@@ -8,7 +8,7 @@ import {
   EMPLOYMENT_TYPES,
   GENDER_HINT,
   MIN_TOPIC_CHARS,
-  MIN_TOPICS,
+  REVIEW_AXES,
   REVIEW_SCORE_KEYS,
   REVIEW_SCORE_LABEL,
   REVIEW_TOPICS,
@@ -38,21 +38,51 @@ export type ReviewFieldsProps = {
 };
 
 const NUMBERS = [
-  ["annual_income", "年収（万円）", "例：450", 100, 3000, true],
-  ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300, true],
+  ["annual_income", "年収（万円）", "例：450", 100, 3000, false],
+  ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300, false],
   ["annual_holidays", "年間休日（日）", "例：120", 50, 200, false],
 ] as const;
 
 const filled = (inputs: Record<string, string>) => REVIEW_TOPICS.filter((t) => (inputs[t.key] ?? "").trim().length >= MIN_TOPIC_CHARS).length;
 
+// 点数のバー（必須）: 6項目＋男女平等＋人に紹介できる＋総合点。動かしていないもの（0・null）が「未選択」
+export const BAR_TOTAL = REVIEW_AXES.length + 3;
+export function barsMissing(scores: Record<ReviewAxis, number>, overallScore: number, extra: ReviewExtra): string[] {
+  const miss: string[] = REVIEW_AXES.filter((k) => !(scores[k] >= 1)).map((k) => REVIEW_SCORE_LABEL[k]);
+  if (extra.women_friendly == null) miss.push(REVIEW_SCORE_LABEL.women_friendly);
+  if (extra.recommend == null) miss.push(REVIEW_SCORE_LABEL.recommend);
+  if (!(overallScore >= 1)) miss.push("総合点");
+  return miss;
+}
+
+// バー以外の項目（年齢・年収・残業・年間休日・単位数・記録・雇用形態・種類ごとの項目・全体の感想・ひとこと）が、1つでも書いてあるか
+export function hasOtherItems(extra: ReviewExtra, extraText: Texts, topicInputs: Record<string, string>, comment: string): boolean {
+  return (
+    extra.age_band != null ||
+    Object.values(extraText).some((v) => v.trim() !== "") ||
+    extra.daily_units_band != null ||
+    extra.record_timing != null ||
+    extra.employment_type != null ||
+    Object.keys(extra.type_scores ?? {}).length > 0 ||
+    comment.trim() !== "" ||
+    Object.values(topicInputs).some((v) => v.trim() !== "")
+  );
+}
+
 // 投稿の前の確認。足りないものがあれば、その説明を返す
-export function validateReview(extra: ReviewExtra, extraText: Texts, topicInputs: Record<string, string>): { error: string } | { error: null; extra: ReviewExtra } {
-  if (!extra.age_band) return { error: "年齢を選んでください" };
+//  - 点数のバーは、全部、必須。それ以外の項目は、どれか1つ以上
+export function validateReview(
+  extra: ReviewExtra,
+  extraText: Texts,
+  topicInputs: Record<string, string>,
+  bars: { scores: Record<ReviewAxis, number>; overallScore: number; comment: string },
+): { error: string } | { error: null; extra: ReviewExtra } {
+  const miss = barsMissing(bars.scores, bars.overallScore, extra);
+  if (miss.length > 0) return { error: `点数のバーを、あと${miss.length}つ選んでください（${miss.slice(0, 3).join("・")}${miss.length > 3 ? " など" : ""}）` };
   const parsed: Record<string, number | null> = {};
-  for (const [k, label, , lo, hi, required] of NUMBERS) {
+  for (const [k, label, , lo, hi] of NUMBERS) {
     const raw = extraText[k].trim();
     if (raw === "") {
-      if (required) return { error: `${label}を入れてください` };
       parsed[k] = null;
       continue;
     }
@@ -66,8 +96,7 @@ export function validateReview(extra: ReviewExtra, extraText: Texts, topicInputs
     const name = short[0].startsWith(AXIS_NOTE_PREFIX) ? "各点数の一言" : `「${short[0]}」`;
     return { error: `${name}は、${MIN_TOPIC_CHARS}文字以上で書くか、空にしてください` };
   }
-  const n = filled(topicInputs);
-  if (n < MIN_TOPICS) return { error: `「項目ごとに書く」を、あと${MIN_TOPICS - n}項目書いてください（1項目${MIN_TOPIC_CHARS}文字以上）` };
+  if (!hasOtherItems(extra, extraText, topicInputs, bars.comment)) return { error: "点数のバーのほかに、年齢・年収・ひとことなど、どれか1つ以上を書いてください" };
   return { error: null, extra: { ...extra, ...parsed, women_friendly: extra.women_friendly ?? 5, recommend: extra.recommend ?? 5 } };
 }
 
@@ -78,12 +107,27 @@ export default function ReviewFields(p: ReviewFieldsProps) {
   // 10項目の欄を全部並べると縦に長いので、選んだ項目の欄だけを開く（書いてある項目は、いつも開く）
   const [opened, setOpened] = useState<string[]>([]);
   const isOpen = (key: string) => opened.includes(key) || !!(p.topicInputs[key] ?? "");
+  const missing = barsMissing(p.scores, p.overallScore, p.extra);
+  const others = hasOtherItems(p.extra, p.extraText, p.topicInputs, p.comment);
   return (
     <>
+      <p className="text-xs leading-5 text-gray-600">
+        点数のバー（{BAR_TOTAL}つ）は、すべて必須です。そのほかの項目は、年齢・年収・ひとことなど、<b>どれか1つ以上</b>書いてください。
+        <span role="status" className="ml-1.5 whitespace-nowrap font-semibold">
+          <span className={missing.length === 0 ? "text-gray-500" : "text-red-600"}>点数 {BAR_TOTAL - missing.length} / {BAR_TOTAL}</span>
+          <span className={`ml-2 ${others ? "text-gray-500" : "text-red-600"}`}>そのほか {others ? "OK" : "あと1つ"}</span>
+        </span>
+      </p>
       <div className="space-y-1.5">
         {REVIEW_SCORE_KEYS.map((key) => {
           const fromExtra = key === "women_friendly" || key === "recommend"; // この2つは extra に入れる
-          const value = fromExtra ? (p.extra[key] ?? 5) : p.scores[key];
+          const raw = fromExtra ? (p.extra[key] ?? 0) : p.scores[key];
+          const unset = !(raw >= 1); // まだ動かしていない（必須）。つまみは5の位置に、薄く出す
+          const value = unset ? 5 : raw;
+          const choose = (n: number) => {
+            if (key === "women_friendly" || key === "recommend") p.setExtra((x) => ({ ...x, [key]: n }));
+            else p.setScores((x) => ({ ...x, [key]: n }));
+          };
           const label = REVIEW_SCORE_LABEL[key];
           const note = AXIS_NOTE_PREFIX + key;
           return (
@@ -93,20 +137,17 @@ export default function ReviewFields(p: ReviewFieldsProps) {
                   {label}
                   {key === "women_friendly" && <span className="ml-1.5 text-[11px] text-gray-500">{GENDER_HINT}</span>}
                 </span>
-                <span className="shrink-0 font-semibold text-gray-900">{value} / 10</span>
+                <span className="shrink-0 font-semibold text-gray-900">{unset ? <span className="text-xs font-normal text-red-600">未選択（必須）</span> : `${value} / 10`}</span>
               </div>
               <input
                 type="range"
                 min={1}
                 max={10}
                 value={value}
-                aria-label={label}
-                className="block w-full"
-                onChange={(e) => {
-                  const n = Number(e.target.value);
-                  if (key === "women_friendly" || key === "recommend") p.setExtra((x) => ({ ...x, [key]: n }));
-                  else p.setScores((x) => ({ ...x, [key]: n }));
-                }}
+                aria-label={`${label}${unset ? "（必須・未選択）" : ""}`}
+                className={`block w-full ${unset ? "opacity-40" : ""}`}
+                onChange={(e) => choose(Number(e.target.value))}
+                onPointerUp={(e) => choose(Number(e.currentTarget.value))} // 動かさずに、5の位置をタップして選べるように
               />
               <input aria-label={`${label}の一言（任意）`} maxLength={200} placeholder="一言（任意）" value={p.topicInputs[note] ?? ""} onChange={(e) => p.setTopicInputs((x) => ({ ...x, [note]: e.target.value }))} className={LINE} />
             </div>
@@ -159,15 +200,15 @@ export default function ReviewFields(p: ReviewFieldsProps) {
       <div className="border-t border-gray-200 pt-2">
         <div className="flex items-baseline justify-between text-sm">
           <span className="font-semibold text-gray-900">総合点</span>
-          <span className="font-semibold text-gray-900">{p.overallScore} / 10</span>
+          <span className="font-semibold text-gray-900">{p.overallScore >= 1 ? `${p.overallScore} / 10` : <span className="text-xs font-normal text-red-600">未選択（必須）</span>}</span>
         </div>
-        <input type="range" min={1} max={10} value={p.overallScore} onChange={(e) => p.setOverallScore(Number(e.target.value))} className="w-full" aria-label="総合点" />
+        <input type="range" min={1} max={10} value={p.overallScore >= 1 ? p.overallScore : 5} onChange={(e) => p.setOverallScore(Number(e.target.value))} onPointerUp={(e) => p.setOverallScore(Number(e.currentTarget.value))} className={`w-full ${p.overallScore >= 1 ? "" : "opacity-40"}`} aria-label={p.overallScore >= 1 ? "総合点" : "総合点（必須・未選択）"} />
         <input aria-label="全体の感想（任意）" value={p.comment} onChange={(e) => p.setComment(e.target.value)} placeholder="全体の感想（任意）" className={LINE} />
       </div>
 
       <div className="space-y-1.5 border-t border-gray-200 pt-2">
-        <select aria-label="年齢（必須）" value={p.extra.age_band ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, age_band: e.target.value ? Number(e.target.value) : null }))} className={LINE}>
-          <option value="">年齢（必須）：選んでください</option>
+        <select aria-label="年齢（任意）" value={p.extra.age_band ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, age_band: e.target.value ? Number(e.target.value) : null }))} className={LINE}>
+          <option value="">年齢（任意）：選んでください</option>
           {AGE_BANDS.map((b) => (
             <option key={b.value} value={b.value}>年齢：{b.label}</option>
           ))}
@@ -201,10 +242,10 @@ export default function ReviewFields(p: ReviewFieldsProps) {
 
       <div className="border-t border-gray-200 pt-2">
         <p className="text-sm font-semibold text-gray-900">
-          項目ごとに書く（{MIN_TOPICS}項目以上が必須）
-          <span role="status" className={`ml-2 text-xs ${done >= MIN_TOPICS ? "text-gray-500" : "text-red-600"}`}>{done} / {MIN_TOPICS}</span>
+          項目ごとに書く（任意）
+          <span role="status" className="ml-2 text-xs text-gray-500">{done}項目</span>
         </p>
-        <p className="text-[11px] leading-4 text-gray-500">書きやすい項目を押して、1項目{MIN_TOPIC_CHARS}文字以上で。個人名や患者さんの情報は書かないでください。</p>
+        <p className="text-[11px] leading-4 text-gray-500">書きやすい項目を押して、1項目{MIN_TOPIC_CHARS}文字以上で。1つ書くだけでも、とても参考になります。個人名や患者さんの情報は書かないでください。</p>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
           {REVIEW_TOPICS.map((t) => (
             <button key={t.key} type="button" aria-pressed={isOpen(t.key)} onClick={() => setOpened((o) => (o.includes(t.key) ? o.filter((k) => k !== t.key) : [...o, t.key]))} className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${isOpen(t.key) ? "border-transparent bg-relight-gradient" : "border-gray-300 bg-white text-gray-800"}`}>

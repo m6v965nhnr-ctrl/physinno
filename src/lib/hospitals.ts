@@ -239,7 +239,6 @@ export const REVIEW_TOPICS: { key: string; hint: string }[] = [
   { key: "入職理由とギャップ", hint: "入職した理由と、入ってからの違い。辞めたいと思った理由" },
 ];
 export const REVIEW_TOPIC_OTHER = "その他・全体";
-export const MIN_TOPICS = 3; // 投稿に必要な、分類コメントの数
 export const MIN_TOPIC_CHARS = 5; // DBの決まり(check)と同じ
 // 分類名を変える前に書かれたコメントは、新しい名前で出す
 export const normalizeTopic = <T extends { category: string }>(t: T): T => (t.category === "女性の働きやすさ" ? { ...t, category: "男女平等・育児との両立" } : t);

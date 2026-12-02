@@ -118,15 +118,16 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
   const [reviewAvgs, setReviewAvgs] = useState<Record<string, number> | null>(null);
   // 数字の平均（年収など。3件以上の回答がそろった項目だけ、DBが返す）。ログインなしは、口コミ一覧が3件までなので、これを使う
   const [reviewNums, setReviewNums] = useState<Record<string, { n: number; v: number }> | null>(null);
+  // 0 = まだ選んでいない（点数のバーは必須）
   const [scores, setScores] = useState<Record<ReviewAxis, number>>({
-    work_environment: 5,
-    education_system: 5,
-    salary: 5,
-    overtime: 5,
-    paid_leave: 5,
-    openness: 5,
+    work_environment: 0,
+    education_system: 0,
+    salary: 0,
+    overtime: 0,
+    paid_leave: 0,
+    openness: 0,
   });
-  const [overallScore, setOverallScore] = useState(5);
+  const [overallScore, setOverallScore] = useState(0);
   const [extra, setExtra] = useState<ReviewExtra>(EMPTY_REVIEW_EXTRA);
   const [extraText, setExtraText] = useState({ annual_income: "", monthly_overtime_hours: "", annual_holidays: "" });
   const [comment, setComment] = useState("");
@@ -377,7 +378,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
       return;
     }
 
-    const checked = validateReview(extra, extraText, topicInputs);
+    const checked = validateReview(extra, extraText, topicInputs, { scores, overallScore, comment });
     if (checked.error !== null) {
       notify(checked.error);
       return;
