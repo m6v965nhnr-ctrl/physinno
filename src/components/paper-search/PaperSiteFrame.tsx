@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteHeaderActions from "@/components/site/SiteHeaderActions";
+import InstallBanner from "@/components/site/InstallBanner";
 import SiteMenu from "@/components/site/SiteMenu";
 import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 
@@ -64,6 +65,7 @@ export default function PaperSiteFrame({ children, site = PAPER_SITE }: { childr
           </nav>
         </div>
       </header>
+      <InstallBanner />
       <main className="flex-1">{children}</main>
       {/* フッターは短くする。リンクの押せる高さ（32px）は残す */}
       <footer className="border-t border-gray-200 bg-white px-5 py-3 text-center text-xs leading-[1.6] text-gray-600">

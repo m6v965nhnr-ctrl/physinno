@@ -7,6 +7,7 @@ import ConfirmHost from "@/components/ConfirmHost";
 import ErrorReporter from "@/components/ErrorReporter";
 import AttributionCapture from "@/components/AttributionCapture";
 import MetaPixel from "@/components/MetaPixel";
+import InstallGuideDialog from "@/components/InstallGuideDialog";
 import SiteAnalytics from "@/components/SiteAnalytics";
 import UpdateNotifier from "@/components/UpdateNotifier";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
@@ -73,6 +74,7 @@ export default function RootLayout({
         <SiteAnalytics />
         <Toaster />
         <ConfirmHost />
+        <InstallGuideDialog />
         <ErrorReporter />
         <UpdateNotifier />
         <NativeBridge />

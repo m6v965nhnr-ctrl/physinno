@@ -8,9 +8,9 @@ import { isInAppBrowser, isIosDevice, useInstall } from "@/lib/install";
 //  - LINE・Instagramなどの中: 先に、Safari（Androidは Chrome）で開き直す
 //  - Android(Chrome): ワンタップ。出ないときは、メニュー（⋮）から
 // placement: "top"＝まだ追加していない人に、目立つ場所で出す／"bottom"＝追加済みの人に、小さく「追加済み」を出す（招待の下）
-export default function AddToHomeButton({ placement = "top" }: { placement?: "top" | "bottom" }) {
+export default function AddToHomeButton({ placement = "top", defaultOpen = false }: { placement?: "top" | "bottom"; defaultOpen?: boolean }) {
   const { mode, promptInstall } = useInstall();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
   const [inApp, setInApp] = useState(false);
   const [ios, setIos] = useState(false);
 
