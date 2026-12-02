@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
 
-type Kind = "comment" | "message" | "follow" | "answer" | "reminder" | "workplace_question" | "review_thanks";
+type Kind = "comment" | "message" | "follow" | "answer" | "reminder" | "workplace_question" | "review_thanks" | "review_milestone";
 
 const KINDS: { kind: Kind; label: string; hint: string }[] = [
   { kind: "comment", label: "コメント", hint: "あなたの投稿にコメントがついたとき" },
@@ -13,6 +13,7 @@ const KINDS: { kind: Kind; label: string; hint: string }[] = [
   { kind: "answer", label: "質問への回答", hint: "「先輩に質問」に回答がついたとき" },
   { kind: "workplace_question", label: "職場への質問", hint: "口コミを書いた職場に、質問が届いたとき" },
   { kind: "review_thanks", label: "口コミのお礼", hint: "口コミを新しく書いたとき（1通だけ）" },
+  { kind: "review_milestone", label: "口コミの「参考になった」", hint: "5・10・30・50・100人に達したとき" },
   { kind: "reminder", label: "お知らせ（しばらく使っていないとき）", hint: "3週間ほど使っていないときに、使える機能をお知らせします（60日に1通まで）" },
 ];
 

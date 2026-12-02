@@ -4,11 +4,12 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { notify } from "@/lib/notify";
 
-type Kind = "workplace_question" | "review_thanks";
+type Kind = "workplace_question" | "review_thanks" | "review_milestone";
 
 const ROWS: { kind: Kind; label: string; hint: string }[] = [
   { kind: "workplace_question", label: "口コミを書いた職場に質問が届いたら、メールで知らせる", hint: "メールには、職場の名前や、質問した人は書きません。" },
   { kind: "review_thanks", label: "口コミを書いたあとに、お礼のメールを受け取る", hint: "口コミを新しく書いたときに、1通だけ届きます（公開日をお知らせします）。" },
+  { kind: "review_milestone", label: "口コミが「参考になった」の節目に達したら、メールで知らせる", hint: "5・10・30・50・100人に達したときだけ届きます。" },
 ];
 
 // 「リハ職の本音」のメール設定（質問が届いたとき・口コミを書いたあとのお礼）

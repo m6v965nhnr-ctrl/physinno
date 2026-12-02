@@ -20,6 +20,8 @@ const KINDS = {
   workplace_question: { subject: () => "職場についての質問が届いています", path: "/kuchikomi" },
   // 口コミを書いてくれた人へのお礼。件名にも本文にも、職場の名前は入れない
   review_thanks: { subject: () => "口コミを書いてくれて、ありがとうございます", path: "/kuchikomi/mypage" },
+  // 「参考になった」が節目（5・10・30・50・100人）に達したとき。件名の a は人数
+  review_milestone: { subject: (n: string) => `あなたの口コミが、${n}人の参考になりました`, path: "/kuchikomi/mypage" },
   // 通報が届いたことを運営へ。件名にも本文にも、通報の詳しい内容と通報した人は入れない
   report: { subject: () => "通報が届きました", path: "/admin" },
   // しばらく使っていない人へのお知らせ（3週間。1人あたり、60日に1通まで）
@@ -67,6 +69,7 @@ export async function POST(request: Request) {
     target_type?: string;
     reason?: string;
     published_on?: string;
+    count?: number;
   } | null;
 
   const to = clean(body?.to, 254);
@@ -76,7 +79,9 @@ export async function POST(request: Request) {
     return Response.json({ error: "bad_request" }, { status: 400 });
   }
 
-  const actor = clean(body?.actor, 60) || "ユーザー";
+  const milestone = [5, 10, 30, 50, 100].includes(Number(body?.count)) ? String(Number(body?.count)) : "";
+  if (kind === "review_milestone" && !milestone) return Response.json({ error: "bad_request" }, { status: 400 });
+  const actor = kind === "review_milestone" ? milestone : clean(body?.actor, 60) || "ユーザー";
   const template = KINDS[kind];
 
   const transporter = nodemailer.createTransport({
@@ -161,6 +166,17 @@ export async function POST(request: Request) {
     `このメールを止めたいときは、マイページでオフにしてください: ${SITE_URL}/kuchikomi/mypage`,
   ];
 
+  const milestoneBody = [
+    `あなたの口コミが、${milestone}人の参考になりました。`,
+    "あなたの経験が、職場を選ぶ後輩の助けになっています。ありがとうございます。",
+    "",
+    `読まれた回数や、「参考になった」の数は、マイページで見られます: ${SITE_URL}/kuchikomi/mypage?utm_source=email&utm_medium=review_milestone`,
+    "",
+    "――",
+    "リハ職の本音（運営: Re:light）からの自動のお知らせです。押した人が誰かは、あなたにも運営にも分からない形で数えています。",
+    `このメールを止めたいときは、マイページでオフにしてください: ${SITE_URL}/kuchikomi/mypage`,
+  ];
+
   const text = (
     kind === "report"
       ? reportMailLines(clean(body?.target_type, 40), clean(body?.reason, 40), { target: REPORT_TARGET_LABEL, reason: REPORT_REASON_LABEL }, SITE_URL)
@@ -168,6 +184,8 @@ export async function POST(request: Request) {
       ? questionBody
       : kind === "review_thanks"
       ? thanksBody
+      : kind === "review_milestone"
+      ? milestoneBody
       : kind === "setup"
       ? [
           ...setupBody(),
@@ -201,7 +219,7 @@ export async function POST(request: Request) {
       // 名前に「:」を含むため、文字列ではなく {名前, アドレス} で渡す(文字列だと宛先グループの書式と誤解される)
       from: process.env.MAIL_FROM || { name: SITE_NAME, address: user },
       to,
-      subject: `【${kind === "workplace_question" || kind === "review_thanks" ? "リハ職の本音" : SITE_NAME}】${template.subject(actor)}`,
+      subject: `【${kind === "workplace_question" || kind === "review_thanks" || kind === "review_milestone" ? "リハ職の本音" : SITE_NAME}】${template.subject(actor)}`,
       text,
     });
   } catch (error) {

@@ -161,6 +161,7 @@ for (const [fn, body] of [
   ["set_review_helpful", { p_review: ZERO, p_on: true }],
   ["my_review_stats", {}],
   ["notify_review_helpful", { p_author: ZERO, p_hospital: ZERO }],
+  ["notify_review_milestone", { p_review: ZERO, p_author: ZERO, p_hospital: ZERO, p_count: 5 }],
   ["notify_review_thanks", { p_user: ZERO, p_hospital: ZERO, p_at: "2026-01-01T00:00:00Z" }],
 ]) {
   const r = await req(`/rest/v1/rpc/${fn}`, { method: "POST", body: JSON.stringify(body) });
@@ -168,7 +169,7 @@ for (const [fn, body] of [
 }
 
 // 8) 口コミの「参考になった」「閲覧数」の表は、匿名では1行も読めない（読み書きは関数経由だけ）
-for (const t of ["review_helpful", "review_views"]) {
+for (const t of ["review_helpful", "review_views", "review_milestones"]) {
   const r = await req(`/rest/v1/${t}?select=*&limit=1`);
   const rows = Array.isArray(r.body) ? r.body.length : 0;
   check(`匿名は ${t} を読めない`, rows === 0, `status=${r.status} rows=${rows}`);
