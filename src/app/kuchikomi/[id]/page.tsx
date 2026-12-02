@@ -47,12 +47,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // 全施設を、検索に出す（口コミがなくても、「◯◯ 口コミ」で見つけてもらう）。サイトマップ（検索エンジンへの案内）は、段階的に広げる（app/kuchikomi/sitemap.ts）
   const indexable = true;
   const place = [h.prefecture, h.city].filter(Boolean).join("");
-  const title = n > 0 ? `${h.name}の口コミ・評判（${n}件）｜リハ職の本音` : `${h.name}の口コミ・評判｜リハ職の本音`;
+  // 検索される言葉（口コミ・評判・レビュー）を題名に入れる。Search Console で、「◯◯ レビュー」「◯◯ 評判」の表示が多いのに、クリックが少なかったため
+  const title = n > 0 ? `${h.name}の口コミ・評判・レビュー（${n}件）｜リハ職の本音` : `${h.name}の口コミ・評判・レビュー｜リハ職（PT・OT・ST）の本音`;
   // 説明文は、検索結果で切れないよう、約110字までに収める
   const description =
     n > 0
       ? `${place ? `${place}の` : ""}${h.name}の職場口コミ${n}件（平均${(stats?.avg_overall ?? 0).toFixed(1)}/10）。教育体制・残業・給与・人間関係など、PT・OT・STの職場選びに。`
-      : `${place ? `${place}の` : ""}${h.name}の、PT・OT・STの職場口コミのページです。働いたことのある方は、匿名で口コミを書けます。`;
+      : `${place ? `${place}の` : ""}${h.name}の口コミ・評判。リハビリ職（PT・OT・ST）の職場の声を集めるサイトです。まだ口コミはありません。働いたことのある方は、匿名で最初の1件を。`;
   return {
     title: { absolute: title },
     description,
@@ -63,16 +64,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+// 同じ市区町村の、ほかの施設（同じ種類を先に、足りなければ、ほかの種類）。(prefecture, city) の索引があるので軽い。月1回の再生成なので、巡回されても負荷は小さい
+type Nearby = { id: string; name: string; facility_type: string | null };
+async function listNearby(h: Hospital, id: string): Promise<Nearby[]> {
+  if (!h.prefecture || !h.city) return [];
+  const base = () => supabasePublic.from("hospitals").select("id, name, facility_type").eq("prefecture", h.prefecture!).eq("city", h.city!).neq("id", id).order("name");
+  const same = h.facility_type ? (((await base().eq("facility_type", h.facility_type).limit(12)).data ?? []) as Nearby[]) : [];
+  if (same.length >= 12) return same;
+  const others = (((await base().limit(24)).data ?? []) as Nearby[]).filter((r) => !same.some((x) => x.id === r.id));
+  return [...same, ...others].slice(0, 12);
+}
+
 export default async function KuchikomiHospitalPage({ params }: Props) {
   const { id } = await params;
   const h = await getHospital(id);
   if (!h) notFound();
 
-  const [stats, rev, top, related] = await Promise.all([
+  const [stats, rev, top, related, nearby] = await Promise.all([
     getReviewStats(id),
     supabasePublic.rpc("get_hospital_reviews", { p_hospital_id: id }), // ログインなしは、新しい3件まで
     supabasePublic.rpc("get_hospital_review_topics", { p_hospital: id }),
     h.prefecture ? listReviewedHospitals(9, h.prefecture) : Promise.resolve([]),
+    listNearby(h, id),
   ]);
   const reviews = (rev.data ?? []) as HospitalReview[];
   const topics = (top.data ?? []) as ReviewTopic[];
@@ -176,6 +189,24 @@ export default async function KuchikomiHospitalPage({ params }: Props) {
             <p className="mt-3 text-xs text-gray-500">
               <Link href="/kuchikomi" className="underline">ほかの施設を探す</Link>
             </p>
+          </div>
+        </section>
+      )}
+      {/* 同じ市区町村の、ほかの施設（内部リンク） */}
+      {nearby.length > 0 && h.city && (
+        <section className="px-5 pb-10">
+          <div className="mx-auto max-w-2xl">
+            <h2 className="text-base font-bold text-gray-900">{h.city}の、ほかの施設</h2>
+            <ul className="mt-2 grid gap-1.5 sm:grid-cols-2">
+              {nearby.map((o) => (
+                <li key={o.id}>
+                  <Link href={`/kuchikomi/${o.id}`} className="block h-full rounded-xl border border-gray-200 bg-white px-3 py-2 hover:border-gray-400">
+                    <span className="block text-sm font-semibold text-gray-900">{o.name}</span>
+                    {o.facility_type && <span className="mt-0.5 block text-[11px] text-gray-500">{o.facility_type}</span>}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

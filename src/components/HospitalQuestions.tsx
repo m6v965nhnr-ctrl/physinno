@@ -82,7 +82,7 @@ export default function HospitalQuestions({ hospitalId, hospitalName, canUse, lo
       {!canUse ? (
         <p className="mt-3 rounded-2xl bg-gray-50 p-4 text-sm leading-6 text-gray-600">
           {loggedIn ? "質問と答えは、理学療法士・作業療法士・言語聴覚士と学生のアカウントで読み書きできます。" : "質問と答えは、ログインしたリハ職と学生が読み書きできます。"}
-          {!loggedIn && <Link href={loginHref} className="ml-1 font-semibold underline">ログインする</Link>}
+          {!loggedIn && <Link rel="nofollow" href={loginHref} className="ml-1 font-semibold underline">ログインする</Link>}
         </p>
       ) : (
         <>

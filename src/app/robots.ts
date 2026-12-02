@@ -58,6 +58,11 @@ export default function robots(): MetadataRoute.Robots {
         "/groups",
         "/notifications",
         "/api",
+        // 登録・ログインの「戻り先つき」URLと、施設ごとの投稿画面は、14.6万施設ぶんが探されるので止める（長い決まりが優先されるので、上の許可より強い）
+        "/kuchikomi/*?next=",
+        "/nintei/*?next=",
+        "/paper-search/*?next=",
+        "/kuchikomi/*/write",
       ],
       },
     ],
