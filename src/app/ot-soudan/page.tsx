@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import OtSoudanLineButton from "@/components/OtSoudanLineButton";
+import OtSoudanMenu from "@/components/OtSoudanMenu";
 
 const TITLE = "でぐちのOT相談室｜作業療法士のための個別相談（LINE・無料モニター）";
 const DESCRIPTION =
@@ -25,9 +26,12 @@ const TOPICS = [
 export default function OtSoudanPage() {
   return (
     <div className="flex min-h-screen flex-col bg-[#faf5ea] text-[#3b3b3b]">
-      <header className="border-b border-[#eadfc8] bg-[#faf5ea]">
+      <header className="relative border-b border-[#eadfc8] bg-[#faf5ea]">
         <div className="mx-auto flex h-12 max-w-2xl items-center justify-between px-5">
-          <span className="text-sm font-bold">でぐちのOT相談室</span>
+          <div className="flex items-center gap-1">
+            <OtSoudanMenu />
+            <span className="text-sm font-bold">でぐちのOT相談室</span>
+          </div>
           <Link href="/" className="text-xs font-bold text-[#6b665c] underline underline-offset-4">
             Re:light へ
           </Link>
