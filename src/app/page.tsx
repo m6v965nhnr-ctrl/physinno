@@ -7,6 +7,7 @@ import { BTN_PRIMARY, LpFooter, SECTION_LABEL, SafetySection } from "@/component
 import StandaloneRedirect from "@/components/StandaloneRedirect";
 import { pickLpEntrance } from "@/lib/lpEntrance";
 import { GUIDES } from "@/content/guides/generated";
+import OtSoudanBanner from "@/components/OtSoudanBanner";
 
 // トップページ。理学療法士・学生・教員・一般の方、それぞれの専用ページへの入口（内容は、それぞれのページに分けている）
 
@@ -112,6 +113,8 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
               </span>
             ))}
           </p>
+
+          <OtSoudanBanner from="top" className="mt-5" />
 
           <p className="mt-4 text-sm leading-7 text-gray-600">
             <Link href="/guest" className="font-bold text-[var(--lp-g700)] underline underline-offset-4">

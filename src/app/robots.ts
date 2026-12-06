@@ -31,6 +31,7 @@ export default function robots(): MetadataRoute.Robots {
         "/certified-pt/*",
         "/nintei",
         "/nintei/*",
+        "/ot-soudan",
         "/job-hunting",
         "/kuchikomi",
         "/kuchikomi/*",

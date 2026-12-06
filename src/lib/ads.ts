@@ -4,7 +4,7 @@ export const ADSENSE_SLOT = process.env.NEXT_PUBLIC_ADSENSE_SLOT ?? ""; // 広�
 export const ADS_ENABLED = /^ca-pub-\d{10,}$/.test(ADSENSE_CLIENT);
 // 広告を出さない画面（内容のないログイン・登録の画面、運営の画面、ログイン後のアプリの画面）。検索エンジンに公開している画面（robots.ts の許可）にだけ出す
 export const NO_AD_PATH =
-  /\/(login|register|forgot-password|reset-password)$|^\/(setup|admin|home|posts|mypage|profile|messages|following|org|scouts|groups|notifications|guest|start)(\/|$)|^\/student(\/(?!quiz\/play(\/|$)).*)?$|^\/pts\/[^/]+\/review(\/|$)|^\/kuchikomi\/(write|mypage|[^/]+\/write)(\/|$)/;
+  /\/(login|register|forgot-password|reset-password)$|^\/(setup|admin|home|posts|mypage|profile|messages|following|org|scouts|groups|notifications|guest|start|ot-soudan)(\/|$)|^\/student(\/(?!quiz\/play(\/|$)).*)?$|^\/pts\/[^/]+\/review(\/|$)|^\/kuchikomi\/(write|mypage|[^/]+\/write)(\/|$)/;
 
 // 画面の中に、広告を直接置いている部品（AdUnit）の数。1つでもあれば、ページ下の共通の枠は出さない（1画面に1つだけにする）
 let inlineCount = 0;

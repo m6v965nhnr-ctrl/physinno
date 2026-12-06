@@ -42,6 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/for-general`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     { url: `${SITE_URL}/teachers`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/for-org`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/ot-soudan`, lastModified: "2026-12-06", changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/nintei`, lastModified: NINTEI_TOP_UPDATED, changeFrequency: "monthly", priority: 0.8 },
     ...NINTEI_GUIDES.map((g) => ({ url: `${SITE_URL}/nintei/guide/${g.slug}`, lastModified: g.modified ?? NINTEI_GUIDES_UPDATED, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITE_URL}/paper-search`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },

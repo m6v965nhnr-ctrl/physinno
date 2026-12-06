@@ -7,6 +7,7 @@ import PaperSiteFrame, { PAPER_SITE_REGISTER } from "@/components/paper-search/P
 import { PAPER_TOPICS, PAPER_TOPICS_UPDATED } from "@/content/paperTopics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import FaqList from "@/components/FaqList";
+import OtSoudanBanner from "@/components/OtSoudanBanner";
 
 const TITLE = "理学療法・作業療法・言語聴覚の論文検索｜日本語で8サイトまとめて無料｜リハ職の論文検索";
 const DESCRIPTION =
@@ -132,6 +133,10 @@ export default function PaperSearchLanding() {
           <PaperSearch />
         </div>
       </section>
+
+      <div className="mx-auto max-w-4xl px-5 pb-10">
+        <OtSoudanBanner from="paper" />
+      </div>
 
       <section className="px-5 pb-10" aria-labelledby="features-title">
         <div className="mx-auto max-w-4xl">

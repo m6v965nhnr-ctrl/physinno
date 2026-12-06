@@ -1,6 +1,6 @@
 // アクセス集計に送る前の絞り込み。個人に結びつくページ（プロフィール・投稿・メッセージ・管理画面など）は、送らない（null）。
 // 検索語などのクエリは外し、utm_ の印だけ残す（どのリンクから来たかを見るため）。
-const COUNTED = /^\/(?:$|kokushi|paper-search|certified-pt|hospital-areas|job-hunting|columns|schools|evidence-levels|teachers|hospitals|register|login|terms|privacy|feedback|guest|kuchikomi|nintei)(?:\/|$)/;
+const COUNTED = /^\/(?:$|kokushi|paper-search|certified-pt|hospital-areas|job-hunting|columns|schools|evidence-levels|teachers|hospitals|register|login|terms|privacy|feedback|guest|kuchikomi|nintei|ot-soudan)(?:\/|$)/;
 // 施設を指定した匿名の投稿画面は、どの施設に書こうとしたかが残るので、送らない
 const ANONYMOUS_WRITE = /^\/kuchikomi\/[^/]+\/write(?:\/|$)/;
 

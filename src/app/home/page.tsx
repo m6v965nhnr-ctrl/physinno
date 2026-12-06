@@ -23,6 +23,7 @@ import { markLiked } from "@/lib/firstSteps";
 import HomeAudienceCard from "@/components/HomeAudienceCard";
 import WorkplaceReviewPrompt from "@/components/WorkplaceReviewPrompt";
 import GuestBanner from "@/components/GuestBanner";
+import OtSoudanBanner from "@/components/OtSoudanBanner";
 import HomeQuestionsStrip from "@/components/HomeQuestionsStrip";
 import OrgPostsFeed from "@/components/OrgPostsFeed";
 import { getGuestRole } from "@/lib/guestRole";
@@ -480,6 +481,7 @@ export default function HomePage() {
         {!guest && <InstallHint />}
         {!guest && <HomeAudienceCard userId={userId} />}
         {!guest && <WorkplaceReviewPrompt userId={userId} />}
+        {!guest && <OtSoudanBanner from="home" className="mx-5 mt-4" />}
         {!guest && <HomeQuestionsStrip userId={userId} />}
         {!guest && <OrgPostsFeed />}
 
