@@ -1,10 +1,10 @@
 "use client";
 
 import { track } from "@vercel/analytics";
+import { OT_SOUDAN_LINE_URL } from "@/lib/otSoudan";
 
-// でぐちのOT相談室の、公式LINEへのリンク（外部）。押された回数を、アクセス集計（Vercel Web Analytics）のイベントで数える。
+// 公式LINEへのボタン。押された回数を、アクセス集計（Vercel Web Analytics）のイベントで数える。
 // 送るのは、どの位置のボタンか（place）だけ。個人を特定する情報は送らない。
-export const OT_SOUDAN_LINE_URL = "https://line.me/R/ti/p/@519fnawq";
 
 export default function OtSoudanLineButton({ place }: { place: "hero" | "bottom" }) {
   return (

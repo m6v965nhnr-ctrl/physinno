@@ -6,6 +6,7 @@ import { ldJson } from "@/lib/jsonLd";
 import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import FaqList from "@/components/FaqList";
+import OtSoudanBanner from "@/components/OtSoudanBanner";
 
 // 段階と制度の変更は、各協会の公式ページを 2026年11月30日に確認したもの（理学療法士の条件は 2026年10月確認）
 const CHECKED = "2026年11月30日";
@@ -129,6 +130,10 @@ export default function NinteiTop() {
           <p className="mt-2 text-[11px] leading-5 text-gray-500">確認日: {CHECKED}（理学療法士の条件は2026年10月）。このサービスは、協会の公式サービスではありません。</p>
         </div>
       </section>
+
+      <div className="px-5 pt-8">
+        <OtSoudanBanner from="nintei" className="mx-auto max-w-3xl" />
+      </div>
 
       <section className="px-5 py-10">
         <div className="mx-auto max-w-3xl">

@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import OtSoudanLineButton from "@/components/OtSoudanLineButton";
+import { OT_SOUDAN_LINE_URL } from "@/lib/otSoudan";
 import OtSoudanMenu from "@/components/OtSoudanMenu";
+import { ldJson } from "@/lib/jsonLd";
+import { CROSS_LINKS } from "@/lib/standaloneSites";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const TITLE = "でぐちのOT相談室｜作業療法士のための個別相談（LINE・無料モニター）";
 const DESCRIPTION =
@@ -22,19 +26,52 @@ const TOPICS = [
   { icon: "📝", t: "記録や症例報告を、どうまとめるか" },
 ];
 
+const PAGE_URL = `${SITE_URL}/ot-soudan`;
+const jsonLd = [
+  {
+    "@type": "WebPage",
+    "@id": `${PAGE_URL}#page`,
+    url: PAGE_URL,
+    name: TITLE,
+    description: DESCRIPTION,
+    inLanguage: "ja",
+    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+    breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+    mainEntity: { "@id": `${PAGE_URL}#service` },
+  },
+  {
+    "@type": "BreadcrumbList",
+    "@id": `${PAGE_URL}#breadcrumb`,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: SITE_NAME, item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "でぐちのOT相談室", item: PAGE_URL },
+    ],
+  },
+  {
+    "@type": "Service",
+    "@id": `${PAGE_URL}#service`,
+    name: "でぐちのOT相談室",
+    serviceType: "作業療法士向けの個別相談（LINE）",
+    description: DESCRIPTION,
+    url: PAGE_URL,
+    audience: { "@type": "Audience", audienceType: "作業療法士・作業療法学生" },
+    areaServed: "JP",
+    availableChannel: { "@type": "ServiceChannel", serviceUrl: OT_SOUDAN_LINE_URL },
+    offers: { "@type": "Offer", name: "1週間・1テーマの無料モニター", price: "0", priceCurrency: "JPY" },
+  },
+];
+
 // このページ専用の配色（淡いベージュ・濃いグレー・落ち着いた緑）
 export default function OtSoudanPage() {
   return (
     <div className="flex min-h-screen flex-col bg-[#faf5ea] text-[#3b3b3b]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
       <header className="relative border-b border-[#eadfc8] bg-[#faf5ea]">
-        <div className="mx-auto flex h-12 max-w-2xl items-center justify-between px-5">
+        <div className="mx-auto flex h-12 max-w-2xl items-center px-5">
           <div className="flex items-center gap-1">
             <OtSoudanMenu />
             <span className="text-sm font-bold">でぐちのOT相談室</span>
           </div>
-          <Link href="/" className="text-xs font-bold text-[#6b665c] underline underline-offset-4">
-            Re:light へ
-          </Link>
         </div>
       </header>
 
@@ -71,20 +108,29 @@ export default function OtSoudanPage() {
         <section className="mx-auto max-w-2xl px-5 pb-12">
           <div className="rounded-2xl border border-[#d7e6da] bg-[#f1f7f2] p-5">
             <p className="text-xs font-bold text-[#4a7c59]">はじめての方へ</p>
-            <p className="mt-1 text-lg font-bold leading-7">1週間・1テーマの無料モニター</p>
+            <h2 className="mt-1 text-lg font-bold leading-7">1週間・1テーマの無料モニター</h2>
             <p className="mt-2 text-sm leading-7">初めての方は、1週間・1テーマの無料モニターからお試しいただけます。</p>
           </div>
         </section>
 
         <section className="border-t border-[#eadfc8] bg-[#f4ecda] px-5 py-12">
           <div className="mx-auto max-w-2xl">
-            <p className="mb-6 text-center text-lg font-bold leading-8">まずは、気軽にのぞいてみてください。</p>
+            <h2 className="mb-6 text-center text-lg font-bold leading-8">まずは、気軽にのぞいてみてください。</h2>
             <OtSoudanLineButton place="bottom" />
           </div>
         </section>
       </main>
 
       <footer className="px-5 py-6 text-center text-xs leading-6 text-[#6b665c]">
+        <nav aria-label="ほかのサービス" className="mb-3">
+          <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            {CROSS_LINKS.filter((c) => c.href !== "/ot-soudan").map((m) => (
+              <li key={m.href}>
+                <Link href={m.href} className="underline underline-offset-4">{m.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <p>
           <Link href="/privacy" className="underline underline-offset-4">プライバシーポリシー</Link>
           <span aria-hidden="true"> ・ </span>

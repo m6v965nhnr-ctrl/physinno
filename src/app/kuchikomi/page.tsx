@@ -14,6 +14,7 @@ import FacilityKinds from "@/components/kuchikomi/FacilityKinds";
 import RankingPreview from "@/components/kuchikomi/RankingPreview";
 import StarRating from "@/components/StarRating";
 import FaqList from "@/components/FaqList";
+import OtSoudanBanner from "@/components/OtSoudanBanner";
 
 export const revalidate = 86400;
 
@@ -180,6 +181,10 @@ export default async function KuchikomiTop() {
       </section>
 
       {/* ③ 口コミのある施設 */}
+      <div className="px-5 pt-8">
+        <OtSoudanBanner from="kuchikomi" className="mx-auto max-w-4xl" />
+      </div>
+
       <section id="reviewed" className="scroll-mt-4 px-5 pt-10">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-xl font-bold text-gray-900">口コミのある施設</h2>
