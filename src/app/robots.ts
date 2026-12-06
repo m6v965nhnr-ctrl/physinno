@@ -64,6 +64,7 @@ export default function robots(): MetadataRoute.Robots {
         "/nintei/*?next=",
         "/paper-search/*?next=",
         "/kuchikomi/*/write",
+        "/ot-soudan/stats",
       ],
       },
     ],

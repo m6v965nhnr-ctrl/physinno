@@ -72,6 +72,14 @@
 - 見る場所: Vercel → プロジェクト → Analytics。有効化は、Vercelのダッシュボードで、Analyticsタブの「Enable」（コードだけでは、数えられない）。HobbyのWeb Analyticsは、月の件数に上限がある（超えると、記録されなくなる）。
 - プライバシーポリシー（第1項・第8項・外部サービスの表）とHPの「個人の追跡は、しません」に、この集計のことを書いてある。仕組みを変えたら、書き換える。
 
+## でぐちのOT相談室の分析ページ（/ot-soudan/stats・2026-12-06〜）
+- でぐちさん専用。`/ot-soudan/stats?key=<鍵>` を開く（鍵が違う・未設定は「ページが見つかりません」）。検索に出さない・アクセス集計の対象外（`analyticsFilter.ts` の `OT_STATS`）。
+- 数字は、Vercel Web Analytics の公式API（`/v1/query/web-analytics/{visits,events}/aggregate`）から、サーバー側で取る（`src/lib/otSoudanStats.ts`）。
+- Vercelの環境変数（Production）: `OT_SOUDAN_STATS_KEY`（長いランダムな文字列。`openssl rand -hex 24`）、`VERCEL_ACCESS_TOKEN`（Vercelのトークン。ユーザー本人が作る。チャットに貼らない）。設定したら再デプロイ。
+- 「どこから来たか」は、VercelのUTM項目が有料プラン（Web Analytics Plus／Enterprise）限定のため、イベント（`ot_soudan_view`・`ot_soudan_line_click` の `from`）で自分たちで数える。リンクの `utm_source`（banner-top／banner-home／banner-paper／banner-kuchikomi／banner-nintei／menu／footer）を、その閲覧の間だけ sessionStorage に覚える（`src/lib/otSoudan.ts`）。新しいバナーや入口を足すときは、リンクに `utm_source=<印>` を付け、`stats/page.tsx` の `SOURCE_LABEL` に名前を足す。
+- アプリのホーム（/home）は集計の対象外のため、そこのバナーは「押した人がページを開いたあと」の数だけ見られる（バナーの表示回数は取れない）。
+- 画面の確認用に、`OT_SOUDAN_STATS_FIXTURE=<jsonのパス>`（本番では無効）で、見本データを出せる。
+
 ## 先生向けデモ用のデータ（2026-10-19〜）
 - `scripts/demo/seed-demo-data.sql` を、本番DBに実行済み。架空の学生10人（`demo-student-01〜10@example.com`・名前「デモ学生A〜J」・ログイン不可・学校名「デモ大学（動作確認用）」・ランキング非表示）と、先生（`sensei@example.com`）のクラス「国試対策クラス（デモ）」に、公開済みの課題3件・解答242件・学習記録1,150件を入れた。`student@example.com`（デモ用の学生）は、課題3に未解答（面談の場で、解いて見せる）。
 - 面談が終わったら、`scripts/demo/cleanup-demo-data.sql` で、すべて消せる（実際の利用者のデータには触れない）。

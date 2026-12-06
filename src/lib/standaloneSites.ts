@@ -48,7 +48,7 @@ export const CROSS_LINKS: { href: string; label: string }[] = [
   { href: "/kuchikomi", label: "リハ職の本音（職場の口コミ）" },
   { href: "/paper-search", label: "リハ職の論文検索" },
   { href: "/nintei", label: "リハ職の資格チェックリスト" },
-  { href: "/ot-soudan", label: "でぐちのOT相談室（OT向け個別相談）" },
+  { href: "/ot-soudan?utm_source=menu&utm_medium=web&utm_campaign=ot-soudan", label: "でぐちのOT相談室（OT向け個別相談）" },
   { href: "/", label: "Re:light（アプリ）" },
 ];
 

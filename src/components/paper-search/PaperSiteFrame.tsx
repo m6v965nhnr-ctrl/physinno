@@ -13,7 +13,7 @@ type Site = { brand: string; brandShort?: string; href: string; register: string
 const COMMON_LINKS = [
   { href: "/paper-search", label: "論文検索" },
   { href: "/nintei", label: "資格チェックリスト" },
-  { href: "/ot-soudan", label: "でぐちのOT相談室" },
+  { href: "/ot-soudan?utm_source=footer&utm_medium=web&utm_campaign=ot-soudan", label: "でぐちのOT相談室" },
   { href: "/certified-pt", label: "認定理学療法士ガイド" },
   { href: "/job-hunting", label: "就活ガイド" },
   { href: "/kuchikomi", label: "リハ職の本音" },

@@ -3,6 +3,7 @@ import Link from "next/link";
 import OtSoudanLineButton from "@/components/OtSoudanLineButton";
 import { OT_SOUDAN_LINE_URL } from "@/lib/otSoudan";
 import OtSoudanMenu from "@/components/OtSoudanMenu";
+import OtSoudanTracker from "@/components/OtSoudanTracker";
 import { ldJson } from "@/lib/jsonLd";
 import { CROSS_LINKS } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -66,6 +67,7 @@ export default function OtSoudanPage() {
   return (
     <div className="flex min-h-screen flex-col bg-[#faf5ea] text-[#3b3b3b]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
+      <OtSoudanTracker />
       <header className="relative border-b border-[#eadfc8] bg-[#faf5ea]">
         <div className="mx-auto flex h-12 max-w-2xl items-center px-5">
           <div className="flex items-center gap-1">
@@ -124,7 +126,7 @@ export default function OtSoudanPage() {
       <footer className="px-5 py-6 text-center text-xs leading-6 text-[#6b665c]">
         <nav aria-label="ほかのサービス" className="mb-3">
           <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1">
-            {CROSS_LINKS.filter((c) => c.href !== "/ot-soudan").map((m) => (
+            {CROSS_LINKS.filter((c) => !c.href.startsWith("/ot-soudan")).map((m) => (
               <li key={m.href}>
                 <Link href={m.href} className="underline underline-offset-4">{m.label}</Link>
               </li>

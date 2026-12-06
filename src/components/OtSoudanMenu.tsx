@@ -27,7 +27,7 @@ export default function OtSoudanMenu() {
         <div id="ot-soudan-menu" className="absolute inset-x-0 top-full z-30 max-h-[calc(100dvh-3rem)] overflow-y-auto border-t border-[#eadfc8] bg-[#fffdf7] px-5 py-1 shadow-md">
           <p className="pt-3 text-[11px] font-bold text-[#6b665c]">ほかのサービス</p>
           <ul>
-            {CROSS_LINKS.filter((c) => c.href !== "/ot-soudan").map((m) => (
+            {CROSS_LINKS.filter((c) => !c.href.startsWith("/ot-soudan")).map((m) => (
               <li key={m.href}>
                 <Link href={m.href} onClick={() => setOpen(false)} className="block border-b border-[#eadfc8] py-3 text-sm font-bold text-[#3b3b3b] [li:last-child_&]:border-b-0">
                   {m.label} <span aria-hidden="true" className="text-[#6b665c]">→</span>
