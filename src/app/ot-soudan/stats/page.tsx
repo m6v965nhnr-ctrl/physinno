@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { createHash, timingSafeEqual } from "node:crypto";
 import { loadOtStats, type OtStats } from "@/lib/otSoudanStats";
 
 // でぐちさん専用の分析ページ。URLの鍵（key）が合うときだけ開く（合わない・鍵が未設定のときは、ページが無いのと同じ「404」）。検索には出さない。
@@ -22,10 +21,6 @@ const SOURCE_LABEL: Record<string, string> = {
 };
 const DEVICE_LABEL: Record<string, string> = { mobile: "スマホ", desktop: "パソコン", tablet: "タブレット" };
 
-const same = (a: string, b: string) => {
-  const h = (s: string) => createHash("sha256").update(s).digest();
-  return timingSafeEqual(h(a), h(b));
-};
 const pct = (a: number, b: number) => (b > 0 ? `${((a / b) * 100).toFixed(1)}%` : "—");
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
 
@@ -93,17 +88,17 @@ function Daily({ daily }: { daily: OtStats["daily"] }) {
 export default async function OtSoudanStatsPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const key = one(sp.key) ?? "";
-  const expected = process.env.OT_SOUDAN_STATS_KEY ?? "";
-  if (!expected || !key || !same(key, expected)) notFound();
+  if (!key) notFound();
   const days = PERIODS.includes(Number(one(sp.days))) ? Number(one(sp.days)) : 30;
 
   let stats: OtStats | null = null;
   let error = "";
   try {
-    stats = await loadOtStats(days);
+    stats = await loadOtStats(key, days);
   } catch (e) {
     error = e instanceof Error ? e.message : "読み込めませんでした";
   }
+  if (!stats && !error) notFound(); // 鍵が違う
 
   return (
     <main className="mx-auto min-h-screen min-w-0 max-w-4xl bg-[#f6fbfc] px-4 pb-16 pt-6 text-gray-900">
@@ -130,7 +125,7 @@ export default async function OtSoudanStatsPage({ searchParams }: { searchParams
             <Card label="見た人のうち押した人" value={pct(stats.clickers, stats.visitors)} sub="押した人 ÷ 見た人" />
           </div>
 
-          <Section title="日ごとの推移" note="1日の区切りは、日本時間の朝9時です（Vercelの集計の仕様）。">
+          <Section title="日ごとの推移" note="1日の区切りは、日本時間の0時です。">
             <Daily daily={stats.daily} />
           </Section>
 
@@ -159,17 +154,12 @@ export default async function OtSoudanStatsPage({ searchParams }: { searchParams
             <p className="mt-1 flex justify-between text-[10px] text-gray-500"><span>0時</span><span>6時</span><span>12時</span><span>18時</span><span>24時</span></p>
           </Section>
 
-          <div className="grid grid-cols-[minmax(0,1fr)] gap-0 sm:grid-cols-2 sm:gap-4">
-            <Section title="端末">
-              <Bars rows={stats.devices.map((d) => ({ label: DEVICE_LABEL[d.name] ?? d.name, value: d.value, right: `${d.value}（${pct(d.value, stats!.views)}）` }))} />
-            </Section>
-            <Section title="国・地域">
-              <Bars rows={stats.countries.slice(0, 5).map((c) => ({ label: c.name === "JP" ? "日本" : c.name, value: c.value }))} />
-            </Section>
-          </div>
+          <Section title="端末">
+            <Bars rows={stats.devices.map((d) => ({ label: DEVICE_LABEL[d.name] ?? d.name, value: d.value, right: `${d.value}（${pct(d.value, stats!.views)}）` }))} />
+          </Section>
 
           <p className="mt-6 text-[11px] leading-5 text-gray-500">
-            数字は、Vercelのアクセス集計（Cookieなし・個人を特定しない）です。反映には数分かかることがあります。LINEの友だち追加数は、LINE公式アカウントの管理画面で見られます（ここには出ません）。
+            数字は、このページ自身の集計（Cookieなし・個人を特定しない）です。数え始めた日からの分だけが出ます。「見た人」は、ブラウザのタブごとの数で、同じ人が別の日にまた見ると、別の人として数えます。ロボットの一部は、数に混ざることがあります。LINEの友だち追加数は、LINE公式アカウントの管理画面で見られます（ここには出ません）。
           </p>
         </>
       )}

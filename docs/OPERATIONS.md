@@ -73,11 +73,11 @@
 - プライバシーポリシー（第1項・第8項・外部サービスの表）とHPの「個人の追跡は、しません」に、この集計のことを書いてある。仕組みを変えたら、書き換える。
 
 ## でぐちのOT相談室の分析ページ（/ot-soudan/stats・2026-12-06〜）
-- でぐちさん専用。`/ot-soudan/stats?key=<鍵>` を開く（鍵が違う・未設定は「ページが見つかりません」）。検索に出さない・アクセス集計の対象外（`analyticsFilter.ts` の `OT_STATS`）。
-- 数字は、Vercel Web Analytics の公式API（`/v1/query/web-analytics/{visits,events}/aggregate`）から、サーバー側で取る（`src/lib/otSoudanStats.ts`）。
-- Vercelの環境変数（Production）: `OT_SOUDAN_STATS_KEY`（長いランダムな文字列。`openssl rand -hex 24`）、`VERCEL_ACCESS_TOKEN`（Vercelのトークン。ユーザー本人が作る。チャットに貼らない）。設定したら再デプロイ。
-- 「どこから来たか」は、VercelのUTM項目が有料プラン（Web Analytics Plus／Enterprise）限定のため、イベント（`ot_soudan_view`・`ot_soudan_line_click` の `from`）で自分たちで数える。リンクの `utm_source`（banner-top／banner-home／banner-paper／banner-kuchikomi／banner-nintei／menu／footer）を、その閲覧の間だけ sessionStorage に覚える（`src/lib/otSoudan.ts`）。新しいバナーや入口を足すときは、リンクに `utm_source=<印>` を付け、`stats/page.tsx` の `SOURCE_LABEL` に名前を足す。
-- アプリのホーム（/home）は集計の対象外のため、そこのバナーは「押した人がページを開いたあと」の数だけ見られる（バナーの表示回数は取れない）。
+- でぐちさん専用。`/ot-soudan/stats?key=<鍵>` を開く（鍵が違うと「ページが見つかりません」）。検索に出さない・アクセス集計の対象外（`analyticsFilter.ts` の `OT_STATS`）。
+- 数字は、自分たちのデータベース（Supabase）で数える。Vercelのトークンは不要。ページが開かれた／LINEボタンが押された、のたびに、ブラウザから関数 `ot_soudan_log` を呼んで1行足す（テーブル `ot_soudan_events`。直接は読み書きできない。`supabase/migrations/20270108_ot_soudan_events.sql`）。分析ページは、関数 `ot_soudan_stats(key, days)` を呼んで集計を受け取る（`src/lib/otSoudanStats.ts`）。
+- 鍵は、関数の中で、`app_config` の `ot_soudan_stats_key_sha256`（鍵のSHA-256）と照合する。鍵を変えるときは、`app_config` のその行を、新しい鍵のハッシュ（`encode(sha256(convert_to('<新しい鍵>','utf8')),'hex')`）に更新する。Vercelの環境変数 `OT_SOUDAN_STATS_KEY` は、もう使っていない（消してよい）。
+- 数え方の限界: 数え始めた日からの分だけ／「見た人」はブラウザのタブごと（同じ人が別の日に見ると別の人）／ロボットの除外は簡易（localhost・`navigator.webdriver`・UAに bot などを含むものを除く）／国・地域は取らない。Vercel Web Analytics にも、同じイベント（`ot_soudan_view`・`ot_soudan_line_click`）は、引き続き送っている。
+- 「どこから来たか」は、リンクの `utm_source`（banner-top／banner-home／banner-paper／banner-kuchikomi／banner-nintei／menu／footer）を、その閲覧の間だけ sessionStorage に覚えて、`from` として送る（`src/lib/otSoudan.ts`）。新しいバナーや入口を足すときは、リンクに `utm_source=<印>` を付け、`stats/page.tsx` の `SOURCE_LABEL` に名前を足す。
 - 画面の確認用に、`OT_SOUDAN_STATS_FIXTURE=<jsonのパス>`（本番では無効）で、見本データを出せる。
 
 ## 先生向けデモ用のデータ（2026-10-19〜）
