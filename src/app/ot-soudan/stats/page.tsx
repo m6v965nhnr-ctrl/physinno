@@ -106,7 +106,7 @@ export default async function OtSoudanStatsPage({ searchParams }: { searchParams
   }
 
   return (
-    <main className="mx-auto min-h-screen min-w-0 max-w-2xl bg-[#f6fbfc] px-4 pb-16 pt-6 text-gray-900">
+    <main className="mx-auto min-h-screen min-w-0 max-w-4xl bg-[#f6fbfc] px-4 pb-16 pt-6 text-gray-900">
       <h1 className="text-lg font-bold">でぐちのOT相談室｜分析</h1>
       <p className="mt-1 text-xs text-gray-500">相談室のページの閲覧数と、LINEボタンのクリック数です。</p>
 
@@ -123,7 +123,7 @@ export default async function OtSoudanStatsPage({ searchParams }: { searchParams
 
       {stats && (
         <>
-          <div className="mt-4 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-3">
+          <div className="mt-4 grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-3 md:grid-cols-4">
             <Card label="ページの閲覧数" value={stats.views} sub={`見た人 ${stats.visitors}人`} />
             <Card label="LINEボタンのクリック" value={stats.clicks} sub={`押した人 ${stats.clickers}人`} />
             <Card label="クリック率" value={pct(stats.clicks, stats.views)} sub="クリック ÷ 閲覧" />
