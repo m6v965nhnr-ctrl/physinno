@@ -89,6 +89,7 @@ const PERIODS: { key: "30" | "90" | "all"; label: string }[] = [
 export default function AdminAnalytics() {
   const [period, setPeriod] = useState<"30" | "90" | "all">("30");
   const [includeTest, setIncludeTest] = useState(false);
+  const [cumulative, setCumulative] = useState(true); // 積み上げ（累計）が標準。1日1人でも、段々と高くなる
 
   const [summary, setSummary] = useState<Summary | null>(null);
   const [signups, setSignups] = useState<SignupRow[] | null>(null);
@@ -144,8 +145,18 @@ export default function AdminAnalytics() {
     }));
     const inRange = bars.reduce((a, b) => a + b.values.reduce((x, v) => x + v, 0), 0);
 
+    // 累計: 期間の前までの人数（種類ごとの合計 − この期間の人数）から、足し上げていく
+    if (cumulative && summary) {
+      const run = shown.map((t, i) => {
+        const inType = bars.reduce((a, b) => a + b.values[i], 0);
+        const total = t === "unset" ? 0 : summary[t];
+        return Math.max(0, total - inType);
+      });
+      for (const b of bars) b.values = b.values.map((v, i) => (run[i] += v));
+    }
+
     return { bars, series: shown.map((t) => TYPE_SERIES[t]), inRange };
-  }, [signups, range, unit]);
+  }, [signups, range, unit, cumulative, summary]);
 
   const c7 = summary ? change(summary.last7, summary.prev7) : null;
   const c30 = summary ? change(summary.last30, summary.prev30) : null;
@@ -219,8 +230,15 @@ export default function AdminAnalytics() {
       {/* 登録者数の棒グラフ */}
       <div className="mt-4 rounded-2xl border border-gray-100 bg-white p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h3 className="text-sm font-semibold text-gray-900">登録者数（{unitLabel}ごと）</h3>
-          {signupView && <p className="text-xs text-gray-600">この期間: <strong>{signupView.inRange}人</strong></p>}
+          <h3 className="text-sm font-semibold text-gray-900">{cumulative ? "登録者数の累計" : "登録者数"}（{unitLabel}ごと）</h3>
+          {signupView && <p className="text-xs text-gray-600">この期間で増えた人: <strong>{signupView.inRange}人</strong></p>}
+        </div>
+        <div className="mt-2 flex gap-1.5" role="group" aria-label="グラフの種類">
+          {([[true, "積み上げ（累計）"], [false, "その日に増えた人数"]] as const).map(([v, label]) => (
+            <button key={label} type="button" onClick={() => setCumulative(v)} aria-pressed={cumulative === v} className={`rounded-full px-3 py-1 text-xs ${cumulative === v ? "bg-black text-white" : "border border-gray-300 text-gray-700"}`}>
+              {label}
+            </button>
+          ))}
         </div>
         {!signupView ? (
           <p className="mt-4 text-sm text-gray-500">読み込み中…</p>
@@ -233,7 +251,7 @@ export default function AdminAnalytics() {
               <StackedBarChart
                 bars={signupView.bars}
                 series={signupView.series}
-                ariaLabel={`${unitLabel}ごとの登録者数。この期間の合計は${signupView.inRange}人`}
+                ariaLabel={`${unitLabel}ごとの登録者数${cumulative ? "の累計" : ""}。この期間で増えた人は${signupView.inRange}人`}
               />
             </div>
           </>
