@@ -21,8 +21,8 @@ import { PAPER_TOPICS } from "@/content/paperTopics";
 const NINTEI_TOP_UPDATED = "2026-12-02"; // 改名・使い方と画面の見本を足した日
 const NINTEI_GUIDES_UPDATED = "2026-11-30"; // 条件を協会の公開資料で確認した日（ガイドの確認日）
 
-// 1時間ごとに再生成する（新しく登録されたPTのプロフィールもそのうち反映される）
-export const revalidate = 3600;
+// 1日ごとに再生成する（新しく登録されたPTのプロフィールもそのうち反映される）
+export const revalidate = 86400;
 
 const MAX_PROFILES = 5000;
 const MAX_HOSPITALS = 20000;

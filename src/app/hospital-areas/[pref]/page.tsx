@@ -6,7 +6,7 @@ import { PREFECTURES } from "@/lib/prefectures";
 import { HOSPITAL_DATA_NOTE, listHospitalsInPrefecture } from "@/lib/hospitalAreas";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const revalidate = 86400;
+export const revalidate = 604800;
 export const dynamicParams = false;
 
 export function generateStaticParams() {

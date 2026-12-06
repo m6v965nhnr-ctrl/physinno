@@ -6,7 +6,7 @@ import { examYear, getPublicExams } from "@/lib/kokushi";
 import ExamCountdown from "./ExamCountdown";
 import KokushiCta from "./KokushiCta";
 
-export const revalidate = 86400;
+export const revalidate = 604800;
 
 const TITLE = "理学療法士国家試験 過去問【第41回〜第61回】無料・正答つき";
 const DESCRIPTION =

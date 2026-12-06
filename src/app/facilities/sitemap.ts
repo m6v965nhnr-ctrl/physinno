@@ -5,7 +5,7 @@ import { supabasePublic } from "@/lib/supabasePublic";
 // 病院・クリニック（facility_category='病院・医療機関'）は、ルートのsitemap.tsに入っている。
 // それ以外の「PTが働く施設」（介護・高齢者福祉、小児・障害福祉、訪問・在宅。合計約13万件）は、
 // Googleの1ファイルあたり5万URLの上限があるため、generateSitemapsで分割した、別のサイトマップにする。
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const CHUNK_SIZE = 40000;
 // 無料プランのCPU上限を超えて一時停止した(2026-11-06)ため、一旦は件数を絞って様子を見る。
