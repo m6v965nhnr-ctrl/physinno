@@ -161,7 +161,7 @@ export const REVIEW_AXIS_LABEL: Record<ReviewAxis, string> = {
   education_system: "教育体制（新人教育）",
   salary: "給与満足度",
   overtime: "残業の少なさ",
-  paid_leave: "有休消化率",
+  paid_leave: "有給の取りやすさ",
   openness: "風通しの良さ",
 };
 
@@ -204,6 +204,11 @@ export type HospitalReview = {
   daily_units_band?: number | null;
   record_timing?: number | null;
   type_scores?: Record<string, number>;
+  monthly_income?: number | null;
+  bonus_amount?: number | null;
+  tenure_start_year?: number | null;
+  tenure_end_year?: number | null;
+  recommend_tags?: string[];
 };
 
 // 年収の推移用の年齢の層（5歳ごと）。値は、その層の上限
@@ -227,6 +232,7 @@ export async function getIncomeByAge(hospitalId: string): Promise<IncomeByAge[]>
 
 // 口コミの分類（理学療法士が職場を選ぶときに気になる項目）。「その他・全体」は、分類なしの従来のコメント用
 export const REVIEW_TOPICS: { key: string; hint: string }[] = [
+  { key: "退職した本当の理由", hint: "その職場を辞めている場合に。本当の理由を書いてください（在籍期間も、下の欄で書けます）" },
   { key: "教育・研修", hint: "新人教育、プリセプター、勉強会、学会参加の支援" },
   { key: "症例・患者層", hint: "疾患の種類、急性期・回復期・生活期、症例の数" },
   { key: "業務量・単位数", hint: "1日の単位数、ノルマ、書類・記録の量" },
@@ -262,6 +268,11 @@ export type ReviewExtra = {
   daily_units_band?: number | null;
   record_timing?: number | null;
   type_scores?: Record<string, number>; // 施設の種類ごとの項目
+  monthly_income?: number | null; // 月額（万円）
+  bonus_amount?: number | null; // ボーナス（年間・万円）
+  tenure_start_year?: number | null; // 在籍 開始年
+  tenure_end_year?: number | null; // 在籍 終了年（空＝在籍中）
+  recommend_tags?: string[]; // どんな人におすすめか（複数選択）
 };
 
 export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
@@ -276,6 +287,11 @@ export const EMPTY_REVIEW_EXTRA: ReviewExtra = {
   daily_units_band: null,
   record_timing: null,
   type_scores: {},
+  monthly_income: null,
+  bonus_amount: null,
+  tenure_start_year: null,
+  tenure_end_year: null,
+  recommend_tags: [],
 };
 
 export type RecruitFilters = {

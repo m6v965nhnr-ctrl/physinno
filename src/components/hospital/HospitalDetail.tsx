@@ -129,7 +129,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
   });
   const [overallScore, setOverallScore] = useState(0);
   const [extra, setExtra] = useState<ReviewExtra>(EMPTY_REVIEW_EXTRA);
-  const [extraText, setExtraText] = useState({ annual_income: "", monthly_overtime_hours: "", annual_holidays: "" });
+  const [extraText, setExtraText] = useState({ annual_income: "", monthly_overtime_hours: "", annual_holidays: "", monthly_income: "", bonus_amount: "" });
   const [comment, setComment] = useState("");
   const [isAnonymous, setIsAnonymous] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -295,11 +295,18 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           daily_units_band: mine.daily_units_band,
           record_timing: mine.record_timing,
           type_scores: mine.type_scores,
+          monthly_income: mine.monthly_income,
+          bonus_amount: mine.bonus_amount,
+          tenure_start_year: mine.tenure_start_year,
+          tenure_end_year: mine.tenure_end_year,
+          recommend_tags: mine.recommend_tags ?? [],
         });
         setExtraText({
           annual_income: mine.annual_income != null ? String(mine.annual_income) : "",
           monthly_overtime_hours: mine.monthly_overtime_hours != null ? String(mine.monthly_overtime_hours) : "",
           annual_holidays: mine.annual_holidays != null ? String(mine.annual_holidays) : "",
+          monthly_income: mine.monthly_income != null ? String(mine.monthly_income) : "",
+          bonus_amount: mine.bonus_amount != null ? String(mine.bonus_amount) : "",
         });
         setComment(mine.comment ?? "");
         setIsAnonymous(mine.is_anonymous);
@@ -511,12 +518,14 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
 
   // 数字で答えてもらった項目の平均（少人数で個人が特定されないよう、3件以上そろったものだけ出す）
   const avgOf = (pick: (r: HospitalReview) => number | null | undefined, kind: string) => {
-    if ((gated || kind === "annual_income") && reviewNums) return reviewNums[kind] ? { avg: reviewNums[kind].v, n: reviewNums[kind].n } : null;
+    if ((gated || kind === "annual_income" || kind === "monthly_income" || kind === "bonus_amount") && reviewNums) return reviewNums[kind] ? { avg: reviewNums[kind].v, n: reviewNums[kind].n } : null;
     const vals = reviews.map(pick).filter((v): v is number => typeof v === "number");
     return vals.length >= 3 ? { avg: vals.reduce((a, b) => a + b, 0) / vals.length, n: vals.length } : null;
   };
   const reviewStats = [
     { label: "年収（口コミの平均）", s: avgOf((r) => r.annual_income, "annual_income"), fmt: (v: number) => `${Math.round(v)}万円` },
+    { label: "月額（口コミの平均）", s: avgOf((r) => r.monthly_income, "monthly_income"), fmt: (v: number) => `${Math.round(v)}万円` },
+    { label: "ボーナス（口コミの平均）", s: avgOf((r) => r.bonus_amount, "bonus_amount"), fmt: (v: number) => `${Math.round(v)}万円` },
     { label: "月の残業（平均）", s: avgOf((r) => r.monthly_overtime_hours, "monthly_overtime_hours"), fmt: (v: number) => `${Math.round(v)}時間` },
     { label: "年間休日（平均）", s: avgOf((r) => r.annual_holidays, "annual_holidays"), fmt: (v: number) => `${Math.round(v)}日` },
   ]
@@ -974,7 +983,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                     </p>
                   ))}
 
-                  {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays || r.daily_units_band || r.record_timing) && (
+                  {(r.employment_type || r.monthly_overtime_hours != null || r.annual_holidays || r.daily_units_band || r.record_timing || r.tenure_start_year) && (
                     <p className="mt-2 text-xs text-gray-700">
                       {[
                         r.employment_type,
@@ -982,10 +991,19 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                         r.annual_holidays ? `年間休日 ${r.annual_holidays}日` : null,
                         r.daily_units_band ? `1日 ${unitLabel(r.daily_units_band)}` : null,
                         r.record_timing ? `記録: ${recordLabel(r.record_timing)}` : null,
+                        r.tenure_start_year ? `在籍 ${r.tenure_start_year}〜${r.tenure_end_year ?? "現在"}年` : null,
                       ]
                         .filter(Boolean)
                         .join(" ・ ")}
                     </p>
+                  )}
+
+                  {(r.recommend_tags ?? []).length > 0 && (
+                    <div className="mt-1 flex flex-wrap gap-1.5">
+                      {(r.recommend_tags ?? []).map((tag) => (
+                        <span key={tag} className="rounded-full bg-gray-100 px-2 py-0.5 text-[11px] font-semibold text-gray-700">{tag}</span>
+                      ))}
+                    </div>
                   )}
 
                   {r.comment && (

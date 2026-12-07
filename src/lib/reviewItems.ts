@@ -87,7 +87,15 @@ export type ReviewExtras = {
   daily_units_band: number | null;
   record_timing: number | null;
   type_scores: Record<string, number>;
+  monthly_income: number | null;
+  bonus_amount: number | null;
+  tenure_start_year: number | null;
+  tenure_end_year: number | null;
+  recommend_tags: string[];
 };
+
+// 「どんな人におすすめか」の複数選択（任意）
+export const RECOMMEND_TAGS = ["仕事内容重視", "給与重視", "ワークライフバランス重視", "安定重視", "人間関係重視", "成長・スキルアップ重視"] as const;
 
 export type RehabCount = { kind: "units" | "record"; value: number; n: number };
 export async function getRehabSummary(hospitalId: string): Promise<RehabCount[]> {

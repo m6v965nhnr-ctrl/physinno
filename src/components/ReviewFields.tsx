@@ -15,9 +15,13 @@ import {
   type ReviewAxis,
   type ReviewExtra,
 } from "@/lib/hospitals";
-import { FACILITY_GROUP_LABEL, RECORD_TIMINGS, TYPE_ITEMS, UNIT_BANDS, type FacilityGroup } from "@/lib/reviewItems";
+import { FACILITY_GROUP_LABEL, RECOMMEND_TAGS, RECORD_TIMINGS, TYPE_ITEMS, UNIT_BANDS, type FacilityGroup } from "@/lib/reviewItems";
 
-type Texts = { annual_income: string; monthly_overtime_hours: string; annual_holidays: string };
+type Texts = { annual_income: string; monthly_overtime_hours: string; annual_holidays: string; monthly_income: string; bonus_amount: string };
+
+// 在籍の開始年・終了年の選択肢（1990年〜今年）。新しい年が上
+const CURRENT_YEAR = new Date().getFullYear();
+const TENURE_YEARS = Array.from({ length: CURRENT_YEAR - 1990 + 1 }, (_, i) => CURRENT_YEAR - i);
 
 export type ReviewFieldsProps = {
   group: FacilityGroup | null; // 施設の種類（種類ごとの項目を出す）
@@ -39,6 +43,8 @@ export type ReviewFieldsProps = {
 
 const NUMBERS = [
   ["annual_income", "年収（万円）", "例：450", 100, 3000, false],
+  ["monthly_income", "月額（万円）", "例：28", 5, 300, false],
+  ["bonus_amount", "ボーナス（年間・万円）", "例：80", 0, 500, false],
   ["monthly_overtime_hours", "月の残業（時間）", "例：10", 0, 300, false],
   ["annual_holidays", "年間休日（日）", "例：120", 50, 200, false],
 ] as const;
@@ -63,6 +69,9 @@ export function hasOtherItems(extra: ReviewExtra, extraText: Texts, topicInputs:
     extra.daily_units_band != null ||
     extra.record_timing != null ||
     extra.employment_type != null ||
+    extra.tenure_start_year != null ||
+    extra.tenure_end_year != null ||
+    (extra.recommend_tags ?? []).length > 0 ||
     Object.keys(extra.type_scores ?? {}).length > 0 ||
     comment.trim() !== "" ||
     Object.values(topicInputs).some((v) => v.trim() !== "")
@@ -79,6 +88,9 @@ export function validateReview(
 ): { error: string } | { error: null; extra: ReviewExtra } {
   const miss = barsMissing(bars.scores, bars.overallScore, extra);
   if (miss.length > 0) return { error: `点数のバーを、あと${miss.length}つ選んでください（${miss.slice(0, 3).join("・")}${miss.length > 3 ? " など" : ""}）` };
+  if (extra.tenure_start_year != null && extra.tenure_end_year != null && extra.tenure_end_year < extra.tenure_start_year) {
+    return { error: "在籍の終了年は、開始年より後にしてください" };
+  }
   const parsed: Record<string, number | null> = {};
   for (const [k, label, , lo, hi] of NUMBERS) {
     const raw = extraText[k].trim();
@@ -206,6 +218,26 @@ export default function ReviewFields(p: ReviewFieldsProps) {
         <input aria-label="全体の感想（任意）" value={p.comment} onChange={(e) => p.setComment(e.target.value)} placeholder="全体の感想（任意）" className={LINE} />
       </div>
 
+      <div className="border-t border-gray-200 pt-2">
+        <p className="text-sm font-semibold text-gray-900">どんな人におすすめか<span className="ml-1.5 text-[11px] font-normal text-gray-500">任意・複数選択可</span></p>
+        <div className="mt-1.5 flex flex-wrap gap-1.5">
+          {RECOMMEND_TAGS.map((tag) => {
+            const on = (p.extra.recommend_tags ?? []).includes(tag);
+            return (
+              <button
+                key={tag}
+                type="button"
+                aria-pressed={on}
+                onClick={() => p.setExtra((x) => ({ ...x, recommend_tags: on ? (x.recommend_tags ?? []).filter((t) => t !== tag) : [...(x.recommend_tags ?? []), tag] }))}
+                className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${on ? "border-transparent bg-relight-gradient" : "border-gray-300 bg-white text-gray-800"}`}
+              >
+                {on ? "" : "＋ "}{tag}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       <div className="space-y-1.5 border-t border-gray-200 pt-2">
         <select aria-label="年齢（任意）" value={p.extra.age_band ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, age_band: e.target.value ? Number(e.target.value) : null }))} className={LINE}>
           <option value="">年齢（任意）：選んでください</option>
@@ -213,7 +245,21 @@ export default function ReviewFields(p: ReviewFieldsProps) {
             <option key={b.value} value={b.value}>年齢：{b.label}</option>
           ))}
         </select>
-        <div className="grid grid-cols-3 items-end gap-1.5">
+        <div className="grid grid-cols-2 gap-1.5">
+          <select aria-label="在籍 開始年（任意）" value={p.extra.tenure_start_year ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, tenure_start_year: e.target.value ? Number(e.target.value) : null }))} className={`${LINE} min-w-0`}>
+            <option value="">在籍開始（任意）</option>
+            {TENURE_YEARS.map((y) => (
+              <option key={y} value={y}>{y}年〜</option>
+            ))}
+          </select>
+          <select aria-label="在籍 終了年（任意・空は在籍中）" value={p.extra.tenure_end_year ?? ""} onChange={(e) => p.setExtra((x) => ({ ...x, tenure_end_year: e.target.value ? Number(e.target.value) : null }))} className={`${LINE} min-w-0`}>
+            <option value="">在籍終了（空欄＝在籍中）</option>
+            {TENURE_YEARS.map((y) => (
+              <option key={y} value={y}>〜{y}年</option>
+            ))}
+          </select>
+        </div>
+        <div className="grid grid-cols-2 items-end gap-1.5">
           {NUMBERS.map(([k, label, ph, lo, hi, required]) => (
             <label key={k} className="block min-w-0">
               <span className="block text-[11px] leading-4 text-gray-600">{label}<br /><span className={required ? "text-red-600" : "text-gray-400"}>{required ? "必須" : "任意"}</span></span>

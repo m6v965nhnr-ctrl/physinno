@@ -39,7 +39,7 @@ export default function ReviewForm({ hospitalId, hospitalName, group }: { hospit
   const [scores, setScores] = useState<Record<ReviewAxis, number>>({ work_environment: 0, education_system: 0, salary: 0, overtime: 0, paid_leave: 0, openness: 0 }); // 0 = まだ選んでいない（バーは必須）
   const [overallScore, setOverallScore] = useState(0);
   const [extra, setExtra] = useState<ReviewExtra>(EMPTY_REVIEW_EXTRA);
-  const [extraText, setExtraText] = useState({ annual_income: "", monthly_overtime_hours: "", annual_holidays: "" });
+  const [extraText, setExtraText] = useState({ annual_income: "", monthly_overtime_hours: "", annual_holidays: "", monthly_income: "", bonus_amount: "" });
   const [comment, setComment] = useState("");
   const [isAnonymous, setIsAnonymous] = useState(true);
   const [topicInputs, setTopicInputs] = useState<Record<string, string>>({});
@@ -69,8 +69,8 @@ export default function ReviewForm({ hospitalId, hospitalName, group }: { hospit
         setIsAnonymous(mine.is_anonymous);
         const hideProfession = await getMyHideProfession(hospitalId, uid);
         if (!alive) return;
-        setExtra({ hide_profession: hideProfession, women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band, recommend: mine.recommend, daily_units_band: mine.daily_units_band, record_timing: mine.record_timing, type_scores: mine.type_scores });
-        setExtraText({ annual_income: mine.annual_income?.toString() ?? "", monthly_overtime_hours: mine.monthly_overtime_hours?.toString() ?? "", annual_holidays: mine.annual_holidays?.toString() ?? "" });
+        setExtra({ hide_profession: hideProfession, women_friendly: mine.women_friendly, employment_type: mine.employment_type, annual_income: mine.annual_income, monthly_overtime_hours: mine.monthly_overtime_hours, annual_holidays: mine.annual_holidays, age_band: mine.age_band, recommend: mine.recommend, daily_units_band: mine.daily_units_band, record_timing: mine.record_timing, type_scores: mine.type_scores, monthly_income: mine.monthly_income, bonus_amount: mine.bonus_amount, tenure_start_year: mine.tenure_start_year, tenure_end_year: mine.tenure_end_year, recommend_tags: mine.recommend_tags ?? [] });
+        setExtraText({ annual_income: mine.annual_income?.toString() ?? "", monthly_overtime_hours: mine.monthly_overtime_hours?.toString() ?? "", annual_holidays: mine.annual_holidays?.toString() ?? "", monthly_income: mine.monthly_income?.toString() ?? "", bonus_amount: mine.bonus_amount?.toString() ?? "" });
       }
       setTopicInputs(Object.fromEntries(topics.filter((t) => t.is_mine).map((t) => [t.category, t.body])));
       setState("ready");
