@@ -172,7 +172,7 @@ export default function JobHuntingGuide() {
             ))}
           </ul>
           <p className="mt-3 text-xs leading-6 text-gray-600">
-            Re:lightの病院ページでは、PTによる口コミ（職場環境・教育体制・給与・残業の少なさ・有休消化率・風通しの良さ）を、項目ごとのバーで見られます。資格の支援については、
+            Re:lightの病院ページでは、PTによる口コミ（職場環境・教育体制・給与・残業の少なさ・有給の取りやすさ・風通しの良さ）を、項目ごとのバーで見られます。資格の支援については、
             <Link href="/certified-pt" className="underline">認定理学療法士の取り方</Link>
             もご覧ください。
           </p>

@@ -9,7 +9,7 @@ const SAMPLE: { label: string; value: number }[] = [
   { label: "教育体制", value: 8.5 },
   { label: "給与満足度", value: 6.5 },
   { label: "残業の少なさ", value: 7.0 },
-  { label: "有休消化率", value: 7.5 },
+  { label: "有給の取りやすさ", value: 7.5 },
   { label: "風通しの良さ", value: 9.0 },
   { label: "男女平等", value: 8.0 },
   { label: "人に紹介できる", value: 8.5 },
