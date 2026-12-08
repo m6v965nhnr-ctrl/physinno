@@ -16,6 +16,7 @@ import {
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
 import QuizSource from "@/components/student/QuizSource";
+import AdUnit from "@/components/AdUnit";
 import MuscleLookup from "@/components/student/MuscleLookup";
 import DiseaseLookup from "@/components/student/DiseaseLookup";
 import TestLookup from "@/components/student/TestLookup";
@@ -172,6 +173,8 @@ export default async function KokushiQuestionPage({ params }: Props) {
             </p>
           </section>
         )}
+
+        <AdUnit extra className="mt-6" />
 
         <div className="mt-6 flex items-center justify-between gap-3">
           {prev ? (

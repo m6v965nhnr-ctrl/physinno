@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { COLUMNS, getColumnMeta, getGuide } from "@/lib/columns";
 import GuideBody from "@/components/GuideBody";
 import ColumnShare from "@/components/ColumnShare";
+import AdUnit from "@/components/AdUnit";
 import { COLUMN_BODIES } from "@/content/columns";
 import { SITE_NAME } from "@/lib/site";
 
@@ -56,6 +57,8 @@ export default async function ColumnDetailPage({ params }: Props) {
             {Body ? <Body /> : <GuideBody guide={guide!} />}
           </div>
         </div>
+
+        <AdUnit extra className="mt-6" />
 
         <ColumnShare title={meta.title} path={`/columns/${slug}`} />
 
