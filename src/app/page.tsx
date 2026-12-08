@@ -21,7 +21,7 @@ const STATS = [
 
 // 理学療法士・学生が、登録者のほとんどを占めるため、この2つを主役にする
 const DOORS = [
-  { key: "pt", href: "/for-pt", who: "理学療法士の方へ", sub: "論文検索・認定PTの進捗・職場の口コミ" },
+  { key: "pt", href: "/for-pt", who: "PT・OT・STの方へ", sub: "論文検索・認定PTの進捗・職場の口コミ" },
   { key: "student", href: "/for-students", who: "学生の方へ", sub: "国試の過去問4,100問・解説つき" },
 ];
 
@@ -64,9 +64,9 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
       <section className="relative overflow-hidden bg-gradient-to-b from-[var(--lp-g100)] via-[var(--lp-g50)] to-white">
         <div className="relative mx-auto max-w-5xl px-6 pb-10 pt-9 md:pt-14">
           <h1 className="pt-4 font-bold leading-[1.1] tracking-tight text-[var(--lp-g900)]" style={{ fontSize: "clamp(2.4rem, 12vw, 5.2rem)" }}>
-            <span className="whitespace-nowrap">
-              <ruby className="text-[1.3em] text-[var(--lp-g700)]">
-                PT<rt className="text-[0.26em] font-bold tracking-[0.3em] text-[var(--lp-g600)]">理学療法士</rt>
+            <span>
+              <ruby className="whitespace-nowrap text-[1.3em] text-[var(--lp-g700)]">
+                リハ職<rt className="text-[0.26em] font-bold tracking-[0.3em] text-[var(--lp-g600)]">PT・OT・ST</rt>
               </ruby>
               <span className="ml-1">の調べ物を、</span>
             </span>
@@ -81,7 +81,7 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
 
           <div className="mt-6">
             <Link href={registerHref} className={BTN_PRIMARY}>
-              {entrance.register === "student" ? "学生として" : "理学療法士として"}無料ではじめる
+              {entrance.register === "student" ? "学生として" : "PT・OT・STとして"}無料ではじめる
             </Link>
             <p className="mt-2 text-xs leading-6 text-gray-600">メールアドレスだけ・1分。登録すると、認定PTの進捗や、研修・学会の保存、匿名の口コミ投稿まで使えます。</p>
           </div>
