@@ -16,7 +16,10 @@ import {
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
 import QuizSource from "@/components/student/QuizSource";
-import RelatedCards from "./RelatedCards";
+import MuscleLookup from "@/components/student/MuscleLookup";
+import DiseaseLookup from "@/components/student/DiseaseLookup";
+import TestLookup from "@/components/student/TestLookup";
+import OrganLookup from "@/components/student/OrganLookup";
 
 // 過去問はほぼ変わらないので、作り直しは1週間に1回（サーバーの負荷を抑える）
 export const revalidate = 2592000;
@@ -152,7 +155,12 @@ export default async function KokushiQuestionPage({ params }: Props) {
           </p>
         </section>
 
-        <RelatedCards text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
+        <div className="mt-4">
+          <MuscleLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
+          <DiseaseLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
+          <TestLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
+          <OrganLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
+        </div>
 
         {sameUnit.length > 0 && (
           <section className="mt-4 rounded-2xl border border-gray-100 bg-white p-5" aria-labelledby="same-unit">
