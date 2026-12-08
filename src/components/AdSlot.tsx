@@ -46,7 +46,7 @@ export default function AdSlot() {
       {show && (
         <aside key={pathname} aria-label="広告" className="mx-auto w-full max-w-3xl px-4 pb-24 pt-4">
           <p className="text-[10px] text-gray-400">広告</p>
-          <ins className="adsbygoogle" style={{ display: "block" }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} data-ad-format="auto" data-full-width-responsive="true" />
+          <ins className="adsbygoogle" style={{ display: "block" }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} data-ad-format="horizontal" data-full-width-responsive="true" />
         </aside>
       )}
     </>
