@@ -72,6 +72,7 @@ export default function GuideQuestions({ slug, questions, registerHref }: { slug
                 正答 <span className="ml-1 rounded-lg bg-teal-100 px-2 py-0.5 text-teal-900">{q.answer.length > 0 ? q.answer.join("・") : "採点除外"}</span>
               </p>
               {q.excluded && <p className="rounded-2xl bg-gray-100 px-3.5 py-3 text-sm leading-7 text-gray-800">厚生労働省の扱い：{q.excluded}</p>}
+              {q.caution && <p className="rounded-2xl border border-amber-300 bg-amber-50 px-3.5 py-3 text-sm leading-7 text-amber-950"><b>⚠ 注意：</b>{q.caution}</p>}
               <p className="text-sm leading-7 text-gray-800">{q.explanation.conclusion}</p>
               <div>
                 <h3 className="text-sm font-bold text-gray-900">選択肢ごとの解説</h3>

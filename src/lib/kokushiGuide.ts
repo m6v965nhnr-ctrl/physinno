@@ -1,5 +1,5 @@
 // 国試解説ページ（1ページ5問・突き合わせ済み）。内容は src/content/kokushi-guide/<pt|ot|st>/<回>-<am|pm>-<開始>-<終了>.json。
-// 突き合わせ（独立した国試解説サイト2つ以上で、正答と各選択肢の○×が一致）が済んだ問題だけを公開する。保留（hold）が1問でもあるページは、公開しない。
+// 突き合わせが済んだ問題（verified）と、確認しきれない点を注記した問題（noted）を公開する。保留（hold）が1問でもあるページは、公開しない。
 import fs from "node:fs";
 import path from "node:path";
 
@@ -29,7 +29,8 @@ export type GuideQuestionData = {
   related_knowledge: RelatedKnowledge[];
   sources: { url: string; title: string; kind: string }[];
   excluded?: string; // 公式が採点除外・複数正解などにした問題の説明
-  status: "verified" | "hold";
+  status: "verified" | "noted" | "hold"; // noted = 確認しきれない点があるので、注記（caution）を付けて載せる
+  caution?: string;
 };
 
 export type GuidePageData = {
@@ -49,7 +50,7 @@ export const reiwa = (exam: number) => examYear(exam) - 2018;
 
 // 確認用: 開発サーバー（npm run dev）か KOKUSHI_GUIDE_PREVIEW=1 のときだけ、保留を含むページも出す。本番ビルドでは出ない
 const PREVIEW = process.env.NODE_ENV === "development" || process.env.KOKUSHI_GUIDE_PREVIEW === "1";
-export const isPublishable = (p: GuidePageData) => PREVIEW || (p.questions.length > 0 && p.questions.every((q) => q.status === "verified"));
+export const isPublishable = (p: GuidePageData) => PREVIEW || (p.questions.length > 0 && p.questions.every((q) => q.status === "verified" || (q.status === "noted" && !!q.caution)));
 
 export function listGuidePages(prof: Prof): GuidePageData[] {
   const dir = path.join(process.cwd(), "src/content/kokushi-guide", prof);

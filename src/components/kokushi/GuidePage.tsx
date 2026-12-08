@@ -67,9 +67,9 @@ export default async function GuidePage({ prof, params }: { prof: Prof; params: 
           {examYear(p.exam)}年に実施された第{p.exam}回{PROF_LABEL[prof]}国家試験の、{SESSION_LABEL[p.session]}問題{p.from}〜{p.to}です。まず自分で解いて、「答えと解説」を開いてください。各問題に、選択肢ごとの理由と、ここも覚えたい周辺知識を付けました。
         </p>
 
-        {p.questions.some((q) => q.status !== "verified") && (
+        {p.questions.some((q) => q.status === "hold") && (
           <p className="mt-4 rounded-2xl border border-red-300 bg-red-50 p-3 text-sm font-bold text-red-800">
-            【確認用の表示】保留の問題があります（{p.questions.filter((q) => q.status !== "verified").map((q) => q.no).join("・")}）。この状態では公開されません。
+            【確認用の表示】保留の問題があります（{p.questions.filter((q) => q.status === "hold").map((q) => q.no).join("・")}）。この状態では公開されません。
           </p>
         )}
         <ul className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
@@ -95,7 +95,7 @@ export default async function GuidePage({ prof, params }: { prof: Prof; params: 
         <div className="mt-4 rounded-2xl border border-teal-200 bg-teal-50/70 p-4">
           <p className="text-sm font-black text-teal-950">✓ 突き合わせ済み（{p.checked_on} 確認）</p>
           <p className="mt-1 text-xs leading-6 text-gray-700">
-            各問題の正答は、厚生労働省が公表した正答表のとおりです。解説は、国試解説サイトが2つ以上ある問題は2つ以上と、1つしかない問題は1つと照らし、必要に応じて公的な資料・教科書・論文も確認して、正答と各選択肢の○×、理由づけが合うものだけを載せています。各問題の「答えと解説」の中に、照合した資料の一覧があります。
+            各問題の正答は、厚生労働省が公表した正答表のとおりです。解説は、国試解説サイトが2つ以上ある問題は2つ以上と、1つしかない問題は1つと照らし、必要に応じて公的な資料・教科書・論文も確認して、正答と各選択肢の○×、理由づけが合うかを確認しています。資料と合わない点や、原本を確認できなかった点がある問題には、解説の最初に「注意」を付けています。各問題の「答えと解説」の中に、照合した資料の一覧があります。
           </p>
         </div>
       </article>
