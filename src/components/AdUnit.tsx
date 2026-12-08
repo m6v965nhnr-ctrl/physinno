@@ -30,9 +30,9 @@ export default function AdUnit({ className = "", extra = false }: { className?: 
 
   if (!show) return null;
   return (
-    <aside aria-label="広告" className={`w-full ${className}`}>
+    <aside aria-label="広告" className={`w-full text-center ${className}`}>
       <p className="text-[10px] text-gray-400">広告</p>
-      <ins className="adsbygoogle" style={{ display: "block" }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} data-ad-format="horizontal" data-full-width-responsive="true" />
+      <ins className="adsbygoogle mx-auto" style={{ display: "inline-block", width: 320, height: 50 }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} />
     </aside>
   );
 }
