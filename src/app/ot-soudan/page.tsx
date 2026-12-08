@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import OtSoudanLineButton from "@/components/OtSoudanLineButton";
 import { OT_SOUDAN_LINE_URL } from "@/lib/otSoudan";
@@ -78,7 +79,18 @@ export default function OtSoudanPage() {
       </header>
 
       <main className="flex-1">
-        <section className="mx-auto max-w-2xl px-5 pb-10 pt-10 sm:pt-14">
+        <div className="mx-auto max-w-2xl px-5 pt-6">
+          <Image
+            src="/ot-soudan/hero.jpg"
+            alt="でぐちのOT相談室。評価や目標設定、介入のアイデア、記録や申し送りの言い回しなどを相談できます"
+            width={1080}
+            height={372}
+            priority
+            className="h-auto w-full rounded-2xl"
+          />
+        </div>
+
+        <section className="mx-auto max-w-2xl px-5 pb-10 pt-6 sm:pt-8">
           <p className="text-xs font-bold tracking-wide text-[#4a7c59]">作業療法士・OT学生のための個別相談</p>
           <h1 className="mt-3 text-[26px] font-bold leading-[1.5] tracking-tight [text-wrap:balance] sm:text-4xl">
             「これで合ってる？」を、
