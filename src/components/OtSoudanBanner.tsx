@@ -21,7 +21,7 @@ export default function OtSoudanBanner({ from, className = "" }: { from: OtSouda
         alt="現役OT・OT学生のための でぐちのOT相談室。LINEチャットで気軽に相談、1週間の無料モニターあり"
         width={1080}
         height={608}
-        className="relative z-10 mx-auto block h-auto w-4/5 sm:w-full sm:max-w-[400px]"
+        className="relative z-10 mx-auto block h-auto w-full sm:max-w-[640px]"
       />
     </Link>
   );
