@@ -146,15 +146,6 @@ export default async function KokushiQuestionPage({ params }: Props) {
           </div>
         </article>
 
-        <section className="mt-6 rounded-2xl border border-gray-100 bg-white p-5 text-sm leading-7 text-gray-700">
-          <h2 className="text-sm font-bold text-gray-900">この問題について</h2>
-          <p className="mt-1">
-            第{q.exam_no}回（{examYear(q.exam_no)}年）理学療法士国家試験の{SESSION_LABEL[q.session]}第{q.no}問です。
-            {q.unit_name ? `${q.field ? `${q.field}の` : ""}「${q.unit_name}」に分類しています。` : ""}
-            選択肢を選ぶと、正答が表示されます。解説つきで、1問ずつ解き進める一問一答は、無料登録後に、Re:lightで使えます。
-          </p>
-        </section>
-
         <div className="mt-4">
           <MuscleLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
           <DiseaseLookup text={[q.intro, q.stem, ...(q.choices ?? [])].filter(Boolean).join("\n")} />
@@ -194,6 +185,15 @@ export default async function KokushiQuestionPage({ params }: Props) {
             </Link>
           ) : <span />}
         </div>
+
+        <section className="mt-6 rounded-2xl border border-gray-100 bg-white p-5 text-sm leading-7 text-gray-700">
+          <h2 className="text-sm font-bold text-gray-900">この問題について</h2>
+          <p className="mt-1">
+            第{q.exam_no}回（{examYear(q.exam_no)}年）理学療法士国家試験の{SESSION_LABEL[q.session]}第{q.no}問です。
+            {q.unit_name ? `${q.field ? `${q.field}の` : ""}「${q.unit_name}」に分類しています。` : ""}
+            選択肢を選ぶと、正答が表示されます。解説つきで、1問ずつ解き進める一問一答は、無料登録後に、Re:lightで使えます。
+          </p>
+        </section>
 
         <div className="mt-8">
           <KokushiCta compact />
