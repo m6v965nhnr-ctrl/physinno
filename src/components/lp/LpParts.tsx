@@ -161,7 +161,7 @@ export function LpFooter({ audience = "all" }: { audience?: Audience }) {
           <Link href="/for-pt" className="hover:text-gray-900">理学療法士の方へ</Link>
           <Link href="/for-students" className="hover:text-gray-900">学生の方へ</Link>
           <Link href="/for-general" className="hover:text-gray-900">一般の方へ</Link>
-          {!hide.includes("/kokushi") && <Link href="/kokushi" className="hover:text-gray-900">国試過去問</Link>}
+          {!hide.includes("/kokushi") && <Link href="/kokushi" className="hover:text-gray-900">国試の解説</Link>}
           {!hide.includes("/schools") && <Link href="/schools" className="hover:text-gray-900">養成校の国試合格状況</Link>}
           {!hide.includes("/teachers") && <Link href="/teachers" className="hover:text-gray-900">大学・専門学校の先生へ</Link>}
           {!hide.includes("/for-org") && <Link href="/for-org" className="hover:text-gray-900">病院・施設・法人の方へ</Link>}
