@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PaperSiteFrame, { type GuideSite } from "@/components/paper-search/PaperSiteFrame";
+import AdUnit from "@/components/AdUnit";
 import { CERT_FIELDS, CERT_FIELDS_COUNT_DATE, CERT_TOTAL, certFieldBySlug, certFieldRank } from "@/content/certifiedFields";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -124,6 +125,8 @@ export default async function CertifiedFieldPage({ params }: Props) {
               へ。
             </p>
           </div>
+
+          <AdUnit extra />
 
           <div className="rounded-2xl border border-gray-200 bg-white p-5">
             <h2 className="text-base font-bold">ほかの分野</h2>

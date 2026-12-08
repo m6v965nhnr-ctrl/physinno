@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import NinteiFrame from "@/components/site/NinteiFrame";
+import AdUnit from "@/components/AdUnit";
 import { ldJson } from "@/lib/jsonLd";
 import { GUIDE_DEFAULT, NINTEI_GUIDES, ninteiGuide } from "@/lib/ninteiGuides";
 import { fieldsFor, requirementsFor, type QualificationKind, type RequirementSet, POINT_GUIDE } from "@/lib/qualificationCatalog";
@@ -177,6 +178,8 @@ export default async function NinteiGuidePage({ params }: Props) {
           <p className="mt-1 text-sm leading-6 text-gray-900">済んだものにチェックすると、次にやることが分かります。無料・約1分で登録できます。</p>
           <Link href={register} className="mt-3 inline-block rounded-full bg-white px-6 py-3 text-sm font-bold text-gray-900 shadow-md">無料で登録して管理する</Link>
         </section>
+
+        <AdUnit extra className="mt-8" />
 
         <section className="mt-8">
           <h2 className="text-base font-bold text-gray-900">ほかの認定の解説</h2>
