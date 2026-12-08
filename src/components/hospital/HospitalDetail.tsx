@@ -72,6 +72,7 @@ import { PROFESSION_LABEL, isProfession, type Profession } from "@/lib/account";
 import { KUCHIKOMI_REGISTER } from "@/lib/kuchikomi";
 import { useReviewFeedback } from "@/lib/reviewFeedback";
 import Hideable from "@/components/Hideable";
+import AdUnit from "@/components/AdUnit";
 
 // 病院は「アカウント」ではなく、PTが作成・フォロー・口コミできる施設ページ。
 // 病院側が自分で運営することは想定していない（PTが自分の勤務先として
@@ -1072,6 +1073,8 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
         )}
 
 
+        {tab === "top" && <AdUnit extra className="mt-5" />}
+
         {tab === "top" && (
         <section className="mt-3 rounded-3xl border border-gray-100 bg-white p-4 sm:mt-5 sm:p-6">
           <div className="flex items-center justify-between">
@@ -1145,6 +1148,8 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
           )}
         </section>
         )}
+
+        {tab === "top" && <AdUnit extra className="mt-5" />}
 
         {tab === "top" && <IncomeByAgeChart data={incomeByAge} overall={reviewNums?.annual_income} />}
 
