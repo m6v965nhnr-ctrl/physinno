@@ -1,0 +1,571 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／中枢神経（白質と灰白質）"
+   ],
+   "stem": "解剖学的構造のうち、白質に分類されるのはどれか。",
+   "choices": [
+    "視床",
+    "脳梁",
+    "被殻",
+    "淡蒼球",
+    "脊髄前角"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の脳梁。白質は神経線維（軸索）が集まる所、灰白質は神経細胞体が集まる所。脳梁は左右の大脳半球をつなぐ神経線維の太い束なので白質で、ほかの4つは神経細胞体の集まり（灰白質）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床は間脳にある神経核の集まりで、灰白質。感覚などの情報を大脳皮質へ中継する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "脳梁は左右の大脳半球を結ぶ交連線維の束で、白質。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "被殻は大脳基底核の一つで、神経細胞が集まる灰白質。尾状核と合わせて線条体という。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "淡蒼球も大脳基底核の神経核で、灰白質に分類する。中を有髄線維が多く通るので白っぽく見えるが、白質とは分類しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脊髄前角は、運動ニューロンの細胞体が集まる灰白質。脊髄の白質は、その外側の前索・側索・後索。"
+     }
+    ],
+    "key_points": [
+     "白質＝軸索（神経線維）の束、灰白質＝神経細胞体の集まり。",
+     "中枢神経で「〜核」と呼ぶ所（視床の核、基底核など）は灰白質。",
+     "白質の代表は、脳梁・内包・放線冠、脊髄の前索・側索・後索。",
+     "大脳は表面が灰白質（皮質）、脊髄は内側が灰白質で外側が白質。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "白質の線維は3種類",
+     "note": "左右の半球をつなぐのが交連線維（脳梁、前交連、後交連）。同じ半球の中をつなぐのが連合線維。大脳皮質と、脳の深部・脳幹・脊髄をつなぐのが投射線維。",
+     "reference": "Wikipedia（英語）Commissural fiber https://en.wikipedia.org/wiki/Commissural_fiber"
+    },
+    {
+     "topic": "内包の位置と通る線維",
+     "note": "内包は白質の通り道で、尾状核・視床と、レンズ核（被殻と淡蒼球）の間にある。後脚は視床とレンズ核の間で、皮質脊髄路や感覚の線維が通る。脳卒中で内包後脚が傷つくと、反対側の運動麻痺が起こりやすい理由になる。",
+     "reference": "Wikipedia（英語）Internal capsule https://en.wikipedia.org/wiki/Internal_capsule"
+    },
+    {
+     "topic": "神経の集まりの呼び方",
+     "note": "細胞体の集まりは、中枢神経では「核」、末梢神経では「神経節」という。軸索の束は、中枢では「路」、末梢では「神経」という。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題56〜60】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B056",
+     "title": "第52回作業療法士国家試験 午後 第56問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1156",
+     "title": "第52回作業療法士国家試験 午後56｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 12.1",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 13.2",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Globus_pallidus",
+     "title": "Globus pallidus - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Commissural_fiber",
+     "title": "Commissural fiber - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_capsule",
+     "title": "Internal capsule - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "淡蒼球は「蒼白い」という名前につられて白質と思いやすい。見た目の色ではなく、神経核（灰白質）か線維の束（白質）かで考える。",
+   "memory_tip": "名前に「梁・包・冠・索」が付けば線維の通り道（脳梁・内包・放線冠・側索）、「核・角・皮質」なら細胞の集まり、と整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／脳室系と脳脊髄液"
+   ],
+   "stem": "脳脊髄液の流路において、第三脳室と第四脳室の間に位置するのはどれか。",
+   "choices": [
+    "Luschka孔",
+    "Magendie孔",
+    "Monro孔",
+    "中脳水道",
+    "脈絡叢"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の中脳水道。脳脊髄液は、側脳室 → Monro孔 → 第三脳室 → 中脳水道 → 第四脳室 の順に流れる。第三脳室と第四脳室をつなぐのは、中脳を貫く中脳水道。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Luschka孔は第四脳室の外側にある左右1対の出口で、くも膜下腔へ通じる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Magendie孔は第四脳室の正中にある出口で、くも膜下腔へ通じる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Monro孔（室間孔）は、左右の側脳室と第三脳室をつなぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "中脳水道は、中脳を通って第三脳室と第四脳室をつなぐ細い通路。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脈絡叢は脳室の中にあって脳脊髄液をつくる組織で、脳室どうしをつなぐ通路ではない。"
+     }
+    ],
+    "key_points": [
+     "流れは、側脳室 → Monro孔 → 第三脳室 → 中脳水道 → 第四脳室 → Luschka孔・Magendie孔 → くも膜下腔。",
+     "脈絡叢で産生し、くも膜顆粒から硬膜静脈洞へ吸収される。",
+     "Magendie孔は正中に1つ、Luschka孔は外側に2つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中脳水道の狭窄と水頭症",
+     "note": "中脳水道が狭くなると、脳脊髄液の通り道がふさがり、非交通性（閉塞性）水頭症になる。手前にある側脳室と第三脳室が拡大し、第四脳室は拡大しない。",
+     "reference": "Wikipedia（英語）Aqueductal stenosis https://en.wikipedia.org/wiki/Aqueductal_stenosis"
+    },
+    {
+     "topic": "脳脊髄液の産生と吸収",
+     "note": "脳脊髄液は、4つの脳室すべてにある脈絡叢でつくられ、1日の産生量は約500mLとされる。くも膜下腔をめぐったあと、くも膜顆粒を通って硬膜静脈洞の血液へ戻る。",
+     "reference": "OpenStax Anatomy and Physiology 2e 13.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+    },
+    {
+     "topic": "4つの脳室の場所",
+     "note": "側脳室は左右の大脳半球の中、第三脳室は左右の間脳の間、第四脳室は小脳と橋・延髄の間にある。第四脳室の下は、脊髄の中心管へ続く。",
+     "reference": "OpenStax Anatomy and Physiology 2e 13.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題56〜60】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B057",
+     "title": "第52回作業療法士国家試験 午後 第57問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1157",
+     "title": "第52回作業療法士国家試験 午後57｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 13.3",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aqueductal_stenosis",
+     "title": "Aqueductal stenosis - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Monro孔も第三脳室につながるので迷いやすい。Monro孔は第三脳室の「上流」（側脳室との間）、中脳水道は「下流」（第四脳室との間）。",
+   "memory_tip": "出口の2つは、Magendie＝Median（正中）、Luschka＝Lateral（外側）と頭文字で対応させる。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／消化器（胃）"
+   ],
+   "stem": "胃の解剖について正しいのはどれか。",
+   "choices": [
+    "胃底は胃の下方をいう。",
+    "胃の左縁を小弯という。",
+    "食道と胃の境に噴門が位置する。",
+    "大弯は肝胃間膜によって肝臓と結合している。",
+    "胃酸を分泌する腺は幽門前庭に多くみられる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。食道から胃への入口が噴門で、胃から十二指腸への出口が幽門。ほかの選択肢は、上下・左右・つながる相手・胃酸の場所がそれぞれ入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃底は、噴門より上（左上）にドーム状にふくらんだ部分で、横隔膜の下にある。胃の下方（出口側）は幽門部。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左側の長く張り出した縁は大弯。小弯は右側（内側）のくぼんだ短い縁。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "噴門は、食道と胃の境にある胃の入口。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肝胃間膜（小網の一部）で肝臓とつながるのは小弯。大弯からは大網が伸び、その一部の胃結腸間膜が横行結腸へ向かう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胃酸（塩酸）を出す壁細胞は、胃底と胃体の胃底腺（固有胃腺）に多い。幽門前庭には、ガストリンを出すG細胞が多い。"
+     }
+    ],
+    "key_points": [
+     "入口は噴門、出口は幽門。",
+     "小弯は右・内側（肝胃間膜で肝臓へ）、大弯は左・外側（大網が伸びる）。",
+     "胃酸は胃底・胃体の壁細胞、ガストリンは幽門前庭のG細胞。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃底腺の細胞と分泌物",
+     "note": "壁細胞は塩酸と内因子、主細胞はペプシノゲンを分泌し、頸部の粘液細胞は粘液を出す。内因子はビタミンB12の吸収に必要なので、B12は赤血球をつくるのに必要で、胃を全部切除した人にはB12の注射による補充が必要になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 23.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+    },
+    {
+     "topic": "胃の区分",
+     "note": "胃は、噴門部、胃底、胃体、幽門部に分ける。幽門部は、胃体に続く広い幽門前庭と、十二指腸へ向かう細い幽門管に分かれ、出口には幽門括約筋がある。",
+     "reference": "OpenStax Anatomy and Physiology 2e 23.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+    },
+    {
+     "topic": "小網と大網",
+     "note": "小網は肝臓と胃の小弯の間に張る腹膜のひだ。大網は大弯から下がる腹膜のひだで、胃と横行結腸の間の部分を胃結腸間膜という。横行結腸間膜は、横行結腸につく別の腸間膜。",
+     "reference": "Wikipedia（英語）Greater omentum https://en.wikipedia.org/wiki/Greater_omentum ／ Gastrocolic ligament https://en.wikipedia.org/wiki/Gastrocolic_ligament ／ Transverse mesocolon https://en.wikipedia.org/wiki/Transverse_mesocolon"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題56〜60】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B058",
+     "title": "第52回作業療法士国家試験 午後 第58問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1158",
+     "title": "第52回作業療法士国家試験 午後58｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "title": "OpenStax Anatomy and Physiology 2e 23.4",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/stomach/about.html",
+     "title": "胃がんについて（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gastrocolic_ligament",
+     "title": "Gastrocolic ligament - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Greater_omentum",
+     "title": "Greater omentum - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transverse_mesocolon",
+     "title": "Transverse mesocolon - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胃底」は名前に「底」が付くが、胃のいちばん上の部分。胃結腸間膜は大網の一部で、横行結腸間膜とは別の構造（資料により、この2つを並べて書いたものがあるので注意）。",
+   "memory_tip": "「小弯は肝臓側」と覚える。肝臓は右上にあるので、小弯は右、大弯は左になる。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／泌尿器（腎臓とネフロン）"
+   ],
+   "stem": "腎臓の解剖について正しいのはどれか。",
+   "choices": [
+    "糸球体は腎髄質に位置する。",
+    "輸出細動脈は集合管につながる。",
+    "ネフロンは糸球体と尿細管からなる。",
+    "輸入細動脈はHenle係蹄につながる。",
+    "腎乳頭はBowman囊に覆われている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。ネフロンは腎臓の働きの単位で、血液をこす腎小体と、それに続く尿細管でできている。問題文の「糸球体と尿細管」は、この構成を指している（教科書では「腎小体＝糸球体＋Bowman囊」と尿細管、と書くことが多い）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "糸球体は腎皮質にある。髄質には、腎錐体があり、Henle係蹄や集合管が走る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "輸出細動脈は糸球体を出る血管で、尿細管の周りの毛細血管や直血管へ続く。集合管（尿の通り道）につながるのは尿細管の側。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ネフロンは、糸球体（を含む腎小体）と尿細管からなる。集合管は、ふつうネフロンに含めない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "輸入細動脈は糸球体へ血液を送る血管。Henle係蹄は尿細管の一部で、血管はつながらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Bowman囊が包むのは糸球体。腎乳頭は腎錐体の先端で、集合管が開き、尿が腎杯へ出る所。"
+     }
+    ],
+    "key_points": [
+     "血液は、輸入細動脈 → 糸球体 → 輸出細動脈 → 尿細管周囲の毛細血管・直血管。",
+     "尿は、Bowman囊 → 近位尿細管 → Henle係蹄 → 遠位尿細管 → 集合管 → 腎乳頭 → 腎杯 → 腎盂。",
+     "腎小体は皮質にある。腎小体＝糸球体＋Bowman囊。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腎臓の中の血管の並び",
+     "note": "糸球体という毛細血管のあと、いったん細動脈（輸出細動脈）になり、もう一度毛細血管になる。この2回目の毛細血管が、尿細管から水や溶質の多くを回収する。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+    },
+    {
+     "topic": "傍糸球体装置とレニン",
+     "note": "輸入細動脈の壁には傍糸球体細胞があり、血管の太さを変えて糸球体の血流とろ過量を調節する。腎臓はレニンを出して血圧の調節にも関わる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+    },
+    {
+     "topic": "集合管と抗利尿ホルモン",
+     "note": "集合管は複数のネフロンから尿のもとを受け取る。抗利尿ホルモン（ADH）が働くと水の通り道（アクアポリン）が増え、水が再吸収されて尿は濃くなる。ADHがないと薄い尿になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題56〜60】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B059",
+     "title": "第52回作業療法士国家試験 午後 第59問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1159",
+     "title": "第52回作業療法士国家試験 午後59｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+     "title": "OpenStax Anatomy and Physiology 2e 25.3",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+     "title": "OpenStax Anatomy and Physiology 2e 25.4",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+     "title": "Kidneys（米国国立がん研究所 SEER Training）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "血管の道（輸入・輸出細動脈）と、尿の道（尿細管・集合管）を混ぜた選択肢に注意。血管は尿細管の中へはつながらない。",
+   "memory_tip": "「血の道」と「尿の道」を2本の線に分けて書く。尿の道は、こし出す場所（糸球体からBowman囊へ）で血の道から分かれて始まる。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学・生理学／細胞小器官と細胞分裂"
+   ],
+   "stem": "細胞分裂の開始に関わるのはどれか。",
+   "choices": [
+    "Golgi〈ゴルジ〉装置",
+    "中心小体",
+    "ミトコンドリア",
+    "リソソーム",
+    "リボソーム"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の中心小体。中心小体は2つ1組で中心体をつくる。分裂の前に複製され、分裂が始まると2つの中心体が両側へ分かれて紡錘体の極になり、染色体を分ける準備をする。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Golgi装置は、粗面小胞体から来たタンパク質を加工し、仕分けて送り出す。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "中心小体は中心体の中心にあり、分裂時の紡錘体の形成に関わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ミトコンドリアは、細胞呼吸でATP（エネルギー）をつくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リソソームは消化酵素を持ち、不要になった物や取り込んだ異物を分解する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リボソームは、mRNAの情報をもとにタンパク質を合成する。"
+     }
+    ],
+    "key_points": [
+     "中心小体＝中心体の中身。分裂のとき紡錘体をつくる起点になる。",
+     "ミトコンドリア＝ATP、リボソーム＝タンパク質合成、Golgi装置＝加工と仕分け、リソソーム＝分解。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中心体の複製と分配",
+     "note": "中心体は、1対の中心小体と周りの物質（中心小体周辺物質）からなる。細胞周期のS期ごろを中心に複製され、分裂期には2つに分かれて紡錘体の両極へ移り、娘細胞に1つずつ渡る。中心小体は、9組の三連微小管が筒状に並んだ構造。",
+     "reference": "脳科学辞典『中心体』 https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E5%BF%83%E4%BD%93"
+    },
+    {
+     "topic": "有糸分裂の4つの時期",
+     "note": "前期は染色体が凝縮して核膜が消え、中心体が離れる。中期は染色体が赤道面に並び、後期は姉妹染色分体が両極へ分かれる。終期は核が再びでき、続いて細胞質が分かれる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 3.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division"
+    },
+    {
+     "topic": "細胞周期のチェックポイント",
+     "note": "細胞は、DNA合成の前（G1）、分裂の前（G2）、分裂中期の3か所などで、次へ進めるかを確かめる。サイクリンとサイクリン依存性キナーゼ（CDK）が、この進行を調節する。",
+     "reference": "OpenStax Anatomy and Physiology 2e 3.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題56〜60】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B060",
+     "title": "第52回作業療法士国家試験 午後 第60問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1160",
+     "title": "第52回作業療法士国家試験 午後60｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E5%BF%83%E4%BD%93",
+     "title": "中心体 - 脳科学辞典",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e 3.2",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "title": "OpenStax Anatomy and Physiology 2e 3.5",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "細胞周期を進めるかどうかを決めているのは、サイクリンなどの調節分子。この問題は「5つの細胞小器官のうち、分裂の装置に関わるもの」を選ぶと考える。",
+   "memory_tip": "分裂は「中心」から。中心小体 → 中心体 → 紡錘体の順につなげて覚える。"
+  }
+ ]
+}

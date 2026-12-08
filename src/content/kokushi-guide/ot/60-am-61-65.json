@@ -1,0 +1,542 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "解剖学・生理学／細胞小器官",
+    "生化学／ATP産生（酸化的リン酸化）"
+   ],
+   "stem": "ATP産生に関わる細胞小器官はどれか。",
+   "choices": [
+    "中心小体",
+    "Golgi装置",
+    "滑面小胞体",
+    "リボソーム",
+    "ミトコンドリア"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のミトコンドリア。ミトコンドリアの内膜にある電子伝達系とATP合成酵素で、酸素を使ってATPを大量に作る（酸化的リン酸化）。ほかの4つは、分裂・修飾・脂質・蛋白質合成の担当で、ATPを作る場所ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "中心小体は、細胞分裂のときに紡錘体（染色体を引っぱる糸）を作る土台になる。ATPを作る場所ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Golgi装置は、小胞体で作られた蛋白質に糖鎖を付けるなどの仕上げ（修飾）をして、行き先ごとに仕分けて送り出す。ATPは作らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "滑面小胞体は、リボソームが付いていない小胞体で、脂質やステロイドの合成、薬物の解毒、Ca²⁺の貯蔵（筋では筋小胞体）を担う。ATP産生の場ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リボソームは、mRNAの情報をもとに蛋白質を合成する場所。蛋白質合成はむしろATP（などのエネルギー）を使う側である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ミトコンドリアは、TCA回路で得た材料（NADH・FADH₂）を内膜の電子伝達系で使い、ATP合成酵素でATPを作る。独自のDNAを持つのも特徴。"
+     }
+    ],
+    "key_points": [
+     "ATPを大量に作るのはミトコンドリア（内膜の電子伝達系＝酸化的リン酸化）。",
+     "解糖系は細胞質で起こり、少量のATPを作る。「細胞小器官」で問われたらミトコンドリア。",
+     "役割の対応：リボソーム＝蛋白質合成、Golgi＝修飾・仕分け、滑面小胞体＝脂質・解毒・Ca貯蔵、中心小体＝紡錘体。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ATPの作られ方：解糖系・TCA回路・電子伝達系",
+     "note": "ブドウ糖はまず細胞質の解糖系で分解され、少しATPができる。続いてミトコンドリアの中でTCA回路が回り、できたNADH・FADH₂を内膜の電子伝達系が使って、ATPを大量に作る。酸素が要るのは最後の電子伝達系の段階。",
+     "reference": "Wikipedia「Mitochondrion」https://en.wikipedia.org/wiki/Mitochondrion（本文の一部を確認）"
+    },
+    {
+     "topic": "細胞小器官の働き一覧",
+     "note": "核（遺伝情報）、リボソーム（蛋白質合成）、粗面小胞体（リボソームが付き、分泌用の蛋白質を作る）、滑面小胞体（脂質・解毒・Ca貯蔵）、Golgi装置（修飾・仕分け）、リソソーム（分解）、中心小体（紡錘体）。国試では「どれが何をするか」の組み合わせで問われやすい。",
+     "reference": "Wikipedia「Organelle」https://en.wikipedia.org/wiki/Organelle（表を確認）"
+    },
+    {
+     "topic": "筋の種類とミトコンドリア",
+     "note": "持久力のある遅筋線維（タイプⅠ）はミトコンドリアが多く、酸素を使ってATPを作り続けられるので疲れにくい。ミトコンドリアの量は、筋線維タイプの問題（次の問62）にもつながる。",
+     "reference": "Wikipedia「Skeletal muscle」https://en.wikipedia.org/wiki/Skeletal_muscle（筋線維タイプの表を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-examanation-am/",
+     "title": "第60回PT・OT国家試験 共通問題 解説【午前61〜65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A061",
+     "title": "OTカコモン 第60回 午前61",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM061/",
+     "title": "コクシメイク 第60回OT 午前61",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mitochondrion",
+     "title": "Mitochondrion - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Organelle",
+     "title": "Organelle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "滑面小胞体は「筋小胞体（Ca²⁺の貯蔵）」として筋収縮に関わるので、エネルギーと結びつけて選びやすい。Ca²⁺を出し入れするだけで、ATPを作るわけではない。",
+   "memory_tip": "「エネルギーの工場＝ミトコンドリア、蛋白質の工場＝リボソーム、仕上げと出荷＝Golgi」と、工場の役割分担で整理する。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／筋線維タイプ",
+    "運動学／遅筋と速筋"
+   ],
+   "stem": "タイプⅡ筋線維と比較した場合のタイプⅠ筋線維の特徴はどれか。",
+   "choices": [
+    "発生張力が弱い。",
+    "筋線維の径が太い。",
+    "酸化酵素活性が低い。",
+    "ミオグロビン量が少ない。",
+    "ミトコンドリア密度が低い。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。タイプⅠ線維（遅筋・赤筋）は、ゆっくり収縮し、出せる力は小さいが疲れにくい持久型。そのため酸素を使う仕組み（酸化酵素・ミオグロビン・ミトコンドリア）が多く、線維は細い。2〜5は全部、タイプⅡの特徴と逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "タイプⅠは収縮が遅く、1回の収縮で出す力（発生張力）はタイプⅡより小さい。大きな力を速く出すのはタイプⅡの役目。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "タイプⅠの線維は細い。太いのはタイプⅡで、筋力トレーニングで太くなりやすいのもタイプⅡ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "タイプⅠは酸素を使ってATPを作る（有酸素の代謝）のが中心なので、酸化酵素の活性は高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "タイプⅠは、酸素をためるミオグロビンを多く含む。そのため赤く見え、「赤筋」と呼ばれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "タイプⅠはミトコンドリアが多く、周りの毛細血管も多い。だから長く働き続けても疲れにくい。"
+     }
+    ],
+    "key_points": [
+     "タイプⅠ（遅筋・赤筋）：遅い・力は小さい・疲れにくい・細い・酸化酵素／ミオグロビン／ミトコンドリア／毛細血管が多い。",
+     "タイプⅡ（速筋・白筋）：速い・力が大きい・疲れやすい・太い・解糖系の酵素が多い。",
+     "問題文の「タイプⅡと比べて」を読み落とさない。比べる向きを確認してから選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "タイプⅡの中の分類（ⅡaとⅡx）",
+     "note": "タイプⅡはさらにⅡa（速いが比較的疲れにくい中間型）とⅡx（速く強いが疲れやすい）に分けられる。ミオグロビンやミトコンドリアは、Ⅱaは多め、Ⅱxは少ない。",
+     "reference": "Wikipedia「Skeletal muscle」https://en.wikipedia.org/wiki/Skeletal_muscle（筋線維タイプの表を確認）"
+    },
+    {
+     "topic": "赤筋と白筋（色のちがいの理由）",
+     "note": "タイプⅠは酸素をためるミオグロビンと、ミトコンドリア・毛細血管が多いので赤く見え、赤筋と呼ばれる。タイプⅡ（特にⅡx）はそれらが少なく白っぽく見え、白筋と呼ばれる。色は、酸素を使う力の多さの目印と考えるとよい。",
+     "reference": "Wikipedia「筋線維」https://ja.wikipedia.org/wiki/筋線維 ／ Wikipedia「Skeletal muscle」https://en.wikipedia.org/wiki/Skeletal_muscle（どちらも本文を確認）"
+    },
+    {
+     "topic": "ミトコンドリアとATP",
+     "note": "タイプⅠにミトコンドリアが多いのは、酸素を使ってATPを作り続けるため。ATPを作る細胞小器官がミトコンドリアである点（前の問61）とセットで覚えると効率がよい。",
+     "reference": "Wikipedia「Mitochondrion」https://en.wikipedia.org/wiki/Mitochondrion（本文の一部を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-examanation-am/",
+     "title": "第60回PT・OT国家試験 共通問題 解説【午前61〜65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A062",
+     "title": "OTカコモン 第60回 午前62",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM062/",
+     "title": "コクシメイク 第60回OT 午前62",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+     "title": "Skeletal muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/筋線維",
+     "title": "筋線維 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2〜5は、どれもタイプⅡの特徴をそのまま書いた形。「比べた場合のタイプⅠ」という向きを逆に読むと、全部正しく見えてしまう。",
+   "memory_tip": "タイプⅠは「マラソン選手（赤身の魚のように赤い・細い・酸素をたくさん使う）」、タイプⅡは「短距離選手（白い・太い・速く強いがすぐ疲れる）」と、姿で整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／自律神経",
+    "神経学／神経伝達物質"
+   ],
+   "stem": "自律神経で正しいのはどれか。",
+   "choices": [
+    "節後線維は有髄線維である。",
+    "随意的に内臓の機能を調節する。",
+    "断続的に臓器へインパルスを発する。",
+    "汗腺は交感神経と副交感神経の二重支配である。",
+    "節前線維の末端からアセチルコリンが放出される。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。交感神経でも副交感神経でも、節前線維の末端からはアセチルコリンが出て、節後ニューロンのニコチン受容体に働く。1〜4は、無髄・不随意・持続的・汗腺は交感神経のみ、という基本と逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "節後線維は無髄のC線維。有髄なのは節前線維（B線維）である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自律神経は、意思とは関係なく（不随意に）内臓の働きを調節する。自分の意思で動かせるのは体性神経（骨格筋）である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自律神経は、臓器へ休まず（持続的に）信号を送っている（トーヌス、緊張性支配）。その頻度を上げ下げすることで、働きを強めたり弱めたりする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "汗腺は交感神経だけの支配（副交感神経は作用しない）。ただし汗腺へ行く交感神経の節後線維は、例外的にアセチルコリンを出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "節前線維の末端では、交感・副交感どちらもアセチルコリンが放出される。違いが出るのは節後線維の伝達物質である。"
+     }
+    ],
+    "key_points": [
+     "節前線維：有髄（B線維）、伝達物質は交感・副交感ともアセチルコリン。",
+     "節後線維：無髄（C線維）。副交感はアセチルコリン、交感は主にノルアドレナリン（汗腺だけはアセチルコリン）。",
+     "汗腺・副腎髄質・立毛筋・多くの血管は交感神経だけの支配（二重支配ではない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二重支配と、交感神経だけの支配",
+     "note": "心臓・気管支・消化管・膀胱などは交感と副交感の二重支配で、だいたい逆の働きをする（例：心拍は交感で増え、副交感で減る）。一方、汗腺や副腎髄質は交感神経だけが支配する。",
+     "reference": "Wikipedia「Autonomic nervous system」https://en.wikipedia.org/wiki/Autonomic_nervous_system（本文を確認）"
+    },
+    {
+     "topic": "神経線維の分類（A・B・C線維）",
+     "note": "神経線維は太さと髄鞘の有無で分けられ、太い有髄線維ほど伝導が速い。B線維は有髄の自律神経節前線維、C線維は無髄で最も遅く、自律神経の節後線維や痛覚（鈍い痛み）の線維が含まれる。",
+     "reference": "Wikipedia「Nerve fiber」https://en.wikipedia.org/wiki/Nerve_fiber（分類表を確認）"
+    },
+    {
+     "topic": "受容体：ニコチン受容体とムスカリン受容体",
+     "note": "自律神経節（節前→節後のつなぎ目）ではアセチルコリンがニコチン受容体に働く。副交感神経の節後線維が出すアセチルコリンは、臓器のムスカリン受容体に働く（例：心臓のM2受容体で心拍数が下がる）。",
+     "reference": "Wikipedia「Cardiac action potential」https://en.wikipedia.org/wiki/Cardiac_action_potential（迷走神経とM2受容体の記載を確認）。ニコチン受容体の記載は解説サイトで確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-examanation-am/",
+     "title": "第60回PT・OT国家試験 共通問題 解説【午前61〜65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A063",
+     "title": "OTカコモン 第60回 午前63",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM063/",
+     "title": "コクシメイク 第60回OT 午前63",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nerve_fiber",
+     "title": "Nerve fiber - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+     "title": "Autonomic nervous system - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Postganglionic_nerve_fibers",
+     "title": "Postganglionic nerve fibers - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "汗腺の交感神経がアセチルコリンを出すことから、「アセチルコリン＝副交感神経」と結びつけて4を選びやすい。伝達物質と支配する神経は、別々に考える。",
+   "memory_tip": "「節前はみんなアセチルコリン、節後で分かれる。汗腺だけは交感なのにアセチルコリン」と、例外を1つだけ覚える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／呼吸の調節",
+    "生理学／化学受容器と反射"
+   ],
+   "stem": "呼吸の調節機構で正しいのはどれか。",
+   "choices": [
+    "呼吸中枢は視床下部にある。",
+    "末梢の化学受容器は椎骨動脈にある。",
+    "横隔膜や肋間筋は随意的に収縮できない。",
+    "末梢の化学受容器は酸素分圧の上昇により興奮する。",
+    "肺の伸展受容器の興奮は迷走神経を介して呼吸中枢に伝わる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。肺が膨らむと気道や肺の伸展受容器が興奮し、その信号が迷走神経を通って延髄の呼吸中枢に届き、吸う動きを止めて吐く方へ切り替える（Hering-Breuer反射）。1〜4は、中枢の場所・受容器の場所・刺激の向きが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸中枢は脳幹（主に延髄、それを橋が調整）にある。視床下部は体温・摂食・ホルモンなどの中枢である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "末梢の化学受容器は、総頸動脈の分岐部にある頸動脈小体と、大動脈弓にある大動脈体。椎骨動脈にはない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "横隔膜も肋間筋も骨格筋なので、意識して収縮できる。息を止めたり、深呼吸したりできるのはこのため。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "向きが逆。末梢の化学受容器は、主に動脈血の酸素分圧が下がったときに興奮して呼吸を増やす（二酸化炭素分圧の上昇やpHの低下にも反応する）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "肺の伸展受容器の興奮は迷走神経を通って呼吸中枢へ伝わり、吸息を止める。肺の膨らみすぎを防ぐしくみ（Hering-Breuer反射）。"
+     }
+    ],
+    "key_points": [
+     "呼吸中枢は延髄（＋橋）。視床下部ではない。",
+     "末梢化学受容器＝頸動脈小体（求心路は舌咽神経）と大動脈体（迷走神経）。主に酸素分圧の低下で興奮する。",
+     "中枢化学受容器は延髄にあり、二酸化炭素分圧の上昇（pHの低下）に反応する。",
+     "Hering-Breuer反射：肺の伸展→迷走神経→延髄→吸息を止める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中枢化学受容器と二酸化炭素",
+     "note": "延髄の表面近くにある中枢化学受容器は、周りの液のpHの変化を感じる。血液の二酸化炭素が増えると、周りの液が酸性に傾き、呼吸が深く速くなる。ふだんの呼吸の調節は、主にこの二酸化炭素の働きによる。",
+     "reference": "Wikipedia「Control of ventilation」https://en.wikipedia.org/wiki/Control_of_ventilation（本文を確認）"
+    },
+    {
+     "topic": "頸動脈小体と頸動脈洞のちがい",
+     "note": "頸動脈小体は血液の酸素などを感じる化学受容器、頸動脈洞は血圧を感じる圧受容器で、どちらも総頸動脈の分岐部にあり、求心路は舌咽神経。名前が似ているので、何を感じるかで区別する。",
+     "reference": "Wikipedia「Carotid body」https://en.wikipedia.org/wiki/Carotid_body（本文を確認）。頸動脈洞（圧受容器）は解説サイトの補足で確認。"
+    },
+    {
+     "topic": "呼吸は自動と随意の両方で調節される",
+     "note": "呼吸はふだん脳幹で自動的に調節されるが、息止めや話す・歌うときのように、意識して変えることもできる。呼吸筋が骨格筋であることが、意識的な調節を可能にしている。",
+     "reference": "Wikipedia「Control of ventilation」https://en.wikipedia.org/wiki/Control_of_ventilation（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-examanation-am/",
+     "title": "第60回PT・OT国家試験 共通問題 解説【午前61〜65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A064",
+     "title": "OTカコモン 第60回 午前64",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM064/",
+     "title": "コクシメイク 第60回OT 午前64",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Control_of_ventilation",
+     "title": "Control of ventilation - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carotid_body",
+     "title": "Carotid body - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "末梢化学受容器の場所は「頸動脈」なので、首の血管つながりで「椎骨動脈」と入れ替えられている。刺激も「上昇」と「低下」が入れ替えられている。",
+   "memory_tip": "「末梢は酸素の低下を見張る（頸動脈小体・大動脈体）、中枢は二酸化炭素の上昇を見張る（延髄）」と、見張る相手で分けて覚える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／心臓の刺激伝導系",
+    "内科学／心電図"
+   ],
+   "stem": "心臓の刺激伝導系で正しいのはどれか。",
+   "choices": [
+    "洞房結節は左心房にある。",
+    "心筋細胞はK^(＋)の流入によって脱分極する。",
+    "心電図のP波は心室の興奮に対応している。",
+    "副交感神経が興奮すると心拍数は増加する。",
+    "房室結節の興奮はHis束を経て心室に伝わる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。興奮は洞房結節→房室結節→His束→左右の脚→Purkinje線維の順に伝わり、心室全体が収縮する。1〜4は、場所（右心房）・イオン（Na⁺など）・波形（P波は心房）・自律神経の向き（副交感は心拍数を下げる）が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "洞房結節は右心房（上大静脈が入るあたり）にある。心臓のペースメーカーである。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "K⁺は細胞の外へ出ていくことで再分極（元に戻る）に働く。脱分極は、心房・心室の筋細胞ではNa⁺の流入、洞房結節などのペースメーカー細胞では主にCa²⁺の流入で起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "P波は心房の興奮（脱分極）。心室の興奮はQRS波、心室が元に戻る（再分極）のはT波である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副交感神経（迷走神経）が興奮すると、アセチルコリンが働いて心拍数は減る。心拍数を増やすのは交感神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "房室結節で伝わり方が少し遅れたあと（心房から心室へ血液を送る時間をかせぐ）、His束→左右の脚→Purkinje線維を通って心室の筋に広がる。"
+     }
+    ],
+    "key_points": [
+     "伝わる順番：洞房結節（右心房）→房室結節→His束→右脚・左脚→Purkinje線維。",
+     "心電図：P波＝心房の脱分極、QRS波＝心室の脱分極、T波＝心室の再分極。",
+     "脱分極は流入（心筋はNa⁺、ペースメーカー細胞は主にCa²⁺）、再分極はK⁺の流出。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "洞房結節の活動電位（自動能）",
+     "note": "洞房結節の細胞は、静止状態でもゆっくり自動的に脱分極していき（4相）、しきい値に届くとCa²⁺の流入で一気に脱分極する（0相）。このゆっくりした脱分極の速さを、交感神経は速め、副交感神経は遅くすることで、心拍数が変わる。",
+     "reference": "Wikipedia「Cardiac action potential」https://en.wikipedia.org/wiki/Cardiac_action_potential（本文を確認）"
+    },
+    {
+     "topic": "房室結節の遅れとPR間隔",
+     "note": "心電図のPR間隔は、主に房室結節での伝導の遅れを表す。この遅れの間に、心房の収縮で心室へ血液が送り込まれる。PR間隔が長くなるのが房室ブロックの手がかりになる。",
+     "reference": "Wikipedia「Electrical conduction system of the heart」https://en.wikipedia.org/wiki/Electrical_conduction_system_of_the_heart（本文を確認）"
+    },
+    {
+     "topic": "自律神経と心拍数",
+     "note": "交感神経（ノルアドレナリン）は心拍数と収縮力を上げ、副交感神経（迷走神経・アセチルコリン、M2受容体）は心拍数を下げる。心臓は二重支配の代表例で、問63の自律神経ともつながる。",
+     "reference": "Wikipedia「Cardiac action potential」https://en.wikipedia.org/wiki/Cardiac_action_potential ／ Wikipedia「Autonomic nervous system」https://en.wikipedia.org/wiki/Autonomic_nervous_system（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-examanation-am/",
+     "title": "第60回PT・OT国家試験 共通問題 解説【午前61〜65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A065",
+     "title": "OTカコモン 第60回 午前65",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM065/",
+     "title": "コクシメイク 第60回OT 午前65",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cardiac_action_potential",
+     "title": "Cardiac action potential - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Electrical_conduction_system_of_the_heart",
+     "title": "Electrical conduction system of the heart - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2は「K⁺」と「流入」の組み合わせが誤り。K⁺は流出で再分極。なお、脱分極のイオンは資料により表現が違い、「Na⁺の流入」とだけ書くもの、「作業心筋はNa⁺・洞房結節はCa²⁺」と分けるものがある。洞房結節がゆっくり自動的に脱分極していく段階には、Na⁺を中心とした流入電流（funny current）も関わる。",
+   "memory_tip": "伝導の順は「洞→房→His→脚→Purkinje」と、上（心房）から下（心室）へ流れる川のように並べる。イオンは「入って興奮（Na⁺・Ca²⁺）、K⁺が出て元に戻る」。"
+  }
+ ]
+}

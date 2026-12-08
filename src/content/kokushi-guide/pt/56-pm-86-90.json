@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "整形外科学／変形性関節症",
+    "整形外科学／手指の変形"
+   ],
+   "stem": "一次性の変形性関節症にみられるのはどれか。2つ選べ。",
+   "choices": [
+    "ボタン穴変形",
+    "Charcot関節",
+    "Bouchard結節",
+    "Heberden結節",
+    "スワンネック変形"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "一次性（原因となる病気や外傷がはっきりしない）の変形性関節症で手指にみられるのは、DIP関節のHeberden結節とPIP関節のBouchard結節。ボタン穴変形とスワンネック変形は関節リウマチ、Charcot関節は神経障害が原因の二次性の関節破壊なので、正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ボタン穴変形はPIP関節が曲がり、DIP関節が反るように伸びる変形で、関節リウマチの典型像。変形性関節症に特有の所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Charcot関節は、糖尿病や脊髄の病気などで痛みや深部感覚がなくなり、関節が壊れていく神経病性関節症。基礎に病気がある二次性で、一次性ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Bouchard結節はPIP関節（第2関節）の骨の出っ張りで、一次性変形性関節症の手指の所見。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Heberden結節はDIP関節（第1関節）の骨の出っ張りで、一次性変形性関節症の代表的な所見。中年以降の女性に多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スワンネック変形はPIP関節が反り、DIP関節が曲がる変形で、ボタン穴変形と同じく関節リウマチでよくみられる。"
+     }
+    ],
+    "key_points": [
+     "手指の一次性変形性関節症：DIP関節＝Heberden結節、PIP関節＝Bouchard結節。",
+     "ボタン穴変形（PIP屈曲・DIP過伸展）とスワンネック変形（PIP過伸展・DIP屈曲）は関節リウマチの変形。",
+     "Charcot関節（神経病性関節症）は、神経の病気が原因の二次性の関節破壊。",
+     "Heberden結節は40歳代以降の女性に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次性と二次性の変形性関節症",
+     "note": "変形性関節症は、原因がはっきりしない一次性（特発性）と、はっきりした原因がある二次性に分けられる。二次性の原因として、大きな外傷、先天的な関節の異常、代謝異常、感染、内分泌や神経の病気、関節リウマチなど軟骨を変える病気があげられている。手・膝・股関節など限られた関節に起こる局所型と、多くの関節に及ぶ全身型がある。",
+     "reference": "MSD Manual Professional Edition “Osteoarthritis (OA)” https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa（本文を確認。教科書は未確認）"
+    },
+    {
+     "topic": "Heberden結節とBouchard結節",
+     "note": "Heberden結節は指の第1関節（DIP関節）が変形する原因不明の病気で、手をよく使う人や、40歳代以降の女性に多い。第2関節（PIP関節）に起こる似た変化がBouchard結節。診断にはX線で関節の隙間の狭さ・骨棘などを確認し、関節リウマチとは異なる病気として区別する。",
+     "reference": "日本整形外科学会「へバーデン結節」https://www.joa.or.jp/public/sick/condition/heberden_nodes.html（本文を確認）、MSD Manual Professional Edition “Osteoarthritis (OA)” 同上（結節の部位の記述を確認）"
+    },
+    {
+     "topic": "Charcot関節（神経病性関節症）",
+     "note": "痛みや深部感覚が失われると、関節にかかる負担に気づけず、関節が壊れていく。原因として糖尿病や梅毒性の脊髄疾患などが知られ、基礎の病気がある二次性の関節の病気として扱われる。国試では、一次性変形性関節症の選択肢に紛れ込ませる形でよく出る。",
+     "reference": "MSD Manual Professional “Osteoarthritis (OA)”（二次性の原因に神経の病気が含まれる点を確認。Charcot関節の名称は載っていない）。Charcot関節の具体的な原因は国試解説サイト3件の記述で確認（教科書は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B086",
+     "title": "第56回PT国試 午後第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P086.html",
+     "title": "第56回PT国試 午後問86（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/heberden_nodes.html",
+     "title": "へバーデン結節（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa",
+     "title": "MSD Manual Professional “Osteoarthritis (OA)”",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「変形」とつく名前（ボタン穴・スワンネック）は関節リウマチ、「結節」とつく名前（Heberden・Bouchard）は変形性関節症、と分けて考える。Charcot関節は関節の名前だが、神経障害による二次性なので一次性ではない。",
+   "memory_tip": "指先から数えて、第1関節（DIP）がHeberden、第2関節（PIP）がBouchardと対応づける。そのうえで『結節＝変形性関節症、ボタン穴・スワンネック＝関節リウマチ』と整理する。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "病理学／炎症の原因",
+    "病理学／起炎因子の分類"
+   ],
+   "stem": "炎症と原因の組合せで誤っているのはどれか。",
+   "choices": [
+    "外傷 ── 物理的原因",
+    "日光 ── 物理的原因",
+    "寄生虫 ── 生物学的原因",
+    "放射線 ── 化学的原因",
+    "アルカリー ── 化学的原因"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "放射線は、紫外線や電気、熱などと同じエネルギーによる刺激なので、炎症の原因としては物理的原因に入る。「放射線＝化学的原因」は誤りで、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外傷は、機械的な外力で組織が傷つくこと。物理的原因で、組合せは正しい。（誤っている組合せを選ぶ問題なので、この選択肢は選ばない。）"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "日光の炎症（日焼け）は主に紫外線が原因で、紫外線は物理的原因に分類される。組合せは正しい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "寄生虫は、細菌・ウイルス・真菌などと並ぶ病原体（生物）なので、生物学的原因。組合せは正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "放射線は、電離作用というエネルギーで組織を傷つける。物理的原因に分類され、化学的原因とした組合せが誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "酸やアルカリは組織を腐食させる化学物質で、化学的原因。組合せは正しい。"
+     }
+    ],
+    "key_points": [
+     "炎症の起炎因子：生物学的（細菌・ウイルス・真菌・寄生虫）、物理的（外傷・熱・寒冷・電気・紫外線・放射線）、化学的（酸・アルカリ・薬物・毒物）。",
+     "放射線・紫外線は『エネルギー』なので物理的原因。",
+     "資料により、免疫学的因子（アレルギーなど）を4つめに加える分け方もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "炎症の起炎因子の分け方",
+     "note": "炎症を起こす原因（起炎因子）は、生物学的因子（細菌・真菌・ウイルス・原虫・寄生虫）、物理的因子（放射線・紫外線・電気・機械的な打撃・高温や低温）、化学的因子（重金属や有機溶剤による中毒、酸やアルカリによる腐食）に分けられ、免疫学的因子（抗原抗体反応など）を加えて4つに分ける説明もある。資料により3分類か4分類かが違うが、放射線が物理的に入る点は共通。",
+     "reference": "Wikipedia「炎症」https://ja.wikipedia.org/wiki/炎症（本文を確認。教科書は未確認）"
+    },
+    {
+     "topic": "外因と内因",
+     "note": "起炎因子は、体の外から来る外因（病原体・物理的刺激・化学物質）と、体の中でできる内因（免疫反応や、壊死した組織の崩壊産物など）に分けて考えることもある。外傷そのものは物理的な外力だが、傷んだ組織から出る物質が二次的に炎症を進める。",
+     "reference": "Wikipedia「炎症」https://ja.wikipedia.org/wiki/炎症（本文を確認。教科書は未確認）"
+    },
+    {
+     "topic": "酸・アルカリによる化学的な炎症",
+     "note": "強い酸やアルカリは、組織のたんぱく質を変性させて腐食させ、その部位に炎症を起こす。炎症の原因の分類では化学的因子に入り、重金属や有機溶剤による中毒もここに含まれる。",
+     "reference": "Wikipedia「炎症」https://ja.wikipedia.org/wiki/炎症（本文を確認。教科書は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B087",
+     "title": "第56回PT国試 午後第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P087.html",
+     "title": "第56回PT国試 午後問87（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/炎症",
+     "title": "Wikipedia「炎症」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「放射線」という言葉から『被ばく＝化学物質のような害』と連想しがちだが、分類はエネルギーによる刺激、つまり物理的原因。「誤っているもの」を選ぶ問題なので、○を付ける選択肢が『誤った組合せ』になる点にも注意。",
+   "memory_tip": "『物質か、エネルギーか、生き物か』で分ける。化学物質（酸・アルカリ・薬物）は化学的、病原体（細菌・寄生虫など）は生物学的、力・熱・光・放射線などのエネルギーは物理的。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "内科学／HIV感染症",
+    "神経内科学／感染症・プリオン病"
+   ],
+   "stem": "ヒト免疫不全ウイルス〈HIV〉感染で生じにくいのはどれか。",
+   "choices": [
+    "末梢神経障害",
+    "無菌性髄膜炎",
+    "Creutzfeldt-Jakob病",
+    "ニューモシスチス肺炎",
+    "進行性多巣性白質脳症〈PML〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "HIV感染では、ウイルス自身による神経障害（末梢神経障害・無菌性髄膜炎）と、免疫が落ちたために起こる日和見感染（ニューモシスチス肺炎・進行性多巣性白質脳症）が生じる。Creutzfeldt-Jakob病は異常プリオン蛋白によるプリオン病で、免疫低下とは結びつかないため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "末梢神経障害は、HIV感染そのものや治療薬の影響で起こりうる。生じにくいとはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "無菌性髄膜炎は、感染して間もない急性期に起こることがある。生じにくいとはいえない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Creutzfeldt-Jakob病は、異常なプリオン蛋白が脳にたまる病気で、免疫不全がきっかけで増える感染症ではない。HIV感染で生じにくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ニューモシスチス肺炎は、CD4陽性リンパ球が減ったときの代表的な日和見感染で、AIDSの指標疾患のひとつ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "進行性多巣性白質脳症（PML）は、潜んでいたJCウイルスが免疫低下で再活性化して起こる脱髄性の脳の病気で、AIDSの指標疾患のひとつ。"
+     }
+    ],
+    "key_points": [
+     "HIVの神経合併症は、ウイルスや薬剤による障害（末梢神経障害、急性期の無菌性髄膜炎など）と、免疫低下による日和見感染（PML、ニューモシスチス肺炎など）に分けて考える。",
+     "ニューモシスチス肺炎とPMLはAIDS指標疾患。",
+     "Creutzfeldt-Jakob病はプリオン病で、免疫状態とは関係なく起こる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "進行性多巣性白質脳症（PML）",
+     "note": "体内に潜んでいるJCウイルスが、免疫の低下で再活性化して起こる脱髄性の脳の病気。JCウイルスに効く薬はなく、抗HIV療法で免疫を回復させて対処する。経過は数カ月で致命的になることが多いが、抗HIV療法に反応する場合もあるとされる。AIDS指標疾患のひとつ。",
+     "reference": "MSD Manual Professional “Human Immunodeficiency Virus (HIV) Infection” https://www.msdmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection（前半のみ確認）、Wikipedia「後天性免疫不全症候群」https://ja.wikipedia.org/wiki/後天性免疫不全症候群（前半のみ確認）"
+    },
+    {
+     "topic": "ニューモシスチス肺炎とCD4数",
+     "note": "CD4陽性リンパ球が1μLあたり200個を下回ると、ニューモシスチス肺炎にかかりやすくなるとされる。AIDS指標疾患のひとつで、HIV感染の進行を示す目安として使われる。リハビリの対象者で呼吸器症状が出たときの背景として知っておきたい。",
+     "reference": "MSD Manual Professional “Human Immunodeficiency Virus (HIV) Infection”（前半のみ確認。教科書は未確認）"
+    },
+    {
+     "topic": "Creutzfeldt-Jakob病（プリオン病）",
+     "note": "感染力のある異常プリオン蛋白によるとされ、孤発性が大半（米国CDCの資料では約85%）、遺伝性が5〜15%。数カ月で認知症が急速に進み、ミオクローヌス（不随意運動）、歩行障害、視覚異常などが出る。半年以内に寝たきりに近い状態になる例も記載されている。HIVのような免疫低下とは別の病気。",
+     "reference": "難病情報センター「プリオン病（指定難病23）」https://www.nanbyou.or.jp/entry/80（本文を確認）、CDC “About Creutzfeldt-Jakob Disease” https://www.cdc.gov/creutzfeldt-jakob/about/index.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B088",
+     "title": "第56回PT国試 午後第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P088.html",
+     "title": "第56回PT国試 午後問88（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection",
+     "title": "MSD Manual Professional “HIV Infection”",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/後天性免疫不全症候群",
+     "title": "Wikipedia「後天性免疫不全症候群」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/80",
+     "title": "難病情報センター「プリオン病（指定難病23）」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/creutzfeldt-jakob/about/index.html",
+     "title": "CDC “About Creutzfeldt-Jakob Disease”",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「神経の病気だから、HIVの神経症状の仲間だろう」と考えると引っかかる。Creutzfeldt-Jakob病は認知症が急に進む病気だが、HIVのような免疫低下で増える病気ではない。『免疫が落ちると増える病気か』で判断する。",
+   "memory_tip": "『HIVで出る＝ウイルスの直接の影響か、免疫が落ちた隙に入る病原体』と整理する。プリオンは免疫の隙を突くものではない、と考えると区別しやすい。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "神経内科学／多発性硬化症",
+    "神経内科学／脱髄疾患"
+   ],
+   "stem": "多発性硬化症について正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "高体温で症状が改善する。",
+    "低緯度地域で有病率が高い。",
+    "Phalenテストが陽性となる。",
+    "免疫不全状態で発症しやすい。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "多発性硬化症（MS）は、中枢神経の髄鞘が自己免疫の機序で壊される脱髄疾患で、女性に多く（男女比はおよそ1：2〜3）、高緯度の地域ほど有病率が高い。体温が上がると症状が悪化する（Uhthoff現象）。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "MSは女性に多く、男女比は1：2〜3ほど。若年成人（平均発病年齢は30歳前後）に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "高体温では、脱髄した神経の伝導が悪くなり、症状が一時的に悪化する（Uhthoff現象）。入浴や運動後の悪化が典型で、改善はしない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "有病率は赤道から離れた高緯度の地方ほど高い。低緯度ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Phalenテストは、手関節を掌屈させてしびれの出現を調べる手根管症候群（正中神経の障害）の検査。MSの所見ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "原因はまだはっきりしないが、自己免疫の関与が有力と考えられている。免疫不全が原因ではなく、免疫が自分の中枢神経を攻撃するという考え方。"
+     }
+    ],
+    "key_points": [
+     "多発性硬化症：中枢神経の自己免疫性脱髄疾患。女性に多く（1：2〜3）、若年成人に多い。",
+     "高緯度の地域ほど有病率が高い。",
+     "体温上昇で症状が悪化する（Uhthoff現象）。リハビリでは入浴や運動後の悪化に配慮する。",
+     "Phalenテストは手根管症候群の検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性硬化症の疫学",
+     "note": "男女比は1：2〜3で女性に多く、若年成人に発病することが最も多い（平均発病年齢は30歳前後）。高緯度地方ほど患者の割合が多いことが知られ、北ヨーロッパには人口10万人あたり100人以上の地域もある。日本では比較的まれな病気とされる。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    },
+    {
+     "topic": "Uhthoff現象（ウートフ現象）",
+     "note": "熱いお風呂に入るなどして体温が上がると、一時的にMSの症状が悪くなる現象。体温が戻れば多くは元に戻る。リハビリでは、運動時の体温上昇や室温に配慮し、症状の変化を観察する。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    },
+    {
+     "topic": "MSの原因と考え方",
+     "note": "はっきりした原因はまだ分かっていないが、自己免疫説が有力で、リンパ球などが自分の脳や脊髄を攻撃すると考えられている。病変が中枢神経の別々の場所に、別々の時期に起こる（空間的・時間的多発）のが特徴で、寛解と増悪を繰り返す。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806（本文を確認）、病気の特徴の言い回しは国試解説サイトの記述で確認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B089",
+     "title": "第56回PT国試 午後第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P089.html",
+     "title": "第56回PT国試 午後問89（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「免疫」という言葉から『免疫不全で発症』と考えやすいが、MSは免疫が働きすぎて自分の神経を攻撃するタイプの病気。Phalenテストは手根管症候群、と別の病気の検査が選択肢に紛れ込んでいる。",
+   "memory_tip": "『熱で悪化（Uhthoff）、寒い高緯度に多い、女性に多い』をひとまとめにして覚える。高体温＝改善、低緯度＝多い、というのは逆。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／脳出血（部位診断）",
+    "画像診断／頭部CT"
+   ],
+   "stem": "頭部CT（別冊No.4）を別に示す。出血部位はどれか。",
+   "choices": [
+    "後頭葉皮質下",
+    "頭頂葉皮質下",
+    "尾状核",
+    "被殻",
+    "視床"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図は頭部CTの水平断で、画像の右側（患者の左）、第三脳室の外側の深い部分に白く（高吸収）見える出血がある。この位置は視床にあたり、左視床出血と読める。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後頭葉の皮質下出血なら、脳の後方で脳表に近い白質に血腫ができる。図の出血は中央寄りの深部にあり、位置が合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頭頂葉の皮質下出血は、より上のスライスで脳表に近い白質に生じる。図の出血は脳の深部で、合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尾状核は、側脳室の壁に沿った神経核（前方では側脳室前角の外側壁）。図の出血は側脳室から離れた、第三脳室の外側にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "被殻は内包より外側（外側の大脳基底核）にある。図の出血は第三脳室に近く、それより内側にあるため、被殻出血とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "視床は第三脳室の外側壁をなす灰白質で、内包の内側にある。図の高吸収域がその位置にあり、視床出血と判断できる。"
+     }
+    ],
+    "key_points": [
+     "CT画像は、左側が患者の右、右側が患者の左（図の表示「右」「左」で確認する）。",
+     "視床：第三脳室の両側（外側壁）、内包の内側。被殻：内包の外側。",
+     "新しい出血はCTで白く（高吸収）見える。",
+     "高血圧性脳出血では被殻が最も多く、視床がそれに次ぐ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高血圧性脳出血の好発部位",
+     "note": "高血圧による脳出血は、被殻が最も多く（約50%）、視床がそれに次ぐ（約15%）とされる。ほかに大脳皮質下、小脳、脳幹（橋）などにも起こる。部位によって症状が違い、小脳なら失調・めまい・嘔吐、橋なら呼吸障害や脳神経麻痺がみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「脳内出血」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/脳内出血（本文を確認）、Wikipedia “Intracerebral hemorrhage” https://en.wikipedia.org/wiki/Intracerebral_hemorrhage（前半のみ確認。教科書は未確認）"
+    },
+    {
+     "topic": "視床出血・被殻出血の症状",
+     "note": "大脳基底核や視床の出血は、内包が障害されて反対側の片麻痺が出る。視床出血では、これに加えて反対側の半身の感覚障害や、眼球運動（注視）の障害が出ることがある。リハビリでは、出血の部位と症状を結びつけて予後や課題を考える。",
+     "reference": "Wikipedia “Intracerebral hemorrhage” https://en.wikipedia.org/wiki/Intracerebral_hemorrhage（前半のみ確認。教科書は未確認）"
+    },
+    {
+     "topic": "脳室内穿破と急性水頭症",
+     "note": "出血が脳室に破れ出る（脳室内出血）と、急性水頭症を起こすことがあり、それだけで予後不良の指標になる。視床は第三脳室に接するため、出血が脳室へ及ぶ例がある。",
+     "reference": "MSDマニュアル プロフェッショナル版「脳内出血」（本文を確認）、視床と第三脳室の位置関係：Wikipedia “Thalamus” https://en.wikipedia.org/wiki/Thalamus（前半のみ確認）、尾状核・被殻・内包の位置：TeachMeAnatomy “Basal Ganglia” https://teachmeanatomy.info/neuro/structures/basal-ganglia/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B090",
+     "title": "第56回PT国試 午後第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P090.html",
+     "title": "第56回PT国試 午後問90（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/脳内出血",
+     "title": "MSDマニュアル プロフェッショナル版「脳内出血」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intracerebral_hemorrhage",
+     "title": "Wikipedia “Intracerebral hemorrhage”",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamus",
+     "title": "Wikipedia “Thalamus”",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "左右の表示を見ずに『画像の左側＝患者の左』と思い込まない。もう一つは、視床と被殻の混同。第三脳室に近いか（視床）、側頭葉側の外側か（被殻）で見分ける。",
+   "memory_tip": "まず左右の表示を確認し、次に『第三脳室に接する深部か』を見る。第三脳室のすぐ外側なら視床、内包をはさんでもう少し外側なら被殻、と内側から順に考える。",
+   "figures": [
+    "/kokushi-guide/pt/56/pm-q90-1.webp"
+   ]
+  }
+ ]
+}

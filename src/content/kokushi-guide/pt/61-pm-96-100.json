@@ -1,0 +1,594 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／アルコール依存症",
+    "精神医学／離脱症状（振戦せん妄）"
+   ],
+   "stem": "アルコール依存症で正しいのはどれか。",
+   "choices": [
+    "抑うつが併存することが多い。",
+    "飲酒行動の多様性は維持される。",
+    "振戦せん妄では見当識は保たれる。",
+    "病気の進行に伴い、以前より少ない量で酩酊するようになる。",
+    "離脱の早期症候群は飲酒中止後72時間前後にみられることが多い。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。アルコール依存症には、うつ病などの抑うつ状態がよく重なる。2〜5は、飲み方の単一化・振戦せん妄の意識障害・耐性・離脱の時期を、それぞれ逆に書いている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アルコール依存症とうつ病は重なりやすい。研究をまとめた分析では、片方があると、もう片方の起こりやすさがおよそ2倍になるとされる。自殺の危険とも関わるので、気分の落ち込みにも注意を向ける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "依存が進むと、飲む時間・場所・量が決まった型に固まっていく（飲酒行動の単一化、飲み方の幅が狭まる）。多様性が保たれるのではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "振戦せん妄は、意識障害（せん妄）の一つ。見当識は障害され、幻視、手のふるえ、発汗などの自律神経症状をともなう。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "飲み続けると耐性ができ、同じ酔いを得るのに、前より多くの量が必要になる。少ない量で酔うようになる、は逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "早期の離脱症状（手のふるえ、発汗、不眠、不安など）は、飲酒をやめて数時間〜1日ほどで出てくる。中止後48〜72時間ごろに多いのは、後期の振戦せん妄。"
+     }
+    ],
+    "key_points": [
+     "アルコール依存症は、うつ病の併存が多い（自殺の危険とも関わる）。",
+     "依存の特徴：飲み方の単一化、耐性の形成、離脱症状、離脱をおさえるための飲酒。",
+     "離脱は2段階。早期（中止後数時間〜1日ほど）＝ふるえ・発汗・不眠・不安、けいれん。後期（中止後2〜3日ごろ）＝振戦せん妄。",
+     "振戦せん妄は意識障害なので、見当識は障害される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アルコール離脱の経過",
+     "note": "軽い離脱症状（ふるえ、発汗、頭痛、吐き気など）は、ふつう中止後6時間以内に始まる。けいれんは中止後6〜48時間、アルコール幻覚症は12〜24時間ごろ（意識は保たれる）、振戦せん妄は48〜72時間ごろに始まることが多い。振戦せん妄では混乱と見当識障害が強まり、自律神経の不安定さも加わり、命に関わることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Alcohol Toxicity and Withdrawal」https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal（本文を確認）"
+    },
+    {
+     "topic": "アルコール依存症候群（Edwards & Gross, 1976）",
+     "note": "依存症候群の要素として、飲み方の幅が狭まること、飲酒がほかの用事より優先されること、耐性の獲得、離脱症状、離脱を和らげるための飲酒、飲みたい衝動の自覚、断酒後に元の飲み方へすぐ戻ること、の7つが挙げられている。国試では「単一化」「耐性」「離脱」がよく問われる。",
+     "reference": "Wikipedia英語版「Alcohol dependence」https://en.wikipedia.org/wiki/Alcohol_dependence（7要素の一覧を確認）。原著 Edwards G, Gross MM. BMJ 1976 https://doi.org/10.1136/bmj.1.6017.1058 は書誌情報のみ確認（本文未確認）"
+    },
+    {
+     "topic": "アルコール使用障害とうつ病の関係",
+     "note": "研究をまとめたメタ分析では、アルコール使用障害とうつ病は、片方があるともう片方の危険がおよそ2倍（調整オッズ比2.00〜2.09）だった。飲酒が増えることでうつ病の危険が高まる方向の関係が、より考えやすいとされている。",
+     "reference": "Boden JM, Fergusson DM. Alcohol and depression. Addiction 2011 https://doi.org/10.1111/j.1360-0443.2010.03351.x（PubMedで要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-expmanation-pm/",
+     "title": "第61回 理学療法士・作業療法士国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B096",
+     "title": "PTカコモン 第61回 午後96",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM096/",
+     "title": "コクシメイク 第61回PT 午後96",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal",
+     "title": "Alcohol Toxicity and Withdrawal（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Alcohol_dependence",
+     "title": "Alcohol dependence（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1360-0443.2010.03351.x",
+     "title": "Boden & Fergusson. Alcohol and depression. Addiction 2011（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「72時間」は後期（振戦せん妄）の目安で、早期症候群の時期ではない。早期の始まりは、資料によって「数時間」「6時間以内」「6〜24時間」と書き方が違うが、どれも中止後1日以内という点は同じ。また、肝臓が悪くなった進行例では酔いやすくなることを説明する資料もあるが、依存の典型として問われるのは「耐性ができて量が増える」ほう。",
+   "memory_tip": "時間の順に並べる：ふるえ・発汗（数時間〜1日）→ けいれん（〜2日）→ 振戦せん妄（2〜3日）。せん妄＝意識障害＝見当識も崩れる、とつなげる。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "公衆衛生／公害病",
+    "神経内科学／中毒性神経障害"
+   ],
+   "stem": "水俣病の原因物質はどれか。",
+   "choices": [
+    "カドミウム",
+    "鉛",
+    "マンガン",
+    "有機水銀",
+    "有機リン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4（有機水銀）。水俣病は、工場排水に含まれたメチル水銀が魚介類にたまり、それを食べ続けた人に起きた神経の病気である。ほかの物質は、別の公害病や中毒の原因として区別して覚える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "カドミウムは、富山県神通川流域のイタイイタイ病の原因。腎臓が傷み、骨がもろくなって（骨軟化症）強い痛みが出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鉛中毒では、貧血、腹痛（鉛疝痛）、末梢神経障害（下垂手など）がみられる。水俣病の原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "マンガンを長く吸い込むと、パーキンソン症状に似た症状（マンガン中毒）が出る。鉱山や精錬などの職業性の中毒で、水俣病とは関係ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "化学工場の排水中のメチル水銀（有機水銀）が、生物濃縮で魚介類にたまり、それを多く食べた住民に発症した。熊本の水俣病、新潟（阿賀野川）の新潟水俣病とも原因は同じ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有機リン（農薬、サリンなど）はコリンエステラーゼを阻害し、縮瞳、よだれ・発汗の増加、徐脈などを起こす。水俣病の原因ではない。"
+     }
+    ],
+    "key_points": [
+     "水俣病＝有機水銀（メチル水銀）。熊本の水俣病、新潟水俣病の両方。",
+     "主な症状：手足の感覚障害（しびれ）、運動失調、求心性視野狭窄、聴力障害、構音障害。",
+     "イタイイタイ病＝カドミウム（腎障害・骨軟化症）。",
+     "有機リン＝コリンエステラーゼ阻害（縮瞳・分泌増加・徐脈）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "水俣病の症状と原因の流れ",
+     "note": "メチル水銀は、アセトアルデヒドを作る工程でできて、排水とともに海や川に出た。魚介類はエラや消化管から取り込み、食物連鎖でさらに濃くたまる（生物濃縮）。神経の特定の部分が傷つくため、ふらつき（運動失調）、ことばの不明瞭さ、視野が狭くなる、しびれ、聞こえにくさなどが出る。",
+     "reference": "国立水俣病総合研究センター 水俣病情報センター「水俣病と水銀について」https://nimd.env.go.jp/archives/minamata_disease_in_depth/（本文を確認）"
+    },
+    {
+     "topic": "胎児性水俣病",
+     "note": "母親の胎内でメチル水銀にさらされた子どもに、脳性まひに似た症状や発達の遅れが出た。胎盤がメチル水銀を胎児のほうへ集めるため、母親に症状がほとんどないこともあった。",
+     "reference": "Wikipedia英語版「Minamata disease」https://en.wikipedia.org/wiki/Minamata_disease（本文の前半を確認）"
+    },
+    {
+     "topic": "イタイイタイ病（カドミウム）",
+     "note": "富山県の神通川上流の鉱山から出たカドミウムが、田の水や飲み水を通して体に入った。カドミウムは主に腎臓にたまり、腎臓の障害からカルシウムのバランスが崩れて骨軟化症になり、背骨や関節に強い痛みが出る。",
+     "reference": "Wikipedia英語版「Itai-itai disease」https://en.wikipedia.org/wiki/Itai-itai_disease（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-expmanation-pm/",
+     "title": "第61回 理学療法士・作業療法士国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B097",
+     "title": "PTカコモン 第61回 午後97",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM097/",
+     "title": "コクシメイク 第61回PT 午後97",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nimd.env.go.jp/archives/minamata_disease_in_depth/",
+     "title": "水俣病と水銀について（国立水俣病総合研究センター 水俣病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Minamata_disease",
+     "title": "Minamata disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Itai-itai_disease",
+     "title": "Itai-itai disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lead_poisoning",
+     "title": "Lead poisoning（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Manganism",
+     "title": "Manganism（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Organophosphate_poisoning",
+     "title": "Organophosphate poisoning（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「水銀」と覚えていても、「無機」か「有機」かを問われることがある。水俣病は有機水銀（メチル水銀）。「有機リン」と言葉が似ているので、取り違えない。",
+   "memory_tip": "公害病は「場所・物質・主な障害」の3点セットで覚える。水俣（熊本・新潟）＝メチル水銀＝神経、イタイイタイ病（富山）＝カドミウム＝腎臓と骨。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／自閉スペクトラム症",
+    "精神医学／不安症・強迫症の鑑別"
+   ],
+   "stem": "自閉スペクトラム症〈自閉症スペクトラム障害〉を強く示唆する患者の発言はどれか。",
+   "choices": [
+    "「発作が起こるのが心配で長距離の移動ができません」",
+    "「ガスの元栓を閉めたか、何度も確認しないと気がすみません」",
+    "「何をしても現実感がなく、まるで映画の中の世界にいるようです」",
+    "「突然の予定変更があると臨機応変に対応できず、感情が激しく乱れます」",
+    "「人前では緊張して思うように話せないので、親友に頼まれた結婚式のスピーチを断りました」"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。自閉スペクトラム症の中核の一つは、決まった手順や同じであることへの強いこだわりで、予定の急な変更に強い苦痛を感じやすい。ほかの発言は、パニック症、強迫症、現実感消失、社交不安症を思わせる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「また発作が起きたら」という予期不安と、それによる外出・移動の回避は、パニック症（広場恐怖をともなうもの）を思わせる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "元栓を閉めたか何度も確かめずにいられないのは、不安を減らすための確認行為（強迫行為）で、強迫症を思わせる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "周りが現実でない、映画の中のように感じるのは、現実感消失（離人感・現実感消失）の体験。解離性の障害のほか、うつ病やパニック症などでも起こりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "急な予定変更に合わせられず、感情が大きく乱れるのは、変化への抵抗・同一性へのこだわりで、自閉スペクトラム症の中核症状（限定された反復的な行動・興味）に当てはまる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "人前で緊張して話せず、スピーチを断るのは、人からの評価をおそれる社交不安症を思わせる。親友の頼みであることから、人と関わりたい気持ちはある。"
+     }
+    ],
+    "key_points": [
+     "自閉スペクトラム症の中核は2つ：社会的コミュニケーション・対人関係の困難と、限定された反復的な行動・興味（こだわり、変化への抵抗、感覚の過敏・鈍さ）。",
+     "急な予定変更・いつもの手順の変化に強い苦痛 → 自閉スペクトラム症を考える。",
+     "確認行為＝強迫症、予期不安と回避＝パニック症、人前の緊張＝社交不安症、現実感がない＝離人感・現実感消失。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自閉スペクトラム症の症状",
+     "note": "他者と考えや感情を共有しにくい、視線や表情・身ぶりを読み取りにくい、といった対人面の困難と、反復する動作や言葉、いつもの習慣を強く守り変更に抵抗する、興味の幅が狭い、感覚が鋭すぎる・鈍すぎる、といった特徴がある。食べ物や持ち物、決まりごとが変わると強い抵抗や苦痛を示すことがある。",
+     "reference": "MSDマニュアル家庭版「自閉スペクトラム症」https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症（本文を確認）"
+    },
+    {
+     "topic": "強迫症の強迫観念と強迫行為",
+     "note": "強迫観念は、くり返し入り込んでくる望まない考えやイメージで、強い不安を生む。強迫行為は、その不安を和らげたり、恐れていることを防いだりするためにくり返す行動で、コンロや鍵の確認が典型例。行為は過剰で、恐れていることと現実的にはつながっていないことが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Obsessive-Compulsive Disorder」https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd（本文を確認）"
+    },
+    {
+     "topic": "離人感・現実感消失と、社交不安症",
+     "note": "現実感消失は、周りの世界が作り物のように感じられ、夢や霧の中にいるように感じる体験。本人は「そう感じるだけ」とわかっており（現実検討は保たれる）、精神病性障害とはそこが違う。社交不安症は、人前で恥をかくこと・否定的な評価を強くおそれ、スピーチなどの場面を避けたり、強い苦痛をこらえて耐えたりする。",
+     "reference": "MSDマニュアル プロフェッショナル版「Depersonalization/Derealization Disorder」https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/depersonalization-derealization-disorder ／「Social Anxiety Disorder」https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/social-anxiety-disorder（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-expmanation-pm/",
+     "title": "第61回 理学療法士・作業療法士国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B098",
+     "title": "PTカコモン 第61回 午後98",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM098/",
+     "title": "コクシメイク 第61回PT 午後98",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症",
+     "title": "自閉スペクトラム症（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/panic-attacks-and-panic-disorder",
+     "title": "Panic Attacks and Panic Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd",
+     "title": "Obsessive-Compulsive Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/depersonalization-derealization-disorder",
+     "title": "Depersonalization/Derealization Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/social-anxiety-disorder",
+     "title": "Social Anxiety Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "2（何度も確認する）も「こだわり」に見えるが、強迫症の確認は「不安を打ち消すため」の行動で、本人も過剰だと感じていることが多い。自閉スペクトラム症では、変化そのものが苦痛になる、という違いで見分ける。",
+   "memory_tip": "発言の「何が怖いのか」を見る。発作が怖い＝パニック症、元栓が怖い＝強迫症、人の目が怖い＝社交不安症、変化そのものがつらい＝自閉スペクトラム症。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／地域精神医療",
+    "精神医学／ACT（包括型地域生活支援プログラム）"
+   ],
+   "stem": "ACTで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "日中に限定した支援を行う。",
+    "精神障害が軽度な患者が対象である。",
+    "チームでのケアマネジメントを行う。",
+    "短時間であっても頻回に利用者への訪問を行う。",
+    "スタッフ1人当たりの受持患者数を25人程度に抑えることが推奨される。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4。ACT（包括型地域生活支援プログラム）は、重い精神障害のある人が地域で暮らし続けられるよう、多職種のチームが、訪問を中心に、24時間体制で支える仕組みである。少ない受け持ち人数で、必要なら短時間でも頻回に訪問する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ACTは日中だけでなく、24時間の緊急対応を含む体制をとる。危機のときにもすぐ対応できることが特徴。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "対象は、入退院をくり返すなど、ふつうの外来・通所サービスだけでは地域生活を続けにくい、重い精神障害のある人。軽度の人向けではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "精神科医、看護師、精神保健福祉士、作業療法士などの多職種チームが、利用者をチーム全体で受け持ち、ケアマネジメントを行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "支援は自宅や職場など生活の場への訪問が中心。状態に合わせて、短い時間でも頻回に訪問する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "受け持ちは、スタッフ1人あたりおよそ10人程度と少なくする（資料によって「10人程度」「10〜15人」と表現が違う）。25人では、頻回の訪問や危機対応がむずかしい。"
+     }
+    ],
+    "key_points": [
+     "ACTの対象は、重い精神障害のある人（入退院をくり返す人など）。",
+     "多職種チームでのケアマネジメント、訪問中心、24時間対応。",
+     "受け持ちはスタッフ1人あたり約10人と少なくする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ACTの特徴（Stein & Testのモデル）",
+     "note": "社会福祉士・看護師・精神科医などの多職種チームが、決まった利用者をチームで受け持つ。必要なケアはチーム自身が提供し、自宅や職場で支援する。受け持ちは少なく（多くは1人あたり10〜15人）、協力を得にくい人にも粘り強く関わり（積極的アウトリーチ）、24時間の緊急対応を行う。",
+     "reference": "Cochrane Database Syst Rev 2017「Intensive case management for severe mental illness」https://doi.org/10.1002/14651858.CD007906.pub3（PMC6472672で背景の本文を確認）"
+    },
+    {
+     "topic": "ACTの忠実度（フィデリティ）尺度",
+     "note": "ACTがモデルどおりに行われているかを測る尺度として、DACTS（Dartmouth ACT Scale）が広く使われる。モデルに忠実なチームほど入院日数を減らしやすいという報告があり、少ない受け持ち人数や24時間対応は、その評価項目に含まれる。",
+     "reference": "Wikipedia英語版「Assertive community treatment」https://en.wikipedia.org/wiki/Assertive_community_treatment（本文を確認）／ Bond GR, Salyers MP. CNS Spectr 2004 https://doi.org/10.1017/s1092852900009792（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "集中型ケースマネジメント（ICM）との違い",
+     "note": "ACTとケースマネジメントから発展した集中型ケースマネジメントでは、受け持ちを20人未満に抑え、密度の高い関わりをすることが重視される。通常の地域ケアに比べて、入院日数がやや減り、サービスから離れる人が減ると報告されているが、根拠の質は低〜中程度とされる。",
+     "reference": "Cochrane Database Syst Rev 2017 https://doi.org/10.1002/14651858.CD007906.pub3（要約と背景の本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-expmanation-pm/",
+     "title": "第61回 理学療法士・作業療法士国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B099",
+     "title": "PTカコモン 第61回 午後99",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM099/",
+     "title": "コクシメイク 第61回PT 午後99",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD007906.pub3",
+     "title": "Dieterich M, et al. Intensive case management for severe mental illness. Cochrane Database Syst Rev 2017（PMC6472672）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Assertive_community_treatment",
+     "title": "Assertive community treatment（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1017/s1092852900009792",
+     "title": "Bond GR, Salyers MP. Prediction of outcome from the Dartmouth ACT fidelity scale. CNS Spectr 2004（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短時間であっても」という言い方で迷いやすいが、ACTは回数と柔軟さを重んじるので正しい。数字の選択肢（25人）は、多すぎるという点で×。",
+   "memory_tip": "ACTは「重い人を、チームで、家まで、いつでも、少人数で」と5つの要素で整理する。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／行動療法",
+    "精神医学／精神療法（森田療法・内観療法）"
+   ],
+   "stem": "不安階層表を作成するのはどれか。",
+   "choices": [
+    "家族療法",
+    "系統的脱感作法",
+    "行動活性化技法",
+    "内観療法",
+    "森田療法"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2（系統的脱感作法）。不安を起こす場面を、弱いものから強いものへ並べた「不安階層表」を作り、リラックスした状態で弱い場面から順に慣らしていく行動療法である。ほかの療法は不安階層表を使わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "家族療法は、家族を一つのまとまり（システム）としてとらえ、家族の関係やコミュニケーションの型にはたらきかける。不安階層表は作らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Wolpeが体系化した方法。①不安階層表を作る、②筋弛緩法などのリラックス法を身につける、③リラックスした状態で弱い場面から順にイメージ（または実際に）直面する。不安とリラックスは同時に起こりにくい（逆制止）という考えにもとづく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "行動活性化は、主にうつ病に対する方法。活動の記録をつけ、楽しさや達成感の得られる活動を計画的に増やしていく。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内観療法は吉本伊信が始めた日本の方法。身近な人について「してもらったこと」「して返したこと」「迷惑をかけたこと」の3つをくり返し振り返る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "森田療法は森田正馬が始めた日本の方法。絶対臥褥期から作業期へと段階的に進み、不安を取り除こうとせず「あるがまま」に受け入れ、目的に沿って行動することを目指す。"
+     }
+    ],
+    "key_points": [
+     "不安階層表 ＝ 系統的脱感作法（Wolpe）。",
+     "系統的脱感作法の手順：不安階層表を作る → リラックス法を身につける → 弱い場面から順に直面する（逆制止）。",
+     "森田療法は「あるがまま」、内観療法は「3つの問い」、行動活性化はうつ病に対する活動の計画。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "系統的脱感作法",
+     "note": "1950年代にWolpeが考えた、恐怖症や不安症に対する曝露療法の一つ。不安とリラックスは同時には起こりにくいという逆制止の考えにもとづき、不安階層表の弱い場面から順に、落ち着きを取り戻してから一段ずつ進む。",
+     "reference": "Wikipedia英語版「Systematic desensitization」https://en.wikipedia.org/wiki/Systematic_desensitization（本文を確認）"
+    },
+    {
+     "topic": "森田療法",
+     "note": "森田正馬（東京慈恵会医科大学）が始めた。絶対臥褥期（ほとんど床で過ごす）→ 軽い作業期 → 重い作業期 → 社会復帰期と進む。症状をなくすことより、感情に振り回されずに行動できることを目指し、「あるがまま」を大切にする。",
+     "reference": "Wikipedia英語版「Morita therapy」https://en.wikipedia.org/wiki/Morita_therapy（本文を確認）"
+    },
+    {
+     "topic": "内観療法と行動活性化",
+     "note": "内観療法は、浄土真宗の僧の吉本伊信が始め、身近な人について「してもらったこと・して返したこと・迷惑をかけたこと」を振り返る。行動活性化は、うつ病に対して、活動と気分の関係を記録し、報酬となる活動を増やし、回避を減らしていく方法。",
+     "reference": "Wikipedia英語版「Naikan」https://en.wikipedia.org/wiki/Naikan ／「Behavioral activation」https://en.wikipedia.org/wiki/Behavioral_activation（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-expmanation-pm/",
+     "title": "第61回 理学療法士・作業療法士国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B100",
+     "title": "PTカコモン 第61回 午後100",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM100/",
+     "title": "コクシメイク 第61回PT 午後100",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Systematic_desensitization",
+     "title": "Systematic desensitization（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Morita_therapy",
+     "title": "Morita therapy（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Naikan",
+     "title": "Naikan（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Behavioral_activation",
+     "title": "Behavioral activation（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "森田療法も「段階的に進む」ので迷いやすいが、段階は臥褥から作業へ進む生活の段階で、不安場面を並べた表ではない。行動活性化でも、活動を難しさの順に並べることがあるが、不安の強さで並べる不安階層表とは別物。",
+   "memory_tip": "「階層」＝「段階的に慣らす」＝系統的脱感作法。日本生まれの森田療法・内観療法は、それぞれ「あるがまま」「3つの問い」の一言で区別する。"
+  }
+ ]
+}

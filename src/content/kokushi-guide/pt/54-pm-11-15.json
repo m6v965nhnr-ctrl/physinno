@@ -1,0 +1,523 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "神経系／脊髄損傷（Zancolli四肢麻痺上肢機能分類）",
+    "基本動作／頸髄損傷者の起き上がり"
+   ],
+   "stem": "Zancolliの四肢麻痺上肢機能分類における機能残存レベルはどれか。",
+   "choices": [
+    "C5A",
+    "C5B",
+    "C6A",
+    "C6BⅡ",
+    "C7A"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "図は、横向きから前腕で体を支え、さらに上肢を後ろについて肘を伸ばしたまま固定し、長座位へ起き上がる動作である。上腕三頭筋がなくても、強い手関節背屈と肩周囲の筋で肘を伸展位にロックして体重を支えられる段階がC6BⅡなので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "C5Aは肘を曲げる筋が働くレベルで、手関節の背屈や上肢で体重を支える力が足りない。図のように、自力で肘をロックして起き上がるのは難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "C5Bでも、図のような肘ロックの起き上がりは難しい。このレベルではベッド柵やひもなどの支持物を使う方法が中心になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "C6Aも、図の動作ができる段階には届かない。支持物を使えば起き上がれる場合があるが、片側ずつ肘を伸展位にロックして起きる方法はC6BⅡから考える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "C6BⅡは手関節背屈が強く、上腕三頭筋がなくても片側ずつ肘を伸展位でロックして体重を支えられる。支持物がなくても起き上がれる、という特徴が図と合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "C7Aは上腕三頭筋が働いて肘を自分で伸ばせるため、わざわざ肘をロックする必要がない。図の動作の特徴（ロック）と合わない。"
+     }
+    ],
+    "key_points": [
+     "C6の起き上がり方は主に3つ：支持物につかまる、体幹を「くの字」に曲げて起きる、片側ずつ肘を伸展位にロックして起きる。",
+     "C6BⅡは、支持物がなくても片側ずつ肘ロックで起き上がれる段階。",
+     "C7A以上は上腕三頭筋が働くので、肘のロックは不要。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Zancolli四肢麻痺上肢機能分類",
+     "note": "頸髄損傷で残った上肢の筋の働きから、上肢機能を段階づける分類。大まかにはC5が肘屈曲、C6が手関節背屈、C7が手指伸展、C8が手指屈曲に対応する。C6はさらにA・Bに分け、Bはサブグループ（Ⅰ・Ⅱ・Ⅲ）に細かく分かれる。日本では四肢麻痺の手の再建手術の方針を考える際に、この分類が広く使われてきた。なおサブグループの定義は教科書・資料によって表現が少し違うので、使う教科書の表で確認する。",
+     "reference": "Saito H. Evolution of surgery for tetraplegic hands in Japan. Hand Clin 2002（要約のみ確認）https://doi.org/10.1016/s0749-0712(02)00040-9"
+    },
+    {
+     "topic": "Zancolli分類と日常生活動作の限界",
+     "note": "Zancolli分類は、手の機能がどこまで日常動作を支えるかの目安にも使われる。たとえば、頸髄損傷者の自己導尿を検討した報告では、自立した14人の手の機能はC6A/C5Bが最高で、実用上の限界はC6B1くらいとされた（過去の小規模な報告）。同じ分類でも、動作によって必要な手の機能は違う、という考え方の例。",
+     "reference": "Asayama K et al. The functional limitations of tetraplegic hands for intermittent clean self-catheterisation. Paraplegia 1995（要約のみ確認）https://doi.org/10.1038/sc.1995.7"
+    },
+    {
+     "topic": "頸髄損傷の残存髄節と動作の対応",
+     "note": "C5は肘屈曲、C6は手関節背屈、C7は肘伸展、C8は手指屈曲を担う筋の髄節と整理でき、残存レベルが下がるほど日常動作の自立度が高まりやすい。国試は、図の動作から残存レベルを逆算する形でよく出る。動作のコツ（肘ロック、くの字など）と、働く筋・働かない筋をセットで覚える。",
+     "reference": "Javeed S et al. Impact of Upper Limb Motor Recovery on Functional Independence After Traumatic Low Cervical Spinal Cord Injury. J Neurotrauma 2024（要約のみ確認）https://doi.org/10.1089/neu.2023.0140"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku11-15national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B011",
+     "title": "第54回PT国試 午後第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0749-0712(02)00040-9",
+     "title": "Evolution of surgery for tetraplegic hands in Japan（Hand Clin 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/sc.1995.7",
+     "title": "The functional limitations of tetraplegic hands for intermittent clean self-catheterisation（Paraplegia 1995）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1089/neu.2023.0140",
+     "title": "Impact of Upper Limb Motor Recovery on Functional Independence After Traumatic Low Cervical Spinal Cord Injury（J Neurotrauma 2024）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により11、12の問いに答えよ。頸髄損傷者の起き上がり動作を図に示す。",
+   "trap": "「図の動作ができる＝C7」と考えがちだが、C7は肘を自分で伸ばせるのでロックは不要。肘ロックという「工夫」が見えたら、上腕三頭筋がないC6と考える。",
+   "memory_tip": "肘を『ロック』して支えている＝自力で肘を伸ばせない（上腕三頭筋なし）＝C6。その中で支持物なしで起きられるのがC6BⅡ、と順に絞る。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q11-1.webp"
+   ]
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "神経系／脊髄損傷（Zancolli分類と残存筋）",
+    "運動学／上肢の筋の髄節支配"
+   ],
+   "stem": "この患者において機能していると推測される筋はどれか。",
+   "choices": [
+    "円回内筋",
+    "深指屈筋",
+    "上腕三頭筋",
+    "長母指伸筋",
+    "尺側手根伸筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "問11で、この患者はC6BⅡ（手関節背屈が強く、円回内筋が働き、上腕三頭筋はない）と判断できる。したがって、機能していると推測される筋は円回内筋で、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "C6BⅡでは手関節背屈が強く、円回内筋が働いて前腕を回内できる。回内して手のひらを床につけられることが、体を支える動作に役立つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "深指屈筋は指の末節を曲げる筋で、手指屈曲が出るC8レベルで働く。C6BⅡでは働かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕三頭筋はC6BⅢ以降で働くとされる。C6BⅡでは、肩の筋で肘を伸展位に保って（ロックして）体を支えている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長母指伸筋は母指の末節を伸ばす筋で、C7〜C8支配（資料によりC7またはC8と書き方が違う）。いずれにしても、C6BⅡではまだ働かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "尺側手根伸筋はC7レベルで働く手関節伸筋。C6で手関節背屈を担うのは長・短橈側手根伸筋で、尺側手根伸筋はまだ働かない。"
+     }
+    ],
+    "key_points": [
+     "C6BⅡ：手関節背屈は強い、円回内筋は働く、上腕三頭筋は働かない。",
+     "上腕三頭筋が働き出すのはC6BⅢ以降（C7では確実に働く）。",
+     "深指屈筋＝C8、尺側手根伸筋・手指伸展＝C7、長母指伸筋＝C7〜C8。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長母指伸筋の神経支配",
+     "note": "長母指伸筋は橈骨神経の深枝（後骨間神経）が支配し、脊髄の髄節はC7とC8。母指の末節を伸ばす。Zancolli分類のように、残存レベルごとに働く筋が変わるため、神経・髄節の対応は国試で繰り返し問われる。資料によって「C7」「C8」とどちらか一方で書かれることがあるが、髄節としてはC7・C8の両方が関与する。",
+     "reference": "Wikipedia “Extensor pollicis longus muscle” https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
+    },
+    {
+     "topic": "Zancolli分類のサブグループの書き方",
+     "note": "C6BⅠ・Ⅱ・Ⅲの定義（円回内筋・橈側手根屈筋・上腕三頭筋・広背筋などのどれが働くか）は、教科書や資料によって表現が少し違う。国試では「C6BⅡで円回内筋が働く」「C6BⅢで上腕三頭筋が加わる」ことが共通して使われる。細部は使っている教科書の表で確認すること。",
+     "reference": "Saito H. Evolution of surgery for tetraplegic hands in Japan. Hand Clin 2002（要約のみ確認）https://doi.org/10.1016/s0749-0712(02)00040-9"
+    },
+    {
+     "topic": "四肢麻痺の上肢再建と残存筋",
+     "note": "四肢麻痺では、残っている筋を腱移行して手の機能を再建する手術がある。Zancolli分類は、どの筋が使えるか（腱移行の材料になるか）を整理する際にも使われる。たとえば円回内筋は、母指の動きを補う再建で移行に使われる例がある。",
+     "reference": "Kübler JU et al. Helv Chir Acta 1992（要約のみ確認）PMID 1582853 https://pubmed.ncbi.nlm.nih.gov/1582853/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku11-15national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B012",
+     "title": "第54回PT国試 午後第12問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+     "title": "Extensor pollicis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0749-0712(02)00040-9",
+     "title": "Evolution of surgery for tetraplegic hands in Japan（Hand Clin 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1582853/",
+     "title": "Gaining uniform active muscle function by in situ tendon transplant in surgical rehabilitation of the upper extremity of tetraplegic patients（Helv Chir Acta 1992）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により11、12の問いに答えよ。頸髄損傷者の起き上がり動作を図に示す。",
+   "trap": "図の動作では肘を伸ばして体を支えているため、「上腕三頭筋が働いている」と考えてしまう。実際は、上腕三頭筋の代わりに肩の筋で肘を伸展位に固定している（ロック）。",
+   "memory_tip": "C6は『手首を反らす』、C7は『肘を伸ばす・指を伸ばす』、C8は『指を曲げる』と、髄節ごとの動きでざっくり分けてから、C6BⅡの細かい筋（円回内筋）を足す。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "脳卒中／歩行障害（反張膝）",
+    "義肢装具学／短下肢装具"
+   ],
+   "stem": "75歳の男性。脳梗塞による左片麻痺。発症後1か月で回復期リハビリテーション病棟に転棟した。平行棒内歩行にて立脚相で図のような状況を呈した。立位歩行練習時の患側への対応で適切でないのはどれか。",
+   "choices": [
+    "踵部の補高",
+    "短下肢装具の使用",
+    "膝屈曲位での立位保持練習",
+    "前脛骨筋の治療的電気刺激",
+    "下腿三頭筋へのタッピング"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図は、麻痺側の立脚相で膝が後ろに反る反張膝（膝の過伸展）である。足関節が底屈したまま接地すると、下腿が前へ傾けず、膝が後ろへ押される。下腿三頭筋（底屈筋）へのタッピングは、その筋の収縮を促して底屈を強めるため、反張膝を悪化させる。よって適切でないのは5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "（適切な対応なので、「適切でないもの」としては×）踵を補高すると、足関節が底屈気味でも足底が接地しやすく、下腿を前へ傾けられる。底屈筋の痙縮や短縮で背屈が出ない場合に役立つ。ただし、補高しすぎると膝折れに注意が必要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "（適切な対応なので、「適切でないもの」としては×）短下肢装具は足関節の底屈を制限し、足関節を中間位〜やや背屈位に保って下腿を前へ傾けやすくする。反張膝への標準的な対応のひとつ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "（適切な対応なので、「適切でないもの」としては×）膝を軽く曲げた立位保持の練習は、膝を骨や靭帯で『引っかけて』支える使い方から、筋で支える使い方へ切り替える練習になる。固有感覚の入力にもなり、膝まわりの筋の促通につながる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "（適切な対応なので、「適切でないもの」としては×）前脛骨筋は足関節の背屈筋で、下腿三頭筋の拮抗筋。電気刺激で背屈を促すと、下腿が前へ傾き、反張膝の抑制にも役立つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "（不適切＝問いの答え）タッピングは叩いた筋の収縮を高める刺激。下腿三頭筋に行うと底屈が強まり、下腿が後ろへ引かれて反張膝が悪化する。反張膝では、下腿三頭筋の緊張を下げ、拮抗筋の前脛骨筋を促すのが基本。"
+     }
+    ],
+    "key_points": [
+     "反張膝は、立脚相で下腿が前に傾かず、膝が後ろへ押される状態。底屈筋の痙縮・短縮、膝伸展筋の筋力低下、固有感覚の低下などが原因になる。",
+     "対策は、装具（足関節の底屈の制動・補高）、前脛骨筋の促通、下腿三頭筋の持続伸張、膝まわりの筋力・固有感覚を使う立位練習。",
+     "問題文は「適切でないもの」を選ぶ形。ここでは、適切でない対応（5）が正答（○）、適切な対応（1〜4）が×と表示している。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳卒中後の反張膝に対する介入のエビデンス",
+     "note": "脳卒中後の歩行で立脚期に膝が過伸展する問題について、制御試験8件（5件がRCT）を検討した系統的レビューがある。固有感覚を使うトレーニングを理学療法に加えると、亜急性期の短期的な反張膝の改善に中等度のエビデンスがあり、膝を覆う装具は限定的な効果、機能的電気刺激は効果を示すエビデンスなし、とまとめられている。ただし短期効果しか調べておらず、質の高い研究がもっと必要とされている。",
+     "reference": "Geerars M et al. Treatment of knee hyperextension in post-stroke gait. A systematic review. Gait Posture 2022（要約のみ確認）https://doi.org/10.1016/j.gaitpost.2021.08.016"
+    },
+    {
+     "topic": "反張膝の頻度と膝痛",
+     "note": "日本の通所介護施設の理学療法士への調査では、歩行できる慢性期の脳卒中患者1,110人のうち217人（19.5%）に歩行中の反張膝がみられ、そのうち25人（11.5%）に麻痺側の膝痛があった。反張膝は珍しくない一方、痛みを伴う人は一部だった、という予備的な調査（回答率28.7%）。",
+     "reference": "Tani Y et al. Prevalence of genu recurvatum during walking and associated knee pain in chronic hemiplegic stroke patients. J Stroke Cerebrovasc Dis 2016（要約のみ確認）https://doi.org/10.1016/j.jstrokecerebrovasdis.2016.01.028"
+    },
+    {
+     "topic": "反張膝が膝にもたらす負担",
+     "note": "反張膝がある脳卒中片麻痺患者では、麻痺側だけでなく非麻痺側の膝関節軟骨にも変化がみられ、反張膝が強いほど変化が大きい傾向が報告されている（横断研究・39人）。反張膝は『見た目の歩容』だけでなく、膝を傷める可能性もあるため、早めに対策する理由になる。",
+     "reference": "Li W et al. Change in knee cartilage components in stroke patients with genu recurvatum analysed by zero TE MR imaging. Sci Rep 2022（要約のみ確認）https://doi.org/10.1038/s41598-022-07817-w"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku11-15national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B013",
+     "title": "第54回PT国試 午後第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.gaitpost.2021.08.016",
+     "title": "Treatment of knee hyperextension in post-stroke gait. A systematic review（Gait Posture 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2016.01.028",
+     "title": "Prevalence of Genu Recurvatum during Walking and Associated Knee Pain in Chronic Hemiplegic Stroke Patients（J Stroke Cerebrovasc Dis 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41598-022-07817-w",
+     "title": "Change in knee cartilage components in stroke patients with genu recurvatum analysed by zero TE MR imaging（Sci Rep 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題なので、○×の向きが逆になりやすい。1〜4が『やってよい対応』で、5だけが『やってはいけない対応』。タッピング＝その筋を『働かせる』刺激、と押さえる。",
+   "memory_tip": "反張膝は『足首が下がって膝が後ろに押される』。足首を下げる筋（下腿三頭筋）は静めて、上げる筋（前脛骨筋）を促す、と向きをそろえて考える。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "整形外科学／腰椎椎間板ヘルニア（S1神経根障害）",
+    "評価学／皮膚分節（デルマトーム）"
+   ],
+   "stem": "40歳の男性。長時間の立位により右下肢の疼痛が生じるようになったため受診し腰椎椎間板ヘルニアと診断された。右の片脚立位で踵の挙上ができなかった。重度の感覚鈍麻が疑われる部位はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "右の片脚立位で踵を挙げられない（つま先立ちができない）のは、足関節の底屈筋（下腿三頭筋）の筋力低下で、主にS1神経根の障害を示す。S1の皮膚分節は足部の外側（小趾側）で、図の④にあたるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は膝（膝蓋部）付近で、L3〜L4領域にあたる。S1障害の感覚低下は、膝ではなく足部外側にみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は下腿の前面で、L4〜L5領域にあたる。S1の領域は下腿の後ろ側から足部外側。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は足首の内側〜前面付近で、L4領域にあたる。L4の障害では、内果周辺の感覚低下に加え、膝蓋腱反射の低下や前脛骨筋の筋力低下がみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "④は足部の外側（小趾の近く）で、S1の皮膚分節。踵挙上ができない（下腿三頭筋の筋力低下）所見と合い、L5/S1の椎間板ヘルニアによるS1神経根の圧迫が考えられる。アキレス腱反射の低下も伴いやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は母趾の付け根付近の足背で、L5の皮膚分節。L5の障害では長母趾伸筋や前脛骨筋の筋力低下を伴い、下腿外側〜足背〜母趾の感覚低下が出る。"
+     }
+    ],
+    "key_points": [
+     "つま先立ち（踵挙上）ができない＝足関節底屈筋の筋力低下＝S1。踵立ちができない＝前脛骨筋の筋力低下＝L4・L5。",
+     "S1：下腿三頭筋の筋力低下、アキレス腱反射の低下、足部外側〜小趾の感覚低下。主な椎間板はL5/S1。",
+     "L5：長母趾伸筋の筋力低下、下腿外側〜足背〜母趾の感覚低下。L4：前脛骨筋の筋力低下、膝蓋腱反射の低下、下腿内側〜内果の感覚低下。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "L4・L5・S1神経根障害の見分け方",
+     "note": "L4はL3/4間の椎間板、L5はL4/5間、S1はL5/S1間のヘルニアで障害されやすい。L4は前脛骨筋の筋力低下・膝蓋腱反射の低下、L5は長母趾伸筋の筋力低下、S1は下腿三頭筋の筋力低下・アキレス腱反射の低下がそれぞれ典型的。筋力・反射・感覚の3点セットで表にして覚えると、図の問題でも対応しやすい。",
+     "reference": "第54回PT国試 午後第14問の解説ページ（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/54-B014"
+    },
+    {
+     "topic": "皮膚分節（デルマトーム）の目安と個人差",
+     "note": "皮膚分節は、1本の脊髄神経の後根が主に支配する皮膚の領域。下肢ではL4は内果の上、L5は足背〜母趾、S1は足部外側〜小趾が目安になる。皮膚分節の境界には重なりや個人差があるため、資料によって図の描き方や、細かい領域の割り当て（たとえば下腿前面をL4とするかL4〜L5とするか）が少し異なる。国試では典型的な位置（キーポイント）で覚えておけばよい。",
+     "reference": "Wikipedia “Dermatome (anatomy)” https://en.wikipedia.org/wiki/Dermatome_(anatomy)（L4：内果の上、の記載を確認）"
+    },
+    {
+     "topic": "腰椎椎間板ヘルニアの自然経過",
+     "note": "ヘルニアは、時間がたつと自然に小さくなること（自然退縮）がある。保存的に経過をみた16件の研究（360例）のメタ解析では、突出型・脱出型・遊離型で退縮する確率が、それぞれ52.5%・70.4%・93.0%と報告された（膨隆型は13.3%）。対象は主にL4/5・L5/S1のヘルニアで神経根症状のある例で、症状の改善は退縮と関連していた。学習用の目安であり、個別の治療判断ではない。",
+     "reference": "Rashed S et al. Systematic review and meta-analysis of predictive factors for spontaneous regression in lumbar disc herniation. J Neurosurg Spine 2023（要約のみ確認）https://doi.org/10.3171/2023.6.SPINE23367"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku11-15national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B014",
+     "title": "第54回PT国試 午後第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dermatome_(anatomy)",
+     "title": "Dermatome (anatomy)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3171/2023.6.SPINE23367",
+     "title": "Systematic review and meta-analysis of predictive factors for spontaneous regression in lumbar disc herniation（J Neurosurg Spine 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "図の①〜③は、膝・下腿前面・足首内側と、似た位置に並んでいる。どれもS1領域ではない。『踵を挙げられない』を『踵（かかと）の感覚障害』と短絡せず、運動の問題から神経根を決め、その皮膚分節に置き換える。",
+   "memory_tip": "『つま先立ち不可＝S1＝足の外側（小趾側）』『踵立ち不可＝L4・L5＝足の内側〜足背』と、動作→神経根→感覚の位置、の順に1本の線でつなぐ。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "神経系／脊髄損傷（機能残存レベルとADL）",
+    "基本動作／トランスファーボードを用いた移乗"
+   ],
+   "stem": "脊髄損傷患者のトランスファーボードを用いた車椅子からベッドへの移乗動作を図に示す。この動作を獲得目標とする機能残存レベルはどれか。",
+   "choices": [
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図は、車椅子とベッドの間にトランスファーボードを渡し、体幹を大きく前へ倒しながら、肘を伸ばして固定（ロック）した上肢で体を支え、殿部をボードの上で滑らせて移る動作である。上腕三頭筋が使えず殿部を高く持ち上げられないC6レベルが獲得目標となる移乗方法なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "C5は肘の屈曲はできるが、手関節背屈などが使えず、上肢で体重を支えることができない。このレベルでは介助やリフトを使う移乗が目標になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "C6は手関節背屈が使え、肩の筋と肘のロックで上肢に体重をかけられる。上腕三頭筋がなく殿部を高く持ち上げられないため、ボードで滑らせる方法で移乗の自立を目指す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "C7は上腕三頭筋が働き、プッシュアップで殿部を持ち上げて移れる。ボードを使わない側方移乗が目標になりやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "C8は手指屈曲も使えて、上肢の力で殿部を持ち上げる移乗の自立が目標になる。ボードに頼る必要は小さい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "T1は手の内在筋まで働き、上肢機能はほぼ保たれる。上肢を使った移乗の自立が目標になる。"
+     }
+    ],
+    "key_points": [
+     "C5：移乗は介助・リフト。C6：トランスファーボード＋肘ロックで自立を目指す。",
+     "C7以下：上腕三頭筋が働くので、プッシュアップで殿部を持ち上げる移乗（ボードなし）が目標。",
+     "C6とC7を分けるカギは、上腕三頭筋（肘伸展）が働くかどうか。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸髄損傷の残存レベルと移乗の自立",
+     "note": "低位頸髄損傷（C5〜C8）の大規模データ（1,090人）では、1年後に指の屈曲（C8）や肘の伸展（C7）の機能が回復した人が、食事・排尿管理・移乗の自立を得る確率が高かった。肘伸展と手指屈曲の回復が、移乗などの自立に結びつくことを示す結果で、国試の「C7以下は持ち上げて移乗」とも整合する。",
+     "reference": "Javeed S et al. Impact of Upper Limb Motor Recovery on Functional Independence After Traumatic Low Cervical Spinal Cord Injury. J Neurotrauma 2024（要約のみ確認）https://doi.org/10.1089/neu.2023.0140"
+    },
+    {
+     "topic": "腱移行で上肢機能を補う考え方",
+     "note": "頸髄損傷では、残った筋を使う腱移行手術で手の機能を補う方法がある。1998年の報告では、C6〜C8の完全麻痺の患者が手術後に、椅子からの移乗・食事・着替えなどをほぼ自立して行えた、とされる（手術を受けた人の報告で、全員に当てはまる結果ではない）。残存レベルは固定ではなく、再建でADLの幅が広がりうる、という例。",
+     "reference": "Freehafer AA. Gaining independence in tetraplegia. Cleveland technique. Clin Orthop Relat Res 1998（要約のみ確認）https://doi.org/10.1097/00003086-199810000-00030"
+    },
+    {
+     "topic": "上肢機能の予後予測（早期の神経所見）",
+     "note": "頸髄損傷後の上肢機能は、受傷後早期の神経所見（C5の肘屈筋・C6の手関節伸筋の筋力、C5・C8の触覚など）や年齢から、1年後の依存度をある程度予測できるという報告がある。リハビリの目標設定や、再建手術の時期を考える際の参考として研究されている。",
+     "reference": "Javeed S et al. Derivation and Validation of a Clinical Prediction Rule for Upper Limb Functional Outcomes After Traumatic Cervical Spinal Cord Injury. JAMA Netw Open 2022（要約のみ確認）https://doi.org/10.1001/jamanetworkopen.2022.47949"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku11-15national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B015",
+     "title": "第54回PT国試 午後第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1089/neu.2023.0140",
+     "title": "Impact of Upper Limb Motor Recovery on Functional Independence After Traumatic Low Cervical Spinal Cord Injury（J Neurotrauma 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00003086-199810000-00030",
+     "title": "Gaining independence in tetraplegia. Cleveland technique（Clin Orthop Relat Res 1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/jamanetworkopen.2022.47949",
+     "title": "Derivation and Validation of a Clinical Prediction Rule for Upper Limb Functional Outcomes After Traumatic Cervical Spinal Cord Injury（JAMA Netw Open 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ボード＝介助が必要」と考えて、C5を選ばないこと。C5は上肢で体重を支えられないため、そもそもボードでの自立移乗の対象にならない。ボードで『自分で』滑らせられる最も高い（上位の）レベルがC6。",
+   "memory_tip": "『肘を自分で伸ばせない（上腕三頭筋なし）＝ボードを使って滑らせる＝C6』『肘を自分で伸ばせる＝持ち上げて移る＝C7』と、肘の伸展を境目にする。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q15-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "prof": "ot",
+ "exam": 55,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／細胞の構造と機能",
+    "解剖学／細胞小器官"
+   ],
+   "stem": "細胞について誤っているのはどれか。",
+   "choices": [
+    "細胞膜は二重膜である。",
+    "細胞膜は主にリン脂質から構成される。",
+    "ミトコンドリアではATP生成を行っている。",
+    "リボソームは蛋白質とDNAから構成される。",
+    "Na+-K+ポンプにより細胞内のNa+は低く保たれる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。リボソームは、タンパク質とRNA（リボソームRNA）でできていて、DNAは含まない。DNAは主に核にあり、リボソームは、遺伝情報（mRNA）を読み取ってタンパク質を作る場所。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "細胞膜は、リン脂質が2層に並んだ脂質二重層でできていて、「二重膜」と呼ばれる。そのため、この文は正しい（誤りの選択肢ではない）。核膜やミトコンドリアのように、膜そのものが2枚ある「二重膜構造」とは意味が別なので、混同しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "細胞膜の主な成分はリン脂質（ほかにコレステロールやタンパク質）。正しい文なので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ミトコンドリアは、細胞呼吸でグルコースなどのエネルギーをATPに変える。正しい文。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "リボソームは、リボソームRNA（rRNA）とリボソームタンパク質からできている。DNAではなくRNAなので、この文が誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Na+-K+ポンプは、ATPを使って、Na+を細胞の外へ、K+を内へ運ぶ（1回に3個のNa+を出し、2個のK+を入れる）。そのため細胞内のNa+は低く保たれる。正しい文。"
+     }
+    ],
+    "key_points": [
+     "リボソームはrRNAとタンパク質でできている（DNAは入っていない）。",
+     "細胞膜はリン脂質の二重層。ミトコンドリアや核の「二重膜構造」とは別の意味。",
+     "Na+-K+ポンプは、ATPを使ってNa+を外へ、K+を内へ運び、細胞内Na+を低く保つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "細胞膜の脂質（リン脂質・糖脂質・ステロール）",
+     "note": "細胞膜の脂質のうち、リン脂質が最も多く、総脂質の半分以上を占めることも多い。糖脂質は約2%と少なく、残りはステロール（コレステロールなど）。リン脂質は、水になじむ頭部を外側、水をはじく尾部を内側に向けて並び、二重の層を作る。",
+     "reference": "ウィキペディア『細胞膜』（本文を確認）https://ja.wikipedia.org/wiki/細胞膜 ／ OpenStax Anatomy and Physiology 2e 3.1（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane"
+    },
+    {
+     "topic": "Na+-K+ポンプ（Na+/K+-ATPase）",
+     "note": "ATPのエネルギーで、1回に3個のNa+を細胞の外へ、2個のK+を内へ運ぶ。濃度の高いほうへ運ぶので、エネルギー（ATP）が要る。このおかげで、細胞内は、Na+が低く、K+が高く保たれ、静止膜電位や興奮の土台になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 3.1（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane"
+    },
+    {
+     "topic": "リボソームの構成と、ミトコンドリアの膜",
+     "note": "リボソームは大小2つのサブユニットからなる。真核生物では、大サブユニット60Sと小サブユニット40Sで80S。ペプチド結合をつくる反応の中心はrRNAで、リボソームは「リボザイム」に分類される。ミトコンドリアは外膜と内膜の2枚の膜をもち、内膜でATPの産生が進む。",
+     "reference": "ウィキペディア『リボソーム』（冒頭〜中盤を確認）https://ja.wikipedia.org/wiki/リボソーム ／ OpenStax 3.2（ミトコンドリアの記述を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】 - 明日へブログ（作業療法士の午後61〜65と同じ問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=561",
+     "title": "第55回作業療法士国家試験 午後61｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/細胞膜",
+     "title": "細胞膜 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "title": "OpenStax Anatomy and Physiology 2e 3.1 The Cell Membrane",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e 3.2 The Cytoplasm and Cellular Organelles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/リボソーム",
+     "title": "リボソーム - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ問題。1の「二重膜」を見て、核膜やミトコンドリアのような、膜が2枚ある構造を思い浮かべ、「細胞膜は単膜では？」と迷いやすい。ここでの「二重」は、リン脂質が2層に並ぶ意味で、正しい文として扱われている。決め手は、4のDNAとRNAの入れ替え。",
+   "memory_tip": "リボソーム＝RNAとタンパク質（「タンパク質を作る工場」の部品もRNAが中心）。DNAは核の中にある設計図、と分けて覚える。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／神経筋接合部・神経伝達物質"
+   ],
+   "stem": "神経筋接合部における神経伝達物質はどれか。",
+   "choices": [
+    "ノルアドレナリン",
+    "アセチルコリン",
+    "アドレナリン",
+    "セロトニン",
+    "ドパミン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のアセチルコリン。運動神経の末端から放出されて、筋線維側（運動終板）の受容体にくっつき、筋収縮のきっかけを作る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ノルアドレナリンは、交感神経の節後線維の伝達物質で、副腎からホルモンとして血液中にも放出される。神経筋接合部の伝達物質ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "運動神経終末から出るアセチルコリン（ACh）が、運動終板のニコチン受容体に結合して、筋の興奮（終板電位）を起こす。余ったAChはアセチルコリンエステラーゼが分解する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アドレナリンは、副腎髄質から分泌されるホルモン。神経筋接合部の伝達物質ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "セロトニンは、トリプトファンから作られるアミン系の伝達物質で、主に脳幹から広がる神経（セロトニン系）で働く。神経筋接合部の伝達物質ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ドパミンは、チロシンから作られるアミン系の伝達物質で、黒質・線条体の運動の調節や、意欲に関わる。神経筋接合部の伝達物質ではない。"
+     }
+    ],
+    "key_points": [
+     "神経筋接合部の伝達物質はアセチルコリン。受容体はニコチン受容体。",
+     "ノルアドレナリンは交感神経節後線維の伝達物質。アドレナリンは副腎髄質のホルモン。",
+     "セロトニン・ドパミンは、おもに中枢（脳）で働くアミン系の伝達物質。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経筋接合部で筋収縮が起こるまで",
+     "note": "運動神経の末端に活動電位が届くと、電位依存性のCaチャネルが開き、Caが流入してAChが放出される。AChは終板のニコチン受容体に結合し、Na・K・Caが流入して終板電位ができる。これが筋線維全体に広がり、T管を通って筋小胞体に届き、Ca2+の放出を促して収縮が始まる。",
+     "reference": "ウィキペディア『神経筋接合部』（本文を確認）https://ja.wikipedia.org/wiki/神経筋接合部 ／ OpenStax 10.2（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+    },
+    {
+     "topic": "アセチルコリンの受容体と分解",
+     "note": "アセチルコリンの受容体には、ニコチン受容体とムスカリン受容体の2種類がある。神経筋接合部で働くのはニコチン受容体。放出されたAChは、シナプス間隙のアセチルコリンエステラーゼが分解し、収縮が続きすぎないようにしている。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.5（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+     "topic": "アミン系の伝達物質（ノルアドレナリン・ドパミン・セロトニン）",
+     "note": "ノルアドレナリンとドパミンは、チロシンから作られるアミン系の伝達物質。セロトニンはトリプトファンから作られる。ノルアドレナリンは副腎でも作られ、ホルモンとして血液中に出る。ドパミンのD1受容体は興奮性、D2受容体は抑制性。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.5（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】 - 明日へブログ（作業療法士の午後61〜65と同じ問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=562",
+     "title": "第55回作業療法士国家試験 午後62｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+     "title": "OpenStax Anatomy and Physiology 2e 12.5 Communication Between Neurons",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+     "title": "OpenStax Anatomy and Physiology 2e 10.2 Skeletal Muscle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/神経筋接合部",
+     "title": "神経筋接合部 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "ノルアドレナリン・アドレナリン・ドパミン・セロトニンは、どれも「聞いたことのある伝達物質」で、迷わせる並び。神経筋接合部（運動神経→骨格筋）は、アセチルコリンだけ、と決めておく。",
+   "memory_tip": "「運動神経→骨格筋＝アセチルコリン」と1対1で覚える。自律神経（交感神経の節後線維）はノルアドレナリン、と別に整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "解剖学／大脳皮質の機能局在（Brodmann）"
+   ],
+   "stem": "Brodmannにより決定された皮質領野で一次運動野に相当するのはどれか。",
+   "choices": [
+    "1野",
+    "4野",
+    "17野",
+    "22野",
+    "44野"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "一次運動野はBrodmannの4野で、答えは2。大脳の中心溝の前にある中心前回に当たる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1野は、3・1・2野とあわせて、一次体性感覚野（中心後回）をなす。感覚の領野で、運動野ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "4野は、中心前回にある一次運動野。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "17野は、一次視覚野（V1）。後頭葉にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "22野は、上側頭回の一部で、ウェルニッケ野（感覚性言語野）に当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "44野は、下前頭回の弁蓋部で、ブローカ野（運動性言語野）に当たる。"
+     }
+    ],
+    "key_points": [
+     "4野＝一次運動野（中心前回）。1・2・3野＝一次体性感覚野（中心後回）。",
+     "17野＝一次視覚野。22野＝ウェルニッケ野。44野＝ブローカ野。",
+     "運動に関わる野でも、44野は運動野ではなく、言語（話す）の領野。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次運動野と一次体性感覚野の位置",
+     "note": "一次運動野（4野）は中心前回、一次体性感覚野（3・1・2野）は中心後回にあり、中心溝をはさんで前後に並ぶ。感覚の1野は、3野・2野とまとめて一次体性感覚野と呼ばれる。",
+     "reference": "ウィキペディア『ブロードマンの脳地図』（本文を確認）https://ja.wikipedia.org/wiki/ブロードマンの脳地図"
+    },
+    {
+     "topic": "言語野：ブローカ野とウェルニッケ野",
+     "note": "44野（下前頭回の弁蓋部）がブローカ野、22野（上側頭回の一部）がウェルニッケ野に当たる。ブローカ野は言葉を話す側、ウェルニッケ野は言葉を理解する側の領野として学ぶ。",
+     "reference": "ウィキペディア『ブロードマンの脳地図』（本文を確認）https://ja.wikipedia.org/wiki/ブロードマンの脳地図"
+    },
+    {
+     "topic": "一次視覚野（17野）",
+     "note": "17野は一次視覚野（V1）に当たり、後頭葉にある。視覚の情報が大脳皮質で最初に届く領野。",
+     "reference": "ウィキペディア『ブロードマンの脳地図』（本文を確認）https://ja.wikipedia.org/wiki/ブロードマンの脳地図"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】 - 明日へブログ（作業療法士の午後61〜65と同じ問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=563",
+     "title": "第55回作業療法士国家試験 午後63｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ブロードマンの脳地図",
+     "title": "ブロードマンの脳地図 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "44野（ブローカ野）は「運動性言語野」と呼ばれるので、「運動」の字につられて選ばない。一次運動野と呼ぶのは4野だけ。",
+   "memory_tip": "「4（し）は運動」。中心溝をはさんで、前（中心前回）が運動で4野、後ろ（中心後回）が感覚で1・2・3野、と位置で覚える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／筋紡錘と神経線維",
+    "神経生理学／感覚受容器"
+   ],
+   "stem": "筋紡錘の感覚神経線維で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Ⅰa",
+    "Ⅰb",
+    "Ⅱ",
+    "α",
+    "γ"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "筋紡錘から出る感覚神経線維は、Ⅰa群とⅡ群なので、答えは1と3。Ⅰbは腱の受容器（ゴルジ腱器官）の線維、αとγは感覚ではなく運動神経線維。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Ⅰa線維（一次終末）は、太い線維で、筋紡錘の錘内筋線維すべてに巻きつくように終わり、筋の長さと、その変化の速さを伝える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅰb線維は、腱の中のゴルジ腱器官から出る感覚線維。筋の張力を伝えるもので、筋紡錘の線維ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ⅱ群線維（二次終末）は、中くらいの太さの感覚線維で、筋紡錘の錘内筋線維の中央付近に終わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "α線維は、錘外筋線維（力を出す通常の筋線維）を支配する運動神経線維。感覚線維ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "γ線維は、錘内筋線維（筋紡錘の中の小さな筋線維）を支配する運動神経線維。感覚線維ではない。"
+     }
+    ],
+    "key_points": [
+     "筋紡錘の感覚線維は、Ⅰa群（一次終末）とⅡ群（二次終末）。",
+     "腱（ゴルジ腱器官）の感覚線維はⅠb群。",
+     "αは錘外筋、γは錘内筋を支配する運動神経線維（感覚ではない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋紡錘の構造と神経支配",
+     "note": "筋紡錘の中には錘内筋線維があり、Ⅰa線維はそのすべてに巻きつき、Ⅱ群線維は中央付近に終わる。錘内筋線維を支配するのはγ運動ニューロン、通常の力を出す錘外筋線維を支配するのはα運動ニューロン。βニューロンは、少数ながら両方を支配する。",
+     "reference": "Wikipedia（英語）『Muscle spindle』（本文を確認）https://en.wikipedia.org/wiki/Muscle_spindle"
+    },
+    {
+     "topic": "ゴルジ腱器官とⅠb線維",
+     "note": "ゴルジ腱器官は、腱の中にある受容器で、Ⅰb線維で信号を送る。筋紡錘が「筋の長さ」を測るのに対して、ゴルジ腱器官は「筋が引く力（張力）」を測る、と整理する。",
+     "reference": "Wikipedia（英語）『Golgi tendon organ』（本文を確認）https://en.wikipedia.org/wiki/Golgi_tendon_organ"
+    },
+    {
+     "topic": "伸張反射（深部腱反射）と筋紡錘",
+     "note": "筋が伸ばされると、筋紡錘の中の筋線維が引き伸ばされて感覚終末が活性化し、その信号が反射弓を経て深部腱反射を起こす。臨床では、腱を叩く検査（膝蓋腱反射など）で、この反射弓を調べる。",
+     "reference": "ウィキペディア『筋紡錘』（本文を確認。Ⅰa・Ⅱ線維の区別は書かれていない）https://ja.wikipedia.org/wiki/筋紡錘"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】 - 明日へブログ（作業療法士の午後61〜65と同じ問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=564",
+     "title": "第55回作業療法士国家試験 午後64｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_spindle",
+     "title": "Muscle spindle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Golgi_tendon_organ",
+     "title": "Golgi tendon organ - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/筋紡錘",
+     "title": "筋紡錘 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "α・γは神経線維の名前としてよく出るが、問われているのは「感覚」神経線維。運動神経のα・γを選ばない。Ⅰbは名前が似ているⅠaと混同しやすい（Ⅰb＝腱）。",
+   "memory_tip": "「筋紡錘はⅠa・Ⅱ（感覚）、腱はⅠb（感覚）、運動はα（外）とγ（中）」と、場所と向き（感覚か運動か）の2つで整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／心周期（心室収縮期）",
+    "循環器／弁の開閉と圧"
+   ],
+   "stem": "心室収縮期に生じているのはどれか。2つ選べ。",
+   "choices": [
+    "三尖弁開放",
+    "僧帽弁閉鎖",
+    "大動脈弁閉鎖",
+    "肺動脈圧低下",
+    "肺動脈弁開放"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "心室収縮期に起こるのは、2の僧帽弁閉鎖と、5の肺動脈弁開放。収縮期は、心室の圧が上がり、まず房室弁（三尖弁・僧帽弁）が閉じ、続いて心室の圧が動脈の圧を超えると、半月弁（大動脈弁・肺動脈弁）が開いて血液を送り出す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "三尖弁（右の房室弁）は、収縮期は閉じている。開くのは、心室の圧が心房の圧より下がる拡張期。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "収縮が始まって心室の圧が心房の圧を上回ると、僧帽弁（左の房室弁）と三尖弁が閉じる。これが等容性収縮期の始まり。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大動脈弁は、収縮期（駆出期）は開いている。閉じるのは、収縮が終わり、心室の圧が大動脈の圧より下がって、拡張期に入るとき。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "収縮期に血液が駆出されると、肺動脈の圧は上がる。肺動脈圧が下がるのは、拡張期。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "右心室の圧が肺動脈の圧を超えると、肺動脈弁が開いて、血液が肺動脈へ送り出される（駆出期）。"
+     }
+    ],
+    "key_points": [
+     "収縮期：房室弁（三尖弁・僧帽弁）は閉鎖、半月弁（大動脈弁・肺動脈弁）は開放（駆出期）。",
+     "拡張期：半月弁が閉じ、そのあと房室弁が開いて、心房から心室へ血液が入る。",
+     "収縮期は動脈圧が上がる時期で、拡張期に下がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心周期の4つの段階",
+     "note": "収縮期は、等容性収縮期（全部の弁が閉じて、心室の圧だけ上がる）と駆出期（半月弁が開いて血液が出る）に分かれる。拡張期は、等容性弛緩期（全部の弁が閉じている）と、心室充満期（房室弁が開く）に分かれる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 19.3（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle ／ Wikipedia（英語）『Cardiac cycle』（本文を確認）https://en.wikipedia.org/wiki/Cardiac_cycle"
+    },
+    {
+     "topic": "半月弁が閉じる時期と、大動脈圧の切痕",
+     "note": "駆出が終わり、心室の圧が大動脈・肺動脈の圧より下がると、半月弁が閉じる。このとき、大動脈圧の波形には、小さな切れこみ（重複切痕）が出る。選択肢3の「大動脈弁閉鎖」は、収縮期の終わりから拡張期の始まりの出来事。",
+     "reference": "OpenStax Anatomy and Physiology 2e 19.3（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    },
+    {
+     "topic": "収縮期血圧と拡張期血圧",
+     "note": "心室が血液を駆出する収縮期に、大きな動脈の圧は上がる。血圧を測るとき、収縮期（最高）血圧は、この時期の圧を見ている。",
+     "reference": "Wikipedia（英語）『Cardiac cycle』（本文を確認）https://en.wikipedia.org/wiki/Cardiac_cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】 - 明日へブログ（作業療法士の午後61〜65と同じ問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=565",
+     "title": "第55回作業療法士国家試験 午後65｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+     "title": "OpenStax Anatomy and Physiology 2e 19.3 Cardiac Cycle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cardiac_cycle",
+     "title": "Cardiac cycle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「開放」「閉鎖」と、「収縮期」「拡張期」の組み合わせを、弁の種類ごとに入れ替えて並べた問題。房室弁と半月弁は、収縮期にはいつも逆の状態（房室弁は閉、半月弁は開）になる、と整理して判断する。",
+   "memory_tip": "収縮期は、「房室弁は閉じて、半月弁は開く」。拡張期は、その逆（半月弁は閉じて、房室弁は開く）。"
+  }
+ ]
+}

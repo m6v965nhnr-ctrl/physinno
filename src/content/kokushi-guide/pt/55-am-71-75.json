@@ -1,0 +1,566 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学／下肢の筋（膝関節屈曲）",
+    "運動学／二関節筋と鵞足"
+   ],
+   "stem": "膝関節屈曲に作用する筋はどれか。",
+   "choices": [
+    "外閉鎖筋",
+    "大内転筋",
+    "恥骨筋",
+    "長内転筋",
+    "薄筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "膝関節をまたいで屈曲に働くのは、選択肢のうち薄筋だけ。薄筋は恥骨から起こり、脛骨上部の内側（鵞足）に付く二関節筋で、股関節の内転に加えて、膝の屈曲と下腿の内旋に働く。ほかの4つは股関節まわりで働く筋で、膝をまたがない。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外閉鎖筋は閉鎖膜の外面から起こる短い筋で、股関節の外旋が主な作用。膝関節はまたがないので、膝の屈曲には働かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大内転筋は大腿骨の粗線と内転筋結節に付く。付着部が大腿骨なので膝関節をまたがず、膝の屈曲には働かない。作用は股関節の内転が主で、坐骨由来の後方の部分は股関節の伸展にも働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "恥骨筋は股関節の屈曲と内転に働く単関節筋。膝関節には作用しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長内転筋は大腿骨の粗線の中ほどに付く股関節の内転筋（屈曲にも働く）。膝関節はまたがず、膝の屈曲には作用しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "薄筋は恥骨から起こり、膝関節の内側を通って脛骨の上部内側に付く。股関節と膝関節の両方をまたぐ二関節筋で、膝の屈曲と下腿の内旋に働く。縫工筋・半腱様筋とともに鵞足をつくる。"
+     }
+    ],
+    "key_points": [
+     "膝の屈曲に働くかどうかは、その筋が膝関節をまたぐかで判断する。",
+     "内転筋群のうち、膝をまたいで脛骨まで届くのは薄筋だけ（股関節内転・膝屈曲・下腿内旋）。",
+     "鵞足を構成するのは、縫工筋・薄筋・半腱様筋の3つ。",
+     "膝屈曲筋の例：ハムストリングス、薄筋、縫工筋、腓腹筋、膝窩筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足（縫工筋・薄筋・半腱様筋）",
+     "note": "縫工筋・薄筋・半腱様筋の3つの腱は、脛骨の上部内側に重なって付着し、鵞足（pes anserinus）をつくる。3つとも膝の屈曲に働き、膝が半分ほど曲がった位置で下腿の内旋にも働く。国試では、構成する筋を問う形でも、膝の屈曲・内旋の作用を問う形でも出る。",
+     "reference": "Kenhub「Gracilis muscle」https://www.kenhub.com/en/library/anatomy/gracilis-muscle（本文を確認）、Wikipedia「Gracilis muscle」https://en.wikipedia.org/wiki/Gracilis_muscle"
+    },
+    {
+     "topic": "大内転筋は2つの部分に分けて考える",
+     "note": "大内転筋は、閉鎖神経に支配される内転部と、坐骨神経に支配されるハムストリング部（坐骨顆部）に分かれる。ハムストリング部は大腿骨の内転筋結節に付く丸い腱になり、股関節の伸展にも働く。ヒトでは、この遠位の腱の一部が膝の内側側副靭帯につながるとされるが、脛骨まで達して膝を曲げる筋ではない（記述は百科事典によるので、教科書とあわせて確認する）。",
+     "reference": "Wikipedia「Adductor magnus」https://en.wikipedia.org/wiki/Adductor_magnus（本文を確認。百科事典のため教科書での確認が望ましい）"
+    },
+    {
+     "topic": "二関節筋としての薄筋（神経支配）",
+     "note": "薄筋は、股関節と膝関節の両方をまたぐ唯一の内転筋とされ、閉鎖神経（L2〜L3）に支配される。内転筋群の多くは閉鎖神経支配で、大内転筋のハムストリング部だけが坐骨神経支配という整理は、筋と神経を結ぶ問題でよく使う。",
+     "reference": "Kenhub「Gracilis muscle」https://www.kenhub.com/en/library/anatomy/gracilis-muscle（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku71-75national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A071",
+     "title": "第55回PT国試 午前第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/gracilis-muscle",
+     "title": "Gracilis muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adductor_magnus",
+     "title": "Adductor magnus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Obturator_externus_muscle",
+     "title": "Obturator externus muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内転筋群はどれも似た作用」と考えると迷う。外閉鎖筋・大内転筋・恥骨筋・長内転筋は股関節の筋で、膝をまたぐのは薄筋だけ。「膝をまたぐか」を最初に確認する。",
+   "memory_tip": "内転筋の中で、脛骨まで届くのは薄筋だけ、と整理する。脛骨の内側に付く3つ（縫工筋・薄筋・半腱様筋）が鵞足。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／歩行（速度による変化）",
+    "評価学／歩行分析"
+   ],
+   "stem": "快適歩行から速度を速めた際の変化で正しいのはどれか。",
+   "choices": [
+    "歩幅は減少する。",
+    "重心の上下動は減少する。",
+    "立脚相の時間は減少する。",
+    "股関節の屈曲角度は減少する。",
+    "体幹の水平面内回旋運動は減少する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。歩行速度は「歩幅×歩行率」で決まり、速く歩くと歩幅も歩行率も大きくなる。1歩行周期が短くなるので、立脚相の時間も短くなる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "速度を上げると歩幅は増える。歩行率（単位時間あたりの歩数）も増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重心の上下動は増える。健常成人10人の実験では、上下の移動幅は遅い歩行の約2.7 cmから速い歩行の約4.8 cmに増えた。減るのは左右の移動幅のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "歩行周期が短くなるため、立脚相の時間は減る。両脚で体を支えている時間も短くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脚を大きく前に振り出すので、股関節の屈曲角度は増える。メタ解析でも、健常な若年成人と高齢者で、速い歩行では股関節屈曲角度が大きくなった。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "減少するのではなく、歩幅を広げて速く歩くと、背骨（骨盤に対する腰や胸）の回旋は大きくなり、骨盤と胸郭が逆向きに回る形に近づく。ただし、胸郭だけの回旋を測ると、ほぼ変わらない、または減るという研究もあり、何を測るかで資料の表現が違う。"
+     }
+    ],
+    "key_points": [
+     "速く歩くと、歩幅と歩行率が増える（速度＝歩幅×歩行率）。",
+     "立脚相・両脚支持期の時間は減る。",
+     "重心の上下動と股関節屈曲角度は増え、左右の重心移動は減る。",
+     "体幹の回旋は、骨盤と胸郭の間のねじれとしては大きくなる。胸郭単独の回旋とは分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行速度と時間・距離因子（メタ解析）",
+     "note": "健常者20研究（587人）をまとめたメタ解析では、快適速度より速く歩くと、歩幅（ステップ長）と歩行率が増えた。立脚相の時間の短縮は、本文では子どもの結果としてはっきり示されている。股関節の屈曲角度は、若年成人でわずかに、高齢者で中等度に増えた。",
+     "reference": "Fukuchi CA et al. Syst Rev 2019（PubMed Centralの本文を確認）https://doi.org/10.1186/s13643-019-1063-z"
+    },
+    {
+     "topic": "重心の上下動と左右動は逆向きに変わる",
+     "note": "速度を上げると、重心の上下の移動幅は増え、左右の移動幅は約7.0 cmから約3.9 cmへ減った。ゆっくり歩くと左右の揺れが大きく、上下動の異常が目立ちにくくなることがある。",
+     "reference": "Orendurff MS et al. J Rehabil Res Dev 2004（PubMedの要約のみ確認）https://doi.org/10.1682/jrrd.2003.10.0150"
+    },
+    {
+     "topic": "骨盤と胸郭の回旋の協調",
+     "note": "速度を上げると、骨盤と胸郭の回旋は、同じ向きに動く形から、逆向きに近い形へ移っていく。歩幅を大きくすると背骨の回旋が大きくなり、小さな歩幅のまま速くしても回旋は小さいままだったという研究がある。一方、胸郭そのものの回旋は小さいまま、あるいは減るという報告もある。",
+     "reference": "Huang Y et al. Gait Posture 2010 https://doi.org/10.1016/j.gaitpost.2010.01.019 ／ Kubo M et al. J Biomech 2006 https://doi.org/10.1016/j.jbiomech.2004.12.024 ／ Yang YT et al. J Appl Biomech 2013 https://doi.org/10.1123/jab.29.3.261（いずれもPubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku71-75national-examanation-am/",
+     "title": "第55回理学療法士国家試験 解説 午前71～75（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=472",
+     "title": "第55回作業療法士国家試験 午前72（共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13643-019-1063-z",
+     "title": "Effects of walking speed on gait biomechanics in healthy participants（Syst Rev 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1682/jrrd.2003.10.0150",
+     "title": "The effect of walking speed on center of mass displacement（2004、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.gaitpost.2010.01.019",
+     "title": "The effects of stride length and stride frequency on trunk coordination in human walking（2010、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.clinbiomech.2005.04.004",
+     "title": "Changes in three dimensional lumbo-pelvic kinematics and trunk muscle activity with speed and mode of locomotion（2005、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/0021-9290(95)00128-x",
+     "title": "Effects of walking velocity on relative phase dynamics in the trunk in human walking（1996、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jbiomech.2004.12.024",
+     "title": "Changes in axial stiffness of the trunk as a function of walking speed（2006、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1123/jab.29.3.261",
+     "title": "Interaction between thorax, lumbar, and pelvis movements in the transverse plane during gait at three velocities（2013、要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「速く歩くと全部大きくなる」と覚えると、立脚相の時間（減る）で間違える。動きの大きさ（歩幅・上下動・関節角度）は増え、時間（立脚相・両脚支持）は減る。左右の重心移動は例外で減る。",
+   "memory_tip": "速く歩くと、距離と動きの大きさは増え、接地している時間は減る。例外として、左右の重心移動は減る、と区別する。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "呼吸器／肺機能検査（肺気量分画）",
+    "呼吸器／換気障害の分類"
+   ],
+   "stem": "肺機能検査とその説明の組合せで正しいのはどれか。",
+   "choices": [
+    "1秒量 ── 安静呼気の呼出開始から1秒間に呼出した肺気量",
+    "残気量 ── 安静呼気位に肺内に残存した肺気量",
+    "肺活量 ── 最大吸気位からゆっくりと最大呼気位まで呼出した肺気量",
+    "拘束性換気障害 ── %肺活量90%未満",
+    "閉塞性換気障害 ── 1秒率80%未満"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "肺活量は、最大吸気位から最大呼気位まで、ゆっくり吐き出した空気の量。選択肢3の説明のとおり。ほかの4つは、定義か基準値が違う。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1秒量は、最大吸気位から努力して一気に吐き出したとき（努力肺活量の測定）の、最初の1秒間の呼出量。安静呼気の呼出開始から測る量ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "安静呼気位に肺内に残る量は、機能的残気量（FRC＝予備呼気量＋残気量）。残気量は、最大呼気位まで吐ききっても肺に残る量。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肺活量の定義どおり。予備吸気量＋1回換気量＋予備呼気量に等しく、全肺気量から残気量を引いた値にもなる。努力して速く吐く必要はなく、ゆっくり吐いて測る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "拘束性換気障害の基準は、%肺活量80%未満。90%ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉塞性換気障害の基準は、1秒率70%未満。80%ではない。"
+     }
+    ],
+    "key_points": [
+     "肺活量（VC）＝予備吸気量＋1回換気量＋予備呼気量。全肺気量（TLC）＝VC＋残気量（RV）。",
+     "安静呼気位に残る量＝機能的残気量（FRC）、最大呼気位に残る量＝残気量（RV）。",
+     "1秒量は努力呼出の最初の1秒の量、1秒率は1秒量÷努力肺活量。",
+     "拘束性＝%肺活量80%未満、閉塞性＝1秒率70%未満、混合性は両方を満たす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画（VC・RV・FRC・TLC）",
+     "note": "肺活量は予備吸気量＋1回換気量＋予備呼気量、全肺気量は肺活量＋残気量。機能的残気量は安静呼気位（呼気の終わり）での肺内の量で、予備呼気量＋残気量にあたる。残気量はスパイロメーターでは直接測れず、ガス希釈法や体プレチスモグラフ法などで求める。ある解説では、肺活量の標準値は男性で約4000〜4500 mL、女性で約3000〜4000 mLとされている。",
+     "reference": "Wikipedia「Lung volumes」https://en.wikipedia.org/wiki/Lung_volumes、Wikipedia「肺活量」https://ja.wikipedia.org/wiki/肺活量（いずれも本文を確認。百科事典のため教科書とあわせて確認する）"
+    },
+    {
+     "topic": "努力肺活量・1秒量・1秒率",
+     "note": "努力肺活量（FVC）は、最大に吸ったあと、強く速く吐いた量。1秒量（FEV1）はそのうち最初の1秒間の量、1秒率はFEV1÷FVC。健常成人の1秒率はおよそ70〜80%で、加齢とともに下がる。閉塞性では、1秒量の低下がFVCより大きいため1秒率が低くなる。拘束性では、1秒量とFVCが同じ割合で下がるので、1秒率は正常かむしろ高くなりうる。",
+     "reference": "Wikipedia「Spirometry」https://en.wikipedia.org/wiki/Spirometry（本文を確認。拘束性の%肺活量80%の基準は記載なし）"
+    },
+    {
+     "topic": "換気障害の分類と代表疾患",
+     "note": "拘束性は肺が広がりにくく肺活量が下がるタイプで、間質性肺炎・肺線維症などが代表。閉塞性は気道が狭く息を吐きにくいタイプで、COPD・気管支喘息が代表。両方の基準を満たすものを混合性という。%肺活量は、実測値を年齢・身長などから求めた予測値で割って出す。数値の基準は、拘束性が%肺活量80%未満、閉塞性が1秒率70%未満（解説サイトでは日本呼吸器学会の基準とされる）。",
+     "reference": "PTカコモン（st-toolbox）第55回A073の補足（解説サイトの記述）https://st-toolbox.com/pt-kakomon/q/55-A073、日本呼吸器学会「呼吸機能検査ハンドブック」の書誌ページ https://www.jrs.or.jp/publication/jrs_guidelines/20211216203306.html（書誌と目次のみ確認。判定基準の数値は本文が会員向けのため未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku71-75national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A073",
+     "title": "第55回PT国試 午前第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lung_volumes",
+     "title": "Lung volumes（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spirometry",
+     "title": "Spirometry（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/肺活量",
+     "title": "肺活量（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20211216203306.html",
+     "title": "呼吸機能検査ハンドブック（日本呼吸器学会）紹介ページ",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「残気量」と「機能的残気量」を取り違えやすい。「安静呼気位」とあれば機能的残気量。また、基準値は「拘束性が%肺活量80%」「閉塞性が1秒率70%」で、90%や80%に入れ替えたひっかけが出る。",
+   "memory_tip": "安静呼気位に残る量は機能的残気量、最大呼気位でも残る量が残気量。拘束は%肺活量で80、閉塞は1秒率で70と、指標と数字をセットで覚える。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "運動学／フィードバック（KRとKP）"
+   ],
+   "stem": "運動学習における結果の知識〈KR〉が与えられるのはどれか。",
+   "choices": [
+    "フリースロー時の肘の伸ばし具合を指導する。",
+    "投げた球がストライクかどうかを教える。",
+    "ボーリングのスコアの付け方を教える。",
+    "バレーボールのルールを教える。",
+    "平泳ぎの手の使い方を教える。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "KR（結果の知識）は、運動が目標を達成できたか、結果がどうだったかを、運動のあとに外から伝える情報。「投げた球がストライクかどうか」は運動の結果そのものなので、KRにあたる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘の伸ばし具合は、動作のやり方に関する情報で、結果ではない。運動後に伝えればKP（パフォーマンスの知識）、運動前なら動作の教示にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ストライクかどうかは、投球が目標を達成したかという結果の情報。運動のあとに外から伝えられるので、KRにあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "スコアの付け方の説明は、競技についての知識の説明で、自分の運動の結果へのフィードバックではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ルールの説明は運動前の知識の提供で、運動の結果や動作に対するフィードバックではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手の使い方は動作のやり方に関する情報。運動後に伝えればKP、運動前なら教示にあたり、結果の知識（KR）ではない。"
+     }
+    ],
+    "key_points": [
+     "KR（Knowledge of Results）＝運動の結果（成否・得点・記録・目標に届いたか）を、運動後に外から伝える情報。",
+     "KP（Knowledge of Performance）＝動作のやり方や質（フォーム・関節の動かし方）の情報。",
+     "見分け方は「結果か、やり方か」。",
+     "ルールや採点法の説明は、運動前の知識の提供で、KRにもKPにも当たらない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "KR（結果の知識）とKP（パフォーマンスの知識）",
+     "note": "KRは、運動のあとに外から与えられる、目標に対する成否の情報。KPは、動きの質やパターン（運動学的なフィードバック）の情報。たとえば、的に当たったかはKR、肘の角度や手の使い方はKP。国試では、例を挙げてKRかKPかを選ばせる形が出やすい。",
+     "reference": "Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning（本文を確認。百科事典のため教科書とあわせて確認する）"
+    },
+    {
+     "topic": "外在的（付加的）フィードバック",
+     "note": "指導者や機器など、外部から付け加えられる情報を、外在的（付加的）フィードバックという。この外在的フィードバックは、KPとKRのどちらかに分けて整理されることがある。学習者に何を伝えているのが結果なのか動作なのかを見れば、分類できる。",
+     "reference": "Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning（本文を確認）"
+    },
+    {
+     "topic": "教示（運動前の情報）とフィードバック（運動後の情報）",
+     "note": "ルールの説明、スコアの付け方、動作の方法のように、運動の前に与える情報は教示（知識の提供）で、フィードバックではない。フィードバックは、運動を行ったあとにその結果や動作について返す情報。同じ内容でも、伝えるタイミングで分類が変わる点に注意する。",
+     "reference": "PTカコモン（st-toolbox）第55回A074の解説 https://st-toolbox.com/pt-kakomon/q/55-A074、解説サイトの記述（明日へブログ）https://asitahe.com/55rigaku71-75national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku71-75national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A074",
+     "title": "第55回PT国試 午前第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_learning",
+     "title": "Motor learning（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も「教える・指導する」で似て見える。運動のあとに結果を返す（KR）のか、動作のやり方を直す（KP）のか、運動前に知識を与える（教示）のかを分ける。肘や手の使い方は丁寧に見えるが、結果ではなくやり方。",
+   "memory_tip": "KR＝Results＝結果、KP＝Performance＝やり方。「当たったか」はKR、「どう動かしたか」はKP。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "感染症／先天性風疹症候群（TORCH）",
+    "内科学／母子感染"
+   ],
+   "stem": "胎児期に感染することで先天性奇形を生じるのはどれか。",
+   "choices": [
+    "MRSA",
+    "結核菌",
+    "風疹ウイルス",
+    "B型肝炎ウイルス",
+    "ヘリコバクター・ピロリ菌"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "胎内感染で先天異常を起こす病原体の代表が風疹ウイルス。妊娠初期に母体が感染すると、胎児が先天性風疹症候群（先天性心疾患・難聴・白内障が3大症状）になることがある。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MRSAはメチシリン耐性黄色ブドウ球菌で、おもに院内感染として、免疫の低下した人の肺炎・創感染などが問題になる。胎内感染で先天異常を起こす病原体としては扱わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "結核菌は、主に空気感染して肺結核を起こす細菌。先天異常（奇形）の代表的な原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "風疹ウイルスは、妊娠初期の母体感染で胎児に先天性風疹症候群（先天性心疾患・難聴・白内障）を起こす。妊娠週数が早いほど頻度が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "B型肝炎ウイルスの母子感染は、主に出産時に起こり、乳児が持続感染（キャリア）になることがある。問題になるのは慢性肝炎・肝硬変・肝細胞がんで、奇形の原因ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヘリコバクター・ピロリ菌は、胃粘膜に定着して慢性胃炎・胃潰瘍・胃がんに関わる細菌。先天異常の原因ではない。"
+     }
+    ],
+    "key_points": [
+     "風疹は、妊娠初期（とくに3カ月以内）の母体感染で、先天性風疹症候群を起こす。",
+     "先天性風疹症候群の3大症状は、先天性心疾患・難聴・白内障。",
+     "胎内感染で先天異常を起こす病原体は、頭文字でTORCHと整理する（トキソプラズマ、その他〔梅毒など〕、風疹、サイトメガロウイルス、単純ヘルペス）。",
+     "風疹の予防はワクチン。妊娠中の接種は避け、妊娠前に免疫をつけておく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "先天性風疹症候群（CRS）",
+     "note": "3大症状は先天性心疾患・難聴・白内障。白内障と先天性心疾患は妊娠初期3カ月以内の母体感染で、難聴は次の3カ月の感染でも起こる。母親が症状の出る感染をした場合の頻度は、妊娠1カ月で50%以上、2カ月で約35%、3カ月で約18%、4カ月で約8%とされ、週数が早いほど高い。大人の約15%は症状が出ない感染（不顕性感染）なので、母親に症状がなくても起こりうる。",
+     "reference": "国立健康危機管理研究機構 感染症情報提供サイト「先天性風疹症候群」https://id-info.jihs.go.jp/relevant-information/rubella/20130508/crs-intro.html（本文を確認）"
+    },
+    {
+     "topic": "風疹の予防とワクチン",
+     "note": "予防の中心は、風疹含有ワクチンで十分な抗体をつけること。妊娠中のワクチン接種は避ける。接種後に妊娠が分かった場合も、これまでのデータでは障害のある児の出生例はなく、妊娠を中断する理由にはならないとされる。抗体のない妊娠可能年齢の女性は、妊娠前に免疫をつけておくことが望ましい。米国CDCも、免疫のない妊婦は出産後すぐに接種するとしている。",
+     "reference": "国立健康危機管理研究機構「先天性風疹症候群」https://id-info.jihs.go.jp/relevant-information/rubella/20130508/crs-intro.html、米国CDC「Clinical Overview of Rubella」https://www.cdc.gov/rubella/hcp/clinical-overview/index.html（本文を確認）"
+    },
+    {
+     "topic": "TORCH症候群",
+     "note": "胎内感染で先天異常や発達障害を起こす病原体をまとめた呼び方。T＝トキソプラズマ、O＝その他（梅毒など）、R＝風疹ウイルス、C＝サイトメガロウイルス、H＝単純ヘルペスウイルス。国試では、病原体の名前から「胎内感染で奇形を起こすか」を選ぶ形で出る。",
+     "reference": "PTカコモン（st-toolbox）第55回A075の補足（解説サイトの記述）https://st-toolbox.com/pt-kakomon/q/55-A075"
+    },
+    {
+     "topic": "B型肝炎の母子感染",
+     "note": "B型肝炎ウイルスは、出産時が主な感染の機会の一つで、乳児期に感染すると約9割が生涯続く慢性感染になる。このため、妊婦は妊娠の早い時期にHBs抗原の検査を受け、HBs抗原陽性の母から生まれた乳児も検査する。ここで問題にされるのは慢性化であり、奇形ではない。",
+     "reference": "米国CDC「Clinical Overview of Hepatitis B」https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html（本文を確認。奇形の記載はなし）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku71-75national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A075",
+     "title": "第55回PT国試 午前第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://id-info.jihs.go.jp/relevant-information/rubella/20130508/crs-intro.html",
+     "title": "先天性風疹症候群（国立健康危機管理研究機構 感染症情報提供サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/rubella/hcp/clinical-overview/index.html",
+     "title": "Clinical Overview of Rubella（米国CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html",
+     "title": "Clinical Overview of Hepatitis B（米国CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「母子感染する」ことと「先天異常を起こす」ことを混同しやすい。B型肝炎は母子感染が重要だが、問題になるのは持続感染（慢性化）で、奇形の原因ではない。",
+   "memory_tip": "胎内感染は頭文字でTORCH（トキソプラズマ・その他・風疹・サイトメガロ・ヘルペス）。選択肢にTORCHの病原体が1つだけあれば、それが答え。"
+  }
+ ]
+}

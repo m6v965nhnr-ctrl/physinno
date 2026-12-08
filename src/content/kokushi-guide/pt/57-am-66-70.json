@@ -1,0 +1,599 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化と吸収（脂質）",
+    "生理学／胆汁・膵液"
+   ],
+   "stem": "脂質の消化吸収について正しいのはどれか。",
+   "choices": [
+    "胆汁は胆囊で生成される。",
+    "胆汁酸はコレステロールから生合成される。",
+    "トリプシンがトリグリセリドを分解する。",
+    "Oddi括約筋の弛緩により胆汁が空腸へ放出される。",
+    "ミセル内の脂質消化物は輸送蛋白により小腸上皮細胞内へ取り込まれる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "胆汁酸は肝臓でコレステロールを材料にして作られるので、正答は2。胆汁を作る場所（肝臓）、トリプシンの対象（蛋白質）、胆汁の出口（十二指腸）を正しく押さえれば、ほかの選択肢を外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胆汁を作るのは肝臓（肝細胞）。胆囊は胆汁をためて、水分を吸収して濃くし、食事のときに送り出す役目である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "胆汁酸は肝臓でコレステロールから合成される（ヒトの一次胆汁酸はコール酸とケノデオキシコール酸）。胆汁酸は脂肪を乳化し、ミセルを作って脂質の消化・吸収を助ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "トリプシンは膵液の蛋白質分解酵素。トリグリセリド（中性脂肪）を分解するのは膵リパーゼで、脂肪酸とモノグリセリドに分ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Oddi括約筋がゆるむと、胆汁と膵液は大十二指腸乳頭（Vater乳頭）から十二指腸（下行部）へ出る。空腸ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "国試・教科書の標準的な説明では、ミセルから離れた脂肪酸やモノグリセリドは脂に溶けやすいため、細胞膜を単純拡散で通って小腸上皮細胞に入る。細胞内でトリグリセリドに作り直され、カイロミクロンとしてリンパ管（中心乳び管）へ出る。なお研究では、CD36などの輸送蛋白が脂肪酸の取り込みに関わることも報告されており、資料により表現が違う。この問題は公式正答どおり「単純拡散」として×と考える。"
+     }
+    ],
+    "key_points": [
+     "胆汁は肝臓で作られ、胆囊でためて濃くされる。胆汁に消化酵素は含まれない。",
+     "胆汁酸の材料はコレステロール。大部分は回腸で再吸収されて肝臓に戻る（腸肝循環）。",
+     "中性脂肪を分解するのは膵リパーゼ、トリプシンは蛋白質を分解する。",
+     "胆汁の出口は十二指腸（Vater乳頭）。脂質の消化物はミセル→単純拡散で上皮へ→カイロミクロン→リンパ管。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腸肝循環",
+     "note": "十二指腸に出た胆汁酸は、そのまま便に出るのではなく、大部分（約95%）が回腸付近で再吸収され、門脈を通って肝臓に戻り、また胆汁として出される。胆汁酸を作ることは、体からコレステロールを捨てる道すじの一つでもある。",
+     "reference": "石塚敏「胆汁酸分子種の多様性」化学と生物 52(5), 2014 https://katosei.jsbba.or.jp/download_pdf.php?aid=157"
+    },
+    {
+     "topic": "膵液の消化酵素",
+     "note": "膵液には、蛋白質を分解するトリプシン・キモトリプシン、でんぷんを分解する膵アミラーゼ、脂肪を分解する膵リパーゼなどが含まれる。トリプシンは前駆体（トリプシノーゲン）として出され、腸で活性化される。酵素の名前と分解する栄養素の組み合わせは、国試でよく入れ替えられる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.7 Chemical Digestion and Absorption: A Closer Look https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    },
+    {
+     "topic": "胆汁の通り道とOddi括約筋",
+     "note": "肝臓で作られた胆汁は、胆囊にためられて最大で約10倍に濃くされる。脂肪を含む食べ物が十二指腸に入るとコレシストキニン（CCK）が出て、胆囊が縮み、Oddi括約筋がゆるんで、胆汁が膵液と一緒に十二指腸へ流れ込む。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot66-70national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-66-70/",
+     "title": "第57回 AM共通 問66〜70 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A066",
+     "title": "第57回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.7 Chemical Digestion and Absorption",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://katosei.jsbba.or.jp/download_pdf.php?aid=157",
+     "title": "石塚敏「胆汁酸分子種の多様性 構造・代謝と生理作用」化学と生物 52(5), 2014（日本農芸化学会）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22811425/",
+     "title": "Abumrad NA, Davidson NO. Role of the gut in lipid homeostasis. Physiological Reviews 2012（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胆囊で生成」は、ためる場所と作る場所の入れ替え。「輸送蛋白により」は、ブドウ糖やアミノ酸の吸収（輸送体を使う）と混ぜたひっかけ。",
+   "memory_tip": "作るのは肝臓、ためるのは胆囊、出すのは十二指腸、と場所を3つに分けて覚える。水に溶けるもの（糖・アミノ酸）は輸送体、脂に溶けるもの（脂肪酸）は膜を通り抜ける、と分けて考える。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／排便反射",
+    "生理学／自律神経（骨盤神経）"
+   ],
+   "stem": "排便機構で正しいのはどれか。",
+   "choices": [
+    "排便中枢は第5腰髄にある。",
+    "S状結腸に糞便が到達すると便意を感じる。",
+    "直腸壁からの求心路は陰部神経を経由する。",
+    "骨盤神経の刺激で内肛門括約筋抑制が起こる。",
+    "大腸内容物を肛門側に輸送するのは分節運動である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "骨盤神経（副交感神経）が働くと、直腸が縮み、平滑筋でできた内肛門括約筋がゆるむ。これが排便反射の中心なので、正答は4。中枢は仙髄、便意は直腸、求心路は骨盤神経、運ぶ運動は蠕動、と整理すると他の選択肢は外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "排便中枢は仙髄（第2〜4仙髄）にある。腰髄ではない。ふだんは上位の中枢（脳）からの抑制を受けている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "便意は、便が直腸に入って直腸の壁が引き伸ばされたときに起こる。S状結腸に便がたまっているだけでは便意は起こらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "直腸の壁の伸びを伝える求心路は骨盤神経（骨盤内臓神経）。陰部神経は体性神経で、会陰の皮膚感覚と外肛門括約筋（随意的に締める筋）を受け持つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "骨盤神経は仙髄（S2〜S4）から出る副交感神経で、刺激されると直腸を縮め、内肛門括約筋（平滑筋）をゆるめる。この反射で便が押し出されやすくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内容物を肛門の方へ送るのは蠕動運動（大腸では1日に数回の強い大蠕動も起こる）。分節運動は内容物を混ぜる運動で、先へ送る力はほとんどない。"
+     }
+    ],
+    "key_points": [
+     "排便中枢は仙髄S2〜S4。",
+     "便意は直腸の壁の伸展で起こる（S状結腸ではない）。",
+     "骨盤神経（副交感）：直腸の収縮＋内肛門括約筋の弛緩。求心路も骨盤神経。",
+     "陰部神経（体性）：外肛門括約筋を随意的に締める。送る運動は蠕動、混ぜる運動は分節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排便反射の流れ",
+     "note": "大蠕動で便が直腸に入る→直腸壁が伸びる→骨盤神経を通って仙髄の排便中枢と大脳に伝わり便意が起こる→骨盤神経で直腸が縮み内肛門括約筋がゆるむ→外肛門括約筋は意思でゆるめるまで締まっている。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.5 The Small and Large Intestines https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    },
+    {
+     "topic": "骨盤内臓神経（骨盤神経）",
+     "note": "S2〜S4の前枝から出る副交感神経で、下行結腸の遠位からS状結腸・直腸、膀胱、生殖器などに分布する。内臓からの感覚（求心性線維）も同じ道を通って脊髄に戻る。排尿でも排便でも「副交感神経＝出す方向」と覚えると整理しやすい。",
+     "reference": "Wikipedia「Pelvic splanchnic nerves」https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves"
+    },
+    {
+     "topic": "消化管の運動の種類",
+     "note": "分節運動は輪状筋がところどころで縮んで内容物を混ぜる運動、蠕動運動は口側が縮み肛門側がゆるんで内容物を先へ送る運動。大腸では、膨起（ハウストラ）の収縮でゆっくり混ぜて動かし、1日3〜4回ほどの大蠕動で一気に直腸へ送る。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.5 The Small and Large Intestines https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot66-70national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-66-70/",
+     "title": "第57回 AM共通 問66〜70 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A067",
+     "title": "第57回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.5 The Small and Large Intestines",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves",
+     "title": "Pelvic splanchnic nerves（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defecation",
+     "title": "Defecation（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "陰部神経と骨盤神経の入れ替えに注意。肛門の「外」の括約筋（随意・骨格筋）が陰部神経、「内」の括約筋（不随意・平滑筋）と直腸が骨盤神経。",
+   "memory_tip": "内は自律（骨盤神経・平滑筋・勝手にゆるむ）、外は自分の意思（陰部神経・骨格筋・がまんできる）と、内外で分けて考える。排尿の中枢（仙髄）と同じ高さ、とあわせて覚えると混ざりにくい。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／月経周期",
+    "生理学／女性ホルモンと基礎体温"
+   ],
+   "stem": "月経について誤っているのはどれか。",
+   "choices": [
+    "分泌期は14日間である。",
+    "月経期は基礎体温が高温相になる。",
+    "月経期は子宮内膜の機能層が剝離する。",
+    "子宮内膜の増殖は卵胞ホルモンの作用による。",
+    "増殖期には子宮内膜の厚さは約5mmとなる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "基礎体温が高温相になるのは、排卵後に黄体からプロゲステロン（黄体ホルモン）が出る分泌期である。月経期は黄体が退縮してプロゲステロンが下がるので低温相。よって誤りは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。分泌期（黄体期）は黄体の寿命で決まり、約14日でほぼ一定。周期の長さの個人差は、主に増殖期（卵胞期）の長さの違いによる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "記述が誤り（これが答え）。高温相は排卵後の分泌期で、プロゲステロンが体温を約0.3〜0.5℃上げる。月経期は黄体が退縮してプロゲステロンが減るため、低温相に戻る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。エストロゲンとプロゲステロンが急に減ると、子宮内膜の機能層がはがれて出血する。基底層は残り、次の周期の再生のもとになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。増殖期には、育っていく卵胞から出る卵胞ホルモン（エストロゲン）の作用で、機能層が再生・増殖する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。月経直後は薄い内膜が、増殖期にエストロゲンで厚くなり、約5mm程度になる。分泌期にはさらに厚くなる。厚さの数値は資料や測り方（組織か超音波か）で幅があり、超音波では増殖期4.5〜8mmなどと示されるが、約5mmはその範囲内である。"
+     }
+    ],
+    "key_points": [
+     "月経期・増殖期は低温相、排卵後の分泌期は高温相（プロゲステロンの作用）。",
+     "分泌期（黄体期）は約14日で一定。周期の長さの違いは増殖期の違い。",
+     "増殖期はエストロゲン、分泌期はプロゲステロンが主役。",
+     "月経ではがれるのは機能層、基底層は残る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "基礎体温の二相性",
+     "note": "排卵があると、基礎体温は低温相と高温相の二相になる。高温相は排卵の後から始まり、黄体期のあいだ続くので、排卵があったことを後から知る目安になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Female Reproductive Endocrinology」https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-reproductive-endocrinology/female-reproductive-endocrinology"
+    },
+    {
+     "topic": "子宮内膜の機能層と基底層",
+     "note": "子宮内膜は、周期ごとに厚くなったりはがれたりする機能層と、はがれずに残る基底層に分かれる。月経では機能層だけがはがれ、基底層から次の内膜が作られる。分泌期には腺がグリコーゲンを多く含む液を出し、ら旋動脈が発達して着床に備える。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 27.2 Anatomy and Physiology of the Ovarian Reproductive System https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+    },
+    {
+     "topic": "子宮内膜の厚さの目安",
+     "note": "内膜の厚さは周期のなかで変わり、月経のあとは薄く、増殖期に厚くなり、分泌期に最も厚くなる。超音波での目安の一例は、増殖期4.5〜8mm、分泌期6〜12mm。数値は資料や測り方で違うので、国試では「増殖期に厚くなり、分泌期にさらに厚くなる」という流れで押さえる。",
+     "reference": "UW Emergency Radiology「US of the Normal Endometrium」https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/7-female-reproductive/us-of-the-normal-endometrium"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot66-70national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-66-70/",
+     "title": "第57回 AM共通 問66〜70 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A068",
+     "title": "第57回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-reproductive-endocrinology/female-reproductive-endocrinology",
+     "title": "Female Reproductive Endocrinology（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "title": "OpenStax Anatomy and Physiology 2e, 27.2",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/7-female-reproductive/us-of-the-normal-endometrium",
+     "title": "US of the Normal Endometrium（University of Washington, Emergency Radiology）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「月経期＝出血がある時期＝何か上がっていそう」と考えないこと。月経期はホルモンが下がった結果なので、体温も低い。",
+   "memory_tip": "黄体（プロゲステロン）があるあいだだけ体温が高い、と考える。黄体ができる排卵後に上がり、黄体が消えると下がって月経が来る。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "運動学／呼吸商・METs"
+   ],
+   "stem": "エネルギー代謝で誤っているのはどれか。",
+   "choices": [
+    "安静時代謝量は基礎代謝量より小さい。",
+    "基礎代謝量はホルモンの影響を受ける。",
+    "安静時代謝量は体重減少により低下する。",
+    "呼吸商は脂肪の燃焼が多くなると低下する。",
+    "代謝当量1単位は酸素3.5 mL/kg/分の摂取量を基準としている。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "基礎代謝量は、早朝空腹時・仰臥位・目覚めて安静という、いちばん条件をしぼった状態で測る最小限のエネルギー量。安静時代謝量（座位安静など）はそれより条件がゆるく、姿勢を保つ分などが加わるので大きい。よって誤りは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "記述が誤り（これが答え）。大小が逆。安静時代謝量は基礎代謝量より大きい。日本の研究報告では、座位安静時代謝量を仰臥位安静（基礎代謝）より約10%大きいとして計算している。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。甲状腺ホルモンは細胞の酸素消費を高めるため、甲状腺機能亢進症（Basedow病など）では基礎代謝が上がり、低下症では下がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。安静時の代謝は、筋などの除脂肪組織が多くを担う。体重、とくに除脂肪量が減ると安静時代謝量も下がる。食事制限でも代謝量は下がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。呼吸商は「出したCO2の量÷使ったO2の量」。糖質だけを燃やすと1.0、脂肪だけだと約0.7なので、脂肪を燃やす割合が増えると呼吸商は下がる（蛋白質は約0.8）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。1メッツ（METs）は座って安静にしているときの酸素摂取量で、3.5mL/kg/分を基準とする。運動の強さを、その何倍かで表す。"
+     }
+    ],
+    "key_points": [
+     "基礎代謝量＜安静時代謝量。基礎代謝は早朝空腹時・仰臥位・覚醒安静で測る。",
+     "呼吸商＝CO2排出量÷O2消費量。糖質1.0、蛋白質約0.8、脂肪約0.7。",
+     "1メッツ＝3.5mL/kg/分（座位安静時の酸素摂取量）。",
+     "基礎代謝は甲状腺ホルモン・体格（除脂肪量）・年齢などの影響を受ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "1日のエネルギー消費の内訳",
+     "note": "1日に使うエネルギーのおよそ60%が基礎代謝、約10%が食事誘発性熱産生、残り約30%が家事や運動などの身体活動とされる。食事誘発性熱産生は、蛋白質だけだと約30%、糖質だけだと約6%、脂質だけだと約4%、ふつうの食事で約10%。",
+     "reference": "公益財団法人長寿科学振興財団 健康長寿ネット「エネルギー消費量の測定」https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/energy-sokutei.html"
+    },
+    {
+     "topic": "メッツとエネルギー消費量の計算",
+     "note": "メッツは安静座位を1とした運動の強さの単位で、1メッツ＝3.5mL/kg/分。消費エネルギー（kcal）はおよそ「メッツ×時間（時）×体重（kg）」で見積もれ、例えば体重50kgの人が6メッツの運動を30分すると約150kcal。普通の歩行は約3メッツ。",
+     "reference": "公益財団法人長寿科学振興財団 健康長寿ネット「運動とエネルギー」https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-kiso/undou-energy.html"
+    },
+    {
+     "topic": "呼吸商（RQ）",
+     "note": "呼吸商は体内で燃やしている栄養素を推定する指標で、定常状態でのCO2排出量÷O2消費量。糖質1.0、脂肪約0.7、蛋白質約0.8、ふつうの混合食で約0.8。脂肪を多く燃やすほど値は0.7に近づく。",
+     "reference": "Wikipedia「Respiratory quotient」https://en.wikipedia.org/wiki/Respiratory_quotient"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot66-70national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-66-70/",
+     "title": "第57回 AM共通 問66〜70 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A069",
+     "title": "第57回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://mhlw-grants.niph.go.jp/system/files/2014/147031/201439017A_upload/201439017A0008.pdf",
+     "title": "田中茂穂ほか「ヒューマンカロリメーターを用いたメッツ表の妥当性の検討」平成26年度 厚生労働科学研究 分担研究報告（国立健康・栄養研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-kiso/undou-energy.html",
+     "title": "運動とエネルギー（健康長寿ネット、長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/energy-sokutei.html",
+     "title": "エネルギー消費量の測定（健康長寿ネット、長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_quotient",
+     "title": "Respiratory quotient（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basal_metabolic_rate",
+     "title": "Basal metabolic rate（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "呼吸商の式は「CO2÷O2」。逆（O2÷CO2）に覚えていると、脂肪で上がるのか下がるのかを取り違える。資料によっては式を逆に書いているものもあるので注意。",
+   "memory_tip": "基礎代謝は「生きるための最低ライン」、安静時代謝は「座っているだけでも少し上乗せ」と考えると、大小を間違えない。呼吸商は、脂肪は酸素を多く使うので分母（O2）が大きくなり値が下がる、と考える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／膝関節の回旋",
+    "解剖学／ハムストリングス・鵞足"
+   ],
+   "stem": "右下肢の運動の様子を図に示す。関与する主な筋はどれか。",
+   "choices": [
+    "膝窩筋",
+    "大腿二頭筋",
+    "薄筋",
+    "半腱様筋",
+    "縫工筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図は、椅子に座って膝を約90°曲げたまま、右の下腿を外旋させて、つま先を外側（本人の右側）に向ける動き。膝を曲げた状態で下腿を外旋させる主な筋は、腓骨頭に付く大腿二頭筋なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膝窩筋は、大腿骨外側顆から脛骨の後面に付き、下腿を内旋させる筋（伸ばしきった膝の「ロック」を外して曲げ始める役目）。外旋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大腿二頭筋は膝の外側を通って腓骨頭に付く。膝を曲げた状態で下腿を外側へ回す（外旋）主な筋である。膝の屈曲、長頭は股関節の伸展にも働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "薄筋は鵞足（脛骨の内側上部）に付き、股関節の内転と膝の屈曲、下腿の内旋に働く。外旋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半腱様筋は内側ハムストリングスで鵞足に付き、膝を曲げた状態で下腿を内旋させる。股関節の伸展にも働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "縫工筋も鵞足に付き、膝では屈曲と下腿の内旋に働く。股関節では屈曲・外転・外旋なので「外旋」と混同しやすいが、膝では内旋である。"
+     }
+    ],
+    "key_points": [
+     "膝を曲げた状態での下腿の外旋筋は大腿二頭筋（腓骨頭に付く）。",
+     "下腿の内旋筋：半腱様筋・半膜様筋・薄筋・縫工筋・膝窩筋。",
+     "鵞足を作るのは縫工筋・薄筋・半腱様筋で、いずれも膝の屈曲と下腿の内旋。",
+     "図は正面から見ているので、本人の右足は図の左側に描かれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿二頭筋",
+     "note": "長頭は坐骨結節（半腱様筋と共通の腱）、短頭は大腿骨粗線外側唇と外側筋間中隔から起こり、腓骨頭に付く。長頭は坐骨神経の脛骨神経部、短頭は総腓骨神経部の支配で、支配神経が頭ごとに違う点も問われやすい。膝の屈曲、膝を曲げた位置での下腿外旋、長頭は股関節伸展に働く。",
+     "reference": "Wikipedia「Biceps femoris muscle」https://en.wikipedia.org/wiki/Biceps_femoris_muscle"
+    },
+    {
+     "topic": "膝窩筋",
+     "note": "膝窩筋は大腿骨外側顆から脛骨後面に付く小さな筋。大腿骨が固定されていれば下腿を内旋させ、伸ばしきった膝のロックを外して曲げ始めさせる。脛骨神経（L5・S1）支配。",
+     "reference": "Wikipedia「Popliteus muscle」https://en.wikipedia.org/wiki/Popliteus_muscle"
+    },
+    {
+     "topic": "鵞足（がそく）",
+     "note": "縫工筋・薄筋・半腱様筋の腱がまとまって脛骨の内側上部に付く部分。支配神経はそれぞれ大腿神経・閉鎖神経・脛骨神経と3つに分かれる。膝を曲げた状態では、いずれも下腿の内旋に働くと整理する。",
+     "reference": "Wikipedia「Pes anserinus (leg)」https://en.wikipedia.org/wiki/Pes_anserinus_(leg)、「Sartorius muscle」https://en.wikipedia.org/wiki/Sartorius_muscle、「Semitendinosus muscle」https://en.wikipedia.org/wiki/Semitendinosus_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot66-70national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-66-70/",
+     "title": "第57回 AM共通 問66〜70 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A070",
+     "title": "第57回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+     "title": "Biceps femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Popliteus_muscle",
+     "title": "Popliteus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Semitendinosus_muscle",
+     "title": "Semitendinosus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pes_anserinus_(leg)",
+     "title": "Pes anserinus (leg)（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "縫工筋は股関節では外旋に働くが、膝（下腿）では内旋。関節ごとに作用が違う筋に注意。また図の左右（本人の右は図の左）を取り違えると、内旋と外旋を逆に読んでしまう。",
+   "memory_tip": "付く場所で考える。外側（腓骨頭）に付く大腿二頭筋は外へ回す、内側（鵞足・脛骨内側）に付く筋は内へ回す。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q70-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／手の筋（外来筋と内在筋）",
+    "解剖学／母指の筋"
+   ],
+   "stem": "手の外来筋はどれか。",
+   "choices": [
+    "短母指外転筋",
+    "短小指屈筋",
+    "短母指屈筋",
+    "短母指伸筋",
+    "短掌筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "手の外来筋とは、前腕から起こって腱が手に届く筋のこと。短母指伸筋は橈骨の後面と前腕骨間膜から起こるので外来筋にあたる。名前に「短」が付いていても、起始が前腕なら外来筋。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "短母指外転筋は、舟状骨結節や屈筋支帯から起こり母指の基節骨に付く母指球筋。起始も停止も手の中にある内在筋（正中神経支配）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "短小指屈筋は、有鈎骨鈎や屈筋支帯から起こり小指の基節骨に付く小指球筋。手の中で完結する内在筋（尺骨神経支配）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短母指屈筋は、屈筋支帯や手根骨から起こり母指の基節骨に付く母指球筋で、内在筋。浅頭は正中神経、深頭は尺骨神経が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "短母指伸筋は橈骨の後面と前腕骨間膜から起こり、母指の基節骨底に付く。起始が前腕にあるので外来筋。橈骨神経の深枝（後骨間神経）が支配し、母指のMP関節を伸ばす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "短掌筋は、手掌腱膜や屈筋支帯から起こり、手のひらの尺側の皮膚に付く小さな皮筋。手の中で完結するので内在筋に入る（尺骨神経浅枝支配）。"
+     }
+    ],
+    "key_points": [
+     "外来筋＝前腕（または上腕）から起こり、腱が手に入る筋。内在筋＝起始も停止も手の中の筋。",
+     "判断は名前ではなく起始の場所。「短」が付いても、短母指伸筋は前腕起始の外来筋。",
+     "母指の外来筋：長母指屈筋・長母指外転筋・長母指伸筋・短母指伸筋。母指球の内在筋：短母指外転筋・短母指屈筋・母指対立筋・母指内転筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "解剖学的嗅ぎタバコ窩",
+     "note": "母指を強く伸ばしたとき、手首の橈側にできるくぼみ。その縁の一方を、短母指伸筋と長母指外転筋の腱がそろってつくる。前腕から来た外来筋の腱が手に入っていく様子を、体の表面で確かめられる場所。",
+     "reference": "Wikipedia「Extensor pollicis brevis muscle」https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle"
+    },
+    {
+     "topic": "母指球筋・小指球筋の神経支配",
+     "note": "母指球の短母指外転筋は正中神経、短母指屈筋は浅頭が正中神経・深頭が尺骨神経。小指球の短小指屈筋と、短掌筋は尺骨神経が支配する。同じ「手の内在筋」でも支配神経が分かれる点が、神経麻痺の問題で問われやすい。",
+     "reference": "明日へブログ 第58回共通問題51〜55解説 https://asitahe.com/58ptot51-55national-examanation-am/ 、Wikipedia「Palmaris brevis muscle」https://en.wikipedia.org/wiki/Palmaris_brevis_muscle"
+    },
+    {
+     "topic": "短掌筋",
+     "note": "手掌腱膜などから起こり、小指球の皮膚に付く皮筋。小指球の皮膚を引き寄せて手のひらのくぼみを深くし、握りを助けるとされる。尺骨神経の浅枝が支配する、珍しい筋。",
+     "reference": "Wikipedia「Palmaris brevis muscle」https://en.wikipedia.org/wiki/Palmaris_brevis_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot51-55national-examanation-am/",
+     "title": "第58回（R5）共通問題 解説【午前51〜55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A051",
+     "title": "第58回PT国試 午前第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
+     "title": "Extensor pollicis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Palmaris_brevis_muscle",
+     "title": "Palmaris brevis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短」が付く筋はみな手の中の小さな筋だと思い込むと、短母指伸筋を内在筋と間違える。短母指伸筋は長母指外転筋と並んで前腕の背側から起こる。",
+   "memory_tip": "母指の「伸ばす・外へ開く」筋（長母指外転筋・短母指伸筋・長母指伸筋）は、どれも前腕の背側から来る外来筋、と前腕背側の深層筋としてまとめて覚える。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／脊髄の伝導路",
+    "神経系／錐体路"
+   ],
+   "stem": "下行神経路はどれか。",
+   "choices": [
+    "後脊髄小脳路",
+    "前脊髄視床路",
+    "前脊髄小脳路",
+    "外側脊髄視床路",
+    "外側皮質脊髄路"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "下行路は、脳から脊髄へ指令を送る経路。外側皮質脊髄路は大脳皮質の運動野から起こり、延髄の錐体交叉で反対側へ渡って脊髄の側索を下る錐体路なので、下行路。ほかの4つはすべて脊髄から上へ向かう上行路。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後脊髄小脳路は上行路。主に下肢・体幹下部の、意識にのぼらない深部感覚（筋や腱の情報）を同側の小脳へ送る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前脊髄視床路は上行路。粗大な触覚・圧覚を視床へ送る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前脊髄小脳路は上行路。下肢の意識にのぼらない深部感覚を小脳へ送る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外側脊髄視床路は上行路。主に痛覚・温度覚を視床へ送る。線維は脊髄のレベルで反対側へ渡ってから上行する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "外側皮質脊髄路は大脳皮質から脊髄へ向かう下行路（錐体路）。皮質脊髄路の線維の大部分（約9割）が延髄の錐体交叉で反対側へ渡り、側索を下って四肢の随意運動を伝える。"
+     }
+    ],
+    "key_points": [
+     "伝導路の名前は「出発点→行き先」の順。「脊髄○○路」は脊髄から上へ（上行路）、「○○脊髄路」は脳から脊髄へ（下行路）。",
+     "下行路の例：皮質脊髄路（外側・前）、赤核脊髄路、前庭脊髄路、網様体脊髄路、視蓋脊髄路。",
+     "外側皮質脊髄路は延髄の錐体交叉で交叉し、脊髄側索を下る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄視床路の外側と前",
+     "note": "外側脊髄視床路は主に痛覚・温度覚、前脊髄視床路は粗大な触覚・圧覚を伝える。どちらも脊髄に入って1〜2髄節上がったところで、前白交連を通って反対側へ渡る。解説によっては外側脊髄視床路に粗大な触圧覚も含めて書くものがあり、資料によって表現が少し違う。国試では「外側＝温痛覚」で押さえる。",
+     "reference": "Wikipedia「Spinothalamic tract」https://en.wikipedia.org/wiki/Spinothalamic_tract"
+    },
+    {
+     "topic": "皮質脊髄路の交叉",
+     "note": "皮質脊髄路の線維の大部分は延髄の錐体で交叉して外側皮質脊髄路となり、四肢・手指の運動を担う。交叉しない一部（約1割）は前皮質脊髄路として前索を下り、主に体幹・頸・肩の筋に関わる。このため、内包など交叉より上の損傷では反対側の片麻痺が起こる。",
+     "reference": "Wikipedia「Corticospinal tract」https://en.wikipedia.org/wiki/Corticospinal_tract"
+    },
+    {
+     "topic": "脊髄小脳路（意識にのぼらない深部感覚）",
+     "note": "後脊髄小脳路・前脊髄小脳路は、意識にのぼらない深部感覚（筋や腱からの情報）を小脳へ送る上行路で、運動の調整に使われる。名前が「脊髄→小脳」の順なので、上行路だと名前から判断できる。",
+     "reference": "PTカコモン 第58回午前52 https://st-toolbox.com/pt-kakomon/q/58-A052 、明日へブログ https://asitahe.com/58ptot51-55national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot51-55national-examanation-am/",
+     "title": "第58回（R5）共通問題 解説【午前51〜55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A052",
+     "title": "第58回PT国試 午前第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinothalamic_tract",
+     "title": "Spinothalamic tract（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corticospinal_tract",
+     "title": "Corticospinal tract（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前」「外側」「後」の位置の言葉に気を取られると迷う。上下の向きは、名前の中で「脊髄」が前にあるか後ろにあるかで決まる。",
+   "memory_tip": "名前を左から読むと、そのまま信号の流れる向きになる。皮質→脊髄なら下り、脊髄→視床・小脳なら上り。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／腰神経叢・閉鎖神経",
+    "解剖学／股関節内転筋群"
+   ],
+   "stem": "閉鎖神経で正しいのはどれか。",
+   "choices": [
+    "第1仙髄神経根からの線維を含む。",
+    "大腿外側の表在覚を支配する。",
+    "仙骨神経叢から分岐する。",
+    "坐骨切痕を通る。",
+    "薄筋を支配する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "閉鎖神経は腰神経叢（L2〜L4）から出て、閉鎖管を通って大腿の内側へ行き、内転筋群（薄筋を含む）と大腿内側の皮膚を支配する。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "閉鎖神経はL2〜L4の神経根からなり、仙髄（S1）の線維は含まない。S1を含むのは坐骨神経や上殿・下殿神経など仙骨神経叢の枝。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腿外側の皮膚感覚は外側大腿皮神経が支配する。閉鎖神経の皮枝が支配するのは大腿の内側。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "閉鎖神経は腰神経叢の枝。仙骨神経叢から出るのは坐骨神経・上殿神経・下殿神経など。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "閉鎖神経は骨盤の側壁を下り、閉鎖孔の上部にある閉鎖管を通って大腿へ出る。坐骨切痕（大坐骨孔）を通るのは坐骨神経や上殿・下殿神経など。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "薄筋は大腿内側の内転筋群の一つで、閉鎖神経が支配する。閉鎖神経は長内転筋・短内転筋・大内転筋・薄筋・外閉鎖筋を支配する。"
+     }
+    ],
+    "key_points": [
+     "閉鎖神経：腰神経叢（L2〜L4）→閉鎖管→大腿内側。内転筋群と大腿内側の皮膚を支配。",
+     "比べる神経：大腿神経（腰神経叢、L2〜L4、筋裂孔を通り大腿前面へ）、坐骨神経（仙骨神経叢、大坐骨孔を通る）。",
+     "大内転筋は閉鎖神経と坐骨神経（脛骨神経部）の二重支配。恥骨筋は大腿神経が主で、閉鎖神経も加わることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節内転筋群と支配神経",
+     "note": "長内転筋・短内転筋・薄筋・外閉鎖筋は閉鎖神経。大内転筋は閉鎖神経に加えて坐骨神経（脛骨神経部）も支配する。恥骨筋は大腿神経が主で、閉鎖神経が加わることがある。内閉鎖筋は閉鎖神経ではなく仙骨神経叢の枝（内閉鎖筋神経）が支配する点もひっかけになりやすい。",
+     "reference": "Wikipedia「Obturator nerve」https://en.wikipedia.org/wiki/Obturator_nerve 、PTカコモン 第58回午前53 https://st-toolbox.com/pt-kakomon/q/58-A053"
+    },
+    {
+     "topic": "腰神経叢と仙骨神経叢の主な枝",
+     "note": "腰神経叢（主にL1〜L4）：腸骨下腹神経・腸骨鼠径神経・陰部大腿神経・外側大腿皮神経・大腿神経・閉鎖神経。仙骨神経叢（主にL4〜S3）：上殿神経・下殿神経・坐骨神経・後大腿皮神経など。神経根の高さと神経叢の対応を合わせて覚えると、選択肢1・3のような問題が解ける。",
+     "reference": "明日へブログ 第58回共通問題51〜55解説 https://asitahe.com/58ptot51-55national-examanation-am/ 、Wikipedia「Obturator nerve」https://en.wikipedia.org/wiki/Obturator_nerve"
+    },
+    {
+     "topic": "外側大腿皮神経",
+     "note": "大腿外側の皮膚感覚を担うのは外側大腿皮神経で、閉鎖神経（大腿内側）とは担当する範囲が違う。皮膚の感覚を担う神経と、筋を動かす神経を区別して、どの部位を誰が担当するかを対応させて覚える。",
+     "reference": "PTカコモン 第58回午前53 https://st-toolbox.com/pt-kakomon/q/58-A053 （大腿外側＝外側大腿皮神経の記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot51-55national-examanation-am/",
+     "title": "第58回（R5）共通問題 解説【午前51〜55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A053",
+     "title": "第58回PT国試 午前第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Obturator_nerve",
+     "title": "Obturator nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉鎖」の名前から閉鎖孔を通ることは思い出せても、神経叢を仙骨神経叢と取り違えやすい。閉鎖神経・大腿神経は腰神経叢、坐骨神経は仙骨神経叢。",
+   "memory_tip": "神経の名前＝通り道・行き先で整理する。閉鎖神経は閉鎖管を通って大腿の内側（内転筋）へ、大腿神経は前側（大腿四頭筋）へ、坐骨神経は坐骨切痕のほう（後ろ）へ。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／大動脈弓の枝",
+    "解剖学／頭頸部・上肢の動脈"
+   ],
+   "stem": "大動脈弓から直接分枝するのはどれか。2つ選べ。",
+   "choices": [
+    "腕頭動脈",
+    "右鎖骨下動脈",
+    "左鎖骨下動脈",
+    "右椎骨動脈",
+    "左椎骨動脈"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "大動脈弓から直接出る枝は、心臓に近い順に腕頭動脈・左総頸動脈・左鎖骨下動脈の3本。右の鎖骨下動脈は腕頭動脈から、椎骨動脈は左右とも鎖骨下動脈から分かれる。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腕頭動脈は大動脈弓の最初で最大の枝。すぐに右総頸動脈と右鎖骨下動脈に分かれ、右の頭頸部と右上肢へ血液を送る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "右鎖骨下動脈は大動脈弓から直接ではなく、腕頭動脈から分かれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "左側には腕頭動脈がないので、左鎖骨下動脈は大動脈弓から直接出る（3番目の枝）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "右椎骨動脈は右鎖骨下動脈の枝。大動脈弓から見ると、腕頭動脈→右鎖骨下動脈→右椎骨動脈と2段階先になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "左椎骨動脈は通常、左鎖骨下動脈の枝。大動脈弓から直接出るのは少数にみられる変異で、標準の解剖としては×。"
+     }
+    ],
+    "key_points": [
+     "大動脈弓の枝（近い順）：腕頭動脈 → 左総頸動脈 → 左鎖骨下動脈。",
+     "腕頭動脈は右側だけ。右総頸動脈と右鎖骨下動脈に分かれる。",
+     "椎骨動脈は左右とも鎖骨下動脈の枝。左右の椎骨動脈は合流して脳底動脈になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大動脈弓の分枝の変異",
+     "note": "標準の3本の分枝（腕頭動脈・左総頸動脈・左鎖骨下動脈）は約75%の人にみられる。左総頸動脈が腕頭動脈と共通の幹から出る型や、左椎骨動脈が大動脈弓から直接出る型などの変異もある。国試では標準の形で答える。",
+     "reference": "Wikipedia「Aortic arch」https://en.wikipedia.org/wiki/Aortic_arch"
+    },
+    {
+     "topic": "椎骨動脈と脳底動脈",
+     "note": "椎骨動脈は鎖骨下動脈から出て、頸椎の横突孔を上り、大後頭孔から頭蓋内に入る。左右の椎骨動脈は合流して脳底動脈となり、内頸動脈系とともにWillis動脈輪をつくる。脳幹・小脳・後頭葉への血流を担う椎骨脳底動脈系として、脳卒中の症状の理解にもつながる。",
+     "reference": "PTカコモン 第58回午前54 https://st-toolbox.com/pt-kakomon/q/58-A054 （椎骨動脈は鎖骨下動脈の枝）、明日へブログ https://asitahe.com/58ptot51-55national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot51-55national-examanation-am/",
+     "title": "第58回（R5）共通問題 解説【午前51〜55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A054",
+     "title": "第58回PT国試 午前第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aortic_arch",
+     "title": "Aortic arch（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "左右で枝の出方が違う点がねらわれる。右は腕頭動脈を経由するが、左は総頸動脈・鎖骨下動脈が大動脈弓から直接出る。",
+   "memory_tip": "右には「まとめ役」の腕頭動脈が1本あり、左はまとめ役がいないので2本が直接出る、と考えると左右の違いを取り違えない。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／腹膜（小網・大網）",
+    "解剖学／消化器"
+   ],
+   "stem": "小網でつながる臓器はどれか。2つ選べ。",
+   "choices": [
+    "胃",
+    "肝臓",
+    "十二指腸",
+    "腎臓",
+    "膵臓"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の扱い：「2つ選べ」の問題だが、正しい選択肢が胃・肝臓・十二指腸の3つあったため、1・2、1・3、2・3のどの組み合わせでも正解として採点された。小網は肝臓と、胃の小弯・十二指腸の始まりの部分を結ぶ腹膜なので、3つとも小網でつながる臓器にあたる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "小網の2つの部分",
+     "note": "小網は2枚の腹膜が重なった薄い膜で、肝胃間膜（肝臓と胃の小弯）と肝十二指腸間膜（肝臓と十二指腸の上部）からなる。肝十二指腸間膜の右の自由縁の中には、固有肝動脈・総胆管・門脈が通る。",
+     "reference": "Wikipedia「Lesser omentum」https://en.wikipedia.org/wiki/Lesser_omentum"
+    },
+    {
+     "topic": "網嚢孔（ウィンスロー孔）",
+     "note": "小網の右の自由縁（肝十二指腸間膜）は、網嚢孔の前の壁になる。網嚢孔は、胃の後ろにある網嚢と、腹膜腔の残りの部分とをつなぐ入り口。",
+     "reference": "Wikipedia「Lesser omentum」https://en.wikipedia.org/wiki/Lesser_omentum"
+    },
+    {
+     "topic": "後腹膜臓器",
+     "note": "腎臓と膵臓は、後腹壁にくっついた後腹膜にある臓器で、小網ではつながらない。一方、十二指腸は始まりの部分（上部）が肝十二指腸間膜で肝臓とつながる。この十二指腸の扱いが、正解が3つになった理由。",
+     "reference": "PTカコモン 第58回午前55 https://st-toolbox.com/pt-kakomon/q/58-A055 （腎臓・膵臓は後腹膜臓器）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot51-55national-examanation-am/",
+     "title": "第58回（R5）共通問題 解説【午前51〜55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A055",
+     "title": "第58回PT国試 午前第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lesser_omentum",
+     "title": "Lesser omentum（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "３通りの解答を正解として採点する。（理由：３つの選択肢が正解であるため、３通りの解答を正解として採点する。） 認められる解答：1・2 または 1・3 または 2・3",
+   "trap": "大網と小網を取り違えやすい。小網は肝臓と胃の小弯・十二指腸を結ぶ。大網は胃の大弯からエプロンのように垂れ下がり、横行結腸の前を覆う。",
+   "memory_tip": "小網は「肝臓から下りる膜」：肝臓→胃（肝胃間膜）と肝臓→十二指腸（肝十二指腸間膜）の2つの部分でできている、と分けて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "神経内科学／失行",
+    "神経内科学／失語・失読"
+   ],
+   "stem": "高次脳機能障害と症候の組合せで正しいのはどれか。",
+   "choices": [
+    "観念失行敬礼など単純な口頭指示に従った動作ができない。",
+    "純粋失読文字を指でなぞっても読めない。",
+    "伝導失語物品呼称ができない。",
+    "観念運動失行適切に道具を使用できない。",
+    "肢節運動失行習熟した行為の遂行が拙劣になる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "肢節運動失行は、麻痺や感覚障害では説明できないのに、ボタンかけや硬貨をつまむといった慣れた細かい動作がぎこちなくなる症状である。症状の説明が名前と正しく組み合わさっているのは5だけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "敬礼やバイバイなど、口頭で指示された簡単な身ぶりができないのは観念運動失行の特徴。観念失行は、道具を使う動作や、いくつかの手順が続く行為がうまくできない状態を指す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "純粋失読（失書を伴わない失読）では、文字を指でなぞると読めることが多い（なぞり読み）。書く力も保たれる。なぞっても読めないのは、失読失書など別の型を考える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "伝導失語の中心の症状は復唱の障害。自発話は流暢で理解もよい。呼称でも音の言い誤り（音韻性錯語）は出るが、「物の名前が出てこない」ことが中心なのは健忘失語（失名詞失語）である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "道具を正しく使えないのは観念失行の特徴。観念運動失行では、ふだんの場面で自然に道具を使うことはできるのに、指示されたときの身ぶりや道具を使うまね（パントマイム）ができない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "肢節運動失行は、中心溝のまわりの病変で、反対側の手の慣れた動作（ボタンかけ、硬貨をつまむ、手袋をはめる等）が拙劣になる。筋力や感覚の低下だけでは説明できない。"
+     }
+    ],
+    "key_points": [
+     "観念運動失行：指示された身ぶり・パントマイムができない（敬礼、歯みがきのまね）。自然な場面ではできる。",
+     "観念失行：実際の道具の使用や、手順の続く行為ができない（マッチでろうそくに火をつける等）。",
+     "肢節運動失行：慣れた細かい動作がぎこちない（ボタンかけ等）。中心溝周辺の病変。",
+     "純粋失読はなぞると読める・書ける。伝導失語は復唱障害、健忘失語は呼称障害が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行の3つの型の見分け方",
+     "note": "日本の国試では、観念運動失行＝指示された身ぶり・まねができない、観念失行＝道具の使用や系列行為ができない、肢節運動失行＝慣れた動作が拙劣、という整理で出題されることが多い。観念運動失行と観念失行は主に左半球（頭頂葉）の病変で起こり、肢節運動失行は中心溝のまわりの病変で反対側の手に出る。肢節運動失行は軽い麻痺と区別しにくいため、失行に含めない立場もある。",
+     "reference": "日本語版ウィキペディア「失行」 https://ja.wikipedia.org/wiki/失行 ／ MSDマニュアル プロフェッショナル版 Apraxia https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia"
+    },
+    {
+     "topic": "失語の型と復唱・呼称",
+     "note": "伝導失語は、話す・理解するは比較的よいのに、復唱で音の言い誤りが目立つ。病変は左の上側頭回や下頭頂葉の皮質下とされる。健忘失語（失名詞失語）は、流暢で理解も復唱もよく、名前が出てこないことが中心で、回りくどい言い方になる。「復唱できるか」は失語の型を分ける大事な手がかり。",
+     "reference": "MSDマニュアル プロフェッショナル版 Aphasia https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "純粋失読（失書を伴わない失読）",
+     "note": "多くは左の後大脳動脈の梗塞で、左の視覚野と脳梁膨大部が傷つき、見た文字の情報が言語の領域に届かなくなる。書く経路は保たれているので、自分で書いた文字を後で読めないことがある。指で文字をなぞると読める（運動覚を使う）ことがあり、リハビリにも使われる。",
+     "reference": "英語版ウィキペディア Pure alexia https://en.wikipedia.org/wiki/Pure_alexia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B036",
+     "title": "第58回PT国試 午後第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia",
+     "title": "Apraxia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/失行",
+     "title": "失行（日本語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pure_alexia",
+     "title": "Pure alexia（英語版ウィキペディア）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「観念」と「観念運動」の入れ替えが定番のひっかけ。敬礼・パントマイムは観念運動失行、実際の道具使用は観念失行。なお海外の文献では、観念失行を「手順の障害」、道具の知識の障害を「概念失行」と分けて呼ぶことがあり、資料により言葉の使い方が違う。",
+   "memory_tip": "「まね（身ぶり）ができない＝観念運動」「本物の道具が使えない＝観念」「慣れた手の動きが下手＝肢節運動」と、何ができないかで3つに分ける。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "保健医療福祉／健康増進法",
+    "保健医療福祉／がん検診"
+   ],
+   "stem": "がん検診の実施が規定されているのはどれか。",
+   "choices": [
+    "介護保険法",
+    "健康増進法",
+    "生活保護法",
+    "障害者総合支援法",
+    "健康日本21（第二次）"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "市町村が行うがん検診は、健康増進法第19条の2と、それを受けた健康増進法施行規則第4条の2（第6号「がん検診」）に、市町村が努める健康増進事業として定められている。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "介護保険法は、要介護認定・介護給付・地域支援事業など、介護が必要な人への仕組みを定める法律。がん検診の根拠ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "健康増進法第19条の2で、市町村は厚生労働省令で定める健康増進事業の実施に努めるとされ、施行規則第4条の2にがん検診が挙げられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "生活保護法は、生活・教育・住宅・医療・介護・出産・生業・葬祭の8種類の扶助を定める法律。がん検診は含まれない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "障害者総合支援法は、障害福祉サービスや自立支援医療、地域生活支援事業などを定める法律。がん検診の根拠ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "健康日本21（第二次）は法律ではなく、健康増進法第7条に基づく「国民の健康の増進の総合的な推進を図るための基本的な方針」で示された国の健康づくり運動。平成25年度から始まった。がん検診の実施そのものを規定するものではない。"
+     }
+    ],
+    "key_points": [
+     "がん検診の根拠法は健康増進法（第19条の2、施行規則第4条の2）。実施主体は市町村（努力義務）。",
+     "同じ条文の事業には、歯周病検診・骨粗鬆症検診・肝炎ウイルス検診もある。",
+     "特定健康診査は「高齢者の医療の確保に関する法律」が根拠。混同しない。",
+     "健康日本21は法律ではなく、健康増進法に基づく基本方針。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "健康増進法にもとづく市町村の健康増進事業",
+     "note": "健康増進法施行規則第4条の2は、市町村が行う事業として、歯周病検診、骨粗鬆症検診、肝炎ウイルス検診、特定健診の対象にならない人への健康診査と保健指導、がん検診を挙げている。がん検診の受診歴などの情報を、転入先の市町村が前の市町村に求められる規定もある。",
+     "reference": "e-Gov法令検索 健康増進法施行規則 https://laws.e-gov.go.jp/law/415M60000100086 、健康増進法 https://laws.e-gov.go.jp/law/414AC0000000103"
+    },
+    {
+     "topic": "国が勧めるがん検診",
+     "note": "国は「がん予防重点健康教育及びがん検診実施のための指針」で、市町村が行うがん検診の内容を示している。対象は胃がん・大腸がん・肺がん・乳がん・子宮頸がんの5つ。職場や健康保険組合で行われる検診もある。",
+     "reference": "厚生労働省「がん検診」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
+    },
+    {
+     "topic": "健康日本21",
+     "note": "健康増進法第7条にもとづき、厚生労働大臣が定める「国民の健康の増進の総合的な推進を図るための基本的な方針」で進める国民の健康づくり運動。第二次は平成25年度から始まり、生活習慣病の発症予防・重症化予防などを柱とした。法律そのものではない点が国試でよく問われる。",
+     "reference": "厚生労働省「健康日本21（第二次）」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kenkounippon21.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B037",
+     "title": "第58回PT国試 午後第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/414AC0000000103",
+     "title": "健康増進法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/415M60000100086",
+     "title": "健康増進法施行規則（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/325AC0000000144",
+     "title": "生活保護法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+     "title": "がん検診（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kenkounippon21.html",
+     "title": "健康日本21（第二次）（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「健康日本21」は名前に健康増進の内容が入っているので選びたくなるが、法律ではなく基本方針。問題は「規定されている」ものを聞いているので、法律の条文に書いてあるかで判断する。",
+   "memory_tip": "検診・健診は根拠法とセットで覚える。がん検診＝健康増進法、特定健診＝高齢者医療確保法、乳幼児健診＝母子保健法、学校の健康診断＝学校保健安全法。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "義肢装具学／体幹装具",
+    "義肢装具学／交互歩行装具（RGO）"
+   ],
+   "stem": "装具と疾患の組合せで正しいのはどれか。",
+   "choices": [
+    "Williams型装具側弯症",
+    "Milwaukee装具腰部脊柱管狭窄症",
+    "交互歩行装具（RGO）二分脊椎（機能残存レベルTh12）",
+    "Oppenheimer型装具正中神経麻痺",
+    "スウェーデン式膝装具大腿神経麻痺"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "交互歩行装具（RGO）は、左右の股継手をケーブルなどでつなぎ、片方の股関節が曲がるともう片方が伸びるようにして、下肢を自分で振り出せない対麻痺の人に交互の歩行をさせる装具。機能残存レベルTh12の二分脊椎は股関節まわりの筋が働かず、適応になるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Williams型装具は、腰仙部の伸展（後屈）と側屈を制限し、屈曲は許す腰仙椎の装具。腰椎分離症・すべり症や、前かがみで楽になる腰部脊柱管狭窄症に使う。側弯症の矯正には使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Milwaukee装具は、骨盤から頸部まで覆う装具（CTLSO）で、側弯症（特にカーブの頂点が上位胸椎にあるもの）や後弯症の進行を抑えるために使う。腰部脊柱管狭窄症の装具ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Th12レベルでは股関節を曲げる筋も働かず、自分で脚を振り出せない。RGOは左右の股継手の連動で、体幹の動きから交互の一歩を作るため、胸髄レベルの二分脊椎や対麻痺がよい適応になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Oppenheimer型装具は、ばねで手関節と手指の伸展を助ける装具で、高位の橈骨神経麻痺による下垂手に使う。正中神経麻痺（猿手）には、母指を対立位に保つ装具などを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スウェーデン式膝装具は、膝が後ろに反る（反張膝）のを防ぐ装具。大腿神経麻痺では大腿四頭筋が働かず、問題は膝の過伸展ではなく体重をかけたときの膝折れである。"
+     }
+    ],
+    "key_points": [
+     "Milwaukee装具＝側弯症（上位胸椎カーブ）。Williams型装具＝腰椎分離・すべり症、腰部脊柱管狭窄症。",
+     "RGO＝胸髄レベルの対麻痺・二分脊椎の交互歩行。左右の股継手をケーブルで連動。",
+     "Oppenheimer型装具＝橈骨神経麻痺（下垂手）。",
+     "スウェーデン式膝装具＝反張膝。大腿神経麻痺の問題は膝折れ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交互歩行装具（RGO）のしくみと適応",
+     "note": "股から足までの長下肢装具で、左右の股継手がケーブルやバーでつながる。片方の股関節を曲げるともう片方が伸び、両方が同時に曲がって崩れることも防ぐ。もとは脊髄髄膜瘤の子どもに作られ、のちに成人の胸髄損傷による対麻痺にも使われた。使うには、上肢の十分な筋力、股・膝の拘縮がないこと、練習を理解できることが必要とされる。",
+     "reference": "英語版ウィキペディア Reciprocating gait orthosis https://en.wikipedia.org/wiki/Reciprocating_gait_orthosis"
+    },
+    {
+     "topic": "側弯症の体幹装具",
+     "note": "Milwaukee装具は頸部のリングまである全体幹の装具（CTLSO）で、主に成長期の、進行している中等度の側弯に使い、カーブの進行を抑えることが目的とされる。カーブの頂点がもっと下（下位胸椎〜腰椎）なら、脇の下までのアンダーアーム型（Boston型など）が使われる。装具でも進行が止まらない大きなカーブは手術を考える。",
+     "reference": "英語版ウィキペディア Milwaukee brace https://en.wikipedia.org/wiki/Milwaukee_brace"
+    },
+    {
+     "topic": "末梢神経麻痺と装具の組合せ",
+     "note": "橈骨神経麻痺は下垂手になり、手関節・手指の伸展を助けるOppenheimer型装具やトーマス型懸垂装具を使う。正中神経麻痺は母指の対立ができない猿手になり、対立装具を使う。尺骨神経麻痺は鷲手になり、MP関節の過伸展を防ぐナックルベンダーなどを使う。大腿神経麻痺では膝折れが問題になる。",
+     "reference": "国試解説サイト（明日へブログ 第58回午後36〜40 https://asitahe.com/58rigaku36-40national-expmanation-pm/ 、PTカコモン 58-B038 https://st-toolbox.com/pt-kakomon/q/58-B038）の記載をもとに整理。公的資料では未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B038",
+     "title": "第58回PT国試 午後第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Reciprocating_gait_orthosis",
+     "title": "Reciprocating gait orthosis（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Milwaukee_brace",
+     "title": "Milwaukee brace（英語版ウィキペディア）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "装具の名前と「似た部位の別の病気」を入れ替えるのが定番。Williams型とMilwaukeeはどちらも体幹装具なので、腰（Williams）と側弯（Milwaukee）を入れ替えた選択肢に注意する。",
+   "memory_tip": "装具は「何の動きを止めるか・助けるか」で考える。Williams＝腰の反りを止める、スウェーデン式＝膝の反りを止める、Oppenheimer＝手首・指を起こす、RGO＝左右の脚を交互に出す。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "物理療法／温熱療法の生理作用",
+    "生理学／神経線維と温度"
+   ],
+   "stem": "温熱の局所反応で正しいのはどれか。",
+   "choices": [
+    "加温によって血液の粘性が増加する。",
+    "Aδ線維がC線維よりも温度変化の影響を受けやすい。",
+    "組織温度が1 ℃上昇すると代謝率は2 ～3倍に増加する。",
+    "反射性血管拡張作用は加温部位の循環が増加する現象である。",
+    "組織温度が1 ℃上昇すると神経伝導速度は0.2 m/sec増加する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "有髄で細いAδ線維は、無髄のC線維より温度変化で伝導が変わりやすい（冷やすとC線維より先に伝導が止まる）。ほかの選択肢は、方向・数値・定義のどれかが違うので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "温度が上がると血液の粘性は下がる（流れやすくなる）。血管の拡張とあわせて局所の血流が増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "有髄線維は無髄線維より温度の影響を受けやすい。動物の神経を冷やした実験では、有髄線維は平均約7℃で伝導が止まり、無髄線維は約3℃まで伝導が残った。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「2〜3倍」は温度が10℃上がったときの目安（Q10が約2〜3）。1℃あたりに直すと約1割前後の増加にとどまる（資料により約7〜13%と表現が違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "加温した場所そのものの血管拡張は、局所への直接の作用。反射性血管拡張は、体幹や反対側の手足など、加温した場所から離れた部位の血管が反射で広がる現象を指す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "桁が1つ違う。組織温度が1℃上がると、神経伝導速度は約2 m/sec速くなる（0.2 m/secではない）。"
+     }
+    ],
+    "key_points": [
+     "加温で血液の粘性は低下、血流は増加。",
+     "代謝は10℃で2〜3倍（Q10）。1℃では約1割前後。",
+     "神経伝導速度は1℃あたり約2 m/sec変わる。",
+     "反射性血管拡張＝加温部位から離れた部位の血管拡張。有髄線維は無髄（C）線維より温度の影響を受けやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "温度と神経伝導速度",
+     "note": "腓骨神経を調べた研究では、皮膚・神経近くの温度が1℃変わるごとに伝導速度が約2.0 m/sec変わり、32℃にそろえる補正式が提案された。別の研究では、低い温度ほど1℃あたりの変化が大きく、高い温度では小さくなる（直線ではない）ことも示されている。神経伝導検査で手足を温めてから測るのはこのため。",
+     "reference": "Halar EM ほか. Arch Phys Med Rehabil 1981;62:439-43（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/7283685/ ／ Todnem K ほか. J Neurol Neurosurg Psychiatry 1989（要約のみ確認）https://doi.org/10.1136/jnnp.52.4.497"
+    },
+    {
+     "topic": "有髄線維と無髄線維の温度による伝導停止",
+     "note": "ネコの伏在神経を冷やした実験では、有髄線維は平均7.2℃、無髄線維は平均2.7℃で伝導が止まり、無髄線維のほうが低温まで伝導が残った。17℃より低い範囲で、有髄線維の伝導速度の落ち方が大きかった（17〜37℃では両者の割合の変化はほぼ同じ）。つまり違いがはっきり出る根拠は冷却の実験で、寒冷療法で痛みが減る仕組みの説明にも使われる。",
+     "reference": "Franz DN, Iggo A. J Physiol 1968;199:319-45（要約のみ確認）https://doi.org/10.1113/jphysiol.1968.sp008656"
+    },
+    {
+     "topic": "反射性血管拡張（遠隔部の血管拡張）",
+     "note": "体幹を温めると手の血管が広がる、片方の耳を温めると反対の耳の血管が広がる、といった、加温部位から離れた場所で起こる血管拡張が古くから研究されてきた。視床下部など中枢が関わる体温調節の反射と考えられている。温熱療法で、直接温められない部位の血流を増やしたいときの考え方につながる。",
+     "reference": "Murakami N, Sakata Y. Jpn J Physiol 1976（要約のみ確認）https://doi.org/10.2170/jjphysiol.26.267 ／ Appenzeller O, Schnieden H. J Appl Physiol 1964（題名のみ確認）https://doi.org/10.1152/jappl.1964.19.5.995"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B039",
+     "title": "第58回PT国試 午後第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7283685/",
+     "title": "Peroneal nerve conduction velocity: the importance of temperature correction（Halar ほか, 1981）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1113/jphysiol.1968.sp008656",
+     "title": "Conduction failure in myelinated and non-myelinated axons at low temperatures（Franz & Iggo, 1968）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Q10_(temperature_coefficient)",
+     "title": "Q10 (temperature coefficient)（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemorheology",
+     "title": "Hemorheology（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.2170/jjphysiol.26.267",
+     "title": "Effects of noradrenaline injected into the brainstem on reflex vasodilatation in the pinna of rabbits（Murakami & Sakata, 1976）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「1℃」と「10℃」、「2」と「0.2」の入れ替えがひっかけの定番。数字の単位と桁を必ず確かめる。",
+   "memory_tip": "温度の数字は「10℃で代謝2〜3倍」「1℃で伝導速度2 m/sec」と、10と1を対にして覚える。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "運動生理学／エネルギー供給系",
+    "生理学／ATP産生"
+   ],
+   "stem": "持久力に必要なエネルギー供給系の説明で正しいのはどれか。",
+   "choices": [
+    "ATPは大量に体内に保存できる。",
+    "解糖系の過程をTCA回路という。",
+    "解糖系は無酸素性エネルギー供給系である。",
+    "酸化系は無酸素性エネルギー供給系である。",
+    "ATP-CP系は有酸素性エネルギー供給系である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "解糖系は、細胞質でブドウ糖（グリコーゲン）をピルビン酸まで分解してATPを作る過程で、酸素を使わないので無酸素性のエネルギー供給系である。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋の中のATPはごく少なく、数秒の収縮分しかない。ATP-CP系・解糖系・酸化系で、たえず作り直されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "解糖系とTCA回路は別の過程。解糖系は細胞質で、TCA回路はミトコンドリアの中で進み、酸化系（有酸素系）の一部である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "解糖系は酸素を使わずにATPを作る。酸素の供給が追いつかないとピルビン酸は乳酸になる。数十秒〜数分の強い運動を支える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "酸化系は、TCA回路と電子伝達系で酸素を使ってATPを作る有酸素性の系。長く続く持久的な運動を支える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ATP-CP系はクレアチンリン酸のリン酸をADPに渡してATPを作り、酸素を使わない無酸素性の系。最大努力で数秒〜10秒ほどの瞬発的な運動を支える。"
+     }
+    ],
+    "key_points": [
+     "無酸素性：ATP-CP系（数秒〜10秒程度）と解糖系（数十秒〜数分）。",
+     "有酸素性：酸化系（TCA回路＋電子伝達系、ミトコンドリア）。持久力の中心。",
+     "体内のATPはわずかしかなく、たえず再合成される。",
+     "解糖系（細胞質）とTCA回路（ミトコンドリア）は別の過程。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "3つのエネルギー供給系",
+     "note": "ATP-CP系は最も速くATPを作れるが、続くのは最大努力の最初の5〜8秒ほどとされる。解糖系はブドウ糖1分子から差し引き2ATPと少ないが、酸素なしで速く作れる。酸化系は時間はかかるが大量のATPを作れ、長時間の運動を支える。実際の運動では3つが同時に働き、時間と強さで割合が変わる。",
+     "reference": "英語版ウィキペディア Phosphocreatine https://en.wikipedia.org/wiki/Phosphocreatine 、Glycolysis https://en.wikipedia.org/wiki/Glycolysis"
+    },
+    {
+     "topic": "ATPの量と再合成",
+     "note": "体の中にあるATPはごく少量で、筋1 gあたり数μmol程度。そのかわり1日に体重に近い量を作っては使っており、1つのATPは1日に1000回以上作り直される計算になる。このため「ATPを大量に貯めておく」ことはできない。",
+     "reference": "英語版ウィキペディア Adenosine triphosphate https://en.wikipedia.org/wiki/Adenosine_triphosphate"
+    },
+    {
+     "topic": "TCA回路の場所と役割",
+     "note": "TCA回路（クエン酸回路）は、真核細胞ではミトコンドリアの基質で進む。解糖系でできたピルビン酸はミトコンドリアでアセチルCoAになり、TCA回路に入る。TCA回路で作られたNADHやFADH2が電子伝達系で酸素を使ってATPを作るので、全体として有酸素性の系に分類される。",
+     "reference": "英語版ウィキペディア Citric acid cycle https://en.wikipedia.org/wiki/Citric_acid_cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B040",
+     "title": "第58回PT国試 午後第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glycolysis",
+     "title": "Glycolysis（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Phosphocreatine",
+     "title": "Phosphocreatine（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adenosine_triphosphate",
+     "title": "Adenosine triphosphate（英語版ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Citric_acid_cycle",
+     "title": "Citric acid cycle（英語版ウィキペディア）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「解糖系」と「TCA回路」、「無酸素性」と「有酸素性」を入れ替えた選択肢が並ぶ。それぞれの系が酸素を使うか、細胞のどこで進むかをセットで確認する。",
+   "memory_tip": "酸素を使わない2つ（ATP-CP系・解糖系）は短時間、酸素を使う1つ（酸化系）は長時間、と「2つの無酸素＋1つの有酸素」で整理する。"
+  }
+ ]
+}

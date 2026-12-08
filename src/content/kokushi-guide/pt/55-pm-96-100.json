@@ -1,0 +1,525 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／認知症の非薬物療法",
+    "精神医学／精神療法の種類"
+   ],
+   "stem": "認知症患者に対して行われるのはどれか。2つ選べ。",
+   "choices": [
+    "音楽療法",
+    "内観療法",
+    "森田療法",
+    "精神分析療法",
+    "リアリティオリエンテーション"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "認知症の人に行われるのは、音楽療法（1）とリアリティオリエンテーション（5）。どちらも、言葉で深く振り返ることを求めず、見当識や感情の安定を支える方法だから。内観療法・森田療法・精神分析療法は、自分の体験を言葉でふり返る力を前提にした精神療法で、おもに神経症圏などが対象。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "歌や簡単な楽器演奏は、記憶の障害があっても参加しやすい。気持ちの安定、意欲の向上、人との交流につながるため、認知症の非薬物療法として使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "身近な人との関わりを「してもらったこと」などの視点で思い起こして自分を見つめ直す方法。記憶と内省の力が必要で、認知症には向かない。おもな対象は神経症、依存症など。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "不安や症状をなくそうとせず、そのまま受け入れながら、やるべき行動・作業に取り組む体験を重ねる療法。おもな対象は不安症や強迫症などの神経質傾向で、認知症の治療ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自由連想などで無意識の葛藤を言葉にして、洞察を得ることをめざす。高い言語能力と内省力が必要で、おもに神経症圏に用いる。認知症には行わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "日常の会話や小集団の場で、日付・場所・季節・人物などを繰り返し伝え、見当識の障害を補う方法。混乱や不安をやわらげることをねらう。"
+     }
+    ],
+    "key_points": [
+     "認知症の非薬物療法の代表：音楽療法、リアリティオリエンテーション、回想法、運動療法、環境調整。",
+     "内観療法・森田療法・精神分析療法は、言葉による内省を前提にした精神療法で、認知症には向かない。",
+     "リアリティオリエンテーション：場所・時間・状況・人物などを繰り返し伝えて、見当識を保つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "認知症の非薬物療法とBPSDへの対応",
+     "note": "認知症の行動・心理症状（BPSD）には、薬より先に、ケア・環境調整・リハビリなどの非薬物療法を優先する。つじつまの合わない話も否定や叱責をせず、その人らしさを尊重するパーソンセンタードケアが基本。リアリティオリエンテーション、音楽療法、回想法、運動療法が具体例として挙げられる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「認知症」 https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI"
+    },
+    {
+     "topic": "内観療法・森田療法・精神分析療法の対象",
+     "note": "内観療法は神経症や依存症などに、森田療法は不安や強迫などの神経質傾向に、精神分析療法は成人の神経症圏に用いられる。いずれも自分の体験を言葉で扱う力が必要なため、認知症の治療には用いない。国試では「どの療法がどの疾患か」を選択肢ごとに問われやすい。",
+     "reference": "PTカコモン解説（要約を確認）https://st-toolbox.com/pt-kakomon/q/55-B096 、明日へブログ解説 https://asitahe.com/55rigaku96-100national-examanation-pm/"
+    },
+    {
+     "topic": "リハビリテーションでの認知症の人との関わり方",
+     "note": "否定や訂正で追い詰めず、安心できる関わりを繰り返すことが、混乱や不安を減らす土台になる。使い慣れた物を置き、模様替えをできるだけ避ける、段差や照明など転倒の危険を減らす、といった環境調整も非薬物療法の一部。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「認知症」 https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-pm/",
+     "title": "第55回 理学療法士国家試験 解説【午後問題96〜100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B096",
+     "title": "第55回PT国試 午後第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI",
+     "title": "認知症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「精神療法」と名のつくものは何でも認知症に使える、と思い込まない。内省や言語化の力が必要な療法（内観・精神分析）は、認知症では向かない。",
+   "memory_tip": "認知症に合う方法は「感じる・思い出す・今を伝える」型（音楽・回想・見当識）。「深く内省する」型は合わない、と分けて考える。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "精神医学／統合失調症の経過と予後"
+   ],
+   "stem": "統合失調症において予後が良いのはどれか。",
+   "choices": [
+    "男性",
+    "若年での発症",
+    "潜行性の発症",
+    "強い陰性症状の存在",
+    "明らかな発症誘因の存在"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "統合失調症で予後が良いとされるのは、明らかな発症誘因があること（5）。誘因がはっきりした急性の発症は、治療への反応がよい傾向がある。男性、若年発症、潜行性の発症、強い陰性症状は、予後不良の因子として覚える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男性は女性より経過が悪い傾向があるとされる（ただし、研究によって結果が一定しないという指摘もある）。予後の良い因子は女性のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "若い年齢での発症は予後不良の因子。社会経験や能力を十分に身につける前に発症するためで、発症年齢が遅いほうが予後は良い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "いつ始まったか分からないほどゆるやかに進む発症（潜行性）は、陰性症状が中心になりやすく予後が悪い。予後が良いのは急性の発症。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "意欲の低下や感情表現の乏しさといった陰性症状は、薬が効きにくく、社会生活の障害が残りやすい。陰性症状が少ないほうが予後は良い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ストレスなどの出来事がはっきりしていて急に発症した例は、治療への反応がよく、予後が良いとされる。"
+     }
+    ],
+    "key_points": [
+     "予後が良い：急性発症、明らかな誘因、女性、遅い発症、陰性症状が少ない、病前の適応が良い、早く治療を始める。",
+     "予後が悪い：潜行性の発症、若年発症、男性、陰性症状が目立つ、未治療の期間が長い。",
+     "早く治療を始めるほど回復も早いといわれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の予後因子",
+     "note": "良い因子として、発症が遅い・急である、病前の機能が良い、認知機能の低下が少ない、陰性症状が少ない、未治療の期間が短い、などが挙げられる。悪い因子はその反対。性別では、男性の経過が悪いと報告されるが、すべての研究で一致するわけではない。",
+     "reference": "MSD Manual Professional Version「Schizophrenia」 https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia"
+    },
+    {
+     "topic": "陽性症状と陰性症状",
+     "note": "陰性症状は、意欲の低下、感情表現が少なくなる、引きこもり、身なりに無頓着になる、などで、本人も周囲も気づきにくい。幻覚や妄想などの陽性症状は薬が比較的効きやすいが、陰性症状は残りやすく、生活や就労の支援が重要になる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「統合失調症」 https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ"
+    },
+    {
+     "topic": "早期治療と再発予防",
+     "note": "早く治療を始めるほど回復も早いといわれ、周囲が変化に気づいたら早めに専門機関へ相談することが勧められる。症状が消えても自己判断で薬をやめると再発しやすいため、主治医と相談して進める。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「統合失調症」 https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-pm/",
+     "title": "第55回 理学療法士国家試験 解説【午後問題96〜100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B097",
+     "title": "第55回PT国試 午後第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSD Manual Professional Version）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ",
+     "title": "統合失調症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「症状が強い＝予後が悪い」と考えがちだが、予後を左右しやすいのは派手な陽性症状ではなく、陰性症状の多さと発症のしかた（潜行性かどうか）。",
+   "memory_tip": "「はっきり急に始まり、陰性症状が少なく、遅く発症した人ほど良い」と、反対の組み合わせを予後不良と整理する。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／うつ病のリワーク（復職支援）",
+    "作業療法／精神科リハビリテーション"
+   ],
+   "stem": "うつ病の復職支援プログラムの内容として最も適切なのはどれか。",
+   "choices": [
+    "認知の歪みは修正しない。",
+    "服薬自己管理の練習をする。",
+    "キャリア再構成の検討は行わない。",
+    "コミュニケーション能力の改善を図る。",
+    "配置換えをしないことを前提に職場との連絡調整を行う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "最も適切なのは4。うつ病などの復職支援（リワーク）プログラムは再休職の予防をめざし、集団での共同作業やSSTなどを通して対人スキルを高める内容を含む。1・3・5は、必要な見直しや検討を初めから除いている点が不適切。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "リワークでは認知行動療法などの心理プログラムを行い、ものごとの受け取り方の偏りを見直していく。「修正しない」は逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "薬の治療は大切だが、リワークは通院や薬物療法と並行して行うもので、代表的なプログラム内容に服薬自己管理の練習は挙げられていない。薬の話題をどこまで扱うかは資料で書き方が違うが、中心の内容ではなく、4のほうが適切。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "休職に至った働き方や考え方を振り返り、同じことを繰り返さない準備をするのがリワーク。今後のキャリアへの不安も支援の対象で、「検討は行わない」は不適切。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "集団プログラムは、共同作業や役割分担を通じて対人スキルを高めることを目的の一つにしている。SSTやアサーションも行われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "復帰は元の職場が原則だが、異動などがきっかけで発症した場合などは、配置転換や異動がよいこともある。初めから「しない」と決めて調整するのは不適切。"
+     }
+    ],
+    "key_points": [
+     "リワークの目的は、職場復帰と再休職の予防。",
+     "医療機関のプログラムは、個人・特定の心理・教育・集団・その他の5種類に大きく分けられる。",
+     "職場復帰は「まず元の職場」が原則。ただし発症の事情によっては配置転換や異動も検討する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "医療機関のリワークの5分類",
+     "note": "個人プログラム（机上作業などで集中力や作業能力を確認）、特定の心理プログラム（認知行動療法など）、教育プログラム（病気の理解と症状の自己管理）、集団プログラム（協同作業・役割分担・対人スキル）、その他（運動や個人面接など）に分けられる。内容は施設ごとに決められる。",
+     "reference": "Ohki Y et al. Front Psychiatry 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7874090/"
+    },
+    {
+     "topic": "職場復帰支援の手引き",
+     "note": "厚生労働省の手引きでは、職場復帰支援プランで業務内容や量の変更、段階的な配慮、配置転換や異動の必要性などを検討する。休業中の本人が今後のキャリアなどに不安を感じている場合は、十分な情報を提供することが重要とされる。",
+     "reference": "厚生労働省・中央労働災害防止協会「心の健康問題により休業した労働者の職場復帰支援の手引き」 https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/anzen/dl/101004-1.pdf"
+    },
+    {
+     "topic": "服薬自己管理の技能訓練",
+     "note": "服薬の自己管理を練習する技能訓練のプログラム（モジュール）がある。日本では、急性期の入院治療を受ける統合失調症や双極性障害の人を対象に試した研究が報告されている。",
+     "reference": "Saito M et al. Psychiatr Rehabil J 2013 https://pubmed.ncbi.nlm.nih.gov/24320836/ （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-pm/",
+     "title": "第55回国家試験 解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=598",
+     "title": "第55回作業療法士国家試験 午後98（フィジスタ、共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://utsu-rework.org/rework",
+     "title": "リワークプログラムとは（日本うつ病リワーク協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/anzen/dl/101004-1.pdf",
+     "title": "心の健康問題により休業した労働者の職場復帰支援の手引き（改訂版パンフレット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7874090/",
+     "title": "Re-work Program in Japan - Overview and Outcome（Ohki Y, 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24320836/",
+     "title": "Illness self-management in acute psychiatric care settings in Japan（Saito M, 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "服薬自己管理は大切そうに見えるが、「復職支援プログラムの内容として最も適切」かで比べる。5は「元の職場が原則」という知識に引っ張られやすい。",
+   "memory_tip": "リワークは「考え方の見直し・振り返り・対人スキル」。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／解離性障害の治療"
+   ],
+   "stem": "解離性障害の治療として正しいのはどれか。",
+   "choices": [
+    "破壊的行動を許容する。",
+    "空想の肥大化について指摘しない。",
+    "有害な刺激を無理に取り除かない。",
+    "速やかに心的外傷の直面化を図る。",
+    "病気と治療について明確に説明する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "解離性障害の治療として正しいのは、病気と治療について明確に説明すること（5）。まず安全で安定した治療関係をつくり、病気の性質と治療の流れを伝える（心理教育）のが基本。外傷体験への取り組みは、安定したあとに段階的に進める。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "自傷や他者への加害などの破壊的な行動を認めてしまうと、本人の安全も治療関係も守れない。許容せず、安全のための約束事や枠組みを設ける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "空想に入り込むことは、つらい現実から離れる解離の働きを強めるおそれがある。空想が膨らみすぎていれば指摘し、現実に目を向けられるよう関わる（頭ごなしの否定は避ける）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "症状を引き起こしたり悪化させたりするストレス要因を放置すると、安定が得られない。有害な刺激は、可能な範囲で取り除くか調整する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "安定する前に外傷体験に直面させると、症状が悪化したり、再び傷ついたりするおそれがある。まず安全と安定化を図り、そのあと段階的・慎重に外傷体験を扱う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "自分に何が起きているのか、治療で何をするのかが分かると不安がやわらぎ、治療に主体的に参加しやすくなる。安定した治療関係の土台にもなる。"
+     }
+    ],
+    "key_points": [
+     "治療の順序：安全の確保と安定化（治療関係づくり、病気の説明、ストレス要因の調整）→ そのあとに外傷体験を段階的に扱う。",
+     "破壊的行動は許容しない。有害な刺激は可能な範囲で減らす。",
+     "早急な外傷体験への直面化は避ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "解離症（解離性同一症）の段階的な治療",
+     "note": "心理療法の最優先は、患者を安定させて安全を確保すること。必要なら入院して継続的な支援と観察を行う。外傷体験の検討や問題のある人格状態の探索は、安定化のあとに行う。その後、人格状態の統合、人間関係や社会機能の回復へ進む。薬は併存する症状に使うが、解離そのものを取り除く薬ではない。",
+     "reference": "MSD Manual Professional Version「Dissociative Identity Disorder」 https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-identity-disorder"
+    },
+    {
+     "topic": "段階的な外傷焦点化心理療法の効果",
+     "note": "解離症（解離性同一症）の治療について、専門家の合意に沿った段階的な治療は、症状や機能の改善、入院の減少、費用の低下と関連すると総説で述べられている。慎重に段階を踏んだ外傷焦点化心理療法は改善をもたらす、という立場。",
+     "reference": "Brand BL ほか. Psychiatry 2014;77(2):169-89 https://doi.org/10.1521/psyc.2014.77.2.169 （PubMed、抄録を確認）"
+    },
+    {
+     "topic": "解離性健忘の治療の考え方",
+     "note": "重い記憶の障害の治療は、安全で支持的な環境をつくることから始まり、それだけで記憶が少しずつ戻ることも多い。催眠などで記憶の回復を試みる場合は、つらい状況のため慎重に行い、出来事を暗示して偽りの記憶をつくらないよう注意する。記憶が戻ったあとは、背景にある外傷や葛藤の意味づけを扱う。",
+     "reference": "MSD Manual Professional Version「Dissociative Amnesia」 https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-pm/",
+     "title": "第55回 理学療法士国家試験 解説【午後問題96〜100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B099",
+     "title": "第55回PT国試 午後第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-identity-disorder",
+     "title": "Dissociative Identity Disorder（MSD Manual Professional Version）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1521/psyc.2014.77.2.169",
+     "title": "Dispelling myths about dissociative identity disorder treatment（Brand ほか、Psychiatry 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia",
+     "title": "Dissociative Amnesia（MSD Manual Professional Version）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1〜4の「許容する」「指摘しない」「取り除かない」「速やかに直面化する」は、いずれも安全と安定化の原則に反する対応。過去のつらい体験は、早く向き合わせるほどよいわけではない。",
+   "memory_tip": "「まず安全・安定、次に説明、最後に外傷の扱い」と順番で覚える。選択肢が順番を飛ばしていたら誤り。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／てんかんに伴う精神症状",
+    "精神医学／疾病利得"
+   ],
+   "stem": "てんかんに伴う精神症状として適切でないのはどれか。",
+   "choices": [
+    "粘着性",
+    "爆発性",
+    "疾病利得",
+    "不機嫌状態",
+    "もうろう状態"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "てんかんに伴う精神症状として適切でないのは、疾病利得（3）。疾病利得は、症状があることで責任を免れたり周囲の関心を集めたりする利益を指す概念で、おもに心因性の病態（変換症・解離症など）の理解に使う。粘着性・爆発性・不機嫌状態・もうろう状態は、てんかんにみられる精神症状。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "回りくどく細部にこだわる性格傾向で、てんかんの発作間欠期にみられる性格変化として知られる。てんかんに伴う症状なので「適切でない」には当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ふだんは几帳面でも、わずかなきっかけで強い怒りを爆発させる傾向。粘着性と同じ人に併存することがある。てんかんに伴う症状なので「適切でない」には当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "症状があることで得られる利益（責任の回避、周囲の関心など）を指す、心因性の病態を理解するための概念。てんかんの精神症状ではない。これが「適切でない」選択肢。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "はっきりした理由がなく、不機嫌やいらだちが続く状態で、てんかん性不機嫌症としてみられる。てんかんに伴う症状なので「適切でない」には当たらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発作に伴って、または発作のあとに、意識の範囲が狭くなり、周りの状況がよく分からなくなる状態。てんかんに伴う症状なので「適切でない」には当たらない。"
+     }
+    ],
+    "key_points": [
+     "てんかんの精神症状：間欠期の性格変化（粘着性・迂遠・爆発性）、てんかん性不機嫌症、発作時・発作後のもうろう状態など。",
+     "疾病利得は、変換症・解離症など心因性の病態を理解する用語で、てんかんの症状ではない。",
+     "この問題は「適切でない」を選ぶ形式。○は「てんかんの症状ではないもの」を指す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "側頭葉てんかんの人格変化と間欠期の不機嫌",
+     "note": "慢性の内側側頭葉てんかんで、情動の深まりや、話や行動が細かく几帳面になる傾向（粘着性）が記載されている。こうした人格変化は多くの人でごく軽く、ときに、ふだんの温和な態度と対照的な、後悔を伴う易怒的な気分のエピソード（間欠期の不機嫌）を伴うことがある。ただし、間欠期不機嫌症が独立した病態かどうかは、今も議論が続いている。",
+     "reference": "Blumer D. Neurology 1999（PubMed抄録を確認）、Conforti H ほか. Epilepsy Behav 2023 https://doi.org/10.1016/j.yebeh.2023.109231 （PubMed抄録を確認）"
+    },
+    {
+     "topic": "発作後の意識障害（もうろう状態）",
+     "note": "全般発作のあとは、深い眠り、頭痛、混乱、筋肉痛などがみられ、数分から数時間続く。発作後の健忘もよくある。発作中に押さえつけられると、本人が手を出すことがあるが、きっかけのない攻撃的な行動はまれ、と記載されている。",
+     "reference": "MSD Manual Professional Version「Seizure Disorders」 https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
+    },
+    {
+     "topic": "心因性非てんかん発作",
+     "note": "見た目はてんかん発作に似るが、脳の異常な電気活動を伴わず、心理的・精神的な問題をもつ人にみられる発作。てんかんの発作との区別が大切で、診断には脳波などの検査が必要になる。「疾病利得」のような心因性の考え方は、こちらのグループの理解に使う。",
+     "reference": "MSD Manual Professional Version「Seizure Disorders」 https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders （疾病利得の語自体は記載なし）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-pm/",
+     "title": "第55回 理学療法士国家試験 解説【午後問題96〜100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B100",
+     "title": "第55回PT国試 午後第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+     "title": "Seizure Disorders（MSD Manual Professional Version）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10496229/",
+     "title": "Evidence supporting the temporal lobe epilepsy personality syndrome（Blumer D, Neurology 1999）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.yebeh.2023.109231",
+     "title": "Interictal Dysphoric Disorder（Conforti ほか、Epilepsy Behav 2023、系統的レビュー）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないのはどれか」なので、てんかんに合う症状（1・2・4・5）に「×」、合わない3に「○」がつく。ふだんと逆向きなので、設問の向きを必ず確かめる。",
+   "memory_tip": "てんかんは「脳の発作＋その前後・合間の変化（粘着・爆発・不機嫌・もうろう）」。「利得」という心理的な動機づけの言葉は心因性の病態の側、と分けて覚える。"
+  }
+ ]
+}

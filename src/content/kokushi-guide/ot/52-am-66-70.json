@@ -1,0 +1,532 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化器（胃液分泌の調節）"
+   ],
+   "stem": "胃液の分泌を促進するのはどれか。2つ選べ。",
+   "choices": [
+    "胃壁の伸展",
+    "胃内pHの低下",
+    "交感神経の緊張",
+    "ガストリンの分泌",
+    "十二指腸内への酸性内容物の流入"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と4。食べ物が入って胃の壁が伸びると、神経の反射で胃液が増える。ホルモンのガストリンも、胃酸を出す細胞を刺激して分泌を増やす。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胃壁が伸びると伸展受容器が働き、副交感神経からアセチルコリンが出て、胃液の分泌が増える（胃相）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃の中が強い酸性になる（pHが下がる）と、胃酸の分泌は抑えられる。出しすぎを防ぐ負のフィードバックで、ガストリンの分泌を促すのは逆にpHが上がったとき。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胃液の分泌を促すのは副交感神経（迷走神経）。交感神経は消化の働きを抑える方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ガストリンはおもに胃の幽門部のG細胞から出るホルモンで、壁細胞の胃酸（塩酸）の分泌を増やす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "酸性の内容物が十二指腸に入るとセクレチンが分泌される。セクレチンは膵液（重炭酸）を出させ、胃酸の分泌と胃の運動は抑える。"
+     }
+    ],
+    "key_points": [
+     "促進：迷走神経（アセチルコリン）、ガストリン、ヒスタミン、胃壁の伸展。",
+     "抑制：胃内pHの低下、交感神経、十二指腸からのブレーキ（セクレチンなど）。",
+     "胃液分泌は、頭相・胃相・腸相の3つに分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃液分泌の3つの相",
+     "note": "頭相は、食べ物を見る・においをかぐ・味わうなどで、胃に入る前から分泌が始まる。胃相は、胃の伸展やたんぱく質の分解産物が刺激になる。腸相は十二指腸が関わり、はじめに短い促進があるが、おもに抑制へ向かう。",
+     "reference": "OpenStax Anatomy and Physiology 2e 23.4 The Stomach（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+    },
+    {
+     "topic": "胃腺の細胞と分泌するもの",
+     "note": "壁細胞は塩酸と内因子、主細胞はペプシノゲンを出す。内因子はビタミンB12の吸収に必要。塩酸はペプシノゲンをペプシンに変える。",
+     "reference": "同上（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+    },
+    {
+     "topic": "セクレチンとコレシストキニン（CCK）",
+     "note": "酸性の内容物が十二指腸に入るとセクレチンが出て、重炭酸の多い膵液が分泌される。たんぱく質や脂肪が入るとCCKが出て、酵素の多い膵液が分泌される。セクレチンは胃酸の分泌と胃の運動の調節にも関わる。",
+     "reference": "OpenStax 同書 23.6（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder ／ Chey WY, Chang TM. Secretin, 100 years later. J Gastroenterol 2003（PubMed、要約のみ確認） https://doi.org/10.1007/s00535-003-1235-3"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題66～70】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1066",
+     "title": "第52回作業療法士国家試験 午前66｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A066",
+     "title": "第52回OT国試 午前第66問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "title": "OpenStax Anatomy and Physiology 2e 23.4 The Stomach",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "title": "OpenStax Anatomy and Physiology 2e 23.6",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00535-003-1235-3",
+     "title": "Chey WY, Chang TM. Secretin, 100 years later (2003)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「pHの低下」は「酸が増える」という意味。酸が十分あるときは、それ以上出さない方向に働く。",
+   "memory_tip": "「胃に食べ物がある」合図は促進、「酸がもう十分・十二指腸へ流れた」合図は抑制、と整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／腎・泌尿器（尿の生成）"
+   ],
+   "stem": "尿の生成について正しいのはどれか。",
+   "choices": [
+    "集合管では尿の希釈を行う。",
+    "血漿蛋白は糸球体を透過する。",
+    "血液の濾過は腎小体で行われる。",
+    "近位尿細管ではアンモニアの再吸収を行う。",
+    "抗利尿ホルモンは水の再吸収量を減少させる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。血液の濾過は、糸球体とボーマン嚢からなる腎小体で行われ、原尿ができる。その後、尿細管と集合管で、再吸収と分泌を受けて尿になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "集合管は、抗利尿ホルモン（ADH）の働きで水を再吸収し、尿を濃縮する場所。尿を薄める中心は、水を通さずに塩分だけを取り戻すヘンレループの太い上行脚。なおADHが少ないと、薄い尿がそのまま出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アルブミンなどの血漿蛋白は大きく、糸球体の濾過膜をほとんど通らない。尿に蛋白が多く出るときは、濾過膜の異常などを考える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "糸球体の毛細血管の血圧で、血球や大きな蛋白を除いた液がボーマン嚢へこし出される。糸球体とボーマン嚢を合わせて腎小体という。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "近位尿細管は、アミノ酸の一種のグルタミンからアンモニアをつくり、尿細管の中へ分泌する。酸を体の外へ出すための仕組み。アンモニアの再吸収は、おもにヘンレループの太い上行脚で起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抗利尿ホルモン（バソプレシン）は、集合管の水の通り道（アクアポリン）を増やし、水の再吸収を増やす。その結果、尿の量は減って濃くなる。"
+     }
+    ],
+    "key_points": [
+     "濾過は腎小体（糸球体＋ボーマン嚢）。",
+     "血球と大きな蛋白は、ふつうは濾過されない。",
+     "近位尿細管はアンモニアをつくって分泌する。",
+     "ADHは水の再吸収を増やし、尿を濃くする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糸球体の濾過膜",
+     "note": "血管内皮の小さな窓、基底膜、足細胞のすき間の3層でできている。血球や大きな蛋白は通りにくい。膜は負の電気を帯びていて、負に帯電した物質を通しにくい。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.4（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney ／ 25.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+    },
+    {
+     "topic": "腎臓のアンモニアの動き",
+     "note": "アンモニアはおもに近位尿細管でグルタミンからつくられ、管の中へ分泌される。ヘンレループの太い上行脚でいったん再吸収されて髄質にたまり、集合管でもう一度分泌されて尿に出る。このとき重炭酸が新しくつくられ、酸塩基平衡に役立つ。",
+     "reference": "Weiner ID ほか. Urea and Ammonia Metabolism and the Control of Renal Nitrogen Excretion. CJASN 2015（本文を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/"
+    },
+    {
+     "topic": "尿を薄める・濃くする仕組み",
+     "note": "ヘンレループの太い上行脚は水を通さず、NaClなどを運び出すので、管の中の液は薄くなる。集合管では、ADHがあると水が髄質へ引き出されて尿が濃くなり、少ないと薄い尿になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.6（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題66～70】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1067",
+     "title": "第52回作業療法士国家試験 午前67｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A067",
+     "title": "第52回OT国試 午前第67問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+     "title": "OpenStax Anatomy and Physiology 2e 25.4",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+     "title": "OpenStax Anatomy and Physiology 2e 25.5",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+     "title": "OpenStax Anatomy and Physiology 2e 25.6",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/",
+     "title": "Urea and Ammonia Metabolism and the Control of Renal Nitrogen Excretion",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「抗利尿」は「尿を出しにくくする」という意味。水の再吸収は増える。アンモニアと尿素は別の物質なので、混同しない。",
+   "memory_tip": "流れの順に「腎小体でこす → 尿細管で取り戻す・捨てる → 集合管で濃さを決める」。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／加齢による変化（呼吸・循環）"
+   ],
+   "stem": "老化に伴う生理機能の変化で正しいのはどれか。",
+   "choices": [
+    "血管抵抗は低下する。",
+    "残気量は減少する。",
+    "心拍出量は増加する。",
+    "肺活量は増加する。",
+    "予備呼気量は減少する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。年をとると肺の縮む力が落ち、胸郭も硬くなって、息を吐ききりにくくなる。残気量が増え、予備呼気量や肺活量は減る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "年をとると血管の壁は硬くなり、血管抵抗は下がらず、上がる方向に変わる。収縮期血圧も上がりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "残気量は増える。肺の弾性が落ち、胸郭が硬くなって、空気が肺に残りやすくなるため。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心拍出量は増えない。安静時の心臓の収縮機能は保たれやすいが、強い運動のときの心拍出量は、最大心拍数の低下などで減る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺活量は減る。全肺気量はほぼ変わらないまま、残気量が増えるため。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "予備呼気量（ふつうに吐いたあと、さらに吐ける量）は減る。"
+     }
+    ],
+    "key_points": [
+     "増える：残気量、機能的残気量。",
+     "ほぼ変わらない：全肺気量。",
+     "減る：肺活量、予備呼気量、1秒量。",
+     "循環は、血管が硬くなり、運動時の予備力が下がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加齢と呼吸機能",
+     "note": "胸郭は硬くなり、呼吸筋の力は落ちる。全肺気量はほぼ変わらず、残気量と機能的残気量は増え、肺活量と1秒量は減る。肺の拡散能も下がる。",
+     "reference": "Sharma G, Goodwin J. Effect of aging on respiratory system physiology and immunology. Clin Interv Aging 2006（本文を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC2695176/ ／ Janssens JP ほか Eur Respir J 1999（PubMed、要約のみ確認） https://doi.org/10.1034/j.1399-3003.1999.13a36.x"
+    },
+    {
+     "topic": "肺気量の組み立て",
+     "note": "予備吸気量・1回換気量・予備呼気量を足すと肺活量。これに残気量を足すと全肺気量。予備呼気量と残気量を足すと機能的残気量になる。残気量は、息を吐ききっても肺に残る量のこと。",
+     "reference": "OpenStax Anatomy and Physiology 2e 22.3（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    },
+    {
+     "topic": "加齢と心臓・血管",
+     "note": "動脈は硬くなり、収縮期血圧と脈圧が上がりやすい。安静時の左室駆出率は保たれやすい一方、最大運動時の心拍数や心係数は下がる。",
+     "reference": "Strait JB, Lakatta EG. Aging-associated cardiovascular changes and their relationship to heart failure. Heart Fail Clin 2012（本文を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC3223374/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題66～70】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1068",
+     "title": "第52回作業療法士国家試験 午前68｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A068",
+     "title": "第52回OT国試 午前第68問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2695176/",
+     "title": "Effect of aging on respiratory system physiology and immunology",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3223374/",
+     "title": "Aging-associated cardiovascular changes and their relationship to heart failure",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1034/j.1399-3003.1999.13a36.x",
+     "title": "Physiological changes in respiratory function associated with ageing (1999)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "OpenStax Anatomy and Physiology 2e 22.3",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「老化では何でも減る」と考えると、残気量を間違える。残気量は増える。",
+   "memory_tip": "「吐ききれない空気が増える → そのぶん使える空気が減る」。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／姿勢（立位の安定性）"
+   ],
+   "stem": "立位姿勢が安定しているのはどれか。",
+   "choices": [
+    "支持基底面が狭い。",
+    "重心の位置が高い。",
+    "床と足底の接触面の摩擦抵抗が小さい。",
+    "上半身と下半身の重心線が一致している。",
+    "重心線の位置が支持基底面の中心から離れている。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。上半身と下半身の重心が同じ垂直線上にそろうと、倒そうとする力（モーメント）が小さくなり、立位が安定する。ほかの選択肢は、どれも不安定になる条件。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "支持基底面は、広いほど重心線が外に出にくく、安定する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重心は、低いほど安定する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "摩擦抵抗が小さいと足が滑りやすい。摩擦は大きいほうが安定する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "上半身と下半身の重心線が一致していると、体の各部分が支持基底面の上にまとまり、少ない筋の働きで姿勢を保てる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重心線は、支持基底面の中心に近いほど、外に出るまでの余裕が大きく安定する。"
+     }
+    ],
+    "key_points": [
+     "支持基底面は広く、重心は低く。",
+     "重心線は支持基底面の中心近くを通す。",
+     "床との摩擦は大きいほうが滑りにくい。",
+     "体の各部分の重心が縦にそろうと安定する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "安定と不安定の考え方",
+     "note": "重心が支持基底面の上から外れると、元に戻れなくなる。足を開くと支持基底面が広がり、膝を曲げると重心が下がって安定する。足は前後に短いので、人は前後方向に不安定になりやすい。",
+     "reference": "OpenStax College Physics 2e 9.3 Stability（本文を確認） https://openstax.org/books/college-physics-2e/pages/9-3-stability"
+    },
+    {
+     "topic": "杖・歩行器と支持基底面",
+     "note": "杖や松葉杖、歩行器を使うと、支持基底面が広がって安定性が増す。広がり方が大きいほど安定しやすいので、歩行補助具を選ぶときの考え方になる。",
+     "reference": "同上（本文を確認） https://openstax.org/books/college-physics-2e/pages/9-3-stability"
+    },
+    {
+     "topic": "基本的立位の重心線が通る目印（矢状面）",
+     "note": "耳垂のやや後方（乳様突起付近）、肩峰、大転子、膝関節中心のやや前方（膝蓋骨の後面）、外果のやや前方を通るのが目安。横から姿勢を観察するときの基準になる。",
+     "reference": "第52回 午前69の解説ページ（目印の並びを確認） https://asitahe.com/52rigaku66-70national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題66～70】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1069",
+     "title": "第52回作業療法士国家試験 午前69｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A069",
+     "title": "第52回OT国試 午前第69問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/college-physics-2e/pages/9-3-stability",
+     "title": "OpenStax College Physics 2e 9.3 Stability",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "条件の向きを1つずつ逆に書いた選択肢が並ぶ。「広い・低い・中心・大きい・そろう」と照らし合わせる。",
+   "memory_tip": "安定の条件は「広く、低く、真ん中に、滑らず、まっすぐ」。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／肩甲帯の筋と運動"
+   ],
+   "stem": "肩甲骨の運動とそれに作用する筋の組合せで正しいのはどれか。",
+   "choices": [
+    "挙上―小胸筋",
+    "下制―鎖骨下筋",
+    "外転―僧帽筋",
+    "内転―菱形筋",
+    "下方回旋―前鋸筋"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは「複数の選択肢を正解として採点」で、2（下制―鎖骨下筋）と4（内転―菱形筋）が正解として認められる。厚生労働省は理由を、設問が不明確で複数の選択肢が正解と考えられるため、としている。鎖骨下筋は鎖骨を引き下げ、菱形筋は肩甲骨を背骨のほうへ引き寄せる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲骨の運動と主な筋",
+     "note": "挙上は僧帽筋上部と肩甲挙筋（菱形筋も関わる）。下制は僧帽筋下部と小胸筋、鎖骨下筋は鎖骨を下げて助ける。外転は前鋸筋、内転は僧帽筋中部と菱形筋。上方回旋は僧帽筋の上部・下部と前鋸筋、下方回旋は菱形筋・肩甲挙筋・小胸筋。",
+     "reference": "Paine R, Voight ML. The role of the scapula. Int J Sports Phys Ther 2013（本文を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC3811730/ ／ OpenStax Anatomy and Physiology 2e 11.5（本文を確認。僧帽筋の回旋方向の記載は上の論文と違うため、論文を採用） https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    },
+    {
+     "topic": "鎖骨下筋と小胸筋の付着",
+     "note": "鎖骨下筋は第1肋骨から起こって鎖骨の下面につき、動作中の鎖骨を安定させる。小胸筋は肋骨の前面から起こり、肩甲骨の烏口突起につく。どちらも体の前面から肩甲帯を下へ引ける位置にある。",
+     "reference": "OpenStax Anatomy and Physiology 2e 11.5（本文を確認） https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    },
+    {
+     "topic": "肩甲上腕リズムと上方回旋の協力",
+     "note": "腕を上げるときは、肩甲上腕関節の動きと肩甲骨の上方回旋が組み合わさる。古典的には、およそ2対1とされる。上方回旋は、前鋸筋と僧帽筋が協力する力の組（フォースカップル）でつくられる。",
+     "reference": "Paine R, Voight ML. The role of the scapula（本文を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC3811730/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題66～70】（共通問題） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1070",
+     "title": "第52回作業療法士国家試験 午前70｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A070",
+     "title": "第52回OT国試 午前第70問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2017/siken08_09/dl/ptot_am70.pdf",
+     "title": "第52回 採点除外等の取扱いをした問題について 午前第70問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811730/",
+     "title": "The role of the scapula (Paine & Voight, 2013)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "OpenStax Anatomy and Physiology 2e 11.5",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式: 複数の選択肢を正解として採点（設問が不明確で複数の選択肢が正解と考えられるため）",
+   "trap": "僧帽筋は内転、前鋸筋は外転で、どちらも上方回旋に働く。菱形筋は内転と下方回旋。",
+   "memory_tip": "前鋸筋と菱形筋は、「外転と内転」「上方回旋と下方回旋」で反対向き、とペアで覚える。"
+  }
+ ]
+}

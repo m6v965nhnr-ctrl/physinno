@@ -1,0 +1,544 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "作業療法評価学／精神障害の社会機能評価",
+    "精神医学／LASMI・GAF"
+   ],
+   "stem": "「持続性・安定性」の下位尺度が含まれる社会機能の評価法はどれか。",
+   "choices": [
+    "ESCROW Profile",
+    "GAF〈Global Assessment of Functioning Scale〉",
+    "LASMI（Life Assessment Scale for the Mentally Ill）",
+    "Rehab〈Rehabilitation Evaluation Hall and Baker〉",
+    "SOFAS〈Social and Occupational Functioning Assessment Scale〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3のLASMI（精神障害者社会生活評価尺度）。LASMIは、日常生活、対人関係、労働または課題の遂行、持続性・安定性、自己認識の5つの領域で社会生活の力をみる。「持続性・安定性」という下位尺度があるのが決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ESCROW Profileは、環境、社会との交流、家族、経済力、仕事などから、社会的不利（生活を支える状況）をみる尺度。「持続性・安定性」の下位尺度はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "GAFは、心理・社会・職業の機能を、全体として1〜100の1つの点数で評定する（点が高いほど良い）。下位尺度に分けて採点するものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "LASMIは40項目を5つの領域に分けた尺度で、その1つが「持続性・安定性」。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Rehabは、病棟やデイケアなどで観察した行動を23項目で評定する尺度で、逸脱行動と全般的な行動をみる。「持続性・安定性」の下位尺度はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SOFASは、社会的・職業的な機能を1〜100の1つの点数で評定する尺度。GAFと違い、症状の重さを合わせて採点しない。下位尺度はない。"
+     }
+    ],
+    "key_points": [
+     "LASMIの5領域は、日常生活、対人関係、労働または課題の遂行、持続性・安定性、自己認識。",
+     "LASMIは40項目で、点が高いほど生活上の障害が重い。",
+     "GAFとSOFASは1つの点数でまとめる尺度。GAFは症状と機能の両方、SOFASは社会的・職業的な機能に絞る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "LASMIの項目数と採点",
+     "note": "項目数は、日常生活12、対人関係13、労働10、持続性・安定性2、自己認識3の計40。各項目は0（問題なし）から4までで採点すると報告されている（4段階とする説明もあり、資料により表現が違う）。持続性・安定性の項目は、段階の数がほかと違うとする報告もある。",
+     "reference": "PubMed: Watanabe Y ほか, Neuropsychopharmacol Rep 2023（本文を確認）https://doi.org/10.1002/npr2.12322 ／ Shimizu Y ほか, Schizophr Res Cogn 2025（本文を確認）https://doi.org/10.1016/j.scog.2025.100390"
+    },
+    {
+     "topic": "GAFとSOFASの違い",
+     "note": "GAFは、精神症状の重さと、社会・職業面の機能の両方を考えて1つの点数をつける。SOFASはGAFに似ているが、症状の重さは考えず、社会的・職業的な機能だけをみる。",
+     "reference": "Wikipedia（英語）Global Assessment of Functioning https://en.wikipedia.org/wiki/Global_Assessment_of_Functioning ／ PubMed: Shimizu Y ほか 2025（GAFの説明）https://doi.org/10.1016/j.scog.2025.100390"
+    },
+    {
+     "topic": "ESCROW Profileが使われる場面",
+     "note": "身体障害のリハビリテーションの研究で、社会的な支えや社会的不利をみる目的で使われている。下肢切断の患者や、在宅で暮らす高齢の障害者を対象に、Barthel Index（ADLの評価）と組み合わせた報告がある。",
+     "reference": "PubMed（要約のみ確認）: O'Toole DM ほか, Arch Phys Med Rehabil 1985 https://pubmed.ncbi.nlm.nih.gov/4026551/ ／ Takemasa S, Kobe J Med Sci 1998 https://pubmed.ncbi.nlm.nih.gov/10209931/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou41-45national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題41～45】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=841",
+     "title": "第53回作業療法士国家試験 午前41",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1002/npr2.12322",
+     "title": "Watanabe Y ほか（2023）LASMI労働尺度と認知機能（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.scog.2025.100390",
+     "title": "Shimizu Y ほか（2025）統合失調症の認知機能評価とLASMI（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Global_Assessment_of_Functioning",
+     "title": "Global Assessment of Functioning（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "GAFやSOFASも「社会機能の評価」として出てくるが、問われているのは下位尺度の名前。1つの点数で表す尺度は、この時点で外せる。",
+   "memory_tip": "「できるかどうか」だけでなく、「続けられるか・安定しているか」まで分けてみるのがLASMI、と整理する。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "精神医学／精神症候学",
+    "精神医学／統合失調症の症状"
+   ],
+   "stem": "作業療法中に「脳が溶けて流れ出す」と辛そうに訴える患者の症状として考えられるのはどれか。",
+   "choices": [
+    "作為体験",
+    "被害妄想",
+    "思考奪取",
+    "体感幻覚",
+    "連合弛緩"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の体感幻覚。「脳が溶けて流れ出す」は、実際には起きていない奇妙な体の感覚を訴えている。考えの中身や進み方の問題ではなく、身体感覚の異常であることが決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "作為体験（させられ体験）は、自分の考えや行動が、自分の意思ではなく他者に操られていると感じる体験。体の中の異常な感覚の訴えではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "被害妄想は、他者から害を加えられていると確信する思考内容の障害。問題文には、害を与える相手や出来事が出てこない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "思考奪取は、自分の「考え」が抜き取られると感じる体験。問題文は、考えではなく脳という体の部分の感覚を訴えている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "体感幻覚は、内臓や皮膚などの体の感覚に起こる幻覚で、ふつうには感じない奇妙な感覚として訴えられる。「脳が溶ける」はこれに当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "連合弛緩は、考えどうしのつながりがゆるみ、話全体がまとまらなくなる思考形式の障害。訴えの内容ではなく、話し方のまとまりに現れる。"
+     }
+    ],
+    "key_points": [
+     "体の奇妙な感覚の訴えは、体感幻覚。",
+     "分けて整理する：感覚の異常は幻覚、誤った確信は妄想、考えのつながりの乱れは思考形式の障害。",
+     "作為体験と思考奪取は、「自分の考えや行動が自分のものでなくなる」体験。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "セネストパチー（体感症）",
+     "note": "対応する異常がみつからないのに、奇妙な体の感覚を訴える状態。口の中に現れるものは口腔セネストパチーと呼ばれる。DSM-5では、身体型の妄想性障害や身体表現性の障害に分類されると説明されている。",
+     "reference": "PubMed: Umezaki Y ほか, Biopsychosoc Med 2016（要約のみ確認）https://doi.org/10.1186/s13030-016-0071-7"
+    },
+    {
+     "topic": "統合失調症の幻覚の種類",
+     "note": "幻覚は、聴覚、視覚、嗅覚、味覚、触覚など、どの感覚にも起こりうる。統合失調症では幻聴がもっとも多く、行動に口を出す声や、声どうしが会話する形などがある。",
+     "reference": "MSD Manual Professional（英語）Schizophrenia https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia"
+    },
+    {
+     "topic": "思考奪取などの分類は資料により違う",
+     "note": "日本の国家試験対策では、思考奪取や作為体験は自我意識の障害（自我障害）として整理することが多い。一方、海外の医学資料では、思考を抜き取られる・吹き込まれるという体験を妄想の一種として説明するものもある。",
+     "reference": "MSD Manual Professional（英語）Schizophrenia https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou41-45national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題41～45】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=842",
+     "title": "第53回作業療法士国家試験 午前42",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13030-016-0071-7",
+     "title": "Umezaki Y ほか（2016）Oral cenesthopathy（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脳」「流れ出す」という言葉から、考えが抜き取られる思考奪取を選びやすい。抜けていくと訴えているのが「考え」なのか「体の一部」なのかを読み分ける。",
+   "memory_tip": "訴えの主語を確かめる。体なら体感幻覚、考えなら思考の体験、他人なら妄想や作為体験を疑う、と順に整理する。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "作業療法治療学／身体表現性障害（身体症状症）への対応"
+   ],
+   "stem": "作業療法中に腹痛を訴える身体表現性障害の患者への対応として適切なのはどれか。",
+   "choices": [
+    "軽い身体活動を勧める。",
+    "痛みの原因について話し合う。",
+    "積極的に話しかけて注意をそらす。",
+    "痛みが完全に治まるまで安静を促す。",
+    "身体所見に異常がないことを説明する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。身体表現性障害では、痛みの訴えを否定せず、かといって原因探しや安静に向かわず、無理のない活動に取り組めるようにする。活動に参加することで、症状へのとらわれが和らぎ、生活の力も保ちやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "軽い身体活動に取り組むと、痛みに向いていた注意が自然に活動へ移り、とらわれの軽減が期待できる。活動性の低下も防げる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "痛みの原因を話し合うと、症状への注目が強まりやすい。心理的な要因の説明は、すぐには受け入れられにくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "注意が症状から離れることは役立つが、積極的に話しかけてそらすやり方は、訴えを取り合ってもらえないと受け取られるおそれがある。活動を通して自然に注意が移る形がよい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「完全に治まるまで」安静にすると、活動が減り、痛みに注意が向き続ける。症状があっても、できる範囲の活動を続ける方向で考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「異常はない」と説明するだけでは、訴えを否定された、真剣に受け止めてもらえないと感じやすく、安心につながりにくい。痛みがあること自体は受け止める。"
+     }
+    ],
+    "key_points": [
+     "訴えは否定せず受け止め、症状そのものを話題の中心にしすぎない。",
+     "原因の追及や長い安静ではなく、できる活動を増やす。",
+     "身体の病気の確認は医師の役割。新しい症状や様子の大きな変化があれば報告する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼び名の変化：身体表現性障害と身体症状症",
+     "note": "DSM-5では、以前の身体表現性障害に含まれた複数の診断が、身体症状症などに整理された。身体症状症は、症状に対する不釣り合いに強い考え・不安・行動が特徴で、症状はわざと作ったものではない。身体の病気がある場合にも診断されうる。",
+     "reference": "MSDマニュアル プロフェッショナル版 身体症状症 https://www.msdmanuals.com/ja-jp/professional/08-%E7%B2%BE%E7%A5%9E%E7%96%BE%E6%82%A3/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87%E3%81%8A%E3%82%88%E3%81%B3%E9%96%A2%E9%80%A3%E7%97%87%E7%BE%A4/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87"
+    },
+    {
+     "topic": "治療と関わりの基本",
+     "note": "心理療法では認知行動療法が第一に挙げられる。支持的で一貫した担当医との関係が助けになり、不要な検査の繰り返しは避ける。ただし、症状がはっきり変わったときや、新しい症状・客観的な所見があるときは、改めて診察と検査を行う。",
+     "reference": "MSDマニュアル プロフェッショナル版 身体症状症 https://www.msdmanuals.com/ja-jp/professional/08-%E7%B2%BE%E7%A5%9E%E7%96%BE%E6%82%A3/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87%E3%81%8A%E3%82%88%E3%81%B3%E9%96%A2%E9%80%A3%E7%97%87%E7%BE%A4/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87"
+    },
+    {
+     "topic": "受け身の治療と、参加する治療",
+     "note": "機能性身体症候群（過敏性腸症候群や線維筋痛症など）と身体的苦痛を扱った総説では、患者が参加して活動する治療や中枢に働く治療のほうが、受け身の治療より有効とみられると結論している。身体表現性障害と全く同じ対象ではない点には注意する。",
+     "reference": "PubMed: Henningsen P ほか, Psychother Psychosom 2018（要約のみ確認）https://doi.org/10.1159/000484413"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou41-45national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題41～45】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=843",
+     "title": "第53回作業療法士国家試験 午前43",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/08-%E7%B2%BE%E7%A5%9E%E7%96%BE%E6%82%A3/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87%E3%81%8A%E3%82%88%E3%81%B3%E9%96%A2%E9%80%A3%E7%97%87%E7%BE%A4/%E8%BA%AB%E4%BD%93%E7%97%87%E7%8A%B6%E7%97%87",
+     "title": "身体症状症（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1159/000484413",
+     "title": "Henningsen P ほか（2018）機能性身体症候群の管理（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「異常がないと説明して安心してもらう」は親切に見えるが、本人の苦痛は実際にあるので、否定と受け取られやすい。",
+   "memory_tip": "「否定しない・掘り下げない・休ませきりにしない・活動へ」と整理する。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "作業療法評価学／認知症の評価尺度",
+    "精神医学／認知症"
+   ],
+   "stem": "認知症の重症度を判定することを目的に、記憶、見当識、判断力と問題解決、社会適応、家庭状況および趣味・関心、介護状況の6項目について5段階で評価するのはどれか。",
+   "choices": [
+    "CDR",
+    "FAST",
+    "HDS-R",
+    "WMS-Ⅲ",
+    "NMスケール"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1のCDR（Clinical Dementia Rating）。記憶、見当識、判断力と問題解決、社会適応、家庭状況および趣味・関心、介護状況の6項目を評価し、全体を0・0.5・1・2・3の5段階で判定する。6項目と5段階がそろうのはCDR。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "CDRは、面接で得た情報をもとに6項目を評価し、認知症の重症度を5段階で判定する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FASTは、アルツハイマー型認知症の進み具合を、日常生活の機能から1〜7の7段階に分ける尺度。6項目を評価するものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "HDS-R（改訂長谷川式簡易知能評価スケール）は、本人が質問に答える認知機能のスクリーニング検査。一般に20点以下で認知症を疑う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WMS-Ⅲ（ウェクスラー記憶検査）は、記憶をくわしく調べる検査。認知症の重症度を6項目で判定する尺度ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "NMスケールも行動観察で重症度を判定できるが、項目は家事・身辺整理、関心・意欲・交流、会話、記銘・記憶、見当識の5つで、問題文の6項目と違う。"
+     }
+    ],
+    "key_points": [
+     "CDRは6項目。全体の判定は0（健康）、0.5（認知症の疑い）、1（軽度）、2（中等度）、3（重度）。",
+     "FASTはアルツハイマー型認知症を生活機能で7段階に分ける。",
+     "NMスケールは行動観察の5項目。HDS-Rは質問式のスクリーニング。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CDRの情報の集め方",
+     "note": "原法の案内では、本人と、家族などのよく知る人の両方への半構造化面接で評定する。国内の診療ガイドラインは、介護者への半構造化面接に基づく方法と説明しており、資料により表現が違う。情報が十分でない場合や評価者の訓練が足りない場合は、評価者の間の一致が下がることがある。",
+     "reference": "Knight ADRC（ワシントン大学）CDR https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/ ／ 日本神経学会『認知症疾患診療ガイドライン2017』第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "NMスケールの点数と重症度の目安",
+     "note": "合計は50点満点で、原著では50〜48点が正常、47〜43点が境界、42〜31点が軽度、30〜17点が中等度、16〜0点が重度とされる。各項目の段階の数は、ガイドラインでは10段階、7段階とする説明もあり、資料により表現が違う。日常の行動観察で評価するので、専門職以外でもつけやすい。",
+     "reference": "PubMed: Nishimura T ほか, Int Psychogeriatr 1993（要約のみ確認）https://doi.org/10.1017/s1041610293001462 ／ 日本神経学会 ガイドライン2017 第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "ウェクスラー記憶検査の版に注意",
+     "note": "WMS-Rは13の下位検査からなり、言語性記憶、視覚性記憶、一般的記憶、注意/集中力、遅延再生の指標を出す。WMS-Ⅲは別の版で、主要な下位検査は11。WMS-Ⅲを13の下位検査と説明する資料もあるが、それはWMS-Rの構成にあたる。",
+     "reference": "日本文化科学社 WMS-R https://www.nichibun.co.jp/seek/kensa/wms_r.html ／ PubMed: Millis SR ほか, J Clin Exp Neuropsychol 1999（要約のみ確認）https://doi.org/10.1076/jcen.21.1.87.937"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou41-45national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題41～45】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=844",
+     "title": "第53回作業療法士国家試験 午前44",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第2章（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/",
+     "title": "CDR Dementia Staging Instrument（Knight ADRC）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/seek/kensa/wms_r.html",
+     "title": "WMS-R ウェクスラー記憶検査（日本文化科学社）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1017/s1041610293001462",
+     "title": "Nishimura T ほか（1993）NMスケールとN-ADL（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1076/jcen.21.1.87.937",
+     "title": "Millis SR ほか（1999）WMS-IIIの因子分析（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "NMスケールも「重症度を判定する」尺度なので、目的だけで選ばない。項目の数と中身で見分ける。",
+   "memory_tip": "数で整理する。CDRは6項目・5段階、FASTは7段階、NMスケールは5項目。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "精神医学／統合失調症（緊張病）の治療",
+    "精神医学／精神科の治療法"
+   ],
+   "stem": "緊張型統合失調症の昏迷の治療として用いられるのはどれか。",
+   "choices": [
+    "EMDR〈Eye Movement Desensitization and Reprocessing〉",
+    "NEAR〈Neuropsychological Educational Approach to Cognitive Remediation〉",
+    "TEACCH〈Treatment and Education of Autistic and Related Communication Handicapped Children〉",
+    "電気けいれん療法",
+    "曝露反応妨害法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の電気けいれん療法。昏迷は、自分から動いたり話したりすることがほとんどできなくなる状態で、緊張病の症状の1つ。緊張病には、ベンゾジアゼピン系の薬や電気けいれん療法が主な治療になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "EMDRは、眼球運動などを使ってつらい記憶を処理する心理療法で、主にPTSD（心的外傷後ストレス症）に用いる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "NEARは、統合失調症などの注意・記憶・遂行機能の改善を目指す認知リハビリテーション。課題に取り組める時期に行うもので、昏迷の治療ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "TEACCHは、自閉スペクトラム症の人と家族を、生涯にわたって支援するプログラム。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "電気けいれん療法は、緊張病に有効な治療の1つ。昏迷が続くと脱水や感染などの合併症が起こりやすいため、早い治療が大切。麻酔薬と筋弛緩薬を使って行う方法がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "曝露反応妨害法は、不安を起こすものに向き合いながら、強迫行為をしないで過ごす行動療法で、主に強迫症に用いる。"
+     }
+    ],
+    "key_points": [
+     "緊張病の昏迷には、電気けいれん療法（薬ではベンゾジアゼピン系）。",
+     "対象と治療を組にする：EMDRはPTSD、NEARは認知機能障害、TEACCHは自閉スペクトラム症、曝露反応妨害法は強迫症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "緊張病（カタトニア）の主な症状",
+     "note": "昏迷、無言、カタレプシー（とらされた姿勢を保つ）、拒絶、同じ動作の繰り返し、相手の言葉や動作のまね、興奮などがみられる。食事や水分の摂取が減ることもある。動きが減る形と、興奮する形の両方がある。",
+     "reference": "PubMed: Rogers JP ほか, 英国精神薬理学会の緊張病ガイドライン, J Psychopharmacol 2023（本文を一部確認）https://doi.org/10.1177/02698811231158232"
+    },
+    {
+     "topic": "治療の順番と、命に関わる型",
+     "note": "英国の指針では、第一の治療はベンゾジアゼピン系薬と電気けいれん療法の両方またはどちらかで、薬で寛解しない場合は電気けいれん療法を用いる。自律神経の異常（高い体温や血圧・脈の変化）を伴う悪性緊張病は命に関わり、急ぎの対応が必要になる。",
+     "reference": "PubMed: Rogers JP ほか 2023（本文を一部確認）https://doi.org/10.1177/02698811231158232"
+    },
+    {
+     "topic": "緊張病は統合失調症だけではない",
+     "note": "現在の診断基準（ICD-11、DSM-5-TR）では、緊張病は、気分の障害などのほかの精神疾患や、身体の病気に伴っても起こる状態として扱われる。国家試験の古い問題では「緊張型統合失調症」という病型名が使われている。",
+     "reference": "PubMed: Rogers JP ほか 2023（本文を一部確認）https://doi.org/10.1177/02698811231158232"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou41-45national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題41～45】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=845",
+     "title": "第53回作業療法士国家試験 午前45",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1177/02698811231158232",
+     "title": "Rogers JP ほか（2023）緊張病の管理に関する指針（英国精神薬理学会、PubMed）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.4088/JCP.12r08225",
+     "title": "Watts BV ほか（2013）PTSD治療のメタ解析（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/09602011.2017.1409639",
+     "title": "Katsumi A ほか（2019）NEARによる認知機能リハビリテーション（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://teacch.com/about-us/",
+     "title": "TEACCH Autism Program（ノースカロライナ大学）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.comppsych.2021.152223",
+     "title": "Reid JE ほか（2021）強迫症への曝露反応妨害法のメタ解析（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "NEARは統合失調症が対象なので選びたくなるが、認知機能のリハビリテーションであり、昏迷という急性の状態の治療ではない。",
+   "memory_tip": "昏迷の人は課題や対話に取り組むことが難しい。本人の取り組みを必要とする心理療法やリハビリは外し、身体的治療を選ぶ、と考える。"
+  }
+ ]
+}

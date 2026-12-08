@@ -1,0 +1,562 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "評価学／ADL評価（Barthel Index）",
+    "脳血管障害／片麻痺のADL"
+   ],
+   "stem": "74歳の男性。右利き。脳卒中後の右片麻痺。食事は食物を細かく刻めば左手でスプーンを用いて食べることができる。入浴はシャワー使用で洗体に介助が必要。トイレ動作は衣服の操作に介助を要するがそれ以外は自力で行える。車椅子とベッド間の移乗は見守りが必要。移動は歩くことはできないが車椅子操作は自力で行え、50m以上連続駆動が可能。Barthel Indexの得点が10点と評価される項目はどれか。",
+   "choices": [
+    "食事",
+    "入浴",
+    "移動",
+    "トイレ動作",
+    "車椅子とベッド間の移乗"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "車椅子とベッド間の移乗は、監視（見守り）や軽い手助けが必要な場合が10点なので、正答は5。ほかの項目は、この症例では食事5点、入浴0点、移動5点、トイレ動作5点になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "食物を細かく刻んでもらう必要があるので部分介助で5点。自分でできて10点（自助具の使用は可）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "入浴は自立5点か、それ以外0点の2段階で、10点はない。洗体に介助が必要なので0点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歩けず、車椅子を自分で45m（原版は50ヤード）以上操作できる場合は5点。10点は1人の介助で45m以上歩ける場合、15点は45m以上の自立歩行（杖などは使用可）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "衣服の操作に介助が必要なので部分介助で5点。便器への移動、衣服の上げ下げ、後始末まで自分でできれば10点。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "見守りが必要なので自立（15点）ではなく、監視や軽い介助でできる段階の10点。座れるが移るのに大きな介助が必要なら5点。"
+     }
+    ],
+    "key_points": [
+     "移乗は15・10・5・0点。見守り・軽介助は10点。",
+     "移動は15・10・5・0点。車椅子の自走（45m以上）は5点どまり。",
+     "食事とトイレ動作は10・5・0点、入浴は5・0点。",
+     "見守りが必要なら「自立」にはしない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Barthel Indexの10項目と配点",
+     "note": "食事、移乗、整容、トイレ動作、入浴、移動、階段昇降、更衣、排便、排尿の10項目で、合計100点。移乗と移動は最高15点、整容と入浴は最高5点、ほかは最高10点。階段昇降は、介助があればできる場合が5点。",
+     "reference": "THE BARTHEL INDEX（Internet Stroke Center版）https://www.sralab.org/sites/default/files/2017-07/barthel.pdf、MDCalc https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl"
+    },
+    {
+     "topic": "採点するときの考え方",
+     "note": "「できる能力」ではなく「実際にしていること」を記録する。見守りが必要な場合は自立とみなさない。自立のために補助具を使うことは認められる。",
+     "reference": "THE BARTHEL INDEX 付属の採点指針 https://www.sralab.org/sites/default/files/2017-07/barthel.pdf"
+    },
+    {
+     "topic": "基本的ADLと手段的ADL",
+     "note": "Barthel IndexとKatz Indexは、食事や移動などの基本的ADLをみる。買い物、食事の準備、金銭管理などの手段的ADLは、Lawtonの尺度や老研式活動能力指標でみる。国試では、どの尺度がどちらをみるかが問われる。",
+     "reference": "日本老年医学会「血糖コントロール目標、認知機能とADLの評価」https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A006",
+     "title": "第52回PT国試 午前第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/sites/default/files/2017-07/barthel.pdf",
+     "title": "THE BARTHEL INDEX（Internet Stroke Center版、Shirley Ryan AbilityLab掲載）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl",
+     "title": "Barthel Index for Activities of Daily Living（MDCalc）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_01.pdf",
+     "title": "血糖コントロール目標、認知機能とADLの評価（日本老年医学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "車椅子を50m以上こげるので移動を10点にしたくなるが、10点は介助つきの「歩行」の点。車椅子の自走は5点。また各項目の満点は5・10・15点と違うので、10点が満点の項目と途中の点の項目を区別する。",
+   "memory_tip": "15点があるのは移乗と移動の2つ。5点か0点しかないのは入浴と整容。残りは10点が満点、と3つのグループで整理する。"
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "整形外科学／肩関節脱臼",
+    "解剖学／腕神経叢の末梢神経"
+   ],
+   "stem": "30歳の男性。スキーで転倒して受傷した。エックス線写真（別冊No.1）を別に示す。肩脱臼整復後に肩関節内転・内旋位で固定されたが、上腕の外側上部に感覚鈍麻を訴えた。合併症の神経麻痺はどれか。",
+   "choices": [
+    "腋窩神経",
+    "肩甲上神経",
+    "肩甲下神経",
+    "尺骨神経",
+    "正中神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "写真は上腕骨頭が関節窩から前下方へ外れた肩関節脱臼で、大結節の部分に骨片もみえる。前方脱臼で傷つきやすく、上腕の外側上部の感覚を受けもつのは腋窩神経なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腋窩神経は三角筋と小円筋を支配し、皮枝が上腕の外側上部の感覚を受けもつ。肩関節前方脱臼の代表的な合併症。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩甲上神経は棘上筋と棘下筋を支配する。上腕外側の皮膚の感覚は受けもたない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲下神経は肩甲下筋と大円筋を支配する運動の神経で、上腕外側の感覚鈍麻は起こさない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尺骨神経の感覚の範囲は手の小指側。上腕の外側ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正中神経の感覚の範囲は、おもに手のひらの母指側（母指から環指の母指側半分）。上腕の外側ではない。"
+     }
+    ],
+    "key_points": [
+     "肩関節脱臼の大部分は前方脱臼。",
+     "前方脱臼の合併症は、腋窩神経損傷、大結節骨折など。",
+     "腋窩神経＝三角筋・小円筋と、上腕外側上部（三角筋のあたり）の感覚。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節脱臼の型と合併症",
+     "note": "前方脱臼が95％以上を占め、後方脱臼と下方脱臼はまれ。前方脱臼では腋窩神経損傷、大結節骨折、腕神経叢損傷、腱板断裂（とくに高齢者）を伴うことがある。腋窩神経は三角筋の上の感覚で確かめる。",
+     "reference": "MSDマニュアル プロフェッショナル版「肩関節脱臼」https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%84%B1%E8%87%BC/%E8%82%A9%E9%96%A2%E7%AF%80%E8%84%B1%E8%87%BC"
+    },
+    {
+     "topic": "反復性肩関節脱臼",
+     "note": "外傷による脱臼はコンタクトスポーツに多く、ほとんどが前下方脱臼。脱臼で靱帯がはがれたり切れたりして治りきらないと、軽い力でも外れる「脱臼ぐせ」になる。再発を防ぐには、はがれた靱帯を骨に縫いつける手術が行われる。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ7 反復性肩関節脱臼」https://jsoa.or.jp/content/images/2023/05/s07.pdf"
+    },
+    {
+     "topic": "腋窩神経損傷の経過",
+     "note": "腋窩神経は肩の周りで最もよく傷つく末梢神経とされ、脱臼、上腕骨近位部骨折、三角筋への打撃で起こる。急性期は肩を休め、状態に応じて可動域と肩まわりの筋力の訓練を行う。3～6か月たっても回復がみられなければ、手術で調べることが検討される。",
+     "reference": "Perlmutter GS. Axillary nerve injury. Clin Orthop Relat Res 1999（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/10613150/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A007",
+     "title": "第52回PT国試 午前第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%84%B1%E8%87%BC/%E8%82%A9%E9%96%A2%E7%AF%80%E8%84%B1%E8%87%BC",
+     "title": "肩関節脱臼（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s07.pdf",
+     "title": "スポーツ損傷シリーズ7 反復性肩関節脱臼（日本整形外科スポーツ医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10613150/",
+     "title": "Axillary nerve injury（Clin Orthop Relat Res 1999、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "固定の肢位（内転・内旋位）に気を取られて、肘の内側で圧迫されやすい尺骨神経などを選ばない。決め手は感覚鈍麻の場所。",
+   "memory_tip": "「肩が外れたら、三角筋の上の皮膚をさわって確かめる」。三角筋を動かす神経と、その上の感覚の神経は同じ腋窩神経。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "整形外科学／関節リウマチ",
+    "評価学／Steinbrocker分類"
+   ],
+   "stem": "44歳の女性。関節リウマチ。エックス線写真（別冊No.2）を別に示す。身の回りのことはできるが、仕事は行えない。この患者のSteinbrockerの分類はどれか。",
+   "choices": [
+    "ステージⅡ、クラスⅡ",
+    "ステージⅢ、クラスⅢ",
+    "ステージⅢ、クラスⅣ",
+    "ステージⅣ、クラスⅢ",
+    "ステージⅣ、クラスⅣ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "写真では指の変形に加え、両手の手根部で関節のすき間が消えて骨がひとかたまりになっている（強直）ので、ステージⅣ。身の回りのことはできるが仕事ができないのはクラスⅢ。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ステージⅡは変形がない段階で、写真の変形や強直と合わない。クラスⅡは制限があっても普通の活動はできる段階で、仕事ができないこの患者と合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "クラスⅢは合っているが、ステージⅢは骨・軟骨の破壊と変形があって強直がない段階。手根部に強直があるのでステージⅣ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ステージは強直があるのでⅣ。クラスⅣは寝たきりや車椅子で、身の回りのこともほとんどできない段階なので合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "強直があるのでステージⅣ。身の回りのことはできるが仕事はできないのでクラスⅢ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ステージⅣは合っているが、身の回りのことができるのでクラスⅣではなくⅢ。"
+     }
+    ],
+    "key_points": [
+     "ステージはX線所見、クラスは生活の機能で決める。",
+     "Ⅱ→Ⅲの境目は変形、Ⅲ→Ⅳの境目は強直。",
+     "身の回りは可能で仕事が制限されればクラスⅢ。寝たきり・車椅子ならⅣ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Steinbrockerのステージ分類",
+     "note": "Ⅰは骨破壊なし（軽い骨粗鬆症はあってもよい）。Ⅱは骨粗鬆症があり、軽い軟骨・軟骨下骨の破壊がみられることがあるが、変形はない。Ⅲは軟骨・骨の破壊と、亜脱臼・尺側偏位・過伸展などの変形。Ⅳはそれに強直が加わる（資料により「骨性強直」または「線維性か骨性の強直」と書かれる）。",
+     "reference": "厚生労働省 リウマチ・アレルギー相談員養成研修会テキスト 第6章 https://www.mhlw.go.jp/new-info/kobetu/kenkou/ryumachi/dl/jouhou01-11.pdf"
+    },
+    {
+     "topic": "機能のクラス分類（米国リウマチ学会1991改訂）",
+     "note": "Ⅰは身の回り・仕事・趣味のすべてが可能。Ⅱは身の回りと仕事は可能で、趣味などが制限される。Ⅲは身の回りは可能で、仕事と趣味が制限される。Ⅳは身の回りも制限される。身の回りには着替え、食事、入浴、整容、排泄が含まれる。",
+     "reference": "Hochberg MC et al. Arthritis Rheum 1992（要約のみ確認）https://doi.org/10.1002/art.1780350502、上記テキスト https://www.mhlw.go.jp/new-info/kobetu/kenkou/ryumachi/dl/jouhou01-11.pdf"
+    },
+    {
+     "topic": "スワンネック変形とボタン穴変形",
+     "note": "スワンネック変形は、PIP関節が過伸展し、DIP関節が屈曲する。ボタン穴変形は逆に、PIP関節が屈曲し、DIP関節が過伸展する。どちらも関節リウマチでみられるが、ほかの原因でも起こる。",
+     "reference": "MSD Manual Professional「Swan-Neck Deformity」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/swan-neck-deformity、「Boutonnière Deformity」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/boutonni%C3%A8re-deformity"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A008",
+     "title": "第52回PT国試 午前第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/new-info/kobetu/kenkou/ryumachi/dl/jouhou01-11.pdf",
+     "title": "リウマチ・アレルギー相談員養成研修会テキスト 第6章 関節リウマチ（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1002/art.1780350502",
+     "title": "ACR 1991 revised criteria for global functional status in RA（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "指の派手な変形だけを見てステージⅢで止めないこと。手首（手根骨）の境目が残っているかまで見る。なおクラスⅢの文章は資料により違う。もとのSteinbrocker分類は「仕事や身の回りのことがわずかにできるか、ほとんどできない」、米国リウマチ学会の改訂版は「身の回りは可能だが、仕事や趣味は制限される」。",
+   "memory_tip": "ステージは「Ⅰ 壊れていない、Ⅱ 少し壊れる、Ⅲ 変形、Ⅳ 固まる」の順に整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "整形外科学／脊椎椎体骨折",
+    "内科学／骨粗鬆症"
+   ],
+   "stem": "78歳の女性。布団を持ち上げようとした際、背部から腹部への強い帯状痛を生じ、寝返りも困難となったため入院となった。入院時のエックス線写真（別冊No.3A）とMRI（別冊No.3B）とを別に示す。この患者の病態はどれか。2つ選べ。",
+   "choices": [
+    "骨粗鬆症",
+    "脊椎分離症",
+    "脊柱管狭窄症",
+    "椎間板ヘルニア",
+    "脊椎椎体圧迫骨折"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "高齢女性が布団を持ち上げる程度の力で急に強い痛みを起こし、X線では骨の影が薄く、MRIでは信号の変わった椎体がある。骨粗鬆症を背景にした脊椎椎体圧迫骨折と考えるので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "軽い力で椎体が折れるのは骨がもろくなっているため。X線でも骨の影が薄く、椎体の変形がみられる。こうした脆弱性の椎体骨折があれば、骨密度の値にかかわらず骨粗鬆症と診断されうる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊椎分離症は椎弓（関節突起の間）の疲労骨折で、おもに成長期のスポーツをする人の下位腰椎（L5が多い）に起こる。年齢・部位・起こり方が合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊柱管狭窄症は、歩くと下肢の痛みやしびれが出て、前かがみや座位で楽になる間欠性跛行が特徴。急な背部の痛みとは経過が違い、MRIでも目立った狭窄はみえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椎間板ヘルニアは、飛び出した椎間板が神経を圧迫し、下肢への放散痛やしびれを起こすことが多い。MRIで神経を圧迫する椎間板の突出は目立たない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "骨がもろい高齢者では、物を持ち上げる動作でも椎体がつぶれる。動くと痛みが強まり寝返りがつらいこと、MRIの信号変化と合う。"
+     }
+    ],
+    "key_points": [
+     "高齢女性＋軽い動作で急な背部痛＋寝返り困難は、椎体骨折を疑う。",
+     "背景には骨粗鬆症がある（だから答えは2つで組になる）。",
+     "新しい骨折はMRIで分かる（T1強調像で黒っぽく、STIRなどで白っぽい）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨粗鬆症性椎体骨折の特徴",
+     "note": "中腰や重い物を持つ動作でも起こり、胸腰移行部に多い。痛みが軽くて気づかれないこともあり、いくつもの椎体がつぶれると円背になり身長が縮む。軽いものはコルセットなどで固定し、前かがみを避けて比較的安静にする。",
+     "reference": "日本整形外科学会「脊椎椎体骨折」https://www.joa.or.jp/public/sick/condition/vertebral_compression_fracture.html"
+    },
+    {
+     "topic": "脆弱性骨折と骨粗鬆症の診断",
+     "note": "脆弱性骨折とは、立った高さから転ぶ程度かそれ以下の、健康な骨なら折れない力で起こる骨折。脆弱性骨折、とくに椎体の骨折があれば、骨密度の値にかかわらず骨粗鬆症と診断できる。",
+     "reference": "MSD Manual Professional「Osteoporosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "新しい骨折の見分けと、がんの骨折との区別",
+     "note": "X線だけでは古い変形か新しい骨折か分かりにくく、MRIでは新しい骨折が骨のむくみとして信号の変化を示す。T1強調像の低信号は、良性の骨折だけでなく転移性腫瘍でもみられるので、安静時にも痛むときなどは腫瘍も考える。",
+     "reference": "AAOS OrthoInfo https://www.orthoinfo.org/en/diseases--conditions/osteoporosis-and-spinal-fractures/、Park SW et al. Clin Imaging 2004（要約のみ確認）https://doi.org/10.1016/S0899-7071(03)00247-X、日本整形外科学会 https://www.joa.or.jp/public/sick/condition/vertebral_compression_fracture.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A009",
+     "title": "第52回PT国試 午前第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/vertebral_compression_fracture.html",
+     "title": "脊椎椎体骨折（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoporosis-and-spinal-fractures/",
+     "title": "Osteoporosis and Spinal Fractures（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/spondylolysis-and-spondylolisthesis/",
+     "title": "Spondylolysis and Spondylolisthesis（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis",
+     "title": "Lumbar Spinal Stenosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/herniated-disk-in-the-lower-back/",
+     "title": "Herniated Disk in the Lower Back（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0899-7071(03)00247-X",
+     "title": "Diffusion-weighted MR imaging of the spine（Clin Imaging 2004、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「帯状痛」「脚の症状」などの言葉だけで椎間板ヘルニアや狭窄症に飛びつかない。椎体骨折の痛みはふつう背中の骨折部に出るが、頻度は低いものの腹部に広がることもある。好発部位は、日本整形外科学会は胸腰移行部としており、胸椎の中ほどを挙げる資料もある。",
+   "memory_tip": "「原因（骨粗鬆症）と結果（圧迫骨折）」の組で答える、と整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "評価学／Hoehn & Yahr重症度分類"
+   ],
+   "stem": "62歳の男性。Parkinson病。起立と歩行は可能であるが、歩行中の方向転換時には不安定となり転倒しそうになる。姿勢反射障害もみられる。独居で日常生活はほぼ自立しているが、通院には介助が必要である。この患者のHoehn & Yahrの重症度分類ステージはどれか。",
+   "choices": [
+    "Ⅰ",
+    "Ⅱ",
+    "Ⅲ",
+    "IV",
+    "V"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "姿勢反射障害があるのでステージⅢ以上で、起立・歩行ができ日常生活はほぼ自立しているので、高度の障害であるⅣには当たらない。正答は3（Ⅲ）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅰは症状が体の片側だけの段階。姿勢反射障害はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅱは両側に症状があるが、バランスの障害はない段階。この患者には姿勢反射障害がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ⅲは軽～中等度で、姿勢反射障害があり、日常生活に介助がいらない段階。方向転換で転びそうになる様子と合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅳは高度の障害があり、立つ・歩くが介助なしでどうにかできる段階。この患者の日常生活はほぼ自立している。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅴは介助なしではベッドか車椅子の生活になる段階。起立と歩行ができるので当たらない。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ片側、Ⅱ両側（バランス障害なし）、Ⅲ姿勢反射障害あり。",
+     "Ⅳは高度の障害だが歩行はどうにか可能、Ⅴは車椅子・ベッド。",
+     "通院の介助は、生活機能障害度（2度）の判断材料。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "生活機能障害度と指定難病の基準",
+     "note": "生活機能障害度は、1度が日常生活・通院にほとんど介助がいらない、2度が部分的な介助が必要、3度が全面的な介助が必要で一人では歩行・起立ができない状態。指定難病の重症度の基準は、Hoehn & Yahr 3度以上かつ生活機能障害度2度以上。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/314"
+    },
+    {
+     "topic": "4つの主な運動症状と非運動症状",
+     "note": "運動症状は、振戦、動作緩慢、筋強剛、姿勢保持障害。姿勢保持障害は発症して数年たってから出ることが多く、発症2年以内に目立つ場合は進行性核上性麻痺などほかの病気も考える。便秘、起立性低血圧、嗅覚低下、うつなどの非運動症状もある。",
+     "reference": "難病情報センター「パーキンソン病」病気の解説 https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "Hoehn & Yahr分類の限界",
+     "note": "広く使われる一方、機能の障害と生活上の不自由が混ざっていて、段階の間隔は均等ではない。姿勢の不安定さに重きを置くため、ほかの運動症状や非運動症状は十分に表せない。0.5刻みの修正版も使われるが、2004年の報告時点では測定の性質を調べたデータがないとされた。",
+     "reference": "Goetz CG et al. Mov Disord 2004（要約のみ確認）https://doi.org/10.1002/mds.20213"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A010",
+     "title": "第52回PT国試 午前第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（指定難病6）診断・治療指針（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.20213",
+     "title": "MDS Task Force report on the Hoehn and Yahr staging scale（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「通院に介助が必要」を見てⅣを選ばない。通院の介助が入るのは別の指標である生活機能障害度で、Hoehn & YahrのⅣは立つ・歩くことがやっとの高度な障害の段階。",
+   "memory_tip": "「片側→両側→バランス→やっと歩く→歩けない」の5段階。Ⅱ→Ⅲの合言葉は姿勢反射障害。"
+  }
+ ]
+}

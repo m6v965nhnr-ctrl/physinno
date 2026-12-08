@@ -1,0 +1,527 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／腎臓（尿細管の再吸収と分泌）",
+    "生理学／酸塩基平衡"
+   ],
+   "stem": "近位尿細管に分泌されるのはどれか。",
+   "choices": [
+    "H⁺",
+    "K⁺",
+    "Na⁺",
+    "Ca²⁺",
+    "HCO₃⁻（重炭酸イオン）"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "近位尿細管の細胞は、Na⁺/H⁺交換輸送体（NHE3）でNa⁺を取り込むかわりにH⁺を管腔へ出す。つまりH⁺は「分泌」される側なので、正答は1。ほかのイオンは近位尿細管では再吸収される側である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Na⁺/H⁺交換でH⁺が管腔へ分泌される。出たH⁺は管腔のHCO₃⁻と反応し、結果としてHCO₃⁻の再吸収を助ける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "近位尿細管ではK⁺はろ過量の約65%が再吸収される。K⁺の分泌は主に遠位尿細管の後半〜集合管（主細胞）で行われ、アルドステロンで促される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Na⁺はろ過量の約3分の2（60〜70%）が近位尿細管で再吸収される。その先のヘンレループ・遠位尿細管・集合管でも再吸収される側で、分泌される物質ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ca²⁺は近位尿細管で再吸収される。ヘンレループの太い上行脚でも再吸収され、遠位尿細管では副甲状腺ホルモン（PTH）の作用で再吸収が調節される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ろ過されたHCO₃⁻の約80%以上は近位尿細管で再吸収される。分泌されるH⁺と反応してCO₂となり細胞に入る形で回収される。"
+     }
+    ],
+    "key_points": [
+     "近位尿細管で「分泌」されるのはH⁺（Na⁺/H⁺交換）。Na⁺・K⁺・Ca²⁺・HCO₃⁻は「再吸収」。",
+     "Na⁺は近位尿細管で約3分の2、HCO₃⁻は約80%以上が再吸収される。",
+     "K⁺の分泌は遠位尿細管〜集合管が中心で、アルドステロンで増える。Ca²⁺の再吸収は遠位尿細管でPTHが調節する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿細管の部位ごとの役割",
+     "note": "近位尿細管ではNa⁺の約65%、K⁺の約65%、HCO₃⁻の80〜90%が再吸収される。ヘンレループの太い上行脚ではNa⁺の約25%などが再吸収され、遠位尿細管と集合管で残りを細かく調節する。部位と物質の組合せは国試で繰り返し問われる。",
+     "reference": "Wikipedia「Renal physiology」https://en.wikipedia.org/wiki/Renal_physiology 、Wikipedia「Proximal tubule」https://en.wikipedia.org/wiki/Proximal_tubule"
+    },
+    {
+     "topic": "集合管とホルモン（アルドステロン・バソプレシン）",
+     "note": "集合管の主細胞では、アルドステロンがNa⁺チャネル（ENaC）とNa⁺/K⁺-ATPaseを増やし、Na⁺の再吸収とK⁺の排泄を増やす。α間在細胞はH⁺を分泌する。バソプレシン（抗利尿ホルモン）は主細胞のアクアポリンを増やし、水の再吸収を促す。",
+     "reference": "Wikipedia「Collecting duct system」https://en.wikipedia.org/wiki/Collecting_duct_system"
+    },
+    {
+     "topic": "遠位尿細管とカルシウム",
+     "note": "遠位尿細管は、副甲状腺ホルモン（PTH）に応じてCa²⁺を再吸収し、血中カルシウムの細かい調節を担う。管腔側ではTRPV5チャネルからCa²⁺が入り、血液側へはNa⁺/Ca²⁺交換などで戻される。PTHが多いと尿中へのカルシウム排泄は減る。",
+     "reference": "Wikipedia「Distal convoluted tubule」https://en.wikipedia.org/wiki/Distal_convoluted_tubule 、Wikipedia「Calcium metabolism」https://en.wikipedia.org/wiki/Calcium_metabolism"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B066",
+     "title": "第57回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P066.html",
+     "title": "第57回理学療法士国家試験 午後問66（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-66-70/",
+     "title": "第57回 理学・作業療法士国家試験 午後66～70（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Renal_physiology",
+     "title": "Renal physiology（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Proximal_tubule",
+     "title": "Proximal tubule（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Collecting_duct_system",
+     "title": "Collecting duct system（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Distal_convoluted_tubule",
+     "title": "Distal convoluted tubule（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "H⁺を分泌するとHCO₃⁻が再吸収される、という関係を逆に覚えて「HCO₃⁻が分泌される」と選ばないこと。K⁺は「分泌されるイオン」として有名だが、分泌の主な場所は集合管側で、近位尿細管では再吸収される。",
+   "memory_tip": "近位尿細管は「ほぼ全部を回収する場所」と考え、例外として外に出すのはH⁺（酸）だけ、と整理する。K⁺を出すのは、アルドステロンが効く集合管側。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌（下垂体）",
+    "生理学／ホルモンの分泌部位"
+   ],
+   "stem": "下垂体前葉から分泌されるホルモンはどれか。",
+   "choices": [
+    "メラトニン",
+    "オキシトシン",
+    "バソプレシン",
+    "プロラクチン",
+    "テストステロン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "プロラクチンは下垂体前葉の細胞で作られて分泌され、乳腺に働いて乳汁をつくらせるホルモンなので、正答は4。オキシトシンとバソプレシンは下垂体「後葉」から出るが、作られるのは視床下部である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "メラトニンは松果体から分泌され、睡眠と覚醒のリズム（概日リズム）の調節に関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "オキシトシンは視床下部（室傍核・視索上核）で作られ、下垂体後葉から放出される。子宮の収縮や射乳に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "バソプレシン（抗利尿ホルモン）も視床下部で作られ、下垂体後葉から放出される。腎臓の集合管で水の再吸収を促し、血管を収縮させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "プロラクチンは下垂体前葉から分泌され、乳汁の産生を促す。視床下部から出るドパミンによって分泌が抑えられている、前葉で唯一「抑制が主な調節」のホルモンである。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "テストステロンは主に精巣のライディッヒ細胞から分泌される。その分泌を促すのが下垂体前葉の黄体形成ホルモン（LH）である。"
+     }
+    ],
+    "key_points": [
+     "下垂体前葉のホルモンは6つ：成長ホルモン（GH）、プロラクチン（PRL）、副腎皮質刺激ホルモン（ACTH）、甲状腺刺激ホルモン（TSH）、黄体形成ホルモン（LH）、卵胞刺激ホルモン（FSH）。",
+     "下垂体後葉はオキシトシンとバソプレシン。どちらも視床下部で作られ、神経の軸索を通って後葉に運ばれてから放出される。",
+     "メラトニンは松果体、テストステロンは精巣。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂体前葉と後葉のちがい",
+     "note": "前葉は腺組織で、発生はラトケ嚢（口の天井の外胚葉）由来。後葉は神経組織で、視床下部から伸びた神経の末端が集まっている。前葉は視床下部からの放出・抑制ホルモンで、後葉は神経の興奮で分泌が調節される。",
+     "reference": "Wikipedia「Anterior pituitary」https://en.wikipedia.org/wiki/Anterior_pituitary 、Wikipedia「Posterior pituitary」https://en.wikipedia.org/wiki/Posterior_pituitary"
+    },
+    {
+     "topic": "プロラクチンの調節",
+     "note": "視床下部の弓状核のニューロンが出すドパミンが、前葉のプロラクチン分泌細胞のD2受容体に働いて分泌を抑えている。妊娠中は血中濃度が上がって乳腺が発達し、出産後にプロゲステロンが下がると乳汁の産生が始まる。",
+     "reference": "Wikipedia「Prolactin」https://en.wikipedia.org/wiki/Prolactin"
+    },
+    {
+     "topic": "バソプレシンと腎臓",
+     "note": "バソプレシンは集合管の主細胞のアクアポリン（水の通り道）を増やし、水の再吸収を増やして尿を濃くする。バソプレシンがないと集合管は水をほとんど通さず、薄い尿が多く出る。",
+     "reference": "Wikipedia「Collecting duct system」https://en.wikipedia.org/wiki/Collecting_duct_system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B067",
+     "title": "第57回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P067.html",
+     "title": "第57回理学療法士国家試験 午後問67（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-66-70/",
+     "title": "第57回 理学・作業療法士国家試験 午後66～70（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_pituitary",
+     "title": "Anterior pituitary（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_pituitary",
+     "title": "Posterior pituitary（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Prolactin",
+     "title": "Prolactin（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "オキシトシンとプロラクチンはどちらも授乳に関わるため混同しやすい。乳汁を「つくる」のが前葉のプロラクチン、乳汁を「押し出す（射乳）」のが後葉のオキシトシン。テストステロンは「LHに刺激されて出る」ので、下垂体そのもののホルモンではない。",
+   "memory_tip": "後葉は「視床下部の倉庫」と考え、入っているのはオキシトシンとバソプレシンの2つだけ。それ以外の下垂体ホルモン（〜刺激ホルモン、成長ホルモン、プロラクチン）は前葉と整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／体温調節",
+    "生理学／熱産生と熱放散"
+   ],
+   "stem": "体温について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "体温調節中枢は延髄にある。",
+    "末梢血管収縮で熱放散が低下する。",
+    "ヒトの核心温度は体表で測定できる。",
+    "甲状腺ホルモンは熱生産を低下させる。",
+    "乳幼児は成人より体温調節機能が高い。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "公式の扱いでは、この問題は採点対象から除外された（全員に得点）。厚生労働省の理由は「選択肢に誤りがあり、正解が得られないため」。「2つ選べ」なのに、正しい記述は2（末梢血管が縮むと熱が逃げにくくなる）の1つだけで、選択肢5は「乳幼児は成人より体温調節機能が低い」であれば正しい文になる形だった、と解説では説明されている。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "体温調節中枢（視床下部）",
+     "note": "体温調節は主に視床下部の前部（視索前野）が担い、温度の情報をもとに体温を一定に保つ「サーモスタット」として働く。寒いときは交感神経の働きで熱産生を増やし、皮膚の血管を収縮させて熱を逃がしにくくする。",
+     "reference": "Wikipedia「Thermoregulation」https://en.wikipedia.org/wiki/Thermoregulation"
+    },
+    {
+     "topic": "核心温度の測り方",
+     "note": "核心温度（深部体温）は、直腸・食道・鼓膜などの体の深い部分で測る。直腸温は同時に測った口腔温より約0.56℃高いとされる。体表の皮膚温は核心温度より低く、そのまま核心温度とはみなせない。",
+     "reference": "Wikipedia「Human body temperature」https://en.wikipedia.org/wiki/Human_body_temperature"
+    },
+    {
+     "topic": "熱放散と皮膚血流",
+     "note": "皮膚の血管が広がると体表へ運ばれる血液が増えて熱が逃げやすくなり、縮むと熱が逃げにくくなる。暑いときの発汗と、寒いときの血管収縮・ふるえは、セットで覚えておくとよい。",
+     "reference": "Wikipedia「Thermoregulation」https://en.wikipedia.org/wiki/Thermoregulation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B068",
+     "title": "第57回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P068.html",
+     "title": "第57回理学療法士国家試験 午後問68（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-66-70/",
+     "title": "第57回 理学・作業療法士国家試験 午後66～70（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thermoregulation",
+     "title": "Thermoregulation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_body_temperature",
+     "title": "Human body temperature（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点対象から除外する。（理由：選択肢に誤りがあり、正解が得られないため。）",
+   "trap": "採点除外の問題でも、各選択肢の知識は出題されうる。体温調節中枢は延髄ではなく視床下部。甲状腺ホルモンは熱産生を「上げる」。乳幼児は体表面積が体重のわりに大きく、調節機能も未熟なので、成人より体温調節機能が低い。",
+   "memory_tip": "寒いときの体は「熱を作る（ふるえ・代謝を上げる）」と「熱を逃がさない（皮膚の血管を縮める）」の2本立て。その指令を出すのは視床下部、と一続きで覚える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／呼吸筋",
+    "生理学／呼吸運動"
+   ],
+   "stem": "強制吸気時に働くのはどれか。2つ選べ。",
+   "choices": [
+    "横隔膜",
+    "腹直筋",
+    "肋下筋",
+    "外肋間筋",
+    "内腹斜筋"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "吸気の主役は横隔膜と外肋間筋で、強制吸気でもこの2つが働き、さらに胸鎖乳突筋・斜角筋などの補助吸気筋が加わる。腹筋群と肋下筋は呼気側の筋なので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "横隔膜は収縮すると下がり、胸腔を上下に広げる。安静時も強制時も最も重要な吸気筋である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腹直筋は腹圧を高めて腹部の内臓を押し上げ、横隔膜を上へ戻すことで強制呼気に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肋下筋は胸郭の下部で肋骨の内面にあり、内肋間筋と同じ向きの線維で肋骨を引き下げ、呼気を補助する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "外肋間筋は肋骨を引き上げ、胸郭の前後径と左右径を広げて吸気を行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内腹斜筋は、腹直筋・外腹斜筋・腹横筋とともに腹圧を高め、強制呼気に働く。"
+     }
+    ],
+    "key_points": [
+     "吸気の主動作筋は横隔膜と外肋間筋。強制吸気では胸鎖乳突筋・斜角筋などの補助吸気筋が加わる。",
+     "安静時の呼気は肺と胸郭の弾性で戻る受動的なもので、筋はほとんど働かない。",
+     "強制呼気では内肋間筋・肋下筋・腹筋群（腹直筋・外腹斜筋・内腹斜筋・腹横筋）が働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸補助筋",
+     "note": "胸鎖乳突筋は安静時にはほとんど働かず、呼吸量が増えると活動し、最大の吸気では斜角筋と一緒に働く。斜角筋は安静時から肋骨の挙上を助けているとされる。呼吸器疾患の患者で補助吸気筋の緊張や肥大が見られるのは、吸気の負担が大きいためである。",
+     "reference": "Wikipedia「Muscles of respiration」https://en.wikipedia.org/wiki/Muscles_of_respiration"
+    },
+    {
+     "topic": "肋下筋",
+     "note": "主に胸郭の下部にあり、1本の肋骨の内面から起こって2〜3本下の肋骨の内面（肋骨角の近く）に付く。線維の向きは内肋間筋と同じで、肋骨を下げて呼気を補助する。神経は肋間神経。",
+     "reference": "Wikipedia「Subcostal muscles」https://en.wikipedia.org/wiki/Subcostal_muscles"
+    },
+    {
+     "topic": "安静呼吸と強制呼吸のちがい",
+     "note": "安静吸気は横隔膜が主役で、外肋間筋が助ける。安静呼気は横隔膜がゆるみ、肺の弾性で縮む受動的な過程。強制呼気では腹筋群が腹部内臓を押し上げて胸郭の容積を減らし、内肋間筋が肋骨を下げる。",
+     "reference": "Wikipedia「Muscles of respiration」https://en.wikipedia.org/wiki/Muscles_of_respiration"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B069",
+     "title": "第57回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P069.html",
+     "title": "第57回理学療法士国家試験 午後問69（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-66-70/",
+     "title": "第57回 理学・作業療法士国家試験 午後66～70（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_respiration",
+     "title": "Muscles of respiration（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subcostal_muscles",
+     "title": "Subcostal muscles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「強制吸気」と聞いて補助吸気筋だけを探すと、選択肢に胸鎖乳突筋や斜角筋がないため迷う。主動作筋の横隔膜・外肋間筋は、強制吸気でも働き続けている。肋下筋は名前に「肋」が付くが、線維の向きは内肋間筋と同じで呼気側。",
+   "memory_tip": "肋間筋は「外は吸う、内は吐く」。肋下筋は内肋間筋と同じ向きなので吐く側、腹の筋はすべて吐く側、と整理する。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／表情筋",
+    "解剖学／咀嚼筋"
+   ],
+   "stem": "筋と作用の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "頰筋頰をふくらませる。",
+    "咬筋下顎を引き下げる。",
+    "前頭筋眉を持ち上げる。",
+    "側頭筋下顎を持ち上げる。",
+    "内側翼突筋唇をすぼめる。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "前頭筋は眉を持ち上げて額に横じわを作る表情筋、側頭筋は下顎を持ち上げて口を閉じる咀嚼筋なので、正答は3と4。咬筋・内側翼突筋も下顎を持ち上げる側で、頰筋は頰を歯に押しつける筋である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頰筋は頰を歯列に押しつけて頰を平らにする筋で、口の中の空気を吹き出すときや、食べ物を奥歯の上に戻すときに働く。頰をふくらませる筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "咬筋は下顎を持ち上げて口を閉じる咀嚼筋。下顎を引き下げる（口を開ける）方向ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前頭筋（後頭前頭筋の前頭腹）は眉の皮膚に付き、眉を持ち上げて額に横じわを作る。顔面神経支配の表情筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "側頭筋は下顎骨の筋突起に付き、下顎を持ち上げて口を閉じる。後ろ寄りの線維は下顎を後ろへ引く。三叉神経（下顎神経）支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内側翼突筋は下顎を持ち上げる咀嚼筋（前に出す・左右に動かす作用もある）。唇をすぼめるのは口輪筋の作用。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋は4つ（咬筋・側頭筋・内側翼突筋・外側翼突筋）で、すべて三叉神経の下顎神経支配。",
+     "下顎を持ち上げる（閉口）：咬筋・側頭筋・内側翼突筋。外側翼突筋は下顎を前に出し、口を開ける側に働く。",
+     "表情筋は顔面神経支配：前頭筋は眉を上げる、口輪筋は唇をすぼめる、頰筋は頰を歯に押しつける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "咀嚼筋の作用と神経",
+     "note": "咬筋は下顎の挙上、側頭筋は挙上と後退、内側翼突筋は挙上・前突・側方移動、外側翼突筋は下制（開口）・前突・側方移動。4つとも三叉神経の第3枝（下顎神経）が支配する。",
+     "reference": "Wikipedia「Muscles of mastication」https://en.wikipedia.org/wiki/Muscles_of_mastication"
+    },
+    {
+     "topic": "頰筋",
+     "note": "上顎骨と下顎骨の歯槽突起の外面や翼突下顎縫線から起こり、口角で口輪筋に混ざる。頰を歯に押しつけて食べ物を噛む面に保ち、咀嚼を助ける。運動は顔面神経、頰の皮膚の感覚は三叉神経の頰神経と、神経が分かれている点に注意。",
+     "reference": "Wikipedia「Buccinator muscle」https://en.wikipedia.org/wiki/Buccinator_muscle"
+    },
+    {
+     "topic": "前頭筋と顔面神経麻痺の評価",
+     "note": "前頭筋は眉を上げて額にしわを作る筋で、顔面神経に支配される。顔面神経麻痺の評価では、額のしわ寄せ（眉上げ）ができるかを確かめる。",
+     "reference": "Wikipedia「Occipitofrontalis muscle」https://en.wikipedia.org/wiki/Occipitofrontalis_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B070",
+     "title": "第57回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P070.html",
+     "title": "第57回理学療法士国家試験 午後問70（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-66-70/",
+     "title": "第57回 理学・作業療法士国家試験 午後66～70（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_mastication",
+     "title": "Muscles of mastication（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Buccinator_muscle",
+     "title": "Buccinator muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+     "title": "Occipitofrontalis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4つの咀嚼筋のうち、口を開ける側に働くのは外側翼突筋だけ。「翼突筋」という名前だけで内側・外側の作用を同じと思わないこと。頰筋は、ふくらんだ頰を押し縮めて空気を吹き出すときに働く筋で、ふくらませる筋ではない。",
+   "memory_tip": "顔の筋は「神経で2グループ」：皮膚を動かす表情筋は顔面神経、下顎を動かす咀嚼筋は三叉神経。咀嚼筋は「外側翼突筋だけが開ける、残り3つは閉じる」と覚える。"
+  }
+ ]
+}

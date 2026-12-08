@@ -1,0 +1,500 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "神経系／体性感覚の伝導路",
+    "解剖学／脊髄後根神経節"
+   ],
+   "stem": "体性感覚神経の一次ニューロンの細胞体があるのはどれか。",
+   "choices": [
+    "延髄",
+    "視床",
+    "脊髄後角",
+    "大脳皮質",
+    "脊髄後根神経節"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "体性感覚は、受容器から大脳皮質まで3つのニューロンをつないで伝わる。そのうち一次ニューロンは、末梢から脊髄の入口までを受け持ち、細胞体は脊髄の外にある脊髄後根神経節にある。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "延髄には、深部感覚（後索－内側毛帯路）の二次ニューロンの細胞体がある（薄束核・楔状束核）。一次ニューロンではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床には、三次ニューロンの細胞体がある。ここから大脳皮質の感覚野へ情報を送る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊髄後角には、温痛覚（脊髄視床路）の二次ニューロンの細胞体がある。一次ニューロンの軸索がここで乗り換える場所で、細胞体の場所ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大脳皮質（中心後回の感覚野）は、三次ニューロンの行き先で、感覚が知覚される場所。一次ニューロンの細胞体はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "脊髄後根神経節には、一次ニューロンの細胞体が集まっている。一次ニューロンは偽単極性で、1本の突起が二つに分かれ、末梢の受容器側と脊髄側へ伸びる。"
+     }
+    ],
+    "key_points": [
+     "体性感覚の一次ニューロンの細胞体は、脊髄後根神経節（後根神経節）にある。",
+     "深部感覚（後索－内側毛帯路）：二次ニューロンは延髄の薄束核・楔状束核、延髄で交叉し、三次ニューロンは視床。",
+     "温痛覚（脊髄視床路）：二次ニューロンは脊髄後角、脊髄で交叉し、三次ニューロンは視床。",
+     "三次ニューロンは視床から大脳皮質の感覚野（中心後回）へ向かう。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後索－内側毛帯路と脊髄視床路の違い",
+     "note": "どちらも一次ニューロンの細胞体は後根神経節にあり、三次ニューロンは視床にある。違いは、二次ニューロンの場所と交叉の位置。後索－内側毛帯路は、一次ニューロンの軸索が脊髄の後索を同側で上行し、延髄の薄束核・楔状束核で乗り換えてから、延髄で交叉する。脊髄視床路は、脊髄後角で乗り換えて、すぐ脊髄内で反対側へ交叉する。病変が脊髄にあると、深部感覚は同側、温痛覚は反対側に障害が出る、という違いにつながる。",
+     "reference": "Dorsal column–medial lemniscus pathway（Wikipedia）https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway、Spinothalamic tract（Wikipedia）https://en.wikipedia.org/wiki/Spinothalamic_tract（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "後根神経節と偽単極性ニューロン",
+     "note": "後根神経節は、椎間孔の中で、脊髄神経の後根にふくらんだ形で付いている。ここの細胞は1つの細胞体から出た突起が二股に分かれ、末梢側と脊髄側へ伸びる偽単極性の形をしている。末梢で生じた活動電位は、細胞体を通らずに脊髄側の突起へ伝わることができる。",
+     "reference": "Dorsal root ganglion（Wikipedia）https://en.wikipedia.org/wiki/Dorsal_root_ganglion（要約のみ確認）"
+    },
+    {
+     "topic": "体性感覚野（中心後回）",
+     "note": "三次ニューロンは、視床から大脳皮質の中心後回（ブロードマンの3・1・2野）へ向かう。体性感覚野では、体の部位ごとに皮質の場所が決まっていて、足は内側、手や顔は外側に割り当てられる。",
+     "reference": "第56回理学療法士・作業療法士 共通問題56～60の解説記事（明日へブログ）https://asitahe.com/56ptot56-60national-expmanation-pm/（本文を確認）、Dorsal column–medial lemniscus pathway（Wikipedia、要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B056",
+     "title": "第56回PT国試 午後第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_root_ganglion",
+     "title": "Dorsal root ganglion（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Dorsal column–medial lemniscus pathway（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinothalamic_tract",
+     "title": "Spinothalamic tract（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「感覚＝脊髄後角」と覚えていると、3を選びやすい。脊髄後角は二次ニューロンの場所（温痛覚の場合）。一次ニューロンの細胞体は、脊髄の外の神経節にある。",
+   "memory_tip": "細胞体の場所は、一次＝脊髄の外の神経節、二次＝脊髄後角（温痛覚）または延髄（深部感覚）、三次＝視床、と順番に整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／上肢の神経支配",
+    "解剖学／橈骨神経"
+   ],
+   "stem": "橈骨神経が支配する筋はどれか。2つ選べ。",
+   "choices": [
+    "肘筋",
+    "回外筋",
+    "背側骨間筋",
+    "方形回内筋",
+    "短母指外転筋"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "橈骨神経は、上腕と前腕の後ろ側（伸側）の筋を主に支配する。肘筋は橈骨神経、回外筋は橈骨神経の深枝（後骨間神経）が支配しているので、正答は1と2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肘筋は、肘の後ろにある小さな筋で、肘を伸ばす働きを助ける。上腕三頭筋と同じく橈骨神経の支配。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "回外筋は、前腕の深いところにあり、前腕を回外させる。橈骨神経の深枝（後骨間神経）の支配。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "背側骨間筋は手の内在筋で、尺骨神経の深枝の支配。指を開く（外転）働きをする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "方形回内筋は、前腕の前面の深いところで、前腕を回内させる。正中神経の枝である前骨間神経の支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "短母指外転筋は母指球をつくる筋で、正中神経（反回枝）の支配。母指を手のひらから離す方向に動かす。"
+     }
+    ],
+    "key_points": [
+     "橈骨神経は、上腕三頭筋・肘筋・腕橈骨筋・手根や指の伸筋・回外筋など、主に伸側の筋を支配する。",
+     "回外筋は橈骨神経の深枝（後骨間神経）、方形回内筋は正中神経の枝（前骨間神経）。",
+     "手の骨間筋は尺骨神経の深枝、母指球筋の多くは正中神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橈骨神経が支配する筋のまとめ",
+     "note": "上腕では上腕三頭筋・肘筋、前腕では腕橈骨筋・長橈側手根伸筋・短橈側手根伸筋・回外筋、さらに後骨間神経を通る指伸筋・小指伸筋・尺側手根伸筋・長母指外転筋・短母指伸筋・長母指伸筋・示指伸筋が含まれる。腕橈骨筋は肘を曲げる働きをするが、橈骨神経の支配で、「伸筋は橈骨神経」の例外として問われやすい。",
+     "reference": "Radial nerve（Wikipedia）https://en.wikipedia.org/wiki/Radial_nerve（要約のみ確認）、第56回共通問題56～60の解説記事（明日へブログ）https://asitahe.com/56ptot56-60national-expmanation-pm/（本文を確認）"
+    },
+    {
+     "topic": "前腕の回内・回外にかかわる筋と神経",
+     "note": "回内は円回内筋と方形回内筋（どちらも正中神経系）、回外は回外筋（橈骨神経）と上腕二頭筋（筋皮神経）が主役になる。前腕の回旋に関わる筋を、神経ごとに分けて整理しておくと、神経損傷の症状を考えるときにも役立つ。",
+     "reference": "Pronator quadratus muscle（Wikipedia）https://en.wikipedia.org/wiki/Pronator_quadratus_muscle（要約のみ確認）、第56回PT国試 午後第57問の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B057（本文を確認）"
+    },
+    {
+     "topic": "手の筋と神経の対応",
+     "note": "手の骨間筋（背側・掌側）は尺骨神経の深枝、短母指外転筋・母指対立筋・短母指屈筋の浅頭などの母指球筋は正中神経（反回枝）、小指球筋と母指内転筋は尺骨神経が受け持つ。橈骨神経は手の内在筋を支配しない点が、ひっかけの出発点になる。",
+     "reference": "Dorsal interossei of the hand（Wikipedia）https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand、Abductor pollicis brevis muscle（Wikipedia）https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B057",
+     "title": "第56回PT国試 午後第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_nerve",
+     "title": "Radial nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+     "title": "Dorsal interossei of the hand（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
+     "title": "Pronator quadratus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
+     "title": "Abductor pollicis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手や指に関係する筋は橈骨神経」と思い込むと、3や5を選んでしまう。橈骨神経は、手の内在筋ではなく、前腕の伸筋群と回外筋を支配する。方形回内筋は、名前が「回内」でも、回外筋とは神経が違う。",
+   "memory_tip": "橈骨神経＝伸筋と回外筋、正中神経＝回内筋と母指球筋、尺骨神経＝骨間筋と小指球筋、と神経ごとに「筋のグループ」で整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／脈拍の触知部位",
+    "解剖学／血管の走行"
+   ],
+   "stem": "動脈と脈拍の触知部位との組合せで正しいのはどれか。",
+   "choices": [
+    "総頸動脈 ── 胸鎖乳突筋の前縁",
+    "上腕動脈 ── 上腕二頭筋腱の外側縁",
+    "橈骨動脈 ── 前腕掌側面の内側近位部",
+    "大腿動脈 ── 鼠径部の腸腰筋の外側",
+    "足背動脈 ── 外果の後方"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "総頸動脈は、胸鎖乳突筋の前縁に沿って走り、その前縁の深いところで脈を触れる。ほかの4つは、触れる位置が違う。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "総頸動脈は、頸の前外側で、胸鎖乳突筋の前縁の深いところにある。甲状軟骨の上縁の高さで脈を触れやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕動脈は、肘窩で上腕二頭筋腱の「内側」を通る。血圧測定で聴診器を当てるのもこの位置。外側ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "橈骨動脈は、手首に近い前腕の遠位部で、橈骨の前、母指側（橈側）にある。橈側手根屈筋の腱と腕橈骨筋の腱の間の溝で触れる。「内側・近位部」ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿動脈は、鼠径靭帯の中点のやや内側を通る。腸腰筋や恥骨筋の前面を走り、その外側に大腿神経、内側に大腿静脈が並ぶ。「腸腰筋の外側」ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足背動脈は、足背で長母趾伸筋腱の外側（長趾伸筋腱の内側）で触れる。外果の後方ではない。なお、内果の後方で触れるのは後脛骨動脈。"
+     }
+    ],
+    "key_points": [
+     "総頸動脈：胸鎖乳突筋の前縁、甲状軟骨の上縁の高さ。",
+     "上腕動脈：肘窩で上腕二頭筋腱の内側。橈骨動脈：前腕遠位の橈側。",
+     "大腿動脈：鼠径靭帯の中点付近。外側から大腿神経・動脈・静脈の順に並ぶ。",
+     "足背動脈：長母趾伸筋腱の外側。後脛骨動脈：内果の後方。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脈拍を触れる主な部位",
+     "note": "頸部は総頸動脈、肘窩は上腕動脈、手首は橈骨動脈、鼠径部は大腿動脈、足背は足背動脈、内果の後方は後脛骨動脈で触れる。動脈が体表に近く、すぐ下に骨などの硬い構造がある場所が、触れやすい。総頸動脈を触れるときは、頭への血流を減らさないよう、左右を同時に押さない。",
+     "reference": "Pulse（Wikipedia）https://en.wikipedia.org/wiki/Pulse（要約のみ確認）、第56回PT国試 午後第58問の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B058（本文を確認）"
+    },
+    {
+     "topic": "鼠径部の並び方（外側から神経・動脈・静脈）",
+     "note": "鼠径靭帯の下では、外側から大腿神経、大腿動脈、大腿静脈の順に並ぶ。動脈と静脈の最初の数cmは大腿鞘に包まれ、神経は鞘の外にある。動脈は恥骨筋の前と腸腰筋の前面にのる。大腿動脈の脈は、恥骨結合と上前腸骨棘のちょうど中間（鼠径靭帯の中点）付近で触れる。",
+     "reference": "Femoral artery（Wikipedia）https://en.wikipedia.org/wiki/Femoral_artery（要約のみ確認）"
+    },
+    {
+     "topic": "足背動脈と足背の腱の位置関係",
+     "note": "足背動脈は前脛骨動脈が足関節の前で続いたもので、足背では長母趾伸筋腱の外側、長趾伸筋腱の内側を通る。足の拍動は、足背動脈と、内果の後方の後脛骨動脈の2か所で確かめる。",
+     "reference": "Dorsalis pedis artery（Wikipedia）https://en.wikipedia.org/wiki/Dorsalis_pedis_artery（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B058",
+     "title": "第56回PT国試 午後第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Femoral_artery",
+     "title": "Femoral artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_artery",
+     "title": "Brachial artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_artery",
+     "title": "Radial artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery",
+     "title": "Dorsalis pedis artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_carotid_artery",
+     "title": "Common carotid artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulse",
+     "title": "Pulse（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕動脈と上腕二頭筋腱の位置関係（内側か外側か）、大腿動脈と大腿神経の並び方（神経が外側）は、左右を取り違えやすい。選択肢の「外側」「内側」「近位」「遠位」の4つの言葉に注意する。",
+   "memory_tip": "肘窩は、外側から「二頭筋腱→上腕動脈」の順（動脈は腱の内側）。鼠径部は、外側から「神経→動脈→静脈」の順（NAVの並び）と、並び順で整理する。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学・生理学／尿路",
+    "解剖学・生理学／排尿のしくみ"
+   ],
+   "stem": "尿路について正しいのはどれか。",
+   "choices": [
+    "膀胱の粘膜は扁平上皮である。",
+    "内尿道括約筋は横紋筋からなる。",
+    "尿管内部には逆流防止弁がある。",
+    "成人の膀胱の最大容量は約1,200mLである。",
+    "成人の初発尿意は膀胱容量300～350mLで生じる。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、公式に採点の対象から除かれた。理由は、選択肢の中に正解がないため。受験者全員の扱いは公式の発表に従う。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿路の基本事項と、資料による数値の違い",
+     "note": "膀胱の内面は扁平上皮ではなく、尿路上皮（移行上皮）。内尿道括約筋は平滑筋で不随意、外尿道括約筋は横紋筋で随意（陰部神経）。数値は資料で幅がある。初発尿意は、100～150mL、150～200mL、300～400mLなど、資料によって表現が違う。膀胱の容量も、「300～500mL」「約800mL」などと書かれている。尿管の逆流防止も、「尿管が膀胱壁を斜めに通る構造で防ぐ」と説明する資料と、尿管口の粘膜のひだが弁のように働くと説明する資料がある。数値や表現は、教科書ごとに確かめておく。",
+     "reference": "Urinary bladder（Wikipedia）https://en.wikipedia.org/wiki/Urinary_bladder（要約のみ確認）、第56回共通問題56～60の解説記事（明日へブログ）https://asitahe.com/56ptot56-60national-expmanation-pm/（本文を確認）、第56回PT国試 午後第59問の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B059（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B059",
+     "title": "第56回PT国試 午後第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urinary_bladder",
+     "title": "Urinary bladder（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢に正解がないため。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "生化学／核酸（DNAとRNA）"
+   ],
+   "stem": "DNAに含まれないのはどれか。",
+   "choices": [
+    "アデニン",
+    "ウラシル",
+    "グアニン",
+    "シトシン",
+    "チミン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "DNAの塩基は、アデニン・グアニン・シトシン・チミンの4種類。ウラシルはRNAに使われる塩基で、DNAには含まれない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アデニンは、DNAにもRNAにも含まれるプリン塩基。DNAではチミンと対になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ウラシルは、RNAにだけ含まれるピリミジン塩基。RNAでは、DNAのチミンの代わりに使われ、アデニンと対になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "グアニンは、DNAにもRNAにも含まれるプリン塩基。シトシンと対になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "シトシンは、DNAにもRNAにも含まれるピリミジン塩基。グアニンと対になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "チミンは、DNAに含まれるピリミジン塩基で、アデニンと対になる。通常のRNAには含まれない。"
+     }
+    ],
+    "key_points": [
+     "DNAの塩基：アデニン（A）・チミン（T）・グアニン（G）・シトシン（C）。",
+     "RNAの塩基：A・G・C、そしてチミンの代わりにウラシル（U）。",
+     "プリン塩基＝アデニン・グアニン、ピリミジン塩基＝シトシン・チミン・ウラシル。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DNAとRNAの違い",
+     "note": "糖は、DNAがデオキシリボース、RNAがリボース。塩基は、DNAがA・T・G・C、RNAがA・U・G・C。鎖は、DNAが二本鎖、RNAは主に一本鎖。DNAではAとT、GとCが対になり、RNAではAとU、GとCが対になる。",
+     "reference": "Nucleic acid sequence（Wikipedia）https://en.wikipedia.org/wiki/Nucleic_acid_sequence（要約のみ確認）、第56回PT国試 午後第60問の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B060（本文を確認）"
+    },
+    {
+     "topic": "ウラシル",
+     "note": "ウラシル（U）は、RNAにある塩基で、アデニンと対になる。DNAでは、チミン（T）がウラシルの代わりをしている。",
+     "reference": "National Human Genome Research Institute「Uracil」https://www.genome.gov/genetics-glossary/Uracil（要約のみ確認）"
+    },
+    {
+     "topic": "ヌクレオチドとコドン",
+     "note": "ヌクレオチドは、糖・リン酸・塩基からなる核酸の最小単位。伝令RNA（mRNA）では、塩基3つの並びが1つの暗号（コドン）になって、アミノ酸を指定する。",
+     "reference": "第56回共通問題56～60の解説記事（明日へブログ）https://asitahe.com/56ptot56-60national-expmanation-pm/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B060",
+     "title": "第56回PT国試 午後第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Uracil",
+     "title": "Uracil（National Human Genome Research Institute）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nucleic_acid_sequence",
+     "title": "Nucleic acid sequence（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「DNAに含まれないもの」を選ぶ問いなので、チミンとウラシルを取り違えやすい。「RNAにあるのはウラシル、DNAにあるのはチミン」と、向きを確かめてから選ぶ。",
+   "memory_tip": "RNAのUはウラシル（Uracil）。DNAのTはチミン。頭文字のUとTで、入れ替わりを整理する。"
+  }
+ ]
+}

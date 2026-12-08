@@ -1,0 +1,556 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "整形外科学／小児の股関節疾患",
+    "整形外科学／ペルテス病"
+   ],
+   "stem": "この疾患について正しいのはどれか。",
+   "choices": [
+    "外傷が原因である。",
+    "可動域制限は生じない。",
+    "感染症が原因である。",
+    "男児に多い。",
+    "二次性変形性股関節症になりにくい。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "X線写真で左の大腿骨頭が小さく平らになり、まだら（濃淡の混在）に見える。5歳前後の股関節痛と合わせて、大腿骨頭の血流が途絶えて骨が壊死するペルテス病と考える。男児に多い疾患なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "原因ははっきりしておらず、骨頭への血流障害が出発点と考えられている。外傷や遺伝などが関係するという説はあるが、「外傷が原因」と言い切れるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節の可動域は制限される。特に外転と内旋が制限されやすく、痛みや跛行（足を引きずる歩き方）も出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感染が原因の疾患は化膿性股関節炎などで、別の病気。ペルテス病は感染症ではなく、血流障害による骨端（骨頭）の壊死である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "男児に多い。資料により「女児の3〜5倍」「約5倍」と幅があるが、男児優位という点は一致している。本問は女児の症例だが、選択肢は疾患の一般的な特徴を問うている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨頭が変形したまま治ると、寛骨臼とのかみ合わせが悪くなり、将来の二次性変形性股関節症になりやすい。そのため、治療では骨頭を寛骨臼の中に収めておく（containment）ことを重視する。"
+     }
+    ],
+    "key_points": [
+     "ペルテス病は、小児の大腿骨頭の血流障害による壊死。好発は4〜10歳前後で、男児に多い（3〜5倍）。",
+     "感染症でも明らかな外傷が原因でもない。股関節・大腿・膝の痛みと跛行が出て、外転・内旋の可動域が制限される。",
+     "治った時の骨頭の形が悪いほど、将来の二次性変形性股関節症のリスクが高い。",
+     "治療は骨頭を寛骨臼に収める（containment）考え方が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ペルテス病の好発年齢と性差",
+     "note": "4〜10歳に多く、男児が女児の約3〜5倍。10〜15%は両側に起こる。診断が6歳より前だと骨頭が丸く回復しやすく、予後がよい。8〜10歳より後に見つかると、骨頭変形が残って変形性股関節症に進む危険が高くなる。資料により年齢の幅の表現が少し違う（4〜8歳、4〜10歳など）。",
+     "reference": "AAOS OrthoInfo「Perthes Disease」https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/ ／ Wikipedia「Legg–Calvé–Perthes disease」https://en.wikipedia.org/wiki/Legg%E2%80%93Calv%C3%A9%E2%80%93Perthes_disease"
+    },
+    {
+     "topic": "診察で見られる所見と、containmentの考え方",
+     "note": "股関節・鼠径部・大腿・膝の痛み、歩き方の変化があり、診察では外転と内旋の可動域が制限される。治療の目標は、骨頭を寛骨臼の中に収めたまま治癒させること。幼い子で変化が軽ければ経過観察のこともあり、年長や変形が強い場合は装具・手術（骨切り術）を検討する。理学療法は、痛みと可動域の維持を目的に関わる。",
+     "reference": "AAOS OrthoInfo「Perthes Disease」https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/"
+    },
+    {
+     "topic": "治癒時の骨頭の形と二次性変形性股関節症",
+     "note": "病気が治った時の大腿骨頭の形が、将来の変形性関節症を予測する最も大きな因子とされる。骨頭が変形していても寛骨臼とよく合っていれば問題が出にくく、合わないと成人期に痛みや早期の変形性関節症が起こりやすい。このため、「二次性変股症になりにくい」という選択肢は誤り。",
+     "reference": "AAOS OrthoInfo「Perthes Disease」https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/ ／ Wikipedia「Legg–Calvé–Perthes disease」https://en.wikipedia.org/wiki/Legg%E2%80%93Calv%C3%A9%E2%80%93Perthes_disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B006",
+     "title": "第55回PT国試 午後第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/",
+     "title": "Perthes Disease（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Legg%E2%80%93Calv%C3%A9%E2%80%93Perthes_disease",
+     "title": "Legg–Calvé–Perthes disease（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文を読み5、6の問いに答えよ。5歳の女児。左股関節痛を訴えている。エックス線写真（別冊No.1）を別に示す。",
+   "trap": "問題文は5歳の女児だが、問われているのは「この疾患の一般的な特徴」。症例が女児でも「男児に多い」が正しい。また、小児の股関節痛でも、感染（化膿性股関節炎）や外傷とは別の病気である点に注意。",
+   "memory_tip": "「男の子の骨頭が、血が通わず潰れる」と、性別・場所・病態をセットで整理する。治り方の形が将来の変股症を決める、と覚える。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "小児科学／原始反射と姿勢反応",
+    "脳性麻痺／反射の残存"
+   ],
+   "stem": "8か月の男児。脳性麻痺による痙直型四肢麻痺。腹臥位で図のような姿勢を示す。影響しているのはどれか。",
+   "choices": [
+    "緊張性迷路反射",
+    "屈筋逃避反射",
+    "非対称性緊張性頸反射",
+    "Moro反射",
+    "Landau反射"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "図は腹臥位で、左右の上下肢を曲げ、おしりが上がって丸まった姿勢です。緊張性迷路反射が残ると、腹臥位では屈筋の緊張が高まるため、この姿勢に影響していると考えられます。正答は1です。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "緊張性迷路反射は、頭の向きや位置の変化で全身の筋緊張が変わる反射です。腹臥位では屈曲、背臥位では伸展の緊張が強まります（資料により、頭を前に曲げると屈筋、後ろに反らすと伸筋の緊張が高まる、とも表現されます）。本来は乳児期の早いうちに消えますが、脳性麻痺では残ることがあります。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "屈筋逃避反射は、皮膚への有害な刺激から肢を引っ込める脊髄レベルの反射で、刺激に対して一時的に起こる。頭の位置に応じて持続する全身の屈曲姿勢を説明するものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "非対称性緊張性頸反射（ATNR）は、頭を一方に向けると、顔を向けた側の上下肢が伸び、後頭側が曲がる左右非対称の反応。図の姿勢は左右対称に曲がっており、合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Moro反射は、急に支えを失う、頭が落ちるなどの刺激で、腕が広がった後に抱え込むように戻る一過性の反応。持続する姿勢をつくる反射ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Landau反射は、腹臥位で水平に抱き上げたとき、頭を上げて体幹・下肢を反らせる（伸展する）姿勢反応。図は屈曲姿勢で、逆の方向である。"
+     }
+    ],
+    "key_points": [
+     "緊張性迷路反射（TLR）：腹臥位では屈筋の緊張、背臥位では伸筋の緊張が高まる。",
+     "ATNRは顔を向けた側が伸び、反対側が曲がる非対称な反射。",
+     "Landau反射は、腹臥位で水平に抱くと頭・体幹・下肢が伸びる反応。図の屈曲姿勢とは逆。",
+     "脳性麻痺では、原始反射が残って姿勢や運動を妨げることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原始反射の出現・消失時期",
+     "note": "緊張性迷路反射は生後6か月ごろまでに消えるとする資料があります。ATNRが消える時期は約4か月、約6か月、3〜9か月など資料により幅があります。Moro反射は通常3〜4か月、遅くとも6か月ごろまでに消えるとされます。",
+     "reference": "Wikipedia日本語版「原始反射」https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%A7%8B%E5%8F%8D%E5%B0%84 ／ Wikipedia「Asymmetrical tonic neck reflex」https://en.wikipedia.org/wiki/Asymmetrical_tonic_neck_reflex ／ Wikipedia「Moro reflex」https://en.wikipedia.org/wiki/Moro_reflex ／ Pecuch A, et al. Brain Sciences 2021 https://doi.org/10.3390/brainsci11080967（本文を確認）"
+    },
+    {
+     "topic": "Landau反応（反射）",
+     "note": "乳児を腹臥位で水平に抱き上げると、頭を上げ、体幹が弓なりに伸びる反応です。生後3か月ごろに現れるとされ、消える時期は資料により幅があります。",
+     "reference": "Wikipedia「Landau reflex」https://en.wikipedia.org/wiki/Landau_reflex"
+    },
+    {
+     "topic": "屈曲反射（逃避反射）",
+     "note": "熱や痛みなどの有害刺激が皮膚に入ると、脊髄で処理されて屈筋が収縮し、肢を引っ込める。脊髄の多シナプス反射で、反対側では伸筋が働く交叉性伸展反射も起こり、体のバランスを保つ。原始反射・姿勢反射のように頭の位置で続く反応とは区別する。",
+     "reference": "Wikipedia「Withdrawal reflex」https://en.wikipedia.org/wiki/Withdrawal_reflex"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B007",
+     "title": "第55回PT国試 午後第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%A7%8B%E5%8F%8D%E5%B0%84",
+     "title": "原始反射（Wikipedia 日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tonic_labyrinthine_reflex",
+     "title": "Tonic labyrinthine reflex（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Asymmetrical_tonic_neck_reflex",
+     "title": "Asymmetrical tonic neck reflex（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Moro_reflex",
+     "title": "Moro reflex（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Landau_reflex",
+     "title": "Landau reflex（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Withdrawal_reflex",
+     "title": "Withdrawal reflex（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku6-10national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 午後6〜10の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3390/brainsci11080967",
+     "title": "Primitive Reflex Activity in Relation to Motor Skills in Healthy Preschool Children（Brain Sci 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q7-1.webp"
+   ],
+   "trap": "「腹臥位で屈曲」と「腹臥位で水平に抱いて伸展（Landau）」は反対。図が屈曲か伸展か、左右対称かどうかを先に見ると、TLR・ATNR・Landauを分けやすい。",
+   "memory_tip": "腹臥位の迷路反射は「うつぶせなら丸まる（屈曲）、あおむけなら反る（伸展）」と、姿勢と筋緊張の方向をセットで整理する。"
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "評価学／高次脳機能（注意・遂行機能）",
+    "評価学／TMT"
+   ],
+   "stem": "検査用紙を図に示す。1から25までの数字を1から順にできるだけ速く線を引いてつなぐのに要する時間を測定する検査はどれか。",
+   "choices": [
+    "BADS",
+    "BIT",
+    "CAT",
+    "Stroop test",
+    "TMT-A"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図には1〜25の数字が丸で散らばっていて、これを1から順にできるだけ速く線でつなぎ、かかった時間を測る。これはTrail Making Test（TMT）のパートAで、正答は5。パートBは数字と文字（かな・アルファベット）を交互につなぐ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BADS（遂行機能障害症候群の行動評価）は、規則変換カード、行為計画、鍵探しなど、日常に近い課題で遂行機能を見る検査。数字をつなぐ課題ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "BIT（行動性無視検査）は、半側空間無視を調べる検査。星印の抹消や線分二等分などの下位検査があり、数字を順につなぐ時間を測るものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "CAT（標準注意検査法）は、注意の働きをまとめて調べる標準化された検査で、持続的な注意をみる課題（CPT）など複数の課題を含む。この問題の「数字を順に線でつなぐ検査」の名前ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Stroop testは、色の名前の文字を違う色のインクで書き、文字ではなくインクの色を答える検査。選択的注意と、反応の抑制を見る。数字をつなぐ課題ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "TMT-Aは、1〜25の数字だけを順に結び、所要時間（秒）を測る。紙面全体から次の数字を探すので、視覚的な探索と処理の速さ、注意を反映する。数字と文字を交互に結ぶTMT-Bは、注意の転換や遂行機能を見る。"
+     }
+    ],
+    "key_points": [
+     "TMT-A：数字（1〜25）だけを順に結ぶ。所要時間が成績で、短いほどよい。",
+     "TMT-B：数字と文字を交互に結ぶ。注意の転換（切り替え）や遂行機能を見る。",
+     "Stroop testは選択的注意・抑制、BADSは遂行機能、BITは半側空間無視、CATは注意の総合評価。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "TMT-AとTMT-Bの違い",
+     "note": "TMT-Aは1〜25の数字だけを順に結び、主に処理の速さや視覚的な探索を反映する。TMT-Bは数字（1〜13）と文字（A〜L）を交互につなぐので、遂行機能（注意の切り替え）を見る。成績は完了までの秒数で、誤りは検者が直させ、その修正時間も加算される。日本語版は、文字の代わりにひらがなを使う。",
+     "reference": "Wikipedia「Trail Making Test」https://en.wikipedia.org/wiki/Trail_Making_Test／日本語版のひらがなは国家試験解説ページ https://asitahe.com/55rigaku6-10national-examanation-pm/"
+    },
+    {
+     "topic": "Stroop test",
+     "note": "色の単語を、意味と違うインクの色で書き、インクの色を答える課題。意味を読んでしまう自動的な反応を抑える必要があり、選択的注意・認知の柔軟性・処理速度を反映し、遂行機能の評価に使われる。版により下位検査の数や採点方法が違う。",
+     "reference": "Wikipedia「Stroop effect」https://en.wikipedia.org/wiki/Stroop_effect"
+    },
+    {
+     "topic": "BADS（遂行機能障害症候群の行動評価）",
+     "note": "6つの下位検査（規則変換カード、行為計画、鍵探し、時間判断、動物園地図、修正6要素）と、20項目の質問紙（DEX）からなる。従来の机上検査では見逃されやすい、日常生活での遂行機能の問題を拾うことを狙った検査。",
+     "reference": "Wikipedia「Behavioural Assessment of the Dysexecutive Syndrome」https://en.wikipedia.org/wiki/Behavioural_Assessment_of_the_Dysexecutive_Syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku6-10national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 解説【午後問題6～10】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trail_Making_Test",
+     "title": "Trail Making Test（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stroop_effect",
+     "title": "Stroop effect（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Behavioural_Assessment_of_the_Dysexecutive_Syndrome",
+     "title": "BADS（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.rehab.2015.12.005",
+     "title": "Azouvi P. The ecological assessment of unilateral neglect（抄録）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3109/02699052.2012.722255",
+     "title": "Chen MC, et al. Pleasant music improves visual attention in unilateral neglect（抄録。BITの下位検査名）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s10143-020-01272-9",
+     "title": "Shimonaga K, et al. The right hemisphere is important for driving-related cognitive function after stroke（抄録。CATとCPT）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q8-1.webp"
+   ],
+   "trap": "BADS・Stroop・TMT-Bは、どれも遂行機能や注意の「切り替え・抑制」に関わるため混ざりやすい。図が数字だけならTMT-A、数字と文字が混ざるならTMT-B、と図から先に判断する。",
+   "memory_tip": "「Aは数字だけ（A＝あっさり）、Bは数字と文字の交互（B＝ばらばらに切り替え）」と、中身の違いで整理する。"
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "運動療法／片麻痺（Brunnstrom法）",
+    "運動学／上肢の筋"
+   ],
+   "stem": "70歳の男性。脳梗塞による右片麻痺。Brunnstrom法ステージ上肢Ⅲ、下肢Ⅳ。座位にて、肘関節伸展位で肩関節90°屈曲運動を指示したところ、屈曲共同運動パターンがみられた。この患者で促通すべき筋はどれか。",
+   "choices": [
+    "棘下筋",
+    "広背筋",
+    "大菱形筋",
+    "上腕二頭筋",
+    "上腕三頭筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "肘を伸ばしたまま肩を曲げようとすると、肘が曲がるなどの屈曲共同運動が出てしまう状態。そこで屈曲共同運動に含まれない肘の伸展を担う上腕三頭筋を促通し、共同運動から分かれた動きに近づける。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は肩を外旋させる筋。肩の外旋は屈曲共同運動の成分なので、促通すると共同運動を強めやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "広背筋は肩の伸展・内転・内旋に働く筋で、いま行いたい肩の屈曲とは逆向き。この課題で促通する筋ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大菱形筋は肩甲骨を内上方へ引く筋。肩甲帯の後退と挙上は屈曲共同運動の成分なので、促通は適さない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕二頭筋は肘の屈曲と前腕の回外に働く。どちらも屈曲共同運動の成分なので、促通すると共同運動が強まる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上腕三頭筋は肘を伸ばす筋で、屈曲共同運動とは反対の働き。肘を伸ばしたまま肩を曲げる動きの獲得につながる。"
+     }
+    ],
+    "key_points": [
+     "上肢の屈曲共同運動：肩甲帯の後退・挙上、肩の外転・外旋、肘の屈曲、前腕の回外。",
+     "上肢の伸展共同運動：肩の内転・内旋、肘の伸展、前腕の回内。",
+     "共同運動が出てしまう課題では、その共同運動に含まれない成分（ここでは肘の伸展）を引き出す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fugl-Meyer評価の上肢の段階",
+     "note": "上肢の運動項目は、共同運動の中での動き、共同運動を組み合わせた動き、共同運動の影響がほとんどない動き、という順に並ぶ。「肘を伸ばしたまま肩を0〜90度屈曲する」は、組み合わせた動きの項目で、肩の外転や肘の屈曲がすぐに出ると0点になる。",
+     "reference": "Fugl-Meyer Assessment 上肢（ヨーテボリ大学） https://www.gu.se/sites/default/files/2024-01/FM-UE%20eng%2024-01-17%20PROTOCOL.pdf"
+    },
+    {
+     "topic": "Brunnstrom法の回復の考え方",
+     "note": "回復の初期には共同運動を引き出し、訓練を通じて随意的な運動へ移していく考え方をとる。段階が進むと痙縮と共同運動の影響が弱まり、共同運動から離れた関節ごとの動きができるようになる。",
+     "reference": "Wikipedia「Brunnstrom Approach」https://en.wikipedia.org/wiki/Brunnstrom_Approach"
+    },
+    {
+     "topic": "肩の外転と肘の屈曲の連動",
+     "note": "脳卒中後の屈曲共同運動では、麻痺側の肩を外転する力を入れるほど、肘・手首・指が意図せず曲がりやすくなる。腕を伸ばして物に手を届かせる動作の妨げになる。",
+     "reference": "Kopke JV, et al. J Neuroeng Rehabil 2019（要約のみ確認） https://doi.org/10.1186/s12984-019-0504-1"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku6-10national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 解説【午後問題6～10】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.gu.se/sites/default/files/2024-01/FM-UE%20eng%2024-01-17%20PROTOCOL.pdf",
+     "title": "FMA-UE Protocol（Rehabilitation Medicine, University of Gothenburg）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brunnstrom_Approach",
+     "title": "Brunnstrom Approach（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1186/s12984-019-0504-1",
+     "title": "Kopke JV, et al. LDA-based pattern recognition in chronic stroke（抄録）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肩を曲げる課題だから肩の筋を選ぶ」と考えると迷う。まず屈曲共同運動の成分を書き出し、そこに入らない肘の伸展を選ぶ。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "物理療法／牽引療法",
+    "整形外科学／骨折の保存療法"
+   ],
+   "stem": "牽引の場面を図に示す。直達牽引法はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "直達牽引は、骨に鋼線（Kirschner鋼線など）を通し、牽引弓を介して錘で骨を直接引く方法。図3は下腿に通した鋼線と牽引弓で錘をつるす場面なので、直達牽引で、正答は3。他は皮膚や体幹を介して引く、骨に器具を入れない方法である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "座位で頭に係蹄（ひも・帯）をかけて上方へ引く頸椎牽引。頭部の皮膚・軟部組織を介して引くため、骨に直接ピンを入れる直達牽引ではない（介達牽引）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨盤にベルトを巻き、背臥位で引く骨盤牽引。ベルトを介して体に力を伝える方法で、骨に器具は入っていない（介達牽引）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨に鋼線を通して牽引弓で保持し、錘で引く。骨に直接力がかかるので、皮膚を介する方法より大きな力を長く加えられる。鋼線の刺入部の管理や、神経・血管の観察が必要になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下腿に包帯などを巻き、その上から錘で引く皮膚牽引。皮膚を介するため、皮膚障害を避けるうえで牽引力に限界がある（介達牽引）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "台にのせた上半身に対して、下半身の重さを利用する、自重を使う方法。骨にピンを入れておらず、直達牽引ではない。"
+     }
+    ],
+    "key_points": [
+     "直達牽引：骨に鋼線（Kirschner鋼線など）を刺入し、牽引弓と錘で骨を直接引く。大きな力を長くかけられる。",
+     "介達牽引：皮膚や軟部組織（包帯・ベルト・係蹄など）を介して引く。Buck牽引は皮膚牽引の例。牽引力に限界がある。",
+     "図で「骨に通した鋼線と牽引弓があるか」を見て分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Kirschner鋼線と骨牽引",
+     "note": "Kirschner鋼線は、皮膚から骨を横に貫いて反対側に出す形で刺入し、骨牽引の固定点（アンカー）として使われる。大腿の例では、鋼線の両端を馬蹄形の枠に固定して張力を保ち、枠にかけた綱と滑車で錘をつるして牽引を続ける。ねじ山つきのDenhamピンも骨牽引に使われる。",
+     "reference": "Wikipedia「Kirschner wire」https://en.wikipedia.org/wiki/Kirschner_wire"
+    },
+    {
+     "topic": "皮膚牽引とBuck牽引",
+     "note": "牽引には皮膚牽引と骨牽引がある。Buck牽引は皮膚牽引の代表例で、大腿骨折・寛骨臼骨折・股関節の骨折や腰痛などで使われる。痛みをやわらげ、骨の長さを保つ効果はあるが、骨折の整復は得にくいとされる。",
+     "reference": "Wikipedia「Traction (orthopedics)」https://en.wikipedia.org/wiki/Traction_(orthopedics)"
+    },
+    {
+     "topic": "牽引中の観察",
+     "note": "牽引中は、指示された重さを守ること、神経・血管の観察を決まった頻度で行うこと、鋼線やピン刺入部のケア、ストラップやハーネスの当たりの確認などが必要とされる。直達牽引では刺入部の感染、介達牽引では皮膚障害に特に注意する。",
+     "reference": "Wikipedia「Traction (orthopedics)」https://en.wikipedia.org/wiki/Traction_(orthopedics)（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B010",
+     "title": "第55回PT国試 午後第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kirschner_wire",
+     "title": "Kirschner wire（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Traction_(orthopedics)",
+     "title": "Traction (orthopedics)（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図3と図4はどちらも下腿を引いている。図4は包帯を巻いた皮膚牽引（介達）、図3は鋼線と牽引弓がある骨牽引（直達）。引く向きや錘の見た目が似ているので、骨に器具が入っているかで区別する。",
+   "memory_tip": "直（じか）に骨へ＝直達、間に皮膚などが入る＝介達、と名前の意味で整理する。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q10-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／呼吸器疾患",
+    "画像／胸部エックス線"
+   ],
+   "stem": "訓練開始時に熱感があり、体温は38.5°Cであった。胸部を聴診したところ右下肺野に水泡音が聞かれた。この患者の胸部エックス線写真（別冊No.4）を別に示す。最も考えられるのはどれか。",
+   "choices": [
+    "喘息",
+    "大葉性肺炎",
+    "特発性肺線維症",
+    "慢性閉塞性肺疾患",
+    "びまん性汎細気管支炎"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "発熱（38.5℃）と右下肺野の水泡音があり、エックス線写真でも右肺の下の方を中心に白い影がある。急な感染による肺炎を考える所見で、選択肢のうち肺炎にあたる大葉性肺炎（2）が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "喘息は気道が発作的に狭くなる病気で、ゼーゼー・ヒューヒューという音（喘鳴）が特徴。片側の下肺野の白い影や水泡音を伴う発熱は典型ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肺炎では発熱がみられ、肺胞に滲出液がたまった部分がエックス線で白く写る。右下肺野の水泡音と影の場所が一致している。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "特発性肺線維症は原因不明の肺の線維化で、ゆっくり進む息切れと痰を伴わない咳が中心。聴診は細かい捻髪音で、影は両側の下肺野の網状影が典型。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "慢性閉塞性肺疾患は主に喫煙が原因でゆっくり進む閉塞性の病気。肺気腫があれば肺野は白くなるより、むしろ黒っぽく（透過性が高く）写る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "びまん性汎細気管支炎は大量の痰と咳が長く続く病気で、影は両側の肺に広がる小さな粒状影。右下に偏った影とは合わない。"
+     }
+    ],
+    "key_points": [
+     "発熱＋水泡音＋エックス線の白い影（浸潤影）は肺炎を考える。",
+     "水泡音は粗い断続性ラ音、捻髪音は細かい断続性ラ音。",
+     "写真の左側が患者の右。左右の表示を最初に確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "市中肺炎の基本",
+     "note": "病院の外でふだんの生活中に起こる肺炎では、原因として肺炎球菌が最も多い。咳・痰・発熱が一般的だが、高齢者でははっきりせず、元気や食欲の低下で気づくこともある。重症度は5つの指標（A-DROP）でみる。",
+     "reference": "日本呼吸器学会「市中で起こる肺炎」https://www.jrs.or.jp/citizen/disease/a/a-04.html"
+    },
+    {
+     "topic": "断続性ラ音の2種類",
+     "note": "捻髪音は細かく高い短い音で、肺線維症などの間質の病気でみられやすい。水泡音はより大きく低く長めの音で、気道の分泌物が関わる病態でみられやすい。肺炎でもラ音は聞かれる。",
+     "reference": "Wikipedia（英語）Crackles https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "topic": "びまん性汎細気管支炎",
+     "note": "呼吸細気管支を中心とした慢性炎症で、副鼻腔炎を伴う。呼吸機能は閉塞性障害を示し、治療にはマクロライド系抗菌薬の少量長期投与が使われる。",
+     "reference": "日本呼吸器学会「びまん性汎細気管支炎」https://www.jrs.or.jp/citizen/disease/b/b-02.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku76-80national-examanation-pm/",
+     "title": "第53回理学療法士 午後76-80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q176/",
+     "title": "第53回 午後 問76（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/a/a-04.html",
+     "title": "市中で起こる肺炎（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/c/c-01.html",
+     "title": "気管支ぜんそく（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/d/d-01.html",
+     "title": "特発性間質性肺炎（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+     "title": "COPD（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/b/b-02.html",
+     "title": "びまん性汎細気管支炎（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lobar_pneumonia",
+     "title": "Lobar pneumonia（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Crackles",
+     "title": "Crackles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "水泡音はびまん性汎細気管支炎でも聞かれるので、音だけでは決まらない。影が片側に偏るか、両側にびまん性かを写真で見分ける。大葉性肺炎は本来、肺葉の広い範囲が連続して固まる像をいう。この問題は写真だけで型を細かく分けるのではなく、5つの中で肺炎を表すものを選ぶ。",
+   "memory_tip": "急に熱が出て片側が白いなら感染（肺炎）、ゆっくり進んで両側なら慢性の肺の病気、と時間と分布で整理する。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q76-1.webp"
+   ]
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "内科学／ショック",
+    "生理学／自律神経"
+   ],
+   "stem": "ショックの発症初期に徐脈がみられるのはどれか。",
+   "choices": [
+    "アナフィラキシー反応",
+    "血管迷走神経反射",
+    "重症熱傷",
+    "大量出血",
+    "敗血症"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "血管迷走神経反射では、迷走神経（副交感神経）が強くはたらき、交感神経が弱まるため、血圧低下とともに脈が遅くなる。ほかの4つは血圧を保とうとして初期は脈が速くなるので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アナフィラキシーは急な全身性のアレルギー反応で、血管が広がり血液の成分が血管外へ漏れて血圧が下がる。典型的には頻脈になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "痛み・恐怖・長時間の立位などをきっかけに、迷走神経の緊張が高まり交感神経が抑えられる。徐脈と血圧低下が起こり、失神することもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "重症熱傷では体液が失われて循環血液量が減る（循環血液量減少性ショック）。代償として交感神経がはたらき、頻脈になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大量出血は循環血液量減少性ショックの代表で、心拍出量を保とうとして頻脈になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "敗血症では血管が広がる（血液分布異常性ショック）。発熱や温かい皮膚がみられることがあり、脈は速くなる。"
+     }
+    ],
+    "key_points": [
+     "多くのショックは初期に頻脈になる。",
+     "血管迷走神経反射は徐脈。",
+     "脊髄損傷による神経原性ショックも徐脈になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショックの分類",
+     "note": "循環血液量減少性（出血・熱傷など）、血液分布異常性（敗血症・アナフィラキシー・神経原性など）、心原性、閉塞性（緊張性気胸・心タンポナーデ・肺塞栓など）に分けて考える。複数の仕組みが重なることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版「ショック」https://www.msdmanuals.com/ja-jp/professional/21-救命医療/ショックおよび輸液蘇生/ショック"
+    },
+    {
+     "topic": "反射性失神の3つの型",
+     "note": "心臓抑制型は徐脈が中心、血管抑制型は血管拡張による血圧低下が中心で脈の変化は小さい。多くはその中間の混合型である。前ぶれとしてめまい・吐き気・発汗などがみられることがある。",
+     "reference": "Wikipedia（英語）Reflex syncope https://en.wikipedia.org/wiki/Reflex_syncope、MSD Manual Syncope https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope"
+    },
+    {
+     "topic": "神経原性ショック",
+     "note": "高い位置の脊髄損傷などで交感神経の出力が急に失われ、血管が広がって血圧が下がる。迷走神経のはたらきが相対的に残るため徐脈になり、皮膚は温かいことがある。脊髄損傷のリハビリでも大切な知識。",
+     "reference": "Wikipedia（英語）Neurogenic shock https://en.wikipedia.org/wiki/Neurogenic_shock"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku76-80national-examanation-pm/",
+     "title": "第53回理学療法士 午後76-80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q177/",
+     "title": "第53回 午後 問77（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/21-救命医療/ショックおよび輸液蘇生/ショック",
+     "title": "ショック（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis",
+     "title": "Anaphylaxis（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Reflex_syncope",
+     "title": "Reflex syncope（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope",
+     "title": "Syncope（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neurogenic_shock",
+     "title": "Neurogenic shock（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "敗血症やアナフィラキシーは皮膚が温かい・赤いことがあり「ショックらしくない」が、脈は速い。なお血管迷走神経反射には、脈があまり変わらず血圧だけが下がる型もある。国試では「徐脈」の代表として覚える。",
+   "memory_tip": "「迷走神経は心臓のブレーキ」と考えると、迷走神経が強まる反射だけが遅くなると分かる。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "人間発達学／Eriksonの発達段階",
+    "心理学／発達課題"
+   ],
+   "stem": "Eriksonによる発達段階で学童期に獲得すべき課題はどれか。",
+   "choices": [
+    "勤勉性",
+    "積極性",
+    "自律性",
+    "親密性",
+    "同一性"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Eriksonの理論で学童期の課題は「勤勉性（対 劣等感）」。学校の勉強や友だちとの活動で、努力してできた経験を積む時期なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "学童期の課題は勤勉性で、うまくいかない経験が重なると劣等感につながるとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "積極性（自発性、対 罪悪感）は、学童期の前の幼児期後期（遊戯期）の課題。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自律性（対 恥・疑惑）は、幼児期前期の課題。排泄など自分でできることが増える時期。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "親密性（対 孤立）は、成人前期の課題。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "同一性（対 同一性の混乱）は、青年期の課題。「自分は何者か」を探る。"
+     }
+    ],
+    "key_points": [
+     "乳児期：基本的信頼／幼児前期：自律性／幼児後期：積極性。",
+     "学童期：勤勉性／青年期：同一性。",
+     "成人前期：親密性／成人期：生殖性／老年期：統合。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "8つの発達段階",
+     "note": "Eriksonは一生を8段階に分け、各段階に「信頼対不信」のような対になった心理社会的課題を置いた。ある資料では学童期を7〜11歳、青年期を12〜18歳としている。",
+     "reference": "OpenStax Psychology 2e「Lifespan Theories」https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories"
+    },
+    {
+     "topic": "学童期の対人関係と自己像",
+     "note": "学童期は、教室で自分がどれだけできると感じるかが自己像に影響する。仲間関係を大切にする一方、支えや助言は主に親に求める子が多い。",
+     "reference": "MSD Manual「Childhood Development」https://www.msdmanuals.com/professional/pediatrics/growth-and-development/childhood-development"
+    },
+    {
+     "topic": "青年期の同一性",
+     "note": "青年期の中心課題は同一性の確立で、親の価値観を受け継ぐ人もいれば、仲間集団に沿った違う自分をつくる人もいる。",
+     "reference": "OpenStax Psychology 2e「Stages of Development」https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku76-80national-examanation-pm/",
+     "title": "第53回理学療法士 午後76-80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q178/",
+     "title": "第53回 午後 問78（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories",
+     "title": "Lifespan Theories（OpenStax Psychology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/growth-and-development/childhood-development",
+     "title": "Childhood Development（MSD Manual）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "積極性と勤勉性、同一性と親密性は隣り合う段階なので入れ替えやすい。区切りの年齢は資料により少し違うため、順番で覚える。",
+   "memory_tip": "順番で「信頼・自律・積極・勤勉・同一・親密・生殖・統合」と並べる。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "人間発達学／思春期",
+    "心理学／青年期の心理発達"
+   ],
+   "stem": "中学生の心理発達における特徴はどれか。",
+   "choices": [
+    "性の相違を理解する。",
+    "自我同一性が完成する。",
+    "教師や指導者に従順である。",
+    "第二次性徴への戸惑いがある。",
+    "友人関係より親子関係を重視する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "中学生は思春期にあたり、第二次性徴で体が大きく変化する。その変化に戸惑ったり、人の目が気になったりしやすい時期なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "自分が男の子か女の子かという認識や性別による違いの理解は、幼児期に始まる。中学生に特徴的な発達ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自我同一性の確立は青年期全体の課題で、中学生の時点では模索の途中。完成しているとはいえない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "思春期は抽象的に考える力が伸び、権威に疑問をもつようになる。反抗的になりやすい時期（第二反抗期）で、従順さが特徴ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "性ホルモンの影響で体つきが変わる時期で、普通の発育でも気持ちの面の適応が必要になる。発育が早い・遅い場合は、さらに悩みやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "思春期は親から少しずつ離れ、友人関係が中心になっていく。親子関係の方を重視する時期ではない。"
+     }
+    ],
+    "key_points": [
+     "中学生は思春期：第二次性徴と、その戸惑い。",
+     "親から自立し始め、友人が大切になる。",
+     "同一性は模索中で、完成はしていない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "第二次性徴の時期",
+     "note": "初経はおよそ12〜13歳、精通はおよそ13〜14歳が目安とされる。身長の急な伸びは女子の方が男子より早く始まる。開始や進み方には大きな個人差がある。",
+     "reference": "OpenStax Psychology 2e「Stages of Development」https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development"
+    },
+    {
+     "topic": "早熟・晩熟と心理",
+     "note": "早く成熟した女子は、からかわれたり注目されたりして自意識が強くなることがあり、抑うつなどのリスクが高いとされる。遅く成熟する男子も悩みやすい。",
+     "reference": "OpenStax Psychology 2e「Stages of Development」https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development"
+    },
+    {
+     "topic": "性の認識の発達",
+     "note": "性自認はおよそ1歳半〜2歳ごろからでき始め、幼児期には性別による役割の理解が進む。年齢の目安は資料により幅がある。",
+     "reference": "MSD Manual「Childhood Development」https://www.msdmanuals.com/professional/pediatrics/growth-and-development/childhood-development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku76-80national-examanation-pm/",
+     "title": "第53回理学療法士 午後76-80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q179/",
+     "title": "第53回 午後 問79（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development",
+     "title": "Stages of Development（OpenStax Psychology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/growth-and-development/childhood-development",
+     "title": "Childhood Development（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/思春期",
+     "title": "思春期（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2の「同一性」は青年期の課題なので正しそうに見えるが、「完成する」が誤り。反抗期の強さには個人差があり、多くの子は親への肯定的な気持ちも保つ。",
+   "memory_tip": "中学生は「体が変わる・親から離れる・友だちへ向かう・自分探しの途中」の4点で考える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／心理療法",
+    "精神医学／精神療法"
+   ],
+   "stem": "訓練療法でないのはどれか。",
+   "choices": [
+    "森田療法",
+    "シェイピング",
+    "認知行動療法",
+    "系統的脱感作法",
+    "来談者中心療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "来談者中心療法は、治療者が指示や訓練をせず、受容と共感をもって聴くことで、本人の成長する力を支える方法。決まった行動を練習して身につける訓練療法ではないので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "森田療法は、不安を取り除こうとせず「あるがまま」にして、必要な行動を積み重ねる方法。行動の体験を重ねるため訓練療法に含める（森田自身も訓練療法と呼ぶことがあった）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "シェイピングは、目標の行動に近い行動を段階的に強化して、新しい行動を身につけさせる方法。オペラント条件づけを使った訓練である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知行動療法は考え方（認知）と行動に働きかけ、日常生活で練習を繰り返す（ホームワーク）ことを重視するため、訓練的な療法に分類される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "系統的脱感作法は、リラックスする練習をしたうえで、不安の弱い場面から順に慣らしていく行動療法の技法。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ロジャーズが始めた非指示的な方法で、技能の練習ではなく、治療関係を通じた本人の気づきと成長を重視する。"
+     }
+    ],
+    "key_points": [
+     "行動療法の仲間（シェイピング・系統的脱感作法）は訓練療法。",
+     "認知行動療法・森田療法も練習や行動の積み重ねを使う。",
+     "来談者中心療法は非指示的で、傾聴・受容・共感。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "行動療法の技法",
+     "note": "系統的脱感作法はウォルピが考案し、古典的条件づけを土台にする。シェイピングはスキナーのオペラント条件づけに基づき、目標に少しずつ近い行動を順に強化する（逐次接近法）。",
+     "reference": "Wikipedia「系統的脱感作」https://ja.wikipedia.org/wiki/系統的脱感作、Wikipedia（英語）Shaping https://en.wikipedia.org/wiki/Shaping_(psychology)"
+    },
+    {
+     "topic": "森田療法",
+     "note": "森田正馬が創始した日本の精神療法で、主に神経症が対象。不安を打ち消そうとするほど注意が向いて強まる悪循環に着目し、気分にとらわれず目的に沿った行動を重ねる。",
+     "reference": "Wikipedia「森田療法」https://ja.wikipedia.org/wiki/森田療法"
+    },
+    {
+     "topic": "ロジャーズの治療者の3条件",
+     "note": "来談者中心療法で治療者に求められる態度は、自己一致（純粋性）、無条件の肯定的配慮、共感的理解の3つ。3つの組合せは国試でも整理しておきたい。",
+     "reference": "Wikipedia「来談者中心療法」https://ja.wikipedia.org/wiki/来談者中心療法"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku76-80national-examanation-pm/",
+     "title": "第53回理学療法士 午後76-80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q180/",
+     "title": "第53回 午後 問80（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/森田療法",
+     "title": "森田療法（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/行動療法",
+     "title": "行動療法（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://cbt.ncnp.go.jp/contents/about.php",
+     "title": "認知行動療法とは（国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shaping_(psychology)",
+     "title": "Shaping（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/系統的脱感作",
+     "title": "系統的脱感作（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/来談者中心療法",
+     "title": "来談者中心療法（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「でないのはどれか」を問う問題。認知行動療法は「認知」、森田療法は「あるがまま」の言葉から訓練ではないと思いやすい。心理療法の分け方の呼び名は資料により違う。",
+   "memory_tip": "「練習するのが訓練療法、聴くのが来談者中心療法」と対にして覚える。"
+  }
+ ]
+}

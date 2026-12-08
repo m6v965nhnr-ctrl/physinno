@@ -1,0 +1,613 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "内部障害理学療法学／運動負荷と心臓",
+    "生理学／循環の指標"
+   ],
+   "stem": "二重積の規定因子はどれか。2つ選べ。",
+   "choices": [
+    "呼吸数",
+    "心拍数",
+    "一回拍出量",
+    "収縮期血圧",
+    "動静脈酸素較差"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "二重積（ダブルプロダクト）は「心拍数 × 収縮期血圧」で計算する。式に入っているのはこの2つだけなので、正答は2と4。心臓がどれだけ酸素を使っているか（心筋酸素消費量）の目安として、運動中のリスク管理に使う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸数は二重積の式に入らない。呼吸数が入るのは分時換気量（一回換気量 × 呼吸数）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "二重積 ＝ 心拍数 × 収縮期血圧。心拍数は式の一方の因子である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "一回拍出量は二重積の式に入らない。一回拍出量が入るのは心拍出量（一回拍出量 × 心拍数）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "二重積のもう一方の因子は収縮期血圧。拡張期血圧や平均血圧ではない点に注意する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "動静脈酸素較差は二重積の式に入らない。これが入るのは全身の酸素摂取量（心拍出量 × 動静脈酸素較差：Fickの式）。"
+     }
+    ],
+    "key_points": [
+     "二重積（ダブルプロダクト、rate pressure product）＝ 心拍数 × 収縮期血圧。",
+     "二重積は心筋酸素消費量（心臓の仕事量）の目安。運動負荷のリスク管理に使う。",
+     "似た「掛け算の式」と区別する：心拍出量＝一回拍出量×心拍数、分時換気量＝一回換気量×呼吸数、酸素摂取量＝心拍出量×動静脈酸素較差。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二重積と心筋酸素消費量",
+     "note": "狭心症の男性27人で運動中の心筋酸素消費量を実測した研究では、心筋酸素消費量は心拍数（r＝0.79）や心拍数×血圧（r＝0.83）とよく相関した。脈と血圧という、体に管を入れずに測れる値で心臓の負担を推定できるのが利点。",
+     "reference": "Gobel FL, et al. The rate-pressure product as an index of myocardial oxygen consumption during exercise in patients with angina pectoris. Circulation 1978（PubMed要約のみ確認）https://doi.org/10.1161/01.cir.57.3.549 ／ Rate pressure product（Wikipedia英語版）https://en.wikipedia.org/wiki/Rate_pressure_product"
+    },
+    {
+     "topic": "Fickの式（酸素摂取量）",
+     "note": "全身の酸素摂取量（VO2）＝ 心拍出量 × 動静脈酸素較差。心拍出量は「どれだけ血を送るか」、動静脈酸素較差は「組織がどれだけ酸素を取り出したか」を表す。持久力トレーニングでは、この両方が増えて最大酸素摂取量が上がる。二重積（心臓自身の酸素需要）と、全身の酸素摂取量を混同しないこと。",
+     "reference": "Fick principle（Wikipedia英語版）https://en.wikipedia.org/wiki/Fick_principle"
+    },
+    {
+     "topic": "循環・呼吸の「積」で表す指標のまとめ",
+     "note": "心拍出量＝一回拍出量×心拍数、分時換気量＝一回換気量×呼吸数、酸素摂取量＝心拍出量×動静脈酸素較差、二重積＝心拍数×収縮期血圧。国試では、この組み合わせを入れ替えたひっかけがよく出る。",
+     "reference": "Rate pressure product（Wikipedia英語版）https://en.wikipedia.org/wiki/Rate_pressure_product ／ Fick principle（Wikipedia英語版）https://en.wikipedia.org/wiki/Fick_principle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku36-40national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B036",
+     "title": "第59回PT国試 午後第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM036/",
+     "title": "59PM036｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1161/01.cir.57.3.549",
+     "title": "Gobel FL, et al. The rate-pressure product as an index of myocardial oxygen consumption during exercise in patients with angina pectoris（Circulation 1978）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rate_pressure_product",
+     "title": "Rate pressure product（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fick_principle",
+     "title": "Fick principle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢はどれも「掛け算で何かを決める因子」になっている。一回拍出量（心拍出量の因子）、呼吸数（分時換気量の因子）、動静脈酸素較差（酸素摂取量の因子）は、別の式の因子である。血圧は「収縮期」であることも確認する。",
+   "memory_tip": "「二重積＝2つの数の積＝脈（心拍数）と上の血圧（収縮期）」と、名前の「二重」を2つの因子に結びつけて覚える。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "小児理学療法学／脳性麻痺",
+    "神経学／上位運動ニューロン障害の陽性・陰性徴候"
+   ],
+   "stem": "痙直型脳性麻痺児の陽性徴候はどれか。",
+   "choices": [
+    "運動麻痺",
+    "感覚障害",
+    "共同運動",
+    "筋力低下",
+    "巧緻運動障害"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "上位運動ニューロン（錐体路）の障害で出る症状は、「本来あるはたらきが減る」陰性徴候と、「抑えが外れて、本来ない異常な動きが出る」陽性徴候に分けられる。共同運動（関節を一つずつ分けて動かせず、決まったパターンでまとめて動いてしまう）は、抑えが外れて現れる異常な運動なので陽性徴候。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動麻痺は、思いどおりに筋を動かす力が失われる状態で、陰性徴候。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ここでの感覚障害は、感覚が鈍くなる・失われるという機能の低下の意味で、陽性徴候ではない。そもそも痙直型脳性麻痺の中心は運動の障害である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "共同運動は、上位からの抑制が外れて、決まった組み合わせの運動パターンが出てしまう現象で、陽性徴候に入る。痙縮・腱反射亢進・クローヌス・同時収縮なども陽性徴候の仲間。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋力低下は、力を出すはたらきが減る状態で、陰性徴候。痙直型でも筋力低下はみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "巧緻運動障害（器用さの低下）は、細かく動かすはたらきが失われる状態で、陰性徴候。"
+     }
+    ],
+    "key_points": [
+     "陽性徴候＝抑えが外れて「出てくる」もの：痙縮、腱反射亢進、クローヌス、病的反射、共同運動（異常な運動パターン）、同時収縮など。",
+     "陰性徴候＝はたらきが「減る・なくなる」もの：運動麻痺、筋力低下、巧緻性の低下、動作のおそさなど。",
+     "「〜低下」「〜障害」「麻痺」は陰性側、「〜亢進」「異常な〜運動」は陽性側と、言葉の形でも見分けられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上位運動ニューロン症候群の陽性徴候と陰性徴候",
+     "note": "痙縮は伸張反射の亢進による筋緊張の増加で、上位運動ニューロン症候群の陽性徴候の代表。一方、筋力低下や巧緻性の低下は陰性徴候で、日常の動作の困難さに直結しやすい。痙縮を薬などで減らしても、陰性徴候が残れば動作は良くならないことがあるため、筋力や動作の練習を組み合わせる。",
+     "reference": "Mayer NH. Clinicophysiologic concepts of spasticity and motor dysfunction in adults with an upper motoneuron lesion. Muscle Nerve Suppl 1997（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/9826979/ ／ Logan LR. Rehabilitation techniques to maximize spasticity management. Top Stroke Rehabil 2011（PubMed要約のみ確認）https://doi.org/10.1310/tsr1803-203"
+    },
+    {
+     "topic": "痙縮にともなう異常な運動",
+     "note": "痙縮は時間をかけて出てくることが多く、動作のおそさ、主動作筋と拮抗筋の同時収縮、異常な共同運動（synergy）、痛みなどをともなうことがある。クローヌスやスパズムは陽性徴候、麻痺や姿勢反応の低下は陰性徴候として整理されている。",
+     "reference": "Marsden J, et al. Treatment of spasticity. Handb Clin Neurol 2023（PubMed要約のみ確認）https://doi.org/10.1016/B978-0-323-98817-9.00010-7"
+    },
+    {
+     "topic": "脳性麻痺の病型",
+     "note": "脳性麻痺は、運動障害の種類で痙直型・ジスキネジア型（アテトーゼ型）・失調型・混合型に分けられる。痙直型が最も多く（80%以上）、上位運動ニューロンの障害による痙縮が中心で、麻痺の分布で片麻痺・両麻痺・四肢麻痺に分ける。ジスキネジア型は大脳基底核、失調型は小脳やその経路の障害による。",
+     "reference": "Cerebral Palsy (CP)（MSDマニュアル プロフェッショナル版）https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku36-40national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B037",
+     "title": "第59回PT国試 午後第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM037/",
+     "title": "59PM037｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9826979/",
+     "title": "Mayer NH. Clinicophysiologic concepts of spasticity and motor dysfunction in adults with an upper motoneuron lesion（Muscle Nerve Suppl 1997）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-323-98817-9.00010-7",
+     "title": "Marsden J, et al. Treatment of spasticity（Handb Clin Neurol 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp",
+     "title": "Cerebral Palsy (CP)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1310/tsr1803-203",
+     "title": "Logan LR. Rehabilitation techniques to maximize spasticity management（Top Stroke Rehabil 2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "痙直型というと「痙縮」だけを思い浮かべがちだが、選択肢に痙縮はない。陽性徴候の仲間として共同運動を選べるかが問われている。なお、感覚の分野では「しびれ・痛み」を陽性の感覚症状と呼ぶこともあるが、この問題の「感覚障害」は感覚の低下を指しており、陽性徴候には当たらない。",
+   "memory_tip": "「プラス（陽性）は、余計なものが出てくる」「マイナス（陰性）は、あるはずのものが減る」と整理する。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "義肢装具学／切断と幻肢痛",
+    "物理療法・疼痛／神経障害性疼痛"
+   ],
+   "stem": "四肢切断後の幻肢痛への対応で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "ミラーセラピーが有用である。",
+    "経皮的電気刺激法は禁忌である。",
+    "義肢装着練習は幻肢痛を増悪させる。",
+    "患者に幻肢痛が残存している部位をイラストで図示させる。",
+    "鎮痛薬はプレガバリンよりも非ステロイド性抗炎症薬〈NSAIDs〉を優先する。"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "幻肢痛には、鏡に健側を映して失った手足が動いているように見せるミラーセラピーが用いられ、痛む部位や感じ方を本人に図で描いてもらうことは、評価や変化の確認、体のイメージの整理に役立つ。TENSは禁忌ではなく、義肢の練習が痛みを悪化させるとはいえず、薬は神経障害性疼痛に使うプレガバリンなどが優先される。正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "鏡に映した健側の動きを、失った手足の動きとして見せる方法。幻肢痛の強さや痛む時間を減らしたという報告が多い（ただし研究の質は高くないものが多い）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "TENS（経皮的電気刺激）は、幻肢痛・断端痛への対処法の一つとして使われており、禁忌ではない。ただし効果を確かめた質の高い比較試験はまだなく、効果ははっきりしていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "義肢の装着練習が幻肢痛を悪化させるとはいえない。義肢を使うことで痛みが軽くなる人もいるという報告があり、感じ方には個人差がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "痛む場所や感じ方を図に描いてもらうと、痛みを評価し、治療前後の変化を患者と共有しやすい。幻肢痛のある人は体のイメージ（ボディイメージ）が切断前のままのことがあり、描くことでそのイメージを確かめる手がかりにもなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆である。幻肢痛は神経障害性疼痛に入り、炎症を抑えるNSAIDsは効きにくい。神経障害性疼痛では、プレガバリン・ガバペンチン、三環系抗うつ薬、SNRIが第一選択として推奨されている。"
+     }
+    ],
+    "key_points": [
+     "幻肢痛は神経障害性疼痛。薬はNSAIDsよりプレガバリンなどが優先される。",
+     "非薬物療法：ミラーセラピー、TENS、義肢の使用など。TENSは禁忌ではない（効果の根拠はまだ弱い）。",
+     "痛みの部位を図示させるのは、評価と、体のイメージの確認に役立つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ミラーセラピー",
+     "note": "鏡で健側の手足を映し、失った手足が動いているように見せる方法。切断後に脳の体の地図が組み変わることが幻肢痛に関係するという考えから生まれた。2012〜2017年の文献をまとめたレビューでは、痛みの強さや持続時間を減らすとされたが、研究の質が低いものが多く、より良い研究が必要とされている。",
+     "reference": "Campo-Prieto P, Rodríguez-Fuentes G. Effectiveness of mirror therapy in phantom limb pain: a literature review. Neurologia 2022（PubMed要約のみ確認）https://doi.org/10.1016/j.nrleng.2018.08.005 ／ Chan BL, et al. Mirror therapy for phantom limb pain. N Engl J Med 2007（書誌情報のみ確認）https://doi.org/10.1056/NEJMc071927"
+    },
+    {
+     "topic": "TENSと幻肢痛の根拠",
+     "note": "コクランのレビュー（2015年更新）では、成人の幻肢痛・断端痛にTENSの効果を調べたランダム化比較試験は1つも見つからず、効果は「判断できない」とされた。「効かないことが証明された」のでも「危ない」のでもなく、根拠が足りない状態。国試では「禁忌ではない」と押さえる。",
+     "reference": "Johnson MI, et al. Transcutaneous electrical nerve stimulation (TENS) for phantom pain and stump pain following amputation in adults. Cochrane Database Syst Rev 2015（PubMed要約のみ確認）https://doi.org/10.1002/14651858.CD007264.pub3"
+    },
+    {
+     "topic": "神経障害性疼痛の薬",
+     "note": "国際疼痛学会の専門部会による229研究のメタ解析では、三環系抗うつ薬、SNRI（デュロキセチンなど）、プレガバリン、ガバペンチンが第一選択として強く推奨された。ただし効果は全体に控えめで、50%の痛みの軽減を1人に得るために治療が必要な人数（NNT）はプレガバリンで約7.7。",
+     "reference": "Finnerup NB, et al. Pharmacotherapy for neuropathic pain in adults: a systematic review and meta-analysis. Lancet Neurol 2015（PubMed要約のみ確認）https://doi.org/10.1016/S1474-4422(14)70251-0"
+    },
+    {
+     "topic": "幻肢痛と体のイメージ・痛みの図",
+     "note": "切断者43人を調べた研究では、切断をうまく受け止めている人ほど幻肢痛が少なく、幻肢痛のある人は自分の体を「欠けていない完全な体」として描く傾向があった。また、下肢切断者が描いた痛みの図（局所的・放散するなど）が手術後の痛みの経過の予測に役立ったという報告もある。",
+     "reference": "Pucher I, et al. Coping with amputation and phantom limb pain. J Psychosom Res 1999（PubMed要約のみ確認）https://doi.org/10.1016/s0022-3999(98)00111-1 ／ Raasveld FV, et al. J Am Coll Surg 2024（PubMed要約のみ確認）https://doi.org/10.1097/XCS.0000000000001134"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku36-40national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B038",
+     "title": "第59回PT国試 午後第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM038/",
+     "title": "59PM038｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD007264.pub3",
+     "title": "Johnson MI, et al. TENS for phantom pain and stump pain following amputation in adults（Cochrane Database Syst Rev 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.nrleng.2018.08.005",
+     "title": "Campo-Prieto P, Rodríguez-Fuentes G. Effectiveness of mirror therapy in phantom limb pain: a literature review（Neurologia 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/S1474-4422(14)70251-0",
+     "title": "Finnerup NB, et al. Pharmacotherapy for neuropathic pain in adults（Lancet Neurol 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0022-3999(98)00111-1",
+     "title": "Pucher I, et al. Coping with amputation and phantom limb pain（J Psychosom Res 1999）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/XCS.0000000000001134",
+     "title": "Raasveld FV, et al. Predictive Value of Preoperative Pain Sketches in Lower Extremity Amputees（J Am Coll Surg 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/9145",
+     "title": "Lotze M, et al. Does use of a myoelectric prosthesis prevent cortical reorganization and phantom limb pain?（Nat Neurosci 1999）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「禁忌」「増悪させる」と言い切る選択肢は疑う。TENSは「効果の根拠が弱い」ことと「禁忌」とはまったく別の話。NSAIDsとプレガバリンの順番が逆になっている選択肢にも注意。",
+   "memory_tip": "幻肢痛は「炎症の痛み」ではなく「神経と脳の痛み」。だから脳に働きかける鏡（ミラーセラピー）や、神経の痛みの薬（プレガバリン）が合う、と考える。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "神経理学療法学／多発性硬化症",
+    "物理療法／温熱療法の禁忌"
+   ],
+   "stem": "寛解期にある多発性硬化症に対する理学療法の禁忌はどれか。",
+   "choices": [
+    "他動的な関節可動域練習",
+    "中等度強度の有酸素運動",
+    "低強度の筋力増強練習",
+    "電気刺激療法",
+    "温熱療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "多発性硬化症では、体温が上がると一時的に症状が悪くなるUhthoff（ウートフ）現象がある。そのため体温を上げる温熱療法は禁忌とされる。他動ROM練習、中等度までの有酸素運動、低強度の筋力練習、電気刺激は、疲れすぎや体温上昇に気をつければ実施できる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "禁忌ではない。痙縮や動かさないことによる関節拘縮を防ぐために行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "禁忌ではない。軽度〜中等度の障害の人には、中等度の有酸素運動を週2回・30分以上行うことが勧められている。休憩や室温に気をつけ、体温が上がりすぎないようにする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "禁忌ではない。筋力の維持・改善のために行う。疲れやすい病気なので、負荷や回数は疲れすぎない範囲にする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "禁忌ではない。下垂足に対する機能的電気刺激（FES）で歩く速さが少し上がったという報告があるなど、筋の補助や痛み・痙縮への対処に使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "禁忌。脱髄した神経は体温が上がると伝わりにくくなり、視力低下・筋力低下・感覚障害などが一時的に悪化する（Uhthoff現象）。体を温める治療は避ける。"
+     }
+    ],
+    "key_points": [
+     "Uhthoff現象：体温上昇で症状が一時的に悪化し、体温が下がると戻る。入浴・運動・発熱・暑さなどで起こる。",
+     "多発性硬化症の理学療法では、温熱療法は禁忌。運動は「疲れすぎない・体を熱くしすぎない」が原則で、運動そのものは勧められる。",
+     "疲れやすさ（易疲労性）への配慮も大切。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Uhthoff（ウートフ）現象",
+     "note": "体温の上昇にともない、一時的に神経症状が出たり悪化したりする現象。日本では多発性硬化症の39〜48%、視神経脊髄炎の27〜54%にみられたと報告されている。誘因は発熱・感染・運動・温浴・暑さ・月経前・精神的ストレスなど。体温が下がれば数分〜数時間で戻るので、再発（24時間以上続く新しい症状）と区別する。",
+     "reference": "日本神経学会「多発性硬化症・視神経脊髄炎診療ガイドライン2017」第4章 症状（CQ4-4）https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf"
+    },
+    {
+     "topic": "多発性硬化症の運動のすすめ方",
+     "note": "成人の多発性硬化症（軽度〜中等度の障害）向けの身体活動ガイドラインでは、中等度の有酸素運動を週2回・30分以上と、大きな筋群の筋力トレーニングを週2回行うことが勧められ、疲労感や歩く力、生活の質の改善も期待できるとされた。日本のガイドラインも「運動を避ける必要はないが、適度に休憩をとる」としている。",
+     "reference": "Latimer-Cheung AE, et al. Arch Phys Med Rehabil 2013（PubMed要約のみ確認）https://doi.org/10.1016/j.apmr.2013.05.015 ／ 日本神経学会ガイドライン2017 第4章 https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf"
+    },
+    {
+     "topic": "多発性硬化症の特徴",
+     "note": "中枢神経（脳・脊髄・視神経）に脱髄が起こる病気で、再発と寛解をくり返すことが多い。症状は視力障害、筋力低下、感覚障害、小脳失調、膀胱直腸障害など多彩で、易疲労性、Uhthoff現象、Lhermitte徴候（首を前に曲げると背中に電気が走る）、有痛性強直性攣縮が診断の手がかりになる。過労・ストレス・感染は再発の危険因子とされる。",
+     "reference": "日本神経学会ガイドライン2017 第4章 https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf ／ 難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku36-40national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B039",
+     "title": "第59回PT国試 午後第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM039/",
+     "title": "59PM039｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf",
+     "title": "多発性硬化症・視神経脊髄炎診療ガイドライン2017 第4章 症状（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms",
+     "title": "Multiple Sclerosis (MS)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2013.05.015",
+     "title": "Latimer-Cheung AE, et al. Development of evidence-informed physical activity guidelines for adults with multiple sclerosis（Arch Phys Med Rehabil 2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2016.12.007",
+     "title": "Miller L, et al. Functional Electrical Stimulation for Foot Drop in Multiple Sclerosis: A Systematic Review and Meta-Analysis（Arch Phys Med Rehabil 2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動すると体温が上がるから有酸素運動も禁忌」と考えるのは誤り。運動は避ける必要はなく、休憩・室温・強度で調整する。禁忌になるのは、体を直接温める温熱療法。",
+   "memory_tip": "MSは「熱に弱い病気」。温める治療（ホットパック・温浴など）は×、運動は「涼しく・ほどほどに」なら○。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "神経理学療法学／運動失調（感覚性失調）",
+    "物理療法／電気刺激の目的"
+   ],
+   "stem": "末梢神経障害による感覚障害に伴う運動失調の治療法で適切でないのはどれか。",
+   "choices": [
+    "重錘負荷",
+    "弾性緊縛帯",
+    "電気刺激療法",
+    "姿勢鏡を用いた立位練習",
+    "歩行補助具を用いた歩行練習"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "末梢神経障害で深部感覚（関節の位置や動きの感覚）が入らなくなると、目を閉じたときなどにふらつく感覚性運動失調になる。治療は、重りや弾性包帯で感覚の入力を増やす、鏡で目による確認を使う、補助具で支える、という「足りない感覚を補う」方法が中心。電気刺激療法は痛みの軽減や筋力増強が主な目的で、感覚性失調の治療法としては位置づけられていない。適切でないのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適切（この問題の答えではない）。手足や体幹に重りをつけると、筋や関節からの感覚入力が増え、動きが安定しやすくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "適切（この問題の答えではない）。手足のつけ根近くに弾性包帯を巻き、皮膚や深部への感覚入力を増やして関節の揺れや余分な動きを抑える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "適切でない（これが答え）。経皮的電気刺激（TENS）は主に痛みの軽減、神経筋電気刺激（NMES）は筋力増強や筋萎縮の予防が目的で、失われた深部感覚を補う方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "適切（この問題の答えではない）。感覚性失調は目で見て補えるのが特徴。姿勢鏡で自分の姿勢を目で確かめながら、立位の練習をする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "適切（この問題の答えではない）。杖や歩行器で支持基底面を広げ、手からの感覚も使って歩行を安定させる。"
+     }
+    ],
+    "key_points": [
+     "感覚性運動失調：深部感覚が入らないためのふらつき。目で補えるので、閉眼で悪化する（Romberg徴候陽性）。",
+     "治療は「感覚を補う」：重錘負荷、弾性緊縛帯、視覚フィードバック（鏡）、歩行補助具、Frenkel体操など。",
+     "電気刺激療法の主な目的は、痛みの軽減（TENS）・筋力増強や萎縮予防（NMES）・機能の補助（FES）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚性失調と小脳性失調の見分け方",
+     "note": "立位のバランスは、深部感覚・前庭感覚・視覚の3つで保たれる。感覚性失調では深部感覚が欠けるため、目を閉じると代わりがなくなって倒れそうになる（Romberg徴候陽性）。歩くときも足元を見続けないとつまずきやすい。小脳性失調は目を開けていても不安定で、Romberg徴候陽性とはみなさない。感覚性失調の原因には、感覚性の末梢神経障害、脊髄後索の障害（脊髄癆など）、ビタミンB12欠乏などがある。",
+     "reference": "Romberg's test（Wikipedia英語版）https://en.wikipedia.org/wiki/Romberg%27s_test ／ How to Assess Gait, Stance, and Coordination（MSDマニュアル プロフェッショナル版）https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-gait-stance-and-coordination"
+    },
+    {
+     "topic": "Frenkel体操",
+     "note": "脊髄癆（梅毒による脊髄後索の障害）の失調に対して、Frenkelが考えた代償的な運動練習。目で手足の動きを確かめながら、簡単な動作から順に、ゆっくり正確にくり返す。目による確認で失われた深部感覚を補うのが考え方の中心で、感覚性失調の治療の基本になっている。",
+     "reference": "Danek A. Nervenarzt 2004（PubMed要約のみ確認）https://doi.org/10.1007/s00115-004-1717-4"
+    },
+    {
+     "topic": "末梢神経障害のバランス練習と視覚フィードバック",
+     "note": "糖尿病以外の末梢神経障害の人を対象に、画面などで重心の動きを見ながら行うバランス練習を調べたレビューでは、6研究（133人）で静的・動的バランスの改善や転倒リスクの低下がみられた。ただし研究数が少なく、方法もそろっていないため、確かな結論にはさらに研究が必要とされている。",
+     "reference": "Stanciu DM, et al. J Clin Med 2025（PubMed要約のみ確認）https://doi.org/10.3390/jcm14228049"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku36-40national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B040",
+     "title": "第59回PT国試 午後第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM040/",
+     "title": "59PM040｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Romberg%27s_test",
+     "title": "Romberg's test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-gait-stance-and-coordination",
+     "title": "How to Assess Gait, Stance, and Coordination（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00115-004-1717-4",
+     "title": "Danek A. On the vestiges of Heinrich Frenkel (1860-1931) — Pioneer of neurorehabilitation（Nervenarzt 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/jcm14228049",
+     "title": "Stanciu DM, et al. Balance training using stabilometric platforms integrating VR and feedback for non-diabetic peripheral neuropathy: a systematic review（J Clin Med 2025）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD007264.pub3",
+     "title": "Johnson MI, et al. TENS for phantom pain and stump pain（Cochrane Database Syst Rev 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1310/tsr1803-203",
+     "title": "Logan LR. Rehabilitation techniques to maximize spasticity management（Top Stroke Rehabil 2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題。重錘・弾性緊縛帯はどちらも失調の古典的な治療で、小脳性失調にも使われるため、感覚性失調に特有かどうかで迷わない。電気刺激は「感覚を入れる治療だから良さそう」と思いやすいが、国試では失調の治療法には入れていない。",
+   "memory_tip": "感覚性失調の治療は「重く・締めて・見て・支える」（重錘・弾性緊縛帯・鏡・補助具）。電気刺激はこの並びに入らない、と覚える。"
+  }
+ ]
+}

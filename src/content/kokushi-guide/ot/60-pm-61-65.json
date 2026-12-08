@@ -1,0 +1,569 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／筋の種類（心筋）",
+    "生理学／心臓の興奮と収縮"
+   ],
+   "stem": "心筋で正しいのはどれか。",
+   "choices": [
+    "平滑筋である。",
+    "心筋線維は多核である。",
+    "ギャップ結合がみられる。",
+    "ATPは嫌気性呼吸で産生される。",
+    "収縮は運動神経のインパルスによって起こる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。心筋細胞どうしは介在板でつながり、そこにあるギャップ結合を通って興奮が隣の細胞へすばやく伝わる。そのため、心房・心室はそれぞれ一つのまとまりのように収縮できる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心筋には骨格筋と同じく横紋があり、横紋筋に分類される。ただし自分の意思で動かせない不随意筋である点が骨格筋と違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "多核なのは骨格筋の特徴。心筋細胞は、ふつう核が1個（ときに2個）で、細胞の中央付近にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "介在板には、細胞どうしを電気的につなぐギャップ結合と、細胞を機械的につなぎとめるデスモソームがある。ギャップ結合のおかげで興奮が次々に伝わり、まとまって収縮する（機能的合胞体）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心筋はミトコンドリアやミオグロビンが多く、ATPは主に酸素を使う好気的代謝で作られる。休まず動き続けるため、酸素を使う効率のよい方法に頼っている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "運動神経の刺激で収縮するのは骨格筋。心筋は、洞房結節などのペースメーカー細胞が自分で興奮を起こし（自動能）、刺激伝導系を通って収縮する。自律神経は心拍数や収縮の強さを調節するだけ。"
+     }
+    ],
+    "key_points": [
+     "心筋＝横紋あり・不随意・核は1個（ときに2個）・介在板（ギャップ結合＋デスモソーム）。",
+     "心筋のATPは主に好気的代謝（ミトコンドリアが豊富）。",
+     "心筋の収縮の始まりは自動能（洞房結節）。自律神経は調節役で、運動神経は関わらない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "介在板（ギャップ結合とデスモソーム）",
+     "note": "介在板は心筋細胞の端どうしの境目にある構造。ギャップ結合は隣の細胞との間に通り道を作って電気的な興奮を伝え、デスモソームは収縮のときに細胞が離れないようにつなぎとめる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.7 Cardiac Muscle Tissue https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue（本文を確認）"
+    },
+    {
+     "topic": "ペースメーカー細胞と自律神経",
+     "note": "心拍はペースメーカー細胞と呼ばれる特殊な心筋細胞が作る。自律神経からの信号は、心拍を速くしたり遅くしたりする。神経が切れても心臓が拍動を続けられるのはこの自動能のため。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.7 Cardiac Muscle Tissue https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue（本文を確認）"
+    },
+    {
+     "topic": "筋のエネルギー源（好気的代謝）",
+     "note": "酸素を使ってATPを作る好気呼吸はミトコンドリアで行われる。心筋はミトコンドリアが多く、主にこの方法でATPを得る。酸素を使わない解糖は短時間しか持たない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-expmanation-pm/",
+     "title": "第60回PT・OT国家試験 共通 午後61〜65 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B061",
+     "title": "第60回OT国試 午後61 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM061/",
+     "title": "第60回作業療法士国家試験 午後61 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+     "title": "OpenStax Anatomy and Physiology 2e, 10.7 Cardiac Muscle Tissue",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「横紋筋＝随意筋」と思い込むと、心筋を平滑筋と勘違いしやすい。心筋は横紋があるのに不随意、という組み合わせを押さえる。",
+   "memory_tip": "骨格筋・心筋・平滑筋を、横紋・核の数・随意かどうか・収縮のきっかけ・細胞のつながり方の5項目の表にして比べると整理しやすい。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／感覚受容器（筋紡錘）",
+    "生理学／神経線維の分類"
+   ],
+   "stem": "筋紡錘の求心性線維はどれか。2つ選べ。",
+   "choices": [
+    "Ⅰa",
+    "Ⅰb",
+    "Ⅱ",
+    "Ⅲ",
+    "Ⅳ"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と3。筋紡錘から脊髄へ情報を送る求心性線維は、一次終末のⅠa線維と、二次終末のⅡ線維の2種類。Ⅰbはゴルジ腱器官の線維なので、ここで区別する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Ⅰaは筋紡錘の一次終末から出る太い有髄線維。筋の長さと、伸ばされる速さを伝え、伸張反射の入口になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅰbはゴルジ腱器官から出る線維で、筋の張力を伝える。筋紡錘の線維ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ⅱは筋紡錘の二次終末から出る線維で、主に筋の長さを伝える。速さへの反応は一次終末より小さい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅲは細い有髄線維（Aδに相当）で、自由神経終末からの痛み・冷たさ・圧などを伝える。筋紡錘とは関係がない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅳは無髄線維（Cに相当）で、痛みや温かさなどを伝える。筋紡錘とは関係がない。"
+     }
+    ],
+    "key_points": [
+     "筋紡錘＝ⅠaとⅡ（筋の長さ・伸ばされる速さ）。",
+     "ゴルジ腱器官＝Ⅰb（筋の張力）。",
+     "Ⅲ（Aδ）とⅣ（C）は痛み・温度などを伝える細い線維。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚神経線維の分類（Ⅰa〜Ⅳ）とErlanger-Gasser分類",
+     "note": "Ⅰa・ⅠbはAα、ⅡはAβ、ⅢはAδ、ⅣはCに対応する。太いほど伝導が速く、Ⅰa・Ⅰbは最も速い。固有感覚はⅠa・Ⅰb・Ⅱ、痛みや温度はⅢ・Ⅳが主に担う。",
+     "reference": "Wikipedia（英語）Nerve fiber https://en.wikipedia.org/wiki/Nerve_fiber（本文の分類表を確認）"
+    },
+    {
+     "topic": "筋紡錘の構造",
+     "note": "筋紡錘は筋線維と平行に並ぶ錘内筋線維でできている。Ⅰa線維は全ての錘内筋線維に巻きつき、Ⅱ線維は主に核鎖線維などの中央近くに終わる。筋が伸ばされると伸張に反応するイオンチャネルが開いて信号を出す。",
+     "reference": "Wikipedia（英語）Muscle spindle https://en.wikipedia.org/wiki/Muscle_spindle（本文を確認）"
+    },
+    {
+     "topic": "ゴルジ腱器官",
+     "note": "筋と腱の移行部にあり、筋と直列に並ぶ。Ⅰb線維に支配され、筋の張力を感じ取る。筋紡錘（長さ）との役割の違いがよく問われる。",
+     "reference": "Wikipedia（英語）Golgi tendon organ https://en.wikipedia.org/wiki/Golgi_tendon_organ（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-expmanation-pm/",
+     "title": "第60回PT・OT国家試験 共通 午後61〜65 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B062",
+     "title": "第60回OT国試 午後62 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM062/",
+     "title": "第60回作業療法士国家試験 午後62 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nerve_fiber",
+     "title": "Nerve fiber - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Golgi_tendon_organ",
+     "title": "Golgi tendon organ - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Ⅰ」とつくⅠaとⅠbを両方選んでしまう誤りが多い。Ⅰbは腱にあるゴルジ腱器官の線維。",
+   "memory_tip": "筋紡錘は「長さ」を測る器官なので、一次（Ⅰa）と二次（Ⅱ）の2本。腱にある器官は「張力」担当でⅠb、と場所と役割をセットで覚える。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／体温調節",
+    "生理学／熱産生と熱放散"
+   ],
+   "stem": "体温で正しいのはどれか。",
+   "choices": [
+    "体内の熱は呼気から放散される。",
+    "熱産生は骨格筋に次いで心臓が大きい。",
+    "激しい運動でも直腸温は40 ℃を超えない。",
+    "腹腔には体温の変化を検出する受容器がない。",
+    "体温が1 ℃上昇すると基礎代謝は約1 %増える。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。吸った空気は体の中で温められ、水蒸気を含んで吐き出されるので、呼気からも熱が逃げる。主な放散の経路は皮膚（放射・伝導・対流・汗の蒸発）だが、呼吸も蒸発による放散の一部になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "呼吸による水分の蒸発は熱放散に含まれる。皮膚と呼吸からの蒸発をあわせて、ふだんの冷却の15〜25%程度を担うとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "安静時の熱産生（エネルギー消費）は、肝臓・脳・骨格筋が大きく、心臓は1割に満たない。骨格筋のすぐ次に心臓が来ることはない。なお、肝臓と骨格筋のどちらが最大かは資料によって違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "暑い環境での激しい運動などでは、熱の産生が放散を上回り、直腸温（深部体温）が40℃を超えることがある。40℃を超えて意識の変化を伴えば熱中症（熱射病）の危険な状態になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "温度受容器は皮膚だけでなく、視床下部・脊髄、さらに腹腔の内臓などの体の深部にもある。腹部の温度受容器が発汗などの体温調節に関わることが研究で示されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体温が1℃上がると、代謝は約13%（1割強）増えるとされる。1%では小さすぎる。発熱時に体力を消耗しやすいのはこのため。"
+     }
+    ],
+    "key_points": [
+     "熱放散の経路は、放射・伝導・対流・蒸発。蒸発には汗だけでなく呼吸（呼気）も含まれる。",
+     "安静時の熱産生の主役は肝臓・脳・骨格筋。心臓は小さい。",
+     "温度受容器は皮膚だけでなく、視床下部・脊髄・腹部内臓などの深部にもある。",
+     "体温1℃上昇で代謝は約13%増える（1割強）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "熱放散の4つの経路",
+     "note": "放射・伝導・対流・蒸発の4つ。気温が体温より低いときは放射が冷却の半分以上を担い、気温が35℃を超えるとほぼ蒸発だけで熱を逃がす。湿度が高いと蒸発が効きにくくなる。",
+     "reference": "MSD Manual Professional Version, Overview of Heat Illness https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/overview-of-heat-illness（本文を確認）"
+    },
+    {
+     "topic": "臓器別の安静時エネルギー消費",
+     "note": "FAO/WHO/UNUの報告をもとにした表では、肝臓27%、脳19%、骨格筋18%、腎臓10%、心臓7%。日本の教科書では骨格筋を最大とする表もあり、肝臓と骨格筋の順位は資料によって違う。どの資料でも心臓は上位2つには入らない。",
+     "reference": "Wikipedia（英語）Basal metabolic rate https://en.wikipedia.org/wiki/Basal_metabolic_rate ／ Wikipedia（日本語）基礎代謝 https://ja.wikipedia.org/wiki/基礎代謝（どちらも本文を確認）"
+    },
+    {
+     "topic": "労作性熱中症と深部体温",
+     "note": "暑い環境での激しい運動は、体の放熱の力を上回る熱をため込み、健康な人にも急に熱中症を起こす。熱中症（熱射病）の特徴は、深部体温（ふつう直腸温で測る）が40℃を超えることと、意識の変化。",
+     "reference": "MSD Manual Professional Version, Heatstroke https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heatstroke（本文を確認）"
+    },
+    {
+     "topic": "腹部の温度受容器",
+     "note": "運動中に冷たい水や温かい水を胃に直接入れると、深部体温や皮膚温が同じでも汗の量がすぐに変わる。このことから、腹部に発汗を調節する温度受容器があると考えられている。",
+     "reference": "Morris NB, et al. J Appl Physiol 2014;116:1088-95（PubMed抄録で確認）https://doi.org/10.1152/japplphysiol.01059.2013"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-expmanation-pm/",
+     "title": "第60回PT・OT国家試験 共通 午後61〜65 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B063",
+     "title": "第60回OT国試 午後63 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM063/",
+     "title": "第60回作業療法士国家試験 午後63 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/overview-of-heat-illness",
+     "title": "MSD Manual Professional, Overview of Heat Illness",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heatstroke",
+     "title": "MSD Manual Professional, Heatstroke",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basal_metabolic_rate",
+     "title": "Basal metabolic rate - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.01059.2013",
+     "title": "Morris NB, et al. Evidence that transient changes in sudomotor output with cold and warm fluid ingestion are independently modulated by abdominal, but not oral thermoreceptors. J Appl Physiol 2014（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0261-5614(97)80037-4",
+     "title": "Benhariz M, et al. Energy cost of fever in children on total parenteral nutrition. Clin Nutr 1997（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「呼気は熱を捨てる経路ではない」と思い込むと1を外してしまう。また、熱産生の順位（肝臓と骨格筋のどちらが1位か）は資料で違うが、この問題で問われているのは「心臓が2番目ではない」こと。",
+   "memory_tip": "体温1℃で代謝1割強（約13%）。「1℃で1%」はけた違いに小さい、と数字の大きさで判断する。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／エネルギー代謝（解糖系）",
+    "運動学／運動時のエネルギー供給"
+   ],
+   "stem": "嫌気性解糖で正しいのはどれか。",
+   "choices": [
+    "TCA回路が利用される。",
+    "ミトコンドリア内で行われる。",
+    "供給エネルギーの持続時間は約15秒である。",
+    "グルコースはピルビン酸から乳酸に変換される。",
+    "グルコース1分子から4分子のATPが得られる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。酸素が足りないとき、解糖でできたピルビン酸は乳酸に変えられる。嫌気性解糖は細胞質で進み、グルコース1分子から正味2分子のATPしか得られない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TCA回路（クエン酸回路）は、酸素があるときにミトコンドリアで働く好気的な経路。嫌気性解糖は解糖系だけでATPを作る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "解糖系は細胞質で行われる。ミトコンドリアで行われるのはTCA回路と電子伝達系。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "約15秒は、クレアチンリン酸（ATP-CP系）が持つ時間。嫌気性解糖はその後を支え、持続は数十秒〜1分程度とされる。資料により「約1分」「30秒〜2分」など表現に幅がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "グルコースは解糖でピルビン酸になり、酸素が足りないとピルビン酸が乳酸に変換される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "解糖の途中で4分子のATPができるが、最初に2分子を使うので、正味は2分子。4分子は差し引く前の数。"
+     }
+    ],
+    "key_points": [
+     "嫌気性解糖：場所は細胞質、最後はピルビン酸→乳酸、正味ATPは2分子。",
+     "好気的代謝：TCA回路と電子伝達系はミトコンドリア。",
+     "持続時間の目安：ATP-CP系は約15秒、嫌気性解糖は数十秒〜1分程度（資料で幅あり）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋のATP供給の3つの経路",
+     "note": "クレアチンリン酸は約15秒分、嫌気性解糖は約1分分の筋活動を支える。それより長い運動は、ミトコンドリアでの好気呼吸が主役になる。短距離走から長距離走へ、主なエネルギー源が切り替わるイメージ。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation（本文を確認）"
+    },
+    {
+     "topic": "解糖とTCA回路のつながり",
+     "note": "解糖でできたピルビン酸は、酸素があれば細胞質からミトコンドリアに入り、TCA回路でさらにエネルギーを取り出される。酸素が足りなければ発酵（乳酸への変換）に回る。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 24.2 Carbohydrate Metabolism https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism（本文を確認）"
+    },
+    {
+     "topic": "乳酸と筋疲労",
+     "note": "酸素が足りない状態で作られた乳酸は、筋疲労の一因になりうると説明されている。嫌気性解糖は速くATPを作れるが、量が少なく長く続かない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-expmanation-pm/",
+     "title": "第60回PT・OT国家試験 共通 午後61〜65 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B064",
+     "title": "第60回OT国試 午後64 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM064/",
+     "title": "第60回作業療法士国家試験 午後64 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "title": "OpenStax Anatomy and Physiology 2e, 24.2 Carbohydrate Metabolism",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "5の「4分子」は、作られる総数としては正しい数字なので引っかかりやすい。問われているのは正味（2分子）。3の「約15秒」はATP-CP系の数字のすり替え。",
+   "memory_tip": "「2つ使って4つ作る、手元に残るのは2つ」。場所は「解糖は細胞質、TCAはミトコンドリア」と対で覚える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／自律神経系",
+    "生理学／外分泌腺の神経支配"
+   ],
+   "stem": "副交感神経の作用で分泌が促進されるのはどれか。2つ選べ。",
+   "choices": [
+    "汗腺",
+    "涙腺",
+    "舌下腺",
+    "レニン",
+    "ノルアドレナリン"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と3。涙腺と舌下腺は、顔面神経に含まれる副交感神経線維に支配され、副交感神経が働くと涙や唾液の分泌が増える。汗腺・レニン・ノルアドレナリンは、どれも交感神経で分泌が増えるもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "汗腺は交感神経が支配する。ただし伝達物質はノルアドレナリンではなくアセチルコリンという例外がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "涙腺は、顔面神経の副交感線維（翼口蓋神経節を経由）に支配され、副交感神経の働きで涙の分泌が増える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "舌下腺は、顔面神経の副交感線維（顎下神経節を経由）に支配され、副交感神経の働きで唾液の分泌が増える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "レニンは腎臓の傍糸球体細胞から出る。血圧の低下などのほか、交感神経がβ1受容体を介して分泌を増やす。副交感神経ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ノルアドレナリンは交感神経の節後線維の伝達物質で、副腎髄質からも交感神経の刺激でアドレナリンとともに分泌される。"
+     }
+    ],
+    "key_points": [
+     "副交感神経で分泌が増える代表：涙腺、唾液腺（顎下腺・舌下腺は顔面神経、耳下腺は舌咽神経）。",
+     "汗腺は交感神経支配だが、伝達物質はアセチルコリン（例外）。",
+     "レニン（β1）と副腎髄質のカテコールアミンは、交感神経で分泌が増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "唾液腺・涙腺の副交感神経の経路",
+     "note": "顔面神経の副交感線維は、翼口蓋神経節を経て涙腺へ、顎下神経節を経て顎下腺・舌下腺へ行く。耳下腺は舌咽神経の副交感線維が耳神経節を経て支配する。",
+     "reference": "Wikipedia（英語）Parasympathetic nervous system https://en.wikipedia.org/wiki/Parasympathetic_nervous_system（本文を確認）"
+    },
+    {
+     "topic": "交感神経のアセチルコリン作動性線維（汗腺）",
+     "note": "交感神経の節後線維の多くはノルアドレナリンを出すが、汗腺と立毛筋を支配する一部の線維はアセチルコリンを出す。手のひらや足の裏の汗腺は、アドレナリン作動性の刺激にも一部反応する。",
+     "reference": "MSD Manual Professional, Overview of the Autonomic Nervous System https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system（本文を確認）"
+    },
+    {
+     "topic": "レニン分泌の調節",
+     "note": "レニンは傍糸球体細胞から分泌される。分泌を増やすのは、①血圧の低下（圧受容器）、②遠位尿細管へのナトリウムの減少（緻密斑）、③交感神経の活動（β1受容体）の3つ。",
+     "reference": "Wikipedia（英語）Renin https://en.wikipedia.org/wiki/Renin（本文を確認）"
+    },
+    {
+     "topic": "副腎髄質とカテコールアミン",
+     "note": "副腎髄質からのアドレナリンとノルアドレナリンの分泌は、交感神経からの神経の経路（交感神経－副腎髄質系）で調節される。髄質の細胞は交感神経の節後ニューロンにあたると説明されている。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot61-65national-expmanation-pm/",
+     "title": "第60回PT・OT国家試験 共通 午後61〜65 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B065",
+     "title": "第60回OT国試 午後65 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM065/",
+     "title": "第60回作業療法士国家試験 午後65 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parasympathetic_nervous_system",
+     "title": "Parasympathetic nervous system - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "MSD Manual Professional, Overview of the Autonomic Nervous System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Renin",
+     "title": "Renin - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "汗腺の伝達物質がアセチルコリンなので、「アセチルコリン＝副交感神経」と考えて汗腺を選んでしまう誤りに注意。支配しているのは交感神経。",
+   "memory_tip": "副交感神経は「休む・食べる」ときの神経。食べるときに唾液が出て、目もうるおう。汗をかく・血圧を上げる・副腎から出す、は「戦う」交感神経。"
+  }
+ ]
+}

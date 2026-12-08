@@ -1,0 +1,500 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "関係法規／個人情報保護法",
+    "管理・職業倫理／患者情報の取扱い"
+   ],
+   "stem": "医療機関における患者の個人情報の取扱いで誤っているのはどれか。",
+   "choices": [
+    "本人に開示する。",
+    "漏えい防止対策を行う。",
+    "正確かつ最新の内容に保つ。",
+    "利用目的をできる限り特定する。",
+    "医療機関の判断で利用目的を変更できる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤りは5。利用目的は、医療機関の都合で自由に変えられない。変更できるのは、もとの目的と関連があると合理的に認められる範囲までで、特定した目的の範囲を超えて使うときは、原則として本人の同意が必要になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。本人は、自分の保有個人データの開示を請求でき、医療機関は原則として遅れずに開示する。本人や第三者の権利利益を害するおそれがある場合などは、全部または一部を開示しないことができる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。医療機関には、個人データの漏えい・滅失・毀損を防ぐための安全管理措置が義務づけられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。利用目的の達成に必要な範囲で、個人データを正確で最新の内容に保つよう努めることが定められている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。個人情報を取り扱うときは、利用目的をできる限り特定しなければならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "記述が誤りなので、これが答え。医療機関の判断だけで自由に変更することはできない。変更は、もとの目的と関連性があると合理的に認められる範囲に限られ、変更した目的は本人に通知するか公表する。"
+     }
+    ],
+    "key_points": [
+     "利用目的は「できる限り特定」し、範囲を超えて扱うには原則として本人の同意が必要。",
+     "安全管理措置は義務。正確・最新に保つことは努力義務。",
+     "本人からの開示請求には原則として応じる。例外もある。",
+     "利用目的の変更は、もとの目的と関連する範囲まで。変えたら通知または公表する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "要配慮個人情報",
+     "note": "病歴、人種、信条、犯罪の経歴などは、不当な差別や偏見が生じないよう特に配慮が必要な「要配慮個人情報」とされる。取得には原則として本人の同意が必要で、オプトアウトによる第三者提供もできない。診療で扱う情報の多くがこれに関わる。",
+     "reference": "個人情報の保護に関する法律 第2条第3項・第20条第2項・第27条（e-Gov法令検索）https://laws.e-gov.go.jp/api/2/law_data/415AC0000000057"
+    },
+    {
+     "topic": "第三者提供の制限と例外",
+     "note": "個人データを第三者に提供するには、原則としてあらかじめ本人の同意が必要である。法令に基づく場合や、人の生命・身体・財産の保護に必要で同意を得ることが難しい場合などは例外になる。実習や症例発表で患者情報を扱うときも、勤務先や学校の決まりに従う。",
+     "reference": "個人情報の保護に関する法律 第27条（e-Gov法令検索）https://laws.e-gov.go.jp/api/2/law_data/415AC0000000057"
+    },
+    {
+     "topic": "現在の条番号",
+     "note": "法改正で条番号が変わっている。現在は、利用目的の特定が第17条、利用目的による制限が第18条、正確性の確保が第22条、安全管理措置が第23条、開示が第33条。古い解説には以前の番号が出てくることがあるので、内容で覚える。",
+     "reference": "個人情報保護委員会・厚生労働省「医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス」https://www.ppc.go.jp/personalinfo/legal/iryoukaigo_guidance/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000057",
+     "title": "個人情報の保護に関する法律（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ppc.go.jp/personalinfo/legal/iryoukaigo_guidance/",
+     "title": "医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス（個人情報保護委員会）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "5は「変更は一切できない」という意味ではない。関連する範囲の変更はできるが、医療機関の判断で好きなように変えられるわけではない、という点が問われている。",
+   "memory_tip": "「目的を決める、その範囲で使う、安全で正確に管理する、本人が見られる」の順に整理する。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "研究法・統計／尤度比",
+    "評価学／検査の感度と特異度"
+   ],
+   "stem": "陽性尤度比の説明で正しいのはどれか。",
+   "choices": [
+    "検査的中率と同義である。",
+    "陰性尤度比を足すと1になる。",
+    "「感度÷（1－特異度）」で計算できる。",
+    "値が小さいほど臨床導入の妥当性が高い。",
+    "実際の該当者のうち検査で陽性となる割合である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。陽性尤度比は「感度÷（1－特異度）」で、病気のある人が陽性になる割合が、病気のない人が陽性になる割合の何倍かを表す。値が大きいほど、陽性という結果が病気を疑う強い手がかりになる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "的中率は、検査結果が出た人の中で判定が当たっている割合を指し、有病率の影響を受ける。尤度比は感度と特異度から計算する比で、別の指標である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "陰性尤度比は「（1－感度）÷特異度」。足して1になる関係はない。たとえば感度80%・特異度90%なら、陽性尤度比は8、陰性尤度比は約0.22になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "分子は真陽性の割合（感度）、分母は偽陽性の割合（1－特異度）。この式で計算する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "陽性尤度比は大きいほど、検査として役立つ。小さいほどよいのは陰性尤度比。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "実際に該当する人のうち検査で陽性になる割合は、感度の説明である。"
+     }
+    ],
+    "key_points": [
+     "陽性尤度比＝感度÷（1－特異度）。大きいほどよい。",
+     "陰性尤度比＝（1－感度）÷特異度。小さいほどよい。",
+     "尤度比が1に近い検査は、結果が出ても病気の確からしさがほとんど変わらない。",
+     "感度は「病気の人が陽性」、特異度は「病気でない人が陰性」の割合。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感度・特異度と的中率",
+     "note": "感度と特異度は主に検査そのものの性質として扱う。一方、陽性的中率と陰性的中率は有病率で大きく変わる。感度71%・特異度85%の検査では、有病率30%なら陽性的中率は67%だが、5%なら20%まで下がる。",
+     "reference": "MSD Manual Professional「Understanding Medical Tests and Test Results」https://www.merckmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results"
+    },
+    {
+     "topic": "検査後の確からしさの計算",
+     "note": "検査前のオッズに尤度比をかけると、検査後のオッズになる。オッズは「確率÷（1－確率）」、確率に戻すには「オッズ÷（オッズ＋1）」を使う。尤度比が1なら、検査の前後で確からしさは変わらない。",
+     "reference": "MSD Manual Professional（同上）https://www.merckmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results"
+    },
+    {
+     "topic": "尤度比の強さの目安",
+     "note": "陽性尤度比が10を超える陽性結果は診断を支持する強い根拠、陰性尤度比が0.1未満の陰性結果は否定する強い根拠とされる。目安の線引きは資料によって違うので、「陽性は大きいほど、陰性は小さいほど有力」を軸に覚える。",
+     "reference": "MSD Manual Professional（同上）https://www.merckmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results",
+     "title": "Understanding Medical Tests and Test Results（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「値が小さいほどよい」は陰性尤度比の話。また、役立つとされる目安の数値は資料により違う（陽性尤度比10超を強い根拠とする資料も、5以上を目安とする解説もある）。",
+   "memory_tip": "陽性尤度比は「当たりの陽性÷はずれの陽性」と考えると、大きいほどよいことが分かる。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "運動学／姿勢制御（足関節戦略）",
+    "運動学／立位バランス"
+   ],
+   "stem": "立位で外乱による体の前方への傾きを足関節の運動で制御する際、外乱直後に最も活動する筋はどれか。",
+   "choices": [
+    "腓腹筋",
+    "大胸筋",
+    "腹直筋",
+    "前脛骨筋",
+    "大腿四頭筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の腓腹筋。足関節戦略では、体が前へ傾くと、体の後ろ側の筋が足首の近くから順に働いて引き戻す。最初に働くのは足関節底屈筋の腓腹筋である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "体の後面にある足関節底屈筋。前への傾きに対して足関節まわりに力を出し、重心を後ろへ戻す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸の前面にある肩関節の筋で、足関節の運動による姿勢の制御には直接働かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体の前面の体幹筋。足関節戦略で主に前面の筋が働くのは、体が後ろへ傾くときである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節背屈筋で、体が後ろへ傾いたときに働いて前へ引き戻す。向きが逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "太ももの前面の筋で、足関節戦略では後ろへの傾きに対して働く側。足関節を直接動かす筋でもない。"
+     }
+    ],
+    "key_points": [
+     "前へ傾く → 後面の筋（腓腹筋 → ハムストリングス → 脊柱起立筋）。",
+     "後ろへ傾く → 前面の筋（前脛骨筋 → 大腿四頭筋 → 腹筋群）。",
+     "足関節戦略は、足首の筋から太もも、体幹へと順に活動が広がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節戦略との違い",
+     "note": "足の長さより短い支持面に立つと、足関節の力を使いにくく、主に股関節を動かして立て直す股関節戦略になる。このときは太ももと体幹の筋が、足関節戦略とは反対側で、体幹に近いほうから順に働く。支持面の長さが中間なら、2つが混ざった反応になる。",
+     "reference": "Horak & Nashner, J Neurophysiol 1986（要約のみ確認）https://doi.org/10.1152/jn.1986.55.6.1369"
+    },
+    {
+     "topic": "反応の速さ",
+     "note": "立っている床を短く前後に動かすと、脚と体幹の筋は約73〜110ミリ秒の潜時で、比較的決まったパターンで活動する。自分で意識して動かすより前に起こる、自動的な姿勢反応である。",
+     "reference": "Horak & Nashner, J Neurophysiol 1986（要約のみ確認）https://doi.org/10.1152/jn.1986.55.6.1369"
+    },
+    {
+     "topic": "実際の筋活動はもう少し複雑",
+     "note": "床を後ろへ動かした実験では、体の伸筋側を下から上へ向かう活動がみられた一方、首の屈筋と腹筋も足首の筋と同じくらい早く活動した。国試では「足首から後面の筋が順に働く」という基本形で考える。",
+     "reference": "Keshner ら, Exp Brain Res 1988（要約のみ確認）https://doi.org/10.1007/BF00248739"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1152/jn.1986.55.6.1369",
+     "title": "Central programming of postural movements（Horak & Nashner, J Neurophysiol 1986）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/BF00248739",
+     "title": "Neck, trunk and limb muscle responses during postural perturbations in humans（Exp Brain Res 1988）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前へ傾く」と「床が前へ動く」は逆になる。床が後ろへ動くと体は前へ傾く。どちらの向きが書かれているかを確認する。",
+   "memory_tip": "倒れる向きと反対側の筋が引き戻す。前に倒れそうなら、ふくらはぎで踏ん張る。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "生理学／筋の代謝と疲労",
+    "運動生理学／エネルギー供給"
+   ],
+   "stem": "運動による疲労時に筋内で増えるのはどれか。2つ選べ。",
+   "choices": [
+    "ATP",
+    "乳酸",
+    "グリコーゲン",
+    "水素イオン（H⁺）",
+    "クレアチンリン酸"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2の乳酸と4の水素イオン。強い運動では解糖系が盛んになって筋内に乳酸がたまり、筋内は酸性に傾く（水素イオンが増える）。ATP・グリコーゲン・クレアチンリン酸はエネルギー源なので、増えない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ATPは筋収縮で使われる。疲労しても減り方は比較的小さいが、増えることはない。分解でできるADPやリン酸は増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "短時間の強い運動で疲労すると、解糖系で作られた乳酸が筋内にたまる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "グリコーゲンは運動のエネルギー源として消費される。中等度の運動を長く続けた疲労では、枯渇が特徴になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "強い運動では筋内のpHが下がる。これは水素イオンが増えたことを意味する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "クレアチンリン酸はATPをすばやく作り直すために使われ、強い運動では大きく減る。"
+     }
+    ],
+    "key_points": [
+     "増える：乳酸、水素イオン、リン酸、ADP。",
+     "減る：クレアチンリン酸、グリコーゲン（ATPはわずかに減る）。",
+     "短時間の強い運動はクレアチンリン酸の減少と乳酸の蓄積、長時間の中等度の運動はグリコーゲンの枯渇が特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "疲労のしくみは1つではない",
+     "note": "筋疲労には、活動電位や細胞内外のイオンの変化、筋小胞体からのカルシウム放出の低下、活性酸素など、複数の要因が関わるとされる。乳酸と水素イオンが収縮たんぱくを妨げるという従来の説明は、哺乳類では重要性が限られるとされている。",
+     "reference": "Allen ら, Physiol Rev 2008（要約のみ確認）https://doi.org/10.1152/physrev.00015.2007"
+    },
+    {
+     "topic": "乳酸と酸性化の関係",
+     "note": "乳酸が作られると酸性になる、という説明には反論がある。この総説では、水素イオンは主にミトコンドリア以外で作ったATPを分解するときに増え、乳酸の産生はむしろ酸性化を遅らせるとしている。乳酸の増加と酸性化は同じ時期に起こる。",
+     "reference": "Robergs ら, Am J Physiol 2004（要約のみ確認）https://doi.org/10.1152/ajpregu.00114.2004"
+    },
+    {
+     "topic": "クレアチンリン酸と回復",
+     "note": "全力の運動では10秒以内に出力が大きく下がり、これはクレアチンリン酸の枯渇と時期が重なる。回復するときの力の戻り方は、クレアチンリン酸の再合成の経過と似ている。",
+     "reference": "Sahlin ら, Acta Physiol Scand 1998（要約のみ確認）https://doi.org/10.1046/j.1365-201X.1998.0298f.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2165/00007256-199213020-00005",
+     "title": "Metabolic factors in fatigue（Sahlin, Sports Med 1992）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1046/j.1365-201X.1998.0298f.x",
+     "title": "Energy supply and muscle fatigue in humans（Acta Physiol Scand 1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00015.2007",
+     "title": "Skeletal muscle fatigue: cellular mechanisms（Physiol Rev 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/ajpregu.00114.2004",
+     "title": "Biochemistry of exercise-induced metabolic acidosis（Am J Physiol 2004）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「乳酸が疲労の原因」と言い切るのは古い説明で、現在は資料により表現が違う。乳酸や水素イオンの影響は限られるとする総説があり、乳酸を作ること自体は酸性化の原因ではないとする総説もある。この問題は「増えるもの」を聞いているので、答えは変わらない。",
+   "memory_tip": "エネルギーの材料は減り、使ったあとの産物は増える、と分ける。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "評価学／QOL評価（SF-36）",
+    "リハビリテーション概論／アウトカム指標"
+   ],
+   "stem": "SF-36で正しいのはどれか。",
+   "choices": [
+    "効用値を算出する。",
+    "4つの下位尺度がある。",
+    "疾患特異的尺度である。",
+    "アウトカムの指標となる。",
+    "全般的に主観的満足感を評価する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。SF-36は健康関連QOLを測る自己記入式の包括的尺度で、治療やリハビリテーションの結果（アウトカム）をみる指標に使える。下位尺度は8つある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SF-36そのものが出すのは、下位尺度などの得点である。効用値は、SF-36の回答をSF-6Dという別の形に変換して推定する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下位尺度は4つではなく8つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "特定の病気に限らない包括的尺度。異なる病気の人どうしや、一般の人との比較にも使える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "健康関連QOLを数値で表せるため、介入の効果などを評価するアウトカム指標になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "主観的な満足感を全般的に測る尺度ではない。身体機能、役割、痛み、活力、心の健康など、健康状態に関わる側面を本人の回答から評価する。"
+     }
+    ],
+    "key_points": [
+     "SF-36は健康関連QOLの包括的尺度。",
+     "8下位尺度：身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康。",
+     "各下位尺度は0〜100点で、高いほど良い状態。",
+     "効用値が必要なときは、SF-6Dへの変換などを使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サマリースコア",
+     "note": "原版では身体的と精神的の2つのサマリースコアが作られた。日本などでは因子の構造が違うため、身体的（PCS）、精神的（MCS）、役割／社会的（RCS）の3つを使う方法が示されている。",
+     "reference": "Qualitest「SF-36」https://www.qualitest.jp/qol/sf36.html"
+    },
+    {
+     "topic": "効用値とSF-6D",
+     "note": "SF-6Dは、SF-36の回答を6つの面の健康状態に組み替え、一般の人の評価にもとづいて効用値を与える方法で、医療の経済評価に使う。SF-36のデータがすでにあれば、後からこの値を推定できる可能性がある。",
+     "reference": "Brazier ら, J Health Econ 2002（要約のみ確認）https://doi.org/10.1016/s0167-6296(01)00130-8"
+    },
+    {
+     "topic": "日本語版の作成",
+     "note": "日本語版は国際的な手順にそって翻訳され、話し合いと統計の検討をくり返して表現が直された。得点の信頼性は確認されたが、尺度どうしの関係の形は米国と一部違っていた。翻訳した尺度は、言葉を移すだけでなく性能の確認が必要になる。",
+     "reference": "Fukuhara ら, J Clin Epidemiol 1998（要約のみ確認）https://doi.org/10.1016/s0895-4356(98)00095-x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.qualitest.jp/qol/sf36.html",
+     "title": "SF-36（Qualitest：日本語版の提供元の説明ページ）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html",
+     "title": "36-Item Short Form Survey Scoring Instructions（RAND）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0167-6296(01)00130-8",
+     "title": "The estimation of a preference-based measure of health from the SF-36（J Health Econ 2002）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "本人が答える尺度なので「主観的満足感」を選びたくなるが、測っているのは健康関連QOLである。「効用値」も、SF-36から推定する方法があるだけで、SF-36の得点そのものではない。",
+   "memory_tip": "36問で、8つの面から、病気を問わず健康関連QOLをみる、とまとめる。"
+  }
+ ]
+}

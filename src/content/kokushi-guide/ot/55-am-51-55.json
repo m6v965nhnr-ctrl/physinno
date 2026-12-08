@@ -1,0 +1,503 @@
+{
+ "prof": "ot",
+ "exam": 55,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "解剖学／自律神経系"
+   ],
+   "stem": "自律神経系の機能をもつのはどれか。",
+   "choices": [
+    "視神経",
+    "滑車神経",
+    "三叉神経",
+    "迷走神経",
+    "舌下神経"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正解は4の迷走神経。迷走神経は、心臓・肺・胃腸などの内臓に分布して、副交感神経として働く。ほかの4つは、感覚か運動を担う脳神経で、自律神経の働きを主な役割としない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視神経は、網膜からの視覚情報を脳に伝える感覚の神経。自律神経の働きは持たない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑車神経は、眼球を動かす外眼筋の1つ（上斜筋）を支配する運動の神経。副交感神経の線維は含まない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "三叉神経は、顔の感覚と、咀嚼筋の運動を担う。自律神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "迷走神経は、副交感神経の線維を多く含み、心臓・肺・消化管などを支配する。刺激されると、心拍数が下がったり、吐き気が出たりする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌下神経は、舌の筋を動かす運動の神経。自律神経の働きは持たない。"
+     }
+    ],
+    "key_points": [
+     "副交感神経の線維を持つ脳神経は、動眼神経（Ⅲ）・顔面神経（Ⅶ）・舌咽神経（Ⅸ）・迷走神経（Ⅹ）の4つ。",
+     "問題の選択肢では、この4つのうち、迷走神経だけが入っている。",
+     "迷走神経は、頸から腹部まで、広い範囲の内臓に副交感神経を送る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副交感神経を含む脳神経（Ⅲ・Ⅶ・Ⅸ・Ⅹ）",
+     "note": "動眼神経は、毛様体筋と瞳孔括約筋に行き、ピント合わせと縮瞳に関わる。顔面神経は、涙腺と、顎下腺・舌下腺に行く。舌咽神経は、耳下腺に行く。迷走神経は、胸部と腹部の内臓の多くに行く。",
+     "reference": "Wikipedia『Parasympathetic nervous system』https://en.wikipedia.org/wiki/Parasympathetic_nervous_system （本文を確認。後半の約1万字は未読）"
+    },
+    {
+     "topic": "迷走神経の働き",
+     "note": "迷走神経は、頸から下の、ほぼすべての内臓に副交感神経の線維を送る（副腎は除く）。心拍数・呼吸・消化など、「休息と消化」の働きを調節する。",
+     "reference": "Wikipedia『Vagus nerve』https://en.wikipedia.org/wiki/Vagus_nerve （本文を確認）"
+    },
+    {
+     "topic": "脳神経の中の自律神経",
+     "note": "副交感神経の線維の一部は、脳幹から出る脳神経（Ⅲ・Ⅶ・Ⅸ・Ⅹ）の中を通る。「脳神経にも自律神経がある」という点が、この問題の考え方の土台になる。",
+     "reference": "Wikipedia『Parasympathetic nervous system』https://en.wikipedia.org/wiki/Parasympathetic_nervous_system （脳神経の部分のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題51～55】 - 明日へ ブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=451",
+     "title": "第55回作業療法士国家試験 午前51｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vagus_nerve",
+     "title": "Vagus nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parasympathetic_nervous_system",
+     "title": "Parasympathetic nervous system - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "動眼神経（縮瞳）のように、「眼の運動の神経」でも自律神経の線維を持つものがある。選択肢にある滑車神経は、運動だけの神経なので混同しない。",
+   "memory_tip": "自律神経（副交感）を持つ脳神経は、Ⅲ・Ⅶ・Ⅸ・Ⅹの4つ。この4つ以外の脳神経は、自律神経を持たない、と整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／脳幹",
+    "神経学／錐体路"
+   ],
+   "stem": "錐体路を含むのはどれか。",
+   "choices": [
+    "脳梁",
+    "大脳脚",
+    "上小脳脚",
+    "中小脳脚",
+    "下小脳脚"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正解は2の大脳脚。錐体路（皮質脊髄路）は、大脳皮質の運動野から、放線冠・内包を通り、中脳の大脳脚、橋、延髄の錐体へと下りていく。ほかの4つは、左右の大脳をつなぐ線維か、小脳につながる線維の束。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脳梁は、左右の大脳半球をつなぐ交連線維の束。錐体路のような「脳から脊髄へ下りる線維」ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大脳脚は、中脳の腹側にある線維の束で、錐体路が通る。皮質脊髄線維は、その中ほどを通る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上小脳脚は、小脳と中脳をつなぐ。小脳（歯状核など）から視床・赤核へ向かう線維が通る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中小脳脚は、橋と小脳をつなぐ。大脳皮質から橋核を経て小脳へ入る線維（橋小脳線維）が主体。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下小脳脚は、延髄と小脳をつなぐ。脊髄小脳路など、体の位置の感覚を小脳に送る線維が通る。"
+     }
+    ],
+    "key_points": [
+     "錐体路の経路は、運動野→放線冠→内包（後脚）→大脳脚（中脳）→橋→延髄の錐体→錐体交叉→脊髄。",
+     "小脳脚は、上=中脳、中=橋、下=延髄とつなぐ。錐体路は小脳脚には入らない。",
+     "錐体路の線維の大部分は、延髄の下部で交差する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "錐体路（皮質脊髄路）の経路と交叉",
+     "note": "錐体路は、大脳皮質の運動野などから出て、内包、大脳脚、橋を通り、延髄で「錐体」を作る。延髄の下部で、線維の約9割が反対側へ交差し、外側皮質脊髄路になって、四肢の運動を担う。残りは同じ側を下り、前皮質脊髄路になって、体幹などに関わる。",
+     "reference": "Wikipedia『Corticospinal tract』https://en.wikipedia.org/wiki/Corticospinal_tract （本文を確認）"
+    },
+    {
+     "topic": "3本の小脳脚が運ぶ線維",
+     "note": "中小脳脚は、橋核から小脳に入る橋小脳線維が中心。下小脳脚は、脊髄小脳路・オリーブ小脳路・前庭小脳線維などが通る。上小脳脚は、小脳から視床へ向かう歯状核視床路などが通る。",
+     "reference": "Wikipedia『Cerebellar peduncle』https://en.wikipedia.org/wiki/Cerebellar_peduncle （本文を確認。線維の向きの記載は不十分なので、向きは別の教科書での確認が必要）"
+    },
+    {
+     "topic": "大脳脚の中の線維の並び",
+     "note": "大脳脚の中ほどを、皮質脊髄線維と皮質核線維が通る。その外側と内側には、大脳皮質から橋へ向かう皮質橋線維が通る。",
+     "reference": "Wikipedia『Cerebral peduncle』https://en.wikipedia.org/wiki/Cerebral_peduncle （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題51～55】 - 明日へ ブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=452",
+     "title": "第55回作業療法士国家試験 午前52｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corticospinal_tract",
+     "title": "Corticospinal tract - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cerebral_peduncle",
+     "title": "Cerebral peduncle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cerebellar_peduncle",
+     "title": "Cerebellar peduncle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「小脳脚」と「大脳脚」は名前が似ている。小脳脚は小脳につながる3本の束で、錐体路は通らない。",
+   "memory_tip": "小脳脚は「上・中・下＝中脳・橋・延髄」の順に小脳とつなぐ、と整理する。錐体路は、小脳ではなく、大脳から脊髄への下り道、と考える。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／関節の分類",
+    "運動学／関節構造"
+   ],
+   "stem": "関節と関節構造の組合せで正しいのはどれか。",
+   "choices": [
+    "手のMP関節―らせん関節",
+    "橈骨手根関節―鞍関節",
+    "上橈尺関節―顆状関節",
+    "腕尺関節―蝶番関節",
+    "肩鎖関節―平面関節"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "この問題は、複数の選択肢を正解として採点する扱いになった（公式の正答は4と5の両方）。腕尺関節は蝶番関節、肩鎖関節は平面関節で、どちらも組合せとして正しい。1〜3は、手のMP関節は顆状関節、橈骨手根関節は顆状（楕円）関節、上橈尺関節は車軸関節なので、組合せが違う。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "手と前腕の関節の種類",
+     "note": "手のMP関節は顆状関節で、曲げ伸ばしと開閉ができる。橈骨手根関節も楕円（顆状）関節。肘の腕尺関節は蝶番関節で曲げ伸ばし専用。上橈尺関節は車軸関節で、橈骨が回って前腕の回内・回外が起こる。",
+     "reference": "Wikipedia『Metacarpophalangeal joint』https://en.wikipedia.org/wiki/Metacarpophalangeal_joint ／『Wrist』https://en.wikipedia.org/wiki/Wrist ／『Elbow』https://en.wikipedia.org/wiki/Elbow （いずれも本文を確認。『Elbow』は最後の約9千字は未読）"
+    },
+    {
+     "topic": "肩鎖関節（平面関節）と関節円板",
+     "note": "肩鎖関節は、すべり動きをする平面関節に分類される。関節円板（線維軟骨）が、部分的にあったり、完全にあったり、ない人もいて、個人差がある。烏口鎖骨靱帯が、鎖骨を肩峰に押さえて安定させる。",
+     "reference": "Wikipedia『Acromioclavicular joint』https://en.wikipedia.org/wiki/Acromioclavicular_joint （本文を確認）"
+    },
+    {
+     "topic": "採点除外・複数正解の扱い",
+     "note": "国試で、問題や選択肢に不備があると、複数の選択肢を正解とする、全員を正解とする、などの扱いになることがある。この問題は、正答値表に正答が2つ載っている。",
+     "reference": "厚生労働省『第55回作業療法士国家試験 正答値表』 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf （PDFを確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題51～55】 - 明日へ ブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=453",
+     "title": "第55回作業療法士国家試験 午前53｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Acromioclavicular_joint",
+     "title": "Acromioclavicular joint - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elbow",
+     "title": "Elbow - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Metacarpophalangeal_joint",
+     "title": "Metacarpophalangeal joint - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wrist",
+     "title": "Wrist - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式: 複数の選択肢を正解として採点（複数の正解があるため）",
+   "trap": "腕尺関節（肘の関節）は、資料によって「蝶番関節」とも「らせん関節」とも書かれる。資料により表現が違うので、書き方の違いに戸惑わない。",
+   "memory_tip": "関節の形は、指のMP関節＝顆状（曲げ伸ばしと開閉）、肘の腕尺＝蝶番（曲げ伸ばしだけ）、前腕の上橈尺＝車軸（回す）、肩鎖＝平面（すべる）、と動き方とセットで整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／手根管",
+    "運動学／手関節の筋・腱"
+   ],
+   "stem": "手根管を通過しないのはどれか。",
+   "choices": [
+    "深指屈筋腱",
+    "浅指屈筋腱",
+    "長母指屈筋腱",
+    "尺側手根屈筋腱",
+    "橈側手根屈筋腱"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は4の尺側手根屈筋腱。この腱は、手根管の中ではなく、屈筋支帯（手根管の屋根）の表面側を通って、豆状骨につく。深指屈筋腱・浅指屈筋腱・長母指屈筋腱は、正中神経と一緒に手根管を通る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "深指屈筋腱（4本）は、手根管の中を通る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "浅指屈筋腱（4本）は、手根管の中を通る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長母指屈筋腱（1本）は、手根管の中を通る。手根管には、この9本の腱と正中神経が入る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "尺側手根屈筋腱は、屈筋支帯の表面に付着しながら進み、豆状骨につく。手根管には入らない。「通過しないもの」として正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "公式の正答では、この選択肢は「通過しない」には入らない（×）。ただし、橈側手根屈筋腱の扱いは、資料により表現が違う。解剖学の資料では、この腱は手根管の中ではなく、屈筋支帯の外側寄りにある専用の溝（大菱形骨の溝）と鞘を通る、と説明される。一方、運動学の資料では、手根管を通る腱として扱うものがある。"
+     }
+    ],
+    "key_points": [
+     "手根管の中身は、浅指屈筋腱4本、深指屈筋腱4本、長母指屈筋腱1本、正中神経。",
+     "尺側手根屈筋腱は、屈筋支帯の表面側。尺骨神経・尺骨動脈も屈筋支帯の表面側を通る。",
+     "橈側手根屈筋腱は、資料により「手根管を通る」「通らない（支帯の外側の溝）」と表現が分かれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根管の中身",
+     "note": "手根管は、手根骨と屈筋支帯（横手根靱帯）で囲まれた、伸び縮みしないトンネル。中に、正中神経1本と、指を動かす9本の腱が通る。ここで正中神経が圧迫されると、手根管症候群になる。",
+     "reference": "日本整形外科学会『手根管症候群』 https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html （本文を確認。腱がどの筋のものかの記載は、このページにはない）／ Kenhub『Carpal tunnel』 https://www.kenhub.com/en/library/anatomy/carpal-tunnel （本文を確認）"
+    },
+    {
+     "topic": "橈側手根屈筋腱の位置",
+     "note": "橈側手根屈筋腱は、屈筋支帯の橈側にある、大菱形骨の溝を通り、専用の滑膜鞘を持つ。このため、手根管の中身には数えない、と説明する資料がある。",
+     "reference": "Wikipedia『Flexor retinaculum of the hand』 https://en.wikipedia.org/wiki/Flexor_retinaculum_of_the_hand ／『Carpal tunnel』 https://en.wikipedia.org/wiki/Carpal_tunnel ／ Kenhub『Carpal tunnel』（いずれも本文を確認）。国試の標準的な解剖学・運動学の教科書は、本文を確認していない。"
+    },
+    {
+     "topic": "屈筋支帯の表面を通るもの",
+     "note": "屈筋支帯の表面には、尺骨神経・尺骨動脈が通り、尺側手根屈筋腱と長掌筋腱が、一部付着する。尺骨神経と尺骨動脈は、ギヨン管を通ると教わる。",
+     "reference": "Wikipedia『Flexor retinaculum of the hand』 https://en.wikipedia.org/wiki/Flexor_retinaculum_of_the_hand （本文を確認。ギヨン管の記述は、このページになく、解説サイトの記載のみ）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題51～55】 - 明日へ ブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=454",
+     "title": "第55回作業療法士国家試験 午前54｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_retinaculum_of_the_hand",
+     "title": "Flexor retinaculum of the hand - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carpal_tunnel",
+     "title": "Carpal tunnel - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/carpal-tunnel",
+     "title": "Carpal tunnel - Kenhub",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "hold",
+   "trap": "橈側手根屈筋腱を手根管に入れるかどうかは、資料により表現が違う。正答を選ぶときは、まず、尺側手根屈筋腱という明らかに通らないものを選ぶ。",
+   "memory_tip": "手根管の中身は「指を曲げる腱9本＋正中神経」と覚える。手首を曲げる筋（尺側・橈側手根屈筋）は、手根管の中身には数えず、尺側は支帯の表、と整理する。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／末梢神経",
+    "解剖学／腰神経叢と仙骨神経叢"
+   ],
+   "stem": "腰神経叢に含まれるのはどれか。",
+   "choices": [
+    "陰部神経",
+    "下殿神経",
+    "坐骨神経",
+    "上殿神経",
+    "大腿神経"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正解は5の大腿神経。腰神経叢は、腰の神経（おもにT12〜L4の前枝）から作られ、大腿神経はその代表的な枝。陰部神経・下殿神経・坐骨神経・上殿神経は、どれも仙骨神経叢から出る神経。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "陰部神経は、仙骨神経叢（S2〜S4）の枝。会陰や外陰部などを支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下殿神経は、仙骨神経叢（L5〜S2）の枝。大殿筋を支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "坐骨神経は、仙骨神経叢（L4〜S3）の枝。体で最も太い末梢神経で、下肢の後ろ側を下りる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上殿神経は、仙骨神経叢（L4〜S1）の枝。中殿筋・小殿筋などを支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "大腿神経は、腰神経叢（L2〜L4）の枝。腸腰筋・縫工筋・大腿四頭筋などを支配する。"
+     }
+    ],
+    "key_points": [
+     "腰神経叢（T12〜L4）の枝は、腸骨下腹・腸骨鼠径・陰部大腿・外側大腿皮・大腿・閉鎖の各神経。",
+     "仙骨神経叢（L4〜S4）の枝は、上殿・下殿・坐骨・陰部・後大腿皮の各神経。",
+     "「殿部や下肢の後ろ側は仙骨神経叢、大腿の前や内側は腰神経叢」と大まかにつかむ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腰神経叢の枝と支配",
+     "note": "腸骨下腹神経（T12〜L1）、腸骨鼠径神経（L1）、陰部大腿神経（L1〜L2）、外側大腿皮神経（L2〜L3）、閉鎖神経（L2〜L4）、大腿神経（L2〜L4）が出る。閉鎖神経は大腿の内転筋群、大腿神経は大腿四頭筋などを支配する。",
+     "reference": "Wikipedia『Lumbar plexus』 https://en.wikipedia.org/wiki/Lumbar_plexus （本文を確認）"
+    },
+    {
+     "topic": "仙骨神経叢の枝",
+     "note": "上殿神経（L4〜S1）、下殿神経（L5〜S2）、坐骨神経（L4〜S3）、陰部神経（S2〜S4）、後大腿皮神経（S1〜S3）が出る。腰神経叢とは、腰仙骨神経幹でつながっている。",
+     "reference": "Wikipedia『Sacral plexus』 https://en.wikipedia.org/wiki/Sacral_plexus （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題51～55】 - 明日へ ブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=455",
+     "title": "第55回作業療法士国家試験 午前55｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbar_plexus",
+     "title": "Lumbar plexus - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sacral_plexus",
+     "title": "Sacral plexus - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「陰部大腿神経（腰神経叢）」と「陰部神経（仙骨神経叢）」は名前が似ている。選択肢の「陰部神経」は、仙骨神経叢の方。",
+   "memory_tip": "腰神経叢は大腿の前・内側（大腿神経・閉鎖神経）、仙骨神経叢は殿部と大腿の後ろ（殿部の神経・坐骨神経）、と場所で整理する。"
+  }
+ ]
+}

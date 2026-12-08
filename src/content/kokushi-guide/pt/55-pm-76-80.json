@@ -1,0 +1,541 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／腫瘍の良性・悪性",
+    "病理学／腫瘍細胞の形態"
+   ],
+   "stem": "悪性腫瘍細胞の特徴で誤っているのはどれか。",
+   "choices": [
+    "増殖が速い。",
+    "核分裂が多い。",
+    "染色体異常が多い。",
+    "核/細胞質比が小さい。",
+    "未分化型は悪性度が高い。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "悪性腫瘍の細胞は、核が大きくふくらみやすく、細胞質に対する核の割合（核/細胞質比、N/C比）は小さくならず大きくなる。選択肢4は逆の内容なので「誤っているもの」であり、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "（正しい記述なので、誤りを選ぶ問題では選ばない）悪性腫瘍は増殖の調節がきかず、速く増える。悪性の特徴として正しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "（正しい記述）よく分裂しているため、顕微鏡で見ると分裂中の細胞（核分裂像）が多い。異常な形の分裂像も混じる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "（正しい記述）遺伝子が不安定で、染色体の数や構造の異常が多い。悪性の特徴として正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "（誤った記述なので、これが正答）悪性細胞は核が大きくなるので、N/C比は小さくならず大きくなる。N/C比が小さいのは、成熟した細胞や良性腫瘍の側の特徴。大小を逆にしたひっかけ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "（正しい記述）分化度が低い（未分化）ほど、もとの正常細胞の性質から離れて増殖が速く、悪性度が高く予後が悪い傾向がある。"
+     }
+    ],
+    "key_points": [
+     "悪性腫瘍の細胞：N/C比が大きい、核分裂像が多い、核の大きさ・形が不ぞろい（異型）、増殖が速い、染色体異常が多い。",
+     "良性腫瘍は逆の傾向（N/C比は小、核分裂は少ない、増殖は遅い）。",
+     "分化度が低い（未分化）ほど悪性度が高い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "良性腫瘍と悪性腫瘍の見分け方",
+     "note": "悪性腫瘍は、周囲との境がはっきりせず周りの組織に入り込み（浸潤）、転移する。良性腫瘍は境がはっきりして、ゆっくり大きくなり、転移しない。細胞を見る病理診断では、核の大きさ・形の不ぞろい（異型）や分裂中の細胞の多さが悪性を疑う手がかりになる。",
+     "reference": "Wikipedia「悪性腫瘍」（本文を確認）https://ja.wikipedia.org/wiki/悪性腫瘍"
+    },
+    {
+     "topic": "N/C比（核/細胞質比）",
+     "note": "細胞の体積のうち核がしめる割合を表す。細胞が成熟すると核は相対的に小さくなるので、N/C比は小さくなる。逆に、前がん状態（異形成）やがん細胞ではN/C比が大きくなることが多い。",
+     "reference": "Wikipedia “Nuclear–cytoplasmic ratio” https://en.wikipedia.org/wiki/Nuclear-cytoplasmic_ratio（本文を確認）"
+    },
+    {
+     "topic": "分化度と悪性度",
+     "note": "分化とは、細胞がもとの組織らしい形・働きをもつこと。未分化・低分化の腫瘍ほど分裂が速く、転移後の増え方も速く、予後が悪い傾向がある。分化度が高いほど臓器の構造や機能を残し、悪性度は低いとされる。",
+     "reference": "Wikipedia「悪性腫瘍」（分化度の節を確認）https://ja.wikipedia.org/wiki/悪性腫瘍"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku76-80national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題76〜80 の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B076",
+     "title": "第55回PT国試 午後第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P076.html",
+     "title": "第55回理学療法士国家試験 午後 問76（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/悪性腫瘍",
+     "title": "悪性腫瘍（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nuclear-cytoplasmic_ratio",
+     "title": "Nuclear–cytoplasmic ratio（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ問題なので、正しい選択肢が4つ並ぶ。N/C比の「大・小」を逆にした選択肢に引っかからないこと。",
+   "memory_tip": "悪性は「核が主役」と考えて、核が大きい＝N/C比が大きい、と整理する。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "内科学／副腎皮質ステロイドの副作用",
+    "薬理学／ステロイド性骨粗鬆症"
+   ],
+   "stem": "ステロイド薬の長期投与によって生じやすいのはどれか。",
+   "choices": [
+    "腎不全",
+    "低血圧",
+    "骨粗鬆症",
+    "体重減少",
+    "高カリウム血症"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ステロイドを長く使うと、骨をつくる細胞の働きが落ち、腸からのカルシウム吸収も減るので、骨粗鬆症（ステロイド性骨粗鬆症）が起こりやすい。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腎不全はステロイド長期投与の代表的な副作用ではない。代表的なのは、骨粗鬆症、感染症にかかりやすいこと、高血糖、消化性潰瘍、中心性肥満など。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ステロイドには塩分（ナトリウム）と水をためこむ作用（鉱質コルチコイド作用）があり、低血圧ではなく高血圧が起こりやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨をつくる骨芽細胞の働きが抑えられ、骨吸収が相対的に優位になり、腸からのカルシウム吸収も減る。骨量が減って脆弱性骨折（とくに椎体骨折）が起こりやすくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "食欲が増し、水分もたまり、顔や体幹に脂肪がつく（満月様顔貌・中心性肥満）。減るのではなく、体重増加が起こりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ナトリウムの再吸収が増える一方でカリウムの排泄が増えるので、起こりやすいのは高カリウム血症ではなく低カリウム血症。"
+     }
+    ],
+    "key_points": [
+     "ステロイド長期投与の副作用：骨粗鬆症、易感染性、高血糖（糖尿病）、消化性潰瘍、高血圧、低カリウム血症、体重増加（中心性肥満）。",
+     "ステロイド性骨粗鬆症は、骨形成の低下と骨吸収の増加、カルシウム吸収の低下が重なって起こり、脆弱性骨折の原因になる。",
+     "PTの現場では、転倒予防と骨折リスクへの配慮が大事。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ステロイド性骨粗鬆症のしくみ",
+     "note": "考えられている経路は、骨芽細胞の働きの抑制、骨吸収の促進、腸からのカルシウム吸収の低下、尿中へのカルシウム排泄の増加、性ホルモンの低下など。ガイドラインは、プレドニゾロン換算で1日7.5mg以上を3か月以上使う場合などに、骨折予防の薬物療法を検討するよう勧めている（国際的なガイドラインの紹介）。",
+     "reference": "Wikipedia “Glucocorticoid-induced osteoporosis” https://en.wikipedia.org/wiki/Glucocorticoid-induced_osteoporosis（本文を確認。日本のガイドライン本文は未確認）"
+    },
+    {
+     "topic": "クッシング症候群（コルチゾール過剰）",
+     "note": "コルチゾールが多い状態では、体幹や顔の肥満（中心性肥満）、高血圧、低カリウム血症、骨粗鬆症、耐糖能異常が起こる。ステロイド薬を長く使ったことによる原因（医原性）が最も多い。薬による副作用を、この症候群の症状としてまとめて覚えると整理しやすい。",
+     "reference": "Wikipedia “Cushing's syndrome” https://en.wikipedia.org/wiki/Cushing%27s_syndrome（本文を確認。腎不全・高カリウム血症の記載はなかった）"
+    },
+    {
+     "topic": "ステロイド薬を使う人へのリハビリの注意",
+     "note": "骨がもろくなっていることがあるので、強い負荷のかかる関節可動域運動や急な体幹の回旋・前屈を避けるなど、骨折に配慮する。感染しやすくなる、傷が治りにくい、筋力が落ちる（ステロイド筋症）といった点も合わせて観察する。具体的な運動の可否は主治医の指示にしたがう。",
+     "reference": "（一般的な臨床の考え方の整理。特定の資料は確認していない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku76-80national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題76〜80 の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B077",
+     "title": "第55回PT国試 午後第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P077.html",
+     "title": "第55回理学療法士国家試験 午後 問77（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cushing%27s_syndrome",
+     "title": "Cushing's syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glucocorticoid-induced_osteoporosis",
+     "title": "Glucocorticoid-induced osteoporosis（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「低血圧」「体重減少」「高カリウム血症」は、実際に起こることの逆向き。ステロイドは血圧・体重・カリウムの方向をそろえて「高血圧・体重増加・低カリウム」と覚えると、逆の選択肢を消せる。",
+   "memory_tip": "ステロイドは「水とナトリウムをためて、カリウムと骨を失う」と整理する（考え方の整理）。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "病理学／骨・軟部腫瘍",
+    "整形外科学／骨腫瘍の良性・悪性"
+   ],
+   "stem": "良性の骨軟部腫瘍はどれか。",
+   "choices": [
+    "脊索腫",
+    "軟骨肉腫",
+    "血管内皮腫",
+    "海綿状血管腫",
+    "多発性骨髄腫"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "選択肢のうち良性なのは海綿状血管腫だけで、ほかは悪性（または悪性の性質をもつ）腫瘍である。名前に「肉腫」とつかなくても悪性のものがあるので、名前だけで決めつけない。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脊索腫は、胎生期の脊索の遺残から生じる悪性腫瘍。仙骨や頭蓋底（斜台）に多い。ゆっくり大きくなるが、悪性腫瘍として扱う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "軟骨肉腫は、軟骨をつくる細胞から生じる代表的な悪性骨腫瘍。名前に「肉腫」がつくものは基本的に悪性。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血管内皮腫は、血管の内皮細胞に由来する腫瘍で、良性ではない。血管腫（良性）と血管肉腫（悪性）の中間の悪性度とされるものから、悪性に近いものまである（種類による）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "海綿状血管腫は、拡張した血管の腔が集まってできる良性の血管性の病変。椎体などの骨や軟部組織に生じることがあり、転移はしない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多発性骨髄腫は、形質細胞が腫瘍化する悪性の造血器腫瘍。骨を溶かす病変（溶骨性病変）が多発する。"
+     }
+    ],
+    "key_points": [
+     "良性の血管性腫瘍：血管腫（海綿状血管腫など）。悪性は血管肉腫。",
+     "「〜肉腫」は基本的に悪性。ただし脊索腫・多発性骨髄腫のように「〜腫」でも悪性のものがある。名前だけで判断しない。",
+     "血管内皮腫は、種類により中間型〜悪性。良性とはいえない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "血管内皮腫の分類",
+     "note": "血管内皮腫は、血管腫と血管肉腫のあいだに位置する腫瘍の一群で、類上皮型、複合型、カポジ肉腫様型などがある。資料により「中間悪性」「低悪性度の血管肉腫に近いもの」など表現が違い、種類ごとに悪性度が違う。国試では「良性ではない」と覚えれば足りる。",
+     "reference": "Wikipedia “Hemangioendothelioma” https://en.wikipedia.org/wiki/Hemangioendothelioma（本文を確認。資料内でも種類ごとの表現に幅がある）"
+    },
+    {
+     "topic": "脊索腫",
+     "note": "頭蓋底（斜台）と仙骨に多い、ゆっくり育つ希少な腫瘍で、骨のがん（肉腫の一種）として扱われる。放射線が効きにくく、手術で取りきれるかどうかが再発に関わる。",
+     "reference": "Wikipedia “Chordoma” https://en.wikipedia.org/wiki/Chordoma（本文を確認）"
+    },
+    {
+     "topic": "多発性骨髄腫",
+     "note": "形質細胞（B細胞が成熟したもの）のがん。骨吸収を進める細胞を活性化して、X線で「打ち抜き像」とよばれる溶骨性病変をつくる。診断時に骨の障害が8割以上にみられる。骨折や痛みがあるため、リハビリでは病的骨折に注意する。",
+     "reference": "Wikipedia “Multiple myeloma” https://en.wikipedia.org/wiki/Multiple_myeloma（冒頭部分の本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku76-80national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題76〜80 の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B078",
+     "title": "第55回PT国試 午後第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P078.html",
+     "title": "第55回理学療法士国家試験 午後 問78（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Chordoma",
+     "title": "Chordoma（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemangioendothelioma",
+     "title": "Hemangioendothelioma（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/血管腫",
+     "title": "血管腫（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Multiple_myeloma",
+     "title": "Multiple myeloma（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜腫」という名前だと良性に見えるが、脊索腫・血管内皮腫・多発性骨髄腫は良性ではない。逆に「海綿状血管腫」は、名前に「腫」がつかなくても血管腫の一種で良性。",
+   "memory_tip": "「血管腫＝良性、血管肉腫＝悪性、血管内皮腫＝その中間〜悪性」と、血管系を3段階で整理する。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "精神医学／精神分析（転移・逆転移）",
+    "心理学／心理療法"
+   ],
+   "stem": "転移・逆転移で適切なのはどれか。",
+   "choices": [
+    "陰性転移の解釈は避ける。",
+    "転移は逆転移を誘発する。",
+    "逆転移は治療の阻害因子となる。",
+    "逆転移は治療者の意識的反応である。",
+    "心理治療の目標は陽性転移の出現である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "転移は、患者が過去の重要な人物への感情を治療者に向けること。それに応じて治療者の側にも感情が生じるので、転移は逆転移を引き起こしやすい。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "陰性転移（敵意や反発など）も、患者の対人関係のもち方を知る大事な材料。避けるのではなく、取り上げて解釈する対象になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "患者の転移に反応して、治療者にも感情が生じる。転移と逆転移は、患者と治療者のあいだで互いに影響しあう関係にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "逆転移は、治療者が気づかないまま行動に出ると治療を妨げることがある。一方で、治療者が気づいて吟味すれば、患者を理解する手がかりとして活用できる。「必ず阻害因子になる」とはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "逆転移は、治療者が自分でも気づかないうちに生じる無意識的な感情反応が中心。意識的な反応ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "心理療法の目標は、転移を扱うことで、患者が自分の感情や対人関係のパターンに気づくこと（洞察）や、症状・葛藤の軽減など。陽性転移が出現すること自体は目標ではない。"
+     }
+    ],
+    "key_points": [
+     "転移：患者が過去の重要な人物への感情を治療者に向けること。逆転移：治療者が患者に対して抱く感情反応。",
+     "陽性転移（好意・信頼）も陰性転移（敵意・反発）も、解釈して治療に使う。",
+     "逆転移は昔は「排除すべき障害」とされたが、現代では「気づいて活用すれば手がかりになる」とされる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "逆転移の考え方の変化",
+     "note": "フロイトの時代は、逆転移は治療者自身の未解決の問題から起こる「障害」で、取り除くべきものとされた。その後、治療者が面接中に抱くあらゆる感情をふくめて考えるようになり、患者の病理によって治療者に生じた感情は、患者を理解する手がかりとして活用できるとされるようになった。",
+     "reference": "Wikipedia「逆転移」（本文を確認）https://ja.wikipedia.org/wiki/逆転移"
+    },
+    {
+     "topic": "転移と逆転移は相互作用",
+     "note": "転移は患者の感情、逆転移は治療者の感情で、近年は2つを、どちらか一方だけでなく、二人のあいだで一緒につくられるものとして考える。逆転移は、吟味されないと、治療者が無意識に行動に出てしまうことがあるため、自分の感情への気づきが大切とされる。",
+     "reference": "Wikipedia “Countertransference” https://en.wikipedia.org/wiki/Countertransference（本文を確認）"
+    },
+    {
+     "topic": "リハビリでの患者・治療者関係",
+     "note": "リハビリの現場でも、患者が治療者に過度に依存したり、反発したりすることがあり、治療者側にも「うまくいかない患者を避けたくなる」「特別扱いしたくなる」といった感情が生じる。そうした自分の反応に気づくことが、よい関係を保つ助けになる。国試では精神分析の用語として問われるほか、コミュニケーション・面接の場面でも出る。",
+     "reference": "（一般的な臨床の考え方の整理。特定の資料は確認していない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku76-80national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題76〜80 の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B079",
+     "title": "第55回PT国試 午後第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P079.html",
+     "title": "第55回理学療法士国家試験 午後 問79（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/逆転移",
+     "title": "逆転移（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Countertransference",
+     "title": "Countertransference（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「逆転移は必ず治療を妨げる」と言い切る選択肢（3）に注意。昔の考え方と現代の考え方で扱いが違い、現代では「活用できる」が主流。また、「意識的」「陽性転移が目標」のように、言い切りの強い表現は誤りのことが多い。",
+   "memory_tip": "転移＝患者から治療者へ、逆転移＝治療者から患者へ、と矢印の向きで整理し、「どちらも解釈して治療に生かす」と覚える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "人間発達学／Eriksonの心理社会的発達段階",
+    "人間発達学／成人期の発達課題"
+   ],
+   "stem": "Eriksonによる成人中期の心理的発達課題はどれか。",
+   "choices": [
+    "勤勉性",
+    "同一性",
+    "親密性",
+    "生殖性",
+    "自我の統合"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Eriksonの発達段階で、成人中期（壮年期）の課題は「生殖性（世代性）対 停滞」。子どもや後進を育て、次の世代に何かを残そうとする関心が中心になる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "勤勉性（対 劣等感）は学童期の課題。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "同一性（対 同一性拡散）は青年期の課題。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "親密性（対 孤立）は成人前期の課題。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "生殖性（世代性）対 停滞が成人中期の課題。次の世代を育てることや社会への貢献を通じて世代をつなぐ力を得る。うまくいかないと停滞（自分のことだけに向く）に陥る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "自我の統合（対 絶望）は老年期の課題。自分の人生をふり返り、意味あるものとして受け入れる。"
+     }
+    ],
+    "key_points": [
+     "Eriksonの8段階：乳児期＝基本的信頼、幼児前期＝自律性、幼児後期＝積極性（自主性）、学童期＝勤勉性、青年期＝同一性、成人前期＝親密性、成人中期＝生殖性（世代性）、老年期＝自我の統合。",
+     "成人中期の危機は「停滞」、老年期の危機は「絶望」。",
+     "年齢の区切りは資料により違う（中年期は約40〜65歳とする資料が多い）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Eriksonの心理社会的発達段階（8段階）",
+     "note": "各段階に「課題 対 危機」がある。例：基本的信頼対不信、自律性対恥・疑惑、積極性対罪悪感、勤勉性対劣等感、同一性対同一性拡散、親密性対孤立、生殖性対停滞（自己吸収）、自己統合対絶望。年齢の区分は資料により違い、日本語版の表では、成人期を20〜39歳、壮年期を40〜64歳とするものがある。",
+     "reference": "Wikipedia「エリク・H・エリクソン」（表を確認）https://ja.wikipedia.org/wiki/エリク・H・エリクソン、Wikipedia “Erikson's stages of psychosocial development”（本文を確認）https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development"
+    },
+    {
+     "topic": "発達課題という考え方（Havighurst との違い）",
+     "note": "Eriksonは、社会との関わりのなかでどんな心理的課題を乗り越えるかを、生涯にわたる発達として整理した。乳幼児期から老年期までを通して見る点が特徴。PTの対象は高齢者が多く、老年期の「自我の統合」と、病気や障害による喪失体験との関わりを意識しておくとよい。",
+     "reference": "（一般的な整理。特定の資料は確認していない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku76-80national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題76〜80 の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B080",
+     "title": "第55回PT国試 午後第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P080.html",
+     "title": "第55回理学療法士国家試験 午後 問80（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/エリク・H・エリクソン",
+     "title": "エリク・H・エリクソン（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+     "title": "Erikson's stages of psychosocial development（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「生殖性」は、字面から「生殖（子どもをもつこと）」だけと誤解しがちだが、子育てに限らず、後進の指導や仕事・社会への貢献も含む（世代性とも訳される）。また、「同一性」と「親密性」の順番を入れ替えた選択肢に注意。",
+   "memory_tip": "人生の順番で並べて覚える：信頼→自律→積極→勤勉→同一→親密→生殖（世代）→統合。「若い頃は自分づくり、そのあとは人づくり、最後はふり返り」という流れで整理する。"
+  }
+ ]
+}

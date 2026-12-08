@@ -1,0 +1,527 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "運動学／歩行（歩行周期と距離の用語）",
+    "評価学／歩行分析"
+   ],
+   "stem": "小児を裸足で方眼紙の上を歩行させた図を示す。重複歩距離はどれか。",
+   "choices": [
+    "10cm",
+    "20cm",
+    "35 cm",
+    "40cm",
+    "55cm"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "重複歩距離は、同じ側の踵が接地してから、次に同じ側の踵が接地するまでの距離である。図の上の足と下の足が同じ側で、その踵どうしは方眼8マス離れている。1マス5cmなので8×5＝40cmで、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左右の足の踵の中心線どうしの横の間隔（図では2マス＝10cm）で、歩隔にあたる。重複歩距離は進行方向の距離であり、横幅ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "片方の踵から、次に接地する反対側の踵までの進行方向の距離（図では4マス＝20cm）で、歩幅にあたる。重複歩距離はその約2倍になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "35cmは7マス分にあたる値。図のどの踵と踵の組み合わせにも当てはまらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "同じ側の踵から次の同じ側の踵まで、図で8マス。1マス5cmなので40cm。歩幅（20cm）の左右2回分とも一致する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "55cmは11マス分にあたる値で、踵どうしを結んだどの距離とも合わない。足先など、踵以外の点を基準に読んでしまった場合に出る値である。"
+     }
+    ],
+    "key_points": [
+     "重複歩距離＝同じ側の踵から次の同じ側の踵まで（歩行の1周期ぶん）。",
+     "歩幅＝片方の踵から次の反対側の踵まで。重複歩距離は、ほぼ歩幅の2倍。",
+     "歩隔＝左右の踵の横の間隔。進行方向の距離とは別のもの。",
+     "方眼の問題は、まず同じ側の足跡を見分け、踵の位置をそろえてマスを数える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行の距離・時間の用語",
+     "note": "歩幅は片脚の接地から次に反対側の脚が接地するまでの1歩の踵間距離、重複歩距離は同じ側が再び接地するまでの距離（1歩行周期ぶん）、歩隔は左右の踵の間の幅、歩行率（ケイデンス）は単位時間あたりの歩数である。国試では、図から数える問題と、定義を入れ替えたひっかけの両方が出る。測る点は踵にそろえる。",
+     "reference": "Wikipedia日本語版「歩行」https://ja.wikipedia.org/wiki/歩行（本文の抜き出しで確認。重複歩の定義の書き方は短く、同じ側という語は基本動作の節にある）"
+    },
+    {
+     "topic": "小児の歩行の特徴",
+     "note": "身長が低い小児は、歩幅も重複歩距離も短くなる。身長が高いほど1歩は大きくなるので、歩行を比べるときは身長で割った値などもあわせて見る。この問題は小児が裸足で歩いた足跡を使っているが、数え方は成人と同じである。",
+     "reference": "Wikipedia英語版 “Gait (human)” https://en.wikipedia.org/wiki/Gait_(human)（要約のみ確認。身長が高いほどストライドが長いという短い記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku1-5national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題1〜5の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B001",
+     "title": "第55回PT国試 午後第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/歩行",
+     "title": "歩行（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「踵から踵」と聞くと、すぐ隣の足跡どうし（歩幅）を数えがち。重複歩は同じ側どうしなので、足跡を1つ飛ばして数える。足の向きと指の並びから、左右を見分けること。",
+   "memory_tip": "「歩」は1歩（左右の踵が交互）、「重複歩」は2歩ぶん（左右1回ずつ）と考え、歩幅を2倍した距離と整理する。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／関節可動域測定（手関節・母指）",
+    "運動学／上肢の関節運動"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で、正しいのはどれか。",
+   "choices": [
+    "手屈曲",
+    "手伸展",
+    "手橈屈",
+    "母指掌側外転",
+    "母指橈側外転"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "母指の掌側外転は、基本軸が示指（橈骨の延長上）、移動軸が母指で、手掌面に直角な面での運動として測る。図4はこれに合っているので正答は4。ほかの図は、基本軸や移動軸の引き方が基準と合っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手の屈曲（掌屈）は、基本軸が橈骨、移動軸が第2中手骨、前腕は中間位で測る。図の軸の引き方はこの基準に合っていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手の伸展（背屈）も、屈曲と同じく基本軸は橈骨、移動軸は第2中手骨。図は移動軸が母指の上を通っており、第2中手骨に沿っていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手の橈屈は、基本軸が前腕の中央線、移動軸が第3中手骨で、前腕は回内位。図は移動軸を示指側（第2中手骨）に引いており、第3中手骨ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "母指の掌側外転は、基本軸＝示指（橈骨の延長上）、移動軸＝母指。運動は手掌面に直角な面で行い、参考可動域は0〜90度。図はこれに合っている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "母指の橈側外転は、基本軸は示指（橈骨の延長上）、移動軸は母指で、運動は手掌面で行う（参考可動域0〜60度）。図は基本軸が中指に沿って引かれており誤り。"
+     }
+    ],
+    "key_points": [
+     "手の屈曲・伸展は、基本軸＝橈骨、移動軸＝第2中手骨（前腕中間位）。",
+     "手の橈屈・尺屈は、基本軸＝前腕の中央線、移動軸＝第3中手骨（前腕回内位）。",
+     "母指の橈側外転・掌側外転は、どちらも基本軸＝示指（橈骨の延長上）、移動軸＝母指。違いは運動する面（手掌面か、手掌面に直角か）。",
+     "参考可動域：手の屈曲90、伸展70、橈屈25、尺屈55、母指の橈側外転60、掌側外転90（度）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手関節・母指の関節可動域（参考値と軸）",
+     "note": "手関節は屈曲0〜90度、伸展0〜70度、橈屈0〜25度、尺屈0〜55度。母指の橈側外転は0〜60度、掌側外転は0〜90度で、尺側内転・掌側内転は0度。屈曲・伸展と橈屈・尺屈で移動軸が第2中手骨と第3中手骨に分かれる点は、図つきの問題でよく狙われる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）上肢・手指測定 https://www.jarm.or.jp/member/document/kadou/03.pdf（PDFの本文を確認。この問題は改訂前の基準で出題されたが、手関節・母指の軸と数値に変更は見られなかった）"
+    },
+    {
+     "topic": "手指の角度計の当て方",
+     "note": "手指の運動は、原則として指の背側に角度計を当てて測る。母指の外転は、橈側外転が手掌面内での動き、掌側外転が手掌から垂直に離れる動きなので、同じ基本軸・移動軸でも、見る面が違う。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "測定法の原則",
+     "note": "関節可動域は、運動の起こる面に角度計を当て、基本軸と移動軸のなす角を測る。代償動作が入らない肢位をとらせる。総論は別の文書にまとまっている。",
+     "reference": "同「関節可動域表示ならびに測定法」原則 https://www.jarm.or.jp/member/document/kadou/02.pdf（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku1-5national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題1〜5の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B002",
+     "title": "第55回PT国試 午後第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・手指測定（日本リハビリテーション医学会・日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "手の屈曲・伸展の移動軸は第2中手骨、橈屈・尺屈は第3中手骨と、似た軸で数字だけが違う。母指の橈側外転と掌側外転は、基本軸・移動軸が同じで、運動の面だけが違うことも混同しやすい。",
+   "memory_tip": "「屈伸は2、橈尺屈は3」と、移動軸の中手骨の番号を並べて整理する。母指の外転は、軸は同じで面が違う（手掌面か、手掌に直角か）と考える。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（Daniels）",
+    "解剖学／前腕の筋（断面）"
+   ],
+   "stem": "Danielsらの徒手筋力テストによる検査方法を図1に、前腕中央部の断面図を図2に示す。図1の方法で段階3を判定できる筋は図2のどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "図1は、ほかの指を伸ばして支えたまま、1本の指の近位指節間（PIP）関節を曲げさせる方法で、浅指屈筋の検査です。図2で浅指屈筋の位置にあるのは①なので、正答は1です。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "①は、浅層の筋より奥で、正中神経と尺骨神経より手のひら側に広がる扁平な筋で、浅指屈筋にあたります。浅指屈筋は指の中節骨に付いてPIP関節を曲げるので、図1の方法で判定できます。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は前腕の手のひら側で、皮膚のすぐ下の浅い層にある筋です。浅指屈筋はそれより一段奥の層にあります。浅い層の筋は主に手関節の屈曲や前腕の回内を担い、PIP関節は曲げません。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③も手のひら側の浅い位置にあり、正中神経より橈骨側の筋です。浅指屈筋の位置とは合わず、図1のPIP屈曲で判定する筋ではありません。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は尺骨に接し、尺骨神経より奥にある筋で、深指屈筋にあたります。深指屈筋は末節骨に付き、遠位指節間（DIP）関節を曲げる唯一の筋です。図1ではほかの指を伸ばして、深指屈筋の働きを抑えています。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は橈骨のそばで、2つの神経よりずっと奥（背側寄り）にある筋です。浅指屈筋は神経より手のひら側にあるので、これは当てはまりません。"
+     }
+    ],
+    "key_points": [
+     "浅指屈筋：中節骨に停止し、PIP関節を曲げる。正中神経支配。",
+     "検査では、ほかの指を伸展位に保って1本ずつPIPを曲げさせる。深指屈筋の関与を抑えるため。",
+     "前腕の手のひら側は、浅層・中間層（浅指屈筋）・深層（深指屈筋など）に分けられる。",
+     "断面図は神経が目印。正中神経は浅指屈筋と深指屈筋の間を走る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前腕前面の筋の層",
+     "note": "浅層には尺側手根屈筋、長掌筋、橈側手根屈筋、円回内筋があります。中間層が浅指屈筋、深層が深指屈筋、長母指屈筋、方形回内筋です。浅指屈筋を浅層の一番深い部分に含める分け方もあり、資料により表現が違います。",
+     "reference": "TeachMeAnatomy「Muscles in the Anterior Compartment of the Forearm」https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/ ／ Wikipedia英語版「Flexor digitorum superficialis muscle」https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+    },
+    {
+     "topic": "断面で目印になる神経の通り道",
+     "note": "正中神経は、前腕では浅指屈筋と深指屈筋の間を走ります。尺骨神経は尺側手根屈筋の縁に沿い、深指屈筋の上を通ります。",
+     "reference": "Wikipedia英語版「Median nerve」https://en.wikipedia.org/wiki/Median_nerve ／「Ulnar nerve」https://en.wikipedia.org/wiki/Ulnar_nerve"
+    },
+    {
+     "topic": "浅指屈筋と深指屈筋の見分け方",
+     "note": "浅指屈筋は、ほかの3本の指を伸ばしたまま1本のPIP関節を抵抗に抗して曲げさせて調べます。深指屈筋は、DIP関節の屈曲で調べます。",
+     "reference": "Wikipedia英語版「Flexor digitorum superficialis muscle」https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle ／ TeachMeAnatomy https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku1-5national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題1〜5の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B003",
+     "title": "第55回PT国試 午後第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+     "title": "Flexor digitorum superficialis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles in the Anterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Median_nerve",
+     "title": "Median nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve",
+     "title": "Ulnar nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q3-1.webp"
+   ],
+   "trap": "「指を曲げる筋なら深指屈筋でもよい」と考えがちですが、この方法はPIP関節を調べる浅指屈筋の検査です。断面図では、尺骨に接する深い筋（深指屈筋）と、その手前の浅指屈筋を取り違えないようにします。",
+   "memory_tip": "「PIP＝浅（せん）、DIP＝深（しん）」と、関節と筋を結びつけて整理する。"
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "運動学／関節トルク（モーメント）",
+    "評価学／筋力測定（等尺性・膝伸展）"
+   ],
+   "stem": "図に示す方法で筋力測定器を用いて膝関節伸展等尺性筋力を測定したところ、測定値は28kgfであった。膝関節伸展トルクはどれか。",
+   "choices": [
+    "約6.9Nm",
+    "約17.2Nm",
+    "約34.5Nm",
+    "約51.8Nm",
+    "約68.6Nm"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "トルクは「力×回転の中心から力の作用点までの距離」で求める。膝関節伸展トルクの回転中心は膝関節中心（B）で、測定器は足首のBからの距離b（25cm）の位置にある。28kgfを約274Nに直し、274N×0.25m＝約68.6Nm。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "距離を0.025m（25mm）のように、cmからmへの換算を10倍まちがえた値（約274N×0.025m）。正しくは0.25m。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "約68.6Nmの4分の1ほどの値で、力・距離のどの組み合わせからも正しい式では出てこない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しいトルクのほぼ半分の値で、距離か力の取り方がまちがっている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい式の結果（約68.6Nm）と合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "28kgf×9.8＝約274N、b＝25cm＝0.25m。274N×0.25m＝約68.6Nm。（1kgf＝9.80665Nで計算すると約68.7Nmだが、選択肢は9.8で計算した値。）"
+     }
+    ],
+    "key_points": [
+     "トルク（Nm）＝力（N）×モーメントアーム（m）。",
+     "1kgf＝約9.8N（正確には9.80665N）。cmはmに直す（25cm＝0.25m）。",
+     "モーメントアームは、求める関節の中心から力が加わる点までの距離。膝のトルクなら膝関節中心から測定器まで（b）で、股関節から膝まで（a）は使わない。",
+     "測定器の位置を足首側にずらすほど、同じトルクでも測定値（kgf）は小さくなるので、比較にはNmに直す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "kgfとNの換算",
+     "note": "1kgfは、標準重力加速度（9.80665m/s²）のもとで1kgの質量にはたらく重さにあたる力で、1kgf＝9.80665N。国試の計算では、9.8や10に丸めて使うことが多い。ニュートンになおしてから、距離（m）をかける。",
+     "reference": "Wikipedia日本語版「重量キログラム」https://ja.wikipedia.org/wiki/重量キログラム（本文の抜き出しで確認）"
+    },
+    {
+     "topic": "モーメントアームと測定器の位置",
+     "note": "同じ筋力でも、測定器を当てる位置が関節中心から遠いほど、測定器が受ける力は小さく出る。逆に近いほど大きく出る。そのため、異なる条件の測定値を比べるときは、力ではなくトルク（Nm）に直して比べる。",
+     "reference": "PTカコモン（st-toolbox）第55回午後第4問の解説 https://st-toolbox.com/pt-kakomon/q/55-B004（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku1-5national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題1〜5の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B004",
+     "title": "第55回PT国試 午後第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/重量キログラム",
+     "title": "重量キログラム（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "図にはaの長さ（股関節〜膝、33cm）とbの長さ（膝〜測定器、25cm）の両方があり、aを使いたくなる。膝関節のトルクを求めるので、使うのは膝関節中心からの距離b。単位の換算（kgf→N、cm→m）の桁ちがいにも注意。",
+   "memory_tip": "「求めたい関節の中心から、力を測っているところまで」の距離をかける、と考える。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "整形外科／小児の股関節疾患",
+    "整形外科／Perthes病"
+   ],
+   "stem": "疑うべき疾患はどれか。",
+   "choices": [
+    "大腿骨頭壊死症",
+    "大腿骨頭すべり症",
+    "単純性股関節炎",
+    "発育性股関節形成不全",
+    "Perthes病"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "5歳の小児の片側の股関節痛で、X線で左の大腿骨頭（骨端核）が右より扁平で、不整・白っぽく（硬化）見え、分節化の所見がある。小児期の大腿骨頭の阻血性壊死であるPerthes病を疑う。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大腿骨頭壊死症は、ステロイド使用や多量飲酒などを背景とした成人の病気。小児の骨端核に起こる同様の壊死は、Perthes病と呼ぶ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腿骨頭すべり症は、思春期（成長が急な時期）の肥満傾向の子に多く、成長軟骨板で骨頭が後下方へずれる。5歳は典型ではなく、X線の所見も骨端のずれが中心で、この画像のような骨頭の扁平化・硬化とは異なる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "単純性股関節炎は、幼児〜学童期の一過性の股関節痛で、1〜2週間前後で自然に治まることが多い（数週間続く例もある）。X線は通常正常で、骨頭の形の変化は伴わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "発育性股関節形成不全は、寛骨臼の形成不全や骨頭の脱臼・亜脱臼で、乳児期に見つかることが多い。この画像で目立つのは骨頭の位置のずれではなく、骨端核の変形である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "大腿骨頭への血流が一時途絶えて骨が壊死し、骨端核が扁平化・分節化する。幼児〜学童期（おおむね4〜8歳前後）の男児に多いが、女児にもみられる。股関節痛のほか、膝の痛みや跛行で気づかれる。"
+     }
+    ],
+    "key_points": [
+     "Perthes病：小児の大腿骨頭骨端核の阻血性壊死。男児に多いが、女児にもある。",
+     "X線は左右の骨頭を比べて読む。扁平化、硬化（白く見える）、分節化がポイント。",
+     "股関節の病気でも、膝や大腿の痛みとして訴えることがある。",
+     "年齢で整理：乳児＝発育性股関節形成不全、幼児〜学童＝Perthes病・単純性股関節炎、思春期＝大腿骨頭すべり症、成人＝大腿骨頭壊死症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Perthes病（Legg-Calvé-Perthes病）",
+     "note": "大腿骨頭への血流が一時的に途絶え、骨が壊死・弱くなって潰れ、その後に再生する。経過は壊死期（初期）、分節化期、再骨化期、治癒期の4つに分けられる。4〜10歳に多く、男児が女児の約5倍。両側にみられる例は10〜15%。外転・内旋の制限、跛行、股・鼠径・大腿・膝の痛みがみられる。年齢や侵された範囲によって、経過観察から装具・手術まで治療方針が分かれる。",
+     "reference": "AAOS OrthoInfo “Perthes Disease” https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/（要約のみ確認。好発年齢・男女比は資料により「4〜8歳」「6〜7歳」「男女比4〜5：1」と幅がある）"
+    },
+    {
+     "topic": "大腿骨頭すべり症",
+     "note": "成長が急な思春期に、成長軟骨板で骨頭が後下方へずれる。男児では12〜16歳、女児では10〜14歳に多く、肥満が危険因子。股関節・大腿・膝の痛みや、足が外を向く歩き方がみられる。5歳の股関節痛では第一に考えない。",
+     "reference": "AAOS OrthoInfo “Slipped Capital Femoral Epiphysis (SCFE)” https://www.orthoinfo.org/en/diseases--conditions/slipped-capital-femoral-epiphysis-scfe/（要約のみ確認）"
+    },
+    {
+     "topic": "単純性股関節炎と鑑別",
+     "note": "3〜10歳ごろに多い一過性の股関節炎で、7〜10日ほどで自然に軽快することが多い。X線は通常正常で、X線の目的は骨折・すべり症・腫瘍の除外。鑑別には化膿性関節炎（見逃せない）やPerthes病があり、経過や画像で見分ける。発育性股関節形成不全は、Ortolani・Barlowなどの診察と、4か月ごろまでは超音波、以降はX線で評価する。",
+     "reference": "Wikipedia英語版 “Transient synovitis” https://en.wikipedia.org/wiki/Transient_synovitis、同 “Hip dysplasia (human)” https://en.wikipedia.org/wiki/Hip_dysplasia_(human)（いずれも本文の抜き出しで確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku1-5national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題1〜5の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B005",
+     "title": "第55回PT国試 午後第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/perthes-disease/",
+     "title": "Perthes Disease（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/slipped-capital-femoral-epiphysis-scfe/",
+     "title": "Slipped Capital Femoral Epiphysis (SCFE)（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transient_synovitis",
+     "title": "Transient synovitis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hip_dysplasia_(human)",
+     "title": "Hip dysplasia (human)（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文を読み5、6の問いに答えよ。5歳の女児。左股関節痛を訴えている。エックス線写真（別冊No.1）を別に示す。",
+   "trap": "Perthes病は男児に多いため、「女児だから違う」と外しがち。ただし女児にも起こる。年齢（5歳）と、X線で骨頭が扁平・硬化している所見から決める。単純性股関節炎はX線が正常に近い。",
+   "memory_tip": "「年齢で整理」：乳児＝形成不全、幼児〜学童＝Perthes病、思春期＝すべり症、成人＝壊死症、と並べて考える。",
+   "figures": [
+    "/kokushi-guide/pt/55/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／性格検査の分類",
+    "臨床心理学／質問紙法と投影法"
+   ],
+   "stem": "質問紙法によって行われるのはどれか。2つ選べ。",
+   "choices": [
+    "MMPI",
+    "WCST",
+    "YG性格検査",
+    "バウムテスト",
+    "Rorschachテスト"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "質問紙法は、決められた質問に本人が「はい・いいえ」などで答える検査で、MMPIとYG性格検査が代表。バウムテストとRorschachテストは投影法、WCSTは性格検査ではなく遂行機能をみる神経心理学的検査なので、正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "MMPI（ミネソタ多面人格目録）は、たくさんの質問文に「当てはまる・当てはまらない」で答える質問紙法の人格検査。うそや回答のかたよりを見る妥当性尺度も持っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "WCST（ウィスコンシンカード分類検査）は、色・形・数の分類ルールを推測しながらカードを並べる検査で、前頭葉の遂行機能をみる神経心理学的検査。性格を質問紙で調べる検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "YG性格検査（矢田部・ギルフォード性格検査）は、120の質問に「はい・？・いいえ」で答え、12の性格特性のプロフィールを描く質問紙法。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バウムテストは「実のなる木」を1本描いてもらい、その描き方から人格をとらえる描画法で、投影法に分類される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Rorschachテストは、左右対称のインクのしみが何に見えるかを答えてもらう投影法の代表。質問紙は使わない。"
+     }
+    ],
+    "key_points": [
+     "性格（人格）検査は、質問紙法・投影法・作業検査法の3つに分けて覚える。",
+     "質問紙法：MMPI、YG性格検査など。投影法：Rorschach、バウムテスト、TAT、SCTなど。作業検査法：内田クレペリン精神検査。",
+     "WCSTは性格検査ではなく、遂行機能（前頭葉機能）をみる神経心理学的検査（BADSと並ぶ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "性格検査の3分類",
+     "note": "質問紙法は実施と採点が簡単で客観的だが、本人が答えを意図的に変えられる弱点がある。投影法はあいまいな刺激への反応から本人も気づきにくい面をとらえるが、解釈に検者の熟練が要る。作業検査法は一定の作業の経過（作業量の変化など）から性格傾向をみる。",
+     "reference": "Wikipedia「心理検査」 https://ja.wikipedia.org/wiki/心理検査"
+    },
+    {
+     "topic": "遂行機能障害の評価（WCST・BADS）",
+     "note": "遂行機能障害は、計画を立てて段取りよく実行する力の障害で、前頭葉の損傷で起こりやすい。評価にはWCST（ウィスコンシンカード分類検査）やBADS（遂行機能障害症候群の行動評価）が使われる。WCSTでは、途中で分類ルールが変わっても前のルールにこだわる「保続」がみられやすい。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター「高次脳機能障害の主要症状の解説」 https://www.rehab.go.jp/brain_fukyu/rikai/shoujou"
+    },
+    {
+     "topic": "代表的な投影法",
+     "note": "Rorschachテスト（インクのしみ）、TAT（絵を見て物語を作る）、SCT（文章完成法）、バウムテスト（木を描く）が国試によく出る。描画を使うもの（バウム）も投影法に入る点がひっかけになりやすい。",
+     "reference": "Wikipedia「心理検査」 https://ja.wikipedia.org/wiki/心理検査"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-examanation-am/",
+     "title": "第57回（R4）理学療法士／作業療法士 共通問題解説【午前問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-81-85/",
+     "title": "第57回理学療法士・作業療法士国家試験AM共通問題・解説｜問81-85（むくたどっとこむ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A081",
+     "title": "第57回PT国試 午前第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A081.html",
+     "title": "第57回PT 午前81（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/心理検査",
+     "title": "心理検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/shoujou",
+     "title": "高次脳機能障害の主要症状の解説（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "WCSTはカードを並べる「作業」をするので作業検査法と紛らわしいが、性格検査の3分類でいう作業検査法の代表は内田クレペリン精神検査。WCSTは高次脳機能（遂行機能）の検査として覚える。資料によってWCSTの分類の言い方に差があるが、質問紙法でない点はどの資料も一致する。",
+   "memory_tip": "「紙の質問に答える」＝質問紙法（MMPI・YG）、「あいまいな刺激に反応する・絵を描く」＝投影法（Rorschach・バウム）、「単純作業を続ける」＝作業検査法（内田クレペリン）と、やることで分ける。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "評価学／脊髄損傷（ASIA・ISNCSCI）",
+    "神経系／脊髄髄節とkey muscle"
+   ],
+   "stem": "ASIAの評価法における脊髄髄節とそのkey muscleとの組合せで正しいのはどれか。",
+   "choices": [
+    "C5肘関節屈筋群",
+    "C6肘関節伸筋群",
+    "C7小指外転筋",
+    "L2膝関節伸筋群",
+    "L3足関節背屈筋群"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "ASIAの評価表（ISNCSCI）では、C5のkey muscleは肘関節屈筋群と決められている。ほかの選択肢は、いずれも筋と髄節の対応がずれている（例：肘関節伸筋群はC7、小指外転筋はT1）ので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "C5のkey muscleは肘関節屈筋群（上腕二頭筋・上腕筋）。評価表の上肢はC5から始まる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "C6は手関節伸筋群（手関節背屈）。肘関節伸筋群（上腕三頭筋）はC7のkey muscle。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小指外転筋（指の外転筋）はT1のkey muscle。C7は肘関節伸筋群。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L2は股関節屈筋群（腸腰筋）。膝関節伸筋群（大腿四頭筋）はL3のkey muscle。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "L3は膝関節伸筋群。足関節背屈筋群（前脛骨筋）はL4のkey muscle。"
+     }
+    ],
+    "key_points": [
+     "上肢：C5肘屈曲、C6手関節伸展、C7肘伸展、C8指屈曲、T1小指外転。",
+     "下肢：L2股屈曲、L3膝伸展、L4足関節背屈、L5長趾伸筋（母趾の伸展）、S1足関節底屈。",
+     "左右各10筋を0〜5の6段階で評価し、運動レベルの判定に使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ISNCSCI（ASIA評価表）のkey muscle",
+     "note": "評価表には、上肢がC5肘屈筋群・C6手関節伸筋群・C7肘伸筋群・C8指屈筋群・T1指外転筋（小指）、下肢がL2股屈筋群・L3膝伸筋群・L4足関節背屈筋群・L5長趾伸筋・S1足関節底屈筋群と並んでいる。各筋の筋力の段階から、運動レベル（筋力が保たれている最も下の髄節）を決める。",
+     "reference": "ASIA/ISCoS International Standards for Neurological Classification of SCI Worksheet（2019年版） https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf"
+    },
+    {
+     "topic": "ASIA機能障害尺度（AIS）",
+     "note": "AISはA〜Eの5段階。最下位の仙髄（S4-5）に感覚も運動も残っていなければ完全損傷（A）で、少しでも残っていれば不全損傷（B〜D）になる。全髄節で感覚・運動が正常ならEとする。",
+     "reference": "ASIA/ISCoS International Standards for Neurological Classification of SCI Worksheet（2019年版） https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf"
+    },
+    {
+     "topic": "運動レベルの決め方と筋力の段階",
+     "note": "key muscleは0（完全麻痺）〜5（正常）の6段階で、背臥位で評価する。運動レベルは、筋力が3以上ある最も下のkey muscleの髄節で、それより上の髄節のkey muscleがすべて5であることが条件。左右別々に決める。",
+     "reference": "ASIA/ISCoS International Standards for Neurological Classification of SCI Worksheet（2019年版） https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-examanation-am/",
+     "title": "第57回（R4）理学療法士／作業療法士 共通問題解説【午前問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-81-85/",
+     "title": "第57回理学療法士・作業療法士国家試験AM共通問題・解説｜問81-85（むくたどっとこむ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A082",
+     "title": "第57回PT国試 午前第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A082.html",
+     "title": "第57回PT 午前82（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf",
+     "title": "International Standards for Neurological Classification of Spinal Cord Injury Worksheet（ASIA/ISCoS, 2019）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "上肢は「肘屈曲（C5）→手関節伸展（C6）→肘伸展（C7）」と、肘の屈曲と伸展の間に手関節が入る。C6を肘伸展と思い込むと選択肢2を選んでしまう。下肢も1髄節ずらした選択肢が並ぶので、順番ごと覚える。",
+   "memory_tip": "上肢は「肘を曲げる→手首を反らす→肘を伸ばす→指を曲げる→小指を開く」と、腕を上から下へたどる順番でC5〜T1に当てはめる。下肢は「股を曲げる→膝を伸ばす→足首を上げる→足指を上げる→足首を下げる」でL2〜S1。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "老年学／フレイル（J-CHS基準）",
+    "老年学／サルコペニア（AWGS 2019）"
+   ],
+   "stem": "フレイルの指標とサルコペニアの評価で共通する項目はどれか。2つ選べ。",
+   "choices": [
+    "握力低下",
+    "体重減少",
+    "歩行速度低下",
+    "主観的疲労感増大",
+    "日常生活活動減少"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "フレイルの基準（J-CHS基準・Friedの基準）は、体重減少・筋力（握力）低下・疲労感・歩行速度低下・身体活動低下の5項目。サルコペニアは骨格筋量に加えて、筋力（握力）と身体機能（歩行速度など）で評価する。両方に入っているのは握力と歩行速度なので、正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "フレイルでは「筋力低下」として握力（J-CHS基準で男性28kg未満・女性18kg未満）をみる。サルコペニア（AWGS 2019）でも筋力低下を同じ握力の値で判定するので、共通の項目。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体重減少（6か月で2kg以上の意図しない減少）はフレイルの項目。サルコペニアでは体重ではなく、身長で補正した骨格筋量（DXAや生体電気インピーダンス法）を測る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "フレイルでは通常歩行速度1.0m/秒未満を該当とする。サルコペニア（AWGS 2019）でも身体機能の低下を6m歩行1.0m/秒未満などで判定するので、共通の項目。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「わけもなく疲れたような感じがする」という主観的な疲労感はフレイルだけの項目。サルコペニアの診断は、筋量・筋力・身体機能を測った値で行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "軽い運動や定期的な運動をしているかという身体活動の低下はフレイルの項目。サルコペニアの身体機能は、歩行速度・5回椅子立ち上がりテスト・SPPBなど、実際に動いてもらう課題で評価する。"
+     }
+    ],
+    "key_points": [
+     "フレイル（J-CHS基準）の5項目：体重減少・筋力低下（握力）・疲労感・歩行速度低下・身体活動低下。3項目以上でフレイル、1〜2項目でプレフレイル。",
+     "サルコペニア（AWGS 2019）：骨格筋量の低下＋（筋力低下 または 身体機能低下）。",
+     "両者に共通するのは「握力」と「歩行速度」。サルコペニアだけにあるのは「骨格筋量」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2020年改定 日本版CHS基準（J-CHS基準）",
+     "note": "体重減少（6か月で2kg以上）、筋力低下（握力 男性28kg未満・女性18kg未満）、疲労感（ここ2週間わけもなく疲れたような感じがする）、歩行速度（通常歩行1.0m/秒未満）、身体活動（軽い運動・定期的な運動のどちらも週1回もしていない）の5項目。3項目以上でフレイル、1〜2項目でプレフレイル、0項目でロバスト（健常）。",
+     "reference": "国立長寿医療研究センター「2020年改定 日本版CHS基準（J-CHS基準）」 https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/J-CHS2020.pdf（原典：Satake S, et al. Geriatr Gerontol Int. 2020;20(10):992-993）"
+    },
+    {
+     "topic": "AWGS 2019のサルコペニア診断基準",
+     "note": "筋力低下は握力 男性28kg未満・女性18kg未満。身体機能低下は6m歩行1.0m/秒未満、SPPB 9点以下、5回椅子立ち上がり12秒以上のいずれか。骨格筋量はDXAで男性7.0kg/m²未満・女性5.4kg/m²未満、生体電気インピーダンス法で男性7.0kg/m²未満・女性5.7kg/m²未満。筋量低下に筋力低下か身体機能低下が加わればサルコペニアとする。",
+     "reference": "Chen LK, et al. Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment. J Am Med Dir Assoc. 2020;21(3):300-307（Europe PMCで抄録を確認） https://doi.org/10.1016/j.jamda.2019.12.012"
+    },
+    {
+     "topic": "サルコペニアのスクリーニングと「サルコペニアの可能性」",
+     "note": "AWGS 2019では、まず下腿周囲長（男性34cm未満・女性33cm未満）、SARC-F（4点以上）、SARC-CalF（11点以上）のいずれかでふるい分けをする。地域や診療所では、筋量を測れなくても筋力低下か身体機能低下があれば「サルコペニアの可能性（possible sarcopenia）」として、早めに運動・栄養の介入を始められる。",
+     "reference": "Chen LK, et al. J Am Med Dir Assoc. 2020;21(3):300-307（Europe PMCで抄録を確認） https://doi.org/10.1016/j.jamda.2019.12.012"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-examanation-am/",
+     "title": "第57回（R4）理学療法士／作業療法士 共通問題解説【午前問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-81-85/",
+     "title": "第57回理学療法士・作業療法士国家試験AM共通問題・解説｜問81-85（むくたどっとこむ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A083",
+     "title": "第57回PT国試 午前第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A083.html",
+     "title": "第57回PT 午前83（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/J-CHS2020.pdf",
+     "title": "2020年改定 日本版CHS基準（J-CHS基準）（国立長寿医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jamda.2019.12.012",
+     "title": "Chen LK, et al. AWGS 2019 Consensus Update on Sarcopenia Diagnosis and Treatment. J Am Med Dir Assoc 2020",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "日常生活活動の減少や疲労感は「筋が衰えた人に起こりそう」に見えるが、サルコペニアの診断基準の項目ではない。サルコペニアの基準は、筋量・握力・歩行速度など、測った数値で決まる点に注意。",
+   "memory_tip": "サルコペニアは「筋の量・力・働き」の3つを測る病気、フレイルはそれに体重・疲れ・活動量を加えた全身の弱り、と考えると、重なるのは「力（握力）」と「働き（歩行速度）」だけになる。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "整形外科学／末梢神経障害",
+    "解剖学／前骨間神経・後骨間神経"
+   ],
+   "stem": "前骨間神経麻痺と後骨間神経麻痺に共通するのはどれか。",
+   "choices": [
+    "感覚は正常である。",
+    "尺骨神経の分枝である。",
+    "肘部管のTinel徴候が陽性である。",
+    "中・環・小指の伸展動作が困難である。",
+    "母指と示指のつまみ動作が困難である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "前骨間神経（正中神経の枝）と後骨間神経（橈骨神経の枝）は、どちらも皮膚の感覚を受け持たない運動枝なので、麻痺しても感覚障害が出ない。これが両者に共通する点で、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "どちらも筋を動かす枝で、皮膚の感覚を受け持たない。そのため麻痺しても皮膚の感覚は正常に保たれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前骨間神経は正中神経の枝、後骨間神経は橈骨神経の枝。どちらも尺骨神経の枝ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肘部管を通るのは尺骨神経で、肘部管でのTinel徴候は肘部管症候群（尺骨神経の障害）でみられる。前骨間神経・後骨間神経は肘部管を通らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "指の付け根（MP関節）が伸ばせない下垂指は、後骨間神経麻痺でみられる症状。前骨間神経麻痺では起こらないので共通ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "母指と示指の第1関節（IP・DIP関節）が曲げられず、きれいな丸（つまみ）が作れないのは前骨間神経麻痺の症状（涙のしずくサイン）。後骨間神経麻痺では起こらないので共通ではない。"
+     }
+    ],
+    "key_points": [
+     "前骨間神経＝正中神経の枝、後骨間神経＝橈骨神経の枝。どちらも感覚障害が出ない。",
+     "前骨間神経麻痺：母指・示指の第1関節が曲がらず、丸を作ると涙のしずく形になる（tear drop sign）。",
+     "後骨間神経麻痺：指が伸ばせない下垂指。手関節の背屈はできる（高位の橈骨神経麻痺の下垂手とは違う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後骨間神経麻痺と高位の橈骨神経麻痺",
+     "note": "後骨間神経麻痺は肘の前方（Frohseのアーケード付近）で起こりやすく、指のMP関節が伸ばせない下垂指になるが、手首は反らせ、感覚障害はない。上腕中央部での橈骨神経麻痺では、手首も指も下がる下垂手となり、手の甲の母指側などに感覚障害が出る。感覚障害の有無と手首の背屈の可否で見分ける。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」 https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "前骨間神経麻痺",
+     "note": "前骨間神経は肘付近で正中神経から分かれ、前腕の骨間膜の前を走る。麻痺すると母指と示指の第1関節が曲げられず、丸を作らせると関節が反り返って涙のしずくの形になる。皮膚の感覚障害はない。原因には神経炎のほか、外傷や絞扼性神経障害がある。",
+     "reference": "日本整形外科学会「前骨間神経麻痺」 https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html"
+    },
+    {
+     "topic": "肘部管症候群（尺骨神経）",
+     "note": "肘の内側にある肘部管で尺骨神経が圧迫・牽引されて起こる。環指・小指と手の尺側にしびれが出て、進むと手の内在筋が弱り、つまみ動作がしにくくなる。慢性例では鷲手（環指・小指のMP関節伸展・IP関節屈曲）になることがある。肘部管を叩くと手の尺側にしびれが走る（Tinel徴候陽性）。",
+     "reference": "MSDマニュアル プロフェッショナル版「肘部管症候群」 https://www.msdmanuals.com/ja-jp/professional/06-筋骨格系疾患と結合組織疾患/手疾患/肘部管症候群"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-examanation-am/",
+     "title": "第57回（R4）理学療法士／作業療法士 共通問題解説【午前問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-81-85/",
+     "title": "第57回理学療法士・作業療法士国家試験AM共通問題・解説｜問81-85（むくたどっとこむ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A084",
+     "title": "第57回PT国試 午前第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A084.html",
+     "title": "第57回PT 午前84（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html",
+     "title": "前骨間神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/06-筋骨格系疾患と結合組織疾患/手疾患/肘部管症候群",
+     "title": "肘部管症候群（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4・5は、どちらか一方の麻痺だけの症状。「片方に当てはまる」と「両方に共通する」を取り違えないこと。また、中・環・小指の伸展障害を尺骨神経麻痺の鷲手と結びつける説明もあるが、指のMP関節の伸展ができない症状として問われているのは後骨間神経麻痺（下垂指）と考えるのが公的資料に沿った整理。",
+   "memory_tip": "「骨間」と名がつく2本の枝は、前腕の骨間膜の前と後ろを走る運動専用の枝。運動専用だから感覚は正常、と名前と性質をセットにする。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "人間発達学／言語発達",
+    "人間発達学／発達の目安"
+   ],
+   "stem": "言語発達で正しいのはどれか。",
+   "choices": [
+    "喃語は6か月ころからみられる。",
+    "有意味語の発語は8か月ころからみられる。",
+    "言語的意味理解は10か月ころからみられる。",
+    "2語文の発話は1歳ころにみられる。",
+    "言語獲得の臨界期は3歳ころである。"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "この問題は、正しい選択肢が1つだけのはずの問題に、正しい内容が2つ（1：喃語は6か月ころ、3：言語的意味理解は10か月ころ）あったため、厚生労働省が「1または3」のどちらを選んでも正解として採点した問題です。公式の正答は1・3です。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "乳児期の発声の発達（クーイングと喃語）",
+     "note": "生後2か月ころから「アー」「クー」などのクーイングが始まり、その後、母音の喃語、子音を含む喃語、くり返しの喃語へと進む。くり返しの喃語（「バ・バ・バ」など）は6か月ころから目立つ。喃語の始まりを4〜5か月とする資料もあり、月齢の言い方は資料により幅がある。",
+     "reference": "Wikipedia「喃語」 https://ja.wikipedia.org/wiki/喃語"
+    },
+    {
+     "topic": "言語発達の目安（理解と表出）",
+     "note": "言葉の理解は表出より先に育つ。10か月ころには「ちょうだい」「バイバイ」などの言葉に動作で応じられるようになり、1歳前後で意味のある単語（初語）が出て、2歳前後で2語文が出る。国試ではこの順番と月齢のずらしがよく問われる。",
+     "reference": "第57回PT 午前85の解説（PTカコモン） https://st-toolbox.com/pt-kakomon/q/57-A085、第57回PT 午前85（理由得） https://ahq-study.com/riyutoku/study/rigaku/P57A085.html（いずれも本文を確認）"
+    },
+    {
+     "topic": "言語獲得の臨界期仮説",
+     "note": "Lennebergが唱えた説で、思春期の始まるころ（12歳ころ）までに言語にふれないと、母語を十分に身につけるのが難しくなるとする。ただし、この仮説には多くの議論があり、年齢の区切りは確定していない。3歳を臨界期とするのは一般的な説明ではない。",
+     "reference": "Wikipedia「臨界期仮説」 https://ja.wikipedia.org/wiki/臨界期仮説"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-examanation-am/",
+     "title": "第57回（R4）理学療法士／作業療法士 共通問題解説【午前問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-81-85/",
+     "title": "第57回理学療法士・作業療法士国家試験AM共通問題・解説｜問81-85（むくたどっとこむ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A085",
+     "title": "第57回PT国試 午前第85問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A085.html",
+     "title": "第57回PT 午前85（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/臨界期仮説",
+     "title": "臨界期仮説（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/喃語",
+     "title": "喃語（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：1 または 3",
+   "trap": "「1つ選べ」の形でも、公式に複数の解答が正解とされた問題です。2の有意味語（初語）は8か月ではなく1歳前後、4の2語文は1歳ではなく2歳前後（1歳半〜2歳とする資料もある）、5の言語獲得の臨界期は3歳ではなく、思春期ころまでとする説（Lennebergの臨界期仮説）が知られている点もあわせて覚えておきましょう。",
+   "memory_tip": "「6か月で喃語、10か月で言葉がわかる、1歳で初語、2歳で2語文」と、理解が先、発語があと、の順に並べて覚える。"
+  }
+ ]
+}

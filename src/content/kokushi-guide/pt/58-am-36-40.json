@@ -1,0 +1,572 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "臨床医学／関節リウマチ",
+    "臨床医学／ACR/EULAR 2010分類基準"
+   ],
+   "stem": "2010年に定められたアメリカリウマチ学会とヨーロッパリウマチ学会との合同による関節リウマチ分類基準に含まれないのはどれか。",
+   "choices": [
+    "炎症反応",
+    "自己抗体",
+    "罹患期間",
+    "朝のこわばり",
+    "腫脹または圧痛のある関節数"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "2010年のACR/EULAR分類基準は、①腫れ・痛みのある関節の数と場所、②自己抗体（リウマトイド因子・抗CCP抗体）、③炎症反応（CRP・赤沈）、④症状が続いている期間、の4つを点数にして足し合わせる。朝のこわばりは1987年の旧基準の項目で、2010年基準には入っていないので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "炎症反応（CRPまたは赤沈）は「急性期反応」の項目として基準に入っている。どちらかが異常なら1点、両方正常なら0点。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自己抗体は「血清学的検査」の項目として基準に入っている。リウマトイド因子と抗CCP抗体をみて、陰性0点、低い陽性2点、高い陽性3点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "罹患期間（症状が続いている期間）は基準に入っている。6週未満は0点、6週以上は1点。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "朝のこわばり（1時間以上）は1987年の旧分類基準の7項目のひとつ。2010年基準では、早い段階の患者を見つけるために項目が組み直され、朝のこわばりは採点項目から外れた。症状としてはよくみられるが、採点には使わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腫脹または圧痛のある関節の数（関節病変）は基準の中心となる項目で、0〜5点。大関節より小関節（手指・手首など）、また関節の数が多いほど点数が高い。"
+     }
+    ],
+    "key_points": [
+     "2010年ACR/EULAR基準の4項目：関節病変（0〜5点）、血清学的検査（0〜3点）、急性期反応（0〜1点）、症状の持続期間（0〜1点）。",
+     "合計10点満点で6点以上なら関節リウマチと分類する。対象は、少なくとも1つの関節に明らかな滑膜炎（腫れ）があり、ほかの病気では説明できない人。",
+     "朝のこわばり・対称性・リウマトイド結節・X線の骨びらんは1987年の旧基準の項目で、2010年基準の採点項目にはない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "1987年の旧分類基準（ARA基準）",
+     "note": "7項目のうち4項目以上で関節リウマチと分類した。項目は、朝のこわばり（1時間以上）、3領域以上の関節炎、手の関節炎、対称性の関節炎、リウマトイド結節、リウマトイド因子陽性、手・手首のX線変化。こわばり〜対称性の4項目は6週間以上続いていることが条件だった。早期の患者を見落としやすいと批判され、2010年基準がつくられた。",
+     "reference": "Arnett FC, et al. The American Rheumatism Association 1987 revised criteria for the classification of rheumatoid arthritis. Arthritis Rheum 1988（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/3358796/ ／ Aletaha D, et al. 2010 Rheumatoid arthritis classification criteria. Arthritis Rheum 2010（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/20872595/"
+    },
+    {
+     "topic": "2010年基準の「大関節」と「小関節」",
+     "note": "大関節は肩・肘・股・膝・足関節、小関節は手のMP関節・PIP関節、第2〜5MTP関節、母指IP関節、手関節。DIP関節、第1CM関節、第1MTP関節は変形性関節症で侵されやすいため数えない。小関節が多く侵されているほど点数が高い。",
+     "reference": "MSDマニュアル プロフェッショナル版「関節リウマチ」 https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    },
+    {
+     "topic": "関節リウマチの特徴",
+     "note": "滑膜の炎症が続く病気で、女性に多い（女性は男性の2〜3倍とする資料、約4倍とする資料があり、数字には幅がある）。手首や手指のMP・PIP関節など小さな関節から左右対称に侵されやすく、DIP関節はほとんど侵されない。朝起きたときのこわばりは1時間以上続くことが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「関節リウマチ」 https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra ／ Wikipedia日本語版「関節リウマチ」 https://ja.wikipedia.org/wiki/関節リウマチ"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A036",
+     "title": "第58回PT国試 午前第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis (RA)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20872595/",
+     "title": "Aletaha D, et al. 2010 Rheumatoid arthritis classification criteria（Arthritis Rheum 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3358796/",
+     "title": "Arnett FC, et al. The ARA 1987 revised criteria for the classification of RA（Arthritis Rheum 1988）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/関節リウマチ",
+     "title": "関節リウマチ（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "朝のこわばりは関節リウマチの代表的な症状なので「入っていそう」に見えるのがひっかけ。症状として大事なことと、2010年基準の採点項目に入っているかは別の話。なお2010年基準は「診断基準」ではなく「分類基準」とされている。",
+   "memory_tip": "2010年基準は「どこが何か所腫れているか（関節）・血液で何が出るか（抗体と炎症）・どのくらい続いているか（期間）」の3方向4項目。患者の訴え（こわばり）は採点に入らない、と整理する。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "評価学／整形外科的検査",
+    "臨床医学／胸郭出口症候群"
+   ],
+   "stem": "胸郭出口症候群で陽性となる検査はどれか。",
+   "choices": [
+    "Jerkテスト",
+    "Kempテスト",
+    "McMurrayテスト",
+    "Roosテスト",
+    "Thomsenテスト"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Roosテストは、両肩を90度外転・外旋、肘を90度曲げた姿勢で、手指の握り開きを3分間続けさせる検査。しびれやだるさで続けられなければ陽性で、胸郭出口症候群の誘発テストなので正答は4。ほかの4つは、肩・腰・膝・肘の別の障害をみる検査。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Jerkテストは、関節が亜脱臼するときの「ガクッ」という動きで不安定性をみる検査。肩関節の後下方への不安定性をみる検査として報告されている。膝の前十字靱帯損傷の検査として説明する資料もあり、対象の関節の説明が資料で分かれるが、どちらにしても胸郭出口症候群の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Kempテストは、腰椎を伸展・側屈・回旋させて腰や下肢の痛みが出るかをみる検査。腰部の神経根症状（脊柱管狭窄・椎間板ヘルニア）や椎間関節の痛みをみる目的で使われ、胸郭出口症候群とは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "McMurrayテストは、膝を深く曲げて下腿を回旋させながら伸ばし、クリック音や痛みで半月板損傷をみる検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Roosテスト（上肢挙上負荷テスト、EAST）は胸郭出口症候群の誘発テスト。肩90度外転・外旋、肘90度屈曲で手指の屈伸を3分間続け、しびれ・だるさで続けられなければ陽性。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Thomsenテストは、肘を伸ばしたまま手関節の背屈に抵抗をかけ、肘の外側から前腕に痛みが出るかをみる検査で、上腕骨外側上顆炎（テニス肘）の検査。"
+     }
+    ],
+    "key_points": [
+     "胸郭出口症候群の誘発テスト：Roos（肢位を保って3分間指の屈伸）、Wright（同じ肢位で脈の減弱）、Adson（首を患側に向けて反らし深呼吸）、Eden（胸を張り肩を後下方へ引く）。",
+     "胸郭出口で腕神経叢・鎖骨下動脈が圧迫されやすい場所は、前斜角筋と中斜角筋の間、鎖骨と第1肋骨の間、小胸筋の下の3か所。",
+     "検査名と部位の組み合わせ：Kemp＝腰、McMurray＝膝の半月板、Thomsen＝肘の外側上顆炎。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸郭出口症候群の圧迫部位と症状",
+     "note": "腕神経叢と鎖骨下動脈が、斜角筋の間（斜角筋症候群）、鎖骨と第1肋骨の間（肋鎖症候群）、小胸筋の後ろ（小胸筋症候群）で圧迫される。頚肋が原因になることもある。腕を上げる動作で、前腕の小指側から小指にかけてのしびれや痛みが出やすく、進むと握力低下や小指球のやせがみられる。なで肩の女性や重い物を運ぶ人に多い。",
+     "reference": "日本整形外科学会「胸郭出口症候群」 https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html"
+    },
+    {
+     "topic": "胸郭出口症候群のタイプ",
+     "note": "神経が圧迫される神経性が最も多く（8〜9割以上）、静脈性、動脈性は少ない。Roosテストなどの誘発テストは感度は高いが特異度は低いとされ、陰性なら否定に役立つが、陽性だけで決めることはできない。",
+     "reference": "Wikipedia英語版「Thoracic outlet syndrome」 https://en.wikipedia.org/wiki/Thoracic_outlet_syndrome"
+    },
+    {
+     "topic": "テニス肘（上腕骨外側上顆炎）の誘発テスト",
+     "note": "Thomsenテスト（肘伸展位で手関節背屈に抵抗）、Chairテスト（肘を伸ばしたまま椅子を持ち上げる）、中指伸展テスト（中指の伸展に抵抗）のどれかで、肘の外側から前腕に痛みが出れば疑う。短橈側手根伸筋の付着部の障害と考えられている。",
+     "reference": "日本整形外科学会「テニス肘（上腕骨外側上顆炎）」 https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A037",
+     "title": "第58回PT国試 午前第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html",
+     "title": "胸郭出口症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html",
+     "title": "テニス肘（上腕骨外側上顆炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15572311/",
+     "title": "Kim SH, et al. Painful jerk test（Am J Sports Med 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25202153/",
+     "title": "Stuber K, et al. The diagnostic accuracy of the Kemp's test: a systematic review（J Can Chiropr Assoc 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/McMurray_test",
+     "title": "McMurray test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thoracic_outlet_syndrome",
+     "title": "Thoracic outlet syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Thomsen（テニス肘）とThomas（股関節の屈曲拘縮）のように、似た名前の検査がよく並ぶ。Jerkテストは資料によって肩とも膝とも説明されるが、胸郭出口とは関係しないことだけ押さえれば解ける。",
+   "memory_tip": "胸郭出口症候群の検査は「腕を上げたまま（または首・肩を動かして）症状や脈の変化をみる」ものが中心。Roosは「3分間グーパー」と動作で覚える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "運動療法／筋力増強運動",
+    "運動学／開放性・閉鎖性運動連鎖"
+   ],
+   "stem": "筋力増強運動で正しいのはどれか。",
+   "choices": [
+    "等運動性運動は徒手的に行う。",
+    "等尺性運動は関節運動を伴う。",
+    "等張性運動では関節運動の速度を調整する。",
+    "閉鎖性連鎖運動は複数筋の筋力増強に適している。",
+    "開放性連鎖運動は四肢末端が地面に接した状態で行う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "閉鎖性運動連鎖（CKC）は、手や足の先が床などに固定された状態で行う運動で、スクワットのように複数の関節と複数の筋が同時に働く。だから複数筋の筋力増強に向いており、正答は4。ほかの選択肢は、収縮様式や運動連鎖の定義が入れ替えられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "等運動性（等速性）運動は、関節が動く角速度を一定に保つ運動で、速度を制御する専用の機器（等速性ダイナモメーター）を使って行う。手で抵抗をかける徒手抵抗運動では速度を一定に保てない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "等尺性運動は、筋の長さも関節の角度も変えずに力を出す運動（例：壁を押す、姿勢を保つ）。関節運動を伴わないのが特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "等張性運動は、一定の負荷（重りなど）を使って関節を動かす運動で、求心性収縮と遠心性収縮がある。関節運動の速度を一定に調整するのは等運動性運動。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "閉鎖性運動連鎖では末端が固定されるため、1つの関節だけを動かすことができず、たとえばスクワットでは股・膝・足関節の筋が同時に働く（大腿四頭筋とハムストリングスの同時収縮も起こる）。複数筋をまとめて鍛えるのに適している。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "四肢の末端が地面などに接して固定された状態で行うのは閉鎖性運動連鎖。開放性運動連鎖は末端が自由に動く運動（例：座って膝を伸ばすレッグエクステンション）で、1つの関節をねらって鍛えやすい。"
+     }
+    ],
+    "key_points": [
+     "等尺性＝関節が動かない。等張性＝負荷が一定で関節が動く（求心性・遠心性）。等運動性（等速性）＝速度が一定で、専用機器が必要。",
+     "閉鎖性運動連鎖（CKC）＝末端が固定（スクワット、腕立て伏せ、懸垂）。複数関節・複数筋が同時に働く。",
+     "開放性運動連鎖（OKC）＝末端が自由（レッグエクステンションなど）。単関節をねらいやすいが、膝では脛骨を前に引き出す力（せん断力）が出やすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "等速性ダイナモメーター",
+     "note": "あらかじめ決めた一定の角速度で手足が動くように機器が抵抗を調整し、関節の運動範囲全体で筋に負荷をかけられる。ピークトルクやその角度、拮抗筋とのトルク比などを測定でき、評価にも筋力増強にも使われる。速度が一定で安全性が高いため、筋や靱帯の損傷後のリハビリにも用いられる。",
+     "reference": "Baltzopoulos V, Brodie DA. Isokinetic dynamometry. Applications and limitations. Sports Med 1989（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/2675256/"
+    },
+    {
+     "topic": "閉鎖性運動連鎖（CKC）の例と特徴",
+     "note": "下肢ではスクワット、ランジ、デッドリフト、上肢では腕立て伏せ、懸垂、ディップスなど。複数の関節と筋が同時に働き、関節を安定させるための同時収縮が起こる。開放性運動連鎖は単関節の運動になりやすく、せん断力が大きくなりやすいとされる。",
+     "reference": "Wikipedia英語版「Closed kinetic chain exercises」 https://en.wikipedia.org/wiki/Closed_kinetic_chain_exercises"
+    },
+    {
+     "topic": "求心性収縮と遠心性収縮",
+     "note": "等張性収縮のうち、筋が縮みながら負荷に打ち勝つのが求心性収縮（例：ダンベルを持ち上げる）、筋が引き伸ばされながら力を出して動きを制御するのが遠心性収縮（例：坂道を下る、重りをゆっくり下ろす）。等尺性収縮は長さを変えずに張力を出す（例：物を握って持ち続ける）。",
+     "reference": "Wikipedia英語版「Muscle contraction」 https://en.wikipedia.org/wiki/Muscle_contraction ／「Isometric exercise」 https://en.wikipedia.org/wiki/Isometric_exercise"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A038",
+     "title": "第58回PT国試 午前第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2675256/",
+     "title": "Baltzopoulos V, Brodie DA. Isokinetic dynamometry. Applications and limitations（Sports Med 1989）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Isometric_exercise",
+     "title": "Isometric exercise（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Closed_kinetic_chain_exercises",
+     "title": "Closed kinetic chain exercises（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_contraction",
+     "title": "Muscle contraction（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3と5は、正しい説明の主語を入れ替えた形。「速度を調整する」のは等運動性、「末端が接地」するのは閉鎖性。用語と定義の組み合わせを1対1で確認する。",
+   "memory_tip": "名前の漢字で考える。「等尺」＝長さ（尺）が同じ、「等張」＝張力（負荷）が同じ、「等運動（等速）」＝速さが同じ。「閉鎖」＝末端が閉じている（固定）、「開放」＝末端が開いている（自由）。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "運動生理学／運動時の循環反応",
+    "内部障害／運動負荷"
+   ],
+   "stem": "健常者に自転車エルゴメータを用いて中等度の運動負荷を20分間行った。\n運動開始前と比べて低下するのはどれか。",
+   "choices": [
+    "経皮的動脈血酸素飽和度",
+    "末梢血管抵抗",
+    "収縮期血圧",
+    "心拍数",
+    "体温"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "運動中は、働いている骨格筋で代謝産物（二酸化炭素・乳酸・水素イオン・カリウムなど）が増え、筋の細い動脈が広がる。そのため全身の末梢血管抵抗は下がるので、正答は2。心拍数・収縮期血圧・体温は上がり、健常者の経皮的動脈血酸素飽和度はほぼ変わらない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "健常者では、運動中は換気が増えて酸素の取り込みが追いつくため、動脈血の酸素・二酸化炭素の値は大きく変わらない。中等度の運動でSpO2はほぼ一定に保たれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "活動している筋で代謝産物が増えると、血管内皮から一酸化窒素が出て細動脈や前毛細血管括約筋が広がる。筋・心臓・皮膚などの血管が広がることで、全身の末梢血管抵抗は低下する（腎臓や消化管の血管は逆に収縮する）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心拍出量が増えるため、収縮期血圧は上昇する。一方、拡張期血圧は末梢血管抵抗が下がるため、ほとんど変わらないか、わずかに下がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "交感神経の働きが強まり、運動の強さに応じて心拍数は増える。静脈還流が増えて1回拍出量も増え、心拍出量（心拍数×1回拍出量）は大きく増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋が収縮するとエネルギーの多くが熱になるため、体温は上がる。熱は主に発汗で逃がされる。"
+     }
+    ],
+    "key_points": [
+     "運動で上がるもの：心拍数、1回拍出量、心拍出量、収縮期血圧、換気量、酸素摂取量、体温。",
+     "運動で下がるもの：末梢血管抵抗（活動筋の血管拡張のため）。",
+     "ほぼ変わらないもの：拡張期血圧（やや低下することも）、健常者のSpO2。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動中の骨格筋の血流",
+     "note": "骨格筋の血流は、安静時の約1,200 mL/分から、軽い運動で約4,500 mL/分、最大運動で約12,500 mL/分まで増える。酸素の低下、二酸化炭素・乳酸・カリウム・水素イオンの増加、温度上昇が引き金になり、血管が広がる。腎臓や消化管などへの血流は減り、血液が働く筋へ振り分けられる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 20.4 Homeostatic Regulation of the Vascular System https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system"
+    },
+    {
+     "topic": "運動中の心拍出量と血圧の目安",
+     "note": "一般の人で心拍出量は安静時の約5 L/分から最大運動時に約20 L/分まで増える。血圧は約120/80 mmHgから最大運動時に約185/75 mmHgとなり、収縮期は大きく上がるが拡張期はほとんど変わらない。右心房に戻る血液が増えると心拍出量を増やす心房反射（ベインブリッジ反射）も知られている。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 20.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system"
+    },
+    {
+     "topic": "運動時の換気の増加（hyperpnea）",
+     "note": "運動を始めると、筋の酸素が減る前から呼吸の深さと回数が増える（hyperpnea）。大脳からの指令や、筋・関節の受容器からの信号が関わると考えられている。この換気の増加は血液の酸素や二酸化炭素の値を大きく変えないため、健常者ではSpO2がほぼ保たれる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 22.6 Modifications in Respiratory Functions https://openstax.org/books/anatomy-and-physiology-2e/pages/22-6-modifications-in-respiratory-functions"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A039",
+     "title": "第58回PT国試 午前第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
+     "title": "Anatomy and Physiology 2e, 20.4 Homeostatic Regulation of the Vascular System（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-6-modifications-in-respiratory-functions",
+     "title": "Anatomy and Physiology 2e, 22.6 Modifications in Respiratory Functions（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Exercise_physiology",
+     "title": "Exercise physiology（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "末梢血管抵抗の低下は、運動を続けた結果（トレーニング効果）ではなく、1回の運動の最中に起こる反応。また「血圧が上がるなら血管抵抗も上がる」と考えると間違える。血圧が上がるのは心拍出量が増えるためで、血管抵抗はむしろ下がる。",
+   "memory_tip": "血圧＝心拍出量×末梢血管抵抗。運動では心拍出量が大きく増え、末梢血管抵抗が下がる。その差し引きで、収縮期は上がり、拡張期はほぼ横ばい、と式で整理する。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "物理療法・運動療法／熱傷のリハビリテーション",
+    "臨床医学／瘢痕拘縮"
+   ],
+   "stem": "手背に生じた慢性期の熱傷後瘢痕拘縮に対する理学療法として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "圧迫療法",
+    "寒冷療法",
+    "神経筋電気刺激療法",
+    "コックアップ・スプリント",
+    "手指屈曲の関節可動域練習"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "手背の熱傷瘢痕は、手指を曲げる方向（とくにMP関節の屈曲）を制限し、MP関節過伸展・IP関節屈曲の「かぎ爪」のような拘縮を起こしやすい。慢性期には、瘢痕の盛り上がりを抑える圧迫療法と、瘢痕を伸ばす方向である手指屈曲の可動域練習を行うので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "傷が閉じたあとに弾性着衣などで持続的に圧迫すると、肥厚性瘢痕の盛り上がりを抑え、瘢痕を平らで柔らかくすることをねらえる。熱傷後の瘢痕管理の中心的な方法として使われている（ただし効果の大きさについては、根拠が十分でないとする報告もある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "寒冷療法は、主に急性期の炎症・腫れ・痛みを抑えるために使う。慢性期の瘢痕拘縮では、組織を伸ばしやすくする前処置としてむしろ温熱（ホットパックなど）が使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "神経筋電気刺激療法は、筋を収縮させて筋力増強や筋の再教育を行う治療。皮膚の瘢痕を伸ばしたり柔らかくしたりする治療ではないので、瘢痕拘縮への第一の方法にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "コックアップ・スプリントは手関節だけを背屈位に保つ装具（橈骨神経麻痺の下垂手などに使う）。手背熱傷の拘縮予防で大事なのはMP関節を曲げた位置に保つことで、手関節だけを支える装具ではMP関節の過伸展を防げない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "手背の瘢痕は、手指を曲げると引き伸ばされる位置にある。手指屈曲（とくにMP関節屈曲）の可動域練習を1日に何度も行うことで、瘢痕を伸ばし、可動域を保つ。"
+     }
+    ],
+    "key_points": [
+     "瘢痕拘縮は「瘢痕が伸ばされる方向」に動かし、その位置に保つ。手背の瘢痕なら手指（MP関節）の屈曲方向。",
+     "手背熱傷で起こりやすい拘縮：MP関節過伸展、IP関節屈曲、母指内転、手関節屈曲。予防の肢位は、手関節30〜40度伸展、MP関節60〜70度屈曲、IP関節伸展、母指外転。",
+     "慢性期の瘢痕管理：圧迫療法（弾性着衣を1日約23時間）、伸張・可動域練習、スプリント、マッサージ。寒冷は急性期、温熱は慢性期の伸張の前処置。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "部位別の熱傷後拘縮と予防の肢位",
+     "note": "楽な姿勢（多くは曲げた姿勢）がそのまま拘縮の姿勢になるため、瘢痕が伸びる肢位をとる。手背は手関節伸展・MP屈曲・IP伸展・母指外転、手掌は手関節伸展・指伸展・外転。首の前面は首を反らす、腋窩は肩90度外転、肘の前面は肘伸展、膝の裏は膝伸展、足は足関節90度。",
+     "reference": "Procter F. Rehabilitation of the burn patient. Indian J Plast Surg 2010（PMC全文）https://pmc.ncbi.nlm.nih.gov/articles/PMC3038404/"
+    },
+    {
+     "topic": "肥厚性瘢痕と圧迫療法",
+     "note": "治るまでに21日以上かかった傷は肥厚性瘢痕になりやすく、治った後4〜6か月が最も活発。圧迫衣は傷が閉じたらできるだけ早く着け、洗う時と保湿する時以外は1日約23時間着ける。広く使われる一方、メタアナリシスでは瘢痕の高さがわずかに下がる程度で、全体の評価には差がなかったとされ、効果は十分に証明されていない。肥厚性瘢痕は元の傷の範囲を越えないが、ケロイドは越えて広がる点が違う。",
+     "reference": "Procter F. Indian J Plast Surg 2010 https://pmc.ncbi.nlm.nih.gov/articles/PMC3038404/ ／ Anzarut A, et al. J Plast Reconstr Aesthet Surg 2009（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/18249046/ ／ Wikipedia英語版「Hypertrophic scar」 https://en.wikipedia.org/wiki/Hypertrophic_scar"
+    },
+    {
+     "topic": "熱傷診療ガイドラインでのリハビリテーション",
+     "note": "日本熱傷学会のガイドライン（改訂第3版）は、拘縮予防のために急性期から理学療法を行うことを推奨している。拘縮予防の運動療法には関節可動域訓練・筋力増強・基本動作訓練、物理療法にはホットパックや圧迫療法が挙げられ、装具療法やポジショニングの併用も勧められている。",
+     "reference": "日本熱傷学会「熱傷診療ガイドライン〔改訂第3版〕」熱傷 47巻Supplement 2021 http://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku36-40national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A040",
+     "title": "第58回PT国試 午前第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3038404/",
+     "title": "Procter F. Rehabilitation of the burn patient（Indian J Plast Surg 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "http://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf",
+     "title": "熱傷診療ガイドライン〔改訂第3版〕（日本熱傷学会、2021）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18249046/",
+     "title": "Anzarut A, et al. The effectiveness of pressure garment therapy for the prevention of abnormal scarring after burn injury: a meta-analysis（2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Burn_scar_contracture",
+     "title": "Burn scar contracture（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypertrophic_scar",
+     "title": "Hypertrophic scar（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "コックアップ・スプリントも手関節を伸展位に保つので「拘縮予防の肢位の一部」に見えるが、手背熱傷で守るべき要はMP関節の屈曲位。また、圧迫療法の対象は主に肥厚性瘢痕で、ケロイドと書かれた解説もあるが、熱傷後に多いのは傷の範囲内で盛り上がる肥厚性瘢痕。",
+   "memory_tip": "「瘢痕のある面を伸ばす」と考える。手のひら側の瘢痕なら指を伸ばす、手の甲側の瘢痕なら指を曲げる。"
+  }
+ ]
+}

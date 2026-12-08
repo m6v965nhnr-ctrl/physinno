@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-06",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／体温調節",
+    "生理学／体温の測定部位・日内変動・基礎体温"
+   ],
+   "stem": "体温について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "高齢者は小児よりも高い。",
+    "直腸温は腋窩温よりも低い。",
+    "体温調節中枢は小脳にある。",
+    "午前よりも午後にかけて高くなる。",
+    "基礎体温は早朝覚醒安静時の体温である。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4と5。体温には、朝に低く午後から夕方に高くなる日内変動がある。基礎体温は、目が覚めた直後の安静時に舌下で測る体温のこと。1〜3は、年齢差・測定部位の順・体温調節中枢の場所を取り違えた誤りである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "高齢者の体温は、成人の平均より低めになる傾向がある（60歳以上は若い成人より平均で約0.2℃低いとするまとめがある）。「小児より高い」とは言えない。小児は体温調節のしくみが発達の途中で、成人に近づくのは10歳ごろとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "直腸温は体の深部に近く、腋窩温より高い。順は「直腸温＞口腔温＞腋窩温」。健康な成人の正常範囲の目安は、直腸で約36.3〜37.8℃、口腔で約35.7〜37.4℃、腋窩で約35.0〜36.9℃。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体温調節中枢は視床下部（とくに前方の視索前野）にある。小脳は主に運動の調節にかかわる部位で、体温調節中枢ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "体温は1日の中で上下する。起床のころに最も低く、日中に上がって夕方に高くなる。午前より午後にかけて高くなる、という記述は正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "基礎体温は、活動や食事の影響を除くため、十分に眠ったあと、目覚めた直後に床の中で安静のまま測る体温。測る部位は舌下（口腔内）で、排卵の時期を知る目安にも使われる。"
+     }
+    ],
+    "key_points": [
+     "体温調節中枢は視床下部（視索前野）。小脳ではない。",
+     "測定部位による高さの順：直腸温＞口腔温＞腋窩温。",
+     "日内変動：起床のころが最低、午後〜夕方が最高。",
+     "基礎体温は、覚醒直後・安静・舌下で測る。高齢者は成人より低めになる傾向がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "測定部位と年齢による体温の違い",
+     "note": "健康な成人を調べた36の研究（延べ9,227か所の測定、7,636人）のまとめでは、正常範囲の目安は直腸36.3〜37.8℃、口腔35.7〜37.4℃、腋窩35.0〜36.9℃だった。60歳以上は若い成人より平均で約0.23℃低く、男女差はごくわずか。著者は、測定部位と年齢が体温に影響する主な要因だと結論している。なお、これは成人を対象としたまとめで、小児は含まれない。",
+     "reference": "Geneva II et al. Normal Body Temperature: A Systematic Review. Open Forum Infect Dis 2019（PMID 30976605）の要旨 https://europepmc.org/article/MED/30976605"
+    },
+    {
+     "topic": "体温の日内変動と基礎体温",
+     "note": "体温は日中に上がり、夕方にピークを迎え、夜のあいだに下がって、目覚めのころに最も低くなる。基礎体温は、生命維持に必要な最小限のエネルギーしか使っていない安静状態の体温で、十分な睡眠のあとの起床時に、寝たまま舌下で測る。少なくとも4時間ほど眠ったあとでないと、起きている間の活動の影響が残りやすい。女性の排卵時期の把握などに使われる。",
+     "reference": "Geneva II. The circadian rhythm of human body temperature. Chronobiol Int 2025（PMID 40433988）の要旨 https://europepmc.org/article/MED/40433988、基礎体温（Wikipedia日本語版）https://ja.wikipedia.org/wiki/基礎体温"
+    },
+    {
+     "topic": "体温調節中枢（視索前野）",
+     "note": "体温調節は、前視床下部の視索前野（POA）が主な制御の場とされる。ここが体温の設定値（セットポイント）をもち、熱産生や熱放散の反応を調節する。発熱は、この設定値が上がることで起こる。",
+     "reference": "Thermoregulation（Wikipedia英語版）https://en.wikipedia.org/wiki/Thermoregulation、Tansey EA, Johnson CD. Recent advances in thermoregulation. Adv Physiol Educ 2015（PMID 26330029）の要旨のみ確認 https://europepmc.org/article/MED/26330029"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B066",
+     "title": "第56回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/30976605",
+     "title": "Geneva II et al. Normal Body Temperature: A Systematic Review（Open Forum Infect Dis 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/40433988",
+     "title": "Geneva II. The circadian rhythm of human body temperature（Chronobiol Int 2025）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/基礎体温",
+     "title": "基礎体温（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thermoregulation",
+     "title": "Thermoregulation（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/体温",
+     "title": "体温（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "直腸・口腔・腋窩の順を逆に覚えてしまう間違いが多い。また「基礎体温＝いつでも安静なときの体温」と思いがちだが、定義は「早朝・覚醒直後・安静」。日内変動は、熱が出るという話ではなく、平熱の中の小さな上下である。",
+   "memory_tip": "「体の奥ほど高い」：直腸（深部）＞口腔＞腋窩（体表に近い）。日内変動は「朝は低く、夕方は高い」。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／女性生殖器（卵巣の構造と卵胞）",
+    "内分泌／性ホルモン（黄体）"
+   ],
+   "stem": "卵巣について正しいのはどれか。",
+   "choices": [
+    "重量は成人で約50gである。",
+    "実質は皮質と髄質に分けられる。",
+    "卵胞が成熟すると卵巣腔をもつ。",
+    "原始卵胞は新生児期に約1万個存在する。",
+    "排卵後の黄体からエストロゲンが産生される。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "この問題は、正解が複数あるため、公式は2と5のどちらを選んでも正解として採点している。2「卵巣の実質は皮質と髄質に分かれる」も、5「排卵後の黄体からエストロゲンも分泌される（主役はプロゲステロン）」も、内容として正しい。1（約50g）、3（「卵巣腔」ではなく卵胞腔）、4（新生児期の原始卵胞は1万個よりずっと多い）は誤り。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "卵巣の構造と大きさ",
+     "note": "卵巣は親指ほどの長楕円形で、成人で長さ約2〜4cm。外側の皮質には発育段階のさまざまな卵胞が詰まり、中心の髄質は血管と神経に富む結合組織である。重さは、約14gとする記載もあれば、数gとする記載もあり、資料で表現が違う。どの資料でも50gには遠く、選択肢1は誤りになる。",
+     "reference": "卵巣（Wikipedia日本語版）https://ja.wikipedia.org/wiki/卵巣、Ovary（Wikipedia英語版）https://en.wikipedia.org/wiki/Ovary"
+    },
+    {
+     "topic": "卵胞の発育と卵胞腔、原始卵胞の数",
+     "note": "卵胞が育つ途中の二次卵胞の段階で、卵胞液がたまる空洞（卵胞腔）ができ始める。卵胞液は顆粒層の細胞が分泌する。成熟した卵胞（グラーフ卵胞）は卵胞腔をもつ胞状卵胞で、ヒトでは直径約10〜15mm。原始卵胞の数は、出生時に100万〜200万個とする記載、約600万個とする記載、組織の標本から推定した片側約30万個（両側で約60万個）とする報告があり、資料で幅がある。どの資料でも、1万個よりはるかに多く、年齢とともに減っていく。",
+     "reference": "Follicular antrum（Wikipedia英語版）https://en.wikipedia.org/wiki/Follicular_antrum、卵胞（Wikipedia日本語版）https://ja.wikipedia.org/wiki/卵胞、Wallace WH, Kelsey TW. Human ovarian reserve from conception to the menopause. PLoS One 2010 https://pmc.ncbi.nlm.nih.gov/articles/PMC2811725/、Ovarian follicle（Wikipedia英語版）https://en.wikipedia.org/wiki/Ovarian_follicle"
+    },
+    {
+     "topic": "黄体のホルモン",
+     "note": "排卵後、卵胞の残りは黄体になる。黄体はプロゲステロンを主に分泌し、子宮内膜を受精卵が着床しやすい状態に保つ。エストロゲンも中程度に分泌する。受精しなければ約12日で黄体は衰え、白体になる。",
+     "reference": "黄体（Wikipedia日本語版）https://ja.wikipedia.org/wiki/黄体、Corpus luteum（Wikipedia英語版）https://en.wikipedia.org/wiki/Corpus_luteum"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B067",
+     "title": "第56回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/卵巣",
+     "title": "卵巣（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ovary",
+     "title": "Ovary（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ovarian_follicle",
+     "title": "Ovarian follicle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811725/",
+     "title": "Wallace WH, Kelsey TW. Human ovarian reserve from conception to the menopause（PLoS One 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Follicular_antrum",
+     "title": "Follicular antrum（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/卵胞",
+     "title": "卵胞（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/黄体",
+     "title": "黄体（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corpus_luteum",
+     "title": "Corpus luteum（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[2], [5]]）。公式の扱い：複数の選択肢を正解として採点する。理由：複数の正解があるため。",
+   "trap": "卵胞の中にできる空洞は「卵胞腔」と呼ぶ。「卵巣腔」と言い換えた選択肢に注意。黄体は「プロゲステロンだけ」と覚えがちだが、エストロゲンも分泌する。",
+   "memory_tip": "卵胞の中の腔だから「卵胞腔」。黄体はプロゲステロンが主役で、エストロゲンも少し出す。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／内分泌（ホルモンの分類）",
+    "生理学／ホルモンの作用のしくみ"
+   ],
+   "stem": "水溶性ホルモンはどれか。2つ選べ。",
+   "choices": [
+    "エストロゲン",
+    "グルカゴン",
+    "コルチゾール",
+    "サイロキシン",
+    "バゾプレッシン"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "水溶性ホルモンは、ペプチド（タンパク質）ホルモンとアミン系のホルモンで、細胞膜の受容体に結合して働く。グルカゴンとバゾプレッシンがペプチドホルモンなので水溶性。エストロゲンとコルチゾール（ステロイドホルモン）、サイロキシン（甲状腺ホルモン）は脂溶性。正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "エストロゲンはコレステロールからつくられるステロイドホルモン（性ホルモン）で、脂溶性。細胞膜を通りぬけて、細胞内（核内）の受容体に結合する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "グルカゴンは膵島のα細胞が分泌するペプチドホルモンで、水溶性。細胞膜の受容体に結合して働き、血糖を上げる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "コルチゾールは副腎皮質がつくるステロイドホルモン（糖質コルチコイド）で、脂溶性。核内の受容体に結合する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "サイロキシン（チロキシン）はアミノ酸のチロシンからつくられるが、甲状腺ホルモンは例外的に脂溶性で、核内の受容体に結合する。アミン系だから水溶性、とは言えない点が、ひっかけになりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "バゾプレッシン（抗利尿ホルモン）は、視床下部でつくられ、下垂体後葉から放出されるペプチドホルモン。水溶性で、細胞膜の受容体に結合する。"
+     }
+    ],
+    "key_points": [
+     "脂溶性ホルモン：ステロイドホルモン（性ホルモン・副腎皮質ホルモン）と甲状腺ホルモン。受容体は細胞内（核内）。",
+     "水溶性ホルモン：ペプチド・タンパク質ホルモンなど。受容体は細胞膜上で、細胞内に第二メッセンジャーを介して働く。",
+     "グルカゴン（膵α細胞、血糖を上げる）とバゾプレッシン（下垂体後葉、抗利尿）は水溶性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "水溶性ホルモンと脂溶性ホルモンの作用のしくみ",
+     "note": "水溶性（アミン・ペプチド）ホルモンは、細胞膜上の受容体に結合し、細胞膜の性質を変えたり、第二メッセンジャーをつくったりして、細胞内に反応を起こす。脂溶性ホルモンは細胞膜を通過し、細胞内の核内受容体と結合して、遺伝子の働きを調節する。受容体の場所が違うので、水溶性か脂溶性かがわかれば、受容体が膜上か核内かもわかる。",
+     "reference": "ホルモン（Wikipedia日本語版）https://ja.wikipedia.org/wiki/ホルモン"
+    },
+    {
+     "topic": "甲状腺ホルモンは例外：アミノ酸由来なのに脂溶性",
+     "note": "甲状腺ホルモン（サイロキシン、トリヨードサイロニン）はアミン（アミノ酸誘導体）に分類されるが、脂溶性で、核内の受容体に結合する。細胞膜やミトコンドリアにも結合部位があるとされるが、その働きはまだはっきりしていない。ステロイドホルモンと並べて「脂溶性」と整理する。",
+     "reference": "ホルモン（Wikipedia日本語版）https://ja.wikipedia.org/wiki/ホルモン"
+    },
+    {
+     "topic": "グルカゴンとバゾプレッシンの働き",
+     "note": "グルカゴンは膵島α細胞から分泌され、肝臓などに働いて血糖を上げる。インスリンと反対の働きをもつ。バゾプレッシンは視床下部でつくられ、下垂体後葉から放出されて、腎臓での水の再吸収を促す（抗利尿作用）。いずれもペプチドホルモン。",
+     "reference": "解説サイトの記載（PTカコモン https://st-toolbox.com/pt-kakomon/q/56-B068 、明日へブログ https://asitahe.com/56ptot66-70national-expmanation-pm/）。公的資料では未確認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B068",
+     "title": "第56回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ホルモン",
+     "title": "ホルモン（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "サイロキシンは、アミノ酸由来だから水溶性、と思い込みやすい。甲状腺ホルモンは例外的に脂溶性。「ステロイドと甲状腺ホルモン＝脂溶性、それ以外はほぼ水溶性」の2グループで整理する。",
+   "memory_tip": "細胞膜は脂の膜。脂に溶けるホルモン（ステロイド・甲状腺ホルモン）は膜を通りぬけて核内へ、水に溶けるホルモンは膜の外の受容体で受け取る、と考える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／運動生理（エネルギー代謝）",
+    "運動学／無酸素性作業閾値・最大酸素摂取量"
+   ],
+   "stem": "身体活動のエネルギー代謝で誤っているのはどれか。",
+   "choices": [
+    "20分以上の有酸素運動では脂質より糖質が利用される。",
+    "筋収縮エネルギーとしてATPが利用される。",
+    "無酸素性閾値は心肺負荷試験で算出できる。",
+    "最大酸素摂取量は運動持久力を反映する。",
+    "グリコーゲンの解糖により乳酸を生じる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは1。運動が長く続くほど、エネルギー源に占める脂質の割合が増え、糖質（筋グリコーゲン）の割合は下がる。「20分以上の有酸素運動では脂質より糖質が利用される」は、糖質と脂質が逆になっている。ただし実際の割合は運動の強さなどでも変わり、強度が高いほど糖質の割合は高い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この文が誤り（なので正答）。運動が長く続くと、筋グリコーゲンの酸化は減り、血中の脂肪酸などに由来するエネルギーの割合が増える。「脂質より糖質」の順が逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "この文は正しい（なので不正解）。筋収縮に直接使われるエネルギーはATPの分解で得られる。クレアチンリン酸系・解糖系・有酸素系は、使ったATPをつくり直す仕組み。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "この文は正しい。無酸素性閾値（AT）は、心肺運動負荷試験の呼気ガス分析で、換気量やCO2排出量が急に増える点などから求められる。血中乳酸の変化から求める方法もある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "この文は正しい。最大酸素摂取量は、体が取り込んで使える酸素の最大値で、全身持久力（有酸素能力）を反映する指標。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "この文は正しい。酸素の供給が追いつかない条件では、解糖系でできたピルビン酸が乳酸になる。グリコーゲンの解糖でも乳酸が生じる。"
+     }
+    ],
+    "key_points": [
+     "長く続く運動ほど脂質の割合が増え、糖質の割合は減る。運動強度が高いほど糖質の割合は高い。",
+     "筋収縮に直接使うエネルギーはATP。クレアチンリン酸系・解糖系・有酸素系はATPの再合成の仕組み。",
+     "無酸素性閾値（AT）は、心肺運動負荷試験の呼気ガス分析で求められ、運動耐容能の指標になる。",
+     "最大酸素摂取量は全身持久力の指標。酸素が足りない解糖では乳酸ができる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動の強さ・長さとエネルギー源の変化",
+     "note": "鍛えた被験者5人を、最大酸素摂取量の25%、65%、85%の強さで運動させた研究では、強度が上がるほど、血糖の取り込みや筋グリコーゲンの酸化といった糖質の利用が増えた。65%の運動を2時間続けると、筋グリコーゲンと筋の中性脂肪の酸化は減り、血漿由来のエネルギー源（脂肪酸や血糖）へ移った。「20分で脂質が優位」は教科書的な目安で、実際の割合は強度、食事、トレーニング状況でも変わる。",
+     "reference": "Romijn JA et al. Regulation of endogenous fat and carbohydrate metabolism in relation to exercise intensity and duration. Am J Physiol 1993（PMID 8214047）の要旨 https://europepmc.org/article/MED/8214047"
+    },
+    {
+     "topic": "無酸素性閾値（AT）と心肺運動負荷試験",
+     "note": "心肺運動負荷試験では、CO2排出量がO2摂取量に比べて非線形に増える点や、分時換気量が急に増える点から、ATを求める。ATは最大酸素摂取量の約47〜64%で現れるとされ、ATが低いことは、酸素を運ぶ能力の低下を示す。血中乳酸を測る方法では、乳酸が安静時より上がり始める点を乳酸閾値として使う。",
+     "reference": "Cardiopulmonary exercise test（Wikipedia英語版）https://en.wikipedia.org/wiki/Cardiopulmonary_exercise_test、Lactate threshold（Wikipedia英語版）https://en.wikipedia.org/wiki/Lactate_threshold"
+    },
+    {
+     "topic": "最大酸素摂取量（VO2max）と持久力",
+     "note": "最大酸素摂取量は、運動中に取り込める酸素の最大の速さで、mL/(kg・分)で表すことが多い。心肺の持久力（全身持久力）を反映する代表的な指標だが、走る成績をこれだけで予測するには限界があり、走行の経済性や疲れにくさの違いも影響する。",
+     "reference": "最大酸素摂取量（Wikipedia日本語版）https://ja.wikipedia.org/wiki/最大酸素摂取量、VO2 max（Wikipedia英語版）https://en.wikipedia.org/wiki/VO2_max"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B069",
+     "title": "第56回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/8214047",
+     "title": "Romijn JA et al. Regulation of endogenous fat and carbohydrate metabolism in relation to exercise intensity and duration（Am J Physiol 1993）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cardiopulmonary_exercise_test",
+     "title": "Cardiopulmonary exercise test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lactate_threshold",
+     "title": "Lactate threshold（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/VO2_max",
+     "title": "VO2 max（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/最大酸素摂取量",
+     "title": "最大酸素摂取量（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/アデノシン三リン酸",
+     "title": "アデノシン三リン酸（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lactic_acid",
+     "title": "Lactic acid（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「20分以上」という数字は、「ある程度続けると脂質の割合が増える」という目安として使われる。糖質と脂質の順を逆にしないこと。また、「誤っているもの」を選ぶ問題なので、2〜5が正しい記述で、1だけが誤りという向きに注意する。",
+   "memory_tip": "糖質は「すぐ使える短期のエネルギー」、脂質は「長持ちするエネルギー」。長く続けるほど、脂質の出番が増える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩複合体（肩甲上腕リズム）",
+    "運動学／肩関節の外転"
+   ],
+   "stem": "肩関節外転150°の時の肩甲上腕関節外転角度で正しいのはどれか。",
+   "choices": [
+    "40°",
+    "60°",
+    "80°",
+    "100°",
+    "120°"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "腕を外転するとき、肩甲上腕関節の動きと肩甲骨の上方回旋（肩甲胸郭関節）は、約2:1の比で動く（肩甲上腕リズム）。肩関節外転150°のうち、2/3にあたる100°が肩甲上腕関節、残りの50°が肩甲骨の動き。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "40°だと、残りの肩甲骨の動きが110°になり、肩甲上腕関節のほうが小さくなって2:1にならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "60°だと、残りは90°。肩甲上腕関節が肩甲骨より小さくなり、2:1にならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "80°だと、残りは70°で、ほぼ1:1。2:1にならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "150°×2/3＝100°。残りの50°が肩甲骨の動きで、100：50＝2：1になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "120°だと、残りは30°で4:1になる。120°は、外転180°のときの肩甲上腕関節の角度（180°の2/3）にあたる。"
+     }
+    ],
+    "key_points": [
+     "肩甲上腕リズム：肩甲上腕関節 : 肩甲胸郭関節（肩甲骨の上方回旋）＝ 約2 : 1。",
+     "外転180°なら、肩甲上腕関節が120°、肩甲骨が60°。外転150°なら100°と50°。",
+     "問われている角度は全体の角度ではなく、肩甲上腕関節だけの角度。全体×2/3で求める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲上腕リズムの実測値",
+     "note": "2:1は教科書的な目安として広く使われる。健常者8人を対象に、肩甲骨面での挙上中の肩甲骨の動きを直接測った研究では、肩甲上腕関節と肩甲胸郭関節の動きの比は平均1.7:1だった。この間、肩甲骨は約50°上方回旋した。測り方や挙上の面などで値が変わるため、「資料により表現が違う」ことがある。国試では、2:1で答える。",
+     "reference": "McClure PW et al. Direct 3-dimensional measurement of scapular kinematics during dynamic movements in vivo. J Shoulder Elbow Surg 2001（PMID 11408911）の要旨 https://europepmc.org/article/MED/11408911"
+    },
+    {
+     "topic": "肩複合体の関節と外転にかかわる筋",
+     "note": "肩の動きは、肩甲上腕関節だけでなく、肩甲骨が胸郭の上を動く肩甲胸郭関節の動きが加わって、大きな可動域になる。肩の外転は、最初の約90°は三角筋と棘上筋、90°から180°は僧帽筋と前鋸筋が働く、という簡略な説明がある（詳しい筋の働きは教科書で確認する）。",
+     "reference": "Shoulder joint（Wikipedia英語版）https://en.wikipedia.org/wiki/Shoulder_joint"
+    },
+    {
+     "topic": "肩甲骨の動きの乱れ（肩甲骨運動異常）",
+     "note": "肩甲上腕リズムは、肩甲上腕関節と肩甲骨の協調した動きで、一方が乱れるともう一方に影響する。肩甲骨の動きの乱れ（肩甲骨運動異常）は、肩の不安定性との関連が論じられている。",
+     "reference": "Wagner ER. Shoulder Instability from Scapular Dyskinesia. Curr Rev Musculoskelet Med 2026（PMID 41886166）の要旨のみ確認（検索結果の要約）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B070",
+     "title": "第56回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/11408911",
+     "title": "McClure PW et al. Direct 3-dimensional measurement of scapular kinematics during dynamic movements in vivo（J Shoulder Elbow Surg 2001）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+     "title": "Shoulder joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/41886166",
+     "title": "Wagner ER. Shoulder Instability from Scapular Dyskinesia: How Rebalancing the Scapula Stabilizes the Shoulder（Curr Rev Musculoskelet Med 2026）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "150°は、肩関節全体の外転角度。肩甲上腕関節だけの角度と取り違えないこと。2:1は目安で、実測では少し違う報告もあるが、国試では2:1で計算する。",
+   "memory_tip": "全体の角度の2/3が肩甲上腕関節、1/3が肩甲骨。180°なら120°と60°、と覚えて、与えられた角度に2/3をかける。"
+  }
+ ]
+}

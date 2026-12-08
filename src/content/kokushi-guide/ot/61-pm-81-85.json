@@ -1,0 +1,555 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "評価学／認知機能検査（HDS-R）",
+    "評価学／MMSEとの違い"
+   ],
+   "stem": "HDS-Rの質問に含まれるのはどれか。2つ選べ。",
+   "choices": [
+    "「何か文章を書いてください」",
+    "「私の手の形を真似してください」",
+    "「この図版を見て何が見えるか答えてください」",
+    "「私がこれから言う数字を逆から言ってください」",
+    "「知っている野菜の名前をできるだけ多く言ってください」"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4と5。HDS-R（改訂長谷川式簡易知能評価スケール）は9つの質問・30点満点の検査で、その中に「数字の逆唱」（6番）と「野菜の名前をできるだけ多く言う」（9番）がある。HDS-Rは全部の質問に口で答える形なので、書く・まねる・図を見て答える課題は入っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "文章を書く課題（書字）はHDS-Rにはない。書字はMMSE（ミニメンタルステート検査）の項目の一つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手の形をまねる（模倣する）課題はHDS-Rにはない。HDS-Rは口頭で答える質問だけでできていて、体を動かす課題を含まない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図版を見せて答えさせる課題はHDS-Rにはない。HDS-Rで見せるのは、時計・鍵などの実物の品物5つで、隠したあとに何があったかを言ってもらう（8番の物品記銘）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "HDS-Rの6番が数字の逆唱。3桁（6-8-2）と4桁（3-5-2-9）を逆から言ってもらい、3桁で失敗したらそこで打ち切る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "HDS-Rの9番が野菜の名前の列挙（語の流暢性）。5個までは0点で、6個で1点、そこから1個ふえるごとに1点、10個で5点になる。"
+     }
+    ],
+    "key_points": [
+     "HDS-Rは9項目・30点満点、全部口頭で答える。20点以下で認知症の疑いとされる。",
+     "HDS-Rの9項目：年齢、日時の見当識、場所の見当識、3つの言葉の記銘、100から7を引く計算、数字の逆唱、3つの言葉の遅延再生、5つの物品記銘、野菜の名前の列挙。",
+     "MMSEにあってHDS-Rにないもの：書字（文章を書く）、図形の模写、3段階の口頭命令、読解など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "HDS-Rの質問と配点",
+     "note": "年齢（2年までの誤差は正解）、年月日と曜日、今いる場所、3つの言葉（桜・猫・電車など）の記銘、100-7の連続計算（2回）、数字の逆唱（3桁・4桁）、3つの言葉の遅延再生（ヒントで1点）、5つの品物の記銘、野菜の名前の列挙の9項目。合計30点。",
+     "reference": "厚生労働省『参考資料7-2 層別化の指標についての補足説明とHDS-R評価用紙』（2009年）https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-sankou7-2.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "MMSE（Mini-Mental State Examination）",
+     "note": "1975年にFolsteinらが作った、国際的によく使われる認知機能検査。見当識、記銘、計算、想起、呼称、復唱、三段階命令、読解、書字、構成の11項目・30点満点。23点以下で認知機能低下や認知症が疑われる、とされることが多い（基準点は報告により違いがある）。",
+     "reference": "長寿科学振興財団『第3章 認知症の診断 4.認知機能検査』https://www.tyojyu.or.jp/kankoubutsu/gyoseki/ninchisho-yobo-care/h30-3-4.html（本文を確認）"
+    },
+    {
+     "topic": "認知機能検査の使い分け（HDS-R・MMSE・MoCA）",
+     "note": "HDS-RとMMSEはどちらも約10分の個別検査。MoCAは約15分かかるが、軽度認知障害（MCI）を見つけるのに向くとされる。MMSEは学歴や職歴の影響を受けやすい、という注意点も示されている。",
+     "reference": "厚生労働省『参考資料7-2』（表1 二次スクリーニングの評価尺度）https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-sankou7-2.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot81-85national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題81～85】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM081/",
+     "title": "61PM081｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B081",
+     "title": "第61回OT国試 午後第81問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-sankou7-2.pdf",
+     "title": "参考資料7-2 層別化の指標についての補足説明とHDS-R評価用紙（厚生労働省、2009年）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/kankoubutsu/gyoseki/ninchisho-yobo-care/h30-3-4.html",
+     "title": "第3章 認知症の診断 4.認知機能検査（長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "HDS-RとMMSEは、見当識・記銘・計算など共通の項目が多いので取り違えやすい。「書く・描く・動作をする」課題が出てきたら、HDS-Rではなく、MMSEなど別の検査だと考える。",
+   "memory_tip": "HDS-Rは「全部しゃべって答える検査」。紙と鉛筆や、体を使う課題がない、と押さえておくと、選択肢をしぼりやすい。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "老年学／サルコペニア（AWGS 2019）",
+    "評価学／身体機能評価"
+   ],
+   "stem": "サルコペニア（AWGS 2019〈Asian Working Group for Sarcopenia 2019〉）の評価項目はどれか。2つ選べ。",
+   "choices": [
+    "筋量",
+    "身長",
+    "体重",
+    "骨密度",
+    "歩行速度"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。AWGS 2019では、サルコペニアを「筋量」「筋力（握力）」「身体機能（歩行速度・5回椅子立ち上がり・SPPB）」の3つで判定する。選択肢の中では、筋量と歩行速度がこれに当たる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "筋量（四肢の骨格筋量）はDXA法またはBIA法で測り、身長の2乗で割った値で判定する。筋量の低下は、サルコペニアと判定するための必須の条件。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "身長は、筋量を身長の2乗で割って補正するときに使う数値で、それ自体を評価する項目ではない。評価項目は筋量・筋力・身体機能の3つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体重は評価項目ではない。AWGS 2019は、身長で補正した筋量を使う考え方をそのまま残しており、体重（BMI）で補正する方法は、まだ証拠が足りないとして採用していない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨密度は骨粗鬆症の評価に使う指標。サルコペニアは骨ではなく、筋肉の量・力・働きで判定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "歩行速度は身体機能の指標で、6m歩行で1.0m/秒未満を低下とする。身体機能は、5回椅子立ち上がりテスト（12秒以上）やSPPB（9点以下）で判定してもよい。"
+     }
+    ],
+    "key_points": [
+     "AWGS 2019の3本柱：筋量（DXA・BIA）、筋力（握力）、身体機能（歩行速度・5回椅子立ち上がり・SPPB）。",
+     "筋量の低下＋（握力の低下 または 身体機能の低下）でサルコペニア。3つとも低下で重症サルコペニア。",
+     "基準値：握力 男性28kg未満・女性18kg未満、歩行速度1.0m/秒未満、5回椅子立ち上がり12秒以上、SPPB 9点以下。",
+     "筋量の基準：DXA 男性7.0・女性5.4kg/m²未満、BIA 男性7.0・女性5.7kg/m²未満。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "AWGS 2019の判定の流れ",
+     "note": "まず下腿周囲長（男性34cm未満・女性33cm未満）、SARC-F（4点以上）、SARC-CalF（11点以上）のどれかでふるい分けを行い、そのあと握力や身体機能、筋量を測る流れが示されている。地域向けと病院向けで別の手順が提案された。",
+     "reference": "Chen LK, et al. Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment. J Am Med Dir Assoc. 2020（PMID 32033882、Europe PMCで要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/32033882/"
+    },
+    {
+     "topic": "「サルコペニアの可能性あり（possible sarcopenia）」",
+     "note": "AWGS 2019では、筋量を測る機器がない地域や診療所向けに、握力の低下か身体機能の低下のどちらかだけで「サルコペニアの可能性あり」とする区分が加わった。早めに運動や栄養の対策を始めるためのもの。",
+     "reference": "健康長寿ネット『サルコペニアの診断』https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html（本文を確認）／Chen LK, et al. 2020（要約のみ確認）"
+    },
+    {
+     "topic": "サルコペニアへの運動",
+     "note": "サルコペニア診療ガイドライン2017年版では、予防や改善のために運動、特にレジスタンス運動（いわゆる筋トレ）が勧められている。太ももの前やお尻など、体を支える大きな筋肉を鍛えることが大切とされる。",
+     "reference": "健康長寿ネット『サルコペニアに対する運動』https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-undo.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot81-85national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題81～85】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM082/",
+     "title": "61PM082｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B082",
+     "title": "第61回OT国試 午後第82問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32033882/",
+     "title": "Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment（J Am Med Dir Assoc 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html",
+     "title": "サルコペニアの診断（健康長寿ネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "身長は筋量の計算（kg/m²）に使うので「関係ありそう」に見えるが、評価項目そのものではない。骨密度は骨粗鬆症の指標で、サルコペニアと取り違えないこと。",
+   "memory_tip": "サルコペニアは「筋肉の量・力・働き」の3つで見る、と整理する。量は筋量、力は握力、働きは歩く速さ。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "神経学／脳神経と反射",
+    "評価学／脳神経検査"
+   ],
+   "stem": "角膜反射に関わるのはどれか。2つ選べ。",
+   "choices": [
+    "視神経",
+    "外転神経",
+    "顔面神経",
+    "三叉神経",
+    "動眼神経"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。角膜反射は、角膜に触れるとまばたきが起こる反射で、刺激を感じて伝える側（求心路）が三叉神経の第1枝（眼神経）、まぶたを閉じる側（遠心路）が顔面神経（眼輪筋を動かす）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視神経は見たものの情報（視覚）を伝える神経で、角膜に触れた感覚は伝えない。視神経は、視力・視野や対光反射の検査で調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外転神経は外側直筋を動かし、目を外に向ける運動神経。まばたき（まぶたを閉じる動き）には関わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "顔面神経は眼輪筋を収縮させてまぶたを閉じる。角膜反射の遠心路（出口）にあたる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "角膜の感覚は三叉神経の第1枝（眼神経）が伝える。角膜反射の求心路（入口）にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "動眼神経は、目を動かす筋（外側直筋・上斜筋以外）、上眼瞼挙筋（まぶたを上げる筋）、瞳孔括約筋を支配する。まぶたを閉じる筋は動かさないので、角膜反射の経路には入らない。"
+     }
+    ],
+    "key_points": [
+     "角膜反射：求心路＝三叉神経（第1枝・眼神経）、遠心路＝顔面神経（眼輪筋）。",
+     "角膜反射がないときは、三叉神経か顔面神経のどちらかの障害を考える。",
+     "顔面神経まひでは角膜に触れたことは感じるが、まばたきが弱い。三叉神経の障害では、触れたこと自体を感じにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "三叉神経の3つの枝",
+     "note": "三叉神経は最も大きな脳神経で、眼神経（第1枝）・上顎神経（第2枝）・下顎神経（第3枝）に分かれ、顔の皮膚や粘膜の感覚を伝える。下顎神経には運動線維もあり、咀嚼筋を動かす。角膜の感覚は眼神経が受け持つ。",
+     "reference": "TeachMeAnatomy『The Trigeminal Nerve (CN V)』https://teachmeanatomy.info/head/cranial-nerves/trigeminal-nerve/（本文を確認）"
+    },
+    {
+     "topic": "脳神経検査での角膜反射の調べ方",
+     "note": "角膜の下側か外側を、綿の先などでそっと触れて、まばたきが起こるかを見る。顔面のまひでまばたきが弱いのか、角膜の感覚が落ちているのかを区別する。コンタクトレンズを使っている人は、角膜の感覚が落ちていることがよくあるとされる。",
+     "reference": "MSD Manual Professional Edition『How To Assess the Cranial Nerves』https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves（本文を確認）"
+    },
+    {
+     "topic": "目の動きに関わる3つの脳神経",
+     "note": "動眼神経（III）は上直筋・下直筋・内側直筋・下斜筋と上眼瞼挙筋を動かし、瞳孔括約筋も支配する。滑車神経（IV）は上斜筋、外転神経（VI）は外側直筋を動かす。",
+     "reference": "TeachMeAnatomy『Cranial Nerves Anatomy』（脳神経のまとめ表）https://teachmeanatomy.info/head/cranial-nerves/summary/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot81-85national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題81～85】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM083/",
+     "title": "61PM083｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B083",
+     "title": "第61回OT国試 午後第83問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/trigeminal-nerve/",
+     "title": "The Trigeminal Nerve (CN V)（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How To Assess the Cranial Nerves（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/summary/",
+     "title": "Cranial Nerves Anatomy（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「目の反射だから視神経・動眼神経」と考えると間違える。角膜反射は「触られた感覚」と「まぶたを閉じる運動」なので、顔の感覚の神経（三叉神経）と表情筋の神経（顔面神経）の組み合わせ。動眼神経はまぶたを「上げる」筋の神経で、「閉じる」筋ではない。",
+   "memory_tip": "「三叉神経が感じて、顔面神経が閉じる」。顔の感覚は三叉、顔の筋肉（表情筋・眼輪筋）は顔面、と役割で分ける。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "臨床医学／がんの病期分類（TNM分類）",
+    "がんのリハビリテーション"
+   ],
+   "stem": "TNM分類で誤っているのはどれか。",
+   "choices": [
+    "がんの病期分類である。",
+    "腫瘍の大きさを含める。",
+    "遠隔転移の有無を含める。",
+    "臓器に特異的な分類である。",
+    "リンパ行性転移の有無を含める。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。TNM分類は、T（原発腫瘍の大きさ・広がり）、N（所属リンパ節への転移）、M（遠隔転移）の3つでがんの広がりを表す病期分類で、多くの種類のがんに共通して使う枠組み。1つの臓器だけのための分類ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。TNM分類は、T・N・Mの組み合わせから病期（ステージ）を決める、がんの病期分類。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。T（Tumor）が原発腫瘍の大きさや周りへの広がりを表す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。M（Metastasis）が遠隔転移の有無を表す（なければM0、あればM1）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "誤った記述なので、これが正答。TNM分類は多くの種類のがんに使われる共通の枠組みで、特定の臓器だけの分類ではない。ただし、T1〜T4などの細かい区切りの基準は、がんの部位や種類ごとに決められている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。N（Node）が所属リンパ節への転移、つまりリンパの流れにのった転移の有無と程度を表す。"
+     }
+    ],
+    "key_points": [
+     "T＝原発腫瘍（大きさ・広がり）、N＝所属リンパ節転移、M＝遠隔転移。",
+     "TNM分類は多くのがんに共通の枠組み（国際対がん連合〈UICC〉が提案）。日本でも標準的な基準。",
+     "細かい基準はがんの部位ごとに違う。脳・脊髄の腫瘍や血液のがんなど、TNM以外の分類を使うがんもある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "病期（ステージ）とは",
+     "note": "病気の進み具合を表す言葉で、がんの大きさ、周りへの広がり、リンパ節や他の臓器への転移の有無で決める。治療方針を決めるうえで大切な情報。日本では、がんの種類によってはTNM分類をもとにした国内独自の分類（取扱い規約）もある。",
+     "reference": "国立がん研究センター がん情報サービス 用語集『病期』https://ganjoho.jp/public/qa_links/dictionary/dic01/modal/byoki.html（本文を確認）"
+    },
+    {
+     "topic": "TNMの記号の読み方",
+     "note": "TX・T0・T1〜T4、NX・N0・N1〜N3、M0・M1のように、記号のあとに数字をつけて表す（例：T3N1M0）。数字が大きいほど、腫瘍が大きい、または転移が多いことを示す。T・N・Mを組み合わせて、ステージⅠ〜Ⅳに分ける。",
+     "reference": "National Cancer Institute『Cancer Staging』https://www.cancer.gov/about-cancer/diagnosis-staging/staging（本文を確認）"
+    },
+    {
+     "topic": "臨床分類と病理分類（cTNM・pTNM）",
+     "note": "診察や画像検査などで決めるのが臨床的TNM（cTNM）、手術で取った組織を調べて決めるのが病理学的TNM（pTNM）。同じ人でも、手術の前と後で分類が変わることがある。",
+     "reference": "Wikipedia『TNM分類』https://ja.wikipedia.org/wiki/TNM分類（本文を確認。出典が少ない記事なので補助的に使用）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot81-85national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題81～85】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM084/",
+     "title": "61PM084｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B084",
+     "title": "第61回OT国試 午後第84問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+     "title": "Cancer Staging（National Cancer Institute）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/qa_links/dictionary/dic01/modal/byoki.html",
+     "title": "病期（国立がん研究センター がん情報サービス 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/TNM分類",
+     "title": "TNM分類（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。4の「臓器に特異的」は、「細かい基準は臓器ごとに違う」ことと混同しやすい。枠組みは共通、細部は部位ごと、と分けて考える。なお、解説によっては「臓器ごとに評価方法は変わらない」と書かれているものもあるが、実際にはT・Nの細かい基準は部位ごとに決められており、資料により表現が違う。",
+   "memory_tip": "T＝Tumor（腫瘍）、N＝Node（リンパ節）、M＝Metastasis（転移）。英語の頭文字で覚える。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "解剖学・生理学／間脳（視床下部）",
+    "生理学／ホメオスターシス"
+   ],
+   "stem": "ホメオスターシスを維持する中枢があるのはどれか。",
+   "choices": [
+    "下垂体",
+    "視床",
+    "視床下部",
+    "松果体",
+    "脳梁"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の視床下部。視床下部は、体温の維持、食欲やのどの渇きの調節、睡眠と覚醒、下垂体のホルモンの調節など、体の状態を一定に保つ働き（ホメオスターシス）の中枢。自律神経と内分泌の両方をまとめて調節している。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下垂体は多くのホルモンを出す内分泌腺だが、その働きの多くは、すぐ上にある視床下部に調節されている。中枢は視床下部のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床は、痛み・触覚・温度などの感覚情報をまとめて大脳皮質へ送る中継の場所。ホメオスターシスの中枢は、その下にある視床下部。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "視床下部は、体温の維持、食欲とのどの渇きの調節、睡眠と覚醒、下垂体のホルモンの調節など、体の自動的な働きを調整する中枢。自律神経系への指令にも関わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "松果体はメラトニンというホルモンを出し、睡眠と覚醒のリズムに関わる。体温・食欲・水分などをまとめて調節する中枢ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脳梁は、左右の大脳半球をつなぐ神経線維の束。左右の情報をやり取りする通り道で、ホメオスターシスの中枢ではない。"
+     }
+    ],
+    "key_points": [
+     "ホメオスターシス（恒常性）の中枢は視床下部（間脳）。",
+     "視床下部の主な働き：体温調節、摂食（食欲）、飲水（のどの渇き）、睡眠・覚醒、下垂体ホルモンの調節、自律神経の調節。",
+     "視床＝感覚の中継、視床下部＝体の自動調節。名前が似ているので役割で区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床下部と下垂体の関係",
+     "note": "下垂体はほかの多くの内分泌腺を調節するので「マスター腺」とも呼ばれるが、下垂体自身は、すぐ上にある視床下部に大きく調節されている。下垂体は前葉と後葉に分かれ、茎のような構造で視床下部とつながっている。",
+     "reference": "MSD Manual Consumer Version『Overview of the Pituitary Gland』https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/pituitary-gland-disorders/overview-of-the-pituitary-gland（本文を確認）"
+    },
+    {
+     "topic": "大脳の皮質下構造の役割",
+     "note": "大脳基底核は運動を滑らかにし、視床は感覚情報をまとめて大脳皮質とやり取りし、視床下部は睡眠と覚醒・体温・食欲とのどの渇き・下垂体ホルモンなどを調整する。左右の大脳半球は脳梁でつながっている。",
+     "reference": "MSDマニュアル家庭版『脳』https://www.msdmanuals.com/ja-jp/home/09-脳、脊髄、末梢神経の病気/神経系の生物学/脳（本文を確認）"
+    },
+    {
+     "topic": "松果体とメラトニン",
+     "note": "メラトニンは脳の中央にある松果体で作られるホルモンで、睡眠と覚醒のサイクルを調節する。時差ぼけや一時的な不眠に使われることがある。",
+     "reference": "MSD Manual Consumer Version『Melatonin』https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/melatonin（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot81-85national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題81～85】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM085/",
+     "title": "61PM085｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B085",
+     "title": "第61回OT国試 午後第85問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/09-脳、脊髄、末梢神経の病気/神経系の生物学/脳",
+     "title": "脳（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/pituitary-gland-disorders/overview-of-the-pituitary-gland",
+     "title": "Overview of the Pituitary Gland（MSD Manual Consumer Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/melatonin",
+     "title": "Melatonin（MSD Manual Consumer Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「視床」と「視床下部」の取り違えがねらわれやすい。また、下垂体はホルモンを出す場所なので中枢に見えるが、下垂体を調節しているのは視床下部。",
+   "memory_tip": "視床下部は「体の自動調節の司令塔」、下垂体は「その指令を受けてホルモンを出す係」と上下関係で整理する。"
+  }
+ ]
+}

@@ -1,0 +1,538 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "老年学／認知症・MCI",
+    "疫学／有病率"
+   ],
+   "stem": "我が国の65歳以上の高齢者における軽度認知障害〈MCI〉の有病率で適切なのはどれか。",
+   "choices": [
+    "5 %",
+    "15 %",
+    "35 %",
+    "55 %",
+    "75 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "厚生労働省が公表した2022年の推計では、65歳以上の高齢者の軽度認知障害（MCI）の有病率は15.5％。選択肢の中で最も近いのは15％なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "低すぎる。国の推計ではMCIは高齢者のおよそ7人に1人（15％前後）で、5％ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "2022年の推計値15.5％に最も近い。古い推計（2012年）でも13％程度で、どちらも「十数％」の範囲に入る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "高すぎる。2022年の推計では、認知症（12.3％）とMCI（15.5％）を合わせても約28％で、MCIだけで35％にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "高齢者の半数以上がMCIということになり、推計と大きく離れている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高齢者の大多数がMCIということになり、明らかに過大。"
+     }
+    ],
+    "key_points": [
+     "65歳以上のMCI有病率は約15％（2022年推計15.5％）、認知症は約12％（同12.3％）。",
+     "認知症とMCIを合わせると高齢者の約28％。",
+     "MCIは、もの忘れなど軽い認知機能の低下はあるが、日常生活は自立していて認知症とは診断されない状態。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "認知症とMCIの将来推計",
+     "note": "2022年の高齢者数を基にした推計では、認知症高齢者は443.2万人、MCI高齢者は558.5万人。年齢別の有病率が変わらないと仮定すると、2040年には認知症584.2万人、MCI612.8万人になると見込まれている。人数の多さから、地域での早期の気づきと支援が重視されている。",
+     "reference": "厚生労働省「認知症および軽度認知障害（MCI）の高齢者数と有病率の将来推計」https://www.mhlw.go.jp/content/001279920.pdf"
+    },
+    {
+     "topic": "MCIの位置づけ",
+     "note": "MCIは正常と認知症の中間にあたる段階で、日常生活が自立しているかどうかが認知症との大きな違い。MCIからアルツハイマー型認知症などに進む人もいれば、正常に戻る人もいるため、早めに見つけて生活習慣や運動などの対策につなげることが大切とされる。",
+     "reference": "厚生労働省「認知症および軽度認知障害（MCI）の高齢者数と有病率の将来推計」https://www.mhlw.go.jp/content/001279920.pdf（MCIの定義の注記）"
+    },
+    {
+     "topic": "年齢と有病率",
+     "note": "認知症・MCIの有病率は年齢が上がるほど高くなる。国試では「高齢者全体の有病率」と「85歳以上など特定の年齢層の有病率」を取り違えないよう、問われている対象年齢を必ず確認する。",
+     "reference": "厚生労働省「認知症および軽度認知障害（MCI）の高齢者数と有病率の将来推計」https://www.mhlw.go.jp/content/001279920.pdf（年齢階級別の有病率の図）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-examanation-am/",
+     "title": "第60回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A026",
+     "title": "第60回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM026/",
+     "title": "60AM026｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001279920.pdf",
+     "title": "認知症および軽度認知障害（MCI）の高齢者数と有病率の将来推計（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "推計の時期で数字が少し違う。2012年の推計（認知症約15％、MCI約13％）と2022年の推計（認知症12.3％、MCI15.5％）を混同しやすいが、どちらでもMCIは「十数％」なので15％を選べばよい。",
+   "memory_tip": "「高齢者のMCIも認知症も、だいたい7〜8人に1人。合わせて4人に1人強」と、割合の大きさでつかんでおく。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "整形外科学／関節リウマチ",
+    "運動学／手指の変形"
+   ],
+   "stem": "スワンネック変形で過伸展となるのはどれか。",
+   "choices": [
+    "遠位指節間関節",
+    "遠位橈尺関節",
+    "近位指節間関節",
+    "手根中手関節",
+    "中手指節間関節"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "スワンネック変形は、近位指節間関節（PIP）が過伸展し、遠位指節間関節（DIP）が屈曲する変形。横から見ると白鳥の首のように見える。過伸展するのはPIPなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "スワンネック変形ではDIPは屈曲する。DIPが過伸展するのは、PIP屈曲・DIP過伸展となるボタン穴変形のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "遠位橈尺関節は前腕の回内・回外にかかわる関節で、指の変形であるスワンネック変形とは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "PIPの過伸展がスワンネック変形の中心となる所見。関節リウマチなどで手指の腱や靭帯のバランスが崩れて起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手根中手関節（CM関節）は手根骨と中手骨の間の関節で、スワンネック変形で過伸展する関節ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スワンネック変形では、中手指節間関節（MP関節）はむしろ屈曲位をとることが多い。過伸展の中心はPIP。"
+     }
+    ],
+    "key_points": [
+     "スワンネック変形：PIP過伸展＋DIP屈曲（MPは屈曲位のことが多い）。",
+     "ボタン穴変形：PIP屈曲＋DIP過伸展。PIPとDIPの向きが、スワンネックと正反対。",
+     "どちらも関節リウマチで見られる代表的な手指の変形。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの手の変形",
+     "note": "関節リウマチでは、両手の指の関節が左右対称に腫れ、朝のこわばりが目立つ。進行すると関節が壊れて脱臼し、指が強く変形することがある。代表的な変形として、スワンネック変形、ボタン穴変形、MP関節での尺側偏位などが国試でよく問われる。",
+     "reference": "日本整形外科学会「関節リウマチ」https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html（変形の名称自体はこのページにはない）"
+    },
+    {
+     "topic": "スワンネック変形の治療",
+     "note": "PIPの過伸展を防ぐために、スプリント（装具）などの保存療法や、手掌側の腱を使ってPIPの過伸展を制限する手術（掌側腱固定）が行われる。手術後も時間がたつと過伸展が戻ることがあると報告されている。",
+     "reference": "Kiziridis G, Giddins GEB. Volar Tenodesis for the Treatment of Swan-neck Deformity; A Systematic Review. J Hand Surg Asian Pac Vol 2017. https://doi.org/10.1142/S0218810417300030（要約のみ確認）"
+    },
+    {
+     "topic": "手指の関節の名前",
+     "note": "指先から順に、DIP（遠位指節間関節）、PIP（近位指節間関節）、MP（中手指節間関節）、CM（手根中手関節）。母指は指節が2つなのでIP関節が1つだけ。変形の問題は、関節名と略号の対応が取れていないと解けない。",
+     "reference": "（関節名の対応は一般的な解剖学の知識。本問の解説サイト3つの記述で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-examanation-am/",
+     "title": "第60回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A027",
+     "title": "第60回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM027/",
+     "title": "60AM027｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1142/S0218810417300030",
+     "title": "Volar Tenodesis for the Treatment of Swan-neck Deformity; A Systematic Review（J Hand Surg Asian Pac Vol 2017、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "スワンネックとボタン穴は、PIPとDIPの向きが逆なだけなので入れ替えやすい。「DIPが過伸展」はボタン穴変形の特徴。",
+   "memory_tip": "白鳥の首は、首の真ん中（PIP）が反り返り、頭（DIP）が下を向く形、と指の形をそのまま思い浮かべる。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "栄養学／基礎代謝"
+   ],
+   "stem": "基礎代謝量で正しいのはどれか。",
+   "choices": [
+    "体温上昇に伴い低くなる。",
+    "慢性炎症性疾患では高くなる。",
+    "除脂肪体重が少ないと高くなる。",
+    "思春期以降は加齢とともに高くなる。",
+    "同一年齢では男性のほうが女性より低い。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "慢性的な炎症が続くと、炎症にかかわる物質（サイトカイン）の働きで代謝が高まり、基礎代謝量は高くなる。ほかの選択肢は、体温・除脂肪体重・年齢・性別の影響の向きがすべて逆なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "向きが逆。体温が上がると体内の化学反応が速くなり、代謝は高まる。発熱時の基礎代謝量は高くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "関節リウマチなどの慢性炎症では、サイトカインの影響で安静時のエネルギー消費が増えることが報告されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "向きが逆。基礎代謝量は体重よりも除脂肪量（筋肉など）と強く関係し、除脂肪体重が少ないほど低くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "思春期以降は、加齢とともに筋肉量が減り、基礎代謝量は低くなっていく。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "同じ年齢なら、筋肉量（除脂肪量）の多い男性のほうが女性より高い。食事摂取基準の基礎代謝量も、どの年齢層でも男性が上回る。"
+     }
+    ],
+    "key_points": [
+     "基礎代謝量は除脂肪量（筋肉など）と強く関係する。除脂肪量が多いほど高い。",
+     "上げる要因：発熱（体温上昇）、慢性炎症、甲状腺機能亢進など。",
+     "下げる要因：加齢（思春期以降）、筋肉量の減少。同年齢では男性＞女性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "基礎代謝基準値（日本人の食事摂取基準）",
+     "note": "基礎代謝基準値（体重1kgあたり1日のkcal）は、幼児期が最も高く、年齢とともに下がる。参照体重での基礎代謝量は、18〜29歳で男性1,530kcal、女性1,110kcal、75歳以上で男性1,280kcal、女性1,010kcal。基礎代謝量は早朝空腹時に、快適な室温で安静仰臥位・覚醒状態で測る。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2020年版）」エネルギー（表5 参照体重における基礎代謝量）https://www.mhlw.go.jp/content/10904750/000586556.pdf"
+    },
+    {
+     "topic": "関節リウマチと代謝（リウマチ性悪液質）",
+     "note": "関節リウマチの人23人と健常者23人を比べた研究では、リウマチの人のほうが体細胞量が13％少なく、安静時のエネルギー消費量が12％高かった。TNF-αやIL-1βといったサイトカインの産生量が、エネルギー消費の高さと関係していた。筋肉が減っているのに代謝は高い状態で、栄養や運動の面で配慮が必要になる。",
+     "reference": "Roubenoff R, et al. Rheumatoid cachexia: cytokine-driven hypermetabolism accompanying reduced body cell mass in chronic inflammation. J Clin Invest 1994. https://doi.org/10.1172/JCI117244（要約のみ確認）"
+    },
+    {
+     "topic": "身体活動レベル（PAL）",
+     "note": "1日のエネルギー必要量は「基礎代謝量×身体活動レベル」で推定する。身体活動レベルは、1日のエネルギー消費量を基礎代謝量で割った値。肥満の人に基礎代謝基準値をそのまま使うと基礎代謝量を高く見積もりすぎ、やせの人では低く見積もる、と注意書きがある。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2020年版）」エネルギー https://www.mhlw.go.jp/content/10904750/000586556.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-examanation-am/",
+     "title": "第60回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A028",
+     "title": "第60回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM028/",
+     "title": "60AM028｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/000586556.pdf",
+     "title": "日本人の食事摂取基準（2020年版）エネルギー（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1172/JCI117244",
+     "title": "Rheumatoid cachexia: cytokine-driven hypermetabolism accompanying reduced body cell mass in chronic inflammation（J Clin Invest 1994、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "1・3・4・5は、どれも「影響の向き」を逆にした文。要素自体（体温・除脂肪体重・年齢・性別）は基礎代謝に関係するので、向きまで確認しないと迷う。",
+   "memory_tip": "「筋肉が多い・熱がある・炎症がある」は代謝が上がる、「年をとる・筋肉が減る」は下がる、と二つに分けて考える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／UPDRS",
+    "神経内科学／パーキンソン病"
+   ],
+   "stem": "UPDRS〈Unified Parkinson’s Disease Rating Scale〉Version 3.0の運動能力検査の項目はどれか。",
+   "choices": [
+    "嚥下",
+    "固縮",
+    "転倒",
+    "寝返り",
+    "歩行中のすくみ"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "UPDRS第3版は、PartⅠ（精神・行動・気分）、PartⅡ（日常生活動作）、PartⅢ（運動能力検査）、PartⅣ（治療の合併症）の4部構成。固縮は、検者が頸部や手足を他動的に動かして調べるPartⅢの項目なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "嚥下はPartⅡ（日常生活動作）の項目。本人や家族から普段の様子を聞き取って評価する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "固縮はPartⅢ（運動能力検査）の項目。検者が実際に主な関節を他動的に動かして、抵抗の強さを評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "転倒（すくみと関係しないもの）はPartⅡの項目。PartⅢで評価するのは、検者が後ろに引いて調べる「姿勢の安定性」。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "寝返り（寝具の調整を含む）はPartⅡの項目。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第3版では、歩行中のすくみはPartⅡの項目。PartⅢにあるのは「歩行」や「姿勢の安定性」。なお改訂版のMDS-UPDRSではPartⅢにも「歩行のすくみ」が加わっているため、版の違いに注意。"
+     }
+    ],
+    "key_points": [
+     "UPDRS第3版は4部構成：Ⅰ精神・行動・気分、Ⅱ日常生活動作、Ⅲ運動能力検査、Ⅳ治療の合併症。",
+     "PartⅢ（運動能力検査）の主な項目：言語、表情、安静時振戦、動作・姿勢時振戦、固縮、指タップ、手の運動、手の回内回外、下肢の敏捷性、椅子からの立ち上がり、姿勢、歩行、姿勢の安定性、全身の動作緩慢。",
+     "聞き取って評価する項目はPartⅡ、検者が診察して評価する項目はPartⅢ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MDS-UPDRS（改訂版）",
+     "note": "国際パーキンソン病・運動障害疾患学会（MDS）が、第3版の分かりにくさや非運動症状の不足を指摘し、改訂版を作った。改訂版もPartⅠ〜Ⅳの4部構成だが、PartⅡは「日常生活での運動面の体験」、PartⅢには「つま先タップ」「歩行のすくみ」「振戦の持続性」などが加わっている。",
+     "reference": "MDS-UPDRS（英語版、2019年8月更新）https://www.movementdisorders.org/MDS-Files1/PDFs/Rating-Scales/MDS-UPDRS_English_FINAL_Updated_August2019.pdf／Movement Disorder Society Task Force. The UPDRS: status and recommendations. Mov Disord 2003. https://doi.org/10.1002/mds.10473（後者は要約のみ確認）"
+    },
+    {
+     "topic": "UPDRS第3版の採点",
+     "note": "第3版は、PartⅠ〜Ⅳを通して1〜42番の42項目。ほとんどの項目は0〜4点の5段階で、点数が高いほど重い。PartⅣ（治療の合併症）の一部は「はい／いいえ」の0・1点で答える。症状ごとに細かく点数化できるので、治療やリハビリの効果判定に使われる。",
+     "reference": "VA Parkinson's Disease Research, Education and Clinical Centers「Unified Parkinson's Disease Rating Scale」https://www.parkinsons.va.gov/resources/UPDRS.asp"
+    },
+    {
+     "topic": "UPDRSでの固縮の調べ方",
+     "note": "第3版の固縮（22番）は、座ってリラックスした状態で、主な関節を検者が他動的に動かして判定する。歯車のようなカクカクした抵抗（歯車様）があるかどうかは、点数には含めない。抵抗の強さで0〜4点をつける。",
+     "reference": "VA Parkinson's Disease Research, Education and Clinical Centers「Unified Parkinson's Disease Rating Scale」https://www.parkinsons.va.gov/resources/UPDRS.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-examanation-am/",
+     "title": "第60回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A029",
+     "title": "第60回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM029/",
+     "title": "60AM029｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.parkinsons.va.gov/resources/UPDRS.asp",
+     "title": "Unified Parkinson's Disease Rating Scale（米国退役軍人省 PADRECC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.movementdisorders.org/MDS-Files1/PDFs/Rating-Scales/MDS-UPDRS_English_FINAL_Updated_August2019.pdf",
+     "title": "MDS-UPDRS（英語版、2019年8月更新、国際パーキンソン病・運動障害疾患学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.10473",
+     "title": "The Unified Parkinson's Disease Rating Scale (UPDRS): status and recommendations（Mov Disord 2003、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「歩行」はPartⅢだが、「歩行中のすくみ」は第3版ではPartⅡ。また、改訂版MDS-UPDRSではPartⅢに「歩行のすくみ」があるので、問題文の「Version 3.0」を読み落とすと迷う。",
+   "memory_tip": "「本人に聞く＝Ⅱ、検者が診る＝Ⅲ」。固縮は、さわって動かさないと分からないのでⅢ、と考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "評価学／Fugl-Meyer Assessment",
+    "脳卒中／運動機能評価"
+   ],
+   "stem": "Fugl-Meyer Assessmentで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "評価は4段階で行う。",
+    "満点は226点である。",
+    "感覚は痛覚を評価する。",
+    "評価項目は4つである。",
+    "Brunnstrom法ステージと共通する評価項目がある。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "Fugl-Meyer Assessmentは、脳卒中後の回復を点数で表す検査で、満点は226点。運動の項目はBrunnstromの回復段階の考え方（反射→共同運動→分離運動）をもとに作られているので、正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "各項目は0（できない）・1（一部できる）・2（十分できる）の3段階で採点する。4段階ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "満点は226点。内訳は、運動100点（上肢66点・下肢34点）、バランス14点、感覚24点、関節可動域44点、関節痛44点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感覚の領域で調べるのは、触覚と位置覚（深部感覚）。痛みは、他動運動のときの「関節痛」として別の領域で評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "評価する領域は、運動・バランス・感覚・関節可動域・関節痛の5つ。4つではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Brunnstromの回復段階の考え方をもとに作られた検査で、反射、共同運動、共同運動から離れた動き、分離運動と、回復の順に沿って評価する項目がある。"
+     }
+    ],
+    "key_points": [
+     "採点は0・1・2の3段階、満点226点、領域は5つ。",
+     "運動100点（上肢66・下肢34）、バランス14、感覚24、関節可動域44、関節痛44。",
+     "感覚は触覚と位置覚。痛みは「関節痛」の領域。",
+     "運動の項目はBrunnstromの回復段階の考え方がもとになっている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fugl-Meyer Assessmentの信頼性と限界",
+     "note": "運動の領域（100点）は、検者間・検者内の信頼性と妥当性が高いとされ、脳卒中の運動麻痺の評価に広く使われる。一方で、軽い麻痺では満点に近づきやすい（天井効果）、上肢の配点が下肢より大きい、といった限界も指摘されている。",
+     "reference": "Gladstone DJ, et al. The Fugl-Meyer assessment of motor recovery after stroke: a critical review of its measurement properties. Neurorehabil Neural Repair 2002. https://doi.org/10.1177/154596802401105171（要約のみ確認）"
+    },
+    {
+     "topic": "感覚・関節痛の領域の注意点",
+     "note": "感覚と関節痛の領域は、患者さんの答えに頼る主観的な項目を含むため、信頼性が下がりやすいと指摘されている。そのため研究では、運動の領域だけを取り出して使うことが多い。",
+     "reference": "Shirley Ryan AbilityLab「Fugl-Meyer Assessment of Motor Recovery after Stroke」https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke"
+    },
+    {
+     "topic": "Brunnstromの回復段階との関係",
+     "note": "Brunnstromの回復段階は、片麻痺の回復を、弛緩→連合反応・共同運動の出現→共同運動が強まる→分離運動が出始める→分離運動が進む→ほぼ正常、の6段階で表す。Fugl-Meyer Assessmentは、この「決まった順に回復する」という考えをもとに、点数で細かく表せるようにした検査。",
+     "reference": "Gladstone DJ, et al. Neurorehabil Neural Repair 2002. https://doi.org/10.1177/154596802401105171（要約のみ確認。Brunnstromの6段階の中身は一般的な教科書の知識）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-examanation-am/",
+     "title": "第60回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A030",
+     "title": "第60回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM030/",
+     "title": "60AM030｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke",
+     "title": "Fugl-Meyer Assessment of Motor Recovery after Stroke（Shirley Ryan AbilityLab, Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1177/154596802401105171",
+     "title": "The Fugl-Meyer assessment of motor recovery after stroke: a critical review of its measurement properties（Neurorehabil Neural Repair 2002、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "臨床や研究では、運動の100点（上肢66点）だけを使うことが多いため、「満点100点」や「上肢66点」と混同しやすい。検査全体の満点は226点。",
+   "memory_tip": "運動100＋バランス14＋感覚24＋可動域44＋関節痛44＝226。可動域と関節痛は同じ44点で、対になっていると考えると覚えやすい。"
+  }
+ ]
+}

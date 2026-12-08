@@ -1,0 +1,573 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "内科学／胃癌",
+    "病理学／癌の組織型"
+   ],
+   "stem": "胃癌について正しいのはどれか。",
+   "choices": [
+    "噴門部に好発する。",
+    "放射線療法が有効である。",
+    "組織型で最も多いのは腺癌である。",
+    "我が国では発症率が増加している。",
+    "我が国の悪性腫瘍による死因の第一位である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。胃癌は胃の内側をおおう粘膜から発生し、そのほとんどが腺癌である。ほかの選択肢は、好発部位・治療・発症の傾向・死因順位のどれかが事実と合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃の入り口である噴門部は好発部位ではない。国試では、胃の出口に近い下部（幽門部・幽門前庭部）に多いと整理する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃癌の治療の中心は、内視鏡治療・手術・薬物療法である。放射線は化学療法と組み合わせる場合などに限られ、転移がある例では効果が限定的とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胃の粘膜は腺の組織でできているため、胃癌のほとんど（胃の悪性腫瘍の約95%）は腺癌である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "日本の胃癌は、年齢の影響をそろえた罹患率・死亡率が男女とも減少傾向にある。背景の一つとして、ピロリ菌の感染率の低下が挙げられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "がんの部位別死亡数の第1位は肺癌である。2024年の男女計では、肺、大腸、膵臓、胃の順だった。"
+     }
+    ],
+    "key_points": [
+     "胃癌のほとんどは腺癌。",
+     "胃の出口に近い側に多く、噴門部が好発部位ではない。",
+     "治療は内視鏡治療・手術・薬物療法が中心。",
+     "日本では減少傾向で、がん死亡の第1位は肺癌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ピロリ菌と胃癌",
+     "note": "ピロリ菌に感染していると、胃癌になる可能性が高くなることが報告されている。感染率が大きく下がったことで、若い世代の胃癌は減っている。胃癌は50歳代から増え始める。",
+     "reference": "国立がん研究センター がん情報サービス「胃がん検診について」https://ganjoho.jp/public/pre_scr/screening/stomach.html"
+    },
+    {
+     "topic": "胃癌の分化型と未分化型・スキルス胃癌",
+     "note": "腺癌は、細胞の特徴から分化型と未分化型に分けられ、一般に未分化型のほうが進行が速い傾向がある。スキルス胃癌は粘膜の変化が目立ちにくく、見つけにくいことが多い。未分化型が多いが、未分化型がすべてスキルスというわけではない。",
+     "reference": "国立がん研究センター がん情報サービス「胃がんについて」https://ganjoho.jp/public/cancer/stomach/about.html"
+    },
+    {
+     "topic": "胃癌の治療の選び方",
+     "note": "がんが粘膜にとどまる早期のものは、内視鏡で切除する方法（EMR・ESD）が対象になる。内視鏡で取りきれない場合は手術が行われる。手術の前後や、進行・再発の場合には薬物療法が使われる。",
+     "reference": "国立がん研究センター がん情報サービス「胃がん 治療」https://ganjoho.jp/public/cancer/stomach/treatment.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku91-95national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B091",
+     "title": "第53回PT国試 午後第91問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=991",
+     "title": "第53回作業療法士国家試験 午後91（共通問題）解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q191/",
+     "title": "第53回理学療法士 午後 問91（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/stomach/about.html",
+     "title": "胃がんについて（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/summary.html",
+     "title": "最新がん統計（がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/annual.html",
+     "title": "年次推移（がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/01-%E6%B6%88%E5%8C%96%E7%AE%A1%E7%96%BE%E6%82%A3/%E6%B6%88%E5%8C%96%E7%AE%A1%E3%81%AE%E8%85%AB%E7%98%8D/%E8%83%83%E7%99%8C",
+     "title": "胃癌（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「日本人に多いがん」という印象から、増加している・死因第1位と選びたくなる。胃癌は減少傾向にある。死因の順位は年や性別で入れ替わるので、問題を解く時点の統計で確認する。",
+   "memory_tip": "「どこから出るがんか」で考える。胃の内側は腺をもつ粘膜だから、そこから出るがんは腺癌、と上皮と組織型をセットにする。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／貧血",
+    "臨床検査／赤血球指数（MCV）"
+   ],
+   "stem": "末梢血に大型の赤血球が出現するのはどれか。",
+   "choices": [
+    "再生不良性貧血",
+    "消化管出血",
+    "鉄欠乏性貧血",
+    "溶血性貧血",
+    "葉酸欠乏性貧血"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。葉酸が足りないとDNAの合成がうまく進まず、赤血球をつくる細胞が分裂しにくいまま大きくなるため、末梢血に大型の赤血球が現れる（大球性の巨赤芽球性貧血）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "再生不良性貧血は、骨髄で血球をつくる力が落ちて血球が全体に減る病気。基本は正球性として扱う（大球性を示すこともある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "急な出血では正球性が基本。出血が長く続くと鉄が失われ、小球性になる。急性出血の後は網赤血球が増えて一時的にMCVが上がることもあるが、代表的な所見ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鉄欠乏性貧血はヘモグロビンの材料が足りないため、赤血球が小さくなる（小球性低色素性）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "溶血性貧血は赤血球が早く壊れる貧血で、基本は正球性。網赤血球が増えるとMCVがやや上がることはある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "葉酸欠乏はDNA合成の障害を起こし、大球性貧血になる。ビタミンB12欠乏でも同じような血液の所見になる。"
+     }
+    ],
+    "key_points": [
+     "小球性：鉄欠乏性貧血、慢性の出血。",
+     "正球性：再生不良性貧血、溶血性貧血、急性出血が代表。",
+     "大球性：ビタミンB12欠乏・葉酸欠乏（巨赤芽球性貧血）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MCVで分ける貧血",
+     "note": "MCV（平均赤血球容積）は赤血球1個の大きさの目安。おおむね80fL未満が小球性、100fLを超えると大球性とされる。大球性の原因には、B12・葉酸の欠乏のほか、DNA合成を妨げる薬やアルコール使用の問題もある。",
+     "reference": "MSD Manual Professional「Evaluation of Anemia」https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    },
+    {
+     "topic": "ビタミンB12欠乏と葉酸欠乏の違い",
+     "note": "血液の所見は似ているが、末梢神経障害や歩行の不安定さなどの神経症状はB12欠乏に特徴的で、長引くと残ることがある。しびれが貧血より先に出ることもある。理学療法の場面でも、感覚障害やふらつきの背景として知っておきたい。",
+     "reference": "MSD Manual Professional「Megaloblastic Macrocytic Anemias」https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias"
+    },
+    {
+     "topic": "葉酸が不足しやすい状況",
+     "note": "偏った食事、長期の多量飲酒、食欲不振、腸の吸収不良で不足しやすい。妊娠や慢性の溶血のように、必要量が増える状況でも起こる。末梢血では、大きな楕円形の赤血球や、核が多く分かれた好中球がみられる。",
+     "reference": "MSD Manual Professional「Megaloblastic Macrocytic Anemias」https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku91-95national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B092",
+     "title": "第53回PT国試 午後第92問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=992",
+     "title": "第53回作業療法士国家試験 午後92（共通問題）解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q192/",
+     "title": "第53回理学療法士 午後 問92（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+     "title": "Evaluation of Anemia（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias",
+     "title": "Megaloblastic Macrocytic Anemias（MSD Manual Professional）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "溶血性貧血や急性出血でも、大きめの若い赤血球（網赤血球）が増えてMCVが上がることがある。国試で「大型の赤血球が出現する」と問われたら、まず代表的な大球性貧血（B12・葉酸の欠乏）を選ぶ。なお、巨赤芽球は骨髄にある赤血球のもとの細胞で、末梢血に出る大型の赤血球そのものとは区別する。",
+   "memory_tip": "鉄は「中身（ヘモグロビン）の材料」だから足りないと小さく、B12・葉酸は「分裂の材料（DNA）」だから足りないと分裂できず大きい、と考える。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／メタボリックシンドローム",
+    "公衆衛生学／生活習慣病"
+   ],
+   "stem": "我が国におけるメタボリックシンドロームの診断基準に含まれないのはどれか。",
+   "choices": [
+    "中性脂肪",
+    "空腹時血糖",
+    "収縮期血圧",
+    "ウエスト周囲径",
+    "LDLコレステロール"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。日本の診断基準は、ウエスト周囲径（内臓脂肪の蓄積）を必須とし、脂質・血圧・空腹時血糖のうち2つ以上を満たすもの。脂質の指標は中性脂肪とHDLコレステロールで、LDLコレステロールは含まれない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "含まれる。中性脂肪150mg/dL以上、HDLコレステロール40mg/dL未満のいずれかまたは両方で、脂質の1項目に当たる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "含まれる。空腹時血糖110mg/dL以上。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "含まれる。収縮期130mmHg以上、拡張期85mmHg以上のいずれかまたは両方。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "含まれる。しかも必須項目で、男性85cm以上、女性90cm以上（内臓脂肪面積100cm2以上に相当）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "含まれない。LDLコレステロールは脂質異常症の診断では重要だが、メタボリックシンドロームの基準には入っていない。"
+     }
+    ],
+    "key_points": [
+     "必須：ウエスト周囲径 男性85cm以上、女性90cm以上。",
+     "追加の3項目のうち2つ以上：脂質（中性脂肪150以上／HDL40未満）、血圧（130／85以上）、空腹時血糖110以上。",
+     "LDLコレステロールは基準に入らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウエスト周囲径の測り方と服薬中の扱い",
+     "note": "立位で軽く息を吐き、へその高さで測る。脂肪がたまってへそが下がっている場合は、肋骨の下端と腰骨の前の出っぱりの中間の高さで測る。脂質・血圧・血糖の薬を飲んでいる場合は、その項目に当てはまるとして扱う。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「メタボリックシンドロームの診断基準」https://kennet.mhlw.go.jp/information/information/metabolic/m-01-003.html"
+    },
+    {
+     "topic": "脂質異常症の基準（LDLはこちら）",
+     "note": "脂質異常症では、LDLコレステロール140mg/dL以上（120～139は境界域）、HDLコレステロール40mg/dL未満、空腹時の中性脂肪150mg/dL以上、non-HDLコレステロール170mg/dL以上などが基準になる。基準に当てはまることと、すぐ治療が必要かは別に判断される。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「脂質異常症」https://kennet.mhlw.go.jp/information/information/metabolic/m-05-004.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku91-95national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B093",
+     "title": "第53回PT国試 午後第93問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=993",
+     "title": "第53回作業療法士国家試験 午後93（共通問題）解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q193/",
+     "title": "第53回理学療法士 午後 問93（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-01-003.html",
+     "title": "メタボリックシンドロームの診断基準（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-004.html",
+     "title": "脂質異常症（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「含まれない」ものを選ぶ問題。脂質は入るが、入るのは中性脂肪とHDLで、LDLではない。また、特定健診・特定保健指導で使う基準は、この診断基準と少し異なるので混同しない。",
+   "memory_tip": "「お腹まわりが必須、あとは脂質・血圧・血糖の3つから2つ」と枠を先に覚え、その後で数値を入れる。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／ウイルス性肝炎",
+    "感染症学／ワクチンと検査"
+   ],
+   "stem": "肝炎について正しいのはどれか。",
+   "choices": [
+    "A型肝炎の慢性化率は約20％である。",
+    "B型肝炎ワクチンは感染の予防に有効である。",
+    "C型肝炎のキャリアはHCV抗原が陽性である。",
+    "慢性肝炎の原因ウイルスで最も多いのはB型である。",
+    "慢性肝炎においては急性増悪期を過ぎても運動制限を行う。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。B型肝炎はワクチンでHBs抗体ができれば感染を防げる。A型は慢性化せず、慢性肝炎の原因ウイルスで多いのはC型である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "A型肝炎は慢性化しない。症状が長引いたりぶり返したりすることはあるが、持続感染にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B型肝炎ワクチンを接種してHBs抗体が陽性になれば、B型肝炎ウイルスの感染を防げる。日本では2016年10月から0歳児の定期接種になっている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "C型は、まずHCV抗体で調べ、陽性ならHCV-RNAでウイルスがいるかを確かめる。HCVコア抗原という検査も現在の感染の手がかりになるが、HCV-RNAより感度が低く、ウイルスが少ないと陰性になりうるので、キャリアなら必ず抗原陽性とはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "日本の慢性肝炎の原因ウイルスで最も多いのはB型ではなくC型。C型は感染すると約6～8割が持続感染になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性増悪期を過ぎて安定していれば、一律の運動制限は行わない。軽い運動や散歩で病気が悪化することはないとされる。"
+     }
+    ],
+    "key_points": [
+     "A型：経口感染で、慢性化しない。",
+     "B型：血液・体液で感染し、ワクチンで予防できる。乳幼児期の感染は慢性化しやすい。",
+     "C型：慢性化しやすく、慢性肝炎の原因で最も多い。検査はHCV抗体→HCV-RNA。",
+     "安定した慢性肝炎は、安静にしすぎず適度に動く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "B型肝炎の慢性化",
+     "note": "出生時や3歳未満の乳幼児期に感染すると、持続感染になりやすい。成人の感染でも慢性化することがあり、ウイルスの型（ジェノタイプA）によってはやや起こりやすい。慢性の炎症が続くと、肝硬変や肝細胞癌につながることがある。",
+     "reference": "肝炎情報センター「B型肝炎」https://www.kanen.jihs.go.jp/sick/kinds/b_gata.html"
+    },
+    {
+     "topic": "C型肝炎の検査と経過",
+     "note": "HCV抗体は、現在の感染と治った後の両方で陽性になる。現在の感染はHCV-RNAで確かめ、陽性ならウイルスの型を調べて治療を選ぶ。治療は、飲み薬の直接作用型抗ウイルス薬によるウイルス排除が柱になっている。",
+     "reference": "日本肝臓学会「肝臓病の理解のために」https://www.jsh.or.jp/lib/files/citizens/booklet/understanding_liver_disease.pdf"
+    },
+    {
+     "topic": "肝疾患とリハビリテーション",
+     "note": "日本肝臓学会は肝臓リハビリテーション指針を公開しており、脂肪性肝疾患・肝硬変・肝癌の患者を対象に、運動療法や栄養療法を多職種で行う考え方を示している。サルコペニアの改善が重視される。進んだ肝疾患では、腹水・静脈瘤・脳症などの合併症に注意する。",
+     "reference": "日本肝臓学会「肝臓リハビリテーション指針の公開について」https://www.jsh.or.jp/medical/committeeactivity/shakaihoken/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku91-95national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B094",
+     "title": "第53回PT国試 午後第94問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=994",
+     "title": "第53回作業療法士国家試験 午後94（共通問題）解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q194/",
+     "title": "第53回理学療法士 午後 問94（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-a",
+     "title": "Hepatitis A（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kanen.jihs.go.jp/sick/kinds/b_gata.html",
+     "title": "B型肝炎（肝炎情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.kanen.jihs.go.jp/sick/kinds/c_gata.html",
+     "title": "C型肝炎（肝炎情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.7326/M16-0065",
+     "title": "Freiman JM, et al. Hepatitis C Core Antigen Testing for Diagnosis of HCV Infection: systematic review and meta-analysis. Ann Intern Med 2016（PubMed Centralの本文を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jsh.or.jp/lib/files/citizens/booklet/understanding_liver_disease.pdf",
+     "title": "肝臓病の理解のために（日本肝臓学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jsh.or.jp/medical/committeeactivity/shakaihoken/",
+     "title": "肝臓リハビリテーション指針の公開について（日本肝臓学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-chronic-hepatitis",
+     "title": "Overview of Chronic Hepatitis（MSD Manual Professional）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3は「抗原」と「抗体」「RNA」を入れ替えた形。HCV抗体は治った後（既往感染）も陽性が続くため、抗体陽性だけではキャリアとは決められない。現在の感染はHCV-RNAで確かめる。",
+   "memory_tip": "「口から入るA型とE型は多くが一過性、血液で入るB型とC型は慢性化しうる」と感染経路で分ける（E型もまれに慢性化の例がある）。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "内科学／慢性閉塞性肺疾患（COPD）",
+    "画像所見／胸部エックス線"
+   ],
+   "stem": "慢性閉塞性肺疾患の患者の胸部エックス線写真で特徴的なのはどれか。",
+   "choices": [
+    "横隔膜挙上",
+    "心陰影拡大",
+    "肋間腔の狭小化",
+    "肺野の透過性亢進",
+    "シルエットサイン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。COPDでは息を吐ききれずに肺に空気が残り、肺気腫では肺の組織も壊れるため、肺野がエックス線を通しやすくなって黒っぽく写る（透過性亢進）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肺がふくらみすぎるため、横隔膜は押し下げられて低く平らになる。挙上ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心臓の影は細長く見えるのが典型（滴状心）。ただし肺性心に進むと、以前より心臓の影の幅が広くなることもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸郭がふくらんだ状態になるため、肋間腔は狭くならず広がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "肺の過膨張と肺組織の消失により、肺野の透過性が高くなる。軽い例では正常に見えることもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "シルエットサインは、心臓や横隔膜に接する部分の肺に水と同じ濃さの病変があると、境界線が見えなくなる所見。肺炎などで使い、COPDの特徴ではない。"
+     }
+    ],
+    "key_points": [
+     "COPDの胸部エックス線：透過性亢進、横隔膜の低位・平坦化、滴状心、肋間腔の開大。",
+     "原因は「肺に空気がたまりすぎる（過膨張）」の一つで説明できる。",
+     "COPDの診断には呼吸機能検査（閉塞性換気障害の確認）が必要。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "側面像などでみるCOPDの所見",
+     "note": "側面像では、胸骨の後ろの空気の層（胸骨後腔）が広くなる。1cmを超える薄い壁に囲まれた透けた部分はブラと呼ばれる。肺の血管の影が急に細くなる所見もある。",
+     "reference": "MSD Manual Professional「Chronic Obstructive Pulmonary Disease (COPD)」https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    },
+    {
+     "topic": "COPDの原因・治療と呼吸リハビリテーション",
+     "note": "最大の原因は喫煙で、治療の基本は禁煙。薬は気管支拡張薬の吸入が中心になる。呼吸リハビリテーションでは、呼吸法と、筋力・持久力を保つ運動療法を行う。",
+     "reference": "日本呼吸器学会「慢性閉塞性肺疾患（COPD）」https://www.jrs.or.jp/citizen/disease/b/b-01.html"
+    },
+    {
+     "topic": "シルエットサインの使い方",
+     "note": "同じ水の濃さのもの同士が接すると、境界が見えなくなる。右の心臓の縁が消えれば右中葉、右の横隔膜が消えて心臓の縁が見えれば右下葉、というように病変の位置の推定に役立つ。",
+     "reference": "Wikipedia「Silhouette sign」https://en.wikipedia.org/wiki/Silhouette_sign"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku91-95national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B095",
+     "title": "第53回PT国試 午後第95問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=995",
+     "title": "第53回作業療法士国家試験 午後95（共通問題）解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q195/",
+     "title": "第53回理学療法士 午後 問95（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd",
+     "title": "COPD（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+     "title": "慢性閉塞性肺疾患（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Silhouette_sign",
+     "title": "Silhouette sign（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は「挙上」「拡大」「狭小化」と、実際と逆の向きに書き換えられている。言葉だけで覚えず、肺がふくらんだらまわりがどう動くかを考えると見抜ける。",
+   "memory_tip": "風船のように肺がふくらむと考える。下の横隔膜は下がり、横の肋骨の間は広がり、真ん中の心臓は細長くなり、肺は黒くなる。"
+  }
+ ]
+}

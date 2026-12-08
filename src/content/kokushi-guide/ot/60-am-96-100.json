@@ -1,0 +1,557 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／アルコール関連障害",
+    "精神医学／健忘症候群"
+   ],
+   "stem": "アルコール離脱症状の後遺症はどれか。",
+   "choices": [
+    "Kleine-Levin症候群",
+    "Korsakoff症候群",
+    "Lennox-Gastaut症候群",
+    "Rett症候群",
+    "悪性症候群"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のKorsakoff（コルサコフ）症候群。長く大量にお酒を飲み続けると、ビタミンB1（チアミン）が足りなくなり、Wernicke（ウェルニッケ）脳症を起こす。その後に記憶の障害が残ったものがコルサコフ症候群で、ほかの4つはアルコールと関係のない病気。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Kleine-Levin（クライネ・レビン）症候群は、ひどい眠気（過眠）の時期をくり返す病気で、10代の男性に多い。過食などを伴うこともある。原因ははっきりしておらず、アルコールとは関係しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "長い飲酒歴の人で、ビタミンB1不足からウェルニッケ脳症を起こし、その後に残る状態。新しいことを覚えられない（前向性健忘）、昔のことも思い出せない（逆向性健忘）、作り話（作話）、見当識の障害が特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lennox-Gastaut（レノックス・ガストー）症候群は、幼児期に始まる重いてんかん。いろいろな型の発作が起こり、薬が効きにくく、知的な発達の遅れを伴うことが多い。アルコールとは関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Rett（レット）症候群は、主に女児に起こる神経の発達の病気。乳児期の途中から発達が止まったり後戻りしたりし、手をもむような同じ動きのくり返しが目立つ。アルコールとは関係しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "悪性症候群は、抗精神病薬を使い始めたときや、パーキンソン病の薬を急にやめたときなどに起こる重い副作用。高熱、筋肉のこわばり、意識の変化などがみられる。アルコール離脱の後遺症ではない。"
+     }
+    ],
+    "key_points": [
+     "コルサコフ症候群＝ビタミンB1不足（多くは長年の大量飲酒）→ウェルニッケ脳症→その後に残る記憶の障害。",
+     "コルサコフ症候群の4つの柱：前向性健忘・逆向性健忘・作話・見当識障害。",
+     "ウェルニッケ脳症の主な症状は、意識の混乱・眼の動きの異常（眼振など）・ふらつき（運動失調）。",
+     "ほかの選択肢は「過眠の病気」「小児の難治てんかん」「女児の発達の病気」「抗精神病薬の副作用」と、別分野の病名。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウェルニッケ脳症",
+     "note": "ビタミンB1（チアミン）が不足して起こる脳の障害で、大量飲酒が代表的な背景。意識の混乱、眼の動きの異常、ふらつきが主な症状。治療ではチアミンをすぐ補い、栄養が悪い人では糖の点滴より先にチアミンを入れる。生き延びた人の多くがコルサコフ症候群に移るとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Wernicke Encephalopathy』https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/wernicke-encephalopathy"
+    },
+    {
+     "topic": "アルコール離脱の経過",
+     "note": "お酒をやめて数時間でふるえ・発汗などが出始め、6〜48時間でけいれん発作、12〜24時間ころから幻覚（アルコール幻覚症）、48〜72時間ころから振戦せん妄が始まるとされる。振戦せん妄では、混乱、幻覚、強いふるえ、発汗がみられ、重いと命にかかわる。重い離脱では、ウェルニッケ脳症の予防にチアミンを使う。",
+     "reference": "MSDマニュアル プロフェッショナル版『Alcohol Toxicity and Withdrawal』https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal"
+    },
+    {
+     "topic": "コルサコフ症候群の特徴と見通し",
+     "note": "新しいことを覚えられない、発症前の記憶も抜ける、抜けた所を作り話で埋める（本人はうそのつもりはない）、病識が乏しい、などが特徴。回復はゆっくりで、完全には戻らないことが多い。リハビリでは、メモや手順表など、記憶を外で補う工夫が使われる。",
+     "reference": "Wikipedia（英語）『Korsakoff syndrome』https://en.wikipedia.org/wiki/Korsakoff_syndrome ／ MSDマニュアル『Wernicke Encephalopathy』（記憶障害が残りうる点）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot96-100national-examanation-am/",
+     "title": "明日へブログ 第60回国家試験 午前96〜100 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A096",
+     "title": "OTカコモン 第60回 午前96",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM096/",
+     "title": "コクシメイク 作業療法士 60AM096",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/wernicke-encephalopathy",
+     "title": "Wernicke Encephalopathy（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Korsakoff_syndrome",
+     "title": "Korsakoff syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kleine%E2%80%93Levin_syndrome",
+     "title": "Kleine–Levin syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+     "title": "Seizure Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文は「離脱症状の後遺症」と書いているが、コルサコフ症候群の直接の原因は、離脱そのものではなく、長年の飲酒にともなうビタミンB1不足。言い回しに迷っても、「アルコールに関係する病名は選択肢の中で2だけ」と考えれば選べる。",
+   "memory_tip": "「お酒→B1不足→ウェルニッケ（急性期）→コルサコフ（記憶が残らない・作り話）」の一本の流れで覚える。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "精神医学／病期と症状"
+   ],
+   "stem": "統合失調症の前駆期にみられるのはどれか。",
+   "choices": [
+    "自生思考",
+    "滅裂思考",
+    "奇異な妄想",
+    "感情の平板化",
+    "緊張病症候群"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の自生思考。自分では考えようとしていないのに、とりとめのない考えが次々と勝手に浮かんでくる体験で、はっきり発病する前（前駆期・初期）にみられる症状として知られる。2〜5は、発病後の急性期や、その後の慢性期に目立つ症状。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "意図しない考えが勝手に湧いてくる体験。日本で提唱された「初期統合失調症」の代表的な症状（自生体験）の一つで、前駆期にみられるとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滅裂思考は、話のつながりが失われ、何を言っているのか分からなくなる思考の障害。はっきりした精神病の症状が出る急性期にみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "奇異な妄想は、現実には到底ありえない内容（例：傷あとも残さず内臓を取り出された）を確信するもの。妄想ができあがった急性期以降の陽性症状で、前駆期の症状ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "感情の平板化は、表情や感情の表出が乏しくなる陰性症状。急性期が過ぎた後の休息期（消耗期）や慢性期・残遺期に目立つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "緊張病症候群は、昏迷（動かない・反応しない）、同じ姿勢を保ち続ける、拒絶、興奮などの運動面の強い症状。急性期にみられ、前駆期の症状ではない。"
+     }
+    ],
+    "key_points": [
+     "前駆期：不眠、音などへの過敏、落ち着かなさ、周りが妙に騒がしく感じる、自生思考など。はっきりした幻覚・妄想はまだない。",
+     "急性期：幻聴・妄想（奇異な妄想を含む）・滅裂思考・緊張病症状など、陽性症状が強い時期。",
+     "休息期〜慢性期：感情の平板化・意欲低下・引きこもりなど、陰性症状が目立つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の病期",
+     "note": "病前期・前駆期・急性期（初回精神病）・その後の経過、と分けて考える。前駆期には、引きこもり、いらいら、疑い深さ、普通でない考え、知覚のゆがみなどが出てくる。前駆的な症状がある人のうち、実際に発病するのは一部（20〜40%）とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Schizophrenia』https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia"
+    },
+    {
+     "topic": "初期統合失調症と自生体験",
+     "note": "中安信夫が提唱した「初期統合失調症」では、自生体験・気付き亢進・知覚変容などが特異的な初期症状とされ、前駆期にみられる。自生思考は自生体験の一つ。これらは発病後も続くことがある。",
+     "reference": "Honda T, et al. Psychiatry Clin Neurosci. 2004;58(5):473-9. https://doi.org/10.1111/j.1440-1819.2004.01288.x（PubMedの抄録のみ確認）"
+    },
+    {
+     "topic": "陰性症状",
+     "note": "感情の平板化（表情が動かない、視線が合いにくい）、会話の貧困、喜びを感じにくい、人づきあいへの関心の低下、意欲の低下など。健康なときにあったものが失われる症状で、急性期の後に目立ち、生活のしづらさに強く関わる。",
+     "reference": "MSDマニュアル『Schizophrenia』（上記URL） ／ 国立精神・神経医療研究センター こころの情報サイト『統合失調症』https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot96-100national-examanation-am/",
+     "title": "明日へブログ 第60回国家試験 午前96〜100 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A097",
+     "title": "OTカコモン 第60回 午前97",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM097/",
+     "title": "コクシメイク 作業療法士 60AM097",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1440-1819.2004.01288.x",
+     "title": "Honda T, et al. Autochthonous experience, heightened awareness, and perception distortion in patients with schizophrenia（2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/統合失調症",
+     "title": "統合失調症（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ",
+     "title": "統合失調症｜こころの情報サイト（国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "自生思考は、発病後も続くことがあり、資料によっては陽性症状（自我の障害）の一つとして説明される。この問題は「前駆期に『みられる』もの」を聞いているので、ほかの4つ（どれも発病後の症状）と比べて選ぶ。",
+   "memory_tip": "病期の流れで整理する：前駆期＝「なんとなくおかしい・考えが勝手に湧く」→急性期＝「幻覚・妄想・話がまとまらない・緊張病」→慢性期＝「感情・意欲が乏しくなる」。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／てんかん",
+    "救急対応／発作時の対応"
+   ],
+   "stem": "複雑部分発作〈焦点意識減損発作〉を起こして自宅室内を徘徊しているてんかん患者に対して、まず行うのはどれか。",
+   "choices": [
+    "救急搬送を要請する。",
+    "室内に一人きりにする。",
+    "周囲の危険物を取り除く。",
+    "身体を押さえて保護する。",
+    "タオルを嚙ませる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の「周囲の危険物を取り除く」。意識がくもったまま歩き回る発作では、本人はけがの危険に気づけないので、まず周りを安全にして、そばで見守る。押さえつける、口に物を入れる、一人にする、はしてはいけない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "この発作は多くが数分で自然におさまるので、最初にすることではない。発作が5分以上続く、続けて起こる、けがをした、呼吸や意識の戻りが悪い、などのときに救急要請を考える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "意識がくもったまま動くので、転倒やけがの危険がある。発作がおさまり、意識が戻るまでそばで見守る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "刃物、熱いもの、割れ物などを片づけ、ぶつかりそうな物をどけて、けがを防ぐ。そばについて時間を計りながら見守るのが最初の対応。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "意識がくもった状態で押さえると、抵抗して暴れ、本人も周りもけがをしやすい。押さえつけたり動きを止めたりしない。危ない方へ向かうときだけ、やさしく誘導する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "口に物を入れると、窒息や歯・口のけがの原因になる。どの発作でも、口には何も入れない。"
+     }
+    ],
+    "key_points": [
+     "発作時の基本：あわてない・そばにいる・周りの危険物をどける・時間を計る。",
+     "してはいけない：押さえつける、口に物を入れる、意識が戻る前に飲食させる。",
+     "救急要請の目安：発作が5分以上続く、続けて起こる、けがをした、呼吸や意識の回復が悪い、初めての発作、水中での発作など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "焦点意識減損発作（複雑部分発作）",
+     "note": "意識がくもるが、周りに多少は反応する発作。ぼんやり一点を見つめる、口をもぐもぐする・舌なめずりする、手でまさぐるなどの「自動症」がみられる。動きは1〜2分ほどでおさまり、その後も少し混乱が続き、本人は発作中のことを覚えていないことが多い。側頭葉てんかんで多い。",
+     "reference": "MSDマニュアル プロフェッショナル版『Seizure Disorders』https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
+    },
+    {
+     "topic": "発作時の応急手当と救急要請の目安",
+     "note": "落ち着いてそばにいる、けがの原因になる物をどける、横になっていれば横向きにして呼吸の通り道を保つ、時間を計る。押さえつけない、口に物を入れない。5分以上続く、すぐ次の発作が来る、けがをした、水中での発作、などは救急要請。",
+     "reference": "CDC（米国疾病予防管理センター）『First Aid for Seizures』https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html"
+    },
+    {
+     "topic": "てんかん重積状態",
+     "note": "強直間代発作が5分を超えて続く、または意識が戻らないうちに発作をくり返す状態。5分を超える発作の多くは薬で止める必要がある。長く続くと脳に障害を残すおそれがある。",
+     "reference": "MSDマニュアル『Seizure Disorders』（上記URL）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot96-100national-examanation-am/",
+     "title": "明日へブログ 第60回国家試験 午前96〜100 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A098",
+     "title": "OTカコモン 第60回 午前98",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM098/",
+     "title": "コクシメイク 作業療法士 60AM098",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+     "title": "First Aid for Seizures（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+     "title": "Seizure Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「身体を押さえて保護する」は、守っているように見えるが逆効果。複雑部分発作の人は、押さえられると抵抗して暴れることがある。「タオルを噛ませる」は昔の誤った対応。",
+   "memory_tip": "発作の対応は「止めない・入れない・離れない」。動きを止めない、口に入れない、そばを離れない。そのうえで周りを片づける。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／発達障害",
+    "小児／自閉スペクトラム症"
+   ],
+   "stem": "自閉スペクトラム症〈自閉症スペクトラム障害〉児にみられる特徴はどれか。",
+   "choices": [
+    "表情変化に乏しい。",
+    "共感性が豊かである。",
+    "図鑑を見るより物語を好む。",
+    "想像力を必要とする遊びを好む。",
+    "暗黙のルールの理解が良好である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の「表情変化に乏しい」。自閉スペクトラム症では、表情・視線・身ぶりを使ったやりとり（非言語コミュニケーション）が苦手で、表情が乏しかったり、場面に合わなかったりする。2〜5は、どれも自閉スペクトラム症の特徴と逆の内容。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "人と関わるときに、視線を合わせたり表情を浮かべたりしないことがある。非言語のやりとりの困難として、診断の基準にも含まれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "相手の気持ちや表情を読み取るのが苦手で、相手の立場に立ったやりとりに困難がある。「共感性が豊か」は逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "好みが逆。図鑑・時刻表のような、事実や規則性のある情報を好む傾向がある。登場人物の気持ちを想像する物語は、苦手なことが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "見立て遊びやごっこ遊びなど、想像力を使う遊びは少ない。物を並べる、回すなど、決まったやり方の遊びをくり返す傾向がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "言葉で言われないルールや場の空気をくみ取るのが苦手。ルールを具体的に、目に見える形で示す支援が役立つ。"
+     }
+    ],
+    "key_points": [
+     "自閉スペクトラム症の2つの柱：①人とのやりとり・コミュニケーションの困難（表情・視線・身ぶり、気持ちの共有、暗黙のルール）②こだわり・限られた興味・くり返しの行動。",
+     "想像遊び（ごっこ遊び）より、決まったパターンの遊びや、事実・規則への興味が目立つ。",
+     "支援は、見通しを示す・具体的に伝える・目で見て分かる形にする、が基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自閉スペクトラム症の主な症状",
+     "note": "他の子と関わるときに視線を合わせない・表情を浮かべない、相手の気分や表情を読み取るのが苦手、会話にいつどう入ればよいか分からない、などがある。いつもの習慣にこだわって変化をいやがる、同じことをくり返す、興味の範囲が狭い、といった特徴もある。",
+     "reference": "MSDマニュアル家庭版『自閉スペクトラム症』https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症"
+    },
+    {
+     "topic": "診断名の変化（広汎性発達障害→自閉スペクトラム症）",
+     "note": "以前は、自閉症、アスペルガー症候群などを広汎性発達障害としてまとめていた。現在の診断基準（DSM-5）では、これらを連続したもの（スペクトラム）として、自閉スペクトラム症にまとめている。",
+     "reference": "第60回OT国試 午前96〜100の解説ページ（明日へブログ）https://asitahe.com/60ptot96-100national-examanation-am/ ※国試解説サイトの記述。診断基準の原典は未確認。"
+    },
+    {
+     "topic": "ADHDとの関係と支援の共通点",
+     "note": "自閉スペクトラム症とADHDは、同じ子に一緒にみられることがある。どちらにも、指示を短く具体的にする、目で見て分かる形（絵カード・チェックリスト）で示す、という支援が役に立つ。",
+     "reference": "第60回OT国試 午前96〜100の解説ページ（明日へブログ）https://asitahe.com/60ptot96-100national-examanation-am/ ／ CDC『ADHD in the Classroom』https://www.cdc.gov/adhd/treatment/classroom.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot96-100national-examanation-am/",
+     "title": "明日へブログ 第60回国家試験 午前96〜100 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A099",
+     "title": "OTカコモン 第60回 午前99",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM099/",
+     "title": "コクシメイク 作業療法士 60AM099",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症",
+     "title": "自閉スペクトラム症（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "2〜5は「定型発達の子によくある姿」をそのまま書いた選択肢。自閉スペクトラム症の特徴と逆になっていないかを一つずつ確かめる。",
+   "memory_tip": "「気持ち・想像・暗黙」は苦手、「事実・規則・くり返し」は得意、と対で覚える。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／発達障害",
+    "作業療法／ADHDへの支援"
+   ],
+   "stem": "注意欠如・多動症〈注意欠如・多動性障害〉に対する心理社会的治療で適切でないのはどれか。",
+   "choices": [
+    "指示は1つずつ出す。",
+    "視覚化した指示を出す。",
+    "雑談しながら作業をさせる。",
+    "軽微な症状が出ても許容する。",
+    "好ましい行動をしたらすぐにほめる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは3の「雑談しながら作業をさせる」。ADHDの子は、まわりの刺激に注意がそれやすいので、作業中は余計な話しかけや刺激を減らすのが基本。1・2・4・5は、行動療法や環境調整の考え方に合う適切な対応。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一度にたくさん指示されると、途中で抜け落ちやすい。短く、一つずつ伝えると実行しやすい。適切な対応なので、この問題の答え（適切でないもの）ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "聞いた指示は消えてしまうが、絵・文字・チェックリストなら見返せる。手順を目で確認できるようにするのは適切な対応なので、この問題の答え（適切でないもの）ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "雑談は作業と関係のない刺激になり、注意がそれて作業が進まなくなる。作業中は、話しかけや周りの音・物などの刺激を減らすのが正しい。これが「適切でない」もの（正答）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小さな不注意や落ち着きのなさのたびに叱ると、自信を失い、二次的な問題（自己評価の低下など）につながる。危険がなければ受け流し、良い行動の方に注目する。適切な対応なので、この問題の答え（適切でないもの）ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "行動のすぐ後にほめると、その行動と結びついて増えやすい（即時の強化）。好ましい行動をすぐにほめるのは適切な対応なので、この問題の答え（適切でないもの）ではない。"
+     }
+    ],
+    "key_points": [
+     "ADHDへの心理社会的支援の基本：刺激を減らす環境づくり、短く具体的な指示、目で見て分かる手がかり、良い行動をすぐほめる。",
+     "叱って直すより、良い行動を増やす（ほめる・ごほうび・トークン）。小さな問題行動は受け流すことも大切。",
+     "子どもでは、親への行動療法の練習（ペアレントトレーニング）や学校での行動的な支援がまず行われ、必要に応じて薬を組み合わせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "学校・教室での支援",
+     "note": "教室の気が散るものを減らす、課題を短く区切る、課題の内容が分かっているか確かめる、良い行動にすぐ前向きな声かけをする、などが勧められている。ごほうびの仕組みや、家庭と学校で共有する毎日の記録表（デイリーレポートカード）も使われる。",
+     "reference": "CDC『ADHD in the Classroom』https://www.cdc.gov/adhd/treatment/classroom.html"
+    },
+    {
+     "topic": "ペアレントトレーニング（親への行動療法の練習）",
+     "note": "6歳未満では、薬より先に、親が行動への関わり方を学ぶ方法が第一に勧められている。短くはっきりした指示、良い行動をほめて記録する、叱ったりたたいたりする代わりにタイムアウトなどを使う、といった方法を学ぶ。",
+     "reference": "CDC『Behavior Therapy for Young Children with ADHD』https://www.cdc.gov/adhd/treatment/behavior-therapy.html"
+    },
+    {
+     "topic": "薬物療法の位置づけ",
+     "note": "主に使われるのは中枢刺激薬（メチルフェニデートなど）。症状を和らげ、行動面・学習面の支援の効果を高めるが、もとの脳の特性そのものを治すものではない。小さい子では、行動面の支援で足りないときに考える。",
+     "reference": "MSDマニュアル プロフェッショナル版『Attention-Deficit/Hyperactivity Disorder (ADHD)』https://www.msdmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot96-100national-examanation-am/",
+     "title": "明日へブログ 第60回国家試験 午前96〜100 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A100",
+     "title": "OTカコモン 第60回 午前100",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM100/",
+     "title": "コクシメイク 作業療法士 60AM100",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+     "title": "ADHD in the Classroom（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/adhd/treatment/behavior-therapy.html",
+     "title": "Behavior Therapy for Young Children with ADHD（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd",
+     "title": "Attention-Deficit/Hyperactivity Disorder (ADHD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないのはどれか」の問題。4の「軽微な症状が出ても許容する」は、甘やかしに見えて×にしたくなるが、自己評価を守るための適切な対応。",
+   "memory_tip": "ADHDの支援は「減らす（刺激）・短く（指示）・見せる（手順）・すぐほめる（行動の後）」。"
+  }
+ ]
+}

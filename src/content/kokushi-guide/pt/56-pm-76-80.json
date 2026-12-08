@@ -1,0 +1,522 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-06",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／炎症（急性と慢性）",
+    "病理学／創傷治癒"
+   ],
+   "stem": "急性炎症と比較した場合の慢性炎症の特徴はどれか。",
+   "choices": [
+    "局所の浮腫",
+    "白血球の集積",
+    "フィブリン析出",
+    "毛細血管の退縮",
+    "血管透過性の亢進"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "急性炎症では、血管が広がって血漿が漏れ出し、浮腫・フィブリン析出・好中球の集積が目立つ。これに対して慢性炎症は、修復と線維化が中心になり、肉芽組織が成熟して瘢痕になるにつれて毛細血管が減っていく。急性炎症との対比で慢性炎症の特徴として挙がるのは「毛細血管の退縮」なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "局所の浮腫は、血管透過性が高まって血漿成分が組織へ漏れ出すことで起こる。急性炎症の代表的な所見で、慢性炎症の特徴ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "白血球の集積は急性炎症でも慢性炎症でも起こる。違うのは中身で、急性炎症は好中球が中心、慢性炎症はマクロファージ・リンパ球・形質細胞（単核の細胞）が中心になる。そのため「慢性炎症だけの特徴」とは言えない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "フィブリン析出は、透過性が高まった血管から漏れたフィブリノゲンがフィブリンになって沈着する変化で、急性炎症の滲出（しんしゅつ）にあたる。慢性炎症の特徴ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "炎症の修復の過程では、毛細血管が新しくできて肉芽組織が作られ、その後に線維化して瘢痕へ移る。成熟した瘢痕は血管も細胞も少なくなる。急性期の血管の拡張や漏れとは反対の変化なので、慢性炎症の特徴として選べる。なお、慢性炎症の途中では新生血管がみられるとする資料もあり、資料により表現が違う。本問は、修復が進んで血管が退縮する側面をとらえた選択肢である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血管透過性の亢進は、ヒスタミンなどの化学伝達物質で起こる急性炎症の初期の中心的な変化。慢性炎症の特徴ではない。"
+     }
+    ],
+    "key_points": [
+     "急性炎症：血管拡張・透過性亢進・滲出（浮腫、フィブリン析出）、細胞は好中球が中心。",
+     "慢性炎症：マクロファージ・リンパ球・形質細胞が中心で、組織の破壊と修復（線維化）が同時に進む。",
+     "肉芽組織は、時間がたつと血管も細胞も少ない瘢痕に置き換わる（毛細血管の退縮）。",
+     "白血球の集積は急性・慢性の両方でみられる。細胞の種類で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "創傷治癒の流れ（炎症期→増殖期→成熟期）",
+     "note": "傷が治る過程では、まず止血と炎症（早期は好中球、後期は単球）が起こり、次の増殖期に肉芽組織の形成と血管の新生が進む。肉芽組織の形成は細胞のアポトーシスで止まり、成熟した創は血管も細胞も乏しい状態になって、最終的に瘢痕となる。炎症が強く長引くほど瘢痕が目立ちやすい。",
+     "reference": "Reinke JM, Sorg H. Wound repair and regeneration. Eur Surg Res 2012 https://pubmed.ncbi.nlm.nih.gov/22797712/ （要約のみ確認）"
+    },
+    {
+     "topic": "慢性炎症の細胞と組織の変化",
+     "note": "慢性炎症の浸潤細胞は、マクロファージ・リンパ球・形質細胞が中心で、急性炎症の好中球との対比が国試でよく問われる。慢性炎症は数か月から数年続き、組織の破壊と修復が同時に進み、線維化や壊死につながる。大動脈瘤の壁の例では、新生血管と、マクロファージ・リンパ球・形質細胞の浸潤がみられると報告されている。",
+     "reference": "Wikipedia「Inflammation」https://en.wikipedia.org/wiki/Inflammation （先頭10万字のみ確認）、Lindholt JS, Shi GP. Eur J Vasc Endovasc Surg 2006 https://pubmed.ncbi.nlm.nih.gov/16414293/ （要約のみ確認）"
+    },
+    {
+     "topic": "急性炎症で血管が漏れる仕組み",
+     "note": "急性炎症では、好中球の動員と血漿の滲出が中心になる。動物実験では、活性化した好中球が出すタンパク質などを介してブラジキニンが作られ、血管内皮のすきまが開いて血漿が漏れることが示された。浮腫やフィブリン析出は、この「漏れ」の結果として起こる。",
+     "reference": "Kenne E, et al. FASEB J 2019 https://pubmed.ncbi.nlm.nih.gov/30281335/ （要約のみ確認。マウス・ハムスターの実験）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B076",
+     "title": "第56回PT国試 午後第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22797712/",
+     "title": "Wound repair and regeneration（Reinke, Sorg. Eur Surg Res 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16414293/",
+     "title": "Chronic inflammation, immune response, and infection in abdominal aortic aneurysms（Lindholt, Shi. 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inflammation",
+     "title": "Inflammation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30281335/",
+     "title": "Neutrophils engage the kallikrein-kinin system to open up the endothelial barrier in acute inflammation（Kenne ほか. FASEB J 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「白血球の集積」は慢性炎症にもあるので、急性炎症との差にはならない（見分けるのは細胞の種類）。また、慢性炎症では新生血管がみられるという知識があると「血管が増えるのでは」と迷いやすいが、本問は、修復が進んで瘢痕になる段階の血管の減少をたずねている。",
+   "memory_tip": "急性は「血管が主役」（広がる・漏れる・むくむ・好中球）、慢性は「修復が主役」（単核の細胞・線維化・瘢痕）と分けて考える。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "神経系／痙縮の治療（ボツリヌス療法）",
+    "薬理学／神経筋接合部"
+   ],
+   "stem": "痙縮の治療に用いられるボツリヌス毒素の作用部位はどれか。",
+   "choices": [
+    "筋小胞体",
+    "脊髄前角",
+    "脊髄前根",
+    "運動神経終末",
+    "脊髄後根神経節"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ボツリヌス毒素は、運動神経の終末（神経筋接合部の手前）に取り込まれ、アセチルコリンの放出に必要なたんぱく質（SNARE）を壊してしまう。アセチルコリンが出なくなると筋が収縮しにくくなり、痙縮がやわらぐ。作用部位は運動神経終末なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋小胞体は、筋細胞の中でカルシウムをためて放出する構造。毒素が作用するのはその手前の、神経の終末側である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊髄前角には、運動ニューロンの細胞体がある。痙縮の病態には関わるが、毒素が直接作用する場所ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊髄前根は、運動神経の線維が脊髄から出ていく通り道。毒素の作用部位ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "毒素は運動神経の終末に取り込まれ、アセチルコリンを含む小胞の放出を妨げる。その結果、筋の収縮が弱まる。効果は一時的で、神経終末が再生すると数か月でもとに戻るため、くり返しの注射が必要になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脊髄後根神経節には、感覚神経の細胞体がある。感覚の情報を運ぶ場所で、毒素の作用部位ではない。"
+     }
+    ],
+    "key_points": [
+     "ボツリヌス毒素は、運動神経終末でのアセチルコリン放出を抑える。",
+     "効果は一時的（数か月）で、神経終末の再生とともに戻る。",
+     "痙縮のほか、眼瞼けいれん・頸部ジストニアなど、筋の過剰な収縮が問題になる病気に使われる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "毒素の作用のしくみ（SNAREたんぱく質）",
+     "note": "ボツリヌス毒素は、SNAREというたんぱく質を分解して、アセチルコリンが神経筋接合部へ放出されるのをさまたげる。そのため、過剰な筋収縮が問題になる状況で幅広く使われる。米国FDAは、眉間のしわ・眼瞼けいれん・斜視・片側顔面けいれん・頸部ジストニア・痙縮などで承認している（当時の記載）。",
+     "reference": "Bentsianov B, et al. Noncosmetic uses of botulinum toxin. Clin Dermatol 2004 https://pubmed.ncbi.nlm.nih.gov/15158550/ （要約のみ確認）"
+    },
+    {
+     "topic": "効果の持続と再注射",
+     "note": "効果が戻るのは、神経終末から新しい枝（スプラウト）が出て、アセチルコリンの放出に必要なたんぱく質が作り直されるため。眼科領域の総説では、回復まで約3〜4か月とされる。副作用は、注射した周りの筋への影響や、注射の技術、免疫反応に関係するとされる。",
+     "reference": "Dutton JJ, Fowler AM. Botulinum toxin in ophthalmology. Surv Ophthalmol 2007 https://pubmed.ncbi.nlm.nih.gov/17212988/ （要約のみ確認。眼科領域の総説）"
+    },
+    {
+     "topic": "神経内科での使われ方と鎮痛作用",
+     "note": "ボツリヌス毒素は神経内科では、ジストニアや痙縮のほか、流涎（よだれ）や歯ぎしりにも使われる。主な作用部位は神経筋接合部の終末だが、痛みの伝達物質の放出を抑えて鎮痛にも働くと考えられている。ただし、国試で問われる「作用部位」は、運動神経終末と覚えればよい。",
+     "reference": "Garcia-Ruiz PJ. Applications of botulinum toxin in Neurology. Med Clin (Barc) 2013 https://pubmed.ncbi.nlm.nih.gov/23434466/ （要約のみ確認。スペイン語の論文）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B077",
+     "title": "第56回PT国試 午後第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15158550/",
+     "title": "Noncosmetic uses of botulinum toxin（Bentsianov ほか. 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17212988/",
+     "title": "Botulinum toxin in ophthalmology（Dutton, Fowler. 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23434466/",
+     "title": "[Applications of botulinum toxin in Neurology]（Garcia-Ruiz. 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "痙縮は上位運動ニューロン障害で起こる症状だが、毒素は脊髄や脳ではなく、末梢の運動神経終末に作用する。「痙縮＝脊髄（前角）」と結びつけないようにする。",
+   "memory_tip": "「神経から筋へ、アセチルコリンを渡す手前で止める」と、流れの順に考える。止める場所は神経側（運動神経終末）。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "薬理学／抗コリン薬",
+    "薬理学／自律神経作用薬"
+   ],
+   "stem": "抗コリン薬の作用で生じにくいのはどれか。",
+   "choices": [
+    "尿閉",
+    "便秘",
+    "流涎",
+    "せん妄",
+    "めまい"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "抗コリン薬は、副交感神経が使うアセチルコリンのはたらき（ムスカリン受容体）を止める薬。唾液の分泌も止まるので、起こるのは口の渇き（口渇）で、流涎（よだれが増えること）は生じにくい。尿閉・便秘・せん妄・めまいは、抗コリン作用で起こりうる。よって「生じにくいもの」は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膀胱の排尿筋にあるムスカリン受容体がふさがれ、収縮が弱まるため、尿が出にくくなる（尿閉）。生じやすい副作用なので、答えではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腸の動き（蠕動）が抑えられ、便秘が起こりやすくなる。生じやすい副作用なので、答えではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "唾液の分泌は副交感神経で促される。抗コリン薬はこれを抑えるため、唾液は減り、口渇が起こる。流涎はむしろ起こりにくいので、これが「生じにくい」もの。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳に入る抗コリン薬は、注意や記憶のはたらきを妨げる。特に高齢者でせん妄が起こりやすい。生じやすい副作用なので、答えではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中枢への作用や、目のピントを合わせにくくなる調節の障害などで、めまいや、ふらつきが起こりうる。生じやすい副作用なので、答えではない。"
+     }
+    ],
+    "key_points": [
+     "抗コリン薬は副交感神経のはたらきを止める。口渇・尿閉・便秘・散瞳（かすみ目）が代表的。",
+     "唾液は減る（口渇）。流涎は起こりにくい。",
+     "高齢者では、せん妄や認知機能の低下に注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "抗コリン薬と高齢者",
+     "note": "抗コリン作用をもつ薬は、抗不整脈薬・抗ヒスタミン薬・抗パーキンソン病薬・向精神薬など、身近なものにも多い。高齢者では、口渇・便秘・尿閉・かすみ目のほか、錯乱・興奮などの中枢症状が出やすい。総説では、抗コリン作用の負担を減らすことが勧められている（ただし、転倒や死亡との関係は、はっきり確立しているとはいえない）。",
+     "reference": "Collamati A, et al. Anticholinergic drugs and negative outcomes in the older population. Aging Clin Exp Res 2016 https://pubmed.ncbi.nlm.nih.gov/25930085/ （要約のみ確認）"
+    },
+    {
+     "topic": "膀胱とムスカリン受容体",
+     "note": "膀胱の排尿筋や、膀胱の粘膜（尿路上皮）にはムスカリン受容体があり、抗コリン薬（抗ムスカリン薬）はこれをふさぐ。過活動膀胱ではこの作用を利用して、尿意切迫感などをやわらげる。治療に使う薬が、強く効きすぎると、尿が出にくい（尿閉）という副作用にもなる。",
+     "reference": "Yamaguchi O. Latest treatment for lower urinary tract dysfunction. Int J Urol 2013 https://pubmed.ncbi.nlm.nih.gov/23190275/ （要約のみ確認）"
+    },
+    {
+     "topic": "口渇と流涎（唾液のかたよりを見分ける）",
+     "note": "抗コリン薬では唾液が減って口渇になる。反対に、よだれが増える・口からこぼれる流涎は、唾液が増える状態や、口が閉じにくい、飲み込みにくいといった状態で起こりやすい。臨床では、口渇は嚥下や口腔ケアに影響するので、薬の一覧とあわせて確認する。",
+     "reference": "解説サイト2か所の説明（https://st-toolbox.com/pt-kakomon/q/56-B078 、https://asitahe.com/56ptot76-80national-expmanation-pm/）、Collamati ほか 2016 の要約（dry mouth）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B078",
+     "title": "第56回PT国試 午後第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25930085/",
+     "title": "Anticholinergic drugs and negative outcomes in the older population（Collamati ほか. 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23190275/",
+     "title": "Latest treatment for lower urinary tract dysfunction: therapeutic agents and mechanism of action（Yamaguchi. 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「流涎」と「口渇」は反対の症状。抗コリン薬は唾液を減らすので、出るのは口渇のほう。尿閉の理由を「交感神経が強くなるから」と説明する資料もあるが、基本は、排尿筋のムスカリン受容体がふさがれて収縮が弱まることと整理しておく。",
+   "memory_tip": "抗コリン＝副交感神経を止める、と考える。副交感神経は「出す・動かす」役なので、止めると「乾く（唾液・涙）・出ない（尿）・動かない（腸）」になる。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／障害受容の段階",
+    "リハビリテーション医学／心理面の支援"
+   ],
+   "stem": "障害受容に至る5つの過程において、一般的に2番目に現れるのはどれか。",
+   "choices": [
+    "混乱期",
+    "受容期",
+    "否認期",
+    "ショック期",
+    "解決への努力期"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "障害受容の5つの段階（上田敏の説）は、ショック期→否認期→混乱期→解決への努力期→受容期の順。2番目は否認期なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "混乱期は3番目。障害が治らないことに直面して、怒り・悲しみ・抑うつなどが出る時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "受容期は最後（5番目）。障害を自分の一部として受け入れ、価値観が変わる時期。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "否認期は、ショック期の次に来る2番目の時期。障害が残る現実を受け止めきれず、「いずれ治る」と考えて認めない、心の防衛がはたらく。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ショック期は最初（1番目）。発症や受傷の直後で、感情が動かず、ぼうっとしたようになる時期。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "解決への努力期は4番目。障害を抱えたままでの生活のために、前向きな努力を始める時期。"
+     }
+    ],
+    "key_points": [
+     "上田敏の障害受容の5段階：ショック期→否認期→混乱期→解決への努力期→受容期。",
+     "否認期は2番目で、障害が残る現実を認めたくない時期。",
+     "段階はあくまで目安で、実際には行きつ戻りつすることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "各期の特徴と関わり方",
+     "note": "ショック期は感情が動かない時期、否認期は「治る」と考えて現実を認めない時期、混乱期は怒りや悲しみ・抑うつが出る時期、解決への努力期は前向きに工夫を始める時期、受容期は価値観が変わって障害を自分の一部として受け入れる時期。時期に応じて、声かけやリハビリの進め方を変える必要がある。",
+     "reference": "https://st-toolbox.com/pt-kakomon/q/56-B079 、https://asitahe.com/56ptot76-80national-expmanation-pm/"
+    },
+    {
+     "topic": "受容と非受容をくり返すこと",
+     "note": "事例の報告では、障害の受容の過程は、受容と非受容をくり返すので、その段階に応じた介入の工夫が大切、と述べられている。段階説は順番を覚える問題が多いが、現場では「いまどの時期か」を決めつけず、本人の状態を見ながら関わる。",
+     "reference": "鞍田結菜「麻痺の障害受容と行動変容の経過の振り返り」 https://www.jstage.jst.go.jp/article/omj/3/0/3_2024-011/_article/-char/ja （抄録のみ確認。1事例の報告）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B079",
+     "title": "第56回PT国試 午後第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/omj/3/0/3_2024-011/_article/-char/ja",
+     "title": "麻痺の障害受容と行動変容の経過の振り返り（鞍田結菜. J-STAGE）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "段階説はいくつもあり、名前や順序が少しずつ違う。本問は「5つの過程」で「ショック期」が最初にくる上田の説なので、ほかのモデルの順序と混ぜないこと。また、実際の患者さんでは受容と非受容をくり返すことがあり、段階どおりに一方向に進むとは限らない。",
+   "memory_tip": "「ショック・否認・混乱・努力・受容」を、そのまま頭から順に言えるようにしておく。2番目だけが問われても、1番目（ショック）の次、と数えれば答えられる。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析の用語"
+   ],
+   "stem": "防衛機制として誤っているのはどれか。",
+   "choices": [
+    "転移",
+    "抑圧",
+    "合理化",
+    "反動形成",
+    "スプリッティング"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "抑圧・合理化・反動形成・スプリッティングは、どれも自分の心を守るはたらき（防衛機制）として扱われる。転移は、患者が過去の大切な人に向けていた感情を治療者に向け直す現象で、精神分析療法の用語であり、防衛機制の例としては扱わない。「誤っているもの」は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "転移は、患者が過去の重要な人物への感情を、治療者に向けること。治療関係の中で起こる現象で、防衛機制の代表例ではない。逆に、治療者が患者に向ける感情は「逆転移」という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "抑圧は、認めたくない欲求や記憶を、意識から押し出して無意識にとどめる防衛機制。もっとも基本的な防衛とされる。防衛機制として正しいので、答えではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "合理化は、満たされなかった欲求や失敗に、もっともらしい理由をつけて自分を納得させる防衛機制。防衛機制として正しいので、答えではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反動形成は、受け入れがたい欲求と反対の態度や行動をとる防衛機制（例：苦手な相手に、過度に親切にする）。防衛機制として正しいので、答えではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スプリッティング（分裂）は、他者や自分を「全面的に良い」か「全面的に悪い」かに分けてしまう、未熟な防衛機制。境界性パーソナリティ障害でよくみられるとされる。防衛機制として正しいので、答えではない。"
+     }
+    ],
+    "key_points": [
+     "防衛機制の例：抑圧・合理化・反動形成・スプリッティング・投影など。",
+     "転移は、治療者への感情の向け直しで、精神分析療法の用語。防衛機制の一覧には入れない。",
+     "スプリッティングは、境界性パーソナリティ障害との関係でよく問われる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "防衛機制を成熟度で整理する見方",
+     "note": "防衛機制は、神経症的なもの・未熟なもの・病的なもの、などに分けて整理される。米国の成人約3.7万人の調査では、性格特性の質問項目から12の防衛機制を近似して調べ、スプリッティングは13.2%、強迫的・支配的な行動は44.5%にみられた。未熟・病的な防衛ほど、年齢の若さや低い収入と関連していた。",
+     "reference": "Blanco C, et al. Transl Psychiatry 2023 https://pubmed.ncbi.nlm.nih.gov/36690611/ （要約のみ確認。質問項目からの近似による調査）"
+    },
+    {
+     "topic": "スプリッティングと境界性パーソナリティ障害",
+     "note": "境界性パーソナリティ障害では、自分と他者のイメージを良い・悪いに分けてしまうスプリッティングが、中心的な防衛としてみられる。あわせて、抑圧や解離のような、ヒステリー水準の防衛も関係する。自己愛性パーソナリティ障害でも、自己イメージのスプリッティングがみられたと報告されている。",
+     "reference": "Perry JC, et al. Defense mechanisms in schizotypal, borderline, antisocial, and narcissistic personality disorders. Psychiatry 2013 https://pubmed.ncbi.nlm.nih.gov/23458114/ （要約のみ確認）"
+    },
+    {
+     "topic": "転移と転移焦点化精神療法",
+     "note": "転移を治療に利用するものとして、転移焦点化精神療法（TFP）がある。精神分析の対象関係論にもとづき、境界性パーソナリティ障害などの重い人格の障害に対する、手順書のある治療で、治療者の逆転移をどう扱うかも大切な要素とされる。国試では、転移と逆転移を取り違えないことが基本。",
+     "reference": "Yeomans FE, et al. Transference-focused psychotherapy. Psychotherapy (Chic) 2013 https://pubmed.ncbi.nlm.nih.gov/24000869/ （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B080",
+     "title": "第56回PT国試 午後第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23458114/",
+     "title": "Defense mechanisms in schizotypal, borderline, antisocial, and narcissistic personality disorders（Perry ほか. 2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36690611/",
+     "title": "Approximating defense mechanisms in a national study of adults（Blanco ほか. 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24000869/",
+     "title": "Transference-focused psychotherapy（Yeomans ほか. 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「転移」は名前が心理の用語らしく、防衛機制に見えやすい。患者が治療者へ感情を向けるという「治療場面の現象」なので、「自分を守る心のしくみ」の防衛機制とは分けて考える。（精神分析では、転移が防衛として働く場合があるという議論もあるが、国試の防衛機制の選択肢としては、扱われない。）",
+   "memory_tip": "防衛機制は「自分の心を守るために、無意識に使う方法」。転移は「治療者に感情を向ける」ので、守る方法ではなく、治療の場で起こる関係の現象、と分けて覚える。"
+  }
+ ]
+}

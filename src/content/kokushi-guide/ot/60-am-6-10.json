@@ -1,0 +1,549 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "作業療法治療学／頸髄損傷の残存レベルと福祉用具",
+    "身体障害／C4完全麻痺のADL"
+   ],
+   "stem": "35歳の男性。交通事故により頸髄損傷完全麻痺（第4頸髄節まで機能残存）で回復期リハビリテーション病棟に入院中である。60歳代の父母との同居を見据えて作業療法を実施している。介助量軽減に向けた支援機器・自助具（別冊No.2）を別に示す。\n導入で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。第4頸髄節まで機能が残る完全麻痺（C4）では、首の動きと肩甲骨を上げる動き、横隔膜による呼吸は残るが、肩・肘・手の筋はほぼ働かない。そのため、介助者の負担を減らす移動用リフトと、口にくわえて頭の動きで使うマウススティックが合う。②③④は、手や腕の筋が働くことが前提の道具。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "C4では、ベッドと車椅子の間の移乗は全介助になる。移動用リフトを使えば、60歳代の父母が体を持ち上げなくても移乗でき、介助量を減らせる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手で倒すジョイスティックは、腕や手の筋が働くことが前提。C4では手で操作できないので、電動車椅子を使うなら、顎・頭・息で操作する方式を選ぶ。手で操作する電動車椅子はC5以下で使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "万能カフは、手に巻いたスプーンなどを口まで運ぶ道具で、肩・肘を動かす力と、手首を返す力（C6）がある人で使うのが典型。C4では食事は全介助で、万能カフは使えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ポータブルスプリングバランサーは、腕の重さをばねで支え、弱い力でも腕を動かせるようにする道具。三角筋や上腕二頭筋（C5）がわずかでも働くことが前提で、C4完全麻痺には合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "マウススティックは口にくわえ、首の動きでキーボードやスイッチを押す道具。首の動きが残るC4で使え、パソコン操作や環境制御装置の操作など、自分でできることを増やせる。"
+     }
+    ],
+    "key_points": [
+     "C4完全麻痺で残るのは、首の動き・肩甲骨を上げる動き・横隔膜の呼吸。腕・手・体幹・下肢は麻痺する。",
+     "C4の道具は「頭・口・息で使うもの」と「介助者の負担を減らすもの」：マウススティック、顎や頭で操作する電動車椅子、環境制御装置、移動用リフト。",
+     "腕の筋が要る道具は1段下から：スプリングバランサーや手で操作する電動車椅子はC5、万能カフはC6が目安。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "C4の機能と、期待される生活の姿",
+     "note": "C4で働く主な筋は、僧帽筋上部、横隔膜、頸部の傍脊柱筋。首の曲げ伸ばし・回旋、肩甲骨の挙上、吸気ができる。人工呼吸器なしで呼吸できることもあるが、咳の力は弱い。食事・更衣・整容・移乗は全介助で、移乗にはリフトとスリングが挙がる。",
+     "reference": "Paralyzed Veterans of America／Consortium for Spinal Cord Medicine『Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals』Table 6（Level C4）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "C4の移動とコミュニケーション",
+     "note": "電動車椅子は、頭・顎・息で操作する方式で自分で動かせる（手動車椅子は全介助）。コミュニケーションは、マウススティック、パソコンの操作支援、環境制御装置などで、設定しだいで自分でできるようになる。",
+     "reference": "同上 Table 6（Level C4：Wheelchair Propulsion・Communication）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf"
+    },
+    {
+     "topic": "C5・C6で増える動きと道具",
+     "note": "C5では三角筋・上腕二頭筋などが働き、肩を動かす・肘を曲げることができる。食事は準備をしてもらえば、装具や道具を使って自分で食べられ、電動車椅子は腕で操作する方式になる。C6では手首を返す筋（橈側手根伸筋）が加わり、食事の道具として万能カフ（u-cuff）が挙がる。",
+     "reference": "同上 Table 6（Level C5・C6）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou6-10national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A006",
+     "title": "第60回 作業療法士国家試験 午前6 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM006/",
+     "title": "第60回 作業療法士国家試験 午前6 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "②の電動車椅子は「C4でも電動車椅子は使う」ので選びたくなるが、問題は「ジョイスティック付き（手で操作）」。C4で使えるのは顎・頭・息で操作する方式。④のスプリングバランサーも、腕を補助する道具なので、肩・肘の筋が少し残っていないと使えない。",
+   "memory_tip": "残存レベルごとに「どの筋が働くか」から考える。C4は首だけ、C5で肩と肘を曲げる、C6で手首を返す。道具は、その筋で動かせるかどうかで選ぶ。",
+   "figures": [
+    "/kokushi-guide/ot/60/am-q6-1.webp",
+    "/kokushi-guide/ot/60/am-q6-2.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "評価学／FIM（移乗）",
+    "脳血管障害／片麻痺のADL評価"
+   ],
+   "stem": "この患者の移乗動作のFIMの採点で正しいのはどれか。",
+   "choices": [
+    "7点",
+    "6点",
+    "5点",
+    "4点",
+    "3点"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4点。FIMの「ベッド・椅子・車椅子移乗」は往復の動作を評価し、向きによってできる程度が違うときは低い方で採点する。ベッドから車椅子への移乗で「触れる程度」の介助が要るので、最小介助の4点になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "7点は完全自立（手すりや装具も要らず、安全に、普通の時間でできる）。片方の向きで介助が要るので当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "6点は修正自立（手すりなどの道具や時間はかかるが、人の手助けは要らない）。この患者は人が体に触れて介助しているので当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "5点は監視・準備（見守りや声かけ、準備だけで体には触れない）。触れる介助があるので5点より低くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "4点は最小介助で、患者が動作の75％以上を自分で行う。移乗では「念のために体に触れる程度」が4点の目安。車椅子からベッドは自立でも、低い方をとって4点。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "3点は中等度介助（患者が50％以上75％未満を行う）で、移乗では「軽く引き上げる」程度の介助。触れる程度の介助では、そこまで重くない。"
+     }
+    ],
+    "key_points": [
+     "FIMの移乗（ベッド・椅子・車椅子）は往復で評価する。向きで差があれば低い方。",
+     "体に触れない見守り・声かけ＝5点、触れる程度の介助＝4点（患者が75％以上）。",
+     "7点＝完全自立、6点＝道具や時間が要るが人の手は要らない（修正自立）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの点数の段階",
+     "note": "7点：完全自立、6点：修正自立（補助具）、5点：監視、4点：最小介助（患者が75％以上）、3点：中等度介助（50〜74％）、2点：最大介助（25〜49％）、1点：全介助（0〜24％）。5点以上は介助者が要らない、または体に触れない段階、4点以下は介助者の手が必要な段階。",
+     "reference": "Consortium for Spinal Cord Medicine『Outcomes Following Traumatic Spinal Cord Injury』Table 5 FIM LEVELS https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf ／ 島根県益田保健所『FIMによる評価マニュアル』https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（どちらも本文を確認）"
+    },
+    {
+     "topic": "移乗の項目に含まれる動作と採点の目安",
+     "note": "ベッド・椅子・車椅子の間のすべての移乗が対象で、往復の動作を見る。ベッドからの起き上がりも、比重は小さいが含まれる。車椅子の位置を整えることは準備で、評価の対象ではない。介助量の目安は、念のため触れる程度＝4点、軽く引き上げる＝3点、しっかり引き上げる・回す＝2点、全介助や2人介助＝1点。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』（⑨ベッド・椅子・車椅子への移乗）https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（本文を確認）"
+    },
+    {
+     "topic": "場面で点数が違うときは低い方",
+     "note": "FIMでは、日中と夜間、場面や時間帯で点数が違う場合、低い方の点数を採用する。移乗・歩行も同じで、日中は自立でも夜間に監視が要るなら5点とする、とFIM講習会の質疑応答で説明されている。",
+     "reference": "旭川医科大学病院リハビリテーション部『FIM講習会 質疑応答』（2022年）https://www.asahikawa-med.ac.jp/hospital/rehab/wp-content/uploads/2022/08/c8304a799872425e60f0453878d43e20.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou6-10national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A007",
+     "title": "第60回 作業療法士国家試験 午前7 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/r/60-am/",
+     "title": "第60回 作業療法士国家試験 午前問題 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIMによる評価マニュアル（島根県益田保健所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.asahikawa-med.ac.jp/hospital/rehab/wp-content/uploads/2022/08/c8304a799872425e60f0453878d43e20.pdf",
+     "title": "FIM講習会 質疑応答（旭川医科大学病院リハビリテーション部、2022年）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "intro": "72歳の男性。脳血管障害による左片麻痺。Brunnstrom法ステージ上肢Ⅲ、手指Ⅲ、下肢Ⅴ。回復期リハビリテーション病棟へ転棟した。病室ではベッドから起き上がり、端座位は可能である。車椅子からベッドへの移乗動作は自力でできるが、ベッドから車椅子への移乗動作は触れる程度の最小介助が必要である。",
+   "trap": "「車椅子からベッドは自力でできる」に引っ張られて、6点や7点を選ばないこと。また、触れる程度の介助を「監視」と混同して5点にしないこと。5点は体に触れない。",
+   "memory_tip": "人の手が体に触れたら4点以下。触れないなら5点以上。向きで違えば低い方。"
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "ADL指導／片麻痺の移乗動作",
+    "脳血管障害／立ち上がりの動作分析"
+   ],
+   "stem": "この患者の病棟でのベッドから車椅子への移乗動作自立に向けた指導で適切なのはどれか。",
+   "choices": [
+    "浅く腰掛けさせる。",
+    "麻痺側下肢を軸に回転する。",
+    "車椅子はベッドに平行に設置する。",
+    "足部を膝より前方へ出して立ち上がる。",
+    "ベッドの高さを車椅子より低くしておく。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。ベッドに浅く腰掛けると、足を引きやすく、体を前に傾けて重心を足の上に移しやすくなるので、立ち上がりが楽になる。片麻痺の移乗は、健側（右）を軸にし、車椅子は健側に斜めに置き、ベッドは車椅子と同じか少し高くするのが基本。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "浅く座ると、お尻が前に出て足部を膝より後ろに引きやすくなり、少し前に傾くだけで重心が足の上に乗る。立ち上がりに必要な重心の移動が小さくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "麻痺側（左）の下肢は、体重を支えて回る軸には不安定で、転倒しやすい。軸にするのは非麻痺側（右）の下肢。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "平行に置くと、フットレストがじゃまになり、回る角度も距離も大きくなる。車椅子は健側に、ベッドに対して斜め（角度をつけて）置く。目安の角度は資料により幅がある（15〜30度、20〜30度、20〜45度など）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足部を膝より前に出すと、重心を足の上に移しにくく、立ち上がりにくい。足部は膝より後ろに引いてから立ち上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "移る先（車椅子）より座っている面（ベッド）が低いと、低い所から立ち上がり、高い所へ移ることになり、負担が大きい。ベッドは車椅子と同じくらいか、少し高くしておく。"
+     }
+    ],
+    "key_points": [
+     "立ち上がりやすくする3点：浅く座る、足部を膝より後ろに引く、体を前に傾ける。",
+     "片麻痺の移乗は健側を軸に回る。車椅子は健側に、斜めに置く。",
+     "ベッドの高さは車椅子と同じか、やや高め（高い所から低い所へ移る方が楽）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "片麻痺の移乗の基本的な準備",
+     "note": "車椅子は非麻痺側に、ベッドに対して斜めに置き、ブレーキをかけ、フットレストを上げておく。非麻痺側の下肢を軸に回って座る。角度の目安は解説により15〜45度と幅があり、要点は「平行ではなく、回る量が少なくなるよう角度をつける」こと。",
+     "reference": "明日へブログ https://asitahe.com/60sagyou6-10national-examanation-am/ ／ OTカコモン https://st-toolbox.com/ot-kakomon/q/60-A008 ／ コクシメイク https://kokushimake.com/occupational-therapist/q/60AM008/（いずれも国試解説サイト。本文を確認）"
+    },
+    {
+     "topic": "FIMの移乗との関係",
+     "note": "この患者は、ベッドから車椅子の向きで触れる程度の介助が要るため、FIMの移乗は4点。体に触れない見守りだけで移れるようになれば5点、人の手も見守りも要らなくなれば6〜7点になる。指導の目標は、介助の要る向きの動作を安全に自分でできるようにすること。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（本文を確認）"
+    },
+    {
+     "topic": "移乗の項目に含まれる立ち上がり",
+     "note": "FIMの移乗では、歩行が主な移動手段の場合は立ち上がりの動作も含めて評価する。ベッドからの起き上がりも、比重は小さいが評価に入る。立ち上がりのしやすさは、移乗全体の自立度に直結する。",
+     "reference": "同上 https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou6-10national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A008",
+     "title": "第60回 作業療法士国家試験 午前8 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM008/",
+     "title": "第60回 作業療法士国家試験 午前8 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "intro": "72歳の男性。脳血管障害による左片麻痺。Brunnstrom法ステージ上肢Ⅲ、手指Ⅲ、下肢Ⅴ。回復期リハビリテーション病棟へ転棟した。病室ではベッドから起き上がり、端座位は可能である。車椅子からベッドへの移乗動作は自力でできるが、ベッドから車椅子への移乗動作は触れる程度の最小介助が必要である。",
+   "trap": "「深く座る方が安定して安全」と考えて1を外しやすい。座っているときの安定と、立ち上がりやすさは別。立ち上がるには、浅く座って足を引く方がよい。",
+   "memory_tip": "立ち上がりは「浅く・引いて・前へ」。回るのは良い足、移る先は良い足の側。"
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "臨床医学／慢性硬膜下血腫",
+    "画像診断／頭部CTの読み方"
+   ],
+   "stem": "68歳の女性。2か月前に頭部打撲歴あり。10日前から歩行障害が出現し徐々に悪化した。病院を受診したところ緊急入院となった。穿頭血腫ドレナージ術後、症状は改善した。\n別に示す頭部CT画像（別冊No.3）のうち、この患者の術前の頭部CT画像はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは④。2か月前の頭部打撲のあと、ゆっくり歩行障害が進み、穿頭して血腫を抜く手術で良くなった経過は、慢性硬膜下血腫に合う。④は頭蓋骨の内側に脳とほぼ同じ濃さの三日月形の領域があり、その側の脳室が押され、正中が反対側にずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は左右の側脳室が大きく広がった画像で、正常圧水頭症などで見られる所見。脳の外側に血腫は見えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は画像の右側の大脳半球に、広く黒っぽい（低吸収の）領域がある。中大脳動脈の領域の脳梗塞を考える所見で、血腫ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は画像の左側の脳の中に、白い（高吸収の）かたまりがある。新しい出血は白く写るので、脳の中の出血（脳出血）を考える所見で、硬膜下ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "④は画像の左側で、頭蓋骨の内側に沿って三日月形の領域があり、脳とほぼ同じ濃さ。その側の脳室がつぶれ、正中構造が反対側へずれている。慢性硬膜下血腫の典型的な形。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は脳の真ん中の溝（大脳縦裂）や脳の底の周り、脳室の中が白く写っている。くも膜下出血（脳室内への出血を伴う）を考える所見。"
+     }
+    ],
+    "key_points": [
+     "慢性硬膜下血腫：高齢者に多く、軽い頭部外傷から数週〜数か月たって、歩行障害・物忘れ・頭痛などがゆっくり出る。穿頭ドレナージで改善しやすい。",
+     "CTでは頭蓋骨に沿った三日月形。血腫の濃さは時期で変わり、脳と同じ濃さ（等吸収）になると見落としやすいので、脳室の圧迫や正中のずれを手がかりにする。",
+     "CTの濃さの基本：新しい出血は白（高吸収）、梗塞は黒（低吸収）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "慢性硬膜下血腫の特徴",
+     "note": "高齢者に多く、軽い頭部外傷のあと、数日〜数週かけて血腫ができ、症状はけがから3週間以上たって出ることが多い。症状には、ふらつき・歩きにくさ、見当識の障害、性格の変化、頭痛や混乱などがある。治療として、頭蓋骨に小さな穴をあけ、管を入れて血腫を抜く方法がある。",
+     "reference": "Wikipedia英語版「Subdural hematoma」https://en.wikipedia.org/wiki/Subdural_hematoma（本文を確認）"
+    },
+    {
+     "topic": "CTでの見え方（出血・梗塞・硬膜下血腫）",
+     "note": "出血は周りの組織より白く（高吸収）写り、出血の周りのむくみは黒っぽく写る。急性期の脳梗塞は黒っぽく（低吸収）写る。硬膜下血腫は三日月形で、新しい血は白いが、時間とともに脳と同じ濃さ、さらに脳より黒っぽくなる。",
+     "reference": "Wikipedia英語版「Intracerebral hemorrhage」https://en.wikipedia.org/wiki/Intracerebral_hemorrhage ／「Computed tomography of the head」https://en.wikipedia.org/wiki/Computed_tomography_of_the_head ／「Subdural hematoma」https://en.wikipedia.org/wiki/Subdural_hematoma（いずれも本文を確認）"
+    },
+    {
+     "topic": "鑑別：正常圧水頭症",
+     "note": "歩行障害・注意力の低下・頻尿や尿失禁が代表的な症状で、画像では脳室の拡大を見る（Evans indexが0.31を超えると水頭症を示す）。ただし脳萎縮でも脳室は広がるので見分けは難しいことがある。治療は脳室腹腔シャントが一般的。歩行障害がゆっくり出る点で慢性硬膜下血腫と似ているので、画像で区別する。",
+     "reference": "Wikipedia英語版「Normal pressure hydrocephalus」https://en.wikipedia.org/wiki/Normal_pressure_hydrocephalus（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou6-10national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A009",
+     "title": "第60回 作業療法士国家試験 午前9 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM009/",
+     "title": "第60回 作業療法士国家試験 午前9 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+     "title": "Subdural hematoma（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intracerebral_hemorrhage",
+     "title": "Intracerebral hemorrhage（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Computed_tomography_of_the_head",
+     "title": "Computed tomography of the head（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Normal_pressure_hydrocephalus",
+     "title": "Normal pressure hydrocephalus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「出血＝白い」と覚えていると、白いかたまりの③を選びたくなる。慢性硬膜下血腫は時間がたっているので白くないことが多く、脳と同じ濃さだと一見正常に見える。左右の脳室の大きさの差と、正中のずれを見る。",
+   "memory_tip": "「軽い打撲から数週〜数か月、ゆっくり悪化、穿頭で改善」とそろったら慢性硬膜下血腫。画像は頭蓋骨に沿う三日月形と、正中のずれ。",
+   "figures": [
+    "/kokushi-guide/ot/60/am-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "高次脳機能障害／左半側空間無視",
+    "作業療法治療学／認知リハビリテーションの技法"
+   ],
+   "stem": "49歳の男性。右利き。右中大脳動脈領域の脳梗塞。回復期リハビリテーション病棟で作業療法が開始された。左上下肢に中等度の運動麻痺がある。BITは通常49/146、行動47/81。車椅子では常に図のような姿勢がみられた。\nこの患者への作業療法で最も適切なのはどれか。",
+   "choices": [
+    "PQRST法",
+    "間隔伸長法",
+    "視覚走査法",
+    "遮断除去法",
+    "視覚イメージ法"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。右中大脳動脈領域の梗塞、BITの低い得点、車椅子でいつも右を向いている姿勢から、左半側空間無視と考えられる。視覚走査法は、左側へ視線を向けて探す練習で、半側空間無視への代表的な訓練。ほかの選択肢は記憶障害や失語症への方法。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PQRST法は、文章などの情報を、決まった5つの手順で読み込んで覚える、記憶障害への学習方法。空間無視の訓練ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "間隔伸長法は、思い出すまでの間隔を少しずつ延ばして覚えを定着させる方法で、認知症などの記憶障害に用いられる。空間無視の訓練ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "視覚走査法は、左側に目印を置くなどして、右から左へ視線を動かして探す習慣をつける練習。左半側空間無視に対する代表的な方法。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "遮断除去法は、失語症の言語訓練の方法。保たれている経路（例えば読む）で先に反応させると、障害された経路（例えば呼称）でも反応しやすくなる現象を利用する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "視覚イメージ法は、覚えたい情報を頭の中の絵（イメージ）に置き換えて覚える、記憶障害への方法。空間無視の訓練ではない。"
+     }
+    ],
+    "key_points": [
+     "右半球（右中大脳動脈領域、特に頭頂葉）の損傷で、左半側空間無視が起こりやすい。",
+     "姿勢の手がかり：顔や視線がいつも右を向いている。",
+     "半側空間無視への方法：視覚走査法、プリズム順応など。記憶障害への方法（PQRST法・間隔伸長法・視覚イメージ法）、失語症への方法（遮断除去法）と区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半側空間無視の原因となる部位",
+     "note": "半側空間無視は、右頭頂葉の損傷で最も多く、右半球の損傷のあとに多い。中大脳動脈領域の大きな脳卒中で起こりやすい。線分二等分では、左無視の人は中点を右にずらして印をつける。",
+     "reference": "Wikipedia英語版「Hemispatial neglect」https://en.wikipedia.org/wiki/Hemispatial_neglect（本文を確認）"
+    },
+    {
+     "topic": "半側空間無視への介入",
+     "note": "視覚走査訓練のほか、視野を左にずらすプリズム眼鏡をかけるプリズム順応がある。プリズム順応は研究が最も多い介入で、比較的長く続く機能の改善が報告されている。",
+     "reference": "Wikipedia英語版「Hemispatial neglect」https://en.wikipedia.org/wiki/Hemispatial_neglect（本文を確認）"
+    },
+    {
+     "topic": "間隔伸長法（spaced retrieval）",
+     "note": "情報を思い出すまでの間隔を、正しく思い出せるたびに少しずつ延ばし、間違えたら前の段階に戻す方法。認知症の人や記憶障害のある高齢者に用いられてきた。",
+     "reference": "Wikipedia英語版「Spaced repetition」（Spaced retrievalから転送）https://en.wikipedia.org/wiki/Spaced_retrieval（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou6-10national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A010",
+     "title": "第60回 作業療法士国家試験 午前10 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM010/",
+     "title": "第60回 作業療法士国家試験 午前10 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spaced_retrieval",
+     "title": "Spaced repetition（Wikipedia英語版、Spaced retrievalから転送）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は、記憶障害・失語症・空間無視への方法が混ざっている。「視覚」という言葉だけで5の視覚イメージ法を選ばないこと。視覚イメージ法は記憶の方法。",
+   "memory_tip": "方法名を「何の障害への方法か」で仕分ける。走査＝探す＝空間無視、イメージ・間隔・PQRST＝覚える＝記憶、遮断除去＝言葉＝失語。",
+   "figures": [
+    "/kokushi-guide/ot/60/am-q10-1.webp"
+   ]
+  }
+ ]
+}

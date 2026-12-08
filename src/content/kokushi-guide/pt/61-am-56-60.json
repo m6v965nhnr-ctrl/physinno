@@ -1,0 +1,573 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／呼吸器（気道の区分）",
+    "解剖学／耳管・食道の狭窄部"
+   ],
+   "stem": "呼吸器で正しいのはどれか。",
+   "choices": [
+    "鼻前庭は粘膜で覆われる。",
+    "咽頭は中耳と交通する。",
+    "喉頭は下気道に含まれる。",
+    "気管は第4頸椎の高さから始まる。",
+    "気管分岐部は食道の第1狭窄部にある。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "上咽頭の側壁には耳管が開いていて、耳管を通って中耳（鼓室）とつながっている。だから「咽頭は中耳と交通する」が正しく、正答は2。ほかは、上皮の種類・気道の区分・高さ・狭窄部の番号がずらしてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鼻前庭は鼻の入口の部分で、皮膚と同じ重層扁平上皮で覆われ、鼻毛が生えている。粘膜（多列線毛円柱上皮の呼吸上皮）で覆われるのは、その奥の固有鼻腔から。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "耳管は中耳（鼓室）と上咽頭を結ぶ管。鼓室の中の気圧を外と同じに保つ働きがある。鼻やのどの感染が中耳へ広がる通り道にもなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "喉頭は、一般には鼻腔・咽頭とともに上気道に入れる。下気道は気管から先（気管・気管支・細気管支・肺胞）。境界を声帯に置く資料もあるが、喉頭を下気道とする分け方は一般的ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "気管は喉頭の輪状軟骨の下縁から始まり、その高さはおよそ第6頸椎。第4頸椎ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食道の第1狭窄部は食道の始まり（輪状軟骨の後ろ、第6頸椎の高さ）。気管分岐部（大動脈弓・左主気管支と交わる所）の高さにあるのは第2狭窄部。第3狭窄部は横隔膜を貫く所。"
+     }
+    ],
+    "key_points": [
+     "耳管は中耳と上咽頭をつなぐ（気圧の調整・感染の通り道）。",
+     "上気道＝鼻腔・咽頭・喉頭、下気道＝気管より先。",
+     "気管は第6頸椎（輪状軟骨の下）から始まり、第4〜5胸椎で左右の主気管支に分かれる。",
+     "食道の狭窄部：①起始部（第6頸椎）②気管分岐部・大動脈弓の高さ③横隔膜貫通部。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "食道の生理的狭窄部（資料による数え方の違い）",
+     "note": "日本の教科書では、起始部・気管分岐部（大動脈弓との交差部）・横隔膜貫通部の3か所とするのが一般的。英語の解剖書では、大動脈弓と左主気管支を分けて4か所（輪状軟骨・大動脈弓・左主気管支・横隔膜）とするものもある。どちらでも、食道の入口が第1狭窄部である点は同じ。誤って飲み込んだ物が引っかかりやすい場所として問われる。",
+     "reference": "TeachMeAnatomy「The Oesophagus」https://teachmeanatomy.info/abdomen/gi-tract/oesophagus/ ／ Wikipedia「Esophagus」（Gray's Anatomy for Studentsを引用）https://en.wikipedia.org/wiki/Esophagus"
+    },
+    {
+     "topic": "上気道と下気道の境界",
+     "note": "解剖学的には、胸郭の外にある鼻・咽頭・喉頭を上気道、胸郭の中の気管・気管支・細気管支・肺胞を下気道とする説明が多い。一方で、声帯や輪状軟骨を境にして、声帯より下の喉頭を下気道に入れる資料もある。国試では「喉頭＝上気道」で答える。",
+     "reference": "Patwa A, Shah A. Anatomy and physiology of respiratory system relevant to anaesthesia. Indian J Anaesth 2015 https://pmc.ncbi.nlm.nih.gov/articles/PMC4613399/ ／ Wikipedia「Respiratory tract」https://en.wikipedia.org/wiki/Respiratory_tract"
+    },
+    {
+     "topic": "耳管と中耳",
+     "note": "耳管は鼓室から上咽頭へ下りていく管で、ふだんは閉じていて、飲み込みなどで開いて鼓室の気圧を外と同じにする。鼻やのどの感染が耳管を通って中耳に広がると中耳炎になる。中耳には耳小骨（ツチ骨・キヌタ骨・アブミ骨）があり、鼓膜の振動を内耳に伝える。",
+     "reference": "TeachMeAnatomy「The Middle Ear」https://teachmeanatomy.info/head/organs/ear/middle-ear/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot56-60national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A056",
+     "title": "第61回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM056/",
+     "title": "61AM056｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/gi-tract/oesophagus/",
+     "title": "The Oesophagus（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/middle-ear/",
+     "title": "The Middle Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/",
+     "title": "The Tracheobronchial Tree（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4613399/",
+     "title": "Patwa A, Shah A. Anatomy and physiology of respiratory system relevant to anaesthesia. Indian J Anaesth 2015;59(9):533-541",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nasal_cavity",
+     "title": "Nasal cavity（Wikipedia、Gray's Anatomy等を引用）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_tract",
+     "title": "Respiratory tract（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trachea",
+     "title": "Trachea（Wikipedia、Gray's Anatomy 41版を引用）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「第6頸椎」は気管の始まりと食道の始まり（第1狭窄部）の両方の高さ。気管分岐部と混ぜて、狭窄部の番号をずらすひっかけに注意。",
+   "memory_tip": "首の第6頸椎（輪状軟骨）が、気管と食道の「スタートライン」。気管分岐部は胸の第4〜5胸椎で、食道の2番目の狭い所と同じ高さ、と高さでそろえて覚える。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "生理学／感覚受容器",
+    "生理学／痛覚・温度覚"
+   ],
+   "stem": "自由神経終末が受容するのはどれか。",
+   "choices": [
+    "圧覚",
+    "関節の動き",
+    "筋の伸展",
+    "触覚",
+    "痛覚"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "自由神経終末は、被膜（カプセル）をもたない枝分かれした神経の末端で、主に痛み（侵害刺激）と温度を受け取る。圧・触・関節の動き・筋の伸びは、それぞれ専用の受容器が受け持つので、正答は5の痛覚。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "圧覚は、主にPacini小体（深い圧・速い振動）やRuffini終末、Merkel盤などの機械受容器が受け取る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "関節の位置や動きの感覚（固有感覚）は、関節包のRuffini型などの関節受容器と、筋紡錘・Golgi腱器官が受け持つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋が伸ばされたこと（長さとその変化の速さ）を受け取るのは筋紡錘。Ia・II群線維で伝えられ、伸張反射に関わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "触覚は、主にMeissner小体（軽い触れ・低い振動）やMerkel盤が受け取る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "自由神経終末は侵害受容器として痛覚を受け取る。温度覚（温・冷）も受け取る。皮膚だけでなく、関節包や内臓などにも広く分布する。"
+     }
+    ],
+    "key_points": [
+     "自由神経終末＝痛覚・温度覚（侵害受容器・温度受容器）。",
+     "Meissner小体＝軽い触覚、Merkel盤＝触圧、Pacini小体＝深い圧・振動、Ruffini終末＝皮膚の伸び・持続的な圧。",
+     "筋紡錘＝筋の長さ（伸張）、Golgi腱器官＝筋の張力。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮膚の機械受容器の分け方",
+     "note": "被膜をもつものはMeissner小体（触覚・低い振動）、Pacini小体（深い圧・高い振動）、Ruffini終末（皮膚の伸び）。Merkel盤（Merkel細胞）は被膜をもたないが、触圧を受け取る機械受容器。受容器の名前と感覚の対応表は国試で繰り返し問われる。",
+     "reference": "OpenStax「Anatomy and Physiology 2e, 14.1 Sensory Perception」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "固有受容器（筋紡錘・Golgi腱器官・関節受容器）",
+     "note": "筋紡錘は筋線維と並んで筋の長さと伸びる速さを、Golgi腱器官は腱にあって筋の張力を受け取る。関節包にはRuffini型の受容器があり、関節の伸びを感じる。これらが合わさって、関節の位置や動きの感覚（位置覚・運動覚）が生まれる。",
+     "reference": "OpenStax「Anatomy and Physiology 2e, 14.1 Sensory Perception」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot56-60national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A057",
+     "title": "第61回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM057/",
+     "title": "61AM057｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "Anatomy and Physiology 2e, 14.1 Sensory Perception（OpenStax）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「被膜がない＝自由神経終末」とだけ覚えると、Merkel盤も被膜をもたない触圧の受容器なので混乱する。また、自由神経終末は機械的な変形にも反応するとする資料もあるが、国試で選ぶ答えは「痛覚」。",
+   "memory_tip": "受容器は「何を感じるか」と1対1で結ぶ表にして覚える。痛い・熱い・冷たいは、むき出しの神経の先（自由神経終末）が感じる、と考えるとよい。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "運動学／下肢の筋（縫工筋）",
+    "解剖学／骨盤の骨指標と筋の起始"
+   ],
+   "stem": "左下肢の運動時の図を示す。\n左上前腸骨棘のすぐ遠位に筋緊張を触知する筋はどれか。",
+   "choices": [
+    "大腿直筋",
+    "薄筋",
+    "半腱様筋",
+    "半膜様筋",
+    "縫工筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図は、座ったまま左の股関節を曲げ・外に開き・外にひねり（屈曲・外転・外旋）、膝も曲げて、左の足を右のすねの方へ持ち上げる動き。この4つの作用をすべてもつのは上前腸骨棘から起こる縫工筋なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大腿直筋は下前腸骨棘（と寛骨臼の上縁）から起こり、股関節を曲げるが膝は伸ばす筋。図では膝を曲げており、触れる場所も上前腸骨棘のすぐ下ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "薄筋は恥骨から起こり、股関節の内転と膝の屈曲に働く。図の動きは股関節の外転なので逆向きで、上前腸骨棘の近くにもない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半腱様筋は坐骨結節から起こるハムストリングスで、股関節の伸展・内旋と膝の屈曲に働く。図の股関節屈曲・外旋とは逆で、大腿の後ろ側にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半膜様筋も坐骨結節から起こり、股関節の伸展・内旋と膝の屈曲に働く。大腿の後ろ側の筋で、上前腸骨棘の近くでは触れない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "縫工筋は上前腸骨棘から起こり、大腿の前を斜めに下って脛骨の内側（鵞足）に付く。股関節の屈曲・外転・外旋と膝の屈曲に働くので、図の動きで、起始のすぐ下に収縮を触れる。"
+     }
+    ],
+    "key_points": [
+     "上前腸骨棘（ASIS）＝縫工筋の起始、下前腸骨棘（AIIS）＝大腿直筋の起始。",
+     "縫工筋：股関節の屈曲・外転・外旋＋膝の屈曲（あぐらをかく・足を組む向きの動き）。支配は大腿神経。",
+     "半腱様筋・半膜様筋は坐骨結節から起こり、股関節伸展・内旋と膝屈曲。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足をつくる3つの筋",
+     "note": "縫工筋（大腿神経）・薄筋（閉鎖神経）・半腱様筋（坐骨神経の脛骨神経部）の腱は、脛骨の上の内側にまとまって付き、鵞足をつくる。3つとも膝の屈曲に働き、支配神経がすべて違う点がよく問われる。",
+     "reference": "TeachMeAnatomy「Muscles of the Anterior Thigh」「Muscles of the Medial Thigh」「The Hamstrings」https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/ ほか"
+    },
+    {
+     "topic": "大腿四頭筋のうち2関節筋は大腿直筋だけ",
+     "note": "大腿直筋は下前腸骨棘と寛骨臼の上の溝から起こり、膝蓋骨を経て脛骨粗面に付く。股関節の屈曲と膝の伸展の両方に働くので、股関節を曲げた座位では膝を伸ばす力が出しにくくなる。支配は大腿神経。",
+     "reference": "TeachMeAnatomy「Muscles of the Anterior Thigh」https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/"
+    },
+    {
+     "topic": "縫工筋と大腿三角",
+     "note": "縫工筋の内側の縁は、大腿三角（Scarpa三角）の外側の境界になる。大腿三角の上は鼠径靱帯、内側は長内転筋で、中を外側から大腿神経・大腿動脈・大腿静脈が通る（問59とつながる）。",
+     "reference": "TeachMeAnatomy「The Femoral Triangle」https://teachmeanatomy.info/lower-limb/areas/femoral-triangle/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot56-60national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A058",
+     "title": "第61回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM058/",
+     "title": "61AM058｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/",
+     "title": "Muscles of the Anterior Thigh（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/",
+     "title": "Muscles of the Medial Thigh（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/",
+     "title": "The Hamstrings（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia、Clinically Oriented Anatomy等を引用）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「股関節を曲げる筋」だけで考えると大腿直筋を選びがち。大腿直筋は膝を伸ばす筋で、起始も下前腸骨棘。図の膝が曲がっていること、外に開いて外にひねっていることまで見る。",
+   "memory_tip": "図の格好（足を反対のすねに乗せる）をまねして、骨盤の前の出っぱり（上前腸骨棘）のすぐ下を自分で触ってみると、縫工筋の起始と作用が結びつく。",
+   "figures": [
+    "/kokushi-guide/pt/61/am-q58-1.webp"
+   ]
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／末梢神経の通り道",
+    "整形外科学／絞扼性神経障害"
+   ],
+   "stem": "身体構造と神経の組合せで正しいのはどれか。",
+   "choices": [
+    "Frohseアーケード ── 坐骨神経",
+    "Guyon管 ── 正中神経",
+    "Scarpa三角 ── 大腿神経",
+    "手根管 ── 尺骨神経",
+    "タバコ窩 ── 後骨間神経"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Scarpa三角（大腿三角）は鼠径靱帯・縫工筋・長内転筋で囲まれた所で、外側から大腿神経・大腿動脈・大腿静脈が並ぶ。よって正答は3。ほかの選択肢は、神経の通り道の組合せを入れ替えたもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Frohseのアーケードは、前腕の回外筋の入口にある狭いトンネル。ここを通り、絞扼されやすいのは橈骨神経の深枝（後骨間神経）で、坐骨神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Guyon管（尺骨神経管）は手首の小指側にあり、尺骨神経と尺骨動脈が通る。正中神経ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Scarpa三角の中を、外側から大腿神経・大腿動脈・大腿静脈の順に通る。大腿動脈と大腿静脈は大腿鞘に包まれ、大腿神経はその外側を通る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手根管は手根骨と屈筋支帯でできたトンネルで、正中神経と9本の指の屈筋腱が通る。尺骨神経は手根管ではなくGuyon管を通る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "タバコ窩（解剖学的嗅ぎタバコ窩）の底には舟状骨と大菱形骨があり、橈骨動脈がここを通る。皮下には橈骨神経の浅枝（感覚枝）が走る。後骨間神経（運動枝）はここを通らない。"
+     }
+    ],
+    "key_points": [
+     "手根管＝正中神経、Guyon管＝尺骨神経（入れ替えのひっかけが定番）。",
+     "Frohseのアーケード（回外筋の入口）＝後骨間神経（橈骨神経深枝）。",
+     "Scarpa三角＝鼠径靱帯・縫工筋・長内転筋。外側から神経・動脈・静脈。",
+     "タバコ窩＝舟状骨を触れる所で、橈骨動脈が通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後骨間神経麻痺と下垂指",
+     "note": "橈骨神経が肘の前で浅枝と深枝に分かれ、深枝が回外筋を貫いて後骨間神経になる。Frohseのアーケードで圧迫されると、手首の背屈はできるのに指の付け根が伸ばせない「下垂指」になる。運動枝だけの障害なので、感覚障害は出ない。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "手根管症候群",
+     "note": "手根管の中で正中神経が圧迫されて起こる。しびれは示指・中指から始まり、母指や環指の母指側に広がる。夜間や朝方に強いことが多い。進むと母指のつけ根の筋（母指球）がやせる。Tinel徴候やPhalenテストで調べる。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+    },
+    {
+     "topic": "タバコ窩と舟状骨",
+     "note": "タバコ窩は、長母指伸筋腱（尺側）と短母指伸筋腱・長母指外転筋腱（橈側）の間のくぼみで、底で舟状骨を触れる。手をついて転んだあとにここが痛むときは、舟状骨骨折を疑う手がかりになる。舟状骨骨折は血の通いが悪く、骨がつきにくい（偽関節）ことでも知られる。",
+     "reference": "TeachMeAnatomy「The Anatomical Snuffbox」https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/ ／ 日本整形外科学会「舟状骨骨折」https://www.joa.or.jp/public/sick/condition/scaphoid_fracture.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot56-60national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A059",
+     "title": "第61回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM059/",
+     "title": "61AM059｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/areas/femoral-triangle/",
+     "title": "The Femoral Triangle（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Femoral_triangle",
+     "title": "Femoral triangle（Wikipedia、Clinically Oriented Anatomy等を引用）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/ulnar-canal/",
+     "title": "The Ulnar (Guyon's) Canal（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/carpal-tunnel/",
+     "title": "The Carpal Tunnel（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/",
+     "title": "The Anatomical Snuffbox（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/",
+     "title": "The Radial Nerve（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "後骨間神経はFrohseのアーケードで、橈骨神経の浅枝はタバコ窩の皮下で、と橈骨神経の2つの枝の居場所を取り違えやすい。",
+   "memory_tip": "大腿三角の中身は、外側から「神経・動脈・静脈」と、太ももの外から内へ順に並べて覚える。手首は「手根管は真ん中（正中）、Guyon管は小指側（尺骨）」と場所で結ぶ。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／上皮組織の分類",
+    "組織学／重層扁平上皮"
+   ],
+   "stem": "扁平上皮があるのはどれか。",
+   "choices": [
+    "胃",
+    "気管",
+    "結膜",
+    "腟",
+    "尿管"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式には、正解が2つあるとして、3（結膜）と4（腟）のどちらを選んでも正解とする扱いになった。腟は角化しない重層扁平上皮で覆われ、結膜も場所によって重層扁平上皮と重層円柱上皮が混ざるため、どちらも「扁平上皮がある」に当てはまる。胃は単層円柱上皮、気管は多列線毛円柱上皮、尿管は移行上皮で、扁平上皮ではない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "上皮の種類と代表的な場所",
+     "note": "重層扁平上皮は皮膚（角化）・口腔・食道・腟（非角化）など、こすれる所。単層円柱上皮は胃・小腸・大腸、多列線毛円柱上皮は鼻腔・気管・気管支、移行上皮は腎盂・尿管・膀胱。単層扁平上皮は血管内皮や肺胞のように、物質の交換をする所にある。",
+     "reference": "OpenStax「Anatomy and Physiology 2e, 4.2 Epithelial Tissue」https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue"
+    },
+    {
+     "topic": "結膜の上皮",
+     "note": "結膜の上皮は角化せず、場所によって重層扁平上皮から重層円柱上皮まで形が変わり、粘液を出す杯細胞が混ざる。どの部分がどの形かの細かい対応は資料によって説明が違うため、国試では「扁平上皮の部分もある」と押さえておけばよい。",
+     "reference": "Kenhub「Conjunctiva」https://www.kenhub.com/en/library/anatomy/conjunctiva ／ Wikipedia「Conjunctiva」（Goldman's Cecil Medicineを引用）https://en.wikipedia.org/wiki/Conjunctiva"
+    },
+    {
+     "topic": "移行上皮（尿路上皮）",
+     "note": "移行上皮は尿路だけにある重層の上皮。膀胱が空のときは表面の細胞が丸く厚く見え、尿がたまると細胞が平たくなって伸びる。扁平に見えることがあっても、分類は移行上皮。",
+     "reference": "OpenStax「Anatomy and Physiology 2e, 4.2 Epithelial Tissue」https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot56-60national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A060",
+     "title": "第61回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM060/",
+     "title": "61AM060｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "title": "Anatomy and Physiology 2e, 4.2 Epithelial Tissue（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/conjunctiva",
+     "title": "Conjunctiva（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Conjunctiva",
+     "title": "Conjunctiva（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：3 または 4",
+   "trap": "結膜は「重層円柱上皮」と覚えていると外しやすいが、場所によって重層扁平上皮の部分もある。典型として迷わず選べるのは腟。",
+   "memory_tip": "上皮は働きで分ける：こすれる所＝重層扁平、吸収・分泌＝単層円柱、異物を運び出す気道＝多列線毛円柱、伸び縮みする尿路＝移行上皮。"
+  }
+ ]
+}

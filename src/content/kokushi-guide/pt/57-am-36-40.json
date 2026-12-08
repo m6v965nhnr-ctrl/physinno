@@ -1,0 +1,553 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "評価学／高齢者の評価指標",
+    "老年学／フレイル"
+   ],
+   "stem": "高齢者において好ましい変化はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "表の5つの指標のうち、数値が「良い方向」に動いているのはFBS（Berg Balance Scale）だけである。FBSは点数が高いほどバランスが良い検査なので、42点から52点への上昇は改善を表す。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BMIが22.6から17.0へ大きく下がり、18.5未満の「やせ」になっている。2か月での急な体重減少は、低栄養やフレイルを疑う悪い変化である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "FBSは14項目・各0〜4点で、満点は56点。点数が高いほどバランス能力が高い。42点から52点に上がったのは、バランスが良くなったことを意味する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "TUGは、椅子から立って3m先で折り返し、また座るまでの時間で、短いほど良い。14.2秒から20.2秒への延長は、移動能力の低下である（11秒以上は運動器不安定症の基準にあたる）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "MMSEは30点満点の認知機能検査で、高いほど良い。25点から20点への低下は認知機能の悪化で、20点は一般的なカットオフ（23点以下で認知症の疑い）も下回る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "基本チェックリストは25項目の質問で、「該当する数」が多いほど生活機能が落ちていることを示す。4項目から10項目への増加は悪化である。"
+     }
+    ],
+    "key_points": [
+     "点数が「高いほど良い」：FBS（56点満点）、MMSE（30点満点）。",
+     "「小さいほど良い」：TUG（秒）、基本チェックリストの該当数。",
+     "BMIは18.5未満で「やせ」。高齢者では短期間の体重減少そのものが要注意のサイン。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "基本チェックリスト",
+     "note": "介護予防の対象者を見つけるための25項目の自己記入式の質問票。手段的ADL・運動・栄養（BMI 18.5未満など）・口腔・閉じこもり・認知・うつの領域を含む。介護予防・日常生活支援総合事業では「1〜20のうち10項目以上該当」などが事業対象者の基準とされる。",
+     "reference": "厚生労働省 資料「介護予防・日常生活支援事業におけるフレイルに関する主なスクリーニング指標」https://www.mhlw.go.jp/file/05-Shingikai-12401000-Hokenkyoku-Soumuka/0000182223.pdf"
+    },
+    {
+     "topic": "Berg Balance Scale（FBS）と転倒リスク",
+     "note": "14項目を0〜4点で採点し、合計0〜56点。地域在住高齢者では45点未満で転倒リスクが高いとする報告がある（Berg 1992）。転倒歴の有無でカットオフを分ける報告もあり、数値は資料によって違う。",
+     "reference": "Shirley Ryan AbilityLab, Rehabilitation Measures Database「Berg Balance Scale」https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    },
+    {
+     "topic": "TUGと運動器不安定症",
+     "note": "運動器不安定症は、加齢でバランス能力・移動歩行能力が落ち、転倒リスクが高まった状態。日常生活自立度がランクJまたはAで、開眼片脚起立時間15秒未満、またはTUG 11秒以上のどちらかに当てはまることが基準とされる。",
+     "reference": "健康長寿ネット（長寿科学振興財団）「運動器不安定症」https://www.tyojyu.or.jp/net/byouki/locomotive-syndrome/undofuanteisho.html"
+    },
+    {
+     "topic": "MMSEとHDS-Rのカットオフ",
+     "note": "MMSEは30点満点で23点以下、HDS-R（改訂長谷川式）は30点満点で20点以下が、認知症を疑う目安として使われる。どちらもスクリーニングで、点数だけで診断はしない。",
+     "reference": "神戸市 参考資料3「認知機能検査ツールの比較」https://www.city.kobe.lg.jp/documents/19283/4kaisankou3kennsaturu.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A036",
+     "title": "第57回PT国試 午前第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A036.html",
+     "title": "理由がわかる 第57回PT午前36（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/file/05-Shingikai-12401000-Hokenkyoku-Soumuka/0000182223.pdf",
+     "title": "介護予防・日常生活支援事業におけるフレイルに関する主なスクリーニング指標（厚生労働省 資料3）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/berg-balance-scale",
+     "title": "Berg Balance Scale（Shirley Ryan AbilityLab Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/locomotive-syndrome/undofuanteisho.html",
+     "title": "運動器不安定症（健康長寿ネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.city.kobe.lg.jp/documents/19283/4kaisankou3kennsaturu.pdf",
+     "title": "認知機能検査ツールの比較（神戸市 参考資料3）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "「数値が上がった＝悪化」と思い込むと、FBSの上昇を見落とす。指標ごとに、高いほど良いのか、低いほど良いのかを確認してから比べる。",
+   "memory_tip": "点数（点）の検査は高いほど良い、時間（秒）と該当数（項目）は少ないほど良い、と単位で見分けると整理しやすい。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q36-1.webp"
+   ]
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "理学療法管理学／感染対策",
+    "標準予防策"
+   ],
+   "stem": "感染予防の標準予防策〈standard precautions〉について正しいのはどれか。",
+   "choices": [
+    "感染症患者のみに対して日常的に実施されるべき感染対策である。",
+    "歩行練習中に患者が出血した場合は手袋をして対処する。",
+    "屋外での歩行練習では感染予防対策は不要である。",
+    "血圧測定を行う前の手指衛生は不要である。",
+    "マスクはN95を使用する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "標準予防策は、血液・体液などはすべて感染のおそれがあるものとして扱う考え方で、感染症の有無にかかわらず全患者に行う。出血に触れるおそれがあるときは手袋をつけて対処するので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "標準予防策は、感染症と分かっている患者だけでなく、診断がついていない人も含めたすべての患者に、医療を行うあらゆる場面で行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "血液に触れることが予測される場面では手袋を着ける。外したあとは手指衛生を行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "標準予防策は場所ではなく、患者への接し方に対する対策である。屋外の歩行練習でも、患者に触れる前後の手指衛生や、出血時の手袋などは必要。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患者に直接触れる前には手指衛生を行う。血圧測定は患者に触れる行為なので、その前の手指衛生は必要。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "N95マスクは、結核・麻疹・水痘など空気感染する病気に対する空気予防策で使う。標準予防策では、しぶきを浴びるおそれなどに応じてサージカルマスクを使う。"
+     }
+    ],
+    "key_points": [
+     "標準予防策＝感染症の有無にかかわらず、すべての患者に行う。",
+     "血液・体液・粘膜・傷のある皮膚に触れるおそれ → 手袋。外したら手指衛生。",
+     "患者に触れる前・後は手指衛生。",
+     "N95マスクは空気予防策（結核・麻疹・水痘）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感染経路別予防策",
+     "note": "標準予防策に加えて、病原体の広がり方に応じて接触予防策・飛沫予防策・空気予防策を行う。空気予防策では、結核などが疑われる患者の部屋に入るときにフィットテスト済みのN95以上の呼吸用防護具を着ける。",
+     "reference": "CDC「Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007)」https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf"
+    },
+    {
+     "topic": "手指衛生のタイミング",
+     "note": "ガイドラインでは、患者に直接触れる前、血液・体液に触れた後、手袋を外した後などに手指衛生を行うとしている。リハビリの場面では、血圧測定や介助の前後がこれにあたる。",
+     "reference": "CDC 同ガイドライン（IV.A 手指衛生の項）https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf"
+    },
+    {
+     "topic": "手袋の使いどころ",
+     "note": "血液などの感染性のある物質、粘膜、傷のある皮膚、汚染されたおそれのある皮膚（失禁のある患者など）に触れることが予測されるときに手袋を着ける。手袋は手指衛生の代わりにはならず、外した後に手指衛生をする。",
+     "reference": "CDC 同ガイドライン（IV.B.2 手袋の項）https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A037",
+     "title": "第57回PT国試 午前第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A037.html",
+     "title": "理由がわかる 第57回PT午前37（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+     "title": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007)（CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「感染症患者のみ」「屋外では不要」のように、対象や場所を限定する言い方は誤り。N95は標準予防策ではなく、感染経路別予防策（空気予防策）の道具である。",
+   "memory_tip": "標準予防策は「すべての人の、血液・体液は、感染するかもしれない」と考える対策、と覚える。そこに病気ごとの経路別予防策（接触・飛沫・空気）を上乗せする2段構え。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "義肢装具学／体幹装具",
+    "義肢装具学／上肢・小児の装具"
+   ],
+   "stem": "装具と疾患の組合せで正しいのはどれか。",
+   "choices": [
+    "Jewett型装具 ― 橈骨神経麻痺",
+    "Milwaukee装具 ― 先天性股関節脱臼",
+    "Oppenheimer型装具 ― 胸椎圧迫骨折",
+    "Riemenbügel（リーメンビューゲル）装具 ― 側弯症",
+    "SOMI装具 ― 頸椎環軸骨折"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "SOMI装具は、胸骨・後頭部・下顎で頭と首を支えて頸椎の動きを強く制限する装具で、環椎・軸椎の骨折など上位頸椎の固定に使う。ほかの4つは装具と疾患の組み合わせが入れ替わっている。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Jewett型装具は胸腰椎を伸展位に保つ体幹装具で、胸腰椎の圧迫骨折などに使う。橈骨神経麻痺（下垂手）にはOppenheimer型装具を使う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Milwaukee装具は側弯症に使う体幹装具。先天性股関節脱臼（発育性股関節形成不全）には、乳児ではリーメンビューゲルを使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Oppenheimer型装具は手関節・手指を伸展位に支える手の装具で、橈骨神経麻痺による下垂手に使う。胸椎圧迫骨折にはJewett型などの体幹装具を使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リーメンビューゲル（Pavlikハーネス）は、乳児の股関節を開排位（屈曲・外転・外旋）に保つ装具で、先天性股関節脱臼に使う。側弯症にはMilwaukee装具などを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "SOMI（Sternal Occipital Mandibular Immobilizer）装具は、胸骨・後頭部・下顎の3か所で支えて頸椎を固定する。環軸椎の骨折など上位頸椎の損傷に用いる。"
+     }
+    ],
+    "key_points": [
+     "SOMI装具 ― 上位頸椎（環軸椎）の骨折。",
+     "Jewett型 ― 胸腰椎圧迫骨折（体幹を伸展位に保つ）。",
+     "Milwaukee装具 ― 側弯症。",
+     "Oppenheimer型 ― 橈骨神経麻痺（下垂手）、リーメンビューゲル ― 先天性股関節脱臼。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "発育性股関節形成不全（先天性股関節脱臼）とリーメンビューゲル",
+     "note": "脱臼した股関節を外転・外旋位に保つPavlik帯（リーメンビューゲル）が多くの場合に使われる。早期の治療が大切で、治療開始が遅れるほど装具での整復は難しくなる。",
+     "reference": "MSDマニュアル プロフェッショナル版「発育性股関節形成不全（DDH）」https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性筋骨格異常/発育性股関節形成不全-ddh"
+    },
+    {
+     "topic": "側弯症の治療",
+     "note": "特発性で軽い場合は経過観察や運動療法、進行する場合は装具治療を行い、さらに悪化すれば手術を考える。思春期に悪化しやすい。程度は立位X線のCobb角で表す。",
+     "reference": "日本整形外科学会「側弯症」https://www.joa.or.jp/public/sick/condition/scoliosis.html"
+    },
+    {
+     "topic": "頸椎装具の固定力",
+     "note": "ソフトカラー、フィラデルフィアカラー、SOMI装具、ハローベストなど、頸椎装具には固定力の差がある。一般にソフトカラーは固定力が弱く、SOMIはそれより強く、ハローベストが最も強いとされる（資料ごとの比較方法に注意）。",
+     "reference": "Sandler AJ, et al. Spine 1996;21(14):1624-9（解説サイトでの引用を確認したのみ、原著は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A038",
+     "title": "第57回PT国試 午前第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A038.html",
+     "title": "理由がわかる 第57回PT午前38（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性筋骨格異常/発育性股関節形成不全-ddh",
+     "title": "発育性股関節形成不全（DDH）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/scoliosis.html",
+     "title": "側弯症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "5つの装具名と疾患名はどれも実在の正しい組み合わせの「部品」で、相手だけを入れ替えている。名前を知っていても対応がずれると間違えるので、装具ごとに使う部位（頸・胸腰・手・股）から考える。",
+   "memory_tip": "装具が支える部位で分ける：SOMI＝頸、Jewett＝胸腰（圧迫骨折）、Milwaukee＝脊柱全体（側弯）、Oppenheimer＝手（下垂手）、リーメンビューゲル＝赤ちゃんの股関節。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "運動器障害理学療法学／頸椎損傷",
+    "運動療法／筋収縮の種類"
+   ],
+   "stem": "環椎骨折（Jefferson骨折）に対する運動療法で正しいのはどれか。",
+   "choices": [
+    "頸椎の可動性が得られてから頸椎周囲筋の等張性筋力増強練習を行う。",
+    "頸椎の関節可動域運動は他動運動から開始する。",
+    "骨癒合が得られてから歩行練習を開始する。",
+    "骨癒合が得られるまで体幹筋力運動は行わない。",
+    "受傷直後から装具は使用せず立位練習を行う。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "環椎骨折の運動療法は、骨折部が落ち着くまで頸椎を装具で固定し、首は動かさない等尺性運動で筋力を保ち、頸椎の可動性が得られてから関節運動を伴う等張性運動へ進める。この順序にあたる1が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "等張性運動は関節が動く運動なので、骨折部が安定し、頸椎の可動性が得られてから行う。それまでは関節を動かさない等尺性運動で筋力を保つのが基本。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "他動運動は患者が力や範囲を調節できず、骨折部に過剰な力がかかりやすい。頸椎のROM運動は、医師の許可のもと、患者が自分で調節できる自動運動から始める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "装具で頸椎を固定していれば、骨癒合を待たずに離床・歩行練習を進め、廃用を防ぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "頸椎に負担をかけない範囲なら、体幹や四肢の筋力運動は早期から行う。安静にしすぎると廃用が進む。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "受傷直後は骨折部が不安定なため、カラーやハローベストなどの装具で頸椎を固定してから、立位・歩行練習を行う。"
+     }
+    ],
+    "key_points": [
+     "固定期：装具で頸椎を固定し、首は等尺性運動。体幹・四肢は早期から動かす。",
+     "可動性が得られてから：頸椎周囲筋の等張性運動へ。",
+     "頸椎のROM運動は自動運動から。他動運動から始めない。",
+     "装具で固定していれば、骨癒合前でも離床・歩行練習は進める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Jefferson骨折（環椎破裂骨折）",
+     "note": "環椎（C1）の前弓と後弓が折れる骨折で、頭頂部からの軸圧（浅いプールへの飛び込み、転落など）で起こる。上位頸部痛はあるが、神経症状を伴わないことが多い。安定性は横靭帯が保たれているかどうかで判断し、安定型はカラー、不安定型はハローや手術などが選ばれる。",
+     "reference": "Wikipedia「Jefferson fracture」https://en.wikipedia.org/wiki/Jefferson_fracture"
+    },
+    {
+     "topic": "等尺性収縮と等張性収縮",
+     "note": "等尺性収縮は筋の長さが変わらず張力だけを出す収縮で、姿勢保持のように関節は動かない。等張性収縮は一定の負荷を持ち上げながら筋が短縮する収縮で、関節運動を伴う。骨折後や術後の固定期は等尺性運動から始めることが多い。",
+     "reference": "看護roo!「筋収縮の型｜骨格筋の機能」（出典『図解ワンポイント 生理学 第2版』）https://www.kango-roo.com/learning/2100/"
+    },
+    {
+     "topic": "上位頸椎損傷の装具",
+     "note": "上位頸椎の骨折には、カラー、SOMI装具、ハローベストなど固定力の違う装具が使い分けられる。ハローベストは固定力が高い一方、ピン刺入部の感染などの合併症がある。",
+     "reference": "Wikipedia「Jefferson fracture」https://en.wikipedia.org/wiki/Jefferson_fracture"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A039",
+     "title": "第57回PT国試 午前第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A039.html",
+     "title": "理由がわかる 第57回PT午前39（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2100/",
+     "title": "筋収縮の型｜骨格筋の機能（看護roo!、出典『図解ワンポイント 生理学 第2版』）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jefferson_fracture",
+     "title": "Jefferson fracture（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨癒合が得られるまで〜しない」という慎重すぎる選択肢（3・4）は、廃用を招くので誤り。反対に5は固定なしで動かすので危険。固定する部位と、早く動かす部位を分けて考える。",
+   "memory_tip": "「首は固めて、ほかは動かす」。首の筋トレは、動かさない（等尺性）→動かす（等張性）の順。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "神経障害理学療法学／脳卒中",
+    "Pusher現象"
+   ],
+   "stem": "脳卒中後のPusher現象について誤っているのはどれか。",
+   "choices": [
+    "右半球損傷に多い。",
+    "垂直判断の障害が関係する。",
+    "身体軸が非麻痺側に傾斜する。",
+    "座位だけでなく立位でも認められる。",
+    "端座位で体幹を正中位に近づけると非麻痺側の股関節が外旋する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Pusher現象では、非麻痺側の上下肢で床や座面を押して、体を麻痺側へ傾け、まっすぐに直そうとすると抵抗する。身体軸は麻痺側へ傾くので、「非麻痺側に傾斜する」とした3が誤り（正答）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。右半球損傷（左片麻痺）に多いとされ、左半側空間無視を伴うこともある。左半球損傷でも起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。自分の体が「まっすぐ」と感じる向き（主観的な身体の垂直）がずれているため、実際に正中にすると傾いていると感じて押し返す、と考えられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "誤った記述なので、これが答え。傾く向きが逆である。非麻痺側の手足で押すため、体は麻痺側へ傾く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。座位だけでなく、立位や移乗・歩行の場面でも押す反応が見られる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。端座位で体幹を正中に近づけると、非麻痺側の押し返しが強まる。その押し出す動きの一つとして、非麻痺側の股関節の外旋（脚を外へ開く動き）が見られる。"
+     }
+    ],
+    "key_points": [
+     "Pusher現象：非麻痺側の上下肢で押し、体は麻痺側へ傾く。正中に戻すと抵抗する。",
+     "背景に、身体の垂直の感じ方（主観的身体垂直）のずれがある。",
+     "右半球損傷に多いとされる。座位・立位・移乗・歩行で見られる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Pusher現象の出現率と経過",
+     "note": "下肢の運動障害がある脳卒中患者の10〜15％程度に出現するとされる。回復の遅れには右半球損傷や感覚障害などが関係するとされる。病巣としては視床後外側部、島後部などが挙げられるが、病変はさまざまである。",
+     "reference": "阿部浩明「Pusher現象の出現率，経過そして病巣」理学療法ジャーナル54巻6号, 2020（要約のみ確認）https://webview.isho.jp/journal/detail/abs/10.11477/mf.1551201930"
+    },
+    {
+     "topic": "Pusher現象の評価スケール",
+     "note": "臨床では、Scale for Contraversive Pushing（SCP）が最も広く使われる。ほかにBurke Lateropulsion Scale（BLS）、4段階で簡便なFour-Point Pusher Score（4PPS）などがある。",
+     "reference": "理学療法ジャーナル54巻6号 特集「Pusher現象の謎」EOI（各論文の要旨）https://www.igaku-shoin.co.jp/misc/pdf/ptj_eoi/5406.pdf"
+    },
+    {
+     "topic": "Pusher現象とその他の傾き",
+     "note": "Pusher現象は垂直認知の障害のほか、非麻痺側の運動の異常や姿勢の安定性の要因からも説明が試みられている。lateropulsion（側方突進）や半側空間無視とは性質が違い、区別して分析することが勧められている。",
+     "reference": "理学療法ジャーナル54巻6号 特集「Pusher現象の謎」EOI（藤野ら「Pusher現象の生起メカニズム」要旨）https://www.igaku-shoin.co.jp/misc/pdf/ptj_eoi/5406.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A040",
+     "title": "第57回PT国試 午前第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A040.html",
+     "title": "理由がわかる 第57回PT午前40（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.igaku-shoin.co.jp/misc/pdf/ptj_eoi/5406.pdf",
+     "title": "理学療法ジャーナル54巻6号 特集「Pusher現象の謎」EOI（医学書院）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1551201930",
+     "title": "阿部浩明「Pusher現象の出現率，経過そして病巣」理学療法ジャーナル 2020（要点のみ）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「押している手足は非麻痺側」「傾く向きは麻痺側」の2つを取り違えやすい。押す側と傾く側は反対になる。",
+   "memory_tip": "「元気な側で押して、麻痺側へ倒れる」。押す手足と倒れる向きはいつも反対、と覚える。"
+  }
+ ]
+}

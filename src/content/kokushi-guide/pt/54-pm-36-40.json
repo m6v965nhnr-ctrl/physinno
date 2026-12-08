@@ -1,0 +1,549 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "評価学／疼痛の評価",
+    "評価学／評価尺度の名前と測るもの"
+   ],
+   "stem": "疼痛の評価に用いられるのはどれか。2つ選べ。",
+   "choices": [
+    "face scale",
+    "MAS",
+    "SLTA",
+    "VAS",
+    "WCST"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "痛みの強さを本人の答えで測る尺度は、表情の絵から選ぶface scaleと、線の上に印をつけるVAS。MAS（痙縮）、SLTA（失語症）、WCST（遂行機能）は、痛みの評価ではない。正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "face scaleは、笑顔から泣き顔まで並んだ顔の絵のなかから、今の痛みに近いものを選んでもらう方法。数字や言葉で答えにくい小児などにも使える。顔の絵を0〜10の点数に対応させたFaces Pain Scale-Revisedは、4〜5歳ごろから使える小児の痛みの尺度として報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MASはModified Ashworth Scale。他動的に関節を動かしたときの抵抗の大きさから、痙縮の程度を段階づける尺度であり、痛みの尺度ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SLTAは標準失語症検査。聴く・話す・読む・書く・計算の面から言語の障害（失語症）を調べる検査で、痛みの評価ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "VASはVisual Analogue Scale。10cm（100mm）の線の左端を「痛みなし」、右端を「これまでで最悪の痛み」として、今の痛みの位置に印をつけてもらい、左端からの長さで強さを表す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WCSTはWisconsin Card Sorting Test。カードの分類のルールを推測し、ルールが変わったときに切り替えられるかをみる検査で、遂行機能（前頭葉が関わる働き）の評価に使う。痛みの評価ではない。"
+     }
+    ],
+    "key_points": [
+     "痛みの強さの自己評価：VAS・NRS（数字で答える）・VRS（言葉で答える）・顔の絵のスケール（face scale）。",
+     "MASは痙縮、SLTAは失語症、WCSTは遂行機能。略称は「何を測る検査か」と結びつけて覚える。",
+     "「2つ選べ」の問題。正しい選択肢を2つ見つけたら、残りの3つが別の機能の検査だと確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痛みの強さを測る尺度（VAS・NRS・VRS）",
+     "note": "VAS（線に印をつける）、NRS（0〜10の数字で答える）、VRS（「軽い・中くらい・強い」など言葉で答える）は、痛みの強さを1つの軸で測る代表的な尺度。成人を対象にした54件の比較研究のレビューでは、NRSは多くの研究で、答えてもらいやすさ（実施率）がほかの尺度より良く、NRSとVASの点数はおおむね対応するが、VASのほうが高く出ることもあった。",
+     "reference": "Hjermstad MJ et al. J Pain Symptom Manage 2011（要約のみ確認）https://europepmc.org/article/MED/21621130"
+    },
+    {
+     "topic": "小児の痛みの尺度（Faces Pain Scale-Revised）",
+     "note": "もとの7つの顔を6つに減らし、0〜10の点数で表せるようにしたのがFaces Pain Scale-Revised。小児のVAS・色つきの尺度と強く相関し、4〜5歳ごろからの急性の痛みの強さの測定に向くと報告された。数字を理解しにくい年齢や、言葉で伝えにくい場面で、顔の絵が補助になる。",
+     "reference": "Hicks CL et al. Pain 2001（要約のみ確認）https://europepmc.org/article/MED/11427329"
+    },
+    {
+     "topic": "選択肢にあった他の検査（MAS・WCST）の限界",
+     "note": "MASは痙縮の評価に広く使われるが、検者間の一致度（信頼性）が一定しないことが指摘されており、動かす速さをそろえる工夫が研究されている。WCSTも前頭葉機能の検査として長く使われてきたが、前頭葉の損傷とそれ以外の損傷を区別できない場合があり、「前頭葉だけを測る検査」とはいえないと報告されている。",
+     "reference": "Modified Ashworth Scaleの検者間信頼性（PMC6855344、要約のみ確認）https://europepmc.org/article/PMC/PMC6855344／Nyhus E, Barceló F. Brain Cogn 2009（要約のみ確認）https://europepmc.org/article/MED/19375839"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B036",
+     "title": "第54回PT国試 午後第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/21621130",
+     "title": "Studies comparing NRS, VRS and VAS for assessment of pain intensity in adults（Hjermstad 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/11427329",
+     "title": "The Faces Pain Scale-Revised（Hicks 2001）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/PMC/PMC6855344",
+     "title": "Interrater Reliability of the Modified Ashworth Scale with Standardized Movement Speeds（2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/19375839",
+     "title": "The Wisconsin Card Sorting Test and the cognitive assessment of prefrontal executive functions（Nyhus 2009）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "face scaleは「スケール」という名前だけでは何を測るかが分かりにくい。顔の絵を選ぶ＝痛みの強さ、と結びつけておく。MASのように「Scale」と付く略称でも、痛みの尺度とは限らない。",
+   "memory_tip": "略称は、測る対象で整理する。痛み＝VAS・face scale、痙縮＝MAS、失語症＝SLTA、遂行機能＝WCST。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "運動療法学／運動の種類と用語",
+    "運動療法学／等速性運動"
+   ],
+   "stem": "運動療法で正しいのはどれか。",
+   "choices": [
+    "自動運動とは重力に抗して行う運動のことである。",
+    "自動介助運動とは最小重力肢位で行う運動のことである。",
+    "等尺性運動は等張性運動よりも筋持久力増強効果が大きい。",
+    "等速性運動では低速運動の方が高速運動より大きな筋力が発揮できる。",
+    "重錘を用いた運動では全可動域にわたって筋に加わる負荷が変化しない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。等速性運動は、関節を動かす速さを一定にして行う運動。筋は収縮が遅いほど大きな力を出せるので、低速の運動のほうが高速より大きな筋力を発揮できる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "自動運動は、介助を借りず、自分の筋の収縮で動かす運動。重力に抗することは条件ではない（重力の影響を除いた肢位で、自分の力で動かす場合もある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自動介助運動は、自分の筋の収縮で動かしながら、手や機器の補助を加える運動。肢位（最小重力肢位）で決まる名前ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋持久力を高めるには、軽〜中等度の負荷で何度も反復する運動が基本で、関節を動かす等張性運動が向く。等尺性運動は関節を動かさず、筋のポンプ作用が働きにくいので、等張性運動より持久力の効果が大きいとはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "筋の力と速度の関係では、速度が上がるほど出せる力は小さくなる。等速性の機器で速さを変えて測っても、この右下がりの関係になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重りの重さは同じでも、重力は真下に働くので、関節の角度が変わると関節から重りまでの水平距離（モーメントアーム）が変わる。そのため、筋にかかる負荷は可動域の中で変化する。"
+     }
+    ],
+    "key_points": [
+     "等速性運動：速さが一定。低速ほど大きな力、高速ほど小さな力。",
+     "自動運動は自分の力で、自動介助運動は自分の力＋補助で動かす。",
+     "重錘の重さが一定でも、関節角度で負荷は変わる。",
+     "筋持久力は、軽〜中等度の負荷の反復で高める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "力と速度の関係",
+     "note": "健常者22人の膝の伸展・屈曲を、30〜300°/sの9段階の速さで測った研究では、速度と最大トルクの関係は直線に近い右下がりになった。測る速度で値が変わるので、比べるときは角速度をそろえる。",
+     "reference": "Sašek M, et al. Front Physiol 2022;13:849275（PubMed要約を確認）https://doi.org/10.3389/fphys.2022.849275"
+    },
+    {
+     "topic": "等尺性と等張性の長所・短所",
+     "note": "等尺性は道具がなくても行いやすいが、鍛えたい角度ごとに行う必要があり、血流が妨げられるおそれがある。等張性は動きを伴う練習ができ、血流の阻害が少ない一方、速度や関節角度で実際の負荷が変わる。",
+     "reference": "酒井医療「アイソメトリックとアイソトニックの利点と弱点」https://www.sakaimed.co.jp/knowledge/isokinetic-machine/advantages-and-disadvantages-of-isometric-and-isotonic/biodex5/"
+    },
+    {
+     "topic": "筋持久力のトレーニングの目安",
+     "note": "健常成人向けの米国スポーツ医学会の声明では、局所の筋持久力には、最大挙上重量（1RM）の40〜60％の軽〜中等度の負荷を15回より多く反復し、休憩を90秒未満と短くすることが勧められている。",
+     "reference": "American College of Sports Medicine. Med Sci Sports Exerc 2009（要約のみ確認）https://doi.org/10.1249/MSS.0b013e3181915670"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題36～40】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kigyou-pt.hatenablog.jp/entry/54-p37",
+     "title": "第54回理学療法士国家試験 PM第37問 運動療法 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sakaimed.co.jp/knowledge/isokinetic-machine/classification-and-history-of-exercise-therapy/biodex03/",
+     "title": "運動療法の分類と歴史（酒井医療）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sakaimed.co.jp/knowledge/isokinetic-machine/advantages-and-disadvantages-of-isometric-and-isotonic/biodex5/",
+     "title": "アイソメトリックとアイソトニックの利点と弱点（酒井医療）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1249/MSS.0b013e3181915670",
+     "title": "ACSM position stand: Progression models in resistance training for healthy adults（要約）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.3389/fphys.2022.849275",
+     "title": "The Validity of the 2-Point Method for Assessing the Force-Velocity Relationship of the Knee Flexors and Knee Extensors（要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/徒手筋力検査",
+     "title": "徒手筋力検査（日本語版Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「重力に抗する」「最小重力肢位」という言葉に引かれやすい。自動運動と自動介助運動は「誰の力で動かすか」で区別する。",
+   "memory_tip": "「遅いほど強い」と力と速度の関係で覚える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "内科学／虚血性心疾患",
+    "運動療法学／心臓リハビリテーションの効果"
+   ],
+   "stem": "虚血性心疾患に対する運動療法の効果について適切なのはどれか。",
+   "choices": [
+    "再入院頻度の低下",
+    "収縮期血圧の上昇",
+    "血小板凝集能の増加",
+    "交感神経の緊張亢進",
+    "HDLコレステロールの低下"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "運動療法は、運動耐容能を高めるとともに、血圧・脂質などの冠危険因子を改善し、交感神経の活動を抑える。その結果として、再入院が減る方向に働く。選択肢のうち適切なのは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "冠動脈疾患の心臓リハビリテーションを、運動を含まない通常のケアと比べた63試験のまとめでは、入院の相対リスクは0.82（95%信頼区間0.70〜0.96）と、入院が減った。国内のガイドラインも、安定した冠動脈疾患で1年以内の入院を減らすと述べている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "継続的な運動療法でみられるのは、安静時の収縮期血圧の「低下」。運動中は一時的に血圧が上がるが、それを「運動療法の効果」としているのではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動療法で期待されるのは、血小板が固まりやすい状態や血栓のできやすさが「改善する」方向であり、血小板凝集能は増加ではなく低下の方向に説明される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "有酸素運動を続けると、安静時の交感神経の活動が抑えられ、自律神経のバランスが整う方向に変わる。交感神経の緊張が高まるのではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "運動療法では、HDLコレステロール（善玉）はむしろ上昇し、中性脂肪は低下する。低下は逆。"
+     }
+    ],
+    "key_points": [
+     "運動療法の効果：運動耐容能の向上、安静時血圧の低下、HDL↑・中性脂肪↓、交感神経活性の低下、再入院の減少。",
+     "心臓リハビリテーションは、冠動脈疾患で心血管死亡と入院を減らすことが、まとめ研究で示されている。",
+     "運動中の一時的な血圧上昇と、継続した運動療法による安静時血圧の低下は、分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動を含む心臓リハビリテーションの予後への効果",
+     "note": "冠動脈疾患の患者14,486人、63試験のまとめ（Cochrane）では、運動を含む心臓リハビリテーションで、心血管死亡の相対リスクが0.74、入院が0.82と減った。一方、総死亡（0.96）や心筋梗塞（0.90）は、統計的に有意な差とはいえなかった。「どの結果が減り、どれが減らなかったか」まで区別しておく。",
+     "reference": "Anderson L et al. Cochrane Database Syst Rev 2016（要約のみ確認）https://europepmc.org/article/MED/26730878／JACC 2016 版（要約のみ確認）https://europepmc.org/article/MED/26764059"
+    },
+    {
+     "topic": "冠危険因子への効果（血圧・HDL・中性脂肪）",
+     "note": "日本循環器学会と日本心臓リハビリテーション学会のガイドラインには、心臓リハビリテーションで冠危険因子が改善することが数値で書かれている。メタボリックシンドロームの15件のRCTのまとめでは、HDLコレステロール＋2.13mg/dL、収縮期血圧−6.2mmHg、中性脂肪−27.45mg/dLと改善した。冠動脈疾患の患者をまとめた報告では、総コレステロール−14.3mg/dL、中性脂肪−20.4mg/dL、収縮期血圧−3.2mmHgも示されている。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「心血管疾患におけるリハビリテーションに関するガイドライン（2021年改訂版）」（本文を確認）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "運動強度の決め方（Karvonenの式・Borg指数）",
+     "note": "運動負荷試験ができない場合の強度設定として、Karvonenの式「（最高心拍数−安静時心拍数）×k＋安静時心拍数」が使われる。kは、合併症のない若い急性心筋梗塞では0.6、高リスクで0.4〜0.5、心不全では0.3〜0.5が目安。自覚的運動強度ではBorg指数の「ややつらい」かその手前（12〜13）を目標にする。ほかに、嫌気性代謝閾値（AT）レベルを使う方法もある。",
+     "reference": "同ガイドライン（2021年改訂版）表16（本文を確認）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B038",
+     "title": "第54回PT国試 午後第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "心血管疾患におけるリハビリテーションに関するガイドライン（2021年改訂版）（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/26730878",
+     "title": "Exercise-based cardiac rehabilitation for coronary heart disease（Cochrane 2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動すると血圧や脈が上がる」という運動中の反応と、「続けたあとの安静時の変化（効果）」を混ぜると、2や4を選びやすい。効果は、安静時の値がどう変わるかで考える。",
+   "memory_tip": "善玉は増え、血圧・交感神経・血栓のできやすさ・再入院は減る、と方向をそろえて整理する。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "呼吸理学療法／気管吸引",
+    "内科学／呼吸器・人工気道管理"
+   ],
+   "stem": "開放式吸引での気管吸引で正しいのはどれか。",
+   "choices": [
+    "1回の吸引時間は30秒以上行う。",
+    "吸引圧は最大150mmHgである。",
+    "吸引カテーテルの先端は気管分岐部の先まで挿入する。",
+    "吸引操作中はSpO280～90％を維持する。",
+    "吸引操作中は吸引カテーテルを上下前後に動かす。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "気管吸引のガイドライン（2013年版）は、吸引圧の上限を最大20kPa（150mmHg）とし、これを超えないように設定するとしている。高すぎる圧は気道の粘膜を傷つけ、肺をつぶす（無気肺）おそれがある。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "吸引中は、気道内の酸素も一緒に吸い出される。そのため陰圧をかけるのは1回の操作で最大10秒まで、挿入開始から終了までの全体で15秒以内が推奨されている。30秒以上は長すぎて、低酸素になる危険が大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ガイドライン2013年版は「推奨される吸引圧は最大で20kPa（150mmHg）であり、これを超えないように設定する」としている。設定は、接続チューブを完全にふさいだ状態で行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "吸引カテーテルは、先端が気管分岐部に当たらない位置までゆっくり入れる。分岐部の先まで入れると、粘膜の損傷や、気管支壁を傷つけるおそれがある。もし当たったら、少し引き戻してから陰圧をかけ始める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ガイドラインに「SpO2を80〜90%に保つ」という基準はない。吸引中はSpO2モニタで安全な範囲かを確かめ、危険なレベルに下がる前に吸引を止める。低酸素血症や不整脈が起きたら、100%酸素を投与し、人を呼ぶ。（資料によっては「90%以上が望ましい」と書くものもあるが、数値の基準はガイドラインにはない。）"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "吸引中は、陰圧をかけながらカテーテルをゆっくり引き戻す。上下・前後に動かすピストン運動は、吸引量が増えるという証拠がなく、気管壁を傷つけるおそれがある。指先でカテーテルを回すことは、危険が少ないため許容されている。"
+     }
+    ],
+    "key_points": [
+     "吸引圧は最大20kPa（150mmHg）まで（2013年版）。",
+     "陰圧をかける時間は1回10秒まで、挿入開始から終了までは15秒以内。",
+     "カテーテルは気管分岐部に当たらない位置まで。陰圧は挿入中はかけず、引き戻すときにかける。",
+     "吸引中はSpO2モニタで確認し、低下したら中止して酸素化する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "吸引圧の上限は版によって表現が違う",
+     "note": "2013年版は、吸引圧の上限を最大20kPa（150mmHg）と書いていた。2023年改訂版では、吸引圧を制限することを「弱く推奨」とし、専門家によって200mmHg（約26.6kPa）以下が提唱されている、と書き直された。ARDSの患者150人を150・175・200mmHgに分けた研究では、肺の状態に差がなかった。国試の第54回は2013年版の考え方に沿った問題なので、150mmHgが答えになる。",
+     "reference": "日本呼吸療法医学会「気管吸引ガイドライン2013」（本文を確認）https://square.umin.ac.jp/jrcm/guideline/kikanguideline2013.pdf／「気管吸引ガイドライン2023［改訂第3版］」CQ5-5（本文を確認）https://square.umin.ac.jp/jrcm/guideline/kikanguideline2023.pdf"
+    },
+    {
+     "topic": "吸引中のモニタと合併症への対処",
+     "note": "SpO2モニタは、気管吸引時には必須のモニタと位置づけられている。酸素吸入中は気道内の酸素も吸引され、人工呼吸中は気道内圧も下がるため、吸引中にSpO2が一時的に下がったり、吸引後も戻るのに時間がかかったりする。危険なレベルに下がる前に吸引を止められるよう、低下の程度をみながら行う。吸引で血圧が上がることもあるため、前後の血圧測定も勧められている。",
+     "reference": "気管吸引ガイドライン2013（合併症への対処）、同2023（モニタの項）（本文を確認）"
+    },
+    {
+     "topic": "吸引カテーテルの操作（回転とピストン運動）",
+     "note": "吸引中にカテーテルを指先で回すことは、側孔から効果的に吸引するためによく行われる。有用性を示した研究はないが、危険は少ないと考えられている。一方、上下にピストン運動をさせることは、気管壁を傷つける可能性があり、行う場合も人工気道内にとどめるよう慎重に、とされている。挿入の深さは、気管分岐部の1〜2cm手前までと説明する研究が多い。",
+     "reference": "気管吸引ガイドライン2023［改訂第3版］CQ5-7（本文を確認）https://square.umin.ac.jp/jrcm/guideline/kikanguideline2023.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B039",
+     "title": "第54回PT国試 午後第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://square.umin.ac.jp/jrcm/guideline/kikanguideline2013.pdf",
+     "title": "気管吸引ガイドライン2013（成人で人工気道を有する患者のための）（日本呼吸療法医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://square.umin.ac.jp/jrcm/guideline/kikanguideline2023.pdf",
+     "title": "気管吸引ガイドライン2023［改訂第3版］（日本呼吸療法医学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "吸引時間は「10秒」と「15秒」の2つの数字が出る。10秒は陰圧をかける時間、15秒は挿入から終了までの全体の時間。どちらにしても30秒は長すぎる。また、吸引圧の数値は版によって表現が違う（下の周辺知識）。",
+   "memory_tip": "「陰圧は10秒、全体は15秒、圧は150mmHgまで、先端は分岐部の手前」と、4つの数字・位置をセットで整理する。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "運動療法学／運動強度の設定",
+    "内科学／呼吸困難の評価"
+   ],
+   "stem": "全身持久力トレーニング中の自覚的運動強度の指標で最も適切なのはどれか。",
+   "choices": [
+    "Karvonen法",
+    "修正Borg指数",
+    "Hugh-Jones分類",
+    "％最大酸素摂取量",
+    "Modified medical research council（mMRC）息切れスケール"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "問われているのは「自覚的」運動強度、つまり運動中にどれくらいきつい・息苦しいと感じるかを本人が答える指標。修正Borg指数（0〜10）がこれにあたる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Karvonen法は、（最高心拍数−安静時心拍数）に係数をかけ、安静時心拍数を足して目標心拍数を出す方法。心拍数という客観的な値をもとにしており、本人の感じ方で決める自覚的な指標ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "修正Borg指数は、運動中の息切れやきつさを0〜10の数字で本人に答えてもらう。呼吸リハビリテーションの運動強度の目安に使われ、心拍数が当てにならない場合にも使える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Hugh-Jones分類は、歩行や階段などの日常動作での息切れの程度でⅠ〜Ⅴに分ける重症度の分類。運動中の強度を決める指標ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "％最大酸素摂取量は、最大酸素摂取量に対する割合で強度を表す指標。呼気ガス分析などで求める客観的（生理学的）な値で、自覚的運動強度ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "mMRC息切れスケールは、どんな動作で息切れが出るかを0〜4の5段階で表す、日常生活での息切れの重症度の尺度。運動中の強度の指標ではない。"
+     }
+    ],
+    "key_points": [
+     "自覚的運動強度＝本人の感じ方：Borg指数（6〜20）、修正Borg指数（0〜10）。",
+     "Karvonen法・％最大酸素摂取量・嫌気性代謝閾値は、客観的な強度の決め方。",
+     "Hugh-Jones分類・mMRCは、日常生活での息切れの重症度で、運動中の強度ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Borg指数（6〜20）と修正Borg指数（0〜10）",
+     "note": "Borgの自覚的運動強度（RPE）は6〜20の尺度で、心臓リハビリテーションでは「ややつらい」かその手前（12〜13）を目標にすることが多い。呼吸リハビリテーションでは、息切れや下肢の疲れを0〜10で答える修正Borgを使う。0〜10の息切れの点数で3〜4にそろえた運動は、最大酸素摂取量の約60%の強度にあたるという考え方が研究で使われている。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会ガイドライン（2021年改訂版）表16（本文を確認）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf／Chron Respir Dis 2026「Exercise intensity during a minimal equipment circuit session in adults with chronic respiratory disease」（本文を確認）https://europepmc.org/article/PMC/PMC13547803／Borg GA. Med Sci Sports Exerc 1982（要約のみ確認）https://europepmc.org/article/MED/7154893"
+    },
+    {
+     "topic": "MRC息切れスケールとmMRC",
+     "note": "MRC息切れスケールは、息切れがどれだけ日常の動作を制限しているかを段階づける尺度。COPDの患者100人の研究で、MRCの段階は、運動できる距離・健康状態・気分・日常の活動とは関連したが、FEV1とは関連しなかった。修正版のmMRCは0〜4の5段階で、「息切れがひどく家から出られない、衣服の着替えでも息切れがある」を4とする。日本の呼吸リハビリテーションのステートメントには、MRCの2はmMRCの1に相当するとの注がある。",
+     "reference": "Bestall JC et al. Thorax 1999（要約のみ確認）https://europepmc.org/article/MED/10377201／日本呼吸ケア・リハビリテーション学会ほか「呼吸リハビリテーションに関するステートメント」（注の記述を確認）https://www.jsrcr.jp/publish/file/rehabilitation_statement2018_v2.pdf／日本語版Wikipedia「呼吸困難」（表を確認）https://ja.wikipedia.org/wiki/呼吸困難"
+    },
+    {
+     "topic": "Hugh-Jones分類",
+     "note": "Ⅰ（同年代の健常者と同様に生活・階段もできる）からⅤ（会話や着替えでも息が切れて外出できない）までの5段階で、息切れによる日常の活動の制限を表す。日本では古くから使われてきたが、名前の由来に疑問があり、国際的にはMRCスケールが推奨されるようになってきていると説明されている。国試では、運動中の強度ではなく重症度の分類として問われる。",
+     "reference": "Hugh-Jones P, Lambert AV. Br Med J 1952（書誌情報のみ確認）https://europepmc.org/article/PMC/PMC2022477／日本語版Wikipedia「呼吸困難」（表を確認）https://ja.wikipedia.org/wiki/呼吸困難"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B040",
+     "title": "第54回PT国試 午後第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "心血管疾患におけるリハビリテーションに関するガイドライン（2021年改訂版）（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/PMC/PMC13547803",
+     "title": "Exercise intensity during a minimal equipment circuit session in adults with chronic respiratory disease（Chron Respir Dis 2026）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/10377201",
+     "title": "Usefulness of the MRC dyspnoea scale as a measure of disability in patients with COPD（Bestall 1999）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/呼吸困難",
+     "title": "呼吸困難（日本語版Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Karvonen法も「運動強度を決める方法」だが、心拍数をもとにする客観的な方法。問題文の「自覚的」という条件を見落とさない。また、Hugh-Jones分類とmMRCは息切れを扱うので修正Borgと似て見えるが、日常動作での重症度を分ける尺度。",
+   "memory_tip": "「運動中に、本人が答える」＝Borg系。「日常動作での息切れの段階」＝Hugh-Jones・mMRC。「数値や心拍数から計算する」＝Karvonen・％VO2max、と3つに分ける。"
+  }
+ ]
+}

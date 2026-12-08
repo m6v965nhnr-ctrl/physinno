@@ -1,0 +1,572 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "整形外科学／上腕骨骨幹部骨折",
+    "神経内科学／末梢神経麻痺（橈骨神経）"
+   ],
+   "stem": "手の写真（別冊No.2①〜⑤）を別に示す。上腕骨幹部骨折による神経麻痺によって生じやすいのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4（④の下垂手）。橈骨神経は上腕骨の中ほどで骨のすぐ後ろを通るため、骨幹部の骨折で傷つきやすい。この高さで傷つくと、手首と指の付け根（MP関節）が伸ばせず、手が垂れ下がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①も手首は曲がっているが、指の付け根の関節は垂れ下がらず、むしろ伸びぎみになっている。上腕の高さの橈骨神経麻痺では指の付け根を自分で伸ばせないので、典型の下垂手とは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は指の付け根が反り、指の先のほうが曲がった「かぎ爪（鷲手）」の形。これは尺骨神経麻痺で、手の中の小さな筋が働かないときにみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は親指がほかの指と同じ面に並び、親指の付け根のふくらみ（母指球）が平らな「猿手」の形。正中神経麻痺でみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "④は手首が曲がって垂れ、指の付け根も伸びていない下垂手の形。上腕骨骨幹部骨折で起こりやすい橈骨神経麻痺に合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は指を固く握り込んだまま手首が曲がった形で、指が力なく垂れる典型の下垂手ではない。写真だけでは原因の病気までは決められない。"
+     }
+    ],
+    "key_points": [
+     "上腕骨骨幹部骨折で起こりやすい神経麻痺は、橈骨神経麻痺（下垂手）。",
+     "下垂手は、手首の背屈と指の付け根（MP関節）の伸展ができない。指の第1・第2関節は伸ばせる。",
+     "手の形と神経の組合せ：下垂手＝橈骨神経、鷲手＝尺骨神経、猿手＝正中神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂手と下垂指の違い",
+     "note": "上腕の中ほどで橈骨神経が傷つくと下垂手になり、手の甲の親指側などの感覚も鈍くなる。肘の前面の高さで枝の後骨間神経が傷つくと、手首は反らせるが指の付け根が伸ばせない下垂指になり、後骨間神経だけの障害なら感覚は保たれる。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」 https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "上腕骨骨幹部骨折の治療と合併症",
+     "note": "保存療法には、添え木と三角巾、ギプスの重みで整えるハンギングキャスト、途中から使う機能的装具（ファンクショナルブレース）などがあり、手術はプレートや髄内釘などで固定する。主な合併症は橈骨神経麻痺と偽関節（骨がつかないこと）で、橈骨神経麻痺は自然に回復することも多いとされる。",
+     "reference": "日本整形外傷学会「上腕骨骨幹部骨折」 https://www.jsfr.jp/ippan/condition/ip28.html"
+    },
+    {
+     "topic": "橈骨神経麻痺で使う装具",
+     "note": "手首が垂れる間は、手首を支えるコックアップ・スプリントなどの装具と運動療法が保存療法として行われる。回復の見込みが少ない場合は、ほかの筋の腱を移す手術が検討される。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」 https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou6-10national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A006",
+     "title": "第53回OT国試 午前第6問 解説 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medimarl.net/license/?p=5648",
+     "title": "第53回OT国試 午前6（コメント解説） - スタディメディマール",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=806",
+     "title": "第53回作業療法士国家試験 午前6 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html",
+     "title": "尺骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jsfr.jp/ippan/condition/ip28.html",
+     "title": "上腕骨骨幹部骨折（日本整形外傷学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "①と④はどちらも手首が曲がっていて似ている。手首だけで決めず、指の付け根の関節が伸びているか、垂れているかまで見る。",
+   "memory_tip": "考える順は「骨折の場所 → 近くを通る神経 → その神経が伸ばす・曲げる所 → 手の形」。上腕の中ほどなら橈骨神経、伸ばせないので垂れる。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "作業療法評価学／ASIA（脊髄損傷の評価）",
+    "整形外科学／脊髄損傷"
+   ],
+   "stem": "検査の写真（別冊No.3①〜⑤）を別に示す。ASIAにおけるT1のkey muscleの検査はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1（①の小指の外転）。ASIAの評価表では、T1のkey muscle（その髄節を代表して調べる筋）は「指の外転筋（小指）」と決められている。①は小指を開いた位置で抵抗をかけている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "小指を外へ開いた位置で、閉じる向きに抵抗をかけている。小指外転筋の検査で、T1のkey muscleにあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②（右上の写真）は親指に抵抗をかける検査。親指の外転はASIAのkey muscleに含まれず、T1は小指の外転で調べる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は手の甲を上にして、人さし指に抵抗をかけている。指を動かす検査でも、T1の代表として決められているのは小指の外転。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④はほかの指を支え、指先を曲げる力をみる形。中指の末節を曲げる指屈筋は、C8のkey muscle。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は前腕を支え、手の甲の側から抵抗をかけている。手首を反らす手関節伸筋で、C6のkey muscle。"
+     }
+    ],
+    "key_points": [
+     "上肢のkey muscle：C5 肘屈筋、C6 手関節伸筋、C7 肘伸筋、C8 指屈筋（中指の末節）、T1 小指外転筋。",
+     "写真問題は「どの指の、どの向きの力に抵抗しているか」を見る。",
+     "筋力は0〜5の6段階でつける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下肢のkey muscle",
+     "note": "L2 股関節屈筋、L3 膝伸筋、L4 足関節背屈筋、L5 足の指を伸ばす長い伸筋（評価表の表記は Long toe extensors）、S1 足関節底屈筋。上肢とあわせて左右それぞれ10筋を調べる。",
+     "reference": "ASIA／ISCOS ISNCSCI評価表（REV 04/19） https://commondataelements.ninds.nih.gov/sites/nindscde/files/Doc/SCI/F0826_International_Standards_for_Neurological_Classification_of_SCI_Worksheet.pdf"
+    },
+    {
+     "topic": "筋力の6段階と点数の合計",
+     "note": "0は完全麻痺、1は収縮がわかる、2は重力を除けば動く、3は重力に抗して動く、4はある程度の抵抗に抗する、5は十分な抵抗に抗する。上肢の運動点は左右で最大50点、下肢も最大50点。",
+     "reference": "同上 https://commondataelements.ninds.nih.gov/sites/nindscde/files/Doc/SCI/F0826_International_Standards_for_Neurological_Classification_of_SCI_Worksheet.pdf"
+    },
+    {
+     "topic": "感覚の検査と、完全・不完全の判定",
+     "note": "感覚は髄節ごとに決められた点で、触覚（ライトタッチ）とピンプリックを0〜2で調べる。評価表では、最下位の仙髄（S4-5）に感覚か運動の機能が少しでも残れば不完全損傷とする。",
+     "reference": "同上 https://commondataelements.ninds.nih.gov/sites/nindscde/files/Doc/SCI/F0826_International_Standards_for_Neurological_Classification_of_SCI_Worksheet.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou6-10national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A007",
+     "title": "第53回OT国試 午前第7問 解説 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=807",
+     "title": "第53回作業療法士国家試験 午前7 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://commondataelements.ninds.nih.gov/sites/nindscde/files/Doc/SCI/F0826_International_Standards_for_Neurological_Classification_of_SCI_Worksheet.pdf",
+     "title": "ISNCSCI評価表 REV 04/19（ASIA／ISCOS、米国NINDSの掲載版）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
+     "title": "Abductor pollicis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "④の指先を曲げる検査はC8で、T1と隣どうしなので取り違えやすい。指を「曲げる」はC8、小指を「開く」はT1。",
+   "memory_tip": "上から順に「肘を曲げる→手首を反らす→肘を伸ばす→指を曲げる→小指を開く」がC5→T1。体の中心に近い所から指先へ進むと整理できる。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "整形外科学／末梢神経損傷"
+   ],
+   "stem": "図のような腕神経叢損傷で障害される動きはどれか。\n（図中の太線は損傷部位）",
+   "choices": [
+    "肩甲帯の挙上",
+    "肘関節の屈曲",
+    "手関節の背屈",
+    "肩関節の外転",
+    "肩関節の水平伸展"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（肘関節の屈曲）。図の損傷は、外側神経束（C5〜C7からの束）と内側神経束（C8・T1からの束）の2か所。外側神経束から出る筋皮神経が働かなくなるので、肘を曲げる主な筋（上腕二頭筋・上腕筋）が障害される。後神経束は切れていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩甲帯の挙上は僧帽筋と肩甲挙筋が主に行う。僧帽筋は副神経など、肩甲挙筋は頸神経や肩甲背神経の支配で、どれも損傷より手前（中枢側）か腕神経叢の外から出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕二頭筋と上腕筋は筋皮神経の支配で、筋皮神経は外側神経束から出る。腕橈骨筋（橈骨神経）は残るので全く曲げられないとは限らないが、主な力が失われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手首の背屈は橈骨神経の支配の筋が行う。橈骨神経は後神経束から出るので、この図の損傷では保たれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩の外転は三角筋（腋窩神経）と棘上筋（肩甲上神経）が行う。腋窩神経は後神経束から、肩甲上神経は損傷より手前の上神経幹から出るので保たれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肩の水平伸展は三角筋の後部（腋窩神経）などが行う。腋窩神経は後神経束から出るので保たれる。"
+     }
+    ],
+    "key_points": [
+     "外側神経束（C5〜C7）→ 筋皮神経と正中神経の一部。内側神経束（C8・T1）→ 尺骨神経と正中神経の一部。",
+     "後神経束 → 腋窩神経と橈骨神経。今回は切れていないので、肩の外転や手首の背屈は残る。",
+     "肩甲上神経や肩甲背神経は、神経束より手前で分かれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕神経叢の組み立て",
+     "note": "C5・C6が上神経幹、C7が中神経幹、C8・T1が下神経幹になる。上と中の幹の前の枝が外側神経束、下の幹の前の枝が内側神経束、3つの幹の後ろの枝が後神経束をつくる。正中神経は外側と内側の両方の束から枝を受ける。",
+     "reference": "Wikipedia「腕神経叢」 https://ja.wikipedia.org/wiki/%E8%85%95%E7%A5%9E%E7%B5%8C%E5%8F%A2"
+    },
+    {
+     "topic": "上位型・下位型・全型",
+     "note": "腕神経叢損傷は損傷の高さと範囲で分ける。上位型は肩の挙上と肘の屈曲ができなくなり、下位型は手首・指の屈筋や手の中の筋が麻痺し、全型は上肢全体が障害される。成人では全型が多く、下位型は少ないとされる。",
+     "reference": "日本整形外科学会「腕神経叢損傷」 https://www.joa.or.jp/public/sick/condition/brachial_plexus_injury.html"
+    },
+    {
+     "topic": "神経根の引き抜き損傷とホルネル徴候",
+     "note": "オートバイの転倒などで、神経根が脊髄から引き抜かれることがある。引き抜き損傷では、まぶたが下がる・瞳孔が小さくなるなどのホルネル徴候がみられることがある。",
+     "reference": "日本整形外科学会「腕神経叢損傷」 https://www.joa.or.jp/public/sick/condition/brachial_plexus_injury.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou6-10national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A008",
+     "title": "第53回OT国試 午前第8問 解説 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=808",
+     "title": "第53回作業療法士国家試験 午前8 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E8%85%95%E7%A5%9E%E7%B5%8C%E5%8F%A2",
+     "title": "腕神経叢（Wikipedia 日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_plexus",
+     "title": "Brachial plexus（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/brachial_plexus_injury.html",
+     "title": "腕神経叢損傷（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "太線が2本あるので全部だめに見えやすいが、間を通る後神経束は切れていない。太線がどの束を横切っているかを、根（C5〜T1）からたどって確かめる。",
+   "memory_tip": "図は「根 → 神経幹（上・中・下）→ 神経束（外側・後・内側）→ 末梢神経」の順にたどる。後神経束は3つの幹すべてから枝が集まる束、と覚えると見分けやすい。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "小児科学／脳性麻痺（痙直型両麻痺）",
+    "発達障害作業療法／姿勢・移動の観察"
+   ],
+   "stem": "7歳の男児。脳性麻痺の痙直型両麻痺。GMFCSレベルⅢ。床上を前方へ移動する様子（別冊No.4）を別に示す。考えられる状態はどれか。",
+   "choices": [
+    "頭部保持能力の低下",
+    "両側上肢の支持能力の低下",
+    "下部体幹の支持能力の低下",
+    "両側肩甲帯周囲筋の筋緊張低下",
+    "左右股関節の交互分離運動能力の低下"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。写真では、手を前についたあと、両脚をそろえたまま一緒に引き寄せて前へ進んでいる（バニーホッピング、うさぎ跳びのような移動）。左右の股関節を交互に別々に動かすことが難しい状態と考えられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "どの場面でも頭を起こして保てているので、頭部保持能力の低下とは考えにくい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "両手を床について体重を支え、手を前へ運んで進んでいる。上肢の支持はできている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "四つ這いの姿勢で胴体を持ち上げ、保ったまま移動している。この写真で目立つ問題は体幹の支えではなく、脚の動かし方。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩のまわりが大きく落ち込む様子はなく、腕で体を支えられている。肩甲帯の筋緊張低下を示す所見は読み取りにくい。痙直型の中心は筋緊張の高まり（痙縮）でもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左右の脚が交互に出ず、両脚が同時に曲げ伸ばしされている。股関節を左右別々に動かす力の低下を示す。"
+     }
+    ],
+    "key_points": [
+     "両脚がそろって一緒に動く四つ這い移動は、下肢の交互性（分離した動き）が乏しいサイン。",
+     "痙直型両麻痺は、上肢より下肢の障害が強い。",
+     "GMFCSレベルⅢ（6〜12歳）は、屋内の多くの場面で手で持つ移動器具を使って歩く段階。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）6〜12歳の目安",
+     "note": "Ⅰは制限なく歩く、Ⅱは多くの場面で歩くが長距離や不整地で難しさがある、Ⅲは屋内の多くの場面で手で持つ移動器具を使って歩く、Ⅳは多くの場面で介助か電動の移動手段が必要、Ⅴはどの場面でも手動車いすで運んでもらう。",
+     "reference": "CanChild GMFCS-E&R（英語版PDF） https://canchild.ca/wp-content/uploads/2025/03/GMFCS-ER_English-ACCESS.pdf"
+    },
+    {
+     "topic": "レベルⅢの幼児期の移動",
+     "note": "2〜4歳のレベルⅢの子どもは、割り座（W座り）で座ることが多く、主な移動は腹這いか、脚の交互運動を伴わないことの多い四つ這いと説明されている。",
+     "reference": "CanChild GMFCS-E&R（英語版PDF） https://canchild.ca/wp-content/uploads/2025/03/GMFCS-ER_English-ACCESS.pdf"
+    },
+    {
+     "topic": "移動の形と病型の関係は一つに決まらない",
+     "note": "国試ではバニーホッピングは痙直型両麻痺の例でよく出る。一方、脳性麻痺160例を調べた1995年の研究（PubMed掲載）では、うさぎ跳びは運動障害の強いジスキネティック型に典型的な型として分類されていた。移動の形だけで病型を決めず、問題文の情報と合わせて読む。",
+     "reference": "Bottos M ら, Dev Med Child Neurol, 1995（PubMed、要約のみ確認） https://doi.org/10.1111/j.1469-8749.1995.tb11941.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou6-10national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A009",
+     "title": "第53回OT国試 午前第9問 解説 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=809",
+     "title": "第53回作業療法士国家試験 午前9 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://canchild.ca/wp-content/uploads/2025/03/GMFCS-ER_English-ACCESS.pdf",
+     "title": "GMFCS - E & R（CanChild）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.1995.tb11941.x",
+     "title": "Locomotion patterns in cerebral palsy syndromes（Bottos ら 1995、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「四つ這いができている＝問題ない」と考えず、脚が左右交互に出ているかを見る。反対に、頭・腕・体幹は写真で支えられているので、低下の選択肢は選ばない。",
+   "memory_tip": "観察の順番は「頭 → 腕 → 体幹 → 脚の左右の動き」。できている所を消していくと、残るのが脚の交互の動き。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "整形外科学／骨折の固定",
+    "整形外科学／前腕骨骨幹部骨折"
+   ],
+   "stem": "尺骨の骨幹部骨折での固定範囲で正しいのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。骨幹部の骨折は、折れた所をはさむ上下の関節を一緒に固定するのが原則で、尺骨なら肘関節と手関節になる。上腕から手まで固定している2が当てはまり、前腕のひねり（回内・回外）も抑えられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1は上腕から前腕の先のほうまでで、手関節が固定に入っていない。手首まで含める必要がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "2は上腕から手の部分までで、肘関節と手関節の両方を固定している。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "3は肘の下から手の部分までで、手関節は入るが肘関節が入っていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "4は前腕だけの固定で、肘関節も手関節も入っていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "5は前腕の中ほどから指の付け根のあたりまでで、肘関節が入らず、前腕の上のほうが固定されない。"
+     }
+    ],
+    "key_points": [
+     "骨幹部骨折の固定の原則は「上下の2関節を含める」。",
+     "前腕の骨幹部なら、肘関節と手関節（上腕から手まで）。",
+     "前腕は回旋する部位なので、肘を含めてひねりを抑える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前腕骨幹部骨折の治療",
+     "note": "変形したまま骨がつくと、手のひらを返す動き（回旋）が制限されることがある。小児は保存療法がうまくいくことが多く、上腕から手までのギプスや副子で固定する。大人はプレートなどの手術になることが多い。",
+     "reference": "日本整形外傷学会「前腕の骨幹部骨折」 https://www.jsfr.jp/ippan/condition/ip15.html"
+    },
+    {
+     "topic": "モンテジア骨折",
+     "note": "尺骨の骨幹部骨折に、橈骨の脱臼（肘の側）を合併したもの。脱臼に気づきにくいことがあるので、尺骨の骨折では肘も確認する。後骨間神経麻痺の原因になることもある。",
+     "reference": "日本整形外傷学会 https://www.jsfr.jp/ippan/condition/ip15.html ／ 日本整形外科学会「橈骨神経麻痺」 https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "大人の尺骨だけの骨折では、固定方法が一つに決まっていない",
+     "note": "PubMed掲載のコクランレビュー（2012年）では、肘を含まない短い機能的装具と、肘を含む長いギプスを比べた試験で、骨がつくまでの期間に明らかな差はなかった。ただし試験の質が低く、どの方法が最もよいかは決められないと結論している。",
+     "reference": "Handoll HHG, Pearce P. Cochrane Database Syst Rev, 2012（PubMed、要約のみ確認） https://doi.org/10.1002/14651858.CD000523.pub4"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou6-10national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題6～10】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A010",
+     "title": "第53回OT国試 午前第10問 解説 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=810",
+     "title": "第53回作業療法士国家試験 午前10 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsfr.jp/ippan/condition/ip15.html",
+     "title": "前腕の骨幹部骨折（日本整形外傷学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD000523.pub4",
+     "title": "Interventions for treating isolated diaphyseal fractures of the ulna in adults（Cochrane 2012、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図の太線が固定の端。灰色の長さだけで選ばず、太線が肘と手首の両方を越えているかを確かめる（1は手首を越えていない）。なお実際の治療では、条件によって短い固定を使うこともある。国試は原則で答える。",
+   "memory_tip": "「折れた骨の両どなりの関節まで」。前腕なら肘と手首。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q10-1.webp"
+   ]
+  }
+ ]
+}

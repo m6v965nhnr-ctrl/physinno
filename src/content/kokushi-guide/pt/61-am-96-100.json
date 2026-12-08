@@ -1,0 +1,500 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／機能性神経学的症状症（変換症）",
+    "精神医学／予後因子"
+   ],
+   "stem": "機能性神経学的症状症/変換症〈転換性障害〉で正しいのはどれか。",
+   "choices": [
+    "精神療法は無効である。",
+    "20歳以降の発症は稀である。",
+    "経過が短いほど予後不良である。",
+    "患者が診断を受け入れていると予後が良い。",
+    "パーソナリティー症〈パーソナリティー障害〉の合併例は予後が良い。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "機能性神経学的症状症（変換症・転換性障害）は、本人が診断を理解して受け入れ、治療に参加できると回復しやすい。経過が短いこと・早く診断されることも良い予後と結びつき、パーソナリティー症の合併は予後を悪くする。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "精神療法は無効ではない。認知行動療法などの精神療法は有効な治療の一つで、運動症状には理学療法も役立つ。多職種で関わるのが基本である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "20歳以降の発症は珍しくない。小児期後半から成人早期に多いとされるが、どの年齢でも起こりうる（資料によって「20〜40歳に多い」とも書かれ、表現は違うが、成人発症が稀という資料はない）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "向きが逆。症状が出てからの期間が短く、早く診断されたほうが予後は良い。長引くほど症状が固定しやすく、治りにくくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "症状が「機能性」であると理解し、診断を受け入れている患者は、心理教育やリハビリに取り組みやすく、不要な検査を繰り返すことも減るため、予後が良い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "パーソナリティー症の合併は予後不良の因子。治療関係を築きにくく、治療が長引きやすい。"
+     }
+    ],
+    "key_points": [
+     "予後が良い：経過が短い、早期に診断される、診断を受け入れている、治療への満足度が高い。",
+     "予後が悪い：診断の遅れ、慢性化、パーソナリティー症の合併。",
+     "治療は精神療法（認知行動療法など）と理学療法などを組み合わせる多職種アプローチ。",
+     "発症は小児期後半〜成人早期に多いが、どの年齢でも起こる。女性に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "機能性神経学的症状症（変換症）の概要",
+     "note": "神経疾患では説明できない運動症状（麻痺・歩行障害・振戦など）や感覚症状、非てんかん性発作が、本人の意思と関係なく起こる。わざと演じているのではない点が詐病との違い。女性に多く、小児期後半〜成人早期の発症が多いとされる。",
+     "reference": "MSD Manual Professional Edition「Conversion Disorder」https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/conversion-disorder"
+    },
+    {
+     "topic": "機能性運動症状の予後",
+     "note": "24研究の系統的レビューでは、追跡時に「変わらない・悪化した」患者が平均39%で、全体としては予後は良いとはいえない。症状期間が短いこと・早期診断・医療への満足度が高いことは良い予後と、診断の遅れ・パーソナリティー障害は悪い予後と関連していた。後ろ向き研究が多いという限界もある。",
+     "reference": "Gelauff J et al. The prognosis of functional (psychogenic) motor symptoms: a systematic review. J Neurol Neurosurg Psychiatry 2014（PubMed要約のみ確認）https://doi.org/10.1136/jnnp-2013-305321"
+    },
+    {
+     "topic": "理学療法の役割",
+     "note": "運動症状（脱力・歩行障害・不随意運動）には理学療法が最初の選択肢になることが多い。症状のしくみを説明し、本人が理解したうえで練習に取り組めるよう関わることが大切で、認知行動療法など心理的支援と並行して行う。",
+     "reference": "Wikipedia「Functional neurologic disorder」https://en.wikipedia.org/wiki/Functional_neurologic_disorder（治療の節の要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-examanation-am/",
+     "title": "第61回（R8）理学・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A096",
+     "title": "第61回PT国試 午前第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM096/",
+     "title": "61AM096｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/conversion-disorder",
+     "title": "Conversion Disorder（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1136/jnnp-2013-305321",
+     "title": "Gelauff J et al. The prognosis of functional (psychogenic) motor symptoms: a systematic review（J Neurol Neurosurg Psychiatry 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Functional_neurologic_disorder",
+     "title": "Functional neurologic disorder（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「経過が短いほど予後不良」は、正しい内容（短いほど予後良好）の向きを逆にしたひっかけ。予後因子の問題は、良い・悪いを入れ替えた文が並びやすいので、一つずつ向きを確かめる。",
+   "memory_tip": "「早く・短く・納得して」なら回復しやすい、と考えると、経過・診断時期・診断の受け入れの3つをまとめて整理できる。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "神経内科学／Wilson病",
+    "内科学／微量元素の代謝"
+   ],
+   "stem": "Wilson病で代謝に異常がみられるのはどれか。",
+   "choices": [
+    "亜鉛",
+    "コバルト",
+    "鉄",
+    "銅",
+    "マンガン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Wilson病は、銅を胆汁へ排泄できない常染色体劣性（潜性）遺伝の病気で、銅が肝臓・脳（大脳基底核）・角膜などにたまる。代謝に異常があるのは銅なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "亜鉛の代謝異常ではない。亜鉛（酢酸亜鉛）は腸からの銅の吸収を抑えるため、Wilson病の治療薬として使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コバルトはビタミンB12の構成成分で、Wilson病とは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鉄が臓器にたまる病気はヘモクロマトーシスで、Wilson病とは別の病気である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "遺伝子（ATP7B）の異常で銅が胆汁に出せず、肝臓から脳・角膜・腎臓などへ銅が沈着する。血清セルロプラスミンの低下、角膜のKayser-Fleischer輪が特徴。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マンガンはWilson病の原因ではない。マンガンが過剰にたまると、大脳基底核が障害されてパーキンソニズムが起こることがある（別の病態）。"
+     }
+    ],
+    "key_points": [
+     "Wilson病＝銅の排泄障害（常染色体劣性遺伝、ATP7B遺伝子）。",
+     "所見：肝障害（肝硬変）、錐体外路症状（振戦・ジストニア・構音障害）、精神症状、角膜のKayser-Fleischer輪、血清セルロプラスミン低値。",
+     "治療は生涯続ける：キレート薬（D-ペニシラミン、トリエンチン）、酢酸亜鉛、銅の少ない食事。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Wilson病の診断の手がかり",
+     "note": "銅を運ぶたんぱく質セルロプラスミンに銅が組み込まれにくくなるため、血清セルロプラスミンは通常低い。角膜周辺の金色〜褐色の輪（Kayser-Fleischer輪）は角膜への銅沈着で、神経症状やセルロプラスミン低値と合わせると診断的価値が高い。",
+     "reference": "MSD Manual Professional Edition「Wilson Disease」https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease"
+    },
+    {
+     "topic": "Wilson病の治療",
+     "note": "治療は一生続ける。銅を体外へ出すキレート薬（D-ペニシラミン、トリエンチン）と、腸からの銅吸収を抑える酢酸亜鉛を使い、銅の少ない食事も組み合わせる。ペニシラミンはまれに神経症状を悪化させることがある。肝不全では肝移植が選択肢になる。",
+     "reference": "MSD Manual Professional Edition「Wilson Disease」https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease"
+    },
+    {
+     "topic": "大脳基底核が障害される病気（リハビリの視点）",
+     "note": "Wilson病では銅が大脳基底核にたまり、振戦・ジストニア・構音障害などの錐体外路症状が出る。パーキンソン病やマンガン中毒でもパーキンソニズムが出るため、国試では原因物質と症状の組み合わせで問われやすい。",
+     "reference": "MSD Manual Professional Edition「Wilson Disease」https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-examanation-am/",
+     "title": "第61回（R8）理学・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A097",
+     "title": "第61回PT国試 午前第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM097/",
+     "title": "61AM097｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease",
+     "title": "Wilson Disease（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "亜鉛は「治療に使う金属」として出てくるので、代謝異常の金属と取り違えやすい。鉄の沈着はヘモクロマトーシス、マンガンの過剰はパーキンソニズムと、それぞれ別に整理する。",
+   "memory_tip": "金属と病気を1対1で結ぶ：銅＝Wilson病、鉄＝ヘモクロマトーシス、コバルト＝ビタミンB12、亜鉛＝Wilson病の治療薬（欠乏で味覚障害）。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "臨床心理学／人格検査",
+    "評価学／心理・認知検査"
+   ],
+   "stem": "人格検査はどれか。",
+   "choices": [
+    "CMI",
+    "MMSE",
+    "STAI",
+    "WAIS",
+    "WMS-R"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いでは、この問題は正答が2つあるため、1（CMI）と3（STAI）のどちらを選んでも正解として採点された（正答表には1と3が別々の正答として載っている）。CMIは心身の自覚症状から神経症傾向をみる質問紙、STAIは状態不安と特性不安をみる質問紙で、どちらも質問紙法の人格検査に分類されるためである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "STAI（状態・特性不安検査）",
+     "note": "Spielbergerらが作った自己記入式の質問紙。いまの不安（状態不安）と、ふだんの不安になりやすさ（特性不安）を各20項目、計40項目・4段階で答える。得点が高いほど不安が強い。",
+     "reference": "Wikipedia「State-Trait Anxiety Inventory」https://en.wikipedia.org/wiki/State-Trait_Anxiety_Inventory"
+    },
+    {
+     "topic": "人格検査の分類",
+     "note": "人格検査は、質問に答える質問紙法（CMI、STAI、MMPI、YG性格検査など）、あいまいな刺激への反応をみる投影法（ロールシャッハテスト、TATなど）、作業をさせて結果から性格をみる作業検査法（内田クレペリン精神検査など）に分けられる。",
+     "reference": "明日へブログ 第61回午前96〜100解説の分類の記載（質問紙法・投影法・作業検査法）https://asitahe.com/61ptot96-100national-examanation-am/"
+    },
+    {
+     "topic": "認知・知能・記憶の検査",
+     "note": "MMSEは30点満点の認知機能のスクリーニング、WAISは成人の知能検査、WMS-Rは記憶の総合検査。いずれも人格検査ではなく、国試では人格検査と並べて出されやすい。",
+     "reference": "PTカコモン 第61回午前第98問 https://st-toolbox.com/pt-kakomon/q/61-A098"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-examanation-am/",
+     "title": "第61回（R8）理学・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A098",
+     "title": "第61回PT国試 午前第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM098/",
+     "title": "61AM098｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/State-Trait_Anxiety_Inventory",
+     "title": "State-Trait Anxiety Inventory（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：1 または 3",
+   "trap": "MMSE（認知機能）、WAIS（知能）、WMS-R（記憶）は、いずれも人格検査ではない。人格検査はCMI・STAIのほか、MMPI、YG性格検査、ロールシャッハテスト、TATなど。",
+   "memory_tip": "検査名に何を測るかが入っているかで分ける：WAISのIはIntelligence（知能）、WMSのMはMemory（記憶）、STAIのAはAnxiety（不安＝性格・情動の側面）。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "神経生理学／脳波",
+    "臨床医学総論／検査"
+   ],
+   "stem": "健常成人の脳波で、安静閉眼時の基礎律動はどれか。",
+   "choices": [
+    "α波",
+    "β波",
+    "γ波",
+    "δ波",
+    "θ波"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "健常成人が目を閉じて安静にしているときの基礎律動はα波（8〜13Hz）で、後頭部で最もよくみられる。開眼や注意・暗算などで抑えられる（α波の抑制）。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "α波は8〜13Hzで、覚醒・安静・閉眼時に後頭部優位に出る。目を開けたり考えごとをしたりすると減る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "β波は14〜30Hzの速い波で、前頭・中心部に多く、開眼時や精神活動中に目立つ。安静閉眼時の基礎律動ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "γ波は30Hzを超える速い波で、通常の臨床脳波で基礎律動として扱うものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "δ波は4Hz未満の遅い波で、深い睡眠や乳幼児でみられる。覚醒した成人で目立てば異常を疑う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "θ波は4〜8Hz未満で、眠気・浅い睡眠や小児でみられる。成人の安静閉眼時の基礎律動ではない。"
+     }
+    ],
+    "key_points": [
+     "周波数の目安（国際臨床神経生理学会の用語集）：δ 4Hz未満、θ 4〜8Hz未満、α 8〜13Hz、β 14〜30Hz、γ 30Hz超。",
+     "α波は覚醒・安静・閉眼時に後頭部優位。開眼や精神活動で抑えられる。",
+     "遅い波（δ・θ）が覚醒成人で目立つのは異常のサイン。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳波の周波数帯の定義",
+     "note": "国際臨床神経生理学会（IFCN）の用語集（2017年改訂）では、δ帯0.1〜4Hz未満、θ帯4〜8Hz未満、α帯8〜13Hz、β帯14〜30Hz、γ帯30Hz超〜80Hzと定めている。α律動は覚醒時に頭の後ろ側（後頭部で最大）に出て、閉眼・身体の弛緩・精神的に休んでいるときに最もよくみられ、注意（特に視覚）や精神的努力で抑えられる。",
+     "reference": "Kane N et al. A revised glossary of terms most commonly used by clinical electroencephalographers. Revision 2017. Clin Neurophysiol Pract 2017（PMC本文で確認）https://doi.org/10.1016/j.cnp.2017.07.002"
+    },
+    {
+     "topic": "β律動と運動",
+     "note": "β律動は前頭・中心部で記録されることが多く、反対側の運動や触覚刺激で抑えられやすい。α波が視覚・注意で抑えられるのと対比して覚えると整理しやすい。",
+     "reference": "Kane N et al. Clin Neurophysiol Pract 2017 https://doi.org/10.1016/j.cnp.2017.07.002"
+    },
+    {
+     "topic": "睡眠と脳波",
+     "note": "覚醒・閉眼ではα波、眠気から浅い睡眠ではθ波が増え、深い睡眠ではδ波が主体になる。睡眠段階が深まるほど波は遅く大きくなる、という流れで覚える。",
+     "reference": "Kane N et al. Clin Neurophysiol Pract 2017 https://doi.org/10.1016/j.cnp.2017.07.002（周波数帯の定義部分）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-examanation-am/",
+     "title": "第61回（R8）理学・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A099",
+     "title": "第61回PT国試 午前第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM099/",
+     "title": "61AM099｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.cnp.2017.07.002",
+     "title": "Kane N et al. A revised glossary of terms most commonly used by clinical electroencephalographers. Revision 2017（Clin Neurophysiol Pract）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "周波数の境目は資料により表現が違う（δを3Hz以下、θを4〜7Hzとする古い書き方もある）。ただ、α波が8〜13Hzで安静閉眼時の基礎律動であることは、どの資料でも一致している。",
+   "memory_tip": "遅い順に δ→θ→α→β→γ。眠りが深いほど遅い波、頭を使うほど速い波、その真ん中の「目を閉じてくつろぐ」がα、と並べて覚える。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "臨床心理学／患者への対応・コミュニケーション",
+    "薬理学／ベンゾジアゼピン系薬"
+   ],
+   "stem": "ベンゾジアゼピン系睡眠薬を定期的に内服している患者が「副作用が心配なので内服をやめたい」と訴えた。\n適切な声かけはどれか。2つ選べ。",
+   "choices": [
+    "「眠れない日だけ飲むようにしてみましょう」",
+    "「どのような副作用が心配か、教えてください」",
+    "「薬には副作用がつきものです。我慢してください」",
+    "「依存性のある薬なので、直ちに中止して様子をみましょう」",
+    "「主治医に直接相談するのが難しければ、私から主治医にお伝えすることもできます」"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "薬の量や飲み方を決めるのは主治医であり、療法士が中止や飲み方の変更をすすめてはいけない。まず不安の中身を聞き取り（2）、主治医へつなぐ手助けを申し出る（5）のが適切。正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「眠れない日だけ」は飲み方の変更で、医師の判断が必要。定期的に飲んでいる薬を自己判断で減らすと、反跳性不眠や離脱症状が出るおそれもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ふらつき・転倒、日中の眠気、物忘れ、依存など、何を心配しているかを具体的に聞くことで、不安を受け止め、誤解があれば整理でき、医師へ正確に伝えられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "訴えを否定して我慢を強いる言い方は、患者の不安を受け止めておらず、信頼関係をこわす。相談そのものをしにくくさせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "定期的に飲んでいるベンゾジアゼピン系薬を急にやめると、不眠の悪化・不安・振戦・けいれん発作などの離脱症状が起こりうる。減らすときは医師の指示のもとで少しずつ行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "患者が言い出しにくい場合に、主治医へ伝える役を申し出るのは多職種連携として適切。自己中断を防ぎ、医師による安全な減量や薬の見直しにつながる。"
+     }
+    ],
+    "key_points": [
+     "薬の中止・減量・飲み方の変更を決めるのは医師。療法士は指示しない。",
+     "療法士の役割は、不安を具体的に聞く（傾聴）ことと、主治医につなぐ（連携）こと。",
+     "ベンゾジアゼピン系薬は急にやめると離脱症状（反跳性不眠・不安・振戦・けいれんなど）が出るため、医師のもとで少しずつ減らす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ベンゾジアゼピン系薬の離脱症状",
+     "note": "長く飲んでいた薬を急にやめると、反跳性不眠、不安・緊張・いらいら、振戦、けいれん発作などが起こりうる。急な中止ほど重くなりやすく、作用時間の短い薬で強く出やすい。そのため、数週間以上かけて少しずつ減らすのが一般的とされる。",
+     "reference": "Wikipedia「Benzodiazepine withdrawal syndrome」https://en.wikipedia.org/wiki/Benzodiazepine_withdrawal_syndrome（前半のみ確認）"
+    },
+    {
+     "topic": "睡眠薬と高齢者・リハビリでの注意",
+     "note": "睡眠薬・鎮静薬は、いらいらや意欲低下、注意力の低下を起こすことがあり、長く使い続けること自体が不眠や日中の眠気の原因になることもある。リハビリ中は、ふらつきや日中の眠気が転倒につながらないか観察し、気づいたことを医師・薬剤師に伝える。",
+     "reference": "MSD Manual Professional Edition「Insomnia and Excessive Daytime Sleepiness (EDS)」https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+    },
+    {
+     "topic": "不眠への薬以外の対応",
+     "note": "睡眠薬は症状を早く和らげたい短期間の使用に向き、長い目では認知行動療法的な方法（睡眠習慣の見直しなど）が効果が続きやすいとされる。療法士は日中の活動量を保つ支援などで関わることができるが、薬の調整は医師が行う。",
+     "reference": "MSD Manual Professional Edition「Insomnia and Excessive Daytime Sleepiness (EDS)」https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot96-100national-examanation-am/",
+     "title": "第61回（R8）理学・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A100",
+     "title": "第61回PT国試 午前第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM100/",
+     "title": "61AM100｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/insomnia-and-excessive-daytime-sleepiness-eds",
+     "title": "Insomnia and Excessive Daytime Sleepiness (EDS)（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Benzodiazepine_withdrawal_syndrome",
+     "title": "Benzodiazepine withdrawal syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は「依存性がある」という正しい知識から、「直ちに中止」という危険な結論を出している。選択肢1も患者に寄り添っているように見えるが、療法士が服薬方法を変える指示になっている。",
+   "memory_tip": "薬の相談を受けたら「聞く→医師につなぐ」。自分で「やめる・減らす・我慢させる」は選ばない、と考える。"
+  }
+ ]
+}

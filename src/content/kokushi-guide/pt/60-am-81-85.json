@@ -1,0 +1,547 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／人格検査",
+    "評価学／心理検査の分類"
+   ],
+   "stem": "投影法の人格検査はどれか。",
+   "choices": [
+    "MMPI",
+    "TAT",
+    "TEG",
+    "Y-G性格検査",
+    "内田クレペリン精神検査"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "TAT（主題統覚検査）は、場面のはっきりしない絵を見せて物語を作ってもらい、その話に表れる欲求や葛藤から人格を読み取る投影法の検査である。ほかの4つは質問紙法か作業検査法なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MMPI（ミネソタ多面人格目録）は、たくさんの質問に「はい／いいえ」で答える質問紙法の検査。投影法ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "TATは、あいまいな場面の絵を見て自由に物語を作ってもらう検査。作った物語に本人の欲求や対人関係のくせが映し出される（投影される）と考えるので、投影法に分類される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "TEG（東大式エゴグラム）は、交流分析の考え方にもとづき、5つの自我状態の強さを質問項目への回答で調べる質問紙法の検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Y-G性格検査（矢田部ギルフォード性格検査）は、質問への回答から性格の特徴やタイプを判定する質問紙法の検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内田クレペリン精神検査は、1桁の数字の足し算を続けて行い、作業量の変化（作業曲線）から性格や行動の特徴を見る作業検査法の検査。"
+     }
+    ],
+    "key_points": [
+     "投影法：TAT、ロールシャッハテスト、SCT（文章完成法）、P-Fスタディ、バウムテストなど。あいまいな刺激への自由な反応を見る。",
+     "質問紙法：MMPI、Y-G性格検査、TEG（エゴグラム）、MPI（モーズレイ性格検査）など。質問に答える形式。",
+     "作業検査法：内田クレペリン精神検査など。決まった作業をさせ、そのやり方や作業量の変化を見る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "人格検査の3分類",
+     "note": "人格（性格）検査は、質問紙法・投影法・作業検査法に大きく分けられる。質問紙法は実施や採点がしやすい反面、受ける人が答えを意識的に操作しやすい。投影法は本人が意図しにくい面を見やすいが、解釈に検査者の熟練が必要とされる。",
+     "reference": "Wikipedia「性格検査」https://ja.wikipedia.org/wiki/性格検査"
+    },
+    {
+     "topic": "TAT（主題統覚検査）",
+     "note": "1935年に米国のマレーとモーガンが発表した。30枚ほどの図版から、受ける人の年齢や性別に合わせて選んだ絵を見せ、物語を作ってもらう。物語の主人公の欲求と、周りからの圧力の関係などを分析する。",
+     "reference": "Wikipedia「主題統覚検査」https://ja.wikipedia.org/wiki/主題統覚検査"
+    },
+    {
+     "topic": "内田クレペリン検査（作業検査法）",
+     "note": "簡単な1桁の足し算を行い、その結果をもとに、能力や性格・行動面の特徴を見る心理検査。作業のしかたそのものを見るので、作業検査法に分類される。",
+     "reference": "日本・精神技術研究所「内田クレペリン検査」https://www.nsgk.co.jp/uk/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A081",
+     "title": "第60回PT国試 午前第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM081/",
+     "title": "60AM081｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/性格検査",
+     "title": "性格検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/主題統覚検査",
+     "title": "主題統覚検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nsgk.co.jp/uk/",
+     "title": "内田クレペリン検査（日本・精神技術研究所）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "TEGやY-Gは名前が略語で検査の中身が想像しにくいが、どちらも質問に答える質問紙法。内田クレペリンは「質問紙」でも「投影法」でもなく、第3の分類の作業検査法である点も問われやすい。",
+   "memory_tip": "「絵や文章を見て自由に答える」なら投影法、「質問に答える」なら質問紙法、「計算などの作業をする」なら作業検査法、と回答のしかたで3つに分けて覚える。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "リハビリテーション概論／障害者福祉の歴史",
+    "リハビリテーション概論／ノーマライゼーション・IL運動"
+   ],
+   "stem": "取り組みが始まった時期の年代順で正しいのはどれか。\n①国際障害者年、②ノーマライゼーション、③自立生活運動〈IL運動〉",
+   "choices": [
+    "①→②→③",
+    "①→③→②",
+    "②→①→③",
+    "②→③→①",
+    "③→①→②"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ノーマライゼーションは1950年代の北欧（デンマーク）で始まり、自立生活運動（IL運動）は1960年代の米国で始まって1972年に最初の自立生活センターができた。国際障害者年は1981年なので、②→③→①の4が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "国際障害者年（1981年）を最初に置いているが、3つの中でいちばん新しい。最も古いのはノーマライゼーション（1950年代）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "国際障害者年が最初、ノーマライゼーションが最後になっており、順番がほぼ逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ノーマライゼーションが最初なのは正しいが、IL運動（1960〜70年代）を国際障害者年（1981年）より後に置いている点が誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ノーマライゼーション（1950年代、1959年にデンマークで法律に取り入れられた）→IL運動（1960年代の米国バークレーから、1972年に自立生活センター設立）→国際障害者年（1981年）の順で正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "IL運動を最初に置いているが、ノーマライゼーションの方が先に提唱された。国際障害者年も最後ではない。"
+     }
+    ],
+    "key_points": [
+     "ノーマライゼーション：1950年代の北欧。バンク-ミケルセン（デンマーク）が提唱し、1959年の法律に取り入れられた。ニィリエ（スウェーデン）が1969年に原理として整理した。",
+     "自立生活運動（IL運動）：1960年代の米国で、重い障害のある学生（エド・ロバーツら）が始めた。1972年にバークレーで最初の自立生活センター（CIL）。",
+     "国際障害者年：1981年（国連）。テーマは「完全参加と平等」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ノーマライゼーションの成り立ち",
+     "note": "障害のある人も、できるだけふつうの生活条件で暮らせるようにするという考え方。デンマークの知的障害者の親の会の運動を受けて、バンク-ミケルセンが法律づくりにかかわり、1959年の法律に取り入れられた。その後、スウェーデンのニィリエが1969年に原理として整理し、世界に広まった。",
+     "reference": "Wikipedia「ノーマライゼーション」https://ja.wikipedia.org/wiki/ノーマライゼーション"
+    },
+    {
+     "topic": "自立生活運動（IL運動）",
+     "note": "1962年、重い全身性障害のあるエド・ロバーツがカリフォルニア大学バークレー校に入学したことが始まりとされ、1972年にバークレーで最初の自立生活センター（CIL）が設立された。介助を受けていても、自分で生活のしかたを決めることを「自立」ととらえる。日本では1986年にヒューマンケア協会が設立された。",
+     "reference": "Wikipedia「自立生活運動」https://ja.wikipedia.org/wiki/自立生活運動、英語版「Independent living」https://en.wikipedia.org/wiki/Independent_living"
+    },
+    {
+     "topic": "国際障害者年と「完全参加と平等」",
+     "note": "1976年の国連総会で、1981年を国際障害者年とすることが決まった。テーマは「完全参加と平等」。この流れの中で、障害者の権利や社会参加を進める取り組みが各国で進んだ。",
+     "reference": "Wikipedia「国際障害者年」https://ja.wikipedia.org/wiki/国際障害者年"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A082",
+     "title": "第60回PT国試 午前第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM082/",
+     "title": "60AM082｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ノーマライゼーション",
+     "title": "ノーマライゼーション（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/自立生活運動",
+     "title": "自立生活運動（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Independent_living",
+     "title": "Independent living（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/国際障害者年",
+     "title": "国際障害者年（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "IL運動の「始まり」は、資料によって「1960年代（エド・ロバーツの大学入学など）」とも「1970年代初め（自立生活センター設立）」とも書かれる。どちらで数えても1981年より前で、ノーマライゼーションより後なので、順番は変わらない。",
+   "memory_tip": "「考え方（ノーマライゼーション）が生まれ→当事者が動き（IL運動）→国連が世界に広めた（国際障害者年）」という流れで、理念→運動→国際的な取り組みの順に並べる。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "リハビリテーション医学／廃用症候群",
+    "運動学／関節拘縮"
+   ],
+   "stem": "長期間の安静臥床で増加するのはどれか。",
+   "choices": [
+    "骨密度",
+    "筋持久性",
+    "腸管蠕動運動",
+    "関節の結合組織",
+    "最大酸素摂取量"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "長く安静にしていると、ほとんどの機能は落ちるが、関節包や靱帯などの結合組織（コラーゲン線維）は増えて密になり、関節が硬くなる（拘縮）。増加するのは関節の結合組織なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "体重がかからず筋の収縮も減るため、骨を壊す働き（骨吸収）が上回り、骨密度は低下する（廃用性の骨萎縮）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋を使わないと筋が萎縮し、エネルギーを作る能力も落ちるので、筋力も筋持久性も低下する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体を動かさないと腸の動き（蠕動運動）も鈍くなり、便秘が起こりやすくなる。増加はしない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "関節を動かさないでいると、関節包や靱帯などでコラーゲン線維が増えて密になり、柔らかさが失われる。これが関節拘縮の原因の一つになる。動物実験では、固定から1週間ほどで関節包のコラーゲンが増え始めると報告されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "心臓から送り出す血液量や循環血液量が減るため、全身持久力の指標である最大酸素摂取量は低下する。安静臥床の研究をまとめた報告では、安静の日数に比例して低下していた。"
+     }
+    ],
+    "key_points": [
+     "長期臥床で「低下」するもの：骨密度、筋力、筋持久性、最大酸素摂取量、循環血液量、腸の蠕動運動など。",
+     "長期臥床で「増加」するもの：関節周囲の結合組織（拘縮の原因）、安静時心拍数、尿中へのカルシウムの排出など。",
+     "ほとんどが低下する中で「何が増えるか」を問う出題が多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節拘縮と関節包の線維化",
+     "note": "関節を動かさないと、関節包でコラーゲン（特にⅠ型）が増え、線維が密になる。ラットの膝を固定した研究では、固定1週間以内にコラーゲン量が増え、2週間で密度も上がり、線維化にかかわる筋線維芽細胞も増えていた。早い時期から関節を動かすことが拘縮予防で重視される理由の一つ。",
+     "reference": "Sasabe R, et al. J Orthop Res 2017;35:1998-2006（抄録のみ確認）https://doi.org/10.1002/jor.23498"
+    },
+    {
+     "topic": "安静臥床と最大酸素摂取量",
+     "note": "健康な人を厳密な安静臥床にした80の研究をまとめた報告では、最大酸素摂取量は安静の日数に比例して低下し、1日あたり約0.3〜0.4%の低下だった。安静前の値が高い人ほど低下が大きかった。参加者は若い男性が中心で、高齢者や女性のデータは少ないと書かれている。",
+     "reference": "Ried-Larsen M, et al. J Appl Physiol 2017;123:790-799（抄録のみ確認）https://doi.org/10.1152/japplphysiol.00415.2017"
+    },
+    {
+     "topic": "長期安静が筋・骨に与える影響",
+     "note": "長く動かないでいると、筋量や骨密度は安静の最初の1週間から目に見えて減り始め、重い病気で集中治療を受けている人ではさらに強く進む。廃用を防ぐための早期離床やリハビリの方法が研究されている。",
+     "reference": "Parry SM, Puthucheary ZA. Extrem Physiol Med 2015;4:16（抄録のみ確認）https://doi.org/10.1186/s13728-015-0036-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A083",
+     "title": "第60回PT国試 午前第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM083/",
+     "title": "60AM083｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/jor.23498",
+     "title": "Effects of joint immobilization on changes in myofibroblasts and collagen in the rat knee contracture model（J Orthop Res 2017、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.00415.2017",
+     "title": "Effects of strict prolonged bed rest on cardiorespiratory fitness: systematic review and meta-analysis（J Appl Physiol 2017、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13728-015-0036-7",
+     "title": "The impact of extended bed rest on the musculoskeletal system in the critical care environment（Extrem Physiol Med 2015、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「結合組織が増える」と聞くと良いことのように感じるが、ここでの増加は線維が増えて硬くなること（線維化）で、関節が動きにくくなる悪い変化である。",
+   "memory_tip": "安静で「量」や「働き」は減るが、関節のまわりの「線維（すじ）」は増えて固まる、と分けて考える。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "整形外科学／関節リウマチ",
+    "評価学／Steinbrockerのステージ分類"
+   ],
+   "stem": "関節リウマチのSteinbrockerのステージⅣの特徴はどれか。",
+   "choices": [
+    "腱鞘炎",
+    "関節強直",
+    "骨粗鬆症",
+    "軟骨下骨の破壊",
+    "関節周囲の筋萎縮"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Steinbrockerのステージ分類で、ステージⅣ（末期）を決める所見は、線維性または骨性の関節強直である。ほかの所見はステージⅠ〜Ⅲで出てくるもので、Ⅳだけの特徴ではないので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腱鞘炎は、結節などとともに「関節外の軟部組織の病変」としてステージⅡ・Ⅲの項目に挙げられている。Ⅳを区別する所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ステージⅣ（末期）は、ステージⅢの所見に加えて、線維性または骨性の強直があることで定義される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨粗鬆症（X線で骨が薄く見える変化）は、ステージⅠ（初期）からあってもよい所見で、Ⅱ以降では必須の項目。Ⅳに特有ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "軟骨下骨の軽い破壊はステージⅡでもあってよく、軟骨と骨の破壊がはっきりするのはステージⅢ。Ⅳを区別する所見ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "関節の近くの筋萎縮はステージⅡの項目で、ステージⅢでは広い範囲の筋萎縮になる。Ⅳを区別する所見ではない。"
+     }
+    ],
+    "key_points": [
+     "ステージⅠ（初期）：X線で骨の破壊はない。骨粗鬆症はあってもよい。",
+     "ステージⅡ（中等度）：骨粗鬆症あり。軽い軟骨下骨・軟骨の破壊はあってもよい。関節の変形はない。関節近くの筋萎縮。",
+     "ステージⅢ（高度）：軟骨と骨の破壊。亜脱臼・尺側偏位・過伸展などの変形（強直はない）。広い範囲の筋萎縮。",
+     "ステージⅣ（末期）：Ⅲの所見に加えて、線維性または骨性の強直。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Steinbrockerのステージ分類の原典と構成",
+     "note": "1949年にSteinbrockerらがJAMAに発表した、関節リウマチの進行度の分類。いちばん進んだ関節のX線所見と周りの組織の所見で、ステージⅠ〜Ⅳに分ける。各ステージには「必ずある項目」と「あってもよい項目」がある。",
+     "reference": "Steinbrocker O, et al. JAMA 1949;140:659-662（PubMedで書誌のみ確認）https://doi.org/10.1001/jama.1949.02900430001001、基準の全文は次の論文の表で確認 https://doi.org/10.3390/bioengineering12010058"
+    },
+    {
+     "topic": "Steinbrockerのクラス分類（機能分類）",
+     "note": "ステージ分類とは別に、日常生活の機能で分けるクラス分類がある。おおまかには、Class 1がふつうの仕事ができる、Class 4がほとんど寝たきりか車いすで、身の回りのことがほとんどできない状態。国試ではステージ（関節の壊れ方）とクラス（生活機能）の取り違えがねらわれやすい。",
+     "reference": "Int Dent J 2021（関節リウマチと歯周炎の研究、方法の欄にステージ分類とクラス分類を記載）https://doi.org/10.1016/j.identj.2020.12.015"
+    },
+    {
+     "topic": "関節の強直（線維性と骨性）",
+     "note": "強直は、関節がほとんど動かなくなった状態。線維性強直は関節の間が線維組織でつながったもの、骨性強直は骨どうしがくっついたもの。関節包や筋など関節の外の組織が原因で動きにくくなる「拘縮」とは区別して使う。",
+     "reference": "同上の論文の分類表（fibrous or bony ankylosis）https://doi.org/10.3390/bioengineering12010058"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A084",
+     "title": "第60回PT国試 午前第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM084/",
+     "title": "60AM084｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3390/bioengineering12010058",
+     "title": "The Differential Expressions and Associations of Intracellular and Extracellular GRP78/Bip with Disease Activity and Progression in Rheumatoid Arthritis（Bioengineering 2025、PMC全文）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.identj.2020.12.015",
+     "title": "Association Between the Extent of Periodontal Inflammation and the Severity of Rheumatoid Arthritis in Japanese Patients（Int Dent J 2021、PMC全文）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.1949.02900430001001",
+     "title": "Therapeutic criteria in rheumatoid arthritis（Steinbrocker O, et al. JAMA 1949、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "ステージⅣでも骨粗鬆症や骨破壊、筋萎縮は残っている。「Ⅳにあるか」ではなく「Ⅳを他と区別する特徴は何か」を問われていると読む。また、日常生活の機能で分けるクラス分類（Class 1〜4）と混同しないこと。",
+   "memory_tip": "Ⅰ「骨が薄い」→Ⅱ「少し壊れ始め・近くの筋がやせる」→Ⅲ「壊れて形が変わる」→Ⅳ「固まる（強直）」と、進み方の流れで覚える。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "老年学／加齢による生理的変化",
+    "内科学／骨粗鬆症"
+   ],
+   "stem": "加齢で低下するのはどれか。",
+   "choices": [
+    "骨塩量",
+    "肺残気量",
+    "自己抗体形成",
+    "末梢血管抵抗",
+    "炎症性サイトカイン"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "年をとると、骨を作る働きより壊す働き（骨吸収）が上回り、骨塩量（骨量）は低下する。ほかの4つは加齢でむしろ増えるので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "加齢で骨形成より骨吸収が上回り、骨塩量は低下する。女性は閉経後にエストロゲンが減ることで、低下がさらに大きくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺の弾力が落ち、胸郭も硬くなるため、息を吐ききれずに肺に残る空気（残気量）は増加する。全肺気量はほぼ変わらないので、その分、肺活量は低下する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "加齢とともに免疫の調節がずれ、健康な人でも抗核抗体などの自己抗体が陽性になる割合は増加する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "動脈が硬くなり（動脈硬化）、末梢血管抵抗は増加する。収縮期血圧が上がる原因の一つになる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高齢になると、感染がなくても弱い慢性の炎症が続く状態（inflammaging）になり、IL-6などの炎症性サイトカインは増加する傾向がある。"
+     }
+    ],
+    "key_points": [
+     "加齢で低下：骨塩量、肺活量、1秒量など。",
+     "加齢で増加：残気量・機能的残気量、末梢血管抵抗、収縮期血圧、自己抗体の陽性率、炎症性サイトカインなど。",
+     "免疫は「働きが落ちる」一方で、「自己抗体や炎症物質は増える」という両面がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加齢による呼吸機能の変化",
+     "note": "肺は20〜25歳ごろに成熟し、その後は年とともに機能が少しずつ落ちる。全肺気量は年齢で補正するとほぼ変わらないが、機能的残気量と残気量が増えるため、肺活量は低下する。胸壁が硬い人ほど残気量が多いという報告もある。",
+     "reference": "Sharma G, Goodwin J. Clin Interv Aging 2006;1:253-260（PMC全文）https://doi.org/10.2147/ciia.2006.1.3.253"
+    },
+    {
+     "topic": "inflammaging（加齢にともなう慢性炎症）",
+     "note": "年をとると、感染がなくても弱い炎症が長く続く状態になり、これをinflammagingと呼ぶ。IL-6などが目印として注目され、多くの加齢関連疾患の背景にあると考えられているが、原因や因果関係はまだ十分わかっていない。",
+     "reference": "Franceschi C, Campisi J. J Gerontol A Biol Sci Med Sci 2014;69 Suppl 1:S4-9（抄録のみ確認）https://doi.org/10.1093/gerona/glu057"
+    },
+    {
+     "topic": "加齢と自己抗体・末梢血管抵抗",
+     "note": "健康な人約1万人を調べた研究では、抗核抗体の陽性率は年齢とともに上がり、女性でより高かった。また、加齢では末梢血管抵抗が増え、血圧が上がりやすくなるとされる。自己抗体が陽性でも、それだけで病気というわけではない。",
+     "reference": "Racoubian E, et al. Rheumatol Int 2016;36:1231-1236（抄録のみ確認）https://doi.org/10.1007/s00296-016-3533-0、Amery A, et al. Acta Cardiol 1978;33:443-467（抄録のみ確認）https://pubmed.ncbi.nlm.nih.gov/375649/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A085",
+     "title": "第60回PT国試 午前第85問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM085/",
+     "title": "60AM085｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2147/ciia.2006.1.3.253",
+     "title": "Effect of aging on respiratory system physiology and immunology（Clin Interv Aging 2006、PMC全文）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/glu057",
+     "title": "Chronic inflammation (inflammaging) and its potential contribution to age-associated diseases（J Gerontol A 2014、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00296-016-3533-0",
+     "title": "Prevalence of antinuclear antibodies in healthy Lebanese subjects（Rheumatol Int 2016、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/375649/",
+     "title": "Aging and the cardiovascular system（Acta Cardiol 1978、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「免疫が衰える」から自己抗体の形成や炎症性サイトカインも減ると考えると間違える。加齢では免疫の調節が乱れ、自己抗体や慢性の炎症はむしろ増える。",
+   "memory_tip": "加齢では、骨や肺活量のような「たくわえ・余力」は減り、残気量・血管抵抗・炎症のような「たまるもの・硬くなるもの」は増える、と分けて考える。"
+  }
+ ]
+}

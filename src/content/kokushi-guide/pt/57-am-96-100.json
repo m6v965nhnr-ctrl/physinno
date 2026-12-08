@@ -1,0 +1,536 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "神経内科学／てんかん発作の分類",
+    "神経内科学／意識障害"
+   ],
+   "stem": "てんかん発作で意識障害を伴わないのはどれか。",
+   "choices": [
+    "間代発作",
+    "強直発作",
+    "欠神発作",
+    "Jackson発作",
+    "非定型欠神発作"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Jackson発作は、片側の運動野から始まる焦点（部分）運動発作で、意識は保たれる。ほかの4つ（間代・強直・欠神・非定型欠神）は全般発作で、意識障害を伴う。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "間代発作（全般発作）は、両側の手足がリズミカルにぴくぴくと屈伸する発作で、意識障害を伴う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "強直発作（全般発作）は、体幹や手足の筋が持続的にこわばる発作で、意識障害を伴う。片側の手足だけがこわばる焦点性の強直発作では意識が保たれることもあるが、この問題では全般発作として扱われている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "欠神発作は、数秒〜30秒ほど意識がとぎれ、動作が止まってぼんやり一点を見つめる全般発作。小児に多く、脳波で3Hzの棘徐波複合がみられる。意識障害そのものが主症状。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Jackson発作は、一側の一次運動野から始まる焦点運動発作。けいれんが手指から腕、顔へと隣の部位に広がっていく（ジャクソンマーチ）のが特徴で、焦点発作のうち意識が保たれるタイプに入る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非定型欠神発作は、Lennox-Gastaut症候群などでみられる全般発作。典型的な欠神発作より始まりと終わりがゆるやかで、意識の途切れ方が不完全なこともあるが、意識障害は伴う。"
+     }
+    ],
+    "key_points": [
+     "全般発作（強直・間代・強直間代・欠神・非定型欠神など）は、両側の大脳から始まり、ふつう意識障害を伴う。",
+     "焦点（部分）発作は、意識が保たれるもの（旧：単純部分発作）と、意識が損なわれるもの（旧：複雑部分発作）に分けられる。",
+     "Jackson発作＝焦点運動発作。けいれんが体の部位の順に広がり、意識は保たれる。",
+     "欠神発作は3Hz棘徐波、非定型欠神はより遅い棘徐波でLennox-Gastaut症候群に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "発作の分類（始まり方と意識）",
+     "note": "国際分類では、発作をまず始まり方で、全般起始・焦点起始・不明に分ける。全般起始は両側の大脳のネットワークが関わり、ふつう意識は失われる。焦点起始は片側の大脳から始まり、発作中に意識が保たれるか、損なわれるかでさらに分ける。焦点発作が両側に広がって強直間代発作になることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Seizure Disorders' https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders（本文を確認、英語）"
+    },
+    {
+     "topic": "欠神発作と非定型欠神発作",
+     "note": "典型的な欠神発作は、10〜30秒ほど意識がとぎれ、まぶたがぴくぴくすることがある。5〜15歳ごろに始まることが多く、脳波は両側同期の3Hz棘徐波。発作後のもうろう状態はない。非定型欠神はLennox-Gastaut症候群に多く、持続が長めで、脳波は2.5Hz未満の遅い棘徐波になる。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Seizure Disorders' https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders（本文を確認、英語）"
+    },
+    {
+     "topic": "強直間代発作（いわゆる大発作）",
+     "note": "全般起始の強直間代発作は、叫び声とともに意識を失って倒れ、全身のこわばり（強直）のあと、リズミカルなけいれん（間代）に移る。前ぶれ（前兆）はなく、ふつう1〜2分で終わる。焦点発作から両側に広がる強直間代発作もあり、こちらは始まりが焦点発作である点が違う。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Seizure Disorders' https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot96-100national-examanation-am/",
+     "title": "第57回理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A096.html",
+     "title": "第57回PT国試 午前96 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A096",
+     "title": "第57回PT国試 午前第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+     "title": "Seizure Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "けいれんが広がっていく様子から「全身に及ぶ重い発作だから意識もなくなる」と考えがち。Jackson発作は、運動野の中で発作が広がるだけで、焦点発作のままなら意識は保たれる。なお、焦点発作が両側に広がって強直間代発作になれば意識は失われる。",
+   "memory_tip": "「どこから始まるか」でまず分ける。両側から＝全般発作＝意識なし。片側の一か所から＝焦点発作＝意識が保たれるものがある。Jacksonは片側の運動野から、と整理する。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "神経内科学／認知症の鑑別",
+    "画像診断／脳血流SPECT・PET"
+   ],
+   "stem": "後頭葉の血流量低下が特徴的なのはどれか。",
+   "choices": [
+    "HIV認知症",
+    "血管性認知症",
+    "前頭側頭型認知症",
+    "Lewy小体型認知症",
+    "Alzheimer型認知症"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Lewy小体型認知症では、脳血流SPECTやFDG-PETで後頭葉（視覚野）の血流・代謝の低下がみられ、幻視との関係が考えられている。Alzheimer型では後頭葉は比較的保たれるので、鑑別の手がかりになる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HIV認知症（HIV関連神経認知障害）は、白質や基底核など皮質下が主に障害されるタイプで、動作や思考の遅さが目立つ。後頭葉の血流低下が特徴というわけではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血管性認知症は、梗塞や虚血の場所に応じて、まだら状（不均一）に血流が落ちる。決まって後頭葉が低下するわけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前頭側頭型認知症で特徴的に血流・代謝が落ちるのは、前頭葉と側頭葉の前方。人格変化、脱抑制、常同行動などの症状と対応する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Lewy小体型認知症では、SPECT・PETで全体的な取り込み低下に加え、後頭葉の活動低下がみられる（診断基準の支持的バイオマーカー）。FDG-PETでは、後部帯状回が比較的保たれる「帯状回島サイン」も知られている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Alzheimer型認知症で血流・代謝が落ちやすいのは、側頭頭頂葉、後部帯状回、楔前部。後頭葉（一次視覚野）は比較的保たれる。"
+     }
+    ],
+    "key_points": [
+     "後頭葉の血流・代謝低下＝Lewy小体型認知症（幻視と結びつけて覚える）。",
+     "Alzheimer型＝側頭頭頂葉・後部帯状回・楔前部の低下、後頭葉は保たれる。",
+     "前頭側頭型＝前頭葉・側頭葉前部の低下。血管性＝梗塞部位に応じたまだら状の低下。",
+     "Lewy小体型の中核的特徴は、認知の変動、くり返す幻視、レム睡眠行動異常症、パーキンソニズムの4つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Lewy小体型認知症の診断基準（2017年）",
+     "note": "中核的特徴は、注意や覚醒の変化を伴う認知の変動、具体的でくり返す幻視、レム睡眠行動異常症、パーキンソニズムの4つで、2つ以上でprobable（ほぼ確実）とされる。指標的バイオマーカーは、基底核のドパミントランスポーター取り込み低下、MIBG心筋シンチグラフィの取り込み低下、睡眠ポリグラフでの筋緊張が消えないレム睡眠。後頭葉の取り込み低下は、これより重みの小さい支持的バイオマーカーに位置づけられている。",
+     "reference": "McKeith IG, et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology 2017;89:88-100. https://doi.org/10.1212/WNL.0000000000004058（PubMed Centralで本文を確認）"
+    },
+    {
+     "topic": "Lewy小体型とAlzheimer型の画像の違い",
+     "note": "MRIでは、Alzheimer型は海馬など側頭葉内側の萎縮が目立つが、Lewy小体型では比較的保たれる。FDG-PETでは、Lewy小体型は後頭葉の代謝が落ち、後部帯状回は保たれる（帯状回島サイン）。Alzheimer型はその逆で、後部帯状回が落ち、後頭葉は保たれる。",
+     "reference": "McKeith IG, et al. Neurology 2017;89:88-100. https://doi.org/10.1212/WNL.0000000000004058（本文と図4の説明を確認）"
+    },
+    {
+     "topic": "前頭側頭型認知症",
+     "note": "前頭葉と側頭葉が萎縮し、FDG-PETでは前方の領域の代謝が落ちる（Alzheimer型は後方）。社会的なふるまいや人格の変化、脱抑制（万引きなど）、毎日同じ道を歩くような常同行動がみられ、記憶はAlzheimer型より比較的保たれる。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Frontotemporal Dementia' https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot96-100national-examanation-am/",
+     "title": "第57回理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A097.html",
+     "title": "第57回PT国試 午前97 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A097",
+     "title": "第57回PT国試 午前第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/WNL.0000000000004058",
+     "title": "Diagnosis and management of dementia with Lewy bodies: Fourth consensus report（Neurology 2017、PMC5496518）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia",
+     "title": "Frontotemporal Dementia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia-with-lewy-bodies-and-parkinson-disease-dementia",
+     "title": "Dementia with Lewy Bodies and Parkinson Disease Dementia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「後部」という言葉につられてAlzheimer型を選びやすい。Alzheimer型で落ちるのは後部帯状回や頭頂葉で、後頭葉そのものは保たれる。後部帯状回が落ちるのがAlzheimer型、後部帯状回が残り後頭葉が落ちるのがLewy小体型、と逆の関係になっている。",
+   "memory_tip": "後頭葉は「見る」場所。見えないものが見える（幻視）Lewy小体型は、後頭葉の働きが落ちる、と症状と場所をつなげて整理する。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "臨床心理学／睡眠障害",
+    "精神医学／概日リズム睡眠障害"
+   ],
+   "stem": "睡眠・覚醒のパターンを記録する睡眠日誌（睡眠表）の記載が最も有用なのはどれか。",
+   "choices": [
+    "原発性不眠症",
+    "ナルコレプシー",
+    "睡眠相後退症候群",
+    "レム睡眠行動障害",
+    "閉塞性睡眠時無呼吸障害"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "睡眠相後退症候群は、体内時計が遅れて、寝つく時刻と起きる時刻が毎日後ろにずれたまま固定する概日リズムの障害である。睡眠日誌を数週間つけると、そのずれがそのまま記録に表れるので、最も役に立つ。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "原発性不眠症でも睡眠日誌は経過の把握に使えるが、診断の中心は寝つきの悪さや中途覚醒と日中の支障を問診で確かめること。睡眠時刻のずれそのものが病気の本体ではないので、「最も」有用とはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ナルコレプシーは、日中の強い眠気や情動脱力発作が特徴。診断には終夜睡眠ポリグラフ（PSG）と反復睡眠潜時検査（MSLT）で、寝つくまでの速さや入眠時のレム睡眠を確かめる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "遅寝遅起きが続き、早く寝ようとしても寝つけない概日リズム睡眠障害。睡眠日誌で入眠・起床の時刻が一貫して遅いことを目で見て確かめられ、朝の高照度光療法などの判断にも使える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "レム睡眠行動障害は、レム睡眠中に本来ゆるむはずの筋緊張が保たれ、夢の内容どおりに体が動く。睡眠中の筋活動は日誌では分からず、PSGで確かめる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉塞性睡眠時無呼吸は、睡眠中に上気道がふさがって呼吸が止まる。本人は気づきにくく日誌には残りにくいので、PSGや簡易検査で無呼吸低呼吸指数（AHI）を測って評価する。"
+     }
+    ],
+    "key_points": [
+     "睡眠日誌は「いつ寝ていつ起きたか」というリズム（時刻のずれ）を見るのに向く。",
+     "睡眠相後退症候群＝遅寝遅起きで固定する概日リズム睡眠障害。思春期に多い。",
+     "睡眠中に起きている現象（無呼吸、レム睡眠中の筋活動、入眠時レム睡眠）は、PSGやMSLTで調べる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "睡眠相後退症候群の特徴と治療",
+     "note": "例えば午前3時ごろに寝て午前10時ごろに起きる、というパターンが続く。思春期に多く、朝の授業に出られないなどで受診することが多い。自分で夜ふかししている人と違い、早く寝ようとしても寝つけない。治療は、少しずつ起床を早めて朝に高照度光を浴びる方法や、メラトニンの併用、毎日就寝を数時間ずつ遅らせて目標の時刻に合わせる時間療法などがある。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Circadian Rhythm Sleep Disorders' https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/circadian-rhythm-sleep-disorders（本文を確認、英語）"
+    },
+    {
+     "topic": "睡眠日誌（睡眠表）のつけ方",
+     "note": "数週間、就床時刻、寝つくまでの時間、夜中に目が覚めた回数、最終的な起床時刻、昼寝、眠りの質などを記録する。患者に質問するより正確に睡眠の様子がつかめるとされる。カフェインや飲酒など、寝る前の出来事も一緒に記録するとよい。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Approach to the Patient With a Sleep or Wakefulness Disorder' https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder（本文を確認、英語）"
+    },
+    {
+     "topic": "睡眠ポリグラフ（PSG）と反復睡眠潜時検査（MSLT）",
+     "note": "PSGは、閉塞性睡眠時無呼吸、ナルコレプシー、夜間のてんかん発作、周期性四肢運動障害、レム睡眠行動障害などが疑われるときに特に役立つ。MSLTは、日中に2時間おきに4〜5回の昼寝の機会をつくり、寝つくまでの時間を測る検査で、主にナルコレプシーの診断に使う。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Approach to the Patient With a Sleep or Wakefulness Disorder'（同上、本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot96-100national-examanation-am/",
+     "title": "第57回理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A098.html",
+     "title": "第57回PT国試 午前98 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A098",
+     "title": "第57回PT国試 午前第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/circadian-rhythm-sleep-disorders",
+     "title": "Circadian Rhythm Sleep Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder",
+     "title": "Approach to the Patient With a Sleep or Wakefulness Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "睡眠日誌は不眠症の評価にも使われるため、原発性不眠症を選びたくなる。問題は「最も有用」で、リズムのずれ自体が病気の本体である睡眠相後退症候群のほうが、日誌の情報がそのまま診断の手がかりになる。",
+   "memory_tip": "「時刻のずれ」は日誌で、「眠っている間の出来事」は睡眠ポリグラフで、と調べる道具を分けて整理する。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "臨床心理学／行動療法・認知行動療法",
+    "精神医学／強迫性障害"
+   ],
+   "stem": "疾患と治療の組合せで正しいのはどれか。",
+   "choices": [
+    "PTSD ― 電気けいれん療法",
+    "心気障害 ― 持続エクスポージャー法",
+    "解離性健忘 ― 自律訓練法",
+    "強迫性障害 ― 暴露反応妨害法",
+    "身体化障害 ― 系統的脱感作法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "暴露反応妨害法は、不安を起こす場面にあえて身を置き、そのあとの強迫行為（手洗い・確認など）をしないで過ごす方法で、強迫性障害の代表的な治療である。ほかの組合せは、治療法の対象がずれている。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "電気けいれん療法は、自殺の危険が高い重いうつ病、妄想を伴ううつ病、緊張病などに用いる。PTSDの中心となる治療は、持続エクスポージャー法などのトラウマに焦点を当てた精神療法。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "持続エクスポージャー法はPTSDの治療法。心気障害（現在の病気不安症）では、支えになる主治医との継続した関係を土台に、認知行動療法やSSRIが用いられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自律訓練法は、自己暗示で心身をリラックスさせる方法で、心身症や不安などに用いる。解離性健忘では、まず安全で支えのある環境をつくり、必要に応じて精神療法などを行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "強迫行為は一時的に不安を下げるため、くり返すほど強まる。不安な場面にとどまって強迫行為をがまんすると、不安は時間とともに自然に下がることを体験でき、強迫行為が減っていく。SSRIと並ぶ中心的な治療。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "系統的脱感作法は、リラックスした状態で、不安の弱い場面から強い場面へ順に慣らしていく方法で、恐怖症などに用いる。身体化障害（現在の身体症状症）では認知行動療法が第一選択とされる。"
+     }
+    ],
+    "key_points": [
+     "強迫性障害＝暴露反応妨害法（ERP）とSSRI。",
+     "PTSD＝持続エクスポージャー法などのトラウマ焦点化療法。電気けいれん療法の対象ではない。",
+     "系統的脱感作法＝恐怖症、自律訓練法＝リラクセーション（心身症・不安）。",
+     "電気けいれん療法＝重いうつ病（自殺の危険・妄想を伴うもの）や緊張病。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "強迫性障害の治療",
+     "note": "暴露反応妨害法は認知行動療法の一つで、強迫観念や儀式を起こす状況に少しずつ身を置き、その間は儀式をしないようにする。例えば汚染が怖い人が、便座に触れても手を洗わずに過ごす。薬ではSSRIが第一選択で、うつ病より多い量が必要になることが多い。重い場合は、精神療法と薬の併用がよいと考える専門家が多い。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Obsessive-Compulsive Disorder (OCD)' https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd（本文を確認、英語）"
+    },
+    {
+     "topic": "PTSDの精神療法",
+     "note": "トラウマの記憶や、安全な状況でのきっかけに向き合う曝露が治療の大切な要素。持続エクスポージャー法では、呼吸を整えるなどして体の反応をコントロールしながら、一連のトラウマ記憶に向き合い、記憶の影響を少しずつ弱める。ほかに認知処理療法やEMDRがあり、薬物療法の根拠はトラウマ焦点化精神療法より弱いとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Posttraumatic Stress Disorder (PTSD)' https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd（本文を確認、英語）"
+    },
+    {
+     "topic": "電気けいれん療法の対象",
+     "note": "薬が効かないときに、自殺の危険が高い重いうつ病、強い焦燥や精神運動制止を伴ううつ病、妄想を伴ううつ病、妊娠中のうつ病、食事をとらなくなった場合などに用いられる。とくに妄想を伴ううつ病と緊張病によく効くとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Depressive Disorders' https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders（ECTの項を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot96-100national-examanation-am/",
+     "title": "第57回理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A099.html",
+     "title": "第57回PT国試 午前99 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A099",
+     "title": "第57回PT国試 午前第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd",
+     "title": "Obsessive-Compulsive Disorder (OCD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd",
+     "title": "Posttraumatic Stress Disorder (PTSD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/illness-anxiety-disorder",
+     "title": "Illness Anxiety Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia",
+     "title": "Dissociative Amnesia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/somatic-symptom-disorder",
+     "title": "Somatic Symptom Disorder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/specific-phobic-disorders",
+     "title": "Specific Phobic Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「エクスポージャー（曝露）」という言葉は、暴露反応妨害法と持続エクスポージャー法の両方に出てくる。強迫行為を止める「反応妨害」がつくのが強迫性障害、トラウマの記憶に向き合うのがPTSD、と区別する。資料によっては、PTSDの治療に別の曝露法の名前を当てているものもあるので、対応をしっかり覚えておく。",
+   "memory_tip": "治療法の名前に、何を止めるか・何に向き合うかが書いてあると考える。「反応妨害」＝強迫行為を止める＝強迫性障害、「持続エクスポージャー」＝トラウマの記憶に向き合い続ける＝PTSD。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "臨床心理学／向精神薬の副作用",
+    "薬理学／ベンゾジアゼピン系薬"
+   ],
+   "stem": "ベンゾジアゼピン系睡眠薬の副作用はどれか。",
+   "choices": [
+    "下痢",
+    "運動失調",
+    "アカシジア",
+    "逆行性健忘",
+    "Parkinson症候群"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "公式には、正解が複数あるため、1（下痢）と2（運動失調）のどちらを選んでも正解として採点された。ベンゾジアゼピン系睡眠薬は、筋弛緩作用や中枢抑制によるふらつき・運動失調が代表的な副作用で、下痢も頻度は高くないが消化器症状として挙げられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "ベンゾジアゼピン受容体作動薬の依存と離脱",
+     "note": "承認された用量の範囲内でも、長く続けて使うと身体依存が起こりうる。量を減らしたりやめたりしたときに、不眠、不安、いらいら、頭痛、吐き気、せん妄、ふるえ、けいれんなどの離脱症状が出ることがある。そのため長期使用や同じ種類の薬の重複を避け、やめるときは少しずつ減らすよう注意喚起されている。",
+     "reference": "医薬品医療機器総合機構（PMDA）'PMDA Alert for Proper Use of Drugs No.11: Dependence Associated with Benzodiazepine Receptor Agonists'（2017年3月、2024年5月改訂）https://www.pmda.go.jp/files/000217228.pdf（英語版PDFを確認）"
+    },
+    {
+     "topic": "抗精神病薬の錐体外路症状",
+     "note": "抗精神病薬では、ジストニア、パーキンソニズム、アカシジア（じっと座っていられない）、遅発性ジスキネジアなどの錐体外路症状が副作用として起こりうる。第二世代の薬は、こうした不随意運動の起こりやすさが比較的少ないとされる。ベンゾジアゼピン系の副作用と取り違えないようにする。",
+     "reference": "MSDマニュアル プロフェッショナル版 'Schizophrenia' https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia（本文の治療の項を確認、英語）"
+    },
+    {
+     "topic": "前向性健忘と逆行性健忘",
+     "note": "前向性健忘は、ある時点より後の新しい出来事を覚えられない状態。逆行性健忘は、ある時点より前の記憶を思い出せない状態。ベンゾジアゼピン系では、服用後の出来事を覚えていない前向性健忘が起こることがある。",
+     "reference": "PTカコモン（st-toolbox）第57回午前第100問 https://st-toolbox.com/pt-kakomon/q/57-A100 、ahq-study P57A100 https://ahq-study.com/riyutoku/study/rigaku/P57A100.html（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot96-100national-examanation-am/",
+     "title": "第57回理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A100.html",
+     "title": "第57回PT国試 午前100 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A100",
+     "title": "第57回PT国試 午前第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pmda.go.jp/files/000217228.pdf",
+     "title": "PMDA Alert for Proper Use of Drugs No.11: Dependence Associated with Benzodiazepine Receptor Agonists（PMDA）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：1 または 2",
+   "trap": "ベンゾジアゼピン系で起こる健忘は、飲んだあとの出来事を覚えられない「前向性健忘」で、「逆行性健忘」ではない。アカシジアやParkinson症候群は、ドパミンD2受容体を遮断する抗精神病薬などの副作用。",
+   "memory_tip": "ベンゾジアゼピンはGABAの働きを強めて脳と筋肉を「ゆるめる」薬、と考える。ゆるみすぎると、ふらつき・転倒、飲んだあとの記憶が残らない、となる。ドパミンを止める薬の副作用（錐体外路症状）とは分けて覚える。"
+  }
+ ]
+}

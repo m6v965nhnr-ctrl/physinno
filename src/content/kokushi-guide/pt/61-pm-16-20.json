@@ -1,0 +1,565 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "薬理／L-dopaの運動合併症"
+   ],
+   "stem": "65歳の女性。50歳代後半から振戦や歩行障害が生じ、Parkinson病と診断された。L-dopa服用により症状が改善し日常生活を送れていたが、最近薬の効用時間が短縮し、症状悪化が生じている。\nこの患者に起きている症状はどれか。",
+   "choices": [
+    "Cushing現象",
+    "On-off現象",
+    "Pusher現象",
+    "Raynaud現象",
+    "Wearing-off現象"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "L-dopaを長く飲み続けるうちに、1回の服薬で効いている時間が短くなり、次の服薬の前に症状が悪くなってくる。これがWearing-off（ウェアリングオフ）現象で、正答は5。「薬の効く時間が短くなった」という問題文の言葉が決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Cushing現象は、頭蓋内圧が高くなったときに、血圧が上がり脈が遅くなる反応（呼吸の変化を伴うこともある）。脳ヘルニアが迫っているサインで、Parkinson病の薬の効き方とは関係がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "On-off現象は、服薬の時刻や薬の血中濃度と関係なく、スイッチを入れたり切ったりするように急に良い状態と悪い状態が入れ替わる現象。予測ができないのが特徴。本例は「効く時間が短くなった」という服薬時刻に沿った変化なので当てはまらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Pusher現象は、脳卒中後の片麻痺で、麻痺していない側の手足で麻痺側へ押してしまい、まっすぐに戻そうとすると抵抗する姿勢の障害。Parkinson病の薬の問題ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Raynaud現象は、寒さやストレスで手指の血管が縮み、指が白→紫→赤と色を変える末梢循環の障害。強皮症などの膠原病でよくみられる。L-dopa治療の合併症ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "長期のL-dopa治療で、1回の服薬の効果が続く時間が短くなり、次の服薬の前に症状が戻ってくる現象。服薬時刻と結びついているので予測ができ、飲む時刻や回数の調整、併用薬などで対処する。"
+     }
+    ],
+    "key_points": [
+     "Wearing-off：1回の薬の効果時間が短くなり、次の服薬前に症状が悪くなる。服薬時刻に沿うので予測できる。",
+     "On-off：服薬時刻や血中濃度と関係なく、急に良い・悪いが入れ替わる。予測できない。",
+     "診療ガイドラインでは、治療開始後およそ5年で約半数の患者に運動合併症（ウェアリングオフ、L-dopa誘発性ジスキネジア）が出るとされる。",
+     "Cushing（頭蓋内圧亢進）、Pusher（脳卒中後の姿勢障害）、Raynaud（末梢循環障害）は、いずれも薬効の変動とは別の病態。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Parkinson病の運動合併症（Wearing-off・On-off・no on／delayed on・ジスキネジア）",
+     "note": "Wearing-offは予測できる日内変動で、服薬時刻の変更やCOMT阻害薬などの併用で改善しうる。On-offは服薬のタイミングと関係なく症状が変わる現象で、改善のエビデンスは少ない。no onは薬を飲んでも効かない、delayed onは効くまでに時間がかかる現象で、L-dopaの吸収の問題が多い。ジスキネジアには、効果が最も強い時期に出るpeak-dose型と、血中濃度の上がり始め・下がり始めに出るdiphasic型がある。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」第III編 第3章 運動症状の治療 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_26.pdf"
+    },
+    {
+     "topic": "運動合併症が出てくる時期",
+     "note": "ガイドラインでは、診断されて治療を始めてから約5年で、50%程度の患者に運動合併症（ウェアリングオフ、L-dopa誘発性ジスキネジア）が生じるとされる。ウェアリングオフのある進行期の患者には、L-dopaにドパミンアゴニストを加えることが提案されている（弱い推奨）。リハビリでは、薬が効いている時間（オン時）と切れている時間（オフ時）で動ける量が大きく違うので、練習の時間帯を合わせる視点が大切。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」第II編 第3章 CQ2 運動合併症に対する治療 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_23.pdf"
+    },
+    {
+     "topic": "選択肢に出た「〇〇現象」の整理",
+     "note": "Cushing現象（頭蓋内圧亢進→血圧上昇・徐脈）、Pusher現象（脳卒中後に麻痺側へ押す姿勢障害）、Raynaud現象（寒冷・ストレスで手指が白→紫→赤に変わる。膠原病でみられる）は、別の分野の用語を混ぜた選択肢としてよく出る。どの病気・どの場面で出てくる言葉かを1行で言えるようにしておくと、消去法が速くなる。",
+     "reference": "第61回PT国試 午後第16問の解説（PTカコモン https://st-toolbox.com/pt-kakomon/q/61-B016 、明日へブログ https://asitahe.com/61rigaku16-20national-expmanation-pm/ ）。3つの解説サイトの説明が一致していることを確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku16-20national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B016",
+     "title": "第61回PT国試 午後第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM016/",
+     "title": "61PM016｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_26.pdf",
+     "title": "パーキンソン病診療ガイドライン2018 第III編 第3章 運動症状の治療（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_23.pdf",
+     "title": "パーキンソン病診療ガイドライン2018 第II編 第3章 CQ2 運動合併症に対する治療（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "On-offとWearing-offはどちらも「症状が良くなったり悪くなったり」するので混同しやすい。区別のポイントは服薬時刻との関係で、時刻に沿って次の服薬前に悪くなればWearing-off、時刻と関係なく急に切り替わればOn-off。強いWearing-offは急に変化するのでOn-offのように見えることがある、とガイドラインにも書かれている。",
+   "memory_tip": "wear off＝「（効き目が）すり減って切れる」。薬の効き目が次の服薬までもたない、とそのまま読む。On-offは「スイッチ」のイメージで、服薬と関係なく入れ替わる。"
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺",
+    "評価学／GMFCS"
+   ],
+   "stem": "6歳8か月の女児。痙直型両麻痺。床上の座位は体幹が崩れるため座位保持ができない。立位保持や移乗にはいずれも介助が必要である。屋内は車輪付きの歩行器を使用して介助で10 mほど移動できる。学校や屋外移動は介助者による手動車椅子での移送、または電動車椅子を自立操作している。\nGMFCSによるレベルはどれか。",
+   "choices": [
+    "レベルⅠ",
+    "レベルⅡ",
+    "レベルⅢ",
+    "レベルⅣ",
+    "レベルⅤ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "6〜12歳のGMFCSで、屋内は介助つきで短い距離を歩き、学校や屋外では手動車椅子で運んでもらうか電動車椅子を使う、というのがレベルⅣの姿。本例は歩行器でも介助が要り（約10m）、屋外は車椅子移送か電動車椅子の自立操作なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "レベルⅠは、家庭・学校・屋外を制限なく歩け、手すりなしで階段も上れ、走る・跳ぶもできる段階。本例は座位保持もできず、遠く及ばない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "レベルⅡは、ほとんどの場面で歩けるが、長い距離・でこぼこ道・坂・人混みが苦手で、階段は手すりを使う段階。本例は屋内でも歩行器と介助が必要なので当てはまらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "レベルⅢは、屋内のほとんどの場面で、手に持つ移動器具（歩行器など）を使って自分で歩ける段階（長い距離は車輪つきの移動手段）。本例は歩行器を使っても介助が要るので、Ⅲより重い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "レベルⅣは、多くの場面で介助か電動の移動手段が必要。家では介助で短い距離を歩くことがあり、学校・屋外・地域では手動車椅子で運ばれるか電動車椅子を使う。本例の「介助で歩行器10m」「屋外は車椅子移送か電動車椅子の自立操作」とそのまま重なる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レベルⅤは、頭や体幹を重力に逆らって保つことが難しく、すべての場面で手動車椅子で運ばれる段階。本例は介助で歩行器歩行ができ、電動車椅子を自分で操作して移動しているので、Ⅴより軽い。"
+     }
+    ],
+    "key_points": [
+     "GMFCSは「どこで、何を使って、どこまで自分で移動できるか」で判定する。年齢帯ごとに説明が違うので、まず年齢（本例は6〜12歳の帯）を確認する。",
+     "Ⅲ：屋内は手に持つ歩行器などで自分で歩ける。Ⅳ：介助か電動の移動手段が中心で、歩くのは家の中の短い距離を介助で。Ⅴ：すべての場面で手動車椅子で移送。",
+     "電動車椅子を自分で操作できることは、Ⅳを考える手がかりになる（Ⅴはすべての場面で手動車椅子移送）。",
+     "座位に支えが要ること（床上座位で体幹が崩れる）も、Ⅲより重いことを示す手がかりとして解説されることが多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）6〜12歳の各レベル",
+     "note": "Ⅰ：制限なく歩き、走る・跳ぶもできる（速さ・バランス・協調には制限）。Ⅱ：ほとんどの場面で歩けるが、長距離・不整地・坂・人混みで制限があり、階段は手すりを使う。Ⅲ：屋内の多くの場面で手に持つ移動器具で歩き、長い距離は車輪つきの移動手段。Ⅳ：介助か電動の移動手段が中心。Ⅴ：すべての場面で手動車椅子で移送され、頭・体幹のコントロールも限られる。",
+     "reference": "Cerebral Palsy Alliance「Gross Motor Function Classification System」https://cerebralpalsy.org.au/cerebral-palsy/gross-motor-function-classification-system/ （原典はPalisanoらのGMFCS-E&R、2007年。原典PDFは利用許諾ページのため本文未確認）"
+    },
+    {
+     "topic": "GMFCSの成り立ち",
+     "note": "GMFCSは1997年にPalisanoらが作った、脳性麻痺児の粗大運動能力の分類で、のちに12〜18歳の年齢帯を加えた拡張改訂版（GMFCS-E&R、2007年）になった。年齢帯ごとに説明文が分かれているので、問題文の年齢を見て、該当する帯の説明と照らし合わせる。",
+     "reference": "Wikipedia「Gross Motor Function Classification System」https://en.wikipedia.org/wiki/Gross_Motor_Function_Classification_System"
+    },
+    {
+     "topic": "レベルの境目の見分け方",
+     "note": "Ⅰ/Ⅱは長い距離・階段・不整地での制限、Ⅱ/Ⅲは屋内で手に持つ移動器具が要るか、Ⅲ/Ⅳは座位能力（自分で座れるか、支えが要るか）と移動器具での自立、Ⅳ/Ⅴは頭部・体幹のコントロールと、どの場面でも移送されるかどうか、が手がかりとして解説される。問題文では「座位」「歩行器を使うときの介助の有無」「屋外の移動手段」の3点を順に確かめると迷いにくい。",
+     "reference": "第61回PT国試 午後第17問の解説（明日へブログ https://asitahe.com/61rigaku16-20national-expmanation-pm/ ）、Cerebral Palsy Alliance https://cerebralpalsy.org.au/cerebral-palsy/gross-motor-function-classification-system/ （6〜12歳の説明）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku16-20national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B017",
+     "title": "第61回PT国試 午後第17問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM017/",
+     "title": "61PM017｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://cerebralpalsy.org.au/cerebral-palsy/gross-motor-function-classification-system/",
+     "title": "Gross Motor Function Classification System（Cerebral Palsy Alliance）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gross_Motor_Function_Classification_System",
+     "title": "Gross Motor Function Classification System（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「歩行器で歩ける」からレベルⅢと早合点しやすい。Ⅲは歩行器を使って“自分で”歩ける段階で、本例のように歩行器でも介助が要り、移動の中心が車椅子（移送・電動）ならⅣ。逆に「電動車椅子」という言葉でⅤを選ばないこと。",
+   "memory_tip": "Ⅲは「道具があれば自分で歩ける」、Ⅳは「人か電動の力を借りて移動する」、Ⅴは「いつも運んでもらう」と、移動の主役が誰かで並べて覚える。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "内部障害理学療法／心臓リハビリテーション",
+    "運動療法／運動負荷の様式"
+   ],
+   "stem": "83歳の男性。大動脈弁狭窄症に対するTAVI術後。自転車エルゴメーターの運動療法で、連続して一定の負荷強度を加えると下肢疲労と血圧の上昇が顕著となるため、高強度負荷のペダル運動45秒と低強度でのペダル運動90秒を交互に組合せて実施した。\nこの負荷様式で正しいのはどれか。",
+   "choices": [
+    "Ramp負荷",
+    "インターバルトレーニング",
+    "コンディショニング",
+    "サーキットトレーニング",
+    "多段階漸増負荷"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "高い強度の運動（45秒）と低い強度の運動（90秒）を、決めた時間で交互にくり返すのがインターバルトレーニング。強い運動の合間に回復の時間を入れるので、続けて同じ負荷をかけると疲れや血圧上昇が強い人でも行いやすい。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ramp負荷は、負荷を一定の割合で直線的に少しずつ上げていく方法。心肺運動負荷試験（CPX）で嫌気性代謝閾値（AT）などを調べるときに使う。強弱を交互にくり返すものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "高強度の時間と低強度（または休息）の時間を交互にくり返す方法。低強度の時間で回復できるので、疲れや血圧の上がり過ぎを抑えながら運動量を確保しやすい。心臓リハビリテーションでも用いられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "コンディショニングは、運動療法を効率よく行うために、呼吸や体の状態を整える介入（呼吸練習、リラクセーション、胸郭可動域練習、ストレッチング、排痰法など）。負荷のかけ方の名前ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "サーキットトレーニングは、いくつかの違う種目を順に回っていく方法。本例はペダル運動という1つの種目の中で強弱を変えているだけなので違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多段階漸増負荷は、一定の時間ごとに負荷を階段状に上げていく方法で、主に運動負荷試験で使う（Bruceプロトコルなど）。上げ続けるのが特徴で、強弱を行き来はしない。"
+     }
+    ],
+    "key_points": [
+     "インターバル：高強度と低強度（休息）を交互にくり返す。",
+     "Ramp：直線的に連続して上げる。多段階漸増：階段状に上げる。どちらも主に運動負荷試験の方法。",
+     "サーキット：違う種目を順に回る。コンディショニング：運動の前に呼吸や体の状態を整える介入。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高強度インターバルトレーニング（HIIT）と心臓リハビリテーション",
+     "note": "日本循環器学会などのガイドラインでは、高強度と中強度の運動を交互にくり返すHIITの実行可能性や短期的な効果を示す報告が増えているとしている。例として、高強度（最高心拍数の85〜95%）3〜4分を4回、中強度（60〜70%）3〜4分を3回はさむプロトコルが示されるが、初めからは難しい患者も多く、個別に設定することが望ましいとされる。長期の効果は確立しておらず、わが国での実臨床の経験も少ないとされる。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "TAVI（経カテーテル大動脈弁留置術）後のリハビリテーション",
+     "note": "TAVIは胸骨を切らないので、上肢や体幹の運動を比較的自由に行いやすく、外科的弁置換より早く離床できる。同ガイドラインでは、術後3〜5日目ごろから心リハ室で自転車エルゴメータやトレッドミルを使った有酸素運動を始めるとされる。対象は超高齢・フレイルの人が多いので、術前からの評価と、合併症（不整脈など）に注意した心電図モニターが重要。",
+     "reference": "同ガイドライン「経カテーテル大動脈弁留置術（TAVI）後」の項 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "運動負荷試験の負荷のかけ方",
+     "note": "運動負荷には、一定の負荷を続ける方法、ランプ（直線的漸増）負荷、多段階漸増負荷がある。ランプ負荷によるCPXでATを求め、ATの1分前の仕事率で有酸素運動を処方する方法がガイドラインに示されている。シャトルウォーキング試験は多段階漸増の最大運動負荷試験とされる。",
+     "reference": "同ガイドライン「心肺運動負荷試験」「運動耐容能の評価」の項 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku16-20national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B018",
+     "title": "第61回PT国試 午後第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM018/",
+     "title": "61PM018｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jsrcr/27/2/27_95/_pdf/-char/ja",
+     "title": "呼吸リハビリテーションに関するステートメント（日本呼吸ケア・リハビリテーション学会ほか、2018）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「45秒・90秒と時間を区切っている」ので多段階漸増負荷と迷いやすい。多段階は負荷を上げ続けるが、本例は高い・低いを行き来している点が違う。",
+   "memory_tip": "インターバル＝「合間（休み）がある」。強→弱→強→弱の波形を思い浮かべる。ランプ＝坂道（なだらかに上がる）、多段階＝階段、と形で覚える。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "小児理学療法／二分脊椎",
+    "運動学／股関節外転筋と歩行"
+   ],
+   "stem": "8歳の男児。二分脊椎。麻痺レベルはL 5。装具なしでも歩行可能であるが、バランスを崩し不安定である。歩行を安定させるため筋力増強運動を行う。\n増強する筋で最優先するのはどれか。",
+   "choices": [
+    "腸腰筋",
+    "大殿筋",
+    "中殿筋",
+    "大腿四頭筋",
+    "前脛骨筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "麻痺レベルL5では、L5までの髄節は働き、S1から下が障害される。中殿筋（上殿神経 L4〜S1）は一部の支配が残っていて鍛えられる一方、弱いと立脚期に骨盤が左右に揺れて歩行が不安定になる。歩行の左右の安定に直接かかわる中殿筋を最優先に強化するので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腸腰筋は腰神経叢の枝と大腿神経（おおむねL1〜L4）に支配され、L5レベルでは保たれている。股関節を曲げる筋で、歩行の左右の安定を直接支える筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大殿筋は下殿神経（L5〜S2）支配で、L5レベルでは弱くなりやすい。ただし主な働きは股関節の伸展で、骨盤を左右に安定させる役割は中殿筋ほど大きくない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "中殿筋は上殿神経（L4〜S1）支配で、L5レベルでは一部が残るが弱くなる。片脚で立つときに骨盤を水平に保つ筋で、弱いとTrendelenburg歩行やDuchenne歩行になり、ふらつきの原因になる。残っている力を伸ばせる筋でもあるので最優先。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿四頭筋は大腿神経（L2〜L4）支配で、L5レベルでは保たれている。だから装具なしでも膝折れせずに歩けている。最優先の強化対象ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前脛骨筋は深腓骨神経（主にL4〜L5）支配で、L5レベルでは働いている。足首を背屈させる筋で、骨盤の左右のふらつきとは直接関係しない。"
+     }
+    ],
+    "key_points": [
+     "二分脊椎の「麻痺レベルL5」は、L5まで働き、その下（S1以下）が麻痺するという意味。",
+     "支配神経：中殿筋＝上殿神経（L4〜S1）、大殿筋＝下殿神経（L5〜S2）、大腿四頭筋＝大腿神経（L2〜L4）、前脛骨筋＝深腓骨神経（L4〜L5）。",
+     "中殿筋が弱いと、片脚立ちで反対側の骨盤が下がる（Trendelenburg）か、体幹を立脚側へ傾けて代償する（Duchenne）。",
+     "「歩行を安定させる」「バランスを崩す」とあれば、骨盤を左右に支える股関節外転筋を最初に考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上殿神経・下殿神経と支配筋",
+     "note": "上殿神経（L4〜S1）は中殿筋・小殿筋・大腿筋膜張筋を支配し、傷つくと歩くときに骨盤が不安定になる（Trendelenburg徴候）。下殿神経（L5〜S2）は大殿筋を支配し、主に股関節を伸ばす。Trendelenburg徴候は、片脚で立ったとき反対側の骨盤が下がることで判定する。",
+     "reference": "Wikipedia「Superior gluteal nerve」https://en.wikipedia.org/wiki/Superior_gluteal_nerve 、「Inferior gluteal nerve」https://en.wikipedia.org/wiki/Inferior_gluteal_nerve 、TeachMeAnatomy「The Gluteal Region」https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/"
+    },
+    {
+     "topic": "二分脊椎の麻痺",
+     "note": "脊髄髄膜瘤は下位胸椎・腰椎・仙椎に多く、病変より下にさまざまな程度の運動麻痺と感覚障害が出る。病変が高い（L3より上）ほど側弯が多く、予後も悪くなる。下肢の筋の萎縮も起こる。理学療法では、残っている髄節の筋を伸ばし、装具・歩行補助具で足りない部分を補う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Spina Bifida」https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida"
+    },
+    {
+     "topic": "下肢の主な筋の支配髄節",
+     "note": "腸腰筋は、大腰筋が腰神経叢の枝（L1〜L3）、腸骨筋が大腿神経（L2〜L4）に支配される。大腿四頭筋は大腿神経（L2〜L4）。前脛骨筋は深腓骨神経（L4〜L5）。資料によって幅の書き方が少し違うので、国試では「上位腰髄か、下位腰髄〜仙髄か」の大きなまとまりで押さえると判断しやすい。",
+     "reference": "Wikipedia「Iliopsoas」https://en.wikipedia.org/wiki/Iliopsoas 、「Quadriceps femoris muscle」https://en.wikipedia.org/wiki/Quadriceps_femoris_muscle 、「Tibialis anterior muscle」https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku16-20national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B019",
+     "title": "第61回PT国試 午後第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM019/",
+     "title": "61PM019｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_gluteal_nerve",
+     "title": "Superior gluteal nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inferior_gluteal_nerve",
+     "title": "Inferior gluteal nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/",
+     "title": "The Gluteal Region（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iliopsoas",
+     "title": "Iliopsoas（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Quadriceps_femoris_muscle",
+     "title": "Quadriceps femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida",
+     "title": "Spina Bifida（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「L5レベルだからL5支配の前脛骨筋」と、レベルの数字と筋を直結させないこと。L5レベルでは前脛骨筋は働いている。問われているのは、弱くなっていて、しかも歩行の左右の安定に効く筋。支配髄節の書き方は資料で少しずつ違う（腸腰筋をL1〜L3とするものとL1〜L4とするものがある）が、答えは変わらない。",
+   "memory_tip": "「麻痺レベル＝働いている一番下の髄節」と決めておき、各筋の支配髄節の下端がそのレベルより下にあるかを見る。中殿筋はS1までかかるので、L5レベルでは“半分残って弱い”筋になる。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "高次脳機能障害／失語症",
+    "神経内科学／失語症の分類"
+   ],
+   "stem": "61歳の女性。脳梗塞による失語症。言語理解は良好である。発語は流暢であるが錯語や保続は認められた。呼称では「時計」を「ト、トチ、、、」と誤りに気づき自己修正を繰り返すが、失敗に終わる。復唱も不良である。\n失語症のタイプで正しいのはどれか。",
+   "choices": [
+    "Broca失語",
+    "Wernicke失語",
+    "健忘性失語",
+    "全失語",
+    "伝導失語"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "言語理解は良い、発語は流暢、それなのに復唱が悪い、という組み合わせは伝導失語の典型。音の誤り（「ト、トチ…」）に自分で気づき、何度も言い直そうとして近づいていく様子も伝導失語でよくみられる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Broca失語は、発話が非流暢（努力性で、短い句になる）なのが特徴。理解は比較的保たれ、復唱は障害される。本例は発語が流暢なので当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Wernicke失語は、発話は流暢だが、言葉の理解が大きく障害される。自分の言い誤りに気づきにくい。本例は理解が良好で、誤りに気づいて直そうとしているので違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "健忘性失語（健忘失語、失名詞失語）は、流暢で理解も良いが、物の名前が出てこない（喚語困難）のが中心。復唱は保たれる。本例は復唱が不良なので違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "全失語は、話す・理解する・復唱する、のすべてが重く障害され、発話も非流暢。本例は理解が良好で発語が流暢なので当てはまらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "伝導失語は、流暢な発話・良好な理解・復唱の障害が三つそろうタイプ。音の誤り（音韻性錯語）が目立ち、本人は誤りに気づいて何度も言い直そうとする。左半球の縁上回やその下の白質（弓状束）付近の病変で起こるとされる。"
+     }
+    ],
+    "key_points": [
+     "失語症は「流暢さ」「理解」「復唱」の3つで分ける。",
+     "流暢・理解良好・復唱不良＝伝導失語。流暢・理解良好・復唱良好＝健忘失語。",
+     "流暢・理解不良＝Wernicke失語。非流暢・理解比較的良好＝Broca失語。非流暢・理解不良＝全失語。",
+     "伝導失語では音韻性錯語と、誤りに気づいて言い直しを重ねる様子が特徴的。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失語症の主なタイプと病変部位",
+     "note": "Broca失語は左前頭葉（Broca野を含む）の大きな病変、Wernicke失語は左側頭頭頂部（Wernicke野を含む）の大きな病変、全失語は両方を含む左前頭側頭頭頂部の広い病変で起こる。伝導失語は左半球の皮質下、上側頭回や下頭頂小葉の下の病変とされる（縁上回・弓状束と書く資料もあり、書き方は資料により違う）。健忘失語は左半球の言語領域のどこに小さな病変があっても起こりうる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Aphasia」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "錯語の種類",
+     "note": "錯語には、語の中の音が入れ替わる音韻性錯語（例：「とけい」→「とちい」）と、別の語に置きかわる語性錯語（例：「とけい」→「めがね」）がある。伝導失語では音韻性錯語が目立ち、正しい音に近づこうと言い直しを重ねる。Wernicke失語では錯語が多いうえ、本人が誤りに気づきにくい。",
+     "reference": "第61回PT国試 午後第20問の解説（PTカコモン https://st-toolbox.com/pt-kakomon/q/61-B020 ）、MSDマニュアル「Aphasia」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "標準失語症検査（SLTA）",
+     "note": "日本で広く使われる標準的な失語症検査で、日本高次脳機能学会が発行している。マニュアルは改訂されたが、検査の内容自体は変わっていないとされる。補助テスト（SLTA-ST）もある。失語症のタイプ分けや経過の評価に用いる。",
+     "reference": "日本高次脳機能学会「標準失語症検査（SLTA）」https://www.higherbrain.or.jp/publication/test/slta/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku16-20national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B020",
+     "title": "第61回PT国試 午後第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM020/",
+     "title": "61PM020｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.higherbrain.or.jp/publication/test/slta/",
+     "title": "標準失語症検査（SLTA）（日本高次脳機能学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「錯語がある」「流暢」からWernicke失語を選びがち。Wernicke失語は理解が悪く、誤りに気づきにくい。本例は理解が良好で、自分で誤りに気づいて直そうとしているので伝導失語。健忘失語とは、復唱ができるかどうかで分ける。",
+   "memory_tip": "伝導＝「聞いた言葉を話す側へ“伝える”道（弓状束）の障害」と考えると、理解（入口）も発話（出口）も保たれているのに、聞いた言葉をそのまま言う復唱だけが悪くなる、と整理できる。"
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "基礎作業療法学／作業分析と段階づけ"
+   ],
+   "stem": "作業療法で提供する課題の難易度を上げる段階付けとして適切なのはどれか。",
+   "choices": [
+    "工程数が多い課題から少ない課題へ段階付ける。",
+    "作業時間が長い課題から短い課題へ段階付ける。",
+    "意思決定が少ない課題から多い課題へ段階付ける。",
+    "姿勢が不安定となる課題から安定した課題へ段階付ける。",
+    "運動の際に用いる関節の数が多い課題から少ない課題へ段階付ける。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。難易度を上げる段階づけは、易しい課題から難しい課題へ進めること。自分で決める場面が少ない課題から多い課題へ進むのは、この向きに合う。ほかの選択肢は、難しい方から易しい方へ向かっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "工程が多いほど、手順を覚えて順に進める負担が大きい。難易度を上げるなら、工程数の少ない課題から多い課題へ進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "作業時間が長いほど、体力や集中を保つ力が必要になる。短い課題から長い課題へ進める。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "意思決定が多いほど、比べて選び、判断する負担が増える。少ない課題から多い課題へ進めるのは、難易度を上げる段階づけになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "不安定な姿勢では、姿勢を保つことにも力と注意を使う。安定した姿勢の課題から、不安定になる課題へ進める。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "使う関節が多いほど、複数の関節を協調させる必要がある。少ない課題から多い課題へ進める。"
+     }
+    ],
+    "key_points": [
+     "難易度を上げる向きは「易 → 難」。",
+     "少 → 多（工程数、意思決定、使う関節の数）、短 → 長（作業時間）。",
+     "姿勢は、安定 → 不安定。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "段階づけで調整する要素",
+     "note": "工程数、時間、判断の量、姿勢、使う関節の数などは、課題の難しさを変える手がかりになる。一度に多くの要素を変えると、何が負担になったのか分かりにくいので、変える要素を意識して調整する。",
+     "reference": "明日へブログ https://asitahe.com/53sagyou26-30national-examanation-am/ ／ OTカコモン https://st-toolbox.com/ot-kakomon/q/53-A026（本文を確認。要素の整理に使用）"
+    },
+    {
+     "topic": "難しさは、本人の技能との関係で決まる",
+     "note": "運動学習の「チャレンジポイント」という考え方では、同じ課題でも、行う人の技能によって難しさが違うとする。学習に役立つ情報が最もよく得られるように、課題の難しさを本人の技能に合わせることが提案されている。",
+     "reference": "Guadagnoli & Lee, J Mot Behav 2004（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/15130871/"
+    },
+    {
+     "topic": "身体的な負荷の目安：メッツ",
+     "note": "メッツは身体活動の強さの単位で、静かに座っている状態を1とし、その何倍のエネルギーを使うかで表す。作業活動の体への負荷を段階づけるときの目安の一つになる。",
+     "reference": "厚生労働省の健康情報サイト 身体活動の用語解説「メッツ」（本文を確認）https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou26-30national-examanation-am/",
+     "title": "第53回作業療法士国家試験 解説【午前26〜30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=826",
+     "title": "第53回作業療法士国家試験 午前26（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A026",
+     "title": "第53回 午前第26問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も「段階づけ」の文として自然に読める。問われているのは難易度を「上げる」向きなので、矢印の前後を一つずつ確かめる。",
+   "memory_tip": "「後ろに書かれた方が難しいか」を確かめる。難しければ、難易度を上げる段階づけ。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "作業療法評価学／疼痛の評価",
+    "緩和ケア／評価尺度"
+   ],
+   "stem": "痛みの評価について正しいのはどれか。",
+   "choices": [
+    "VASで痛みの強さを評価する。",
+    "フェイス・スケールで痛みの部位を評価する。",
+    "Abbey pain scaleは質問紙による評価である。",
+    "NRS（numerical rating scale）で痛みの性状を評価する。",
+    "STAS-J（Japanese version of the support team assessment schedule）で痛みの経過を評価する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。VAS（視覚的アナログスケール）は、線の上に印を付けてもらい、痛みの強さを数値にする方法。フェイス・スケールとNRSも強さをみる尺度で、部位や性状をみるものではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "VASは、100mmの線の左端を「痛みなし」、右端を「最悪の痛み」として、今の痛みの程度の位置に印を付けてもらう。痛みの強さの評価法。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "フェイス・スケールは、今の痛みに合う顔の表情を選んでもらう方法で、みるのは痛みの強さ。部位は、人の形の図（ボディチャート）への記録などで確認する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Abbey pain scaleは、言葉で痛みを伝えにくい認知症の人などを、評価者が観察して点数をつける方法。本人が答える質問紙ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "NRSは、0（痛みなし）〜10（考えられる最悪の痛み）の数字で強さを答える方法。性状は、「灼けるような」「走るような」などの言葉を聞いて確認する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "STAS-Jは、痛みのほか、症状、不安、病状の理解、コミュニケーションなどの9項目を医療者が評価する、緩和ケアの包括的な尺度。「痛みのコントロール」の項目はあり、くり返し評価もするが、痛みの経過をみるための尺度ではない。"
+     }
+    ],
+    "key_points": [
+     "VAS・NRS・フェイス・スケールは、どれも痛みの「強さ」。",
+     "Abbey pain scaleは、自己申告が難しい人の「観察」による評価。",
+     "STAS-Jは、緩和ケア全体を医療者が評価する尺度（9項目）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痛みの強さの尺度の使い分け",
+     "note": "NRSは0〜10の11段階、VASは100mmの線、VRSは痛みを表す言葉を順に並べた尺度。ガイドラインでは、VASは筆記用具が必要で使い方が難しい面があるなどの理由から、一般的にはNRSが勧められている。フェイス・スケールは3歳以上の小児で有用性の報告がある一方、痛み以外の気分を反映する可能性などが指摘されている。",
+     "reference": "日本緩和医療学会『がん疼痛の薬物療法に関するガイドライン（2014年版）』痛みの包括的評価（PDF本文を確認）https://www.jspm.ne.jp/files/guideline/pain_2014/02_02.pdf"
+    },
+    {
+     "topic": "自己申告が難しい人の痛み：Abbey pain scale",
+     "note": "末期や進行した認知症で、自分の訴えを言葉にできない人のために作られた観察式の尺度で、約1分でつけられるとされる。日本語版（APS-J）も作られ、介護施設の高齢者で信頼性と妥当性が検討されている。",
+     "reference": "Abbey ら, Int J Palliat Nurs 2004（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/14966439/ ／ Takai ら, Geriatr Gerontol Int 2010（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/20446928/"
+    },
+    {
+     "topic": "STAS-Jの特徴",
+     "note": "医師や看護師などが「他者評価」でつけるため、患者に負担をかけにくい。各項目は別々に読み、合計点を出す使い方は勧められていない。評価は入院時と、その後おおむね週1〜2回が目安とされる。",
+     "reference": "STAS日本語版の公式ページ https://plaza.umin.ac.jp/stas/ ／ スコアリングマニュアル第3版（PDF本文を確認）https://plaza.umin.ac.jp/stas/stas_manualv3.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou26-30national-examanation-am/",
+     "title": "第53回作業療法士国家試験 解説【午前26〜30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=827",
+     "title": "第53回作業療法士国家試験 午前27（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A027",
+     "title": "第53回 午前第27問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jspm.ne.jp/files/guideline/pain_2014/02_02.pdf",
+     "title": "がん疼痛の薬物療法に関するガイドライン2014年版 痛みの包括的評価（日本緩和医療学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://plaza.umin.ac.jp/stas/stas_manualv3.pdf",
+     "title": "STAS日本語版スコアリングマニュアル第3版",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "STAS-Jの最初の項目は「痛みのコントロール」なので、5も正しく見えることがある。尺度全体は緩和ケアの包括的評価で、痛み専用ではない。",
+   "memory_tip": "「何をみるか（強さ・部位・性状）」と「誰がつけるか（本人・観察者）」の2つに分けて整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "老年期作業療法／QOL・主観的幸福感の評価",
+    "評価学／QOL尺度"
+   ],
+   "stem": "老年期のQOLを評価するために開発されたスケールはどれか。",
+   "choices": [
+    "CHART-J",
+    "EuroQol",
+    "HUI〈health utilities index〉",
+    "PGCモラールスケール改訂版",
+    "POMS"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。PGCモラールスケールは、米国のフィラデルフィア老年医学センター（PGC）で、高齢者のモラール（主観的な幸福感）を測るために作られた尺度。ほかは、社会参加、健康関連QOL、気分をみる尺度で、老年期専用ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CHART-Jは、社会的不利（社会参加の制約）を測るCHARTの日本語版。CHARTは脊髄損傷者への適用が報告された尺度で、老年期のQOL用ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "EuroQol（EQ-5D）は、病気を限定しない健康関連QOLの尺度。年齢を老年期にしぼって開発されたものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "HUIは、健康状態を複数の属性で分類し、効用値（健康関連QOLを1つの数値にしたもの）を求める尺度。老年期専用ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "高齢者の主観的幸福感を測るために開発された尺度で、改訂版は17項目。老年期のQOL（主観的な面）の評価に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "POMSは、緊張、抑うつ、怒り、活気、疲労、混乱などの気分の状態をみる質問紙。老年期のQOLを測る尺度ではない。"
+     }
+    ],
+    "key_points": [
+     "PGCモラールスケール改訂版＝高齢者の主観的幸福感、17項目。",
+     "改訂版の3因子は、心理的動揺、老いに対する態度、孤独感・不満足感。",
+     "EQ-5DとHUIは年齢を限らない健康関連QOL、CHARTは社会参加、POMSは気分。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PGCモラールスケール改訂版の3因子",
+     "note": "Lawtonが1975年に、もとの22項目を分析して、繰り返し再現された3因子（心理的動揺、老いに対する態度、孤独感・不満足感）に当たる17項目を示した。対象は、地域や高齢者向け住宅に住む高齢者。",
+     "reference": "Lawton, J Gerontol 1975（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/1109399/ ／ 日本語の因子名はOTカコモン https://st-toolbox.com/ot-kakomon/q/53-A028"
+    },
+    {
+     "topic": "健康関連QOLと効用値：EQ-5DとHUI",
+     "note": "EuroQolは、特定の病気に限らず健康状態を記述し、価値づけるための尺度として作られた。HUIは健康状態の分類と効用値の計算の仕組みをもち、効用値は費用効用分析などの医療経済評価にも使われる。",
+     "reference": "EuroQol Group, Health Policy 1990（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/10109801/ ／ Horsman ら, Health Qual Life Outcomes 2003（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/14613568/"
+    },
+    {
+     "topic": "POMSの版による尺度の数の違い",
+     "note": "従来のPOMSは6つの気分尺度で説明される。改訂版のPOMS2では「友好」が加わり7尺度になるため、資料によって数が違って見える。",
+     "reference": "Morita & Hirano, Front Nutr 2025（POMS2の7尺度の記載を本文で確認）https://pubmed.ncbi.nlm.nih.gov/40771219/ ／ 従来版の6尺度はOTカコモン https://st-toolbox.com/ot-kakomon/q/53-A028"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou26-30national-examanation-am/",
+     "title": "第53回作業療法士国家試験 解説【午前26〜30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=828",
+     "title": "第53回作業療法士国家試験 午前28（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A028",
+     "title": "第53回 午前第28問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1109399/",
+     "title": "The Philadelphia Geriatric Center Morale Scale: a revision（Lawton, 1975）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1622299/",
+     "title": "Quantifying handicap: a new measure of long-term rehabilitation outcomes（Whiteneck ら, 1992）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "EuroQolやHUIも「QOLの尺度」なので迷いやすい。問題文の「老年期の」がしぼり込みの条件。",
+   "memory_tip": "PGCのGは、Geriatric（老年医学）のG。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "発達障害作業療法／脳性麻痺の分類と評価"
+   ],
+   "stem": "脳性麻痺児の日常生活における手指操作能力を分類するための尺度はどれか。",
+   "choices": [
+    "GMFM",
+    "JASPER （Japanese assessment set for pediatric rehabilitation）",
+    "K-ABC",
+    "MACS",
+    "PEDI"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4のMACS。脳性麻痺のある子どもが、日常生活で物を手でどう扱うかを5段階に分類する。問題文の「手指操作能力」「分類」が決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GMFMは、脳性麻痺児の粗大運動能力を項目ごとに点数化して測る尺度。手指操作の分類ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "JASPERは、日本で作られた小児リハビリテーション向けの評価法をまとめたもの。手指操作能力を分類する尺度ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "K-ABCは、子どもの認知処理の力と習得度をみる心理・教育の検査。手の操作の分類ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "MACSは、日常の活動で物を扱うときの両手の使い方を、レベルI〜Vに分ける。対象は4〜18歳で、最大の力ではなく普段の様子で判定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "PEDIは、セルフケア、移動、社会的機能の3領域で、子どもの生活上の能力をみる評価法。手指操作能力を段階に分類するものではない。"
+     }
+    ],
+    "key_points": [
+     "MACS＝手で物を扱う能力の5段階分類（4〜18歳）。",
+     "粗大運動の分類はGMFCS、粗大運動を点数で測るのがGMFM。",
+     "MACSは「できる最大の力」ではなく「普段の実行状況」で、両手を合わせた能力をみる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MACSの5段階",
+     "note": "I：物を容易にうまく扱える。II：ほとんどの物を扱えるが、質や速さがやや落ちる。III：扱いが難しく、準備や活動の調整に助けが必要。IV：調整された環境で、扱いやすい限られた物を扱う。V：物を扱えず、簡単な動作も大きく制限される。1〜4歳向けにはMini-MACSがある。",
+     "reference": "CanChild（本文を確認）https://canchild.ca/shop/macs/ ／ https://canchild.ca/resources/manual-ability-classification-system-macs/"
+    },
+    {
+     "topic": "GMFMには88項目版と66項目版がある",
+     "note": "66項目版（GMFM-66）は、ラッシュ分析を使って作られ、間隔尺度として点数を扱えるようにしたもの。脳性麻痺児で信頼性と妥当性が示されている。",
+     "reference": "Russell ら, Phys Ther 2000（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/10960935/"
+    },
+    {
+     "topic": "PEDIの対象と領域",
+     "note": "セルフケア、移動、社会的機能の3領域をみる。対象は、生後6か月から7歳6か月の子どもと、その年齢相当の機能の年長児とされる。",
+     "reference": "明日へブログ https://asitahe.com/53sagyou26-30national-examanation-am/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou26-30national-examanation-am/",
+     "title": "第53回作業療法士国家試験 解説【午前26〜30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=829",
+     "title": "第53回作業療法士国家試験 午前29（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A029",
+     "title": "第53回 午前第29問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16780622/",
+     "title": "The Manual Ability Classification System (MACS)（Eliasson ら, 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://canchild.ca/shop/macs/",
+     "title": "MACS（CanChild）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "名前が似たGMFM（測定尺度）とGMFCS（分類）を混同しない。問題は「手指」の「分類」を聞いている。",
+   "memory_tip": "MACSのMは、Manual（手の）のM。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "作業療法評価学／協調性検査",
+    "神経内科学／小脳性運動失調"
+   ],
+   "stem": "運動失調症状のうち、時間測定異常を評価するのはどれか。",
+   "choices": [
+    "foot pat",
+    "指鼻試験",
+    "継ぎ足歩行",
+    "跳ね返り現象",
+    "コップ把持検査"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。時間測定異常は、動作の開始や停止のタイミングが遅れる症状。跳ね返り現象は、抵抗を急に外したときに、拮抗筋でブレーキをかけるのが遅れて止まれないかをみる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "foot patは、足先で床をくり返したたき、速さやリズムの乱れをみる。主に反復運動（反復拮抗運動）の協調性の検査。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "指鼻試験は、指が目標を行き過ぎる・届かない（測定異常）、動きがばらばらになる（運動分解）、目標の近くでのふるえなどをみる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "継ぎ足歩行は、かかとをもう一方の足のつま先に付けて歩き、体幹や下肢の失調（バランスの不安定さ）をみる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "曲げた肘に抵抗をかけて急に手を離すと、健常では自分の体を打つ前に止まる。小脳の障害では停止が遅れ、顔や胸を打ちそうになる。停止のタイミングの遅れをみる検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "コップ把持検査は、コップをつかむときの手の開き方をみる。必要以上に大きく開くのは、距離や大きさの合わせ損ね（測定異常）。"
+     }
+    ],
+    "key_points": [
+     "時間測定異常＝開始・停止の「タイミング」の遅れ → 跳ね返り現象。",
+     "測定異常＝「距離・大きさ」のずれ → 指鼻試験、コップ把持検査。",
+     "反復拮抗運動の障害はfoot patや前腕の回内外、体幹失調は継ぎ足歩行。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小脳性運動失調の主な症候",
+     "note": "筋緊張低下、協働収縮不能、測定異常、時間測定異常、反復拮抗運動不能などがある。失調と判断する前に、筋力低下、感覚障害、前庭の障害で説明できないかを除外する。",
+     "reference": "望月・宇川『小脳性失調歩行』BRAIN and NERVE 2010（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/21068457/"
+    },
+    {
+     "topic": "跳ね返り現象の別名：Stewart-Holmesの手技",
+     "note": "Gordon HolmesとGrainger Stewartが、小脳疾患の跳ね返り現象を40例で記述したことから、Stewart-Holmes test（手技）とも呼ばれる。",
+     "reference": "Sak ら, Neurol Sci 2018（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/29116546/"
+    },
+    {
+     "topic": "失調の重症度を測る尺度：SARAとICARS",
+     "note": "ICARSは小脳性運動失調を定量化する尺度で、運動と眼球運動の症状をみる。SARAは、より簡潔に運動の障害を評価する尺度。個々の検査で症状の種類をみることと、尺度で重症度を追うことは目的が違う。",
+     "reference": "Manto ら, J Neurol 2026（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/41663552/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou26-30national-examanation-am/",
+     "title": "第53回作業療法士国家試験 解説【午前26〜30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=830",
+     "title": "第53回作業療法士国家試験 午前30（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A030",
+     "title": "第53回 午前第30問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21068457/",
+     "title": "[Cerebellar ataxic gait]（望月・宇川, 2010）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「時間測定異常」と「測定異常」は名前が似ている。距離や大きさを聞くのか、タイミングを聞くのかを分ける。跳ね返り現象は、筋緊張の低下と合わせて説明する資料もある。",
+   "memory_tip": "跳ね返り現象は「急に止まれるか」の検査。止まるタイミング＝時間。"
+  }
+ ]
+}

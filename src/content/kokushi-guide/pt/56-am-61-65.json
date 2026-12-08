@@ -1,0 +1,589 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／細胞小器官",
+    "生理学／タンパク質の合成と輸送"
+   ],
+   "stem": "細胞小器官について誤っているのはどれか。",
+   "choices": [
+    "ミトコンドリアはDNAを持つ。",
+    "リソソームは加水分解酵素を持つ。",
+    "Golgi装置はリボソームを形成する。",
+    "ペルオキシソームは酸化酵素を持つ。",
+    "粗面小胞体ではタンパク質が合成される。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "リボソームの材料（rRNA）を作り、リボソームの部品（サブユニット）を組み立てるのは核の中の核小体で、Golgi装置ではない。Golgi装置は、粗面小胞体で作られたタンパク質に糖鎖を付けるなどの仕上げをして、行き先ごとに仕分けて送り出す場所である。誤っているのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。ミトコンドリアは、核とは別に自分のDNAとリボソームを持つ。ATPを作る細胞呼吸の場でもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。リソソームは内部が酸性で、加水分解酵素（酸性ホスファターゼなど、数十種類）を持ち、いらなくなった細胞内の成分や取り込んだ異物を分解する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "この文は誤りなので、これを選ぶ（正答）。リボソームのRNAを作り、サブユニットを組み立てるのは核小体で、できたサブユニットは核膜孔から細胞質へ出る。Golgi装置の仕事は、タンパク質の修飾（糖鎖の付加など）・仕分け・分泌小胞への詰め込みである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。ペルオキシソームは酸化酵素を持ち、脂肪酸（とくに極長鎖脂肪酸）などを酸化して分解する。このとき過酸化水素ができ、カタラーゼが水と酸素に分解する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。粗面小胞体の表面にはリボソームが付いていて、分泌されるタンパク質や膜のタンパク質が合成される。できたタンパク質は小胞でGolgi装置へ運ばれる。"
+     }
+    ],
+    "key_points": [
+     "リボソームを作る（rRNAの合成・サブユニットの組み立て）のは核小体。",
+     "タンパク質の流れ：粗面小胞体のリボソームで合成 → Golgi装置で修飾・仕分け → 小胞で分泌・各所へ。",
+     "ミトコンドリア＝自前のDNAとリボソーム、リソソーム＝加水分解酵素、ペルオキシソーム＝酸化酵素とカタラーゼ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ミトコンドリアDNA",
+     "note": "ミトコンドリアは外膜と内膜の二重の膜を持ち、独自のDNAとリボソームを持つ。この特徴は、昔の細菌が細胞に取り込まれて共生したという説（細胞内共生説）の根拠とされる。内膜のひだ（クリステ）でATPが作られる。",
+     "reference": "OpenStax Biology 2e 4.3 Eukaryotic Cells https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+    },
+    {
+     "topic": "リソソームと細胞の消化",
+     "note": "リソソームの中はpH4.5〜5.0ほどの酸性で、その環境でよく働く加水分解酵素が多数入っている。細胞内の古くなった成分や、白血球が取り込んだ細菌などを分解する。リソソームの酵素は、Golgi装置で包まれて作られる。",
+     "reference": "Wikipedia「Lysosome」https://en.wikipedia.org/wiki/Lysosome、OpenStax Anatomy and Physiology 2e 3.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    },
+    {
+     "topic": "ペルオキシソームの働き",
+     "note": "酸化酵素が酸素を使って物質から水素を取り、その結果として過酸化水素ができる。過酸化水素は細胞に有害なので、カタラーゼが水と酸素に分解する。極長鎖脂肪酸のβ酸化も主な仕事の一つ。",
+     "reference": "Wikipedia「Peroxisome」https://en.wikipedia.org/wiki/Peroxisome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A061",
+     "title": "第56回PT国試 午前第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A061.html",
+     "title": "理学療法士国家試験 第56回午前61（理由が分かる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e 3.2 The Cytoplasm and Cellular Organelles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "title": "OpenStax Anatomy and Physiology 2e 3.3 The Nucleus and DNA Replication",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+     "title": "OpenStax Biology 2e 4.3 Eukaryotic Cells",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Peroxisome",
+     "title": "Peroxisome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lysosome",
+     "title": "Lysosome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Golgi装置も粗面小胞体も「タンパク質に関わる」ので混同しやすい。作るのは粗面小胞体（のリボソーム）、仕上げて送るのがGolgi装置、リボソームそのものを作るのは核小体、と役割を分けて覚える。",
+   "memory_tip": "工場にたとえると、核小体＝作業台（リボソーム）を作る所、粗面小胞体＝作業台が並ぶ製造ライン、Golgi装置＝包装・出荷係。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／骨格筋の収縮",
+    "生理学／伸張反射"
+   ],
+   "stem": "骨格筋について正しいのはどれか。",
+   "choices": [
+    "活動電位は筋収縮に遅れて発生する。",
+    "伸張反射の感覚受容器は筋紡錘である。",
+    "筋に単一刺激を加えると強縮が生じる。",
+    "神経筋接合部にはアドレナリン受容体が分布する。",
+    "筋小胞体から放出されたNa⁺がトロポニンに結合する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "伸張反射は、筋が急に引き伸ばされたことを筋紡錘が感じ取り、Ia線維から脊髄の運動ニューロンへ直接伝わって、同じ筋が収縮する反射である。感覚受容器は筋紡錘なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "順番が逆。まず活動電位が筋線維の膜とT管に広がり、筋小胞体からCa²⁺が出て、そのあとに収縮が起こる。刺激から収縮が始まるまでの短い時間を潜伏期という。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "正しい。筋紡錘は筋の長さとその変化を感じる受容器で、伸ばされるとIa線維が脊髄の前角の運動ニューロンを興奮させ、同じ筋を収縮させる（単シナプス反射）。膝蓋腱反射が代表例。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "単一刺激で起こるのは単収縮。刺激をくり返して加えると収縮が重なり（加重）、頻度が高いと弛緩の間がなくなって強縮になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "神経筋接合部の伝達物質はアセチルコリンで、終板にはニコチン性アセチルコリン受容体がある。アドレナリン受容体ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋小胞体から放出されてトロポニンに結合するのはCa²⁺。Na⁺ではない。Ca²⁺がトロポニンに付くとトロポミオシンがずれ、アクチンとミオシンが結合できるようになる。"
+     }
+    ],
+    "key_points": [
+     "伸張反射の受容器は筋紡錘（Ia線維 → 同じ筋のα運動ニューロン、単シナプス）。",
+     "興奮収縮連関：活動電位 → T管 → 筋小胞体からCa²⁺ → トロポニン → アクチン・ミオシンの結合。",
+     "単一刺激＝単収縮、高頻度の反復刺激＝強縮。",
+     "神経筋接合部はアセチルコリン（ニコチン性受容体）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "単収縮・加重・強縮",
+     "note": "1回の活動電位で起こる1回の収縮が単収縮。刺激の頻度を上げると、前の収縮が終わる前に次が重なり張力が大きくなる（加重）。さらに頻度を上げると弛緩がなくなり、持続した収縮（強縮）になる。単収縮の最初には、活動電位が広がりCa²⁺が出る間の潜伏期がある。",
+     "reference": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    },
+    {
+     "topic": "神経筋接合部と重症筋無力症",
+     "note": "運動神経の終末から出たアセチルコリンは、終板のニコチン性アセチルコリン受容体（イオンチャネル型）に結合し、筋線維を脱分極させる。この受容体に対する自己抗体で伝達が障害されるのが重症筋無力症で、国試でもよく出る。",
+     "reference": "Wikipedia「Neuromuscular junction」https://en.wikipedia.org/wiki/Neuromuscular_junction、OpenStax Anatomy and Physiology 2e 10.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+    },
+    {
+     "topic": "深部腱反射（伸張反射）の検査",
+     "note": "腱を叩くと筋が急に伸ばされ、筋紡錘が興奮する。その信号は後根から脊髄に入り、前角の運動ニューロンに直接つながって筋を収縮させる。伸ばされた筋を元の長さに戻す方向に働き、姿勢の安定に役立つ。",
+     "reference": "OpenStax Anatomy and Physiology 2e 16.4 The Sensory and Motor Exams https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A062",
+     "title": "第56回PT国試 午前第62問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A062.html",
+     "title": "理学療法士国家試験 第56回午前62（理由が分かる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+     "title": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "OpenStax Anatomy and Physiology 2e 10.3 Muscle Fiber Contraction and Relaxation",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+     "title": "OpenStax Anatomy and Physiology 2e 10.2 Skeletal Muscle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neuromuscular_junction",
+     "title": "Neuromuscular junction（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams",
+     "title": "OpenStax Anatomy and Physiology 2e 16.4 The Sensory and Motor Exams",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「筋小胞体」「トロポニン」と正しい言葉が並び、イオンだけNa⁺に入れ替えてある。Na⁺は膜の脱分極（活動電位）に関わるイオンで、トロポニンに付くのはCa²⁺。",
+   "memory_tip": "「伸ばされたのを感じる＝筋紡錘」「張力を感じる＝腱紡錘（Golgi腱器官）」と、受容器の役割を対にして整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／微小循環",
+    "生理学／血流速度と血管抵抗"
+   ],
+   "stem": "微小循環について誤っているのはどれか。",
+   "choices": [
+    "物質輸送機構は拡散である。",
+    "メタ細動脈は平滑筋を持つ。",
+    "毛細血管は内皮細胞を持つ。",
+    "血流速度は毛細血管の細静脈端で最速になる。",
+    "細動脈は血管抵抗を決定する主要部位である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "血流の速さは、血管の「総断面積」に反比例する。毛細血管は1本1本は細いが数がとても多いので総断面積が最大になり、血流は全身で最も遅い。毛細血管で最速になることはないので、誤っているのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。毛細血管の壁を通る物質の移動で、最も主な仕組みは濃度の差による拡散（酸素・二酸化炭素・小さな分子など）。ほかに、圧の差でまとめて水が動く濾過・再吸収（バルクフロー）や、小胞による輸送もある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。メタ細動脈は細動脈と毛細血管をつなぐ血管で、平滑筋を持つ。毛細血管の入口では平滑筋が輪のように囲み（前毛細血管括約筋）、毛細血管床へ流れる血液の量を調節する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。毛細血管の壁は、基底膜の上の1層の内皮細胞でできていて、平滑筋はない。壁が薄いので物質交換に向いている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "この文は誤りなので、これを選ぶ（正答）。総断面積が最大の毛細血管で血流は最も遅くなり、ゆっくり流れることで物質交換の時間が確保される。細静脈から静脈へ合流して総断面積が小さくなると、また速くなる。最速なのは総断面積の小さい大動脈。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "文の内容は正しいので、選ばない。細動脈は平滑筋が発達した「抵抗血管」で、血管抵抗が最も大きく、血圧が最も大きく下がる部位。内径を変えることで末梢血管抵抗と血圧を調節する。"
+     }
+    ],
+    "key_points": [
+     "血流速度は総断面積に反比例：大動脈が最速、毛細血管が最も遅い。",
+     "血管抵抗の主な部位は細動脈（抵抗血管）。抵抗は半径の4乗に反比例。",
+     "毛細血管は1層の内皮細胞（平滑筋なし）、メタ細動脈・前毛細血管括約筋には平滑筋がある。",
+     "毛細血管での物質移動は拡散が主で、濾過・再吸収もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "毛細血管での濾過と再吸収",
+     "note": "毛細血管の動脈側では、血管内の静水圧が水分を組織へ押し出す（濾過）。静脈側では、血漿タンパク質による膠質浸透圧が水分を引き戻す（再吸収）。教科書の例では、正味の圧は動脈側で約＋10mmHg、静脈側で約−7mmHg。このバランスが崩れると浮腫の原因になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 20.3 Capillary Exchange https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange"
+    },
+    {
+     "topic": "血管抵抗と半径の関係",
+     "note": "血管抵抗は半径の4乗に反比例するので、半径が半分になると抵抗は16倍になる。細動脈は平滑筋で内径を変えられるため、少しの収縮・拡張で血圧と血流配分を大きく変えられる。血圧が最も急に下がるのも細動脈の部分である。",
+     "reference": "OpenStax Anatomy and Physiology 2e 20.2 Blood Flow, Blood Pressure, and Resistance https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+    },
+    {
+     "topic": "微小循環の構成",
+     "note": "微小循環は、細動脈・メタ細動脈・毛細血管・細静脈からなる末梢の循環。細動脈は平滑筋に囲まれ神経支配が豊富、毛細血管（直径5〜8μmほど）は平滑筋も神経もない、細静脈は平滑筋が少ない。",
+     "reference": "Wikipedia「Microcirculation」https://en.wikipedia.org/wiki/Microcirculation、OpenStax Anatomy and Physiology 2e 20.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A063",
+     "title": "第56回PT国試 午前第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A063.html",
+     "title": "理学療法士国家試験 第56回午前63（理由が分かる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+     "title": "OpenStax Anatomy and Physiology 2e 20.1 Structure and Function of Blood Vessels",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+     "title": "OpenStax Anatomy and Physiology 2e 20.2 Blood Flow, Blood Pressure, and Resistance",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange",
+     "title": "OpenStax Anatomy and Physiology 2e 20.3 Capillary Exchange",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Microcirculation",
+     "title": "Microcirculation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「毛細血管は細いから速い」と考えるとまちがえる。1本の太さではなく、並んでいる全部の断面積の合計で考える。なお、遅さの説明で「細静脈側の端で最も遅い」と書く資料もあるが、教科書では「毛細血管で最も遅く、静脈へ向かうとまた速くなる」とされ、細かい位置の表現は資料によって違う。どちらでも選択肢4が誤りであることは変わらない。",
+   "memory_tip": "川にたとえると、川幅（総断面積）が広い所ほど流れはゆっくり。毛細血管は全身で一番「川幅」が広い。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／前庭器（平衡覚）",
+    "解剖学／内耳"
+   ],
+   "stem": "平衡聴覚器について正しいのはどれか。",
+   "choices": [
+    "三半規管は重力に反応する。",
+    "球形囊斑に聴覚受容器がある。",
+    "卵形囊は角加速度に反応する。",
+    "三半規管の受容器は膨大部稜にある。",
+    "三半規管のクプラは耳石膜で覆われている。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "三半規管の根もとのふくらみ（膨大部）に膨大部稜があり、ここに有毛細胞（受容器）が並ぶ。頭が回ると内リンパの流れでクプラが傾き、角加速度（回転）を感じ取る。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "三半規管が感じるのは頭の回転（角加速度）。重力や頭の傾き・直線加速度を感じるのは耳石器（卵形囊と球形囊）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "球形囊斑は平衡覚の受容器（主に垂直方向の直線加速度と重力）。聴覚の受容器は蝸牛のラセン器（Corti器）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "卵形囊は耳石器で、主に水平方向の直線加速度と重力（頭の傾き）に反応する。角加速度を感じるのは三半規管。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "正しい。三半規管の受容器は膨大部にある膨大部稜で、有毛細胞の毛がゼラチン状のクプラに埋まっている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "クプラはゼラチン状の構造で、耳石（炭酸カルシウムの結晶）は乗っていない。耳石膜で覆われているのは、卵形囊斑と球形囊斑（耳石器）。"
+     }
+    ],
+    "key_points": [
+     "三半規管：回転（角加速度）／受容器は膨大部稜／上はクプラ（耳石なし）。",
+     "耳石器：卵形囊（主に水平）・球形囊（主に垂直）が直線加速度と重力／受容器は平衡斑／上は耳石膜。",
+     "聴覚の受容器は蝸牛のラセン器（Corti器）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "耳石器のしくみ",
+     "note": "平衡斑の有毛細胞の上に耳石膜があり、その上に炭酸カルシウムの耳石が乗って重くなっている。頭が傾くと耳石膜が重力の向きにずれ、有毛細胞の毛が曲がって信号になる。平衡斑は直線加速度の検出に特化している。",
+     "reference": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "半規管と回転の検出",
+     "note": "頭が回ると、半規管の中の内リンパは慣性で遅れて動き、クプラを頭の動きと反対向きに傾ける。これで膨大部稜の有毛細胞が刺激され、回転の始まりと終わり（角加速度・減速）を感じ取る。",
+     "reference": "Wikipedia「Crista ampullaris」https://en.wikipedia.org/wiki/Crista_ampullaris、OpenStax Anatomy and Physiology 2e 14.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "前庭系の全体像",
+     "note": "前庭系は半規管（回転）と耳石器（直線加速度・重力）からなり、姿勢の保持や、頭が動いても視線を安定させる働きに関わる。耳石膜にはotoconia（耳石）と呼ばれる粒子が付いている。",
+     "reference": "Wikipedia「Vestibular system」https://en.wikipedia.org/wiki/Vestibular_system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A064",
+     "title": "第56回PT国試 午前第64問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A064.html",
+     "title": "理学療法士国家試験 第56回午前64（理由が分かる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Crista_ampullaris",
+     "title": "Crista ampullaris（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vestibular_system",
+     "title": "Vestibular system（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「クプラ」と「耳石膜」、「膨大部稜」と「平衡斑」の組み合わせを入れ替えたひっかけが多い。三半規管側（膨大部稜＋クプラ）と耳石器側（平衡斑＋耳石膜）を必ずセットで覚える。",
+   "memory_tip": "「石は重さを感じる」：耳石が乗っている耳石器は重力・直線加速度担当、石のないクプラは液体の流れで回転を感じる、と整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／心筋の収縮",
+    "生理学／心周期と冠循環"
+   ],
+   "stem": "心臓について正しいのはどれか。",
+   "choices": [
+    "冠動脈の血流は収縮期に増加する。",
+    "左心房と左心室は同時に収縮が始まる。",
+    "心筋は伸張されると収縮力が低下する。",
+    "心筋の収縮はH+の細胞内流入により生じる。",
+    "ノルアドレナリンは心筋収縮力を増加させる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ノルアドレナリンは心筋のβ1受容体に働き、細胞内のCa²⁺を増やして収縮力を強める（陽性変力作用）。心拍数も増やす。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "収縮期は心筋が冠動脈（とくに心内膜側の血管）を押しつぶすため、血流はむしろ減る。冠血流が主に流れるのは拡張期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "興奮は洞結節 → 心房 → 房室結節 → 心室と伝わり、房室結節で約0.1秒遅れる。この遅れで心房が先に収縮を終え、そのあと心室が収縮する。左右の心房どうし、左右の心室どうしはほぼ同時。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Frank-Starlingの法則により、生理的な範囲では、心筋は伸ばされるほど（拡張末期の容量が多いほど）強く収縮し、1回拍出量が増える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心筋の収縮の引き金はCa²⁺。活動電位のプラトー相でCa²⁺が細胞内へ入り、それをきっかけに筋小胞体からもCa²⁺が出て、トロポニンに結合して収縮が起こる。H⁺ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "正しい。ノルアドレナリンなどのカテコールアミンはβ1受容体を介して収縮力を強め（陽性変力作用）、心拍数も上げる。"
+     }
+    ],
+    "key_points": [
+     "ノルアドレナリン・アドレナリン → β1受容体 → 収縮力↑・心拍数↑。",
+     "冠血流は拡張期に多い（収縮期は心筋が血管を圧迫）。",
+     "Frank-Starlingの法則：伸ばされるほど収縮力が増す（生理的範囲で）。",
+     "心筋の収縮はCa²⁺（細胞外からの流入＋筋小胞体からの放出）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "刺激伝導系の伝わる時間",
+     "note": "教科書の目安では、洞結節から房室結節まで約50ms、房室結節での遅れが約100ms、洞結節の発火から心室の脱分極まで全体で約225ms。房室結節の遅れがあるから、心房が収縮を終えてから心室が収縮できる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 19.2 Cardiac Muscle and Electrical Activity https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+    },
+    {
+     "topic": "心筋のCa²⁺と収縮",
+     "note": "心筋では、活動電位のプラトー相に遅いCa²⁺チャネルからCa²⁺が入る。教科書では、収縮に必要なCa²⁺の約20%がこの流入で、残りは筋小胞体から放出されるとしている。細胞内のCa²⁺が多いほど収縮は強くなる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 19.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity、19.4 Cardiac Physiology https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    },
+    {
+     "topic": "冠循環の特徴",
+     "note": "収縮期には心内膜側の血管が圧迫されて血流が一時止まり、逆流することもある。心筋の血流の大部分は拡張期に流れる。右冠動脈は右心室の圧が低いため、収縮期でも血流がゼロにはならない。",
+     "reference": "Wikipedia「Coronary circulation」https://en.wikipedia.org/wiki/Coronary_circulation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A065",
+     "title": "第56回PT国試 午前第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A065.html",
+     "title": "理学療法士国家試験 第56回午前65（理由が分かる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "title": "OpenStax Anatomy and Physiology 2e 19.4 Cardiac Physiology",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "title": "OpenStax Anatomy and Physiology 2e 19.2 Cardiac Muscle and Electrical Activity",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coronary_circulation",
+     "title": "Coronary circulation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "冠動脈は「心臓が強く動くときに血が多く流れる」と思いがち。実際は、収縮で血管が押しつぶされるため、拡張期が冠血流の主な時間帯になる。頻脈で拡張期が短くなると冠血流が不利になる点もつながる。",
+   "memory_tip": "心臓のエネルギー補給は「休んでいる（拡張している）間」、と覚える。"
+  }
+ ]
+}

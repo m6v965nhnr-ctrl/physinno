@@ -1,0 +1,599 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺（痙直型両麻痺）",
+    "評価学／GMFCS"
+   ],
+   "stem": "12歳の男児。脳性麻痺痙直型両麻痺。GMFCSレベルⅢで、立位では図のような姿勢を示す。治療方針として優先されるのはどれか。",
+   "choices": [
+    "長下肢装具を作製する。",
+    "体幹筋の同時収縮を促す。",
+    "選択的後根切断術を検討する。",
+    "歩行練習での介助量を減らす。",
+    "上肢での支持能力を向上させる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図の男児は、片手を台について体を前に倒し、股関節と膝を曲げ、かかとが浮いた姿勢で立っている。体幹が安定せず、上肢で支えないと立てない状態なので、まず体幹の筋を同時に働かせて土台を安定させることが優先される。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長下肢装具は膝を伸ばしたまま固定する装具で、体幹の不安定さは改善しない。GMFCSレベルⅢで手に持つ歩行補助具を使って歩ける段階では、尖足などへの対応は一般に短下肢装具が中心となり、長下肢装具の優先度は低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "体幹の屈筋と伸筋を同時に働かせると体幹が安定し、手足を動かすための土台ができる。中枢部（体幹）の安定が、下肢の運動や立位・歩行の改善の前提になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "選択的後根切断術は下肢の痙縮を永続的に減らす手術で、対象は年齢・痙縮の程度・筋力などを見て慎重に選ばれる。選ぶ条件の一つに「良好な体幹のコントロール」が挙げられており、体幹が不安定なこの児で最初に優先する方針ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "体幹が安定しないうちに介助を減らすと、代償的な動きが強まり、転倒の危険も増える。介助は姿勢が安定してから段階的に減らす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図ではすでに上肢で台を支えて立っている。課題は上肢の支持ではなく体幹の安定であり、上肢に頼る量をさらに増やす方向は優先されない（両麻痺は上肢の障害が比較的軽い）。"
+     }
+    ],
+    "key_points": [
+     "痙直型両麻痺は下肢優位の麻痺。立位では股・膝の屈曲、内股、尖足が出やすい。",
+     "GMFCSレベルⅢ（6〜12歳）：屋内の多くの場面で、手に持つ歩行補助具を使って歩く。長い距離は車いすなどを使う。",
+     "治療は「中枢部（体幹）の安定 → 末梢部（四肢）の運動」の順に考える。",
+     "選択的後根切断術は侵襲的で元に戻せない手術。適応は慎重に選ばれ、術後には集中的な理学療法が必要。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）",
+     "note": "脳性麻痺児の粗大運動を、年齢帯ごとにレベルⅠ〜Ⅴで分類する。6〜12歳のレベルⅢは、屋内の多くの場面で手に持つ歩行補助具を使って歩き、座位では骨盤の安定のためにベルトが必要なことがあり、立ち上がりには人や支持面の助けが要る。長距離は車いすなどを使う。レベルⅡは補助具なしで多くの場面を歩け、レベルⅣは多くの場面で介助や電動移動が必要。",
+     "reference": "CanChild「GMFCS – E & R」（Palisano ら、2007）https://depts.washington.edu/dbpeds/Screening%20Tools/GMFCS-ER.pdf"
+    },
+    {
+     "topic": "選択的後根切断術（SDR）の対象",
+     "note": "腰仙部の後根（感覚神経）の一部を切って、下肢の痙縮を永続的に減らす手術。対象は、失調やジストニアの目立たない痙直型両麻痺で、補助具の有無を問わず歩ける児（多くはGMFCSⅡ〜Ⅲ）、体幹のコントロールと下肢の抗重力筋力が良いこと、などが挙げられる。年齢の目安は施設によって違う（例：3〜14歳、5〜10歳）。術後は筋力低下が出るため、数か月の集中的な理学療法が必要とされる。",
+     "reference": "Graham D ほか「Selective dorsal rhizotomy: current state of practice and the role of imaging」Quant Imaging Med Surg 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC5891677"
+    },
+    {
+     "topic": "痙直型両麻痺の立位姿勢と装具",
+     "note": "股関節の屈曲・内転・内旋、膝の屈曲、尖足が組み合わさった「かがみ姿勢」になりやすい。体幹を前に倒し、上肢で支えて代償することも多い。装具は、歩ける児では足関節を整える短下肢装具が中心で、膝まで固定する長下肢装具は動きを制限しやすい。",
+     "reference": "第57回PT国試午前16の解説サイト（明日へブログ https://asitahe.com/57rigaku16-20national-examanation-am/、理由徳 https://ahq-study.com/riyutoku/study/rigaku/P57A016.html）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A016",
+     "title": "第57回PT国試 午前第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A016.html",
+     "title": "第57回PT国試 午前16（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-pt-16-20/",
+     "title": "第57回PT国試 午前16〜20（ぽっぷすてっぷ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://depts.washington.edu/dbpeds/Screening%20Tools/GMFCS-ER.pdf",
+     "title": "GMFCS – E & R（CanChild）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5891677",
+     "title": "Selective dorsal rhizotomy: current state of practice and the role of imaging（Quant Imaging Med Surg 2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "図で台に手をついているので「上肢の支持を強めればよい」と考えがちだが、すでに上肢に頼っていること自体が体幹の不安定さの表れ。手術や装具は目立つ選択肢だが、理学療法の方針として最初に来るものではない。",
+   "memory_tip": "姿勢の問題は「中枢から末梢へ」。体幹が安定していないうちは、装具・手術・介助を減らす、のどれも先には来ない、と整理する。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "内部障害／間質性肺炎",
+    "画像診断／胸部CT"
+   ],
+   "stem": "この患者の胸部CTとして最も可能性が高いのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "3年かけて進んだ労作時の息切れ、KL-6の上昇、mMRCグレード3という経過は、慢性に線維化が進んだ間質性肺炎に合う。④は両肺の胸膜の直下（外側・背側）に網目状の影と、小さな袋が集まった蜂巣肺が広がり、線維化の典型像なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肺の上のほうの断面で、縦隔のそばに薄い壁の袋（ブラ）が見えるが、ほかの肺野に網状影や蜂巣肺はない。線維化した間質性肺炎の所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大きな心臓の影と、肺門のまわりに広がる濃い影が目立つが、胸膜直下の網状影や蜂巣肺はない。心不全などに伴う変化として説明されることが多く、慢性の線維化の像ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "両肺にびまん性のすりガラス影や浸潤影が広がるが、蜂巣肺はない。肺水腫や広い範囲の肺炎など、急性の病態に見られる像で、3年かけて進んだ線維化には合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "両肺の胸膜直下に網状影と蜂巣肺があり、気管支が引っぱられて広がる像（牽引性気管支拡張）も見られる。特発性肺線維症などの線維化した間質性肺炎の特徴で、経過や検査値とよく合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肺が黒く抜けた低吸収域が広がり、血管の影がまばら。肺胞の壁がこわれる肺気腫（COPD）の像で、間質の線維化ではない。"
+     }
+    ],
+    "key_points": [
+     "線維化した間質性肺炎のCT：胸膜直下優位の網状影、蜂巣肺、牽引性気管支拡張。下肺・背側に多い。",
+     "肺気腫のCT：低吸収域（黒く抜ける）やブラ。上肺に多い。",
+     "KL-6・SP-D・SP-A・LDHの上昇は、間質性肺炎の診断基準の血液検査項目。",
+     "主な症状は乾性咳嗽と労作時呼吸困難。捻髪音（fine crackles）、ばち指も特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "特発性間質性肺炎の診断基準（指定難病85）",
+     "note": "主な症状・所見は、捻髪音、乾性咳嗽、労作時呼吸困難、ばち指。血液ではKL-6・SP-D・SP-A・LDHの上昇、呼吸機能では拘束性障害（%VC＜80%）や拡散障害、6分間歩行時のSpO2 90%以下などの低酸素血症を見る。病理診断のない特発性肺線維症では、HRCTで「胸膜直下の陰影分布」と「蜂巣肺」の両方が必須とされる。",
+     "reference": "難病情報センター「85 特発性間質性肺炎 診断基準」https://www.nanbyou.or.jp/wp-content/uploads/upload_files/File/085-201804-kijyun.pdf、「特発性間質性肺炎（指定難病85）」https://www.nanbyou.or.jp/entry/156"
+    },
+    {
+     "topic": "mMRC息切れスケール",
+     "note": "息切れで日常生活がどれだけ制限されるかを0〜4の5段階で示す。グレード3は、平らな道を約100m、または数分歩くと息切れで立ち止まる段階。グレード4は息切れで外出できない、または着替えで息切れする段階。COPDや間質性肺炎の評価でよく使われる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Breathlessness Measurement Using the mMRC Questionnaire」https://www.msdmanuals.com/professional/multimedia/table/breathlessness-measurement-using-the-modified-british-medical-research-council-mmrc-questionnaire"
+    },
+    {
+     "topic": "肺気腫（COPD）の画像所見",
+     "note": "肺の過膨張により横隔膜が平らになり、胸部X線では透過性が上がる。1cmを超える透亮像はブラと呼ばれる。CTでは肺の密度の分布から気腫の広がりを評価する。過伸展による肺胞の破壊は上葉で目立ちやすく、下葉優位の気腫はα1アンチトリプシン欠損症を疑う手がかりになる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Chronic Obstructive Pulmonary Disease (COPD)」https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A017",
+     "title": "第57回PT国試 午前第17問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A017.html",
+     "title": "第57回PT国試 午前17（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/wp-content/uploads/upload_files/File/085-201804-kijyun.pdf",
+     "title": "85 特発性間質性肺炎 概要・診断基準（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/156",
+     "title": "特発性間質性肺炎（指定難病85）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/multimedia/table/breathlessness-measurement-using-the-modified-british-medical-research-council-mmrc-questionnaire",
+     "title": "mMRC息切れスケール（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd",
+     "title": "Chronic Obstructive Pulmonary Disease (COPD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "intro": "65歳の男性。間質性肺炎。労作時呼吸困難、咳を主訴に来院した。3年前から歩行時の呼吸困難が増悪した。1か月前から咳、労作時の呼吸困難の悪化を認め入院となった。入院時、心電図は洞調律。血液検査ではCRP 3.1 mg/dL（基準値：0.3mg/dL未満）、KL-6 790 U/mL（基準値500 U/mL未満）であった。理学療法評価では、mMRC息切れスケールはグレード3。筋力はMMT上下肢4、6分間歩行テストは200 mであった。胸部CT（別冊No. 5）を別に示す。",
+   "trap": "「間質性肺炎＝すりガラス影」と覚えていると③を選びやすい。すりガラス影は急性の病態でも広く出る。3年かけて進んだ慢性の線維化では、胸膜直下の網状影と蜂巣肺が決め手になる。",
+   "memory_tip": "線維化は「外側（胸膜直下）・下のほう・袋の集まり（蜂巣）」、肺気腫は「上のほう・黒く抜ける」と、場所と見え方をセットで覚える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q17-1.webp"
+   ]
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "内部障害／呼吸リハビリテーション",
+    "リスク管理／運動の中止基準"
+   ],
+   "stem": "全身持久力トレーニングを行う場合、トレーニングを中止すべき状態はどれか。2つ選べ。トレーニング前の所見は、血圧120/65 mmHg、心拍数85/分、呼吸数19回/分、SpO2 96 ％、修正Borg Scale3であった。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は1と4です。1は収縮期血圧が大きく下がってめまいがあり、4は動悸が出ていて、どちらも呼吸リハビリテーションの運動中止の目安に当たります。血圧の上昇の扱いは基準によって違うため、呼吸器の患者の運動療法の基準で判断します。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "収縮期血圧が120から85 mmHgへ大きく下がり、めまいがあります。強い血圧低下とめまいは、どちらも中止の目安です。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "呼吸数29回/分（目安は30回以上）、SpO2 92%（90%未満）、修正Borg 6（7〜9）で、どれも中止の目安に届きません。症状も筋疲労だけです。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血圧・心拍数・SpO2は目安の範囲内で、自覚症状もありません。中止する理由はありません。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "動悸は中止の目安に挙げられている自覚症状です。ほかの数値が目安の範囲内でも、運動を中止します。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸リハビリテーションの基準で血圧の項目は「収縮期血圧の著しい低下や拡張期血圧の上昇」で、収縮期の上昇は挙がっていません（拡張期は65から74 mmHg）。資料により扱いが違い、日本リハビリテーション医学会の一般的な中止基準（案）では収縮期血圧40 mmHg以上の上昇が途中中止に当たりますが、この問題の公式正答は5を含みません。"
+     }
+    ],
+    "key_points": [
+     "呼吸リハの中止の目安：Borg 7〜9、呼吸数30回/分以上、SpO2 90%未満、年齢別最大心拍数の85%、強い収縮期血圧低下や拡張期血圧上昇、胸痛・動悸・めまいなど。",
+     "数値が目安の範囲内でも、めまい・動悸などの症状が出たら止める。",
+     "一般的なリハの中止基準（日本リハビリテーション医学会の案）には「収縮期血圧40 mmHg以上の上昇」があり、呼吸リハの基準とは項目が違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸リハビリテーションの運動療法の中止基準",
+     "note": "呼吸困難、胸痛・動悸・めまいなどの自覚症状、心拍数、呼吸数、血圧、SpO2を合わせて判断します。人工呼吸器を使う人などには合わないことがあり、施設ごとの基準に従います。",
+     "reference": "看護roo!（呼吸リハビリテーションマニュアル―運動療法―第2版の表を引用）https://www.kango-roo.com/learning/4550/"
+    },
+    {
+     "topic": "日本リハビリテーション医学会の中止基準（案）",
+     "note": "「積極的なリハを実施しない」「途中で中止する」「いったん中止し回復を待って再開する」などに分かれます。途中中止には、脈拍140/分超、収縮期血圧40 mmHg以上または拡張期血圧20 mmHg以上の上昇、呼吸数30回/分以上などがあります。軽い動悸や息切れは、いったん中止して回復を待つ区分です。",
+     "reference": "日本リハビリテーション医学会「リハビリテーション医療における安全管理・推進のためのガイドライン（案）」https://www.jarm.or.jp/nii/iinkai/sinryo-guide/risk-manage_GL_draft.pdf"
+    },
+    {
+     "topic": "心拍数の目安",
+     "note": "呼吸リハの基準では、年齢別最大心拍数の85%（肺性心を伴うCOPDでは65〜70%）に達したときや、運動中に心拍数が変わらない・下がるときも中止の目安です。心拍数だけでなく、症状や血圧と合わせて判断します。",
+     "reference": "看護roo!（同上の中止基準の表）https://www.kango-roo.com/learning/4550/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A018",
+     "title": "第57回PT国試 午前第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A018.html",
+     "title": "第57回PT国試 午前18（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=57&question_id=18",
+     "title": "第57回 午前問18（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/4550/",
+     "title": "呼吸リハビリテーションにおける運動の際の管理（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jarm.or.jp/nii/iinkai/sinryo-guide/risk-manage_GL_draft.pdf",
+     "title": "リハビリテーション医療における安全管理・推進のためのガイドライン（案）（日本リハビリテーション医学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "intro": "65歳の男性。間質性肺炎。労作時呼吸困難、咳を主訴に来院した。3年前から歩行時の呼吸困難が増悪した。1か月前から咳、労作時の呼吸困難の悪化を認め入院となった。入院時、心電図は洞調律。血液検査ではCRP 3.1 mg/dL（基準値：0.3mg/dL未満）、KL-6 790 U/mL（基準値500 U/mL未満）であった。理学療法評価では、mMRC息切れスケールはグレード3。筋力はMMT上下肢4、6分間歩行テストは200 mであった。胸部CT（別冊No. 5）を別に示す。",
+   "choices_in_image": true,
+   "figures": [
+    "/kokushi-guide/pt/57/am-q18-1.webp",
+    "/kokushi-guide/pt/57/am-q18-2.webp"
+   ],
+   "trap": "5は収縮期血圧168 mmHgが目立つので選びやすい。呼吸リハの目安では、血圧の「低下」と自覚症状に注目する。",
+   "memory_tip": "数値の目安は「Borg 7、呼吸数30、SpO2 90%」。これに届かなくても、症状が出たら止める。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "内部障害／糖尿病",
+    "リスク管理／運動療法の禁忌"
+   ],
+   "stem": "50歳の男性。会社の健康診断で尿糖陽性を指摘され、受診した。入院時、身長175 cm、体重85 kg。脈拍75/分、血圧165/86 mmHg。両側足関節の振動覚は鈍麻。血液生化学所見では、空腹時血糖385 mg/dL（基準値65～109 mg/dL）、HbA1c 8.6 ％（基準値4.6～6.2 ％）、トリグリセリド362 mg/dL（基準値30～150mg/dL）、LDLコレステロール128 mg/dL（基準値70～139 mg/dL）であった。尿検査でケトン体陰性であった。入院後、食事療法と薬物療法が開始されている。運動療法開始時に必要な条件はどれか。",
+   "choices": [
+    "感覚障害が改善する。",
+    "脂質異常症が改善する。",
+    "尿中ケトン体が陽性となる。",
+    "HbA1cが基準値内まで低下する。",
+    "空腹時血糖が250 mg/dL未満となる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "空腹時血糖385 mg/dLと、血糖がとても高い状態で運動を始めると、インスリンが足りないため筋肉が糖を取り込めず、かえって血糖やケトン体が上がるおそれがある。空腹時血糖250 mg/dL以上は運動を禁止・制限する目安なので、食事療法と薬物療法で250 mg/dL未満まで下げてから運動療法を始める。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "両足首の振動覚の鈍麻は糖尿病性の末梢神経障害を示し、短い期間では改善しない。改善を待つ必要はなく、足の観察や合う靴を選ぶなど、足を守る工夫をしながら運動を行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脂質異常症の改善は、運動療法を行う目的（効果）の一つ。開始の条件ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尿ケトン体陽性は、インスリン不足で脂肪の分解が進んでいる状態で、運動を禁止・制限する目安になる。陽性になることは開始の条件ではなく、むしろ運動を控える理由。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "HbA1cは過去数か月の血糖の平均を反映し、すぐには下がらない。基準値まで下げることは治療の目標で、運動療法を始める条件にはしない。運動はHbA1cを下げる手段の一つでもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "空腹時血糖250 mg/dL以上は、代謝のコントロールが悪く運動を禁止・制限すべき目安とされる。まず食事療法と薬物療法で250 mg/dL未満にしてから運動を始める。"
+     }
+    ],
+    "key_points": [
+     "運動を禁止・制限する目安：空腹時血糖250 mg/dL以上、尿ケトン体陽性、眼底出血（増殖網膜症）、腎不全、虚血性心疾患、骨・関節疾患など。",
+     "血糖が高すぎるときの運動は、インスリン不足のため血糖とケトン体をさらに上げるおそれがある。",
+     "脂質やHbA1cの改善は運動療法の「目的」であって「開始条件」ではない。",
+     "神経障害がある人は、足の観察や靴選びで足を守りながら運動する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動を禁止・制限する場合（糖尿病）",
+     "note": "日本医師会などがまとめた資料では、空腹時血糖250 mg/dL以上、尿ケトン体陽性、眼底出血、腎不全、虚血性心疾患、骨・関節疾患がある場合などを、運動を禁止あるいは制限する必要がある場合として挙げている。ケトン体の条件は「陽性」「中等度以上陽性」など資料により表現が違い、「250 mg/dL以上かつケトン体陽性」と書く病院資料もある。国試では「空腹時血糖250 mg/dL」という数字がよく問われる。",
+     "reference": "日本糖尿病対策推進会議「糖尿病治療のエッセンス 2010-2011年版」https://www.med.or.jp/dl-med/tounyoubyou/diabetesp2010.pdf、国立病院機構兵庫中央病院リハビリテーション科「糖尿病」資料 https://hyogochuo.hosp.go.jp/section/pdf/reha/tonyo_01.pdf"
+    },
+    {
+     "topic": "糖尿病の運動療法の量と頻度",
+     "note": "日本糖尿病学会の診療ガイドライン2019では、中等度の有酸素運動を週150分以上、週3日以上行い、運動しない日が2日以上続かないようにすることを勧めている。レジスタンス運動は週2〜3回（連続しない日）。長く座り続けることも避ける。急性の代謝異常がない（随時血糖250〜300 mg/dL程度以下で尿ケトン体陰性）2型糖尿病では、食事療法と運動療法から治療を始める。",
+     "reference": "Araki E ほか「Japanese Clinical Practice Guideline for Diabetes 2019」J Diabetes Investig 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7378414/"
+    },
+    {
+     "topic": "運動前のメディカルチェックと足のケア",
+     "note": "運動を始める前に、網膜症・腎症・神経障害などの合併症の有無と程度を確認する。神経障害で足の感覚が鈍いと、靴ずれや小さな傷に気づきにくい。足に合う靴を選び、運動の前後に足に異常がないかを観察する。1型糖尿病で尿ケトン体陽性のときは運動は禁忌とされる。",
+     "reference": "長寿科学振興財団 健康長寿ネット「糖尿病の運動療法とは」https://www.tyojyu.or.jp/net/kenkou-tyoju/shippei-undou/undou-tounyou.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A019",
+     "title": "第57回PT国試 午前第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A019.html",
+     "title": "第57回PT国試 午前19（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.med.or.jp/dl-med/tounyoubyou/diabetesp2010.pdf",
+     "title": "糖尿病治療のエッセンス 2010-2011年版（日本糖尿病対策推進会議）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7378414/",
+     "title": "Japanese Clinical Practice Guideline for Diabetes 2019（J Diabetes Investig 2020）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://hyogochuo.hosp.go.jp/section/pdf/reha/tonyo_01.pdf",
+     "title": "糖尿病（国立病院機構兵庫中央病院リハビリテーション科）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/shippei-undou/undou-tounyou.html",
+     "title": "糖尿病の運動療法とは（健康長寿ネット）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「HbA1cが基準値内になってから」は慎重そうに見えるが、それは治療のゴール。運動療法の開始条件は、急に危険になる高血糖とケトン体の有無で決める。3の「ケトン体が陽性となる」は逆で、陽性は運動を控える条件。",
+   "memory_tip": "開始の条件は「血糖250未満・ケトン体なし」。脂質・HbA1c・体重は、運動で「よくしていくもの」と分けて覚える。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "神経系理学療法／Parkinson病",
+    "地域理学療法／住環境整備"
+   ],
+   "stem": "75歳の男性。3年前にParkinson病を発症。Hoehn & Yahrの重症度分類ステージⅢ。3か月前からトイレ前で小刻み歩行を生じるほか、歩行や立ち座りが不安定となり、屋内移動で妻の介助が必要となった。現在、妻とマンションで2人暮らしである。自宅の住環境整備で適切でないのはどれか。",
+   "choices": [
+    "ベッドに介助バーを設置する。",
+    "居室の出入り口を開き戸にする。",
+    "脱衣場と浴室の段差を解消する。",
+    "寝室からトイレの廊下に手すりを設置する。",
+    "トイレ前の廊下にはしご状の目印をつける。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "開き戸は、手前に引いて開けるときに後ろへ下がったり向きを変えたりする必要がある。Parkinson病は姿勢反射障害があり、後ろへの動きや方向転換、狭い所の通過ですくみや転倒が起こりやすいので、開き戸ではなく引き戸が勧められる。適切でないのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ベッドの介助バーは、起き上がり・立ち上がり・歩き出しのときの支えになり、動作が安定する。妻の介助の負担も減らせる。適切な整備なので、答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "開き戸は開け閉めのときに後ずさりや方向転換が必要で、姿勢反射障害のある人は後ろへバランスを崩して転倒しやすい。引き戸に替えるのが適切で、開き戸にするのは不適切なので、これが答え。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小刻み歩行では足が上がりにくく、小さな段差でもつまずきやすい。脱衣場と浴室の段差をなくすことは転倒予防になる。適切な整備なので、答えにはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "屋内の移動に介助が必要な状態なので、よく使う寝室からトイレまでの廊下に手すりをつけると、つかまって安全に移動でき、夜間のトイレにも役立つ。適切な整備なので、答えにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "床にはしご状の線（目印）をつけると、それをまたぐように足を出せて、すくみ足が出にくくなる（視覚的な手がかり）。トイレ前で小刻み歩行が出るこの人に合う。適切な整備なので、答えにはならない。"
+     }
+    ],
+    "key_points": [
+     "Parkinson病では、方向転換・狭い所の通過・後ずさりで、すくみや転倒が起こりやすい。",
+     "扉は開き戸より引き戸。",
+     "すくみ足には、床の線（視覚）やリズム（聴覚）などの外からの手がかり（キュー）が役立つ。",
+     "手すりの設置と段差の解消は、小刻み歩行・姿勢反射障害への基本的な転倒対策。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Hoehn-Yahr重症度分類と生活機能障害度",
+     "note": "Hoehn-Yahrは0〜5度。1度は一側性、2度は両側性、3度は軽〜中等度で姿勢反射障害があり日常生活に介助は不要、4度は高度障害だが歩行は介助なしでどうにか可能、5度は介助なしではベッドまたは車いす生活。生活機能障害度は1〜3度で、指定難病の医療費助成の対象はHoehn-Yahr 3度以上かつ生活機能障害度2度以上。解説によってはステージⅢを「一部に介助が必要」と書くものもあるが、診断基準の表では「日常生活に介助不要」とされている。",
+     "reference": "難病情報センター「6 パーキンソン病 概要・診断基準等」https://www.nanbyou.or.jp/wp-content/uploads/upload_files/File/006-201704-kijyun.pdf"
+    },
+    {
+     "topic": "すくみ足と外からの手がかり（キュー）",
+     "note": "すくみ足は、歩くときに足が地面に張り付いたように出なくなる症状で、方向転換や狭い所の通過で目立つ。床に貼った線をまたぐように足を出す、「1、2」とリズムをとる、扉の先を見る、などの工夫が勧められる。ガイドラインでは、音・視覚・触覚のリズム刺激を使った運動療法で、歩行速度・歩幅・バランスの改善や転倒の減少が報告されている。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」第11章 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_19.pdf、国立病院機構兵庫中央病院リハビリテーション科「パーキンソン病」資料 https://hyogochuo.hosp.go.jp/section/pdf/reha/pa_01.pdf"
+    },
+    {
+     "topic": "Parkinson病の住環境整備",
+     "note": "姿勢が崩れると立て直しにくく転倒しやすいため、開き戸より引き戸が有効とされる。目印があると歩き出しやすい。トイレでは体を両側から支える手すりが有効で、つまずくものを片付け、早めに手すりをつけることが勧められる。",
+     "reference": "パナソニック「介護のコラム21 パーキンソン病と住環境整備編」（理学療法士監修）https://sumai.panasonic.jp/agefree/products/prepo/pdf/Prepo_vol21_prevention06.pdf、難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A020",
+     "title": "第57回PT国試 午前第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A020.html",
+     "title": "第57回PT国試 午前20（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/wp-content/uploads/upload_files/File/006-201704-kijyun.pdf",
+     "title": "6 パーキンソン病 概要・診断基準等（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_19.pdf",
+     "title": "パーキンソン病診療ガイドライン2018 第11章 リハビリテーション（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://hyogochuo.hosp.go.jp/section/pdf/reha/pa_01.pdf",
+     "title": "パーキンソン病（国立病院機構兵庫中央病院リハビリテーション科）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://sumai.panasonic.jp/agefree/products/prepo/pdf/Prepo_vol21_prevention06.pdf",
+     "title": "介護のコラム21 パーキンソン病と住環境整備編（パナソニック、理学療法士監修）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題。開き戸は一般的な住宅で普通に使われるため見落としやすいが、後ずさり・方向転換が必要な点がParkinson病では問題になる。5のはしご状の目印は一見奇抜だが、すくみ足への定番の対策。",
+   "memory_tip": "Parkinson病の苦手は「後ろ・回る・狭い・はじめの一歩」。引き戸（後ろに下がらない）、目印（はじめの一歩）、手すり・段差解消（つまずき）で対応する。"
+  }
+ ]
+}

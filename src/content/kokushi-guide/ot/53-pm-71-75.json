@@ -1,0 +1,530 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学・運動学／肩関節の筋の作用"
+   ],
+   "stem": "肩関節外転90度での水平屈曲に作用する筋はどれか。",
+   "choices": [
+    "広背筋",
+    "大円筋",
+    "棘下筋",
+    "烏口腕筋",
+    "肩甲挙筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の烏口腕筋。肩を90度外転した位置からの水平屈曲は、腕を前方から内側へ運ぶ動き。烏口腕筋は肩甲骨の前方にある烏口突起から上腕骨の内側につき、肩の屈曲と内転にはたらく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "広背筋は肩の伸展・内転・内旋の筋。後ろ側へ引く筋なので、前へ運ぶ水平屈曲にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大円筋も肩の伸展・内転・内旋の筋で、肩甲骨の後面（下角）から始まる。内転はするが、屈曲ではなく伸展の側にはたらく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘下筋は肩甲骨の後面から上腕骨の大結節につく筋で、主な作用は外旋。水平屈曲の筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "烏口腕筋は肩の屈曲と内転にはたらく（力は強くない）。この2つを合わせた方向が水平屈曲にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肩甲挙筋は頸椎の横突起から肩甲骨の内側縁につき、肩甲骨を挙上する。上腕骨につかないので、肩関節は直接動かさない。"
+     }
+    ],
+    "key_points": [
+     "水平屈曲は「屈曲＋内転」の向き。体の前側を通る筋がはたらく。",
+     "大胸筋や三角筋の前部も前側の筋。この問題の選択肢で前側にあるのは烏口腕筋だけ。",
+     "広背筋・大円筋は「伸展・内転・内旋」でまとめて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "烏口腕筋の基本",
+     "note": "起始は肩甲骨の烏口突起、停止は上腕骨体の内側で、支配神経は筋皮神経。肩の屈曲と、弱い内転にはたらく。肘はまたがないので、肘は動かさない。",
+     "reference": "TeachMeAnatomy（上腕の筋） https://teachmeanatomy.info/upper-limb/muscles/upper-arm/"
+    },
+    {
+     "topic": "烏口突起につく筋と筋皮神経",
+     "note": "上腕二頭筋の短頭も烏口突起から始まる。上腕二頭筋と上腕筋も筋皮神経の支配（上腕筋は橈骨神経の支配も受ける）。二頭筋は肘の屈曲と前腕の回外に加え、肩の屈曲にもはたらく。",
+     "reference": "TeachMeAnatomy（上腕の筋） https://teachmeanatomy.info/upper-limb/muscles/upper-arm/"
+    },
+    {
+     "topic": "回旋筋腱板の作用",
+     "note": "棘上筋は外転の開始、棘下筋と小円筋は外旋、肩甲下筋は内旋にはたらく。三角筋は前部が屈曲・内旋、中部が外転、後部が伸展・外旋。",
+     "reference": "TeachMeAnatomy（肩の内在筋） https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku71-75national-examanation-pm/",
+     "title": "第53回 午後問題71〜75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=971",
+     "title": "第53回作業療法士国家試験 午後71（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/upper-arm/",
+     "title": "Muscles of the Upper Arm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/",
+     "title": "Intrinsic Muscles of the Shoulder（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/shoulder/extrinsic/",
+     "title": "Extrinsic Muscles of the Shoulder（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/",
+     "title": "Muscles of the Pectoral Region（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "広背筋と大円筋は「内転する」ので選びたくなるが、どちらも伸展の筋。内転だけでなく、前に出るか後ろに引くかまで確認する。",
+   "memory_tip": "筋が関節の前を通るか後ろを通るかで考える。前を通れば水平屈曲、後ろを通れば水平伸展の向き。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／下腿の横断面と筋の作用"
+   ],
+   "stem": "下腿中央の横断面を図に示す。\n矢印の筋の作用で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "膝関節の屈曲",
+    "足の底屈",
+    "足の内がえし",
+    "母指の屈曲",
+    "第2〜5指の屈曲"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は2と3。矢印は、下腿骨間膜のすぐ後ろで脛骨と腓骨の間にある後脛骨筋を指している。後脛骨筋は足の底屈と内がえしにはたらく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後脛骨筋は脛骨・腓骨・骨間膜から始まり足根骨につくので、膝関節をまたがない。下腿後面で膝の屈曲にもはたらく代表は腓腹筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "後脛骨筋は足関節の後ろ（内果の後ろ）を通るので、底屈にはたらく。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "後脛骨筋は足の内側につくので、内がえしにはたらく。内側縦アーチを支える役目もある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "母指（母趾）の屈曲は長母趾屈筋の作用。横断面では腓骨の後ろ側にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第2〜5指（趾）の屈曲は長趾屈筋の作用。横断面では脛骨の後ろ側にある。"
+     }
+    ],
+    "key_points": [
+     "下腿後面の深層は、脛骨側から長趾屈筋、後脛骨筋（骨間膜のすぐ後ろ）、長母趾屈筋（腓骨側）。",
+     "後脛骨筋は底屈と内がえし。足の指は動かさない。",
+     "横断面は、脛骨・腓骨・骨間膜の位置から前後と内外を先に決める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿三頭筋",
+     "note": "腓腹筋は大腿骨の内側顆・外側顆から始まり、足の底屈と膝の屈曲にはたらく。ヒラメ筋は脛骨と腓骨から始まり、膝をまたがないので底屈だけ。どちらも踵骨腱で踵骨につき、脛骨神経の支配。",
+     "reference": "TeachMeAnatomy（下腿後面の筋） https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+    },
+    {
+     "topic": "下腿後面の深層筋と神経",
+     "note": "後脛骨筋、長趾屈筋、長母趾屈筋、膝窩筋は、いずれも脛骨神経の支配。膝窩筋は大腿骨を脛骨に対して外旋させ、膝の屈曲を始めやすくする。",
+     "reference": "TeachMeAnatomy（下腿後面の筋） https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+    },
+    {
+     "topic": "後脛骨筋の付着",
+     "note": "脛骨と腓骨の後面、および下腿骨間膜から始まり、足の内側の足根骨の底面につく。内側縦アーチを支える筋でもある。",
+     "reference": "TeachMeAnatomy（下腿後面の筋） https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku71-75national-examanation-pm/",
+     "title": "第53回 午後問題71〜75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=972",
+     "title": "第53回作業療法士国家試験 午後72（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/",
+     "title": "Muscles in the Posterior Compartment of the Leg（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "長趾屈筋は脛骨側から、長母趾屈筋は腓骨側から始まる。「母趾の筋だから脛骨側（内側）」と考えると逆になる。",
+   "memory_tip": "深層の3筋は、起始の位置が停止の指と交差する形（長趾屈筋は内側から外側の4趾へ、長母趾屈筋は外側から母趾へ）。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q72-1.webp"
+   ]
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "生理学・運動学／呼吸運動"
+   ],
+   "stem": "安静時の呼吸運動で正しいのはどれか。",
+   "choices": [
+    "呼気時に腹圧は上昇する。",
+    "吸気時に横隔膜は下降する。",
+    "呼気時に外肋間筋は収縮する。",
+    "吸気時に気道抵抗は上昇する。",
+    "胸郭下部は前後方向の動きが左右方向より大きい。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。安静の吸気では横隔膜が収縮して下がり、胸郭が縦に広がって空気が入る。安静の呼気は、吸気の筋がゆるみ、肺が弾性で縮むことで受動的に起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "横隔膜が下がって腹部を押すので、腹圧が上がるのは吸気時。安静の呼気では横隔膜がゆるんで上がるので、腹圧は吸気で上がった分が戻る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "吸気で横隔膜は収縮して平らになりながら下がり、胸郭の上下の径が大きくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外肋間筋は吸気で肋骨を持ち上げる筋。安静の呼気は受動的で、内肋間筋や腹筋群がはたらくのは主に努力呼気。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "吸気では胸腔が広がって気道も広がるため、気道抵抗は下がる。呼気のほうが抵抗は大きい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胸郭下部は、肋骨がバケツの取っ手のように動き、左右方向の広がりが大きい。前後方向が主に広がるのは胸郭上部（ポンプの柄のような動き）。"
+     }
+    ],
+    "key_points": [
+     "吸気：横隔膜が下がる、外肋間筋が収縮、腹圧は上がる、気道抵抗は下がる。",
+     "安静の呼気は受動的（肺の弾性で戻る）。",
+     "胸郭上部は前後方向、下部は左右方向に広がりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "努力呼気の筋",
+     "note": "強く息を吐くときは、内肋間筋・最内肋間筋が肋骨を引き下げ、腹壁の筋が腹腔内圧を上げて横隔膜を押し上げる。安静呼気との違いとして整理する。",
+     "reference": "TeachMePhysiology（換気の力学） https://teachmephysiology.com/respiratory-system/ventilation/mechanics-of-breathing/"
+    },
+    {
+     "topic": "呼吸と静脈還流",
+     "note": "吸気では胸腔内がより陰圧になり、横隔膜の下降で腹腔内圧が上がる。この圧の差が大きくなるので、吸気時は右心へ戻る血液が増える。",
+     "reference": "Jozwiak M, Teboul JL. Heart-Lungs interactions. Ann Intensive Care. 2024（PubMed/PMCで本文確認） https://doi.org/10.1186/s13613-024-01356-5"
+    },
+    {
+     "topic": "強い呼出と気道の虚脱",
+     "note": "努力呼気では胸腔内の圧が高くなり、細い気道がつぶれることがある。つぶれた気道は抵抗がとても大きく、肺胞に空気が残る。",
+     "reference": "TeachMePhysiology（気道抵抗） https://teachmephysiology.com/respiratory-system/ventilation/airway-resistance/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku71-75national-examanation-pm/",
+     "title": "第53回 午後問題71〜75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=973",
+     "title": "第53回作業療法士国家試験 午後73（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmephysiology.com/respiratory-system/ventilation/mechanics-of-breathing/",
+     "title": "Mechanics of Breathing（TeachMePhysiology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmephysiology.com/respiratory-system/ventilation/airway-resistance/",
+     "title": "Airway Resistance（TeachMePhysiology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13613-024-01356-5",
+     "title": "Heart-Lungs interactions: the basics and clinical implications（Ann Intensive Care, 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bucket_handle_movement",
+     "title": "Bucket handle movement（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pump_handle_movement",
+     "title": "Pump handle movement（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「呼気は内肋間筋」と覚えていても、それは主に努力呼気の話。安静時の呼気では筋の収縮はほぼ要らない、という形で問われる。",
+   "memory_tip": "横隔膜が下がる、と場面を思い浮かべる。胸は広がる（気道も広がる）、下の腹は押される（腹圧が上がる）。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習"
+   ],
+   "stem": "運動学習について正しいのはどれか。",
+   "choices": [
+    "動機付けが高いほどパフォーマンスが向上する。",
+    "覚醒レベルが高いほどパフォーマンスが向上する。",
+    "学習によるパフォーマンスの向上は直線的に起こる。",
+    "2種類の運動課題間に類似性があるほど転移の影響は大きくなる。",
+    "パフォーマンスの向上がみられなくなることは運動学習の停止を意味する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。前に学んだことが別の課題の学習に影響することを転移といい、2つの課題に共通する要素が多いほど影響は大きくなる。影響は、助けになる場合（正の転移）も、じゃまになる場合（負の転移）もある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "動機づけは大切だが、高いほどよいとは限らない。大きな報酬がかかると、かえって成績が下がるという実験報告もある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "覚醒レベルとパフォーマンスは、難しい課題では中くらいがよい逆U字の関係とされる（ヤーキーズ・ドットソンの法則）。簡単な課題では直線的になる場合もあるが、「高いほど向上する」と一般化はできない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "学習曲線は一定の割合の直線にはならず、初めに急に伸びる形、S字形、途中で停滞する形などがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "課題どうしの共通点が多いほど、転移の影響は大きくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "成績の伸びが止まって見える停滞（プラトー）があっても、学習が止まったとは言えない。観察できる成績と、身についた変化（学習）は別のもの。"
+     }
+    ],
+    "key_points": [
+     "覚醒は「高いほどよい」ではなく、適度がよい（逆U字）。",
+     "パフォーマンス（その場の成績）と学習（長く残る変化）は区別する。",
+     "転移は類似性が高いほど影響が大きく、正と負がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ヤーキーズ・ドットソンの法則",
+     "note": "覚醒の強さと行動の成績の関係は、課題の難しさによって直線的にも曲線的にもなる、という原則。よく引用されるが誤解も多い、と総説で指摘されている。",
+     "reference": "Diamond DM, et al. Neural Plast. 2007（PubMed、要約のみ確認） https://doi.org/10.1155/2007/60803"
+    },
+    {
+     "topic": "学習とパフォーマンスの区別",
+     "note": "練習中に見えるのはパフォーマンスで、長く残る変化（学習）の指標としては当てにならないことがある。成績が変わらなくても学習が進む場合や、その逆もある。そのため、時間をおいた保持テストや、別の課題での転移テストで確かめる考え方がある。",
+     "reference": "Soderstrom NC, Bjork RA. Perspect Psychol Sci. 2015（PubMed、要約のみ確認） https://doi.org/10.1177/1745691615569000"
+    },
+    {
+     "topic": "学習曲線の形",
+     "note": "S字形、初めが速くしだいに天井に近づく形、正の加速、負の加速、停滞（プラトー）などがある。個人の記録では上下にばらつくこともある。",
+     "reference": "Wikipedia英語版 Learning curve https://en.wikipedia.org/wiki/Learning_curve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku71-75national-examanation-pm/",
+     "title": "第53回 午後問題71〜75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=974",
+     "title": "第53回作業療法士国家試験 午後74（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1467-9280.2009.02399.x",
+     "title": "Choking on the money（Psychol Sci, 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1155/2007/60803",
+     "title": "The temporal dynamics model of emotional memory processing（Neural Plast, 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/1745691615569000",
+     "title": "Learning versus performance: an integrative review（2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Learning_curve",
+     "title": "Learning curve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transfer_of_learning",
+     "title": "Transfer of learning（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1と2は「高いほど向上」という形に注意。また「影響が大きい」は「必ず良くなる」という意味ではない。",
+   "memory_tip": "「高いほど」「直線的」「停止を意味する」のような言い切りは、理由を確かめてから選ぶ。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／腫瘍（悪性腫瘍細胞の特徴）"
+   ],
+   "stem": "正常細胞と比較したときの悪性腫瘍細胞の特徴はどれか。",
+   "choices": [
+    "増殖が遅い。",
+    "分化の程度は低い。",
+    "染色体異常は少ない。",
+    "核分裂の頻度は少ない。",
+    "核/細胞質比は小さい。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。悪性腫瘍細胞は、もとの組織の成熟した細胞の姿から離れ、分化の程度が低い傾向がある。ほかの選択肢は、増殖・染色体異常・核分裂・核の大きさの割合が、実際の傾向と逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "悪性腫瘍細胞は、増殖の合図がなくても増え、止まれの合図にも従わない。一般に増殖は速い（速さは腫瘍により差がある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "分化の程度が低い（未熟で、正常な細胞と見た目が違う）のが特徴の一つ。分化の低い腫瘍ほど、増殖や広がりが速い傾向がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "染色体の一部の重複や欠失、本数の増加など、染色体異常は多くみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "細胞分裂が盛んで、核分裂像は多くみられる。異常な形の分裂もある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "核が大きくなり、核/細胞質比（N/C比）は大きくなる。"
+     }
+    ],
+    "key_points": [
+     "悪性の細胞は「分化が低い・増殖が速い・核分裂が多い」。",
+     "核は大きく、形や大きさがふぞろいで、N/C比は大きい。染色体異常も多い。",
+     "良性との大きな違いは、周りへの浸潤と、離れた場所への転移。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腫瘍のグレード（分化度）",
+     "note": "顕微鏡で正常にどれだけ近いかで分け、高分化（グレード1）、中分化（2）、低分化（3）、未分化（4）とする。分け方の細かい基準は、がんの種類で異なる。",
+     "reference": "米国国立がん研究所（NCI）Tumor Grade https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis/tumor-grade-fact-sheet"
+    },
+    {
+     "topic": "良性腫瘍と悪性腫瘍",
+     "note": "良性腫瘍は周りの組織に浸潤せず、取り除くと再発しないことが多い。悪性腫瘍は浸潤や遠くへの転移があり、再発することもある。ただし良性でも、脳の腫瘍のように重い症状を起こすことがある。",
+     "reference": "NCI What Is Cancer? https://www.cancer.gov/about-cancer/understanding/what-is-cancer"
+    },
+    {
+     "topic": "退形成（anaplasia）",
+     "note": "分化がとても乏しい状態。核の大小や形のふぞろい、高いN/C比、目立つ核小体、盛んな細胞分裂などがみられる。悪性腫瘍で多いが、すべてにみられるわけではない。",
+     "reference": "Wikipedia英語版 Anaplasia https://en.wikipedia.org/wiki/Anaplasia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku71-75national-examanation-pm/",
+     "title": "第53回 午後問題71〜75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=975",
+     "title": "第53回作業療法士国家試験 午後75（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/understanding/what-is-cancer",
+     "title": "What Is Cancer?（米国国立がん研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis/tumor-grade-fact-sheet",
+     "title": "Tumor Grade（米国国立がん研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anaplasia",
+     "title": "Anaplasia（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/NC_ratio",
+     "title": "NC ratio（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「分化の程度が低い」は「悪性度が低い」という意味ではない。低分化ほど悪性度は高い傾向になる。",
+   "memory_tip": "正常な細胞は「成熟して役割をもつ」。がん細胞は「未熟なまま、どんどん分裂する」と考えると、核が大きい・分裂が多いが導ける。"
+  }
+ ]
+}

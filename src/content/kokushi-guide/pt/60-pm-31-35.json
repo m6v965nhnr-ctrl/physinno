@@ -1,0 +1,538 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "小児／Down症候群",
+    "採点除外等の取扱い（複数正解）"
+   ],
+   "stem": "Down症候群に特徴的な二次障害はどれか。",
+   "choices": [
+    "体幹の側弯",
+    "股関節の脱臼",
+    "足部の内反変形",
+    "環軸関節の亜脱臼",
+    "膝関節の屈曲拘縮"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式には「設問が不明確で、複数の選択肢が正解と考えられる」として、1（体幹の側弯）、2（股関節の脱臼）、4（環軸関節の亜脱臼）のどれを選んでも正解として採点された。どれもDown症候群の低い筋緊張と関節のゆるさ（靱帯の弛緩）から起こりうる問題で、「特徴的なもの」を1つに絞れなかったためである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "環軸関節の不安定性（Down症候群）",
+     "note": "環椎と軸椎をつなぐ靱帯がゆるいため、首を強く曲げたときに環椎が前へずれ、頸髄を圧迫するおそれがある。でんぐり返しのような首を強く曲げる運動には注意する。検査のしかたは資料によって違い、アメリカ小児科学会の古いガイドラインの日本語訳では3〜5歳でのX線検査をすすめているが、現在の医学事典では、症状のない子どもに決まった検査はすすめず、症状や疑いがあるときに調べるとしている。",
+     "reference": "ダウン症患児の健康管理ガイドライン（アメリカ小児科学会ガイドラインの日本語訳、愛知県医療療育総合センター掲載）https://www.pref.aichi.jp/addc/eachfacility/tyuuou/library/pdf/1_02_downsyndorome_aap.pdf、MSDマニュアル プロフェッショナル版「Down Syndrome (Trisomy 21)」https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21"
+    },
+    {
+     "topic": "Down症候群の合併症",
+     "note": "先天性心疾患（約半数）、難聴、滲出性中耳炎、眼の病気、甲状腺の病気、閉塞性睡眠時無呼吸などが多い。上のアメリカ小児科学会ガイドラインの日本語訳では、先天性股関節脱臼を6%としている。運動発達の遅れには、筋緊張の低さが大きく関わる。",
+     "reference": "ダウン症患児の健康管理ガイドライン（アメリカ小児科学会ガイドラインの日本語訳）https://www.pref.aichi.jp/addc/eachfacility/tyuuou/library/pdf/1_02_downsyndorome_aap.pdf"
+    },
+    {
+     "topic": "足部・膝の変形の方向",
+     "note": "関節がゆるいDown症候群では、足は外反扁平足、膝は過伸展や膝蓋骨の脱臼・不安定性がみられやすい。膝の屈曲拘縮は、Duchenne型筋ジストロフィーなど筋が短縮していく病気で目立つ所見である。変形の「方向」を病気の性質（ゆるい／硬い）と結びつけて覚える。",
+     "reference": "第60回PT国試 午後第31問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/60-B031、第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）https://asitahe.com/60rigaku31-35national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+     "title": "第60回理学療法士国家試験 合格発表（厚生労働省）別紙「採点除外等の取扱いをした問題について」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B031",
+     "title": "第60回PT国試 午後第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM031/",
+     "title": "60PM031｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/addc/eachfacility/tyuuou/library/pdf/1_02_downsyndorome_aap.pdf",
+     "title": "ダウン症患児の健康管理ガイドライン（アメリカ小児科学会ガイドラインの日本語訳）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21",
+     "title": "MSDマニュアル プロフェッショナル版 Down Syndrome (Trisomy 21)",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：設問が不明確で複数の選択肢が正解と考えられるため。） 認められる解答：1 または 2 または 4",
+   "trap": "Down症候群の運動器の問題は「硬くなる（拘縮・内反）」ではなく「ゆるくて不安定になる」方向で考える。足は内反ではなく外反扁平足、膝は屈曲拘縮ではなく過伸展や膝蓋骨の不安定性が起こりやすい。",
+   "memory_tip": "Down症候群は「低緊張＋関節弛緩＝ぐらぐら」。首（環軸関節）、股関節、背骨（側弯）、足（扁平足）と、ゆるさから起こる問題をまとめて整理する。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "神経内科学／認知症の病理",
+    "神経内科学／神経変性疾患"
+   ],
+   "stem": "アミロイドの沈着がみられるのはどれか。",
+   "choices": [
+    "Alzheimer病",
+    "Huntington病",
+    "Pick病",
+    "Wernicke脳症",
+    "多発性硬化症"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "アミロイドβが脳に沈着して老人斑をつくるのはAlzheimer病なので、正答は1。老人斑（アミロイドβ）と神経原線維変化（リン酸化したタウ）が、Alzheimer病の2つの病理の特徴である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Alzheimer病では、神経細胞の外にアミロイドβがたまって老人斑ができる。細胞の中には、リン酸化したタウからなる神経原線維変化ができる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Huntington病は常染色体優性（顕性）遺伝の病気で、HTT遺伝子のCAGリピートが伸びて、異常なハンチンチン蛋白ができる。尾状核（線条体）が萎縮し、舞踏運動・認知機能低下・精神症状が出る。アミロイドの沈着が特徴の病気ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Pick病は前頭側頭型認知症の一つで、神経細胞の中に異常なタウ蛋白がかたまったPick球（Pick小体）ができる。前頭葉・側頭葉が萎縮する。たまるのはタウで、アミロイドではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Wernicke脳症はビタミンB1（チアミン）の欠乏で起こる。大量飲酒にともなう栄養障害が代表的な原因で、意識障害・眼球運動障害（眼振など）・運動失調が出る。蛋白の沈着による病気ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多発性硬化症は、免疫のしくみが関わると考えられている中枢神経の脱髄疾患で、脳と脊髄に脱髄の病巣が時間的・空間的に多発し、再発と寛解をくり返す。アミロイドの沈着はない。"
+     }
+    ],
+    "key_points": [
+     "アミロイドβ → 老人斑 → Alzheimer病。",
+     "タウ → 神経原線維変化（Alzheimer病）、Pick球（Pick病）。",
+     "Huntington病はCAGリピートの伸長（ハンチンチン）、Wernicke脳症はビタミンB1欠乏、多発性硬化症は脱髄。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Alzheimer病の病理",
+     "note": "老人斑は、アミロイドβの芯のまわりを、変性した神経の突起やグリア細胞が取り囲んだもの。アミロイドβは酵素のはたらきを変えてタウを過剰にリン酸化させ、神経原線維変化をつくると説明されている。記憶に関わる海馬などから障害が始まる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Alzheimer Disease」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease"
+    },
+    {
+     "topic": "前頭側頭型認知症（Pick病）",
+     "note": "Pick病は、前頭側頭型認知症の病理変化（強い萎縮・神経細胞の脱落など）を表す言葉として使われ、異常な神経細胞（Pick細胞）の中にPick球が見られる。遺伝性のものの多くはタウ蛋白の遺伝子の変異と関係し、タウオパチー（タウの病気）とされる。初期には記憶障害より、人格の変化や行動の異常が目立ちやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Frontotemporal Dementia」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia"
+    },
+    {
+     "topic": "Huntington病",
+     "note": "4番染色体のHTT遺伝子でCAGのくり返しが長くなる常染色体優性遺伝の病気で、男女同じように起こる。くり返しが長いほど発症が早く重い傾向があり、世代を経て早く発症する表現促進がみられる。画像では尾状核の萎縮が典型である。",
+     "reference": "MSDマニュアル プロフェッショナル版「Huntington Disease」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/huntington-disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B032",
+     "title": "第60回PT国試 午後第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM032/",
+     "title": "60PM032｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease",
+     "title": "MSDマニュアル プロフェッショナル版 Alzheimer Disease",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia",
+     "title": "MSDマニュアル プロフェッショナル版 Frontotemporal Dementia",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/huntington-disease",
+     "title": "MSDマニュアル プロフェッショナル版 Huntington Disease",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+     "title": "MSDマニュアル プロフェッショナル版 Thiamin Deficiency",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms",
+     "title": "MSDマニュアル プロフェッショナル版 Multiple Sclerosis (MS)",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Pick病も「異常な蛋白がたまる」病気だが、たまるのはタウでアミロイドではない。Alzheimer病もタウ（神経原線維変化）をもつので、「タウ＝Pick病だけ」と覚えない。",
+   "memory_tip": "病気ごとに「たまるもの・欠けるもの・壊れるもの」で整理する。たまるもの：アミロイドβ（Alzheimer）、タウ（Alzheimer・Pick）、ハンチンチン（Huntington）。欠けるもの：ビタミンB1（Wernicke）。壊れるもの：髄鞘（多発性硬化症）。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "整形外科学／骨粗鬆症",
+    "整形外科学／脆弱性骨折"
+   ],
+   "stem": "原発性骨粗鬆症の診断基準に含まれる脆弱性骨折の部位はどれか。",
+   "choices": [
+    "椎体",
+    "上腕骨遠位部",
+    "橈骨近位部",
+    "大腿骨遠位部",
+    "距骨"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "原発性骨粗鬆症の診断基準（2012年度改訂版）では、椎体骨折か大腿骨近位部骨折の脆弱性骨折があれば、それだけで骨粗鬆症と診断する。選択肢の中で基準に出てくるのは椎体だけなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "椎体骨折は、大腿骨近位部骨折と並んで、骨密度に関係なく骨粗鬆症と診断できる脆弱性骨折である。椎体の形の骨折の約3分の2は症状がないので、X線で確かめることがすすめられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "基準の「その他の脆弱性骨折」に入るのは上腕骨の近位部（肩に近い側）である。遠位部（肘に近い側）は入っていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "基準に入るのは橈骨の遠位端（手首の側）である。近位部（肘の側）は入っていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "基準に入るのは大腿骨の近位部（股関節の側：頸部・転子部）である。遠位部（膝の側）は入っていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "距骨は基準に入っていない。下肢で基準に入るのは、大腿骨近位部と下腿骨（脛骨・腓骨）である。"
+     }
+    ],
+    "key_points": [
+     "椎体骨折または大腿骨近位部骨折の脆弱性骨折があれば、骨密度によらず骨粗鬆症。",
+     "その他の脆弱性骨折（肋骨、骨盤〔恥骨・坐骨・仙骨を含む〕、上腕骨近位部、橈骨遠位端、下腿骨）があれば、骨密度がYAMの80%未満で骨粗鬆症。",
+     "脆弱性骨折がなければ、骨密度がYAMの70%以下または−2.5SD以下で骨粗鬆症。",
+     "脆弱性骨折とは、立った姿勢からの転倒か、それ以下の軽い外力で起こった、外傷によらない骨折。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原発性骨粗鬆症の診断基準（2012年度改訂版）の全体",
+     "note": "まず、骨量が減るほかの病気や続発性骨粗鬆症を除いてから当てはめる。I：脆弱性骨折あり（1．椎体骨折または大腿骨近位部骨折あり、2．その他の脆弱性骨折があり骨密度がYAMの80%未満）、II：脆弱性骨折なし（骨密度がYAMの70%以下または−2.5SD以下）。骨密度は原則として腰椎か大腿骨近位部で測り、複数の部位で測ったら低いほうの値を使う。",
+     "reference": "日本骨代謝学会・日本骨粗鬆症学会合同 原発性骨粗鬆症診断基準改訂検討委員会「原発性骨粗鬆症の診断基準（2012年度改訂版）」Osteoporosis Japan 21(1), 2013 https://jsbmr.umin.jp/guide/pdf/g-guideline.pdf"
+    },
+    {
+     "topic": "なぜ椎体と大腿骨近位部が特別なのか",
+     "note": "すでに骨折があると、骨折の種類にかかわらず新しい骨折の危険は約2倍になる。椎体骨折があると、骨密度で補正しても新しい椎体骨折は約3〜4倍、大腿骨近位部骨折は約3〜5倍になるとされる。このため2012年の改訂で、この2か所の骨折があれば骨密度に関係なく骨粗鬆症とすることになった。",
+     "reference": "原発性骨粗鬆症の診断基準（2012年度改訂版）改訂の要点 https://jsbmr.umin.jp/guide/pdf/g-guideline.pdf"
+    },
+    {
+     "topic": "YAM（若年成人平均値）",
+     "note": "YAMは若い成人の骨密度の平均で、腰椎では20〜44歳、大腿骨近位部では20〜29歳の平均を使う。2012年の改訂で、脆弱性骨折がないときの基準は「YAMの70%未満」から、WHOの定義に合わせて「70%以下または−2.5SD以下」に変わった。",
+     "reference": "原発性骨粗鬆症の診断基準（2012年度改訂版）https://jsbmr.umin.jp/guide/pdf/g-guideline.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B033",
+     "title": "第60回PT国試 午後第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM033/",
+     "title": "60PM033｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsbmr.umin.jp/guide/pdf/g-guideline.pdf",
+     "title": "原発性骨粗鬆症の診断基準（2012年度改訂版）日本骨代謝学会・日本骨粗鬆症学会合同委員会（Osteoporosis Japan 21(1), 2013）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "骨の名前は合っていても「近位」と「遠位」を入れかえた選択肢が並ぶ。上腕骨・大腿骨は近位、橈骨は遠位（手首）と、部位までセットで覚える。",
+   "memory_tip": "高齢者の転倒でよく折れる4か所（椎体・大腿骨近位部・橈骨遠位端・上腕骨近位部）を思い浮かべ、そのうち椎体と大腿骨近位部は「1回で骨粗鬆症と決まる」特別な2つと整理する。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "運動学／関節の分類と運動軸",
+    "解剖学／上肢・下肢の関節"
+   ],
+   "stem": "運動軸が1つの関節はどれか。2つ選べ。",
+   "choices": [
+    "顎関節",
+    "距腿関節",
+    "椎間関節",
+    "腕橈関節",
+    "下橈尺関節"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "運動軸が1つ（1軸性）の関節は、蝶番関節と車軸関節である。距腿関節は蝶番関節（底屈・背屈）、下橈尺関節は車軸関節（前腕の回内・回外）なので、正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "顎関節は、口の開け閉めで下顎頭が回る動きに加えて、前へすべる動き、前に出す・引く動き、左右の動きもする。分類は資料によって「顆状（楕円）関節」とも「蝶番の動きとすべりの動きを合わせもつ関節」とも書かれるが、どちらにしても1軸ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "距腿関節（いわゆる足関節）は蝶番関節で、底屈と背屈を行う1軸性の関節である。蝶番関節の一種の「らせん関節」に分類する資料もあるが、1軸であることは変わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "椎間関節は、上下の椎骨の関節突起どうしがつくる平面関節で、関節面がすべることで、脊柱の屈伸・側屈・回旋に関わる。1つの軸の運動に限られない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腕橈関節は、上腕骨小頭の丸い面に橈骨頭がのる形で、形の上では球関節に分類される。ただし橈骨は輪状靱帯で尺骨とつながっているので、実際の動きは肘の屈伸と橈骨の回旋（回内・回外）に限られる。何軸と数えるかは資料によって表現が違う（多軸・実質2軸）が、1軸ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下橈尺関節は車軸関節で、尺骨頭のまわりを橈骨が回って、前腕の回内・回外を行う1軸性の関節である。"
+     }
+    ],
+    "key_points": [
+     "1軸性：蝶番関節（腕尺関節・指節間関節・距腿関節など）と車軸関節（上・下橈尺関節、正中環軸関節）。",
+     "2軸性：楕円（顆状）関節（橈骨手根関節など）と鞍関節（母指の手根中手関節など）。",
+     "多軸性：球関節（肩関節・股関節）。平面関節（椎間関節など）は、すべり運動をする関節として別に整理する。",
+     "肘は3つの関節の集まり。腕尺関節は蝶番（1軸）、腕橈関節は球関節の形、上橈尺関節は車軸（1軸）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "距腿関節のつくり",
+     "note": "脛骨と腓骨の下端がつくる「ほぞ穴」に距骨滑車がはまる形で、主な動きは背屈と底屈である。距骨滑車は前が広く後ろが狭いので、底屈したときには少しの横すべりや回旋も起こり、背屈位のほうが安定する。",
+     "reference": "Wikipedia「Ankle」https://en.wikipedia.org/wiki/Ankle"
+    },
+    {
+     "topic": "顎関節の動き",
+     "note": "顎関節には関節円板があり、下の区画で下顎頭が回り（口を開け始めの約20mm）、上の区画で前へすべる（大きく開けるとき）。ほかに前に出す・引く動き、左右の動きがある。開口の途中から回転とすべりが組み合わさる点が、ほかの関節と違う。",
+     "reference": "Wikipedia「Temporomandibular joint」https://en.wikipedia.org/wiki/Temporomandibular_joint"
+    },
+    {
+     "topic": "腕橈関節と下橈尺関節（前腕の回内・回外）",
+     "note": "前腕の回内・回外は、上橈尺関節と下橈尺関節（どちらも車軸関節）が一緒に働き、腕橈関節でも橈骨頭が回る。腕橈関節は関節面の形だけならどの方向にも動けるが、輪状靱帯で尺骨から離れないため、働きとしては球関節ではないと説明される。下橈尺関節には関節円板があり、掌側・背側の橈尺靱帯で補強されている。",
+     "reference": "Wikipedia「Humeroradial joint」https://en.wikipedia.org/wiki/Humeroradial_joint、Wikipedia「Distal radioulnar joint」https://en.wikipedia.org/wiki/Distal_radioulnar_joint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B034",
+     "title": "第60回PT国試 午後第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM034/",
+     "title": "60PM034｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ankle",
+     "title": "Wikipedia「Ankle」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Humeroradial_joint",
+     "title": "Wikipedia「Humeroradial joint」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Distal_radioulnar_joint",
+     "title": "Wikipedia「Distal radioulnar joint」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Temporomandibular_joint",
+     "title": "Wikipedia「Temporomandibular joint」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Facet_joint",
+     "title": "Wikipedia「Facet joint」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肘の関節だから1軸」と考えて腕橈関節を選ばない。肘で1軸の蝶番関節なのは腕尺関節で、腕橈関節は球関節の形をしている。下橈尺関節は「手首の近く」なので手関節（2軸）と混同しやすいが、車軸関節で1軸。",
+   "memory_tip": "「ドアのちょうつがい（蝶番）」と「回る車軸」が1軸、と形と動きのイメージで覚える。まず関節の形の名前を言い、そこから軸の数を出す順番で考える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "内科学／末梢動脈疾患（PAD）",
+    "評価学／足関節上腕血圧比（ABI）"
+   ],
+   "stem": "末梢動脈疾患で正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "足関節上腕血圧比が高い。",
+    "間欠性跛行を呈することはない。",
+    "閉塞性動脈硬化症の頻度が低い。",
+    "下肢切断が必要になることがある。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "末梢動脈疾患が進むと、安静時の痛みや潰瘍・壊疽が起こり、血行再建で足を救えないときは下肢切断が必要になることがあるので、正答は5。ほかの選択肢は、性別・ABI・症状・頻度の向きが逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男性に多い。日本の一般住民では、男性は女性の2倍前後多いとされる。喫煙・糖尿病・高血圧・脂質異常症などの動脈硬化の危険因子をもつ人に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足の血圧が下がるので、足関節上腕血圧比（ABI）は低くなる。日本のガイドラインでは、安静時ABIが0.90以下を異常低値、0.91〜0.99を境界、1.00〜1.40を正常、1.40より高い値を異常高値とする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "間欠性跛行は代表的な症状である。歩くとふくらはぎなどが痛くなって歩けなくなり、少し休むとまた歩けるようになる（Fontaine分類のII度）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下肢の慢性動脈閉塞は、ほとんどが動脈硬化によるもの（閉塞性動脈硬化症）で、一般に末梢動脈疾患といえばこれを指す。頻度は低くない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "安静時の痛みや潰瘍・壊疽が続く重い虚血（包括的高度慢性下肢虚血：CLTI）では、血行再建ができない・うまくいかない場合に、大切断（下肢切断）が選ばれることがある。間欠性跛行の段階から大切断に至る危険は5年で1〜3%とされる。"
+     }
+    ],
+    "key_points": [
+     "末梢動脈疾患（下肢閉塞性動脈硬化症）は、男性・高齢・喫煙・糖尿病で多い。",
+     "ABIは低下する。0.90以下が異常低値（資料により「0.9未満」とも書かれる）。",
+     "症状は、無症状 → 間欠性跛行 → 安静時疼痛 → 潰瘍・壊疽（Fontaine分類I〜IV度）と進む。",
+     "重い虚血では下肢切断に至ることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ABI（足関節上腕血圧比）",
+     "note": "足首の収縮期血圧を、左右の腕のうち高いほうの収縮期血圧で割って求める。日本のガイドラインでは0.90以下が異常低値で、主な動脈の狭窄や閉塞が疑われる。間欠性跛行があるのに安静時のABIが正常なときは、運動後のABIを測る。1.40より高いときは、動脈の石灰化で血管がつぶれにくくなっている可能性がある。",
+     "reference": "日本循環器学会／日本血管外科学会合同ガイドライン「2022年改訂版 末梢動脈疾患ガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "Fontaine分類とRutherford分類",
+     "note": "Fontaine分類は、I度：無症状、II度：間欠性跛行、III度：虚血性安静時疼痛、IV度：潰瘍・壊疽の4段階。Rutherford分類は、0〜6群に分けてもっと細かくした分類。III・IV度（Rutherford 4〜6群）が2週間以上続くものが、包括的高度慢性下肢虚血（CLTI）にあたる。I度を「冷感・しびれ」と説明する資料もあり、表現が違う。",
+     "reference": "2022年改訂版 末梢動脈疾患ガイドライン（表72、CLTIの診断）https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "末梢動脈疾患と運動療法・全身の動脈硬化",
+     "note": "末梢動脈疾患は足だけの病気ではなく、脳や心臓の動脈硬化を合わせもつことが多いので、足の症状と同じくらい心血管の危険を下げることが治療の柱になる。間欠性跛行には監視下での歩行などの運動療法が行われる。安静時痛では、寝ると痛みが強まり、足を下げると楽になるため、座って眠る患者もいる。",
+     "reference": "2022年改訂版 末梢動脈疾患ガイドライン https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B035",
+     "title": "第60回PT国試 午後第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM035/",
+     "title": "60PM035｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+     "title": "日本循環器学会／日本血管外科学会合同ガイドライン 2022年改訂版 末梢動脈疾患ガイドライン",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "ABIの区切りは資料によって「0.90以下」と「0.9未満」の書き方がある（日本のガイドラインは0.90以下を異常低値とし、研究によって違うことも注意している）。どちらの書き方でも「低い」ことが要点。間欠性跛行は腰部脊柱管狭窄症でも起こるが、末梢動脈疾患は立ち止まるだけで楽になり、姿勢を変える必要がない点で区別する。",
+   "memory_tip": "「足に血が届かない病気」と考えれば、足の血圧が下がる（ABI低下）→ 歩くと足りなくなる（間欠性跛行）→ 休んでも足りない（安静時痛）→ 組織が死ぬ（潰瘍・壊疽）→ 切断、と順に出てくる。"
+  }
+ ]
+}

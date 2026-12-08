@@ -1,0 +1,527 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／心理療法",
+    "臨床心理学／学習理論（条件づけ）"
+   ],
+   "stem": "心理療法で正しいのはどれか。",
+   "choices": [
+    "陽性転移の出現を目標とする。",
+    "逆転移を認識したときは治療を中止する。",
+    "自律訓練法では不安階層表を作成させる。",
+    "絵画療法は統合失調症急性期に有効である。",
+    "バイオフィードバックはオペラント条件付けを用いた手法である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。バイオフィードバックは、心拍や筋活動など自分では気づきにくい体の反応を音や光で本人に返し、望ましい方向に変えられたことを手がかりに調節を学ぶ方法で、オペラント条件づけの考え方を使っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "陽性転移（治療者への好意的な感情）は治療の中で起こりうる現象で、出すこと自体が目標ではない。精神分析的な治療では、起きた転移を陽性・陰性ともに取り上げて理解し、洞察につなげる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "逆転移（治療者が患者に向ける感情）に気づいても、治療は中止しない。自分で振り返ったり指導者に相談したりして扱う。自覚できれば、患者を理解する手がかりにもなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "不安階層表（不安の弱い場面から強い場面まで順に並べた表）を作るのは系統的脱感作法。自律訓練法は、決まった言葉（公式）を心の中で繰り返す自己暗示で、心身をゆるめる方法。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "急性期は症状や混乱が強く、内面を表現させる絵画の導入は慎重にする時期とされる。国試では、絵画療法は症状が落ち着いた回復期以降に用いると整理する。ただし英国の指針には、芸術療法は急性期から始めてもよいという記載もあり、資料により扱いが違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "生体の情報を返し、うまく変化させられた結果によってその反応が強められる。行動の結果で行動が変わる学習、つまりオペラント条件づけを用いた手法である。"
+     }
+    ],
+    "key_points": [
+     "バイオフィードバックは、オペラント条件づけを用いる。",
+     "不安階層表は系統的脱感作法。自律訓練法は公式を使った自己暗示。",
+     "転移は患者から治療者へ、逆転移は治療者から患者へ向く感情。どちらも治療の中で扱うもの。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "系統的脱感作法の手順",
+     "note": "ウォルピの方法で、まず不安の段階表（不安階層表）を作り、次に筋弛緩の練習をする。そのうえで、体をゆるめた状態で弱い不安場面から順に思い浮かべ、少しずつ強い場面へ進む。恐怖症などで使われる。",
+     "reference": "東京大学OCW 心理学講義資料「恐怖症」https://ch.u-tokyo.ac.jp/ocw-files/lecture_files/as_06/6/notes/ja/psychology_04.pdf"
+    },
+    {
+     "topic": "自律訓練法",
+     "note": "1932年にドイツの精神科医シュルツが体系化した、自分で行うセルフコントロール法。手足の重さ（第1公式）や温かさ（第2公式）などを順に練習する。急性期・重症の病気がある場合などは避けるべきとされる（禁忌がある）。",
+     "reference": "松井智子「性格特性を統制した場合の自律訓練法によるリラクゼーション効果」生老病死の行動科学 2011 https://ir.library.osaka-u.ac.jp/repo/ouka/all/23415/16_3.pdf"
+    },
+    {
+     "topic": "古典的条件づけとオペラント条件づけ",
+     "note": "古典的条件づけは、刺激によって引き起こされる受け身の反応の学習（ベルと唾液が典型例）。オペラント条件づけは、自分から起こした反応が、その結果によって増えたり減ったりする学習。バイオフィードバックは、不随意とされてきた自律神経の反応も、オペラント条件づけで学習できるかという研究から発展した。",
+     "reference": "廣田昭久「バイオフィードバック療法のための基礎知識」バイオフィードバック研究 2016 https://www.jstage.jst.go.jp/article/jjbf/43/1/43_27/_pdf"
+    },
+    {
+     "topic": "絵画療法を始める時期",
+     "note": "日本の実践の覚書では、混乱期や急性期などは絵画の導入に慎重であるべきとし、いつでも中断できることを保証する必要があるとしている。一方、英国NICEの指針は、精神病・統合失調症の人に、とくに陰性症状の軽減を目的として芸術療法の提供を検討し、急性期から始めてもよいとしている（専門の資格を持つ療法士が行う前提）。",
+     "reference": "寺沢英理子「絵画療法実践の覚書」2010 https://www.sgu.ac.jp/faculty/f-psy/dep-cli_psy/j09tjo00000f89nw-att/2010_terasawa.pdf、NICE CG178 https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B081",
+     "title": "第54回PT国試 午後第81問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=781",
+     "title": "第54回作業療法士国家試験 午後81（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ch.u-tokyo.ac.jp/ocw-files/lecture_files/as_06/6/notes/ja/psychology_04.pdf",
+     "title": "心理学講義資料「恐怖症」（東京大学OCW）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/23415/16_3.pdf",
+     "title": "自律訓練法によるリラクゼーション効果（大阪大学リポジトリ）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/6267/hs18-081.pdf",
+     "title": "吉田圭吾「逆転移に関する考察」大阪大学人間科学部紀要 1992",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjbf/43/1/43_27/_pdf",
+     "title": "バイオフィードバック療法のための基礎知識（バイオフィードバック研究 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.sgu.ac.jp/faculty/f-psy/dep-cli_psy/j09tjo00000f89nw-att/2010_terasawa.pdf",
+     "title": "寺沢英理子「絵画療法実践の覚書」札幌学院大学心理臨床センター紀要 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+     "title": "NICE CG178 Psychosis and schizophrenia in adults: Recommendations",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "系統的脱感作法と自律訓練法は、どちらも「リラックス」が出てくるので混ざりやすい。「不安の順番表を作る」のは系統的脱感作法だけ、と区別する。",
+   "memory_tip": "技法ごとに目印を1つ決めて整理する。系統的脱感作法は「不安階層表」、自律訓練法は「公式を唱える」、バイオフィードバックは「体の情報を見える・聞こえる形で返す」。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "神経系／脊髄損傷の評価（ASIA）",
+    "解剖学／皮膚分節（デルマトーム）"
+   ],
+   "stem": "ASIAの評価法における脊髄の髄節とその感覚支配領域検査ポイントの組合せで正しいのはどれか。",
+   "choices": [
+    "C5 ── 鎖骨上窩",
+    "T7 ── 臍",
+    "T12 ── 鼠径靱帯の中点",
+    "L5 ── 足関節内果",
+    "S4 ── 膝窩"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。ASIAの国際基準（ISNCSCI）では、T12の感覚検査ポイントは鎖骨中線上で鼠径靱帯の中点と定められている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鎖骨上窩はC3の検査ポイント。C5は肘窩の外側（橈側）で、肘のしわのすぐ近位。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "臍はT10の検査ポイント。T7は鎖骨中線上の第7肋間で、T6（剣状突起の高さ）とT8の中間。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "T12は、鎖骨中線上の鼠径靱帯の中点。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節の内果はL4。L5は足背の第3中足趾節関節。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膝窩の中央はS2。S4とS5はまとめてS4-5とし、肛門の皮膚粘膜移行部から外側1cm未満の肛門周囲で調べる。"
+     }
+    ],
+    "key_points": [
+     "体幹の目印は、T4＝乳頭、T6＝剣状突起、T10＝臍、T12＝鼠径靱帯の中点。",
+     "下肢は、L4＝内果、L5＝足背（第3中足趾節関節）、S1＝踵の外側、S2＝膝窩中央。",
+     "C3＝鎖骨上窩、C4＝肩鎖関節の上、C5＝肘窩の外側。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚の採点方法",
+     "note": "各キーポイントで、軽く触れる感覚（light touch）と、ピン刺激の鋭い・鈍いの区別（pin prick）を調べる。0は脱失、1は異常（鈍麻や過敏を含む）、2は正常で、頬の感覚と比べて判断する。検査できないときはNTと記録する。",
+     "reference": "International standards for neurological classification of spinal cord injury (Revised 2011) https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/"
+    },
+    {
+     "topic": "ASIAの運動キーマッスル",
+     "note": "C5肘屈筋、C6手関節背屈筋、C7肘伸筋、C8中指の深指屈筋、T1小指外転筋。L2股関節屈筋、L3膝伸筋、L4足関節背屈筋、L5長母趾伸筋、S1足関節底屈筋。感覚のポイントとあわせて国試でよく問われる。",
+     "reference": "同上 https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/"
+    },
+    {
+     "topic": "ASIA機能障害尺度（AIS）と仙髄の温存",
+     "note": "Aは完全麻痺で、S4-S5の感覚も運動も残っていない。Bは感覚だけが残る不全麻痺。CとDは運動も残る不全麻痺で、損傷高位より下のキーマッスルの半数以上がMMT3以上ならD、そうでなければC。Eは正常。完全か不全かは、仙髄（S4-S5）の機能が残っているかで分ける。",
+     "reference": "同上 https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/",
+     "title": "International standards for neurological classification of spinal cord injury (Revised 2011)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B082",
+     "title": "第54回PT国試 午後第82問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=782",
+     "title": "第54回作業療法士国家試験 午後82（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も、部位そのものは実在する検査ポイントで、髄節の番号がずらしてある。部位を見たら、自分で番号を言ってから見比べる。C5やL5は、資料によって簡略な言い方をしていることがあるので、国際基準の表現で覚えておく。",
+   "memory_tip": "体幹は「乳頭4・剣状突起6・臍10・鼠径12」と上から順に柱を立て、間の髄節はその間にあると考える。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "運動学／異常歩行"
+   ],
+   "stem": "歩行障害と病態の組合せで正しいのはどれか。",
+   "choices": [
+    "鶏歩 ── ハムストリングスの筋力低下",
+    "踵足歩行 ── 深部感覚障害",
+    "動揺性歩行 ── 錐体外路障害",
+    "小刻み歩行 ── 運動失調",
+    "Trendelenburg歩行 ── 腸腰筋の筋力低下"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が採点対象から除外した。公表された理由は「選択肢に不適切があるため」で、どの選択肢がどう不適切かまでは示されていない。そのため正答はない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2019/siken08_09/dl/kyotu_PM83.pdf",
+     "title": "第54回理学療法士・作業療法士国家試験における採点除外等の取扱いをした問題について（午後第83問）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B083",
+     "title": "第54回PT国試 午後第83問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=783",
+     "title": "第54回作業療法士国家試験 午後83（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢に不適切があるため。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "内科学／廃用症候群",
+    "生理学／循環・呼吸"
+   ],
+   "stem": "高齢者の長期の安静臥床の影響で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "記銘力の低下",
+    "1回換気量の増加",
+    "循環血液量の減少",
+    "予備呼気量の増加",
+    "安静時心拍数の減少"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は1と3。長く寝たままでいると、刺激や人との交流が減って高齢者では記銘力などの知的機能が落ちやすく、体液の移動と尿の増加で循環血液量（とくに血漿量）が減る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "体を動かさず、感覚の刺激や人との関わりが減ると、意欲・集中力・知的な働きが落ちる。高齢者では記銘力（新しいことを覚える力）の低下が起こりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "呼吸筋の筋力低下や胸郭の動きの制限により、1回換気量は減る方向になる。分時換気量や肺活量も同じ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "寝ると血液が胸のほうへ移り、体が「水分が多い」と受け取って尿が増える。その結果、血漿量が減り、循環血液量が減る。起立性低血圧の一因になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "予備呼気量（ふつうに吐いたあと、さらに吐ける量）は増えない。背臥位では腹部の臓器が横隔膜を押し上げるなどして、小さくなる方向である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長期臥床のあとは、1回拍出量が減るのを補うため、安静時心拍数は増える。60日間の臥床実験（健常者）でも、安静時心拍数は平均で毎分約8拍増えた。"
+     }
+    ],
+    "key_points": [
+     "減るもの：循環血液量、1回拍出量、1回換気量、肺活量、筋力、骨量。",
+     "増えるもの：安静時心拍数。",
+     "高齢者では、体だけでなく精神・認知の働き（記銘力、見当識など）も落ちやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓・血管のデコンディショニング",
+     "note": "頭を6度下げて寝る60日間の実験（健常者24人）では、安静時心拍数が増え、心拍出量と1回拍出量が減り、立ち上がったときの心拍数の上がり方も大きくなった。別の21日間の実験では、臥床中の心拍数はむしろ少し低く、起き上がったあとの安静時に高くなった。離床時は起立性低血圧に注意する。",
+     "reference": "Hoffmann F et al. ESC Heart Failure 2021 https://doi.org/10.1002/ehf2.13103、Amirova L et al. Front Physiol 2020 https://doi.org/10.3389/fphys.2020.00395"
+    },
+    {
+     "topic": "筋・骨・関節への影響",
+     "note": "安静臥床では、姿勢保持や歩行に関わる抗重力筋が弱りやすく、筋力は1週間で10〜15%ほど低下するといわれる。骨は吸収が進んで萎縮し、動かさない関節は周りの軟部組織が変化して可動域が狭くなる。",
+     "reference": "東京都保健医療局「廃用症候群」https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162"
+    },
+    {
+     "topic": "呼吸器・精神神経系への影響",
+     "note": "呼吸筋の弱化と胸郭の動きの制限で換気が落ち、背臥位が続くと痰がたまって沈下性肺炎が起こりやすくなる。精神神経系では、うつ、せん妄、見当識障害、睡眠覚醒リズムの乱れが起こりうる。座る時間を増やす、声をかけるといった対応が予防になる。",
+     "reference": "東京都保健医療局「廃用症候群」https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162、健康長寿ネット「廃用症候群」https://www.tyojyu.or.jp/net/byouki/rounensei/haiyo-shokogun.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B084",
+     "title": "第54回PT国試 午後第84問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=784",
+     "title": "第54回作業療法士国家試験 午後84（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kigyou-pt.hatenablog.jp/entry/54-p84",
+     "title": "第54回理学療法士国家試験 PM第84問 解説（PTOT国試対策 西島ゼミ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.riseisha.ac.jp/course/physical/blog/14270/",
+     "title": "第54回国家試験午後問題84解説（履正社国際医療スポーツ専門学校）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162",
+     "title": "廃用症候群（東京都保健医療局）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/rounensei/haiyo-shokogun.html",
+     "title": "廃用症候群（健康長寿ネット）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/ehf2.13103",
+     "title": "Cardiac adaptations to 60 day head-down-tilt bed rest deconditioning (AGBRESA)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fphys.2020.00395",
+     "title": "Cardiovascular System Under Simulated Weightlessness: Head-Down Bed Rest vs. Dry Immersion",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11160035/",
+     "title": "Lung mechanics in individuals with spinal cord injury: effects of injury level and posture",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23216762/",
+     "title": "Effect of artificial gravity with exercise training on lung function during head-down bed rest",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「安静にしているのだから心拍数は下がる」と考えない。問われているのは寝ている間の休まり方ではなく、長期臥床で体が弱った影響で、心拍数は増える。なお、寝始めてすぐの時期は心拍数が少し下がるという実験結果もあり、時期によって見え方が違う。",
+   "memory_tip": "「使わないと落ちる」を基本にして、心拍数だけは「1回に送り出す量が減るので、回数で補う」と逆向きに整理する。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "人間発達学／原始反射",
+    "評価学／Milani-Comparetti運動発達評価"
+   ],
+   "stem": "Milani運動発達評価表における反射や運動のうち消失する時期が最も遅いのはどれか。",
+   "choices": [
+    "手掌把握反射",
+    "自動歩行",
+    "足底把握反射",
+    "非対称性緊張性頸反射",
+    "Moro反射"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。足底把握反射は立位や歩行の準備が進む時期まで残り、Milaniの評価ではおよそ9か月まで陽性とされる。ほかの4つは、生後数か月のうちに消える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手掌把握反射は、Milaniの評価ではおよそ3か月半まで。一般の文献では6か月ごろまでに消えるとされ、足底把握反射より早い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自動歩行は2か月ごろまでにみられる反射的な足踏みで、選択肢の中では早く消える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "足底把握反射はおよそ9か月まで陽性とされる。一般の文献では12か月ごろまで残るとするものもあり、いずれでも選択肢の中で最も遅い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "非対称性緊張性頸反射は、Milaniの評価では1〜3か月ごろ陽性。資料により4〜6か月ごろまでとするが、足底把握反射より早い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Moro反射は、Milaniの評価では4か月ごろまで。一般の文献でも、ふつう6か月ごろまでに消える。"
+     }
+    ],
+    "key_points": [
+     "消える順のめやす：自動歩行（約2か月）→手の把握・非対称性緊張性頸反射・Moro反射（数か月）→足底把握反射（約9か月以降）。",
+     "手の把握反射は手を自分で使い始める頃に、足の把握反射は立つ頃にかけて消える。",
+     "消失の月齢は資料により幅があるので、順番で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "把握反射の消失と運動発達",
+     "note": "手掌把握反射は生後3か月まで全例で誘発でき、ふつう6か月までに消える。足底把握反射は6か月まで全例で誘発でき、ふつう12か月までに消える。消失は、手の随意的な使用や立位の開始と関係する。",
+     "reference": "Futagi Y et al. The grasp reflex and Moro reflex in infants. Int J Pediatr 2012 https://doi.org/10.1155/2012/191562"
+    },
+    {
+     "topic": "足底把握反射と脳性麻痺",
+     "note": "乳児期早期に足底把握反射がない・弱いことは、痙直型脳性麻痺を疑う手がかりになりうる。反対に、アテトーゼ型脳性麻痺や知的発達の遅れでは、長く残る傾向が報告されている。反射は「あるべき時期にない」ことも「消えるべき時期に残る」ことも異常とみる。",
+     "reference": "同上 https://doi.org/10.1155/2012/191562"
+    },
+    {
+     "topic": "Milani-Comparetti運動発達評価の見方",
+     "note": "頭のコントロール、座位、立位、移動などの自発的な運動と、原始反射・立ち直り反応などの誘発される反応を、月齢と照らし合わせてみる評価。足底把握反射は、立たせて足の裏を床につけ、足趾が曲がるかをみる方法が使われる。",
+     "reference": "運動発達検査まとめ（Milani-Comparettiの項、解説記事）https://toaru-comedical.com/jissyu/syoni-hattatsu/、Futagi 2012 https://doi.org/10.1155/2012/191562"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B085",
+     "title": "第54回PT国試 午後第85問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=785",
+     "title": "第54回作業療法士国家試験 午後85（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1155/2012/191562",
+     "title": "Futagi Y et al. The grasp reflex and Moro reflex in infants (Int J Pediatr 2012)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://toaru-comedical.com/jissyu/syoni-hattatsu/",
+     "title": "運動発達検査まとめ（Milani-Comparettiの運動発達評価）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "手掌把握反射と足底把握反射は名前が似ているが、消える時期は大きく違う。足のほうがずっと遅くまで残る。",
+   "memory_tip": "発達は手を使えるようになるのが先で、足で立つのは後。把握反射が消える順も「手が先、足が後」と結びつける。"
+  }
+ ]
+}

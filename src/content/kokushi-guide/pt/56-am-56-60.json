@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／心臓の弁",
+    "解剖学／冠動脈・冠静脈"
+   ],
+   "stem": "心臓について正しいのはどれか。",
+   "choices": [
+    "僧帽弁は三尖弁である。",
+    "冠静脈洞は右心房に開口する。",
+    "大動脈弁には腱索が付着する。",
+    "冠動脈は大動脈弓から分岐する。",
+    "右冠動脈は前下行枝と回旋枝に分かれる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "心臓の壁から戻ってくる静脈血は冠静脈洞に集まり、右心房に注ぐ。ほかの選択肢は、弁の数、腱索の付く弁、冠動脈の出どころ、冠動脈の枝の左右のどれかを取り違えているので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽弁（左房室弁）は弁尖が2枚の二尖弁。弁尖が3枚の三尖弁は、右心房と右心室の間にある右房室弁のこと。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "冠静脈洞は心臓の後面の冠状溝を走り、心筋から戻る静脈血を集めて右心房に開口する。開口部は下大静脈の入口の近くにある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腱索が付くのは房室弁（僧帽弁と三尖弁）で、腱索は弁尖と心室の乳頭筋をつなぐ。大動脈弁や肺動脈弁は半月弁で、腱索も乳頭筋もない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左右の冠動脈は、大動脈弁のすぐ上の上行大動脈の根もと（大動脈洞）から出る。大動脈弓から出るのは、腕頭動脈・左総頸動脈・左鎖骨下動脈の3本。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前下行枝（前室間枝）と回旋枝に分かれるのは左冠動脈。右冠動脈は、右縁枝（辺縁枝）や後下行枝（後室間枝）などを出す。"
+     }
+    ],
+    "key_points": [
+     "僧帽弁＝左の房室弁で二尖弁、三尖弁＝右の房室弁。",
+     "腱索・乳頭筋があるのは房室弁だけ。半月弁（大動脈弁・肺動脈弁）にはない。",
+     "冠動脈は上行大動脈の根もと（大動脈洞）から出る。左冠動脈→前下行枝・回旋枝、右冠動脈→右縁枝・後下行枝。",
+     "冠静脈洞は右心房に開く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の4つの弁",
+     "note": "房室弁は右が三尖弁、左が僧帽弁（二尖弁）で、腱索と乳頭筋に支えられて心室の収縮時に心房側へめくれないようになっている。動脈の出口にある肺動脈弁・大動脈弁は半月弁で、ポケット状の弁尖が逆流を防ぐため腱索はない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.1 Heart Anatomy https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+    },
+    {
+     "topic": "冠動脈の枝と灌流域",
+     "note": "大動脈弁のすぐ上の大動脈洞から左右の冠動脈が出る。左冠動脈は前室間枝（前下行枝）と回旋枝に分かれ、右冠動脈は右心房の下を回って辺縁枝と後室間枝（後下行枝）を出すのが一般的な形。心筋梗塞の部位と心電図の対応を学ぶときの土台になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.1 Heart Anatomy https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+    },
+    {
+     "topic": "大動脈弓の3本の枝",
+     "note": "大動脈弓からは、右から順に腕頭動脈・左総頸動脈・左鎖骨下動脈が出る。腕頭動脈はさらに右総頸動脈と右鎖骨下動脈に分かれるので、右と左で枝の出かたが違う点が国試でよく問われる。",
+     "reference": "国試解説サイト（明日へブログ 第56回午前56-60）https://asitahe.com/56ptot56-60national-examanation-am/ で大動脈弓の枝の記載を確認（公的資料での照合は未実施）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-examanation-am/",
+     "title": "第56回（R3）共通問題56〜60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A056",
+     "title": "第56回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A056.html",
+     "title": "第56回理学療法士国家試験 午前問56（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+     "title": "OpenStax Anatomy and Physiology 2e, 19.1 Heart Anatomy",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「僧帽弁」と「三尖弁」は、名前の印象で左右を混同しやすい。また「冠動脈は大動脈弓から」は、大動脈から出ることは正しいので見落としやすいが、出る場所は弓ではなく根もとの上行大動脈。",
+   "memory_tip": "左の心臓は「2」でまとめる：左房室弁は二尖弁（僧帽弁）、左冠動脈は2本（前下行枝と回旋枝）に分かれる。静脈血はどこから来ても最後は右心房へ戻る、と考えれば冠静脈洞の行き先も迷わない。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／静脈系",
+    "解剖学／側副血行路"
+   ],
+   "stem": "上大静脈と下大静脈とを結ぶ静脈はどれか。",
+   "choices": [
+    "奇静脈",
+    "鎖骨下静脈",
+    "上腸管膜静脈",
+    "腎静脈",
+    "脾静脈"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "奇静脈は、下大静脈の流域（腰静脈・肋下静脈）とつながったまま脊柱の右側を上がり、上大静脈に注ぐ。上下の大静脈の系統を結ぶ静脈なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "奇静脈は第12胸椎あたりで上行腰静脈と右肋下静脈が合わさってでき、胸の後壁を上行して上大静脈に注ぐ。下大静脈が詰まったときには、下半身の血液を上大静脈へ回す迂回路になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鎖骨下静脈は上肢の血液を集め、内頸静脈と合流して腕頭静脈となり上大静脈へ注ぐ。上大静脈の系統だけで、下大静脈とは結ばない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腸間膜静脈は小腸などの血液を集める門脈系の静脈で、脾静脈と合流して門脈となり肝臓へ入る。大静脈どうしを結ぶものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腎静脈は腎臓の血液を集めて下大静脈に直接注ぐ。上大静脈とはつながらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脾静脈は門脈系の静脈で、上腸間膜静脈と合流して門脈をつくる。大静脈どうしを結ぶものではない。"
+     }
+    ],
+    "key_points": [
+     "奇静脈：脊柱の右側を上行し、上大静脈に注ぐ。下は腰静脈などを介して下大静脈の系統とつながる。",
+     "上下の大静脈をつなぐ側副路（大静脈間の吻合）になる。",
+     "上腸間膜静脈＋脾静脈＝門脈（肝臓へ）。腎静脈は下大静脈へ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "奇静脈系（奇静脈・半奇静脈・副半奇静脈）",
+     "note": "脊柱の右側を奇静脈が、左側を半奇静脈と副半奇静脈が走り、左側の2本は胸の中ほどで奇静脈に合流する。奇静脈は第4胸椎あたりで右肺の根もとを越えて上大静脈に入る。",
+     "reference": "Wikipedia \"Azygos vein\" https://en.wikipedia.org/wiki/Azygos_vein"
+    },
+    {
+     "topic": "門脈系",
+     "note": "上腸間膜静脈と脾静脈が合わさって門脈となり、消化管や脾臓の血液をいったん肝臓に運ぶ。門脈が詰まって圧が上がると、食道の静脈などを通る別の迂回路が太くなる（食道静脈瘤など）。大静脈どうしの迂回路（奇静脈）と区別する。",
+     "reference": "国試解説サイト（PTカコモン 56-A057）https://st-toolbox.com/pt-kakomon/q/56-A057 で門脈の形成を確認（公的資料での照合は未実施）"
+    },
+    {
+     "topic": "上大静脈と腕頭静脈",
+     "note": "内頸静脈と鎖骨下静脈が合流して左右の腕頭静脈となり、左右の腕頭静脈が合わさって上大静脈になる。上大静脈には奇静脈も注ぐ。",
+     "reference": "Wikipedia \"Azygos vein\" https://en.wikipedia.org/wiki/Azygos_vein（上大静脈への流入を確認）、明日へブログ 第56回午前56-60 https://asitahe.com/56ptot56-60national-examanation-am/（腕頭静脈の形成）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-examanation-am/",
+     "title": "第56回（R3）共通問題56〜60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A057",
+     "title": "第56回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A057.html",
+     "title": "第56回理学療法士国家試験 午前問57（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Azygos_vein",
+     "title": "Azygos vein（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腸間膜静脈・脾静脈は腹部の大きな静脈なので大静脈に関係しそうに見えるが、どちらも門脈系で肝臓に向かう。腹部の静脈が「大静脈系か門脈系か」を分けて考える。",
+   "memory_tip": "「奇静脈は背骨の右を上る静脈」と位置で覚え、上る先が上大静脈、下の端が下大静脈側、と上下でつなぐイメージを持つ。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／外眼筋",
+    "解剖学／脳神経"
+   ],
+   "stem": "筋と支配神経の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "下斜筋 ── 外転神経",
+    "下直筋 ── 視神経",
+    "上眼瞼挙筋 ── 動眼神経",
+    "上斜筋 ── 滑車神経",
+    "内側直筋 ── 眼神経"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "外眼筋は、外側直筋が外転神経、上斜筋が滑車神経で、それ以外の外眼筋と上眼瞼挙筋は動眼神経が支配する。組合せが正しいのは3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下斜筋は動眼神経の支配。外転神経が支配するのは外側直筋だけ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下直筋は動眼神経の支配。視神経は見た情報を脳へ送る感覚の神経で、筋は動かさない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "まぶたを上げる上眼瞼挙筋は動眼神経の支配（交感神経が支配する平滑筋の部分もある）。動眼神経麻痺でまぶたが下がる（眼瞼下垂）のはこのため。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "滑車神経が支配する筋は上斜筋の1つだけ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内側直筋は動眼神経の支配。眼神経は三叉神経の第1枝で、額や目のまわりの感覚を伝える神経であり、筋は動かさない。"
+     }
+    ],
+    "key_points": [
+     "外側直筋＝外転神経（VI）、上斜筋＝滑車神経（IV）。",
+     "上直筋・下直筋・内側直筋・下斜筋・上眼瞼挙筋＝動眼神経（III）。",
+     "視神経（II）と眼神経（V1）は感覚の神経で、外眼筋を動かさない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外眼筋の支配神経の一覧",
+     "note": "内側直筋・上直筋・下直筋・下斜筋・上眼瞼挙筋は動眼神経、外側直筋は外転神経、上斜筋は滑車神経が支配する。上眼瞼挙筋には交感神経の線維も入る。",
+     "reference": "Wikipedia \"Extraocular muscles\" https://en.wikipedia.org/wiki/Extraocular_muscles"
+    },
+    {
+     "topic": "動眼神経麻痺の症状",
+     "note": "動眼神経が麻痺すると、上眼瞼挙筋が働かず眼瞼下垂が起こり、外側直筋と上斜筋だけが残るため眼球は外下方へ向く。瞳孔を縮める副交感線維も通るので散瞳も起こる。",
+     "reference": "国試解説サイト（PTカコモン 56-A058）https://st-toolbox.com/pt-kakomon/q/56-A058 で確認（公的資料での照合は未実施）"
+    },
+    {
+     "topic": "三叉神経の3つの枝",
+     "note": "三叉神経は眼神経（V1）・上顎神経（V2）・下顎神経（V3）に分かれる。V1とV2は感覚だけ、V3は感覚に加えて咀嚼筋などの運動も担う。",
+     "reference": "Wikipedia \"Tensor tympani muscle\" https://en.wikipedia.org/wiki/Tensor_tympani_muscle（V3が運動線維を含むこと）、明日へブログ 第56回午前56-60 https://asitahe.com/56ptot56-60national-examanation-am/（眼神経はV1の感覚枝）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-examanation-am/",
+     "title": "第56回（R3）共通問題56〜60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A058",
+     "title": "第56回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A058.html",
+     "title": "第56回理学療法士国家試験 午前問58（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extraocular_muscles",
+     "title": "Extraocular muscles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼神経」は名前に「眼」が付くが、三叉神経の感覚枝で運動は担わない。「視神経」も同じく感覚の神経。名前の似た神経で組合せを作るひっかけ。",
+   "memory_tip": "例外の2つだけ覚える：外側直筋は「外」転神経、上斜筋は滑車神経（上斜筋の腱が滑車を通る）。残りはすべて動眼神経。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／中耳・耳小骨",
+    "解剖学／脳神経"
+   ],
+   "stem": "中耳について正しいのはどれか。",
+   "choices": [
+    "キヌタ骨は鼓膜に接している。",
+    "耳管に分布する動脈は迷路動脈である。",
+    "アブミ骨筋の支配神経は下顎神経である。",
+    "キヌタ骨の短脚はアブミ骨と関節を形成する。",
+    "アブミ骨底は内耳の前庭窓にはまり込んでいる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "アブミ骨の底（足板）は内耳の入口である前庭窓（卵円窓）にはまり、輪状靱帯で留められて、振動を内耳のリンパへ伝える。ほかは、鼓膜に付く骨、耳管の動脈、アブミ骨筋の神経、キヌタ骨の脚の取り違えなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鼓膜に付いているのはツチ骨（ツチ骨柄）。耳小骨は鼓膜側からツチ骨→キヌタ骨→アブミ骨の順に並び、キヌタ骨は鼓膜に接しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "迷路動脈は脳底動脈（または前下小脳動脈）から出て内耳道を通り、内耳を養う動脈。耳管には分布しない。耳管を養う動脈は、頸鼓動脈（耳管の骨部）や上行咽頭動脈などで、資料によって挙げ方が違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アブミ骨筋は顔面神経の枝が支配する。下顎神経（三叉神経第3枝）が支配する中耳の筋は鼓膜張筋のほう。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "アブミ骨と関節（キヌタ・アブミ関節）をつくるのは、キヌタ骨の長脚の先（豆状突起）。短脚は靱帯で鼓室の後壁に留められている。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "アブミ骨底は前庭窓（卵円窓）にはまり込み、輪状靱帯で固定される。ピストンのように動いて、鼓膜の振動を内耳の外リンパに伝える。"
+     }
+    ],
+    "key_points": [
+     "耳小骨は鼓膜側からツチ骨→キヌタ骨→アブミ骨。鼓膜に付くのはツチ骨、前庭窓にはまるのはアブミ骨底。",
+     "アブミ骨筋＝顔面神経、鼓膜張筋＝下顎神経（三叉神経第3枝）。",
+     "キヌタ骨は長脚がアブミ骨と関節をつくり、短脚は鼓室後壁に靱帯で付く。",
+     "迷路動脈は内耳の動脈で、耳管には行かない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "耳小骨のつながり",
+     "note": "ツチ骨は鼓膜に付き、キヌタ骨と関節をつくる。キヌタ骨の長脚の先の豆状突起がアブミ骨頭と関節をつくり、アブミ骨底は前庭窓に輪状靱帯で付く。耳硬化症ではアブミ骨が前庭窓で固まり、伝音難聴が起こる。",
+     "reference": "Wikipedia \"Incus\" https://en.wikipedia.org/wiki/Incus、\"Stapes\" https://en.wikipedia.org/wiki/Stapes"
+    },
+    {
+     "topic": "中耳の筋（アブミ骨筋・鼓膜張筋）",
+     "note": "アブミ骨筋は顔面神経の枝が支配し、アブミ骨の動きを抑えて大きな音から内耳を守る（音響反射）。鼓膜張筋は下顎神経の枝が支配する。",
+     "reference": "Wikipedia \"Stapedius muscle\" https://en.wikipedia.org/wiki/Stapedius_muscle、\"Tensor tympani muscle\" https://en.wikipedia.org/wiki/Tensor_tympani_muscle"
+    },
+    {
+     "topic": "迷路動脈と耳管の血管",
+     "note": "迷路動脈は前下小脳動脈か脳底動脈から出て、内耳神経と一緒に内耳道を通り、内耳を養う。耳管の骨部には内頸動脈から出る頸鼓動脈が分布するとされる。耳管は中耳と鼻咽頭をつなぐ管で、骨部と軟骨部からなる。",
+     "reference": "Wikipedia \"Labyrinthine artery\" https://en.wikipedia.org/wiki/Labyrinthine_artery、\"Caroticotympanic arteries\" https://en.wikipedia.org/wiki/Caroticotympanic_arteries、\"Eustachian tube\" https://en.wikipedia.org/wiki/Eustachian_tube"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-examanation-am/",
+     "title": "第56回（R3）共通問題56〜60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A059",
+     "title": "第56回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A059.html",
+     "title": "第56回理学療法士国家試験 午前問59（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Caroticotympanic_arteries",
+     "title": "Caroticotympanic arteries（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Labyrinthine_artery",
+     "title": "Labyrinthine artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Incus",
+     "title": "Incus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stapes",
+     "title": "Stapes（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stapedius_muscle",
+     "title": "Stapedius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_tympani_muscle",
+     "title": "Tensor tympani muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "中耳の2つの筋の神経は入れ替えて出されやすい。アブミ骨筋（顔面神経）と鼓膜張筋（下顎神経）をセットで覚える。キヌタ骨の長脚・短脚も「短いほうがアブミ骨に届く」と思い込みやすい。",
+   "memory_tip": "音が入る順に「鼓膜→ツチ→キヌタ（長い脚で）→アブミ→前庭窓」と一筆書きで並べる。顔面神経麻痺で音が響いて聞こえる（聴覚過敏）のは、アブミ骨筋が働かなくなるため、と症状と結びつけると神経を取り違えにくい。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "運動学／下腿三頭筋",
+    "解剖学／体表解剖（触診）"
+   ],
+   "stem": "右下腿後面を図に示す。ヒラメ筋の触知部位で最も適切なのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ヒラメ筋は腓腹筋の深くにあり、ふくらはぎの上半分では腓腹筋に覆われて直接は触れにくい。腓腹筋の筋腹が終わってアキレス腱へ移る高さの下腿の外側縁（④）では、ヒラメ筋が表に出ているので触れやすい。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は膝窩に近い下腿の最上部。ヒラメ筋は膝より下の腓骨頭の後面や脛骨のヒラメ筋線から起こり、この高さでは腓腹筋の深くにあるか、まだ始まっていないため、表面からは触れない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は下腿上半分の内側のふくらみで、ここで触れるのは腓腹筋の内側頭の筋腹。ヒラメ筋はその奥にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③はふくらはぎのふくらみの外側寄りで、触れるのは腓腹筋の外側頭の筋腹。ヒラメ筋はその奥にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "図は右下腿を後ろから見ているので、画像の右側が外側。④は腓腹筋の筋腹が終わる高さの外側縁で、腓腹筋に覆われていないヒラメ筋が表に出ており、足首を底屈させると収縮を触れられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は踵に近い下腿の下端で、筋腹はほぼ終わりアキレス腱（踵骨腱）の部分になる。腱なのでヒラメ筋の筋腹を触れる場所としては適さない。"
+     }
+    ],
+    "key_points": [
+     "ヒラメ筋は腓腹筋の深層。触れるなら、腓腹筋の筋腹より下の、下腿の内側縁・外側縁。",
+     "後ろから見た図では、左右の向き（どちらが外側か）を先に決める。右下腿の後面なら画像の右が外側。",
+     "膝を曲げると二関節筋の腓腹筋がゆるむので、膝屈曲位での底屈ではヒラメ筋が主に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿三頭筋（腓腹筋とヒラメ筋）",
+     "note": "腓腹筋は大腿骨の内側顆・外側顆から起こる二関節筋で、ふくらはぎの丸いふくらみをつくる。ヒラメ筋はその深くにある平たい筋で、脛骨・腓骨から起こる単関節筋。両者は共通の踵骨腱（アキレス腱）で踵骨に付く。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 11.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs、Wikipedia \"Gastrocnemius muscle\" https://en.wikipedia.org/wiki/Gastrocnemius_muscle"
+    },
+    {
+     "topic": "ヒラメ筋の働きと神経",
+     "note": "ヒラメ筋は膝を曲げたときの底屈で特に強く働き（腓腹筋がゆるむため）、遅筋線維が多く立位の保持や歩行に役立つ。収縮で下肢の静脈血を心臓へ押し戻す筋ポンプにもなる。支配は脛骨神経。",
+     "reference": "Wikipedia \"Soleus muscle\" https://en.wikipedia.org/wiki/Soleus_muscle"
+    },
+    {
+     "topic": "膝窩筋",
+     "note": "膝窩筋は下腿後面の深層の筋で、大腿骨外側顆から起こり脛骨後面のヒラメ筋線より上に付く。荷重下で膝を曲げはじめるとき、大腿骨を外旋させて膝の「ロック」を外す役目をもつ。",
+     "reference": "Wikipedia \"Popliteus muscle\" https://en.wikipedia.org/wiki/Popliteus_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot56-60national-examanation-am/",
+     "title": "第56回（R3）共通問題56〜60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A060",
+     "title": "第56回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A060.html",
+     "title": "第56回理学療法士国家試験 午前問60（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+     "title": "OpenStax Anatomy and Physiology 2e, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Soleus_muscle",
+     "title": "Soleus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
+     "title": "Gastrocnemius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Popliteus_muscle",
+     "title": "Popliteus muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "ふくらはぎの一番ふくらんだ所（②③）を「下腿三頭筋」として選びたくなるが、そこは腓腹筋。ヒラメ筋は「その下・その横」で触れる。⑤のアキレス腱は筋腹ではない。",
+   "memory_tip": "ヒラメ（平目）は平たい魚のように腓腹筋の下に平たく敷かれた筋、と形で覚える。上に乗った腓腹筋の「はみ出した縁」から触る、と考える。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q60-1.webp"
+   ]
+  }
+ ]
+}

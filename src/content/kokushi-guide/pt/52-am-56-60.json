@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／下肢の筋と支配神経",
+    "解剖学／二重神経支配"
+   ],
+   "stem": "二重神経支配の筋はどれか。",
+   "choices": [
+    "長内転筋",
+    "大内転筋",
+    "中間広筋",
+    "半膜様筋",
+    "ヒラメ筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "二重神経支配とは、1つの筋が2つの別の神経から支配を受けること。大内転筋は、内転筋部が閉鎖神経、ハムストリング部が坐骨神経（脛骨神経部）の支配なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長内転筋は内転筋群の1つで、支配は閉鎖神経。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大内転筋は2つの部分からなる。内転筋部は閉鎖神経、坐骨結節から内転筋結節へ向かうハムストリング部は坐骨神経の脛骨神経部が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中間広筋は大腿四頭筋の1つで、支配は大腿神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半膜様筋は、坐骨神経の脛骨神経部だけに支配される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヒラメ筋は下腿後面の筋で、支配は脛骨神経。"
+     }
+    ],
+    "key_points": [
+     "大内転筋＝閉鎖神経＋坐骨神経（脛骨神経部）。",
+     "内転筋部は股関節の内転と屈曲、ハムストリング部は内転と伸展に働く。",
+     "大腿四頭筋は大腿神経、ヒラメ筋は脛骨神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ほかの二重神経支配の筋",
+     "note": "大腿二頭筋は、長頭が脛骨神経部、短頭が総腓骨神経部の支配。上腕筋は主に筋皮神経で、橈骨神経の枝も受ける。恥骨筋は大腿神経で、閉鎖神経の枝を受けることもある。",
+     "reference": "TeachMeAnatomy 大腿後面 https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/、上腕 https://teachmeanatomy.info/upper-limb/muscles/upper-arm/、大腿前面 https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/"
+    },
+    {
+     "topic": "大腿の区画と神経",
+     "note": "大腿の前面は大腿神経、内側は閉鎖神経、後面は坐骨神経が基本の担当。例外（大内転筋、大腿二頭筋短頭、恥骨筋）がよく問われる。",
+     "reference": "TeachMeAnatomy 大腿内側 https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/、大腿前面 https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/、大腿後面 https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/"
+    },
+    {
+     "topic": "下腿後面の筋と脛骨神経",
+     "note": "腓腹筋、ヒラメ筋、足底筋、膝窩筋、長趾屈筋など下腿後面の筋は脛骨神経の支配。腓腹筋は膝の屈曲にも働くが、ヒラメ筋は膝をまたがず、足関節の底屈が主な働き。",
+     "reference": "TeachMeAnatomy 下腿後面 https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前56～60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A056",
+     "title": "第52回PT国試 午前第56問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/",
+     "title": "Muscles of the Medial Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/",
+     "title": "Muscles of the Anterior Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/",
+     "title": "Muscles of the Posterior Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/",
+     "title": "Muscles of the Posterior Leg（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/upper-arm/",
+     "title": "Muscles of the Upper Arm（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「坐骨神経（脛骨神経部）」と「脛骨神経」は、ここでは同じ系統を指す。半膜様筋は坐骨神経の枝を受けるが、神経は1系統なので二重支配ではない。",
+   "memory_tip": "大内転筋は「内転筋の仲間」と「ハムストリングの仲間」が合わさった筋、と考えると神経が2つになる理由がつかめる。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／脳の血管支配",
+    "神経系／脳血管障害"
+   ],
+   "stem": "脳血管とその還流域の組合せで正しいのはどれか。",
+   "choices": [
+    "前大脳動脈 ── 黒質",
+    "中大脳動脈 ── 海馬",
+    "後大脳動脈 ── 視床",
+    "脳底動脈 ── Broca野",
+    "椎骨動脈 ── 中心前回"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "後大脳動脈は、後頭葉と側頭葉の内側などに加えて、枝（穿通枝）で視床にも血液を送る。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前大脳動脈は主に前頭葉・頭頂葉の内側面と脳梁を養う。黒質は中脳（脳幹）にあり、脳幹は椎骨・脳底動脈系の領域である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "海馬は主に後大脳動脈の枝から血液を受け、前脈絡叢動脈（内頸動脈の枝）も加わる。中大脳動脈の主な領域は大脳の外側面。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "視床には、後大脳動脈から分かれる穿通枝が入る。後大脳動脈の根元の穿通枝がつまると、視床梗塞が起こりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Broca野は優位半球の下前頭回の後部（大脳の外側面）にあり、中大脳動脈の領域。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中心前回（一次運動野）は、外側面が中大脳動脈、内側面（下肢の領域）が前大脳動脈の領域。椎骨動脈の主な領域は脳幹や小脳。"
+     }
+    ],
+    "key_points": [
+     "前大脳動脈＝大脳の内側面（下肢の運動野）、中大脳動脈＝外側面（顔・上肢の運動野、言語野）。",
+     "後大脳動脈＝後頭葉、側頭葉内側（海馬）、視床。",
+     "椎骨・脳底動脈＝脳幹と小脳。後大脳動脈は脳底動脈から分かれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "海馬の血管",
+     "note": "海馬には、後大脳動脈の枝と前脈絡叢動脈の枝が入る。30半球の解剖研究では、両方からの混合型が57%で、全体として後大脳動脈の寄与のほうがずっと大きかった。",
+     "reference": "Erdem A et al. J Neurosurg 1993（PubMed、要約のみ確認）https://doi.org/10.3171/jns.1993.79.2.0256、Tatu L, Vuillier F. Front Neurol Neurosci 2014（PubMed、要約のみ確認）https://doi.org/10.1159/000356440"
+    },
+    {
+     "topic": "閉塞した動脈と症状",
+     "note": "前大脳動脈では下肢に強い対側の麻痺、中大脳動脈では顔と上肢に強い麻痺や失語・無視、後大脳動脈では対側の同名半盲や記憶の障害が目安になる。",
+     "reference": "MSD Manual Professional, Overview of Stroke https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    },
+    {
+     "topic": "視床の穿通枝の変異",
+     "note": "左右の視床の内側部へ行く血管が、片側の後大脳動脈から出る1本の幹から分かれる変異があり、Percheron動脈と呼ばれる。ここがつまると両側の視床に梗塞が起こりうる。",
+     "reference": "Yarmohammadi H et al. J Neurointerv Surg 2011（PubMed、要約のみ確認）https://doi.org/10.1136/jnis.2010.003293"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前56～60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A057",
+     "title": "第52回PT国試 午前第57問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke",
+     "title": "Overview of Stroke（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3171/jns.1993.79.2.0256",
+     "title": "Microsurgical anatomy of the hippocampal arteries（Erdem 1993、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1159/000356440",
+     "title": "Structure and vascularization of the human hippocampus（Tatu 2014、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "海馬は側頭葉にあるが、中大脳動脈ではなく後大脳動脈が中心。前脈絡叢動脈を挙げる解説もあり、資料により表現が違う（両方が関わる）。",
+   "memory_tip": "大脳は「内側は前、外側は中、後ろと下は後」と、3本の大脳動脈の持ち場で整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "生理学／大脳辺縁系",
+    "神経系／記憶と運動"
+   ],
+   "stem": "大脳辺縁系とその働きの組合せで正しいのはどれか。",
+   "choices": [
+    "海馬 ── 体温調節",
+    "嗅球 ── 内分泌",
+    "視床下部 ── 長期記憶",
+    "帯状回 ── 運動学習",
+    "扁桃体 ── 短期記憶"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "帯状回の前部には帯状皮質運動野があり、報酬などの結果をもとに動きを選ぶことに関わる。ほかの4つは部位と働きの対応がずれているので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "海馬は、新しい出来事を長期記憶にする働きが中心。体温調節の中枢は視床下部。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "嗅球は、鼻の嗅神経細胞からの入力を受けて嗅皮質へ送る、嗅覚情報処理の場所。内分泌を調節する中枢は視床下部。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視床下部は、自律神経・内分泌・体温などの調節中枢。長期記憶をつくることに中心的に関わるのは海馬。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "帯状回（帯状皮質）は情動との関わりが知られるほか、運動に関わる領域を持つ。選択肢の中では運動学習との組合せが正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "扁桃体は恐怖などの情動と、その発現に中心的に関わる。短期記憶（ワーキングメモリー）で重要とされるのは、主に前頭前皮質などである。"
+     }
+    ],
+    "key_points": [
+     "海馬＝記憶（長期記憶の形成）。",
+     "扁桃体＝情動（恐怖・不安）。",
+     "視床下部＝自律神経・内分泌・体温。",
+     "帯状回＝情動に加えて、動きの選択などにも関わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "帯状皮質運動野",
+     "note": "サルの研究では、帯状皮質運動野の前方部の神経細胞が、期待される報酬に応じて動きを選ぶ処理に関わると報告されている。前部帯状皮質は、運動の制御、意欲、認知が重なり、意図を行動に移す位置にあるとする総説もある。",
+     "reference": "Shima K, Tanji J. Science 1998（PubMed、要約のみ確認）https://doi.org/10.1126/science.282.5392.1335、Paus T. Nat Rev Neurosci 2001（PubMed、要約のみ確認）https://doi.org/10.1038/35077500"
+    },
+    {
+     "topic": "記憶の分け方",
+     "note": "保持時間では、感覚記憶・短期記憶（数十秒程度）・長期記憶に分ける（心理学）。臨床では即時記憶・近時記憶・遠隔記憶という言い方もする。内容では陳述記憶（出来事・知識）と非陳述記憶（手続き記憶など）に分ける。",
+     "reference": "脳科学辞典「記憶の分類」https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E"
+    },
+    {
+     "topic": "海馬の障害でおこること",
+     "note": "海馬を含む側頭葉内側を手術で切除した例では、知能は保たれたまま、手術後の出来事を覚えられない強い前向性健忘がおきた。数年より前の記憶は思い出せたため、海馬は記憶をつくる過程で注目されるようになった。",
+     "reference": "脳科学辞典「海馬」https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前56～60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A058",
+     "title": "第52回PT国試 午前第58問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E3%83%AF%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC",
+     "title": "ワーキングメモリー（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC",
+     "title": "海馬（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%89%81%E6%A1%83%E4%BD%93",
+     "title": "扁桃体（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E8%A6%96%E5%BA%8A%E4%B8%8B%E9%83%A8",
+     "title": "視床下部（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E5%97%85%E7%90%83",
+     "title": "嗅球（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1126/science.282.5392.1335",
+     "title": "Role for cingulate motor area cells in voluntary movement selection based on reward（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/35077500",
+     "title": "Primate anterior cingulate cortex（Paus 2001、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「海馬＝短期記憶」と書く解説もあるが、資料により表現が違う。短期記憶・ワーキングメモリーでは前頭前皮質などが重要とされ、海馬の障害でまず目立つのは、新しいことを長く覚えられないこと。",
+   "memory_tip": "はっきりした担当（海馬＝記憶、扁桃体＝情動、視床下部＝体温・内分泌、嗅球＝におい）を先に消すと、帯状回が残る。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "生理学／内分泌",
+    "生理学／カルシウム代謝"
+   ],
+   "stem": "同一の臓器から分泌されるホルモンの組合せで誤っているのはどれか。",
+   "choices": [
+    "アルドステロン ── コルチゾール",
+    "インスリン ── グルカゴン",
+    "エリスロポエチン ── レニン",
+    "オキシトシン ── バソプレシン",
+    "カルシトニン ── パラトルモン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "カルシトニンは甲状腺、パラトルモン（副甲状腺ホルモン）は副甲状腺から分泌され、臓器が違う。「誤っている」組合せを選ぶので正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "組合せは正しい（選ばない）。アルドステロンもコルチゾールも副腎皮質から分泌される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "組合せは正しい（選ばない）。インスリン（β細胞）もグルカゴン（α細胞）も、膵臓の膵島（ランゲルハンス島）から分泌される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "組合せは正しい（選ばない）。エリスロポエチンもレニンも腎臓から分泌される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "組合せは正しい（選ばない）。オキシトシンもバソプレシンも、視床下部でつくられ、下垂体後葉から分泌される。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤った組合せなので、これが正答。カルシトニンは甲状腺の傍濾胞細胞、パラトルモンは副甲状腺から分泌される。"
+     }
+    ],
+    "key_points": [
+     "カルシトニン＝甲状腺（傍濾胞細胞）、血中カルシウムを下げる方向。",
+     "パラトルモン＝副甲状腺、血中カルシウムを上げる。",
+     "下垂体後葉の2つ（オキシトシン、バソプレシン）は、つくる場所は視床下部。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "パラトルモンの働き",
+     "note": "血中カルシウムが下がると分泌され、骨からのカルシウム放出、腎臓での再吸収を増やし、活性型ビタミンDを介して腸からの吸収も増やす。血中カルシウムが上がると分泌が抑えられる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 17.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands"
+    },
+    {
+     "topic": "副腎皮質の3層",
+     "note": "外側から球状帯・束状帯・網状帯。アルドステロン（鉱質コルチコイド）は球状帯、コルチゾール（糖質コルチコイド）は束状帯が主な産生場所。内側の髄質はカテコールアミンを出す。",
+     "reference": "OpenStax 17.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "腎臓のホルモン関連の働き",
+     "note": "腎臓は、レニン（血圧の調節系の出発点となる酵素）を傍糸球体細胞から出し、低酸素に応じてエリスロポエチンをつくって赤血球を増やす。ビタミンDの活性化も担う。",
+     "reference": "OpenStax 25.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney、17.10 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前56～60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A059",
+     "title": "第52回PT国試 午前第59問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+     "title": "17.3 The Pituitary Gland and Hypothalamus（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+     "title": "17.4 The Thyroid Gland（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+     "title": "17.5 The Parathyroid Glands（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "17.6 The Adrenal Glands（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+     "title": "17.9 The Endocrine Pancreas（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+     "title": "17.10 Organs with Secondary Endocrine Functions（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+     "title": "25.4 Microscopic Anatomy of the Kidney（OpenStax）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "この問題の○×は「正答として選ぶかどうか」で付けている。1〜4は記述が正しいから×、5は記述が誤りだから○。問題文の「誤っている」を読み落とさない。",
+   "memory_tip": "甲状腺と副甲状腺は、場所は近いが別の臓器。どちらもカルシウムに関わるので、分けて覚える。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／感覚器（視覚器）",
+    "生理学／瞳孔の自律神経支配"
+   ],
+   "stem": "視覚器で正しいのはどれか。",
+   "choices": [
+    "毛様体には血管がない。",
+    "虹彩には瞳孔散大筋がある。",
+    "眼動脈は外頸動脈の分枝である。",
+    "眼球壁外膜は強膜と内膜からなる。",
+    "角膜には血管が多数分布している。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "虹彩には、瞳孔を広げる瞳孔散大筋と、縮める瞳孔括約筋という2つの平滑筋がある。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "毛様体は、虹彩・脈絡膜とともに眼球の血管膜（ぶどう膜）をつくり、血管がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "虹彩の放射状の線維（瞳孔散大筋）は交感神経の支配で、収縮すると散瞳する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "眼動脈は内頸動脈の枝。外頸動脈の枝ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "眼球壁の外膜（線維膜）は、強膜と角膜からなる。内膜は網膜で、別の層。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "角膜には正常では血管がない。無血管であることが透明さを保つのに役立っている。"
+     }
+    ],
+    "key_points": [
+     "眼球壁は3層：外膜（角膜・強膜）、中膜（虹彩・毛様体・脈絡膜）、内膜（網膜）。",
+     "瞳孔散大筋＝交感神経で散瞳、瞳孔括約筋＝副交感神経（動眼神経）で縮瞳。",
+     "眼動脈は内頸動脈の枝。角膜は無血管。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "瞳孔の対光反射",
+     "note": "光の情報は視神経で中枢へ伝わる。明るいと、Edinger-Westphal核から動眼神経・毛様体神経節を経て輪状の筋が縮み、縮瞳する。散瞳の交感神経は、上頸神経節を経て虹彩の放射状の筋に届く。",
+     "reference": "OpenStax 15.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+    },
+    {
+     "topic": "毛様体の働き",
+     "note": "毛様体は毛様体筋と毛様体突起からなる。毛様体筋の収縮でチン小帯の張りが変わり、水晶体の形が変わる（ピント調節）。毛様体は房水の産生にも関わる。",
+     "reference": "TeachMeAnatomy The Eyeball https://teachmeanatomy.info/head/organs/eye/eyeball/"
+    },
+    {
+     "topic": "角膜の無血管性",
+     "note": "角膜は正常では血管もリンパ管もなく、その状態を積極的に保っている。炎症などで血管が入り込むと、透明さが失われて視力に影響する。",
+     "reference": "Cursiefen C. Chem Immunol Allergy 2007（PubMed、要約のみ確認）https://doi.org/10.1159/000099253"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku56-60national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前56～60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A060",
+     "title": "第52回PT国試 午前第60問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/eye/eyeball/",
+     "title": "The Eyeball（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+     "title": "15.2 Autonomic Reflexes and Homeostasis（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1159/000099253",
+     "title": "Immune privilege and angiogenic privilege of the cornea（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内膜」「中膜」は眼球の層の名前。外膜の中身として挙げるのは角膜と強膜だけ。",
+   "memory_tip": "光が通る所（角膜・水晶体・硝子体）には血管がない、と理由と一緒に覚える。"
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "評価学／MMTの検査肢位"
+   ],
+   "stem": "Danielsらの徒手筋力テストにおいて座位で筋力3を判定できるのはどれか。",
+   "choices": [
+    "大胸筋",
+    "肩甲下筋",
+    "上腕三頭筋",
+    "下腿三頭筋",
+    "ハムストリングス"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は3の上腕三頭筋です。基本の肢位は腹臥位ですが、出題当時の版（第9版）には、段階3〜5を座位で行う別法があります。検査肢位は版で変わるため、新しい版では扱いが違うとする解説もあります。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大胸筋（肩の水平内転）の段階3は背臥位で判定します。座位では腕が水平に動くため、重力に逆らう運動になりません。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩甲下筋（肩の内旋）の段階3は、出題当時の版では腹臥位で、台から垂らした前腕を動かして判定します。第10版では座位が基本に変わったとする解説があります。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "座位で肩を90度外転した位置に上腕を支え、曲げた肘を伸ばす別法で、段階3〜5を判定できます。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下腿三頭筋の段階3は、立位で踵を上げて判定します。座位の底屈では、体重を持ち上げる運動になりません。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ハムストリングス（膝の屈曲）の段階3は腹臥位で判定します。座位で膝を曲げると下腿は下向きに動くため、重力に逆らいません。"
+     }
+    ],
+    "key_points": [
+     "段階3は、抵抗なしで、重力に抗して可動域を動かせる段階。",
+     "大胸筋は背臥位、ハムストリングスは腹臥位、下腿三頭筋は立位。",
+     "上腕三頭筋は腹臥位が基本で、第9版には座位の別法がある。",
+     "肩の回旋などは版で検査肢位が変わる。問題の年と教科書の版を確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上腕三頭筋の2つの肢位",
+     "note": "基本は腹臥位で、肩を90度外転し、前腕を台の外に垂らして肘を伸ばします。別法は座位で、検者が後ろから上腕を肩90度外転位に支え、肘を伸ばしてもらいます。腹臥位では二関節筋の働きが不利になり、低く判定される可能性も指摘されています。",
+     "reference": "手外科の教育サイトの筋力テスト解説（第9版を参考文献に記載）https://learn.handsurgeryprimer.org/taxonomy/term/288"
+    },
+    {
+     "topic": "段階3の基本の肢位一覧",
+     "note": "第8版にもとづく一覧表では、水平内転は背臥位、肩の内旋は腹臥位、肘の伸展は腹臥位、膝の屈曲は腹臥位、足の底屈は立位とされています。別法は一覧に載っていないことがあります。",
+     "reference": "神奈川県作業療法士会の徒手筋力テスト記録表（上肢）https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_u.pdf （下肢・体幹）https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_l.pdf"
+    },
+    {
+     "topic": "版による違い",
+     "note": "第10版では、肩の内旋・外旋は座位が基本になり、腹臥位は別法になったと解説されています。上腕三頭筋も腹臥位を中心とした説明に変わったとする解説があります。今の教科書で学ぶときは、版ごとの肢位を原典で確かめてください。",
+     "reference": "国試解説の本文で確認 https://note.com/sixty_valley/n/n124718f4907e 、https://asitahe.com/summary-questions-about-mmt/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B026",
+     "title": "第54回理学療法士国家試験 午後 第26問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題26～30】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/summary-questions-about-mmt/",
+     "title": "MMTについての問題まとめ・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://note.com/sixty_valley/n/n124718f4907e",
+     "title": "第58回理学療法士国家試験 午後1-5の解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://learn.handsurgeryprimer.org/taxonomy/term/288",
+     "title": "Muscle Test: Triceps（Hand Surgery Resource）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_u.pdf",
+     "title": "徒手筋力テスト（上肢）記録表",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_l.pdf",
+     "title": "徒手筋力テスト（下肢・体幹）記録表",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "新しい版の肢位で考えると、肩甲下筋を選びたくなることがあります。この回の公式の正答は上腕三頭筋です。",
+   "memory_tip": "その肢位で「動きが重力に逆らう向きか」を1つずつ確かめる。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／疼痛評価（NRS）",
+    "評価学／尺度の種類"
+   ],
+   "stem": "NRS（numerical rating scale）で正しいのはどれか。",
+   "choices": [
+    "順序尺度である。",
+    "10段階で評価する。",
+    "疼痛の性質を評価する。",
+    "患者間の比較に有効である。",
+    "幼児の疼痛評価に使用される。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "NRSは、痛みの強さを0（痛みなし）から10（想像できる最悪の痛み）までの数字で答えてもらう方法。数字の大小で順番はつけられるが、1目盛りの差が同じ大きさとは限らないので、順序尺度に分類される。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "6は3より強い、と順位は言える。しかし、3から4への差と8から9への差が同じ量とは保証できず、「6は3の2倍痛い」とも言えない。したがって間隔尺度や比率尺度ではなく、順序尺度。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "0を含めた0〜10の11段階で評価する。「10段階」という言い方は誤り。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "NRSが測るのは痛みの「強さ」。痛みの性質（ずきずき、刺すような、など）を評価するのは、McGill疼痛質問票のような質問票。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "痛みの感じ方や数字のつけ方は人によって違うので、患者どうしの比較には向かない。同じ患者の経過や治療前後の変化を見るのに使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "数の大きさを理解し、それを痛みに当てはめる力が必要。幼児には難しく、表情の絵から選ぶ方法（フェイススケール）が使われる。NRSの妥当性が確かめられている子どもは、研究では6〜12歳の範囲で、年齢の下限はまだ決まっていない。"
+     }
+    ],
+    "key_points": [
+     "NRS：0〜10の11段階、痛みの強さを数字で答える、順序尺度。",
+     "痛みの強さは主観的なので、同じ人の前後比較に使い、患者間の比較には使わない。",
+     "痛みの性質を見るならMcGill疼痛質問票など。強さを見るならNRS・VAS・フェイススケール。",
+     "幼児や、数の概念が難しい人にはフェイススケールを使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NRS・VAS・VRSの比較",
+     "note": "痛みの強さを1つの軸で測る方法として、NRS（数字）、VRS（言葉）、VAS（線上に印）がある。成人では、NRSとVAS、VRSを比べた19の研究のうち15で、NRSのほうが答えやすさ（協力のしやすさ）が高かった。NRSとVASの得点は、おおむね対応している。",
+     "reference": "Hjermstad MJ et al. J Pain Symptom Manage 2011（要約のみ確認）https://europepmc.org/article/MED/21621130"
+    },
+    {
+     "topic": "子どもの痛みの自己申告",
+     "note": "5歳以上の多くの子どもは、年齢に合った道具と説明があれば、痛みの強さを自分で答えられる。NRS（0〜10）は、8〜12歳の学童と6〜16歳の手術後の子どもで妥当性が示されたが、年齢の下限はまだ明らかでなく、子どもはフェイススケールを好む傾向があった。資料によって「何歳から」の書き方が違うため、国試では「幼児にはNRSでなくフェイススケール」と覚える。",
+     "reference": "von Baeyer CL. Pain Res Manag 2006 https://europepmc.org/article/MED/16960632、Miró J et al. Eur J Pain 2009（どちらも要約のみ確認）https://europepmc.org/article/MED/19726211"
+    },
+    {
+     "topic": "高齢者の痛みの自己評価",
+     "note": "認知機能が保たれた高齢者では、NRS、アイオワ疼痛温度計、簡易疼痛質問票（BPI短縮版）などが使える、という総説がある。認知症などで自己申告が難しい人には、表情や行動を観察する別の評価を使う。",
+     "reference": "Kang Y, Demiris G. Int J Older People Nurs 2018（要約のみ確認）https://europepmc.org/article/MED/28980440"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B027",
+     "title": "第54回 理学療法士国家試験 午後 第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/25099262",
+     "title": "Overbeek CL et al. PROMIS physical function and QuickDASH（Clin Orthop Relat Res 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/21621130",
+     "title": "Hjermstad MJ et al. NRS, VRS, VAS in adults: systematic review. J Pain Symptom Manage 2011",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/19726211",
+     "title": "Miró J et al. Evidence for the use of a numerical rating scale to assess the intensity of pediatric pain. Eur J Pain 2009",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/16960632",
+     "title": "von Baeyer CL. Children's self-reports of pain intensity. Pain Res Manag 2006",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/28980440",
+     "title": "Kang Y, Demiris G. Self-report pain assessment tools for cognitively intact older adults. Int J Older People Nurs 2018",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「10段階」と「11段階」の言い回しに注意。目盛りは0〜10なので11段階。また、NRSは「数字がついているから間隔尺度」と思いがちだが、痛みの強さの差が等間隔である保証はなく、順序尺度として扱う。",
+   "memory_tip": "NRSは「数字で答える痛みの強さの物差し。順位はわかるが、差の大きさは比べられない」と整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／歩行分析",
+    "運動学／加齢による歩行の変化"
+   ],
+   "stem": "若年者と比較した高齢者の歩行で正しいのはどれか。",
+   "choices": [
+    "歩隔は狭くなる。",
+    "歩幅は大きくなる。",
+    "腕の振りは減少する。",
+    "両脚支持期は短くなる。",
+    "遊脚相における足尖と床面との距離は大きくなる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "高齢者の歩行は、筋力やバランスの低下を補うため、速さより安定を優先した形になる。歩隔は広がり、歩幅は小さくなり、両脚支持期は長くなる。体幹・骨盤の回旋が小さくなり、腕の振りも小さくなる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歩隔は狭くなるのではなく、広くなる。支持基底面を広げて左右の安定を確保するため。健常高齢者の歩行を整理した総説でも、歩幅は短く、歩隔は広い、と報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "歩幅は大きくなるのではなく、小さくなる。股関節の伸展や足関節底屈による蹴り出しが弱まり、歩行速度も下がるため。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "加齢とともに腕の振りの大きさは小さくなる。体幹・骨盤の回旋が小さくなることとあわせて説明される。年代別に歩行を調べた研究でも、腕振りの大きさは年齢が高いほど小さかった。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "両脚支持期は短くなるのではなく、長くなる。両足で支える時間を長くして安定を得ているため。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遊脚相の足尖と床との距離は、大きくなるとは言えない。解説では、股・膝の屈曲や足関節の背屈が不十分になり、距離は小さくなってつまずきやすい、と説明される。ただし、実測した研究では、通常の歩行で若年者と高齢者に差がないものもあり、資料により表現が違う。いずれにせよ、高齢者のほうが大きくなる、という選択肢の文は正しくない。"
+     }
+    ],
+    "key_points": [
+     "高齢者の歩行：歩行速度・歩幅は小さくなり、歩隔は広がり、両脚支持期は長くなる。",
+     "腕の振りや、体幹・骨盤の回旋は小さくなる。",
+     "これらは、転ばないように安定を優先した変化と考える。",
+     "足尖と床との距離（トウクリアランス）は、「大きくなる」とはならない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加齢による歩行パラメータの変化",
+     "note": "健常高齢者の歩行を整理した総説（42の研究）では、歩行速度の低下、歩幅の短縮、歩隔の拡大（若年者より約41%大きい）、両脚支持期の延長が報告されている。著者らは、これらを、安定を高め、転倒を減らし、歩行のエネルギー消費を抑えるための代償と考えている。",
+     "reference": "Aboutorabi A et al. Aging Clin Exp Res 2016（要約のみ確認）https://europepmc.org/article/MED/26210370"
+    },
+    {
+     "topic": "腕の振りと加齢",
+     "note": "年代別の歩行の研究では、腕振りの大きさは、すべての条件で年齢が高いほど小さかった。腕の振りは、歩行のエネルギー消費を下げ、安定に役立つ。若年者・高齢者のどちらでも、腕振りをなくすと歩行時のエネルギー消費が5〜6%増えた、という実験がある。",
+     "reference": "Mirelman A et al. PLoS One 2015 https://europepmc.org/article/MED/26305896、Ortega JD et al. J Biomech 2008（どちらも要約のみ確認）https://europepmc.org/article/MED/18814873"
+    },
+    {
+     "topic": "トウクリアランス（足尖と床との距離）",
+     "note": "遊脚中の足尖と床との最小の距離（最小トウクリアランス）は、つまずきやすさの指標になる。最近の研究では、通常の速さの歩行では若年者と高齢者で有意差がなかった（約5.75cmと約5.45cm）。一方、スリップ（滑り）を与えると、高齢者はこの距離を若年者ほど増やせなかった。また、最大努力の歩行では、むしろ高齢者のほうが高い値だった。年齢だけで一方向に決まらず、条件による。",
+     "reference": "Gelinne AM et al. PLoS One 2025 https://europepmc.org/article/MED/40408347、Sato H et al. J Biomech 2026（どちらも要約のみ確認）https://europepmc.org/article/MED/43008672"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B028",
+     "title": "第54回 理学療法士国家試験 午後 第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/26210370",
+     "title": "Aboutorabi A et al. The effect of aging on gait parameters in able-bodied older subjects: a literature review. Aging Clin Exp Res 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/26305896",
+     "title": "Mirelman A et al. Effects of aging on arm swing during gait: the role of gait speed and dual tasking. PLoS One 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/18814873",
+     "title": "Ortega JD et al. Effects of aging and arm swing on the metabolic cost of stability in human walking. J Biomech 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/40408347",
+     "title": "Gelinne AM et al. The impact of slip perturbations on minimum toe clearance during walking in younger and older adults. PLoS One 2025",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/43008672",
+     "title": "Sato H et al. Gait kinematics and toe-clearance in younger and healthy older adults. J Biomech 2026",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「高齢者は足を高く上げる」というイメージで5を選ばない。つまずきやすいのは、足が上がりにくいため。また、「歩幅が大きいほど元気」ではなく、高齢者は歩幅が小さくなる。",
+   "memory_tip": "安定を優先した歩き方、と考える。支持は「広く（歩隔）・長く（両脚支持期）」、動きは「小さく（歩幅・腕の振り・足の持ち上げ）」。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "義肢装具学／下腿義足の静的アライメント",
+    "義肢装具学／ソケットの調整"
+   ],
+   "stem": "下腿義足の静的アライメントにおいて、つま先の浮き上がりが観察され、膝折れを起こしそうな不安定感の訴えがあった。ソケットへの対応で適切なのはどれか。",
+   "choices": [
+    "外側へ移動させる。",
+    "後方へ移動させる。",
+    "内側へ移動させる。",
+    "初期屈曲角度を減らす。",
+    "初期内転角度を減らす。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "つま先が浮き上がり、膝折れしそうな不安定感がある、というのは、下腿義足のソケットの初期屈曲角度が大きすぎるときの所見。矢状面（前後方向）の問題なので、ソケットの初期屈曲角度を減らして対応する。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ソケットを外側へ移動させるのは、内外側（前額面）の調整。つま先の浮きや膝折れ感は矢状面の問題なので、この調整では直らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ソケットの後方移動は、足底が平らに接地していても膝折れが起こりやすい場合などに使う前後位置の調整。屈曲角度が大きすぎるために起きている今回の所見には合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内側への移動も、選択肢1と同じ前額面の調整で、つま先の浮きや膝折れ感には対応しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "初期屈曲角度を減らすと、つま先の浮きと膝折れしそうな不安定感が改善する。矢状面で起きた現象には、矢状面の調整（屈曲角度）で対応する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "初期内転角度は前額面の調整で、靴の外側が浮くような場合に用いる。つま先の浮きとは対応しない。"
+     }
+    ],
+    "key_points": [
+     "つま先が浮く＋膝折れ感は、ソケットの初期屈曲角度が大きすぎる所見。屈曲角度を減らす。",
+     "まず、観察した現象がどの面（矢状面・前額面）の問題かを見分ける。",
+     "前額面の現象（足部の内側・外側が浮く、膝の側方の動揺）は、ソケットの内外側位置や内転角度で調整する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "義足のアライメント調整の流れ",
+     "note": "アライメントは、ベンチアライメント（ソケットを約5度屈曲した位置から調整を始める）、静的アライメント（立位で、骨盤の高さと足部が床に平らに接地しているかを確認する）、動的アライメント（歩かせて調整する）の順で整える。足部の位置が不適切だったり、姿勢・バランスが悪かったりすれば、再調整する。",
+     "reference": "Hashimoto H et al. Sci Rep 2023（全文のうち前半を確認）https://europepmc.org/article/PMC/PMC9831980"
+    },
+    {
+     "topic": "調整する面の順序（矢状面と前額面）",
+     "note": "下腿義足を歩行中に調整した研究では、前額面（冠状面）のモーメントは前額面・矢状面・水平面のどの調整にも反応したが、矢状面のモーメントは矢状面の調整にだけ反応した。著者らは、アライメント調整は最後に前額面で決めるのがよい、と結論している。",
+     "reference": "Hashimoto H et al. Sci Rep 2023（全文のうち前半を確認）https://europepmc.org/article/PMC/PMC9831980"
+    },
+    {
+     "topic": "ソケットの角度を変えた研究",
+     "note": "下腿義足の10人で、ソケットの屈曲・伸展を2・4・6度ずつ変えて歩かせた研究では、前額面の角度と、前額面・矢状面の平行移動を変えたときにソケットにかかるモーメントの変化が明らかだったが、矢状面の角度を変えた場合には明らかな関係は見られなかった。数度の角度変化の影響は、測る指標によって見え方が違う、という点に注意する。",
+     "reference": "Kobayashi T et al. J Biomech 2014（要約のみ確認）https://europepmc.org/article/MED/24612718"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B029",
+     "title": "第54回 理学療法士国家試験 午後 第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/PMC/PMC9831980",
+     "title": "Hashimoto H et al. A proper sequence of dynamic alignment in transtibial prosthesis: insight through socket reaction moments. Sci Rep 2023",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/24612718",
+     "title": "Kobayashi T et al. Effect of prosthetic alignment changes on socket reaction moment impulse during walking in transtibial amputees. J Biomech 2014",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢が「外側・後方・内側・屈曲・内転」と並んでいるので、位置を動かせばよい、と考えがち。まず、現象が矢状面か前額面かを区別すると、屈曲角度の1つに絞れる。",
+   "memory_tip": "「前後方向の問題（つま先・膝折れ）は屈曲角度、左右方向の問題は内外側位置・内転角度」と、面ごとに分けて考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "整形外科学／変形性膝関節症",
+    "評価学／異常歩行"
+   ],
+   "stem": "膝関節内反変形のある変形性膝関節症患者にみられる歩行の特徴はどれか。2つ選べ。",
+   "choices": [
+    "立脚相：外側スラスト",
+    "立脚相：立脚側への体幹傾斜",
+    "立脚相：立脚肢の反張膝",
+    "遊脚相：分回し",
+    "遊脚相：遊脚側の骨盤下制"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "膝が内反した変形性膝関節症では、荷重すると膝の内側に負担が集中する（膝内転モーメントが大きい）。その結果として立脚相に膝が外側へ急に動く外側スラストがみられ、さらに、膝の負担を減らすために体幹を立脚側へ傾ける。正答は1と2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "外側スラスト（立脚相で膝が外側へ動揺する）は、内反膝の変形性膝関節症の代表的な歩行所見。内側の関節裂隙が狭くなり、外側の靭帯・関節包がゆるむことなどで起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "体幹を立脚側へ傾けると、重心線が膝の中心に近づき、膝内転モーメント（内側への負担）が減る。痛みや内側の負担を軽くするための代償で、内側型の膝OAで研究されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "反張膝は、立脚相に膝が過伸展する所見で、片麻痺などでみられる。内反膝の変形性膝関節症では、膝が伸びきらない（伸展制限）ことが多く、方向が逆。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "分回しは、遊脚相に下肢を外へ回して振り出す動作で、足が床に引っかかりやすいときの代償。片麻痺や膝の伸展拘縮などでみられ、内反膝OAの特徴ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遊脚側の骨盤下制は、立脚側の中殿筋の筋力低下で起こるトレンデレンブルグ徴候で、股関節疾患に多い所見。内反膝OAの特徴ではない。"
+     }
+    ],
+    "key_points": [
+     "内反膝OA：荷重で膝の内側に負担が集中し、立脚相に外側スラストが出る。",
+     "体幹を立脚側へ傾けると、膝の内側の負担（膝内転モーメント）が減る。立脚相の前額面での代償。",
+     "反張膝・分回しは片麻痺など、遊脚側の骨盤下制は中殿筋の筋力低下（トレンデレンブルグ徴候）で出る所見。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "膝内転モーメントを減らす歩き方",
+     "note": "膝内転モーメントは、膝の内側にかかる負荷の指標。系統的レビュー（24の研究）では、杖を反対側の手で使う、歩隔を広げる、膝を内側へ寄せる、股関節を内旋する、体幹を外側（痛い側）へ傾ける、などで膝内転モーメントが減った。内側型の膝OAの22人では、体幹の傾きを6・9・12度と大きくするほど、膝内転モーメントが段階的に減った（ただし痛みはその場では変わらなかった）。",
+     "reference": "Simic M et al. Arthritis Care Res 2011 https://europepmc.org/article/MED/20981808、Simic M et al. Arthritis Care Res 2012 https://europepmc.org/article/MED/22556125（どちらも要約のみ確認）"
+    },
+    {
+     "topic": "体幹を傾ける方法と膝を内側に寄せる方法の比較",
+     "note": "内側型の膝OAの30人で、体幹を傾ける方法と、膝を内側へ寄せる方法の両方が膝内転モーメントを減らした。体幹の傾きのほうが、ピークと積算値の減少が大きく、79%の人で効果が大きかった。著者らは、人によって、効果の大きい方法を選ぶのがよい、としている。",
+     "reference": "Gerbrands TA et al. Gait Posture 2017（要約のみ確認）https://europepmc.org/article/MED/27838568"
+    },
+    {
+     "topic": "外側スラストと分回し",
+     "note": "外側スラストは、慣性センサーや3次元動作解析で測れる。早期の膝OAでは、体重をかけたときの内側半月板の逸脱の増え方と関係があった（44膝）。高位脛骨骨切り術後の研究では、外側スラストが約3度以下だと経過が良好だった。分回しは、脳卒中後の「膝が曲がりにくい歩行」で、足尖が床に引っかかるのを避けるための前額面の代償運動として説明される。",
+     "reference": "Ishii Y et al. J Orthop Sci 2020 https://europepmc.org/article/MED/31350063、Azuma T et al. J Phys Ther Sci 2023 https://europepmc.org/article/MED/37266363、Sulzer JS et al. Stroke 2010 https://europepmc.org/article/MED/20576947（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B030",
+     "title": "第54回 理学療法士国家試験 午後 第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/20981808",
+     "title": "Simic M et al. Gait modification strategies for altering medial knee joint load: a systematic review. Arthritis Care Res 2011",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/22556125",
+     "title": "Simic M et al. Trunk lean gait modification and knee joint load in people with medial knee osteoarthritis. Arthritis Care Res 2012",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/27838568",
+     "title": "Gerbrands TA et al. Lateral trunk lean and medializing the knee as gait strategies for knee osteoarthritis. Gait Posture 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/31350063",
+     "title": "Ishii Y et al. Increase in medial meniscal extrusion in the weight-bearing position observed on ultrasonography correlates with lateral thrust in early-stage knee osteoarthritis. J Orthop Sci 2020",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/37266363",
+     "title": "Azuma T et al. Association between clinical symptoms and lateral thrust 12 months after high tibial osteotomy. J Phys Ther Sci 2023",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/20576947",
+     "title": "Sulzer JS et al. Preswing knee flexion assistance is coupled with hip abduction in people with stiff-knee gait after stroke. Stroke 2010",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "遊脚相の選択肢（分回し、骨盤下制）は、膝が悪い人にありそうに見えるが、どちらも別の病態（片麻痺、中殿筋の筋力低下）の所見。内反膝OAの特徴は、立脚相の前額面（外側スラスト、体幹の傾き）に出る。",
+   "memory_tip": "「内反膝＝膝の内側に負担」。膝が外へ振られる（外側スラスト）のと、膝に体を寄せて負担を逃がす（体幹を立脚側へ傾ける）、をセットで覚える。"
+  }
+ ]
+}

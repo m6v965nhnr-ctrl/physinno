@@ -1,0 +1,534 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "高次脳機能障害／失語症の分類",
+    "神経心理学／伝導失語と書字"
+   ],
+   "stem": "聴理解と読解は良好であるが復唱が障害される。漢字より平仮名が書きづらい。\n考えられる失語症はどれか。",
+   "choices": [
+    "伝導失語",
+    "感覚性失語",
+    "失名詞失語",
+    "超皮質性運動失語",
+    "超皮質性感覚失語"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の伝導失語。聞いて分かる力（聴理解）と読んで分かる力（読解）は保たれているのに、復唱だけが目立って悪い、というのが伝導失語の典型の形。仮名の書字で誤りが出やすい（漢字の方が書ける）ことも、音を一つずつ選んで並べる段階でつまずく伝導失語の特徴と合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "発話は流暢で、理解は良好だが、復唱が障害され、音の言い誤り（音韻性錯語）が多い。仮名は1文字が1つの音に対応するため、音の選び間違いが書き誤り（音韻性錯書）としてそのまま出やすく、漢字より仮名が書きにくくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "感覚性失語（Wernicke失語）は、流暢に話せるが、話し言葉・書き言葉の理解がともに重く障害され、復唱も悪い。この症例は聴理解と読解が良好なので合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "失名詞失語（健忘失語）は、物の名前が出てこない（喚語困難）のが中心で、流暢、理解は良好、復唱も保たれる。復唱の障害がある点で合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "超皮質性運動失語は、自発話が乏しく非流暢になるが、理解は比較的よく、復唱は保たれる。「超皮質性」と付く失語は、復唱が保たれるのが共通の特徴で、この症例とは逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "超皮質性感覚失語は、流暢で、聴理解が障害されるが、復唱は保たれる（意味が分からないまま、おうむ返しすることもある）。理解が良好で復唱が悪いこの症例とは、両方の点で逆。"
+     }
+    ],
+    "key_points": [
+     "失語の型は「流暢か」「理解はよいか」「復唱はよいか」の3つで分ける。",
+     "理解よし・復唱だけ悪い・流暢 → 伝導失語（病巣は左の縁上回とその下の弓状束が代表）。",
+     "「超皮質性」は復唱が保たれる。運動型は非流暢で理解よし、感覚型は流暢で理解が悪い。",
+     "伝導失語では音韻性の誤りが目立ち、仮名の書字で誤りが出やすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失語の型と、流暢さ・理解・復唱",
+     "note": "Wernicke失語は流暢・理解障害・復唱障害、Broca失語は非流暢・理解は比較的保たれる・復唱障害、伝導失語は流暢・理解良好・復唱障害（錯語が多い）。失名詞失語は流暢・理解良好・復唱正常。超皮質性運動失語は非流暢で復唱正常、超皮質性感覚失語は流暢・理解障害・復唱正常。物の名前が出にくい（呼称の障害）は、どの型の失語にもみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Aphasia』https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia（本文の表を確認）"
+    },
+    {
+     "topic": "日本語の伝導失語と、漢字・仮名の書字",
+     "note": "日本人の伝導失語の症例報告では、聞いた言葉を書き取るとき、表意文字（漢字）の方が表音文字（仮名）より上手に書けたと報告されている。仮名の書き誤りの分析から、狙った語の音のイメージを安定して作れないことが、話す時の錯語と書く時の錯書の両方の原因と考えられている。",
+     "reference": "Yamadori A, Ikumura G. Central (or conduction) aphasia in a Japanese patient. Cortex 1975;11(1):73-82. https://doi.org/10.1016/s0010-9452(75)80022-0（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "伝導失語の病巣",
+     "note": "病巣は、左の縁上回と、その皮質下を通る弓状束（側頭葉の言語野と前頭葉の言語野をつなぐ線維）が代表例とされる。皮質下の病変で、上側頭回や下頭頂小葉の下にあることが多い、とも説明されている。",
+     "reference": "MSDマニュアル プロフェッショナル版『Aphasia』https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia（本文を確認）／ OTカコモン 59-B021 https://st-toolbox.com/ot-kakomon/q/59-B021"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou21-25national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B021",
+     "title": "OTカコモン 第59回 午後21",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM021/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後21",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0010-9452(75)80022-0",
+     "title": "Yamadori A, Ikumura G. Central (or conduction) aphasia in a Japanese patient. Cortex 1975",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「漢字より平仮名が書きにくい」は、Broca失語の説明としてもよく出てくるため、伝導失語を選ぶのをためらいやすい。資料によって、どちらの型の特徴として書くかが違う。ただ、仮名の誤りは「音を選んで並べる」段階の障害で起こるので、音韻性の誤りが中心の伝導失語でも起こる。この問題は、まず「聴理解・読解は良好」「復唱が障害」の2点で絞れば迷わない。",
+   "memory_tip": "「復唱」で2つに分ける。復唱が悪い：Broca・Wernicke・伝導。復唱がよい：超皮質性（運動・感覚）・失名詞。復唱が悪い中で、理解がよくて流暢なのが伝導。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "作業療法評価学／COPM（カナダ作業遂行測定）",
+    "作業療法理論／クライエント中心の評価"
+   ],
+   "stem": "COPMの実施過程で作業が6つ特定された。\n次の手順でスコア化するのはどれか。",
+   "choices": [
+    "緊急度",
+    "自立度",
+    "重要度",
+    "遂行度",
+    "満足度"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の重要度。COPMは、まず面接で困っている作業を挙げてもらい（問題の特定）、次にそれぞれの作業が本人にとってどれだけ大切かを10段階で採点する。そのあと大事な問題を最大5つ選び、遂行度と満足度を採点する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "緊急度は、COPMの採点項目にない。COPMで点数を付けるのは、重要度・遂行度・満足度の3つだけ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自立度も、COPMの採点項目にない。介助の量で自立度を点数化するのは、FIMなどの別の評価。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "作業が特定されたら、次の手順は、その一つ一つについて本人が「どれだけ重要か」を10段階で付けること。この重要度をもとに、取り組む問題を選ぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "遂行度は、重要度をもとに最大5つの問題を選んだあとで採点する。順番がもっと後。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "満足度も、遂行度と同じく、選んだ問題（最大5つ）について後で採点する。再評価のときも、遂行度と満足度を付け直して変化を見る。"
+     }
+    ],
+    "key_points": [
+     "COPMの流れ：①問題（作業）の特定 → ②重要度の採点 → ③最大5つの問題を選ぶ → ④遂行度と満足度の採点 → ⑤再評価。",
+     "採点は、どれも本人が10段階で付ける（本人の主観で評価する、クライエント中心の評価）。",
+     "再評価で付け直すのは、遂行度と満足度。その変化で介入の効果を見る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "COPMの5つの手順",
+     "note": "公式サイトでは、①半構成的面接で、本人がしたい・する必要がある・期待されているのにできない作業を、セルフケア・生産活動・余暇の領域から挙げる、②各作業の重要度を10点の尺度で付ける、③重要度の高いものから最大5つを選ぶ、④その各々の遂行度と満足度を10点の尺度で付け、平均を出す、⑤介入の終わりなどに再評価する、という流れで説明されている。",
+     "reference": "COPM公式サイト『Learn』https://www.thecopm.ca/learn/（本文を確認）"
+    },
+    {
+     "topic": "COPMのスコアと再評価",
+     "note": "選んだ問題ごとの遂行度と満足度を平均して、遂行スコアと満足スコアを出す（おおむね1〜10点で、高いほど良い）。再評価では遂行度と満足度を付け直し、その差（変化量）を計算して介入の効果を確かめる。重要度は、取り組む問題を選ぶために使う。",
+     "reference": "COPM公式サイト『Learn』https://www.thecopm.ca/learn/（本文を確認）"
+    },
+    {
+     "topic": "COPMとFIMの違い",
+     "note": "COPMは、本人が大切だと思う作業について、本人の主観で点数を付ける評価。FIMは、決まった項目のADLについて、介助の量を評価者が観察して点数化する評価。自立度を点数化するのはFIMの考え方で、COPMには含まれない。",
+     "reference": "COPM公式サイト https://www.thecopm.ca/learn/（COPM側の本文を確認）／ FIM側は、コクシメイク 59PM022 https://kokushimake.com/occupational-therapist/q/59PM022/ の記述と一致（FIMの一次資料は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou21-25national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM022/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後22",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.thecopm.ca/learn/",
+     "title": "COPM（Canadian Occupational Performance Measure）公式サイト Learn",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「遂行度・満足度」はCOPMの代名詞のように覚えられているので、先にこちらを選びやすい。作業を挙げた直後にするのは、遂行度ではなく重要度の採点。なお、手順の段階の数え方は資料により違う（重要度と遂行度・満足度をまとめて1つの段階として書く解説もある）が、順番は同じ。",
+   "memory_tip": "「大事なものから選ぶ」。まず重要度で優先順位を付け、選んだもの（最大5つ）について、どれだけできるか（遂行度）・どれだけ満足か（満足度）を聞く。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "神経内科学／Parkinson病の運動症状",
+    "作業療法治療学／Parkinson病の基本動作"
+   ],
+   "stem": "Parkinson病患者で早期に困難となる動作はどれか。\nただし、いずれの動作も上肢での代償はないものとする。",
+   "choices": [
+    "寝返り",
+    "平地歩行",
+    "階段の昇り",
+    "端座位の保持",
+    "椅子からの立ち上がり"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の寝返り。Parkinson病では、体幹の強剛（こわばり）と無動のため、体をひねる（回旋する）動きが早くから難しくなる。上肢で柵をつかむなどの代償が使えなければ、寝返りが選択肢の中で最も早く困難になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "寝返りには体幹の回旋が必要で、体幹の強剛と無動の影響を強く受ける。夜間に寝返りが少なく遅くなること（夜間の運動低下）は、病初期の患者にもみられると報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "平地歩行は、すくみ足や小刻み歩行が出ても、重症度分類で歩行障害が目立つ段階まで、ある程度は保たれる。Hoehn-Yahr 4度でも「歩行は介助なしにどうにか可能」とされている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "階段を上るときは、段差が目印（視覚的な手がかり）になり、足が出やすくなる。これは矛盾性運動として知られ、平地よりかえって動きやすいことがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "端座位を保つのは、動きの少ない静的な姿勢で、比較的保たれやすい。姿勢保持障害は病初期にはほとんどみられず、進行してから出てくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椅子からの立ち上がりも、進行すると難しくなるが、上肢の代償なしの寝返りよりは後で問題になる、というのが選択肢の比較での考え方。"
+     }
+    ],
+    "key_points": [
+     "Parkinson病の主症状は、無動（運動緩慢）・振戦・強剛の3つ。姿勢保持障害を加えて4大症状とすることもある。",
+     "体幹の強剛で体をひねる動きが難しくなり、寝返りは早期から困難になりやすい。",
+     "すくみ足は、階段や床の線など目印があると軽くなる（矛盾性運動）。",
+     "姿勢保持障害は、病初期にはほとんどみられず、進行とともに出てくる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Hoehn-Yahr重症度分類と生活機能障害度",
+     "note": "Hoehn-Yahr分類は、1度：一側性、2度：両側性、3度：姿勢反射障害あり・日常生活に介助不要、4度：高度障害だが歩行は介助なしにどうにか可能、5度：介助なしにはベッドか車椅子の生活。生活機能障害度は1度（ほとんど介助不要）〜3度（全面介助、独立では歩行・起立不能）。",
+     "reference": "難病情報センター『パーキンソン病（指定難病6）』https://www.nanbyou.or.jp/entry/314（本文を確認）"
+    },
+    {
+     "topic": "夜間の寝返り困難（夜間の運動低下）",
+     "note": "Parkinson病の患者は、健常者に比べて夜間の寝返りの回数が少なく、速度も遅い。センサーを使った研究のまとめでは、病初期の患者にもみられるとされる。診断から1年未満の患者でも、寝返りにかかる時間が長く、回る角度が小さかったという報告がある。",
+     "reference": "Bhidayasiri R, et al. Parkinsonism Relat Disord 2016;22 Suppl 1:S127-33 https://doi.org/10.1016/j.parkreldis.2015.09.049 ／ Mirelman A, et al. Mov Disord 2020;35(6):959-968 https://doi.org/10.1002/mds.28006（どちらもPubMedの要約のみ確認）"
+    },
+    {
+     "topic": "すくみ足と矛盾性運動",
+     "note": "すくみ足は、歩き始め、方向転換、狭い所を通るとき、目的地の直前などで起こりやすい。床の線をまたぐ、階段を上るなどの目印（視覚刺激）や、メトロノームの音（聴覚刺激）で軽くなることがあり、矛盾性運動（奇異性歩行）と呼ばれる。薬が効きにくいすくみ足には、こうした外からの手がかりを使うことが勧められている。",
+     "reference": "日本神経学会『パーキンソン病診療ガイドライン2018』第I編第5章、第II編Q and A 3-6 https://www.neurology-jp.org/guidelinem/parkinson_2018.html（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou21-25national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM023/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後23",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/parkinson_2018.html",
+     "title": "パーキンソン病診療ガイドライン2018（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（指定難病6）難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.parkreldis.2015.09.049",
+     "title": "Bhidayasiri R, et al. Sensor-based evaluation and treatment of nocturnal hypokinesia in Parkinson's disease: An evidence-based review. 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.28006",
+     "title": "Mirelman A, et al. Tossing and Turning in Bed: Nocturnal Movements in Parkinson's Disease. 2020",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「階段の昇り」は、一般には平地歩行より大変そうに見えるので、早く困難になると思い込みやすい。Parkinson病では、段差という目印があると、かえって足が出やすい。また、ガイドラインでは、病初期にまず目立つのは書字や箸などの手の細かい動きの障害で、その後に歩行や寝返りなどの大きな動作に広がる、と書かれている。この問題は「選択肢の中で」早い動作を選ぶ問題として読む。",
+   "memory_tip": "「体が1本の棒のようにこわばると、ひねれない」→寝返りが苦手。「目印があると足が出る」→階段・線をまたぐのは得意。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "神経内科学／重症筋無力症",
+    "臨床検査／反復刺激試験・エドロホニウム試験"
+   ],
+   "stem": "重症筋無力症で正しいのはどれか。",
+   "choices": [
+    "肺小細胞癌を合併する。",
+    "Parkinson病より患者数が多い。",
+    "テンシロン試験で症状が改善する。",
+    "血清クレアチンキナーゼ値が上昇する。",
+    "誘発筋電図の反復刺激試験で振幅の漸増を認める。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。重症筋無力症（MG）は、神経と筋のつなぎ目（神経筋接合部）の筋肉側の受容体が自己抗体で妨げられる病気。エドロホニウム（テンシロン）でアセチルコリンの分解を一時的に止めると、症状が一時的に良くなり、診断の手がかりになる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肺小細胞癌の合併が多いのは、Lambert-Eaton筋無力症候群（LEMS）。MGで合併が問題になるのは胸腺腫などの胸腺の異常。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "国内のMG患者数は、2018年の調査で約2万9千人（人口10万人あたり23.1人）。Parkinson病は人口10万人あたり約100〜180人で、Parkinson病の方がずっと多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "エドロホニウム（テンシロン）は短時間効く抗コリンエステラーゼ薬。静注でアセチルコリンが分解されにくくなり、眼瞼下垂などが一時的に改善する。国内の診断基準でも、神経筋接合部障害を示す検査の一つに入っている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "CK（クレアチンキナーゼ）は、筋線維そのものが壊れる病気（多発性筋炎など）で上がる。MGは伝達の障害で筋は壊れないため、通常は上がらない。ガイドラインでは、免疫チェックポイント阻害薬で起こるMGは、筋炎などを伴いCKが高いのが特徴として、通常のMGと区別して書かれている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MGでは、低頻度（3Hz前後）の反復刺激で振幅が下がっていく（漸減、waning）。高頻度刺激や運動の後で振幅が大きく増える（漸増、waxing）のは、LEMSの特徴。"
+     }
+    ],
+    "key_points": [
+     "MG：神経筋接合部の筋肉側（アセチルコリン受容体など）への自己抗体。易疲労性と日内変動、眼瞼下垂・複視が多い。",
+     "MGの検査：抗体（AChR抗体・MuSK抗体）、低頻度反復刺激で漸減、エドロホニウム（テンシロン）試験で一時的に改善、アイスパック試験。",
+     "LEMS：神経の末端（シナプス前）のカルシウムチャネルへの抗体。肺小細胞癌の合併、高頻度刺激・運動後の漸増。",
+     "MGの合併は胸腺腫、LEMSの合併は肺小細胞癌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MGの患者数と胸腺の異常",
+     "note": "2018年の全国疫学調査で、国内のMG患者数は29,210人、有病率は人口10万人あたり23.1人と推定された（2006年の調査の15,100人から約2倍）。抗アセチルコリン受容体抗体を持つ患者の約75%に胸腺の異常（胸腺過形成や胸腺腫）がみられる。",
+     "reference": "難病情報センター『重症筋無力症（指定難病11）』https://www.nanbyou.or.jp/entry/120（本文を確認）／ 日本神経学会『重症筋無力症／ランバート・イートン筋無力症候群診療ガイドライン2022』https://www.neurology-jp.org/guidelinem/mg_2022.html（PDF本文を確認）"
+    },
+    {
+     "topic": "MGの診断基準（2022）の要点",
+     "note": "症状（眼瞼下垂、眼球運動障害、顔面筋・嚥下・構音・頸部・四肢の筋力低下、呼吸障害など。易疲労性や日内変動を伴う）に加え、病原性自己抗体（AChR抗体、MuSK抗体）か、神経筋接合部障害の検査（眼瞼の易疲労性試験、アイスパック試験、エドロホニウム試験、反復刺激試験、単線維筋電図）で確かめる。反復刺激試験は3Hzで10回刺激し、減衰率10%以上を異常とする。",
+     "reference": "日本神経学会『重症筋無力症／ランバート・イートン筋無力症候群診療ガイドライン2022』https://www.neurology-jp.org/guidelinem/pdf/mg_2022.pdf（PDF本文を確認）／ 難病情報センター https://www.nanbyou.or.jp/entry/272"
+    },
+    {
+     "topic": "Lambert-Eaton筋無力症候群（LEMS）",
+     "note": "神経の末端（シナプス前）のP/Q型電位依存性カルシウムチャネルへの抗体で、アセチルコリンの放出が減る。症状は四肢近位筋の筋力低下、腱反射低下、口渇などの自律神経症状。悪性腫瘍の合併が多く、その大半が肺小細胞癌。反復刺激試験では、1発目の振幅低下、低頻度刺激での漸減、高頻度刺激や10秒間の最大収縮後の60%以上の漸増がみられる。",
+     "reference": "日本神経学会『重症筋無力症／ランバート・イートン筋無力症候群診療ガイドライン2022』第4章 https://www.neurology-jp.org/guidelinem/pdf/mg_2022.pdf（PDF本文を確認）／ Ivanovski T, Miralles F. Degener Neurol Neuromuscul Dis 2019;9:27-37 https://doi.org/10.2147/DNND.S192588（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou21-25national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM024/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後24",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/mg_2022.pdf",
+     "title": "重症筋無力症／ランバート・イートン筋無力症候群診療ガイドライン2022（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/120",
+     "title": "重症筋無力症（指定難病11）難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）難病情報センター（一般向け）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+     "title": "Myasthenia Gravis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "MGとLEMSは「筋無力症」という名前が似ていて、選択肢1と5はLEMSの特徴をMGに当てはめたもの。なお、LEMSでも低頻度刺激では振幅が下がる（漸減）。LEMSを見分ける決め手は「1発目の振幅が小さい」ことと「高頻度刺激や運動の後の漸増」。また、MGの患者数は昔の資料（10万人あたり約5人や11.8人）と最近の調査（23.1人）で違うので、古い数字をそのまま覚えないこと。",
+   "memory_tip": "MGは「使うほど弱る」→反復刺激で漸減。LEMSは「使うと一時的に強くなる」→運動後・高頻度で漸増。合併は、MG＝胸腺腫、LEMS＝肺小細胞癌。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "発達障害作業療法学／脳性麻痺の二次障害",
+    "整形外科学／頸椎症性脊髄症"
+   ],
+   "stem": "成人期の二次障害で頸椎症性脊髄症を発症しやすい疾患はどれか。",
+   "choices": [
+    "先天性多発性関節拘縮症",
+    "アテトーゼ型脳性麻痺",
+    "痙直型脳性麻痺",
+    "骨形成不全症",
+    "分娩麻痺"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のアテトーゼ型脳性麻痺。長年の不随意運動で、首が何度もひねられたり曲げ伸ばしされたりするため、頸椎の変性（椎間板ヘルニア、骨のとげ、不安定性など）が早く進む。そのため、成人期（30〜50歳代など）に頸椎症性脊髄症や神経根症を起こしやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "先天性多発性関節拘縮症は、生まれつき多くの関節が硬くなっている病気で、主な問題は関節の拘縮。首を激しく動かし続ける病気ではなく、成人期の頸髄症の代表ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "アテトーゼ型（ジストニア型）では、首の不随意運動による繰り返しの負担で、頸椎の変性が若いうちから進みやすい。成人期の代表的な二次障害として、頸椎症性脊髄症が知られている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "痙直型脳性麻痺の成人期の問題は、筋の緊張が高いことによる関節の拘縮・変形や、股関節脱臼、側弯などが中心。首の不随意運動による頸髄症は、アテトーゼ型ほど典型ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨形成不全症は、骨がもろく折れやすい病気で、骨折や骨の変形が中心の問題。成人期の頸椎症性脊髄症を起こしやすい疾患としては挙げられない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "分娩麻痺は、出産時に腕神経叢が引き伸ばされて起こる上肢の麻痺。障害は末梢神経で、頸椎に繰り返し負担がかかる病気ではない。"
+     }
+    ],
+    "key_points": [
+     "アテトーゼ型脳性麻痺の成人期の二次障害＝頸椎症性脊髄症（首の不随意運動による頸椎の早い変性）。",
+     "症状は、手足のしびれ、手の細かい動きの低下、歩行の悪化など。もともとの不随意運動のため、気づくのが遅れやすい。",
+     "二次障害は、病型ごとに「何に負担がかかるか」で考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アテトーゼ型脳性麻痺に伴う頸髄症・神経根症",
+     "note": "アテトーゼの過剰な動きによって、椎間板ヘルニア、頸椎症、頸椎の並びの乱れや不安定性が起こり、成人期に神経根症や脊髄症が生じることが多いと報告されている。手術を受けた例の年齢は30〜58歳だった報告がある。",
+     "reference": "Fuji T, et al. Cervical radiculopathy or myelopathy secondary to athetoid cerebral palsy. J Bone Joint Surg Am 1987;69(6):815-21（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/3597493/"
+    },
+    {
+     "topic": "見つけにくさと治療",
+     "note": "アテトーゼ型・ジストニア型脳性麻痺では、頸椎の変性が早く始まることがよく知られている。初めの症状は、痙縮、手足の筋力低下、しびれ、膀胱直腸障害などで、不随意運動のために診断や治療が遅れやすい（平均15か月の遅れという報告）。手術では、除圧と固定を同時に行うことが多い。",
+     "reference": "Jameson R, et al. Cervical myelopathy in athetoid and dystonic cerebral palsy: retrospective study and literature review. Eur Spine J 2010;19(5):706-12 https://doi.org/10.1007/s00586-009-1271-7（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "手術後のADL",
+     "note": "国内の多施設の報告では、アテトーゼ型脳性麻痺の頸髄症に対する手術（椎弓形成術、固定術）の後、Barthel指数でみたADLが改善した。不随意運動が小さく、首の後弯や不安定性が目立たない人では、より負担の少ない手術も選べるとされている。",
+     "reference": "Harada T, et al. Surgical outcomes of cervical myelopathy in patients with athetoid cerebral palsy. Eur J Orthop Surg Traumatol 2022;32(7):1283-1289 https://doi.org/10.1007/s00590-021-03109-7（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou21-25national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM025/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後25",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3597493/",
+     "title": "Fuji T, et al. Cervical radiculopathy or myelopathy secondary to athetoid cerebral palsy. J Bone Joint Surg Am 1987",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00586-009-1271-7",
+     "title": "Jameson R, et al. Cervical myelopathy in athetoid and dystonic cerebral palsy. Eur Spine J 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脳性麻痺」が2つあるので迷うが、決め手は「首を動かし続けるかどうか」。不随意運動で首に繰り返し負担がかかるのはアテトーゼ型。痙直型は、緊張の高さによる拘縮・脱臼・側弯の方が問題になりやすい。",
+   "memory_tip": "「アテトーゼは首が揺れ続ける→首（頸椎）がすり減る→頸髄症」。"
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "義肢装具学／短下肢装具の適合",
+    "神経障害／総腓骨神経"
+   ],
+   "stem": "57歳の男性。脳出血による左片麻痺。Brunnstrom法ステージ下肢Ⅲ。左下腿三頭筋のMAS（modified Ashworth scale）は2。平行棒内歩行時に左下肢の踵接地はみられず、内反尖足となる。また、左下肢立脚中期に膝のロッキングを認める。そこでダブルクレンザック（ロッド式）短下肢装具を作製した。誤っているのはどれか。",
+   "choices": [
+    "下腿半月の上縁の位置：腓骨頭",
+    "下腿半月の幅：4cm",
+    "下腿中央部における支柱と皮膚との距離：5mm",
+    "足継手の位置：内果下端と外果中央を結ぶ線",
+    "足関節の角度：底屈0°"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは1。下腿半月の上縁を腓骨頭の高さに置くと、腓骨頭のすぐ下（腓骨頸）を回る総腓骨神経を圧迫して、腓骨神経麻痺（下垂足）を起こすおそれがある。上縁は腓骨頭より2〜3cmほど下に置く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この記述が誤り（＝正答）。腓骨頭の高さでは総腓骨神経が浅い所を通り、半月で押さえると麻痺の原因になる。上縁は腓骨頭（の下端）より2〜3cm下が目安。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しい（選ばない）。下腿半月の幅は4cm程度が標準。狭すぎると圧が一点に集まり、広すぎると膝を曲げたときにじゃまになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しい（選ばない）。支柱が皮膚に触れるとこすれや圧迫が起こるので、下腿中央部では5mm程度のすき間をあける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しい（選ばない）。足継手は解剖学的な足関節（距腿関節）の運動軸に合わせ、内果の下端と外果の中央を結ぶ線上に置く。軸がずれると、装具と脚の動きが合わず、こすれや装具のずれが起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しい（選ばない）。下腿三頭筋の痙縮で内反尖足となり、立脚中期に膝が過伸展（ロッキング）している。足関節を底屈0°で止めると、踵から接地しやすくなり、下腿が前に倒れやすくなって膝の過伸展も抑えやすい。"
+     }
+    ],
+    "key_points": [
+     "下腿半月の上縁は腓骨頭より2〜3cm下（総腓骨神経の圧迫を避ける）。",
+     "足継手は内果下端と外果中央を結ぶ線（距腿関節の軸）に合わせる。",
+     "内反尖足＋膝の過伸展には、底屈を制限（底屈0°で止める）して下腿の前傾を助ける。",
+     "半月幅は約4cm、支柱と皮膚のすき間は下腿中央部で約5mmが目安。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "総腓骨神経の走り方と圧迫",
+     "note": "総腓骨神経は大腿二頭筋の内側の縁に沿って下り、腓骨頸を外側から回り込む。ここは圧迫を受けやすく、足を組む習慣や長い臥床、装具・ギプスの圧迫で麻痺が起こる。麻痺すると足関節の背屈ができず下垂足となり、足背などの感覚も低下する。",
+     "reference": "Common fibular nerve（Wikipedia）https://en.wikipedia.org/wiki/Common_fibular_nerve"
+    },
+    {
+     "topic": "下肢装具の継手・半月の位置の目安",
+     "note": "足継手は外果中央（内果下端）の高さで床と平行、膝継手は内転筋結節と膝関節裂隙の中間の高さ、下腿半月の上縁は腓骨頭下端の2〜3cm下、が国試でよく問われる目安。長下肢装具では、大腿の遠位半月と下腿半月を膝継手から等距離に置く。支柱と皮膚のすき間は、場所によって数mmの幅がある。",
+     "reference": "なぜなに装具「PT国試52回午後30」https://nazenani-sougu.com/kokushi/pt52-pm30/（『義肢装具のチェックポイント』第7版p230を出典として挙げる。書籍そのものは未確認）"
+    },
+    {
+     "topic": "片麻痺の反張膝と短下肢装具",
+     "note": "下腿三頭筋の痙縮や底屈位の足では、立脚中期に下腿が前に倒れず、膝が後ろへ押されて過伸展しやすい。足関節の底屈を止める（または軽い背屈位にする）装具で下腿の前傾を助けると、反張膝を抑えやすい。ダブルクレンザック継手は、前後のロッド（ばね）で底屈・背屈の制限角度を調節できる。",
+     "reference": "第56回PT国試 午後第6問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B006、明日へブログ 第56回午後6〜10 https://asitahe.com/56rigaku6-10national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B006",
+     "title": "第56回PT国試 午後第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P006.html",
+     "title": "第56回理学療法士国家試験 午後6（理由で覚える国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt52-pm30/",
+     "title": "PT国試52回午後30 解説（なぜなに装具）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve",
+     "title": "Common fibular nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "5つとも「数値や位置の目安」なので、どれも正しそうに見える。総腓骨神経が腓骨頭のすぐ下を回る、という解剖を思い出せば、1だけが危ない位置だと分かる。半月上縁の目安は「2〜3cm下」と書く資料が多いが、「2〜3横指下」と書く解説もある（どちらも腓骨頭より下に離すという点は同じ）。",
+   "memory_tip": "装具の縁は、骨の出っ張り（腓骨頭・大転子）の真上には置かず、2〜3cm離す、とまとめて覚える。"
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "運動器障害／下腿骨骨折の術後",
+    "運動療法／術後早期の筋力運動"
+   ],
+   "stem": "20歳の女性。転倒して左下腿骨骨折後、変形治癒となりその後手術が行われた。手術後翌日の単純エックス線（別冊No.2）を別に示す。この患者に対する運動療法で正しいのはどれか。",
+   "choices": [
+    "CPMを手術後1週から行う。",
+    "下肢伸展挙上運動を手術後1日から行う。",
+    "足関節の自動運動を手術後2週から行う。",
+    "大腿四頭筋セッティングを手術後1週から行う。",
+    "椅子座位での大腿四頭筋訓練（レッグエクステンション）を手術後1日から行う。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "エックス線像では、脛骨の髄腔に髄内釘が入り、上下を横止めスクリューで固定している（強固な内固定）。骨折部に曲げやねじりの力をかけずに大腿四頭筋を使える下肢伸展挙上（SLR）は、手術翌日から行えるので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CPMは、人工膝関節置換術や靭帯再建術など、膝関節そのものの手術後に関節の動きを保つために使うことが多い。下腿骨幹部を髄内釘で固定した術後に、決まって使うものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "膝を伸ばしたまま股関節で脚を持ち上げるので、骨折部へのねじれや曲げの力が小さい。髄内釘で固定されていれば術翌日から始められ、大腿四頭筋の筋力低下を防ぐ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "足関節の自動運動は、むくみや深部静脈血栓症、関節のこわばりを防ぐため、術後早期（翌日ごろ）から行う。2週まで待つ必要はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿四頭筋セッティングは関節を動かさない等尺性の運動で、骨折部への負担が最も少ない。1週まで待たず、術翌日から行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椅子座位で膝を伸ばすと、下腿がてこの腕になり、下腿と足の重さが骨折部に曲げの力としてかかる。骨がつく経過を見ながら段階的に始めるもので、術翌日からは早すぎる。"
+     }
+    ],
+    "key_points": [
+     "脛骨骨幹部骨折の髄内釘＋横止めスクリューは強固な固定で、早期から運動を始めやすい。",
+     "術後早期：大腿四頭筋セッティング・SLR・足関節の自動運動は翌日ごろから。",
+     "座位のレッグエクステンションは下腿が長いてこになり、骨折部に負担がかかるので早期には行わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "髄内釘（インターロッキングネイル）",
+     "note": "長管骨の髄腔に金属の釘を入れて骨折を固定する方法。両端をスクリューで骨の皮質に止める（横止め）ことで、骨片の回旋や短縮を防ぐ。釘が骨と荷重を分け合うため、早期の運動・荷重を進めやすい。脛骨では、遠位のスクリューの影響で足関節の背屈が制限されることがある。",
+     "reference": "Intramedullary rod（Wikipedia）https://en.wikipedia.org/wiki/Intramedullary_rod"
+    },
+    {
+     "topic": "CPM（持続的他動運動）",
+     "note": "機械で関節を決まった範囲で持続的に他動運動させる方法。人工膝関節置換術や前十字靭帯再建術などの後に使われる。ただし人工膝関節置換術では、通常の運動療法だけと比べて機能の改善がはっきりしないという報告もあり、全員に標準とはされていない。",
+     "reference": "Continuous passive motion（Wikipedia）https://en.wikipedia.org/wiki/Continuous_passive_motion"
+    },
+    {
+     "topic": "下肢の術後に早く始める運動",
+     "note": "足関節の自動運動（底屈・背屈を繰り返す運動）は、ふくらはぎの筋ポンプで静脈血を戻し、むくみや深部静脈血栓症の予防に役立つ。大腿四頭筋セッティングは関節を動かさずに筋を収縮させる等尺性運動で、固定された骨への負担が少ない。どちらも、術後早期から行う代表的な運動として国試で問われる。",
+     "reference": "第56回PT国試 午後第7問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/56-B007"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B007",
+     "title": "第56回PT国試 午後第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P007.html",
+     "title": "第56回理学療法士国家試験 午後7（理由で覚える国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intramedullary_rod",
+     "title": "Intramedullary rod（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Continuous_passive_motion",
+     "title": "Continuous passive motion（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手術後1週から」「2週から」と、慎重そうな時期を書いた選択肢が多いが、等尺性運動や足関節の自動運動はむしろ早く始めるべきもの。CPMは膝の術後の印象から選びやすいが、この症例は下腿骨幹部の手術。",
+   "memory_tip": "骨折部に「曲げ・ねじり」がかからない運動（セッティング、SLR、足関節の自動運動）は早く、かかる運動（座位で下腿を振る）は遅く、と分けて考える。",
+   "figures": [
+    "/kokushi-guide/pt/56/pm-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "物理療法／極超短波",
+    "物理学／逆2乗の法則・余弦の法則"
+   ],
+   "stem": "極超短波治療の図を示す。aに対するbの照射強度はどれか。",
+   "choices": [
+    "約0.2倍",
+    "約0.7倍",
+    "約1.4倍",
+    "約2.8倍",
+    "約5.6倍"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "距離が20cmから10cmへ半分になると、逆2乗の法則で強さは4倍。さらにbは皮膚面に45度で当たるので、余弦（cos45°≒0.71）の分だけ弱まる。4×0.71≒2.8倍で、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "約0.2倍は、0.71を4で割った値。距離が近づくと強くなるのに、逆に弱くなる向きで計算している。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "約0.7倍は、角度の影響（cos45°）だけを考え、距離が半分になって4倍になる分を入れていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "約1.4倍は、距離の影響を2倍（距離に反比例）としたときの値。強さは距離の2乗に反比例するので4倍になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "距離の影響（20/10）²＝4倍と、角度の影響cos45°≒0.71をかけて、4×0.71≒2.8倍。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "約5.6倍は、cos45°でかけずに割った（4÷0.71）ような値。斜めに当たると強さは弱まるので、4倍より小さくなるはず。"
+     }
+    ],
+    "key_points": [
+     "逆2乗の法則：強さは距離の2乗に反比例（距離が半分なら4倍、2倍なら1/4）。",
+     "余弦の法則：斜めに当たると強さは入射角（垂直からのずれ）の余弦に比例（45°で約0.7、60°で0.5）。",
+     "2つの影響はかけ算で合わせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "逆2乗の法則",
+     "note": "点とみなせる発生源から出た放射の強さは、距離の2乗に反比例する。放射が広がる球面の面積が半径の2乗に比例するため。導子が大きく近い場合は厳密には当てはまらないが、国試の計算ではそのまま使う。",
+     "reference": "逆2乗の法則（Wikipedia）https://ja.wikipedia.org/wiki/逆2乗の法則"
+    },
+    {
+     "topic": "ランベルトの余弦則",
+     "note": "面が受ける放射の強さは、入射の方向と面の法線（面に垂直な線）とのなす角θの余弦に比例する。垂直に当てると最大で、θが大きいほど弱くなる。極超短波や赤外線などの照射で、導子を皮膚に垂直に向けるのはこのため。",
+     "reference": "ランベルトの余弦則（Wikipedia）https://ja.wikipedia.org/wiki/ランベルトの余弦則"
+    },
+    {
+     "topic": "極超短波（マイクロ波）治療の注意",
+     "note": "日本の医療用の極超短波は2450MHz（2.45GHz）。深さは短波より浅い。金属の近くでは局所のやけどの危険があるため使わない。心臓ペースメーカーのある人や、むくんだ組織・ぬれた被覆の上での高出力も避ける。",
+     "reference": "Diathermy（Wikipedia）https://en.wikipedia.org/wiki/Diathermy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B008",
+     "title": "第56回PT国試 午後第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P008.html",
+     "title": "第56回理学療法士国家試験 午後8（理由で覚える国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/逆2乗の法則",
+     "title": "逆2乗の法則（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ランベルトの余弦則",
+     "title": "ランベルトの余弦則（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diathermy",
+     "title": "Diathermy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "図の角度は「皮膚面となす角」45度。垂直方向からのずれも45度なので、どちらで考えてもcos45°＝sin45°≒0.71で同じになる。60度などで出題されると値が変わる（垂直からのずれで考える）ので注意。",
+   "memory_tip": "「距離は2乗で効く、角度はcosで効く、最後にかける」の3段で計算する。",
+   "figures": [
+    "/kokushi-guide/pt/56/pm-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "物理療法／超音波療法",
+    "物理療法／急性炎症への適用"
+   ],
+   "stem": "22歳の女性。重量物を持ち上げたことにより腰痛が出現し、翌日腰部筋筋膜炎と診断された。この患者に対する超音波治療で正しいのはどれか。",
+   "choices": [
+    "強度を3.0W/cm²とする。",
+    "周波数を1MHzとする。",
+    "照射時間率を100％とする。",
+    "導子を皮膚面から5cm離す。",
+    "ビーム不均等率〈BNR〉6の導子を固定法で使用する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "受傷翌日の急性炎症なので、温める（温熱）効果は避け、間欠的な照射で非温熱の効果をねらう。そのうえで、腰部の筋・筋膜のような深い組織には、深くまで届く1MHzを選ぶ。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "3.0W/cm²は強すぎる。治療でふつう使う強さ（研究でも0.5〜2.0W/cm²程度）を超え、急性期の組織に熱の負担をかけ、やけどや組織損傷の危険がある。急性期は低い強さで行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "周波数が低いほど組織に吸収されにくく、深くまで届く。1MHzは深い組織（腰部の筋・筋膜など）、3MHzは浅い組織に使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "照射時間率100％は連続波で、温熱効果が強く出る。急性炎症には、照射時間率を下げた間欠（パルス）波で非温熱の効果をねらう。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "超音波は空気中をほとんど伝わらない。導子はゲルなどの媒質を使って皮膚に密着させる（水中法は別）。5cm離すと、組織にほとんど届かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "BNR（ビーム不均等率）は、平均の強さに対する最大の強さの比で、大きいほど強さのむらが大きく、局所的に強い所（ホットスポット）ができやすい。導子を動かさない固定法では、その強い所が同じ場所に当たり続けて組織を傷める。導子はゆっくり動かす移動法が基本。"
+     }
+    ],
+    "key_points": [
+     "急性炎症：低い強さ・間欠（パルス）波で非温熱の効果をねらう。連続波（照射時間率100％）は温熱。",
+     "周波数：1MHzは深部、3MHzは浅部。",
+     "導子はゲルで皮膚に密着させ、ゆっくり動かす（移動法）。",
+     "BNRは小さいほど均一。大きいとホットスポットができやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "1MHzと3MHzの違い",
+     "note": "人のふくらはぎの筋に温度計を入れた研究では、1MHzは深さ2.5cmと5.0cmで、3MHzは0.8cmと1.6cmで温度変化を測った。3MHzは浅い所を速く温め、1MHzは深い所まで届く。同じ強さでも、3MHzのほうが1分あたりの温度上昇が大きかった。",
+     "reference": "Draper DO ほか（1995）J Orthop Sports Phys Ther 22(4):142-150 https://doi.org/10.2519/jospt.1995.22.4.142（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "BNR（ビーム不均等率）",
+     "note": "超音波の導子から出るビームの強さは均一でなく、局所的に強い所（ホットスポット）ができる。BNRはそのむらの大きさを表す値で、ヨーロッパの標準化の研究では、どの導子でも8を超えるべきでないとされた。値が小さいほど安全に使いやすく、むらがあることを前提に導子を動かして当てる。",
+     "reference": "Hekkenberg RT ほか（1994）Ultrasound Med Biol 20(1):83-98 https://doi.org/10.1016/0301-5629(94)90020-5（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "非温熱効果と組織修復",
+     "note": "超音波療法は、以前は温める治療として使われることが多かったが、近年は、組織修復を助ける非温熱効果（キャビテーション、微小な流れなど）を目的に使う場面が増えたとする総説がある。炎症期・増殖期・リモデリング期のいずれでも使われ、効果は量（強さ・時間）に左右される。",
+     "reference": "Watson T（2008）Ultrasound in contemporary physiotherapy practice. Ultrasonics 48(4):321-329 https://doi.org/10.1016/j.ultras.2008.02.004（PubMedで要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B009",
+     "title": "第56回PT国試 午後第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P009.html",
+     "title": "第56回理学療法士国家試験 午後9（理由で覚える国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2519/jospt.1995.22.4.142",
+     "title": "Rate of temperature increase in human muscle during 1 MHz and 3 MHz continuous ultrasound（Draper ほか、1995）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/0301-5629(94)90020-5",
+     "title": "Development of standard measurement methods for essential properties of ultrasound therapy equipment（Hekkenberg ほか、1994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.ultras.2008.02.004",
+     "title": "Ultrasound in contemporary physiotherapy practice（Watson、2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Therapeutic_ultrasound",
+     "title": "Therapeutic ultrasound（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「急性期だから」と全部×にしたくなるが、周波数は炎症の時期ではなく、ねらう組織の深さで決める。腰部の筋は深いので1MHz。BNRの許容値は資料によって数値が違う（5〜6程度までを目安とする解説がある一方、国際規格の検討では上限8とされた）が、「固定法で使わない」という点はどれも同じ。",
+   "memory_tip": "「周波数は深さ、照射時間率は温めるかどうか、強さは時期」と、パラメータごとに何を決めるかを分けて覚える。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "物理療法／水治療法（渦流浴）",
+    "物理療法／小児・骨端線への禁忌"
+   ],
+   "stem": "8歳の男児。転倒して橈骨遠位端骨折と診断され、6週間のギプス固定が行われた。固定除去後、関節可動域制限と筋力低下を認めた。物理療法で適切なのはどれか。",
+   "choices": [
+    "機能的電気刺激",
+    "極超短波",
+    "超音波",
+    "紫外線",
+    "渦流浴"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "8歳の成長期で、橈骨遠位には骨端線（成長板）がある。骨端線への影響が心配な深部加温（極超短波・超音波）は避け、温水で組織を柔らかくしながら水中で自動運動もできる渦流浴が適切。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "機能的電気刺激（FES）は、脊髄損傷や脳卒中など中枢神経の障害で動かない筋を、末梢神経が保たれていることを利用して刺激し、動作を再建する方法。ギプス固定後の筋力低下や可動域制限には使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "極超短波は深部を温める治療で、成長期の骨端線の近くには使わない（禁忌とされる）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "超音波も骨端線の近くには当てない。動物実験で、少ない量でも成長板の組織に変化が出たと報告されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "紫外線は、皮膚の病気（乾癬など）や殺菌、ビタミンDの生成などに使う。関節の動きや筋力には効果がない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "温水で軟部組織が伸びやすくなり、水流で痛みもやわらぐ。湯の中で手や指を自分で動かせるので、温熱と運動を同時に行える。表面からの加温で、骨端線への心配も少ない。"
+     }
+    ],
+    "key_points": [
+     "成長期（骨端線が開いている子ども）では、骨端線の近くに超音波・極超短波を当てない。",
+     "ギプス固定後のこわばりには、温熱（渦流浴など）と自動運動の組み合わせ。",
+     "FESは中枢神経の障害で、末梢神経が保たれている麻痺筋に使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "超音波と成長板",
+     "note": "超音波の成長板への影響を調べた系統的レビューでは、対象の8研究はすべて動物実験だった。高い量では皮膚・骨の壊死や成長の抑制、低い量でも成長板の組織の変化がみられた。人での成長障害の報告は見つからなかったが、成長板の周りへの照射は避けるのが妥当と結論している。",
+     "reference": "Baghdadi S ほか（2022）Effects of Therapeutic Ultrasound on Growth Plates: A Systematic Review. Pediatr Phys Ther 34(1):2-8 https://doi.org/10.1097/PEP.0000000000000846（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "渦流浴とホットパックの比較（橈骨遠位端骨折）",
+     "note": "骨がついた後の成人の橈骨遠位端骨折60人を対象にしたランダム化比較試験では、渦流浴の中で手関節の自動運動をした群のほうが、ホットパック群より手関節の可動域の増え方が大きかった。ただし差は小さく、臨床的に意味があるかははっきりしない。子どもに当てはめるのは推測になる。",
+     "reference": "Szekeres M ほか（2018）J Hand Ther 31(3):276-281 https://doi.org/10.1016/j.jht.2017.08.003（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "機能的電気刺激（FES）",
+     "note": "脊髄損傷などで麻痺した筋でも、下位運動ニューロン（末梢神経）が保たれていれば、電気刺激で筋を収縮させられる。筋の萎縮の改善、立位・歩行や手のつまみ動作の再建、呼吸（横隔神経刺激）や排尿の補助などに使われる。末梢神経そのものが障害されている場合には、この方法は使えない。",
+     "reference": "Creasey GH ほか（2004）Clinical applications of electrical stimulation after spinal cord injury. J Spinal Cord Med 27(4):365-375 https://doi.org/10.1080/10790268.2004.11753774（PubMedで要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B010",
+     "title": "第56回PT国試 午後第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56P010.html",
+     "title": "第56回理学療法士国家試験 午後10（理由で覚える国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/PEP.0000000000000846",
+     "title": "Effects of Therapeutic Ultrasound on Growth Plates: A Systematic Review（Baghdadi ほか、2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jht.2017.08.003",
+     "title": "The short-term effects of hot packs vs therapeutic whirlpool on active wrist range of motion for patients with distal radius fracture（Szekeres ほか、2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/10790268.2004.11753774",
+     "title": "Clinical applications of electrical stimulation after spinal cord injury（Creasey ほか、2004）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「深部まで温めるほど効く」と考えて極超短波や超音波を選びやすい。年齢（8歳）と部位（橈骨遠位＝骨端線がある所）を見落とさないこと。",
+   "memory_tip": "子どもの骨折後の物理療法は、まず「骨端線の近くか？」を確認し、深部加温は外す、と順番に考える。"
+  }
+ ]
+}

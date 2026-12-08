@@ -1,0 +1,539 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "整形外科学／変形性股関節症",
+    "評価学／徴候・跛行"
+   ],
+   "stem": "変形性股関節症でみられるのはどれか。",
+   "choices": [
+    "Tinel徴候",
+    "Froment徴候",
+    "Romberg徴候",
+    "Lhermitte徴候",
+    "Trendelenburg徴候"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "変形性股関節症では、痛みや変形のために股関節外転筋（中殿筋など）がうまく働かず、片脚立ちで反対側の骨盤が下がるTrendelenburg徴候がみられる。ほかの4つは、末梢神経・脊髄・感覚の障害でみる徴候で、股関節症とは結びつかない。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Tinel徴候は、傷んだ（または再生中の）末梢神経を叩くと、その神経の支配域にしびれや放散痛が出る所見。手根管症候群の正中神経などでみる。股関節症の所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Froment徴候は尺骨神経麻痺の所見。母指内転筋が弱いため、紙を母指と示指でつまむと、母指のIP関節を曲げて（長母指屈筋で）代わりに挟もうとする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Romberg徴候は、開眼では立てるのに、閉眼すると体の揺れが大きくなる所見。脊髄後索や末梢神経の障害による深部感覚の障害（感覚性運動失調）でみる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Lhermitte徴候は、首を前に曲げると背中から手足へ電気が走るような痛みが出る所見。多発性硬化症や頸髄の病変でみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "股関節外転筋（中殿筋）の筋力低下や痛みのため、患側で片脚立ちすると骨盤を水平に保てず、反対側（浮かせた脚の側）の骨盤が下がる。変形性股関節症の代表的な所見。"
+     }
+    ],
+    "key_points": [
+     "Trendelenburg徴候＝患側で片脚立ちしたとき、反対側（遊脚側）の骨盤が下がる。原因は股関節外転筋（中殿筋）の働きの低下。",
+     "変形性股関節症など、股関節の変形や痛みで外転筋がうまく働かない状態でみられる。",
+     "Tinel＝末梢神経を叩く、Froment＝尺骨神経麻痺、Romberg＝深部感覚障害、Lhermitte＝頸部前屈で電撃痛（多発性硬化症・頸髄病変）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Trendelenburg徴候の見方",
+     "note": "片脚で立ったとき、立っている側の外転筋（中殿筋）が骨盤を水平に支える。その働きが落ちると、浮かせた側の骨盤が下がる。歩行では、患側の立脚期に健側の骨盤が下がる形で現れる。「下がる側」と「原因のある側」が反対になる点が、国試でよく問われる。",
+     "reference": "PTカコモン（st-toolbox）第59回午前31 https://st-toolbox.com/pt-kakomon/q/59-A031、明日へブログ 第59回午前31〜35 https://asitahe.com/59rigaku31-35national-examanation-am/"
+    },
+    {
+     "topic": "変形性股関節症の主な症状",
+     "note": "はじめは立ち上がりや歩き始めに脚の付け根が痛み、進むと続く痛みや夜の痛みが出る。可動域が狭くなり、爪切り・靴下をはく・正座などが難しくなる。診断は可動域の制限とX線写真による。",
+     "reference": "日本整形外科学会「変形性股関節症」症状・病気をしらべる https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html"
+    },
+    {
+     "topic": "股関節の外転筋",
+     "note": "中殿筋・小殿筋・大腿筋膜張筋は、いっしょに働いて股関節を外転・内旋させる。外転筋の腱の損傷や働きの低下は、外側の股関節痛や片脚立ちの不安定さにつながり、診察では片脚立ちやTrendelenburgテストが使われる。",
+     "reference": "Sunil Kumar KH ほか「Pathogenesis and contemporary diagnoses for lateral hip pain: a scoping review」Knee Surg Sports Traumatol Arthrosc 2021 https://doi.org/10.1007/s00167-020-06354-1（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM031/",
+     "title": "59AM031｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A031",
+     "title": "第59回PT国試 午前第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html",
+     "title": "変形性股関節症（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-020-06354-1",
+     "title": "Pathogenesis and contemporary diagnoses for lateral hip pain: a scoping review（KSSTA 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨盤が下がるのは患側」と覚え違えやすい。下がるのは、浮かせている反対側（健側）の骨盤。立っている側（患側）の外転筋が骨盤を支えきれないため。",
+   "memory_tip": "徴候は「どの神経・どの部位の障害か」で整理する。股関節の筋（中殿筋）の問題は Trendelenburg、手の神経は Tinel と Froment、感覚・脊髄は Romberg と Lhermitte。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "評価学／整形外科的テスト",
+    "評価学／Thomasテスト（股関節屈曲拘縮）"
+   ],
+   "stem": "股関節の屈曲拘縮を調べるテストはどれか。",
+   "choices": [
+    "Adsonテスト",
+    "Jacksonテスト",
+    "Lachmanテスト",
+    "Neerテスト",
+    "Thomasテスト"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Thomasテストは、背臥位で片方の股関節と膝を胸に引き寄せて腰椎の前弯を消し、反対側の大腿が台から浮くかを見る検査で、浮いた側の股関節屈曲拘縮を調べる。ほかは胸郭出口・頸椎神経根・膝前十字靱帯・肩インピンジメントの検査。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Adsonテストは胸郭出口症候群の検査。首を後ろに反らして患側へ回し、深く息を吸わせて、橈骨動脈の脈が弱まるか・消えるかを見る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Jacksonテストは頸椎の神経根障害の検査。首を後屈させて頭を上から押し、腕へ放散する痛みが出るかを見る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lachmanテストは膝の前十字靱帯損傷の検査。膝を軽く曲げた位置で脛骨を前に引き出し、ゆるみを見る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Neerテストは肩のインピンジメント症候群の検査。肩甲骨を押さえて腕を他動的に上げ、痛みが出るかを見る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "一側の股関節・膝を最大に曲げて骨盤を中間位にすると、反対側の股関節が伸びきらない場合は大腿が台から浮く。浮いた側の股関節屈曲拘縮（腸腰筋などの短縮）を示す。"
+     }
+    ],
+    "key_points": [
+     "Thomasテスト＝股関節屈曲拘縮の検査。曲げた側ではなく、台から浮いた側（反対側）に屈曲拘縮がある。",
+     "反対側の股関節を曲げるのは、腰椎の前弯（骨盤前傾）で拘縮がかくれるのを防ぐため。",
+     "Adson＝胸郭出口、Jackson＝頸椎神経根、Lachman＝前十字靱帯、Neer＝肩インピンジメント。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Thomasテストと変法（modified Thomas test）",
+     "note": "原法は台の上で行う合否判定のテストで、反対側の脚が台から浮けば股関節屈曲拘縮と判断する。台の端から脚を垂らす変法では伸展角度も測れるが、骨盤の傾きを抑えないと測定値がずれやすい（健常大学生29人で、屈曲拘縮・伸展不足の検出の感度は約32%、特異度は約57%）。骨盤の傾きをそろえれば、伸展角度とよく一致した。",
+     "reference": "Vigotsky AD ほか「The modified Thomas test is not a valid measure of hip extension unless pelvic tilt is controlled」PeerJ 2016 https://doi.org/10.7717/peerj.2325（PMC4991856 全文確認）"
+    },
+    {
+     "topic": "股関節屈曲拘縮が起こす代償",
+     "note": "股関節の屈筋が短いと、立ったときや脚を伸ばして寝たときに、骨盤を前に傾けて腰椎の前弯を強めることで股関節の伸展不足を補う。そのためThomasテストでは、反対側の股関節を曲げて骨盤を中間位にそろえてから判定する。骨盤の傾きを抑えないと、拘縮を見落としたり、ないのにあると判断したりしやすい。",
+     "reference": "Vigotsky AD ほか PeerJ 2016 https://doi.org/10.7717/peerj.2325（全文確認）、PTカコモン（st-toolbox）第59回午前32 https://st-toolbox.com/pt-kakomon/q/59-A032"
+    },
+    {
+     "topic": "部位別の整形外科テスト（この問題に出たもの）",
+     "note": "胸郭出口症候群：Adson（頸部伸展・患側回旋・深吸気で橈骨動脈の脈を見る）。頸椎神経根：Jackson（頸部後屈と頭部への圧迫で放散痛）。膝前十字靱帯：Lachman（軽度屈曲位で脛骨を前方へ）。肩インピンジメント：Neer（他動的挙上で痛み）。股関節：Thomas（屈曲拘縮）。部位と対象の組み合わせで出題される。",
+     "reference": "明日へブログ 第59回午前31〜35 https://asitahe.com/59rigaku31-35national-examanation-am/、PTカコモン（st-toolbox）第59回午前32 https://st-toolbox.com/pt-kakomon/q/59-A032"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM032/",
+     "title": "59AM032｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A032",
+     "title": "第59回PT国試 午前第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.7717/peerj.2325",
+     "title": "The modified Thomas test is not a valid measure of hip extension unless pelvic tilt is controlled（PeerJ 2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「曲げた脚の側が拘縮」と逆に覚えないこと。解説の中には説明の向きが逆になっているものもあるが、元の手順では、曲げた脚の反対側の脚が台から浮いたら、その浮いた脚の股関節屈曲拘縮と判断する。",
+   "memory_tip": "検査名は「どの部位の何を見るか」の組で覚える。股関節の屈曲拘縮だけを調べるのはThomas。反対の脚を曲げて骨盤をそろえ、浮いた脚を見る、と手順ごと覚える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／脳卒中の評価（SIAS）",
+    "神経内科学／脳卒中"
+   ],
+   "stem": "SIASに含まれるのはどれか。",
+   "choices": [
+    "意識障害",
+    "異常知覚",
+    "嚥下機能",
+    "測定障害",
+    "視空間認知"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "SIAS（脳卒中機能障害評価法）は、麻痺側運動機能・筋緊張・感覚・関節可動域・疼痛・体幹機能・視空間認知・言語・非麻痺側機能の9つの分野、22項目からなる。高次脳機能の項目は「視空間認知」と「言語」だけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SIASに意識の項目はない。意識レベルはJCSやGCSで評価する（脳卒中の重症度評価NIHSSには意識の項目がある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SIASの感覚項目は、上肢・下肢の触覚と位置覚（関節の位置の感覚）だけ。しびれなどの異常知覚は評価しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SIASに嚥下の項目はない。嚥下は反復唾液嚥下テストや改訂水飲みテストなど、別の検査で評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SIASには、指鼻試験のような小脳性の協調運動（測定障害）を見る項目はない。運動の項目は麻痺の程度を見るもの（膝・口テスト、手指テスト、股屈曲・膝伸展テスト、足パットテスト）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "高次脳機能の分野に視空間認知の項目がある。テープ（線分）の中央を健側の指で示させ、中央からのずれで採点する、線分二等分に近い方法で評価する。"
+     }
+    ],
+    "key_points": [
+     "SIASは9分野・22項目。運動・筋緊張・感覚・関節可動域・疼痛・体幹・視空間認知・言語・非麻痺側。",
+     "感覚は触覚と位置覚のみ。高次脳機能は視空間認知と言語のみ。",
+     "意識・嚥下・異常知覚・協調運動（測定障害）はSIASに入らない。",
+     "すべての検査を座ってできる。点数は運動項目が0〜5点、それ以外が0〜3点で、高いほど障害が軽い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SIASの項目と点数",
+     "note": "麻痺側運動（上肢近位：膝・口テスト、上肢遠位：手指テスト、下肢近位：股屈曲テスト・膝伸展テスト、下肢遠位：足パットテスト）は0〜5点。腱反射・筋緊張・触覚・位置覚（それぞれ上下肢）、関節可動域（上下肢）、疼痛、腹筋力・垂直性、視空間認知、言語、非麻痺側の握力・大腿四頭筋は0〜3点。点数が高いほど障害が軽い。",
+     "reference": "Yagihashi K ほか「Pattern of item score change in Stroke Impairment Assessment Set in comprehensive inpatient rehabilitation wards」Fujita Med J 2020 https://doi.org/10.20407/fmj.2019-010（PMC8766651 全文確認、Table 1）"
+    },
+    {
+     "topic": "SIASの信頼性・妥当性",
+     "note": "SIASは1990年に作られた脳卒中の機能障害の総合評価。運動項目はBrunnstromステージなどと、視空間認知の点数は線分二等分や模写課題と、言語の点数はFIMのコミュニケーション項目とよく相関した。変化をとらえる力（反応性）はNIHSSなどより高いと報告されている。",
+     "reference": "Liu M ほか「Psychometric properties of the Stroke Impairment Assessment Set (SIAS)」Neurorehabil Neural Repair 2002 https://doi.org/10.1177/0888439002239279（要約のみ確認）"
+    },
+    {
+     "topic": "入院中に改善しやすい項目",
+     "note": "回復期病棟の初発脳卒中3,279人の分析では、運動麻痺の5項目は入院中によく改善した。一方、感覚・筋緊張・関節可動域・言語・握力は改善した人の割合が小さかった。非麻痺側の握力は3・10・25kgの区切りで採点するため、小さな変化は点数に出にくい。",
+     "reference": "Yagihashi K ほか Fujita Med J 2020 https://doi.org/10.20407/fmj.2019-010（PMC8766651 全文確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM033/",
+     "title": "59AM033｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A033",
+     "title": "第59回PT国試 午前第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.20407/fmj.2019-010",
+     "title": "Pattern of item score change in Stroke Impairment Assessment Set in comprehensive inpatient rehabilitation wards（Fujita Med J 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/0888439002239279",
+     "title": "Psychometric properties of the Stroke Impairment Assessment Set (SIAS)（Neurorehabil Neural Repair 2002）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「感覚」があるから異常知覚も入る、運動の項目があるから測定障害も入る、と広げて考えると間違える。SIASの感覚は触覚と位置覚、運動は麻痺の程度だけを見る。",
+   "memory_tip": "SIASは「麻痺側の運動・緊張・感覚・関節・痛み」＋「体幹」＋「高次脳（視空間と言語）」＋「非麻痺側（握力と大腿四頭筋）」と、体の部分ごとに並べて覚える。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "神経内科学／錐体外路症状"
+   ],
+   "stem": "Parkinson病で正しいのはどれか。",
+   "choices": [
+    "感覚障害が出現する。",
+    "安静時振戦が出現する。",
+    "深部腱反射が亢進する。",
+    "症状の日内変動は少ない。",
+    "発症初期には症状が左右対称に出現する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Parkinson病の振戦は、力を抜いて休んでいるときに目立つ安静時振戦で、代表的な運動症状の1つ。症状は多くの場合片側から始まり、腱反射は通常亢進せず、治療中は薬の効き目に合わせた日内変動が目立つ。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "主な症状は運動症状で、脳卒中のような触覚・位置覚などの感覚の脱失は起こらない（はっきりした皮質性感覚障害があれば、Parkinson病の診断から外す基準になる）。ただし嗅覚低下や痛みは非運動症状としてよくみられ、ガイドラインではこれらを「感覚障害」として分類している。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "手を膝に置いて座っているときなど、力を入れていないときにふるえる安静時振戦が出る。体を動かすと軽くなる。指で丸薬を丸めるようなふるえが典型。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "障害されるのは黒質のドパミン神経（錐体外路系）で、錐体路は保たれるため、深部腱反射は通常正常。ほかで説明できない錐体路症状があれば、Parkinson病らしくない所見（相対的除外基準）とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L-ドパ治療を続けると、内服後2〜3時間で効果が切れて動きにくくなるウェアリングオフ現象などがあり、日内変動は大きくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "振戦・無動・筋強剛は多くの患者で左右差があり、片側から始まって反対側へ広がる。経過中ずっと左右対称なら、Parkinson病らしくない所見とされる。Hoehn-Yahr分類でもⅠ度は一側性、Ⅱ度は両側性。"
+     }
+    ],
+    "key_points": [
+     "運動症状：安静時振戦・筋強剛（歯車様・鉛管様）・無動（運動緩慢）・姿勢保持障害。",
+     "片側から始まる（左右差がある）。左右対称が続くのはParkinson病らしくない。",
+     "錐体路は保たれるので、腱反射は通常正常。",
+     "治療中はウェアリングオフなどの日内変動が目立つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MDS臨床診断基準（2015）",
+     "note": "運動緩慢に、安静時振戦か筋強剛を伴うものをパーキンソニズムとする。四肢の安静時振戦、ドパミン補充療法への明らかな反応、L-ドパ誘発性ジスキネジア、嗅覚低下などは支持的基準。小脳症状、明らかな皮質性感覚障害などは絶対的除外基準、説明のつかない錐体路症状や経過中ずっと左右対称なことは相対的除外基準（red flags）。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」序章 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_07.pdf（MDS基準の和訳を確認）"
+    },
+    {
+     "topic": "Parkinson病の非運動症状",
+     "note": "嗅覚障害は約7〜8割にみられ、診断より前からあることが多い（本人は気づいていないことも多い）。痛みは約6〜7割にみられ、薬の効き目の変動と並行して出ることが多い。便秘・レム睡眠行動障害・うつなども前駆期から現れる。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」序章 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_07.pdf、第Ⅲ編第1章 https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_24.pdf"
+    },
+    {
+     "topic": "ウェアリングオフ現象とジスキネジア",
+     "note": "進行期には、L-ドパを飲んで2〜3時間で効果が切れて動けなくなるウェアリングオフ現象が出ることがある。L-ドパによる不随意運動（ジスキネジア）が出ることもある。リハビリでは、薬の効いている時間帯と効いていない時間帯で動きが大きく違うことを前提に評価・練習の時間を考える。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」 https://www.nanbyou.or.jp/entry/169"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM034/",
+     "title": "59AM034｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A034",
+     "title": "第59回PT国試 午前第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_07.pdf",
+     "title": "パーキンソン病診療ガイドライン2018 序章（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1の「感覚障害」は、国試では「体性感覚の脱失は起こらない」の意味で×になる。一方で、嗅覚低下や痛みは非運動症状として多く、資料によってはこれも「感覚障害」と呼ぶ。資料により表現が違うので、「運動症状中心で、感覚の脱失はない。非運動症状として嗅覚低下・痛みはある」と分けて覚える。",
+   "memory_tip": "Parkinson病は「錐体外路の病気」。錐体路（腱反射亢進）や感覚の伝導路（感覚脱失）の症状は本来出ない、と病変の場所から考えると、選択肢を切りやすい。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "神経内科学／筋萎縮性側索硬化症（ALS）",
+    "内科学／呼吸不全"
+   ],
+   "stem": "筋萎縮性側索硬化症で正しいのはどれか。",
+   "choices": [
+    "深部感覚が障害されやすい。",
+    "認知機能が障害されやすい。",
+    "筋萎縮は四肢の遠位に著しい。",
+    "眼球運動が早期に障害されやすい。",
+    "動脈血二酸化炭素分圧が低下しやすい。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ALSは上位と下位の運動ニューロンが両方障害される病気で、典型例では手指・前腕など四肢の遠位から筋萎縮と筋力低下が始まる。感覚・眼球運動は保たれやすく、呼吸筋が弱ると換気が減って動脈血二酸化炭素分圧は上がる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ALSは運動ニューロンの病気で、体の感覚は通常保たれる。感覚障害があればALSを支持しない所見とされる（陰性徴候の1つ）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "古典的には認知機能は保たれやすいとされ、もの忘れは目立たない。ただし言語や行動の変化を中心とした認知症状が出る例があり、前頭側頭型認知症の基準を満たす例も一部ある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "典型的な上肢発症例では、手指の使いにくさや手の小さな筋（手内筋）のやせから始まり、下肢発症例では下垂足から始まることが多い。四肢の遠位に目立つ筋萎縮が特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "眼を動かす筋（外眼筋）や、排尿・排便の括約筋は発症早期には障害されにくい。眼球運動は進行期まで保たれやすく、視線入力などの意思伝達に使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸筋（横隔膜など）が弱ると換気量が減り、二酸化炭素を吐き出せなくなるため、動脈血二酸化炭素分圧は上がる（高二酸化炭素血症を伴う呼吸不全、Ⅱ型呼吸不全）。"
+     }
+    ],
+    "key_points": [
+     "ALSの筋萎縮は四肢の遠位（手内筋など）から始まることが多い。",
+     "出にくい症状（陰性徴候）：感覚障害・眼球運動障害・膀胱直腸障害・褥瘡。",
+     "呼吸筋麻痺→換気量低下→PaCO₂上昇（Ⅱ型呼吸不全）。",
+     "認知機能は古典的には保たれやすいが、前頭側頭型認知症を合併する例もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ALSの病型（発症部位）",
+     "note": "球麻痺型（ことばや飲み込みから始まる）と、脊髄型（上肢・下肢から始まる）がそれぞれ全体の4分の1〜3分の1ほど。上肢発症は手の筋力低下、下肢発症は下垂足から始まりやすい。まれに肩周りなど近位から始まる型（flail arm）もある。",
+     "reference": "Feldman EL ほか「Amyotrophic lateral sclerosis」Lancet 2022 https://doi.org/10.1016/S0140-6736(22)01272-7（PMC10089700 全文確認）"
+    },
+    {
+     "topic": "ALSと前頭側頭型認知症（FTD）",
+     "note": "ALSは前頭側頭型認知症と同じ連続体の病気と考えられるようになった。認知・行動の変化はALS患者の35〜50%にみられ、約15%は前頭側頭型認知症の診断基準を満たすと報告されている。記憶や空間の能力は比較的保たれ、言語・遂行機能・行動の変化が中心。",
+     "reference": "Feldman EL ほか Lancet 2022 https://doi.org/10.1016/S0140-6736(22)01272-7（PMC10089700 全文確認）、難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」 https://www.nanbyou.or.jp/entry/52"
+    },
+    {
+     "topic": "ALSの呼吸障害と非侵襲的換気",
+     "note": "横隔膜の筋力低下により、高二酸化炭素血症を伴う呼吸不全になる。呼吸の症状、夜間の酸素飽和度、血液中の二酸化炭素分圧、肺活量などを定期的に確かめ、非侵襲的換気（NIV）の導入を判断する。NIVは生存期間と生活の質を改善する。",
+     "reference": "Feldman EL ほか Lancet 2022 https://doi.org/10.1016/S0140-6736(22)01272-7（全文確認）、Quigg KH ほか Muscle Nerve 2022 https://doi.org/10.1002/mus.27457（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM035/",
+     "title": "59AM035｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A035",
+     "title": "第59回PT国試 午前第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0140-6736(22)01272-7",
+     "title": "Amyotrophic lateral sclerosis（Lancet 2022, Feldman ほか）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/mus.27457",
+     "title": "Transcutaneous CO2 monitoring as indication for inpatient non-invasive ventilation initiation in patients with ALS（Muscle Nerve 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2の認知機能は、近年は「行動や言語の変化を含めると少なくない」とわかってきた。ただ、国試では陰性徴候と並べて「障害されやすい」とは言えない、として×になる。合併の割合は資料により数字が違う（5〜10%程度とする解説がある一方、2022年の総説では前頭側頭型認知症の基準を満たすのが約15%、認知・行動の変化を含めると35〜50%）。",
+   "memory_tip": "ALSは「運動ニューロンだけが壊れる」病気、と考える。運動に関係しない感覚・眼球運動・膀胱直腸は保たれ、呼吸の『運動』（呼吸筋）は弱るので二酸化炭素がたまる。"
+  }
+ ]
+}

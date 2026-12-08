@@ -1,0 +1,507 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "物理療法／電気刺激療法",
+    "運動学／前腕伸筋群"
+   ],
+   "stem": "26歳の男性。交通事故で頸髄損傷を受傷し、第5～7頸髄後方固定術を受けた。左側の手指および手関節の伸展運動を強化するためのTENSで、電気刺激部位として最も適切なのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省の発表で「設問（文）に不適切があるため」採点対象から除外された（受験者全員が得点扱い、正答の番号はなし）。公式の理由はこれだけで、どこが不適切だったかは示されていない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "TENSとNMESの違い",
+     "note": "TENS（経皮的電気神経刺激）は、主に感覚神経を刺激して痛みを和らげる目的で使う。筋を収縮させて筋力強化や運動の再学習をねらう電気刺激は、神経筋電気刺激（NMES）や機能的電気刺激（FES）と呼び分ける。国試では、目的と名前の組み合わせが問われやすい。",
+     "reference": "第57回午後16の解説（明日へブログ）https://asitahe.com/57rigaku16-20national-examanation-pm/（除外理由の推測として記載。公的資料では未確認）"
+    },
+    {
+     "topic": "前腕背側の伸筋群",
+     "note": "手関節の伸展（背屈）は長・短橈側手根伸筋と尺側手根伸筋、第2〜5指の伸展は総指伸筋が主に担う。これらの筋腹は前腕背側の近位半分にあり、遠位では腱になる。電気刺激で筋を収縮させるときは、腱ではなく筋腹（運動点）に電極を置く。",
+     "reference": "第57回PT国試 午後第16問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/57-B016（図の各部位の説明として確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B016",
+     "title": "第57回PT国試 午後第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点対象から除外する。（理由：設問（文）に不適切があるため。）",
+   "trap": "除外理由は公式には「設問文の不適切」としか書かれていない。TENSはふつう痛みを和らげる目的で使う電気刺激で、筋収縮を起こして筋を強める目的の電気刺激（神経筋電気刺激、NMES）とは呼び方が違うため、そこが問題視されたとみる解説がある。ただし公式の説明ではない。",
+   "memory_tip": "手指・手関節の伸展を電気刺激で促すなら、前腕の背側（伸筋群）の筋腹、特に近位寄りの運動点をねらう、と考えるのが基本。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "神経心理学／失語症（Broca失語）",
+    "コミュニケーション／失語症者への対応"
+   ],
+   "stem": "64歳の女性。右利き。脳梗塞。約1か月前に左大脳に発症。現在は聴覚理解に問題はないが、発語は非流暢かつ緩徐である。話す言葉の量は少なく、発語の際には多大な努力を要している。四肢の麻痺はみられない。この患者への対応として正しいのはどれか。",
+   "choices": [
+    "患者の話す内容が文法的に誤っていれば医療者が即座に細かく修正する。",
+    "患者が「はい」「いいえ」で答えることができるように質問する。",
+    "医療者が口頭で説明をするときにはジェスチャーを交える。",
+    "コミュニケーションエイドを導入する。",
+    "患者にメモをとるように指導する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "左大脳の脳梗塞で、聴覚理解は保たれ、発語が非流暢でゆっくり・努力性という像はBroca失語（運動性失語）。話すことが難しく理解はできるので、「はい」「いいえ」で答えられる質問にして話す負担を減らす2が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "話すのに大きな努力が要る人の言い間違いをその場で細かく直すと、話す意欲を下げてしまう。言いたい内容をくみ取って確認し、話を遮って直さないのが基本。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "質問の意味は理解できるので、はい・いいえの短い返事だけで意思を確かめられる。苦手な「話す」部分の負担がいちばん少ない関わり方。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ジェスチャーを添えること自体は害にならないが、この患者は聴覚理解に問題がない。支えが必要なのは理解ではなく表出（話す側）なので、この問題で最も合う対応ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "発症から約1か月で、少ないながら発話はできている。まずは残っている発話や理解を生かす関わりを優先する。コミュニケーションボードなどの補助手段は、基本的な言語能力が戻らない場合に役立つとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Broca失語では書字も障害されることが多く、メモを取らせるのは負担が大きい。また、メモは記憶の障害への代償手段で、理解が保たれたこの患者の課題とずれる。"
+     }
+    ],
+    "key_points": [
+     "Broca失語：発話は非流暢・努力性・短い句。理解は比較的保たれ、復唱と書字は障害される。病巣は左（優位半球）の前頭葉（Broca野）付近。",
+     "対応の基本は、表出の負担を減らすこと（はい・いいえで答えられる質問、時間をかけて待つ）。",
+     "言い間違いをその場で細かく直さない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Broca失語とWernicke失語の違い",
+     "note": "Broca失語は前頭葉の病変で、話し方がたどたどしく努力性だが、理解は比較的保たれる。Wernicke失語は側頭葉の病変で、流暢に話すが内容がずれ、理解が大きく障害される。Broca失語では右片麻痺を伴うことがあるが、この問題のように麻痺がない例もある。",
+     "reference": "MSD Manual Professional “Aphasia” https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia、NIDCD “Aphasia” https://www.nidcd.nih.gov/health/aphasia"
+    },
+    {
+     "topic": "失語症の人と話すときの工夫",
+     "note": "短く簡単な文で話す、話すまで十分に待つ、言葉だけでなく身ぶり・指さし・絵も受け入れる、話を遮って言い直させない、周りの雑音を減らす、などが勧められている。大人として自然な口調で、会話に参加してもらうことも大切とされる。",
+     "reference": "NIDCD（米国国立聴覚・伝達障害研究所）“Aphasia” https://www.nidcd.nih.gov/health/aphasia"
+    },
+    {
+     "topic": "脳卒中後の失語症のリハビリ（ガイドライン）",
+     "note": "脳卒中治療ガイドラインでは、標準失語症検査（SLTA）や西部失語症検査（WAB）での系統的な評価と、言語聴覚訓練が強く勧められている（推奨度A）。非流暢性失語に対するメロディック・イントネーション・セラピー（MIT）は「考慮してもよい」扱い。",
+     "reference": "脳卒中治療ガイドライン2021〔改訂2025〕改訂項目（日本脳卒中学会）2-10 失語症および構音障害 https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B017",
+     "title": "第57回PT国試 午後第17問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P017.html",
+     "title": "第57回理学療法士国家試験 午後17（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nidcd.nih.gov/health/aphasia",
+     "title": "Aphasia（NIDCD／米国国立衛生研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf",
+     "title": "脳卒中治療ガイドライン2021〔改訂2025〕改訂項目（日本脳卒中学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ジェスチャーを交える」は失語症の人への対応として一般には悪くないため、正しく見える。この問題は「理解は保たれ、話すのが難しい」タイプなので、表出の負担を減らす選択肢が最も合う。理解が悪いWernicke失語なら、ジェスチャーや短い文で理解を助ける対応が中心になる。",
+   "memory_tip": "失語のタイプで「どこを助けるか」を分ける。理解できて話せない（Broca）→話す負担を減らす。話せて理解できない（Wernicke）→理解を助ける。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "内部障害／心臓リハビリテーション",
+    "運動処方／AT・METs"
+   ],
+   "stem": "75歳の男性。身長165 cm、体重60 kg。大動脈弁狭窄症。心房細動と一過性脳虚血発作の既往があり、経カテーテル大動脈弁留置術（TAVI）を行っている。NYHA分類ではclass Ⅰで、運動負荷試験で得られた嫌気性代謝閾値（AT）は17.5mL/分/kgである。この患者への生活指導で誤っているのはどれか。",
+   "choices": [
+    "抗凝固療法の服薬を継続する。",
+    "体重や血圧を日誌に付けて自己管理する。",
+    "自宅での生活活動は3METsを上限とする。",
+    "下肢筋力のレジスタンストレーニングをする。",
+    "心肺運動負荷試験で得られたAT強度で運動する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "1 METは酸素摂取量3.5mL/分/kgなので、AT 17.5mL/分/kgは17.5÷3.5＝5METsにあたる。AT（5METs）まで運動できる患者に「生活活動は3METsまで」と制限するのは過剰で、誤りは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心房細動に加え、75歳以上と一過性脳虚血発作（TIA）の既往があり、脳塞栓の危険が高い。塞栓予防の抗凝固薬は自己判断でやめずに続ける。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体重の急な増加は心不全の悪化（体に水がたまる）の早いサイン。体重や家庭血圧を記録するセルフモニタリングは、心臓リハのガイドラインでも勧められている。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ATは約5METsで、そこまでは無理のない有酸素運動の範囲にある。3METsを上限にすると活動を狭めすぎ、体力低下や廃用につながる。NYHA class Ⅰで日常の活動で症状が出ないことともかみ合わない。誤った内容なので、これが答え。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "高齢の心疾患患者は下肢筋力の低下が活動を妨げやすい。レジスタンストレーニングは心臓リハの一部で、TAVI後も有酸素運動と組み合わせて行う。息を止めず、ゆっくり吐きながら行うのが注意点。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "心肺運動負荷試験で得たAT強度は、交感神経が過剰に高まらず長く続けられる強度で、有酸素運動の処方の目安として標準的に使われる。正しい内容なので、答えにはならない。"
+     }
+    ],
+    "key_points": [
+     "1 MET＝3.5mL/分/kg（安静時の酸素摂取量）。mL/分/kgで示された値は3.5で割るとMETsになる。",
+     "AT 17.5mL/分/kg＝5METs。運動処方はATレベル（またはpeak VO2の40〜60％）が目安。",
+     "TAVI後の心リハは、開心術後と同じようなプログラムで行える（胸骨を切らないので上肢・体幹の運動はしやすい）。",
+     "レジスタンストレーニングは、息こらえ（バルサルバ）を避け、動的な収縮で行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "METsの定義と換算",
+     "note": "1 METは安静に座っているときの酸素摂取量で、体重1kgあたり3.5mL/分と定義されている。ATやpeak VO2がmL/分/kgで示されたら3.5で割ってMETsにし、生活活動の強さ（METs表）と比べる。",
+     "reference": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会／日本心臓リハビリテーション学会）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "TAVI（経カテーテル大動脈弁留置術）後の心臓リハ",
+     "note": "TAVIは胸を大きく開けずに人工弁を入れる治療で、高齢やフレイルで外科手術が難しい人が多く対象になる。胸骨正中切開がないので上肢・体幹の運動がしやすく、離床も早い。弁の周りの逆流や房室ブロックなどの不整脈が後から出ることがあるため、リハ中の心電図モニターが重要とされる。",
+     "reference": "同ガイドライン 4.3 経カテーテル大動脈弁留置術（TAVI）後 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "心房細動と抗凝固療法（CHA2DS2-VAScスコア）",
+     "note": "心房細動の脳梗塞リスクの目安で、脳卒中・TIAの既往と75歳以上はそれぞれ2点、心不全・高血圧・糖尿病・血管疾患・65〜74歳・女性は各1点。この患者は少なくとも4点で、抗凝固療法が勧められる範囲になる（日本のガイドラインではCHADS2スコアや点数の扱いが一部異なる）。",
+     "reference": "MSD Manual Professional “Atrial Fibrillation” https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B018",
+     "title": "第57回PT国試 午後第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P018.html",
+     "title": "第57回理学療法士国家試験 午後18（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation",
+     "title": "Atrial Fibrillation（MSD Manual Professional Version）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "身長・体重が書いてあるので、体重をかけて計算したくなるが、ATはすでに「体重1kgあたり」の値なので3.5で割るだけでよい。「心疾患だから控えめに」という思い込みで3を正しいと考えないこと。",
+   "memory_tip": "mL/分/kg÷3.5＝METs。3METs＝10.5mL/分/kg、5METs＝17.5mL/分/kg をセットで覚えておくと計算が速い。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "神経心理学／半側空間無視",
+    "脳卒中リハビリテーション／環境調整"
+   ],
+   "stem": "72歳の男性。脳梗塞による左片麻痺。座位姿勢と机上での検査結果を図に示す。理学療法として誤っているのはどれか。",
+   "choices": [
+    "視覚探索課題を行う。",
+    "後頸部に振動刺激を行う。",
+    "車椅子の右側のブレーキレバーを延長する。",
+    "対象物が右へ偏倚するプリズム眼鏡をかけて練習する。",
+    "車椅子駆動時に進行方向の左側に注意するよう指導する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図では、顔と視線が右を向き、線分二等分では印が右へずれ、線分抹消では右側の線だけに印がある。右半球損傷による左半側空間無視で、対応はいずれも左へ注意を向ける方向になる。延長すべきは、かけ忘れやすい左側のブレーキレバーなので、右側を延長する3が誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左端から順に探す練習などで、無視している左側へ視線と注意を向けさせる。脳卒中治療ガイドラインでも、半側空間無視に対して行うことが妥当とされている。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左の後頸部の筋に振動を当てると、体の正中の感じ方がずれて、左側へ注意が向きやすくなるとされる。ガイドラインでは「考慮してもよい」という弱めの推奨。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "右側は見えていて、右手で操作もできる。問題になるのは、無視されてかけ忘れやすく、右手から遠い左側のブレーキで、延長するなら左側のレバー。誤った内容なので、これが答え。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "視野を右へずらすプリズム眼鏡をかけて手を伸ばす練習をすると、ずれを補う適応が起こり、眼鏡を外した後に左側への注意が向きやすくなる（プリズム順応療法）。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "左側の障害物にぶつかりやすいので、進む方向の左側を確かめるよう繰り返し声をかける。無視側への手がかりを与える基本的な対応。正しい内容なので、答えにはならない。"
+     }
+    ],
+    "key_points": [
+     "左半側空間無視：右半球（特に頭頂葉）の損傷で起こる。線分二等分は印が右へずれ、抹消試験は左側を見落とす。",
+     "介入は「左へ向ける」で統一：視覚探索訓練、プリズム順応（視野を右へずらす眼鏡）、左後頸部への振動刺激、左側への声かけ。",
+     "車椅子は左側のブレーキのかけ忘れが多い→左ブレーキレバーを延長する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半側空間無視の検査",
+     "note": "線分二等分試験では、左半側空間無視の人は中点を右にずらして印をつける。線分抹消試験では左側の線を見落とす。日本では標準化された行動性無視検査（BIT）が使われ、通常検査（線分抹消・線分二等分・模写など）と、日常場面に近い行動検査で構成される。",
+     "reference": "Wikipedia “Hemispatial neglect” https://en.wikipedia.org/wiki/Hemispatial_neglect（BITの構成は本文では未確認）"
+    },
+    {
+     "topic": "脳卒中治療ガイドラインでの半側空間無視への推奨",
+     "note": "2021年版〔改訂2025〕では、rTMS・tDCS・視覚探索訓練・プリズム眼鏡を用いた訓練が推奨度B（妥当）、鏡像を用いた訓練・冷水/振動/電気刺激・アイパッチが推奨度C（考慮してもよい）。訓練で無視症状はその場では改善するが、長期の効果やADLへの効果は確認されておらず、ADL訓練そのものを直接行うほうがよいとする報告が多い、とも書かれている。",
+     "reference": "脳卒中治療ガイドライン2021〔改訂2025〕改訂項目 2-11 高次脳機能障害（日本脳卒中学会）https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf"
+    },
+    {
+     "topic": "プリズム順応療法",
+     "note": "Rossettiら（1998年、Nature）は、右半球損傷の左半側空間無視の患者に、視野を右へずらすプリズムで順応させると、正中の指し示しや神経心理検査の成績が改善し、外した後も少なくとも2時間効果が続いたと報告した。リハビリで使われるきっかけになった研究。",
+     "reference": "Rossetti Y, et al. Prism adaptation to a rightward optical deviation rehabilitates left hemispatial neglect. Nature 1998;395:166-169（Europe PMCの書誌・要旨で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B019",
+     "title": "第57回PT国試 午後第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P019.html",
+     "title": "第57回理学療法士国家試験 午後19（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf",
+     "title": "脳卒中治療ガイドライン2021〔改訂2025〕改訂項目（日本脳卒中学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Prism%20adaptation%20to%20a%20rightward%20optical%20deviation%20rehabilitates%22&resultType=core&format=json",
+     "title": "Prism adaptation to a rightward optical deviation rehabilitates left hemispatial neglect（Nature 1998, Europe PMC書誌）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "プリズム眼鏡の向きで迷いやすい。「視野（対象物）が右へずれる」プリズムをかけると、手を左へ修正する適応が起こり、それが外した後も残って左への注意が増す。「右へずらす＝右へ注意を向ける」と考えると逆になる。推奨の強さは、ガイドラインの版により表現が違う（旧版はグレードB・C1、2021年版以降は推奨度B・C）。",
+   "memory_tip": "左半側空間無視の対応は全部「左へ」。迷った選択肢は、注意やレバーが左に向いているかで判断する。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q19-1.webp"
+   ]
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "整形外科／関節リウマチ",
+    "生活指導／関節保護"
+   ],
+   "stem": "60歳の女性。関節リウマチ。SteinbrockerのステージⅢ、クラス3で寛解状態であり安定している。理学療法士が行う生活指導について誤っているのはどれか。",
+   "choices": [
+    "歩容に応じた足底板を調整する。",
+    "頸椎の等張性抵抗運動を励行する。",
+    "変形防止用のスプリントを用いる。",
+    "再燃の急性炎症期には運動を避ける。",
+    "大関節を使う関節保護方法を指導する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "関節リウマチでは頸椎の環軸関節に炎症が起きやすく、環軸椎亜脱臼から脊髄圧迫に至るおそれがある。頸椎に抵抗をかけて動かす運動は勧められないので、誤りは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "関節リウマチでは外反母趾や槌趾、開張足などの足の変形が起こる。歩き方に合わせて足底板を調整し、痛い中足骨頭などへの荷重を分散させるのは適切。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "環軸椎亜脱臼は症状がないまま進むこともあり、頸部に抵抗をかけた運動は亜脱臼を悪化させ、脊髄を圧迫する危険がある。頸椎は守る対象で、抵抗運動はしない。誤った内容なので、これが答え。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "スプリント（装具）で関節を良い位置に保ち、痛みを和らげ、尺側偏位やスワンネック変形などの進行を抑える。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "再燃して炎症が強い時期に関節へ負荷をかけると、炎症や関節破壊を進めるおそれがある。この時期は安静と、拘縮を防ぐ程度のやさしい可動域運動にとどめ、筋力の運動は炎症が落ち着いてから行う。正しい内容なので、答えにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手指などの小さな関節に負担を集めないよう、肘や肩などの大きな関節や手のひら全体を使う工夫（例：買い物袋を指でなく前腕にかける）は、関節保護の基本。正しい内容なので、答えにはならない。"
+     }
+    ],
+    "key_points": [
+     "関節リウマチの頸椎：環軸関節（滑膜関節）が侵され、環軸椎亜脱臼→脊髄圧迫の危険。頸椎への抵抗運動や強い屈伸は避ける。",
+     "関節保護：小さな関節より大きな関節を使う、変形を防ぐスプリント、足底板で荷重を分散。",
+     "急性炎症期は安静優先、炎症が落ち着いてから筋力・活動を上げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環軸椎亜脱臼",
+     "note": "環軸関節は首を回す働きをする滑膜関節で、関節リウマチの炎症が起こりうる。長く活動性の高い例で多く、頸部痛のほか、脊髄が圧迫されると手足のしびれ・麻痺などが出る。不安定性は症状がないことも多く、手術前には頸椎の屈曲・伸展のX線で確認される。",
+     "reference": "日本リウマチ学会『メディカルスタッフのためのライフステージに応じた関節リウマチ患者支援ガイド』第1部Ⅰ https://www.ryumachi-jp.com/jcr_wp/media/2022/03/life_1-1.pdf、MSD Manual Professional “Rheumatoid Arthritis” https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra、日本整形外科学会「関節リウマチ」https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html"
+    },
+    {
+     "topic": "関節リウマチの代表的な変形",
+     "note": "手では尺側偏位、スワンネック変形、ボタン穴変形、母指のZ変形、ムチランス変形、手指伸筋腱の断裂（環指・小指が伸ばせない）など。足では外反母趾、槌趾、開張足と足底胼胝がみられる。DIP関節は関節リウマチでは侵されにくい。",
+     "reference": "日本リウマチ学会『メディカルスタッフのためのライフステージに応じた関節リウマチ患者支援ガイド』第1部Ⅰ Q2 https://www.ryumachi-jp.com/jcr_wp/media/2022/03/life_1-1.pdf"
+    },
+    {
+     "topic": "炎症の時期と運動",
+     "note": "炎症が強い時期は、拘縮を防ぐための他動的な可動域運動や温水での運動が中心になる。炎症が落ち着くと、歩行や関節ごとの能動的な運動を勧め、筋力もこの時期のほうが回復しやすい。足部には、かかと・土踏まずを支える靴や、痛い中足趾節関節の手前に置く中足骨パッドが役立つ。",
+     "reference": "MSD Manual Professional “Rheumatoid Arthritis” https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku16-20national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B020",
+     "title": "第57回PT国試 午後第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P020.html",
+     "title": "第57回理学療法士国家試験 午後20（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ryumachi-jp.com/jcr_wp/media/2022/03/life_1-1.pdf",
+     "title": "メディカルスタッフのためのライフステージに応じた関節リウマチ患者支援ガイド 第1部Ⅰ（日本リウマチ学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「寛解状態で安定している」とあるので運動を積極的にしてよいと考えがちだが、関節の破壊がある程度進んだ段階（ステージⅢ）で、頸椎の不安定性は症状がなくてもありうる。寛解でも頸椎への抵抗運動は勧めない。",
+   "memory_tip": "リウマチの運動は「小さい関節と首は守る、大きい関節で動く、炎症が強いときは休む」と整理する。"
+  }
+ ]
+}

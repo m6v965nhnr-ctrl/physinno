@@ -1,0 +1,599 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／骨格筋の収縮",
+    "解剖学／筋節（サルコメア）の構造"
+   ],
+   "stem": "骨格筋の構造で筋収縮時に長さが一定なのはどれか。2つ選べ。",
+   "choices": [
+    "A帯",
+    "H帯",
+    "I帯",
+    "Z帯",
+    "筋節"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "筋収縮は、細いフィラメント（アクチン）が太いフィラメント（ミオシン）の間に滑り込んで起こり、フィラメント自体の長さは変わらない。太いフィラメントの長さにあたるA帯と、仕切りの構造であるZ帯は一定なので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "A帯は太いフィラメント（ミオシン）がある範囲。ミオシンの長さは収縮しても変わらないので、A帯も一定。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "H帯はA帯の中央で、アクチンが重なっていない部分。アクチンが中央へ滑り込むと重なりが増えるので、H帯は短くなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "I帯は細いフィラメントだけの部分。アクチンがA帯の側へ引き込まれるので、I帯は短くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Z帯（Z線・Z膜）は筋節どうしを仕切り、アクチンがつく構造。筋節が縮むと隣のZ帯との距離は近づくが、Z帯そのものは短くならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋節はZ帯から次のZ帯まで。収縮するとZ帯どうしが引き寄せられるので、筋節は短くなる。"
+     }
+    ],
+    "key_points": [
+     "収縮で変わらない：A帯（とZ帯）。短くなる：I帯・H帯・筋節。",
+     "滑り説では、アクチンもミオシンもフィラメント自体は短くならず、重なりが増える。",
+     "A帯＝太いフィラメントのある範囲、I帯＝細いフィラメントだけの範囲、H帯＝太いフィラメントだけの範囲。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "興奮収縮連関",
+     "note": "運動神経の興奮はアセチルコリンで筋に伝わり、活動電位がT管へ広がる。筋小胞体から放出されたCa2+がトロポニンに結合すると、アクチンとミオシンが相互作用できるようになる。Ca2+がポンプで筋小胞体に戻ると弛緩する。",
+     "reference": "Wikipedia「筋収縮」 https://ja.wikipedia.org/wiki/筋収縮"
+    },
+    {
+     "topic": "A帯とI帯の見え方",
+     "note": "A帯はミオシンフィラメントからなる密度の高い部分、I帯はその両側の密度の低い部分で、Z膜につながるアクチンのうちA帯に入り込んでいない所にあたる。この繰り返しが、骨格筋の横じまになる。",
+     "reference": "Wikipedia「筋原線維」 https://ja.wikipedia.org/wiki/筋原線維"
+    },
+    {
+     "topic": "筋節を支えるタンパク質",
+     "note": "Z帯ではαアクチニンがアクチンとタイチンをつなぐ。筋節の中央のM線は太いフィラメントを束ねる。タイチンはZ線からM線まで伸びる、弾性のある大きなタンパク質である。",
+     "reference": "Wikipedia（英語版）Sarcomere https://en.wikipedia.org/wiki/Sarcomere"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後61〜65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B061",
+     "title": "第53回PT国試 午後第61問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P061.html",
+     "title": "第53回理学療法士国家試験 午後問61（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sarcomere",
+     "title": "Sarcomere（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/筋原線維",
+     "title": "筋原線維（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/筋収縮",
+     "title": "筋収縮（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "H帯はA帯の中にあるので「A帯と同じく一定」と考えがちだが、H帯は短くなる。「2つ選べ」なので、A帯のほかにZ帯を落とさない。",
+   "memory_tip": "帯の長さは「何の長さで決まるか」で考える。フィラメント1本の長さで決まるA帯は一定、重なり方で決まるI帯・H帯は変わる。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／視覚",
+    "解剖学／眼球・視覚野"
+   ],
+   "stem": "視覚について正しいのはどれか。",
+   "choices": [
+    "一次視覚野は側頭葉にある。",
+    "視細胞の杆体は色覚を司る。",
+    "空間分解能は全視野で均一である。",
+    "暗順応は明順応より速やかに行われる。",
+    "毛様体筋は近くを見るときに収縮する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "近くを見るときは毛様体筋が収縮し、毛様体小帯（チン小帯）がゆるんで水晶体が厚くなる。これで屈折力が増して近くにピントが合うので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一次視覚野は後頭葉の鳥距溝のまわりにある。側頭葉にあるのは一次聴覚野。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "色覚を担うのは錐体。杆体は暗い所で明暗を感じる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視力の細かさ（空間分解能）は一様ではない。錐体が密に並ぶ中心窩で最も高く、周辺ほど低い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "逆で、明順応のほうが速い。暗順応は視物質（ロドプシン）の再合成に時間がかかり、完全に慣れるまで数十分かかる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "毛様体筋が収縮すると毛様体小帯がゆるみ、水晶体は自分の弾性で厚くなる。毛様体筋は動眼神経（副交感神経）の支配。"
+     }
+    ],
+    "key_points": [
+     "近くを見る：毛様体筋が収縮 → 毛様体小帯がゆるむ → 水晶体が厚くなる。",
+     "錐体＝明所・色・中心窩。杆体＝暗所・明暗。",
+     "暗順応は遅く（数十分）、明順応は速い。",
+     "一次視覚野は後頭葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "遠くを見るときと老視",
+     "note": "遠くを見るときは毛様体筋がゆるみ、水晶体は薄くなる。加齢で調節がうまくできなくなった状態が老視（老眼）で、近くを見る状態の収縮が長く続いて緊張が解けにくくなると、仮性近視が起こる。",
+     "reference": "Wikipedia「毛様体筋」 https://ja.wikipedia.org/wiki/毛様体筋"
+    },
+    {
+     "topic": "中心窩と「そらし目」",
+     "note": "中心窩は黄斑の中央のくぼみで、その中心部は錐体ばかりで杆体がほとんどない。そのため暗い星は、少し視線をそらして見るほうが見えやすい。中心窩は網膜のごく一部だが、視覚野では大きな面積を占める。",
+     "reference": "Wikipedia「中心窩」 https://ja.wikipedia.org/wiki/中心窩"
+    },
+    {
+     "topic": "一次視覚野の対応関係",
+     "note": "一次視覚野はブロードマン17野にあたり、血液は主に後大脳動脈の枝から受ける。鳥距溝の上側は視野の下半分、下側は上半分の情報を主に受け取る。",
+     "reference": "Wikipedia「視覚野」 https://ja.wikipedia.org/wiki/視覚野"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後61〜65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B062",
+     "title": "第53回PT国試 午後第62問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P062.html",
+     "title": "第53回理学療法士国家試験 午後問62（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/毛様体筋",
+     "title": "毛様体筋（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/視覚野",
+     "title": "視覚野（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2407/",
+     "title": "視覚（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/中心窩",
+     "title": "中心窩（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/暗順応",
+     "title": "暗順応（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.preteyeres.2004.03.001",
+     "title": "Lamb TD, Pugh EN. Dark adaptation and the retinoid cycle of vision. Prog Retin Eye Res 2004（要約のみ確認、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「筋が収縮するとひもが引っ張られる」と考えると逆になる。毛様体筋が収縮すると、毛様体小帯はゆるむ。",
+   "memory_tip": "遠近調節は「近くを見る＝筋ががんばる（収縮）＝水晶体がふくらむ」と流れで覚える。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／自律神経",
+    "解剖学／平滑筋と神経支配"
+   ],
+   "stem": "副交感神経の作用で収縮する筋はどれか。",
+   "choices": [
+    "立毛筋",
+    "排尿筋",
+    "血管平滑筋",
+    "瞳孔散大筋",
+    "内肛門括約筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "排尿筋（膀胱の平滑筋）は、副交感神経である骨盤神経の作用で収縮して尿を出す。ほかの4つは主に交感神経の作用で収縮する筋なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "立毛筋は交感神経だけの支配で、交感神経の興奮で収縮する（鳥肌）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "排尿筋は骨盤神経（副交感神経）の作用で収縮する。排尿のときには内尿道括約筋がゆるむ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血管平滑筋は主に交感神経で収縮する。多くの血管は交感神経だけの支配で、副交感神経が分布する血管は例外的。資料により「副交感神経で弛緩する」「ほとんど影響を受けない」と書き方が違うが、副交感神経で収縮する筋とはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "瞳孔散大筋は交感神経で収縮して散瞳する。副交感神経で収縮するのは瞳孔括約筋（縮瞳）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内肛門括約筋は交感神経で収縮して便をためる。副交感神経（骨盤神経）の刺激では弛緩する。"
+     }
+    ],
+    "key_points": [
+     "副交感神経で収縮：排尿筋・瞳孔括約筋・毛様体筋・直腸の平滑筋。",
+     "括約筋（内肛門・内尿道）は交感神経で締まり、排泄のときにゆるむ。",
+     "立毛筋・汗腺・多くの血管は交感神経だけの支配。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蓄尿と排尿の切り替え",
+     "note": "ためているときは、交感神経の働きで膀胱はゆるみ、内尿道括約筋は締まる。排尿反射が起こると、骨盤神経を介して排尿筋が収縮し、内尿道括約筋はゆるむ。",
+     "reference": "Wikipedia「排尿」 https://ja.wikipedia.org/wiki/排尿"
+    },
+    {
+     "topic": "二重支配の例外",
+     "note": "多くの臓器は交感神経と副交感神経の両方に支配され、互いに反対に働くことが多い。一方、血管・汗腺・立毛筋は交感神経だけの支配とされ、一部の血管には例外的に副交感神経も分布する。",
+     "reference": "看護roo!「自律神経系」 https://www.kango-roo.com/learning/2169/"
+    },
+    {
+     "topic": "自律神経の伝達物質",
+     "note": "節前線維と副交感神経の節後線維はアセチルコリンを出す。交感神経の節後線維の多くはノルアドレナリンだが、汗腺を支配するものなど一部はアセチルコリンを出す。",
+     "reference": "MSDマニュアル プロフェッショナル版「自律神経系の概要」 https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/自律神経系/自律神経系の概要"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後61〜65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B063",
+     "title": "第53回PT国試 午後第63問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P063.html",
+     "title": "第53回理学療法士国家試験 午後問63（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2169/",
+     "title": "自律神経系（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2172/",
+     "title": "自律神経系の機能（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/排尿",
+     "title": "排尿（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jcoloproctology/60/4/60_4_191/_pdf",
+     "title": "高木都「排便反射における肛門機能温存と手術―基礎から臨床へ―」日本大腸肛門病学会雑誌 60:191-197, 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/自律神経系/自律神経系の概要",
+     "title": "MSDマニュアル「自律神経系の概要」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "瞳孔の筋は2つある。「瞳孔」という字だけで副交感神経を選ばず、散大筋（交感）か括約筋（副交感）かを確かめる。排尿筋は名前が似た「尿道括約筋」と取り違えない。",
+   "memory_tip": "副交感神経は「休んで、消化して、出す」神経。出すための筋（膀胱・直腸）は収縮させ、出口の括約筋はゆるめる。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／消化と吸収",
+    "解剖学／胃・消化管ホルモン"
+   ],
+   "stem": "胃での栄養素の消化・吸収で正しいのはどれか。",
+   "choices": [
+    "ペプシンは脂質を分解する。",
+    "セクレチンは胃液分泌を促進する。",
+    "内因子はビタミンB6の吸収に関与する。",
+    "胃内の停滞時間は糖類より脂肪の方が長い。",
+    "胃液分泌の増加は食物が胃に到達してから起こる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "脂肪は胃から十二指腸へ送り出されるのが遅く、糖類より胃の中に長くとどまる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ペプシンはタンパク質を分解する酵素。脂質を分解するのはリパーゼ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "セクレチンは十二指腸から出るホルモンで、胃酸の分泌を抑え、重炭酸を多く含む膵液の分泌を促す。胃液分泌を促進する代表はガストリン。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内因子が吸収を助けるのはビタミンB12（回腸で吸収）。ビタミンB6ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "胃からの排出は脂肪が最も遅い。脂肪が十二指腸に入ると、胃の運動や排出が抑えられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食べ物が胃に届く前から分泌は増える。見る・におう・味わうといった刺激が迷走神経を介して分泌を促す（脳相・頭相）。"
+     }
+    ],
+    "key_points": [
+     "胃内の停滞時間は脂肪が長い。",
+     "ガストリン＝胃酸を促進。セクレチン＝胃酸を抑制し、膵液（重炭酸）を促進。",
+     "内因子（壁細胞）＝ビタミンB12の吸収。ペプシン＝タンパク質分解。",
+     "胃液分泌は脳相から始まる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃酸分泌の調節",
+     "note": "食べ物を考える・におう・味わう刺激や、胃に届いたタンパク質がガストリンの分泌を促す。ガストリンはヒスタミンの放出を介して壁細胞の酸分泌を高める。酸が増えるとソマトスタチンが出て、ガストリンを抑える。",
+     "reference": "MSDマニュアル プロフェッショナル版「胃酸分泌の概要」 https://www.msdmanuals.com/ja-jp/professional/01-消化管疾患/胃炎および消化性潰瘍/胃酸分泌の概要"
+    },
+    {
+     "topic": "内因子とペプシノーゲン",
+     "note": "壁細胞は胃酸と内因子を分泌する。内因子が足りずビタミンB12が欠乏すると、悪性貧血が起こる。ペプシノーゲンは、塩酸の作用でペプシンになって初めて消化の働きをもつ。",
+     "reference": "看護roo!「胃の消化作用」 https://www.kango-roo.com/learning/2270/"
+    },
+    {
+     "topic": "セクレチンが出るきっかけ",
+     "note": "胃から来た酸性の内容物で十二指腸内のpHが下がる（4.5以下）とセクレチンが分泌され、アルカリ性の膵液を出させて酸を中和する。",
+     "reference": "看護roo!「小腸における消化吸収」 https://www.kango-roo.com/learning/2271/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後61〜65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B064",
+     "title": "第53回PT国試 午後第64問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P064.html",
+     "title": "第53回理学療法士国家試験 午後問64（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2270/",
+     "title": "胃の消化作用（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/セクレチン",
+     "title": "セクレチン（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2271/",
+     "title": "小腸における消化吸収（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/01-消化管疾患/胃炎および消化性潰瘍/胃酸分泌の概要",
+     "title": "MSDマニュアル「胃酸分泌の概要」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stomach",
+     "title": "Stomach（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1080/07315724.1996.10720470",
+     "title": "Moukarzel AA, Sabri MT. Gastric physiology and function. J Am Coll Nutr 1996（要約のみ確認、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "停滞時間は「糖質→タンパク質→脂肪の順に長い」と覚えるのが一般的だが、糖質とタンパク質の順は資料により違う（糖質の多い食事のほうが遅いとする総説もある）。脂肪が最も長い点は一致している。",
+   "memory_tip": "胃液分泌は、胃に入る前（脳相）→胃に入って（胃相）→十二指腸へ出て抑える（腸相）、と食べ物の位置で整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／排便",
+    "解剖学／骨盤内の神経支配"
+   ],
+   "stem": "排便機構について正しいのはどれか。",
+   "choices": [
+    "排便時には横隔膜が弛緩する。",
+    "排便に関与する神経は下殿神経である。",
+    "直腸平滑筋と内肛門括約筋は同時に収縮する。",
+    "直腸壁が加圧されると骨盤神経が刺激される。",
+    "直腸の収縮を促す神経伝達物質はアドレナリンである。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "便がたまって直腸壁が押し広げられると、その情報は骨盤神経を通って仙髄へ伝わり、排便反射が起こる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "いきむときは横隔膜と腹筋が収縮し、息を止めて腹圧を高める。横隔膜は弛緩しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "排便に関わるのは骨盤神経（副交感）、下腹神経など（交感）、陰部神経（外肛門括約筋）。下殿神経は大殿筋の神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "直腸が収縮するのと合わせて、内肛門括約筋は反射的に弛緩する。両方が収縮するのではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "直腸壁が加圧・伸展されると骨盤神経が刺激され、求心性の信号が仙髄へ送られて、直腸の収縮と内肛門括約筋の弛緩が起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "直腸の収縮を促すのは副交感神経のアセチルコリン。アドレナリン系の交感神経は腸の動きを抑える側。"
+     }
+    ],
+    "key_points": [
+     "直腸壁の伸展 → 骨盤神経 → 仙髄 → 直腸は収縮、内肛門括約筋は弛緩。",
+     "外肛門括約筋は横紋筋で、陰部神経の支配（意識して締められる）。",
+     "いきみでは横隔膜と腹筋が収縮して腹圧を上げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排便反射と意識的な調節",
+     "note": "直腸が伸ばされると、直腸の収縮と内肛門括約筋の弛緩が起こり、外肛門括約筋はいったん収縮して漏れを防ぐ。排便すると決めると陰部神経を介して外肛門括約筋をゆるめ、横隔膜と腹筋でいきむ。脳の働きも加わって調節されている。",
+     "reference": "高木都「排便反射における肛門機能温存と手術―基礎から臨床へ―」日本大腸肛門病学会雑誌 60:191-197, 2007 https://www.jstage.jst.go.jp/article/jcoloproctology/60/4/60_4_191/_pdf"
+    },
+    {
+     "topic": "腸の中の神経による反射",
+     "note": "直腸の収縮と内肛門括約筋の弛緩は、脊髄を通る経路のほか、腸の壁の中の神経（壁内神経系）でも起こる。そこではアセチルコリンで収縮し、一酸化窒素（NO）で弛緩する。主に動物実験で調べられた内容である。",
+     "reference": "高木都「排便反射における肛門機能温存と手術―基礎から臨床へ―」日本大腸肛門病学会雑誌 60:191-197, 2007 https://www.jstage.jst.go.jp/article/jcoloproctology/60/4/60_4_191/_pdf"
+    },
+    {
+     "topic": "下殿神経と大殿筋",
+     "note": "下殿神経は大殿筋を支配する運動神経。大殿筋は股関節を伸ばす主な筋で、神経と筋の組み合わせとして国試でも問われる。",
+     "reference": "Wikipedia「下殿神経」 https://ja.wikipedia.org/wiki/下殿神経"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後61〜65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B065",
+     "title": "第53回PT国試 午後第65問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P065.html",
+     "title": "第53回理学療法士国家試験 午後問65（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jcoloproctology/60/4/60_4_191/_pdf",
+     "title": "高木都「排便反射における肛門機能温存と手術―基礎から臨床へ―」日本大腸肛門病学会雑誌 60:191-197, 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/下殿神経",
+     "title": "下殿神経（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「呼吸の横隔膜は力を抜く」と思いがちだが、いきみでは収縮して下がったまま固定する。内肛門括約筋と外肛門括約筋は、支配神経も筋の種類も違う。",
+   "memory_tip": "出すときは「押す（直腸・腹圧）」は収縮、「出口（括約筋）」は弛緩。"
+  }
+ ]
+}

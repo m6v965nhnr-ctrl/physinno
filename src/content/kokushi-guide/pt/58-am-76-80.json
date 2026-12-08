@@ -1,0 +1,537 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／貧血",
+    "栄養学／ビタミン欠乏症"
+   ],
+   "stem": "胃全摘出術後の巨赤芽球性貧血で欠乏する栄養素はどれか。",
+   "choices": [
+    "ニコチン酸",
+    "ビタミンA",
+    "ビタミンB1",
+    "ビタミンB12",
+    "ビタミンC"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ビタミンB12は、胃の壁細胞が出す内因子と結びついて、回腸の終わりの部分（回腸末端）で吸収される。胃を全部取ると内因子が作られなくなり、B12が吸収できずに巨赤芽球性貧血が起こる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ニコチン酸（ナイアシン）が足りないと、ペラグラ（皮膚炎・下痢・認知機能の低下）が起こる。巨赤芽球性貧血の原因ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ビタミンAが足りないと、暗い所で見えにくくなる夜盲症や、目の乾燥（眼球乾燥症）が起こる。貧血とは結びつかない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンB1が足りないと、脚気（末梢神経障害・心不全）やWernicke脳症が起こる。巨赤芽球性貧血の原因ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "B12は内因子がないと吸収されない。胃全摘で内因子がなくなると、DNAの合成に必要なB12が不足し、赤血球のもとになる細胞が大きいまま成熟できず、巨赤芽球性貧血になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンCが足りないと、壊血病（歯ぐきや皮下の出血など）が起こる。巨赤芽球性貧血の原因ではない。"
+     }
+    ],
+    "key_points": [
+     "巨赤芽球性貧血の原因は、ビタミンB12か葉酸の不足。",
+     "B12は、胃の壁細胞が出す内因子と結合し、回腸末端で吸収される。胃全摘・悪性貧血（内因子の欠乏）・回腸末端の切除で不足する。",
+     "肝臓にB12が多く蓄えられているため、胃を取ってすぐではなく、数年たってから欠乏が出ることが多い。",
+     "ビタミンと欠乏症の組み合わせ：B1＝脚気・Wernicke脳症、ナイアシン＝ペラグラ、A＝夜盲症、C＝壊血病。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンB12欠乏の神経症状",
+     "note": "B12が不足すると、貧血がなくても神経症状が出ることがある。初めは位置覚や振動覚の低下・軽い筋力低下・反射の低下で、進むと痙縮や失調、下肢の強い感覚障害が出る。長く続いた神経障害は治療しても戻らないことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin B12 Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency"
+    },
+    {
+     "topic": "B12の貯蔵と欠乏が出るまでの時間",
+     "note": "肝臓には多くのB12が蓄えられていて、摂取が止まっても3〜5年ほどは必要量をまかなえるとされる。そのため胃全摘後の巨赤芽球性貧血は、手術から年単位でたってから出てくることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin B12 Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency"
+    },
+    {
+     "topic": "悪性貧血",
+     "note": "自己免疫による萎縮性胃炎で内因子がなくなり、B12が吸収できなくなる貧血を悪性貧血という。胃全摘と同じく「内因子がない」ことが原因で、巨赤芽球性貧血になる。舌の炎症（Hunter舌炎）を伴うことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin B12 Deficiency」（上記URL）、第58回午前76の解説（明日へブログ）https://asitahe.com/58ptot76-80national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 解説【午前共通問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A076",
+     "title": "第58回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2278",
+     "title": "第58回作業療法士国家試験 午前76（共通問題）（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+     "title": "Vitamin B12 Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "胃を取ったから「鉄欠乏性貧血」だけを考えがちだが、問題文は「巨赤芽球性」（赤血球が大きくなるタイプ）。大きい赤血球の貧血ならB12か葉酸、と切り分ける。",
+   "memory_tip": "胃（内因子）→回腸末端（吸収）という、B12の吸収の通り道を一本の線で覚えると、胃全摘・回腸切除・悪性貧血がまとめて説明できる。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "神経内科学／脱髄疾患",
+    "神経内科学／Guillain-Barré症候群"
+   ],
+   "stem": "末梢神経の脱髄がみられるのはどれか。",
+   "choices": [
+    "多発性硬化症",
+    "de Quervain病",
+    "進行性核上性麻痺",
+    "腰部脊柱管狭窄症",
+    "Guillain-Barré 症候群"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Guillain-Barré症候群は、感染などのあとに自己免疫で末梢神経の髄鞘が傷つく病気で、代表的な型は脱髄型。多発性硬化症も脱髄疾患だが、こちらは中枢神経（脳・脊髄・視神経）の脱髄。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "多発性硬化症は脱髄疾患だが、脱髄が起こるのは脳・脊髄・視神経などの中枢神経。末梢神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "de Quervain病は、手首の第1区画を通る長母指外転筋と短母指伸筋の腱鞘の病気（狭窄性腱鞘炎）。神経の病気ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "進行性核上性麻痺は、大脳基底核・脳幹・小脳などの神経細胞が減り、タウが蓄積する神経変性疾患。脱髄ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腰部脊柱管狭窄症は、脊柱管が狭くなって馬尾や神経根が圧迫される病気で、間欠性跛行が特徴。圧迫による障害で、脱髄疾患ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "先行感染のあとに末梢神経への自己免疫反応が起こり、多くは脚から始まる左右対称の弛緩性の筋力低下と、腱反射の消失を生じる。脱髄型が代表で、軸索が障害される型もある。"
+     }
+    ],
+    "key_points": [
+     "中枢神経の脱髄＝多発性硬化症。末梢神経の脱髄＝Guillain-Barré症候群、慢性炎症性脱髄性多発根ニューロパチー（CIDP）。",
+     "Guillain-Barré症候群：先行感染（数日〜3週間前）→脚から上がる弛緩性麻痺、腱反射消失、髄液の蛋白細胞解離（蛋白は増えるが細胞数は増えない）。",
+     "進行性核上性麻痺は神経細胞の変性、腰部脊柱管狭窄症は圧迫、de Quervain病は腱鞘の病気。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Guillain-Barré症候群の経過と検査",
+     "note": "軽い感染などの5日〜3週間後に発症することが多く、筋力低下は3〜4週でピークになる。髄液の蛋白細胞解離は発症1週ごろまで出ないこともある。神経伝導検査では伝導速度の低下と分節性の脱髄が約3分の2でみられる。一部はCIDPに移行する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Guillain-Barré Syndrome (GBS)」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs"
+    },
+    {
+     "topic": "多発性硬化症の症状",
+     "note": "脳・脊髄・視神経のあちこちに脱髄の病巣ができ、再発をくり返す。視力低下、複視、失調、脊髄の病巣による帯状のしびれや排尿障害などが出る。体温が上がると一時的に症状が悪くなるUhthoff現象が特徴。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "進行性核上性麻痺",
+     "note": "初期から転びやすく、特に下を見る眼球運動が難しくなる。パーキンソン病に似るが薬が効きにくく、進行が速い傾向がある。50〜70歳代に多い。",
+     "reference": "難病情報センター「進行性核上性麻痺（指定難病5）」https://www.nanbyou.or.jp/entry/4114"
+    },
+    {
+     "topic": "de Quervain病とFinkelstein テスト",
+     "note": "長母指外転筋と短母指伸筋の腱が、手首の第1背側区画で厚くなって痛む。母指を握りこんで手首を尺屈させると橈骨の先端あたりが痛む（Finkelsteinテスト）。女性、特に妊娠・産後に多い。",
+     "reference": "Wikipedia「De Quervain syndrome」https://en.wikipedia.org/wiki/De_Quervain_syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 解説【午前共通問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A077",
+     "title": "第58回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2279",
+     "title": "第58回作業療法士国家試験 午前77（共通問題）（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs",
+     "title": "Guillain-Barré Syndrome (GBS)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4114",
+     "title": "進行性核上性麻痺（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/De_Quervain_syndrome",
+     "title": "De Quervain syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱髄」という言葉だけで多発性硬化症を選ばないこと。問題文は「末梢神経の」脱髄。多発性硬化症は中枢神経の脱髄疾患である。",
+   "memory_tip": "脱髄は「場所」で分ける。脳・脊髄・視神経なら多発性硬化症、末梢神経ならGuillain-Barré症候群（急性）とCIDP（慢性）。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析"
+   ],
+   "stem": "性的な欲動をコントロールするために、性的なことを理論的に分析しようとする防衛機制はどれか。",
+   "choices": [
+    "抑圧",
+    "行動化",
+    "知性化",
+    "反動形成",
+    "スプリッティング"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "受け入れにくい欲動や感情を、理屈や知識で分析することで、感情から距離をとって不安を抑える防衛機制を知性化という。性的な欲動を理論的に分析して抑えようとするのは、知性化の典型。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "抑圧は、受け入れられない欲求や記憶を無意識の中に押し込めて、意識にのぼらないようにすること。理論的に分析するのではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "行動化（アクティングアウト）は、言葉にされない衝動や葛藤を、考えたり話したりする代わりに行動で表すこと。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "知性化は、欲動や感情を理屈・抽象的な分析・知識に置きかえて、感情そのものから距離をとる防衛機制。問題文の内容と一致する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反動形成は、受け入れられない気持ちと正反対の態度をとること（例：好きな相手にわざと冷たくする、嫌いな相手に過剰に親切にする）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スプリッティング（分裂）は、自分や他人を「すべて良い」「すべて悪い」に分けてとらえる、未熟な防衛機制。境界性パーソナリティ障害でよくみられるとされる。"
+     }
+    ],
+    "key_points": [
+     "知性化＝理屈・知識で感情から距離をとる。合理化＝もっともらしい理由で自分の行動を正当化する。この2つを区別する。",
+     "反動形成＝本心と正反対の態度。抑圧＝無意識に押し込める。行動化＝葛藤を行動で表す。",
+     "スプリッティングは「全部良い／全部悪い」の白黒思考で、未熟な防衛機制に分類される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "防衛機制の整理",
+     "note": "防衛機制は、受け入れがたい欲求や不安から自我を守る、主に無意識のはたらき。Sigmund Freudの考えをもとに、娘のAnna Freudが1936年の著書でまとめた。短い期間は心を安定させるが、使い方が偏ると適応を妨げることもある。",
+     "reference": "Wikipedia「Defence mechanism」https://en.wikipedia.org/wiki/Defence_mechanism"
+    },
+    {
+     "topic": "反動形成と抑圧の関係",
+     "note": "反動形成は、まず受け入れがたい気持ちが抑圧され、そのうえで意識や行動には正反対の態度として表れる、という流れで説明される。抑圧が土台にある点を押さえると、両者を区別しやすい。",
+     "reference": "Wikipedia「防衛機制」https://ja.wikipedia.org/wiki/防衛機制"
+    },
+    {
+     "topic": "合理化",
+     "note": "もっともらしい理由で自分の行動を正当化し、本当の動機を見えなくする防衛機制。知性化と並べて出題されやすいので、「言いわけ＝合理化」「分析して感情を切り離す＝知性化」と整理しておく。",
+     "reference": "Wikipedia「Defence mechanism」https://en.wikipedia.org/wiki/Defence_mechanism、第58回午前78の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/58-A078"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 解説【午前共通問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A078",
+     "title": "第58回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2280",
+     "title": "第58回作業療法士国家試験 午前78（共通問題）（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defence_mechanism",
+     "title": "Defence mechanism（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/防衛機制",
+     "title": "防衛機制（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「理論的に考える」という言葉から合理化を思い浮かべやすい。合理化は言いわけ（正当化）、知性化は分析して感情を切り離すこと。この問題の選択肢に合理化はない。",
+   "memory_tip": "知性化は「頭で処理して、心で感じないようにする」と覚えると、ほかの防衛機制と区別しやすい。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／発達理論",
+    "人間発達学／Freudの心理性的発達"
+   ],
+   "stem": "Freudの発達論において1 ～3歳ころはどれか。",
+   "choices": [
+    "口唇期",
+    "肛門期",
+    "性器期",
+    "潜在期",
+    "男根期"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Freudの心理性的発達論は、口唇期→肛門期→男根期→潜在期→性器期の順に進む。1〜3歳ころは、排泄のコントロールとトイレットトレーニングが課題となる肛門期。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "口唇期は生まれてから1歳ころ（資料によっては1歳半ころまで）。吸う・なめるなど、口からの満足が中心の時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肛門期はおよそ1〜3歳。排泄をためる・出すのコントロールを覚え、トイレットトレーニングが中心の課題になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "性器期は思春期（12歳ころ）以降で、最後の段階。成熟した異性関係に向かう時期。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "潜在期はおよそ6歳から思春期まで（学童期）。性的な関心は表に出にくくなり、勉強や友人関係にエネルギーが向かう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "男根期はおよそ3〜6歳。性の違いに気づき、エディプス・コンプレックスが現れる時期。"
+     }
+    ],
+    "key_points": [
+     "順番：口唇期（0〜1歳ころ）→肛門期（1〜3歳ころ）→男根期（3〜6歳ころ）→潜在期（6歳〜思春期）→性器期（思春期以降）。",
+     "各期の区切りの年齢は資料によって少し違う（口唇期を1歳半まで、男根期を5歳までとする資料もある）。順番と、各期の中心テーマで覚えるのが確実。",
+     "肛門期＝トイレットトレーニング、男根期＝エディプス・コンプレックス、潜在期＝学童期。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心理性的発達の各期の年齢",
+     "note": "代表的な整理では、口唇期は誕生〜1歳、肛門期は1〜3歳（本文では生後18か月からとも書かれる）、男根期は3〜6歳、潜在期は6歳〜思春期、性器期は思春期以降。トイレットトレーニングは2歳ころが目安とされる。現代の研究では、固定した段階としては確かめられていない、とも書かれている。",
+     "reference": "Wikipedia「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development"
+    },
+    {
+     "topic": "肛門期とトイレットトレーニング",
+     "note": "肛門期は、排泄を「ためる・出す」を自分で調整できるようになる時期で、トイレットトレーニングが完了に向かう。トイレットトレーニングは2歳ころが目安とされる。年齢の数字を忘れても、「排泄の自立＝肛門期」と結びつけておけば解ける。",
+     "reference": "Wikipedia「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development、第58回午前79の解説（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2281"
+    },
+    {
+     "topic": "エディプス・コンプレックス",
+     "note": "男根期（3〜6歳ころ）に、子どもが異性の親に引かれ、同性の親を競争相手と感じる心理を指す。男根期を選ばせる問題では、このキーワードが手がかりになる。",
+     "reference": "Wikipedia「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 解説【午前共通問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A079",
+     "title": "第58回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2281",
+     "title": "第58回作業療法士国家試験 午前79（共通問題）（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Psychosexual_development",
+     "title": "Psychosexual development（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は順番がばらばらに並んでいる。性器期（最後）と男根期（3番目）は名前が似ているので取り違えやすい。",
+   "memory_tip": "体の部位が「口→おしり→性器（男根）」と上から下へ移り、いったん休んで（潜在期）、最後に大人の性器期になる、と流れで覚える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／障害受容",
+    "リハビリテーション概論／障害受容の段階"
+   ],
+   "stem": "障害受容に至る5つの過程において2番目に現れるのはどれか。",
+   "choices": [
+    "解決への努力期",
+    "ショック期",
+    "混乱期",
+    "受容期",
+    "否認期"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "障害受容の5段階は、ショック期→否認期→混乱期→解決への努力期→受容期の順。2番目は、障害が残ることを認めようとしない否認期。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "解決への努力期は4番目。他人に頼るだけでなく自分で努力しなければと気づき、前向きな取り組みが始まる時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ショック期は1番目。受傷・発症の直後で、現実感が乏しく、かえって落ち着いて見えることもある時期。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "混乱期は3番目。障害が治らないことを否定できなくなり、怒り・うらみ・抑うつなどが表に出る時期。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受容期は5番目（最後）。価値観が変わり、障害のある自分を受け入れて、新しい役割や生き方を見つける時期。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "否認期は2番目。体の状態を知るようになっても、障害が残ることを認めず、完全に治ると信じることで心を守っている時期。"
+     }
+    ],
+    "key_points": [
+     "順番：ショック期→否認期→混乱期→解決への努力期→受容期。",
+     "混乱期は怒りや抑うつ、受容期は価値観の転換がキーワード。",
+     "実際には、この順番どおりに進むとは限らず、行き来したり受容に至らなかったりすることもある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "障害受容の5段階の提唱者",
+     "note": "この5段階は、日本では上田敏による段階説として紹介される。危機モデルであるFinkのモデル（衝撃→防御的退行→承認→適応）とは別の枠組みなので、段階名を混同しないようにする。",
+     "reference": "第58回午前80の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/58-A080（提唱者名・Finkモデルとの区別はこのページで確認。原著は未確認）"
+    },
+    {
+     "topic": "Kübler-Rossの死の受容5段階",
+     "note": "Kübler-Rossが1969年の『死ぬ瞬間』で示した、否認→怒り→取引→抑うつ→受容の5段階。本人ものちに、段階は必ずしも順番どおりではなく、同時に2〜3段階がみられることもあると述べている。理論としての実証的な裏づけは弱いとされる。",
+     "reference": "Wikipedia「Five stages of grief」https://en.wikipedia.org/wiki/Five_stages_of_grief"
+    },
+    {
+     "topic": "段階説の限界",
+     "note": "障害受容の段階は目安で、必ずしもこの順番どおりに進むとは限らず、受容期に至らない人もいる。国試では順番が問われるが、実際の場面では一人ひとりの経過が違うことも押さえておく。",
+     "reference": "第58回午前76〜80の解説（明日へブログ）https://asitahe.com/58ptot76-80national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 解説【午前共通問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A080",
+     "title": "第58回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2282",
+     "title": "第58回作業療法士国家試験 午前80（共通問題）（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Five_stages_of_grief",
+     "title": "Five stages of grief（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "死の受容のKübler-Rossモデル（否認→怒り→取引→抑うつ→受容）では否認が1番目。障害受容の5段階では、否認の前にショック期があるので、否認は2番目になる。",
+   "memory_tip": "「驚く（ショック）→認めない（否認）→揺れる（混乱）→がんばる（努力）→受け入れる（受容）」と、気持ちの流れで並べる。"
+  }
+ ]
+}

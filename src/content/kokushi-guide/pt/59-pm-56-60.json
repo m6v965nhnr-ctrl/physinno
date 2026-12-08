@@ -1,0 +1,592 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "解剖学／末梢神経の支配筋"
+   ],
+   "stem": "腋窩神経で正しいのはどれか。",
+   "choices": [
+    "三角筋を支配する。",
+    "広背筋を支配する。",
+    "後骨間神経を分枝する。",
+    "上腕内側の皮膚感覚を支配する。",
+    "腕神経叢の外側神経束から分枝する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "腋窩神経は腕神経叢の後神経束から出て、三角筋と小円筋を動かし、肩の外側の皮膚感覚を受け持つ。したがって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腋窩神経は三角筋と小円筋を支配する。三角筋は肩関節の外転の主動作筋なので、腋窩神経がまひすると腕を横に上げにくくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "広背筋を支配するのは胸背神経。胸背神経も後神経束から出るので、出どころが同じ点で紛らわしい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "後骨間神経は、橈骨神経の深枝が回外筋を通り抜けた後の続き。腋窩神経からは出ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕内側の皮膚は、内側神経束から出る内側上腕皮神経（上腕内側皮神経とも書く）が受け持つ。腋窩神経の皮枝（上外側上腕皮神経）が受け持つのは、肩から上腕の外側。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腋窩神経が出るのは後神経束。外側神経束から出るのは筋皮神経と、正中神経の外側根。"
+     }
+    ],
+    "key_points": [
+     "腋窩神経：後神経束から出る（C5・C6）。運動は三角筋・小円筋、感覚は肩外側（上外側上腕皮神経）。",
+     "後神経束からは、腋窩神経・橈骨神経・胸背神経（広背筋）・肩甲下神経が出る。",
+     "後骨間神経は橈骨神経の枝、前骨間神経は正中神経の枝。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕神経叢の神経束と主な枝",
+     "note": "外側神経束からは筋皮神経と正中神経の外側根、内側神経束からは尺骨神経・正中神経の内側根・内側上腕皮神経・内側前腕皮神経、後神経束からは腋窩神経・橈骨神経・胸背神経などが出る。どの束からどの神経が出るかは国試で繰り返し問われる。",
+     "reference": "Wikipedia（英語）「Axillary nerve」https://en.wikipedia.org/wiki/Axillary_nerve、「Thoracodorsal nerve」https://en.wikipedia.org/wiki/Thoracodorsal_nerve、「Medial cutaneous nerve of arm」https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_arm"
+    },
+    {
+     "topic": "腋窩神経まひ",
+     "note": "腋窩神経は上腕骨の外科頸の後ろを回るため、肩関節脱臼や上腕骨外科頸骨折で傷みやすい。三角筋の筋力低下で肩の外転がしにくくなり、肩外側（いわゆる軍章部）の感覚が鈍くなる。",
+     "reference": "Wikipedia（英語）「Axillary nerve」https://en.wikipedia.org/wiki/Axillary_nerve"
+    },
+    {
+     "topic": "前骨間神経と後骨間神経",
+     "note": "前骨間神経は正中神経の枝で、障害されると母指と示指の先がうまく曲がらず、きれいな丸（OKサイン）が作れない。後骨間神経は橈骨神経深枝の続きで、障害されると指が伸ばしにくい下垂指になる。どちらも主に運動枝なので、感覚障害は目立ちにくい。",
+     "reference": "Wikipedia（英語）「Posterior interosseous nerve」https://en.wikipedia.org/wiki/Posterior_interosseous_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B056",
+     "title": "第59回PT国試 午後第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM056/",
+     "title": "59PM056｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Axillary_nerve",
+     "title": "Wikipedia（英語）「Axillary nerve」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thoracodorsal_nerve",
+     "title": "Wikipedia（英語）「Thoracodorsal nerve」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_interosseous_nerve",
+     "title": "Wikipedia（英語）「Posterior interosseous nerve」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_arm",
+     "title": "Wikipedia（英語）「Medial cutaneous nerve of arm」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e「13.4 The Peripheral Nervous System」",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2の胸背神経も選択肢5の「神経束」も、腋窩神経と近い位置関係にあるのでまぎらわしい。広背筋は胸背神経、出どころは外側ではなく後神経束、と2点を分けて確認する。",
+   "memory_tip": "腕神経叢の3つの神経束を「後ろ＝伸ばす側・外へ上げる側（腋窩・橈骨）」「外側＝筋皮」「内側＝尺骨と内側の皮神経」と、体のどちら側を受け持つかで整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／腹膜と内臓の位置",
+    "解剖学／消化器・泌尿器"
+   ],
+   "stem": "後腹膜に存在するのはどれか。2つ選べ。",
+   "choices": [
+    "胃",
+    "空腸",
+    "腎臓",
+    "横行結腸",
+    "十二指腸"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "腹膜の後ろにあって後腹壁に固定されている臓器が後腹膜臓器。腎臓と十二指腸（はじめの部分を除く大部分）がこれにあたるので、正答は3と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃は腹膜に包まれ、小網・大網で吊られている腹膜内臓器。後腹膜には固定されていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "空腸は腸間膜で後腹壁から吊られていて、よく動く腹膜内臓器。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腎臓は、後腹壁と壁側腹膜のあいだ（後腹膜腔）にある代表的な後腹膜臓器。副腎・尿管も同じ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "横行結腸は横行結腸間膜で吊られた腹膜内臓器。後腹膜側にあるのは上行結腸と下行結腸。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "十二指腸は、はじめの部分（球部）を除いて後腹壁に固定された後腹膜臓器。膵臓もこの仲間。"
+     }
+    ],
+    "key_points": [
+     "後腹膜臓器：腎臓・副腎・尿管・十二指腸（球部以外）・膵臓・腹大動脈・下大静脈など。",
+     "腸間膜（間膜）で吊られている臓器は腹膜内臓器：胃・空腸・回腸・横行結腸・S状結腸など。",
+     "上行結腸・下行結腸は後腹壁に固定されている（資料により「後腹膜」とも「半腹膜内」とも分類される）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腹膜内臓器・後腹膜臓器の分け方",
+     "note": "腹膜に包まれ間膜で吊られる臓器を腹膜内臓器、腹膜の後ろにある臓器を後腹膜臓器と呼ぶ。上行結腸・下行結腸・直腸のように、一部だけ腹膜に覆われる臓器は、教科書によって「後腹膜（二次的後腹膜）」とも「半腹膜内」とも書かれる。国試では、腎臓・十二指腸・膵臓が後腹膜という点がよく問われる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「23.1 Overview of the Digestive System」https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+    },
+    {
+     "topic": "腎臓の位置と固定",
+     "note": "腎臓は脊柱の両わき、壁側腹膜と後腹壁のあいだにあり、筋・脂肪・肋骨に守られている。周りの筋膜と脂肪で後腹壁に固定されている。",
+     "reference": "OpenStax Anatomy and Physiology 2e「25.3 Gross Anatomy of the Kidney」https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+    },
+    {
+     "topic": "十二指腸の4つの部分",
+     "note": "十二指腸は上部・下行部・水平部・上行部に分けられ、上部のはじめ（球部）だけが腹膜内にあり、残りは後腹膜にある。下行部には総胆管と膵管が開く大十二指腸乳頭がある。",
+     "reference": "Wikipedia（英語）「Duodenum」https://en.wikipedia.org/wiki/Duodenum"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B057",
+     "title": "第59回PT国試 午後第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM057/",
+     "title": "59PM057｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+     "title": "OpenStax Anatomy and Physiology 2e「23.1 Overview of the Digestive System」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+     "title": "OpenStax Anatomy and Physiology 2e「25.3 Gross Anatomy of the Kidney」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Duodenum",
+     "title": "Wikipedia（英語）「Duodenum」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「結腸」はすべて同じ扱いではない。横行結腸とS状結腸は間膜を持つ腹膜内臓器、上行結腸・下行結腸は後腹壁に固定されている。分類の言い方は資料によって違うが、横行結腸が後腹膜でないことはどの資料でも同じ。",
+   "memory_tip": "「間膜があれば腹膜内、間膜がなく後ろの壁にくっついていれば後腹膜」と考えると、名前を丸暗記しなくても判断しやすい。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "生理学／内分泌",
+    "解剖学／甲状腺・副甲状腺"
+   ],
+   "stem": "甲状腺が分泌するホルモンはどれか。",
+   "choices": [
+    "メラトニン",
+    "オキシトシン",
+    "カルシトニン",
+    "バソプレシン",
+    "パラトルモン"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "甲状腺は、濾胞細胞から甲状腺ホルモン（T3・T4）を、濾胞のあいだにある傍濾胞細胞（C細胞）からカルシトニンを分泌する。選択肢の中で甲状腺のホルモンはカルシトニンだけなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "メラトニンは松果体から出るホルモンで、睡眠と覚醒のリズムに関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "オキシトシンは視床下部の神経細胞で作られ、下垂体後葉から分泌される。子宮の収縮や乳汁の射出に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "カルシトニンは甲状腺の傍濾胞細胞（C細胞）から出る。血中カルシウム濃度が上がると分泌され、破骨細胞の働きを抑えてカルシウム濃度を下げる方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バソプレシン（抗利尿ホルモン）は視床下部で作られ、下垂体後葉から分泌される。腎臓での水の再吸収を促す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "パラトルモン（副甲状腺ホルモン）は、甲状腺の裏側にある副甲状腺（上皮小体）から出る。血中カルシウム濃度を上げる方向に働く。"
+     }
+    ],
+    "key_points": [
+     "甲状腺：甲状腺ホルモン（T3・T4、代謝を高める）とカルシトニン（血中Caを下げる）。",
+     "副甲状腺：パラトルモン（血中Caを上げる）。カルシトニンと逆向きの働き。",
+     "下垂体後葉のホルモン（オキシトシン・バソプレシン）は、視床下部で作られて後葉から出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "カルシウムを調節するホルモン",
+     "note": "パラトルモンは血中カルシウムが低いと分泌され、骨からカルシウムを放出させ、腎臓での再吸収を増やし、活性型ビタミンDの産生を促す。カルシトニンは逆に下げる方向に働くが、人のカルシウム調節での役割は大きくないとされる。カルシトニン製剤は骨粗鬆症の治療薬として使われることがある。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.4 The Thyroid Gland」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland、「17.5 The Parathyroid Glands」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands"
+    },
+    {
+     "topic": "下垂体前葉と後葉のホルモン",
+     "note": "前葉は成長ホルモン・プロラクチン・甲状腺刺激ホルモン・副腎皮質刺激ホルモン・卵胞刺激ホルモン・黄体形成ホルモンを分泌する。後葉はホルモンを作らず、視床下部で作られたオキシトシンと抗利尿ホルモンをためて分泌する。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.3 The Pituitary Gland and Hypothalamus」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    },
+    {
+     "topic": "松果体とメラトニン",
+     "note": "松果体はメラトニンを分泌し、暗くなると分泌が増え、明るいと減る。これにより睡眠と1日のリズムの調節に関わる。",
+     "reference": "Wikipedia（英語）「Pineal gland」https://en.wikipedia.org/wiki/Pineal_gland"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B058",
+     "title": "第59回PT国試 午後第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM058/",
+     "title": "59PM058｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+     "title": "OpenStax Anatomy and Physiology 2e「17.4 The Thyroid Gland」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+     "title": "OpenStax Anatomy and Physiology 2e「17.5 The Parathyroid Glands」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+     "title": "OpenStax Anatomy and Physiology 2e「17.3 The Pituitary Gland and Hypothalamus」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Wikipedia（英語）「Pineal gland」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「甲状腺」と「副甲状腺」は名前も場所も近いが、出すホルモンは別。パラトルモンは副甲状腺のホルモンなので、甲状腺の問題では×になる。",
+   "memory_tip": "カルシウムの調節は「上げるのは副甲状腺のパラトルモン、下げるのは甲状腺のカルシトニン」と、上げ下げの対で覚える。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／平衡聴覚器",
+    "生理学／前庭感覚"
+   ],
+   "stem": "平衡聴覚器で正しいのはどれか。",
+   "choices": [
+    "耳石器は鼓室にある。",
+    "蝸牛神経は耳管を通る。",
+    "半規管は角加速度を知覚する。",
+    "アブミ骨筋は前庭神経に支配される。",
+    "内耳道は内リンパ液で満たされている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "半規管は、頭が回転するときの角加速度を感じとる器官なので、3が正しい。耳石器（卵形嚢・球形嚢）は直線加速度と頭の傾きを感じる、と分けて覚えるのが決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "耳石器（卵形嚢・球形嚢）は内耳の前庭にある。鼓室は中耳の空間で、耳小骨が入っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "蝸牛神経は前庭神経とともに内耳神経となり、内耳道を通って脳幹へ向かう。耳管は鼓室と咽頭をつなぐ管で、鼓膜の内外の気圧をそろえる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "半規管は3本あり、頭が回転すると中の内リンパが遅れて動き、膨大部のクプラが曲がることで回転（角加速度）を感じる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "アブミ骨筋は顔面神経（アブミ骨筋神経）が支配する。中耳のもう一つの筋である鼓膜張筋は三叉神経（下顎神経）の支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内耳道は、顔面神経と内耳神経、迷路動脈が通る骨の管。内リンパは膜迷路（蝸牛管・半規管・卵形嚢・球形嚢）の中を満たす液である。"
+     }
+    ],
+    "key_points": [
+     "半規管＝回転（角加速度）、耳石器（卵形嚢・球形嚢）＝直線加速度と頭の傾き（重力）。",
+     "内耳道を通るのは顔面神経と内耳神経（蝸牛神経・前庭神経）。",
+     "アブミ骨筋は顔面神経、鼓膜張筋は三叉神経。",
+     "鼓室・耳管・耳小骨は中耳、蝸牛・前庭・半規管は内耳。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前庭器官のしくみ",
+     "note": "卵形嚢と球形嚢の平衡斑では、有毛細胞の上に耳石をのせた膜があり、頭を傾けたり直線的に加速したりすると膜がずれて毛が曲がる。半規管の膨大部では、回転のとき内リンパが遅れて動き、クプラが曲がる。この情報は内耳神経を通って脳幹と小脳に送られる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.1 Sensory Perception」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "内リンパと外リンパ",
+     "note": "内耳は骨でできた骨迷路の中に膜迷路が入った二重の構造。膜迷路の中を内リンパ、膜迷路と骨迷路のすきまを外リンパが満たす。蝸牛管の内リンパの波が聴覚の受容細胞を、半規管の内リンパの動きが平衡の受容器を刺激する。",
+     "reference": "Wikipedia（英語）「Endolymph」https://en.wikipedia.org/wiki/Endolymph"
+    },
+    {
+     "topic": "顔面神経とアブミ骨筋",
+     "note": "アブミ骨筋は大きな音のときに縮んでアブミ骨の動きを抑え、内耳を守る（アブミ骨筋反射）。顔面神経まひでアブミ骨筋神経より上が傷つくと、音が響いて聞こえる聴覚過敏が起こることがある。",
+     "reference": "Wikipedia（英語）「Stapedius muscle」https://en.wikipedia.org/wiki/Stapedius_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B059",
+     "title": "第59回PT国試 午後第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM059/",
+     "title": "59PM059｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "OpenStax Anatomy and Physiology 2e「14.1 Sensory Perception」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stapedius_muscle",
+     "title": "Wikipedia（英語）「Stapedius muscle」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_tympani_muscle",
+     "title": "Wikipedia（英語）「Tensor tympani muscle」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_auditory_meatus",
+     "title": "Wikipedia（英語）「Internal auditory meatus」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Endolymph",
+     "title": "Wikipedia（英語）「Endolymph」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「耳石器」と「半規管」の役割の入れかえがよく出る。また、内リンパは膜迷路の中の液で、神経の通り道である内耳道の中ではない。",
+   "memory_tip": "半規管は輪の形なので「回る動き」、耳石器は石（耳石）が重みで滑るので「傾き・まっすぐの加速」と、形から役割を思い出す。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／細胞の構造",
+    "生理学／細胞分裂"
+   ],
+   "stem": "体細胞分裂の開始に関わる細胞内小器官はどれか。",
+   "choices": [
+    "核小体",
+    "小胞体",
+    "中心小体",
+    "Golgi装置",
+    "ミトコンドリア"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "中心小体（2つ1組で中心体をつくる）は、分裂の前に複製され、分裂が始まると細胞の両端へ分かれて紡錘体の起点になる。分裂の開始に関わる小器官は中心小体なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "核小体は核の中にあり、リボソームをつくるためのRNA（rRNA）の合成とリボソームの組み立てに関わる。分裂の開始を担う小器官ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小胞体のうち、粗面小胞体はリボソームが付着してタンパク質合成に、滑面小胞体は脂質の合成やカルシウムの貯蔵、解毒などに関わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "中心小体はS期に複製され、分裂の前期に2組の中心体が両極へ離れていき、そこから微小管が伸びて紡錘体ができる。紡錘体が染色体を2つの細胞に分ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Golgi装置は、小胞体でつくられたタンパク質に糖鎖をつけるなどの修飾をし、仕分けて送り出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ミトコンドリアは好気的な呼吸でATPをつくる。アポトーシス（細胞の自死）にも関わるが、分裂の開始を担う小器官ではない。"
+     }
+    ],
+    "key_points": [
+     "中心小体：2つで中心体。分裂前に複製され、両極に分かれて紡錘体をつくる。",
+     "核小体＝rRNA合成・リボソームの組み立て、粗面小胞体＝タンパク質合成、滑面小胞体＝脂質合成・Ca貯蔵、Golgi装置＝修飾と分泌、ミトコンドリア＝ATP産生。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体細胞分裂の流れ",
+     "note": "前期に染色体が凝縮し、中心体が両極へ移動して紡錘体ができる。中期に染色体が赤道面に並び、後期に姉妹染色分体が両極へ引き離され、終期に核膜と核小体が再び現れて、細胞質が分かれる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「3.5 Cell Growth and Division」https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division"
+    },
+    {
+     "topic": "細胞小器官の働き",
+     "note": "粗面小胞体はリボソームが付いていてタンパク質を合成し、滑面小胞体はリン脂質やステロイドホルモンの合成、カルシウム濃度の調節、一部の毒素の分解を行う。核小体はリボソームをつくるためのRNAをつくる場所である。",
+     "reference": "OpenStax Anatomy and Physiology 2e「3.2 The Cytoplasm and Cellular Organelles」https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles、「3.3 The Nucleus and DNA Replication」https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication"
+    },
+    {
+     "topic": "中心小体の複製の時期",
+     "note": "中心小体は細胞周期のS期に、元の中心小体の根元に新しい中心小体ができる形で複製され、1回の周期で1回だけ複製される。なお研究の分野では、中心小体がなくても紡錘体ができる場合があることも報告されているが、国試では「中心小体＝紡錘体の形成・分裂の開始」と整理しておけばよい。",
+     "reference": "Wikipedia（英語）「Centriole」https://en.wikipedia.org/wiki/Centriole"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B060",
+     "title": "第59回PT国試 午後第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM060/",
+     "title": "59PM060｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "title": "OpenStax Anatomy and Physiology 2e「3.5 Cell Growth and Division」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "title": "OpenStax Anatomy and Physiology 2e「3.3 The Nucleus and DNA Replication」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e「3.2 The Cytoplasm and Cellular Organelles」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Centriole",
+     "title": "Wikipedia（英語）「Centriole」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「核小体」は名前に「核」が付くので分裂と結びつけがちだが、仕事はリボソームづくり。分裂の終わりに核小体が再び現れる、という記述と混同しないようにする。",
+   "memory_tip": "分裂のとき染色体を引っぱる紡錘体の「中心」になるから中心小体、と役割と名前を結びつける。"
+  }
+ ]
+}

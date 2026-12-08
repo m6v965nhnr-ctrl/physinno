@@ -1,0 +1,607 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "整形外科学／画像検査",
+    "整形外科学／腱板断裂"
+   ],
+   "stem": "腱板断裂の範囲の把握に最も有用な検査はどれか。",
+   "choices": [
+    "MRI",
+    "単純CT",
+    "血管造影",
+    "単純エックス線",
+    "骨シンチグラフィー"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "腱板は腱と筋でできた軟らかい組織なので、軟部組織のちがいをはっきり写し分けられるMRIが、断裂の場所と大きさを知るのに最も役立つ。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "MRIは腱・筋・関節液のちがいをよく写し分けられ、断裂の有無・場所・大きさがわかる。筋のやせ方から、断裂が古いか新しいかの見当もつけやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "単純CTは骨や石灰化・出血を見るのは得意だが、腱のような軟部組織のコントラストは弱い。断裂の範囲を見るのには向かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血管造影は造影剤で血管を写し、血管が細くなった所や詰まった所を調べる検査。腱板の評価には使わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "単純エックス線では腱板そのものは写らない。わかるのは、骨棘や、肩峰と上腕骨頭の間がせまくなるといった骨の側の間接的な変化だけ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨シンチグラフィーは、放射性の薬を注射して、骨の作り替えが活発な所（骨転移・骨折・骨髄炎など）を写す検査。腱の断裂の範囲はわからない。"
+     }
+    ],
+    "key_points": [
+     "腱板・靱帯などの軟部組織を見る → MRI（超音波も使われる）。",
+     "骨の形・骨折 → 単純エックス線・CT。骨の代謝が活発な所（転移など）→ 骨シンチグラフィー。血管 → 血管造影。",
+     "腱板断裂のエックス線では腱は写らず、肩峰と骨頭の間がせまくなるなどの間接所見だけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腱板断裂の画像診断",
+     "note": "エックス線は最初に撮られることが多いが、腱板は写らないため、ほかの病気（関節症など）を除くのが主な目的になる。MRIや超音波は腱板そのものを写せて、断裂の場所と大きさがわかる。超音波は手軽だが、精度は検査する人の技術に左右される。",
+     "reference": "米国整形外科学会 OrthoInfo「Rotator Cuff Tears」https://www.orthoinfo.org/en/diseases--conditions/rotator-cuff-tears/ ／ 日本整形外科学会「腱板断裂」https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html"
+    },
+    {
+     "topic": "骨シンチグラフィーのしくみ",
+     "note": "テクネチウム99mで標識したリン酸化合物（MDPなど）を静脈から入れると、骨のミネラルに付着し、血流と骨芽細胞の働きが活発な所に多く集まる。骨転移・エックス線で見えない骨折・骨髄炎の発見に使われる。形ではなく骨の代謝の働きを見る検査。",
+     "reference": "Wikipedia「Bone scintigraphy」https://en.wikipedia.org/wiki/Bone_scintigraphy"
+    },
+    {
+     "topic": "腱板と、症状のない断裂",
+     "note": "腱板は棘上筋・棘下筋・小円筋・肩甲下筋の腱でできていて、上腕骨頭を関節窩に引きつけて肩を安定させる。肩の痛みがない人でも、MRIや解剖で腱板の断裂が見つかることは珍しくなく、症状の強さと断裂の大きさは一致しない。画像だけで判断せず、症状や診察とあわせて考える。",
+     "reference": "Wikipedia「Rotator cuff tear」https://en.wikipedia.org/wiki/Rotator_cuff_tear ／日本整形外科学会「腱板断裂」https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-examanation-am/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題 76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A076",
+     "title": "第56回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A076.html",
+     "title": "第56回PT 午前76（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/rotator-cuff-tears/",
+     "title": "Rotator Cuff Tears（米国整形外科学会 OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html",
+     "title": "腱板断裂（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_scintigraphy",
+     "title": "Bone scintigraphy（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rotator_cuff_tear",
+     "title": "Rotator cuff tear（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「CTは精密だから何でもわかる」と考えると迷う。CTが得意なのは骨・石灰化・出血で、腱の細かい評価はMRI（や超音波）の役目。",
+   "memory_tip": "検査は「何を見たいか」で選ぶ。骨ならエックス線・CT、軟らかい組織ならMRI・超音波、骨の代謝ならシンチ、血管なら血管造影、と見たい物と検査を結びつける。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "臨床医学／消化器疾患",
+    "臨床医学／イレウス"
+   ],
+   "stem": "機能的イレウスの原因となるのはどれか。",
+   "choices": [
+    "大腸癌",
+    "腸重積",
+    "長期臥床",
+    "内ヘルニア",
+    "腹腔内癒着"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "機能的イレウスは、腸をふさぐ物がないのに、腸の動きが弱まって中身が流れなくなる状態。長く寝たままでいると腸の蠕動が落ちるので、麻痺性（機能的）イレウスの原因になる。正答は3で、ほかの4つは腸を物理的にふさぐ機械的イレウスの原因。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大腸癌は、腫瘍が腸の内腔をせまくしたりふさいだりする、機械的イレウスの原因。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腸重積は、腸の一部がとなりの腸にはまり込んで内腔をふさぐ機械的イレウス。腸の血流が悪くなると絞扼性（複雑性）になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "長期臥床で体を動かさなくなると腸の蠕動が弱まり、ふさぐ物がないまま腸の中身がとどまる麻痺性（機能的）イレウスを起こしうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内ヘルニアは、腸が腹腔内のくぼみや裂け目に入り込んで締めつけられるもので、機械的イレウスの原因。絞扼性になることもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腹腔内の癒着（おもに開腹手術のあと）は、腸を折り曲げたり圧迫したりして機械的イレウスを起こす。機械的な閉塞の原因として最も多いものの一つ。"
+     }
+    ],
+    "key_points": [
+     "機械的イレウス＝腸が物理的にふさがる（腫瘍・癒着・ヘルニア・腸重積・腸捻転など）。血流障害がなければ単純性、あれば絞扼性（複雑性）。",
+     "機能的イレウス＝ふさぐ物はなく、腸の動きの異常。麻痺性（腹部手術後・腹膜炎・低カリウム血症・薬剤・長期臥床など）と痙攣性。",
+     "「腸をふさぐ物があるか」で分ければ解ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "イレウスと腸閉塞のことば",
+     "note": "日本では以前、腸閉塞とイレウスをまとめて扱い、機械的イレウスと機能的イレウスに分けてきた。最近は、腸の麻痺による機能的なものを「イレウス」、物理的にふさがったものを「腸閉塞」と分けて呼ぶようになってきている。国試ではこの問題のように従来の「機械的／機能的イレウス」の分け方で出ることがあるので、資料によって言い方が違うことを知っておく。",
+     "reference": "Wikipedia日本語版「イレウス」https://ja.wikipedia.org/wiki/イレウス"
+    },
+    {
+     "topic": "麻痺性イレウスのおもな原因",
+     "note": "腸の蠕動が一時的に止まる状態で、最も多い原因は腹部の手術。ほかに腹腔内の炎症（虫垂炎・憩室炎など）、低カリウム血症などの代謝の異常、オピオイドや抗コリン薬などの薬が原因になる。腹部は音が少なく静かで、機械的閉塞のような差し込む痛みは少ない。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ileus」https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/ileus"
+    },
+    {
+     "topic": "絞扼性イレウス（血流障害のある閉塞）",
+     "note": "閉塞に血流障害が加わったもので、まず静脈が、次に動脈が詰まり、腸が短時間で壊死に進むことがある。ヘルニア・腸捻転・腸重積に多い。単純性との区別は緊急度の判断に大切。",
+     "reference": "MSDマニュアル プロフェッショナル版「Intestinal Obstruction」https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction"
+    },
+    {
+     "topic": "廃用症候群と排泄",
+     "note": "寝たきりや行き過ぎた安静が続くと、筋萎縮・関節拘縮・褥瘡・骨萎縮・起立性低血圧に加えて、便秘などの排泄の障害も起こる。早期離床が大切な理由の一つ。",
+     "reference": "Wikipedia日本語版「廃用症候群」https://ja.wikipedia.org/wiki/廃用症候群"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-examanation-am/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題 76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A077",
+     "title": "第56回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A077.html",
+     "title": "第56回PT 午前77（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/ileus",
+     "title": "Ileus（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction",
+     "title": "Intestinal Obstruction（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/イレウス",
+     "title": "イレウス（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/廃用症候群",
+     "title": "廃用症候群（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内ヘルニア」「腹腔内癒着」は体の中の変化なので機能的と取り違えやすいが、どちらも腸を締めつけたり折り曲げたりする「物」があるので機械的。",
+   "memory_tip": "原因が「物」（腫瘍・癒着・はまり込み）なら機械的、「動きが落ちる状態」（手術後・炎症・電解質・薬・寝たきり）なら機能的、と二つに分ける。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／記憶",
+    "高次脳機能／注意・遂行機能"
+   ],
+   "stem": "記憶過程の要素として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "記銘",
+    "計画立案",
+    "想起",
+    "転換",
+    "配分"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "記憶の過程は「記銘（おぼえる）→保持（とっておく）→想起（思い出す）」の3段階で説明される。選択肢のうち記憶の過程に当たるのは記銘と想起なので、正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "記銘は情報を取り込んでおぼえる最初の段階で、符号化ともいう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "計画立案は目標に向けて手順を組み立てる働きで、遂行機能（目標の設定・計画の立案・計画の実行・効果的な行動）の要素。記憶の過程ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "想起は、保持している情報を思い出して取り出す段階で、検索ともいう。思い出し方には再生・再認などがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "転換は、注意を別の対象や作業へ切り替える働き（転換性注意）で、注意機能の要素。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "配分は、同時に複数の対象や作業に注意を振り分ける働き（配分性注意）で、注意機能の要素。"
+     }
+    ],
+    "key_points": [
+     "記憶の過程＝記銘（符号化）→保持（貯蔵）→想起（検索）。",
+     "注意の4つの要素＝持続性・選択性・転換性・配分性（Sohlbergらの分類）。",
+     "遂行機能の要素＝目標の設定・計画の立案・計画の実行・効果的な行動。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "記憶の過程と想起の種類",
+     "note": "記憶は記銘（符号化）・保持（貯蔵）・想起（検索）の流れで説明され、思い出せなくなることを忘却という。想起には、そのまま思い出す再生、見て「前に見た」とわかる再認、要素を組み合わせて思い出す再構成がある。",
+     "reference": "Wikipedia日本語版「記憶」https://ja.wikipedia.org/wiki/記憶"
+    },
+    {
+     "topic": "記憶の時間による分類",
+     "note": "感覚記憶（ごく短い）→短期記憶→長期記憶と段階的に進むモデル（Atkinson & Shiffrin、1968年）がよく知られる。短期記憶の容量はおよそ7±2とされ、作業記憶（ワーキングメモリ）はこれを発展させた考え方。長期記憶は、ことばで表せる陳述記憶（意味記憶・エピソード記憶）と、手続き記憶などの非陳述記憶に分かれる。",
+     "reference": "Wikipedia日本語版「記憶」https://ja.wikipedia.org/wiki/記憶"
+    },
+    {
+     "topic": "注意の4つの要素",
+     "note": "持続性注意は一定時間集中し続ける力、選択性注意は周りの雑音を無視して目的のものに集中する力、転換性注意は作業を切り替えて戻る力、配分性注意は2つの作業を同時に進める力。配分性注意が最も複雑で、軽い注意障害でも落ちやすい。",
+     "reference": "豊倉穣「注意障害の臨床」高次脳機能研究 28(3):320-328, 2008 https://www.jstage.jst.go.jp/article/hbfr/28/3/28_3_320/_article/-char/ja"
+    },
+    {
+     "topic": "遂行機能",
+     "note": "目的をもった一連の活動をうまくやりとげるための機能で、目標の設定・計画の立案・計画の実行・効果的な行動の4つに分けて説明される。前頭前野（背外側部）が中心的な役割を果たすと考えられている。",
+     "reference": "Wikipedia日本語版「遂行機能障害」https://ja.wikipedia.org/wiki/遂行機能障害 ／国立障害者リハビリテーションセンター「高次脳機能障害の主要症状」https://www.rehab.go.jp/brain_fukyu/rikai/shoujou"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-examanation-am/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題 76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A078",
+     "title": "第56回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A078.html",
+     "title": "第56回PT 午前78（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/記憶",
+     "title": "記憶（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/hbfr/28/3/28_3_320/_article/-char/ja",
+     "title": "豊倉穣「注意障害の臨床」高次脳機能研究 28(3), 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/遂行機能障害",
+     "title": "遂行機能障害（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/shoujou",
+     "title": "高次脳機能障害の主要症状（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「転換」「配分」は高次脳機能の評価でよく出ることばなので、記憶の用語と混ざりやすい。これらは注意の種類。",
+   "memory_tip": "パソコンの保存にたとえると、入力（記銘）→保存（保持）→読み出し（想起）。この3つ以外は記憶の過程ではない、と考える。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／心理検査",
+    "臨床心理学／投影法・質問紙法"
+   ],
+   "stem": "イラスト風に描かれた人物のセリフを書き込む形式の心理検査はどれか。",
+   "choices": [
+    "SCT",
+    "P-Fスタディ",
+    "バウムテスト",
+    "モーズレイ性格検査〈MPI〉",
+    "Revised NEO Personality Inventory〈NEO-PI-R〉"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "P-Fスタディ（絵画欲求不満テスト）は、欲求不満が起こる場面の漫画風のイラストで、人物の空いている吹き出しにセリフを書き込む検査。問題文の形式にあてはまるのはこれだけなので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SCT（文章完成法）は、書きかけの文（刺激文）の続きを書いて文を完成させる投影法。イラストは使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "P-Fスタディは、欲求不満場面のイラストの吹き出しにセリフを書き込む投影法。答えから、攻撃の向き（他者・自分・どちらにも向けない）と型をみて、欲求不満への反応のしかたを調べる。児童用・青年用・成人用がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "バウムテストは「実のなる木」を描いてもらう描画法（投影法）。セリフは書かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "モーズレイ性格検査（MPI）はEysenckの理論にもとづく質問紙法で、外向性－内向性と神経症傾向を測る。イラストは使わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "NEO-PI-Rは、神経症傾向・外向性・開放性・調和性・誠実性の5因子を測る質問紙法（240項目）。イラストは使わない。"
+     }
+    ],
+    "key_points": [
+     "P-Fスタディ＝欲求不満場面のイラスト＋吹き出しにセリフを書く（投影法）。",
+     "SCT＝文の続きを書く。バウムテスト＝実のなる木を描く。",
+     "MPI・NEO-PI-R・YG性格検査・MMPIは、質問に答える質問紙法。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "P-Fスタディ（Rosenzweig）",
+     "note": "Rosenzweigが作った検査で、半投影法ともいわれる。児童・青年・成人の3つの版があり、欲求不満を起こしうる場面を描いた24枚の漫画風の絵からなる。攻撃が外（他者）に向くか、内（自分）に向くか、どちらにも向けずに収めるかなどで反応を分類する。",
+     "reference": "Wikipedia「Saul Rosenzweig」https://en.wikipedia.org/wiki/Saul_Rosenzweig"
+    },
+    {
+     "topic": "性格検査の3つの種類",
+     "note": "性格検査は質問紙法・投影法・作業検査法に分けられる。質問紙法はMMPI・YG性格検査・MPI・ビッグファイブの検査など、投影法はロールシャッハ・テスト・TAT・バウムテスト・SCT・P-Fスタディなど、作業検査法は内田クレペリン精神検査など。",
+     "reference": "Wikipedia日本語版「性格検査」https://ja.wikipedia.org/wiki/性格検査"
+    },
+    {
+     "topic": "NEO-PI-Rとビッグファイブ",
+     "note": "CostaとMcCraeが作った質問紙で、神経症傾向・外向性・開放性・調和性・誠実性の5因子を、それぞれ6つの側面に分けて測る。240項目で、短縮版のNEO-FFIは60項目。",
+     "reference": "Wikipedia「Revised NEO Personality Inventory」https://en.wikipedia.org/wiki/Revised_NEO_Personality_Inventory"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-examanation-am/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題 76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A079",
+     "title": "第56回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A079.html",
+     "title": "第56回PT 午前79（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saul_Rosenzweig",
+     "title": "Saul Rosenzweig（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/性格検査",
+     "title": "性格検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/文章完成法",
+     "title": "文章完成法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Revised_NEO_Personality_Inventory",
+     "title": "Revised NEO Personality Inventory（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hans_Eysenck",
+     "title": "Hans Eysenck（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "SCTも「文字を書き込む」検査なので迷いやすい。SCTは文の続きを書くだけで、イラストの人物のセリフを書くのはP-Fスタディ。",
+   "memory_tip": "P-FのPはPicture（絵）、FはFrustration（欲求不満）。「欲求不満の絵にセリフ」と名前から形式を思い出す。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／心理療法",
+    "精神医学／認知療法"
+   ],
+   "stem": "認知療法を発展させたのは誰か。",
+   "choices": [
+    "A. Beck",
+    "S. Freud",
+    "C. Rogers",
+    "H. Eysenck",
+    "H. Sullivan"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "認知療法は、精神科医A. Beckが1960年代にうつ病の治療として作り上げた。ものごとの受け取り方（認知）のかたよりに気づいて直すことで、気分や行動をよくする方法。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Beckは、うつ病の人に自分・世界・将来についての否定的な考え（自動思考）が浮かびやすいことに注目し、認知療法を体系化した。のちの認知行動療法のもとになった。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Freudは精神分析の創始者。無意識を重視し、自由連想法を使った。認知療法を作った人物ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Rogersは来談者中心療法（クライエント中心療法）の創始者。指示をしない態度と、無条件の肯定的な受け止めを重視した。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Eysenckは、外向性・神経症傾向などの次元で性格をとらえる特性論と、MPIなどの性格検査で知られる心理学者。精神分析には批判的で、行動療法を進めた。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Sullivanは、人の性格は対人関係から切り離せないとする対人関係論を唱えた精神科医。"
+     }
+    ],
+    "key_points": [
+     "認知療法＝Beck（うつ病の否定的な認知を直す）。",
+     "精神分析＝Freud、来談者中心療法＝Rogers、対人関係論＝Sullivan。",
+     "Eysenck＝性格の特性論（外向性・神経症傾向）・MPI・行動療法。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Beckの認知療法の考え方",
+     "note": "Beckは、うつ病の人に、自分・世界・将来の3つについて否定的な考えが自然に浮かぶこと（認知の三徴）に気づいた。くり返し浮かぶ自動思考の奥には、長い間に作られた中核的な信念があると考えた。1961年には、うつの重さを自分で答えるBeckうつ病調査票（BDI）も発表している。",
+     "reference": "Wikipedia「Aaron T. Beck」https://en.wikipedia.org/wiki/Aaron_T._Beck"
+    },
+    {
+     "topic": "Rogersの来談者中心療法",
+     "note": "はじめは「非指示的療法」と呼ばれ、のちに来談者中心、さらに人間中心と名前が変わった。治療者は答えを指示せず、相手を条件をつけずに受け止めることで、本人が気づき、自分で生き方を立て直すことを助ける。",
+     "reference": "Wikipedia「Carl Rogers」https://en.wikipedia.org/wiki/Carl_Rogers"
+    },
+    {
+     "topic": "Freudの精神分析とSullivanの対人関係論",
+     "note": "Freudは、催眠の代わりに、思い浮かんだことを何でも話してもらう自由連想法を使い、無意識や抑圧の考えを作った。Sullivanは精神分析の流れをくみつつ、心の問題を個人の内側よりも対人関係の中でとらえることを重視した。",
+     "reference": "Wikipedia「Sigmund Freud」https://en.wikipedia.org/wiki/Sigmund_Freud ／Wikipedia「Harry Stack Sullivan」https://en.wikipedia.org/wiki/Harry_Stack_Sullivan"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot76-80national-examanation-am/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題 76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A080",
+     "title": "第56回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A080.html",
+     "title": "第56回PT 午前80（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aaron_T._Beck",
+     "title": "Aaron T. Beck（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+     "title": "Sigmund Freud（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carl_Rogers",
+     "title": "Carl Rogers（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hans_Eysenck",
+     "title": "Hans Eysenck（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Harry_Stack_Sullivan",
+     "title": "Harry Stack Sullivan（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Eysenckも行動療法を進めたので、認知行動療法と結びつけて選びたくなるが、認知療法を発展させたのはBeck。",
+   "memory_tip": "人物と療法を一対一で結ぶ。Beck＝認知、Freud＝精神分析、Rogers＝来談者中心、Sullivan＝対人関係、Eysenck＝性格の次元と行動療法。"
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "整形外科学／CRPS",
+    "内科学・神経／疼痛"
+   ],
+   "stem": "35歳の女性。橈骨遠位端骨折後に右上肢にCRPS〈複合性局所疼痛症候群〉を生じた。この患者にみられる所見に合致しないのはどれか。",
+   "choices": [
+    "浮腫",
+    "痛覚鈍麻",
+    "発汗異常",
+    "アロディニア",
+    "皮膚温の変化"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "CRPSの感覚の異常は、痛覚過敏やアロディニアのように「痛みを強く感じる」方向が特徴で、痛覚鈍麻は診断基準の項目に含まれない。合致しないのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "合致する。浮腫は、診断基準（ブダペスト基準）の「発汗・浮腫」の項目に含まれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "合致しない（これが正答）。診断基準の感覚の項目は、痛覚過敏とアロディニアである。ただし、詳しい感覚検査では一部の患者に感覚の低下もみられると報告されており、「絶対に起こらない」という意味ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "合致する。発汗の増加・減少や左右差は、自律神経の異常としてみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "合致する。アロディニアは、軽く触れるなど、ふつうは痛くない刺激で痛みが出ることで、代表的な感覚所見である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "合致する。皮膚温の左右差や皮膚色の変化は、血管運動の異常としてみられる。"
+     }
+    ],
+    "key_points": [
+     "きっかけの外傷に見合わない強い痛みが続くのがCRPS。",
+     "ブダペスト基準の4区分：感覚（痛覚過敏・アロディニア）、血管運動（皮膚温・皮膚色）、発汗・浮腫、運動・栄養（可動域低下・筋力低下・振戦・皮膚や爪や毛の変化）。",
+     "感覚は「過敏」の方向で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ブダペスト基準（診断の考え方）",
+     "note": "外傷などに見合わない持続痛があり、4区分のうち3区分以上で自覚症状、2区分以上で診察時の他覚所見があり、ほかの病気では説明しにくいときに当てはまる。国際疼痛学会（IASP）が2012年に採用した。",
+     "reference": "Harden RN ほか. CRPS: Practical Diagnostic and Treatment Guidelines, 5th Edition. Pain Med 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/（該当箇所を確認）"
+    },
+    {
+     "topic": "CRPS Ⅰ型とⅡ型",
+     "note": "大きな神経損傷がないものがⅠ型、あるものがⅡ型。診断の基本となる基準は同じで、症状の重なりも大きい。橈骨遠位端骨折のような骨折は、きっかけの代表例として出題される。",
+     "reference": "Harden RN ほか. CRPS: Practical Diagnostic and Treatment Guidelines, 5th Edition. Pain Med 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/（該当箇所を確認）"
+    },
+    {
+     "topic": "感覚の「低下」が混じることもある",
+     "note": "上肢のCRPS患者を定量的感覚検査で調べた研究では、多くの患者に感覚の過敏と低下が混在していた。国試では診断基準にある典型所見を答えるが、臨床では感覚の低下があるからCRPSではない、とは言えない。",
+     "reference": "Gierthmühlen J ほか. Pain 2012 https://doi.org/10.1016/j.pain.2011.11.009（要約のみ確認）"
+    },
+    {
+     "topic": "理学療法の注意",
+     "note": "理学療法は本人が耐えられる範囲で進める。強すぎる運動や長時間の冷却、動かさないことは、症状を悪化させうるとされる。",
+     "reference": "Harden RN ほか. CRPS: Practical Diagnostic and Treatment Guidelines, 5th Edition. Pain Med 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/（該当箇所を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku11-15national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A011",
+     "title": "第52回PT国試 午前第11問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/",
+     "title": "Complex Regional Pain Syndrome: Practical Diagnostic and Treatment Guidelines, 5th Edition（Pain Med 2022）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pain.2011.11.009",
+     "title": "Sensory signs in CRPS and peripheral nerve injury（Pain 2012）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「合致しないのはどれか」なので、設問の○×の向きに注意する。この解説の○は「正答の選択肢」、×は「正答ではない（CRPSの所見に合致する）」を表す。",
+   "memory_tip": "感覚・血管・汗とむくみ・動きと栄養、の4つの箱に選択肢を入れてみる。どの箱にも入らないのが痛覚鈍麻。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "内科学／誤嚥性肺炎",
+    "評価学／胸部の理学所見"
+   ],
+   "stem": "嚥下障害がある患者の胸部エックス線写真（別冊No. 4）を別に示す。予想される理学所見はどれか。",
+   "choices": [
+    "胸痛",
+    "乾性咳嗽",
+    "頸静脈怒張",
+    "右胸部打診で鼓音",
+    "右胸部聴診で水疱音"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "写真では右の下肺野に陰影がある。嚥下障害がある患者なので誤嚥性肺炎が考えられ、病変のある右胸部で水疱音（粗い断続性の副雑音）が予想される。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胸痛は、肺炎の炎症が胸膜に及ぶと出ることはあるが、この症例でまず予想する理学所見ではない。胸膜炎や気胸などで目立つ症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "誤嚥性肺炎では、膿のような痰を伴う湿った咳が典型。乾性咳嗽は間質性肺炎などでみられる。なお高齢者では症状がはっきりしないことも多く、乾いた咳になるとする資料もある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "頸静脈怒張は、右心不全や心タンポナーデなど、心臓へ血液が戻りにくい状態でみられる。肺炎を示す所見ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺炎の部分は空気が減るので、打診は濁音になる。鼓音は気胸のように空気が増えたときの音。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "肺炎で気道に分泌物がたまると、病変のある場所で水疱音が聞こえる。写真の陰影がある右側と一致する。"
+     }
+    ],
+    "key_points": [
+     "嚥下障害＋右下肺野の陰影は、まず誤嚥性肺炎を考える。",
+     "肺炎の所見：打診は濁音、聴診は断続性の副雑音（ラ音）。",
+     "打診の鼓音は気胸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "誤嚥性肺炎の現れ方",
+     "note": "典型は発熱・咳・膿性の痰。ただし、元気がない、食欲がない、のどがゴロゴロするといった目立たない変化だけのことも多い。口腔ケアと嚥下への対応が大切とされる。",
+     "reference": "日本呼吸器学会「誤嚥性肺炎」https://www.jrs.or.jp/citizen/disease/a/a-12.html"
+    },
+    {
+     "topic": "肺炎の身体所見",
+     "note": "発熱、頻呼吸、頻脈、断続性ラ音、気管支呼吸音、ヤギ音（声の聞こえ方の変化）、打診の濁音などがみられる。高齢者では発熱がないことも多い。",
+     "reference": "MSD Manual Professional “Community-Acquired Pneumonia” https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia"
+    },
+    {
+     "topic": "シルエットサイン",
+     "note": "接している2つの組織の濃さが近いと、境界線が見えなくなる。右の心臓の縁が消えれば右中葉、右の横隔膜の線が消えれば右下葉の病変を考える手がかりになる。正面写真の「下肺野」は、そのまま「下葉」を意味しない。",
+     "reference": "Wikipedia “Silhouette sign” https://en.wikipedia.org/wiki/Silhouette_sign"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku11-15national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A012",
+     "title": "第52回PT国試 午前第12問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/a/a-12.html",
+     "title": "日本呼吸器学会「誤嚥性肺炎」",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia",
+     "title": "MSD Manual Professional “Community-Acquired Pneumonia”",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/chemical-pneumonitis-and-aspiration-pneumonia",
+     "title": "MSD Manual Professional “Chemical Pneumonitis and Aspiration Pneumonia”",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Silhouette_sign",
+     "title": "Wikipedia “Silhouette sign”",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "胸部エックス線写真は、向かって左が患者の右。写真の下の「右」「左」の表示で確かめる。",
+   "memory_tip": "分泌物がたまる → 空気が通るとブクブク（水疱音）、空気が減る → たたくと詰まった音（濁音）。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "評価学／末梢動脈疾患の検査",
+    "内科学／閉塞性動脈硬化症"
+   ],
+   "stem": "56歳の男性。閉塞性動脈硬化症。半年前から左下腿から足部にかけて冷感と痛みが発現し、歩行距離も低下している。検査法と結果の組合せで正しいのはどれか。",
+   "choices": [
+    "立位体前屈 ── 痛みの軽減",
+    "足背動脈の触診 ── リズムの不整",
+    "足関節上腕血圧比 ── 1.2以上",
+    "両下肢の下垂試験 ── 感覚異常の出現",
+    "トレッドミル歩行 ── 間欠性跛行の出現"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "閉塞性動脈硬化症では下肢への血流が足りないため、歩くと痛みが出て休むと軽くなる間欠性跛行が起こる。トレッドミル歩行で再現して評価できるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前かがみで痛みが軽くなりやすいのは、腰部脊柱管狭窄症の神経性間欠性跛行の特徴。血管性の跛行は姿勢ではなく、運動をやめることで軽くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足背動脈の触診でみるのは拍動の強さで、閉塞性動脈硬化症では弱くなるか触れなくなる。リズムの不整は不整脈の所見。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "閉塞性動脈硬化症では足関節上腕血圧比（ABI）は下がり、0.90以下が異常。1.00〜1.40は正常範囲で、1.40を超える高値は血管の石灰化などを考える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下肢の挙上・下垂でみるのは、皮膚の色の変化（挙上で蒼白、下垂で赤紫色）や静脈が満ちるまでの時間（15秒以上は遅れ）で、感覚異常を判定する検査ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "歩行負荷で虚血の症状を引き出せる。痛みが出るまでの距離や最大歩行距離を測り、重症度や治療効果の評価に使う。"
+     }
+    ],
+    "key_points": [
+     "ABI：0.90以下は異常、0.91〜0.99は境界、1.00〜1.40が正常、1.40超は異常高値。",
+     "血管性の間欠性跛行は立ち止まれば軽くなる。神経性（脊柱管狭窄症）は前かがみや座ることで軽くなる。",
+     "足の動脈の拍動は、弱いか触れないかをみる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fontaine分類",
+     "note": "Ⅰ度は無症状（冷感・しびれを含めて説明する資料もある）、Ⅱ度は間欠性跛行、Ⅲ度は安静時痛、Ⅳ度は潰瘍・壊疽。国試では度数と症状の組合せがよく問われる。",
+     "reference": "日本循環器学会・日本血管外科学会「2022年改訂版 末梢動脈疾患ガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "運動負荷ABI",
+     "note": "安静時のABIが正常でも症状があれば、歩いたあとに測り直す。虚血のある脚はABIが下がる。日本ではトレッドミルを時速2.4km・傾斜12%にすることが多い。",
+     "reference": "日本循環器学会・日本血管外科学会「2022年改訂版 末梢動脈疾患ガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "安静時痛と脚の位置",
+     "note": "重くなると安静時にも足先が痛む。脚を上げると悪化し、心臓より下げると軽くなるので、脚を垂らして過ごし、むくむことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「末梢動脈疾患」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku11-15national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A013",
+     "title": "第52回PT国試 午前第13問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+     "title": "日本循環器学会・日本血管外科学会「2022年改訂版 末梢動脈疾患ガイドライン」",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/peripheral-artery-disease",
+     "title": "MSDマニュアル プロフェッショナル版「末梢動脈疾患」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「1.2以上」は異常に高そうに見えるが、現在の基準では正常範囲に入る。資料により「1.2以上で石灰化を疑う」と書くものもあるが、日本のガイドラインでは異常高値は1.40より高い値。",
+   "memory_tip": "血管の病気は「歩くと出る、休むと治る」。神経の病気は「姿勢で変わる」。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "整形外科学／アキレス腱断裂",
+    "理学療法／スポーツ外傷の応急処置"
+   ],
+   "stem": "39歳の男性。野球の試合中にジャンプしてボールをキャッチした着地時に、踵に疼痛と違和感とを訴えた。その直後から歩行困難となったために、応急処置の後に緊急搬送された。搬送先の病院で撮影された足部MRI（別冊No.5）を別に示す。矢印は損傷部位を示す。受傷直後の処置として適切なのはどれか。",
+   "choices": [
+    "足底板による固定",
+    "足関節周辺の保温",
+    "足関節底屈位での固定",
+    "強擦法による下腿部のマッサージ",
+    "端座位による下腿下垂位での安静"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ジャンプの着地で踵の痛みが出て歩けなくなり、MRIの矢印の部分でアキレス腱の連続性が途切れているので、アキレス腱断裂と考える。足関節を底屈位で固定すると腱の断端が近づくため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "足底板は足を下から支える道具で、足関節を底屈位に保つことはできず、断裂した腱の固定にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "受傷直後は温めない。出血や腫れを抑えるために冷やす。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "底屈位にすると腱がゆるみ、切れた端どうしが近づいた状態を保てる。保存療法の固定もこの向きで始める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受傷直後に強くこするマッサージをすると、出血や腫れ、損傷を広げるおそれがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脚を垂らすと腫れが強くなる。受傷直後は、患部を心臓より高く上げて安静にする。"
+     }
+    ],
+    "key_points": [
+     "アキレス腱断裂の応急処置は、底屈位で固定し、冷却・圧迫・挙上。",
+     "診察の手がかり：断裂部のへこみ、Thompsonテスト陽性（ふくらはぎを握っても足関節が底屈しない）。",
+     "背屈すると断端が離れる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "受傷のしかたと訴え",
+     "note": "ジャンプや蹴り出しで、膝が伸びた状態から下腿三頭筋が急に縮んで切れることが多い。「後ろから蹴られた」「ボールが当たった」と感じることがある。腱の加齢変化（変性）が下地になる。",
+     "reference": "日本スポーツ整形外科学会「スポーツ損傷シリーズ9 アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    },
+    {
+     "topic": "保存療法と手術療法",
+     "note": "ギプスや装具でつなげる保存療法と、縫い合わせる手術がある。最近は固定を短くして早めに体重をかけることで、保存療法の再断裂率は手術と同等になってきたとされる。手術後のスポーツ復帰は少なくとも5〜6か月程度。",
+     "reference": "日本スポーツ整形外科学会「スポーツ損傷シリーズ9 アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    },
+    {
+     "topic": "急性外傷の基本処置（RICE）",
+     "note": "安静、冷却、圧迫、挙上。冷却は氷を直接肌に当てず、20分程度を目安に区切って行う。挙上は心臓より高くする。",
+     "reference": "AAOS OrthoInfo “Sprains, Strains and Other Soft-Tissue Injuries” https://www.orthoinfo.org/diseases--conditions/sports-injuries/sprains-strains-and-other-soft-tissue-injuries/ ／ MSD Manual Professional “Approach to Sports Injuries” https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/approach-to-sports-injuries"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku11-15national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A014",
+     "title": "第52回PT国試 午前第14問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s09-1.pdf",
+     "title": "日本スポーツ整形外科学会「スポーツ損傷シリーズ9 アキレス腱断裂」",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/",
+     "title": "AAOS OrthoInfo “Achilles Tendon Rupture”",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/sprains-strains-and-other-soft-tissue-injuries/",
+     "title": "AAOS OrthoInfo “Sprains, Strains and Other Soft-Tissue Injuries”",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/approach-to-sports-injuries",
+     "title": "MSD Manual Professional “Approach to Sports Injuries”",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "問われているのは受傷直後の処置。温める・もむ・脚を下げるは、出血や腫れを抑えたい急性期には逆の対応になる。",
+   "memory_tip": "切れたひもは、端を寄せて固定する。アキレス腱なら底屈。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "内科学／がんのリハビリテーション",
+    "理学療法／リンパ浮腫の生活指導"
+   ],
+   "stem": "52歳の女性。7年前に右の乳癌に対して腋窩リンパ節郭清を伴う乳房部分切除術が行われ、術後に化学療法と放射線療法が行われた。5年前から右上肢リンパ浮腫が出現したため日常生活においては弾性スリーブを装着していた。リンパ浮腫が悪化してきたため受診し、リンパ浮腫重症度分類ステージⅡと診断された。日常生活指導として適切なのはどれか。",
+   "choices": [
+    "むだ毛を処理する。",
+    "皮膚の保湿をする。",
+    "水分摂取を制限する。",
+    "入浴は熱い温度で長湯をする。",
+    "腕を締め付けるような服を着る。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "リンパ浮腫のある腕は感染（蜂窩織炎）を起こしやすく、感染は浮腫を悪化させる。皮膚を清潔にして保湿し、傷をつくらないスキンケアが基本なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "毛の処理は皮膚に小さな傷をつくり、感染の入り口になりうる。必要なときはカミソリを避け、電気シェーバーなど負担の少ない方法にする。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "乾燥した皮膚は傷つきやすい。こまめな保湿で皮膚を守り、感染を防ぐ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "水分を控えてもリンパ浮腫は治らない。原因はリンパの運ぶ力の低下で、水分は制限せず適切にとる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "熱い湯や長湯は避けることが望ましい。温熱はむくみを悪化させうる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "部分的な締めつけはリンパの流れを妨げ、傷もつくりやすい。ゆとりのある服を選ぶ。医師の指示で使う弾性着衣は、状態に合った圧で圧迫する治療具で、きつい服とは違う。"
+     }
+    ],
+    "key_points": [
+     "スキンケアは「清潔・保湿・保護（傷をつくらない）」。",
+     "複合的治療：スキンケア、圧迫療法、用手的リンパドレナージ、圧迫下の運動。",
+     "締めつけ、熱すぎる入浴、皮膚の傷を避ける。水分制限はしない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蜂窩織炎",
+     "note": "皮膚とその下の組織の細菌感染で、赤み・熱感・痛みが出て、高熱を伴うこともある。リンパ浮腫が起こる・悪化するきっかけになる。疑うときは患部を冷やして動かさず、早く受診する。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html"
+    },
+    {
+     "topic": "病期（ステージⅡ）",
+     "note": "挙上するだけではむくみが引きにくくなった段階。指で押した跡が残るかは資料により表現が違い、跡がはっきりするという説明と、跡が残らないという説明がある。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html ／ 米国国立がん研究所（NCI）“Lymphedema” https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema ／ MSD Manual Professional “Lymphedema” https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema"
+    },
+    {
+     "topic": "運動と採血・血圧測定",
+     "note": "圧迫した状態での運動は治療の一つで、筋力トレーニングや有酸素運動でむくみが軽くなることも分かってきた。採血や血圧測定がリンパ浮腫の原因になるという科学的根拠はないが、すでにむくみのある腕での採血は控える。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku11-15national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A015",
+     "title": "第52回PT国試 午前第15問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "国立がん研究センター がん情報サービス「リンパ浮腫」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.scchr.jp/cms/wp-content/uploads/2016/01/lymph_upper.pdf",
+     "title": "静岡県立静岡がんセンター リンパ浮腫の冊子（上肢編）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema",
+     "title": "米国国立がん研究所（NCI）“Lymphedema”",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema",
+     "title": "MSD Manual Professional “Lymphedema”",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "弾性スリーブで圧迫しているから「締めつける服もよい」と考えない。治療の圧迫と、衣類の締めつけは別。",
+   "memory_tip": "感染させない（保湿・傷をつくらない）、流れを止めない（締めつけない）、温めすぎない。"
+  }
+ ]
+}

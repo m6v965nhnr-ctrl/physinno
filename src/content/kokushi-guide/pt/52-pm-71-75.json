@@ -1,0 +1,508 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学／手内在筋",
+    "運動学／手指の運動"
+   ],
+   "stem": "手指の運動とそれに作用する筋の組合せで誤っているのはどれか。",
+   "choices": [
+    "母指MP関節伸展 ── 短母指伸筋",
+    "小指MP関節屈曲 ── 短小指屈筋",
+    "環指MP関節外転 ── 背側骨間筋",
+    "小指MP関節内転 ── 掌側骨間筋",
+    "中指MP関節伸展 ── 虫様筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤っている組合せは5。虫様筋はMP関節を「曲げ」、IP（PIP・DIP）関節を伸ばす筋で、中指のMP関節を伸ばすのは主に（総）指伸筋である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "組合せ自体は正しいので、答えではない。短母指伸筋は母指の基節骨に付き、MP関節を伸展する。IP関節まで伸ばせるのは長母指伸筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "組合せ自体は正しいので、答えではない。短小指屈筋は小指球の筋で、小指の基節骨に付き、MP関節を屈曲する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "組合せ自体は正しいので、答えではない。背側骨間筋は指を開く（外転）筋。基準は中指で、環指が中指から離れる動きは背側骨間筋が行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "組合せ自体は正しいので、答えではない。掌側骨間筋は指を閉じる（内転）筋。小指を中指のほうへ寄せる動きを行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "これが誤った組合せ（正答）。虫様筋の作用はMP関節の屈曲とIP関節の伸展。MP関節の伸展ではない。中指MP関節の伸展は（総）指伸筋が主に担う。"
+     }
+    ],
+    "key_points": [
+     "虫様筋・骨間筋は「MP屈曲＋IP伸展」。",
+     "背側骨間筋は外転、掌側骨間筋は内転。基準の線は中指。",
+     "母指の伸展は、短母指伸筋はMPまで、長母指伸筋はIPまで。",
+     "この問題は「誤り」を選ぶので、○は正答の選択肢（誤った組合せ）、×は答えではない選択肢を表す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "虫様筋の特徴",
+     "note": "起始も停止も腱にある珍しい筋。MP関節の屈曲を助け、IP関節の伸展にも関わる。断面積は小さく筋線維が長いことから、速い交互の動きや指の細かい調整に重要と考えられている。",
+     "reference": "Palti R, Vigler M. Anatomy and function of lumbrical muscles. Hand Clin 2012（PubMed、要約のみ確認） https://doi.org/10.1016/j.hcl.2011.09.002"
+    },
+    {
+     "topic": "手内在筋の麻痺と鷲手（claw）変形",
+     "note": "指の内在筋（骨間筋・虫様筋・小指球筋）の主な作用はMP屈曲とIP伸展。外在筋が働いたまま内在筋が麻痺すると、逆の形であるMP過伸展・IP屈曲の鷲手変形になる。MP過伸展を他動的に抑えるとIP伸展ができるかをみるのがBouvierテスト。",
+     "reference": "Revol M, Servant JM. Paralysis of the intrinsic muscles of the hand. Chir Main 2008（PubMed、要約のみ確認） https://doi.org/10.1016/j.main.2008.02.001"
+    },
+    {
+     "topic": "指の外転・内転の整理",
+     "note": "指の開閉は、手の真ん中の中指を基準に呼ぶ。中指から離れれば外転（背側骨間筋）、中指に近づけば内転（掌側骨間筋）。小指の外転には、背側骨間筋ではなく小指球の小指外転筋が働く。",
+     "reference": "PTカコモン 第52回午後第71問の解説 https://st-toolbox.com/pt-kakomon/q/52-B071"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後71～75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B071",
+     "title": "第52回PT国試 午後第71問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.hcl.2011.09.002",
+     "title": "Anatomy and function of lumbrical muscles（Hand Clin 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.main.2008.02.001",
+     "title": "Paralysis of the intrinsic muscles of the hand（Chir Main 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「虫様筋＝伸ばす筋」と覚えていると間違える。伸ばすのはIP関節で、MP関節は曲げる。関節ごとに分けて覚える。",
+   "memory_tip": "虫様筋が働いた手の形は、付け根（MP）を曲げて指先まで伸ばした形、と自分の手で作って確かめる。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／膝関節",
+    "運動学／半月板"
+   ],
+   "stem": "膝関節半月板について正しいのはどれか。",
+   "choices": [
+    "外縁は内縁より薄い。",
+    "外側半月板は外側側副靱帯に付着しない。",
+    "大腿骨と膝蓋骨の適合性を高める。",
+    "内側半月板は外側半月板より小さい。",
+    "膝関節伸展時には後方に移動する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。内側半月板は内側側副靱帯（深層）と結びついているが、外側半月板は外側側副靱帯に付着しない。そのぶん外側半月板はよく動く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "逆。関節包に付く外縁が厚く、関節の中心側の内縁は薄い（断面はくさび形）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "外側半月板は関節包とゆるく付くが、外側側副靱帯には付着しない。内側半月板は内側側副靱帯の深層と付着する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半月板は大腿骨と脛骨の間にあり、この2つの適合性を高めて荷重を分散する。膝蓋骨との間ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "一般に内側半月板はC字形で大きく、外側半月板はO字（円）に近い形で小さい。なお、脛骨の関節面を覆う割合は外側のほうが大きい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "伸展時は前方へ、屈曲時は後方へ移動する。"
+     }
+    ],
+    "key_points": [
+     "内側＝C字形・大きい・内側側副靱帯に付着・動きが小さい。",
+     "外側＝O字形・小さい・外側側副靱帯に付着しない・動きが大きい。",
+     "屈曲で後方、伸展で前方へ移動する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半月板の血行（red zoneとwhite zone）",
+     "note": "成人では血管があるのは外縁側のおよそ10～30%（red zone）で、内側の大部分（white zone）は血管に乏しく、関節液からの拡散で栄養を受ける。この血行の分布は、損傷の治りやすさに関わる。",
+     "reference": "Fox AJS et al. The human meniscus: a review of anatomy, function, injury, and advances in treatment（本文の前半を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920/"
+    },
+    {
+     "topic": "屈曲に伴う移動量",
+     "note": "屍体膝5例のMRI研究では、屈曲時の後方移動は内側5.1mm、外側11.2mmで、外側がよく動いた。生体の荷重下MRIなど、条件が違うと数値は変わる。数値よりも「外側のほうが動く」を押さえる。",
+     "reference": "Thompson WO et al. Am J Sports Med 1991（PubMed、要約のみ確認） https://doi.org/10.1177/036354659101900302 ／ Vedi V et al. J Bone Joint Surg Br 1999（要約のみ確認） https://doi.org/10.1302/0301-620x.81b1.8928"
+    },
+    {
+     "topic": "半月板の働き",
+     "note": "凸の大腿骨顆と平らに近い脛骨の面との間を埋め、接触面積を広げて接触圧を下げる。関節の適合性と安定性にも関わる。",
+     "reference": "Fox AJS et al.（同上） https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後71～75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B072",
+     "title": "第52回PT国試 午後第72問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920/",
+     "title": "The human meniscus: a review of anatomy, function, injury, and advances in treatment",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/036354659101900302",
+     "title": "Tibial meniscal dynamics using 3D reconstruction of MR images（1991）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「大きい・小さい」と「脛骨を覆う割合」は別の話。割合は外側が大きいが、国試では内側が大きい（C字）・外側が小さい（O字）で問われる。移動距離の数値は研究により違う。",
+   "memory_tip": "内側は靱帯につながれて動きにくい、外側はつながれず自由に動く、と対で覚える。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "解剖学／下腿の筋",
+    "運動学／足関節・足部"
+   ],
+   "stem": "足部の内がえしに作用する筋はどれか。2つ選べ。",
+   "choices": [
+    "後脛骨筋",
+    "前脛骨筋",
+    "第3腓骨筋",
+    "短腓骨筋",
+    "長指伸筋"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は1の後脛骨筋と2の前脛骨筋。どちらも足の内側に停止するので、足底を内側に向ける内がえしに働く。残りの3つは足の外側や外寄りを引くため、外がえしに働く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "後脛骨筋は内果の後ろを回って足の内側に付き、内がえしと底屈に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前脛骨筋は下腿の前面から内側楔状骨と第1中足骨底に付き、内がえしと背屈に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第3腓骨筋は第5中足骨底に付き、外がえしと背屈に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "短腓骨筋は外果の後ろを回って第5中足骨粗面に付き、外がえしと底屈に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長指伸筋は第2～5趾を伸ばし、足関節では背屈と外がえしに働く。内がえしではない。"
+     }
+    ],
+    "key_points": [
+     "内がえし：前脛骨筋・後脛骨筋。",
+     "前脛骨筋は背屈＋内がえし、後脛骨筋は底屈＋内がえし。",
+     "腓骨筋群と長指伸筋は外がえし側。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内がえし・外がえしと回外・回内（2022年改訂の定義）",
+     "note": "内がえし・外がえしは前額面の運動で、足底が内を向くのが内がえし、外を向くのが外がえし。足部の回外は底屈・内転・内がえし、回内は背屈・外転・外がえしを合わせた複合運動である。古い教科書とは用語の使い方が違うことがある。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」総論（2022年改訂） https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "足部の参考可動域",
+     "note": "内がえし0～30度、外がえし0～20度。背屈は0～20度、底屈は0～45度。内がえし・外がえしは膝を曲げ、足関節0度で測る。",
+     "reference": "同「関節可動域表示ならびに測定法」下肢測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "第3腓骨筋",
+     "note": "すべての人にある筋ではない。解剖研究のメタ解析では、成人の遺体で約93%にみられた。腓骨の遠位半分から起こり、第5中足骨底に付く例が多く、背屈と外がえしを補助するとされる。",
+     "reference": "Yammine K, Erić M. Biomed Res Int 2017（PubMed、要約のみ確認） https://doi.org/10.1155/2017/6021707"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後71～75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B073",
+     "title": "第52回PT国試 午後第73問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法 総論（2022年改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1155/2017/6021707",
+     "title": "The Fibularis (Peroneus) Tertius Muscle in Humans: A Meta-Analysis（2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "前脛骨筋と長指伸筋はどちらも下腿の前を通る背屈筋だが、内がえし・外がえしは逆になる。足のどちら側に付くかで分ける。",
+   "memory_tip": "「脛骨」と名の付く2つは内側（内がえし）、「腓骨筋」は外側（外がえし）と整理する。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／立位姿勢",
+    "運動学／姿勢制御"
+   ],
+   "stem": "成人の安静開脚立位で正しいのはどれか。",
+   "choices": [
+    "頭部は静止している。",
+    "腓腹筋は持続的に活動している。",
+    "腹直筋は持続的に活動している。",
+    "大腿直筋は持続的に活動している。",
+    "重心動揺は左右より前後方向が小さい。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。安静立位では重心線が足関節の前を通り、体は前に倒れようとするため、下腿三頭筋（腓腹筋・ヒラメ筋）が働き続けて支える。ただし細かい筋電図の研究では、持続的なのは主にヒラメ筋で、腓腹筋の活動は間欠的とされ、資料により表現が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "静かに立っていても体は絶えず小さく揺れており、頭部も動く。体の高い位置ほど揺れの幅は大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前に倒れる力に対抗するため、下腿三頭筋の活動が必要になる。国試では腓腹筋も持続的に活動する抗重力筋として扱う（研究レベルでは、内側腓腹筋は間欠的な活動と報告されている）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "安静立位で腹直筋は持続的には活動しない。体幹で主に働くのは背中側の脊柱起立筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝は大きな筋活動なしに伸展位を保ちやすく、大腿直筋は持続的には活動しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆で、前後方向の揺れのほうが大きい。足を開くと左右の支持基底面が広がり、特に左右の揺れが小さくなる。"
+     }
+    ],
+    "key_points": [
+     "安静立位の重心線は足関節の前方を通る。",
+     "持続的に働くのは下腿三頭筋（特にヒラメ筋）などの背面側の抗重力筋。",
+     "重心動揺は左右より前後が大きい。足幅を広げると特に左右の揺れが減る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ヒラメ筋と腓腹筋の働き方の違い",
+     "note": "静かな立位の筋内筋電図では、内側腓腹筋の運動単位は連続して発火し続けず、体が前へ揺れる場面で間欠的に動員された。別の研究では、内側腓腹筋はヒラメ筋より間欠的で、外側腓腹筋の活動はほとんど観察されなかった。いずれも少人数の研究である。",
+     "reference": "Vieira TM et al. J Neurophysiol 2012（要約と本文の一部を確認） https://pmc.ncbi.nlm.nih.gov/articles/PMC3349625/ ／ Héroux ME et al. J Appl Physiol 2014（PubMed、要約のみ確認） https://doi.org/10.1152/japplphysiol.00906.2013"
+    },
+    {
+     "topic": "足幅と揺れ",
+     "note": "足幅を狭くすると体の揺れは増え、その影響は前後より左右で強い。体の高い位置の目印ほど揺れが大きかった。目を閉じることでも揺れは増える。",
+     "reference": "Day BL et al. J Physiol 1993（PubMed、要約のみ確認） https://doi.org/10.1113/jphysiol.1993.sp019824"
+    },
+    {
+     "topic": "前後と左右で違う調節の場所",
+     "note": "静かな立位のモデル研究では、前後方向は主に足関節の底屈筋で、左右方向は股関節の外転筋・内転筋で調節されるとされた。足幅を広げると揺れの幅は小さくなった。",
+     "reference": "Winter DA et al. Stiffness control of balance in quiet standing. J Neurophysiol 1998（PubMed、要約のみ確認） https://doi.org/10.1152/jn.1998.80.3.1211"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後71～75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B074",
+     "title": "第52回PT国試 午後第74問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349625/",
+     "title": "Recruitment of motor units in the medial gastrocnemius muscle during human quiet standing（2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.00906.2013",
+     "title": "Absence of lateral gastrocnemius activity ... during standing balance（2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1113/jphysiol.1993.sp019824",
+     "title": "Effect of vision and stance width on human body motion when standing（1993）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢にヒラメ筋がなく腓腹筋がある。「持続的なのはヒラメ筋で腓腹筋は間欠的」という知識もあるが、この問題では他の4つが明らかに違うので2を選ぶ。5は「小さい」の向きの読み違いに注意。",
+   "memory_tip": "重心線が足首の前にある → 体は前へ倒れる → 後ろ側のふくらはぎが引き戻す、という順で考える。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／神経疾患の病因",
+    "神経内科学／プリオン病・変性・脱髄"
+   ],
+   "stem": "疾患と病因・病理学的変化の組合せで正しいのはどれか。",
+   "choices": [
+    "Creutzfeldt Jakob病 ── 感染性疾患",
+    "Parkinson病 ── 脱髄疾患",
+    "肝性脳症 ── 神経変性疾患",
+    "正常圧水頭症 ── 血行障害",
+    "多発性硬化症 ── 腫瘍性疾患"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しい組合せは1。Creutzfeldt-Jakob病は異常プリオン蛋白が関わるプリオン病で、感染（伝播）しうる疾患として分類される。ほかの4つは病態の分類がずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "異常プリオン蛋白を本体とするプリオン病。原因不明の孤発性が多いが、硬膜移植などで伝播した例があり、感染性をもつ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中脳黒質のドパミン神経細胞が減る神経変性疾患。脱髄疾患ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝臓の働きの低下などで、アンモニアなどが脳の機能を妨げる代謝性の脳症。神経変性疾患には分類しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳脊髄液の循環・吸収の障害で脳室が拡大する水頭症。血行障害の分類ではない。くも膜下出血のあとに起こることがあるが、病態は髄液の流れの障害である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中枢神経の髄鞘が壊れる脱髄疾患（自己免疫が有力な説）。腫瘍ではない。"
+     }
+    ],
+    "key_points": [
+     "CJD＝プリオン病（感染性）。",
+     "Parkinson病＝神経変性、多発性硬化症＝脱髄。",
+     "肝性脳症＝代謝性、正常圧水頭症＝髄液の循環・吸収の障害。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "プリオン病の3つの型",
+     "note": "原因不明の孤発性、プリオン蛋白遺伝子の変異による遺伝性、外から異常プリオン蛋白が伝わる獲得性（医原性、変異型CJDなど）に分けられる。獲得性では、入った異常型が正常なプリオン蛋白を次々に異常型へ変えると考えられている。",
+     "reference": "難病情報センター「プリオン病」 https://www.nanbyou.or.jp/entry/240"
+    },
+    {
+     "topic": "特発性正常圧水頭症の三徴",
+     "note": "歩行障害・認知障害・尿失禁が代表的な症状。日本の診療ガイドラインでは、特発性のものを、原因のある続発性や先天性のものと区別している。画像では、くも膜下腔の広がり方の偏り（DESH）が重視され、治療はシャント手術が検討される。",
+     "reference": "Nakajima M et al. 特発性正常圧水頭症診療ガイドライン第3版（英語版、PubMedの要約のみ確認） https://doi.org/10.2176/nmc.st.2020-0292"
+    },
+    {
+     "topic": "肝性脳症は戻るのか",
+     "note": "代謝性の障害として、原則は元に戻りうる状態と考えられてきた。一方で、肝移植のあとも神経の症状が残る例が報告されており、神経の傷害との関係が議論されている。",
+     "reference": "Ochoa-Sanchez R et al. Neurochem Res 2021（PubMed、要約のみ確認） https://doi.org/10.1007/s11064-021-03372-4"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後71～75の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B075",
+     "title": "第52回PT国試 午後第75問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/240",
+     "title": "難病情報センター プリオン病",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "難病情報センター パーキンソン病",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "難病情報センター 多発性硬化症",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11064-021-03372-4",
+     "title": "Hepatic Encephalopathy: From Metabolic to Neurodegenerative（2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-12-802395-2.00005-5",
+     "title": "Cerebrospinal fluid circulation and hydrocephalus（2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "CJDは多くが孤発性なので「感染ではない」と迷いやすい。日常生活でうつる病気ではないが、病理学の分類では感染性をもつプリオン病として扱う。",
+   "memory_tip": "病気の名前ごとに「何が起きているか」を一語で結ぶ（プリオン・変性・代謝・髄液・脱髄）。"
+  }
+ ]
+}

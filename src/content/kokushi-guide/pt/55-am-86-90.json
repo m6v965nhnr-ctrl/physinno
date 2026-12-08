@@ -1,0 +1,554 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "整形外科学／骨形成不全症",
+    "小児疾患／先天性骨疾患"
+   ],
+   "stem": "骨形成不全症で正しいのはどれか。",
+   "choices": [
+    "強膜炎を合併する。",
+    "遺伝性疾患ではない。",
+    "視覚障害を合併する。",
+    "二次的に側弯症を発症しやすい。",
+    "治療にはステロイド薬が有効である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "骨形成不全症は、骨や結合組織の主成分であるⅠ型コラーゲンの異常（多くはCOL1A1・COL1A2遺伝子）でおこる遺伝性の疾患で、骨がもろく、椎体の変形から二次的に側弯が起こりやすい。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "みられるのは強膜炎（炎症）ではなく青色強膜。強膜が薄く、内側の色が透けて青く見える所見で、炎症ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "遺伝性疾患である。Ⅰ型コラーゲンの遺伝子（COL1A1・COL1A2）の変異が大部分を占め、これらは常染色体優性遺伝をとる。型によっては劣性遺伝のものもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "代表的な合併症として挙がるのは、易骨折性、青色強膜、難聴、歯の形成不全、側弯など。視力が落ちることは特徴に入らない。青色強膜は見た目の色の変化で、視覚障害とは別。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "骨がもろいために椎体がつぶれたり変形したりして、脊柱の弯曲（側弯）が起こりやすい。重い型ほど目立ちやすく、進むと呼吸にも影響しうる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ステロイド薬は骨密度を下げるため、骨形成不全症には向かない。薬物療法では、骨吸収を抑えるビスホスホネート製剤などが用いられる。"
+     }
+    ],
+    "key_points": [
+     "原因はⅠ型コラーゲンの異常（COL1A1・COL1A2が大部分）。遺伝性で、多くは常染色体優性。",
+     "特徴は、易骨折性・青色強膜・難聴・歯の形成不全・側弯。",
+     "「青色強膜」と「強膜炎」、「難聴」と「視覚障害」を取り違えない。",
+     "薬はビスホスホネート。ステロイドは骨を弱くするので不適。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨形成不全症の原因遺伝子と遺伝形式",
+     "note": "COL1A1またはCOL1A2の変異が、全体の約9割を占める。この2つはⅠ型コラーゲンを作る遺伝子で、変異のコピーが1つあれば発症する（常染色体優性）。軽い型（Ⅰ型・Ⅳ型）は親から受け継ぐことが多く、重い型（Ⅱ型・Ⅲ型）は新しく生じた変異のことが多い。ほかにFKBP10など別の遺伝子による、常染色体劣性の型もある。",
+     "reference": "MedlinePlus Genetics「Osteogenesis imperfecta」https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/"
+    },
+    {
+     "topic": "骨形成不全症にみられる症状の幅",
+     "note": "軽い型では、ちょっとした外力で骨折し、青色〜灰色の強膜がみられる。Ⅰ型では成人期に約半数が難聴を生じる。重い型では、生まれる前から骨折があったり、側弯や歯の形成不全（象牙質形成不全）がみられたりする。つまり同じ病名でも、型によって重さも症状も大きく違う。",
+     "reference": "MedlinePlus Genetics「Osteogenesis imperfecta」https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/"
+    },
+    {
+     "topic": "骨形成不全症の薬物療法",
+     "note": "2026年の総説では、現在の治療の中心はビスホスホネートと抗体医薬だとされ、細胞療法・遺伝子治療は治験の段階とされている。国試ではまず「ビスホスホネート」を押さえればよい。",
+     "reference": "Brunetti G. Bone in osteogenesis imperfecta: features and therapy. Front Cell Dev Biol 2026（要約のみ確認）https://europepmc.org/article/MED/43022430"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A086",
+     "title": "第55回PT国試 午前第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/",
+     "title": "Osteogenesis imperfecta（MedlinePlus Genetics、米国国立医学図書館）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/43022430",
+     "title": "Bone in osteogenesis imperfecta: features and therapy（Brunetti G, Front Cell Dev Biol 2026）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「強膜炎」と「青色強膜」、「視覚障害」と「難聴」のように、似た言葉で取り違えさせる。骨形成不全症の目や耳の所見は、青色強膜と難聴。",
+   "memory_tip": "骨形成不全症は「骨・目の色（青い強膜）・耳（難聴）・歯・背骨（側弯）」と、コラーゲンが使われる場所を順に思い出すと整理しやすい。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "神経内科学／視床痛（中枢性脳卒中後疼痛）",
+    "神経内科学／痛みの分類"
+   ],
+   "stem": "視床痛で正しいのはどれか。",
+   "choices": [
+    "CRPS〈複合性局所疼痛症候群〉I型に分類される。",
+    "脳卒中発症直後から出現する。",
+    "聴覚刺激で疼痛が緩和する。",
+    "非侵害刺激で疼痛を感じる。",
+    "Lhermitte徴候がみられる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "視床痛は、脳卒中などで視床を含む中枢の感覚経路が傷ついたあとに、遅れて出てくる難治性の痛み。触れるなど、本来は痛くない刺激で痛みを感じる（アロディニア）のが特徴。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CRPSは、けがや手術などのあとに四肢で起こる痛みの病態。Ⅰ型は神経の損傷を伴わないものを指す。視床痛は中枢（脳）の障害による神経障害性の痛みで、分類が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "発症直後ではなく、遅れて出ることが多い。数週〜数か月後に出るとされる（それ以上遅れる例もあり、資料により幅の書き方が違う）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "音の刺激で痛みが和らぐ、という根拠は確認できない。痛みは、触れる刺激や寒冷でむしろ強くなることがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "衣服がこすれる、軽く触れるといった痛くないはずの刺激（非侵害刺激）が、痛みとして感じられる。これがアロディニア。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Lhermitte徴候は、頸部を前に曲げたとき背中から手足へ電気が走るような感覚で、多発性硬化症や頸髄の病変などでみられる。視床痛の所見ではない。"
+     }
+    ],
+    "key_points": [
+     "視床痛は、脳卒中後の中枢性（神経障害性）疼痛。発症直後ではなく、遅れて出る。",
+     "非侵害刺激で痛む＝アロディニアが代表的な症状。",
+     "CRPS（四肢・外傷後）、Lhermitte徴候（頸髄・多発性硬化症）とは、障害部位で区別する。",
+     "鎮痛薬が効きにくく、難治性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中枢性脳卒中後疼痛（CPSP、いわゆる視床痛）",
+     "note": "脳卒中のあとに、障害された脳の部位に対応した体の領域で、痛みと感覚の異常が出る神経障害性疼痛。視床の障害に限らず、中枢神経の感覚経路の障害で起こる。感覚の低下と過敏が同じ領域にあらわれ、治療は難しいが、神経の過剰な興奮を抑える方向の治療が最も有効とされる。",
+     "reference": "Klit H, Finnerup NB, Jensen TS. Lancet Neurol 2009（要約のみ確認）https://europepmc.org/article/MED/19679277"
+    },
+    {
+     "topic": "中枢性疼痛の特徴",
+     "note": "痛みは持続的で、中等度〜重度。焼けるような痛みが最も多く、触れることで悪化し、冷たい温度で焼けるような痛みが強まることが多い。受傷から数か月〜数年後に出てくることもある。三環系抗うつ薬や抗けいれん薬が部分的に効くことがあるが、効果は不十分なことが多い。",
+     "reference": "Wikipedia英語版「Central pain syndrome」https://en.wikipedia.org/wiki/Central_pain_syndrome（百科事典。出典は同ページに挙がっている原著を参照）"
+    },
+    {
+     "topic": "CRPSのⅠ型とⅡ型",
+     "note": "CRPSは、けがや手術などのあとに腕や脚に起こり、痛みが元のけがに釣り合わないほど強く、治ったあとも続く。Ⅰ型は神経を直接傷つけない病気やけがのあとに起こる（以前の反射性交感神経性ジストロフィー）。Ⅱ型は特定の神経の損傷後に起こる（以前のカウザルギー）。視床痛との違いは、CRPSは末梢（四肢）に起こる点。",
+     "reference": "MedlinePlus「Complex Regional Pain Syndrome」https://medlineplus.gov/complexregionalpainsyndrome.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A087",
+     "title": "第55回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/19679277",
+     "title": "Central post-stroke pain: clinical characteristics, pathophysiology, and management（Klit et al., Lancet Neurol 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Central_pain_syndrome",
+     "title": "Central pain syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://medlineplus.gov/complexregionalpainsyndrome.html",
+     "title": "Complex Regional Pain Syndrome（MedlinePlus）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lhermitte%27s_sign",
+     "title": "Lhermitte's sign（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「痛み＝CRPS」と短絡しないこと。視床痛は中枢（脳）の障害、CRPSは四肢の末梢の痛みの病態。「発症直後から」と書かれた選択肢も、遅発性という性質を知っていれば切れる。",
+   "memory_tip": "視床痛のキーワードは「脳卒中のあと・遅れて・触れただけで痛い（アロディニア）・治りにくい」の4つ。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "神経内科学／脳血管障害の病型と治療",
+    "脳神経外科／くも膜下出血"
+   ],
+   "stem": "脳血管障害と治療の組合せで正しいのはどれか。",
+   "choices": [
+    "ラクナ梗塞 ── 頸動脈血栓内膜剝離術",
+    "くも膜下出血 ── クリッピング手術",
+    "心原性脳塞栓症 ── 頸動脈ステント留置術",
+    "一過性脳虚血発作 ── コイル塞栓術",
+    "アテローム血栓性脳梗塞 ── アブレーション手術"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "くも膜下出血の原因の多くは脳動脈瘤の破裂で、再出血を防ぐために動脈瘤をクリッピング手術（またはコイル塞栓術）で処置する。ほかの組合せは、病型と治療がかみ合っていない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ラクナ梗塞は、脳の深部の細い穿通枝が詰まる病型。原因は頸動脈の病変ではなく、頸動脈内膜剥離術の対象ではない。外科治療は行わず、高血圧などの危険因子の管理と抗血小板薬が中心。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "くも膜下出血は、動脈瘤の破裂が大部分。再破裂が予後を悪くするため、早期に動脈瘤を血流から遮断する。その方法がクリッピング手術とコイル塞栓術。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心原性脳塞栓症は、心房細動などで心臓にできた血栓が脳に飛ぶ病型。頸動脈ステントの対象は頸動脈の狭窄で、原因が違う。再発予防は抗凝固療法が中心。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "コイル塞栓術は、脳動脈瘤の治療。一過性脳虚血発作（TIA）の治療ではない。TIAでは原因に応じて抗血小板薬または抗凝固薬で脳梗塞への移行を防ぐ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アブレーションは、心房細動などの不整脈の原因部位をカテーテルで焼く治療。アテローム血栓性脳梗塞の治療ではない。再発予防は抗血小板薬が中心で、頸動脈の高度狭窄があれば内膜剥離術やステントを検討する。"
+     }
+    ],
+    "key_points": [
+     "くも膜下出血（脳動脈瘤）→ クリッピング手術・コイル塞栓術。",
+     "頸動脈の高度狭窄 → 頸動脈内膜剥離術・頸動脈ステント留置術。",
+     "心原性脳塞栓症 → 抗凝固療法（急性期はヘパリン、再発予防は抗凝固薬）。",
+     "ラクナ梗塞・アテローム血栓性脳梗塞 → 抗血小板薬が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "くも膜下出血の原因・再出血・治療",
+     "note": "原因は脳動脈瘤の破裂が約8割で、そのほか脳動静脈奇形、もやもや病などがある。再出血は発症後24時間以内に多く、予後を悪くする。外科治療のクリッピングは動脈瘤を直接見て処置でき再出血の危険が低い一方、脳や血管を傷つける可能性がある。コイル塞栓術は血管の中からコイルで動脈瘤を塞ぐ方法。CTでは、くも膜下腔の血液が高吸収域に見える。",
+     "reference": "Wikipedia日本語版「くも膜下出血」https://ja.wikipedia.org/wiki/くも膜下出血（百科事典。数値は同ページの記載）"
+    },
+    {
+     "topic": "クリッピングとコイル塞栓術の比較（ISAT）",
+     "note": "国際共同試験ISATの追加解析では、1年後の「死亡または要介助」はコイル塞栓術の方が良かったが、5年後には有意な差はなかった。治療までの待ち時間は、クリッピング群の方が長く、その間の再出血死亡が多かった。どちらの方法でも、「早く処置する」ことが大切という点が強調されている。",
+     "reference": "van Donkelaar CE et al. Stroke 2020（要約のみ確認）https://europepmc.org/article/MED/32208844"
+    },
+    {
+     "topic": "脳梗塞の3病型と、治療の違い",
+     "note": "ラクナ梗塞は穿通枝の閉塞（高血圧が危険因子）で外科治療はなし。アテローム血栓性脳梗塞は動脈硬化が原因で、抗血小板薬が中心。頸動脈の高度狭窄（70%以上など）では、頸動脈内膜剥離術（CEA）やステント（CAS）を検討する。心原性脳塞栓症は心臓の血栓が原因で、再発予防は抗凝固薬（ワルファリンなど）が中心。CEAは、頸動脈のプラークを取り除いて血流を戻す手術で、狭窄が70%を超えるときに検討されるとされる。",
+     "reference": "Wikipedia日本語版「脳梗塞」https://ja.wikipedia.org/wiki/脳梗塞（先頭約10万字を確認）、MedlinePlus「Carotid endarterectomy」https://medlineplus.gov/ency/article/002951.htm"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A088",
+     "title": "第55回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/くも膜下出血",
+     "title": "くも膜下出血（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/脳梗塞",
+     "title": "脳梗塞（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://medlineplus.gov/ency/article/002951.htm",
+     "title": "Carotid artery surgery / Carotid endarterectomy（MedlinePlus）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/32208844",
+     "title": "Impact of Treatment Delay on Outcome in the International Subarachnoid Aneurysm Trial（Stroke 2020）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "治療名だけで選ぶと迷う。「手術名がどの病気の治療か」を先に思い浮かべる：クリッピング・コイル＝動脈瘤、内膜剥離・ステント＝頸動脈の狭窄、アブレーション＝不整脈。",
+   "memory_tip": "病型の「原因の場所」で治療が決まる：動脈瘤（脳）、頸動脈の狭窄（首）、心臓の血栓（抗凝固）。手術の名前を原因の場所に結びつける。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "画像診断／頭部CT",
+    "脳神経外科／頭部外傷（硬膜外血腫）"
+   ],
+   "stem": "頭部CT（別冊No.4）を別に示す。所見として考えられるのはどれか。",
+   "choices": [
+    "くも膜下出血",
+    "硬膜外血腫",
+    "硬膜下血腫",
+    "脳動静脈奇形",
+    "皮質下出血"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "頭蓋骨の内側に接した、両側に膨らんだレンズのような形の高吸収域（白く写る領域）が、画像の右側（患者の左）にある。この「凸レンズ型」は硬膜外血腫の典型像。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "くも膜下出血は、脳溝や脳底部のくも膜下腔に沿って、線状や星形に血液が広がる。骨に接したレンズ状にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "硬膜は縫合部で頭蓋骨に強く付着しているため、骨と硬膜の間にたまった血腫は縫合線を越えにくく、内側に向かって厚みを増して凸レンズ型になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "硬膜下血腫は、脳の表面に沿って広がりやすく、典型的には内側が凹の三日月型。縫合線を越える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳動静脈奇形は脳実質内の異常な血管の塊。単純CTでははっきりせず、診断には脳血管撮影やMRI/MRAを使う。出血すれば脳内出血の像になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "皮質下出血は、大脳皮質の直下の脳実質内にできる出血で、脳の中に塊として見える。頭蓋骨との間に脳が挟まる位置にある。"
+     }
+    ],
+    "key_points": [
+     "硬膜外血腫：凸レンズ型の高吸収域。縫合線を越えない。",
+     "硬膜下血腫：三日月型。脳表に沿って広がり、縫合線を越える。",
+     "硬膜外血腫の多くは、側頭骨骨折に伴う中硬膜動脈の損傷が原因。",
+     "くも膜下出血は脳溝・脳槽に沿う高吸収域（骨に接した凸レンズ型ではない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "硬膜外血腫の成り立ちと経過",
+     "note": "多くは側頭骨の骨折で中硬膜動脈が裂けて起こる。約1割は静脈性（静脈洞や板間静脈）で、進行はやや遅い。血腫は、縫合部で硬膜が骨に強く付くため広がらず、脳側へ厚みを増す。頭部外傷のあと、いったん意識が戻り、その後に悪化する「意識清明期」があるのは約14〜21%。多くは緊急の手術（開頭血腫除去）が必要。",
+     "reference": "Wikipedia英語版「Epidural hematoma」https://en.wikipedia.org/wiki/Epidural_hematoma（百科事典。StatPearls等を引用）"
+    },
+    {
+     "topic": "硬膜下血腫（急性・慢性）",
+     "note": "硬膜とくも膜の間の橋渡し静脈が裂けて起こる。典型は三日月型で縫合線を越えるが、大脳鎌や小脳テントなどの硬膜の折り返し部では止まる。新しい血液は高吸収域で、3〜14日で等吸収域に近づき見逃しやすく、その後低吸収域になる。早期には凸状に見えることもあり、硬膜外血腫と紛らわしいことがある。慢性硬膜下血腫は高齢者に多い（脳萎縮で橋渡し静脈が伸びて裂けやすい）。",
+     "reference": "Wikipedia英語版「Subdural hematoma」https://en.wikipedia.org/wiki/Subdural_hematoma（百科事典）"
+    },
+    {
+     "topic": "くも膜下出血のCT所見",
+     "note": "くも膜下腔にたまった血液は、CTで高吸収域に見える。内頸動脈系の動脈瘤の破裂では、鞍上槽周囲の五角形（ペンタゴン）状の高吸収が典型とされる。破裂動脈瘤の約3割で脳内出血も合併する。初回のCTで見逃されることも5〜8%あるとされる。",
+     "reference": "Wikipedia日本語版「くも膜下出血」https://ja.wikipedia.org/wiki/くも膜下出血（百科事典）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A089",
+     "title": "第55回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Epidural_hematoma",
+     "title": "Epidural hematoma（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+     "title": "Subdural hematoma（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/くも膜下出血",
+     "title": "くも膜下出血（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "高吸収域＝出血とだけ見ると選べない。「骨に接しているか」「形が凸か凹か」で、硬膜外と硬膜下を見分ける。ただし硬膜下血腫も早期には凸状に見えることがあるため、典型像は三日月型と覚えつつ、縫合線を越えるかも見る。",
+   "memory_tip": "「外はレンズ（凸）、下は三日月」。硬膜外は縫合線で止まるので凸レンズ、硬膜下は広がるので三日月、と成り立ちとセットで覚える。",
+   "figures": [
+    "/kokushi-guide/pt/55/am-q89-1.webp"
+   ]
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "リハビリテーション医学／ICUの急性期リハ",
+    "内部障害／呼吸理学療法（排痰法）"
+   ],
+   "stem": "集中治療室での急性期リハビリテーションに関して正しいのはどれか。",
+   "choices": [
+    "安全面から歩行練習は行わない。",
+    "squeezingでは呼気時に肺を圧迫する。",
+    "頭部挙上位は全身状態が安定してから開始する。",
+    "総腓骨神経麻痺の発生予防には踵部の除圧が重要である。",
+    "体位排痰法では痰の貯留部位を下にした姿勢を保持する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "スクイージングは、痰のたまった部分の胸郭を、息を吐くのに合わせて圧迫し、呼気の流れを速めて痰を中枢側へ動かす手技。呼気時に圧迫する、という2が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ICUでも、早期離床と運動療法は進められる。開始基準を満たし、中止基準にあたらなければ、歩行練習も行う。「行わない」と決めつけない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "呼気に合わせて胸郭を圧迫し、呼気流速を高めて、末梢の分泌物を中枢気道へ移動させる。吸気時は圧迫をゆるめて、吸い込みを妨げない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "頭部挙上は、胃内容物の逆流や誤嚥を減らし、人工呼吸器関連肺炎の予防に役立つ。全身状態が安定するまで待つのではなく、禁忌がなければ早期から行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "総腓骨神経は腓骨頭のところで浅く走り、圧迫されやすい。予防で除圧するのは腓骨頭。踵部の除圧は、褥瘡（床ずれ）の予防にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体位排痰法は、重力で痰を中枢側へ導く。痰の貯留部位を「上」にした姿勢をとる。下にすると痰が動きにくい。"
+     }
+    ],
+    "key_points": [
+     "スクイージング：呼気に合わせて圧迫し、吸気では圧迫をゆるめる。",
+     "体位排痰法：痰の貯留部位を上にする。",
+     "総腓骨神経麻痺の予防：腓骨頭の除圧。踵部は褥瘡対策。",
+     "ICUでも、基準を満たせば早期離床・歩行練習・頭部挙上を行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICUでの早期リハビリテーションの指針",
+     "note": "日本集中治療医学会が、73名の多職種で、GRADE法を使い、重症患者のリハビリテーションの診療ガイドライン（J-ReCIP 2023）を作った。8つの領域、14のクリニカルクエスチョン、10の推奨が示されている。ICUのリハは、開始基準と中止基準を守って安全に進めるのが基本。",
+     "reference": "Unoki T et al. J Intensive Care 2023（要約のみ確認）https://europepmc.org/article/MED/37932849"
+    },
+    {
+     "topic": "人工呼吸中のスクイージングの効果",
+     "note": "人工呼吸中のICU患者50人の交差試験では、呼気に合わせて胸郭を圧迫する手技を吸引に併用すると、吸引だけの場合より痰の回収量が多かった（平均1.94g対1.35g）。小規模な研究であり、「痰を出しやすくする」補助の位置づけとして理解する。",
+     "reference": "Yousefnia-Darzi F et al. Iran J Nurs Midwifery Res 2016（要約のみ確認）https://europepmc.org/article/MED/27186214"
+    },
+    {
+     "topic": "頭部挙上の角度と、肺炎・褥瘡のバランス／総腓骨神経麻痺",
+     "note": "人工呼吸中の患者では、頭部挙上45度は30度に比べ、人工呼吸器関連肺炎は少ないが、褥瘡のリスクは高いとされた（6件のランダム化試験のメタ解析）。角度は、肺炎予防と褥瘡予防のバランスで決める。総腓骨神経麻痺は、腓骨頭を圧迫する間欠的空気圧迫装置の使用に関連した小児ICUの症例報告があり、装置が腓骨頭にかからない当て方が重要とされる。",
+     "reference": "Lian C et al. BMC Pulm Med 2024（要約のみ確認）https://europepmc.org/article/MED/39300424、Urata H et al. Cureus 2025（要約のみ確認）https://europepmc.org/article/MED/40065876"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A090",
+     "title": "第55回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/37932849",
+     "title": "Japanese Clinical Practice Guidelines for Rehabilitation in Critically Ill Patients 2023（J-ReCIP 2023）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/27186214",
+     "title": "Effects of thoracic squeezing on airway secretion removal in mechanically ventilated patients（2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/39300424",
+     "title": "Impact of head-of-bed elevation angle on the development of pressure ulcers and pneumonia in patients on mechanical ventilation（BMC Pulm Med 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/40065876",
+     "title": "Two Cases of Pediatric Common Peroneal Nerve Palsy Associated With Intermittent Pneumatic Compression（Cureus 2025）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「安全のため歩行はしない」「安定するまで頭を上げない」のような、慎重すぎる言い回しは、早期離床が推奨される現在の考え方と合わない。また、除圧する場所は「腓骨頭」であり、踵ではない（踵は褥瘡）。",
+   "memory_tip": "排痰の向きは「体位排痰法は貯留部位が上」「スクイージングは呼気で圧迫」の2点だけ押さえる。腓骨神経は腓骨頭の位置で覚える。"
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "画像診断／頭部MRI",
+    "内科学／脳卒中の画像"
+   ],
+   "stem": "頭部MRIで正しいのはどれか。",
+   "choices": [
+    "T2強調画像で髄液は低信号に描出される。",
+    "頭部CTに比べて脳幹部の病巣を観察しにくい。",
+    "T2強調画像で脳梗塞による信号変化はみられない。",
+    "拡散強調画像は急性期の脳梗塞の診断に有用である。",
+    "頭部CTに比べて急性期の脳出血の診断に有用である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "拡散強調画像（DWI）は、虚血で水分子の動き（拡散）が制限された部分を白く（高信号）写すため、CTではまだ変化が見えにくい発症早期の脳梗塞を見つけられる。したがって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "T2強調画像では、水分の多いものが白く（高信号）写る。髄液は水なので高信号。低信号（黒）になるのはT1強調画像のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "逆で、MRIのほうが脳幹部を観察しやすい。CTは脳幹・小脳がある後頭蓋窩で骨の影響を受けやすく、小さな後方循環系の梗塞を見落とすことがある。MRIは骨の影響を受けにくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳梗塞では、時間がたつと浮腫などを反映してT2強調画像で高信号になる。ただし発症直後は変化が乏しいので、それを補うのが拡散強調画像である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "拡散強調画像は早期の虚血に感度が高く、急性期脳梗塞の病巣を高信号として示す。急性期治療の判断にも使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性期の脳出血は、CTで白い高吸収域として短時間に明瞭に写るため、CTが第一選択となる。MRIでも出血は分かるが、撮影に時間がかかり、「CTより有用」とはいえない。"
+     }
+    ],
+    "key_points": [
+     "T1強調：水（髄液）は黒、脂肪は白。T2強調：水（髄液）は白。",
+     "超急性期・急性期の脳梗塞は拡散強調画像（DWI）で高信号。",
+     "急性期の脳出血はCTで高吸収域（白）。速く撮れるのでまずCT。",
+     "脳幹・小脳（後頭蓋窩）の病巣はCTよりMRIが得意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MRIの撮像法と見え方",
+     "note": "T1強調画像は解剖の形（萎縮・脳室の大きさ）を見るのに向き、水は黒、脂肪は白。T2強調画像は水や多くの病変（腫瘍・炎症・浮腫）が白く写り、異常を見つけやすい。FLAIRはT2強調画像から髄液の信号を消したもので、脳室のそばの病変が見やすい。拡散強調画像は水分子の拡散を画像にしたもの。",
+     "reference": "MSDマニュアル プロフェッショナル版「Magnetic Resonance Imaging」https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging"
+    },
+    {
+     "topic": "脳梗塞の画像所見の時間経過",
+     "note": "CTでは、大きな梗塞でも発症から数時間は変化が目立たず、6〜12時間ごろから低吸収域として見えてくる。ラクナ梗塞のような小さな梗塞はさらに見えにくい。拡散強調画像は早期の虚血に感度が高く、CTの後すぐに撮ることができる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    },
+    {
+     "topic": "脳卒中を疑ったときのCTとMRIの使い分け",
+     "note": "CTは頭蓋内の出血に感度が高く、すばやく撮れる。一方で、発症初期の前方循環の梗塞は変化が乏しく、小さな後方循環（脳幹・小脳）の梗塞は見落とすことがある。MRIは出血も梗塞も感度が高いが、撮影に時間がかかる。CTで梗塞が確認できないときは拡散強調画像が役立つ。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A086",
+     "title": "第59回PT国試 午前第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM086/",
+     "title": "59AM086｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging",
+     "title": "Magnetic Resonance Imaging（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke",
+     "title": "Overview of Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「CTに比べて」という比較の向きに注意。脳出血ではCTが得意、脳幹部の観察ではMRIが得意と、得意分野が逆になる。",
+   "memory_tip": "T2強調画像では、髄液・浮腫・多くの病変が白く写る、と病変の見え方と一緒に覚える。脳梗塞は「早いほど拡散強調画像」、出血は「まずCT」。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "救急医学／AED",
+    "内科学／一次救命処置"
+   ],
+   "stem": "AEDで正しいのはどれか。",
+   "choices": [
+    "使用には医師の指示が必要である。",
+    "心臓ペースメーカーの植込み患者に使用できる。",
+    "衣服の上から使用できる。",
+    "電気的除細動時は四肢を押さえる。",
+    "電気的除細動は自動的に行われる。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは「複数の正解がある」ため、2または5のどちらを選んでも正解として採点された。2（ペースメーカー植込み患者にも使える）は正しく、5（電気的除細動は自動的に行われる）も、心電図の解析とショックが必要かの判断を機器が自動で行う、という意味では正しいと読めるためと考えられる。一般的なAEDは、音声の指示に従って救助者がショックボタンを押す（自動で通電する機種もある）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "AEDを使える人",
+     "note": "2004年の厚生労働省の通知で、医療従事者でない一般市民もAEDを使えるようになった。医師の指示は要らない。救急蘇生法の指針（市民用）は、JRC蘇生ガイドラインに合わせて5年ごとに改訂されている。",
+     "reference": "厚生労働省医政局地域医療計画課 事務連絡「救急蘇生法の指針2020（市民用）の有効活用及び周知等について」（令和4年6月8日）https://www.mhlw.go.jp/content/10800000/000948548.pdf"
+    },
+    {
+     "topic": "AED使用の流れ（一次救命処置）",
+     "note": "AEDが届いたら電源を入れ（ふたを開けると自動で入る機種もある）、右前胸部と左側胸部に電極パッドを貼る。心電図の解析が始まったら傷病者に触れない。音声の指示に従ってショックボタンを押し、ショックの後はただちに胸骨圧迫を再開する。未就学児には未就学児用のモードやパッドを使う。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置（BLS）https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "除細動の対象となる不整脈",
+     "note": "AEDが電気ショックの対象とするのは、心室細動（VF）と脈のない心室頻拍（pulseless VT）。除細動の成功率は時間がたつほど下がるため、高品質な胸骨圧迫とすばやい除細動が救命の鍵になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Cardiopulmonary Resuscitation (CPR) in Adults」https://www.msdmanuals.com/professional/critical-care-medicine/cardiac-arrest-and-cardiopulmonary-resuscitation-cpr/cardiopulmonary-resuscitation-cpr-in-adults"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A087",
+     "title": "第59回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM087/",
+     "title": "59AM087｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10800000/000948548.pdf",
+     "title": "救急蘇生法の指針2020（市民用）の有効活用及び周知等について（厚生労働省 事務連絡、2022年）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：2 または 5",
+   "trap": "「自動体外式」の「自動」は、主に心電図の解析とショックの要否の判断が自動という意味。一般的な機種では、ショックそのものは救助者がボタンを押して行う。",
+   "memory_tip": "AEDは「誰でも・素肌に・植込み機器の真上を避けて・解析中と通電時は誰も触れない」の順に、使う場面を思い浮かべて整理する。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "リハビリテーション医学／褥瘡",
+    "看護・リスク管理／体位と除圧"
+   ],
+   "stem": "背臥位における褥瘡の好発部位はどれか。2つ選べ。",
+   "choices": [
+    "踵部",
+    "膝窩部",
+    "仙骨部",
+    "内果部",
+    "大転子部"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "褥瘡は、骨が出っぱっていて体重がかかる部位にできやすい。背臥位では後頭部・肩甲部・仙骨部・踵部が代表で、選択肢の中では踵部と仙骨部が当てはまる。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "背臥位で下肢の重さを受ける骨の出っぱりで、皮下組織が薄く圧が集中する。仙骨部に次いで多い部位とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "膝窩は膝の後ろのくぼみで、背臥位では床面から浮きやすく、圧がかかりにくい。骨の出っぱりでもない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "背臥位で最も体重がかかる部位のひとつで、褥瘡が最も多い部位とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "くるぶし（果部）は背臥位では床に当たりにくく、主に側臥位で圧がかかる部位である。背臥位の好発部位ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大転子部は側臥位で体重を受ける代表的な好発部位。背臥位では当たらない。"
+     }
+    ],
+    "key_points": [
+     "背臥位：後頭部・肩甲部・仙骨部・踵部（資料により肘頭部も挙げる）。",
+     "側臥位：耳・肩・肘・腸骨・大転子部・膝・くるぶし。",
+     "座位：坐骨部・尾骨部（背もたれに当たる背部も）。",
+     "最も多いのは仙骨部、次いで踵部。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体位ごとの褥瘡好発部位",
+     "note": "背臥位では後頭部・肩甲部・仙骨部・かかと、側臥位では耳・肩・ひじ・腸骨・ひざ・くるぶし、座位では坐骨・尾骨や背部が好発部位として示されている。骨が突き出した部位ほど強く圧迫される。",
+     "reference": "日本褥瘡学会「褥瘡について」（図は在宅褥瘡予防・治療ガイドブック第3版より）https://www.jspu.org/general/about/"
+    },
+    {
+     "topic": "褥瘡のでき方と危険因子",
+     "note": "骨の出っぱりと外の面の間で軟部組織が長く押されると、毛細血管がつぶれて組織が虚血になる。圧迫が取れないと3〜4時間で褥瘡ができうる。圧迫に加えて、ずれ・摩擦・湿潤・低栄養・自分で体位を変えられないことが危険を高める。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pressure Injuries」https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+    },
+    {
+     "topic": "予防の基本（体位変換と除圧）",
+     "note": "ベッド上では少なくとも2時間ごとの体位変換が目安とされ、側臥位は大転子に直接圧がかからないよう30度程度に傾ける。ずれを防ぐため頭側の挙上は最小限にする。いす座位ではより頻回な姿勢の調整が勧められる。発赤を指で押して白くならなければ初期の褥瘡を疑う（指押し法）。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pressure Injuries」https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries 、日本褥瘡学会「褥瘡について」https://www.jspu.org/general/about/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A088",
+     "title": "第59回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM088/",
+     "title": "59AM088｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jspu.org/general/about/",
+     "title": "褥瘡について（日本褥瘡学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+     "title": "Pressure Injuries（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "大転子部・くるぶしも褥瘡の好発部位だが、側臥位のもの。問題文の「背臥位」という体位の指定を見落とさない。",
+   "memory_tip": "まず体位を決め、「その体位で、床に当たる骨の出っぱりはどこか」を頭から足まで順にたどる。背臥位なら後頭→肩甲→仙骨→かかと。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／脊髄損傷の疫学",
+    "リハビリテーション医学／頸髄損傷"
+   ],
+   "stem": "外傷性脊髄損傷で正しいのはどれか。",
+   "choices": [
+    "男性より女性に多い。",
+    "頸髄損傷が胸腰髄損傷より多い。",
+    "交通事故による受傷が最も多い。",
+    "発症者の年齢は20歳代が最も多い。",
+    "頸髄損傷では完全麻痺者の比率が高い。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "日本脊髄障害医学会による2018年の全国調査では、外傷性脊髄損傷の88.1%が頸髄損傷で、胸腰髄損傷よりはるかに多かった。したがって正答は2。高齢者が平地で転倒して起こす、不全麻痺の頸髄損傷が増えているのが近年の特徴である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男性に多い。2018年の全国調査では男女比は約3：1だった。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "同じ調査で頸髄損傷は88.1%を占めた。高齢者は脊柱管が狭いことが多く、転倒などの軽い外力でも頸髄損傷を起こしやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "最も多い原因は平地での転倒（38.6%）で、交通事故（20.1%）は2番目。以前の調査では交通事故が多かったが、高齢化で順位が変わった。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受傷時の年齢の中央値は70.0歳で、最も多い年代は70歳代。20歳代ではない（10代ではスポーツによる受傷が多い）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "不全麻痺のほうが多い。2018年の全国調査では、重症度はFrankel D（46.3%）とC（33.0%）で約8割を占め、転倒など比較的軽い外力による不全損傷が増えている。"
+     }
+    ],
+    "key_points": [
+     "近年の日本の外傷性脊髄損傷：頸髄損傷が約9割、男性が約3倍、70歳代が最多。",
+     "原因の1位は平地での転倒、2位は交通事故（10代ではスポーツが最多）。",
+     "不全麻痺（Frankel C・D）が多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "日本の外傷性脊髄損傷の全国調査（2018年）",
+     "note": "約30年ぶりの全国調査で、推定年間発生率は100万人あたり49人（Frankel Eを除く）。年齢の中央値70.0歳、男女比3：1、頸髄損傷88.1%、原因は平地での転倒38.6%、交通事故20.1%。平地での転倒の割合は年齢とともに増え、10代ではスポーツが43.2%で最多だった。",
+     "reference": "Miyakoshi N, et al. A nationwide survey on the incidence and characteristics of traumatic spinal cord injury in Japan in 2018. Spinal Cord. 2021;59:626-634（PubMed抄録で確認、要約のみ確認）https://doi.org/10.1038/s41393-020-00533-0"
+    },
+    {
+     "topic": "Frankel分類",
+     "note": "脊髄損傷の重症度分類で、A＝運動・感覚とも完全麻痺、B＝感覚のみ残る、C＝運動は残るが実用的でない、D＝実用的な運動が残る、E＝正常（神経症状なし）。上の全国調査ではDが46.3%で最も多く、次いでCが33.0%だった。",
+     "reference": "Miyakoshi N, et al. Spinal Cord. 2021（同上、要約のみ確認）https://doi.org/10.1038/s41393-020-00533-0"
+    },
+    {
+     "topic": "年齢による受傷原因の違い",
+     "note": "同じ全国調査では、平地での転倒の割合は年齢が上がるほど高くなり、10代ではスポーツによる受傷が43.2%で最も多かった。全体の傾向（高齢者・転倒）と、若年者の傾向（スポーツなど）を分けて覚えると、選択肢の言い回しに惑わされにくい。",
+     "reference": "Miyakoshi N, et al. Spinal Cord. 2021;59:626-634（PubMed抄録で確認、要約のみ確認）https://doi.org/10.1038/s41393-020-00533-0"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A089",
+     "title": "第59回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM089/",
+     "title": "59AM089｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41393-020-00533-0",
+     "title": "A nationwide survey on the incidence and characteristics of traumatic spinal cord injury in Japan in 2018（Spinal Cord 2021, Miyakoshi N, et al.）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「若い男性がバイク事故で胸腰髄を損傷する」は古い時代の像。昔の調査の知識（20歳代と50〜60歳代の二峰性・交通事故が最多）のまま解くと、3や4を選んでしまう。",
+   "memory_tip": "高齢化の影響として一続きに考える：高齢者が平地で転倒→首を痛める（頸髄）→強い外力ではないので不全麻痺が多い。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "整形外科学／骨粗鬆症",
+    "内科学／骨代謝"
+   ],
+   "stem": "骨粗鬆症で正しいのはどれか。",
+   "choices": [
+    "女性より男性に多い。",
+    "遺伝的要因は影響しない。",
+    "続発性より原発性が多い。",
+    "骨折は大腿骨近位部が最も多い。",
+    "日本の患者数は約100万人である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "骨粗鬆症の大部分は、閉経や加齢を背景とする原発性骨粗鬆症で、ステロイド薬や内分泌疾患などによる続発性骨粗鬆症より多い。したがって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性、特に閉経後の女性に圧倒的に多い。閉経で女性ホルモン（エストロゲン）が減ると、骨を壊す働きが骨を作る働きを上回り、骨量が急に減る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "遺伝的な要因も影響する。骨粗鬆症の家族歴、特に親の大腿骨近位部骨折の既往は骨折の危険因子とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨粗鬆症のほとんどは、はっきりした原因疾患のない原発性（閉経後骨粗鬆症・加齢による骨粗鬆症）である。続発性はそれより少ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "最も多い骨折は椎体骨折（胸腰椎の圧迫骨折）。大腿骨近位部骨折は寝たきりや生命予後への影響が大きいが、頻度は椎体骨折より少ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "日本の患者数は1,000万人以上と推計されている。約100万人では少なすぎる（推計値は資料によって幅があり、1,000万人超〜1,500万人程度と書かれる）。"
+     }
+    ],
+    "key_points": [
+     "原発性（閉経後・加齢）が大多数、続発性（ステロイド・甲状腺機能亢進症・関節リウマチ・不動など）は少数。",
+     "女性に多く、遺伝（家族歴）も関係する。",
+     "骨粗鬆症による骨折で最も多いのは椎体骨折。ほかに大腿骨近位部・橈骨遠位端・上腕骨近位部。",
+     "日本の患者数は1,000万人以上。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原発性と続発性の骨粗鬆症",
+     "note": "男女ともに骨粗鬆症のほとんどは原発性で、閉経後の女性と高齢の男性に多い。続発性の原因には、ステロイド薬、性腺機能低下、甲状腺機能亢進症、副甲状腺機能亢進症、多発性骨髄腫などのがん、不動などがある。続発性の割合は閉経後女性で最大約30%、閉経前女性で50%超、男性で約50〜80%と、集団によって大きく違う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Osteoporosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "骨粗鬆症による骨折（脆弱性骨折）",
+     "note": "立った高さ以下からの転倒など、通常なら折れない程度の外力で起こる骨折を脆弱性骨折という。代表は椎体（胸腰椎の圧迫骨折で最多）、大腿骨近位部、橈骨遠位端、上腕骨近位部。一度骨折すると、次の骨折の危険が高まる。椎体骨折では背中が丸くなったり身長が縮んだりする。",
+     "reference": "MSDマニュアル プロフェッショナル版「Osteoporosis」（同上）、日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html"
+    },
+    {
+     "topic": "骨粗鬆症の予防",
+     "note": "カルシウム・ビタミンD・ビタミンK・適量のたんぱく質をとること、禁煙・節酒、運動と日光浴、そして転倒予防が勧められる。骨量の評価にはDXA法（二重エネルギーX線吸収法）が標準的に使われる。",
+     "reference": "日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A090",
+     "title": "第59回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM090/",
+     "title": "59AM090｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/osteoporosis.html",
+     "title": "骨粗鬆症（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "大腿骨近位部骨折は「重い・目立つ」骨折なので最多と思いがちだが、頻度で最も多いのは椎体骨折。また、男性や閉経前の女性では続発性の割合が高くなるので、「原発性が多い」は全体としての話である。",
+   "memory_tip": "椎体骨折は転ばなくても起こり、気づかれないこともある（いつのまにか骨折）。だから数が多い、と理由と一緒に覚える。"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／酸塩基平衡",
+    "内科学／血液ガス"
+   ],
+   "stem": "アルカローシスをきたすのはどれか。",
+   "choices": [
+    "嘔吐",
+    "飢餓",
+    "下痢",
+    "重症の喘息",
+    "CO2ナルコーシス"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "嘔吐では胃液の塩酸（H⁺とCl⁻）が体の外へ失われ、血液中の重炭酸イオン（HCO₃⁻）が相対的に増えるため、代謝性アルカローシスになる。ほかの4つはどれもアシドーシス側に傾くので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胃液は強い酸（塩酸）なので、吐くと酸が失われてpHが上がる。脱水で腎臓が重炭酸を再吸収しやすくなることや、低カリウム血症も、アルカローシスを長引かせる方向に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "食事がとれないと、脂肪を分解してエネルギーを得るためケトン体（酸）が増え、代謝性アシドーシスになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腸液は重炭酸イオンを多く含む。下痢でこれが失われると、代謝性アシドーシス（アニオンギャップ正常型）になる。嘔吐と逆向き。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "重い喘息発作では気道が狭くなって換気が足りなくなり、CO₂がたまって呼吸性アシドーシスになる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "CO₂ナルコーシスは、CO₂が高度にたまって意識障害などが出る状態で、呼吸性アシドーシス。COPDの人に高濃度の酸素を与えたときなどに起こりやすい。"
+     }
+    ],
+    "key_points": [
+     "嘔吐（胃液＝酸を失う）→代謝性アルカローシス。下痢（腸液＝重炭酸を失う）→代謝性アシドーシス。",
+     "飢餓・糖尿病ではケトン体が増えて代謝性アシドーシス。",
+     "換気が足りずCO₂がたまる（重症喘息・COPD・CO₂ナルコーシス）→呼吸性アシドーシス。過換気でCO₂が減る→呼吸性アルカローシス。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代謝性アルカローシスの原因",
+     "note": "重炭酸がたまる状態で、原因は酸の喪失（嘔吐・胃管からの吸引）、アルカリの過剰摂取、H⁺の細胞内移動、腎臓での重炭酸の保持に分けられる。頻度が高いのは利尿薬の使用と体液量の減少。嘔吐によるものは、生理食塩水で体液とクロールを補うと改善しやすい型（クロール反応性）とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Metabolic Alkalosis https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-alkalosis"
+    },
+    {
+     "topic": "代謝性アシドーシスの原因",
+     "note": "アニオンギャップが増える型（ケトアシドーシス・乳酸アシドーシスなど）と、増えない型（下痢などで重炭酸を失う）に分けて考える。ケトアシドーシスは低栄養で起こり、絶食でも程度は軽いが起こりうる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Metabolic Acidosis https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis"
+    },
+    {
+     "topic": "呼吸性アシドーシスとCO₂ナルコーシス",
+     "note": "換気が減ってCO₂がたまる状態。原因は呼吸中枢の抑制（脳幹の障害・薬物など）、神経筋疾患、肺の病気（喘息・COPDなど）に分けられる。急にCO₂が上がると頭痛・混乱・眠気から昏迷まで進むことがあり、これをCO₂ナルコーシスと呼ぶ。喘息の重い発作ではPaCO₂が上がり、呼吸不全に近いサインとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Respiratory Acidosis https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-acidosis、同 Asthma https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B066",
+     "title": "第60回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM066/",
+     "title": "60PM066｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-alkalosis",
+     "title": "Metabolic Alkalosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis",
+     "title": "Metabolic Acidosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-acidosis",
+     "title": "Respiratory Acidosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma",
+     "title": "Asthma（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "喘息は、軽い発作では息を速くしてCO₂が下がる（アルカローシス寄り）こともあるが、問題文は「重症」。重症化するとCO₂がたまりアシドーシスになる点で区別する。",
+   "memory_tip": "「何を失うか」で考える。酸（胃液）を失えばアルカリ側、塩基（腸液の重炭酸）を失えば酸側。CO₂は酸として働くので、たまれば酸側。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／免疫",
+    "病理学／免疫担当細胞"
+   ],
+   "stem": "体液性免疫で作動するのはどれか。",
+   "choices": [
+    "単球",
+    "B細胞",
+    "好中球",
+    "NK細胞",
+    "マクロファージ"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "体液性免疫は、抗体（免疫グロブリン）が体液中で働く免疫で、その抗体をつくるのはB細胞（抗原の刺激で形質細胞に変わって分泌する）。ほかの選択肢は抗体をつくらないので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "単球は血液中の白血球で、組織に入るとマクロファージになり、貪食や抗原提示を行う。抗体はつくらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B細胞は抗原と結合すると、ヘルパーT細胞の助けを受けて増え、形質細胞（抗体を分泌）と記憶B細胞に分かれる。体液性免疫の中心。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "好中球は細菌を貪食・殺菌する細胞で、急性炎症で最初に集まる。抗体はつくらない。一般には自然免疫の細胞に分類される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "NK細胞は、ウイルス感染細胞や腫瘍細胞を、前もって感作されなくても直接こわすリンパ球。抗体はつくらず、自然免疫の細胞とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マクロファージは異物を貪食し、T細胞に抗原を提示する。抗体で目印をつけられた標的を食べることはあるが、抗体そのものはつくらない。"
+     }
+    ],
+    "key_points": [
+     "体液性免疫＝抗体による免疫＝B細胞（→形質細胞）。細胞性免疫＝T細胞が中心。",
+     "好中球・単球／マクロファージ・NK細胞は、抗体をつくらない（自然免疫の細胞）。",
+     "抗体はIgG・IgA・IgM・IgD・IgEの5種類。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自然免疫と獲得免疫",
+     "note": "自然免疫は病原体に広く共通する特徴を見つけて素早く反応するしくみで、好中球・マクロファージ・樹状細胞などの貪食細胞、NK細胞、肥満細胞などが担う。獲得免疫は特定の抗原に合わせて働くしくみで、B細胞とT細胞が担う。樹状細胞は抗原提示で両者をつなぐ。",
+     "reference": "Wikipedia「Innate immune system」https://en.wikipedia.org/wiki/Innate_immune_system"
+    },
+    {
+     "topic": "B細胞・形質細胞と抗体",
+     "note": "B細胞は骨髄で成熟し、抗原に結合すると、その抗原をMHCクラスII分子にのせて示す。ヘルパーT細胞がそれを認めて刺激すると、B細胞は増えて形質細胞（抗体を分泌）と記憶B細胞になる。記憶B細胞は2回目の感染で素早く反応する。",
+     "reference": "Wikipedia「Humoral immunity」https://en.wikipedia.org/wiki/Humoral_immunity"
+    },
+    {
+     "topic": "免疫担当細胞の見分け方",
+     "note": "国試では「抗体をつくる＝B細胞（形質細胞）」「感作なしで感染細胞を殺す＝NK細胞」「急性炎症で最初に集まる＝好中球」「組織で貪食と抗原提示＝マクロファージ（もとは単球）」の対応がよく問われる。分類名（細胞性・自然免疫など）より、何をする細胞かで覚えると迷いにくい。",
+     "reference": "Wikipedia「Innate immune system」https://en.wikipedia.org/wiki/Innate_immune_system、「Humoral immunity」https://en.wikipedia.org/wiki/Humoral_immunity"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B067",
+     "title": "第60回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM067/",
+     "title": "60PM067｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Innate_immune_system",
+     "title": "Innate immune system（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Humoral_immunity",
+     "title": "Humoral immunity（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "好中球や単球・マクロファージを「細胞性免疫」とまとめる説明と、「自然免疫」とする説明があり、資料により分類の言い方が違う。どちらにしても抗体はつくらないので、この問題の答えには影響しない。",
+   "memory_tip": "「体液性」と聞いたら「抗体」、抗体と聞いたら「B細胞（形質細胞）」と一本の線でつなぐ。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／排便反射",
+    "神経系／自律神経"
+   ],
+   "stem": "排便中枢はどれか。",
+   "choices": [
+    "第1 ～3胸髄",
+    "第5 ～7胸髄",
+    "第10～12胸髄",
+    "第3 ～5腰髄",
+    "第2 ～4仙髄"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "排便反射の中枢は仙髄のS2〜S4にある。ここから出る骨盤内臓神経（副交感神経）が直腸を収縮させ、内肛門括約筋をゆるめる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上部胸髄に排便中枢はない。この高さには心臓などへ向かう交感神経の節前ニューロンがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中部胸髄に排便中枢はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下部胸髄〜上部腰髄は、直腸や膀胱へ向かう交感神経（ためる方向に働く）が出る高さで、排便反射の中枢ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下部腰髄に排便中枢はない。排便中枢は、これより下の仙髄にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "S2〜S4から骨盤内臓神経（副交感）が出て、直腸の収縮と内肛門括約筋の弛緩を起こす。外肛門括約筋は同じ高さから出る陰部神経（体性神経）が支配し、意思でしめたりゆるめたりできる。"
+     }
+    ],
+    "key_points": [
+     "排便中枢・排尿中枢（仙髄）はどちらもS2〜S4。",
+     "骨盤内臓神経（副交感）＝直腸収縮・内肛門括約筋弛緩。陰部神経（体性）＝外肛門括約筋（随意）。",
+     "交感神経（下部胸髄〜上部腰髄）は、ためる方向に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨盤内臓神経",
+     "note": "S2・S3・S4の脊髄神経の前枝から出る副交感神経。膀胱（排尿）、直腸・S状結腸（運動）、生殖器（勃起など）を支配する。排便と排尿の両方に関わる神経として、セットで覚えておくとよい。",
+     "reference": "Wikipedia「Pelvic splanchnic nerves」https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves"
+    },
+    {
+     "topic": "脊髄損傷と排便障害（神経因性大腸）",
+     "note": "排便中枢（S2〜S4）より上の損傷（上位運動ニューロン型）では反射は残るが、括約筋がゆるまず便秘になりやすい。円錐・馬尾など排便中枢そのものの損傷（下位運動ニューロン型）では反射が消え、外肛門括約筋がゆるんで便失禁になりやすい。損傷の高さで排便管理の方法が変わる。",
+     "reference": "Wikipedia「Neurogenic bowel dysfunction」https://en.wikipedia.org/wiki/Neurogenic_bowel_dysfunction"
+    },
+    {
+     "topic": "排便反射の流れ",
+     "note": "便が直腸にたまって壁が伸びると、伸展受容器が刺激されて便意が生じる。反射で直腸が収縮し内肛門括約筋がゆるむが、外肛門括約筋は意思で締めておける。がまんすると便は結腸側へ戻され、さらに水分が吸収される。",
+     "reference": "Wikipedia「Defecation」https://en.wikipedia.org/wiki/Defecation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B068",
+     "title": "第60回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM068/",
+     "title": "60PM068｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves",
+     "title": "Pelvic splanchnic nerves（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neurogenic_bowel_dysfunction",
+     "title": "Neurogenic bowel dysfunction（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defecation",
+     "title": "Defecation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "排尿・排便の「交感神経の中枢（下部胸髄〜上部腰髄）」と「反射の中枢（仙髄S2〜S4）」を混同しやすい。橋の排尿中枢とも区別する。",
+   "memory_tip": "骨盤の中の臓器（直腸・膀胱・生殖器）を動かす副交感神経は、骨盤に近い仙髄（S2〜S4）から出る、と位置で結びつける。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／肩甲帯",
+    "解剖学／肩甲骨周囲筋"
+   ],
+   "stem": "肩甲骨の筋と運動の組合せで正しいのはどれか。",
+   "choices": [
+    "僧帽筋上部線維外転",
+    "僧帽筋下部線維上方回旋",
+    "菱形筋下制",
+    "前鋸筋下方回旋",
+    "小胸筋挙上"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "僧帽筋の下部線維は、肩甲骨を下に引く（下制）とともに、上部線維と協力して肩甲骨を上方回旋させる。組合せが正しいのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽筋上部線維の主な作用は挙上で、下部線維とともに上方回旋にも働く。外転（前方へ引き出す動き）の主動作筋は前鋸筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "下部線維は下制と上方回旋に働く。上部線維・前鋸筋とともに、腕を上げるときに肩甲骨を上に向ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "菱形筋は肩甲骨を脊柱側に引き（内転）、挙上させ、関節窩を下に向ける（下方回旋）。下制ではない。支配は肩甲背神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前鋸筋は肩甲骨を前方へ引き出し（外転）、上方回旋を助ける。回旋の向きが逆。支配は長胸神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "小胸筋は肩甲骨を前下方へ引く（下制・外転）。下方回旋にも働くとされる。挙上ではない。"
+     }
+    ],
+    "key_points": [
+     "上方回旋：僧帽筋（上部・下部）＋前鋸筋。下方回旋：菱形筋・肩甲挙筋・小胸筋。",
+     "挙上：僧帽筋上部・肩甲挙筋・菱形筋。下制：僧帽筋下部・小胸筋。",
+     "外転：前鋸筋・小胸筋。内転：僧帽筋中部・菱形筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "僧帽筋の線維ごとの作用と支配",
+     "note": "上部線維は挙上、中部線維は内転（後ろへ引く）、下部線維は下制に働き、上部と下部は協力して上方回旋を起こす。運動は副神経が支配し、頸神経（C3・C4）も分布する。副神経の損傷では肩をすくめる力が落ちる。",
+     "reference": "Wikipedia「Trapezius muscle」https://en.wikipedia.org/wiki/Trapezius_muscle"
+    },
+    {
+     "topic": "前鋸筋と翼状肩甲",
+     "note": "前鋸筋は肩甲骨を胸郭に沿って前へ引き、胸郭に押しつけて安定させ、上方回旋を助ける。支配は長胸神経（C5〜C7）。長胸神経が傷つくと、肩甲骨の内側縁が浮き上がる翼状肩甲になる（乳がんの腋窩リンパ節郭清などで起こりうる）。",
+     "reference": "Wikipedia「Serratus anterior muscle」https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+    },
+    {
+     "topic": "菱形筋と小胸筋",
+     "note": "菱形筋は肩甲背神経（C5）支配で、内転・挙上・下方回旋に働き、前鋸筋・僧帽筋下部とは拮抗する。小胸筋は肩甲骨を前下方へ引いて胸郭に固定する。小胸筋の回旋作用は資料により記載が一定でないため、国試では「下制・外転（＋下方回旋）」と覚えるのが一般的。",
+     "reference": "Wikipedia「Rhomboid major muscle」https://en.wikipedia.org/wiki/Rhomboid_major_muscle、「Pectoralis minor」https://en.wikipedia.org/wiki/Pectoralis_minor"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B069",
+     "title": "第60回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM069/",
+     "title": "60PM069｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trapezius_muscle",
+     "title": "Trapezius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+     "title": "Serratus anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
+     "title": "Rhomboid major muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pectoralis_minor",
+     "title": "Pectoralis minor（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "僧帽筋下部線維は「下制」の筋として覚えがちだが、上方回旋にも働く。選択肢は作用を1つしか書かないので、2つの作用を両方覚えておく必要がある。",
+   "memory_tip": "腕を高く上げる（バンザイ）ときに働く「僧帽筋の上と下・前鋸筋」が上方回旋、その逆の動きをする「菱形筋・肩甲挙筋・小胸筋」が下方回旋、と2つのグループに分ける。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／膝関節",
+    "解剖学／膝の靱帯"
+   ],
+   "stem": "膝関節で正しいのはどれか。",
+   "choices": [
+    "関節面は内側顆より外側顆が広い。",
+    "前十字靱帯は屈曲運動の制限となる。",
+    "屈曲位から伸展すると下腿は内旋する。",
+    "大腿骨と脛骨の長軸は一直線上にある。",
+    "屈曲の最終可動域に近づくにつれ滑り運動となる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "膝を曲げはじめは大腿骨の顆部が脛骨の上を転がる動きが主で、深く曲げるにつれて滑る動きが主になる（転がりだけだと大腿骨が脛骨から後ろへ落ちてしまうため）。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "内側のほうが大きい。大腿骨は内側顆が外側顆より大きく、脛骨の関節面（内側顆）も内側のほうが広い。外側が広いのではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前十字靱帯は、脛骨が前へずれる動き・過伸展・内旋を止める靱帯で、屈曲を止める靱帯ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "伸展の最後の約10°で、下腿は外旋する（スクリューホームムーブメント）。荷重していないときは脛骨が外旋、荷重しているときは大腿骨が内旋する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正常でも一直線ではない。大腿骨と脛骨の長軸は外側で180°よりやや小さい角（FTA、約176°）をつくる、生理的な外反がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "屈曲初期は転がり運動が主で、深い屈曲になるほど滑り運動の割合が増える。転がりと滑りを組み合わせることで、大腿骨が脛骨の上にとどまる。"
+     }
+    ],
+    "key_points": [
+     "膝屈曲：はじめは転がり、最終域に近づくほど滑り。",
+     "スクリューホームムーブメント：伸展の最終域で下腿（脛骨）は外旋。",
+     "前十字靱帯：脛骨の前方移動・過伸展・内旋を制動。",
+     "内側顆（大腿骨・脛骨とも）が外側より大きい。FTAは約176°（生理的外反）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "スクリューホームムーブメント",
+     "note": "伸展の最後の約10°で、膝は約5°の決まった回旋をしてロックされる。荷重しない肢位では脛骨が外旋し、荷重した肢位では大腿骨が内旋する。内側顆の形が主な理由で、膝窩筋や腸脛靱帯も関わる。",
+     "reference": "Wikipedia「Screw home mechanism」https://en.wikipedia.org/wiki/Screw_home_mechanism"
+    },
+    {
+     "topic": "十字靱帯の役割",
+     "note": "前十字靱帯は脛骨の前方移動と内旋を制動し、ひねりや急な減速で切れやすい。後十字靱帯は脛骨の後方移動を制動する。前方引き出しテスト・ラックマンテストは前十字靱帯、後方引き出しテストは後十字靱帯の検査。",
+     "reference": "Wikipedia「Anterior cruciate ligament」https://en.wikipedia.org/wiki/Anterior_cruciate_ligament"
+    },
+    {
+     "topic": "大腿骨内側顆と脛骨内側プラトー",
+     "note": "体重の中心が膝の内側を通るため、大腿骨の内側顆は外側顆より大きく、脛骨の内側プラトーも外側より大きく丈夫とされる。内側半月板は大きくC字形、外側半月板は小さく円に近い形。",
+     "reference": "Wikipedia「Medial condyle of femur」https://en.wikipedia.org/wiki/Medial_condyle_of_femur、「Tibial plateau fracture」https://en.wikipedia.org/wiki/Tibial_plateau_fracture、「Knee」https://en.wikipedia.org/wiki/Knee"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B070",
+     "title": "第60回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM070/",
+     "title": "60PM070｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_condyle_of_femur",
+     "title": "Medial condyle of femur（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibial_plateau_fracture",
+     "title": "Tibial plateau fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Knee",
+     "title": "Knee（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Screw_home_mechanism",
+     "title": "Screw home mechanism（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_cruciate_ligament",
+     "title": "Anterior cruciate ligament（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "大腿骨の顆部は、前方の横幅だけを見ると外側顆のほうが幅広いという記載もある。国試では「内側顆のほうが大きい（関節面が広い・前後に長い）」として扱われるので、言い方の違いに惑わされない。FTAも「約176°」「生理的外反5〜7°」など資料により表現が違う。",
+   "memory_tip": "「伸ばしきると下腿は外へ回ってロックがかかる」（スクリューホーム）。曲げるときはその逆で、最初にロックを外すために下腿は内旋する、と流れで覚える。"
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／炎症（急性と慢性）",
+    "基礎医学／組織の修復と線維化"
+   ],
+   "stem": "急性炎症と比較した場合の慢性炎症の特徴はどれか。",
+   "choices": [
+    "血管内皮細胞の損傷",
+    "血漿蛋白の滲出",
+    "好中球の集積",
+    "サイトカインの分泌",
+    "組織の線維化"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の「組織の線維化」。炎症が長く続くと、線維芽細胞が増えて膠原線維がつくられ、組織が硬い線維に置き換わっていく。1〜4は、急性炎症の初期の変化か、急性でも慢性でも起こることで、慢性炎症を見分ける特徴にはならない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "血管の内皮が傷つくことは、炎症が始まるきっかけの一つで、血管の反応は急性炎症の初期から目立つ。慢性炎症だけの特徴ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血漿蛋白の滲出は、急性炎症の特徴。血管の透過性が高まり、液体と蛋白が組織へ出て、腫れ（浮腫）ができる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "好中球は、傷や感染の場所に最初に集まる細胞で、急性炎症の主役。慢性炎症では、マクロファージ、リンパ球、形質細胞が目立つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "サイトカインは、急性炎症でも慢性炎症でも分泌される。両者を比べたときの違いにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "炎症が続くと線維化（瘢痕化）が進み、組織の本来の働きが妨げられる。慢性C型肝炎での肝臓の線維化が例。"
+     }
+    ],
+    "key_points": [
+     "急性炎症は「血管の拡張・透過性の亢進、血漿蛋白の滲出、好中球の集積」。",
+     "慢性炎症は「マクロファージ・リンパ球・形質細胞、線維芽細胞の増殖と線維化、肉芽腫」。",
+     "サイトカインは両方で働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "炎症の5つの徴候",
+     "note": "発赤、熱感、腫脹、疼痛、機能障害。血管が広がって血流が増えること、血管の透過性が高まって液体や蛋白が出ることが背景にある。",
+     "reference": "OpenStax Microbiology 17.5 Inflammation and Fever https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever"
+    },
+    {
+     "topic": "細胞が集まる順番",
+     "note": "傷ついた場所には、まず好中球が集まり、続いて単球（組織でマクロファージになる）やリンパ球が来る。急性の反応でうまく原因を除けないと、慢性の炎症へ移ることがある。",
+     "reference": "Chen L, et al. Inflammatory responses and inflammation-associated diseases in organs. Oncotarget 2018（PubMed Central で本文を確認）https://doi.org/10.18632/oncotarget.23208"
+    },
+    {
+     "topic": "肉芽腫（にくげしゅ）",
+     "note": "病原体を取り除ききれないとき、マクロファージなどが集まって病原体を囲い込んだかたまり。結核でできる結節が代表例で、慢性炎症の形の一つ。",
+     "reference": "OpenStax Microbiology 17.5 https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-am/",
+     "title": "第52回 午前76〜80 解説（共通問題・PT版ページ） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1076",
+     "title": "第52回作業療法士国家試験 午前76｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A076",
+     "title": "第52回 午前76｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever",
+     "title": "OpenStax Microbiology 17.5 Inflammation and Fever",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.18632/oncotarget.23208",
+     "title": "Inflammatory responses and inflammation-associated diseases in organs（Oncotarget, 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%82%8E%E7%97%87",
+     "title": "炎症 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血管内皮の損傷」「サイトカインの分泌」は、慢性炎症でも起こりえないわけではない。問われているのは「急性炎症と比べたときの特徴」なので、時間がたって出てくる変化（線維化）を選ぶ。",
+   "memory_tip": "急性は「水と好中球が出てくる」、慢性は「線維が残る」と整理する。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "解剖学／脳の画像解剖（MRI冠状断）",
+    "解剖学／大脳辺縁系"
+   ],
+   "stem": "頭部MRIのT1強調冠状断像（別冊No. 2）を別に示す。\n矢印の部位はどれか。",
+   "choices": [
+    "前頭弁蓋",
+    "帯状回",
+    "尾状核",
+    "海馬",
+    "島"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の「海馬」。矢印は、下のほうにある側頭葉の内側を指している。5つの選択肢のうち、側頭葉の内側にある構造は海馬だけ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前頭弁蓋は前頭葉の下の部分で、外側溝の上にあり、島にふたをしている。矢印のある側頭葉の内側ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "帯状回は大脳の内側面で、脳梁のすぐ周りを取り囲む脳回。冠状断では、正中の脳梁の上に見える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尾状核は大脳基底核の一つで、側脳室の壁に沿うC字形の核。冠状断の前寄りでは、側脳室前角のすぐ外側下に見える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "海馬は側頭葉の内側部にあり、側脳室下角の底に位置する。選択肢の中で、矢印の場所に合うのはこれ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "島は外側溝の奥にあり、弁蓋に覆われた皮質。側頭葉の内側下部ではなく、もっと外側の溝の奥に見える。"
+     }
+    ],
+    "key_points": [
+     "海馬は「側頭葉の内側、側脳室下角の底」。",
+     "冠状断では、脳梁の上が帯状回、側脳室の外側下が尾状核、外側溝の奥が島。",
+     "海馬は、出来事の記憶（エピソード記憶）をつくるのに欠かせない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "海馬と記憶",
+     "note": "大脳皮質からの情報は嗅内野を通って海馬に入り、処理される。両側の海馬を切除された例では、新しい出来事をほとんど覚えられない重い前向性健忘が報告されている。",
+     "reference": "脳科学辞典「海馬」https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC"
+    },
+    {
+     "topic": "扁桃体",
+     "note": "側頭葉の内側にある、複数の神経核の集まり。海馬の近くにあるので、画像問題では合わせて位置を覚えたい。",
+     "reference": "脳科学辞典「扁桃体」https://bsd.neuroinf.jp/wiki/%E6%89%81%E6%A1%83%E4%BD%93"
+    },
+    {
+     "topic": "島と弁蓋",
+     "note": "島は、前頭葉・頭頂葉・側頭葉が発達して覆いかぶさるため、成人では外から見えにくい。覆っている部分を弁蓋という。",
+     "reference": "Wikipedia「島皮質」https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%9A%AE%E8%B3%AA ／ 脳科学辞典「島」https://bsd.neuroinf.jp/wiki/%E5%B3%B6"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-am/",
+     "title": "第52回 午前76〜80 解説（共通問題・PT版ページ） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1077",
+     "title": "第52回作業療法士国家試験 午前77｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A077",
+     "title": "第52回 午前77｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC",
+     "title": "脳科学辞典「海馬」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%89%81%E6%A1%83%E4%BD%93",
+     "title": "脳科学辞典「扁桃体」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E7%8A%B6%E5%9B%9E",
+     "title": "帯状回 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%8A%B6%E6%A0%B8",
+     "title": "尾状核 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%9A%AE%E8%B3%AA",
+     "title": "島皮質 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E5%B3%B6",
+     "title": "脳科学辞典「島」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "この画像は、下のほう中央に下垂体のあたりが写る、比較的前寄りの断面。同じ側頭葉の内側には扁桃体もあるが、選択肢にはない。「側頭葉の内側にあるのはどれか」と考えて選ぶ。",
+   "memory_tip": "位置を上から順に整理する。帯状回（脳梁の上）→尾状核（脳室の横）→島（外側溝の奥）→海馬（側頭葉の内側の下）。",
+   "figures": [
+    "/kokushi-guide/ot/52/am-q77-1.webp"
+   ]
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析の考え方"
+   ],
+   "stem": "自分自身が受け入れることができない衝動・観念を、他の人が持っているとする防衛機制はどれか。",
+   "choices": [
+    "反動形成",
+    "合理化",
+    "否認",
+    "投影",
+    "抑圧"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の「投影」。自分では受け入れられない衝動や考えを、自分のものと認めず、相手が持っているかのように感じる働き。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "反動形成は、受け入れがたい衝動と反対の態度を強く出すこと。例：内心では憎んでいる相手に、あえて親切にする。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "合理化は、満たされなかった欲求などに、もっともらしい理由をつけて自分を納得させること。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "否認は、不安や苦痛のもとになる現実そのものを認めないこと。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "投影は、自分の中の受け入れがたい感情や欲求を、他者が持っているものとして受け取ること。例：自分の怒りを認めず、相手が怒っていると決めつける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抑圧は、受け入れがたい欲求やつらい体験を、意識から締め出して無意識に押し込めること。"
+     }
+    ],
+    "key_points": [
+     "投影は「自分のものを相手のものにする」。",
+     "反動形成は「反対の態度をとる」、合理化は「理屈をつける」。",
+     "否認は「現実を認めない」、抑圧は「無意識に押し込める」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "昇華",
+     "note": "社会的に認められにくい欲求や感情を、スポーツや芸術など、社会的に価値のある行動に向けること。",
+     "reference": "Wikipedia「防衛機制」https://ja.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E6%A9%9F%E5%88%B6"
+    },
+    {
+     "topic": "置き換え",
+     "note": "欲求や感情を向ける相手を、本来の対象から別の対象に移すこと。投影（自分の感情を相手のものとみなす）と区別する。",
+     "reference": "Wikipedia「防衛機制」https://ja.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E6%A9%9F%E5%88%B6"
+    },
+    {
+     "topic": "抑圧と反動形成の関係",
+     "note": "抑圧は、受け入れがたい衝動を意識から締め出す働き。反動形成は、その衝動が意識にのぼらないように、反対の態度を強調する働き。",
+     "reference": "脳科学辞典「防衛機制」https://bsd.neuroinf.jp/wiki/%E9%98%B2%E8%A1%9B%E6%A9%9F%E5%88%B6"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-am/",
+     "title": "第52回 午前76〜80 解説（共通問題・PT版ページ） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1078",
+     "title": "第52回作業療法士国家試験 午前78｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A078",
+     "title": "第52回 午前78｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E9%98%B2%E8%A1%9B%E6%A9%9F%E5%88%B6",
+     "title": "脳科学辞典「防衛機制」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E6%A9%9F%E5%88%B6",
+     "title": "防衛機制 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "否認や抑圧も「受け入れられないものを避ける」点は同じ。問題文の「他の人が持っているとする」に合うのは投影だけ。",
+   "memory_tip": "スクリーンに映すように、自分の気持ちを相手に映すのが「投影」。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "人間発達学／老年期の特徴",
+    "精神医学／ライフステージと精神保健"
+   ],
+   "stem": "老年期における精神保健上の問題として適切なのはどれか。",
+   "choices": [
+    "緘黙",
+    "同一性拡散",
+    "社会的孤立",
+    "空の巣症候群",
+    "モラトリアム"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の「社会的孤立」。老年期は、退職、配偶者や友人との死別、身体機能の低下などで、人との関わりや役割が減りやすい。ほかの選択肢は、幼児期・青年期・中年期に多い問題や概念。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "緘黙のうち場面緘黙（選択性緘黙）は、家では話せるのに学校などの特定の場面で話せない状態で、幼児期に始まることが多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "同一性拡散は、「自分は何者か」が定まらない状態。エリクソンの発達段階では青年期の課題。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "社会との関わりが乏しい状態が長く続くと、生きがいを失ったり生活への不安につながったりする。高齢期の大きな問題。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "空の巣症候群は、子どもが独立して家を出たころに、親が感じる抑うつや不安など。中年期の問題として扱われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "モラトリアムは、大人としての社会的責任を猶予されている期間のこと。青年期に当てはまる概念。"
+     }
+    ],
+    "key_points": [
+     "老年期は「喪失（役割・身近な人・健康）」と「社会的孤立」。",
+     "青年期は「同一性対同一性拡散」「モラトリアム」。",
+     "中年期は「空の巣症候群」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エリクソンの発達段階（青年期以降）",
+     "note": "青年期は「同一性 対 同一性拡散」、成人期は「親密性 対 孤独」、壮年期は「生殖性（世代性） 対 停滞（自己吸収）」、老年期は「自我の統合 対 絶望」。年齢の区切りは目安で、資料により訳語も違う。",
+     "reference": "Wikipedia「エリク・エリクソン」https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%AF%E3%83%BB%E3%82%A8%E3%83%AA%E3%82%AF%E3%82%BD%E3%83%B3"
+    },
+    {
+     "topic": "高齢者の社会的孤立がもたらす問題",
+     "note": "内閣府の白書は、生きがいの低下、消費者被害、高齢者による犯罪、孤立死などを挙げている。平成22年の調査（60歳以上）では、生きがいを感じていない人は全体で12.9％、一人暮らしの男性では34.9％だった。",
+     "reference": "内閣府『平成23年版 高齢社会白書』第1章第3節 https://www8.cao.go.jp/kourei/whitepaper/w-2011/zenbun/pdf/1s3s_3_1.pdf"
+    },
+    {
+     "topic": "心理社会的モラトリアム",
+     "note": "エリクソンが心理学に取り入れた考え方で、一人前の大人になるために社会が認める猶予期間をいう。日本では、猶予の期間を過ぎても大人になろうとしない、という否定的な意味で使われることもある。",
+     "reference": "Wikipedia「モラトリアム」https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%A9%E3%83%88%E3%83%AA%E3%82%A2%E3%83%A0"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-am/",
+     "title": "第52回 午前76〜80 解説（共通問題・PT版ページ） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1079",
+     "title": "第52回作業療法士国家試験 午前79｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A079",
+     "title": "第52回 午前79｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www8.cao.go.jp/kourei/whitepaper/w-2011/zenbun/pdf/1s3s_3_1.pdf",
+     "title": "平成23年版 高齢社会白書 第1章第3節 高齢者の社会的孤立がもたらす問題点（内閣府）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%AF%E3%83%BB%E3%82%A8%E3%83%AA%E3%82%AF%E3%82%BD%E3%83%B3",
+     "title": "エリク・エリクソン - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%A0%B4%E9%9D%A2%E7%B7%98%E9%BB%99%E7%97%87",
+     "title": "場面緘黙症 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%81%AE%E5%B7%A3%E7%97%87%E5%80%99%E7%BE%A4",
+     "title": "空の巣症候群 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%A9%E3%83%88%E3%83%AA%E3%82%A2%E3%83%A0",
+     "title": "モラトリアム - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "空の巣症候群も「さびしさ」の問題なので老年期と考えがちだが、子どもの独立の時期に起こるため、中年期の問題とされる。",
+   "memory_tip": "緘黙は子ども、拡散とモラトリアムは青年、空の巣は中年、孤立は高齢、と年代順に並べる。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／行動療法",
+    "精神医学／精神療法"
+   ],
+   "stem": "行動療法の技法でないのはどれか。",
+   "choices": [
+    "精神分析",
+    "系統的脱感作法",
+    "曝露反応妨害法",
+    "トークンエコノミー法",
+    "バイオフィードバック法"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "行動療法の技法でないのは、1の「精神分析」。精神分析は、無意識に抑え込まれた葛藤に気づくことを目指すフロイトの治療法。行動療法は、学習の原理を使って、行動そのものを変える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "行動療法ではないので、これが答え。自由連想や夢の分析で、無意識の葛藤を探る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "系統的脱感作法は行動療法の技法。不安の場面を弱い順に並べ、リラックスしながら弱いものから順に慣れていく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "曝露反応妨害法は行動療法（認知行動療法）の技法。不安を起こす状況にあえて向き合い、強迫行為をしないようにする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "トークンエコノミー法は行動療法の技法。望ましい行動にトークン（代用貨幣）を与え、後で特典と交換する。オペラント条件づけを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "バイオフィードバック法は行動療法の技法に分類される。筋の緊張などの体の信号を音や光で本人に知らせ、自分で調整できるように練習する。"
+     }
+    ],
+    "key_points": [
+     "行動療法は「学習理論で行動を変える」、精神分析は「無意識の葛藤を探る」。",
+     "古典的条件づけ系：系統的脱感作法、曝露法。",
+     "オペラント条件づけ系：トークンエコノミー法。バイオフィードバック法も行動療法に分類される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "系統的脱感作法の順番",
+     "note": "ウォルピが考えた方法。不安の場面を弱いものから強いものへ並べた表（不安階層表）をつくり、リラックス法を身につけてから、弱い場面から順に進む。強い場面から始めるのではない。",
+     "reference": "OpenStax Psychology 2e 16.2 https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment ／ Wikipedia「系統的脱感作」https://ja.wikipedia.org/wiki/%E7%B3%BB%E7%B5%B1%E7%9A%84%E8%84%B1%E6%84%9F%E4%BD%9C"
+    },
+    {
+     "topic": "曝露反応妨害法と強迫症",
+     "note": "強迫症の認知行動療法の中心となる方法。例えば汚れが怖い人が、便座に触れたあと手を洗わずに過ごす。繰り返すうちに不安が下がっていく。",
+     "reference": "MSD Manual Professional Version（Obsessive-Compulsive Disorder）https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd"
+    },
+    {
+     "topic": "バイオフィードバック",
+     "note": "ふだんは自分で意識しにくい体の働きを、機器で測って視覚や音で返し、ある程度コントロールできるように学ぶ方法。緊張型頭痛や高血圧などに使われてきた。",
+     "reference": "OpenStax Psychology 2e 14.4 https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-am/",
+     "title": "第52回 午前76〜80 解説（共通問題・PT版ページ） - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1080",
+     "title": "第52回作業療法士国家試験 午前80｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A080",
+     "title": "第52回 午前80｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment",
+     "title": "OpenStax Psychology 2e 16.2 Types of Treatment",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress",
+     "title": "OpenStax Psychology 2e 14.4 Regulation of Stress",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd",
+     "title": "MSD Manual Professional Version: Obsessive-Compulsive Disorder",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E5%8B%95%E7%99%82%E6%B3%95",
+     "title": "行動療法 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%B3%BB%E7%B5%B1%E7%9A%84%E8%84%B1%E6%84%9F%E4%BD%9C",
+     "title": "系統的脱感作 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「でないのはどれか」の問題。○×は「答えとして選ぶかどうか」で、2〜5は行動療法の技法なので選ばない。",
+   "memory_tip": "「無意識」「自由連想」「夢」が出たら精神分析。行動療法は、目に見える行動や測れる体の反応を扱う。"
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "解剖学／仙骨神経叢・陰部神経",
+    "生理学／排便の神経支配"
+   ],
+   "stem": "排便の随意的な制御に関わるのはどれか。",
+   "choices": [
+    "陰部神経",
+    "下殿神経",
+    "下腹神経",
+    "骨盤神経",
+    "閉鎖神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "排便の随意的な制御は、骨格筋である外肛門括約筋（と骨盤底筋）が担う。これを支配する体性運動神経が陰部神経（S2〜S4）なので、正答は1。ほかの選択肢は、別の筋を支配するか、不随意の自律神経である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "陰部神経は外肛門括約筋に枝（下直腸神経）を出す体性運動神経で、骨格筋なので意思で収縮・弛緩でき、便意を我慢できる。外尿道括約筋も支配し、排尿の随意制御にも関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下殿神経は大殿筋を支配する運動神経で、股関節の伸展に働く。排便の制御には関わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下腹神経は交感神経。内肛門括約筋（平滑筋）を収縮させ、便をためる方向に働く。自律神経なので随意的な制御ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨盤神経（骨盤内臓神経、S2〜S4）は副交感神経で、直腸の運動を高め内肛門括約筋をゆるめて排便を促す。これも不随意の制御である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉鎖神経は大腿内側の内転筋群と大腿内側の皮膚感覚を支配する。排便とは関係がない。"
+     }
+    ],
+    "key_points": [
+     "外肛門括約筋は骨格筋で随意、内肛門括約筋は平滑筋で不随意。",
+     "随意＝陰部神経（体性）、不随意＝下腹神経（交感、ためる）・骨盤神経（副交感、排出を促す）。",
+     "陰部神経は仙骨神経叢のS2〜S4から出る。外尿道括約筋も支配する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内肛門括約筋と外肛門括約筋",
+     "note": "内肛門括約筋は平滑筋で、完全に不随意。交感神経（L1〜L2由来）で収縮し、副交感神経（S2〜S4）で弛緩する。外肛門括約筋は骨格筋で、陰部神経の下直腸（下肛門）神経が支配し、随意的に収縮できる。乳児は反射で排便し、トイレットトレーニングで随意の制御を学ぶ。",
+     "reference": "Wikipedia “Internal anal sphincter” https://en.wikipedia.org/wiki/Internal_anal_sphincter 、“External anal sphincter” https://en.wikipedia.org/wiki/External_anal_sphincter 、“Defecation” https://en.wikipedia.org/wiki/Defecation"
+    },
+    {
+     "topic": "陰部神経の走行と障害",
+     "note": "陰部神経は仙骨神経叢のS2・S3・S4の前枝から成り（S4が最も太い）、運動と感覚の両方を含む混合神経である。外肛門括約筋と外尿道括約筋を支配する。片側の障害では、反対側からの交叉支配のため便失禁が必ず起こるとは限らない。",
+     "reference": "Wikipedia “Pudendal nerve” https://en.wikipedia.org/wiki/Pudendal_nerve"
+    },
+    {
+     "topic": "骨盤内臓神経（副交感）",
+     "note": "骨盤内臓神経はS2〜S4から出る副交感神経で、直腸や下行結腸〜S状結腸の運動、膀胱の排出などに関わる。排尿・排便の『出す』側の神経と覚える。下腹神経（交感）が『ためる』側。",
+     "reference": "Wikipedia “Pelvic splanchnic nerves” https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves （要約部分のみ確認。下行結腸と内肛門括約筋の記載は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 午前問題66～70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A066",
+     "title": "第55回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pudendal_nerve",
+     "title": "Pudendal nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_anal_sphincter",
+     "title": "Internal anal sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defecation",
+     "title": "Defecation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「排便に関わる神経」を全部並べると、骨盤神経も下腹神経も正しく見える。問われているのは『随意的』な制御なので、骨格筋を動かす体性運動神経かどうかで切り分ける。",
+   "memory_tip": "『意思で止められる＝骨格筋＝体性神経＝陰部神経』と整理する。自律神経（下腹・骨盤）は、ためる（交感）と出す（副交感）の対で覚える。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／腎臓の尿生成",
+    "解剖学／ネフロンの構造"
+   ],
+   "stem": "腎臓の排尿機構で正しいのはどれか。",
+   "choices": [
+    "Bowman囊は集合管に接続する。",
+    "近位尿細管ではNa⁺が再吸収される。",
+    "ネフロンは糸球体と近位尿細管から構成される。",
+    "糸球体ではアルブミンは水よりも濾過されやすい。",
+    "糸球体濾過量は健常成人では1日に1〜1.5Lである。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "近位尿細管は、濾過されたNa⁺の約3分の2とともに水・グルコース・アミノ酸の大部分を再吸収する。よって正答は2。ほかの選択肢は、構造のつながり、ネフロンの範囲、濾過の性質、濾過量の数値のどこかが誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Bowman嚢は近位尿細管につながる。集合管は、遠位尿細管のあとに続く部分で、Bowman嚢には直接つながらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "近位尿細管は管腔側でNa⁺を共輸送体などで取り込み、基底側のNa⁺-K⁺ポンプで外へ出す。水も受動的についていく。濾過されたNa⁺と水のおよそ3分の2がここで再吸収される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ネフロンは腎小体（糸球体＋Bowman嚢）と尿細管（近位尿細管・Henleループ・遠位尿細管）から成る。糸球体と近位尿細管だけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "アルブミンは分子が大きく、陰性に荷電しているため、糸球体濾過膜の孔と陰性荷電に阻まれてほとんど通れない。水や小さな溶質のほうが濾過されやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "糸球体濾過量は1分間に約100 mL（健常成人で100〜130 mL/分程度）で、1日では約150 Lになる。1〜1.5 Lは、再吸収されたあとに残る最終的な尿量である。"
+     }
+    ],
+    "key_points": [
+     "Bowman嚢→近位尿細管→Henleループ→遠位尿細管→集合管の順。",
+     "近位尿細管ではNa⁺・水の約2/3、グルコース・アミノ酸はほぼ全部が再吸収される。",
+     "糸球体濾過量は約100 mL/分（約150 L/日）、尿量は約1〜1.5 L/日で、99％ほどが再吸収される。",
+     "アルブミンは大きさと陰性荷電のため、糸球体をほとんど通らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糸球体濾過量（GFR）",
+     "note": "GFRは1分間に糸球体で濾過される血漿量で、体表面積で補正して表す。健常成人で男性は100〜130 mL/分/1.73 m²程度、女性（40歳未満）は90〜120程度。クレアチニンやイヌリンは自由に濾過される物質で、GFRの指標に使われる。1日量に直すと約150 L前後になる（100 mL/分×1,440分＝約144 L）。",
+     "reference": "Wikipedia “Glomerular filtration rate” https://en.wikipedia.org/wiki/Glomerular_filtration_rate"
+    },
+    {
+     "topic": "糸球体濾過膜の選択性",
+     "note": "濾過膜は、有窓内皮・糸球体基底膜・足細胞のスリット膜の3層から成る。有効な孔径は約8 nmで、さらに基底膜や足細胞の陰性荷電が、同じ大きさなら陰性の分子の通過を妨げる。ナトリウムなどの小さなイオンは自由に通り、アルブミンはほとんど通らない。ネフローゼ症候群では、この選択性が壊れて蛋白尿が出る。",
+     "reference": "Wikipedia “Glomerulus (kidney)” https://en.wikipedia.org/wiki/Glomerulus_(kidney)"
+    },
+    {
+     "topic": "近位尿細管の再吸収と尿量",
+     "note": "近位尿細管はNa⁺と水のおよそ3分の2を再吸収し、グルコースとアミノ酸はほぼ100％再吸収する。この再吸収はNa⁺の勾配を使った共輸送で進む。健康な成人の1日尿量は平均で約1.4 L（0.6〜2.6 Lの範囲）。",
+     "reference": "Wikipedia “Proximal tubule” https://en.wikipedia.org/wiki/Proximal_tubule 、“Human urine” https://en.wikipedia.org/wiki/Human_urine"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 午前問題66～70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A067",
+     "title": "第55回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nephron",
+     "title": "Nephron（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Proximal_tubule",
+     "title": "Proximal tubule（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glomerulus_(kidney)",
+     "title": "Glomerulus (kidney)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glomerular_filtration_rate",
+     "title": "Glomerular filtration rate（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_urine",
+     "title": "Human urine（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "『1日1〜1.5 L』は糸球体濾過量ではなく尿量の数字。濾過量（原尿）と尿量を取り違えさせる典型的なひっかけ。また、集合管をネフロンに含めるかどうかは資料により表現が違う（含めない説明もある）が、この問題の選択肢3は、いずれの数え方でも誤り。",
+   "memory_tip": "『原尿は約150 L、尿は約1.5 L』と、100倍の差で覚える。構造は、Bowman嚢のあとは必ず近位尿細管、と順番で整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／体温調節",
+    "解剖学／間脳（視床下部）"
+   ],
+   "stem": "体温調節の中枢で正しいのはどれか。",
+   "choices": [
+    "中脳",
+    "扁桃体",
+    "視床下部",
+    "小脳虫部",
+    "補足運動野"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "体温調節の中枢は視床下部（とくに視索前野）で、温度受容器からの情報を受けて設定温度に保つよう自律神経・内分泌を動かす。正答は3。ほかは別の機能の中枢である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "中脳は対光反射の中枢や、黒質・赤核などを含む。体温調節の中枢ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "扁桃体は大脳辺縁系に属し、恐怖などの情動の処理に関わる。体温調節の中枢ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "視床下部は『体のサーモスタット』で、視索前野などで温度を感知し、発汗・皮膚血管の拡張・収縮・熱産生を調整する。体温のほか摂食・飲水・概日リズム・自律神経・内分泌も統合する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小脳虫部は体幹の平衡や姿勢の制御に関わる。体温調節には関与しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "補足運動野は前頭葉内側面にあり、運動の計画や順序づけに関わる。体温調節の中枢ではない。"
+     }
+    ],
+    "key_points": [
+     "体温調節中枢は視床下部（視索前野）。",
+     "視床下部は自律神経・内分泌・摂食・飲水・概日リズムの統合中枢。",
+     "発熱はプロスタグランジンE₂が視床下部の設定温度を引き上げることで起こる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視索前野と体温調節のしくみ",
+     "note": "視索前野の神経細胞が、末梢と中枢の温度受容器からの情報を受けて体温を一定に保つ。体が熱いときは交感神経出力への抑制が強まり、熱産生が減って皮膚血管が広がる。寒いときは抑制が弱まり、熱産生が増えて皮膚血管が収縮する。これらの詳細は主にラットでの研究に基づく。",
+     "reference": "Wikipedia “Thermoregulation” https://en.wikipedia.org/wiki/Thermoregulation"
+    },
+    {
+     "topic": "発熱とプロスタグランジンE₂",
+     "note": "感染などで産生されたプロスタグランジンE₂が視索前野の抑制をゆるめることで、設定温度が上がり、発熱が起こる。解熱薬は、この産生を抑える作用で熱を下げる（薬理の詳細は薬理学で学ぶ）。",
+     "reference": "Wikipedia “Thermoregulation” https://en.wikipedia.org/wiki/Thermoregulation"
+    },
+    {
+     "topic": "視床下部の核と働き",
+     "note": "視索前核・内側視索前核などが体温調節に関わる。視床下部はほかにも、下垂体ホルモンの調節、摂食・飲水、睡眠・覚醒リズムなどに関わる。",
+     "reference": "Wikipedia “Hypothalamus” https://en.wikipedia.org/wiki/Hypothalamus （前半のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 午前問題66～70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A068",
+     "title": "第55回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thermoregulation",
+     "title": "Thermoregulation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypothalamus",
+     "title": "Hypothalamus（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "『自律神経の中枢だから脳幹（中脳）』と考えるひっかけに注意。体温・摂食・飲水などの恒常性は間脳の視床下部が統合する。",
+   "memory_tip": "体温・食欲・のどの渇き・ホルモン・生体リズムの『恒常性のまとめ役』＝視床下部、とひとまとめに覚える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／肩関節の作用筋",
+    "解剖学／上肢の筋"
+   ],
+   "stem": "肩甲上腕関節の運動とそれに作用する筋の組合せで正しいのはどれか。",
+   "choices": [
+    "屈曲 ── 棘下筋",
+    "伸展 ── 棘上筋",
+    "内転 ── 広背筋",
+    "外転 ── 上腕三頭筋",
+    "内旋 ── 烏口腕筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "広背筋は肩甲上腕関節で内転・伸展・内旋（やや）に働くので、『内転－広背筋』が正しい。正答は3。ほかの組合せは、筋の作用が別の運動にすり替えられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は回旋筋腱板の一つで、主な作用は外旋。屈曲の主働筋ではない（屈曲は三角筋前部・大胸筋鎖骨部・烏口腕筋など）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘上筋は外転（とくに最初の約15度）に働く。伸展ではない（伸展は広背筋・大円筋・三角筋後部など）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "広背筋は上腕骨の小結節稜に付き、肩関節の内転・伸展・内旋に働く。胸背神経（C6〜C8）が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕三頭筋の主作用は肘関節の伸展。長頭は肩関節の伸展・内転にも関わるが、外転には働かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "烏口腕筋は肩関節の屈曲と内転に働く（弱い）。内旋ではない。内旋には肩甲下筋・大胸筋・広背筋・大円筋などが働く。"
+     }
+    ],
+    "key_points": [
+     "広背筋：内転・伸展・内旋（胸背神経）。",
+     "棘上筋＝外転（初期）、棘下筋・小円筋＝外旋、肩甲下筋＝内旋。",
+     "烏口腕筋＝屈曲・内転（筋皮神経）。",
+     "上腕三頭筋長頭は肩の伸展・内転にも作用するが、外転はしない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "広背筋",
+     "note": "広背筋は腕を体に引き寄せ（内転）、後ろへ引き（伸展）、内側に回す（内旋）。伸展位からの屈曲や水平伸展にも関わる。支配神経は胸背神経（C6〜C8）。",
+     "reference": "Wikipedia “Latissimus dorsi muscle” https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle"
+    },
+    {
+     "topic": "回旋筋腱板（棘上筋・棘下筋）",
+     "note": "棘上筋は外転の最初の約15度に特に働き、その後は三角筋が主役になる。上腕骨頭を関節窩に引きつけ、下方への脱臼も防ぐ。棘下筋は肩の主な外旋筋で、関節の安定にも働く。どちらも肩甲上神経の支配。",
+     "reference": "Wikipedia “Supraspinatus muscle” https://en.wikipedia.org/wiki/Supraspinatus_muscle 、“Infraspinatus muscle” https://en.wikipedia.org/wiki/Infraspinatus_muscle"
+    },
+    {
+     "topic": "烏口腕筋と上腕三頭筋",
+     "note": "烏口腕筋は筋皮神経に支配され、肩関節の屈曲と内転に働く弱い筋。上腕三頭筋は橈骨神経支配で、肘の主な伸筋。長頭だけが肩関節をまたぎ、伸展・内転にも作用する（約14％で長頭が腋窩神経支配という報告もある）。",
+     "reference": "Wikipedia “Coracobrachialis muscle” https://en.wikipedia.org/wiki/Coracobrachialis_muscle 、“Triceps brachii muscle” https://en.wikipedia.org/wiki/Triceps_brachii_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 午前問題66～70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A069",
+     "title": "第55回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+     "title": "Latissimus dorsi muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
+     "title": "Infraspinatus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+     "title": "Supraspinatus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Coracobrachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Triceps_brachii_muscle",
+     "title": "Triceps brachii muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕三頭筋は『肘の伸展』が主で、長頭は肩の伸展・内転に関わる。『外転』と見て選ばないこと。また、棘下筋は外旋で、棘上筋は外転。名前の似た2つの作用を取り違えさせるひっかけ。",
+   "memory_tip": "回旋筋腱板は『上（棘上）で外転、後ろ（棘下・小円）で外旋、前（肩甲下）で内旋』と、位置と動きをセットで整理する。広背筋は『内転・伸展・内旋』の3つをセットで覚える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／手の内在筋・外在筋",
+    "整形外科学／手の肢位"
+   ],
+   "stem": "手の内在筋プラス肢位の組合せで正しいのはどれか。",
+   "choices": [
+    "MP関節屈曲－PIP関節伸展-DIP関節屈曲",
+    "MP関節伸展一PIP関節屈曲一DIP関節屈曲",
+    "MP関節屈曲一PIP関節伸展一DIP関節伸展",
+    "MP関節伸展一PIP関節屈曲一DIP関節伸展",
+    "MP関節屈曲一PIP関節屈曲一DIP関節伸展"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "内在筋（虫様筋・骨間筋）が働くと、MP関節は屈曲し、PIP・DIP関節は伸展する。この形が内在筋プラス肢位なので、正答は3。MP屈曲－PIP伸展－DIP伸展の組合せだけが当てはまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "DIP関節が屈曲になっている。内在筋は指背腱膜を介してPIP・DIPの両方を伸展させるので、DIPも伸展である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MP伸展－PIP屈曲－DIP屈曲は、外在筋が優位で内在筋が働かない形（内在筋マイナス肢位）で、尺骨神経麻痺の鉤爪手に近い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "虫様筋・骨間筋の作用（MP屈曲、IP伸展）がそろった形。内在筋プラス肢位である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "MP伸展とPIP屈曲が、内在筋の作用と逆向きになっている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "PIP関節が屈曲になっている。内在筋プラスではPIPは伸展する。"
+     }
+    ],
+    "key_points": [
+     "内在筋プラス：MP屈曲、PIP・DIP伸展。",
+     "内在筋マイナス：MP伸展、PIP・DIP屈曲（鉤爪手の形）。",
+     "虫様筋はMP屈曲と、指背腱膜を介したIP伸展に働く。",
+     "尺骨神経麻痺では環指・小指の鉤爪変形が目立つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "虫様筋の作用と神経支配",
+     "note": "虫様筋はMP関節を屈曲させ、同時に指背腱膜（伸筋腱の拡張部）を介して指節間関節を伸展させる。示指・中指の虫様筋（第1・2）は正中神経、環指・小指（第3・4）は尺骨神経深枝が主に支配する（約60％の人。残りは分け方が異なる）。",
+     "reference": "Wikipedia “Lumbricals of the hand” https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+    },
+    {
+     "topic": "鉤爪手（ulnar claw）",
+     "note": "尺骨神経が障害されると虫様筋が麻痺し、環指・小指でMP関節が過伸展し、IP関節が屈曲する鉤爪の形になる。MPを屈曲させる虫様筋が働かず、長指伸筋が拮抗なく働くためで、IP伸展も弱まる。",
+     "reference": "Wikipedia “Ulnar claw” https://en.wikipedia.org/wiki/Ulnar_claw （『内在筋プラス・マイナス』の用語自体は記載なし）"
+    },
+    {
+     "topic": "MP関節の側副靭帯と固定肢位",
+     "note": "MP関節の側副靭帯は、屈曲位で張り、伸展位でゆるむ（副靭帯はその逆）。手の外傷後などにMP関節を屈曲位で固定する肢位が使われるのは、このような靭帯の性質を踏まえたものと説明される。なお、固定肢位の理由づけは資料により表現が違い、一部の解説サイトには『屈曲位で靭帯がゆるむ』と書かれたものがあるが、靭帯は屈曲位で張るので注意する。",
+     "reference": "Wikipedia “Collateral ligaments of metacarpophalangeal joints” https://en.wikipedia.org/wiki/Collateral_ligaments_of_metacarpophalangeal_joints （靭帯の張り方のみ確認。固定肢位の臨床的な理由づけは未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 午前問題66～70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A070",
+     "title": "第55回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand",
+     "title": "Lumbricals of the hand（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_claw",
+     "title": "Ulnar claw（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Collateral_ligaments_of_metacarpophalangeal_joints",
+     "title": "Collateral ligaments of metacarpophalangeal joints（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "『プラス＝全部伸ばす』『全部曲げる』と覚えると誤る。MPは屈曲、PIP・DIPは伸展と、関節ごとに向きが違う。選択肢は、DIPやPIPの一箇所だけを入れ替えた形が多い。",
+   "memory_tip": "内在筋（虫様筋・骨間筋）は『MPを曲げて、先の関節を伸ばす』筋と整理する。働かないとその逆（MP伸展、IP屈曲）の鉤爪になる、と対で覚える。"
+  }
+ ]
+}

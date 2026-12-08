@@ -1,0 +1,561 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 46,
+ "to": 50,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 46,
+   "topic_tags": [
+    "リハビリテーション概論／障害者福祉の理念",
+    "リハビリテーション概論／IL運動"
+   ],
+   "stem": "IL〈Independent Living〉運動で正しいのはどれか。",
+   "choices": [
+    "1990年代後半に起こった。",
+    "スウェーデンが発祥である。",
+    "社会的排除への戦略として提唱された。",
+    "障害者の自己決定促進の取り組みである。",
+    "障害の医学的モデルに基づくものである。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "IL（自立生活）運動は、重い障害があっても、どこで誰とどう暮らすかを本人が決めることを「自立」ととらえた当事者の運動である。自己決定の促進が運動の中心なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1990年代ではない。1960年代に米国の大学で重い障害のある学生たちの活動から始まり、1970年代に自立生活センター（1972年にバークレーで設立）を通じて広がった。始まりを1960年代とするか1970年代とするかは資料で言い方が違うが、どちらでも1990年代後半ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "発祥は米国（カリフォルニア州バークレー）。北欧で生まれたのはノーマライゼーションの理念で、IL運動と取り違えやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "社会的排除への対策として示された考え方は、ソーシャル・インクルージョン（社会的包摂）である。IL運動は障害のある当事者が自分たちの生き方を求めて起こした運動で、社会的排除への戦略として提唱されたものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "介助を受けていても、生活の仕方を本人が選び、決めることを自立とみなした。自己決定と自己管理を重んじる点が、IL運動の中心的な考え方である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "IL運動は、障害者を専門職が治療・管理する対象とみる医学的モデルを批判した。生活の困難を社会や環境の側の障壁ととらえる社会モデルの考え方につながる。"
+     }
+    ],
+    "key_points": [
+     "IL運動：1960〜70年代、米国カリフォルニア州バークレーで始まった障害当事者の運動。",
+     "自立＝身の回りのことを自分でできることではなく、自分で決めること（自己決定）。",
+     "医学的モデルを批判し、社会モデルの考え方につながる。",
+     "北欧発祥はノーマライゼーション、社会的排除への対策はソーシャル・インクルージョン。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自立生活センター（CIL）",
+     "note": "1962年に重い障害のある学生がカリフォルニア大学バークレー校に入学したことが運動のきっかけの一つとされ、1972年にバークレーで最初の自立生活センターが作られた。日本では1980年代に自立生活センターが設立され、1991年に全国組織（全国自立生活センター協議会）ができた。センターは障害当事者が運営し、介助者の派遣やピアカウンセリングを行う。",
+     "reference": "Wikipedia「自立生活運動」https://ja.wikipedia.org/wiki/自立生活運動 、Wikipedia \"Independent living\" https://en.wikipedia.org/wiki/Independent_living"
+    },
+    {
+     "topic": "障害の医学モデルと社会モデル",
+     "note": "医学モデルは、障害を個人の病気や機能障害の問題とみて、専門職による治療や訓練で対応しようとする。社会モデルは、生活の困難は社会の側の障壁（段差、制度、偏見など）から生じるとみる。ICFは両者を統合した「生物・心理・社会モデル」とされ、国試ではICIDHとICFの違いとあわせて問われやすい。",
+     "reference": "Wikipedia \"Independent living\" https://en.wikipedia.org/wiki/Independent_living （医学モデル批判と社会モデルの記述）"
+    },
+    {
+     "topic": "ノーマライゼーションとソーシャル・インクルージョン",
+     "note": "ノーマライゼーションは北欧で生まれた、障害があっても地域で普通の暮らしを送れるようにする理念。ソーシャル・インクルージョンは、社会から排除されやすい人を社会の一員として包み込もうとする考え方。IL運動とあわせて、発祥・時期・中心となる考え方を区別しておく。",
+     "reference": "第59回理学療法士国家試験 午前46の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A046"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A046",
+     "title": "第59回PT国試 午前第46問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM046/",
+     "title": "59AM046｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/自立生活運動",
+     "title": "自立生活運動（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Independent_living",
+     "title": "Independent living（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「スウェーデン発祥」はノーマライゼーションとの取り違えをねらった選択肢。「社会的排除への戦略」もソーシャル・インクルージョンの説明で、どれも障害者福祉の理念として正しい言葉が、別の理念に付け替えられている。",
+   "memory_tip": "理念ごとに「どこで生まれたか」と「何を大事にするか」を組にして覚える。IL運動＝米国・自己決定、ノーマライゼーション＝北欧・普通の暮らし、ソーシャル・インクルージョン＝排除をなくし社会に包み込む。"
+  },
+  {
+   "no": 47,
+   "topic_tags": [
+    "評価学／QOL評価",
+    "評価学／ADL・IADL評価"
+   ],
+   "stem": "QOL評価尺度はどれか。",
+   "choices": [
+    "TMT",
+    "SF-36",
+    "Katz Index",
+    "ESCROW Profile",
+    "老研式活動能力指標"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "SF-36は36項目・8つの下位尺度で健康関連QOLを測る代表的な尺度で、正答は2。ほかの選択肢は、認知機能（TMT）、基本的ADL（Katz Index）、社会的不利（ESCROW Profile）、高次の生活機能（老研式活動能力指標）を評価するもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TMT（Trail Making Test）は、数字や文字を順に線で結ぶ課題で、注意（選択・転換）や遂行機能をみる認知機能検査。QOL尺度ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "SF-36は36項目からなり、身体機能・日常役割機能（身体）・体の痛み・全体的健康感・活力・社会生活機能・日常役割機能（精神）・心の健康の8つの下位尺度で健康関連QOLを測る。日本語版も作られ、信頼性が確かめられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Katz Indexは、入浴・更衣・トイレ・移乗・排泄の自制・食事の6項目で基本的ADLの自立度をみる指標。QOL尺度ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ESCROW Profileは、環境・社会的交流・家族・経済などの資源・見通し・仕事や学校といった面から、在宅生活を支える社会的条件（社会的不利）をみる評価。QOL尺度ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "老研式活動能力指標は、手段的自立・知的能動性・社会的役割の13項目で、高齢者の高次の生活機能（IADLなど）を評価する。QOL尺度ではない。"
+     }
+    ],
+    "key_points": [
+     "SF-36：健康関連QOL尺度。36項目・8下位尺度。",
+     "Katz Index：基本的ADL（6項目）。老研式活動能力指標：高次生活機能（13項目）。",
+     "TMT：注意・遂行機能の検査。",
+     "ESCROW Profile：社会的不利（在宅生活を支える社会的条件）の評価。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SF-36の構成",
+     "note": "8つの下位尺度は、身体面と精神面の2つのまとまり（サマリースコア）に集約できるよう作られている。日本語版は英語版から翻訳したあと、「制限される」という表現が「医師に制限される」と受け取られた問題を、聞き取り調査をもとに言い換えるなど、日本向けに調整されて信頼性が確かめられた。",
+     "reference": "Fukuhara S, et al. Translation, adaptation, and validation of the SF-36 Health Survey for use in Japan. J Clin Epidemiol 1998（PubMed、要約のみ確認）https://doi.org/10.1016/s0895-4356(98)00095-x"
+    },
+    {
+     "topic": "ADL・IADLの評価法",
+     "note": "基本的ADLにはBarthel Index、FIM、Katz Indexなど、IADLにはLawtonの尺度や老研式活動能力指標などがある。Katz Indexは6項目を自立・介助で判定し、A〜Gの段階に分ける。老研式は「はい／いいえ」で答える13項目で、合計13点。",
+     "reference": "第59回理学療法士国家試験 午前47の解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A047 、明日へブログ https://asitahe.com/59rigaku46-50national-examanation-am/"
+    },
+    {
+     "topic": "疾患特異的QOL尺度",
+     "note": "SF-36は病気の種類を問わない包括的な尺度。呼吸器疾患ではSGRQやCRQのような疾患特異的なQOL尺度も使われ、間質性肺疾患の呼吸リハビリの効果判定にも用いられている。包括的尺度と疾患特異的尺度を組み合わせて使うことが多い。",
+     "reference": "Dowman L, et al. Pulmonary rehabilitation for interstitial lung disease. Cochrane Database Syst Rev 2021 https://doi.org/10.1002/14651858.CD006322.pub4 （PubMed要約で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A047",
+     "title": "第59回PT国試 午前第47問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM047/",
+     "title": "59AM047｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0895-4356(98)00095-x",
+     "title": "Translation, adaptation, and validation of the SF-36 Health Survey for use in Japan（J Clin Epidemiol 1998）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "老研式活動能力指標は「生活の質」に近い印象を受けやすいが、評価しているのは高次の生活機能（できるかどうか）で、QOL尺度ではない。",
+   "memory_tip": "評価法は「何を測るか」で仕分ける。主観的な健康や満足＝QOL（SF-36）、できる動作＝ADL（Katz、Barthel）、より高い生活の力＝IADL（老研式、Lawton）、注意＝TMT。"
+  },
+  {
+   "no": 48,
+   "topic_tags": [
+    "神経内科学／脊髄小脳変性症",
+    "評価学／運動失調の評価（SARA）"
+   ],
+   "stem": "脊髄小脳変性症で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Frenkel体操が有効である。",
+    "視野障害を伴うことが多い。",
+    "包括的な評価指標にSARAがある。",
+    "有病率は人口10万人あたり100人である。",
+    "自律神経障害は非遺伝性に比べて遺伝性が多い。"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "脊髄小脳変性症の運動失調には、目で確かめながら反復するFrenkel体操が用いられ（1）、失調の重症度はSARAで点数化する（3）。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Frenkel体操は、自分の動きを目で見て確かめながら、簡単な動きから複雑な動きへとゆっくり反復する協調性訓練。運動失調に対する代表的な運動療法として用いられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "主な症状は、歩行のふらつき、手の使いにくさ、ろれつが回らないなどの小脳性運動失調。眼では眼振（目の揺れ）がみられることはあるが、視野障害は主な症状ではない。視野障害（視神経炎など）を伴いやすいのは多発性硬化症。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "SARAは、歩行・立位・坐位・言語障害・指追い試験・指鼻試験・手の回内回外運動・踵脛試験の8項目で運動失調を点数化する（最重症40点）。重症度の評価やリハビリの効果判定に使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "国内の有病率は、人口10万人あたり約18.6人と推定されている（2002年度の臨床調査個人票による）。100人ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非遺伝性（孤発性）が約3分の2を占め、その多くは多系統萎縮症である。多系統萎縮症では起立性低血圧や排尿障害などの自律神経障害が目立つため、自律神経障害は非遺伝性の方に多い。"
+     }
+    ],
+    "key_points": [
+     "脊髄小脳変性症：約3分の2が孤発性（その多くが多系統萎縮症）、約3分の1が遺伝性。",
+     "有病率は人口10万人あたり約18.6人。",
+     "SARA＝8項目・40点満点（点が高いほど重症）。",
+     "自律神経障害が目立てば多系統萎縮症を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄小脳変性症の疫学と病型",
+     "note": "2002年度の臨床調査個人票の解析では、有病率は人口10万人あたり18.6人。病型の内訳は孤発性67.2％、家族性30.3％、家族性痙性対麻痺4.7％で、孤発性のうち約65％がオリーブ橋小脳萎縮症（多系統萎縮症の小脳型）だった。遺伝性の大部分は常染色体顕性（優性）遺伝である。",
+     "reference": "日本神経学会「脊髄小脳変性症・多系統萎縮症診療ガイドライン2018」CQ1-10 https://www.neurology-jp.org/guidelinem/sd_mst/sd_mst_2018.pdf 、難病情報センター「脊髄小脳変性症（指定難病18）」https://www.nanbyou.or.jp/entry/4880"
+    },
+    {
+     "topic": "運動失調の評価（SARAとICARS）",
+     "note": "ICARSは19項目・100点満点、SARAはより簡便にした8項目・40点満点の評価。多系統萎縮症の重症度にはUMSARSが使われる。ガイドラインでは、SARAが15〜20点以上になるとADLに支障が出やすい傾向があるとされる。",
+     "reference": "日本神経学会「脊髄小脳変性症・多系統萎縮症診療ガイドライン2018」CQ3-2 https://www.neurology-jp.org/guidelinem/sd_mst/sd_mst_2018.pdf"
+    },
+    {
+     "topic": "脊髄小脳変性症の理学療法",
+     "note": "小脳失調が主体の病型では、1回1〜2時間・週3〜7回・4週間程度の集中的なリハビリ（静的・動的バランス、歩行、階段、体幹と四肢の協調運動、ADL練習、転倒予防のステップ練習など）で、SARAや歩行速度の改善が報告されている。改善は6〜12か月保たれたという報告もある。症状が進行する病気なので、個々のADLに合わせてメニューを組む。",
+     "reference": "日本神経学会「脊髄小脳変性症・多系統萎縮症診療ガイドライン2018」（理学療法の章）https://www.neurology-jp.org/guidelinem/sd_mst/sd_mst_2018.pdf 、難病情報センター https://www.nanbyou.or.jp/entry/4880"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A048",
+     "title": "第59回PT国試 午前第48問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM048/",
+     "title": "59AM048｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/sd_mst/sd_mst_2018.pdf",
+     "title": "脊髄小脳変性症・多系統萎縮症診療ガイドライン2018（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4880",
+     "title": "脊髄小脳変性症（指定難病18）診断・治療指針（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frenkel_exercises",
+     "title": "Frenkel exercises（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「遺伝性の方が症状が多彩そう」と考えて5を選ばないこと。自律神経障害が目立つのは、孤発性に多い多系統萎縮症。また眼の症状は「眼振」で、「視野障害」とすり替えられている。",
+   "memory_tip": "孤発性の代表＝多系統萎縮症＝小脳症状・パーキンソン症状・自律神経障害の3つ、と結びつけておくと、5の誤りにすぐ気づける。"
+  },
+  {
+   "no": 49,
+   "topic_tags": [
+    "内部障害理学療法／呼吸リハビリテーション",
+    "内科学／間質性肺疾患"
+   ],
+   "stem": "間質性肺疾患患者に対する理学療法で最も適切なのはどれか。",
+   "choices": [
+    "体位排痰法を指導する。",
+    "吸気筋トレーニングを指導する。",
+    "上肢の筋力増強運動は行わない。",
+    "神経筋電気刺激療法は行わない。",
+    "有酸素運動はSpO2 60 %を目標に実施する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "間質性肺疾患は肺が硬くなる拘束性の病気で、痰の少ない乾いた咳と、動いたときの息切れや低酸素が問題になる。呼吸困難を軽くする手段として吸気筋トレーニングが選択肢になり、ほかは誤りを含むので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "主な症状は痰の少ない乾いた咳（乾性咳嗽）なので、痰を出すための体位排痰法の必要性は低い。体位排痰法は気管支拡張症など痰の多い病気で使う方法。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "吸気筋の筋力を高めることで、呼吸困難の軽減や運動能力の改善が期待できる。間質性肺疾患でも、吸気筋トレーニングで吸気筋力・6分間歩行距離・息切れが改善したという無作為化比較試験がある（研究の数はまだ多くない）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋力トレーニングは、有酸素運動とあわせて呼吸リハビリの基本的な内容で、上肢・下肢の筋力増強運動を行う。上肢の筋力は着替えや整容など日常の動作を楽にするのに役立つ。酸素の状態を確かめながら行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "息切れが強く十分に運動できない人では、下肢の筋力を保つ方法として神経筋電気刺激療法が検討されることがある。一律に「行わない」とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SpO2 60％は非常に強い低酸素の状態で、目標にしてよい値ではない。運動中はSpO2が大きく下がらないよう、酸素吸入や運動強度を調整する。保つ目安は資料によって85〜90％程度と表現が違うが、60％は論外である。"
+     }
+    ],
+    "key_points": [
+     "間質性肺疾患：拘束性換気障害、乾いた咳、労作時の息切れと低酸素（SpO2低下）が特徴。",
+     "痰が少ないので排痰法の優先度は低い。",
+     "呼吸リハビリは有酸素運動＋上下肢の筋力トレーニングが基本。吸気筋トレーニングや神経筋電気刺激も選択肢。",
+     "運動中はSpO2を見ながら酸素や強度を調整する（目安は資料により85〜90％程度）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "間質性肺疾患に対する呼吸リハビリの効果",
+     "note": "21研究をまとめたコクランレビューでは、呼吸リハビリで6分間歩行距離が平均約40m延び、息切れと健康関連QOLも改善した。特発性肺線維症（IPF）でも同じような効果がみられ、リハビリ中の有害事象は報告されなかった。効果の確かさは低〜中等度とされている。",
+     "reference": "Dowman L, et al. Pulmonary rehabilitation for interstitial lung disease. Cochrane Database Syst Rev 2021 https://doi.org/10.1002/14651858.CD006322.pub4 （PubMed要約で確認）"
+    },
+    {
+     "topic": "運動中の酸素の扱い",
+     "note": "間質性肺疾患では運動で酸素飽和度が下がりやすい。総説では、運動中にSpO2が85％を下回るほど大きく下がる場合に酸素療法を行うとされ、研究では88％を保てたかが安全性の指標とされている。目安の数値は資料によって85％・88％・90％と違うので、施設の基準や医師の指示に従う。",
+     "reference": "Mendes RG, et al. Exercise-Based Pulmonary Rehabilitation for Interstitial Lung Diseases: A Review. Front Rehabil Sci 2021 https://pmc.ncbi.nlm.nih.gov/articles/PMC9397914/"
+    },
+    {
+     "topic": "特発性間質性肺炎",
+     "note": "指定難病の一つで、主な症状は乾いた咳（乾性咳嗽）と労作時の息切れ。特発性肺線維症には抗線維化薬（ピルフェニドン、ニンテダニブ）が使われ、急性増悪では入院のうえステロイドパルス療法などを行う。リハビリは病気の進み具合と低酸素の程度を見ながら行う。",
+     "reference": "難病情報センター「特発性間質性肺炎（指定難病85）」https://www.nanbyou.or.jp/entry/302"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A049",
+     "title": "第59回PT国試 午前第49問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM049/",
+     "title": "59AM049｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/302",
+     "title": "特発性間質性肺炎（指定難病85）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9397914/",
+     "title": "Exercise-Based Pulmonary Rehabilitation for Interstitial Lung Diseases: A Review（Front Rehabil Sci 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/09593985.2021.2024311",
+     "title": "Does inspiratory muscle training provide additional benefits during pulmonary rehabilitation in people with ILD? A randomized control trial（Physiother Theory Pract 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD006322.pub4",
+     "title": "Pulmonary rehabilitation for interstitial lung disease（Cochrane Database Syst Rev 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜は行わない」と言い切る選択肢（3・4）は、呼吸リハビリでは誤りになりやすい。体位排痰法はCOPDの急性増悪や気管支拡張症など「痰が多い」場面の方法で、間質性肺疾患には合わない。",
+   "memory_tip": "閉塞性（COPD など）は「吐けない・痰が多いこともある」、拘束性（間質性肺疾患）は「吸えない・乾いた咳・動くと酸素が下がる」と対比して考える。吸えないから吸気筋を鍛える、と結びつける。"
+  },
+  {
+   "no": 50,
+   "topic_tags": [
+    "薬理学／NSAIDs",
+    "薬理学／副腎皮質ステロイドの副作用"
+   ],
+   "stem": "非ステロイド性抗炎症薬〈NSAIDs〉の副作用で正しいのはどれか。",
+   "choices": [
+    "胃潰瘍",
+    "骨粗鬆症",
+    "多幸感",
+    "中心性肥満",
+    "低血糖"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "NSAIDsはシクロオキシゲナーゼ（COX）を抑えてプロスタグランジンを減らすため、胃粘膜を守る働きも弱まり、胃潰瘍などの消化管障害が代表的な副作用になる。正答は1。ほかの選択肢は、おもに副腎皮質ステロイドの副作用と、糖尿病の薬で起こる低血糖。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胃粘膜を守るプロスタグランジンの産生が下がるため、胃・十二指腸潰瘍や出血が起こりやすくなる。服用を始めて早い時期（特に最初の1週間）に多いとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨粗鬆症は、副腎皮質ステロイドを長く飲み続けたときの代表的な副作用（ステロイド性骨粗鬆症）。NSAIDsの代表的な副作用ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多幸感（気分の高揚）などの精神症状は、副腎皮質ステロイドでみられる副作用。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "顔が丸くなる（満月様顔貌）、体幹に脂肪がつく中心性肥満は、副腎皮質ステロイドの副作用。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "低血糖を起こす代表は、インスリンやスルホニル尿素薬などの糖尿病の薬。副腎皮質ステロイドではむしろ高血糖が起こる。NSAIDsの代表的な副作用ではない。"
+     }
+    ],
+    "key_points": [
+     "NSAIDs：COX阻害→プロスタグランジン減少→胃粘膜の防御が低下→胃潰瘍・消化管出血。",
+     "NSAIDs潰瘍は服用初期（特に最初の1週間）に多い。",
+     "骨粗鬆症・多幸感・中心性肥満・高血糖は副腎皮質ステロイドの副作用。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NSAIDs潰瘍",
+     "note": "日本で3か月以上NSAIDsを飲んでいる人では、胃潰瘍が10〜15％、十二指腸潰瘍が2％にみられたと報告されている。COX-1は胃粘膜を守るのに大切な酵素で、COX-2を選んで抑える薬（選択的COX-2阻害薬）は従来のNSAIDsより胃の傷害が少ないとされる。治療・予防にはプロトンポンプ阻害薬やプロスタグランジン製剤が使われる。",
+     "reference": "厚生労働省「重篤副作用疾患別対応マニュアル 消化性潰瘍」（令和3年4月改定）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1g03-r03.pdf"
+    },
+    {
+     "topic": "ステロイド性骨粗鬆症",
+     "note": "経口ステロイドを毎日3か月以上使う人は、骨折が起こりやすくなるので注意が必要とされる。転倒予防や骨の健康への配慮は、リハビリ場面でも大切になる。",
+     "reference": "厚生労働省「重篤副作用疾患別対応マニュアル 骨粗鬆症」（平成30年6月改定）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1m09.pdf"
+    },
+    {
+     "topic": "薬による高血糖・低血糖",
+     "note": "副腎皮質ステロイドは、体のたんぱく質の分解を進めて肝臓での糖の産生を増やすことなどにより、血糖を上げる。低血糖はインスリンやスルホニル尿素薬などの糖尿病の薬で起こりやすいので、これらを使っている人の運動時には注意する。",
+     "reference": "厚生労働省「重篤副作用疾患別対応マニュアル 高血糖」https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d41.pdf 、同「低血糖」https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d45.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A050",
+     "title": "第59回PT国試 午前第50問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM050/",
+     "title": "59AM050｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1g03-r03.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 消化性潰瘍（厚生労働省、令和3年4月改定）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1m09.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 骨粗鬆症（厚生労働省、平成30年6月改定）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d45.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 低血糖（厚生労働省、令和5年12月改定）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d41.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 高血糖（厚生労働省、令和5年12月改定）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「抗炎症薬」という共通点から、ステロイドの副作用（骨粗鬆症・中心性肥満・多幸感）が並べられている。「非ステロイド性」の名前のとおり、ステロイドとは別の薬で、副作用も違う。低血糖は、ステロイドなら逆の高血糖。",
+   "memory_tip": "NSAIDsは「胃」、ステロイドは「骨・体型・気分・血糖」と、副作用を体の場所でまとめておく。"
+  }
+ ]
+}

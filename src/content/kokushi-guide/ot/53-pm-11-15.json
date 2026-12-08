@@ -1,0 +1,524 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "作業療法治療学／緩和ケア",
+    "コミュニケーション／傾聴と開かれた質問"
+   ],
+   "stem": "43歳の女性。高校の美術教師。2年前に乏突起神経膠腫を発症した。現在緩和ケア病棟で疼痛緩和の治療を受けている。作業療法時に「死んだらどうなるのでしょうか」と問いかけられた。対応として最も適切なのはどれか。",
+   "choices": [
+    "「よく分かりません」",
+    "「あなたはどう思っていますか」",
+    "「気持ちを切り替えて、作業をしましょう」",
+    "「そんなことは心配しなくても大丈夫ですよ」",
+    "「何か楽しくなるようなことを考えましょう」"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の「あなたはどう思っていますか」。死後についての問いには決まった答えがないので、答えを与えたり話題を変えたりせず、本人が思いや不安を言葉にできるように返す。相手の気持ちを受け止める傾聴の姿勢が決め手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正直な返事に見えるが、そこで会話が終わりやすい。突き放されたように感じさせ、本人がそれ以上話せなくなるおそれがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "本人の考えや気持ちをたずねる開かれた返し方。話したいことを本人のペースで話してもらい、受け止めることにつながる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "問いに向き合わず、作業へ話をそらしている。気持ちを流されたと感じさせやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "根拠のない安心づけになり、不安を軽く扱うことになる。心配する気持ちそのものを聴くのが先。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "楽しい話題に切り替える対応で、本人が今向き合っている問いを避けてしまう。"
+     }
+    ],
+    "key_points": [
+     "死についての問いは、まず本人の思いを聴く。答えを押しつけない。",
+     "話をそらす・安易に励ます・根拠なく安心させる対応は選ばない。",
+     "緩和ケアは、痛みなどの身体の問題だけでなく、心理社会的・スピリチュアルな問題も対象にする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "緩和ケアが対象にするつらさ",
+     "note": "緩和ケアは、生命を脅かす病に直面する患者と家族の生活の質を、苦痛を予防し和らげることで高めるアプローチ。身体の痛みのほか、心理社会的・スピリチュアルな問題も対象になる。がんが進行してからではなく、診断されたときから受けられる。",
+     "reference": "国立がん研究センター がん情報サービス「緩和ケア」https://ganjoho.jp/public/dia_tre/treatment/relaxation/index.html（本文を確認）"
+    },
+    {
+     "topic": "神経膠腫（グリオーマ）と乏突起膠腫",
+     "note": "神経膠腫は、神経細胞を支える神経膠細胞から発生する脳腫瘍。成人では星細胞腫、乏突起膠腫（問題文の乏突起神経膠腫）、膠芽腫などが多い。腫瘍の場所によって、手足の麻痺、性格の変化、けいれんなど現れる症状が違う。",
+     "reference": "国立がん研究センター がん情報サービス「神経膠腫（グリオーマ）」https://ganjoho.jp/public/cancer/glioma/about.html（本文を確認）"
+    },
+    {
+     "topic": "終末期に大切にしたいことを聞く",
+     "note": "何を優先したいかは人によって違い、延命、生活機能、症状の緩和、人との和解、家族への備えなどさまざま。本人の目標や、過ごしたい場所をたずね、宗教的・文化的な希望にも配慮する。作業療法で「その人らしい活動」を考える手がかりになる。",
+     "reference": "MSD Manual Professional 'The Dying Patient' https://www.msdmanuals.com/professional/special-subjects/the-dying-patient/the-dying-patient（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou11-15national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後11～15】- 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=911",
+     "title": "第53回作業療法士国家試験 午後11｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/dia_tre/treatment/relaxation/index.html",
+     "title": "緩和ケア（がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/the-dying-patient/the-dying-patient",
+     "title": "The Dying Patient（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3〜5は前向きで優しい言葉に見えるが、どれも話題を打ち切っている。1の「分かりません」も、誠実そうでも次の言葉が出にくい返し。",
+   "memory_tip": "「そらさない・決めつけない・聴く」の3点で選択肢を点検する。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "作業療法治療学／片麻痺の住環境整備",
+    "生活環境学／浴室の手すり"
+   ],
+   "stem": "48歳の男性。脳梗塞後の右片麻痺。発症から5か月経過。Brunnstrom法ステージは上肢、下肢ともにⅢ。T字杖で屋内歩行は自立しているが、疲労しやすく、すぐに椅子に腰掛ける。遠近感が分かりづらく、平地でつまずくことがある。自宅退院に向けた浴室の環境整備案を図に示す。\n設置する手すりとして必要でないのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "必要でないのは5の⑤（洗い場横手すり）。図では洗体椅子の背もたれが出入口側にあるので、本人は水栓の方を向いて座り、⑤の壁は右側、つまり麻痺側になる。右片麻痺（上肢ステージⅢ）の人は、右側の手すりを実用的には使いにくい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "必要。浴室の出入口をまたぐときの支えになる。浴室に向かって立つと左手（非麻痺側）の側にある。つまずきやすい人なので、出入口の支えは大切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "必要。バスボードに腰かけて足を入れる、またぎ動作を支える。座ってまたぐことで、立ったまままたぐより転びにくくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "必要。浴室内での向きの変更や、浴室から出るときの支えになる。出口に向かうと左手側になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "必要。浴槽内のバスチェアから立ち上がるときや、姿勢を保つときの支えになる。水栓の方を向いて座ると左手側になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "必要でない（これが正答）。洗体椅子に座ると右側（麻痺側）にあたり、手が届いても使えない。左手で使える位置か、正面に支えを考える。"
+     }
+    ],
+    "key_points": [
+     "片麻痺の手すりは、基本的に非麻痺側の手で使える位置につける。",
+     "同じ壁でも、体の向き（入る・出る・座る）によって左右が入れ替わる。図で本人の向きを決めてから判断する。",
+     "疲れやすい・つまずきやすい人には、座ってできる環境（洗体椅子、バスボード、バスチェア）と、移る場面の支えを用意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "介護保険の住宅改修",
+     "note": "手すりの取付け、段差の解消、滑り防止などのための床材の変更、引き戸等への扉の取替え、洋式便器等への取替え、これらに付帯する工事が対象。支給限度基準額は20万円で、給付は所得に応じて7〜9割。原則として工事の前に市町村へ申請し、必要な理由書の作成者には作業療法士も含まれる。",
+     "reference": "厚生労働省「介護保険における住宅改修」https://www.mhlw.go.jp/content/12300000/001016043.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "40〜64歳でも介護保険を使える特定疾病",
+     "note": "40歳以上65歳未満の人は、特定疾病が原因の場合に介護保険の対象になる。脳血管疾患は特定疾病の一つで、この問題の48歳の脳梗塞の人は対象になりうる（認定の申請が必要）。ほかに関節リウマチ、脊髄小脳変性症、回復の見込みがないと判断されたがんなどがある。",
+     "reference": "厚生労働省「特定疾病の選定基準の考え方」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    },
+    {
+     "topic": "図の読み方：本人の向きを決める",
+     "note": "洗体椅子は背もたれの反対側を向いて座る。この図では水栓のある下側を向くので、図の左側が本人の右側になる。住環境の問題では、麻痺側、動作の順番、体の向きの3つをそろえて考える。",
+     "reference": "第53回午後12の図（厚生労働省の問題冊子）と解説サイト https://ot-study.com/kokushi/question_detail/?kai=53&question_id=912（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou11-15national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後11～15】- 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=912",
+     "title": "第53回作業療法士国家試験 午後12｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/12300000/001016043.pdf",
+     "title": "介護保険における住宅改修（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+     "title": "特定疾病の選定基準の考え方（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「必要でない」ものを選ぶ問題。③と⑤は同じ左の壁にあるが、③は出るときに左手で使える。⑤は座った状態で使うため、右手側のまま。",
+   "memory_tip": "場面ごとに「本人はどちらを向いているか、左手はどこか」を図に書き込む。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "内科学／副腎皮質ステロイドの副作用",
+    "精神医学／薬剤性の抑うつ"
+   ],
+   "stem": "38歳の女性。性格は几帳面、完全主義。仕事仲間との関係性に悩んでいた。そうした中、浮腫を自覚したため内科を受診したところネフローゼ症候群と診断され、副腎皮質ステロイド薬の投与が開始された。投薬開始1か月後から蛋白尿は消失したが、「何事にも興味が湧かない」などの言葉が聞かれるようになり、趣味のコーラスもやめてしまった。今後検討すべき治療方針として、最も優先順位が高いのはどれか。",
+   "choices": [
+    "家族療法",
+    "音楽療法",
+    "精神分析療法",
+    "抗うつ薬による薬物療法",
+    "副腎皮質ステロイド薬の調整"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の副腎皮質ステロイド薬の調整。ステロイドの開始後に興味や意欲の低下が出ているので、薬の副作用による抑うつをまず考える。蛋白尿が消えていることもあり、主治医が量の調整を検討するのが最優先になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "仕事仲間との悩みはあるが、今の症状はステロイド開始後に現れている。原因への対応より先に家族療法を行う理由は乏しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "趣味がコーラスでも、抑うつの原因への対応にはならない。意欲が落ちている時期に活動を勧めると負担になりうる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "過去の葛藤を深く扱う治療で、抑うつが出ている時期には負担が大きい。薬が原因と考えられる場面では優先されない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "抗うつ薬が使われることがないわけではないが、まず原因と考えられる薬を見直すのが順番。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "添付文書でも、精神変調やうつ状態はステロイドの重大な副作用に挙げられている。主治医が原疾患の状態をみながら量を調整する。"
+     }
+    ],
+    "key_points": [
+     "身体の病気の治療中に精神症状が出たら、まず薬や身体の原因を考える。",
+     "副腎皮質ステロイドは、うつ状態などの精神症状を起こすことがある。",
+     "ステロイドは急にやめず、医師の管理で少しずつ減らす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ステロイドによる精神症状",
+     "note": "海外の総説（PubMedで確認）では、短期の使用では多幸感や軽躁が、長期の使用では抑うつ症状が出やすいとされる。起こりやすさは量と関係し、多くは減量や中止で改善する。減量できない場合や重い場合には、抗精神病薬や気分安定薬が必要になることがある。",
+     "reference": "Warrington TP, Bostwick JM. Mayo Clin Proc. 2006（PubMed）https://doi.org/10.4065/81.10.1361（要約のみ確認）"
+    },
+    {
+     "topic": "急な中止の危険（離脱症状）",
+     "note": "続けて使ったステロイドを急にやめると、発熱、頭痛、食欲不振、脱力感、筋肉痛、関節痛、ショックなどが現れることがある。中止するときは徐々に減らす。自己判断でやめないことが大切。",
+     "reference": "PMDA プレドニン錠5mg 添付文書 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/343018_2456001F1310_4_07（本文を確認）"
+    },
+    {
+     "topic": "抑うつをみるときの原因の確認",
+     "note": "抑うつは、薬（副腎皮質ステロイド、一部のβ遮断薬、インターフェロンなど）や甲状腺・副腎の病気でも起こる。原因が疑われれば、まずそちらへの対応を考える。希死念慮などがある場合は急いで対応が必要なので、作業療法で気づいた変化は主治医に伝える。",
+     "reference": "MSD Manual Professional 'Depressive Disorders' https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou11-15national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後11～15】- 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=913",
+     "title": "第53回作業療法士国家試験 午後13｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/343018_2456001F1310_4_07",
+     "title": "プレドニン錠5mg 添付文書（PMDA）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.4065/81.10.1361",
+     "title": "Psychiatric adverse effects of corticosteroids（Mayo Clin Proc 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "几帳面・完全主義、職場の悩みという情報から、心理的な原因のうつ病と考えて4や心理療法を選びやすい。投薬開始後という時間の順番に注目する。",
+   "memory_tip": "「新しい症状が出たら、直前に始まった薬を疑う」。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "精神医学／パーソナリティ障害",
+    "精神医学／アルコール依存症の併存症"
+   ],
+   "stem": "47歳の男性。幼少期からクラスメートとの喧嘩が絶えず、しばしば担任から注意を受けていた。中学校卒業後、暴行と傷害とで少年院に2回の入院歴、刑務所に4回の服役歴がある。最後の出所後、クリーニング工場に勤めたが、同僚への暴言によるトラブルをきっかけに飲酒量が増加し、飲食店で他の客と口論になって刃物を持ち出して逮捕された。その後、連続飲酒状態を繰り返すようになり、アルコール依存症と肝障害との診断を受けて入院した。作業療法では他の患者の発言に反応して威圧的な態度をとることが多く、指摘しても問題を感じている様子がない。合併するパーソナリティ障害として考えられるのはどれか。",
+   "choices": [
+    "強迫性パーソナリティ障害",
+    "境界性パーソナリティ障害",
+    "回避性パーソナリティ障害",
+    "自己愛性パーソナリティ障害",
+    "反社会性パーソナリティ障害"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の反社会性パーソナリティ障害。幼少期からの喧嘩、暴行・傷害による入所と服役の繰り返し、威圧的な態度に問題を感じない様子は、他者の権利や結果を軽視する持続的なパターンに当たる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "秩序・完璧さ・統制へのこだわりが中心。規則を破って暴力を繰り返す経過とは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "感情・対人関係・自己像の不安定さや、見捨てられることへの強い不安が中心。この事例では目立たない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "批判や拒絶を恐れて人との関わりを避けるのが特徴。威圧的に関わるこの事例とは逆。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自分を過大に重要だと思い、称賛を求め、共感が乏しいのが特徴。威圧的になることはあっても、繰り返す違法行為と後悔の乏しさを中心に説明するのは反社会性。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "逮捕につながる行為の繰り返し、衝動性、けんかや暴行、後悔の乏しさがそろう。物質使用の問題を併せ持つことも多い。"
+     }
+    ],
+    "key_points": [
+     "反社会性：他者の権利の軽視、違法行為の反復、衝動性、攻撃性、後悔の乏しさ。",
+     "診断は18歳以上で、15歳より前に素行症の証拠があることが条件（DSM-5-TR）。",
+     "アルコールなどの物質使用の問題を併せ持つことが多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "反社会性パーソナリティ障害の診断の目安",
+     "note": "DSM-5-TRでは、違法行為の反復、うそやだまし、衝動性、けんかや暴行、安全の軽視、一貫した無責任、良心の呵責の欠如の7項目のうち3つ以上が目安。18歳以上に診断し、15歳より前の素行症の証拠が必要。生涯有病率は2〜5%で、男性が女性の約3倍とされる。",
+     "reference": "MSD Manual Professional 'Antisocial Personality Disorder' https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/antisocial-personality-disorder-aspd（本文を確認、英語）"
+    },
+    {
+     "topic": "パーソナリティ障害の3つの群",
+     "note": "A群（奇妙・風変わり）は猜疑性、シゾイド、統合失調型。B群（演技的・感情的）は反社会性、境界性、演技性、自己愛性。C群（不安・恐れ）は回避性、依存性、強迫性。",
+     "reference": "MSD Manual Professional 'Overview of Personality Disorders' https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders（本文を確認、英語）"
+    },
+    {
+     "topic": "併存と治療の目標",
+     "note": "多くの人が物質使用の問題を併せ持つ。長期の改善が示された治療はなく、法的な問題を避けるなどの短期の目標を立てることが多い。併存する病気は、それぞれの治療を行う。",
+     "reference": "MSD Manual Professional 'Antisocial Personality Disorder' https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/antisocial-personality-disorder-aspd（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou11-15national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後11～15】- 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=914",
+     "title": "第53回作業療法士国家試験 午後14｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/antisocial-personality-disorder-aspd",
+     "title": "Antisocial Personality Disorder（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders",
+     "title": "Overview of Personality Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "威圧的な態度だけを見ると自己愛性、感情的なトラブルだけを見ると境界性を選びたくなる。生活歴全体（子どもの頃からの経過と違法行為の反復）で判断する。",
+   "memory_tip": "B群は「反社会性＝権利の軽視」「境界性＝不安定」「演技性＝注目」「自己愛性＝称賛」と中心の1語で区別する。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "作業療法治療学／アルコール依存症",
+    "精神医学／依存症と否認・再飲酒"
+   ],
+   "stem": "39歳の男性。アルコール依存症。前回退院後に連続飲酒状態となり、妻からの依頼で2回目の入院となった。入院の際、妻からお酒をやめないと離婚すると告げられた。離脱症状が治まるのを待って作業療法が開始された。用意されたプログラムには自ら欠かさず参加し、特に運動プログラムでは休むことなく身体を動かしていた。妻には「飲酒による問題はもう起こさないので大丈夫」と話している。この患者に対する作業療法士の対応として最も適切なのはどれか。",
+   "choices": [
+    "運動プログラムを増やす。",
+    "さらに努力を続けるよう伝える。",
+    "支持的に接し、不安が示されたら受け止める。",
+    "離婚されないためということを動機付けに用いる。",
+    "過去の飲酒が引き起こした問題には触れないでおく。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の、支持的に接して不安が示されたら受け止める対応。休まず頑張り「もう大丈夫」と話す様子は、離婚を避けようと無理をしていたり、問題を軽くみていたりする可能性がある。安心して不安を話せる関係をつくることが先になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "すでに休まず体を動かしている。さらに増やすと疲労や無理を強めるおそれがある。休息を含めた生活のペースを整える方がよい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "過剰に頑張っている人に努力を求めると、追い込むことになりやすい。弱音を言いにくくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "批判せず支える姿勢で関わり、不安が出てきたら受け止める。治療を続けるための信頼関係につながる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "離婚への恐れを動機づけに使うと、圧力や不安を強め、本人自身が回復を望む気持ちが育ちにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "依存症では問題を認めにくい（否認）。過去の問題を避け続けると振り返りができない。時期と関係性をみながら向き合えるように支える。"
+     }
+    ],
+    "key_points": [
+     "入院初期の過剰な頑張りや「もう大丈夫」は、そのまま順調とは受け取らない。",
+     "対応は支持的に。励ましや圧力を強めない。",
+     "依存症には否認があり、再飲酒も起こりうる。長く治療を続ける支援が大切。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "依存症の否認と再発",
+     "note": "依存症の人は、自分では問題を認めにくいことが多い。借金や家族の不和などの問題を軽くみたり、指摘されて攻撃的になったりすることもある。再発は意志の弱さではなく病気の特徴とされ、治療の再開と継続が重視される。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「依存症」https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5（本文を確認）"
+    },
+    {
+     "topic": "耐性・精神依存・身体依存",
+     "note": "同じ量では効きにくくなる耐性、酒を強く欲しがる精神依存、やめると不眠・発汗・手のふるえ・不安などが出る身体依存が進むと、飲酒をコントロールできなくなる。重い離脱症状では幻覚やけいれんも起こる。",
+     "reference": "厚生労働省 e-ヘルスネット「アルコールと依存」https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html（本文を確認）"
+    },
+    {
+     "topic": "リハビリテーションと自助グループ",
+     "note": "個人や集団の心理療法と医学的な管理を組み合わせ、飲酒のきっかけになる場面を避ける方法を学ぶ。断酒には家族や友人の支えも大切。自助グループや家族向けの会があり、薬は相談支援の代わりではなく併せて使う。",
+     "reference": "MSD Manual Professional 'Alcohol Use Disorders and Rehabilitation' https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-use-disorders-and-rehabilitation（本文を確認、英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou11-15national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後11～15】- 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=915",
+     "title": "第53回作業療法士国家試験 午後15｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5",
+     "title": "依存症（こころの情報サイト／国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+     "title": "アルコールと依存（e-ヘルスネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-use-disorders-and-rehabilitation",
+     "title": "Alcohol Use Disorders and Rehabilitation（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "意欲的に参加しているので「ほめてもっと頑張らせる」を選びやすい。意欲の中身（離婚の回避、問題の軽視）を考える。",
+   "memory_tip": "「増やさない・追い込まない・脅さない・避け続けない、支えて受け止める」。"
+  }
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学概論／疾患の病因",
+    "神経内科学／神経疾患の原因"
+   ],
+   "stem": "疾患と病因の組合せで正しいのはどれか。",
+   "choices": [
+    "Creutzfeldt-Jakob病感染",
+    "Parkinson病脱髄",
+    "肝性脳症神経変性",
+    "正常圧水頭症血行障害",
+    "多発性硬化症腫瘍"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Creutzfeldt-Jakob病（CJD）は、プリオンと呼ばれる感染因子（異常プリオン蛋白）が原因の病気で、「感染」との組合せが正しい。ほかの4つは、病因をほかの疾患の病因と入れかえた誤りの組合せになっている。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "CJDの原因は、プリオンと呼ばれる感染因子で、その本体は異常プリオン蛋白と考えられている。角膜・硬膜の移植で人から人へうつった例（医原性）もある。ただし多くは孤発性で、日常生活でうつる病気ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Parkinson病の病因は脱髄ではなく神経変性。中脳黒質のドパミン神経細胞が減っていく（α-シヌクレインの蓄積が関わると考えられている）。脱髄が病因なのは多発性硬化症。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝性脳症は神経変性ではなく、代謝の異常による。肝臓で処理されるはずのアンモニアなどが、門脈から大循環へ流れこんで脳に働く。きっかけを取りのぞけば多くは回復する（可逆的）点も、神経変性と違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正常圧水頭症の病因は血行障害ではなく、脳脊髄液の循環・吸収の障害。脳室が拡大し、歩行障害・認知障害・尿失禁が出る。シャント術で改善が期待できる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多発性硬化症の病因は腫瘍ではなく、中枢神経の脱髄。自己免疫の関与が有力と考えられ、病変が中枢神経のあちこちに、時期をずらして起こり、再発と寛解をくり返す。"
+     }
+    ],
+    "key_points": [
+     "CJD＝プリオン（感染因子）による病気。急速に進む認知症とミオクローヌスが特徴。",
+     "Parkinson病＝黒質ドパミン神経の変性、多発性硬化症＝中枢神経の脱髄。",
+     "肝性脳症＝アンモニアなどによる代謝性の脳症（多くは可逆的）。",
+     "正常圧水頭症＝髄液の循環・吸収障害。三徴は歩行障害・認知障害・尿失禁。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "プリオン病（CJD）の種類",
+     "note": "CJDは、家族歴のない孤発性が多い。ほかに、プリオン蛋白遺伝子の変異による遺伝性、角膜や硬膜の移植による医原性、牛海綿状脳症（BSE）との関連が疑われる変異型がある。感染予防のため献血はできないが、日常生活で特別な注意は要らないとされる。",
+     "reference": "難病情報センター「プリオン病（1）クロイツフェルト・ヤコブ病（指定難病23）」 https://www.nanbyou.or.jp/entry/80"
+    },
+    {
+     "topic": "Parkinson病の病態",
+     "note": "中脳の黒質にあるドパミン神経細胞が減り、ドパミンが足りなくなって動きにくさやふるえが出る。神経細胞の中にα-シヌクレインが集まって固まることが関わると考えられている。多くは遺伝しないが、若年発症の一部で原因遺伝子が見つかることがある。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」 https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "多発性硬化症の病態",
+     "note": "炎症で髄鞘がこわれる脱髄が、中枢神経のあちこちに斑状に起こる（脱髄斑）。自己免疫説が有力で、再発と寛解をくり返す。視神経脊髄炎（NMOSD）はAQP4抗体が関わり、MSとは別の病態として扱われる。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」 https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "正常圧水頭症と肝性脳症",
+     "note": "正常圧水頭症は、くも膜顆粒での髄液の吸収障害が考えられており、くも膜下出血・髄膜炎・頭部外傷のあとに起こる続発性と、原因不明の特発性がある。肝性脳症は、肝臓で解毒されるはずの物質（アンモニアなど）が大循環に入って脳に働くもので、感染・脱水・消化管出血などがきっかけになり、ラクツロースなどで治療する。",
+     "reference": "MSD Manual Professional: Normal-Pressure Hydrocephalus https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus、MSD Manual Professional: Hepatic Encephalopathy (Portosystemic Encephalopathy) https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-expmanation-pm/",
+     "title": "第58回（R5）PT・OT共通問題 午後76〜80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B076",
+     "title": "第58回PT国試 午後第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2378",
+     "title": "第58回OT国試 午後76（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/80",
+     "title": "難病情報センター「プリオン病（1）クロイツフェルト・ヤコブ病（指定難病23）」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "難病情報センター「パーキンソン病（指定難病6）」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+     "title": "MSD Manual Professional: Normal-Pressure Hydrocephalus",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy",
+     "title": "MSD Manual Professional: Hepatic Encephalopathy (Portosystemic Encephalopathy)",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱髄」はParkinson病ではなく多発性硬化症、「神経変性」は肝性脳症ではなくParkinson病、というように、病因が別の疾患と入れかえてある。疾患名だけでなく、病因の言葉が正しい疾患に付いているかを見る。",
+   "memory_tip": "病因のことばごとに代表疾患を1つずつ結びつけておく（感染＝CJD、変性＝Parkinson病、脱髄＝多発性硬化症、代謝＝肝性脳症、髄液の循環障害＝正常圧水頭症）。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "画像診断／頭部CT",
+    "神経内科学／脳血管障害"
+   ],
+   "stem": "頭部単純CTで低吸収域として描出されるのはどれか。",
+   "choices": [
+    "くも膜下出血",
+    "脳梗塞慢性期",
+    "脳出血急性期",
+    "急性硬膜下血腫",
+    "脈絡叢の石灰化"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "頭部単純CTでは、新しい血液と石灰化は白く（高吸収域）、水に近いものは黒く（低吸収域）写る。脳梗塞の慢性期は、壊死した組織が液状になり髄液に近い成分に置きかわるため低吸収域になる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "くも膜下出血は、急性期には脳底槽やシルビウス裂、脳溝に沿って白い高吸収域として写る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "梗塞した脳組織は液化壊死をおこし、時間がたつと髄液に近い成分に置きかわる。そのためCTでは境界のはっきりした低吸収域になる。発症から数時間はCTでほとんど変化が見えないことも合わせて覚える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "急性期の脳内出血（血腫）は高吸収域。血腫は日がたつにつれて吸収され、等吸収、低吸収へと変わっていく。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "急性硬膜下血腫も急性期の血液なので高吸収域。脳の表面に沿った三日月型が典型（凸レンズ型は急性硬膜外血腫）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "石灰化はカルシウムの沈着で、骨と同じようにX線を強く吸収するため高吸収域になる。脈絡叢や松果体は、病気でなくても石灰化がみられやすい部位。"
+     }
+    ],
+    "key_points": [
+     "単純CTで高吸収（白）：急性期の出血（脳出血・くも膜下出血・硬膜下/硬膜外血腫）、石灰化、骨。",
+     "単純CTで低吸収（黒）：髄液、脳梗塞（発症から時間がたったもの）、浮腫、脂肪・空気。",
+     "脳梗塞は超急性期にはCTで見えにくく、時間とともに低吸収域がはっきりする。",
+     "血腫は時間とともに高吸収→等吸収→低吸収へ変わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CT値（Hounsfield単位）のめやす",
+     "note": "水を0、空気を−1000とした値で、髄液は約+15、白質は+20〜+30、灰白質は+37〜+45、固まった血液は+50〜+75、骨は数百以上とされる（めやすの値）。脳より値が高いものが高吸収（白）、低いものが低吸収（黒）に見える。",
+     "reference": "Wikipedia: Hounsfield scale https://en.wikipedia.org/wiki/Hounsfield_scale"
+    },
+    {
+     "topic": "脳梗塞のCT所見の時間変化",
+     "note": "発症から数時間はCTで変化がわかりにくく、皮質と白質の境目のぼやけなどの早期の変化がみられることがある。中〜大きな梗塞は、6〜12時間ほどで低吸収域として見えはじめる。小さなラクナ梗塞はMRIでしか見えないこともある。",
+     "reference": "MSD Manual Professional: Ischemic Stroke https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    },
+    {
+     "topic": "硬膜下血腫と硬膜外血腫",
+     "note": "急性硬膜下血腫は高吸収で、脳の表面に沿った三日月型。時間がたつと濃度が下がり、数日〜2週ごろに脳と同じくらい（等吸収）になって見落としやすく、慢性期には低吸収になる。急性硬膜外血腫は凸レンズ型が典型。",
+     "reference": "Wikipedia: Subdural hematoma https://en.wikipedia.org/wiki/Subdural_hematoma"
+    },
+    {
+     "topic": "くも膜下出血のCT",
+     "note": "単純CTが第一選択で、脳底槽や脳溝に白い血液が広がって見える。発症から6時間以内ならCTでほとんどが見つかるが、時間がたつと見えにくくなり、腰椎穿刺などが必要になることがある。",
+     "reference": "Wikipedia: Subarachnoid hemorrhage https://en.wikipedia.org/wiki/Subarachnoid_hemorrhage"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-expmanation-pm/",
+     "title": "第58回（R5）PT・OT共通問題 午後76〜80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B077",
+     "title": "第58回PT国試 午後第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2379",
+     "title": "第58回OT国試 午後77（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "MSD Manual Professional: Ischemic Stroke",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Liquefactive_necrosis",
+     "title": "Wikipedia: Liquefactive necrosis",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hounsfield_scale",
+     "title": "Wikipedia: Hounsfield scale",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+     "title": "Wikipedia: Subdural hematoma",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subarachnoid_hemorrhage",
+     "title": "Wikipedia: Subarachnoid hemorrhage",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intracerebral_hemorrhage",
+     "title": "Wikipedia: Intracerebral hemorrhage",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primary_familial_brain_calcification",
+     "title": "Wikipedia: Primary familial brain calcification",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「出血は白、梗塞は黒」と覚えるだけでなく、時期に注意する。出血も慢性期には低吸収になり、梗塞は超急性期にはまだ低吸収として見えないことが多い。この問題では「慢性期」「急性期」の言葉が決め手になる。",
+   "memory_tip": "CTの白黒は「X線をどれだけ吸収するか」で決まると考える。骨・カルシウム・固まった血液は吸収が強くて白、水（髄液）に近いものは吸収が弱くて黒。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "病理学概論／腫瘍",
+    "病理学概論／良性腫瘍と悪性腫瘍"
+   ],
+   "stem": "良性腫瘍と比較した悪性腫瘍の特徴はどれか。",
+   "choices": [
+    "被膜を有する。",
+    "発育速度は遅い。",
+    "浸潤性に発育する。",
+    "細胞の分化度が高い。",
+    "細胞の核分裂が少ない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "悪性腫瘍は、周りの組織にしみこむように入りこんで（浸潤性に）増え、血管やリンパ管を通って転移する。良性腫瘍は被膜に包まれ、周りを押しのけるように（膨張性に）大きくなる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "被膜をもつのは良性腫瘍の特徴。悪性腫瘍は被膜をもたないことが多く、周りとの境界がはっきりしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "発育が遅いのは良性腫瘍。悪性腫瘍は一般に発育が速い（ただし例外はある）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "浸潤性の発育は悪性腫瘍のいちばんの特徴。周りの組織や血管・リンパ管に入りこみながら増え、転移の原因にもなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "分化度が高い（正常の細胞に似ている）のは良性腫瘍。悪性腫瘍は分化度が低く、細胞の形の乱れ（異型性）が強い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "核分裂が少ないのは良性腫瘍。悪性腫瘍は核分裂像が多く、異常な核分裂もみられる。"
+     }
+    ],
+    "key_points": [
+     "良性＝被膜あり・膨張性発育・発育が遅い・分化度が高い・核分裂が少ない・転移しない。",
+     "悪性＝被膜なし・浸潤性発育・発育が速い・分化度が低い・核分裂が多い・転移する。",
+     "良性と悪性を分けるいちばんの決め手は「浸潤（と転移）」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腫瘍の悪性度（グレード）と分化度",
+     "note": "顕微鏡で見て細胞が正常に近いものを高分化（グレード1・低悪性度）、正常から遠いものを低分化・未分化（グレード3〜4・高悪性度）という。正常に近いほど、ゆっくり増えて広がりにくい。",
+     "reference": "National Cancer Institute: Tumor Grade https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-grade"
+    },
+    {
+     "topic": "浸潤と転移",
+     "note": "悪性腫瘍（がん）は周りの組織へ広がる（浸潤）だけでなく、体の離れた場所へ移って新しい腫瘍をつくる（転移）。良性腫瘍は大きくなることはあっても周りへ浸潤せず、取りのぞけば多くは再発しない。大きさだけでは良性・悪性を区別できない。",
+     "reference": "National Cancer Institute: What Is Cancer? https://www.cancer.gov/about-cancer/understanding/what-is-cancer、Wikipedia: Benign tumor https://en.wikipedia.org/wiki/Benign_tumor"
+    },
+    {
+     "topic": "核分裂（分裂指数）",
+     "note": "細胞のうち分裂中のものの割合を分裂指数といい、がんでは正常組織より高くなりやすい。多くのがんで、生存や化学療法への反応を予測する手がかりの1つとされている。",
+     "reference": "Wikipedia: Mitotic index https://en.wikipedia.org/wiki/Mitotic_index"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-expmanation-pm/",
+     "title": "第58回（R5）PT・OT共通問題 午後76〜80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B078",
+     "title": "第58回PT国試 午後第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2380",
+     "title": "第58回OT国試 午後78（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/understanding/what-is-cancer",
+     "title": "National Cancer Institute: What Is Cancer?",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-grade",
+     "title": "National Cancer Institute: Tumor Grade",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Benign_tumor",
+     "title": "Wikipedia: Benign tumor",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mitotic_index",
+     "title": "Wikipedia: Mitotic index",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「分化度が高い」を「悪性度が高い」と取りちがえやすい。分化度が高い＝正常な細胞に近い＝良性寄り、と逆向きになる。",
+   "memory_tip": "良性と悪性の特徴は、ほとんどが正反対の対（被膜あり⇔なし、遅い⇔速い、高分化⇔低分化、少ない⇔多い、膨張性⇔浸潤性）になっていると整理する。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／記憶の分類",
+    "評価学／記憶の検査"
+   ],
+   "stem": "即時記憶と関連があるのはどれか。",
+   "choices": [
+    "数字の順唱を行わせる。",
+    "以前の社会的な事件を思い出させる。",
+    "「結婚したのは何歳のときですか」と質問する。",
+    "「昨夜の夕食のおかずは何でしたか」と質問する。",
+    "いったん覚えてもらった言葉を3分後に思い出させる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "即時記憶は、聞いた情報を間をおかずにすぐ再生する、数秒〜1分ほどの記憶。数字の順唱（聞いた数字をそのまま言い返す）は、その代表的な検査である。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "数字の順唱は、提示された数字をすぐに同じ順で言い返す課題で、即時記憶（覚えておける量＝記憶範囲）を調べる代表的な方法。逆唱は同じ課題を逆順で行い、より難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "以前の社会的な出来事を思い出させるのは、何年も前の記憶を問う質問で、遠隔記憶（長期記憶）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "結婚した年齢は、自分の過去の生活の出来事を問う質問で、遠隔記憶（長期記憶のうちエピソード記憶）にあたる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "昨夜の夕食は、前日の出来事を思い出させる質問で、近時記憶にあたる（長期記憶の一部として扱う資料もある）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "いったん覚えた言葉を、間に別のことをはさんで数分後に思い出させるのは遅延再生で、近時記憶の検査。直後に言い返させる部分だけが即時記憶（注意）の確認になる。"
+     }
+    ],
+    "key_points": [
+     "即時記憶：数秒〜1分程度。間に別の課題をはさまない（例：数字の順唱・逆唱）。",
+     "近時記憶：数分〜数日（例：3語を数分後に再生、昨日の食事）。",
+     "遠隔記憶：それより前の、数週〜数年以上の記憶（例：社会的な事件、結婚した年齢）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "記憶範囲（数字の順唱・逆唱）",
+     "note": "記憶範囲は、提示された項目をすぐに正しい順で言い返せる最大の長さ。数字を使う数唱は、意味や親しみやすさの影響を受けにくく、最もよく使われる。逆唱は逆順で言う、より難しい課題で、作業記憶の働きも求められる。",
+     "reference": "Wikipedia: Memory span https://en.wikipedia.org/wiki/Memory_span"
+    },
+    {
+     "topic": "診察での記憶の確かめ方",
+     "note": "まず3つの言葉をすぐに言い返してもらい、注意が保たれていることを確かめる。そのあと2〜5分ほどして同じ3つを思い出してもらうと、近時（短期）記憶を調べられる。昔のことを尋ねる質問で、遠隔（長期）記憶をみる。",
+     "reference": "MSD Manual Professional: How to Assess Mental Status https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status"
+    },
+    {
+     "topic": "記憶の分類と呼び方の違い",
+     "note": "臨床の神経心理学では、保持の時間で即時記憶・近時記憶・遠隔記憶に分ける。一方、心理学の分け方では短期記憶・長期記憶（長期記憶はさらにエピソード記憶・意味記憶・手続き記憶など）を使う。国試では、同じ課題が別の名前で書かれることがあるので、両方の分け方を対応させて覚えるとよい。",
+     "reference": "MSD Manual Professional: How to Assess Mental Status https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status、Wikipedia: Memory span https://en.wikipedia.org/wiki/Memory_span（分類の対応づけは、解説サイト3つの記載をあわせて整理）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-expmanation-pm/",
+     "title": "第58回（R5）PT・OT共通問題 午後76〜80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B079",
+     "title": "第58回PT国試 午後第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2381",
+     "title": "第58回OT国試 午後79（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Memory_span",
+     "title": "Wikipedia: Memory span",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+     "title": "MSD Manual Professional: How to Assess Mental Status",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "3分後の再生（遅延再生）は「短い時間だから即時記憶」と思いやすいが、間をおいて思い出させる時点で近時記憶の検査になる。記憶の分け方は、臨床では「即時・近時・遠隔」、心理学では「短期・長期」が使われ、資料によって同じ課題の呼び方が違うことがある（例：3分後の再生を近時記憶とも、長期記憶とも書く）。",
+   "memory_tip": "「すぐに言い返す＝即時」「少し間をおく＝近時」「ずっと昔＝遠隔」と、思い出すまでの時間の長さで並べて考える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "保健医療福祉／自殺の統計",
+    "公衆衛生／人口動態"
+   ],
+   "stem": "我が国の自殺死亡率において年齢階級別で最も高いのはどれか。",
+   "choices": [
+    "20歳代",
+    "30歳代",
+    "40歳代",
+    "50歳代",
+    "60歳代"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "国の統計（警察庁の自殺統計をもとにした厚生労働省の集計）で、年齢階級別の自殺死亡率は、出題前の令和3年も、その翌年の令和4年も、50歳代がいちばん高かった。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "20歳代は令和3年に前年より大きく上がり、50歳代に近い水準になったが、50歳代よりは低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "30歳代は、20〜60歳代の中では低いほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "40歳代は率が高めだが、50歳代には届かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "令和3年の年齢階級別自殺死亡率は、50歳代が全年齢階級の中で最も高い（グラフでおよそ21）。自殺者数（人数）でも50歳代が最も多かった。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "60歳代は令和3年に前年より下がっており、50歳代より低い。"
+     }
+    ],
+    "key_points": [
+     "自殺死亡率＝人口10万人あたりの自殺者数。令和3年の総数は16.8（男性22.9、女性11.0）。",
+     "年齢階級別の自殺死亡率は、令和3年・令和4年とも50歳代が最も高い。",
+     "「率」と「人数」は別もの。この問題は率を問うている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自殺死亡率の定義と全体の数",
+     "note": "自殺死亡率は人口10万人あたりの自殺者数。令和3年の自殺者数は21,007人、自殺死亡率は16.8で、男性は女性の約2.1倍だった。令和4年の自殺者数は21,881人で、前年より874人増えた。",
+     "reference": "厚生労働省・警察庁「令和3年中における自殺の状況」第1章 自殺の概況 https://www.mhlw.go.jp/content/R3kakutei01.pdf、厚生労働省・警察庁「令和4年中における自殺の状況」第1章 自殺の概況 https://www.mhlw.go.jp/content/R4kakutei01.pdf"
+    },
+    {
+     "topic": "年齢階級別の自殺死亡率の推移",
+     "note": "平成24年から令和4年までのグラフで、50歳代は一貫して最も高い線になっている。令和3年は20歳代と50歳代が前年より大きく上がり（それぞれ0.9、0.8ポイント）、令和4年は50歳代と60歳代が大きく上がった（2.1、1.2ポイント）。",
+     "reference": "厚生労働省・警察庁「令和3年中における自殺の状況」第1章 自殺の概況 https://www.mhlw.go.jp/content/R3kakutei01.pdf、厚生労働省・警察庁「令和4年中における自殺の状況」第1章 自殺の概況 https://www.mhlw.go.jp/content/R4kakutei01.pdf（年次推移のグラフを画像で確認。年齢別の細かい数値はグラフからの読み取り）"
+    },
+    {
+     "topic": "自殺の原因・背景",
+     "note": "自殺の多くは、健康問題・経済や生活の問題・家庭問題・勤務問題などが重なり、連鎖する中で起きるとされる。1つの原因だけで説明しないことが、統計を読むときの前提になっている。",
+     "reference": "厚生労働省・警察庁「令和3年中における自殺の状況」第1章 自殺の概況 https://www.mhlw.go.jp/content/R3kakutei01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot76-80national-expmanation-pm/",
+     "title": "第58回（R5）PT・OT共通問題 午後76〜80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B080",
+     "title": "第58回PT国試 午後第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2382",
+     "title": "第58回OT国試 午後80（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/R3kakutei01.pdf",
+     "title": "厚生労働省・警察庁「令和3年中における自殺の状況」第1章 自殺の概況",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/R4kakutei01.pdf",
+     "title": "厚生労働省・警察庁「令和4年中における自殺の状況」第1章 自殺の概況",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「自殺者数（人数）」と「自殺死亡率（人口あたりの割合）」を混同しない。また統計は年によって変わるので、何年のデータかを意識する（令和5年以降の値は、ここでは確認していない）。",
+   "memory_tip": "働き盛りの中高年（50歳代）が率の山、と整理する。若い世代は率では50歳代より低いが、近年上がっている点もあわせて覚える。"
+  }
+ ]
+}

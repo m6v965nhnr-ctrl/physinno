@@ -1,0 +1,593 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "運動生理学／運動負荷試験",
+    "生理学／一回拍出量"
+   ],
+   "stem": "健常成人に対して自転車エルゴメーターを用いて10 Wattsから開始し、1分間に15 Watts増加させるランプ負荷法で自覚的最大運動強度まで運動負荷を行った。その際の呼吸循環代謝指標の変化を図に示す。縦軸は一回拍出量、横軸は時間経過を示す。一回拍出量の変化を示すのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "一回拍出量は、運動を始めると増えるが、中等度の強さ（教科書的には最大酸素摂取量の40%前後）で頭打ちになり、その後はほぼ横ばいになる。運動の後半に心拍出量を増やすのは、おもに心拍数の増加である。立ち上がってから平らになるグラフ1が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "運動開始とともに上がり、途中から横ばいになる形。一回拍出量の典型的な変化（増加→頭打ち）に一致する。心拍数が上がると拡張期が短くなり、心室に血液がたまる時間が減るため、それ以上増えにくくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "はじめはゆるやかに増え、途中の折れ点から急に増える形。一回拍出量は逆に途中から増え方が鈍るので合わない。このような折れ曲がりは、無酸素性作業閾値を超えたあとの換気に関わる指標の説明に使われる（どの指標に当てはめるかは資料により説明が違う）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前半はほとんど変わらず、後半に急に増える形。一回拍出量はむしろ前半に増えるので合わない。後半に急増する形は、閾値を超えたあとの血中乳酸などの説明に使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "増え方はゆるやかになるものの、運動終了まで増え続ける形。教科書的な一回拍出量は中等度で頭打ちになるので、この問題では誤り。なお、鍛えた人などでは最大まで増え続けるという報告もあり、頭打ちは「典型像」として覚える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "運動の強さに比例して直線的に増え続ける形。ランプ負荷でこのように増えるのは心拍数や酸素摂取量であり、一回拍出量ではない。"
+     }
+    ],
+    "key_points": [
+     "心拍出量＝一回拍出量×心拍数。",
+     "一回拍出量：運動初期に増え、中等度（最大酸素摂取量の40%前後）で頭打ち。",
+     "心拍数・酸素摂取量：ランプ負荷ではほぼ直線的に増える。",
+     "高強度での心拍出量の増加は、おもに心拍数の増加による。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心拍出量と一回拍出量",
+     "note": "心拍出量は一回拍出量と心拍数のかけ算。安静時の成人の一回拍出量はおよそ70mL（55〜100mL）とされる。心拍数がとても速くなると拡張期が短くなり、心室が満たされる時間が足りなくなって、一回拍出量はやがて減る。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac Physiology https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    },
+    {
+     "topic": "Frank-Starlingの法則（前負荷）",
+     "note": "収縮の前に心室の筋が引き伸ばされる（拡張末期容積が大きい）ほど、収縮が強くなり一回拍出量が増える。運動初期に一回拍出量が増えるのは、静脈還流の増加と収縮力の増強による。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac Physiology https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    },
+    {
+     "topic": "一回拍出量の頭打ちは本当に起こるか",
+     "note": "従来は、漸増運動で一回拍出量は最大酸素摂取量の40%で頭打ちになるとされてきた。一方で、鍛えた人でも鍛えていない人でも最大まで増え続けたという研究もあり、トレーニング歴・年齢・性別の影響が考えられている。国試では従来の「頭打ち」の型で問われる。",
+     "reference": "Vella CA, Robergs RA. A review of the stroke volume response to upright exercise in healthy subjects. Br J Sports Med 2005;39:190-195（PubMed抄録のみ確認）https://pubmed.ncbi.nlm.nih.gov/15793084/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku11-15national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A011",
+     "title": "第56回PT国試 午前第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A011.html",
+     "title": "第56回PT 午前11（理由まで解く国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15793084/",
+     "title": "Vella CA, Robergs RA. A review of the stroke volume response to upright exercise in healthy subjects. Br J Sports Med 2005（PubMed抄録）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "title": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac Physiology",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "グラフ4も「上がって伸びが鈍る」形なので1と迷いやすい。一回拍出量は中等度で平らになる（横ばい）のが決め手で、終了まで増え続ける4は選ばない。グラフに数値がないので、形だけで判断する。",
+   "memory_tip": "「心拍数と酸素摂取量は直線、一回拍出量は早めに平ら、乳酸・換気は閾値から急カーブ」と、形を3種類に分けて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q11-1.webp"
+   ]
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "運動学／トルク（力のモーメント）",
+    "運動療法／等尺性筋力増強"
+   ],
+   "stem": "図に示す方法で股関節に30Nmの外転トルクを生じさせる等尺性筋力増強運動を行った。作用点Bの力として正しいのはどれか。",
+   "choices": [
+    "5.1kgf",
+    "10.2kgf",
+    "15.3kgf",
+    "20.4kgf",
+    "25.5 kgf"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "トルク＝力×モーメントアーム（回転の中心から力の作用線までの距離）なので、力＝30Nm÷0.3m＝100N。1kgf≒9.8Nより、100÷9.8≒10.2kgfで、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "5.1kgfは約50N。50N×0.3m＝15Nmで、必要な30Nmの半分しかない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "10.2kgfは約100N。100N×0.3m＝30Nmで、条件に一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "15.3kgfは約150N。150N×0.3m＝45Nmとなり、30Nmより大きすぎる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "20.4kgfは約200N。200N×0.3m＝60Nmとなり、30Nmの2倍。距離を半分（15cm）と取り違えたときの値。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "25.5kgfは約250N。250N×0.3m＝75Nmとなり、大きすぎる。"
+     }
+    ],
+    "key_points": [
+     "トルク（Nm）＝力（N）×モーメントアーム（m）。力＝トルク÷距離。",
+     "cmはmに直す（30cm＝0.3m）。",
+     "1kgf＝9.80665N（≒9.8N）。Nをkgfにするには9.8で割る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "トルクとモーメントアーム",
+     "note": "トルクは回転させる働きの大きさで、τ＝rFsinθ。回転の中心から力の作用線までの最短距離（モーメントアーム）に力をかけたものと同じ。SI単位はN・m。図のように力が肢節に直角にかかる場合は、中心からの距離がそのままモーメントアームになる。",
+     "reference": "OpenStax College Physics 2e, 9.2 The Second Condition for Equilibrium https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium"
+    },
+    {
+     "topic": "kgfとNの換算",
+     "note": "1kgf（重量キログラム）は9.80665N。国試の計算では9.8Nとして扱うことが多い。筋力計の表示がkgfかNかで数値が約10倍変わるので、単位を必ず確かめる。",
+     "reference": "NIST Guide to the SI, Appendix B.8 https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+     "topic": "抵抗をかける位置と必要な力",
+     "note": "同じトルクを出すなら、作用点が関節から遠いほど必要な力は小さく、近いほど大きくなる（力＝トルク÷距離）。徒手抵抗やベルトの位置を変えると、同じ筋に同じトルクを求めても、かける力の大きさが変わる。",
+     "reference": "OpenStax College Physics 2e, 9.2 The Second Condition for Equilibrium https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku11-15national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A012",
+     "title": "第56回PT国試 午前第12問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A012.html",
+     "title": "第56回PT 午前12（理由まで解く国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium",
+     "title": "OpenStax College Physics 2e, 9.2 The Second Condition for Equilibrium",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+     "title": "NIST Guide to the SI, Appendix B.8: Factors for Units Listed Alphabetically",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "単位の取り違えが最大のひっかけ。30cmを0.3mに直さない、Nとkgfを換算しない、の2つでずれた値が選択肢に並ぶ。答えを出したら、選択肢の値をNに直して×0.3mで30Nmに戻るか確かめると安全。",
+   "memory_tip": "「トルクは力と腕の長さのかけ算」。答えを出したら、逆にかけ算して元のトルクに戻るかで検算する。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "運動学／異常歩行",
+    "評価学／歩行分析"
+   ],
+   "stem": "歩行パターンを図に示す。筋力低下を生じている筋はどれか。",
+   "choices": [
+    "下腿三頭筋",
+    "前脛骨筋",
+    "大殿筋",
+    "中殿筋",
+    "長内転筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は横から見た歩行で、色のついた脚で体重を支える立脚期に、体幹を後ろへ反らせている。股関節伸筋である大殿筋が弱いと、立脚初期に股関節が曲がって崩れるのを防げないため、体幹を後ろへ倒して重心線を股関節の後ろに通し、股関節を伸展位に保つ（大殿筋歩行）。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腿三頭筋は足関節の底屈筋。弱いと立脚後期の蹴り出しが弱くなり、踵が上がりにくい歩き方（踵足歩行）になる。体幹を後ろへ反らせる歩き方ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前脛骨筋は足関節の背屈筋。弱いと遊脚期につま先が垂れるため、脚を高く上げる鶏歩（steppage gait）になり、踵接地後に足底がパタンと床を打つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "大殿筋は股関節の主な伸筋で、立脚初期に股関節が屈曲へ崩れるのを止める。弱いと体幹を後方へ傾け、重力で股関節を伸展させて代わりに支える。図の立脚期の体幹後傾と一致する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中殿筋は股関節の外転筋。弱いと立脚側と反対の骨盤が下がる（Trendelenburg徴候）、または体幹を立脚側へ傾ける（Duchenne歩行）。どちらも前額面（左右方向）の異常で、図のような後ろへの反りではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長内転筋は股関節の内転筋。立脚初期に股関節を伸展位に保つ役割は大殿筋が担い、長内転筋の筋力低下で体幹が後ろへ反ることはない。"
+     }
+    ],
+    "key_points": [
+     "立脚期に体幹が後ろへ反る→大殿筋の筋力低下（大殿筋歩行）。",
+     "立脚期に体幹が立脚側へ傾く／反対側の骨盤が下がる→中殿筋の筋力低下（Duchenne・Trendelenburg）。",
+     "遊脚期に脚を高く上げる→前脛骨筋の筋力低下（鶏歩）。",
+     "蹴り出しが弱い→下腿三頭筋の筋力低下。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大殿筋のはたらき",
+     "note": "大殿筋はヒトの股関節の主な伸筋で、前かがみから体を起こすときに骨盤を後ろへ引く強い力を出す。歩行では立脚初期に働き、股関節が屈曲方向に崩れるのを防ぐ。",
+     "reference": "Wikipedia（英語版）Gluteus maximus https://en.wikipedia.org/wiki/Gluteus_maximus"
+    },
+    {
+     "topic": "Trendelenburg歩行",
+     "note": "股関節外転筋（中殿筋・小殿筋）が弱いと、片脚立ちで骨盤を水平に保てず、反対側の骨盤が下がる。代償として体幹を弱い側（立脚側）へ傾けて重心を支持脚の上に寄せる歩き方もある（国内ではDuchenne歩行と呼ぶことが多い）。",
+     "reference": "Wikipedia（英語版）Trendelenburg gait https://en.wikipedia.org/wiki/Trendelenburg_gait"
+    },
+    {
+     "topic": "鶏歩（steppage gait）",
+     "note": "背屈ができない下垂足では、つま先が床に引っかからないよう、脚をふだんより高く持ち上げて歩く。深腓骨神経の障害などで起こる。骨盤周りの筋が弱いと、左右に揺れる動揺性歩行になる。",
+     "reference": "MSDマニュアル プロフェッショナル版 How to Assess Gait, Stance, and Coordination https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-gait-stance-and-coordination、Wikipedia（英語版）Steppage gait https://en.wikipedia.org/wiki/Steppage_gait"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku11-15national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A013",
+     "title": "第56回PT国試 午前第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A013.html",
+     "title": "第56回PT 午前13（理由まで解く国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_maximus",
+     "title": "Gluteus maximus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trendelenburg_gait",
+     "title": "Trendelenburg gait（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-gait-stance-and-coordination",
+     "title": "How to Assess Gait, Stance, and Coordination（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Steppage_gait",
+     "title": "Steppage gait（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「体幹が傾く＝中殿筋」と短絡しやすい。中殿筋は左右（前額面）への傾き、大殿筋は前後（矢状面）で後ろへの反り。図が横から見たものか、前後から見たものかをまず確かめる。",
+   "memory_tip": "股関節の伸筋が弱ければ体幹を後ろへ、外転筋が弱ければ体幹を立脚側へ。どちらも「弱い筋の代わりに体幹の重さで関節を支える」と考えると、傾く向きが自然に決まる。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "運動療法／関節拘縮",
+    "整形外科／変形性膝関節症"
+   ],
+   "stem": "75歳の女性。左膝痛を訴え、関節可動域が伸展-10°、屈曲95°に制限されている。来院時のエックス線写真（別冊No.3）を別に示す。膝関節拘縮に対する治療で正しいのはどれか。",
+   "choices": [
+    "CPMを行う。",
+    "大腿を固定して伸張を加える。",
+    "疼痛を感じるレベルの矯正力を加える。",
+    "動的膝装具は用いない。",
+    "連続ギプス法では1日ごとに5°ずつ矯正位を強める。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "エックス線写真は左膝の正面像で、内側の関節の隙間（関節裂隙）が狭く、骨のふちに骨棘がみられ、変形性膝関節症による拘縮と考えられる。拘縮を伸ばすときは、動かしたい関節の近位側（ここでは大腿）を固定して遠位側に伸張を加えるのが原則なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CPMは機械で関節を一定の範囲で他動的に動かし続ける方法で、主に人工膝関節置換術などの術後早期に使われる。すでにできあがった拘縮を矯正する主な手段ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "近位側を固定しないと、加えた力が股関節や大腿の動きに逃げてしまう。大腿を固定して下腿を動かすと、膝関節周囲の組織に選択的に伸張がかかる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "痛みを感じるほど強い矯正力は、防御的な筋収縮や組織の損傷・炎症を招く。痛みのない範囲の弱い力を、長い時間かけるのが原則（低負荷・持続伸張）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ばねなどで弱い力を持続的にかける動的膝装具は、低負荷で長時間の伸張を行う手段として拘縮の改善に使われる。「用いない」は誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "連続ギプス法は、毎日ではなく数日〜1週間ほどの間隔で巻き替え、少しずつ矯正位を強めていく方法。1日ごとに5°ずつでは組織が伸張に慣れる時間がなく、皮膚の傷や痛みを招く。間隔や角度の目安は資料により書き方に幅がある。"
+     }
+    ],
+    "key_points": [
+     "拘縮の伸張は「近位を固定して遠位を動かす」。",
+     "力は痛みのない弱い力を、長い時間（低負荷・持続伸張）。",
+     "持続伸張の手段は、徒手・動的装具・連続ギプスなど。",
+     "CPMは主に術後早期に使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低負荷・持続伸張（LLPS）",
+     "note": "膝の屈曲拘縮がある高齢の施設入所者11人で、片脚は弱い力を長時間かける伸張、反対の脚は強い力を短時間かける伸張と他動運動を行い比べた研究では、弱い力を長くかけるほうがよい結果だった。少人数の研究なので、原則を裏づける一例として覚える。",
+     "reference": "Light KE, et al. Low-load prolonged stretch vs. high-load brief stretch in treating knee contractures. Phys Ther 1984;64(3):330-3（PubMed抄録のみ確認）https://pubmed.ncbi.nlm.nih.gov/6366834/"
+    },
+    {
+     "topic": "連続ギプス（キャスティング）",
+     "note": "成人の脳損傷後の関節可動域制限・筋緊張亢進に対するギプスの系統的レビューでは、他動的な可動域を広げる、または失わないための使用にグレードBの推奨がつけられている。一方で、実用性や理論的な前提には議論が多いとされる。",
+     "reference": "Mortenson PA, Eng JJ. The use of casts in the management of joint mobility and hypertonia following brain injury in adults: a systematic review. Phys Ther 2003;83(7):648-58（PubMed抄録のみ確認）https://pubmed.ncbi.nlm.nih.gov/12837126/"
+    },
+    {
+     "topic": "変形性膝関節症",
+     "note": "女性に多く（男女比約1:4）、年齢とともに増える。初期は動き始めの痛み、中期は正座や階段が難しくなり、末期は安静時痛や変形が目立ち、膝が伸びにくくなる。保存療法では大腿四頭筋の筋力訓練・関節可動域訓練、足底板や膝装具、薬物、物理療法が使われる。",
+     "reference": "日本整形外科学会「変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    },
+    {
+     "topic": "CPM（持続的他動運動）",
+     "note": "関節を決まった範囲で機械的に動かし続ける装置で、人工膝関節置換術や前十字靭帯再建術の後などに使われてきた。人工膝関節置換術後については、通常のリハビリに上乗せする効果ははっきりしないとする解析もある。",
+     "reference": "Wikipedia（英語版）Continuous passive motion https://en.wikipedia.org/wiki/Continuous_passive_motion"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku11-15national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A014",
+     "title": "第56回PT国試 午前第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A014.html",
+     "title": "第56回PT 午前14（理由まで解く国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/6366834/",
+     "title": "Light KE, et al. Low-load prolonged stretch vs. high-load brief stretch in treating knee contractures. Phys Ther 1984（PubMed抄録）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12837126/",
+     "title": "Mortenson PA, Eng JJ. The use of casts in the management of joint mobility and hypertonia following brain injury in adults: a systematic review. Phys Ther 2003（PubMed抄録）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Continuous_passive_motion",
+     "title": "Continuous passive motion（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "エックス線写真は病気の背景を示すだけで、正誤は拘縮治療の原則で決まる。「強くかけるほど早く伸びる」「装具は使わない」といった言い切りは誤りを疑う。",
+   "memory_tip": "拘縮の伸張は「固定は近位、力は弱く、時間は長く」。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "整形外科／腰椎椎間板ヘルニア",
+    "神経学／デルマトーム（皮膚分節）"
+   ],
+   "stem": "最も疑われる病変部位はどれか。",
+   "choices": [
+    "L1/2",
+    "L2/3",
+    "L3/4",
+    "L4/5",
+    "L5/S1"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "下腿の後面から足の外側にかけての痛みは、S1神経根の領域に一致する。腰椎のヘルニアはふつう後外側に飛び出し、その椎間の一つ下の神経根を圧迫するので、S1を障害するのはL5/S1のヘルニア。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "L1/2のヘルニアでは主にL2神経根が障害され、症状は鼠径部〜大腿前面の上のほうに出る。下腿後面や足の外側とは合わない。腰椎ヘルニアとしてはまれな高位。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "L2/3ではL3神経根が障害され、症状は大腿前面から膝の内側に出る。本症例の分布とは合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "L3/4ではL4神経根が障害され、下腿内側〜内果の感覚障害、大腿四頭筋の筋力低下、膝蓋腱反射の低下がみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L4/5ではL5神経根が障害され、下腿外側〜足背（母趾側）の感覚障害や、足関節・足趾の背屈筋（前脛骨筋、長母趾伸筋など）の筋力低下がみられる。下腿後面の痛みは典型的でない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "L5/S1ではS1神経根が障害され、下腿後面から足の外側にかけての痛み・感覚障害、アキレス腱反射の低下、下腿三頭筋（足関節底屈）の筋力低下がみられる。L4/5と並ぶ腰椎ヘルニアの好発高位。"
+     }
+    ],
+    "key_points": [
+     "腰椎ヘルニア（後外側型）は、その椎間の一つ下の神経根を圧迫する（L4/5→L5、L5/S1→S1）。",
+     "L4：下腿内側・膝蓋腱反射低下。L5：下腿外側〜足背・母趾背屈の筋力低下。S1：下腿後面〜足外側・アキレス腱反射低下。",
+     "腰椎ヘルニアの大部分はL4/5かL5/S1。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下肢の神経根障害の見分け方",
+     "note": "L4は下腿内側〜足首のしびれと大腿四頭筋・背屈の弱さ、膝蓋腱反射の低下。L5は臀部〜下腿の痛みと下腿前外側・足背の感覚障害、下垂足。S1は下腿後面と臀部の痛み、下腿外側〜足の感覚障害、底屈の弱さ、アキレス腱反射の消失。",
+     "reference": "MSDマニュアル プロフェッショナル版 Nerve Root Disorders (Radiculopathies) https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders"
+    },
+    {
+     "topic": "デルマトームの代表点（下肢）",
+     "note": "感覚検査で使う代表点は、L2が大腿前内側、L3が大腿骨内側上顆、L4が内果、L5が足背の第3中足趾節関節、S1が踵の外側。代表点を覚えると、痛みやしびれの範囲から障害される神経根を推定しやすい。",
+     "reference": "Wikipedia（英語版）Dermatome (anatomy) https://en.wikipedia.org/wiki/Dermatome_(anatomy)"
+    },
+    {
+     "topic": "腰椎椎間板ヘルニアの好発と圧迫される神経根",
+     "note": "腰椎ヘルニアの多く（約95%）はL4/5かL5/S1で起こる。ヘルニアはふつう後外側に出て、その椎間の下で出ていく神経根を圧迫する（例：L4/5でL5）。椎間孔の外側に出るタイプでは障害される神経根が変わることがある。",
+     "reference": "Wikipedia（英語版）Spinal disc herniation https://en.wikipedia.org/wiki/Spinal_disc_herniation"
+    },
+    {
+     "topic": "腰椎椎間板ヘルニアと手術の目安",
+     "note": "神経根の障害が中心の病気で、大部分はL5かS1の神経根が障害される。下肢伸展挙上テストで大腿後面から膝下に痛みが走ることがある。進行する筋力低下や排尿・排便の障害は、手術を考える目安の一つとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Lumbar Disc Herniation https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation、Nerve Root Disorders https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku11-15national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A015",
+     "title": "第56回PT国試 午前第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A015.html",
+     "title": "第56回PT 午前15（理由まで解く国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders",
+     "title": "Nerve Root Disorders (Radiculopathies)（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation",
+     "title": "Lumbar Disc Herniation（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinal_disc_herniation",
+     "title": "Spinal disc herniation（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dermatome_(anatomy)",
+     "title": "Dermatome (anatomy)（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により15、16の問いに答えよ。45歳の女性。3日前、自宅で荷物を持ち上げた際に、腰部と左下腿の後面から足背外側部にかけての強い痛みがあった。安静にしていたが、疼痛が軽快しないため受診し、腰椎椎間板ヘルニアと診断された。",
+   "trap": "「足背」という言葉だけを見るとL5（L4/5）を選びやすい。下腿の「後面」と足の「外側」がそろえばS1。痛みの分布は個人差が大きく、実際の臨床では反射や筋力とあわせて判断する。",
+   "memory_tip": "腰椎は「椎間の数字の下の神経根」。L5/S1ならS1。S1は「後ろ（下腿後面）と外側（足の外側）とアキレス腱」とまとめる。"
+  }
+ ]
+}

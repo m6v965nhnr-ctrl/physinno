@@ -1,0 +1,538 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／腕神経叢・末梢神経",
+    "解剖学／上肢の筋と神経支配"
+   ],
+   "stem": "腋窩神経で正しいのはどれか。",
+   "choices": [
+    "三角筋を支配する。",
+    "広背筋を支配する。",
+    "後骨間神経を分枝する。",
+    "上腕内側の皮膚感覚を支配する。",
+    "腕神経叢の外側神経束から分枝する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。腋窩神経は、腕神経叢の後神経束から出て、三角筋と小円筋を動かす神経。皮膚の感覚は、肩の外側（三角筋の下のあたり）を受け持つ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腋窩神経（主にC5・C6）は、三角筋と小円筋を支配する。三角筋は肩の外転の主役なので、腋窩神経がまひすると腕を横に上げにくくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "広背筋を支配するのは胸背神経。胸背神経も後神経束の枝だが、腋窩神経とは別の神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "後骨間神経は、橈骨神経の深枝が回外筋を貫いたあとの名前。腋窩神経からは出ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕の内側の皮膚は、内側神経束から出る内側上腕皮神経が受け持つ。腋窩神経の皮枝（上外側上腕皮神経）が受け持つのは、肩から上腕の外側（三角筋の下部をおおう皮膚）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腋窩神経は後神経束から出る。外側神経束から出るのは、筋皮神経など。"
+     }
+    ],
+    "key_points": [
+     "腋窩神経：後神経束から出る。支配筋は三角筋と小円筋。",
+     "皮膚の感覚は、肩の外側（三角筋の下部の皮膚）。",
+     "後神経束からは、腋窩神経と橈骨神経（ほかに胸背神経など）。外側神経束からは筋皮神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕神経叢の神経束と主な枝",
+     "note": "腕神経叢は、外側・内側・後の3つの神経束に分かれる。外側神経束は筋皮神経、後神経束は腋窩神経と橈骨神経、内側神経束は尺骨神経や内側上腕皮神経などを出す（正中神経は外側と内側の束から）。どの束から出るかは、国試でよく問われる。",
+     "reference": "TeachMeAnatomy『The Brachial Plexus』https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/ ／『The Axillary Nerve』https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/"
+    },
+    {
+     "topic": "腋窩神経まひと肩の外側の感覚",
+     "note": "腋窩神経は、上腕骨の外科頸の近くを通る。そのため、肩関節の脱臼や外科頸の骨折で傷つくことがあり、肩の外転の弱さと、肩の外側（三角筋の下部の皮膚）の感覚低下が手がかりになる。",
+     "reference": "TeachMeAnatomy『The Axillary Nerve』https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/"
+    },
+    {
+     "topic": "橈骨神経と後骨間神経",
+     "note": "橈骨神経は肘のあたりで浅枝（感覚）と深枝（運動）に分かれ、深枝が回外筋を貫いたあと後骨間神経と呼ばれる。後骨間神経は前腕の伸筋群を支配するので、まひでは指が伸ばしにくくなる。",
+     "reference": "TeachMeAnatomy『The Radial Nerve』https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM056/",
+     "title": "59PM056｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/",
+     "title": "The Axillary Nerve（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/",
+     "title": "The Brachial Plexus（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/",
+     "title": "The Radial Nerve（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/muscles/superficial/",
+     "title": "Superficial Back Muscles（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腋窩」という名前から腕の内側（わきの下側）を連想すると、4を選びやすい。腋窩神経の感覚は、肩の外側。また、後骨間神経（橈骨神経の枝）や胸背神経（広背筋）も、同じ後神経束の仲間なので混同しやすい。",
+   "memory_tip": "後神経束は「腕の後ろ側と肩」を受け持つ神経のグループ（腋窩神経・橈骨神経・胸背神経など）と整理する。そのうち腋窩神経は「肩の丸み＝三角筋」。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／腹膜と後腹膜臓器",
+    "解剖学／消化器"
+   ],
+   "stem": "後腹膜に存在するのはどれか。2つ選べ。",
+   "choices": [
+    "胃",
+    "空腸",
+    "腎臓",
+    "横行結腸",
+    "十二指腸"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。腎臓は、もともと腹膜の後ろにある後腹膜臓器。十二指腸も、始まりのごく短い部分を除いて、後腹膜に固定されている。胃・空腸・横行結腸は、腹膜に包まれた腹膜内臓器。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃は、前と後ろの両面を腹膜におおわれた腹膜内臓器。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "空腸は腹膜内臓器で、腸間膜で後ろの腹壁につながっていて、よく動く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腎臓は、腹膜の後ろの空間（後腹膜）にある代表的な後腹膜臓器。副腎・尿管・腹大動脈・下大静脈なども同じ仲間。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "横行結腸は腹膜内臓器で、横行結腸間膜につり下げられている。後腹膜にあるのは、上行結腸と下行結腸。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "十二指腸は、始まりの短い部分（球部）が腹膜内で、それより先は後腹膜にある。全体としては後腹膜臓器として扱う。"
+     }
+    ],
+    "key_points": [
+     "後腹膜臓器：腎臓・副腎・尿管・膵臓（尾部を除く）・十二指腸（始まりを除く）・上行結腸・下行結腸・腹大動脈・下大静脈・直腸の一部など。",
+     "腹膜内臓器：胃・空腸・回腸・横行結腸・S状結腸など。腸間膜をもつものは腹膜内と覚える。",
+     "結腸は「上行と下行は後腹膜、横行とS状は腹膜内」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腹膜内臓器と後腹膜臓器の違い",
+     "note": "腹膜内臓器は、前後両面を腹膜（臓側腹膜）に包まれている。後腹膜臓器は、前面だけを腹膜におおわれ、後ろの腹壁に固定されている。後腹膜臓器には、はじめから後ろにある「一次的」なもの（腎臓など）と、発生の途中で後ろに貼りついた「二次的」なもの（上行・下行結腸など）がある。",
+     "reference": "TeachMeAnatomy『The Peritoneum』https://teachmeanatomy.info/abdomen/areas/peritoneum/"
+    },
+    {
+     "topic": "十二指腸の区分",
+     "note": "十二指腸は、上部・下行部・水平部・上行部の4つに分けられる。上部の始まりの短い部分（球部）だけは前後を腹膜に包まれた腹膜内で、残りは後腹膜にある。この始まりの長さは、資料により2cm・3cmと表現が違う。",
+     "reference": "TeachMeAnatomy『The Small Intestine』https://teachmeanatomy.info/abdomen/gi-tract/small-intestine/ ／『The Peritoneum』https://teachmeanatomy.info/abdomen/areas/peritoneum/"
+    },
+    {
+     "topic": "結腸と腹膜",
+     "note": "上行結腸と下行結腸は後腹膜にあり、横行結腸は横行結腸間膜で、S状結腸はS状結腸間膜でつり下げられた腹膜内臓器。間膜をもつ部分はよく動く。",
+     "reference": "TeachMeAnatomy『The Colon』https://teachmeanatomy.info/abdomen/gi-tract/large-intestine/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM057/",
+     "title": "59PM057｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/areas/peritoneum/",
+     "title": "The Peritoneum（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/gi-tract/small-intestine/",
+     "title": "The Small Intestine（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/gi-tract/large-intestine/",
+     "title": "The Colon（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "同じ「結腸」でも、横行結腸は腹膜内、上行・下行結腸は後腹膜。また、同じ小腸でも、十二指腸は後腹膜、空腸・回腸は腹膜内。名前のグループで一括りにしない。",
+   "memory_tip": "「腸間膜でぶら下がって動くもの＝腹膜内、後ろの壁に貼りついて動かないもの＝後腹膜」と考えると整理しやすい。英語圏の語呂として SAD PUCKER（副腎・大動脈と下大静脈・十二指腸・膵臓・尿管・上行と下行結腸・腎臓・食道・直腸）がある。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "生理学／内分泌",
+    "解剖学／甲状腺と副甲状腺"
+   ],
+   "stem": "甲状腺が分泌するホルモンはどれか。",
+   "choices": [
+    "メラトニン",
+    "オキシトシン",
+    "カルシトニン",
+    "バソプレシン",
+    "パラトルモン"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。カルシトニンは、甲状腺の傍濾胞細胞（C細胞）から出るホルモンで、血液中のカルシウムを下げる。甲状腺ホルモン（サイロキシンなど）と並んで、甲状腺が出すホルモン。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "メラトニンは松果体から出るホルモン。1日のリズム（睡眠と覚醒など）に関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "オキシトシンは下垂体後葉から出るホルモン。子宮の筋肉を収縮させ、乳汁を出させる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "カルシトニンは甲状腺の傍濾胞細胞（C細胞）から出て、血中カルシウムが高いときに下げる（骨からカルシウムが出ていくのを抑える）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バソプレシン（抗利尿ホルモン、ADH）は下垂体後葉から出る。腎臓で水の再吸収を増やし、尿を減らす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "パラトルモン（副甲状腺ホルモン）は、甲状腺ではなく副甲状腺から出る。血中カルシウムが低いときに上げる、カルシトニンと反対の働き。"
+     }
+    ],
+    "key_points": [
+     "甲状腺：濾胞細胞からサイロキシン（T4）とトリヨードサイロニン（T3）、傍濾胞細胞（C細胞）からカルシトニン。",
+     "カルシトニンは血中カルシウムを下げる、パラトルモン（副甲状腺）は上げる。",
+     "下垂体後葉：バソプレシン（ADH）とオキシトシン。松果体：メラトニン。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "甲状腺と副甲状腺のホルモン",
+     "note": "甲状腺の濾胞はサイロキシンとトリヨードサイロニンをつくり、どちらもヨウ素を材料にする。傍濾胞細胞はカルシトニンを出して血中カルシウムを下げる。副甲状腺はパラトルモンを出して血中カルシウムを上げ、両者が反対向きに働いて調節する。",
+     "reference": "米国国立がん研究所 SEER Training『Thyroid & Parathyroid Glands』https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html"
+    },
+    {
+     "topic": "下垂体後葉と松果体のホルモン",
+     "note": "下垂体後葉（神経下垂体）は、抗利尿ホルモン（バソプレシン）とオキシトシンを出す。抗利尿ホルモンは腎尿細管で水の再吸収を増やし、不足すると尿が大量に出る。松果体はメラトニンを出し、1日のリズムなどに関わる。",
+     "reference": "米国国立がん研究所 SEER Training『Pituitary & Pineal Glands』https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM058/",
+     "title": "59PM058｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+     "title": "Thyroid & Parathyroid Glands（米国国立がん研究所 SEER Training）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+     "title": "Pituitary & Pineal Glands（米国国立がん研究所 SEER Training）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "パラトルモンは「副甲状腺」ホルモン。甲状腺のすぐ裏にあるので、名前と場所から甲状腺と混同しやすい。カルシウムを下げるのが甲状腺（カルシトニン）、上げるのが副甲状腺（パラトルモン）。",
+   "memory_tip": "カルシウムの調節は、甲状腺のカルシトニン（下げる）と副甲状腺のパラトルモン（上げる）のシーソーとして、セットで覚える。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／耳（平衡聴覚器）",
+    "生理学／前庭感覚"
+   ],
+   "stem": "平衡聴覚器で正しいのはどれか。",
+   "choices": [
+    "耳石器は鼓室にある。",
+    "蝸牛神経は耳管を通る。",
+    "半規管は角加速度を知覚する。",
+    "アブミ骨筋は前庭神経に支配される。",
+    "内耳道は内リンパ液で満たされている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。半規管は、頭の回転（角加速度）を感じる。中のリンパ液の流れの変化を、膨大部の感覚細胞がとらえる。ほかの選択肢は、場所や神経の組み合わせがずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "耳石器（卵形嚢と球形嚢）は、内耳の前庭にある。鼓室は中耳の部屋で、耳小骨が入っている。耳石器が感じるのは、まっすぐな動きの加速度や頭の傾き。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "蝸牛神経は、前庭神経と一緒に内耳道を通る。耳管は中耳と鼻の奥（咽頭）をつなぐ管で、神経の通り道ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "半規管は回転の動き（角加速度）を感じる。頭が回ると半規管の中の内リンパの流れが変わり、膨大部の感覚細胞がそれをとらえる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "アブミ骨筋は顔面神経が支配する。前庭神経は平衡感覚を伝える感覚の神経で、筋肉は動かさない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内耳道は側頭骨の中の骨の通路で、内耳神経（蝸牛神経・前庭神経）と顔面神経が通る。内リンパで満たされているのは、内耳の膜迷路（蝸牛管・半規管・卵形嚢・球形嚢）。"
+     }
+    ],
+    "key_points": [
+     "半規管＝回転（角加速度）、耳石器（卵形嚢・球形嚢）＝直線の加速度と頭の傾き。どちらも内耳にある。",
+     "内耳道を通るのは、内耳神経（蝸牛神経・前庭神経）と顔面神経。",
+     "アブミ骨筋は顔面神経、鼓膜張筋は三叉神経（下顎神経）の支配。",
+     "内リンパは膜迷路の中、外リンパは膜迷路と骨迷路のあいだ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内耳の構造：骨迷路と膜迷路",
+     "note": "内耳は、骨の中の空間（骨迷路）と、その中にある膜の袋や管（膜迷路）からなる。膜迷路の中は内リンパ、骨迷路と膜迷路のあいだは外リンパで満たされる。前庭の中に卵形嚢と球形嚢、半規管の中に半規管（膜性半規管）がある。",
+     "reference": "TeachMeAnatomy『The Inner Ear』https://teachmeanatomy.info/head/organs/ear/inner-ear/"
+    },
+    {
+     "topic": "中耳：鼓室・耳管・耳小骨の筋",
+     "note": "中耳は鼓室などからなり、耳小骨（ツチ骨・キヌタ骨・アブミ骨）が入っている。耳管は中耳と鼻の奥（咽頭）をつなぐ。アブミ骨筋は顔面神経、鼓膜張筋は下顎神経の枝が支配する。",
+     "reference": "TeachMeAnatomy『The Middle Ear』https://teachmeanatomy.info/head/organs/ear/middle-ear/"
+    },
+    {
+     "topic": "顔面神経と内耳道",
+     "note": "顔面神経は、内耳神経と一緒に内耳道に入り、側頭骨の中の顔面神経管を通る。途中でアブミ骨筋への枝を出す。内耳道を通るのは神経で、内リンパではない点も、この問題の選択肢5と結びつけて覚える。",
+     "reference": "TeachMeAnatomy『The Facial Nerve (CN VII)』https://teachmeanatomy.info/head/cranial-nerves/facial-nerve/ ／『The Inner Ear』https://teachmeanatomy.info/head/organs/ear/inner-ear/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM059/",
+     "title": "59PM059｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/inner-ear/",
+     "title": "The Inner Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/middle-ear/",
+     "title": "The Middle Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/facial-nerve/",
+     "title": "The Facial Nerve (CN VII)（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「耳石器」「鼓室」「耳管」「内耳道」と、似た言葉の場所が入れ替えられている。中耳（鼓室・耳管・耳小骨）と内耳（蝸牛・前庭・半規管）を分けて考える。また、角加速度（回転）と直線加速度（耳石器）の取り違えに注意。",
+   "memory_tip": "半規管は「輪っか」なので回転を感じる、耳石器は「石の重さ」で傾きとまっすぐな加速を感じる、とイメージで分ける。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学・生理学／細胞の構造",
+    "生理学／細胞分裂"
+   ],
+   "stem": "体細胞分裂の開始に関わる細胞内小器官はどれか。",
+   "choices": [
+    "核小体",
+    "小胞体",
+    "中心小体",
+    "Golgi装置",
+    "ミトコンドリア"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。中心小体は、分裂の前に複製されて核の両側へ分かれ、紡錘体をつくる起点になる。紡錘体が染色体を両極へ引き分けることで、細胞が2つに分かれる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "核小体は核の中にあり、リボソームのRNA（rRNA）をつくってリボソームを組み立てる場所。分裂を始める役目ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小胞体は、粗面小胞体がたんぱく質の合成と輸送、滑面小胞体が脂質の代謝などに関わる。分裂の開始には関わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "中心小体は中心体の中に2個あり、分裂の前に核の両側へ移動して、紡錘体ができる起点になる。紡錘体の糸が染色体をつかんで引き分ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Golgi装置は、小胞体から受け取ったたんぱく質に糖を付けるなどの加工をし、袋（小胞）に詰めて細胞の外へ送り出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ミトコンドリアは、細胞が使うエネルギー（ATP）の多くをつくる。独自の小さなDNAをもつ。分裂を始める器官ではない。"
+     }
+    ],
+    "key_points": [
+     "中心小体（中心体）＝紡錘体の起点。細胞分裂に関わる。",
+     "核小体＝リボソームづくり、粗面小胞体＝たんぱく質の合成と輸送、Golgi装置＝加工と分泌、ミトコンドリア＝ATP産生。",
+     "小器官は「名前と仕事」の1対1で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "細胞小器官の主な働き",
+     "note": "核小体はリボソームをつくる。粗面小胞体は表面にリボソームが付き、膜や細胞外へ出すたんぱく質をつくって運ぶ。Golgi装置はたんぱく質に糖を付けるなど加工して小胞で送り出す。ミトコンドリアはATPの多くをつくり、自前のDNAをもち、主に母から受け継がれる。",
+     "reference": "米国国立ヒトゲノム研究所（NHGRI）用語集『Nucleolus』https://www.genome.gov/genetics-glossary/Nucleolus ／『Endoplasmic Reticulum (Rough)』https://www.genome.gov/genetics-glossary/Endoplasmic-Reticulum-rough ／『Golgi Body』https://www.genome.gov/genetics-glossary/Golgi-Body ／『Mitochondria』https://www.genome.gov/genetics-glossary/Mitochondria"
+    },
+    {
+     "topic": "中心小体と紡錘体",
+     "note": "中心小体は、核の近くの中心体の中に2個ある。分裂の前に核の反対側へ分かれ、染色体が凝縮するころに紡錘体の起点になる。紡錘体の糸が染色体に付いて引き分けることで、細胞は2つに分かれる。",
+     "reference": "米国国立ヒトゲノム研究所（NHGRI）用語集『Centriole』https://www.genome.gov/genetics-glossary/Centriole"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM060/",
+     "title": "59PM060｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Centriole",
+     "title": "Centriole（米国国立ヒトゲノム研究所 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Nucleolus",
+     "title": "Nucleolus（米国国立ヒトゲノム研究所 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Endoplasmic-Reticulum-rough",
+     "title": "Endoplasmic Reticulum (Rough)（米国国立ヒトゲノム研究所 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Golgi-Body",
+     "title": "Golgi Body（米国国立ヒトゲノム研究所 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+     "title": "Mitochondria（米国国立ヒトゲノム研究所 用語集）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「核小体」は名前に「核」が入るので、分裂と関係しそうに見える。核小体の仕事はリボソームづくり。分裂の際に紡錘体を組むのは中心小体。",
+   "memory_tip": "分裂の場面を思い浮かべ、両側から糸（紡錘体）を張っている「両極の点」が中心小体、と絵で覚える。"
+  }
+ ]
+}

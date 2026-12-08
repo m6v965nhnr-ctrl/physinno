@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／血液・造血",
+    "生理学／腎臓の内分泌"
+   ],
+   "stem": "エリスロポエチンの産生を促進するのはどれか。",
+   "choices": [
+    "血圧の低下",
+    "血糖値の低下",
+    "腎機能の低下",
+    "動脈血酸素分圧の低下",
+    "血中カルシウム濃度の低下"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。エリスロポエチンは主に腎臓でつくられ、酸素が足りないと産生が増える。動脈血酸素分圧が下がると腎臓に届く酸素が減るので、産生が促される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "血圧が下がったときに腎臓から分泌が増える代表はレニンで、レニン・アンジオテンシン・アルドステロン系が働く。エリスロポエチンの主な刺激は酸素の不足である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血糖値が下がると分泌が増えるのは、グルカゴンやアドレナリンなど血糖を上げるホルモンである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腎臓はエリスロポエチンの主な産生場所なので、腎機能が低下すると産生は不足しやすい。その結果起こるのが腎性貧血である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "低酸素を腎臓が感知するとエリスロポエチンが増え、骨髄で赤血球の産生が進んで酸素を運ぶ力が高まる。高地に滞在したときがこの例。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血中カルシウム濃度が下がると分泌が増えるのは、副甲状腺ホルモン（パラソルモン）である。"
+     }
+    ],
+    "key_points": [
+     "エリスロポエチンは主に腎臓（尿細管の周りの間質の線維芽細胞）でつくられる。",
+     "刺激は低酸素。作用先は骨髄で、赤血球の産生を促す。",
+     "腎臓が悪くなると不足して、腎性貧血になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低酸素を感じるしくみ（HIF）",
+     "note": "酸素が十分なときは、低酸素誘導因子（HIF）のαサブユニットは酵素の働きで分解される。酸素が足りないと分解されずに残り、エリスロポエチンの遺伝子を働かせる。成人では主にHIF-2が関わる。",
+     "reference": "Haase VH「Regulation of erythropoiesis by hypoxia-inducible factors」（前半を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC3731139/"
+    },
+    {
+     "topic": "腎性貧血と治療薬",
+     "note": "慢性腎臓病ではエリスロポエチンをつくる細胞が減り、低酸素への反応が鈍くなる。HIFの分解を止める薬（HIF-PH阻害薬）は、体のエリスロポエチン産生を高める考え方の薬である。",
+     "reference": "Haase VH（同上）https://pmc.ncbi.nlm.nih.gov/articles/PMC3731139/"
+    },
+    {
+     "topic": "貧血や高地と赤血球",
+     "note": "高地では酸素が薄いためエリスロポエチンが増え、赤血球の産生が高まる。貧血では動脈血酸素分圧が保たれていても、運べる酸素の量が減るためにエリスロポエチンが増える。",
+     "reference": "OpenStax Anatomy and Physiology 2e 18.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes、Haase VH https://pmc.ncbi.nlm.nih.gov/articles/PMC3731139/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-pm/",
+     "title": "第53回 理学療法士 午後問題66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B066",
+     "title": "第53回 午後66 解説（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P066.html",
+     "title": "第53回理学療法士国家試験 午後 問66 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "title": "Anatomy and Physiology 2e 18.3 Erythrocytes（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731139/",
+     "title": "Regulation of erythropoiesis by hypoxia-inducible factors（Haase VH、PMC）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腎臓でつくるから、腎機能の低下で増える」と考えない。つくる場所が傷むので、不足する。",
+   "memory_tip": "「何が足りないと、どのホルモンが出るか」で整理する。酸素はエリスロポエチン、血圧はレニン、血糖はグルカゴンなど、カルシウムは副甲状腺ホルモン。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌",
+    "生理学／生殖"
+   ],
+   "stem": "ホルモン分泌について正しいのはどれか。",
+   "choices": [
+    "プロラクチンは乳腺から分泌される。",
+    "卵胞刺激ホルモンは視床下部から分泌される。",
+    "エストロゲンは下垂体ホルモン分泌を促進する。",
+    "黄体化ホルモンはプロゲステロンの分泌を促進する。",
+    "性腺刺激ホルモン放出ホルモンは下垂体から分泌される。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。黄体化ホルモン（LH）は排卵を起こして黄体をつくらせ、黄体からのプロゲステロン分泌を促す。ほかの選択肢は分泌する場所や働きが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "プロラクチンを分泌するのは下垂体前葉。乳腺はプロラクチンが作用する側（標的器官）で、乳汁の産生が進む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "卵胞刺激ホルモン（FSH）は下垂体前葉から分泌される。視床下部が出すのは性腺刺激ホルモン放出ホルモン（GnRH）である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "エストロゲンは、ふだんは視床下部と下垂体に負のフィードバックをかけ、分泌を抑える。ただし排卵前に濃度が高くなると正のフィードバックとなりLHが急増するので、この例外も覚えておく。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "LHの急増で排卵と黄体の形成が起こり、LHの作用で黄体はプロゲステロンを分泌する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "性腺刺激ホルモン放出ホルモン（GnRH）は視床下部から分泌され、下垂体前葉に働いてFSHとLHを出させる。"
+     }
+    ],
+    "key_points": [
+     "視床下部はGnRH、下垂体前葉はFSH・LH・プロラクチンを分泌する。",
+     "LHは排卵、黄体の形成、プロゲステロン分泌に関わる。",
+     "エストロゲンのフィードバックは基本は負、排卵前だけ正。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "LHサージと黄体",
+     "note": "卵胞が成熟してエストロゲンが高くなると、LHが急に増えて排卵が起こる。排卵後の卵胞は黄体になり、プロゲステロンの分泌が増える。この時期は再び負のフィードバックが中心になる。",
+     "reference": "Wikipedia「Luteinizing hormone」https://en.wikipedia.org/wiki/Luteinizing_hormone"
+    },
+    {
+     "topic": "プロラクチンの調節",
+     "note": "下垂体前葉のホルモンの中で、プロラクチンはふだん視床下部のドーパミン（抑制ホルモン）で抑えられている。妊娠中は分泌が増える。",
+     "reference": "OpenStax Anatomy and Physiology 2e 17.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    },
+    {
+     "topic": "男性でのLH",
+     "note": "LHは男性にもあり、精巣のライディッヒ細胞に働いてテストステロンを分泌させる。性腺刺激ホルモンは男女共通で、作用する細胞が違うと整理する。",
+     "reference": "Wikipedia「Luteinizing hormone」https://en.wikipedia.org/wiki/Luteinizing_hormone"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-pm/",
+     "title": "第53回 理学療法士 午後問題66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B067",
+     "title": "第53回 午後67 解説（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P067.html",
+     "title": "第53回理学療法士国家試験 午後 問67 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+     "title": "Anatomy and Physiology 2e 17.3 The Pituitary Gland and Hypothalamus（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Luteinizing_hormone",
+     "title": "Luteinizing hormone（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「分泌する場所」と「作用する場所」を入れ替えた文に注意。プロラクチンは乳腺に作用するが、乳腺から出るのではない。",
+   "memory_tip": "上から順に「視床下部（GnRH）→下垂体前葉（FSH・LH）→卵巣（エストロゲン・プロゲステロン）」と並べて覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／心電図",
+    "生理学／刺激伝導系"
+   ],
+   "stem": "心電図の波形で正しいのはどれか。",
+   "choices": [
+    "P波はHis束の興奮を意味する。",
+    "PR間隔は房室伝導時間である。",
+    "QRS波はPurkinje線維の興奮を意味する。",
+    "ST間隔は心室内興奮到達時間である。",
+    "T波は心室の脱分極を意味する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。PR間隔はP波の始まりからQRS波の始まりまで、つまり心房の興奮が始まってから心室の興奮が始まるまでの時間で、房室伝導時間にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "P波は心房の興奮（脱分極）を表す。His束の興奮は、体表の心電図では独立した波として見えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "心房から心室へ興奮が伝わる時間を反映し、主に房室結節での伝導の遅れを含む。延長は房室伝導の遅れ（1度房室ブロックなど）を示す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "QRS波は心室筋全体の脱分極を表す。Purkinje線維は興奮を心室に広げる通り道だが、QRS波はその線維だけの興奮ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心室内興奮到達時間は、QRS波の始まりからR波の頂点までの時間をいう。ST部分は、心室全体が脱分極し終わった時期にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "T波は心室の再分極を表す。心室の脱分極はQRS波である。"
+     }
+    ],
+    "key_points": [
+     "P波＝心房の脱分極、QRS波＝心室の脱分極、T波＝心室の再分極。",
+     "PR間隔＝房室伝導時間。正常は約0.12〜0.20秒（下限を0.10秒とする資料もある）。",
+     "心室内興奮到達時間はQRS開始からR波の頂点まで。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PR間隔の異常",
+     "note": "PR間隔が0.20秒を超えて延びるのは1度房室ブロック。短い場合は、WPW症候群などの早期興奮が背景にあることがある。",
+     "reference": "Wikipedia「PR interval」https://en.wikipedia.org/wiki/PR_interval"
+    },
+    {
+     "topic": "心室内興奮到達時間（R波ピーク時間）",
+     "note": "QRS波の始まりからR波の頂点までの時間で、右室側はV1・V2、左室側はV5・V6などの誘導で測る。心室の肥大や心室内の伝導の障害を考えるときの手がかりになる。",
+     "reference": "Wikipedia「QRS complex」https://en.wikipedia.org/wiki/QRS_complex"
+    },
+    {
+     "topic": "見えない心房の再分極とQRSの幅",
+     "note": "心房の再分極は、ふつうQRS波に重なって見えない。QRS波の幅が広いときは、心室内の伝導に時間がかかっていることを示し、脚ブロックなどが原因になる。",
+     "reference": "Wikipedia「QRS complex」https://en.wikipedia.org/wiki/QRS_complex、MSD Manual https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography、PTカコモン 第53回午後68（心房の再分極）https://st-toolbox.com/pt-kakomon/q/53-B068"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-pm/",
+     "title": "第53回 理学療法士 午後問題66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B068",
+     "title": "第53回 午後68 解説（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P068.html",
+     "title": "第53回理学療法士国家試験 午後 問68 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography",
+     "title": "Electrocardiography（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/PR_interval",
+     "title": "PR interval（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/QRS_complex",
+     "title": "QRS complex（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "His束やPurkinje線維は刺激伝導系の名前だが、心電図の波に1対1で対応させない。T波は「脱分極」と「再分極」の入れ替えに注意。",
+   "memory_tip": "波は「心房が興奮、心室が興奮、心室が回復」の順に、P、QRS、Tと並べる。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／中枢神経",
+    "解剖学／小脳"
+   ],
+   "stem": "随意運動の制御に関与する部位はどれか。",
+   "choices": [
+    "海馬",
+    "歯状核",
+    "松果体",
+    "青斑核",
+    "扁桃体"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。歯状核は小脳核の一つで、視床を介して大脳皮質とつながり、随意運動の制御に関わる。ほかの4つは、記憶・体内リズム・覚醒・情動が主な役割である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "海馬は、新しい出来事の記憶（エピソード記憶など）をつくるのに重要な部位。資料によって「短期記憶」「近時記憶」と表現が違うが、運動の制御が主な役割ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "小脳の外側部の出力は歯状核を経て視床、大脳皮質へ伝わり、随意運動の調節に関わる。障害されると企図振戦などの協調の障害が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "松果体はメラトニンを分泌する内分泌器官で、睡眠と覚醒のリズムに関わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "青斑核は橋にあるノルアドレナリン作動性の神経の集まりで、覚醒や注意、ストレス反応に関わる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "扁桃体は大脳辺縁系の一部で、恐怖や不安などの情動の処理に関わる。"
+     }
+    ],
+    "key_points": [
+     "小脳核は外側から歯状核・栓状核・球状核・室頂核。",
+     "歯状核の出力は視床を経て大脳皮質へ向かう。",
+     "随意運動の制御は、大脳皮質の運動野、大脳基底核、小脳が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大脳と小脳のループ",
+     "note": "大脳皮質の情報は橋核を通って小脳皮質に入り、小脳核と視床を経て大脳皮質に戻る。この回路は随意運動の制御に関わると考えられているが、細かい情報処理はまだ分かっていない部分がある。",
+     "reference": "脳科学辞典「小脳」https://bsd.neuroinf.jp/wiki/%E5%B0%8F%E8%84%B3"
+    },
+    {
+     "topic": "企図振戦",
+     "note": "目標に手が近づくほど大きくなるふるえ。小脳の外側核（歯状核）を冷やしたり壊したりすると現れることが知られている。パーキンソン病でみられる安静時の振戦と区別する。",
+     "reference": "脳科学辞典「小脳」https://bsd.neuroinf.jp/wiki/%E5%B0%8F%E8%84%B3"
+    },
+    {
+     "topic": "記憶の分け方と海馬",
+     "note": "臨床神経学では、数分から数日ほど覚えておく記憶を近時記憶と呼ぶ。心理学の短期記憶は数十秒ほどの記憶を指すので、言葉の使い方に注意する。両側の海馬を含む部分を失うと、新しい出来事を覚えることが難しくなる。",
+     "reference": "脳科学辞典「記憶の分類」https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E、「海馬」https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-pm/",
+     "title": "第53回 理学療法士 午後問題66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B069",
+     "title": "第53回 午後69 解説（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P069.html",
+     "title": "第53回理学療法士国家試験 午後 問69 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E5%B0%8F%E8%84%B3",
+     "title": "小脳（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%B5%B7%E9%A6%AC",
+     "title": "海馬（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E",
+     "title": "記憶の分類（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Pineal gland（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Locus_coeruleus",
+     "title": "Locus coeruleus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Amygdala",
+     "title": "Amygdala（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "青斑核や扁桃体は名前に「核」「体」がつくが、運動の制御核ではない。歯状核を海馬の「歯状回」と混同しない。",
+   "memory_tip": "「歯状核は小脳、歯状回は海馬」と対にして区別する。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／頭頸部の筋",
+    "運動学／顎関節"
+   ],
+   "stem": "咀嚼筋はどれか。2つ選べ。",
+   "choices": [
+    "咬筋",
+    "側頭筋",
+    "口輪筋",
+    "小頬骨筋",
+    "オトガイ筋"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は1と2。咀嚼筋は咬筋・側頭筋・内側翼突筋・外側翼突筋の4つで、三叉神経の下顎神経に支配される。残りの3つは顔面神経が支配する表情筋である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "咬筋は下顎を引き上げて口を閉じる咀嚼筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "側頭筋は下顎を引き上げ、後ろに引く咀嚼筋。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "口輪筋は口の周りを囲み、唇を閉じたり形を変えたりする表情筋。顔面神経支配。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小頬骨筋は上唇を引き上げる表情筋。顔面神経支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "オトガイ筋は下唇を突き出し、あごの皮膚を動かす表情筋。顔面神経支配。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋は4つ：咬筋、側頭筋、内側翼突筋、外側翼突筋。",
+     "咀嚼筋は下顎神経（三叉神経第3枝）、表情筋は顔面神経。",
+     "咬筋・側頭筋・内側翼突筋は閉口、外側翼突筋は開口に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "開口に働く筋",
+     "note": "咀嚼筋の中で口を開く方向に働くのは外側翼突筋。顎舌骨筋、オトガイ舌骨筋、顎二腹筋などの舌骨上の筋も開口に働き、こちらを開口の主役とする資料もある。",
+     "reference": "Wikipedia「Muscles of mastication」https://en.wikipedia.org/wiki/Muscles_of_mastication"
+    },
+    {
+     "topic": "発生と支配神経",
+     "note": "咀嚼筋は第1鰓弓、表情筋は第2鰓弓に由来する。由来の違いが、三叉神経と顔面神経という支配の違いにつながる。",
+     "reference": "Wikipedia「Muscles of mastication」https://en.wikipedia.org/wiki/Muscles_of_mastication"
+    },
+    {
+     "topic": "頬筋の働き",
+     "note": "頬筋は頬を歯の側に押しつける表情筋で、吹く、吸う動作に使い、噛むときの助けにもなる。咀嚼を助ける筋と、咀嚼筋という分類は別である。",
+     "reference": "OpenStax Anatomy and Physiology 2e 11.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-pm/",
+     "title": "第53回 理学療法士 午後問題66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B070",
+     "title": "第53回 午後70 解説（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P070.html",
+     "title": "第53回理学療法士国家試験 午後 問70 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_mastication",
+     "title": "Muscles of mastication（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+     "title": "Anatomy and Physiology 2e 11.3 Axial Muscles of the Head, Neck, and Back（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle",
+     "title": "Zygomaticus minor muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "口の周りの筋は食べるときにも使うが、咀嚼筋には数えない。頬筋も噛むのを助けるが、表情筋である。",
+   "memory_tip": "「下顎の骨を動かすのが咀嚼筋、顔の皮膚を動かすのが表情筋」と分ける。"
+  }
+ ]
+}

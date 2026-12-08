@@ -1,0 +1,522 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "臨床医学総論／感染対策（感染経路別予防策）",
+    "臨床医学／感染症"
+   ],
+   "stem": "飛沫感染予防策で対応する感染症はどれか。",
+   "choices": [
+    "疥癬",
+    "結核",
+    "麻疹",
+    "インフルエンザ",
+    "流行性角結膜炎"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4のインフルエンザ。インフルエンザは、せきやくしゃみで出る飛沫でうつるので、飛沫予防策（マスクなど）で対応する。結核と麻疹は空気感染、疥癬と流行性角結膜炎は接触感染で、別の予防策を使う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "疥癬は、ヒゼンダニが皮膚に寄生して起こり、主に肌と肌の接触でうつる。対応するのは接触予防策（手袋・ガウンなど）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "結核（肺・喉頭の結核）は、小さな飛沫核が空気中を長くただよってうつる空気感染。空気予防策（陰圧の個室、N95マスク）で対応する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "麻疹（はしか）も空気感染する。空気予防策の代表例で、免疫のない職員は病室に入らないようにする。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "インフルエンザは、主に飛沫でうつり、手を介した接触感染もある。インフルエンザ（疑いを含む）の患者には、飛沫予防策を行うよう示されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "流行性角結膜炎は、主にアデノウイルスによる目の感染症で、目やにや涙がついた手・物を介してうつる接触感染。接触予防策で対応する。感染力が強く、院内で集団発生しやすい。"
+     }
+    ],
+    "key_points": [
+     "感染経路別予防策は3つ：空気（結核・麻疹・水痘）、飛沫（インフルエンザなど）、接触（疥癬・流行性角結膜炎・多剤耐性菌など）。",
+     "空気予防策は陰圧個室とN95マスク、飛沫予防策はサージカルマスクと距離をとる、接触予防策は手袋とガウン。",
+     "どの予防策も、標準予防策（手指衛生など）に「上乗せ」して行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "飛沫と飛沫核（空気感染）の違い",
+     "note": "飛沫は大きな粒で、すぐ下に落ちるため、近くの人にうつる。飛沫核は、飛沫が乾いてできた小さな粒で、空気中を長くただよい、離れた人にもうつる。昔からの目安は、飛沫は5µmより大きく、届く範囲は約3フィート（約1m）以内とされるが、6フィート以上届くこともあるとされ、距離は資料により表現が違う。",
+     "reference": "CDC『2007 Guideline for Isolation Precautions』本文（PDFを確認）https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf"
+    },
+    {
+     "topic": "空気予防策の対象と方法",
+     "note": "空気予防策の例として、結核、麻疹、水痘、播種性帯状疱疹が挙げられる。患者は空気感染隔離室（陰圧の個室）に入れ、職員はフィットテスト済みのN95以上のマスクを使う。",
+     "reference": "CDC『Transmission-Based Precautions』（ページを確認）https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html"
+    },
+    {
+     "topic": "インフルエンザの飛沫予防策の期間",
+     "note": "インフルエンザ（疑いを含む）の患者には、発症から7日間、または熱と呼吸器症状がおさまって24時間たつまでのうち、長いほうの期間、飛沫予防策を行うとされる。可能なら個室にする。",
+     "reference": "CDC『Infection Prevention and Control Strategies for Seasonal Influenza in Healthcare Settings』（ページを確認）https://www.cdc.gov/flu/hcp/infection-control/healthcare-settings.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58sagyou26-30national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2228",
+     "title": "第58回作業療法士国家試験 午前26｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+     "title": "2007 Guideline for Isolation Precautions（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/flu/hcp/infection-control/healthcare-settings.html",
+     "title": "Infection Prevention and Control Strategies for Seasonal Influenza in Healthcare Settings（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+     "title": "Transmission-Based Precautions（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "結核・麻疹もせきでうつるので「飛沫」と思いやすいが、これらは空気感染（飛沫核）に分類される。「せきでうつる＝飛沫」と決めつけない。",
+   "memory_tip": "空気感染は「結核・麻疹・水痘」の3つを先に覚え、それ以外の呼吸器の感染症（インフルエンザなど）は飛沫、と整理する。皮膚や目の病気（疥癬・はやり目）は接触。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "臨床医学総論／急変時対応・一次救命処置（BLS）",
+    "リスク管理"
+   ],
+   "stem": "病室で患者が倒れている場面に遭遇した。\n緊急時対応として作業療法士が最初に行うことはどれか。",
+   "choices": [
+    "すぐに起こす。",
+    "主治医に電話する。",
+    "車椅子を持ってくる。",
+    "周辺のスタッフを呼ぶ。",
+    "バイタルサインを確認する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。倒れている人を見つけたら、まず周りの安全を確かめ、肩をたたいて呼びかけて反応をみる。反応がなければ、大声で周りの人を呼び、応援・救急の手配とAEDを頼む。選択肢の中では「周辺のスタッフを呼ぶ」が最初に来る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "倒れた原因（頭や首のけが、骨折、意識障害など）が分からないまま急に起こすと、状態を悪くするおそれがある。まず反応を確かめ、人を集める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "主治医への連絡は必要だが、一人で電話をかけに行くと患者のそばを離れることになる。まず周りのスタッフを呼んで人手を集め、連絡は協力者と手分けして行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "状態や原因が分からないうちに移動の準備をするのは、初めの対応ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "一次救命処置の流れは、安全確認→反応の確認→反応がなければ大声で応援を呼ぶ（通報・AEDの依頼）→呼吸の確認。選択肢の中では、応援を呼ぶことが最も早い段階に当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸などの確認は大切だが、反応がないと分かった時点で、先に応援を呼ぶ。呼吸の確認は10秒以内で行い、その後の胸骨圧迫につなげる。"
+     }
+    ],
+    "key_points": [
+     "一次救命処置の順番：①周りの安全確認 → ②反応（意識）の確認 → ③大声で応援を呼ぶ・119番（院内なら救急コール）・AEDを頼む → ④呼吸の確認（10秒以内）→ ⑤胸骨圧迫。",
+     "一人で抱え込まず、最初に人を集めることが、その後の処置を早くする。",
+     "倒れた人をすぐ起こしたり、移動させたりしない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次救命処置（BLS）のアルゴリズム",
+     "note": "周りの安全を確かめてから、肩を軽くたたき大声で呼びかけて反応をみる。反応がなければ、大声で周りの注意を引き、119番通報とAEDを頼む。そのあと呼吸を10秒以内に確かめ、普段どおりの呼吸がなければ、すぐ胸骨圧迫を始める。",
+     "reference": "日本蘇生協議会『JRC蘇生ガイドライン2020 第1章 一次救命処置』（PDF本文を確認）https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "呼吸の確認と心停止の判断",
+     "note": "呼吸がない、または普段どおりでない（しゃくりあげるような呼吸）ときは心停止と判断して、胸骨圧迫を始める。判断に迷うときも、ためらわず胸骨圧迫を始めることが大切とされる。医療従事者は頸動脈の拍動も確かめるが、脈の確認は医療従事者にも難しいとされる。",
+     "reference": "日本蘇生協議会『JRC蘇生ガイドライン2020 第1章 一次救命処置』（PDF本文を確認）https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "胸骨圧迫の質",
+     "note": "胸の真ん中（胸骨の下半分）を、深さ約5cm（6cmを超えない）、1分間に100〜120回のテンポで押す。中断はできるだけ短くする。AEDが届いたら、すぐに電源を入れて指示に従う。",
+     "reference": "日本蘇生協議会『JRC蘇生ガイドライン2020 第1章 一次救命処置』（PDF本文を確認）https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58sagyou26-30national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2229",
+     "title": "第58回作業療法士国家試験 午前27｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「バイタルサインの確認」は医療職らしい行動なので選びたくなるが、反応がないと分かったら、詳しい評価より先に応援を呼ぶ。選択肢に「安全確認」「反応の確認」がないので、その次に来る行動を選ぶ。",
+   "memory_tip": "「安全 → 反応 → 応援 → 呼吸 → 圧迫」。評価を深める前に、まず人を呼ぶ。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "基礎作業療法学／作業分析",
+    "作業療法の基本"
+   ],
+   "stem": "作業分析で正しいのはどれか。",
+   "choices": [
+    "環境は影響しない。",
+    "一方向から観察する。",
+    "作業工程で分類する。",
+    "作業結果から判断する。",
+    "検査者の経験値には左右されない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。作業分析では、作業をいくつかの工程（手順）に分けて、どの工程で、何が原因でつまずくのかを調べる。環境の影響も見る、いろいろな方向から見る、結果だけでなく過程も見る、検査者の力量で質が変わる、が正しい考え方。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "環境は作業のしやすさに大きく影響する。たとえばトイレなら、洋式か和式か、手すりの有無、便座の高さで、できるかどうかが変わる。作業分析では環境因子も整理する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一方向からだけでは見落としが出る。動作・心身機能・環境・本人にとっての意味など、いろいろな視点から観察する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "作業を工程に分けて、どの工程でつまずいているかを明らかにする。たとえば生活行為の工程を「企画・準備」「実行」「検証・完了」に分け、つまずく工程と、その遂行に必要な心身機能・環境因子を整理する方法がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "できたか・できないか（結果）だけでは、どこに問題があるかが分からない。準備や後片付けを含む作業の過程を分析する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "観察する力は経験や訓練で深まるので、分析の質は検査者の経験に左右される。だからこそ、自分の力量を意識し、できるだけ客観的に見る努力が必要。"
+     }
+    ],
+    "key_points": [
+     "作業分析＝作業を工程に分けて、つまずく工程と原因（心身機能・環境）を明らかにすること。",
+     "結果だけでなく過程（準備・実行・後片付け）を見る。",
+     "環境の影響を見る・多面的に見る・検査者の経験に左右されうる、の3つは「正しい考え方」として覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "作業療法の定義（日本作業療法士協会）",
+     "note": "作業療法は、作業に焦点を当てた治療・指導・援助で、「作業」とは対象者にとって目的や価値をもつ生活行為を指す。作業は、心身機能を回復させる手段として使う場合と、作業そのものができるようになることを目的に使う場合がある。作業をするための環境を整える働きかけも含まれる。",
+     "reference": "日本作業療法士協会『作業療法の定義』（ページを確認）https://www.jaot.or.jp/about/definition/"
+    },
+    {
+     "topic": "生活行為向上マネジメント（MTDLP）と生活行為の工程分析",
+     "note": "MTDLPは、本人が「したい・する必要がある・期待されている」生活行為に焦点を当てる実践の方法。プランを立てるとき、生活行為の工程を「企画・準備」「実行」「検証・完了」に分け、どの工程でつまずくかを調べ、必要な心身機能と環境因子を整理し、回復させるか代わりの方法をとるかを考える。",
+     "reference": "日本作業療法士協会『生活行為向上マネジメントとは』https://www.jaot.or.jp/mtdlp/what ／『MTDLPを活用した作業療法参加型臨床実習ガイド』（PDF本文を確認）https://www.jaot.or.jp/files/page/kyouikubu/youseikyouiku/mtdlp/MTDLP.guide.pdf"
+    },
+    {
+     "topic": "ADL評価との関係（FIMなど）",
+     "note": "FIMのような評価では、動作をいくつかの部分に分けて、そのうち何割を自分でしているかで点数をつける（例：トイレ動作は「下げる・拭く・上げる」の3つ）。工程に分けて見る考え方は、ADL評価にも共通する。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』（ファイル本文を確認）https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58sagyou26-30national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2230",
+     "title": "第58回作業療法士国家試験 午前28｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jaot.or.jp/files/page/kyouikubu/youseikyouiku/mtdlp/MTDLP.guide.pdf",
+     "title": "MTDLPを活用した作業療法参加型臨床実習ガイド（日本作業療法士協会、2023年）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jaot.or.jp/about/definition/",
+     "title": "作業療法の定義（日本作業療法士協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1・2・5は「〜しない」「〜だけ」「〜に左右されない」と、範囲を狭めたり言い切ったりする言い方になっている。作業分析は「広く、多面的に、過程を見る」ものなので、言い切りの選択肢は疑う。",
+   "memory_tip": "作業分析は「分けて（工程）・広く（環境・多面）・過程を見る」。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／FIM（機能的自立度評価法）",
+    "ADL評価"
+   ],
+   "stem": "FIMの評定で正しいのはどれか。",
+   "choices": [
+    "食事5点：万能カフの装着を手伝ってもらい食事ができる。",
+    "整容4点：洗顔時にタオルを持ってきてもらう。",
+    "更衣（下半身）4点：介助者が下着やズボンを膝まで通すと残りは自分で行う。",
+    "トイレ動作6点：介助者に拭く紙を用意してもらう。",
+    "記憶4点：自らメモを使用して生活できている。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。FIMでは、自助具や装具をつけてもらうことは「準備」に当たり、準備や監視が必要なら5点になる。万能カフの装着を手伝ってもらい、あとは自分で食べられるなら、食事5点で正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "FIMでは、自助具の装着をしてもらうことは準備に含まれ、食事の5点（監視・準備）に当たる。自分で自助具をつけて自立していれば6点になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "タオルを準備してもらうのは、整容の「準備」で5点。4点（最小介助）は、介助者が体に触れて手伝い、本人が75％以上を行う場合。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下着とズボンを膝まで通してもらうと、動作のかなりの部分を介助されている。本人がしているのは75％に届かず、3点（中等度介助：50％以上75％未満）程度と考えられる。4点は75％以上を自分でする場合。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "拭く紙を用意してもらうのは準備に当たり、トイレ動作は5点。6点（修正自立）は、人の手を借りずに、時間がかかる・手すりや自助具を使う場合。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "人の手助けなしに、自分でメモを使って生活できているので、4点（手助けが必要）ではない。補助的な手段を使って一人でこなせている状態で、6点（修正自立）とするのが一般的。"
+     }
+    ],
+    "key_points": [
+     "FIMの段階：7完全自立／6修正自立（時間・自助具・装具・安全への配慮）／5監視・準備／4最小介助（75％以上自分で）／3中等度（50〜75％未満）／2最大（25〜50％未満）／1全介助（25％未満）。",
+     "自助具・装具を「つけてもらう」「物を用意してもらう」は準備＝5点。自分でつけて使えば6点。",
+     "人の手が要らないなら6〜7点、人の手（監視・準備・介助）が要るなら5点以下、と最初に分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの構成と点数",
+     "note": "FIMは、運動13項目と認知5項目の計18項目を、それぞれ1〜7点で評価する（合計18〜126点）。「しているADL」を評価する。マニュアルでは、1点が介護時間約1.6分に当たり、110点で介護時間0分と説明されている。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』（ファイル本文を確認）https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc ／ Shirley Ryan AbilityLab『FIM Instrument』（ページを確認、各段階の定義は載っていない）https://www.sralab.org/rehabilitation-measures/fimr-instrument-fim-fimr-trademark-uniform-data-system-fro-medical"
+    },
+    {
+     "topic": "運動項目と認知項目の違い",
+     "note": "運動項目の5点は監視・準備・指示・促し。認知項目の5点は、それに加えて10％未満の手助けも含む。認知項目の4点は、75％以上90％未満を自分でする場合で、運動項目（75％以上）と区切りが違う。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』（ファイル本文を確認）https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    },
+    {
+     "topic": "項目ごとの採点のこつ（トイレ動作・更衣・食事）",
+     "note": "トイレ動作は「ズボンを下げる・拭く・上げる」の3つのうちいくつを自分でするかで採点する（2つなら3点など）。更衣（下）は、ズボン・下着・靴下などに分けて考える。食事は配膳・下膳を含まず、きざみ食など形態の工夫や自助具で自立していれば6点。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』（ファイル本文を確認）https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58sagyou26-30national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2231",
+     "title": "第58回作業療法士国家試験 午前29｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIMによる評価マニュアル（島根県益田保健所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/fimr-instrument-fim-fimr-trademark-uniform-data-system-fro-medical",
+     "title": "FIM Instrument（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「準備をしてもらう」を最小介助（4点）や修正自立（6点）と取り違えやすい。準備は、体に触れる介助ではないので5点。逆に、自分で道具を使うのは6点で、人の手は入らない。",
+   "memory_tip": "まず「人の手が要るか」で6・7点と5点以下に分ける。人の手が要るなら、体に触れない（監視・準備）なら5点、触れるなら何割自分でしているかで4〜1点。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "内科学／心不全",
+    "生活指導（入浴・塩分・水分）"
+   ],
+   "stem": "心不全患者への生活指導で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "1日4 L飲水する。",
+    "食事の直後に入浴する。",
+    "入浴は44 ℃の湯に浸かる。",
+    "冬季には肌の露出を少なくする。",
+    "1日の塩分摂取量を6 g未満に制限する。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4と5。寒さで血管が縮むと心臓の負担が増えるので、冬は体を冷やさない工夫をする。塩分のとりすぎは心不全を悪くするきっかけになるので、減塩（出題当時の国内の指針では1日6g未満）を指導する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "水分のとりすぎは血液の量を増やし、心臓の負担になる。重い心不全では飲水を制限することもあり、1日4Lは多すぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "食後は消化のために胃腸へ血液が集まる。その直後に入浴すると、心臓の負担が重なるので避け、食後は時間をあけて入浴する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "熱いお湯は心臓の負担になる。心不全の入浴は、40〜41℃、鎖骨の下までの深さ、10分程度（以内）が勧められている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "寒さで血管が縮むと血圧が上がり、心臓の負担が増える。冬は厚着などで肌を出さず、体を冷やさないようにする。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "塩分をとりすぎると体に水がたまり、心不全が悪くなるきっかけになる。リハビリテーションの指針では、国内の指針は1日6g未満としていると書かれている。"
+     }
+    ],
+    "key_points": [
+     "心不全の入浴：40〜41℃、鎖骨の下まで、10分程度。熱い湯・長湯・深い湯は避ける。",
+     "減塩が基本（出題当時の国内の指針は1日6g未満）。ただし、高齢者などでは食欲低下・低栄養に注意し、個別に調整する。",
+     "水分はとりすぎない。寒さを避ける。食後すぐの入浴は避ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心不全患者への生活指導の項目",
+     "note": "指導には、病気の知識、症状のセルフモニタリング（体重・血圧・脈拍の記録）、服薬、栄養（減塩・水分）、入浴、睡眠、禁煙・飲酒、感染予防（ワクチン）、旅行などが含まれる。呼吸困難や、3日間で2kg以上の体重増加があれば受診する、と説明する。",
+     "reference": "日本循環器学会／日本心不全学会『2025年改訂版 心不全診療ガイドライン』（PDF本文を確認）https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf ／『2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン』表93（PDF本文を確認）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "塩分の目安は、資料により表現が違う",
+     "note": "2021年の心臓リハビリの指針は「国内の指針では1日6g未満」「1日6g程度の減塩を基本に個別に設定」としつつ、高齢者では減塩で食欲が落ち、低栄養になるおそれがあるとしている。2025年の心不全の指針では、適切な塩分量の根拠は確立していないとして、具体的な数字は示さず、とりすぎを避けて個別に管理する、という書き方になっている。",
+     "reference": "『2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン』https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf ／『2025年改訂版 心不全診療ガイドライン』https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf（どちらもPDF本文を確認）"
+    },
+    {
+     "topic": "水分の目安も、資料により表現が違う",
+     "note": "2021年の心臓リハビリの指針は、低ナトリウム血症のある重い心不全で1.5〜2Lの飲水制限（暑い時や吐き気・嘔吐の時は増やす）としている。2025年の心不全の指針は、状態の落ち着いた心不全で1日1〜1.5Lを目標とする水分制限を弱く推奨しつつ、制限による脱水の危険も説明するよう求めている。",
+     "reference": "『2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン』表93 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf ／『2025年改訂版 心不全診療ガイドライン』CQ3 https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf（どちらもPDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58sagyou26-30national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2232",
+     "title": "第58回作業療法士国家試験 午前30｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf",
+     "title": "2025年改訂版 心不全診療ガイドライン（日本循環器学会／日本心不全学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/heart-failure/",
+     "title": "心不全（国立循環器病研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱い）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "水分は「脱水予防にたくさん飲む」という一般的な健康法と逆になる点に注意。入浴は「温まると血行がよくなる」と考えがちだが、熱い湯は心臓の負担になる。",
+   "memory_tip": "心不全の生活は「心臓に急な仕事をさせない」で考える。熱い湯・食後すぐの入浴・寒さ・塩と水のとりすぎは、どれも心臓の仕事を増やす。"
+  }
+ ]
+}

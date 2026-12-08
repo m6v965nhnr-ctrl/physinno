@@ -1,0 +1,562 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "整形外科学／変形性膝関節症",
+    "義肢装具学／足底板"
+   ],
+   "stem": "変形性膝関節症について正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "膝関節液は混濁している。",
+    "内側楔状足底板が有用な場合が多い。",
+    "初期の疼痛は動作開始時に出現しやすい。",
+    "エックス線像では外側関節裂隙が狭小化している場合が多い。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。変形性膝関節症の初期は、立ち上がりや歩き始めなど動作の開始時に痛み、休むと痛みがとれるのが典型。進行すると階段昇降などがつらくなり、末期には安静時にも痛む。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多い。日本整形外科学会の解説では男女比は1:4で、高齢になるほど多くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "変形性膝関節症の関節液は、ふつう透明で粘り気があり、炎症性ではない（白血球数2000/μL以下）。混濁していれば、感染や炎症性の関節疾患を考える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多いのは内側型（O脚）なので、国試で扱う足底板は、足の外側を高くする「外側楔状足底板」。ただし痛みを減らす効果は研究では限定的とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "初期は動作の開始時だけ痛み、休めば痛みがとれる（始動時痛）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "狭くなることが多いのは内側の関節裂隙。内反変形（O脚）を伴い、体重の負担が内側に偏る。"
+     }
+    ],
+    "key_points": [
+     "中高年の女性に多い。",
+     "初期は動き始めの痛み、末期は安静時にも痛む。",
+     "内側型（O脚・内側裂隙の狭小化）が多く、足底板は外側楔状。",
+     "関節液は透明で粘り気があり、非炎症性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外側楔状足底板の効果の限界",
+     "note": "内側型の痛みに対する無作為化試験12件をまとめた解析では、全体では痛みが減る傾向があったが、偏りの少ない比較（中立の足底板との比較7件）では意味のある差がなかった。国試の答えと研究の知見は分けて理解しておく。",
+     "reference": "Parkes MJ et al. JAMA 2013（PubMed、要約のみ確認）https://doi.org/10.1001/jama.2013.243229"
+    },
+    {
+     "topic": "エックス線の主な所見",
+     "note": "関節裂隙の狭小化、骨棘、軟骨の下の骨の硬化、骨嚢胞が代表的。画像の重さと症状の重さは一致しないことも多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「変形性関節症」https://www.msdmanuals.com/ja-jp/professional/06-%E7%AD%8B%E9%AA%A8%E6%A0%BC%E7%B3%BB%E7%96%BE%E6%82%A3%E3%81%A8%E7%B5%90%E5%90%88%E7%B5%84%E7%B9%94%E7%96%BE%E6%82%A3/%E9%96%A2%E7%AF%80%E7%96%BE%E6%82%A3/%E5%A4%89%E5%BD%A2%E6%80%A7%E9%96%A2%E7%AF%80%E7%97%87-oa"
+    },
+    {
+     "topic": "治療の流れ",
+     "note": "大腿四頭筋の強化、関節可動域の訓練、減量、薬、ヒアルロン酸注射などが基本。改善しなければ、関節鏡手術、高位脛骨骨切り術、人工膝関節置換術などを検討する。",
+     "reference": "日本整形外科学会「変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku86-90national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A086",
+     "title": "第52回PT国試 午前第86問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/06-%E7%AD%8B%E9%AA%A8%E6%A0%BC%E7%B3%BB%E7%96%BE%E6%82%A3%E3%81%A8%E7%B5%90%E5%90%88%E7%B5%84%E7%B9%94%E7%96%BE%E6%82%A3/%E9%96%A2%E7%AF%80%E7%96%BE%E6%82%A3/%E5%A4%89%E5%BD%A2%E6%80%A7%E9%96%A2%E7%AF%80%E7%97%87-oa",
+     "title": "変形性関節症（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.2013.243229",
+     "title": "Lateral wedge insoles ... a meta-analysis（JAMA 2013、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3は「内側型だから内側楔状」と考えると間違える。内側の負担を逃がすために、高くするのは外側。",
+   "memory_tip": "「内側がすり減る → O脚 → 外側を高くした足底板」と、原因から対策の順につなげて覚える。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "整形外科学／腰椎変性すべり症",
+    "神経学／馬尾障害と脊髄障害"
+   ],
+   "stem": "第4腰椎変性すべり症の症候として誤っているのはどれか。",
+   "choices": [
+    "頻尿",
+    "下肢痛",
+    "痙性歩行",
+    "間欠性跛行",
+    "会陰部の熱感"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答（誤っている症候）は3の痙性歩行。第4腰椎がすべると脊柱管が狭くなり、圧迫されるのは馬尾神経と神経根である。痙性は脳や脊髄（上位運動ニューロン）の障害で出るので、この高さの病気では起こらない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。馬尾が圧迫されると排尿の障害が起こりうる。頻尿や残尿感がその例。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。神経根や馬尾の圧迫で、お尻から太ももなど下肢に痛みが出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "これが答え（誤り）。痙性歩行は上位運動ニューロン障害の歩き方。成人の脊髄は腰椎の上のほう（第1〜2腰椎の高さ）で終わるため、第4腰椎の高さで圧迫されるのは馬尾・神経根である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。立つ・歩くと下肢の痛みやしびれが強まり、しゃがむ・前かがみで休むと楽になる神経性間欠跛行は代表的な症状。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。馬尾の症状として、股の間のほてり（会陰部の熱感）が出ることがある。"
+     }
+    ],
+    "key_points": [
+     "腰椎変性すべり症の症状は、腰部脊柱管狭窄症と同じ。",
+     "下肢痛・しびれ、神経性間欠跛行、会陰部の異常感覚、排尿障害。",
+     "腰の下のほうの圧迫は馬尾・神経根の障害で、痙性は出ない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経性と血管性の間欠跛行",
+     "note": "神経性は、前かがみや座る姿勢で軽くなるのが特徴。下肢の動脈が詰まる血流障害でも似た歩き方になるため、区別が必要。血管性は姿勢による変化がなく、立ち止まって休むと軽くなる。",
+     "reference": "日本整形外科学会 整形外科シリーズ8「腰部脊柱管狭窄症」https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf、PTカコモン https://st-toolbox.com/pt-kakomon/q/52-A087"
+    },
+    {
+     "topic": "分離すべり症との違い",
+     "note": "分離症は10歳代に、腰をそらす・回す動作の繰り返しで椎骨の後ろの部分に亀裂が入って起こる。分離すべり症では脊柱管は狭くならず、分離した部分で神経根が圧迫されることが多い。",
+     "reference": "日本整形外科学会「腰椎分離症・分離すべり症」https://www.joa.or.jp/public/sick/condition/spondiyolysis.html"
+    },
+    {
+     "topic": "姿勢と脊柱管の広さ",
+     "note": "脊柱管は前かがみで広くなり、神経の圧迫がゆるむ。このため杖や手押し車を使って少し前かがみになると、歩行中の下肢痛が楽になる。排尿・排便の障害が出て生活に支障が大きい場合は手術が検討される。",
+     "reference": "日本整形外科学会 整形外科シリーズ8「腰部脊柱管狭窄症」https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku86-90national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A087",
+     "title": "第52回PT国試 午前第87問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/spondylolisthesis.html",
+     "title": "腰椎変性すべり症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf",
+     "title": "整形外科シリーズ8 腰部脊柱管狭窄症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ問題。頻尿や会陰部の熱感は腰の病気らしくなく見えるが、馬尾の症状として起こりうる。",
+   "memory_tip": "圧迫される場所に何が通っているかで考える。脊髄なら痙性、馬尾・神経根なら痙性は出ない。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "神経内科学／脳卒中の危険因子"
+   ],
+   "stem": "脳血管障害について誤っているのはどれか。",
+   "choices": [
+    "高血圧は脳出血の危険因子である。",
+    "くも膜下出血は女性よりも男性に多い。",
+    "発作性心房細動は脳塞栓の危険因子である。",
+    "癌に付随する凝固異常は脳塞栓の原因となる。",
+    "慢性腎臓病〈CKD〉は脳卒中の危険因子である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答（誤っている記述）は2。くも膜下出血は男性より女性に多い。ほかの4つは、脳卒中の危険因子や原因として正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。高血圧が続くと脳の細い血管がもろくなり、破れやすくなる。脳出血で最も多いのは高血圧性。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "これが答え（誤り）。女性に多い。日本の脳卒中登録の報告では男女比はおよそ1:2で、差は高齢になるほど目立つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。心房細動では心臓の中に血栓ができ、脳に飛んで塞栓を起こす。発作性でも持続性と同じように脳梗塞の危険があるとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。がんがあると血液が固まりやすくなり、脳塞栓を起こすことがある（Trousseau症候群）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。腎機能の低下は脳卒中の危険因子。研究をまとめた解析では、eGFR 60未満の人は脳卒中の発症が約1.4倍だった。"
+     }
+    ],
+    "key_points": [
+     "くも膜下出血は女性に多い。脳出血と脳梗塞は男性に多い。",
+     "高血圧は脳出血の最大の要因。",
+     "心房細動（発作性を含む）は心原性脳塞栓の危険因子。",
+     "がんによる凝固異常、CKDも脳卒中に関わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "くも膜下出血の性差と年齢",
+     "note": "主な原因は脳動脈瘤の破裂。日本では女性の発症が多いが、その差は59歳ごろより前には目立たないと報告されている。世界の研究をまとめた解析でも女性はやや多い傾向（1.3倍、幅は0.98〜1.7）で、年齢や地域で差の大きさが違う。",
+     "reference": "Ikawa F et al. 日本臨牀 2015（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/25936150/、Etminan N et al. JAMA Neurol 2019（要約のみ確認）https://doi.org/10.1001/jamaneurol.2019.0006"
+    },
+    {
+     "topic": "CHADS2スコア",
+     "note": "心房細動の人の脳梗塞の危険度を見積もる点数。うっ血性心不全、高血圧、75歳以上、糖尿病が各1点、脳卒中や一過性脳虚血発作の既往が2点。点が高いほど発症しやすく、抗凝固薬を使うかの判断に用いる。",
+     "reference": "国立循環器病研究センター「脳卒中」https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/"
+    },
+    {
+     "topic": "脳梗塞の主な3つの型",
+     "note": "ラクナ梗塞は脳の細い血管、アテローム血栓性脳梗塞は脳や首の比較的太い血管の動脈硬化が主な原因。心原性脳塞栓は心房細動など心臓の病気が原因で、治療には抗凝固薬を使うことが多い。",
+     "reference": "国立循環器病研究センター「脳卒中」https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku86-90national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A088",
+     "title": "第52回PT国試 午前第88問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/",
+     "title": "脳卒中（国立循環器病研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25936150/",
+     "title": "Gender difference in cerebrovascular disease（日本臨牀 2015、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/jamaneurol.2019.0006",
+     "title": "Worldwide Incidence of Aneurysmal SAH（JAMA Neurol 2019、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11883-015-0547-0",
+     "title": "Paroxysmal Atrial Fibrillation in Cryptogenic Stroke（2015、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.4103/tcmj.tcmj_55_19",
+     "title": "Anticoagulants for cancer-associated ischemic stroke（2019、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1136/bmj.c4249",
+     "title": "Low glomerular filtration rate and risk of stroke（BMJ 2010、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「発作性」の心房細動は、ときどきしか起こらないから危険でない、と考えないこと。",
+   "memory_tip": "性差は「くも膜下出血だけ女性が多い」と、例外としてまとめる。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "神経内科学／筋ジストロフィー",
+    "小児科学／先天性筋ジストロフィー"
+   ],
+   "stem": "平均的な発症年齢が最も低いのはどれか。",
+   "choices": [
+    "筋強直性ジストロフィー",
+    "福山型筋ジストロフィー",
+    "Becker型筋ジストロフィー",
+    "Duchenne型筋ジストロフィー",
+    "顔面肩甲上腕型筋ジストロフィー"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。福山型は先天性筋ジストロフィーの一つで、乳児期にはすでに発症している。ほかの型は、幼児期以降から成人期に発症することが中心である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "発症時期は新生児期から成人期まで幅が広く、成人型・小児型・先天型に分けられる。先天型は生まれてすぐ症状が出るが、型全体の平均的な発症年齢が最も低いのは福山型。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "先天性筋ジストロフィーで、乳児期にはすでに発症している。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小児期から成人期にかけて発症する。Duchenne型と同じ遺伝子の異常だが、発症も進行も遅い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "乳幼児期に発症し、5〜6歳ごろに運動機能が最も高くなる。多くは歩き始めた後に気づかれ、福山型より遅い（資料により2〜5歳、3〜6歳など表現が違う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "20歳までに発症することが多いが、幼児期から壮年期まで幅がある。"
+     }
+    ],
+    "key_points": [
+     "福山型は先天性で、発症は乳児期（最も早い）。",
+     "Duchenne型は乳幼児期、Becker型は小児期〜成人期。",
+     "顔面肩甲上腕型は20歳までが多い。筋強直性は成人型を中心に幅が広い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "福山型の特徴",
+     "note": "9番染色体のフクチン遺伝子の変化が原因で、日本に多い。全例に知的障害があり、けいれんを伴うことも多い。眼の合併症もみられる。",
+     "reference": "https://nmdportal.ncnp.go.jp/information/fcmd.html（神経筋疾患ポータルサイト）、難病情報センター「筋ジストロフィー（指定難病113）」https://www.nanbyou.or.jp/entry/4522"
+    },
+    {
+     "topic": "Duchenne型とBecker型",
+     "note": "どちらもX染色体のジストロフィン遺伝子の異常。Duchenne型はジストロフィンが欠け、Becker型は不足するが残っているため、症状が軽い。心筋症にも注意して定期的に心臓を調べる。",
+     "reference": "https://nmdportal.ncnp.go.jp/information/dmd/index.html、https://nmdportal.ncnp.go.jp/information/bmd.html（神経筋疾患ポータルサイト）"
+    },
+    {
+     "topic": "顔面肩甲上腕型と筋強直性",
+     "note": "顔面肩甲上腕型は顔・首・肩甲帯の筋力が左右非対称に落ち、翼状肩甲がみられる。筋強直性は握った手が開きにくいなどのミオトニーに加え、心臓の伝導障害、白内障、耐糖能障害など多くの臓器に症状が出る。",
+     "reference": "https://nmdportal.ncnp.go.jp/information/fshd.html、https://nmdportal.ncnp.go.jp/information/dm.html（神経筋疾患ポータルサイト）、難病情報センター 筋ジストロフィー 診断・治療指針 https://www.nanbyou.or.jp/entry/4523"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku86-90national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A089",
+     "title": "第52回PT国試 午前第89問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nmdportal.ncnp.go.jp/information/fcmd.html",
+     "title": "福山型先天性筋ジストロフィー（NCNP 神経筋疾患ポータルサイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://nmdportal.ncnp.go.jp/information/dmd/index.html",
+     "title": "デュシェンヌ型（同）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://nmdportal.ncnp.go.jp/information/bmd.html",
+     "title": "ベッカー型（同）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://nmdportal.ncnp.go.jp/information/fshd.html",
+     "title": "顔面肩甲上腕型（同）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://nmdportal.ncnp.go.jp/information/dm.html",
+     "title": "筋強直性（同）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー 病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4523",
+     "title": "筋ジストロフィー 診断・治療指針（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "筋強直性には先天型があるが、問われているのは「平均的な」発症年齢。Duchenne型を早いと思って選ばないようにする。",
+   "memory_tip": "「先天性」と名のつく型（福山型）がいちばん早い、とまず押さえる。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／多発性硬化症"
+   ],
+   "stem": "多発性硬化症について正しいのはどれか。",
+   "choices": [
+    "女性よりも男性に多い。",
+    "再発と寛解を繰り返す。",
+    "発症は50歳以上が多い。",
+    "後遺障害を残すことは稀である。",
+    "白色人種に比べて黄色人種に多い。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。多発性硬化症は中枢神経の脱髄疾患で、あちこちに病変ができ、再発と寛解を繰り返しながら慢性に経過することが多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多い。男女比は1:2〜3くらい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "多くは再発と寛解を繰り返して慢性に経過する。しだいに進行する型もある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "若い成人の発症が最も多く、平均発病年齢は30歳前後。50歳以上の発症は少ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "経過には個人差があり、障害がほとんど残らない人もいるが、視神経・脊髄・小脳に強い障害が残ってADLが大きく下がる例も少なくない。「稀」とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "欧米の白人に多く、高緯度の地域ほど多い。日本では比較的まれ。"
+     }
+    ],
+    "key_points": [
+     "若い成人（30歳前後）の女性に多い。",
+     "再発と寛解を繰り返し、障害が残ることもある。",
+     "白人・高緯度に多い。",
+     "体温が上がると一時的に悪化する（Uhthoff現象）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Uhthoff現象と生活の注意",
+     "note": "熱い風呂などで体温が上がると、症状が一時的に悪くなる。運動療法でも体温の上げすぎや疲労に気をつける。過労、ストレス、感染は再発の危険因子とされる。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」病気の解説 https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "主な症状",
+     "note": "視力低下や視野の欠け、複視、眼振、ふらつく歩き方、手のふるえ、手足の麻痺や感覚障害、排尿・排便の障害など、病変の場所でさまざま。脊髄障害の回復期には有痛性強直性痙攣が出ることがある。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」病気の解説 https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "視神経脊髄炎（NMOSD）との区別",
+     "note": "アクアポリン4抗体が関わる別の病気として区別される。多発性硬化症より発病年齢が高めで女性の割合が非常に高く、再発の症状が重くなりやすい。MRIでは3椎体以上にわたる長い脊髄病変が出やすい。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」病気の解説 https://www.nanbyou.or.jp/entry/3806"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku86-90national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A090",
+     "title": "第52回PT国試 午前第90問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎 病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3807",
+     "title": "同 診断・治療指針（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「寛解する」は「後遺症が残らない」という意味ではない。再発を繰り返すと障害が残ることがある。",
+   "memory_tip": "時間（再発・寛解）と空間（あちこちの病変）の両方で「多発」する病気、と考える。"
+  }
+ ]
+}

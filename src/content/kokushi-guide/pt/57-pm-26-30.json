@@ -1,0 +1,545 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "運動学／代償運動"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）における運動方向と代償運動の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "肩外旋体幹側屈",
+    "肩外転体幹回旋",
+    "肩屈曲体幹伸展",
+    "股屈曲骨盤後傾",
+    "股伸展骨盤側方傾斜"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "代償運動は「その運動と同じ面で、角度を大きく見せる動き」を考えると見分けられる。肩屈曲（矢状面）は体幹の伸展（後ろへ反る）で、股屈曲（矢状面）は骨盤の後傾で、見かけの角度が大きくなる。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩の外旋は、肘を90度曲げて上腕を体幹につけ、前腕を外へ回す運動。体幹を横に倒しても前腕が外へ向く角度は増えない。起こりやすいのは体幹の回旋（ねじり）や肩甲骨の動きである。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩の外転は前額面の運動なので、体幹を回旋しても外転角度は増えない。起こりやすい代償は体幹の側屈（反対側へ体を傾ける）。測定法でも「体幹の側屈が起こらないように」と注意が書かれている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩屈曲（前方挙上）は矢状面の運動。体幹を後ろへ反らせる（伸展する）と、腕が床に対して高く上がったように見え、角度を大きく測ってしまう。測定法でも「脊柱が前後屈しないように注意する」とされている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "股屈曲は矢状面の運動。骨盤が後ろへ傾く（後傾する）と、大腿が体幹に近づいて屈曲が大きく見える。そのため骨盤と脊柱を十分に固定して測る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "股伸展も矢状面の運動なので、骨盤を横に傾けても伸展角度は増えない。起こりやすい代償は骨盤の前傾（腰を反らせる＝腰椎の前弯が強まる）である。"
+     }
+    ],
+    "key_points": [
+     "代償運動は「測りたい運動と同じ面で、角度を大きく見せる動き」。面が違う動きは代償にならない。",
+     "肩屈曲→体幹伸展、肩外転→体幹側屈、肩外旋→体幹回旋（肩甲骨の動き）。",
+     "股屈曲→骨盤後傾、股伸展→骨盤前傾（腰椎前弯の増加）。",
+     "測定法の注意書き：肩屈曲は「体幹が動かないよう固定し、脊柱の前後屈に注意」、肩外転は「体幹の側屈が起こらないように」、股屈曲・伸展は「骨盤と脊柱を十分に固定」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節の可動域測定（参考可動域と注意点）",
+     "note": "屈曲0-180度・伸展0-50度・外転0-180度・外旋0-60度・内旋0-80度。屈曲と外転の基本軸は「肩峰を通る床への垂直線（立位または座位）」、移動軸は上腕骨。外転は90度を超えたら前腕を回外するのが原則。外旋・内旋は上腕を体幹につけ、肘を90度曲げた肢位で、移動軸は尺骨。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）上肢・下肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "股関節の可動域測定と骨盤の固定",
+     "note": "屈曲0-125度（背臥位・膝屈曲位）、伸展0-15度（腹臥位・膝伸展位）で、どちらも骨盤と脊柱を十分に固定する。外転・内転は背臥位で骨盤を固定し、外旋・内旋は股・膝90度屈曲位で骨盤の代償を少なくする。股関節の測定は、どの運動でも骨盤の代償が問題になる。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "測定法の総論（多関節筋の扱い）",
+     "note": "多関節筋が関わる運動は、原則としてその影響を除いた肢位で測る（例：股屈曲は膝を曲げてハムストリングをゆるめる）。筋の短縮を見る目的で、あえて多関節筋を緊張させた肢位で測ってもよく、その場合は測定値を＜ ＞で囲み「膝伸展位」などと書く。自動運動で測ったら（ ）で囲むか「自動」と書く。",
+     "reference": "同「関節可動域表示ならびに測定法」総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku26-30national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B026",
+     "title": "第57回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P026.html",
+     "title": "第57回理学療法士国家試験 午後26（理由まで解く国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・下肢測定（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法 総論（同上）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1と2は、正しい組合せ（外旋＝回旋、外転＝側屈）を入れ替えた形になっている。「外」の字がそろっているからと覚えると混ざるので、運動の面で考える。",
+   "memory_tip": "まず運動の面（矢状面・前額面・水平面）を決め、その面で同じ向きに角度を足せる体幹・骨盤の動きを探す。矢状面の運動なら体幹・骨盤も前後の動き（屈伸・前後傾）、前額面なら側屈・側方傾斜、回旋運動なら体幹の回旋。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "評価学／検査の準備と環境"
+   ],
+   "stem": "Danielsらの徒手筋力テストで正しいのはどれか。",
+   "choices": [
+    "測定に計測機器は用いない。",
+    "苦痛がないか確認しながら行う。",
+    "ベッドの表面は軟らかい方がよい。",
+    "ベッドの表面の摩擦は大きい方がよい。",
+    "ベッドは高さ固定式のものを使用する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "痛みがあると最大の力が出せず、判定が不正確になり、症状を悪くするおそれもあるため、苦痛がないかを確かめながら行う。正答は2。検査台は「硬く、摩擦が少なく、高さを変えられるもの」がよい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "基本は検者の手で判定するが、Danielsらの成書ではハンドヘルドダイナモメーターなどの機器で筋力を数値にする方法も扱っている。「機器は用いない」と言い切るのは誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "痛みがあると十分な力が出せず、段階づけが不正確になる。検査で症状を悪化させないためにも、苦痛の有無を確かめながら行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "軟らかい面では体が沈み、肢位や固定が安定せず、正しい方向への運動や抵抗のかけ方が乱れる。表面はある程度硬い方がよい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "重力の影響を除いた肢位で手足を台の上で滑らせる検査（段階2など）では、摩擦が大きいと運動が妨げられ、実際より低く判定してしまう。摩擦は少ない方がよい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "患者の体格（座ったとき足が床に届くか）や、検者が無理のない姿勢で固定・抵抗をかけることを考えると、高さを調節できるベッドが望ましい。"
+     }
+    ],
+    "key_points": [
+     "MMTは苦痛がないか確認しながら行う（痛みは判定を不正確にする）。",
+     "検査台：表面は硬め、摩擦は少なく、高さは調節式。",
+     "段階2（重力を除いた肢位）は、台の上を滑らせて動かすので摩擦の影響を受けやすい。",
+     "Danielsらの成書では、ハンドヘルドダイナモメーターなど機器を使った筋力測定も扱われる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MMTの段階づけ（0〜5）",
+     "note": "5（Normal）と4（Good）は重力に抗して全可動域を動かし、加えた抵抗に耐えられる程度で分ける。3（Fair）は重力に抗して全可動域を動かせるが抵抗には耐えられない。2（Poor）は重力の影響を除いた肢位で動かせる、1（Trace）は筋の収縮が触れるだけ、0は収縮なし。段階2の判定は台の摩擦に左右されやすい。",
+     "reference": "解説サイト（PTカコモン https://st-toolbox.com/pt-kakomon/q/57-B027 、明日へブログ https://asitahe.com/57rigaku26-30national-examanation-pm/ ）の記載で確認。Danielsらの成書本文は未確認。"
+    },
+    {
+     "topic": "ハンドヘルドダイナモメーター（HHD）",
+     "note": "手に持って当てる小型の筋力計で、等尺性の最大筋力を数値（ニュートンやkg）で示せる。MMTの段階4と5の差のように、手の感覚では分けにくい違いを数値で追える。一方で、機器・単位・測定肢位がばらばらで、健常成人の基準値もまだそろっていないと報告されている。",
+     "reference": "Morin M, et al. What is Known About Muscle Strength Reference Values for Adults Measured by Hand-Held Dynamometry: A Scoping Review. Arch Rehabil Res Clin Transl 2022（PubMed要約のみ確認）https://doi.org/10.1016/j.arrct.2021.100172"
+    },
+    {
+     "topic": "検査に痛みが影響するとき",
+     "note": "痛みがあると、筋そのものは弱くなくても力を出さないことがあり、筋力を低く見積もってしまう。関節可動域の測定でも、痛みが測定値に影響するときは「痛み」「pain」と書き添えるきまりがある。評価の結果は、痛みの有無とセットで記録する。",
+     "reference": "関節可動域表示ならびに測定法（2022年4月改訂）総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku26-30national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B027",
+     "title": "第57回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P027.html",
+     "title": "第57回理学療法士国家試験 午後27（理由まで解く国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.arrct.2021.100172",
+     "title": "Morin M, et al. Hand-Held Dynamometry reference values: A Scoping Review（Arch Rehabil Res Clin Transl 2022, PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「徒手」筋力テストという名前から、選択肢1を正しいと思いやすい。成書は機器による数値化も扱っているので、「用いない」と言い切る文は疑う。",
+   "memory_tip": "検査台は「硬い・滑る・高さが変わる」。どれも、正しい肢位を保ち、動きを邪魔せず、検者が抵抗をかけやすくするための条件、と理由とセットで覚える。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "解剖学／末梢神経（正中神経・尺骨神経）",
+    "神経学／手の感覚支配"
+   ],
+   "stem": "正中神経と尺骨神経の表在感覚支配領域（掌側）が橈側と尺側で分かれる手指はどれか。",
+   "choices": [
+    "母指",
+    "示指",
+    "中指",
+    "環指",
+    "小指"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "手のひら側の皮膚感覚は、母指・示指・中指と環指の橈側半分が正中神経、環指の尺側半分と小指が尺骨神経。境目が指の真ん中を通るのは環指なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "母指の掌側は全体が正中神経の支配で、二つに分かれない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "示指の掌側は全体が正中神経の支配。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中指の掌側も全体が正中神経の支配。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "環指は、橈側半分が正中神経、尺側半分が尺骨神経。正中神経と尺骨神経の境目が、この指の中央を通る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "小指は掌側・背側とも全体が尺骨神経の支配で、分かれない。"
+     }
+    ],
+    "key_points": [
+     "掌側：正中神経＝母指〜環指の橈側半分（3本半）、尺骨神経＝環指の尺側半分と小指（1本半）。",
+     "掌側で支配が分かれる指は環指。",
+     "背側の尺骨神経も、環指の尺側半分と小指（尺側1本半）を支配する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環指の二重支配と神経伝導検査",
+     "note": "環指は正中神経と尺骨神経の両方から感覚神経活動電位を記録できるため、手根管症候群などの検査で、同じ指で両神経を比べる方法に使われる。2,047手を調べた研究では、どちらか一方だけが環指を支配する例は、神経の病変がある場合を除いて見られなかった。",
+     "reference": "Laroy V, et al. Nerve conduction studies show no exclusive ulnar or median innervation of the ring finger. Clin Neurophysiol 1999（PubMed要約のみ確認）https://doi.org/10.1016/s1388-2457(99)00095-4"
+    },
+    {
+     "topic": "尺骨神経の手の感覚枝",
+     "note": "尺骨神経は、浅枝（掌側の指神経）で小指と環指の尺側半分の掌側を、背側枝で手背の尺側と尺側1本半の指の背側を支配する。背側枝は手首より上で分かれるため、手首の部分で傷めたときは手背の感覚が残ることがある。",
+     "reference": "Wikipedia「Ulnar nerve」https://en.wikipedia.org/wiki/Ulnar_nerve"
+    },
+    {
+     "topic": "正中神経の手の感覚支配",
+     "note": "正中神経は、母指・示指・中指と環指の半分の掌側の皮膚と爪床を支配する。手根管症候群では、この範囲（特に母指〜中指）のしびれが出やすく、小指はふつう保たれる。しびれの範囲から、どの神経の障害かを考える手がかりになる。",
+     "reference": "Wikipedia「Median nerve」https://en.wikipedia.org/wiki/Median_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku26-30national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B028",
+     "title": "第57回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P028.html",
+     "title": "第57回理学療法士国家試験 午後28（理由まで解く国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/s1388-2457(99)00095-4",
+     "title": "Laroy V, et al. Nerve conduction studies show no exclusive ulnar or median innervation of the ring finger. Clin Neurophysiol 1999（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Median_nerve",
+     "title": "Median nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve",
+     "title": "Ulnar nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「3本半と1本半」を指の本数だけで覚えていると、半分になる指を中指と取り違えやすい。正中神経の3本半の「半」は環指である。",
+   "memory_tip": "母指側から数えて、正中神経が3本半、尺骨神経が残りの1本半。半分ずつ分け合う指は環指と、手を見ながら確かめる。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／小児の能力評価（PEDI）",
+    "人間発達学／WeeFIM"
+   ],
+   "stem": "PEDIで正しいのはどれか。",
+   "choices": [
+    "二分脊椎は対象にならない。",
+    "出生直後から使用可能である。",
+    "補装具の使用頻度を評価できる。",
+    "WeeFIMより評価項目が少ない。",
+    "機能的スキルは0～3の4段階で評価する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "PEDIには「機能的スキル」「介護者による援助」「調整（モディフィケーション）」の3つの尺度があり、調整の尺度で、活動ごとに補装具や環境の工夫をどれだけ使っているかを記録できる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PEDIは診断名を限らず、能力に障害のある子どもを広く対象にする。脳性麻痺、ダウン症、二分脊椎（脊髄髄膜瘤）、脳損傷などで使われている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "標準値（基準となるデータ）はおよそ生後6か月〜7歳半の子どもで作られており、出生直後から使う評価ではない。なお、後に作られたコンピュータ版のPEDI-CATは0歳から使えるので、別物として区別する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "調整の尺度では、20の複合活動ごとに、調整なし（N）・子ども向けの一般的な工夫（C）・リハビリ用の機器（R）・大がかりな調整（E）のどれを使っているかを判定する。これで補装具などの使用状況を評価できる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WeeFIMは18項目。PEDIは機能的スキルだけで197項目（セルフケア73・移動59・社会的機能65）あり、PEDIの方がずっと多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "機能的スキルは「できる（1）」「できない（0）」の2段階。段階で付けるのは介護者による援助の尺度（0〜5の6段階）で、調整の尺度はN・C・R・Eの4つの区分で判定する。"
+     }
+    ],
+    "key_points": [
+     "PEDIの3尺度：機能的スキル（197項目、0/1の2段階）、介護者による援助（20項目、0〜5）、調整（20項目、N・C・R・E）。",
+     "領域はセルフケア・移動・社会的機能の3つ。",
+     "対象はおよそ生後6か月〜7歳半（標準値の年齢）。診断名は問わない。",
+     "WeeFIMは18項目・6つの下位尺度で、PEDIより項目が少ない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WeeFIM（子どものための機能的自立度評価法）",
+     "note": "成人のFIMをもとに作られた子ども向けの評価で、18項目を6つの下位尺度（セルフケア・排泄管理・移乗・移動・コミュニケーション・社会的認知）に分ける。各項目はFIMと同じく1〜7の7段階。介護者への面接（電話でも可）で付けられ、再検査の信頼性が高いと報告されている。",
+     "reference": "Ottenbacher KJ, et al. The stability and equivalence reliability of the functional independence measure for children (WeeFIM). Dev Med Child Neurol 1996（PubMed要約のみ確認）https://doi.org/10.1111/j.1469-8749.1996.tb15047.x"
+    },
+    {
+     "topic": "PEDIの点数の見方",
+     "note": "素点から、年齢で調整しない「尺度化スコア（0〜100）」と、同じ年齢の子どもと比べる「標準スコア（平均50）」を出す。尺度化スコアは年齢で調整しないので、標準値の年齢を超えた子どもの変化を追うのにも使える。WeeFIMとの相関は高い（総得点で0.9以上）と報告されている。",
+     "reference": "Shirley Ryan AbilityLab Rehabilitation Measures Database「Pediatric Evaluation of Disability Inventory」https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory"
+    },
+    {
+     "topic": "PEDI-CAT",
+     "note": "PEDIをもとに作られたコンピュータ適応型の版で、0歳から20歳まで使えるとされる。答えに応じて次の質問が選ばれるため、少ない質問で評価できる。国試でPEDIの対象年齢を問われたら、元のPEDI（およそ6か月〜7歳半）で答える。",
+     "reference": "Shirley Ryan AbilityLab Rehabilitation Measures Database（同上）https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku26-30national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B029",
+     "title": "第57回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P029.html",
+     "title": "第57回理学療法士国家試験 午後29（理由まで解く国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory",
+     "title": "Pediatric Evaluation of Disability Inventory（Shirley Ryan AbilityLab Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.1996.tb15047.x",
+     "title": "Ottenbacher KJ, et al. WeeFIM reliability. Dev Med Child Neurol 1996（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5の「4段階」は、調整の尺度の「4区分（N・C・R・E）」とまぎらわしい。どの尺度が何段階かを分けて覚える。「補装具の使用頻度」という言い方は、調整の尺度で使用状況を記録できることを指している。",
+   "memory_tip": "PEDIは「できるか（機能的スキル）」「どれだけ手伝われているか（介護者援助）」「何を使って行っているか（調整）」の3つの見方、と整理する。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "整形外科学／骨端症",
+    "整形外科学／足部の疾患"
+   ],
+   "stem": "Freiberg病で障害されるのはどれか。",
+   "choices": [
+    "距骨",
+    "踵骨",
+    "舟状骨",
+    "立方骨",
+    "第2中足骨"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Freiberg病は、中足骨頭（多くは第2中足骨頭）の血流が悪くなって骨が壊死し、つぶれて平たくなる病気。思春期〜若い女性に多い。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "距骨の壊死は、距骨頸部骨折のあとなどに起こるもので、Freiberg病ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "踵骨の骨端（アキレス腱が付く部分）の骨端症はSever病。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "足の舟状骨の骨端症は第1Köhler病で、幼児期の男児に多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立方骨はFreiberg病の好発部位ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "前足部で荷重を強く受ける第2中足骨頭がもっとも多い（第3中足骨頭にも起こりうる）。荷重時の痛み・腫れ・関節の動きの制限が出て、X線で骨頭の扁平化や硬化が見られる。第2Köhler病とも呼ばれる。"
+     }
+    ],
+    "key_points": [
+     "Freiberg病（第2Köhler病）＝中足骨頭、多くは第2中足骨頭の骨壊死。思春期〜若い女性に多い。",
+     "第1Köhler病＝足の舟状骨、Sever病＝踵骨骨端。",
+     "治療はまず中足骨頭への負担を減らす保存療法（安静・足底板など）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Freiberg病の経過と治療",
+     "note": "前足部にくり返し負担がかかることや血流障害など、複数の要因が重なって起こると考えられている。初期治療は、中足骨頭への圧を減らす保存療法（活動を減らす、松葉杖、足底板など）が基本。保存療法で良くならない場合に手術が検討されるが、手術法どうしを比べた質の高い研究は少ない。",
+     "reference": "Seybold JD, Zide JR. Treatment of Freiberg Disease. Foot Ankle Clin 2018（PubMed要約のみ確認）https://doi.org/10.1016/j.fcl.2017.09.011 ／ Cerrato RA. Freiberg's disease. Foot Ankle Clin 2011（PubMed要約のみ確認）https://doi.org/10.1016/j.fcl.2011.08.008"
+    },
+    {
+     "topic": "主な骨端症（足部とその周り）",
+     "note": "踵骨骨端＝Sever病、足の舟状骨＝第1Köhler病、第2中足骨頭＝Freiberg病、脛骨粗面＝Osgood-Schlatter病、大腿骨頭＝Perthes病。どれも成長期に、その部位へ負担や血流障害が加わって起こる。国試では「病名と部位」の組合せがよく問われる。",
+     "reference": "国試解説サイト（明日へブログ https://asitahe.com/57rigaku26-30national-examanation-pm/ 、理由まで解く国試 https://ahq-study.com/riyutoku/study/rigaku/P57P030.html ）で足部の3つを確認。Osgood-Schlatter病・Perthes病の部位は一般的な整形外科学の知識（本問では資料を開いて確認していない）。"
+    },
+    {
+     "topic": "Freiberg病の画像所見",
+     "note": "X線では、中足骨頭の扁平化・硬化・分節化が見られる。早期でX線に変化が出にくい時期には、MRIが役立つとされる。",
+     "reference": "Wikipedia「Freiberg disease」https://en.wikipedia.org/wiki/Freiberg_disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku26-30national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B030",
+     "title": "第57回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P030.html",
+     "title": "第57回理学療法士国家試験 午後30（理由まで解く国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.fcl.2017.09.011",
+     "title": "Seybold JD, Zide JR. Treatment of Freiberg Disease. Foot Ankle Clin 2018（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.fcl.2011.08.008",
+     "title": "Cerrato RA. Freiberg's disease. Foot Ankle Clin 2011（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Freiberg_disease",
+     "title": "Freiberg disease（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Köhler病」は第1（舟状骨）と第2（中足骨頭＝Freiberg病）がある。数字の「第2」と第2中足骨を結びつけておくと、舟状骨との取り違えを防げる。",
+   "memory_tip": "足の骨端症は、後ろから順に、踵骨＝Sever病、舟状骨＝第1Köhler病、第2中足骨頭＝Freiberg病（第2Köhler病）と、足の後ろから前へ並べて覚える。"
+  }
+ ]
+}

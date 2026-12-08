@@ -1,0 +1,566 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／立位姿勢と重心",
+    "運動学／支持基底面とバランス"
+   ],
+   "stem": "立位姿勢で正しいのはどれか。",
+   "choices": [
+    "幼児の重心は仙骨のやや前方に位置する。",
+    "安静立位時では重心線は上前腸骨棘を通る。",
+    "支持基底面は足底とその間を含む面である。",
+    "Romberg肢位は開脚立位より安定性が高い。",
+    "安静立位時では身体重心は前後に動揺しない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。支持基底面は、体を支えている接地面（両方の足底）と、その間を囲んだ範囲を合わせた面のこと。ほかは、幼児の重心の高さ、重心線の通り道、Romberg肢位の安定性、安静立位の揺れについて、それぞれ誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「仙骨のやや前方」は成人の重心の位置。幼児は体に対して頭が大きいため、重心は成人より相対的に高い位置（へそより上あたりとする資料が多い）にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "横から見た重心線は、耳の付近、肩峰、大転子付近（股関節の近く）、膝関節のやや前、外くるぶしのやや前を通るとされる。上前腸骨棘は股関節より前に出た骨の出っ張りで、重心線が通る目印ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "両足で立つときの支持基底面は、左右の足底と、その間の床の部分を合わせた範囲。足を開くほど広くなり、重心線がこの範囲の中に落ちていれば倒れない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Romberg肢位は、両足をそろえて立つ閉脚立位。支持基底面が狭いので、足を開いて立つ開脚立位より不安定になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "安静に立っていても、体の重心は前後・左右にわずかに揺れ続けている（重心動揺）。足の裏の圧の中心が重心の動きを追いかけるように動いて、倒れないよう調整している。"
+     }
+    ],
+    "key_points": [
+     "支持基底面＝接地している部分と、その間を囲んだ面。広いほど安定する。",
+     "成人の重心は仙骨（第2仙椎あたり）のやや前方。幼児は頭が大きいので、成人より高い位置にある。",
+     "Romberg肢位は閉脚立位。開脚立位より支持基底面が狭く、不安定。",
+     "静かに立っていても、重心はわずかに揺れている（重心動揺はゼロにならない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "支持基底面と安定性",
+     "note": "支持基底面は、体が床に接している部分を直線で結んで囲んだ広さのこと。足幅を前後左右に広くとると立位は安定する。重心が低いほど、また重心線が支持基底面の中央に近いほど安定する、というのが介助やボディメカニクスの基本の考え方。",
+     "reference": "Wikipedia日本語版『支持基底面』（ページ本文を確認）https://ja.wikipedia.org/wiki/支持基底面 ／ Winter DA, et al. Stiffness control of balance in quiet standing. J Neurophysiol. 1998;80(3):1211-21. https://doi.org/10.1152/jn.1998.80.3.1211（要約のみ確認：足幅を広げるほど揺れが小さくなったと報告）"
+    },
+    {
+     "topic": "静止立位の重心動揺",
+     "note": "静かに立っているときも、体は倒立振子のように前後・左右にわずかに揺れ続けている。研究では、足の裏の圧の中心（COP）が、体の重心（COM）とほぼ同じタイミングで動き、揺れを打ち消していることが示されている。重心動揺計は、この揺れの大きさや軌跡を測る検査。",
+     "reference": "Winter DA, et al. J Neurophysiol. 1998;80(3):1211-21. https://doi.org/10.1152/jn.1998.80.3.1211（PubMedの要約のみ確認）／ Wikipedia日本語版『重心動揺計』（ページ本文を確認）https://ja.wikipedia.org/wiki/重心動揺計"
+    },
+    {
+     "topic": "Romberg試験とMann試験",
+     "note": "Romberg試験は、両足をそろえて立ち、目を開けた状態と閉じた状態で揺れを比べる検査。目を開けていれば立てるのに、目を閉じると大きく揺れて倒れそうになる場合を陽性とする。Mann試験は、片足のつま先ともう一方のかかとを前後につけて立つ、さらに支持基底面が狭い肢位で行う。",
+     "reference": "Wikipedia日本語版『ロンベルグ試験』（ページ本文を確認）https://ja.wikipedia.org/wiki/ロンベルグ試験 ／ Wikipedia日本語版『重心動揺計』（ページ本文を確認）https://ja.wikipedia.org/wiki/重心動揺計"
+    },
+    {
+     "topic": "重心線と下肢の関節の位置",
+     "note": "静かに立ったときの重心線は、足関節の中心よりやや前、股関節の中心のごく近くを通る。研究では、重心線は足関節中心より約5cm前、股関節中心とはほぼ同じ前後位置だった。上前腸骨棘は股関節より前にあるので、重心線上には来ない。",
+     "reference": "Di Giulio I, Baltzopoulos V. Attainment of Quiet Standing in Humans. Front Physiol. 2019;10:625. https://doi.org/10.3389/fphys.2019.00625（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot71-75national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B071",
+     "title": "第61回 作業療法士国家試験 午後 第71問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM071/",
+     "title": "第61回 作業療法士国家試験 午後 問71（61PM071）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9744933/",
+     "title": "Winter DA, et al. Stiffness control of balance in quiet standing. J Neurophysiol 1998",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31275151/",
+     "title": "Di Giulio I, Baltzopoulos V. Attainment of Quiet Standing in Humans. Front Physiol 2019",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/支持基底面",
+     "title": "支持基底面（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ロンベルグ試験",
+     "title": "ロンベルグ試験（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/歩行",
+     "title": "歩行（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1の「仙骨のやや前方」は、成人なら正しい文。主語が「幼児」になっている所を見落とさない。2の重心線の目印は、耳・肩峰・大転子・膝のやや前・外くるぶしのやや前で、上前腸骨棘は入らない（目印の細かい書き方は資料によって少し違う）。",
+   "memory_tip": "支持基底面は「足と足を、ひもでぐるっと囲んだ面」と考える。囲いが広い（開脚）ほど安定し、狭い（閉脚＝Romberg肢位）ほど不安定。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／下腿の筋",
+    "運動学／足部の内がえし・外がえし"
+   ],
+   "stem": "足部外がえしに作用するのはどれか。",
+   "choices": [
+    "後脛骨筋",
+    "長指屈筋",
+    "長腓骨筋",
+    "長母指屈筋",
+    "ヒラメ筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の長腓骨筋。外くるぶしの後ろを回って足の裏を横切り、内側（第1中足骨の底と内側楔状骨）に付くので、足の外側を持ち上げる外がえしと底屈に働く。1・2・4は足の内側を通る筋で、主に内がえし側、5のヒラメ筋は底屈の筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後脛骨筋は、内くるぶしの後ろを通る深層の筋で、足の内がえしと底屈に働く。内側縦アーチを支える筋でもある。支配神経は脛骨神経。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "長指屈筋（足の長趾屈筋）は、第2〜5趾を曲げる筋。足関節の底屈と内がえしも助ける。外がえしには働かない。支配神経は脛骨神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "長腓骨筋は、腓骨の外側から起こり、外くるぶしの後ろを通って足の裏を横切り、第1中足骨の底と内側楔状骨に付く。足の外がえしと底屈に働き、支配神経は浅腓骨神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ここでの長母指屈筋は、足の親指を曲げる筋（長母趾屈筋）。母趾の屈曲と底屈に働き、内がえしも助ける。支配神経は脛骨神経（手の親指を曲げる同名の筋は正中神経なので、混同しない）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヒラメ筋は下腿三頭筋の一部で、主な作用は足関節の底屈（かかとを持ち上げる）。外がえしの筋ではない。支配神経は脛骨神経。"
+     }
+    ],
+    "key_points": [
+     "外がえしの筋は、外くるぶしの後ろを通る腓骨筋の仲間（長腓骨筋など）。支配は浅腓骨神経。",
+     "内くるぶしの後ろを通る3つ（後脛骨筋・長指屈筋・長母指屈筋）は、底屈と内がえし側に働く。支配は脛骨神経。",
+     "ヒラメ筋は底屈の筋。外がえし・内がえしの主な筋としては扱わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長腓骨筋の走行と横アーチ",
+     "note": "長腓骨筋の腱は、外くるぶしの後ろの溝を短腓骨筋の腱と一緒に通り、上腓骨筋支帯で押さえられている。その後、足の裏を外側から内側へ斜めに横切って付くため、足の横アーチを支える働きもある。",
+     "reference": "Wikipedia英語版『Fibularis longus』（ページ本文を確認）https://en.wikipedia.org/wiki/Fibularis_longus ／ Wikipedia日本語版『長腓骨筋』（ページ本文を確認）https://ja.wikipedia.org/wiki/長腓骨筋"
+    },
+    {
+     "topic": "内がえしの3つの深層筋",
+     "note": "後脛骨筋・長趾屈筋・長母趾屈筋は、いずれも下腿の後ろの深い層にあり、脛骨神経に支配される。3つとも底屈と内がえしに働き、その中で後脛骨筋が最も強い内がえしの筋。後脛骨筋がうまく働かないと、内側のアーチが下がって扁平足の原因になる。",
+     "reference": "Wikipedia英語版『Tibialis posterior muscle』https://en.wikipedia.org/wiki/Tibialis_posterior_muscle ／『Flexor digitorum longus muscle』https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle ／『Flexor hallucis longus muscle』https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle（いずれもページ本文を確認）"
+    },
+    {
+     "topic": "下腿三頭筋（ヒラメ筋・腓腹筋）",
+     "note": "ヒラメ筋は腓腹筋と合わせて下腿三頭筋と呼ばれ、アキレス腱で踵骨に付いて足関節を底屈させる。支配は脛骨神経。つま先立ちや歩行の蹴り出しで働く。",
+     "reference": "Wikipedia英語版『Soleus muscle』（ページ本文を確認）https://en.wikipedia.org/wiki/Soleus_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot71-75national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B072",
+     "title": "第61回 作業療法士国家試験 午後 第72問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM072/",
+     "title": "第61回 作業療法士国家試験 午後 問72（61PM072）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
+     "title": "Flexor hallucis longus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+     "title": "Flexor digitorum longus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Soleus_muscle",
+     "title": "Soleus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/長腓骨筋",
+     "title": "長腓骨筋（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「長母指屈筋」は手にも足にもある名前。手（前腕）の長母指屈筋は正中神経、足の長母趾屈筋は脛骨神経。この問題は足の動きを聞いているので、足の筋として考える。",
+   "memory_tip": "くるぶしのどちら側の後ろを通るかで分ける。外くるぶしの後ろ＝外がえし（腓骨筋）、内くるぶしの後ろ＝内がえし（後脛骨筋と、足指を曲げる2つの筋）。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／筋収縮の様式（求心性・遠心性）",
+    "運動学／日常動作と筋活動"
+   ],
+   "stem": "遠心性収縮が生じるのはどれか。2つ選べ。",
+   "choices": [
+    "頭上の手を下ろすときの三角筋前部線維",
+    "懸垂で体を上げるときの上腕二頭筋",
+    "腕立て伏せで肘を伸ばすときの上腕三頭筋",
+    "立位から椅子に座るときの大腿四頭筋",
+    "つま先立ちするときのヒラメ筋"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と4。遠心性収縮は、筋が力を出しながら引き伸ばされる収縮で、重力で下がる動きを、その反対の作用をもつ筋がブレーキをかけながらゆっくり行うときに起こる。2・3・5は、筋が縮みながら体や関節を動かす求心性収縮。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "頭上から手を下ろすとき、腕は重力で下がろうとする。肩を曲げる（屈曲）筋である三角筋前部線維が、引き伸ばされながら力を出して、ゆっくり下ろす速さを調整する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "懸垂で体を引き上げるときは、肘が曲がり、上腕二頭筋は縮みながら働く（求心性収縮）。遠心性になるのは、体をゆっくり下ろすとき。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腕立て伏せで肘を伸ばして体を押し上げるとき、上腕三頭筋は縮みながら働く（求心性収縮）。「伸ばす」のは肘で、筋は短くなっている。遠心性になるのは、肘を曲げて体を下ろすとき。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "立った姿勢から椅子に座るとき、膝は曲がっていき、体は重力で沈む。膝を伸ばす筋である大腿四頭筋が、引き伸ばされながら力を出して、ゆっくり座れるようにブレーキをかける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "つま先立ちは足関節の底屈で、ヒラメ筋は縮みながら体を持ち上げる（求心性収縮）。遠心性になるのは、つま先立ちから踵をゆっくり下ろすとき。"
+     }
+    ],
+    "key_points": [
+     "遠心性収縮＝筋が力を出しながら伸ばされる収縮。外からの力（重力など）が筋の力を上回っている状態。",
+     "「重力の向きに、ゆっくり下ろす・座る・しゃがむ」動作では、その反対の作用をもつ筋が遠心性に働く。",
+     "同じ筋でも、上げるとき（持ち上げる・押し上げる）は求心性、下ろすときは遠心性になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋収縮の種類",
+     "note": "筋の力が負荷を上回って筋が短くなりながら動くのが求心性収縮、負荷が筋の力を上回って筋が伸ばされながら力を出すのが遠心性収縮、筋の長さが変わらずに力を出すのが等尺性収縮。遠心性収縮は、動きの終わりで関節を減速させたり、物をゆっくり下ろしたりするときに使われる。",
+     "reference": "Wikipedia英語版『Muscle contraction』（ページ本文を確認）https://en.wikipedia.org/wiki/Muscle_contraction"
+    },
+    {
+     "topic": "遠心性収縮の特徴（大きな力と筋の損傷）",
+     "note": "遠心性収縮では、求心性収縮より大きな力を出せる（約40％強いとする記述がある）。一方で、筋の損傷が起こりやすく、強い遠心性の運動のあと1〜2日して筋肉痛（遅発性筋痛）が出やすい。筋力トレーニングで負荷をかけるときは、この点に注意する。",
+     "reference": "Wikipedia英語版『Muscle contraction』（ページ本文を確認）https://en.wikipedia.org/wiki/Muscle_contraction"
+    },
+    {
+     "topic": "日常生活での遠心性収縮の例",
+     "note": "坂道を下る、階段を下りる、椅子に座る、しゃがむ、物を棚から下ろす、などは、重力に逆らってゆっくり動きを止める場面で、遠心性収縮が中心になる。立ち上がりと着座では、同じ大腿四頭筋が、立ち上がりでは求心性、着座では遠心性に働く。",
+     "reference": "Wikipedia英語版『Muscle contraction』（坂道を下る例を確認）https://en.wikipedia.org/wiki/Muscle_contraction ／ 椅子への着座の例は国試解説サイト3件で一致（https://asitahe.com/61ptot71-75national-expmanation-pm/ ほか）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot71-75national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B073",
+     "title": "第61回 作業療法士国家試験 午後 第73問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM073/",
+     "title": "第61回 作業療法士国家試験 午後 問73（61PM073）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_contraction",
+     "title": "Muscle contraction（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3の「肘を伸ばす」の「伸ばす」に引っぱられない。伸びているのは関節（肘）で、上腕三頭筋は短くなっている。筋が長くなるか短くなるかで判断する。",
+   "memory_tip": "「上げるときは縮む、下ろすときはブレーキ（伸びながら力を出す）」と整理する。下ろす・座る・しゃがむ・階段を下りる、は遠心性の代表。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／歩行周期と関節運動",
+    "運動学／歩行の距離・時間因子"
+   ],
+   "stem": "健常者の歩行で正しいのはどれか。",
+   "choices": [
+    "高齢者では歩行比は大きくなる。",
+    "歩行周期で膝関節は1回屈曲する。",
+    "爪先離地時で股関節伸展は最大になる。",
+    "荷重応答期に体重心は足部の直上にある。",
+    "遊脚後期に遊脚側下肢の動きが減速する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。遊脚後期（遊脚終期）には、前へ振り出した脚を、ハムストリングスがブレーキをかけて減速させ、次の踵の接地に備える。1は歩行比が小さくなる、2は膝が2回曲がる、3は最大伸展が立脚終期、4は足部の直上に来るのが立脚中期、が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歩行比は、歩幅を歩行率（1分あたりの歩数）で割った値。高齢者は歩幅が小さく、小刻みに歩くようになるため、歩行比は小さくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1歩行周期で膝は2回曲がる（二重膝作用、ダブルニーアクション）。1回目は荷重応答期の小さな屈曲で、接地の衝撃を和らげる。2回目は遊脚期の大きな屈曲で、足先が床にひっかからないようにする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股関節の伸展が最大になるのは立脚終期（踵が上がってから、反対の足が着くころ）。爪先が離れる時期には、脚を振り出すため、股関節はすでに屈曲に向かっている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "荷重応答期は、前に出した足に体重を乗せ始める時期で、体の重心はまだ接地した足より後ろにある。重心が足部の真上に来るのは立脚中期で、このとき重心は最も高くなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "遊脚後期には、振り出した下腿が前に進みすぎないよう、ハムストリングスが働いて減速させる。これで膝の伸びすぎを防ぎ、踵から接地する準備をする。"
+     }
+    ],
+    "key_points": [
+     "歩行比＝歩幅÷歩行率（歩数/分）。高齢者は歩幅が小さくなり、歩行比は小さくなる。",
+     "膝は1歩行周期に2回曲がる（荷重応答期の小さな屈曲と、遊脚期の大きな屈曲）。",
+     "股関節の最大伸展は立脚終期。立脚中期で重心は足部の真上、最も高い位置。",
+     "遊脚後期はハムストリングスが振り出した脚を減速させる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行比（walk ratio）",
+     "note": "歩行比は、歩幅を1分あたりの歩数で割った値で、歩き方のパターン（大股でゆっくりか、小刻みに速いか）を表す。65歳以上の地域在住者1,134人の研究では、年齢が上がるほど歩幅が短くなり、歩行比が小さくなる傾向があった。",
+     "reference": "Nagasaki H, et al. Walking patterns and finger rhythm of older adults. Percept Mot Skills. 1996;82(2):435-47. https://doi.org/10.2466/pms.1996.82.2.435（PubMedの要約のみ確認）／ Wikipedia日本語版『歩行』（歩行比の定義を確認）https://ja.wikipedia.org/wiki/歩行"
+    },
+    {
+     "topic": "高齢者の歩行と股関節伸展",
+     "note": "高齢者では、若い人に比べて立脚終期の股関節の最大伸展が小さくなる。研究では、これは股関節を曲げる筋の短縮（屈曲拘縮）によるものと考えられ、股関節屈筋のストレッチで改善する傾向がみられた。歩幅が小さくなる一因と考えられる。",
+     "reference": "Kerrigan DC, et al. Effect of a hip flexor-stretching program on gait in the elderly. Arch Phys Med Rehabil. 2003;84(1):1-6. https://doi.org/10.1053/apmr.2003.50056（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "遊脚後期のハムストリングスの働き",
+     "note": "遊脚後期には、膝が伸びていくのに合わせて、ハムストリングスが振り出した下腿の前への動きを減速させる。脳性麻痺の子どもでみられる、遊脚後期に膝が伸びきらない歩き方の研究でも、この時期の筋の働きが調べられている。",
+     "reference": "Arnold AS, et al. Muscular coordination of knee motion during the terminal-swing phase of normal gait. J Biomech. 2007;40(15):3314-24. https://doi.org/10.1016/j.jbiomech.2007.05.006（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "歩行周期の分け方",
+     "note": "立脚期は、初期接地・荷重応答期・立脚中期・立脚終期・前遊脚期、遊脚期は、遊脚初期・遊脚中期・遊脚終期に分ける方法（ランチョ・ロス・アミーゴス方式）が国試ではよく使われる。古い分け方では、立脚相を踵接地・足底接地・立脚中期・踵離地・足趾離地、遊脚相を加速期・遊脚中期・減速期とする。",
+     "reference": "Wikipedia日本語版『歩行』（古い分け方を確認）https://ja.wikipedia.org/wiki/歩行 ／ 新しい分け方は国試解説サイトの記載（https://asitahe.com/61ptot71-75national-expmanation-pm/）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot71-75national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B074",
+     "title": "第61回 作業療法士国家試験 午後 第74問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM074/",
+     "title": "第61回 作業療法士国家試験 午後 問74（61PM074）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8724913/",
+     "title": "Nagasaki H, et al. Walking patterns and finger rhythm of older adults. Percept Mot Skills 1996",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12589613/",
+     "title": "Kerrigan DC, et al. Effect of a hip flexor-stretching program on gait in the elderly. Arch Phys Med Rehabil 2003",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17572431/",
+     "title": "Arnold AS, et al. Muscular coordination of knee motion during the terminal-swing phase of normal gait. J Biomech 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/歩行",
+     "title": "歩行（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gait_(human)",
+     "title": "Gait (human)（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3は「爪先離地」と「立脚終期」の取り違えをねらっている。爪先が離れる時期にはもう振り出しに向かっている。1は歩行比の分母が「歩行速度」ではなく「歩行率（歩数）」である点にも注意。股関節最大伸展の時期は、資料によって「踵離地のころ」「立脚終期」と表現が違うが、どちらも爪先離地より前という点は同じ。",
+   "memory_tip": "歩行周期を「乗る（荷重応答期）→真上（立脚中期）→後ろへ押す（立脚終期：股関節最大伸展）→離す（前遊脚期）→振る（遊脚期）→止める（遊脚後期：ハムストリングス）」の順で、動きの流れとして整理する。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "内科学／ショックの症状",
+    "内科学／神経原性ショック"
+   ],
+   "stem": "ショックの症状はどれか。",
+   "choices": [
+    "血圧上昇",
+    "呼吸促迫",
+    "徐脈",
+    "多尿",
+    "皮膚紅潮"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省の発表で正解が2つある問題として扱われ、2（呼吸促迫）と3（徐脈）のどちらを選んでも正解として採点された。理由は「複数の正解があるため」とされている。呼吸促迫は多くのショックでみられる所見で、徐脈は、ふつうのショックでは逆（頻脈）だが、脊髄損傷などによる神経原性ショックでは交感神経の働きが落ちて起こりうるため、3も正しいと扱われたと考えられる（解説サイトの見立てで、公式の説明ではない）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショックとは",
+     "note": "ショックは、全身の循環がうまくいかなくなり、細胞や組織が酸素不足になる、命にかかわる状態。早い段階なら元に戻せるが、診断や治療が遅れると多臓器不全や死亡につながる。典型的な所見として、血圧低下、頻脈、呼吸が速くなる、尿量が減る、皮膚が青白く冷たくなる、が挙げられる。",
+     "reference": "Haseer Koya H, Paul M. Shock. StatPearls（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30285387/ ／ 典型的な所見は国試解説サイト3件で一致（https://asitahe.com/61ptot71-75national-expmanation-pm/ ほか）"
+    },
+    {
+     "topic": "神経原性ショック",
+     "note": "神経原性ショックは、血管の張りを保つ交感神経の調整が断たれて起こるショックで、頸髄や上位胸髄（第6胸髄より上）の脊髄損傷で起こることが多い。血管が広がって血圧が下がり、心臓への交感神経の働きも落ちるため、頻脈にならず徐脈になることがある。",
+     "reference": "Dave S, et al. Neurogenic Shock. StatPearls（PubMedの要約のみ確認：交感神経の調整の破綻、T6より上の損傷に多いことを確認）https://pubmed.ncbi.nlm.nih.gov/29083597/ ／ 徐脈については国試解説サイト3件で一致"
+    },
+    {
+     "topic": "神経原性ショックと脊髄ショックの違い",
+     "note": "名前が似ているが別のもの。脊髄ショックは、脊髄損傷の直後に、損傷部位より下の脊髄の働き（反射など）が一時的にすべて失われる状態。神経原性ショックは、交感神経の調整がなくなって血圧が下がる、循環の問題。",
+     "reference": "Dave S, et al. Neurogenic Shock. StatPearls（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/29083597/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot71-75national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B075",
+     "title": "第61回 作業療法士国家試験 午後 第75問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM075/",
+     "title": "第61回 作業療法士国家試験 午後 問75（61PM075）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29083597/",
+     "title": "Dave S, et al. Neurogenic Shock. StatPearls",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30285387/",
+     "title": "Haseer Koya H, Paul M. Shock. StatPearls",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（2 / 3）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」",
+   "trap": "「ショック＝頻脈」と覚えていると3を消してしまう。神経原性ショックは、血圧が下がるのに脈が遅くなる例外。逆に、血圧上昇・多尿は、どの種類のショックでも当てはまらない。",
+   "memory_tip": "ショックは「血液がうまく体を回らない状態」。体は、脈を速くし、呼吸を速くし、皮膚の血管を縮め（蒼白・冷汗）、尿を減らして対応する。神経原性ショックは、この交感神経の反応そのものが働かないので、脈が遅くなる、と考えると整理しやすい。"
+  }
+ ]
+}

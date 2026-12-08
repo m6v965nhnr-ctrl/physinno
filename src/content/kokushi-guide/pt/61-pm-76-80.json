@@ -1,0 +1,575 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "臨床医学総論／感染症",
+    "感染経路"
+   ],
+   "stem": "経口感染するのはどれか。",
+   "choices": [
+    "結核菌",
+    "破傷風菌",
+    "ノロウイルス",
+    "コロナウイルス",
+    "B型肝炎ウイルス"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ノロウイルスは、汚染された食品（加熱が足りない二枚貝など）や、患者の便・吐物に触れた手を介して口から入る、経口感染が基本のウイルスである。ほかの4つは、空気・傷口・飛沫・血液と、主な経路が口ではない。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "結核菌は、患者の咳やくしゃみで出た飛沫核を吸い込むことでうつる。経口ではなく、空気感染（飛沫核感染）の代表である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "破傷風菌は土の中に芽胞の形でいて、けがや刺し傷から体に入る（創傷感染）。人から人へはうつらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ノロウイルスは、食品や水、汚れた手を介して口から入る経口感染が基本。家庭や施設では、便や吐物からの二次感染、飛沫による人から人への感染も起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "新型コロナウイルスは、咳・会話などで出る飛沫やエアロゾルを吸い込むこと、ウイルスの付いた手で目・鼻・口に触れることでうつる。主な経路は飛沫・エアロゾル・接触感染である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "B型肝炎ウイルスは、血液や体液を介してうつる（出産時の母子感染、針刺し、性行為など）。食べ物や水からうつるウイルスではない。"
+     }
+    ],
+    "key_points": [
+     "経口（糞口）感染の代表：ノロウイルス（汚染された食品・二枚貝・便や吐物に触れた手）。",
+     "空気感染：結核など。飛沫・エアロゾル・接触感染：新型コロナなど。",
+     "血液・体液感染：B型・C型肝炎ウイルス、HIV。創傷感染：破傷風。",
+     "ノロウイルスの消毒は次亜塩素酸ナトリウムや加熱。エタノールは効きにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ノロウイルスの感染経路と消毒",
+     "note": "感染経路は経口感染が基本で、食品取扱者を介した食品、加熱不十分な二枚貝、汚染された井戸水などからうつる。施設内では便・吐物からの二次感染や飛沫感染もある。調理器具や環境の消毒には次亜塩素酸ナトリウム（塩素濃度約200ppm）や85℃以上で1分以上の加熱が勧められ、消毒用エタノールは完全に失活させる方法としては挙げられていない。",
+     "reference": "厚生労働省「ノロウイルスに関するQ&A」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html"
+    },
+    {
+     "topic": "結核（空気感染）",
+     "note": "結核は、患者が咳やくしゃみをしたときに空気中に出た菌を吸い込むことでうつる。咳・くしゃみ・つばなどを介して空気中に出た菌が広がるため、空気感染の代表とされる。空気感染する病気として、結核のほか麻疹・水痘もあわせて覚える。",
+     "reference": "WHO「Tuberculosis」fact sheet https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    },
+    {
+     "topic": "B型肝炎ウイルス（血液・体液感染）",
+     "note": "B型肝炎は、出産時の母子感染、血液や体液（精液など）への曝露、針刺しや入れ墨・ピアス、性行為などでうつる。食べ物や水からうつるとは書かれていない。医療者は針刺し事故の予防とワクチン接種が大切。",
+     "reference": "WHO「Hepatitis B」fact sheet https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot76-80national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B076",
+     "title": "第61回PT国試 午後第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM076/",
+     "title": "61PM076｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html",
+     "title": "ノロウイルスに関するQ&A（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/dengue_fever_qa_00001.html",
+     "title": "新型コロナウイルスに関するQ&A（一般の方向け）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+     "title": "Tuberculosis fact sheet（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+     "title": "Hepatitis B fact sheet（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tetanus",
+     "title": "Tetanus（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "新型コロナも「汚れた手で口に触れる」ことでうつりうるが、これは接触感染として扱われ、経口感染の代表とはいわない。ノロウイルスも飛沫や接触でうつることがあるが、基本は経口感染。",
+   "memory_tip": "病原体ごとに「どこから入るか」（口・空気・飛沫・血液・傷口）を一つずつ決めておくと、組み合わせ問題でも迷いにくい。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "臨床医学／がん（骨転移）",
+    "がんのリハビリテーション"
+   ],
+   "stem": "がんの骨転移による症候でないのはどれか。",
+   "choices": [
+    "振戦",
+    "疼痛",
+    "脊髄圧迫",
+    "病的骨折",
+    "高カルシウム血症"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "骨転移で起こるのは、骨が壊れることによる痛み・病的骨折・脊髄圧迫・高カルシウム血症である。振戦（ふるえ）は骨の破壊からは生じず、Parkinson病や本態性振戦などでみられる症状なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "振戦は、本態性振戦・Parkinson病・甲状腺機能亢進症・薬剤・小脳の障害などで起こる不随意運動で、骨転移の症候には入らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "疼痛は骨転移の症候である。骨の破壊などによって起こり、骨転移で最も目立つ症状。体を動かしたときに強くなる痛みもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊髄圧迫は骨転移の症候である。椎体に転移した腫瘍や、つぶれた椎体が脊髄を圧迫し、まひ・しびれ・膀胱直腸障害を起こす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "病的骨折は骨転移の症候である。転移でもろくなった骨が、ふつうなら折れない程度の小さな力で折れる（長管骨や椎体に多い）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高カルシウム血症は骨転移の症候である。骨が溶かされて（骨吸収）カルシウムが血液中に出てきて、多尿・口渇・便秘・意識の混乱などを起こす。"
+     }
+    ],
+    "key_points": [
+     "骨転移の主な症候：疼痛・病的骨折・脊髄圧迫・高カルシウム血症。",
+     "病的骨折・脊髄圧迫・骨への放射線治療や手術・高カルシウム血症は「骨関連事象（SRE）」とまとめて呼ばれる。",
+     "高カルシウム血症の目安は血清総カルシウム10.4mg/dL超。多尿・便秘・意識障害に注意。",
+     "振戦は神経・内分泌・薬剤などが原因で、骨転移とは関係しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨関連事象（SRE）",
+     "note": "骨転移の合併症は、病的骨折（長管骨・椎体）、脊髄圧迫、骨への放射線治療や手術が必要になること、悪性腫瘍に伴う高カルシウム血症にまとめられ、骨関連事象と呼ばれる。リハビリでは、転移部位への荷重やひねりの負荷を医師と確認してから運動を組み立てる。",
+     "reference": "Wikipedia英語版「Bone metastasis」https://en.wikipedia.org/wiki/Bone_metastasis"
+    },
+    {
+     "topic": "悪性腫瘍に伴う高カルシウム血症",
+     "note": "骨転移（乳癌・前立腺癌・肺癌など）や多発性骨髄腫で骨が溶かされて起こる型と、腫瘍がPTH関連ペプチドを出して起こる型がある。血清総カルシウム10.4mg/dL超が高カルシウム血症で、多尿・口渇・便秘・食欲低下、12mg/dLを超えると混乱やせん妄が出ることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Hypercalcemia」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypercalcemia"
+    },
+    {
+     "topic": "振戦の主な原因",
+     "note": "生理的振戦、本態性振戦（動作時・姿勢時の振戦で最も多い）、Parkinson病（安静時振戦）、甲状腺機能亢進症などの代謝・内分泌異常、薬剤、小脳の障害（企図振戦）がある。振戦の出る場面（安静時か動作時か）で原因を分けて覚える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Tremor」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot76-80national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B077",
+     "title": "第61回PT国試 午後第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM077/",
+     "title": "61PM077｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_metastasis",
+     "title": "Bone metastasis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypercalcemia",
+     "title": "Hypercalcemia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor",
+     "title": "Tremor（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "骨転移で脊髄圧迫が起こると「神経症状」が出るため、振戦も神経症状だから含まれると考えがち。脊髄圧迫で出るのは、まひ・感覚障害・膀胱直腸障害で、ふるえではない。",
+   "memory_tip": "「骨が壊れると何が起こるか」から考える。痛む→折れる→背骨なら脊髄を押す→溶けたカルシウムが血中に増える、の順につなげる。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床医学／ショックの分類",
+    "循環生理／末梢血管抵抗"
+   ],
+   "stem": "末梢血管抵抗が上昇するショックはどれか。",
+   "choices": [
+    "失血性",
+    "神経原性",
+    "敗血症性",
+    "副腎機能低下性",
+    "アナフィラキシー"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の失血性。出血で血液の量が減ると、血圧を保とうとして交感神経が働き、末梢の血管が縮むため、末梢血管抵抗は上がる。神経原性・敗血症性・アナフィラキシーは血管が広がるショックで、抵抗は下がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "出血で循環血液量が減ると、代償として末梢血管が収縮し、心臓や脳への血流を優先する。このため末梢血管抵抗は上がり、皮膚は血の気が引いた色になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "主に第4胸髄より上の脊髄損傷などで交感神経の働きが失われ、血管が広がるショック。末梢血管抵抗は下がり、徐脈を伴うのが特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感染に伴う反応で全身の血管が広がる、血液分布異常性ショック。末梢血管抵抗は下がり、皮膚が温かく赤みを帯びることがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "コルチゾールは血管がカテコールアミンに反応するのを助けるため、不足すると血管の緊張を保ちにくい。急性副腎不全のショックで末梢血管抵抗が低かった報告がある。一方、体液が失われる面もあり、循環血液量減少の原因に挙げる資料もある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アレルギー反応で血管が広がる、血液分布異常性ショック。末梢血管抵抗は下がる。"
+     }
+    ],
+    "key_points": [
+     "ショックの大きな分類は、循環血液量減少性、血液分布異常性、心原性、閉塞性の4つ。",
+     "循環血液量減少性では、代償の血管収縮で末梢血管抵抗が上がる。",
+     "血液分布異常性（敗血症・アナフィラキシー・神経原性）は、血管が広がるので抵抗が下がる。",
+     "神経原性は、血圧が下がるのに徐脈になる点が目印。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショックの分類と皮膚の見た目",
+     "note": "循環血液量減少性では、代償の血管収縮で毛細血管の再充満が遅れ、皮膚は灰色がかって見える。血液分布異常性では血管が広がるため再充満は保たれることがあり、特に敗血症では皮膚が温かく赤みを帯びることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Shock」 https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    },
+    {
+     "topic": "神経原性ショックと脊髄損傷",
+     "note": "頸髄や高い位置の胸髄の損傷では、脳から交感神経への指令が途絶え、副交感神経（迷走神経）の働きが相対的に強くなる。そのため低血圧と徐脈が起こりやすい。",
+     "reference": "Grigorean VT, et al. Cardiac dysfunctions following spinal cord injury. J Med Life 2009（要約のみ確認） https://pubmed.ncbi.nlm.nih.gov/20108532/"
+    },
+    {
+     "topic": "副腎クリーゼ（急性副腎不全）",
+     "note": "副腎皮質ホルモンが必要量に足りなくなって起こる緊急の状態。低血圧は、体液の減少に加えてコルチゾール不足でも起こり、副腎不全が疑われないままだと輸液や強心薬が効きにくいことがある。",
+     "reference": "Dineen R, et al. Adrenal crisis. Ther Adv Endocrinol Metab 2019 https://doi.org/10.1177/2042018819848218"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot76-80national-expmanation-pm/",
+     "title": "第61回 PT・OT共通問題 解説【午後76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM078/",
+     "title": "第61回理学療法士国家試験 午後78（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock",
+     "title": "Shock（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.2174/1570161043476483",
+     "title": "Yang S, Zhang L. Glucocorticoids and vascular reactivity. Curr Vasc Pharmacol 2004（要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00005373-199201000-00020",
+     "title": "Claussen MS, et al. Acute adrenal insufficiency presenting as shock after trauma and surgery. J Trauma 1992（要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/j.1875-9114.1988.tb04067.x",
+     "title": "Melby MJ, et al. Acute adrenal insufficiency mimicking septic shock. Pharmacotherapy 1988（要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/2042018819848218",
+     "title": "Dineen R, et al. Adrenal crisis: prevention and management in adult patients（2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20108532/",
+     "title": "Grigorean VT, et al. Cardiac dysfunctions following spinal cord injury（要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "どのショックも血圧が下がるので同じに見えるが、問われているのは末梢血管抵抗。副腎機能低下性は資料によって分類の書き方が違うが、この問題で選ぶのは、代償で血管が縮む典型の失血性。",
+   "memory_tip": "「血が足りない型は血管を縮めてがまんする」「血管が広がる型は抵抗が下がる」と、原因と血管の反応をセットで考える。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学"
+   ],
+   "stem": "性欲をスポーツに打ち込むことで解消しようとする防衛機制はどれか。",
+   "choices": [
+    "置き換え",
+    "合理化",
+    "昇華",
+    "退行",
+    "反動形成"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "性欲や攻撃性のように、そのままでは社会に受け入れられない欲求を、スポーツ・芸術・学問など社会的に認められる活動に向け変えて満たすのが昇華である。性欲をスポーツに打ち込んで解消するのはその典型なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "置き換えは、ある対象に向けた欲求や感情を、別の（より安全な）対象に向け直すこと（例：上司への怒りを家族にぶつける）。向け先が社会的に価値のある活動であることは条件ではなく、価値ある活動への向け変えは昇華と呼ぶ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "合理化は、満たされなかった欲求や失敗に、もっともらしい理屈をつけて自分を納得させること（例：届かないぶどうを「すっぱいからいらない」と言う）。欲求を別の活動で満たすものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "昇華は、受け入れがたい性的・攻撃的な欲求を、社会的に認められる行動へ無意識に向け変える防衛機制。性欲をスポーツに打ち込むことで解消するのは、これに当たる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "退行は、耐えがたい場面で、今より幼い発達段階のふるまいに戻ること（例：弟や妹が生まれたあとの赤ちゃん返り）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "反動形成は、受け入れがたい本心と正反対の態度をとること（例：敵意を持つ相手に過剰に親切にする、好きな子をいじめる）。"
+     }
+    ],
+    "key_points": [
+     "昇華＝受け入れがたい欲求を、社会的に価値のある活動（スポーツ・芸術・学問）に向け変える。",
+     "置き換え＝感情を別の対象へ向け直す（向け先の価値は問わない）。",
+     "合理化＝理屈で正当化、退行＝幼い段階に戻る、反動形成＝本心と正反対の態度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "主な防衛機制の一覧",
+     "note": "防衛機制は、受け入れがたい欲求や不安から自分を守るために、無意識に働く心のしくみ。抑圧・否認・投影・置き換え・合理化・退行・反動形成・昇華・同一化などがある。国試では、具体的な行動例からどの機制かを選ぶ形で出ることが多い。",
+     "reference": "Wikipedia日本語版「防衛機制」https://ja.wikipedia.org/wiki/防衛機制"
+    },
+    {
+     "topic": "昇華の定義",
+     "note": "精神分析の古典的な理論で、昇華は、受け入れられない性的・攻撃的な衝動を、無意識のうちに社会的に受け入れられる行動へ向け変える防衛機制とされる。元の衝動を間接的に満たし、不安から自分を守る働きがある。",
+     "reference": "APA Dictionary of Psychology「sublimation」https://dictionary.apa.org/sublimation"
+    },
+    {
+     "topic": "合理化と「すっぱい葡萄」",
+     "note": "合理化の例としてよく挙げられるのが、イソップ寓話の「すっぱい葡萄」。手の届かない葡萄を、狐が「どうせすっぱいからいらない」と言い聞かせる話で、満たされなかった欲求に理屈をつけて納得する様子を表している。",
+     "reference": "Wikipedia日本語版「防衛機制」https://ja.wikipedia.org/wiki/防衛機制"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot76-80national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B079",
+     "title": "第61回PT国試 午後第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM079/",
+     "title": "61PM079｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/sublimation",
+     "title": "sublimation（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/防衛機制",
+     "title": "防衛機制（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "昇華と置き換えは、どちらも「向け先を変える」点が似ている。向け先が社会的に価値のある活動なら昇華、単に別の人や物なら置き換え、と向け先で区別する。",
+   "memory_tip": "防衛機制は「欲求をどう処理したか」で分ける。活動に変える（昇華）、相手を変える（置き換え）、理屈をつける（合理化）、幼くなる（退行）、逆の態度をとる（反動形成）。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "精神医学／うつ病",
+    "精神症状学／妄想"
+   ],
+   "stem": "うつ病患者が「先生は否定するが、私は不治の病にかかっていて助からない」と訴えた。\nこの患者の症状で最も考えられるのはどれか。",
+   "choices": [
+    "血統妄想",
+    "誇大妄想",
+    "心気妄想",
+    "迫害妄想",
+    "被毒妄想"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "医師が否定しても「不治の病にかかっていて助からない」と確信して訂正できないのは、自分が重い病気だと思い込む心気妄想である。うつ病では、自分を小さく悪く見積もる微小妄想（心気・罪業・貧困）が出やすいので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "血統妄想は「自分は高貴な家柄の出だ」と信じ込む妄想で、誇大妄想の一種。躁状態や統合失調症でみられ、病気への確信とは内容が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "誇大妄想は、自分の能力・地位・財産を実際より大きく確信する妄想で、躁状態に多い。うつ病の微小妄想とは向きが逆である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "心気妄想は、自分が重い（治らない）病気にかかっていると確信し、検査や説明で否定されても訂正できない妄想。うつ病の微小妄想の一つで、この訴えに合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "迫害妄想は「誰かに狙われている・害を加えられる」と確信する被害妄想の一つで、統合失調症に多い。自分の病気についての確信ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "被毒妄想は「食事や薬に毒を入れられている」と確信する被害妄想の一つ。他人から害されるという内容で、自分が病気だという確信ではない。"
+     }
+    ],
+    "key_points": [
+     "うつ病の微小妄想：心気妄想（重い病気）・罪業妄想（自分は罪深い）・貧困妄想（お金がない）。",
+     "躁状態：誇大妄想・血統妄想など、自分を大きく見る妄想。",
+     "統合失調症：被害妄想（迫害・被毒・注察など）が多い。",
+     "妄想は、根拠がなく、説明されても訂正できない確信。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "精神病性の特徴を伴ううつ病",
+     "note": "重いうつ病では妄想や幻覚を伴うことがあり、内容は「許されない罪を犯した」「治らない・恥ずかしい病気にかかっている」「迫害されている」などが多い。自分を責める声が聞こえる幻聴もある。精神病症状は重症のしるしで、入院が必要になることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Depressive Disorders」https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders"
+    },
+    {
+     "topic": "妄想の種類と病気の対応",
+     "note": "心気妄想・罪業妄想・貧困妄想はうつ病に典型的で、誇大妄想は躁病に多い。被害妄想は最も多い妄想で、統合失調症で最もよくみられる。ただし、どの病気でも必ずその妄想が出るわけではない。",
+     "reference": "Wikipedia日本語版「妄想」https://ja.wikipedia.org/wiki/妄想"
+    },
+    {
+     "topic": "罪業妄想と貧困妄想",
+     "note": "罪業妄想は「自分はとても悪い人間で、罰を受けるべきだ」と思い込む妄想で、うつ病によくみられる。貧困妄想は、実際はそうでないのに「お金がない、借金を抱えている」と信じ込む妄想。心気妄想とあわせて、うつ病の微小妄想の3つとして覚える。",
+     "reference": "Wikipedia日本語版「妄想」https://ja.wikipedia.org/wiki/妄想"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot76-80national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B080",
+     "title": "第61回PT国試 午後第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM080/",
+     "title": "61PM080｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/妄想",
+     "title": "妄想（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「先生は否定するが」という部分は、訂正できない確信（妄想）であることを示している。病気の話だから被毒妄想（毒で体を悪くされる）と迷いやすいが、被毒妄想は他人から害される内容で、心気妄想は自分がすでに病気だという内容。",
+   "memory_tip": "妄想の向きで分ける。うつは自分を小さく（体・罪・お金）、躁は自分を大きく、統合失調症は他人から害される。"
+  }
+ ]
+}

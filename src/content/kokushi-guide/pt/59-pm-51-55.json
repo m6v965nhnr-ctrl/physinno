@@ -1,0 +1,569 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／関節の分類",
+    "運動学／上肢の関節"
+   ],
+   "stem": "関節の組合せで正しいのはどれか。",
+   "choices": [
+    "肩関節臼状関節",
+    "胸鎖関節蝶番関節",
+    "上橈尺関節車軸関節",
+    "腕尺関節球関節",
+    "MCP関節鞍関節"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "上橈尺関節は、橈骨頭が輪状靱帯の中で自分の長軸のまわりを回る車軸関節で、前腕の回内・回外を担う。ほかの組合せは関節の形がすべて違うので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節は球関節。臼状関節は、関節窩が深く骨頭がほとんど入りこむ型で、代表は股関節。どちらも多軸性だが、名前の使い分けがひっかけになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸鎖関節は鞍関節に分類される（関節円板で2つの腔に分かれ、機能的には多軸に動く）。蝶番関節の代表は腕尺関節や指節間関節。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "上橈尺関節は車軸関節。橈骨頭が尺骨の橈骨切痕と輪状靱帯でつくる輪の中で回り、下橈尺関節とともに回内・回外を行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腕尺関節は屈曲・伸展だけを行う1軸性の蝶番関節（らせん関節と呼ぶこともある）。肘で球関節とされるのは腕橈関節。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MCP関節（中手指節関節）は顆状関節（楕円関節）として扱われることが多い。鞍関節の代表は母指のCM関節（と胸鎖関節）。"
+     }
+    ],
+    "key_points": [
+     "車軸関節：上橈尺関節・下橈尺関節・正中環軸関節。",
+     "球関節は肩関節（と腕橈関節）、臼状関節は股関節。",
+     "鞍関節：母指CM関節と胸鎖関節。蝶番関節：腕尺関節・指節間関節。",
+     "MCP関節は顆状（楕円）関節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節の形と運動軸",
+     "note": "1軸性は蝶番関節・らせん関節・車軸関節、2軸性は顆状（楕円）関節・鞍関節、多軸性は球関節・臼状関節。平面関節はすべり運動が主。形と軸の数をセットで覚えると、選択肢の組合せ問題に強くなる。",
+     "reference": "Wikipedia「Synovial joint」https://en.wikipedia.org/wiki/Synovial_joint ／ Wikipedia「人間の関節一覧」https://ja.wikipedia.org/wiki/人間の関節一覧"
+    },
+    {
+     "topic": "肘関節は3つの関節の複合",
+     "note": "肘関節は腕尺関節（蝶番関節）、腕橈関節（球関節）、上橈尺関節（車軸関節）が1つの関節包に包まれた複関節。屈曲・伸展は主に腕尺関節、回内・回外は上・下橈尺関節が担う。",
+     "reference": "Wikipedia「Elbow」https://en.wikipedia.org/wiki/Elbow"
+    },
+    {
+     "topic": "胸鎖関節の特徴",
+     "note": "胸鎖関節は形は鞍関節だが、関節円板が関節腔を2つに分け、機能的には多軸に動く。上肢と体幹をつなぐ唯一の骨性の関節で、肩甲帯の挙上・下制、前方・後方突出、回旋に関わる。",
+     "reference": "Wikipedia「Sternoclavicular joint」https://en.wikipedia.org/wiki/Sternoclavicular_joint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-expmanation-pm/",
+     "title": "第59回PT・OT国試 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B051",
+     "title": "第59回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM051/",
+     "title": "59PM051｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Synovial_joint",
+     "title": "Synovial joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/人間の関節一覧",
+     "title": "人間の関節一覧（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sternoclavicular_joint",
+     "title": "Sternoclavicular joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Metacarpophalangeal_joint",
+     "title": "Metacarpophalangeal joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elbow",
+     "title": "Elbow（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩関節も股関節も「多軸性の球形の関節」だが、国試では肩関節＝球関節、股関節＝臼状関節と分けて覚える。胸鎖関節は「不規則な関節」と書く資料もあるが、多くの資料は鞍関節としている。",
+   "memory_tip": "「回る」関節が車軸、「曲げ伸ばしだけ」が蝶番、「馬の鞍の形」が鞍関節と、動き方から型を思い出す。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／体表の目印（ランドマーク）",
+    "解剖学／脊柱"
+   ],
+   "stem": "ヤコビー〈Jacoby〉線上に位置する椎骨はどれか。",
+   "choices": [
+    "T12",
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ヤコビー線は左右の腸骨稜の最も高い点を結ぶ線で、ふつう第4腰椎（L4）の棘突起あたり（L4〜L4/5間）を通る。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "T12は胸椎の最下部で、ヤコビー線（L4付近）よりかなり上にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "L1はヤコビー線より上。成人の脊髄の下端（脊髄円錐）がL1〜L2付近にあることと関連して覚える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "L2はヤコビー線より上にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L3はヤコビー線より1つ上。ただし妊娠中など前弯が強いと、線が高く（L3付近に）なることがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左右の腸骨稜の最高点を結ぶ線は、L4棘突起の高さ（またはL4/5間）を通る。腰椎穿刺の部位を決める目安に使われる。"
+     }
+    ],
+    "key_points": [
+     "ヤコビー線＝左右の腸骨稜の最高点を結ぶ線。",
+     "通る高さはL4棘突起（〜L4/5間）。資料により「L4」「L4/5間」と表現が違う。",
+     "成人の脊髄はL1〜L2付近で終わるので、ヤコビー線付近より下で穿刺すれば脊髄を傷つけにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腰椎穿刺とヤコビー線",
+     "note": "脊髄の下端はL1〜L2付近で、その下は細い終糸と馬尾になる。そのため、ヤコビー線より下の椎間で穿刺すれば脊髄を傷つけにくく、腰椎穿刺や脊髄くも膜下麻酔の目安にされる。",
+     "reference": "Wikipedia「ヤコビー線」https://ja.wikipedia.org/wiki/ヤコビー線"
+    },
+    {
+     "topic": "ヤコビー線の高さのばらつき",
+     "note": "ヤコビー線（intercristal line）はふつうL4またはL4/5を通るが、妊娠末期では腰椎の前弯が強まり、線がより上の高さを通ることがある。触診による推定は、超音波で確かめた高さより1椎体以上高くずれることが多かったと報告されている。",
+     "reference": "Anesth Analg 2011;113:559-564（要約のみ確認）https://europepmc.org/article/MED/21680856 ／ Korean J Anesthesiol 2014;67:181-185（要約のみ確認）https://europepmc.org/article/MED/25302094"
+    },
+    {
+     "topic": "体表の目印と椎骨の高さ",
+     "note": "体表の目印は、椎骨の高さを推定するのに使う。腸骨稜の最高点を結ぶ線はL4付近、左右の後上腸骨棘（PSIS）を結ぶ線はさらに下の仙骨の高さで、妊婦の観察研究ではS1椎体を通ることが最も多かった。どちらも体格や姿勢でずれうる目安である。",
+     "reference": "BMC Pregnancy Childbirth 2024（要約のみ確認）https://doi.org/10.1186/s12884-024-07113-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-expmanation-pm/",
+     "title": "第59回PT・OT国試 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B052",
+     "title": "第59回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM052/",
+     "title": "59PM052｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ヤコビー線",
+     "title": "ヤコビー線（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/21680856",
+     "title": "Ultrasound assessment of the vertebral level of the intercristal line in pregnancy（Anesth Analg 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/25302094",
+     "title": "Vertebral level of Tuffier's line measured by ultrasonography in parturients（Korean J Anesthesiol 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1186/s12884-024-07113-7",
+     "title": "Vertebral level in pregnancy according to the posterior superior iliac spine（BMC Pregnancy Childbirth 2024）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「線上の椎間」を問われればL4/5、「椎骨」を問われればL4と答える。体表から触ったときの推定は実際より1椎体ほどずれることがある。",
+   "memory_tip": "骨盤のいちばん高いところ（腸骨稜）に両手を当て、その手を結んだ高さがL4、と体で覚える。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／眼球運動"
+   ],
+   "stem": "滑車神経が支配する外眼筋はどれか。",
+   "choices": [
+    "下斜筋",
+    "下直筋",
+    "上斜筋",
+    "上直筋",
+    "外側直筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "滑車神経（第Ⅳ脳神経）が支配するのは上斜筋だけ。外側直筋は外転神経（第Ⅵ）、それ以外の外眼筋は動眼神経（第Ⅲ）が支配する。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下斜筋は動眼神経（下枝）が支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下直筋は動眼神経（下枝）が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "上斜筋は滑車神経が支配する唯一の筋。眼球を内旋させ、下方・外方へ向ける働きがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上直筋は動眼神経（上枝）が支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "外側直筋は外転神経（第Ⅵ脳神経）が支配する。"
+     }
+    ],
+    "key_points": [
+     "外眼筋6つのうち、上斜筋＝滑車神経（Ⅳ）、外側直筋＝外転神経（Ⅵ）、残り4つ（上直筋・下直筋・内側直筋・下斜筋）＝動眼神経（Ⅲ）。",
+     "上眼瞼挙筋も動眼神経（＋交感神経）。",
+     "滑車神経は脳幹の背側から出る唯一の脳神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "滑車神経の特徴",
+     "note": "滑車神経は運動のみの神経で、軸索の数が最も少なく、頭蓋内の走行が最も長い。脳幹の背側から出る唯一の脳神経で、中脳の中で交叉するため、核の障害では反対側、神経の障害では同じ側の上斜筋が麻痺する。",
+     "reference": "Wikipedia「Trochlear nerve」https://en.wikipedia.org/wiki/Trochlear_nerve"
+    },
+    {
+     "topic": "滑車神経麻痺の症状",
+     "note": "上斜筋が働かないと患側の眼が上方へずれ、上下にずれた複視（垂直性複視）が出る。患者は像を1つにまとめるため、頭を健側へ傾ける姿勢をとることが多い。",
+     "reference": "Wikipedia「Trochlear nerve」https://en.wikipedia.org/wiki/Trochlear_nerve"
+    },
+    {
+     "topic": "外眼筋の支配神経と作用",
+     "note": "上直筋・下直筋・内側直筋・下斜筋と上眼瞼挙筋は動眼神経、外側直筋は外転神経、上斜筋は滑車神経。上斜筋の主な作用は内旋で、ほかに下転・外転を補助する。",
+     "reference": "Wikipedia「Extraocular muscles」https://en.wikipedia.org/wiki/Extraocular_muscles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-expmanation-pm/",
+     "title": "第59回PT・OT国試 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B053",
+     "title": "第59回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM053/",
+     "title": "59PM053｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extraocular_muscles",
+     "title": "Extraocular muscles（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trochlear_nerve",
+     "title": "Trochlear nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「下斜筋」と「上斜筋」の取り違えに注意。斜筋のうち滑車神経は「上」だけで、下斜筋は動眼神経。",
+   "memory_tip": "英語の頭文字でLR6・SO4（外側直筋は6番、上斜筋は4番）、残りは3番（動眼神経）と整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "神経学／感覚の伝導路",
+    "解剖学／脊髄"
+   ],
+   "stem": "温痛覚の経路はどれか。",
+   "choices": [
+    "脊髄小脳路",
+    "皮質脊髄路",
+    "前脊髄視床路",
+    "網様体脊髄路",
+    "外側脊髄視床路"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "温痛覚は外側脊髄視床路を上って視床へ伝わる。前脊髄視床路は粗大な触覚・圧覚、脊髄小脳路は無意識の深部感覚で、残り2つは下行性の運動路。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脊髄小脳路は、筋や腱からの深部感覚（無意識に処理される固有感覚）を小脳へ送る上行路。温痛覚は運ばない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "皮質脊髄路（錐体路）は大脳皮質から脊髄の前角へ随意運動の指令を送る下行路で、感覚路ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前脊髄視床路は粗大な触覚と圧覚を伝える。温痛覚を伝えるのは外側脊髄視床路。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "網様体脊髄路は脳幹の網様体から下る錐体外路の1つで、姿勢や筋緊張の調整に関わる。感覚路ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "外側脊髄視床路は温痛覚の経路。一次ニューロンは後根神経節から後角に入り、後角の二次ニューロンの軸索が前白交連で反対側へ交叉して上行し、視床（後外側腹側核）へ至る。"
+     }
+    ],
+    "key_points": [
+     "温痛覚＝外側脊髄視床路、粗大な触圧覚＝前脊髄視床路。",
+     "脊髄視床路は脊髄で（入った高さから1〜2髄節上で）交叉する。",
+     "深部感覚・識別性触覚は後索−内側毛帯路（延髄で交叉）、無意識の深部感覚は脊髄小脳路。",
+     "皮質脊髄路・網様体脊髄路は下行性の運動路。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄視床路の3つのニューロン",
+     "note": "一次ニューロンの細胞体は後根神経節、二次ニューロンは後角にあり、その軸索は前白交連で反対側へ渡って上行する。三次ニューロンは視床の後外側腹側核（VPL）にあり、中心後回の一次体性感覚野へ投射する。",
+     "reference": "Wikipedia「Spinothalamic tract」https://en.wikipedia.org/wiki/Spinothalamic_tract"
+    },
+    {
+     "topic": "ブラウン・セカール症候群",
+     "note": "脊髄の半側が障害されると、温痛覚は脊髄で交叉しているため反対側で、障害の1〜2髄節下から失われる。一方、運動麻痺や深部感覚の障害は同じ側に出る。感覚路の交叉の位置を理解しているかを問う定番の題材。",
+     "reference": "Wikipedia「Spinothalamic tract」https://en.wikipedia.org/wiki/Spinothalamic_tract"
+    },
+    {
+     "topic": "後索−内側毛帯路との違い",
+     "note": "識別性の触覚・振動覚・位置覚は後索−内側毛帯路を通る。一次ニューロンの軸索は交叉せずに後索を上り、延髄の薄束核・楔状束核で二次ニューロンに乗り換え、そこから交叉して内側毛帯となり視床へ向かう。交叉の場所が脊髄視床路（脊髄）と違う。",
+     "reference": "Wikipedia「Dorsal column–medial lemniscus pathway」https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-expmanation-pm/",
+     "title": "第59回PT・OT国試 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B054",
+     "title": "第59回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM054/",
+     "title": "59PM054｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinothalamic_tract",
+     "title": "Spinothalamic tract（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Dorsal column–medial lemniscus pathway（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前」と「外側」の脊髄視床路の入れ替えに注意。どちらも視床へ行くが、温痛覚は外側。",
+   "memory_tip": "上行路（感覚）か下行路（運動）かをまず分け、上行路なら「どこに行くか（小脳か視床か）」と「何を運ぶか」で絞る。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／脊髄の構造",
+    "神経学／感覚ニューロン"
+   ],
+   "stem": "一次ニューロンの細胞体が主に存在する部位はどれか。",
+   "choices": [
+    "後角",
+    "後索",
+    "前角",
+    "側索",
+    "後根神経節"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "感覚の一次ニューロンは偽単極性の細胞で、細胞体は脊髄の外にある後根神経節（脊髄神経節）に集まっている。後角には二次ニューロン、前角には下位運動ニューロンがあり、後索・側索は白質なので細胞体は集まっていない。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後角は、一次ニューロンの中枢側の枝が入ってきて、二次ニューロン（例：脊髄視床路の起始細胞）に乗り換える場所。一次ニューロンの細胞体の場所ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "後索は白質で、一次ニューロンの軸索（識別性触覚・深部感覚）が交叉せずに上行する通り道。細胞体は集まっていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前角には骨格筋を支配するα・γ運動ニューロン（下位運動ニューロン）の細胞体がある。感覚の一次ニューロンではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "側索は外側脊髄視床路や外側皮質脊髄路などの伝導路が走る白質で、細胞体が集まる場所ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "後根神経節には、感覚の一次ニューロン（偽単極性ニューロン）の細胞体がある。1本の突起が末梢枝と中枢枝に分かれ、中枢枝が後根から脊髄へ入る。"
+     }
+    ],
+    "key_points": [
+     "感覚の一次ニューロンの細胞体＝後根神経節（脊髄の外）。",
+     "灰白質（前角・後角）には細胞体、白質（前索・側索・後索）には主に軸索。",
+     "後角＝感覚の二次ニューロン（脊髄視床路）、前角＝下位運動ニューロン。",
+     "後索を上るのは一次ニューロンの軸索で、二次ニューロンは延髄の薄束核・楔状束核。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "偽単極性ニューロン",
+     "note": "後根神経節の細胞は、細胞体から出た1本の突起がT字に分かれ、末梢枝は皮膚や筋の受容器へ、中枢枝は後根から脊髄の後角などへ向かう。興奮は細胞体を経由せずに末梢枝から中枢枝へ伝わることができ、神経節の中にシナプスはない。",
+     "reference": "Wikipedia「Dorsal root ganglion」https://en.wikipedia.org/wiki/Dorsal_root_ganglion"
+    },
+    {
+     "topic": "前角の運動ニューロン",
+     "note": "前角にはα運動ニューロン（大きな細胞体で骨格筋線維を支配）とγ運動ニューロン（筋紡錘の感度を調整）があり、どちらも下位運動ニューロン。障害されると弛緩性麻痺・筋萎縮・腱反射低下が起こる。",
+     "reference": "Wikipedia「Anterior grey column」https://en.wikipedia.org/wiki/Anterior_grey_column"
+    },
+    {
+     "topic": "感覚路の二次ニューロンの場所",
+     "note": "温痛覚（脊髄視床路）の二次ニューロンは脊髄の後角、識別性触覚・深部感覚（後索−内側毛帯路）の二次ニューロンは延髄の薄束核・楔状束核にある。三次ニューロンはどちらも視床の後外側腹側核（VPL）。",
+     "reference": "Wikipedia「Spinothalamic tract」https://en.wikipedia.org/wiki/Spinothalamic_tract ／ Wikipedia「Dorsal column–medial lemniscus pathway」https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-expmanation-pm/",
+     "title": "第59回PT・OT国試 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B055",
+     "title": "第59回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM055/",
+     "title": "59PM055｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_root_ganglion",
+     "title": "Dorsal root ganglion（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Dorsal column–medial lemniscus pathway（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_grey_column",
+     "title": "Anterior grey column（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "後索路では、後索を上っているのは一次ニューロンの軸索そのもの。「後索は二次ニューロン」とする説明は誤りで、二次ニューロンは延髄の核にある。",
+   "memory_tip": "「索」は線維の束（白質）、「角」は細胞の集まり（灰白質）、一次の細胞体だけは脊髄の外（神経節）と、場所で区別する。"
+  }
+ ]
+}

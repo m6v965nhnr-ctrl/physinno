@@ -1,0 +1,551 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "作業療法評価学／関節可動域測定（ROM）",
+    "運動学／基本軸・移動軸と測定肢位"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準1995年）を図に示す。\n測定法で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（前腕回外）と4（股外転）。どちらも、基本軸・移動軸・測定肢位が日本整形外科学会・日本リハビリテーション医学会の基準と合っている。1は前腕の向き、3は基本軸の位置、5は基本軸と移動軸の入れ替わりが、基準と合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩外旋は、上腕を体幹につけ、肘を前に90度曲げた姿勢で、基本軸は肘を通る前額面への垂直線、移動軸は尺骨。基準では前腕は中間位とされているが、図は手のひらが上を向いた回外位で描かれている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前腕回外は、肩の回旋が入らないよう肘を90度に曲げて測る。基本軸は上腕骨、移動軸は指を伸ばした手のひらの面で、図はこれと合っている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "母指橈側外転は、手のひらの面の中で、母指を示指から離す動き。基本軸は示指（橈骨の延長上）、移動軸は母指。図は手の甲側から見た絵で、太い線（基本軸）が示指ではなく、その隣の中指に沿って引かれているため誤り。資料によっては、この図を「手のひらに垂直に持ち上げる掌側外転」と読んで誤りとするものもあり、誤りの箇所の説明が分かれる（どちらでも×は同じ）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "股外転は、あお向けで骨盤を固定し、下肢が外旋しないようにして測る。基本軸は両側の上前腸骨棘を結ぶ線への垂直線、移動軸は大腿中央線（上前腸骨棘から膝蓋骨中心を結ぶ線）で、図はこれと合っている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図は膝伸展の測定。膝の基本軸は大腿骨、移動軸は腓骨（腓骨頭と外果を結ぶ線）。図では太い線（基本軸）が下腿に、細い線（移動軸）が大腿に引かれていて、逆になっている。"
+     }
+    ],
+    "key_points": [
+     "肩の外旋・内旋は「上腕を体幹につけ、肘90度屈曲、前腕は中間位」。基本軸は肘を通る前額面への垂直線、移動軸は尺骨。",
+     "前腕の回内・回外は、基本軸が上腕骨、移動軸が指を伸ばした手のひらの面。",
+     "母指の橈側外転は手のひらの面の運動、掌側外転は手のひらに垂直な面の運動。どちらも基本軸は示指（橈骨の延長上）、移動軸は母指。",
+     "膝の屈曲・伸展は、基本軸が大腿骨、移動軸が腓骨。股の外転は、基本軸が両上前腸骨棘を結ぶ線への垂直線。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節可動域表示ならびに測定法の改訂（2022年4月）",
+     "note": "1995年の基準は、2022年4月に改訂された。改訂の中心は足関節・足部の用語で、「外がえし・内がえし」を前額面の運動、「回外・回内」を3平面の複合運動と定義し直した。足部の内転・外転の基本軸・移動軸は第2中足骨長軸になった。上肢や股・膝の基本軸・移動軸は、この問題で使う内容と同じ。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法改訂について（2022年4月改訂）」Jpn J Rehabil Med 2021;58:1188-1200（J-STAGE、PDF本文を確認）https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf"
+    },
+    {
+     "topic": "基本肢位の例外（回旋の測定）",
+     "note": "基本肢位は、おおむね解剖学的肢位と同じ。ただし、肩の外旋・内旋は肩外転0度で肘90度屈曲位、前腕の回外・回内は手のひらが矢状面にある肢位、股の外旋・内旋は股・膝とも90度屈曲位を基本肢位とする。回旋の問題は、この例外の肢位がよく問われる。",
+     "reference": "同上（PDF本文を確認）https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf"
+    },
+    {
+     "topic": "母指・手指の運動の名前",
+     "note": "母指の橈側外転・尺側内転は手のひらの面の運動、掌側外転・掌側内転は手のひらに垂直な面の運動。母指の対立は、外転・屈曲・回旋が合わさった運動で、角度ではなく、母指と小指の距離などで表す。手指の測定は、原則として手指の背側に角度計を当てる。",
+     "reference": "同上（PDF本文を確認）https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou1-5national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験 解説【午後問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B001",
+     "title": "第61回 作業療法士国家試験 午後1｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM001/",
+     "title": "61PM001｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図の問題は「軸の位置」だけでなく、「測定肢位（前腕の向きなど）」や「動きの面」も見る。1は軸の引き方は合っていて、前腕が回外位になっている所だけが違う。5は太い線と細い線の太さの違い（基本軸と移動軸の入れ替え）に気づけるかが勝負。",
+   "memory_tip": "基本軸は「動かない側の骨」、移動軸は「動く側の骨」と考える。膝なら、動かない大腿骨が基本軸、動く下腿（腓骨）が移動軸。",
+   "figures": [
+    "/kokushi-guide/ot/61/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "作業療法評価学／BIT行動性無視検査",
+    "高次脳機能障害／左半側空間無視"
+   ],
+   "stem": "この患者が作業療法を開始したときに観察されるのはどれか。",
+   "choices": [
+    "皿の右側の食物を残す。",
+    "左側からが起き上がりやすい。",
+    "車椅子駆動の際に左側によくぶつかる。",
+    "介助者が左側から誘導すると反応が良い。",
+    "作業療法室で人が多いと左側へ注意がそれる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。右頭頂葉の脳梗塞で、BIT通常検査が146点中32点と大きく低いので、左半側空間無視がある。左側の物や壁に気づきにくいため、車椅子をこぐときに左側でぶつかりやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左半側空間無視では、気づきにくいのは左側。食事では皿の左側を食べ残す。右側を残すのではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左側は麻痺側で、しかも無視している側なので、左からの起き上がりは難しい。非麻痺側の右側を使って起き上がる方がやりやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "左側の空間への注意が向きにくいため、左側の壁・出入口・障害物に気づかず、車椅子駆動のときに左側でぶつかる。左半側空間無視の典型的な行動。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左からの声かけや刺激には気づきにくい。最初は、注意が向きやすい右側から関わる方が反応が良い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "注意は右側に引っぱられやすい。人が多く刺激の多い場所では、右側へ注意がそれやすい。"
+     }
+    ],
+    "key_points": [
+     "右頭頂葉の損傷 → 左半側空間無視が多い。",
+     "BIT（行動性無視検査）通常検査は、線分抹消・文字抹消・星印抹消・模写・線分二等分・描画の6つで、満点は146点。",
+     "生活場面では、皿の左側を残す、左側にぶつかる、左からの声かけに気づきにくい、注意が右に引っぱられる、が典型。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半側空間無視の病巣と生活での現れ方",
+     "note": "半側空間無視は、右頭頂葉の損傷で最も多くみられる。皿の左半分を食べ残す、ドア枠など無視側の物にぶつかる、顔の片側だけひげをそる、時計の絵で数字が片側に寄る、などが知られている。",
+     "reference": "Wikipedia「Hemispatial neglect」https://en.wikipedia.org/wiki/Hemispatial_neglect（ページ本文を確認。教科書は未確認）"
+    },
+    {
+     "topic": "BIT（行動性無視検査）の成り立ち",
+     "note": "BITは、日常生活の動作に近い課題で、視空間の無視をみる検査として作られた（Rivermead Behavioural Inattention Test）。従来の机上検査とよく相関し、日常の困りごとについて、従来の検査より多くの情報が得られるとされた。",
+     "reference": "Wilson B, Cockburn J, Halligan P. Arch Phys Med Rehabil 1987;68:98-102（PubMed要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/3813864/"
+    },
+    {
+     "topic": "線分二等分・抹消試験の見方",
+     "note": "線分二等分では、左半側空間無視があると、印が本当の真ん中より右にずれる。線分抹消では、紙の左側の線が消されずに残る。本問のBITでも、抹消試験・二等分試験の点が低い。",
+     "reference": "Wikipedia「Hemispatial neglect」https://en.wikipedia.org/wiki/Hemispatial_neglect（ページ本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou1-5national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験 解説【午後問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B002",
+     "title": "第61回 作業療法士国家試験 午後2｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM002/",
+     "title": "61PM002｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3813864/",
+     "title": "Development of a behavioral test of visuospatial neglect（Wilson ほか, 1987）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "intro": "65歳の男性。右利き。右頭頂葉の脳梗塞による片麻痺。MMSE 19/30点。Brunnstrom法ステージは上肢・手指、下肢ともにⅢ。回復期リハビリテーション病棟で作業療法が開始された。検査結果（別冊No.1）を別に示す。",
+   "trap": "選択肢の「右」と「左」を入れ替えたひっかけ。無視しているのは左、注意が引っぱられるのは右、と方向をそろえて読めば迷わない。",
+   "memory_tip": "「右の脳がこわれると、左の世界が消える」。消えた左には気づかず、ぶつかる・食べ残す。注意は残っている右へ流れる。",
+   "figures": [
+    "/kokushi-guide/ot/61/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "作業療法治療学／半側空間無視への介入",
+    "高次脳機能障害／記憶・遂行機能障害の訓練法"
+   ],
+   "stem": "この患者の作業療法で最も適切なのはどれか。",
+   "choices": [
+    "ペグ法",
+    "間隔伸長法",
+    "自己教示法",
+    "問題解決訓練",
+    "プリズム適応療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。この患者の中心の問題は左半側空間無視で、選択肢の中で無視に向けた方法はプリズム適応療法だけ。ほかの4つは、記憶障害や遂行機能障害に使う方法。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ペグ法は、覚えたい物を、先に覚えておいた「掛けくぎ（ペグ）」となる言葉や数字に結びつけて覚える記憶術。記憶障害に使う方法で、無視の治療ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "間隔伸長法（spaced retrieval）は、思い出す間隔を少しずつ延ばして記憶を定着させる方法。記憶障害や認知症の記憶訓練に使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自己教示法は、やることの手順を自分に言い聞かせながら行動を調整する方法。主に遂行機能障害（や注意の問題）に使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "問題解決訓練は、問題をはっきりさせ、解決策を選んで実行し、結果を振り返る手順を練習する方法。遂行機能障害に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "視野を右にずらすプリズム眼鏡をかけて、目標に手を伸ばす課題をくり返す。眼鏡を外したあと、手の動きや注意が左方向へ修正される（後効果）ことを利用して、左半側空間無視の改善をねらう。"
+     }
+    ],
+    "key_points": [
+     "左半側空間無視への方法：プリズム適応療法、視覚探索訓練など。",
+     "記憶障害への方法：ペグ法などの記憶術、間隔伸長法、誤りなし学習など。",
+     "遂行機能障害への方法：自己教示法、問題解決訓練など。",
+     "プリズム適応は、視野を右へずらすプリズムで、外したあとの左方向への修正（後効果）を利用する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "プリズム適応の研究（1998年）",
+     "note": "右半球の脳卒中で左半側空間無視がある患者に、視野を右へずらすプリズムに適応させると、体の正中の指し示しや、従来の神経心理検査の成績が改善した。効果はプリズムを外したあと少なくとも2時間続き、リハビリに使える可能性が示された。",
+     "reference": "Rossetti Y ほか. Nature 1998;395:166-9（PubMed要約のみ確認）https://doi.org/10.1038/25988"
+    },
+    {
+     "topic": "半側空間無視の治療の考え方",
+     "note": "プリズム適応は、無視への治療として最も研究されている方法の一つで、短時間の使用で比較的長い効果がみられたという報告がある。ただし効果には個人差があり、生活の安全対策や他の訓練と組み合わせて考える。",
+     "reference": "Wikipedia「Hemispatial neglect」https://en.wikipedia.org/wiki/Hemispatial_neglect（ページ本文を確認。ガイドラインの推奨度は未確認）"
+    },
+    {
+     "topic": "記憶障害と遂行機能障害の訓練法",
+     "note": "ペグ法は、先に覚えた言葉（掛けくぎ）に新しい情報を結びつける記憶術。間隔伸長法は、思い出す間隔を伸ばしていく方法。自己教示法や問題解決訓練は、行動の手順を自分で組み立てる力（遂行機能）に働きかける。",
+     "reference": "国試解説サイト3つの記載を突き合わせ（明日へブログ、OTカコモン、コクシメイク）。教科書・原著は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou1-5national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験 解説【午後問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B003",
+     "title": "第61回 作業療法士国家試験 午後3｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM003/",
+     "title": "61PM003｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1038/25988",
+     "title": "Prism adaptation to a rightward optical deviation rehabilitates left hemispatial neglect（Rossetti ほか, Nature 1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "intro": "65歳の男性。右利き。右頭頂葉の脳梗塞による片麻痺。MMSE 19/30点。Brunnstrom法ステージは上肢・手指、下肢ともにⅢ。回復期リハビリテーション病棟で作業療法が開始された。検査結果（別冊No.1）を別に示す。",
+   "trap": "MMSE 19点とあるので記憶の訓練（1・2）を選びたくなるが、検査結果として示されているのはBITで、問われているのは無視への作業療法。どの障害を狙う方法かで仕分ける。",
+   "memory_tip": "訓練法は「何の障害に効かせたいか」で3つの箱に分ける：無視（プリズム・視覚探索）、記憶（ペグ・間隔伸長）、遂行機能（自己教示・問題解決）。",
+   "figures": [
+    "/kokushi-guide/ot/61/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "作業療法評価学／高次脳機能検査",
+    "高次脳機能障害／遂行機能障害（外傷性脳損傷）"
+   ],
+   "stem": "45歳の男性。交通事故による外傷性脳損傷で入院中である。運動麻痺はないが、会話中の内容が急に変わったり、段取り良く片付けができない。\n作業療法士が高次脳機能障害の有無や程度を把握するために初期に行う評価で最も適切なのはどれか。",
+   "choices": [
+    "BIT",
+    "CAS",
+    "BADS",
+    "SLTA",
+    "HDS-R"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（BADS）。会話の話題が急に変わる、段取りよく片付けられない、という様子は、計画して順序よく行う力の障害（遂行機能障害）を疑わせる。BADSは、日常生活に近い課題で遂行機能をみる検査。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BIT（行動性無視検査）は、半側空間無視をみる検査。この患者には片側を見落とすような様子は書かれていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "CASは標準意欲評価法（Clinical Assessment for Spontaneity）で、意欲・自発性の低下をみる。注意をみるのは対になっているCAT（標準注意検査法）。この患者の中心は意欲低下ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "BADS（遂行機能障害症候群の行動評価）は、6つの下位検査と質問紙（DEX）で、計画・順序立て・修正といった遂行機能を、日常に近い課題で評価する。症状に最も合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SLTA（標準失語症検査）は失語症の検査。話題が急に変わるのは、言葉そのものの障害（失語）ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "HDS-R（改訂長谷川式簡易知能評価スケール）は、認知症のスクリーニング検査。全体的な認知の低下をざっとみるもので、遂行機能を詳しくみるのには向かない。"
+     }
+    ],
+    "key_points": [
+     "段取りが悪い・計画が立てられない・話がそれる → 遂行機能障害（前頭葉）を疑い、BADS。",
+     "CAT＝標準注意検査法（注意）、CAS＝標準意欲評価法（意欲・自発性）。名前が似ているので区別する。",
+     "BIT＝半側空間無視、SLTA＝失語症、HDS-R＝認知症のスクリーニング。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CAT-R・CAS（改訂版 標準注意検査法・標準意欲評価法）",
+     "note": "日本高次脳機能学会が作った検査。CAT-Rは、スパン、抹消・検出、記憶更新、PASAT、CPTなどで注意をみる。CASは、面接・質問紙・日常生活行動・自由時間の観察・臨床的総合評価で意欲をみる。注意と意欲の障害は、脳損傷のあとに多くみられる症状とされている。",
+     "reference": "日本高次脳機能学会「改訂版 標準注意検査法・標準意欲評価法（CAT-R・CAS）」（ページ本文を確認）https://www.higherbrain.or.jp/publication/test/cats/"
+    },
+    {
+     "topic": "BADS（遂行機能障害症候群の行動評価）",
+     "note": "日常生活に近い課題で遂行機能をみることを目的にした検査で、統合失調症など脳損傷以外の対象でも使われ、手段的ADLなどの生活機能との関係が報告されている。小児版（BADS-C）もある。",
+     "reference": "Katz N ほか. Neuropsychol Rehabil 2007;17:192-205（PubMed要約のみ確認）https://doi.org/10.1080/09602010600685053 ／ Engel-Yeger B ほか. Neuropsychol Rehabil 2009;19:662-76（PubMed要約のみ確認）https://doi.org/10.1080/09602010802622730"
+    },
+    {
+     "topic": "日本高次脳機能学会の標準検査",
+     "note": "標準失語症検査（SLTA）、標準高次動作性検査（SPTA）、標準高次視知覚検査（VPTA）、CAT-R・CAS、標準言語性対連合学習検査（S-PA）、TMT日本版などがある。略語と「何をみる検査か」を対にして覚えると、選択肢の仕分けが速い。",
+     "reference": "日本高次脳機能学会「検査法」一覧（ページ本文を確認）https://www.higherbrain.or.jp/publication/test/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou1-5national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験 解説【午後問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B004",
+     "title": "第61回 作業療法士国家試験 午後4｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM004/",
+     "title": "61PM004｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.higherbrain.or.jp/publication/test/cats/",
+     "title": "改訂版 標準注意検査法・標準意欲評価法（CAT-R・CAS）（日本高次脳機能学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.higherbrain.or.jp/publication/test/slta/",
+     "title": "標準失語症検査（SLTA）（日本高次脳機能学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1080/09602010600685053",
+     "title": "The Behavioural Assessment of the Dysexecutive Syndrome (BADS) in schizophrenia and its relation to functional outcomes（Katz ほか, 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "CASを「注意の検査」と覚えていると迷う。注意はCAT（Attention）、意欲はCAS（Spontaneity）。また、HDS-Rは「高次脳機能を広くみる検査」ではなく、認知症のスクリーニング。",
+   "memory_tip": "検査名の最後の英語で覚える：CAT＝Attention（注意）、CAS＝Spontaneity（自発性・意欲）、BADS＝Dysexecutive Syndrome（遂行機能障害）。"
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "作業療法評価学／小児のADL評価（PEDI）",
+    "発達障害／脳性麻痺の分類尺度（GMFCS・MACS）"
+   ],
+   "stem": "5歳の男児。痙直型両麻痺の脳性麻痺と診断されており、保育園での着替えや遊びへの参加が制限されている。自宅でも食事やトイレなどの身辺動作で介助を要している。\nこの児のADL評価で最も適切なのはどれか。",
+   "choices": [
+    "MAS",
+    "MACS",
+    "PEDI",
+    "GMFCS",
+    "Southern California Sensory Integration Test〈SCSIT〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（PEDI）。PEDIは、子どものセルフケア・移動・社会的機能について、できること（機能的スキル）と、介助者の手助けの量を評価できる。着替え・食事・トイレの介助が問題になっている5歳児のADL評価に最も合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MAS（Modified Ashworth Scale）は、痙縮（筋緊張）の強さをみる尺度。ADLの評価ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MACSは、脳性麻痺児が日常で物を扱うときの、両手を合わせた手の使い方を5段階に分類するもの。重症度の分類で、ADLの能力や介助量をみる評価ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "PEDI（リハビリテーションのための子どもの能力低下評価法）は、セルフケア・移動・社会的機能の3領域を、機能的スキル・介助者による援助・調整（環境の工夫）の3つの尺度で評価する。保護者などからの聞き取りで行える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "GMFCSは、脳性麻痺児の座る・歩くなどの粗大運動能力を5段階に分類するもの。重症度の分類で、ADLの評価ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SCSIT（南カリフォルニア感覚統合検査）は、エアーズが作った感覚統合機能の検査。ADLの評価ではない。"
+     }
+    ],
+    "key_points": [
+     "小児のADL評価はPEDI（またはWeeFIM）。",
+     "GMFCS（粗大運動）とMACS（手の操作）は、脳性麻痺の重症度を5段階に分ける「分類」。",
+     "MASは痙縮、SCSITは感覚統合。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PEDIの構成と対象年齢",
+     "note": "機能的スキル197項目（セルフケア73、移動59、社会的機能65）、介助者による援助20項目、調整20項目からなる。対象年齢の表現は資料により違い、0〜8歳とする資料と、6か月〜7歳6か月とする資料がある。どちらでも5歳児は対象に入る。",
+     "reference": "Shirley Ryan AbilityLab「Pediatric Evaluation of Disability Inventory」https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory（ページ本文を確認）。6か月〜7歳6か月は国試解説サイト2つの記載で、原典は未確認。"
+    },
+    {
+     "topic": "GMFCSとMACS",
+     "note": "GMFCSは脳性麻痺児の粗大運動能力を5段階に分類する仕組みで、専門家の合意によって作られた。MACSは、日常で物を扱うときの手の使い方（最大能力ではなく、ふだんの様子）を5段階に分類し、両手を合わせた使い方をみる。",
+     "reference": "Palisano R ほか. Dev Med Child Neurol 1997;39:214-23（PubMed要約のみ確認）https://doi.org/10.1111/j.1469-8749.1997.tb07414.x ／ Eliasson AC ほか. Dev Med Child Neurol 2006;48:549-54（PubMed要約のみ確認）https://doi.org/10.1017/S0012162206001162"
+    },
+    {
+     "topic": "重症度とADLの関係",
+     "note": "脳性麻痺児2,768人のPEDIを使った研究では、GMFCSとMACSで測った重症度が、セルフケア・移動・社会的機能と介助量に最も強く影響していた。分類（GMFCS・MACS）と評価（PEDI）は、役割が違うが組み合わせて使われる。",
+     "reference": "Phipps S, Roberts P. Am J Occup Ther 2012;66:422-9（PubMed要約のみ確認）https://doi.org/10.5014/ajot.2012.003921"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou1-5national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験 解説【午後問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B005",
+     "title": "第61回 作業療法士国家試験 午後5｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM005/",
+     "title": "61PM005｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory",
+     "title": "Pediatric Evaluation of Disability Inventory（Shirley Ryan AbilityLab, Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.1997.tb07414.x",
+     "title": "Development and reliability of a system to classify gross motor function in children with cerebral palsy（Palisano ほか, 1997）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1017/S0012162206001162",
+     "title": "The Manual Ability Classification System (MACS) for children with cerebral palsy（Eliasson ほか, 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脳性麻痺」と聞いてGMFCSやMACSを選びたくなるが、これらはレベル分けの分類で、介助量などのADLの中身は測れない。問われているのが「ADL評価」かを確認する。",
+   "memory_tip": "「分類（何レベルか）」はGMFCS・MACS、「ADL（何ができて、どれだけ手伝うか）」はPEDI、と役割で分ける。"
+  }
+ ]
+}

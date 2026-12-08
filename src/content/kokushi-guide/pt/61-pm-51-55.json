@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "神経解剖学／脊髄伝導路",
+    "臨床医学／Brown-Séquard症候群"
+   ],
+   "stem": "Brown-Séquard症候群で、損傷レベル以下の対側に最も出現しやすい症状はどれか。",
+   "choices": [
+    "筋強剛",
+    "運動麻痺",
+    "温痛覚障害",
+    "深部覚障害",
+    "手袋靴下型感覚障害"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "脊髄の半分が傷つくBrown-Séquard症候群では、温痛覚を運ぶ外側脊髄視床路が脊髄の中ですぐ反対側へ交叉しているため、温痛覚障害は損傷レベル以下の対側に出る。運動麻痺と深部覚障害は同側に出るので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋強剛はパーキンソン病など錐体外路の障害でみられる筋緊張の異常。脊髄の半側損傷では、損傷と同じ側に錐体路障害としての麻痺（のちに痙性）が出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "皮質脊髄路（錐体路）は延髄の錐体ですでに交叉し、脊髄の中では同じ側を下行している。そのため脊髄で傷つくと、麻痺は損傷と同側に出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "温痛覚の2次ニューロンは脊髄に入って間もなく脊髄の中で反対側へ交叉し、外側脊髄視床路として上行する。片側の脊髄が傷つくと、反対側の体の温痛覚が損傷レベル以下で失われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "位置覚・振動覚などの深部覚は後索を同じ側のまま上行し、延髄で初めて交叉する。そのため脊髄の半側損傷では、深部覚障害は損傷と同側に出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手袋靴下型の感覚障害は、糖尿病などによる多発神経障害（末梢神経の障害）で、手足の先から左右対称に出る分布。脊髄半側損傷のように左右で症状が分かれる形とは違う。"
+     }
+    ],
+    "key_points": [
+     "Brown-Séquard症候群：同側＝運動麻痺・深部覚（位置覚・振動覚）障害、対側＝温痛覚障害。",
+     "温痛覚（外側脊髄視床路）は脊髄で交叉、深部覚（後索）と運動（錐体路）は延髄で交叉。",
+     "「どこで交叉するか」を覚えれば、症状が同側か対側かは自分で導ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "主な伝導路の交叉部位",
+     "note": "外側脊髄視床路（温痛覚）は脊髄で、後索-内側毛帯路（識別性触覚・振動覚・位置覚）は延髄で、外側皮質脊髄路（随意運動）は延髄の錐体で交叉する。前皮質脊髄路は交叉せずに下り、脊髄の中で交叉する。脳と脊髄のどちらで傷ついたかで、症状の左右が変わる。",
+     "reference": "TeachMeAnatomy「The Ascending Tracts」https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/、「The Descending Tracts」https://teachmeanatomy.info/neuroanatomy/pathways/descending-tracts-motor/"
+    },
+    {
+     "topic": "Brown-Séquard症候群の原因",
+     "note": "片側だけの脊髄病変で起こり、典型的には刺し傷などの穿通性外傷が原因とされるまれな症候群。実際の臨床では、教科書どおりの完全な半側損傷よりも、一部だけがそろう不完全な形（部分的ブラウン-セカール症候群）もある。",
+     "reference": "MSDマニュアル プロフェッショナル版「脊髄疾患の概要」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脊髄疾患/脊髄疾患の概要"
+    },
+    {
+     "topic": "後索の障害",
+     "note": "後索（後索-内側毛帯路）が障害されると、同側の位置覚・識別性触覚が低下する。ビタミンB12欠乏や脊髄癆が代表例として挙げられる。温痛覚を運ぶ脊髄視床路とは通り道が違うので、どちらが障害されているかで病変の場所を考える手がかりになる。",
+     "reference": "TeachMeAnatomy「The Ascending Tracts」https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-expmanation-pm/",
+     "title": "第61回 PT・OT共通 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B051",
+     "title": "第61回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM051/",
+     "title": "61PM051｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脊髄疾患/脊髄疾患の概要",
+     "title": "脊髄疾患の概要（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/",
+     "title": "The Ascending Tracts（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「対側」と聞くと運動麻痺を選びたくなるが、錐体路は脊髄より上（延髄）で交叉済みなので、脊髄損傷では同側に出る。脳の損傷（対側の片麻痺）と混同しない。",
+   "memory_tip": "脊髄の中で交叉するのは温痛覚だけ、と1つに絞って覚える。損傷した高さより下で、反対側に残るのが温痛覚障害。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "神経解剖学／上行性伝導路",
+    "神経解剖学／視床"
+   ],
+   "stem": "視床へ上行性に接続するのはどれか。",
+   "choices": [
+    "副神経",
+    "内側毛帯",
+    "皮質橋路",
+    "赤核脊髄路",
+    "皮質脊髄路"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "内側毛帯は、後索核（薄束核・楔状束核）から出て延髄で交叉した線維の束で、識別性触覚・振動覚・位置覚を運んで視床の後外側腹側核（VPL核）まで上行する。ほかの選択肢は脳神経か下行路なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "副神経は胸鎖乳突筋と僧帽筋を動かす運動性の脳神経で、視床へ上る感覚の通り道ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "後索を上ってきた深部覚・識別性触覚の情報は、延髄の後索核で中継され、交叉して内側毛帯となり、視床の後外側腹側核（VPL核）に終わる。そこから大脳の一次体性感覚野へ送られる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "皮質橋路は大脳皮質から内包・大脳脚を通って橋核へ下る下行路。橋核からは小脳へ線維が出る（大脳と小脳をつなぐ回路）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "赤核脊髄路は中脳の赤核から出て、交叉して脊髄へ下る下行性の運動路。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "皮質脊髄路（錐体路）は大脳皮質から脊髄の前角へ下る下行性の運動路で、随意運動を伝える。"
+     }
+    ],
+    "key_points": [
+     "内側毛帯＝後索-内側毛帯路の延髄より上の部分。深部覚・識別性触覚を視床のVPL核へ運ぶ上行路。",
+     "「〇〇脊髄路」「皮質〇〇路」は名前の前が起始、後ろが終点。皮質橋路・赤核脊髄路・皮質脊髄路はどれも下行路。",
+     "顔面からの感覚は三叉神経の経路で視床の後内側腹側核（VPM核）へ入る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後索-内側毛帯路の経路",
+     "note": "1次ニューロンは後根から入って同側の後索（薄束・楔状束）を上り、延髄の薄束核・楔状束核で中継される。2次ニューロンは内弓状線維として交叉し、内側毛帯を上って視床のVPL核へ。3次ニューロンが一次体性感覚野へ投射する。",
+     "reference": "Wikipedia「Medial lemniscus」https://en.wikipedia.org/wiki/Medial_lemniscus、TeachMeAnatomy「The Ascending Tracts」https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/"
+    },
+    {
+     "topic": "皮質橋路と大脳-小脳の回路",
+     "note": "皮質橋路は大脳皮質（主に前頭葉・頭頂葉）の第5層から出て、内包・大脳脚を下り、橋核に終わる。橋核からの線維は中小脳脚を通って小脳へ入り、大脳-小脳-大脳のループをつくって随意運動の調整に関わる。",
+     "reference": "Wikipedia「Corticopontine fibers」https://en.wikipedia.org/wiki/Corticopontine_fibers"
+    },
+    {
+     "topic": "上位運動ニューロン障害の徴候",
+     "note": "皮質脊髄路の障害では、筋緊張亢進（痙縮）、腱反射亢進、クローヌス、Babinski徴候、筋力低下がみられる。錐体交叉より上で片側が傷つくと対側に、脊髄内で外側皮質脊髄路が傷つくと損傷以下の同側に麻痺が出る。",
+     "reference": "TeachMeAnatomy「The Descending Tracts」https://teachmeanatomy.info/neuroanatomy/pathways/descending-tracts-motor/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-expmanation-pm/",
+     "title": "第61回 PT・OT共通 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B052",
+     "title": "第61回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM052/",
+     "title": "61PM052｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_lemniscus",
+     "title": "Medial lemniscus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corticopontine_fibers",
+     "title": "Corticopontine fibers（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neuroanatomy/pathways/descending-tracts-motor/",
+     "title": "The Descending Tracts（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/summary/",
+     "title": "The Cranial Nerves（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「毛帯」という言葉から運動路と取り違えやすい。路の名前は「起始→終点」の順なので、皮質から出る路（皮質橋路・皮質脊髄路）は下行路と判断できる。",
+   "memory_tip": "伝導路名は「出発地＋到着地」。視床に向かう上行路を探すなら、到着地が視床か、感覚の中継路（内側毛帯・脊髄視床路）かで選ぶ。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "解剖学／末梢神経（橈骨神経）"
+   ],
+   "stem": "橈骨神経で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "円回内筋を支配する。",
+    "腕橈骨筋を支配する。",
+    "前骨間神経を分枝する。",
+    "手掌の皮膚感覚を支配する。",
+    "腕神経叢の後神経束から分枝する。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "橈骨神経は腕神経叢の後神経束の続きで（C5〜T1）、上腕三頭筋・腕橈骨筋・前腕の伸筋群を支配する。前骨間神経・円回内筋・手掌の感覚は正中神経の受け持ちなので、正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "円回内筋は正中神経の支配。前腕の屈筋側の筋は、尺側手根屈筋と深指屈筋の尺側半分を除き、主に正中神経が支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "腕橈骨筋は前腕の屈側に見えるが、橈骨神経の支配。肘を曲げる働きがあるのに伸筋側の神経で動くので、国試でよく問われる。長橈側手根伸筋も同じく橈骨神経の枝が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前骨間神経は正中神経の枝で、長母指屈筋・方形回内筋・深指屈筋の橈側半分を支配する。橈骨神経から出るのは、回外筋を貫いたあとの深枝＝後骨間神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "橈骨神経の浅枝は、手の甲（手背）の橈側と母指〜環指橈側半分の背側の皮膚感覚を担う。手掌の感覚は主に正中神経と尺骨神経が受け持つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "橈骨神経は後神経束の終枝。後神経束からは、ほかに腋窩神経・胸背神経・上下の肩甲下神経が出る。"
+     }
+    ],
+    "key_points": [
+     "橈骨神経：後神経束（C5〜T1）、上腕三頭筋・腕橈骨筋・前腕伸筋群、感覚は手背の橈側。",
+     "前骨間神経は正中神経、後骨間神経は橈骨神経の枝。",
+     "腕橈骨筋は「肘の屈筋なのに橈骨神経」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橈骨神経麻痺と後骨間神経麻痺の違い",
+     "note": "上腕の中央部で傷つくと、手首と指のMP関節を伸ばせない下垂手になり、手の甲から前腕の母指側に感覚障害が出る。肘の前で深枝（後骨間神経）が傷つくと、手首は反らせるが指のMP関節が伸びない下垂指になり、感覚障害はない。下垂手か下垂指か、感覚障害があるかで見分ける。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "正中神経の支配",
+     "note": "正中神経は内側・外側神経束からでき、円回内筋・橈側手根屈筋・長掌筋・浅指屈筋を直接支配する。枝の前骨間神経は長母指屈筋・方形回内筋・深指屈筋の橈側半分を支配する。手掌の橈側の皮膚感覚は、手根管を通らない手掌枝が受け持つ。",
+     "reference": "TeachMeAnatomy「The Median Nerve」https://teachmeanatomy.info/upper-limb/nerves/median-nerve/"
+    },
+    {
+     "topic": "腕神経叢の後神経束から出る枝",
+     "note": "後神経束からは、上肩甲下神経・胸背神経・下肩甲下神経・腋窩神経・橈骨神経が出る。外側神経束からは筋皮神経、内側神経束からは尺骨神経が出て、正中神経は内側・外側の両方からつくられる。",
+     "reference": "TeachMeAnatomy「The Brachial Plexus」https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-expmanation-pm/",
+     "title": "第61回 PT・OT共通 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B053",
+     "title": "第61回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM053/",
+     "title": "61PM053｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/",
+     "title": "The Radial Nerve（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/median-nerve/",
+     "title": "The Median Nerve（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前骨間」と「後骨間」の取り違えを狙った選択肢。前腕の前側（屈筋側）は正中神経、後側（伸筋側）は橈骨神経、と前後で分けて考える。",
+   "memory_tip": "後神経束→腕の後ろ（伸展側）を動かす神経（橈骨神経・腋窩神経・胸背神経）、と「後ろ」をそろえて整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "神経解剖学／脳神経",
+    "神経解剖学／脳幹"
+   ],
+   "stem": "橋から出る脳神経はどれか。",
+   "choices": [
+    "滑車神経",
+    "三叉神経",
+    "舌咽神経",
+    "動眼神経",
+    "迷走神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "三叉神経（第Ⅴ脳神経）は橋の外側部から出る。動眼神経・滑車神経は中脳、舌咽神経・迷走神経は延髄から出るので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "滑車神経（第Ⅳ脳神経）は中脳から出る。脳神経の中で唯一、脳幹の背側から出るのが特徴。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "三叉神経（第Ⅴ脳神経）は橋の外側部から出る。顔面の感覚と咀嚼筋の運動を担う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舌咽神経（第Ⅸ脳神経）は延髄（オリーブの後ろ）から出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "動眼神経（第Ⅲ脳神経）は中脳の腹側（左右の大脳脚の間）から出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "迷走神経（第Ⅹ脳神経）は舌咽神経と並んで延髄（オリーブの後ろ）から出る。"
+     }
+    ],
+    "key_points": [
+     "中脳：Ⅲ動眼・Ⅳ滑車、橋：Ⅴ三叉、橋と延髄の境あたり：Ⅵ外転・Ⅶ顔面・Ⅷ内耳、延髄：Ⅸ舌咽・Ⅹ迷走・Ⅺ副・Ⅻ舌下。",
+     "番号順に上（中脳）から下（延髄）へ並ぶ、と考えると出る場所を思い出しやすい。",
+     "Ⅵ・Ⅶ・Ⅷは「橋から」とも「橋と延髄の境から」とも書かれ、資料により表現が違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳神経が脳幹から出る場所",
+     "note": "Ⅰ嗅神経・Ⅱ視神経は大脳から、Ⅲ・Ⅳは中脳、Ⅴは橋、Ⅵ・Ⅶ・Ⅷは橋（橋と延髄の境）、Ⅸ・Ⅹ・Ⅺ（脳から出る根）・Ⅻは延髄から出る。Ⅺ副神経には上位頸髄から出る根もある。Ⅵ〜Ⅷは資料によって「橋」とも「橋延髄移行部」とも書かれる。",
+     "reference": "TeachMeAnatomy「The Cranial Nerves」https://teachmeanatomy.info/head/cranial-nerves/summary/、Wikipedia「Cranial nerves」https://en.wikipedia.org/wiki/Cranial_nerves"
+    },
+    {
+     "topic": "副神経の働き",
+     "note": "副神経（Ⅺ）は僧帽筋と胸鎖乳突筋を動かす運動神経。僧帽筋はほかにC3・C4から固有感覚の線維も受ける。肩をすくめる・首を回す動きの評価につながる。",
+     "reference": "TeachMeAnatomy「The Cranial Nerves」https://teachmeanatomy.info/head/cranial-nerves/summary/、「Superficial Back Muscles」https://teachmeanatomy.info/back/muscles/superficial/"
+    },
+    {
+     "topic": "顔面の感覚の伝導路",
+     "note": "体幹・四肢の深部覚は内側毛帯を通って視床のVPL核へ入るが、頭頸部の感覚は三叉神経系を通って視床のVPM核へ入る。三叉神経が橋から出ることとあわせて、顔と体で中継核が違うことを覚えておく。",
+     "reference": "Wikipedia「Medial lemniscus」https://en.wikipedia.org/wiki/Medial_lemniscus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-expmanation-pm/",
+     "title": "第61回 PT・OT共通 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B054",
+     "title": "第61回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM054/",
+     "title": "61PM054｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/summary/",
+     "title": "The Cranial Nerves（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cranial_nerves",
+     "title": "Cranial nerves（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "動眼神経は中脳と橋の境目近く（脚間窩）から出るため、英語の資料には「中脳と橋の境」と書くものもあるが、一般には中脳から出る神経として扱う。",
+   "memory_tip": "脳神経は番号が大きいほど脳幹の下から出る。Ⅰ・Ⅱは大脳、Ⅲ・Ⅳは中脳、Ⅴが橋、Ⅸ以降は延髄と、区切りの番号だけ押さえる。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "運動学／肩甲帯・肩関節の筋"
+   ],
+   "stem": "広背筋を支配している神経はどれか。",
+   "choices": [
+    "腋窩神経",
+    "胸背神経",
+    "筋皮神経",
+    "肩甲上神経",
+    "長胸神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "広背筋は腕神経叢の後神経束から出る胸背神経に支配される。ほかの選択肢はそれぞれ別の筋を支配する神経なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腋窩神経（後神経束の枝）は三角筋と小円筋を支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "胸背神経は後神経束から出て広背筋を支配する。広背筋は肩関節の伸展・内転・内旋に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋皮神経（外側神経束の枝）は烏口腕筋・上腕二頭筋・上腕筋を支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲上神経（上神経幹の枝）は棘上筋と棘下筋を支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長胸神経（神経根から直接出る、C5〜C7）は前鋸筋を支配する。傷つくと翼状肩甲になる。"
+     }
+    ],
+    "key_points": [
+     "広背筋＝胸背神経（後神経束）。",
+     "前鋸筋＝長胸神経、棘上筋・棘下筋＝肩甲上神経、三角筋・小円筋＝腋窩神経。",
+     "選択肢の神経は、出どころ（神経根・神経幹・神経束）もばらばら。後神経束から出るのは腋窩神経と胸背神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "広背筋の付着と作用",
+     "note": "広背筋は第6〜12胸椎の棘突起・胸腰筋膜・腸骨稜・下位肋骨から起こり、上腕骨の結節間溝に付く。肩関節の伸展・内転・内旋に働く。松葉杖歩行やプッシュアップなど、体を腕で持ち上げる動作で重要な筋。",
+     "reference": "TeachMeAnatomy「Superficial Back Muscles」https://teachmeanatomy.info/back/muscles/superficial/"
+    },
+    {
+     "topic": "長胸神経麻痺と翼状肩甲",
+     "note": "長胸神経が傷つくと前鋸筋が麻痺し、肩甲骨を胸郭に押しつけておけなくなって、肩甲骨の内側縁が後ろに浮き出る（翼状肩甲）。前鋸筋は肩甲骨を上方回旋させて腕を90度より上に挙げるのを助けるので、挙上も難しくなる。腕を強く引っ張られる牽引損傷が原因になりやすい。",
+     "reference": "TeachMeAnatomy「Serratus Anterior」https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/"
+    },
+    {
+     "topic": "腕神経叢の部位ごとの枝",
+     "note": "神経根からは肩甲背神経（C5）と長胸神経（C5〜C7）、上神経幹からは肩甲上神経、外側神経束からは筋皮神経、内側神経束からは尺骨神経、後神経束からは肩甲下神経・胸背神経・腋窩神経・橈骨神経が出る。どこから出るかを押さえると、損傷部位から麻痺する筋を推理できる。",
+     "reference": "TeachMeAnatomy「The Brachial Plexus」https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-expmanation-pm/",
+     "title": "第61回 PT・OT共通 午後51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B055",
+     "title": "第61回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM055/",
+     "title": "61PM055｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/muscles/superficial/",
+     "title": "Superficial Back Muscles（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/",
+     "title": "The Brachial Plexus（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/",
+     "title": "Serratus Anterior（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の5本がすべて後神経束から出ると思い込まないこと。後神経束由来は腋窩神経と胸背神経だけで、筋皮神経は外側神経束、肩甲上神経は上神経幹、長胸神経は神経根から直接出る。",
+   "memory_tip": "神経の名前が場所を表している：胸背神経は胸の背側（広背筋）、長胸神経は胸の側面を長く下る（前鋸筋）、肩甲上神経は肩甲骨の上（棘上筋・棘下筋）。"
+  }
+ ]
+}

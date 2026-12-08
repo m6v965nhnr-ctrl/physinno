@@ -1,0 +1,537 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "臨床医学／脳卒中の画像診断",
+    "内科学・神経内科学／超急性期脳梗塞"
+   ],
+   "stem": "78歳の男性。18時に突然右上下肢の脱力、呂律困難を自覚し救急搬送された。元々ADLは自立しており、高血圧症に対して通院中であった。19時に病院に到着し、頭部単純CTで明らかな異常所見は見つからなかった。\n次に行う頭部画像検査で最も適切なのはどれか。",
+   "choices": [
+    "MRI",
+    "PET",
+    "SPECT",
+    "造影CT",
+    "X線検査"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "発症から約1時間で、単純CTに異常がなくても、超急性期の脳梗塞は否定できない。拡散強調画像（DWI）を撮れるMRIは、発症して間もない梗塞を高い感度で写せるので、次に行う検査として最も適切。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "MRIの拡散強調画像（DWI）は、発症後早い時期（数分後〜）から梗塞の部分を明るく写し出せる。CTに写りにくい脳幹や小さな病変もとらえやすい。単純CTで出血を除いたあとの次の検査として合っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PETはブドウ糖の取り込み（代謝）を見る検査で、腫瘍や認知症の評価などに使う。救急の場で急性の脳梗塞を確認する目的には使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SPECTは脳の血流の分布を見る核医学検査。準備や撮影に時間がかかり、超急性期に梗塞の有無を決める最初の検査には向かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "造影CT（CT血管造影）は太い動脈が詰まっているかを見るのには役立つが、梗塞そのもの（脳の組織の変化）を早く見つける力はMRIのDWIに及ばない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頭部X線（単純撮影）は頭蓋骨の骨折などを見る検査で、脳そのものの病変は写らない。"
+     }
+    ],
+    "key_points": [
+     "脳卒中を疑ったら、まず単純CTで出血を除外する。CTが正常でも超急性期の脳梗塞は否定できない。",
+     "超急性期の脳梗塞を写すのはMRIの拡散強調画像（DWI）。",
+     "静注血栓溶解療法（rt-PA）は発症4.5時間以内が対象。時間との勝負なので画像検査も急ぐ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "静注血栓溶解（rt-PA）療法の時間の決まり",
+     "note": "日本脳卒中学会の指針では、静注血栓溶解療法は発症から4.5時間以内に治療できる虚血性脳血管障害が対象。4.5時間以内でも早く始めるほど良い結果が期待でき、来院後できるだけ早く（遅くとも1時間以内に）始めることが勧められている。発症時刻が分からないときは、最後に元気だった時刻を発症時刻とみなす。",
+     "reference": "日本脳卒中学会「静注血栓溶解（rt-PA）療法 適正治療指針 第三版」（2019年3月）https://www.jsts.gr.jp/img/rt-PA03.pdf"
+    },
+    {
+     "topic": "単純CTの早期虚血変化（early CT signs）",
+     "note": "CTでも発症早期に、レンズ核の輪郭が消える、島皮質が見えにくくなる、皮質と白質の境目がぼやける、脳溝が消える、などの細かな変化が出ることがある。ただし判定は難しく、3時間以内に見つかるのは約31%という報告や、感度20〜87%という報告がある。だからCT正常でも梗塞は否定できない。",
+     "reference": "日本脳卒中学会「静注血栓溶解（rt-PA）療法 適正治療指針 第三版」8-2 単純CTスキャン https://www.jsts.gr.jp/img/rt-PA03.pdf"
+    },
+    {
+     "topic": "MRIの撮り方の使い分け（DWI・FLAIR・T2*）",
+     "note": "DWIは発症数分後から虚血の部分を写す。FLAIRはDWIほど早くは写らないため、DWIで見えてFLAIRで見えない（DWI/FLAIRミスマッチ）なら発症4.5時間以内の可能性が高いとされる。T2*強調画像を使えば、出血の検出もCTと同等以上とされ、CTで見えない微小出血も分かる。",
+     "reference": "日本脳卒中学会「静注血栓溶解（rt-PA）療法 適正治療指針 第三版」8-4 MRI https://www.jsts.gr.jp/img/rt-PA03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku11-15national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B011",
+     "title": "第61回PT国試 午後第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM011/",
+     "title": "61PM011｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsts.gr.jp/img/rt-PA03.pdf",
+     "title": "静注血栓溶解（rt-PA）療法 適正治療指針 第三版（日本脳卒中学会、2019年3月）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「CTで異常なし＝脳梗塞ではない」と考えないこと。CTは出血には強いが、発症早期の梗塞は写りにくい。造影CTは血管を見る検査で、梗塞の組織変化を早く見つける検査ではない。",
+   "memory_tip": "出血を見るのはまずCT、早い梗塞を見るのはMRIの拡散強調（DWI）、と役割で分けて覚える。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "人間発達学／原始反射と姿勢反応",
+    "人間発達学／運動発達の目安"
+   ],
+   "stem": "健常児。図のように四つ這いから座位に戻れるようになった。\nこの児に観察される姿勢反射はどれか。2つ選べ。",
+   "choices": [
+    "自動歩行",
+    "背屈反応",
+    "足底把握反射",
+    "側方パラシュート反応",
+    "非対称性緊張性頸反射"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "図の子は、片手を床について体を支えながら、もう一方の手でおもちゃを扱って座っている。四つ這いから座位に戻れるのはおおむね生後8〜10か月ごろで、この時期には足底把握反射がまだ残り、側方パラシュート反応はすでに出ている。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "自動歩行は新生児期にみられる原始反射で、生後2か月ごろまでに目立たなくなる。四つ這いや座位ができる時期にはみられない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "背屈反応は、立った姿勢で重心が後ろへ移ったときに足首を背屈させて保とうとする、立位の平衡反応。出現時期の数字は資料により幅があるが、立てるようになる頃以降の反応なので、この図の段階で観察されるものには選ばない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "足底把握反射は、足の裏の指の付け根あたりを押すと足の指が曲がる原始反射。消えるのは生後9〜12か月ごろまで（資料により幅がある）で、立ち上がることと関係するとされる。この時期にはまだ残っている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "側方パラシュート反応は、座位で横に倒されたとき、倒れる側の手を伸ばして開き、床について体を支える反応。生後6〜8か月ごろに現れ、その後も残る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非対称性緊張性頸反射は、顔を向けた側の手足が伸び、反対側が曲がる原始反射。生後4〜6か月ごろまでに消える。"
+     }
+    ],
+    "key_points": [
+     "四つ這いと座位の行き来、つかまり立ちは、生後8〜10か月ごろの目安。",
+     "この時期にまだ残っていてよい原始反射の代表は、足底把握反射。",
+     "パラシュート反応は一度現れると残る。9〜10か月ごろには確立する。",
+     "背屈反応は立位でみる反応なので、座位・四つ這いの段階とは分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "9〜10か月児健診でみる運動",
+     "note": "この時期には平衡反応が出はじめ、パラシュート反射が確立し、安定した座位・四つ這い・つかまり立ちができるとされる。10か月で前方パラシュート反射がみられない、左右差がある、手の開きが悪い場合は異常とされる。",
+     "reference": "国立成育医療研究センター「乳幼児健康診査 身体診察マニュアル」（平成30年3月）第2章第5節 https://www.ncchd.go.jp/center/activity/kokoro_jigyo/manual.pdf"
+    },
+    {
+     "topic": "パラシュート反射の調べ方",
+     "note": "側方は、座位で左右に倒し、倒れる側の手を伸ばして床につくかをみる。前方は、体幹を支えて抱き上げ、頭から下へ落とすように傾けて、両腕を伸ばし指を開くかをみる。",
+     "reference": "国立成育医療研究センター「乳幼児健康診査 身体診察マニュアル」（平成30年3月）第2章第5節 https://www.ncchd.go.jp/center/activity/kokoro_jigyo/manual.pdf"
+    },
+    {
+     "topic": "手と足の把握反射",
+     "note": "手の把握反射はふつう生後6か月ごろまでに、足底把握反射は12か月ごろまでに消える。消える時期は、手を自分の意思で使い始めること、立つことと関係するとされる。",
+     "reference": "Futagi Y, et al. The grasp reflex and Moro reflex in infants. Int J Pediatr 2012 https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku11-15national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM012/",
+     "title": "第61回理学療法士国家試験 午後12（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncchd.go.jp/center/activity/kokoro_jigyo/manual.pdf",
+     "title": "乳幼児健康診査 身体診察マニュアル（国立成育医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944/",
+     "title": "The grasp reflex and Moro reflex in infants（Int J Pediatr 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%A7%8B%E5%8F%8D%E5%B0%84",
+     "title": "原始反射（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q12-1.webp"
+   ],
+   "trap": "足底把握反射は、手の把握反射（生後6か月ごろまでに消える）より長く残る。「原始反射だからもう消えている」と決めつけない。",
+   "memory_tip": "手の把握反射は手を自分で使い始める頃、足の把握反射は立ち始める頃に消える、と体の使い方とセットで考える。"
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "評価学／脊髄損傷のISNCSCI・AIS",
+    "臨床医学／脊髄損傷"
+   ],
+   "stem": "28歳の男性。2日前に交通事故で受傷し、脊髄損傷と診断されて入院加療が行われている。Key muscleのMMTは両側三角筋5 、肘屈筋5 、肘伸筋2 、手関節背屈筋5 、中指末節屈筋0 、小指外転筋0 、下肢筋は全て0であった。感覚については両側乳頭部まで触覚、痛覚が保たれていたが、それ以下の体幹部、下肢は脱失していた。直腸診では肛門の随意収縮、肛門深部圧、周囲の感覚は消失していた。\nこの患者のAISはどれか。",
+   "choices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "AISで完全か不全かを決めるのは、いちばん下の仙髄（S4-5）の機能が残っているかどうか。この例は肛門の随意収縮・肛門深部圧・肛門周囲の感覚がすべて消えており、仙髄回避（sacral sparing）がないので完全損傷、AIS Aとなる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "S4-5に運動も感覚も残っていないので完全損傷（A）。肘伸筋（C7）がMMT2あるのは、損傷レベルのすぐ下に一部だけ機能が残る「部分的残存領域（ZPP）」の範囲で、不全損傷の根拠にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Bは、S4-5に感覚（触覚・痛覚・肛門深部圧のいずれか）は残るが、運動は残らない（運動レベルより3髄節を超えて下に運動が残らない）状態。この例は肛門周囲の感覚も深部圧も消えている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Cは運動不全で、肛門の随意収縮が残るか、仙髄の感覚が残り運動レベルより3髄節を超えて下に運動が残る状態のうち、神経学的レベルより下のkey muscleの半数未満しかMMT3以上にならないもの。この例は仙髄の機能がないので当てはまらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Dは運動不全のうち、神経学的レベルより下のkey muscleの半数以上がMMT3以上のもの。この例は不全損傷の前提（仙髄回避）を満たさない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Eは、ISNCSCIで調べた感覚・運動がすべての髄節で正常な状態（以前に障害があった人に使う）。この例は明らかな麻痺と感覚脱失がある。"
+     }
+    ],
+    "key_points": [
+     "完全／不全はS4-5（肛門の随意収縮・肛門深部圧・肛門周囲の触覚と痛覚）が1つでも残るかで決める。1つも残らなければA。",
+     "C とD の分かれ目は、神経学的レベルより下のkey muscleのうちMMT3以上が半数以上あるか（半数以上ならD）。",
+     "運動レベルは、MMT3以上の最も下のkey muscle（そのすぐ上は5）。この例は手関節背屈5・肘伸展2なのでC6。",
+     "感覚の目印：乳頭の高さ＝T4。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上肢のkey muscle（C5〜T1）",
+     "note": "C5は肘屈筋（上腕二頭筋・上腕筋）、C6は手関節背屈筋（長・短橈側手根伸筋）、C7は肘伸筋（上腕三頭筋）、C8は中指の深指屈筋（末節の屈曲）、T1は小指外転筋。この問題の筋の並びはこの順番どおりなので、MMTの値を髄節に置き換えて運動レベルを決める。",
+     "reference": "Rupp R, et al. International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019. Top Spinal Cord Inj Rehabil 2021 https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/"
+    },
+    {
+     "topic": "運動レベル・感覚レベルの決め方",
+     "note": "運動レベルは、MMT3以上ある最も下のkey muscleで、それより上の髄節が正常（5）と判断できるもの。感覚レベルは触覚・痛覚とも正常な最も下の髄節。感覚のkey pointとして、T4は鎖骨中線上の第4肋間（乳頭の高さ）。この例では運動レベルC6、感覚レベルT4となる。",
+     "reference": "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/"
+    },
+    {
+     "topic": "部分的残存領域（ZPP）",
+     "note": "ZPPは、最も下の仙髄で運動（肛門の随意収縮）または感覚（肛門深部圧・触覚・痛覚）が欠けている場合にだけ使う用語。感覚レベル・運動レベルより下で、一部だけ機能が残る皮節・筋節を指す。完全損傷で損傷レベルの少し下に弱い筋力が残る例は、これで説明できる。",
+     "reference": "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku11-15national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B013",
+     "title": "第61回PT国試 午後第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM013/",
+     "title": "61PM013｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/",
+     "title": "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019（Top Spinal Cord Inj Rehabil 2021）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "肘伸筋にMMT2の筋力があるのを見て「運動が少し残っているから不全」と考えるのはひっかけ。完全／不全は仙髄（S4-5）の所見だけで決まり、損傷レベルのすぐ下に一部残る筋力は完全損傷でもありうる。",
+   "memory_tip": "AISはまず「肛門を見る」。肛門の運動・感覚が全部ゼロならA、感覚だけ残ればB、運動も残ればCかD（key muscleのMMT3以上が半数以上ならD）と順番に分ける。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "内部障害理学療法学／糖尿病足病変",
+    "物理療法・歩行指導／足底圧の軽減"
+   ],
+   "stem": "62歳の男性。2型糖尿病の発症から20年が経過している。歩行は自立していた。2か月前から両足部のしびれ感を自覚し、数日前に右足部第1指が暗赤色になっているのに気付き受診した。両下肢に皮膚潰瘍はないが、感覚鈍麻を認めた。\n理学療法で最も適切なのはどれか。",
+   "choices": [
+    "寒冷療法を行う。",
+    "前足部の免荷を行う。",
+    "できるだけ速く歩くことを勧める。",
+    "右足関節の関節可動域運動は控える。",
+    "歩行時には左足を右より前に出すよう指導する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "長い糖尿病歴、両足のしびれと感覚鈍麻（神経障害）があり、右母趾が暗赤色に変わっている。痛みに気づきにくい足で、変化が出ている前足部に圧がかかり続けると潰瘍や壊疽につながるため、前足部の免荷（除圧）が最も適切。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "冷やすと血管が縮んで足先の血流がさらに減るおそれがある。感覚が鈍い足は冷えや凍傷にも気づきにくく、温熱・寒冷による皮膚の傷を避けるのが原則。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "感覚鈍麻があり、母趾に潰瘍の手前のような変化が出ている。前足部（とくに母趾）への圧を減らして、潰瘍や壊疽への進行を防ぐことが最優先。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歩く速さを上げると足底の圧は全体に高くなり、蹴り出しで前足部の負担が増える。勧めるなら、ゆっくり・小さめの歩幅で、適した靴をはいて歩く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節に問題はなく、控える理由はない。足関節の背屈が硬くなると歩行中に前足部の圧が高まるので、可動域を保つ運動はむしろ役に立つ（国際ガイドラインでも、低〜中リスクの人には危険因子を減らす目的で足・足関節の運動プログラムが勧められている）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "左足を右足より前に出すと、右足は後ろに残って最後に前足部・母趾で蹴り出すことになり、右の母趾に圧が集中する。守りたいのは右前足部なので、右足を前に出し左足はそろえる（左足を右より前に出さない）歩き方のほうが右前足部の圧は減る。"
+     }
+    ],
+    "key_points": [
+     "糖尿病の足は、神経障害（感覚鈍麻）と血流障害が重なると潰瘍・壊疽になりやすい。",
+     "潰瘍の手前の変化（皮下出血・水疱・亀裂など）が出たら、その部分の除圧・免荷を最優先。",
+     "寒冷・温熱など皮膚を傷めやすい刺激は避け、裸足で歩かない。",
+     "速く・大股で歩くほど前足部の圧は上がる。蹴り出しを減らす歩き方で除圧できる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病足潰瘍の予防（IWGDF 2023）",
+     "note": "国際ガイドラインでは、リスクのある人に、裸足や靴下だけ・薄いスリッパで歩かないよう教育する（足底圧が高くなり、温熱や外傷からも守れないため）。潰瘍の手前の変化（水疱・亀裂・皮下出血など）や過剰なたこは、すぐに適切な処置をすることを強く推奨している。足を毎日観察することも勧められる。",
+     "reference": "IWGDF Guidelines on the prevention of foot ulcers in persons with diabetes（2023 update）https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-02-Prevention-Guideline.pdf"
+    },
+    {
+     "topic": "足・足関節の運動と歩行量",
+     "note": "同じガイドラインでは、低〜中リスクの人に、できれば専門職の指導のもとで8〜12週間の足・足関節の運動プログラムを行い、その後も続けることを考慮するとしている。歩行量を1日1000歩増やすことは、潰瘍のリスクの点でおそらく安全だが、適した靴をはき、皮膚をこまめに確認するよう勧めている。",
+     "reference": "IWGDF Prevention Guideline 2023 推奨12・13 https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-02-Prevention-Guideline.pdf"
+    },
+    {
+     "topic": "歩き方で足底圧を減らす（揃え型歩行）",
+     "note": "健常者と糖尿病性神経障害のある人で調べた研究では、歩く速さを落とすと足底のすべての部位で最大圧が下がった。後ろの足を前の足にそろえる歩き方（揃え型）では、蹴り出しが抑えられる側の前足部の圧が下がる一方、反対側の圧は上がった。部分的な除圧の方法にはなるが、歩行のなめらかさとの兼ね合いがある。",
+     "reference": "Drerup B, et al. Plantar pressure reduction in step-to gait. Clin Biomech 2008 https://doi.org/10.1016/j.clinbiomech.2008.04.014（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku11-15national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B014",
+     "title": "第61回PT国試 午後第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM014/",
+     "title": "61PM014｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-02-Prevention-Guideline.pdf",
+     "title": "IWGDF Guidelines on the prevention of foot ulcers in persons with diabetes（2023 update）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.clinbiomech.2008.04.014",
+     "title": "Plantar pressure reduction in step-to gait: a biomechanical investigation and clinical feasibility study（Clin Biomech 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「歩行は自立しているから、どんどん歩かせる・速く歩かせる」は不正解。歩くこと自体は大切だが、病変がある前足部への圧を増やす歩き方は避ける。選択肢5は、どちらの足が後ろに残って蹴り出すかを考えないと間違えやすい。",
+   "memory_tip": "後ろに残る足が蹴り出し（前足部に荷重）をする。守りたい足は前に出して、反対の足をそろえる。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "神経理学療法学／脳卒中後の痙縮",
+    "運動学・解剖学／下腿の筋（内反尖足）"
+   ],
+   "stem": "54歳の男性。6年前に左被殻出血の既往がある。立位時の様子を示す。\n下肢痙縮に対するボツリヌス療法の投与筋で適切なのはどれか。",
+   "choices": [
+    "後脛骨筋",
+    "前脛骨筋",
+    "短腓骨筋",
+    "長腓骨筋",
+    "長母指伸筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "左被殻出血なので麻痺は右側。図では右足のかかとが浮いて足部が内側を向き、足の指も曲がった内反尖足になっている。足関節を底屈させ、足部を内がえし（内反）させる後脛骨筋が、ボツリヌス療法の投与筋として適切。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "後脛骨筋は足関節の底屈と足部の内がえしに働く、足部の内がえしの主な筋。痙縮で過剰に働くと内反尖足の原因になり、脳卒中後の内反尖足では代表的な投与筋。脛骨神経に支配される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前脛骨筋は足関節の背屈（と内がえし）に働く筋。麻痺側では弱いことが多く、ここに投与するとつま先を上げる力がさらに落ち、尖足が強まるおそれがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短腓骨筋は足部の外がえしに働く筋で、内反とは逆向きの作用。内反を起こしている筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長腓骨筋も外がえしに働く筋。弱めると内反をさらに強めることになり、内反尖足への投与筋として不適切。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足の長母趾伸筋（問題文の表記は「長母指伸筋」）は母趾の伸展と足関節の背屈に働き、内反尖足を起こす筋ではない。母趾が反り返る場合には投与対象になることがあるが、図の主な変形は内反尖足。"
+     }
+    ],
+    "key_points": [
+     "被殻出血は反対側の片麻痺。左被殻出血→右片麻痺。",
+     "内反尖足：内反は後脛骨筋、尖足は下腿三頭筋（腓腹筋・ヒラメ筋）が主な原因筋。",
+     "ボツリヌス療法は、痙縮で過剰に働いている筋に打つ。弱い拮抗筋（前脛骨筋・腓骨筋）には打たない。",
+     "腓骨筋（長・短）は外がえし筋なので、内反の治療対象にはならない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痙性内反尖足に関わる筋",
+     "note": "脳卒中後の痙性内反尖足は、足関節の底屈と内がえしからなる変形。関わる可能性がある筋として、後脛骨筋、腓腹筋（内側・外側頭）、ヒラメ筋、長趾屈筋などがあげられる。後脛骨筋は足部の主な内がえし筋で、専門家の多くが内反尖足へのボツリヌス療法の標的にしている。深いところにある筋なので、超音波ガイドで注射することが勧められている。",
+     "reference": "Spina S, et al. Ultrasonographic Evaluation of Three Approaches for Botulinum Toxin Injection into Tibialis Posterior Muscle in Chronic Stroke Patients with Equinovarus Foot. Toxins 2021 https://pmc.ncbi.nlm.nih.gov/articles/PMC8622442/"
+    },
+    {
+     "topic": "脛骨神経の枝と下腿後面の筋",
+     "note": "痙性内反尖足に対する選択的脛骨神経縮小術では、脛骨神経から腓腹筋・ヒラメ筋・後脛骨筋・足趾屈筋へ向かう枝を切る。つまり内反尖足を起こす主な筋は、どれも脛骨神経支配の下腿後面の筋。神経ブロックや手術でも、ねらうのは前面の背屈筋や外側の腓骨筋ではなく、この後面の筋群である。",
+     "reference": "Thum J, et al. Selective Tibial Neurotomy for Spastic Equinovarus Foot: Operative Technique. Oper Neurosurg 2023 https://doi.org/10.1227/ons.0000000000000863（要約のみ確認）"
+    },
+    {
+     "topic": "内反尖足に伴うクローヌス",
+     "note": "痙性内反尖足に伴うクローヌスの原因筋を神経ブロックで調べた研究では、ヒラメ筋が最も多く、次いで腓腹筋外側頭・内側頭、後脛骨筋、長趾屈筋の順だった。どの筋に投与するかは、診察や検査で過剰に働いている筋を確かめて決めるのが基本。",
+     "reference": "Filippetti M, et al. Diagnostic Nerve Block to Guide Botulinum Neurotoxin Type A Injection for Clonus in Spastic Equinovarus Foot. Toxins 2024 https://doi.org/10.3390/toxins16120503（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku11-15national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B015",
+     "title": "第61回PT国試 午後第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM015/",
+     "title": "61PM015｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622442/",
+     "title": "Ultrasonographic Evaluation of Three Approaches for Botulinum Toxin Injection into Tibialis Posterior Muscle in Chronic Stroke Patients with Equinovarus Foot（Toxins 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1227/ons.0000000000000863",
+     "title": "Selective Tibial Neurotomy for Spastic Equinovarus Foot: Operative Technique（Oper Neurosurg 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "前脛骨筋も「内がえし」に働くため候補に見えるが、背屈筋なので弱めると尖足が悪化する。図の左右を取り違えないこと（正面から見た図なので、向かって左が患者の右脚）。",
+   "memory_tip": "「内反尖足＝足首が下に、足の裏が内に」。足の裏を内に向けつつ足首を下げる筋（後脛骨筋）を選ぶ。",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q15-1.webp"
+   ]
+  }
+ ]
+}

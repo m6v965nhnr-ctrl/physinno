@@ -1,0 +1,555 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "神経学／病的反射",
+    "評価学／Babinski反射とその変法"
+   ],
+   "stem": "図のように検者が脛骨内縁をこすりおろす検査を実施した。\n該当する病的反射はどれか。",
+   "choices": [
+    "Babinski反射",
+    "Chaddock反射",
+    "Gonda反射",
+    "Gordon反射",
+    "Oppenheim反射"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "すね（脛骨）の縁を、上から足首の方向へ指でこすりおろす検査は、Oppenheim反射である。Babinski反射の仲間（変法）の一つで、母趾が背屈（上に反る）すれば陽性となり、錐体路の障害を疑う。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Babinski反射は、足の裏の外側を踵からつま先の方へこする検査。すねは刺激しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Chaddock反射は、外くるぶし（外果）の下を後ろから前へこする検査。刺激する場所が足の外側で、すねではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Gonda反射は、第4趾などの足趾をつまんで足の裏側へ曲げ、急に離す検査。こする刺激ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Gordon反射は、ふくらはぎ（腓腹筋）を強くつかむ検査。こすりおろす刺激ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Oppenheim反射は、脛骨の縁に沿って、膝の下から足首の方へ指で圧をかけながらこすりおろす検査。母趾の背屈が出れば陽性で、図の刺激と一致する。"
+     }
+    ],
+    "key_points": [
+     "Babinski反射とその変法は、どれも陽性なら母趾が背屈する。違うのは刺激する場所と方法だけ。",
+     "すねをこすりおろす＝Oppenheim、外くるぶしの下をこする＝Chaddock、ふくらはぎをつかむ＝Gordon、足趾を曲げて離す＝Gonda、アキレス腱をつまむ＝Schaeffer。",
+     "陽性は錐体路（上位運動ニューロン）の障害を示す病的反射。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Babinski反射の正しいやり方",
+     "note": "足の裏の外側を、とがりすぎない器具で踵からつま先の付け根に向けてゆっくりこする。母趾がゆっくり背屈し、ほかの趾が扇のように開けば陽性（開扇現象）。痛みを与えるほど強く、鋭い物でこすらないのが原則。",
+     "reference": "MSD Manual Professional Edition「How To Assess Reflexes」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes、Wikipedia「Babinski sign」https://en.wikipedia.org/wiki/Babinski_sign、Wikipedia（日本語）「バビンスキー反射」https://ja.wikipedia.org/wiki/バビンスキー反射"
+    },
+    {
+     "topic": "Babinski反射の変法と、検者間の一致度",
+     "note": "変法は、足の裏をうまく刺激できないときや、確認を重ねたいときに使う。神経内科医6人が34人を診た研究では、検者の間で判定が一番そろったのはBabinski反射で、Chaddock・Oppenheim・Gordonの順に一致度は下がった。2つを組み合わせるならBabinskiとChaddockが最も信頼できたと報告されている（小規模な研究）。",
+     "reference": "Singerman J, Lee L. Consistency of the Babinski reflex and its variants. Eur J Neurol 2008;15:960-4（PubMed要約のみ確認）https://doi.org/10.1111/j.1468-1331.2008.02219.x"
+    },
+    {
+     "topic": "上肢の病的反射",
+     "note": "上肢では、Hoffmann反射（中指の爪を手のひら側へはじく）、Trömner反射（中指の先の腹をはじく）、Wartenberg反射などがある。陽性では母指が内転・屈曲する。下肢のBabinski系とセットで問われやすい。",
+     "reference": "Wikipedia（日本語）「病的反射」https://ja.wikipedia.org/wiki/病的反射"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku6-10national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A006",
+     "title": "第59回PT国試 午前第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM006/",
+     "title": "59AM006｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+     "title": "How To Assess Reflexes（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Babinski_sign",
+     "title": "Babinski sign（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oppenheim%27s_sign",
+     "title": "Oppenheim's sign（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/バビンスキー反射",
+     "title": "バビンスキー反射（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Oppenheim反射の刺激部位は、資料により「脛骨内縁（内側）」と書くものと「脛骨前縁（すねの前面）」と書くものがある。どちらも「すねを上から下へこする」点は同じなので、すねへの刺激ならOppenheimと判断してよい。",
+   "memory_tip": "刺激する場所を、足の裏（Babinski）→足の外側（Chaddock）→すね（Oppenheim）→ふくらはぎ（Gordon）→足趾（Gonda）と、足から上へ・前から後ろへ並べて整理すると混ざりにくい。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／肩関節外転"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準1995年）に従って図のように肩関節の可動域を測定する。\n正しいのはどれか。",
+   "choices": [
+    "背臥位で測定する。",
+    "運動方向は屈曲である。",
+    "基本軸は上腕骨である。",
+    "参考可動域は135度である。",
+    "体幹側屈の代償運動に注意する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図は正面から見て、腕を体の横へ持ち上げているので、肩関節の外転を測っている。外転では体幹が反対側へ傾く（側屈する）と角度が大きく出てしまうため、体幹側屈の代償に注意する。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節外転は、立位または座位で測る。基本軸が「肩峰を通る床への垂直線」なので、体を起こした姿勢が前提になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "屈曲は腕を前へ上げる運動。図は横へ上げているので、運動方向は外転である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕骨は移動軸。基本軸は「肩峰を通る床への垂直線」である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外転の参考可動域は0〜180度。135度は肩関節の水平屈曲の参考可動域である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "測定法の注意点に「体幹の側屈が起こらないように」と明記されている。あわせて、90度以上では前腕を回外することを原則とする。"
+     }
+    ],
+    "key_points": [
+     "肩関節外転：参考可動域0〜180度、基本軸は肩峰を通る床への垂直線、移動軸は上腕骨、立位または座位。",
+     "外転の注意点は、体幹の側屈を起こさないことと、90度以上で前腕を回外すること。",
+     "肩の135度は水平屈曲（肩を90度外転した位置から前へ動かす）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節の参考可動域",
+     "note": "屈曲0〜180度、伸展0〜50度、外転0〜180度、内転0度、外旋0〜60度、内旋0〜80度、水平屈曲0〜135度、水平伸展0〜30度。外旋・内旋は上腕を体幹につけ、肘を90度曲げた肢位で測る。水平屈曲・伸展は肩を90度外転した位置が基本肢位になる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法」上肢測定（2022年改訂版）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "関節可動域測定の総論（基本肢位と運動の定義）",
+     "note": "基本肢位は、両足の向きをそろえた直立位で、おおむね解剖学的肢位と一致する。外転・内転は多くが前額面の運動で、体幹から遠ざかる動きが外転。水平屈曲・水平伸展は、肩を90度外転して前へ動かすのが水平屈曲、後ろへ動かすのが水平伸展と定義されている。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "代償運動に注意する測定",
+     "note": "可動域測定では、測る関節以外が動くと値が大きく出る。肩外転では体幹の側屈、股関節屈曲では骨盤の後傾、股関節外転では下肢の外旋などが代表例。測定法の「測定肢位および注意点」の欄に、防ぐべき動きが書かれている。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」上肢・下肢測定（2022年改訂版）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku6-10national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A007",
+     "title": "第59回PT国試 午前第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM007/",
+     "title": "59AM007｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年改訂版）上肢・下肢測定表",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（同・総論）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「135度」は肩関節の数値として実在するため、つい正しく見える。水平屈曲の値であり、外転・屈曲はどちらも180度。",
+   "memory_tip": "肩の屈曲・外転は「真上まで上がる＝180度」、水平屈曲は「肩の高さで前へ回す＝135度」、水平伸展は30度、と運動の形と数値を結びつける。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "運動学／股関節屈筋"
+   ],
+   "stem": "イラストのようにDanielsらの徒手筋力テストを実施した。\n正しいのはどれか。",
+   "choices": [
+    "骨盤を後傾させて行う。",
+    "検査対象は縫工筋である。",
+    "対象筋の段階2のテストは背臥位で行う。",
+    "検査者が抵抗を加える部位は大腿遠位部である。",
+    "股関節外転外旋を伴った際は大腿筋膜張筋の代償を疑う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "図は端座位で片方の大腿を持ち上げ、検者が膝のすぐ上を下へ押しているので、股関節屈曲（腸腰筋）の段階3以上のテストである。抵抗は大腿の遠位部（膝の少し上の前面）に、股関節を伸ばす方向へ加える。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "体幹はまっすぐに保ち、骨盤は中間位で行う。後ろに寄りかかって骨盤を後傾させると、体幹の動きが混ざって正しく評価できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "この肢位で股関節をまっすぐ曲げるテストの主な対象は腸腰筋（大腰筋と腸骨筋）。縫工筋も股関節屈曲を助けるが、主な検査対象ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "段階2は重力の影響を除いた肢位で行うので、検査する脚を上にした側臥位で行う。背臥位ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "抵抗は膝関節のすぐ近位、大腿の前面（遠位部）に、下向き（股関節伸展の方向）へ加える。図の手の位置と矢印もこれと一致する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "屈曲に外転と外旋が加わるときは縫工筋の代償を疑う。大腿筋膜張筋は屈曲・外転・内旋に働くので、疑うのは外転と内旋が加わるときである。"
+     }
+    ],
+    "key_points": [
+     "股関節屈曲（腸腰筋）のMMT：段階3以上は端座位、抵抗は大腿遠位部の前面に下向き。段階2は側臥位。",
+     "体幹は直立、骨盤は中間位。台の縁をつかんで体を安定させる。",
+     "屈曲＋外転＋外旋なら縫工筋、屈曲＋外転＋内旋なら大腿筋膜張筋の代償。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "縫工筋のはたらき",
+     "note": "上前腸骨棘から脛骨の内側（鵞足）につく、体で一番長い筋。股関節では屈曲・弱い外転・外旋、膝では屈曲に働き、膝を曲げているときは下腿を内旋させる。一つひとつの作用は弱い。",
+     "reference": "Wikipedia（英語）「Sartorius muscle」https://en.wikipedia.org/wiki/Sartorius_muscle"
+    },
+    {
+     "topic": "大腿筋膜張筋のはたらき",
+     "note": "腸骨の前のほうから起こり、腸脛靭帯を介して脛骨の外側につく。股関節の屈曲・外転・内旋に働き、中殿筋・小殿筋と一緒に大腿を外転・内旋させる。腸脛靭帯を通して、膝の外側の安定にも関わる。",
+     "reference": "Wikipedia（英語）「Tensor fasciae latae muscle」https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+    },
+    {
+     "topic": "MMTの段階2・3の考え方",
+     "note": "段階3は重力に逆らって全範囲を動かせること、段階2は重力の影響を除いた肢位なら全範囲を動かせること。股関節屈曲では、段階3以上を端座位で、段階2を側臥位（検査側が上）で行う。段階ごとに肢位が変わる筋は、国試で肢位を入れ替えたひっかけが出やすい。",
+     "reference": "第59回PT国試 午前第8問の解説（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/59-A008、同（明日へブログ）https://asitahe.com/59rigaku6-10national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku6-10national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A008",
+     "title": "第59回PT国試 午前第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM008/",
+     "title": "59AM008｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
+     "title": "Tensor fasciae latae muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "縫工筋と大腿筋膜張筋は、どちらも股関節の屈曲と外転に働くため取り違えやすい。違いは回旋で、縫工筋は外旋、大腿筋膜張筋は内旋。",
+   "memory_tip": "縫工筋は「あぐらをかく動き（屈曲・外転・外旋）」の筋、と動作で覚えると、反対の内旋側が大腿筋膜張筋だと整理できる。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "評価学／高次脳機能検査",
+    "神経学／前頭葉症状（脳外傷）"
+   ],
+   "stem": "50歳の男性。高所から転落し脳挫傷と診断された。入院直後から他者への配慮を欠く言動が多くみられた。家族によると、受傷前は几帳面で温厚な人物であったが、受傷後は著しく自己中心的で粗暴な言動が増え、このままでは同居は難しいとの訴えがあった。\nこの患者に用いる検査で最も優先度が高いのはどれか。",
+   "choices": [
+    "ASIA",
+    "FAB",
+    "MMSE",
+    "Rey複雑図形検査",
+    "SLTA"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "受傷前と比べて、他者への配慮がなくなり、自己中心的で粗暴になったという人格・行動の変化は、前頭葉の障害（脱抑制など）を強く疑わせる。前頭葉機能をベッドサイドで短時間に見られるFABの優先度が最も高い。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ASIA（ISNCSCI／AIS）は、脊髄損傷の運動・感覚の障害の高さと、完全・不完全の程度を判定する評価。脳挫傷後の行動変化は評価できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "FAB（Frontal Assessment Battery）は、概念化、思考の柔軟性、運動の企画（系列動作）、干渉への敏感さ、抑制の制御、環境への依存（把握行動）の6項目で前頭葉機能を見る。約10分で行え、本症例の症状に最も合う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MMSEは、見当識・記憶・計算などを見る全般的な認知機能のスクリーニング。前頭葉機能の低下は点数に表れにくく、本症例の行動変化を捉えるには不向き。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Rey複雑図形検査は、複雑な図形の模写と、あとで思い出して描く再生により、視空間の構成能力と視覚性の記憶を主に見る検査。描き方から計画性もうかがえるが、人格・行動の変化を最優先で見る検査ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SLTA（標準失語症検査）は失語症の評価に使う。本症例に言葉の障害の記載はない。"
+     }
+    ],
+    "key_points": [
+     "受傷後の性格の変化・脱抑制・配慮の欠如 → 前頭葉症状を疑う → FAB。",
+     "FABは6つの下位検査からなり、約10分で前頭葉機能を評価できる。",
+     "MMSEは全般的な認知機能の検査で、前頭葉症状は拾いにくい。ASIAは脊髄損傷、SLTAは失語症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FAB（Frontal Assessment Battery）",
+     "note": "2000年にDuboisらが作った、ベッドサイドで前頭葉機能を見る検査。6つの下位検査からなり、所要時間は約10分。原著では、検者間の一致度が高く（κ=0.87）、FABの点数は年齢やMMSEの点数にはほとんど左右されなかったと報告されている。",
+     "reference": "Dubois B, et al. The FAB: a Frontal Assessment Battery at bedside. Neurology 2000;55:1621-6（PubMed要約のみ確認）https://doi.org/10.1212/wnl.55.11.1621"
+    },
+    {
+     "topic": "Rey複雑図形検査",
+     "note": "複雑な図形を写し（模写）、時間をおいて思い出して描く（再生）検査。視空間の能力と視覚性の記憶が中心だが、どの順で描くかから、注意・計画・ワーキングメモリなども評価できるとされる。",
+     "reference": "Wikipedia（英語）「Rey–Osterrieth complex figure」https://en.wikipedia.org/wiki/Rey%E2%80%93Osterrieth_complex_figure"
+    },
+    {
+     "topic": "ASIA（ISNCSCI）",
+     "note": "脊髄損傷のあとの感覚と運動の障害を記録する国際的な基準。感覚と機能が完全に保たれている一番下の高さを神経学的損傷高位とし、ASIA機能障害尺度（AIS、A〜E）で完全損傷か不完全損傷かを分類する。",
+     "reference": "Wikipedia（英語）「American Spinal Injury Association」https://en.wikipedia.org/wiki/American_Spinal_Injury_Association"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku6-10national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A009",
+     "title": "第59回PT国試 午前第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM009/",
+     "title": "59AM009｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/wnl.55.11.1621",
+     "title": "The FAB: a Frontal Assessment Battery at bedside（Neurology 2000、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rey%E2%80%93Osterrieth_complex_figure",
+     "title": "Rey–Osterrieth complex figure（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/American_Spinal_Injury_Association",
+     "title": "American Spinal Injury Association（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「認知機能の検査ならMMSE」と反射的に選びやすい。MMSEが正常でも、前頭葉の障害による行動の問題が残ることはよくある。",
+   "memory_tip": "症状と検査の対応で整理する：行動・人格の変化＝前頭葉（FAB）、物忘れ全般＝MMSE、言葉＝SLTA、図形の構成と視覚記憶＝Rey、脊髄＝ASIA。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "評価学／FIM",
+    "リハビリテーション医学／ADL評価"
+   ],
+   "stem": "70歳の女性。両側変形性膝関節症。外来通院中である。自宅におけるADLは、FIMによる評価で、2項目（歩行・車椅子および階段）はT字杖を使用しての自立であったが、それ以外は補助具を使用せずに自立していた。コミュニケーション（理解、表出）や社会的認知（社会的交流、問題解決、記憶）は問題ない。\nFIMの点数はどれか。",
+   "choices": [
+    "118",
+    "120",
+    "122",
+    "124",
+    "126"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "FIMは18項目を1〜7点でつけ、満点は126点。杖などの補助具を使って一人でできる項目は「修正自立」で6点になる。本症例は「歩行・車椅子」と「階段」の2項目が6点、残り16項目が7点なので、6×2＋7×16＝124点。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "118点は満点から8点低い。補助具使用の2項目で1点ずつ下がるだけなので、合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "120点は満点から6点低い。本症例の減点（2点）と合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "122点は、2項目を5点（監視・準備）とした場合の値。杖を使って一人でできるなら監視は不要で、6点（修正自立）が正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "T字杖を使う2項目が6点、ほかの16項目が補助具なしの完全自立で7点。6×2＋7×16＝124点。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "126点は全18項目が完全自立（7点）の満点。杖を使う項目があるので満点にはならない。"
+     }
+    ],
+    "key_points": [
+     "FIMは運動13項目＋認知5項目＝18項目、各1〜7点、合計18〜126点。",
+     "7点＝完全自立（補助具なし）、6点＝修正自立（補助具使用・時間がかかる・安全への配慮が要る）、5点＝監視・準備。",
+     "「歩行・車椅子」は1項目として数える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの構成と点数のつけ方",
+     "note": "FIMは運動13項目と認知5項目（理解・表出・社会的交流・問題解決・記憶）の18項目。各項目を7段階でつけ、合計は18点（最低）〜126点（最高）。「歩行・車椅子」は合わせて1項目として数える。",
+     "reference": "Shirley Ryan AbilityLab「Functional Independence Measure (FIM)」https://www.sralab.org/rehabilitation-measures/fimr-instrument-fim-fimr-trademark-uniform-data-system-fro-medical、Wikipedia（英語）「Functional Independence Measure」https://en.wikipedia.org/wiki/Functional_Independence_Measure"
+    },
+    {
+     "topic": "FIMの7段階の目安",
+     "note": "7＝完全自立、6＝修正自立（補助具の使用、時間がかかる、安全への配慮が必要）、5＝監視・準備、4＝最小介助、3＝中等度介助、2＝最大介助、1＝全介助。4〜1は、本人がどのくらいの割合を自分で行えたかで分ける。",
+     "reference": "第59回PT国試 午前第10問の解説（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/59-A010（7段階の定義は国試解説サイト3つで一致。公的資料の原文は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku6-10national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A010",
+     "title": "第59回PT国試 午前第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM010/",
+     "title": "59AM010｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/fimr-instrument-fim-fimr-trademark-uniform-data-system-fro-medical",
+     "title": "FIM Instrument（Shirley Ryan AbilityLab, Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Functional_Independence_Measure",
+     "title": "Functional Independence Measure（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「歩行」と「車椅子」を別々の2項目と数えて減点を増やしたり、杖使用を「監視（5点）」と取り違えたりしやすい。自立していれば、補助具を使っても6点。",
+   "memory_tip": "満点126から、補助具を使う自立項目の数だけ1点ずつ引く、と考えると計算が速い。"
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "臨床医学／多発性硬化症",
+    "神経内科学／脱髄疾患"
+   ],
+   "stem": "多発性硬化症で正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "遺伝性の疾患である。",
+    "温熱療法が効果的である。",
+    "末梢神経の脱髄疾患である。",
+    "MRI検査が診断に有用である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。多発性硬化症（MS）は、脳・脊髄・視神経といった中枢神経の脱髄が、場所と時期を変えてくり返す病気で、その病変を見つけるのにMRIが最も重要な検査とされている。1〜4は、性差・遺伝・温熱・障害部位の向きがそれぞれ逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多い。男女比はおよそ1対2〜3とされ、女性が男性の2〜3倍ほど。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "親から子へそのまま伝わる遺伝病ではない。かかりやすさに関わる体質（遺伝的素因）と、環境の要因が重なって起こる自己免疫の病気と考えられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体温が上がると、一時的に症状が悪くなることがある（ウートフ現象）。熱い風呂やサウナ、強い温熱は避けるのが基本で、効果的な治療とはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "MSは中枢神経（脳・脊髄・視神経）の脱髄疾患。末梢神経の脱髄疾患の代表は、ギラン・バレー症候群。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "MRIでは、脱髄の病変がT2強調画像やFLAIR画像で白く映る。病変が複数の場所にあること（空間的多発）、時期を変えて出てくること（時間的多発）を確かめるのに使われ、診断で最も重要な検査とされる。"
+     }
+    ],
+    "key_points": [
+     "MSは中枢神経（脳・脊髄・視神経）の脱髄。末梢神経の脱髄はギラン・バレー症候群。",
+     "若い成人の女性に多い（男女比およそ1対2〜3）。",
+     "体温が上がると一時的に悪化する（ウートフ現象）ので、温熱や熱い風呂は避ける。",
+     "診断にはMRIが最も重要（T2・FLAIRで白く映る）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウートフ現象とリハビリの注意",
+     "note": "体温が上がると、脱髄した神経の伝わり方が一時的に悪くなり、見え方や力の入り方などが悪化することがある。体温が戻れば元に戻る一時的なもので、新しい再発とは別に考える。運動療法では、室温や運動量に気を配り、疲れや体温上昇をさける。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "MSのMRI所見",
+     "note": "脱髄の病変はT2強調画像・FLAIR画像で白く映り、急性期の病変は造影剤を使うとT1強調画像でも白く映ることがある。神経が壊れて戻らない部分は、T1強調画像で黒く映ることもある。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "日本のMSの患者数と発症年齢",
+     "note": "国内の患者数は約17,600人と推定され、若い成人に多く、平均の発病年齢は30歳前後とされる。15歳未満の子どもでも発病することがあるが、10歳未満はまれ。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』https://www.nanbyou.or.jp/entry/3806"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot86-90national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 解説【午後86～90】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM086/",
+     "title": "第60回作業療法士国家試験 午後86問 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B086",
+     "title": "第60回作業療法士国家試験 午後第86問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）- 難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱髄」という言葉だけで末梢神経を思い浮かべないこと。中枢ならMS、末梢ならギラン・バレー症候群と分ける。温熱療法は、リハビリでよく使う手段だが、MSでは症状を悪くするほうに働く。",
+   "memory_tip": "MSは「中枢・女性・熱に弱い・MRIで見つける」の4点セットで整理する。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "内科学／不整脈・心電図",
+    "救急／AED・心肺蘇生"
+   ],
+   "stem": "AEDによる電気的除細動の適応となるのはどれか。2つ選べ。",
+   "choices": [
+    "心静止",
+    "心室細動",
+    "心室頻拍",
+    "洞性頻脈",
+    "房室ブロック"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と3。AEDが電気ショックの対象にするのは、心室細動（VF）と、脈の触れない心室頻拍（無脈性VT）の2つ。どちらも心臓がポンプとして働いておらず、電気ショックで乱れた電気の動きをリセットする意味がある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心静止は、心臓の電気の動きそのものがほとんどない状態で、電気ショックでリセットする対象がない。胸骨圧迫を続け、薬（アドレナリン）で対応する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "心室が細かくふるえて、血液を全く送り出せない状態。電気ショック（除細動）の代表的な対象。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "脈の触れない心室頻拍は、心室細動と同じ扱いで、電気ショックの対象になる。なお、脈がある心室頻拍は、AEDではなく病院での薬や同期した電気ショック（カルディオバージョン）で治療する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "洞性頻脈は、正常なリズムのまま脈が速くなっているだけ（発熱・脱水・痛み・緊張など）。原因への対応が基本で、電気ショックは行わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "房室ブロックは、心房から心室への電気の伝わりが遅れたり途切れたりして、脈が遅くなる状態。重いもの（モビッツII型・完全房室ブロックなど）はペースメーカーで治療する。除細動の対象ではない。"
+     }
+    ],
+    "key_points": [
+     "AEDのショック対象は「心室細動」と「脈のない心室頻拍」の2つだけ。",
+     "心静止・洞性頻脈・房室ブロックは電気ショックの対象ではない。",
+     "脈が遅すぎる不整脈（房室ブロックなど）はペースメーカー、心静止は胸骨圧迫と薬。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショック適応のリズムと、適応外のリズム",
+     "note": "心停止のリズムは、ショック適応（心室細動・無脈性心室頻拍）と、ショック非適応（心静止・無脈性電気活動）に分かれる。非適応のリズムは、胸骨圧迫を続けながらアドレナリンなどで対応する。AEDは、訓練の少ない一般の人でも心室細動・無脈性心室頻拍に対応できるようにする機械。",
+     "reference": "MSD Manual Professional『Cardiopulmonary Resuscitation (CPR) in Adults』https://www.msdmanuals.com/professional/critical-care-medicine/cardiac-arrest-and-cardiopulmonary-resuscitation-cpr/cardiopulmonary-resuscitation-cpr-in-adults"
+    },
+    {
+     "topic": "房室ブロックの分類と治療",
+     "note": "1度はPR間隔が延びるだけで、多くは治療不要。2度はモビッツI型（ウェンケバッハ型：PRが徐々に延びて脱落）とモビッツII型（PRは一定で突然脱落）に分かれ、II型は完全房室ブロックに進みやすい。3度（完全）やII型では、多くの場合ペースメーカーが必要になる。",
+     "reference": "MSD Manual Professional『Atrioventricular Block』https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block"
+    },
+    {
+     "topic": "脈のある心室頻拍と、脈のない心室頻拍",
+     "note": "脈のない心室頻拍は、すぐに除細動を行う。脈があって状態が安定している心室頻拍は、心電図に合わせて行う同期電気ショック（カルディオバージョン）や、抗不整脈薬で治療する。同じ「心室頻拍」でも、脈の有無で対応が変わる。",
+     "reference": "MSD Manual Professional『Ventricular Tachycardia (VT)』https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-tachycardia-vt"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot86-90national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 解説【午後86～90】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM087/",
+     "title": "第60回作業療法士国家試験 午後87問 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B087",
+     "title": "第60回作業療法士国家試験 午後第87問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/cardiac-arrest-and-cardiopulmonary-resuscitation-cpr/cardiopulmonary-resuscitation-cpr-in-adults",
+     "title": "Cardiopulmonary Resuscitation (CPR) in Adults - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block",
+     "title": "Atrioventricular Block - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-tachycardia-vt",
+     "title": "Ventricular Tachycardia (VT) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「心静止＝一番重い状態だから電気ショック」と考えがちだが、心静止は電気ショックの対象ではない。また、選択肢3は「心室頻拍」とだけ書かれているが、AEDが働くのは脈のない場合と理解しておく。",
+   "memory_tip": "電気ショックは「乱れた電気をリセットする」もの。乱れた電気がある（VF・無脈性VT）なら対象、電気がない（心静止）・リズムは正しい（洞性頻脈）・伝わりが悪い（房室ブロック）なら対象外、と考える。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "臨床医学／神経ブロック",
+    "リハビリテーション医学／ボツリヌス療法"
+   ],
+   "stem": "神経ブロックで正しいのはどれか。",
+   "choices": [
+    "三叉神経痛の治療に硬膜外ブロックを行う。",
+    "星状神経節ブロックの合併症に嗄声がある。",
+    "ボツリヌス毒素の作用部位は筋内神経である。",
+    "ボツリヌス毒素注射の効果持続期間は約3日である。",
+    "ボツリヌス毒素注射はLambert-Eaton症候群に適応がある。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。星状神経節は首の付け根にある交感神経の神経節で、そこに局所麻酔薬を入れると、近くを通る反回神経（声帯を動かす神経）にも薬が届き、一時的に声がかすれる（嗄声）ことがある。ボツリヌス毒素の選択肢3〜5は、作用部位・効き目の長さ・禁忌がそれぞれ違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "硬膜外ブロックは、背骨の中（硬膜の外側）に薬を入れて、体幹や手足の痛みを抑える方法。顔の痛みである三叉神経痛には、薬（カルバマゼピンなど）や、三叉神経やその枝へのブロックなどが使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "星状神経節ブロックでは、近くの反回神経に薬が広がると、一時的に声がかすれることがある。両側に行うと反回神経などのまひが心配されるため、ふつうは片側ずつ行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ボツリヌス毒素が働く場所は、神経と筋のつなぎ目（神経筋接合部）。運動神経の末端からアセチルコリンが出るのを止め、筋の過剰な緊張をゆるめる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "効き目は数日で出はじめ、痙縮の治療では通常3〜4か月続く（添付文書）。3日ではない。効果が薄れたら、間隔をあけて再び注射する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ランバート・イートン症候群は、神経筋接合部でアセチルコリンが出にくくなる病気。ボツリヌス毒素は同じ場所をさらに抑えるため、添付文書で投与してはいけない患者（禁忌）に挙げられている。"
+     }
+    ],
+    "key_points": [
+     "星状神経節ブロックの合併症：薬が反回神経に及ぶと嗄声（声のかすれ）。",
+     "ボツリヌス毒素は神経筋接合部でアセチルコリンの放出を止める。",
+     "痙縮へのボツリヌス療法の効果は通常3〜4か月。再投与は間隔をあける。",
+     "重症筋無力症・ランバート・イートン症候群・ALSなど、全身の神経筋接合部の障害には禁忌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ボツリヌス療法の禁忌と、効果の長さ",
+     "note": "日本の添付文書では、全身性の神経筋接合部の障害をもつ患者（重症筋無力症、ランバート・イートン症候群、筋萎縮性側索硬化症など）は禁忌。効果は、上肢・下肢痙縮などでは通常3〜4か月で消えるため、効果が切れたら再投与を考える。痙縮での再投与は12週以上あける、などの決まりがある。",
+     "reference": "ボトックス注用 添付文書（PMDA）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_1229404D1020_1_15 ／ 患者向医薬品ガイド（PMDA）https://www.info.pmda.go.jp/downfiles/ph/GUI/340278_1229404D1020_1_00G.pdf"
+    },
+    {
+     "topic": "ボツリヌス毒素の作用のしくみ",
+     "note": "毒素は運動神経の末端に取り込まれ、アセチルコリンを入れた小胞が細胞膜にくっつくのに必要なたんぱく（SNARE）を切る。そのためアセチルコリンが出ず、筋がゆるむ。神経の末端が回復すると効果が切れる。",
+     "reference": "Wikipedia『Botulinum toxin』https://en.wikipedia.org/wiki/Botulinum_toxin（英語、本文の一部を確認）"
+    },
+    {
+     "topic": "三叉神経痛の治療",
+     "note": "三叉神経痛は女性に多く（男性の約3倍）、50歳以降に始まることが多い。最初の治療は薬（カルバマゼピン）で、効かない場合は微小血管減圧術、神経を熱や薬で処置する方法、定位放射線治療などがある。硬膜外ブロックは対象が違う。",
+     "reference": "Wikipedia『Trigeminal neuralgia』https://en.wikipedia.org/wiki/Trigeminal_neuralgia（英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot86-90national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 解説【午後86～90】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM088/",
+     "title": "第60回作業療法士国家試験 午後88問 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B088",
+     "title": "第60回作業療法士国家試験 午後第88問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_1229404D1020_1_15",
+     "title": "ボトックス注用50単位／100単位 添付文書（2026年6月改訂）- PMDA",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.info.pmda.go.jp/downfiles/ph/GUI/340278_1229404D1020_1_00G.pdf",
+     "title": "ボトックス注用 患者向医薬品ガイド - PMDA",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.4103/ija.IJA_331_19",
+     "title": "Punj J. Multiple bilateral ultrasound-guided stellate ganglion blocks ... Indian J Anaesth 2019;63:851-855",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00101-023-01312-1",
+     "title": "Schwarzkopf P, et al. Ultrasound-guided low-volume continuous cervical sympathetic nerve block ... Anaesthesiologie 2023;72:647-653",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4の「約3日」は、効き始めの時期（数日）と混ぜたひっかけ。持続は「月」単位。また選択肢3の「筋内神経」は、筋肉に注射するので正しそうに見えるが、作用するのは神経筋接合部。",
+   "memory_tip": "ボツリヌス療法は「接合部で止める・3〜4か月もつ・接合部の病気には使わない」の3点で覚える。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／疾患の性差・好発年齢",
+    "臨床医学／関節リウマチ"
+   ],
+   "stem": "女性に有病率の高い疾患はどれか。",
+   "choices": [
+    "関節リウマチ",
+    "強直性脊椎炎",
+    "大腿骨頭すべり症",
+    "特発性大腿骨頭壊死",
+    "腰椎椎間板ヘルニア"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。関節リウマチは、女性が男性の数倍多い病気で、30〜50歳代の女性に多い。ほかの4つ（強直性脊椎炎・大腿骨頭すべり症・特発性大腿骨頭壊死・腰椎椎間板ヘルニア）は、いずれも男性に多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "関節リウマチは女性に多い。女性は男性の2〜3倍（資料により1対3〜4とするものもある）で、特に30〜40歳代の女性に多く発症する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "強直性脊椎炎は男性に多く、男女比は約3対1。10〜20歳代の発症が多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大腿骨頭すべり症は、思春期（だいたい11〜15歳）の男子、特に肥満のある子に多い。男女比の数字は資料により違うが、男子に多い点は共通。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "特発性大腿骨頭壊死は、男性にやや多い。ステロイドの大量使用やアルコールの多飲が、主な危険因子。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腰椎椎間板ヘルニアは、20〜40歳代の男性に多い。"
+     }
+    ],
+    "key_points": [
+     "女性に多い代表：関節リウマチ（ほかに全身性エリテマトーデスなどの膠原病）。",
+     "男性に多い代表：強直性脊椎炎（約3対1、若い男性）。",
+     "大腿骨頭すべり症は思春期の肥満男子、大腿骨頭壊死はステロイド・アルコール、椎間板ヘルニアは20〜40歳代の男性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの疫学",
+     "note": "人口の約0.5%がかかり、女性は男性の2〜3倍、発症は35〜50歳ごろが多いとされる（日本の資料では30〜40歳代の女性に多いと説明）。資料により男女比の書き方に幅がある。",
+     "reference": "MSD Manual Professional『Rheumatoid Arthritis (RA)』https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra ／ 日本整形外科学会『関節リウマチ』https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html"
+    },
+    {
+     "topic": "強直性脊椎炎",
+     "note": "体軸性脊椎関節炎の一つで、仙腸関節や背骨の靱帯の付着部に炎症が起こる。男女比は約3対1で男性に多く、ほとんどが45歳未満、特に10〜20歳代で発症する。女性は発症が遅く、軽い例が多い傾向がある。",
+     "reference": "難病情報センター『強直性脊椎炎（指定難病271）』https://www.nanbyou.or.jp/entry/4847"
+    },
+    {
+     "topic": "大腿骨頭すべり症と大腿骨頭壊死",
+     "note": "大腿骨頭すべり症は、成長期に骨頭が成長軟骨の部分でずれる病気で、思春期の肥満男子に多い。特発性大腿骨頭壊死は、骨頭への血流が途絶えて骨が壊死する病気で、30〜50歳代の男性にやや多く、ステロイド大量使用・アルコール多飲が危険因子。",
+     "reference": "Wikipedia『Slipped capital femoral epiphysis』https://en.wikipedia.org/wiki/Slipped_capital_femoral_epiphysis ／ 『Avascular necrosis』https://en.wikipedia.org/wiki/Avascular_necrosis（英語、本文の一部を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot86-90national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 解説【午後86～90】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM089/",
+     "title": "第60回作業療法士国家試験 午後89問 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B089",
+     "title": "第60回作業療法士国家試験 午後第89問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis (RA) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ - 日本整形外科学会",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4847",
+     "title": "強直性脊椎炎（指定難病271）- 難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Slipped_capital_femoral_epiphysis",
+     "title": "Slipped capital femoral epiphysis - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Avascular_necrosis",
+     "title": "Avascular necrosis - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/pdf/MO0007DKA.pdf",
+     "title": "整形外科シリーズ2 腰椎椎間板ヘルニア（日本整形外科学会パンフレット）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "性差の数字（男女比）は資料によって幅があるが、この問題は「どちらの性に多いか」だけ分かれば解ける。細かい比率より、向きを確実に覚える。",
+   "memory_tip": "「リウマチと膠原病は女性」「背骨が固まる強直性脊椎炎は若い男性」と、対にして覚える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "整形外科学／腰椎椎間板ヘルニア",
+    "評価学／神経学的徴候"
+   ],
+   "stem": "腰椎椎間板ヘルニアで正しいのはどれか。",
+   "choices": [
+    "小児期に多く発生する。",
+    "膀胱直腸障害は生じない。",
+    "人口の約15 %が罹患する。",
+    "Myerson徴候は陽性である。",
+    "脱出髄核は吸収されることがある。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。飛び出した髄核（ヘルニア）は、時間とともに小さくなったり、消えたりすることがある（自然退縮・自然吸収）。とくに大きく飛び出したタイプほど吸収されやすく、これが保存療法が基本になる理由の一つ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小児期ではなく、20〜40歳代の成人（特に男性）に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大きなヘルニアが馬尾を強く圧迫すると、排尿・排便の障害が起こることがある。この場合は手術を考える目安の一つとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "人口の15%もかかる病気ではない。解説資料では有病率は約1%とされている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Myerson（マイヤーソン）徴候は、眉間をくり返したたいたときに、まばたきが止まらずに続く所見で、パーキンソン病でよくみられる。腰椎椎間板ヘルニアの所見ではない。ヘルニアで調べるのは、下肢伸展挙上テスト（SLR）など。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "脱出した髄核は、体の中の細胞に処理されて小さくなることがある。研究のまとめでは、遊離したタイプ（sequestration）や大きく飛び出したタイプ（extrusion）ほど、自然に小さくなる割合が高いと報告されている。"
+     }
+    ],
+    "key_points": [
+     "好発は20〜40歳代の男性、L4/5・L5/S1。",
+     "膀胱直腸障害（排尿・排便の障害）は起こりうる。出たら手術を考える。",
+     "脱出した髄核は自然に吸収されることがある。大きく飛び出したタイプほど吸収されやすい。",
+     "Myerson徴候はパーキンソン病の所見。ヘルニアならSLRテスト。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腰椎椎間板ヘルニアの治療の流れ",
+     "note": "まず痛み止めや神経痛の薬、痛みが強い時期の安静・コルセット、必要なら神経ブロックを行い、急性期が過ぎたら牽引や運動療法を行うこともある。多くは手術をせずに良くなるが、痛みが治らない、足に力が入らない、排尿・排便の障害が出る場合は手術が行われる。",
+     "reference": "日本整形外科学会・日本脊椎脊髄病学会『整形外科シリーズ2 腰椎椎間板ヘルニア』https://www.joa.or.jp/public/sick/pdf/MO0007DKA.pdf"
+    },
+    {
+     "topic": "自然退縮の起こりやすさ（タイプ別）",
+     "note": "保存療法の患者をまとめた系統的レビューでは、自然退縮の割合は、遊離型96%、脱出型70%、突出型41%、膨隆型13%と報告された。2023年のメタアナリシスでも同じ傾向（遊離型93.0%、脱出型70.4%、突出型52.5%、膨隆型13.3%）。数字は研究によって違う。",
+     "reference": "Chiu CC, et al. Clin Rehabil 2015;29:184-95 https://doi.org/10.1177/0269215514540919 ／ Rashed S, et al. J Neurosurg Spine 2023;39:471-478 https://doi.org/10.3171/2023.6.SPINE23367（どちらもPubMedの抄録のみ確認）"
+    },
+    {
+     "topic": "Myerson徴候（眉間反射）",
+     "note": "眉間をくり返したたくと、ふつうは最初の数回だけまばたきし、すぐに慣れて止まる。まばたきが止まらずに続くのがMyerson徴候で、パーキンソン病でよくみられる。",
+     "reference": "Wikipedia『Glabellar reflex』https://en.wikipedia.org/wiki/Glabellar_reflex（英語）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot86-90national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 解説【午後86～90】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM090/",
+     "title": "第60回作業療法士国家試験 午後90問 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B090",
+     "title": "第60回作業療法士国家試験 午後第90問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/pdf/MO0007DKA.pdf",
+     "title": "整形外科シリーズ2 腰椎椎間板ヘルニア（日本整形外科学会パンフレット）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1177/0269215514540919",
+     "title": "Chiu CC, et al. The probability of spontaneous regression of lumbar herniated disc: a systematic review. Clin Rehabil 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3171/2023.6.SPINE23367",
+     "title": "Rashed S, et al. Systematic review and meta-analysis of predictive factors for spontaneous regression in lumbar disc herniation. J Neurosurg Spine 2023",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glabellar_reflex",
+     "title": "Glabellar reflex - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「大きく飛び出したヘルニアほど治りにくい」と思いがちだが、画像上は、大きく飛び出した・遊離したタイプのほうが自然に小さくなりやすい。また選択肢4は、ほかの疾患の徴候を混ぜたひっかけ。",
+   "memory_tip": "「飛び出したものほど吸収されやすい」「排尿・排便障害は手術のサイン」の2点を軸に覚える。"
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "臨床医学／薬の副作用（便秘）",
+    "内科学／下剤の種類"
+   ],
+   "stem": "便秘を最も生じやすい薬剤はどれか。",
+   "choices": [
+    "モルヒネ",
+    "グリセリン",
+    "センノシド",
+    "ラクツロース",
+    "酸化マグネシウム"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "選択肢のうち、便秘を「起こす」薬はモルヒネだけで、ほかの4つはすべて便秘を「治す」ための下剤である。モルヒネなどのオピオイドは腸の動きと腸液の分泌を抑えるため、便秘の副作用がとても多い。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "オピオイド鎮痛薬。腸にもオピオイド受容体があり、ここに働いて腸の蠕動運動と腸液の分泌を抑える。便の水分が減り、腸を通る時間が延びるので、便が硬くなって便秘になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "グリセリンは浣腸（または坐薬）として肛門から入れ、便をすべりやすくして排便を促す薬。便秘の治療・処置に使う側の薬である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "センノシドは大腸を刺激して蠕動を強める刺激性下剤（センナ由来のアントラキノン系）。便秘を治す薬である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ラクツロースは腸で吸収されにくい糖で、浸透圧で腸の中に水を引き込み、便をやわらかくする浸透圧性下剤。高アンモニア血症（肝性脳症）の治療にも使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "酸化マグネシウムは、吸収されにくいマグネシウムが腸に水分をとどめて便をやわらかくする塩類下剤（浸透圧性下剤の一種）。便秘の治療薬である。"
+     }
+    ],
+    "key_points": [
+     "モルヒネなどのオピオイドの代表的な副作用は便秘（ほかに悪心・嘔吐、眠気、呼吸抑制）。",
+     "オピオイドは腸のオピオイド受容体に働き、蠕動と分泌を抑える。",
+     "下剤の分類：浸透圧性（酸化マグネシウム・ラクツロース）、刺激性（センノシド）、浣腸・坐薬（グリセリン）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "オピオイド誘発性便秘（OIC）",
+     "note": "腸管には神経叢を介して運動と分泌を調整するオピオイド受容体があり、オピオイドはこれを抑えて便の量と水分を減らす。慢性の非がん性疼痛で長期に使う人では最大約6割、がん性疼痛では8割を超える人に腸の機能障害が出るとされる。脳に入らず腸の受容体だけをふさぐ薬（末梢性μオピオイド受容体拮抗薬：ナルデメジンなど）も使われる。",
+     "reference": "Coluzzi F, et al. Naldemedine: A New Option for OIBD. J Pain Res 2020 https://doi.org/10.2147/JPR.S243435（PMC全文で確認）"
+    },
+    {
+     "topic": "下剤の種類",
+     "note": "浸透圧性下剤は、吸収されにくいイオン（マグネシウムなど）や糖（ラクツロースなど）で腸に水を引き込む。刺激性下剤はセンナなどのアントラキノン系で、大腸の運動を強める。浣腸・坐薬は直腸から排便を促す。グリセリンは資料によって浣腸・坐薬として扱われたり、便をやわらかくする薬として分類されたりするが、どれも便秘を改善する側の薬である。",
+     "reference": "MSD Manual Professional Edition「Constipation」https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    },
+    {
+     "topic": "便秘を起こしやすい薬（理学療法場面での注意）",
+     "note": "便秘の原因となる薬はオピオイドだけではなく、資料では急性の便秘の原因として薬剤が一つの項目にまとめられている。オピオイドによる便秘には、腸の受容体だけをふさぐ薬（末梢性μオピオイド受容体拮抗薬）という専用の治療もある。薬が原因と考えられる便秘は、医師・薬剤師と情報を共有して対応する。",
+     "reference": "MSD Manual Professional Edition「Constipation」（原因となる薬剤の表）https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回 理学療法士・作業療法士国家試験 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B086",
+     "title": "第59回PT国試 午後第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM086/",
+     "title": "59PM086｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation",
+     "title": "Constipation（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.2147/JPR.S243435",
+     "title": "Naldemedine: A New Option for OIBD（J Pain Res 2020、PMC全文）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢に下剤がずらりと並ぶので、「便秘に関係する薬」を探すと迷う。問われているのは便秘の原因になる薬であり、治す薬ではない。",
+   "memory_tip": "「痛み止めのオピオイドは、腸の動きまで止める」と考える。オピオイドを使う患者では、下剤の併用と排便状況の確認がセットになる。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "義肢装具学／装具の目的",
+    "運動療法／筋力増強"
+   ],
+   "stem": "装具療法の主たる目的でないのはどれか。",
+   "choices": [
+    "機能の補助",
+    "局所の免荷",
+    "筋力の強化",
+    "疼痛の軽減",
+    "変形の矯正"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "装具は体の外から関節や体幹を支える道具で、機能の補助、免荷、疼痛の軽減、変形の予防・矯正などが目的である。筋力の強化は、筋を自分で働かせる運動療法の役割で、装具の主な目的ではない。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "機能の補助は装具の主な目的の一つ。例として、下垂足に対する短下肢装具が足関節の背屈を助け、歩行中のつまずきを防ぐ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "局所の免荷も主な目的。例として、PTB式免荷装具は膝蓋腱のあたりで体重を受け、下腿の下のほうや足部にかかる荷重を減らす。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "装具そのものには筋を収縮させて鍛える働きはない。筋力の強化は抵抗運動などの運動療法で行う。むしろ装具は、残っている筋の働きをじゃましないよう、動きの制限を必要最小限にすることが求められる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "疼痛の軽減も主な目的。関節を固定・安定させたり負担を減らしたりして痛みを和らげる（例：腰痛に対する体幹装具、膝の変形性関節症に対する膝装具）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "変形の予防・矯正も主な目的。例として、側弯症に対する体幹装具（脊柱側弯症装具）や、拘縮・変形に対する矯正装具がある。"
+     }
+    ],
+    "key_points": [
+     "装具の主な目的：固定・保持（安静）、免荷、変形の予防・矯正、機能の補助（代償）、疼痛の軽減。",
+     "筋力強化は運動療法の目的。装具は筋の代わりに支える・助ける道具である。",
+     "代表例：短下肢装具＝下垂足の補助、PTB式免荷装具＝下腿・足部の免荷、側弯症装具＝変形の矯正。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "装具の働きの整理",
+     "note": "装具は神経・筋・骨格の構造や働きに外から影響を与える道具で、動きを制御・誘導・制限・固定する、特定の方向の動きを止める、動きを助ける、荷重を減らす、などの働きを持つ。下垂足の装具のように、弱い筋（背屈筋）の働きを代わりに補うものもある。",
+     "reference": "Wikipedia「Orthotics」https://en.wikipedia.org/wiki/Orthotics（前半部分のみ確認）"
+    },
+    {
+     "topic": "装具と残存筋の関係",
+     "note": "麻痺に対する装具は、失われた機能を補うのが目的で、残っている筋の働きはできるだけ妨げないようにつくる。動きを止めすぎると、使える筋まで使わなくなるおそれがあるため、装具の選択では筋力の程度を評価して必要な機能だけを持たせる。",
+     "reference": "Wikipedia「Orthotics」https://en.wikipedia.org/wiki/Orthotics（前半部分のみ確認）"
+    },
+    {
+     "topic": "PTB式免荷装具",
+     "note": "膝蓋腱部（膝のお皿の下）と下腿の上部で体重を受け、足部や下腿遠位部に体重がかからないようにする装具。下腿や足部の骨折・病変で、早く歩き始めたいが荷重を避けたいときに使われる。",
+     "reference": "国試解説サイト（明日へブログ・PTカコモン）の解説で確認。公的資料では未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回 理学療法士・作業療法士国家試験 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B087",
+     "title": "第59回PT国試 午後第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM087/",
+     "title": "59PM087｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Orthotics",
+     "title": "Orthotics（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「装具をつけて歩けば筋力もつくのでは」と考えると迷う。歩けるようになった結果として活動量が増えることはあっても、筋力強化は装具の主たる目的には入らない。",
+   "memory_tip": "装具は「支える・助ける・減らす（荷重・痛み）・直す（変形）」。「鍛える」は運動療法、と役割を分けて覚える。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "整形外科学／変形性股関節症",
+    "疫学／危険因子"
+   ],
+   "stem": "変形性股関節症で正しいのはどれか。",
+   "choices": [
+    "発症は遺伝の影響を受けない。",
+    "有病率は女性より男性が高い。",
+    "一次性の頻度は二次性より高い。",
+    "変形性膝関節症の合併リスクは低い。",
+    "重量物作業を伴う職業は発症のリスク要因である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "重いものを繰り返し持ち運ぶ仕事は股関節に大きな負担がかかり、変形性股関節症のリスク要因であることが複数のメタ解析で示されている。日本では寛骨臼形成不全などに続く二次性が多く、女性に多い、という基本と合わせて判断する。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "遺伝の影響はある。家族内での発生がみられ、原因となりやすい寛骨臼形成不全にも遺伝的な素因がかかわる。双生児研究では、女性の股関節OAの約6割が遺伝的要因で説明されると報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "逆である。日本では患者の多くが女性で、有病率は男性より女性が高い。原因の多い寛骨臼形成不全が女性に多いことが背景にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "逆である。日本では寛骨臼形成不全や発育性股関節形成不全（先天性股関節脱臼）の後遺症などに続く二次性が大部分で、一次性（はっきりした原因がないもの）より多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "合併リスクは低くない。股関節の変形や脚の長さ・アライメントの変化で隣の膝関節にも負担がかかり、変形性膝関節症を合併することは少なくない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "重量物の持ち上げ・運搬を伴う仕事では、股関節OAや人工股関節置換術のリスクが上がる（メタ解析で男性は約2倍）。負荷が多いほどリスクが高い傾向も示されている。"
+     }
+    ],
+    "key_points": [
+     "日本の変形性股関節症は二次性が大部分（原因の多くは寛骨臼形成不全）で、女性に多い。",
+     "リスク要因：寛骨臼形成不全、重量物作業を伴う職業、遺伝的素因、加齢、肥満など。",
+     "性差の取り違えに注意：変形性股関節症は女性に多く、後縦靱帯骨化症は男性に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "日本の変形性股関節症の原因（二次性の割合）",
+     "note": "日本整形外科学会の一般向け解説では、子どもの頃の病気や発育障害の後遺症（発育性股関節形成不全・寛骨臼形成不全）によるものが全体の約80%とされる。2022年の多施設調査（新規患者1,381股）でも73.8%が寛骨臼形成不全による二次性だった。割合の数字は資料により違う（約8割、約9割など）が、「二次性が多数」は共通。なお、地域住民のX線検診では一次性のほうが多かったという報告もあり、病院を受診する患者と住民全体とでは構成が違いうる。",
+     "reference": "日本整形外科学会「変形性股関節症」https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html ／ Sato T, et al. J Bone Joint Surg Am 2024 https://doi.org/10.2106/JBJS.23.01044（要約のみ確認）／ Cheng VK, et al. Mod Rheumatol 2022 https://doi.org/10.1080/14397595.2021.1918884（要約のみ確認）"
+    },
+    {
+     "topic": "職業での重量物作業と股関節OA",
+     "note": "5つのコホート研究と18の症例対照研究をまとめたメタ解析では、重い物を持ち上げる作業で、股関節OAまたは人工股関節置換のリスクが男性で約2.1倍、女性で約1.4倍になった。別のメタ解析でも、持ち上げ作業は股関節OAのリスク（オッズ比1.35）と関連していた。女性のデータは少なく、結論は男性のほうが確かである。",
+     "reference": "Bergmann A, et al. Dtsch Arztebl Int 2017 https://doi.org/10.3238/arztebl.2017.0581（要約のみ確認）／ Canetti EFD, et al. Appl Ergon 2020 https://doi.org/10.1016/j.apergo.2020.103097（要約のみ確認）"
+    },
+    {
+     "topic": "股関節OAと遺伝",
+     "note": "英国の女性双生児（一卵性135組・二卵性277組）のX線研究で、股関節OAの遺伝率は約58%、関節裂隙の狭小化では約64%と推定された。変形性関節症全体でも遺伝の寄与は50%以上とされる。ただし遺伝だけで決まるわけではなく、形態（寛骨臼形成不全）や負荷などの環境要因と重なって発症する。",
+     "reference": "MacGregor AJ, et al. Arthritis Rheum 2000 https://doi.org/10.1002/1529-0131(200011)43:11%3C2410::AID-ANR6%3E3.0.CO;2-E（要約のみ確認）／ Spector TD, MacGregor AJ. Osteoarthritis Cartilage 2004 https://doi.org/10.1016/j.joca.2003.09.005（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回 理学療法士・作業療法士国家試験 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B088",
+     "title": "第59回PT国試 午後第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM088/",
+     "title": "59PM088｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html",
+     "title": "変形性股関節症（日本整形外科学会 一般向け解説）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.3238/arztebl.2017.0581",
+     "title": "Occupational Strain as a Risk for Hip Osteoarthritis（Dtsch Arztebl Int 2017、メタ解析）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apergo.2020.103097",
+     "title": "Risk factors for development of lower limb osteoarthritis in physically demanding occupations（Appl Ergon 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2106/JBJS.23.01044",
+     "title": "Life Course Epidemiology of Hip Osteoarthritis in Japan（J Bone Joint Surg Am 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/14397595.2021.1918884",
+     "title": "Prevalence of radiographic hip dysplasia in Japanese population-based study（Mod Rheumatol 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/1529-0131(200011)43:11%3C2410::AID-ANR6%3E3.0.CO;2-E",
+     "title": "The genetic contribution to radiographic hip osteoarthritis in women: results of a classic twin study（Arthritis Rheum 2000）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/14397595.2021.1883261",
+     "title": "Differences in knee joint degeneration between primary hip OA and hip OA secondary to DDH（Mod Rheumatol 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1〜4はどれも正しい内容を「逆向き」にした文になっている（遺伝の影響あり→なし、女性に多い→男性、二次性が多い→一次性、合併しやすい→低い）。一つずつ逆にして読むと見分けやすい。",
+   "memory_tip": "日本の股関節OAは「女性・二次性（臼蓋形成不全）」が基本形。そこに「重い物を運ぶ仕事」が負担として上乗せされる、と整理する。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／後縦靱帯骨化症（OPLL）",
+    "神経学／脊髄症と痙性麻痺"
+   ],
+   "stem": "後縦靱帯骨化症で正しいのはどれか。",
+   "choices": [
+    "日本人より欧米人に多い。",
+    "腰椎部に最も多く発生する。",
+    "進行すれば痙性麻痺を生じる。",
+    "発症は遺伝の影響を受けない。",
+    "有病率は男性より女性が高い。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "後縦靱帯が骨のように硬くなって脊柱管を狭め、脊髄を前から圧迫する病気である。脊髄（上位運動ニューロン）が障害されるので、進行すると腱反射亢進を伴う痙性麻痺が出る。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "逆である。日本を含む東アジアに多い（日本の有病率は約2〜4%前後の報告が多い）。欧米では約0.1〜1.7%と少ない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "最も多いのは頸椎部で、症状も頸椎で出ることが多い。胸椎・腰椎にも起こりうるが、腰椎が最多ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨化した靱帯が脊髄を圧迫すると脊髄症になり、圧迫部より下で筋緊張が高まる痙性麻痺（腱反射亢進、痙性歩行など）が出る。重くなると歩行困難や排尿・排便障害も起こりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "遺伝の影響を受ける。家族内での発症が多く、患者のきょうだいに靱帯骨化がみられる割合は約30%と報告されている。ただし必ず遺伝するわけではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆である。男性に多く、男女比は約2：1。中年以降、特に50歳前後で発症しやすい。"
+     }
+    ],
+    "key_points": [
+     "OPLL：日本人（東アジア）に多い、男性に多い（男女比約2：1）、50歳前後で発症しやすい、頸椎に最も多い。",
+     "家族内発症が多く、遺伝の関与が有力視されている（指定難病）。",
+     "脊髄の圧迫→上位運動ニューロン障害→痙性麻痺・腱反射亢進・巧緻運動障害・歩行障害・膀胱直腸障害。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後縦靱帯骨化症の疫学（指定難病）",
+     "note": "一般外来の成人の頸椎X線では1.5〜5.1%（平均約3%）に骨化がみつかるが、骨化があっても全員に症状が出るわけではない。男女比は2：1で、50歳前後の発症が多い。家族内発症が多く、患者のきょうだいの約30%に靱帯骨化がみられたという報告がある。",
+     "reference": "難病情報センター「後縦靱帯骨化症（指定難病69）」https://www.nanbyou.or.jp/entry/98"
+    },
+    {
+     "topic": "人種差と好発部位",
+     "note": "OPLLは東アジアで多く、日本の有病率は1.9〜4.3%と報告される一方、北米・欧州では0.1〜1.7%と少ない。症状は頸椎で出ることが多い。原因には遺伝・代謝（糖尿病など）・解剖学的な要因が重なると考えられている。",
+     "reference": "Le HV, et al. Ossification of the Posterior Longitudinal Ligament: Pathophysiology, Diagnosis, and Management. J Am Acad Orthop Surg 2022 https://doi.org/10.5435/JAAOS-D-22-00049（要約のみ確認）"
+    },
+    {
+     "topic": "頸髄の圧迫で出る症状（脊髄症）",
+     "note": "頸部で脊髄が圧迫されると、ゆっくり進む痙性の麻痺と腱反射亢進が出る。病変の高さの上肢では弛緩性の麻痺、それより下では痙性になることもある。左右差が出たり、髄節にそろわない分布になったりすることもある。理学療法では、痙性歩行やバランス低下による転倒に注意する。",
+     "reference": "MSD Manual Professional Edition「Cervical Spondylosis and Spondylotic Cervical Myelopathy」https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回 理学療法士・作業療法士国家試験 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B089",
+     "title": "第59回PT国試 午後第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM089/",
+     "title": "59PM089｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/98",
+     "title": "後縦靱帯骨化症（指定難病69）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.5435/JAAOS-D-22-00049",
+     "title": "Ossification of the Posterior Longitudinal Ligament: Pathophysiology, Diagnosis, and Management（J Am Acad Orthop Surg 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ossification_of_the_posterior_longitudinal_ligament",
+     "title": "Ossification of the posterior longitudinal ligament（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy",
+     "title": "Cervical Spondylosis and Spondylotic Cervical Myelopathy（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "同じ回の変形性股関節症（女性に多い）と性差が逆なので混同しやすい。また「腰椎」に引っかけてくるが、腰の病気ではなく頸髄を圧迫する病気と押さえる。",
+   "memory_tip": "「日本の中年男性の首」と一言でまとめ、首の脊髄が押されるから、手足に痙性（上位運動ニューロン徴候）が出る、とつなげる。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "整形外科学／骨粗鬆症の危険因子",
+    "内分泌・代謝／続発性骨粗鬆症"
+   ],
+   "stem": "骨粗鬆症の危険因子で誤っているのはどれか。",
+   "choices": [
+    "長期の臥床",
+    "ビタミンAの不足",
+    "エストロゲンの減少",
+    "原発性副甲状腺機能亢進症",
+    "副腎皮質ステロイドの長期投与"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "長期臥床、エストロゲンの減少、副甲状腺機能亢進症、ステロイドの長期投与は、どれも骨量を減らす代表的な危険因子である。ビタミンAの不足は、骨粗鬆症の一般的な危険因子には入らない（栄養で問題になるのはカルシウム・ビタミンD・ビタミンKの不足）。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい危険因子なので、選ぶものではない。骨の維持には体重や筋の力による機械的な刺激が必要で、長く寝たきりや不動の状態が続くと骨吸収が進み、骨量が減る（廃用性の骨萎縮）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "これが「誤っているもの」で正答。ビタミンAの不足は、骨粗鬆症の危険因子として一般に挙げられない。ビタミンA不足で問題になるのは夜盲症や眼球乾燥などである。骨に関しては、むしろレチノールの過剰摂取が大腿骨近位部骨折のリスク上昇と関連するという報告がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい危険因子なので、選ぶものではない。エストロゲンには骨吸収を抑える働きがあり、閉経で減ると骨吸収が強まって骨量が急に減る。主な変化は骨吸収の亢進で、骨形成が追いつかなくなる（骨形成の低下と説明する資料もあるが、中心は吸収の亢進）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい危険因子なので、選ぶものではない。副甲状腺ホルモンが過剰になると、血中カルシウムを上げるために骨からカルシウムが溶け出し（骨吸収亢進）、続発性骨粗鬆症の原因になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい危険因子なので、選ぶものではない。副腎皮質ステロイドの長期投与は骨形成を抑え、骨吸収を促して骨量を減らす（ステロイド性骨粗鬆症）。特に椎体の圧迫骨折を起こしやすい。"
+     }
+    ],
+    "key_points": [
+     "骨粗鬆症の危険因子：閉経（エストロゲン減少）、加齢、不動・長期臥床、ステロイド長期投与、副甲状腺機能亢進症、カルシウム・ビタミンD・ビタミンKの不足など。",
+     "ビタミンA不足は危険因子に入らない。むしろ過剰摂取が骨折と関連する報告がある。",
+     "エストロゲン減少の主な影響は骨吸収の亢進（骨代謝回転が高まる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エストロゲンと骨代謝",
+     "note": "エストロゲンは骨代謝を調節する主要なホルモンで、なくなったときの主な変化は骨吸収の増加である。同時に、骨吸収と骨形成のつり合いがくずれ、形成が吸収に追いつかなくなる。破骨細胞・骨芽細胞・骨細胞のそれぞれに直接働きかけることが分かっている。",
+     "reference": "Khosla S, et al. Estrogen and the skeleton. Trends Endocrinol Metab 2012 https://doi.org/10.1016/j.tem.2012.03.008（要約のみ確認）"
+    },
+    {
+     "topic": "続発性骨粗鬆症の原因",
+     "note": "不動や長く座っている生活は、骨の維持に必要な力学的刺激が減って骨量が落ちる。副甲状腺機能亢進症では橈骨遠位部で骨量減少がもっとも起きやすいため、その部位の骨密度も測る。ステロイド性骨粗鬆症は椎体の圧迫骨折を起こしやすい。リハ場面では、長期臥床の予防と早期離床が骨の面からも意味を持つ。",
+     "reference": "MSD Manual Professional Edition「Osteoporosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "ビタミンAと骨折リスク",
+     "note": "前向き研究のメタ解析では、ビタミンA（レチノール）の摂取が多いほど大腿骨近位部骨折のリスクが高かった（レチノールで約1.4倍）。一方で、血中レチノールは高すぎても低すぎても大腿骨近位部骨折のリスクが上がるU字型の関係も示されている。つまり単純な「不足が危険因子」という位置づけではなく、国試では危険因子に入らないものとして扱われる。",
+     "reference": "Wu AM, et al. J Bone Miner Res 2014 https://doi.org/10.1002/jbmr.2237（要約のみ確認）／ Zhang X, et al. Int J Environ Res Public Health 2017 https://doi.org/10.3390/ijerph14091043（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回 理学療法士・作業療法士国家試験 午後86〜90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B090",
+     "title": "第59回PT国試 午後第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM090/",
+     "title": "59PM090｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/osteoporosis.html",
+     "title": "骨粗鬆症（日本整形外科学会 一般向け解説）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.tem.2012.03.008",
+     "title": "Estrogen and the skeleton（Trends Endocrinol Metab 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/jbmr.2237",
+     "title": "The relationship between vitamin A and risk of fracture: meta-analysis of prospective studies（J Bone Miner Res 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/ijerph14091043",
+     "title": "The Effect of Vitamin A on Fracture Risk: A Meta-Analysis of Cohort Studies（IJERPH 2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "骨に関係するビタミンとしてD・Kを覚えていると、Aも「不足でよくない」と思い込みやすい。ビタミンAは「不足」ではなく「とりすぎ」のほうで骨への影響が話題になる。",
+   "memory_tip": "骨のビタミンは「D（吸収）とK（骨形成を助ける）」。Aは目と粘膜のビタミン、と分けておく。"
+  }
+ ]
+}

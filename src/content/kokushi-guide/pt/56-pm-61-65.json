@@ -1,0 +1,512 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／脳神経と反射",
+    "解剖学／三叉神経"
+   ],
+   "stem": "三叉神経が関与するのはどれか。",
+   "choices": [
+    "咽頭反射",
+    "角膜反射",
+    "咳反射",
+    "前庭眼反射",
+    "対光反射"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "角膜に触れると両眼が閉じる角膜反射は、角膜の感覚を三叉神経第1枝（眼神経）が脳幹へ伝え、顔面神経が眼輪筋を動かして起こる。三叉神経が関わるのはこの反射なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "咽頭反射（のどの奥を刺激すると起こる嘔吐反射）は、感覚を伝えるのが主に舌咽神経、運動を起こすのが迷走神経。三叉神経は主役ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "角膜反射の求心路は三叉神経（第1枝＝眼神経）、遠心路は顔面神経。片方の角膜を刺激しても両眼が閉じる（共感性の反応）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "咳反射は、気道粘膜の刺激を主に迷走神経が延髄へ伝えて起こる反射。三叉神経が担う反射ではない。（資料によっては求心路に舌咽神経を挙げるものもあるが、どの記載でも三叉神経は含まれない。）"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前庭眼反射は、頭の動きを前庭神経（内耳神経の一部）が感知し、眼を動かす神経（動眼・滑車・外転神経）が頭と逆向きに眼球を動かして視線を保つ反射。三叉神経は関わらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "対光反射は、光を視神経が伝え、動眼神経の副交感線維が瞳孔括約筋を収縮させて縮瞳する反射。求心路は視神経（Ⅱ）、遠心路は動眼神経（Ⅲ）で、三叉神経は関わらない。"
+     }
+    ],
+    "key_points": [
+     "角膜反射：求心路は三叉神経（Ⅴ）、遠心路は顔面神経（Ⅶ）。",
+     "対光反射：求心路は視神経（Ⅱ）、遠心路は動眼神経（Ⅲ）。",
+     "咽頭反射：求心路は舌咽神経（Ⅸ）、遠心路は迷走神経（Ⅹ）。",
+     "反射は「どの神経が入口で、どの神経が出口か」の組み合わせで整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳神経の反射と求心路・遠心路",
+     "note": "角膜反射は三叉神経→顔面神経、対光反射は視神経→動眼神経、咽頭反射は舌咽神経→迷走神経、前庭眼反射は前庭神経→動眼・滑車・外転神経。意識障害や脳幹障害の評価では、これらの反射が残っているかどうかで、障害されている高さのめやすになる。",
+     "reference": "解説サイト2件（https://st-toolbox.com/pt-kakomon/q/56-B061 、https://asitahe.com/56ptot61-65national-expmanation-pm/）で入口・出口の組み合わせの一致を確認。教科書の原典は未確認。"
+    },
+    {
+     "topic": "角膜反射（Corneal reflex）",
+     "note": "角膜の感覚は三叉神経第1枝（眼神経）の枝（鼻毛様体神経）が伝え、顔面神経が眼輪筋を収縮させて瞼を閉じる。片側を刺激しても両眼が閉じる（共感性）。三叉神経または顔面神経のどちらが障害されても反応は弱まるため、反応が悪いときは入口と出口のどちらの障害かを考える。",
+     "reference": "Wikipedia “Corneal reflex” https://en.wikipedia.org/wiki/Corneal_reflex （本文を確認）"
+    },
+    {
+     "topic": "咽頭反射（Gag reflex）と三叉神経",
+     "note": "咽頭反射は、感覚の主役が舌咽神経（Ⅸ）、運動が迷走神経（Ⅹ）。ただし刺激部位が軟口蓋の場合は、感覚の入口が三叉神経になるとされる。口腔ケアや嚥下の評価で反射をみるとき、どこを刺激したかで関わる神経が変わる。",
+     "reference": "Wikipedia “Gag reflex” https://en.wikipedia.org/wiki/Gag_reflex （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B061",
+     "title": "第56回PT国試 午後第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cough_reflex",
+     "title": "Cough reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corneal_reflex",
+     "title": "Corneal reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gag_reflex",
+     "title": "Gag reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pupillary_light_reflex",
+     "title": "Pupillary light reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vestibulo%E2%80%93ocular_reflex",
+     "title": "Vestibulo-ocular reflex（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "咽頭（のど）の反射なので三叉神経と考えがちだが、のどの奥は舌咽神経の領域。なお口蓋（軟口蓋）を刺激したときの感覚には三叉神経が関わるとされ、「口蓋反射」と「咽頭反射」を混ぜないようにする。",
+   "memory_tip": "「目の表面（角膜）の感覚は三叉神経」と、感覚の担当神経から考える。反射は感覚の入口と運動の出口を分けて書き出すと整理できる。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／自律神経",
+    "生理学／唾液分泌"
+   ],
+   "stem": "交感神経および副交感神経の両方の刺激で促進されるのはどれか。",
+   "choices": [
+    "発汗",
+    "心拍",
+    "胃の蠕動",
+    "唾液腺分泌",
+    "立毛筋収縮"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "多くの臓器は交感神経と副交感神経が逆向きに働くが、唾液腺は両方の刺激で分泌が増える。副交感神経ではさらさらした唾液が多量に、交感神経では量は少なめでねばりのある（アミラーゼに富む）唾液が出る。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "汗腺は交感神経だけに支配され、交感神経の刺激で発汗が促される（節後線維の伝達物質はアセチルコリンで、例外的なコリン作動性の交感神経）。副交感神経では促進されない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心拍は交感神経で増え（心拍数の増加）、副交感神経（迷走神経）で減る。両者は逆向きに働くので、両方で促進されない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胃の蠕動は副交感神経で促進され、交感神経で抑制される。逆向きの関係である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "唾液腺は交感神経と副交感神経の両方から支配を受け、どちらの刺激でも分泌が増える。副交感神経では水分の多い唾液が大量に、交感神経では少量で粘りのある（アミラーゼに富む）唾液が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "立毛筋は交感神経だけに支配され、交感神経の刺激で収縮する（鳥肌）。副交感神経の支配はない。"
+     }
+    ],
+    "key_points": [
+     "唾液腺：交感・副交感どちらの刺激でも分泌が促進される（出る唾液の性質が違う）。",
+     "汗腺・立毛筋・多くの血管は交感神経のみの支配。",
+     "心臓・消化管は交感神経と副交感神経が逆向きに働く（二重拮抗支配）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "唾液腺の自律神経支配",
+     "note": "耳下腺は舌咽神経（Ⅸ）、顎下腺・舌下腺は顔面神経（Ⅶ）由来の副交感神経が支配する。副交感刺激は大量の唾液、交感刺激（上頸神経節からの線維）は、血管収縮も加わって水分の少ない、アミラーゼを多く含む唾液を出す。口腔乾燥の原因として、抗コリン作用のある薬の影響もよく問われる。",
+     "reference": "Wikipedia “Salivary gland” https://en.wikipedia.org/wiki/Salivary_gland （本文を確認）"
+    },
+    {
+     "topic": "自律神経の二重支配と例外",
+     "note": "多くの臓器は交感・副交感の二重支配で、作用が逆向き（拮抗）になる。例外として、汗腺・立毛筋・副腎髄質・ほとんどの血管は交感神経のみ、唾液腺は両方で促進される。交感神経の節後線維は通常ノルアドレナリンだが、汗腺だけはアセチルコリンを使う。",
+     "reference": "解説サイト2件（https://st-toolbox.com/pt-kakomon/q/56-B062 、https://asitahe.com/56ptot61-65national-expmanation-pm/）で内容が一致。教科書の原典は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B062",
+     "title": "第56回PT国試 午後第62問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Salivary_gland",
+     "title": "Salivary gland（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「自律神経は拮抗的に働く」という原則を当てはめると4が選べなくなる。唾液腺はその例外で、「どちらでも促進」と覚える。唾液が「少量・ねばりが強い」でも、分泌が増えていないわけではない点に注意。",
+   "memory_tip": "交感神経のみ＝汗腺・立毛筋、拮抗＝心臓・消化管、両方で促進＝唾液腺、と3つの型に分けて覚える。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／脊髄反射",
+    "神経学／痙縮"
+   ],
+   "stem": "伸張反射について誤っているのはどれか。",
+   "choices": [
+    "筋紡錘が筋の長さを検知する。",
+    "痙縮では伸張反射が低下する。",
+    "伸張反射は単シナプス反射である。",
+    "Ia群神経線維はα運動神経に結合する。",
+    "錘外線維が伸ばされると錘内線維は活動を増す。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "痙縮は上位運動ニューロンの障害で、脊髄の反射を抑える働きが弱まり、伸張反射がむしろ強くなった（亢進した）状態。「低下する」と書いた2が誤りで、これが正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "（正しい記述なので、『誤っているもの』にはあたらない。）筋紡錘は筋線維（錘外線維）と並列に並ぶ受容器で、筋の長さと、その変わる速さを検知する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "（『誤っているもの』なので、これが正答。）痙縮は上位運動ニューロン障害で起こり、伸張反射が亢進する（腱反射の亢進、クローヌス、速く伸ばすほど抵抗が強い速度依存性など）。反射が低下するのは、下位運動ニューロン障害などの場合。よってこの記述は誤り。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "（正しい記述なので、『誤っているもの』にはあたらない。）筋紡錘からのⅠa群線維は、介在ニューロンを挟まず脊髄前角のα運動ニューロンに直接つながる。シナプスが1つだけの単シナプス反射で、体の反射の中でも数少ない例。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "（正しい記述なので、『誤っているもの』にはあたらない。）Ⅰa群線維は、同じ筋を支配するα運動ニューロンに直接結合し、伸ばされた筋を収縮させる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "（正しい記述なので、『誤っているもの』にはあたらない。）錘内線維は錘外線維と並列に並んでいるため、筋全体が伸ばされると錘内線維も伸ばされ、Ⅰa群線維の発火が増える。"
+     }
+    ],
+    "key_points": [
+     "伸張反射は筋紡錘→Ⅰa線維→α運動ニューロンの単シナプス反射。",
+     "痙縮は上位運動ニューロン障害で、伸張反射が亢進する（低下ではない）。",
+     "筋紡錘（錘内線維）は筋線維（錘外線維）と並列に配置され、筋の長さと変化速度を検知する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痙縮と上位運動ニューロン障害",
+     "note": "痙縮は、速く動かすほど抵抗が強くなる速度依存性の筋緊張亢進で、腱反射の亢進やクローヌスを伴う。折りたたみナイフ現象（ある角度で急に抵抗が弱まる）は上位運動ニューロン障害の特徴的な反応とされる。下位運動ニューロン障害では、腱反射は低下・消失し、筋は弛緩して萎縮する。",
+     "reference": "Wikipedia “Stretch reflex” https://en.wikipedia.org/wiki/Stretch_reflex （本文を確認。折りたたみナイフ反応は上位運動ニューロン障害の特徴と記載）"
+    },
+    {
+     "topic": "筋紡錘とγ運動ニューロン",
+     "note": "筋紡錘の中の錘内線維は、γ運動ニューロンの支配を受ける。α運動ニューロンと一緒にγも活動する（α-γ同時活動）ことで、筋が縮んでも筋紡錘がたるまず、伸張反射の感度が保たれる。γ運動ニューロンは反射の感度（ゲイン）を調節する。",
+     "reference": "Wikipedia “Stretch reflex” https://en.wikipedia.org/wiki/Stretch_reflex （α-γ同時活動の記載を確認）"
+    },
+    {
+     "topic": "単シナプス反射と多シナプス反射",
+     "note": "伸張反射（膝蓋腱反射など）は感覚ニューロンと運動ニューロンが直接つながる単シナプス反射。一方、屈曲反射（逃避反射）など、多くの反射は介在ニューロンを含む多シナプス反射。反射時間は、シナプスが少ないほど短い。",
+     "reference": "解説サイト2件（https://st-toolbox.com/pt-kakomon/q/56-B063 、https://asitahe.com/56ptot61-65national-expmanation-pm/）で一致。教科書の原典は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B063",
+     "title": "第56回PT国試 午後第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stretch_reflex",
+     "title": "Stretch reflex（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「痙縮＝筋がこわばる＝反射が弱い」と考えやすいが、痙縮は反射が強まっている状態。反射が低下するのは下位運動ニューロン障害（弛緩性麻痺）の側。『誤っているもの』を選ぶ問題なので、正しい記述に印をつけないよう注意する。",
+   "memory_tip": "上位が壊れると抑えがきかず反射が亢進（痙縮）、下位が壊れると反射の道そのものが切れて低下（弛緩）、と「抑えの有無」で整理する。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／心筋の特性",
+    "生理学／筋収縮"
+   ],
+   "stem": "心筋について正しいのはどれか。",
+   "choices": [
+    "平滑筋である。",
+    "単収縮は生じない。",
+    "ギャップ結合はみられない。",
+    "静止張力は骨格筋よりも大きい。",
+    "活動電位持続時間は約5 msecである。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。心筋は骨格筋に比べて伸びにくく、収縮していないときに引き伸ばすと生じる張力（静止張力）が大きい。心筋は横紋筋で、単収縮をし、ギャップ結合をもち、活動電位は数百ミリ秒と長いので、ほかの選択肢は誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心筋は平滑筋ではなく、横紋をもつ横紋筋。意志で動かせない不随意筋である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心筋は単収縮型の収縮をする。起こらないのは強縮で、不応期が長いために収縮が重なって持続することがない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ギャップ結合はある。細胞どうしをつなぐ介在板に多く、イオンが通ることで興奮が伝わり、収縮がそろう。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "心筋は骨格筋より静止張力が大きく、伸ばされにくい。硬さの元として、筋原線維の外の構造や、タイチンという大きなタンパク質などが研究されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "心室の収縮を担う心筋の活動電位は、プラトー相があるため約250〜300 msec続く。約5 msecでは短すぎる。"
+     }
+    ],
+    "key_points": [
+     "心筋は横紋筋で不随意筋。介在板のギャップ結合で興奮が伝わる。",
+     "活動電位と不応期が長いため、強縮しない。",
+     "静止張力は骨格筋より大きい（伸びにくい）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "活動電位と不応期",
+     "note": "心室の収縮を担う心筋では、活動電位が250〜300 msec続き、絶対不応期は約200 msecある。この長い不応期が強縮を防ぎ、心臓が収縮の合間に血液で満たされる時間を確保する。",
+     "reference": "OpenStax Anatomy and Physiology 2e 19.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+    },
+    {
+     "topic": "静止張力の元はどこか",
+     "note": "カエルの実験では、筋原線維だけを取り出すと心筋と骨格筋の受動的な力はほぼ同じで、心筋の組織が硬いのは筋原線維以外の構造によると結論された。一方、タイチンの配列の比較からは、硬い心筋と、より伸びやすい骨格筋で違う型が使われることも示されている。動物種や標本によって説明の重点が違う。",
+     "reference": "Colomo F, et al. J Physiol 1997 https://doi.org/10.1113/jphysiol.1997.sp022039 ／ Witt CC, et al. J Struct Biol 1998 https://doi.org/10.1006/jsbi.1998.3993（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "Frank-Starlingの法則とのつながり",
+     "note": "心筋は引き伸ばされると次の収縮力が大きくなる。ウシの心筋の実験では、タイチンによる受動張力が高いほど、長さに応じた収縮の高まりが大きく、この法則にタイチンが関わる可能性が示された。",
+     "reference": "Fukuda N, et al. J Physiol 2003（要約のみ確認） https://doi.org/10.1113/jphysiol.2003.049759"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56ptot61-65national-expmanation-pm/",
+     "title": "第56回理学療法士/作業療法士 共通問題解説【午後61～65】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B064",
+     "title": "第56回PT国試 午後第64問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "title": "Cardiac Muscle and Electrical Activity (OpenStax Anatomy and Physiology 2e)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1113/jphysiol.1997.sp022039",
+     "title": "Active and passive forces of isolated myofibrils from cardiac and fast skeletal muscle of the frog (J Physiol 1997, 要約)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/ajpheart.1989.256.2.H552",
+     "title": "Two structural states of Z-bands in cardiac muscle (Am J Physiol 1989, 要約)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1006/jsbi.1998.3993",
+     "title": "I-band titin's elastic elements in vertebrates (J Struct Biol 1998, 要約)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.1991.71.2.413",
+     "title": "Mechanical properties of isolated cardiac myocytes (Physiol Rev 1991, 要約)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1113/jphysiol.2003.049759",
+     "title": "Titin isoform variance and length dependence of activation (J Physiol 2003)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「単収縮は生じない」は「強縮は生じない」との読み違いを狙っている。また、不随意筋だからといって平滑筋ではない。",
+   "memory_tip": "「横紋筋だが不随意」「プラトーで長い活動電位→不応期が長い→強縮しない」と因果でつなげる。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／排便機構",
+    "解剖学／肛門括約筋"
+   ],
+   "stem": "排便機構について正しいのはどれか。",
+   "choices": [
+    "骨盤神経は便意に関与する。",
+    "内肛門括約筋の弛緩は随意的に起こる。",
+    "排便反射は仙髄から抑制を受けている。",
+    "大腸の蠕動運動は縦走筋によって生じる。",
+    "外肛門括約筋は下腹神経の作用で弛緩する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "直腸に便が入って壁が伸びると、その刺激が骨盤神経を通って仙髄、さらに大脳へ伝わり、便意として感じられる。骨盤神経は便意に関わるので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "直腸壁の伸展の情報は、骨盤神経（副交感神経）を通って仙髄に入り、上位の中枢へ伝わって便意になる。骨盤神経は、直腸の収縮と内肛門括約筋の弛緩にも関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内肛門括約筋は平滑筋で、意志では動かせない（不随意）。直腸が伸ばされると反射的に弛緩する。意志で動かせる（随意）のは外肛門括約筋のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "排便反射の中枢は仙髄にあり、仙髄が抑制する側ではない。排便反射は大脳など上位の中枢から抑制を受けるので、排便を我慢できる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腸の蠕動運動は、主に輪走筋の収縮が口側から肛門側へ順に進むことで起こる。縦走筋は、協調して内容物を混ぜたり送ったりする働きに関わる。「縦走筋によって生じる」は言い過ぎである。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下腹神経は交感神経で、外肛門括約筋は支配しない。外肛門括約筋は横紋筋で、陰部神経（体性神経）に支配され、随意的に収縮・弛緩する。"
+     }
+    ],
+    "key_points": [
+     "便意：直腸壁の伸展→骨盤神経→仙髄→大脳。",
+     "内肛門括約筋は平滑筋・不随意（骨盤神経＝副交感で弛緩、下腹神経＝交感で収縮）。外肛門括約筋は横紋筋・随意（陰部神経）。",
+     "排便反射の中枢は仙髄で、大脳などの上位中枢から抑制される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内肛門括約筋と外肛門括約筋",
+     "note": "内肛門括約筋は肛門管を取り巻く平滑筋で、意識しなくても働く。交感神経（L1-2由来）で収縮し、副交感神経（S2-4由来）で弛緩する。外肛門括約筋は横紋筋で、陰部神経から分かれる下直腸神経（S2-4）に支配され、随意的に収縮して便の漏れを防ぐ。",
+     "reference": "Wikipedia “Internal anal sphincter” https://en.wikipedia.org/wiki/Internal_anal_sphincter 、“External anal sphincter” https://en.wikipedia.org/wiki/External_anal_sphincter （本文を確認）"
+    },
+    {
+     "topic": "直腸肛門抑制反射（RAIR）",
+     "note": "直腸が伸ばされると、内肛門括約筋が一時的に反射的にゆるむ反応。ゆるんだ分だけ内容物が上部の肛門管に触れ、ガスか便かを見分けられる。この反射が消えているのは、ヒルシュスプルング病で診断的な所見とされる。",
+     "reference": "Wikipedia “Rectoanal inhibitory reflex” https://en.wikipedia.org/wiki/Rectoanal_inhibitory_reflex （本文を確認）"
+    },
+    {
+     "topic": "排便に関わる神経のまとめ",
+     "note": "骨盤神経（副交感）は直腸の収縮と内肛門括約筋の弛緩、下腹神経（交感）は内肛門括約筋の収縮、陰部神経（体性）は外肛門括約筋の随意的な収縮と弛緩を担う。便意は直腸の伸展が骨盤神経経由で伝わって生じる。",
+     "reference": "解説サイト2件（https://st-toolbox.com/pt-kakomon/q/56-B065 、https://asitahe.com/56ptot61-65national-expmanation-pm/）で一致。教科書の原典は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B065",
+     "title": "第56回PT国試 午後第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot61-65national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士/作業療法士 共通問題解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_anal_sphincter",
+     "title": "Internal anal sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/External_anal_sphincter",
+     "title": "External anal sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectoanal_inhibitory_reflex",
+     "title": "Rectoanal inhibitory reflex（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「仙髄＝反射の中枢」を「仙髄が反射を抑制する」と取り違えやすい。抑制するのは上位中枢。また内肛門と外肛門括約筋の随意・不随意と支配神経（骨盤・下腹／陰部）を入れ替えた選択肢に注意。",
+   "memory_tip": "「内＝平滑筋＝不随意＝自律神経（骨盤・下腹）」「外＝横紋筋＝随意＝体性神経（陰部）」の組で整理する。"
+  }
+ ]
+}

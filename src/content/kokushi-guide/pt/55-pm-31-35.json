@@ -1,0 +1,542 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "整形外科学／骨折（人名のつく骨折）",
+    "整形外科学／手の外傷"
+   ],
+   "stem": "Bennett骨折を生じるのはどれか。",
+   "choices": [
+    "月状骨",
+    "尺骨",
+    "舟状骨",
+    "第1中手骨",
+    "橈骨"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Bennett骨折は、親指（母指）の付け根にある第1中手骨の基部で起こる関節内骨折で、母指CM関節の亜脱臼・脱臼を伴う。したがって正答は4。他の選択肢の骨は、別の名前のついた骨折や疾患と結びついている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "月状骨は手根骨のひとつ。月状骨の脱臼や、月状骨が壊死するKienböck病（キーンベック病）との関連で出てくる骨で、Bennett骨折とは関係がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "尺骨で人名がつく代表はMonteggia骨折（尺骨骨幹部の骨折に橈骨頭の脱臼を伴う）。Bennett骨折は尺骨の骨折ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舟状骨は手をついて転んだときに折れやすい手根骨で、偽関節や近位骨片の壊死が起こりやすいことで知られる。Bennett骨折の部位ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "第1中手骨の基部の関節内骨折で、母指CM関節の亜脱臼・脱臼を伴うのがBennett骨折。親指の先から軸方向に力が加わって起こることが多く、内転筋や長母指外転筋が骨を引くため、ずれたまま保ちにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "橈骨遠位端の骨折にはColles骨折（背側へ転位）とSmith骨折（掌側へ転位）がある。人名がつく橈骨の骨折であり、Bennett骨折ではない。"
+     }
+    ],
+    "key_points": [
+     "Bennett骨折＝第1中手骨基部の関節内骨折＋母指CM関節の脱臼（亜脱臼）。",
+     "三つに割れる（T字・Y字）第1中手骨基部の関節内骨折はRolando骨折で、Bennett骨折とは区別する。",
+     "Colles骨折＝橈骨遠位端・背側転位、Smith骨折＝橈骨遠位端・掌側転位、Monteggia骨折＝尺骨骨幹部骨折＋橈骨頭脱臼。",
+     "人名のつく骨折は、「骨の名前」と「脱臼を伴うか」をセットで覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Bennett骨折がずれやすいわけ",
+     "note": "第1中手骨基部の掌尺側の小さな骨片は、強い靭帯で大菱形骨側につながって残る。残った骨幹部は、母指内転筋と長母指外転筋に引かれて、近位・橈側へ動いて亜脱臼する。この引っ張りのため、ずれた骨折は保存的に固定しても整復位を保ちにくく、ずれが大きいと手術（経皮ピンニングや観血的固定）が検討される。",
+     "reference": "Malisorn S. Cureus 2024「The Current Concept and Evidence-Based Practice in the Base of the First Metacarpal Bone Fracture」https://doi.org/10.7759/cureus.51600（全文を確認）、Sain A et al. Georgian Med News 2024「Bennett's fracture: a narrative review」https://pubmed.ncbi.nlm.nih.gov/39724899/（要約のみ確認）"
+    },
+    {
+     "topic": "Rolando骨折との違い",
+     "note": "Rolando骨折は、第1中手骨基部に3つ以上の骨片ができる関節内骨折（T字・Y字）で、1910年にRolandoが報告した。Bennett骨折は主に2つの骨片（小さな掌尺側の骨片と、残りの骨）に分かれる。どちらも関節面にかかる骨折で、関節面のずれが1〜2mmを超えると予後がよくないと報告されている。",
+     "reference": "Malisorn S. Cureus 2024 https://doi.org/10.7759/cureus.51600（全文を確認）"
+    },
+    {
+     "topic": "手の人名骨折・脱臼の整理（Kienböck病を含む）",
+     "note": "月状骨は手根骨の中心近くにあり、壊死するとKienböck病、脱臼すると月状骨脱臼。舟状骨骨折は偽関節や近位骨片の壊死に注意。橈骨遠位端骨折は背側転位がColles、掌側転位がSmith。国試では、骨の名前と人名の組み合わせが繰り返し問われる。",
+     "reference": "PTカコモン（st-toolbox）第55回午後第31問 https://st-toolbox.com/pt-kakomon/q/55-B031、明日へブログ https://asitahe.com/55rigaku31-35national-examanation-pm/（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B031",
+     "title": "第55回PT国試 午後第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku31-35national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38173948/",
+     "title": "Malisorn S. The Current Concept and Evidence-Based Practice in the Base of the First Metacarpal Bone Fracture. Cureus 2024",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39724899/",
+     "title": "Sain A et al. Bennett's fracture: a narrative review of current literature. Georgian Med News 2024",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「親指のけが」と聞くと舟状骨（スナッフボックスの圧痛）を連想しやすいが、Bennett骨折の部位は手根骨ではなく第1中手骨。橈骨の骨折（Colles・Smith）とも混ざりやすい。",
+   "memory_tip": "Bennett＝親指（First）の中手骨の付け根、と「親指の根元」で結びつける。脱臼を伴うかどうかで他の人名骨折と区別する。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "整形外科学／頸椎疾患",
+    "評価学／神経学的検査（Spurlingテスト）"
+   ],
+   "stem": "Spurlingテストが陽性のとき、疑うべき疾患はどれか。",
+   "choices": [
+    "環軸関節回旋位固定",
+    "頸椎症性神経根症",
+    "腰椎椎間板ヘルニア",
+    "腰椎分離症",
+    "腰部脊柱管狭窄症"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Spurlingテストは、首を後ろに反らして（伸展）痛みのある側へ傾け、頭の上から押して椎間孔を狭め、神経根を圧迫する検査。腕へ痛みやしびれが走れば陽性で、頸部の神経根障害、つまり頸椎症性神経根症を疑う。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "環軸関節回旋位固定は主に小児にみられ、首が回旋位のまま固まって斜頸のような姿勢になる病態。頸部痛や回旋制限が出るが、Spurlingテストで評価する疾患ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "椎間板の変性や骨棘で椎間孔が狭くなり、頸神経根が圧迫されるのが頸椎症性神経根症。Spurlingテストの姿勢（伸展・側屈・軸圧）で椎間孔がさらに狭くなり、上肢への放散痛が誘発される。Jacksonテストも同じ考え方の検査。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腰椎椎間板ヘルニアは腰部の神経根障害で、首の操作では症状が出ない。評価にはSLRテスト（L5・S1神経根）や大腿神経伸張テスト（L2〜L4神経根）などを用いる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腰椎分離症は、関節突起間部の疲労骨折で、成長期のスポーツ選手に多い。腰を反らすと腰痛が出るのが特徴で、頸部のテストとは関係がない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腰部脊柱管狭窄症は、脊柱管が狭くなって馬尾や神経根が圧迫される病態。歩くと下肢が痛む・しびれ、前かがみで休むと楽になる間欠跛行が特徴で、Spurlingテストでは評価しない。"
+     }
+    ],
+    "key_points": [
+     "Spurlingテスト＝頸部を伸展・患側へ側屈し、頭部から軸圧をかけて、椎間孔を狭め神経根を圧迫する検査。",
+     "腕へ放散痛やしびれが出れば陽性＝頸椎の神経根障害（頸椎症性神経根症など）を疑う。",
+     "頸部に負荷をかける検査は頸椎疾患、腰部の検査（SLR・大腿神経伸張）は腰椎疾患、と部位でそろえて考える。",
+     "特異度は高いが、感度は研究によってばらつきが大きい（確定診断ではなく、ほかの所見と合わせて使う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Spurlingテストの診断精度",
+     "note": "頸部神経根症の身体所見の系統的レビュー（5つの診断精度研究）では、複数の研究で評価されたのはSpurlingテストだけだった。特異度は0.89〜1.00と高く、感度は0.38〜0.97と幅が大きい。著者らは、Spurling・軸方向牽引・Arm Squeezeテストの組み合わせが可能性を高めうるとしている。エビデンスは限られている。",
+     "reference": "Thoomes EJ et al. Spine J 2018「Value of physical tests in diagnosing cervical radiculopathy: a systematic review」https://pubmed.ncbi.nlm.nih.gov/28838857/（要約のみ確認）"
+    },
+    {
+     "topic": "検査と部位の対応（頸椎と腰椎）",
+     "note": "頸椎神経根症にはSpurlingテスト・Jacksonテスト、下位腰椎（L5・S1）の神経根症にはSLRテスト、上位腰椎（L2〜L4）には大腿神経伸張テストを使う。症状の出る部位とテストの負荷をかける部位が合っているかで、選択肢をふるい分けできる。",
+     "reference": "PTカコモン（st-toolbox）第55回午後第32問 https://st-toolbox.com/pt-kakomon/q/55-B032、明日へブログ https://asitahe.com/55rigaku31-35national-examanation-pm/（いずれも本文を確認）"
+    },
+    {
+     "topic": "環軸関節回旋位固定",
+     "note": "主に小児で、軽い外傷や上気道炎のあとなどに、首が回旋位のまま固定されて斜頸様の姿勢になる。頸部痛や回旋の制限が目立つ。成人の頸椎症性神経根症とは別の病態で、画像で環軸関節の位置関係を確認して診断する。",
+     "reference": "明日へブログ https://asitahe.com/55rigaku31-35national-examanation-pm/、PTカコモン https://st-toolbox.com/pt-kakomon/q/55-B032（いずれも本文を確認。診断の詳細は教科書で要確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B032",
+     "title": "第55回PT国試 午後第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku31-35national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28838857/",
+     "title": "Thoomes EJ et al. Value of physical tests in diagnosing cervical radiculopathy: a systematic review. Spine J 2018",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢に腰の疾患が3つ並んでいるが、検査名は「頸部に負荷をかけるテスト」。部位が違えば選択肢をまとめて外せる。環軸関節回旋位固定は首の疾患だが、小児の斜頸様の病態で、神経根症状を調べる検査では評価しない。",
+   "memory_tip": "首を反らして患側へ傾け、上から押す。椎間孔を狭めるので、神経根が圧迫される病気（頸椎症性神経根症）で陽性、と動きから理由をつなげて覚える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "神経系／片麻痺の運動機能評価（Brunnstrom stage）",
+    "評価学／脳卒中の運動麻痺"
+   ],
+   "stem": "Brunnstrom法ステージの検査において、ステージと可能な随意運動の組合せで正しいのはどれか。",
+   "choices": [
+    "手指Ⅲ ── 座位で不十分な全指伸展",
+    "上肢Ⅲ ── 座位で肩関節内転・肘関節伸展・前腕回内",
+    "下肢Ⅲ ── 座位で膝関節屈曲位で踵を床につけたまま足関節背屈",
+    "下肢Ⅳ ── 立位で股関節伸展位での膝関節屈曲",
+    "下肢Ⅴ ── 立位で股関節外転"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "上肢Ⅲは、共同運動を随意的に起こせる段階。座位での肩関節内転・肘関節伸展・前腕回内は、伸展共同運動の成分なので、この段階の課題として正しい。ほかの選択肢は、手指・下肢の課題がそれぞれ別のステージのものになっている。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手指Ⅲは、全指をまとめて曲げる（集団屈曲）ことはできるが、指を随意に伸ばすことはできない段階。座位でのわずかな全指伸展は手指Ⅳの課題（手指Ⅴで随意的な集団伸展）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上肢Ⅲは共同運動が随意的にできる段階。屈筋共同運動は肩外転・外旋、肘屈曲、前腕回外、伸筋共同運動は肩内転・内旋、肘伸展、前腕回内。選択肢は伸筋共同運動の成分なので、上肢Ⅲの課題にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "座位で膝を曲げたまま、踵を床につけて足関節を背屈する動きは、股・膝の屈曲から足関節の動きを分けて行う課題で、下肢Ⅳにあたる。下肢Ⅲは、座位や立位で股・膝・足関節を同時に曲げる動き（共同運動）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立位で股関節を伸ばしたまま膝だけ曲げる動きは、屈筋共同運動から分離した動きで、下肢Ⅴの課題。下肢Ⅳは、座位で膝を90度以上曲げて足を床の後ろに滑らせる動きや、踵を床につけたままの足関節背屈。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "立位で骨盤の挙上を伴わずに股関節を外転する動きは、分離運動がさらに進んだ下肢Ⅵの課題。下肢Ⅴは、立位での股関節伸展位での膝屈曲と、膝伸展位での足関節背屈。"
+     }
+    ],
+    "key_points": [
+     "Brunnstrom stageは、共同運動からの分離の進み方で見る：Ⅲ＝共同運動を随意的に、Ⅳ＝分離が始まる、Ⅴ＝分離が進む、Ⅵ＝ほぼ正常。",
+     "下肢は、座位での分離がⅣ、立位での分離がⅤ、立位での股関節外転（骨盤挙上を超える）がⅥ。",
+     "上肢Ⅲの課題は、屈筋・伸筋共同運動の成分（肩内転・肘伸展・前腕回内は伸筋共同運動）。",
+     "手指は、Ⅲで集団屈曲（鉤形握り）、Ⅳで横つまみとわずかな指伸展、Ⅴで対向つまみと随意的な集団伸展、Ⅵで全種類の握りと個別の指運動。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Brunnstrom recovery stageの全体像",
+     "note": "上肢・手指・下肢の3つを、それぞれ6段階で評価する。大まかには、Ⅰが弛緩性で動きなし、Ⅱで共同運動のきざしと痙縮の出現、Ⅲで共同運動を随意的に起こせて痙縮が強い、Ⅳで共同運動から外れた動きが始まり痙縮が弱まる、Ⅴでその分離が進む、Ⅵでほぼ正常。課題の細かい内容は、教科書の表で確認しておく。",
+     "reference": "Chen X et al. Front Neuroinform 2022 Table 1（Naghdi et al. 2010の表を引用）https://doi.org/10.3389/fninf.2022.1006494（全文を確認。各関節の課題の詳細は載っていない）"
+    },
+    {
+     "topic": "共同運動（屈筋共同運動と伸筋共同運動）",
+     "note": "片麻痺では、個々の関節を別々に動かせず、決まった組み合わせで動いてしまう。上肢の屈筋共同運動は肩甲帯挙上・肩外転と外旋・肘屈曲・前腕回外・手指屈曲、伸筋共同運動は肩内転と内旋・肘伸展・前腕回内。この組み合わせを知っていると、上肢Ⅲの課題を選べる。",
+     "reference": "明日へブログ https://asitahe.com/55rigaku31-35national-examanation-pm/、PTカコモン https://st-toolbox.com/pt-kakomon/q/55-B033（いずれも本文を確認。共同運動の構成は教科書で要確認）"
+    },
+    {
+     "topic": "Brunnstrom stageの妥当性・使われ方",
+     "note": "上肢のBrunnstrom stageは、痙縮の評価（修正Ashworth尺度）と強い相関（r=-0.81）を示し、運動回復の評価に使える妥当な検査と報告されている。また上肢・手指・下肢の3項目は、Rasch分析で一次元性と反応性が確認されている。ただし序数尺度なので、段階の間隔は等しくない。",
+     "reference": "Naghdi S et al. Brain Inj 2010 https://pubmed.ncbi.nlm.nih.gov/20715900/（要約のみ確認）、Huang CY et al. Medicine 2016 https://doi.org/10.1097/MD.0000000000004508（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B033",
+     "title": "第55回PT国試 午後第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku31-35national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3389/fninf.2022.1006494",
+     "title": "Chen X et al. Interpretable evaluation for the Brunnstrom recovery stage of the lower limb based on wearable sensors. Front Neuroinform 2022",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20715900/",
+     "title": "Naghdi S et al. A neurophysiological and clinical study of Brunnstrom recovery stages in the upper limb following stroke. Brain Inj 2010",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "手指の「伸展」と下肢の「分離運動」は、ステージが1段ずつずれた選択肢が並ぶ。「Ⅲは共同運動のなかで動ける」「Ⅳで座位の分離、Ⅴで立位の分離」と、ステージごとの境目を先に決めてから選択肢を見る。",
+   "memory_tip": "下肢の分離運動は、座位→Ⅳ、立位→Ⅴ、立位の股関節外転→Ⅵ、と「姿勢が高くなるほど段階が上がる」と整理する。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "神経内科学／多系統萎縮症（MSA）",
+    "神経内科学／脊髄小脳変性症・パーキンソン症候群の鑑別"
+   ],
+   "stem": "多系統萎縮症に含まれるのはどれか。2つ選べ。",
+   "choices": [
+    "Shy-Drager症候群",
+    "進行性核上性麻痺",
+    "Friedreich失調症",
+    "大脳皮質基底核変性症",
+    "オリーブ橋小脳萎縮症"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "多系統萎縮症（MSA）は、かつてShy-Drager症候群、オリーブ橋小脳萎縮症、線条体黒質変性症と別々に呼ばれていた病型を、共通の病理（オリゴデンドログリアの細胞質内封入体）をもつ1つの疾患にまとめたもの。したがって、1と5が含まれる。進行性核上性麻痺と大脳皮質基底核変性症は別の疾患、Friedreich失調症は遺伝性の別の疾患。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Shy-Drager症候群は、起立性低血圧や排尿障害などの自律神経症状が目立つ病型で、現在は多系統萎縮症に含まれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "進行性核上性麻痺（PSP）は、垂直方向の眼球運動障害と後ろへの転倒しやすさが特徴で、タウ蛋白が蓄積するタウオパチー。多系統萎縮症とは別の疾患。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Friedreich失調症は、frataxin遺伝子の異常による常染色体潜性（劣性）遺伝の脊髄小脳変性症で、小児期〜若年に発症することが多い。孤発性の多系統萎縮症には含まれない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大脳皮質基底核変性症（CBD）は、左右差の強いパーキンソニズムに、失行などの大脳皮質症状を伴う疾患で、タウオパチー。多系統萎縮症ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "オリーブ橋小脳萎縮症は、小脳性運動失調で始まる病型で、現在の分類ではMSA-C（小脳型）にあたり、多系統萎縮症に含まれる。"
+     }
+    ],
+    "key_points": [
+     "多系統萎縮症（MSA）＝Shy-Drager症候群（自律神経）＋オリーブ橋小脳萎縮症（小脳）＋線条体黒質変性症（パーキンソニズム）を1つにまとめた疾患。",
+     "現在の分類は、運動症状の優位性でMSA-P（パーキンソニズム優位）とMSA-C（小脳性運動失調優位）に分ける。オリーブ橋小脳萎縮症≒MSA-C、線条体黒質変性症≒MSA-P。",
+     "病理の特徴は、オリゴデンドログリアのα-シヌクレイン陽性の細胞質内封入体（GCI）。",
+     "PSPとCBDはタウオパチー、Friedreich失調症は常染色体潜性遺伝。MSAとは別に覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MSAの診断基準と病型（MSA-P・MSA-C）",
+     "note": "2008年のコンセンサス基準は、運動症状の優位性でMSA-P（パーキンソニズム優位）とMSA-C（小脳性運動失調優位）の2つを残し、確実（definite）・ほぼ確実（probable）・疑い（possible）に分ける。確実例は、α-シヌクレイン陽性のGCIと、線条体黒質系またはオリーブ橋小脳系の変性が病理で示されたもの。ほぼ確実例は、孤発性・進行性・成人発症で、高度な自律神経不全に加えて、レボドパが効きにくいパーキンソニズムまたは小脳性運動失調を示すもの。",
+     "reference": "Gilman S et al. Neurology 2008「Second consensus statement on the diagnosis of multiple system atrophy」https://pubmed.ncbi.nlm.nih.gov/18725592/（要約のみ確認）"
+    },
+    {
+     "topic": "MSAの病型の頻度（日本人と欧米の違い）",
+     "note": "MSAは、オリーブ橋小脳萎縮症・線条体黒質変性症・Shy-Drager症候群を含む孤発性の神経変性疾患。日本人のMSA剖検102例の検討では、オリーブ橋小脳萎縮症が優位の例が33%、線条体黒質変性症が優位の例が22%、両者が同程度の例が39%で、日本では欧米に比べて小脳型が多い傾向と報告された。国試では、小脳型が多い、という日本の特徴が問われることがある。",
+     "reference": "Yoshida M. Neuropathology 2007「Multiple system atrophy: alpha-synuclein and neuronal degeneration」https://pubmed.ncbi.nlm.nih.gov/18018485/（要約のみ確認）"
+    },
+    {
+     "topic": "MSAと間違えやすい疾患（PSP・CBD・Friedreich失調症）",
+     "note": "PSPは垂直性核上性眼球運動障害・易転倒・体幹の固縮、CBDは強い左右差・失行・他人の手徴候、どちらもタウオパチー。Friedreich失調症は、frataxin遺伝子の変異による最も頻度の高い常染色体潜性遺伝性小脳失調症。MSAは孤発性で、原因遺伝子は特定されていない。",
+     "reference": "Fogel BL. Handb Clin Neurol 2018 https://pubmed.ncbi.nlm.nih.gov/29325611/（要約のみ確認）、Erkkinen MG et al. Cold Spring Harb Perspect Biol 2018 https://pubmed.ncbi.nlm.nih.gov/28716886/（要約のみ確認）、PTカコモン（st-toolbox）第55回午後第34問 https://st-toolbox.com/pt-kakomon/q/55-B034（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B034",
+     "title": "第55回PT国試 午後第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku31-35national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18725592/",
+     "title": "Gilman S et al. Second consensus statement on the diagnosis of multiple system atrophy. Neurology 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18018485/",
+     "title": "Yoshida M. Multiple system atrophy: alpha-synuclein and neuronal degeneration. Neuropathology 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29325611/",
+     "title": "Fogel BL. Autosomal-recessive cerebellar ataxias. Handb Clin Neurol 2018",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28716886/",
+     "title": "Erkkinen MG et al. Clinical Neurology and Epidemiology of the Major Neurodegenerative Diseases. Cold Spring Harb Perspect Biol 2018",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜変性症」「〜失調症」と似た名前が並ぶが、MSAに入るのは「自律神経が目立つShy-Drager」「小脳が目立つオリーブ橋小脳萎縮症」「パーキンソニズムが目立つ線条体黒質変性症」の3つ。PSP・CBDはパーキンソン症候群でも、別の病理（タウ）の疾患。「2つ選べ」なので、1つ見つけて満足しないこと。",
+   "memory_tip": "MSAの3病型は、症状の目立つ場所で「自律神経＝Shy-Drager」「小脳＝オリーブ橋小脳萎縮症」「パーキンソニズム＝線条体黒質変性症」と整理する。タウ蛋白の病気（PSP・CBD）は別枠。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "神経内科学／筋疾患（ミオパチー）",
+    "内科学／内分泌・中毒と神経筋障害"
+   ],
+   "stem": "ミオパチーの原因となるのはどれか。",
+   "choices": [
+    "一酸化炭素中毒",
+    "甲状腺中毒",
+    "水銀中毒",
+    "鉛中毒",
+    "ヒ素中毒"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ミオパチーは筋そのものの障害。甲状腺ホルモンが過剰になると筋蛋白の分解が進み、肩や大腿などの近位筋に筋力低下と萎縮が出る（甲状腺中毒性ミオパチー）。したがって正答は2。一酸化炭素・水銀・鉛・ヒ素は、おもに脳や末梢神経を障害する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一酸化炭素はヘモグロビンと結合して組織を低酸素にし、とくに低酸素に弱い脳が障害される。意識障害や、回復後に出る遅発性脳症（認知機能障害、パーキンソニズムなど）が問題で、筋疾患ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "甲状腺ホルモン過剰では代謝が亢進し、筋蛋白の分解が進む。近位筋優位の筋力低下と萎縮が出て、治療で甲状腺機能が正常化すれば改善する。周期性四肢麻痺（低カリウム血症を伴う）が起こることもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "有機水銀（メチル水銀）は主に中枢神経を障害し、失調、求心性視野狭窄、感覚障害、難聴などが出る（水俣病）。無機水銀では末梢神経障害が目立つなど、水銀の種類で障害の出方が違う。ミオパチーの原因ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "鉛中毒は、末梢神経（とくに運動優位の障害で、橈骨神経麻痺による下垂手など）と造血（貧血）を障害する。筋そのものの病気ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヒ素中毒は、急性では嘔吐・下痢などの消化器症状、慢性では皮膚の色素沈着・角化と、感覚優位の末梢神経障害が特徴。ミオパチーの原因ではない。"
+     }
+    ],
+    "key_points": [
+     "内分泌の異常（甲状腺機能亢進、ステロイド過剰など）は、近位筋優位のミオパチーの原因になる。",
+     "甲状腺中毒性ミオパチー＝筋蛋白の異化亢進による近位筋の筋力低下・萎縮。治療で改善する。",
+     "一酸化炭素＝脳（遅発性脳症）、有機水銀＝中枢神経、鉛＝末梢神経（下垂手）と造血、ヒ素＝末梢神経と皮膚、と障害部位を整理する。",
+     "「中毒」という名前でも、筋の病気（ミオパチー）か神経の病気（ニューロパチー）かを分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内分泌疾患に伴うミオパチー",
+     "note": "内分泌疾患の筋障害は、近位筋優位の痛みのない筋力低下が典型で、血清の筋酵素（CKなど）は正常のことが多い。甲状腺中毒症では、蛋白の異化が亢進し、収縮時間の短縮もみられる。ステロイドミオパチーや副腎皮質刺激ホルモン過剰でも、下肢のほうが強い近位筋の筋力低下が出る。治療の基本は、原因となる内分泌の異常を正すこと。",
+     "reference": "Ruff RL, Weissmann J. Neurol Clin 1988「Endocrine myopathies」https://pubmed.ncbi.nlm.nih.gov/3065602/（要約のみ確認）、Lioté F, Orcel P. Best Pract Res Clin Rheumatol 2000 https://pubmed.ncbi.nlm.nih.gov/10925744/（要約のみ確認）"
+    },
+    {
+     "topic": "甲状腺中毒性周期性四肢麻痺",
+     "note": "甲状腺中毒症に低カリウム血症と弛緩性の麻痺が突然出る病態。近位筋・遠位筋のどちらにも、呼吸筋や心臓の伝導系にも影響しうる。早く診断すれば可逆的で、治療で麻痺が回復する一方、見逃すと呼吸不全や心室細動などの重い合併症につながりうる。慢性の近位筋の筋力低下（甲状腺中毒性ミオパチー）とは区別する。",
+     "reference": "Chaudhry MA, Wayangankar S. Curr Rheumatol Rev 2016「Thyrotoxic Periodic Paralysis: A Concise Review of the Literature」https://pubmed.ncbi.nlm.nih.gov/27041083/（要約のみ確認）"
+    },
+    {
+     "topic": "中毒の障害部位（一酸化炭素・有機水銀・ヒ素）",
+     "note": "一酸化炭素中毒の生存者では、長期の神経認知の障害が15〜40%にみられ、大脳白質の変化が画像でみえる。メチル水銀は主に脳（視野狭窄・小脳失調・感覚障害）を障害し、末梢神経障害はむしろ無機水銀で目立つ。ヒ素は急性で消化器症状、脳症や末梢神経障害を起こし、慢性では多臓器の障害や発がん性が問題になる。鉛の障害部位（末梢神経・造血）は、解説サイト2件の記載に基づく。",
+     "reference": "Rose JJ et al. Am J Respir Crit Care Med 2017 https://pubmed.ncbi.nlm.nih.gov/27753502/（要約のみ確認）、Jackson AC. Can J Neurol Sci 2018 https://pubmed.ncbi.nlm.nih.gov/30278852/（要約のみ確認）、Ratnaike RN. Postgrad Med J 2003 https://pubmed.ncbi.nlm.nih.gov/12897217/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B035",
+     "title": "第55回PT国試 午後第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku31-35national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3065602/",
+     "title": "Ruff RL, Weissmann J. Endocrine myopathies. Neurol Clin 1988",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10925744/",
+     "title": "Lioté F, Orcel P. Osteoarticular disorders of endocrine origin. Best Pract Res Clin Rheumatol 2000",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27041083/",
+     "title": "Chaudhry MA, Wayangankar S. Thyrotoxic Periodic Paralysis: A Concise Review of the Literature. Curr Rheumatol Rev 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30278852/",
+     "title": "Jackson AC. Chronic Neurological Disease Due to Methylmercury Poisoning. Can J Neurol Sci 2018",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12897217/",
+     "title": "Ratnaike RN. Acute and chronic arsenic toxicity. Postgrad Med J 2003",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27753502/",
+     "title": "Rose JJ et al. Carbon Monoxide Poisoning: Pathogenesis, Management, and Future Directions of Therapy. Am J Respir Crit Care Med 2017",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「中毒」という言葉から、一酸化炭素や重金属の方がもっともらしく見える。しかし重金属はおもに神経（中枢か末梢）を障害する。「甲状腺中毒」は、ホルモン過剰という内分泌の異常で、筋に直接作用する。",
+   "memory_tip": "「筋の病気（ミオパチー）は、近位筋」「内分泌（甲状腺・ステロイド）が原因になる」と結びつける。重金属などの中毒は、まず「神経が障害される」と考える。"
+  }
+ ]
+}

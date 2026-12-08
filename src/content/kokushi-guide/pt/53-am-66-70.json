@@ -1,0 +1,515 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／排尿（蓄尿と排尿の神経調節）",
+    "泌尿器／下部尿路"
+   ],
+   "stem": "排尿機構について正しいのはどれか。",
+   "choices": [
+    "排尿時には内尿道括約筋が収縮する。",
+    "膀胱に尿が溜まり始めるとすぐに尿意を感じる。",
+    "尿道を尿が通る知覚は排尿筋の収縮を抑制する。",
+    "膀胱括約筋はノルアドレナリンの作用で収縮する。",
+    "排尿を我慢するときには大脳皮質から抑制がかかる。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは「複数の正解があるため、4か5のどちらを選んでも正解」。4は交感神経のノルアドレナリンで膀胱の出口の括約筋（内尿道括約筋）が締まること、5は大脳が排尿反射を抑えて我慢できることを述べており、どちらも蓄尿のしくみに合う。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "蓄尿と排尿の切り替え",
+     "note": "尿をためている間は、膀胱の出口は閉じ、膀胱の平滑筋は静かにしている。尿量が排尿の閾値に達すると、橋の排尿中枢が働き、膀胱が縮んで尿道がゆるむ。出すときは仙髄の副交感神経（骨盤神経）が膀胱を収縮させる。橋より上の間脳や大脳皮質も、この反射を促したり抑えたりする。",
+     "reference": "Yoshimura N. 日本薬理学雑誌 2003（要約のみ確認）https://doi.org/10.1254/fpj.121.290"
+    },
+    {
+     "topic": "大脳の抑制が弱まると起こること",
+     "note": "前頭葉の排尿抑制中枢は、ふだん膀胱が勝手に収縮するのを抑えている。加齢、認知症、脳卒中などでここの働きが落ちると、排尿筋の過活動が起こり、切迫性尿失禁につながることがある。脳卒中の患者を担当するときに知っておきたい点。",
+     "reference": "MSD Manual Professional: Urinary Incontinence in Adults https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    },
+    {
+     "topic": "α受容体と薬",
+     "note": "α受容体を刺激する薬は尿道の平滑筋の緊張を高め、α遮断薬は膀胱頸部や前立腺の平滑筋をゆるめる。このためα遮断薬は、男性の排出路の通りが悪い状態の治療に使われる。ノルアドレナリンで出口が締まる、という問題の知識とつながる。",
+     "reference": "MSD Manual Professional: Urinary Incontinence in Adults https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回（H30）理学療法士 午前問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A066",
+     "title": "第53回PT国試 午前第66問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1254/fpj.121.290",
+     "title": "Yoshimura N. 排尿反射の神経機構（日本薬理学雑誌 2003、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults",
+     "title": "Urinary Incontinence in Adults（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[4], [5]]）。公式の扱い：複数の選択肢を正解として採点する。理由：複数の正解があるため。",
+   "trap": "「膀胱括約筋」は、膀胱の筋（排尿筋）ではなく、出口を締める括約筋を指すと読む。ノルアドレナリンは排尿筋をゆるめ、出口は締める。",
+   "memory_tip": "交感神経は「ためる」、副交感神経は「出す」。ためるときは壁（排尿筋）がゆるみ、出口が締まる。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌（副甲状腺ホルモン）",
+    "生理学／カルシウム・リン代謝"
+   ],
+   "stem": "副甲状腺ホルモンで正しいのはどれか。",
+   "choices": [
+    "骨吸収を促進する。",
+    "好酸性細胞で分泌される。",
+    "リンの再吸収を促進する。",
+    "重炭酸イオンの再吸収を促進する。",
+    "遠位尿細管でのカルシウム再吸収を抑制する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "副甲状腺ホルモン（PTH）は血液中のカルシウムを上げるホルモンで、骨を溶かして（骨吸収）カルシウムを血液に出す働きがある。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "PTHは破骨細胞による骨吸収を促し、骨からカルシウムとリンを血液中に出す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PTHを分泌する細胞として覚えるのは、副甲状腺の主細胞。好酸性細胞ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PTHはリンの再吸収を抑え、尿へのリンの排泄を増やす。血液中のリンは下がる方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PTHは近位尿細管での重炭酸イオンの再吸収を抑え、尿への排泄を増やす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遠位尿細管ではカルシウムの再吸収を促進する。抑制ではない。"
+     }
+    ],
+    "key_points": [
+     "PTHは血中カルシウムを上げ、血中リンを下げる。",
+     "骨：骨吸収を促進。腎：カルシウムは再吸収を促進、リンと重炭酸イオンは再吸収を抑制。",
+     "腎で活性型ビタミンDを作らせ、腸からのカルシウム吸収も増やす。",
+     "分泌するのは副甲状腺の主細胞。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "血中カルシウムの調節の輪",
+     "note": "血中カルシウムは副甲状腺のカルシウム感知受容体が見ていて、低いとPTHの分泌が増え、高いと減る。PTHは腎でのカルシウム再吸収をすばやく高め、時間をかけて骨吸収と活性型ビタミンDの産生を増やす。カルシウムが戻ると、PTHの分泌は抑えられる。",
+     "reference": "Goltzman D et al. Front Horm Res 2018（要約のみ確認）https://doi.org/10.1159/000486060"
+    },
+    {
+     "topic": "好酸性細胞",
+     "note": "副甲状腺には主細胞のほかに好酸性細胞があり、働きはまだよく分かっていない。慢性腎臓病の患者では数が増え、その組織ではPTHなどのたんぱく質の発現も報告されている。国試では「PTHは主細胞から」と答える。",
+     "reference": "Ritter CS et al. J Clin Endocrinol Metab 2012（要約のみ確認）https://doi.org/10.1210/jc.2011-3366"
+    },
+    {
+     "topic": "PTHが多すぎるときの影響",
+     "note": "PTHが過剰になると、腎での重炭酸イオンの再吸収が抑えられる。腎機能が落ちて二次性副甲状腺機能亢進症になっている人では、体が酸性に傾くのを強めることがあるとされる。",
+     "reference": "Rodman JS, Heinemann HO. Am J Med Sci 1975（要約のみ確認）https://doi.org/10.1097/00000441-197511000-00009"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回（H30）理学療法士 午前問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A067",
+     "title": "第53回PT国試 午前第67問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/overview-of-disorders-of-calcium-concentration",
+     "title": "Overview of Disorders of Calcium Concentration（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3981058/",
+     "title": "Wong NL et al. J Lab Clin Med 1985（イヌの実験、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1159/000486060",
+     "title": "Goltzman D et al. Physiology of the Calcium-Parathyroid Hormone-Vitamin D Axis（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1210/jc.2011-3366",
+     "title": "Ritter CS et al. Differential gene expression by oxyphil and chief cells（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00000441-197511000-00009",
+     "title": "Rodman JS, Heinemann HO. Parathyroid hormone and the regulation of acid-base balance（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「再吸収を促進する」のはカルシウムだけ。リンと重炭酸イオンは逆なので、まとめて「再吸収が増える」と覚えない。",
+   "memory_tip": "目的は「血液のカルシウムを増やすこと」。骨から出す、腎で逃がさない、腸から取り込む、と3か所で考える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／摂食嚥下",
+    "解剖学／口蓋・咽頭の筋"
+   ],
+   "stem": "摂食嚥下の際の運動で正しいのはどれか。",
+   "choices": [
+    "嚥下後の呼吸は吸気から再開される。",
+    "口腔内の食塊は反射運動で咽頭へ送られる。",
+    "嚥下反射が起こると舌骨は下方に移動する。",
+    "食塊の咽頭への送り込み時に口蓋帆張筋が緊張する。",
+    "食塊の食道への送り込み時に輪状咽頭筋が収縮する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "食塊を咽頭へ送るころには、軟口蓋が持ち上がって鼻への通り道をふさぐ。このとき口蓋帆張筋も働くので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "嚥下の間は呼吸が一時止まり、再開はふつう呼気から。のどに残ったものを吸い込みにくくなる（コップで続けて飲むときは吸気から再開することもある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "口の中の食塊を舌で咽頭へ送るのは、主に随意運動（口腔期）。反射が中心になるのは咽頭期から。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "嚥下反射が起こると、舌骨と喉頭は前上方へ引き上げられる。下方ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "嚥下では口蓋帆張筋が活動して軟口蓋を緊張させ、耳管を開くことにも関わる。軟口蓋を持ち上げる中心は口蓋帆挙筋で、2つの筋が一緒に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食塊が食道へ入るときは、輪状咽頭筋はゆるむ。ふだんは収縮して食道の入り口を閉じている。"
+     }
+    ],
+    "key_points": [
+     "口腔期は随意運動、咽頭期は反射が中心。",
+     "嚥下中は呼吸が止まり、ふつう呼気で再開する。",
+     "舌骨・喉頭は前上方へ動く。",
+     "輪状咽頭筋はゆるんで食道の入り口が開く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嚥下と呼吸の協調",
+     "note": "液体を飲むとき、嚥下は呼気の途中で始まることが多い。呼吸は0.5〜1.5秒ほど止まり、ふつう呼気で再開する。固形物を食べるときも「呼気・嚥下・呼気」の並びが保たれるが、呼吸の停止は長くなる。",
+     "reference": "Matsuo K, Palmer JB. Phys Med Rehabil Clin N Am 2008 https://doi.org/10.1016/j.pmr.2008.06.001"
+    },
+    {
+     "topic": "食道の入り口（上食道括約筋）が開くしくみ",
+     "note": "開くための要素は3つ。輪状咽頭筋がゆるむこと、舌骨上筋と甲状舌骨筋が舌骨・喉頭を前へ引くこと、下りてくる食塊の圧で押し広げられること。中でも前へ引いて開く働きが最も重要とされるので、舌骨まわりの筋の弱さは通過の障害につながる。",
+     "reference": "Matsuo K, Palmer JB. Phys Med Rehabil Clin N Am 2008 https://doi.org/10.1016/j.pmr.2008.06.001"
+    },
+    {
+     "topic": "口蓋帆張筋の支配神経",
+     "note": "口蓋帆張筋は三叉神経の第3枝（下顎神経）に支配される。軟口蓋の筋の中で、迷走神経がつくる咽頭神経叢に支配されないのはこの筋だけ。嚥下やあくびのときに耳管を開く。",
+     "reference": "Kenhub: Tensor veli palatini muscle https://www.kenhub.com/en/library/anatomy/tensor-veli-palatini-muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回（H30）理学療法士 午前問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A068",
+     "title": "第53回PT国試 午前第68問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pmr.2008.06.001",
+     "title": "Matsuo K, Palmer JB. Anatomy and physiology of feeding and swallowing（本文確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/archoto.2012.1293",
+     "title": "Alper CM et al. Arch Otolaryngol Head Neck Surg 2012（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/tensor-veli-palatini-muscle",
+     "title": "Tensor veli palatini muscle（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "5は「送り込む」という言葉につられて収縮と考えやすい。輪状咽頭筋は入り口の「栓」なので、通すときはゆるむ。",
+   "memory_tip": "「鼻をふさぐ、のどを上げる、息は止める、食道の栓はゆるむ」と、食塊の通り道を順にたどる。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／筋収縮の様式",
+    "運動生理学／運動時の循環応答"
+   ],
+   "stem": "等張性運動について正しいのはどれか。",
+   "choices": [
+    "角速度は一定である。",
+    "等尺性運動に比べ血圧が上昇しやすい。",
+    "等尺性運動に比べ収縮時の筋血流が増加しやすい。",
+    "等尺性運動に比べ心拍数が増加しやすい。",
+    "負荷に抗して姿勢を維持するときに起こる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "等張性運動は関節が動き、筋が収縮とゆるみをくり返すので、力を入れ続ける等尺性運動より筋の血流が保たれやすい。公式の正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "角速度が一定なのは等速性（等運動性）運動。等張性は一定の負荷を動かす運動で、速さは一定とは限らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血圧が上がりやすいのは等尺性運動。筋の中の圧が高いまま血管が押され、交感神経の働きも強まる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "等尺性では収縮した筋が血管を圧迫し続ける。等張性は収縮とゆるみをくり返すため、血液が流れやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "公式の扱いでは誤り。ただし心拍数の比較は、運動の強さ・時間・使う筋の量で変わり、動的な運動のほうが増えやすいとする見方もあって、資料により表現が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "負荷に抗して姿勢を保つのは、関節が動かない等尺性（静止性）収縮。"
+     }
+    ],
+    "key_points": [
+     "等尺性：関節は動かない。血圧が上がりやすい。",
+     "等張性：一定の負荷で関節が動く。筋の血流が保たれやすい。",
+     "等速性：角速度が一定（専用の機器を使う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "静的運動で血圧が上がる理由",
+     "note": "静的な運動は、動的な運動より血圧の上がり方が大きい。交感神経の活動が高まることと、収縮した筋が血管を押すことが重なるためとされる。上がった血圧は、圧迫された筋へ血液を送る助けになる。心臓や血圧に問題がある人の運動では、この点に注意する。",
+     "reference": "Shepherd JT. Circulation 1987（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/3315298/"
+    },
+    {
+     "topic": "心臓にかかる負荷の違い",
+     "note": "静的な運動は心臓に主に圧の負荷をかけ、動的な運動は主に容量の負荷をかける。長く鍛えると、前者では求心性、後者では遠心性の心肥大の形になりやすい。静的な運動でも心拍数や心拍出量は増える。",
+     "reference": "Longhurst JC, Stebbins CL. Cardiol Clin 1992（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/1576616/"
+    },
+    {
+     "topic": "求心性収縮と遠心性収縮",
+     "note": "筋が縮みながら力を出すのが求心性、引き伸ばされながら出すのが遠心性。健康な若い男性24人の研究では、同じ絶対負荷なら遠心性のほうが心拍数や収縮期血圧の上がり方が小さかった。1つの小規模な研究の結果として知っておく。",
+     "reference": "Agarwal M et al. J Clin Diagn Res 2017（要約のみ確認）https://doi.org/10.7860/JCDR/2017/25281.9703"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回（H30）理学療法士 午前問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A069",
+     "title": "第53回PT国試 午前第69問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3315298/",
+     "title": "Shepherd JT. Circulatory response to exercise in health（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1576616/",
+     "title": "Longhurst JC, Stebbins CL. The isometric athlete（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7860/JCDR/2017/25281.9703",
+     "title": "Agarwal M et al. Concentric vs. Eccentric Exercise（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "hold",
+   "trap": "「等張性」と「等速性」を取り違えやすい。張力（負荷）が一定か、速さが一定かで分ける。",
+   "memory_tip": "等尺は「長さ」、等張は「張力」、等速は「速さ」が同じ、と漢字のとおりに整理する。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／頸部の筋",
+    "運動学／頸椎の運動"
+   ],
+   "stem": "頸椎の伸展に作用する筋はどれか。",
+   "choices": [
+    "頸長筋",
+    "頭長筋",
+    "頸板状筋",
+    "後斜角筋",
+    "前頭直筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "頸板状筋は首の後ろ側にあり、左右が同時に働くと頸椎を伸展させる。ほかの4つは首の前や横の筋なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸長筋は椎体の前面にある深層の筋で、頸椎の屈曲に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頭長筋も頸椎の前面にあり、頭と首の屈曲に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胸椎の棘突起から上位頸椎の横突起へ向かう後ろ側の筋。両側で伸展、片側では同じ側への側屈と回旋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "後斜角筋は下位頸椎の横突起から第2肋骨につき、主な働きは同じ側への側屈と第2肋骨の挙上。伸展の筋ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前頭直筋は環椎から後頭骨の前方につく短い筋で、頭の屈曲に働く。"
+     }
+    ],
+    "key_points": [
+     "頸椎の前の筋（頸長筋・頭長筋・前頭直筋）は屈曲。",
+     "後ろの筋（板状筋など）は伸展。",
+     "斜角筋は側屈と肋骨の挙上（呼吸の補助）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸板状筋の付着と神経",
+     "note": "第3〜6胸椎の棘突起から起こり、第1〜3頸椎の横突起につく。下位頸神経の後枝（外側枝）に支配される。両側では僧帽筋などと協力して首を伸展させる。",
+     "reference": "Kenhub: Splenius cervicis muscle https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle"
+    },
+    {
+     "topic": "3つの斜角筋",
+     "note": "前斜角筋と中斜角筋は第1肋骨、後斜角筋は第2肋骨につく。片側が働くと同じ側へ側屈し、肋骨を持ち上げる。前斜角筋は両側で働くと首を屈曲させ、片側では反対側への回旋にも働く。",
+     "reference": "Kenhub: Scalene muscles https://www.kenhub.com/en/library/anatomy/scalene-muscles"
+    },
+    {
+     "topic": "深層頸屈筋と頭頸部屈曲テスト",
+     "note": "頭長筋と頸長筋は深層頸屈筋とよばれ、頸椎の前弯を支える。頭頸部屈曲テストは、背臥位で軽い力のうなずき運動を行い、この筋の働きと持久力をみる。首の痛みがある人では、深層の活動が減り、表層の屈筋の活動が増えやすいと報告されている。",
+     "reference": "Jull GA et al. J Manipulative Physiol Ther 2008（要約のみ確認）https://doi.org/10.1016/j.jmpt.2008.08.003"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回（H30）理学療法士 午前問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A070",
+     "title": "第53回PT国試 午前第70問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+     "title": "Splenius cervicis muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/scalene-muscles",
+     "title": "Scalene muscles（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jmpt.2008.08.003",
+     "title": "Jull GA et al. The craniocervical flexion test（要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "後斜角筋の「後」は、斜角筋の中で後ろ側という意味。首の後面の伸筋ではない。",
+   "memory_tip": "筋が背骨の前を通るか後ろを通るかで考える。前なら屈曲、後ろなら伸展。"
+  }
+ ]
+}

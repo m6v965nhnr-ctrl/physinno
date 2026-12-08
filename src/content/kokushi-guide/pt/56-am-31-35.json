@@ -1,0 +1,576 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "人間発達学／GMFM",
+    "小児理学療法／脳性麻痺の評価"
+   ],
+   "stem": "GMFMで正しいのはどれか。",
+   "choices": [
+    "4領域88項目で構成される。",
+    "各項目の判定は0～4の5段階評価である。",
+    "脳性麻痺のため標準化された発達評価である。",
+    "健常3歳児であれば達成可能な項目で構成される。",
+    "次に獲得すべき能力をItem Mapにより予測・検討できる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "GMFMは脳性麻痺児の粗大運動能力が、時間や介入でどう変わったかを測る評価尺度である。GMFM-66では項目が難しさの順に1本の物差しに並ぶので、Item Map（項目マップ）を使うと、その子が次に獲得しそうな動作を見通して目標を立てられる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GMFM-88は「5領域」88項目。A臥位と寝返り、B座位、C四つ這いと膝立ち、D立位、E歩行・走行・跳躍の5つで、4領域ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "各項目は0〜3の4段階で採点する（0：開始できない、1：開始する、2：部分的にできる、3：完遂する）。5段階（レベルI〜V）なのは重症度分類のGMFCSである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "GMFMは同じ年齢の子と比べて発達の遅れを判定する発達検査ではない。脳性麻痺児の粗大運動能力の「変化」をとらえるために作られた評価尺度である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "項目は、運動発達に遅れのない「5歳児」なら全部できる内容で作られている。3歳児ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "GMFM-66の得点から、その子の能力の近くにある項目（もう少しでできそうな項目）がItem Map上で分かる。次の目標となる動作を予測・検討するのに使える。"
+     }
+    ],
+    "key_points": [
+     "GMFM-88：5領域88項目、各項目0〜3の4段階。",
+     "項目は、運動発達に遅れのない5歳児なら全部達成できる水準。",
+     "GMFM-66は難しさ順に並んだ1本の尺度で、Item Mapで次の目標を考えられる。",
+     "5段階のレベルI〜Vは、GMFMではなくGMFCS（重症度分類）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFMの2つの版（GMFM-88とGMFM-66）",
+     "note": "GMFM-88は5領域88項目で、領域ごとの達成率を出せる。GMFM-66は88項目のうち66項目をRasch分析で選んだ版で、0〜100の間隔尺度の得点になり、項目の難しさが分かるので現実的な目標設定に役立つ。GMFM-88はダウン症児での妥当性も示されている。",
+     "reference": "CanChild「Gross Motor Function Measure (GMFM)」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    },
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）",
+     "note": "脳性麻痺児の普段の粗大運動（座る・移動するなど）を、レベルI〜Vの5段階に分類する仕組み。GMFMが「何がどれだけできるか」を点数で測るのに対し、GMFCSは「重さの区分」を決める。GMFM-66の得点をGMFCSレベルと年齢ごとに示した運動発達曲線もあり、将来の運動能力の見通しに使われる（平均の曲線なので個人差がある）。",
+     "reference": "CanChild「GMFM Scoring」https://canchild.ca/resources/321-gmfm-scoring"
+    },
+    {
+     "topic": "評価の目的による尺度の違い",
+     "note": "発達検査（遠城寺式など）は同年齢の子と比べる「判別」が目的。GMFMは同じ子の変化をみる「評価（効果判定）」が目的の尺度で、対象は主に脳性麻痺児。目的が違うので、問題文に「発達評価」「標準化」とあったら、比べる相手が誰かを考える。",
+     "reference": "CanChild「Gross Motor Function Measure (GMFM)」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku31-35national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題31〜35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A031",
+     "title": "第56回PT国試 午前第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A031.html",
+     "title": "理由で解く国試 第56回PT午前31（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm",
+     "title": "Gross Motor Function Measure (GMFM)（CanChild、開発元）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://canchild.ca/resources/321-gmfm-scoring",
+     "title": "GMFM Scoring（CanChild）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "GMFMとGMFCSの取り違えが最大のひっかけ。「5段階」はGMFCSのレベル、GMFMの各項目は0〜3の4段階。「5」という数字は、GMFMでは「5領域」と「5歳児」に出てくる。",
+   "memory_tip": "GMFMは「点数（Measure）」で0〜3、GMFCSは「分類（Classification）」でI〜Vの5段階、と最後の文字で分ける。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "義肢装具学／大腿義足の異常歩行",
+    "運動学／歩行分析"
+   ],
+   "stem": "大腿義足の遊脚相において、健側で爪先立ちが観察された。原因として正しいのはどれか。",
+   "choices": [
+    "義足長が長すぎる。",
+    "ソケットの内転角度が大きすぎる。",
+    "切断側の股関節外転筋力が不足している。",
+    "切断側の股関節伸展筋力が不足している。",
+    "ソケットの初期屈曲角度が不足している。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "遊脚相に健側でつま先立ちになるのは「伸び上がり歩行（vaulting）」で、義足の足先が床にすらないよう、健側で体を持ち上げて隙間を作っている。典型的な原因は義足が長すぎることなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "義足が長いと、遊脚相で義足の足先と床のすき間（クリアランス）が足りない。そこで健側の足関節を底屈してつま先立ちになり、義足を振り出す。これが伸び上がり歩行である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ソケットの内転角度は前額面のアライメントで、立脚相に股関節外転筋が働きやすくし、体幹の横ゆれを抑えるための設定。遊脚相のクリアランス不足の直接の原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "切断側の外転筋力が足りないと、義足の立脚相に骨盤を水平に保てず、体幹が義足側へ傾く（体幹の側屈）。立脚相の異常で、遊脚相の伸び上がりではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿義足では、股関節伸展筋で断端を後ろへ押して膝継手を伸ばしたまま保つ。伸展筋力が足りないと立脚初期の膝折れや、立脚期の腰椎前弯の増強につながる。立脚相の問題である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "初期屈曲角が足りないと、立脚後期に股関節を伸ばしきれず、腰椎前弯を強めて代償する。遊脚相の健側つま先立ちとは結びつかない。"
+     }
+    ],
+    "key_points": [
+     "遊脚相の健側つま先立ち＝伸び上がり歩行。原因の代表は「義足が長すぎる」。",
+     "外転筋力不足→立脚相に体幹が義足側へ側屈。",
+     "伸展筋力不足・初期屈曲角不足→立脚相の膝折れや腰椎前弯の増強。",
+     "まず「遊脚相か立脚相か」で選択肢をふるい分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "伸び上がり歩行（vaulting）",
+     "note": "立脚中期に健側の足関節を強く底屈して体を持ち上げ、反対側の義足が遊脚相で床にすらないようにする歩き方。大腿切断者に多く、平地より坂道や横傾斜で使う人が増えるという計測研究がある。体に負担がかかるため、リハビリで修正・予防の対象とされる。",
+     "reference": "Villa C, et al. Clin Biomech 2015;30(6):623-8（PubMed：要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/25843483/"
+    },
+    {
+     "topic": "大腿義足の異常歩行の整理（相で分ける）",
+     "note": "遊脚相の異常の代表は伸び上がり歩行で、義足が長すぎるほか、膝継手の遊脚制御や懸垂が悪く義足が実質的に長くなる場合にも起こる。立脚相の異常には、体幹の義足側への側屈（外転筋力不足など）、膝折れ（伸展筋力不足など）、腰椎前弯の増強（初期屈曲角不足など）がある。原因は「義足側の問題（長さ・アライメント・継手）」と「切断者側の問題（筋力・拘縮・痛み）」に分けて考える。",
+     "reference": "第56回PT国試午前32の解説サイト（出典欄の3つ）で各相の異常と原因の対応を確認。教科書は未確認"
+    },
+    {
+     "topic": "ソケットのアライメントと床反力",
+     "note": "大腿切断者10人で、ソケットの位置・角度をわざとずらして歩かせた研究では、ソケットを内転方向に6度変えると、両側の内側向きの床反力が有意に増えた。アライメントは前額面・矢状面とも歩容や関節への負担に影響し、調整は義肢装具士と協力して行う。",
+     "reference": "Zhang T, et al. Gait Posture 2019;71:219-226（PubMed：要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/31078826/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku31-35national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題31〜35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A032",
+     "title": "第56回PT国試 午前第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A032.html",
+     "title": "理由で解く国試 第56回PT午前32（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25843483/",
+     "title": "Evolution of vaulting strategy during locomotion of individuals with transfemoral amputation on slopes and cross-slopes compared to level walking（Clin Biomech 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31078826/",
+     "title": "Effect of prosthetic alignment on gait and biomechanical loading in individuals with transfemoral amputation（Gait Posture 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文は「遊脚相」で、観察しているのは「健側」。選択肢3〜5はどれも義足の立脚相に出る異常なので、相の違いで外せる。義足長が長いと、ほかに分回し歩行（外転して振り出す）が出ることもあり、どの代償が出るかで相を確認する。",
+   "memory_tip": "義足が床に引っかかるなら、健側で背伸びして持ち上げる。「長い→引っかかる→背伸び」と因果で覚える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "整形外科学／変形性股関節症",
+    "運動学／Trendelenburg徴候"
+   ],
+   "stem": "Trendelenburg徴候が生じやすいのはどれか。",
+   "choices": [
+    "変形性股関節症",
+    "変形性足関節症",
+    "変形性膝関節症",
+    "腰椎分離症",
+    "腰部脊柱管狭窄症"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Trendelenburg徴候は、片脚立ちのときに立っている側の股関節外転筋（中殿筋など）が骨盤を支えきれず、反対側の骨盤が下がる現象。股関節そのものの病気である変形性股関節症では、痛み・筋力低下・関節の変形で外転筋が働きにくくなるので、起こりやすい。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "関節の破壊や痛み、骨頭の位置の変化で、中殿筋などの外転筋が弱くなったり、てこの腕が短くなって効率が落ちたりする。患側で片脚立ちすると反対側の骨盤が下がる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足関節の病気で、主な問題は足関節の痛みや背屈・底屈の制限。股関節外転筋の働きには直接関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "主な問題は膝で、内反変形（O脚）や立脚期の外側スラスト、大腿四頭筋の筋力低下が典型。中殿筋の機能不全が必ずあるわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椎弓の関節突起間部の疲労骨折で、若いスポーツ選手に多く、腰を反らすと痛む。股関節外転筋を弱める病気ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "代表的な症状は神経性間欠性跛行（歩くと脚がしびれ・痛み、前かがみで休むと楽になる）。股関節外転筋の筋力低下に直接結びつく病気ではない。"
+     }
+    ],
+    "key_points": [
+     "Trendelenburg徴候＝患側で片脚立ち→反対側（遊脚側）の骨盤が下がる。",
+     "原因は股関節外転筋（中殿筋・小殿筋、上殿神経支配）の筋力低下や働きの悪さ。",
+     "変形性股関節症・先天性股関節脱臼など、股関節そのものの病気で起こりやすい。",
+     "体幹を患側へ傾けて代償するのがDuchenne現象（代償性Trendelenburg歩行）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Trendelenburg徴候の原因の3分類",
+     "note": "①神経の障害（上殿神経の損傷など）、②筋の障害（中殿筋の腱障害・断裂など）、③てこの問題（大転子の高位、大腿骨頸部骨折・偽関節、内反股、股関節の脱臼や変形）に分けて整理できる。どれも「外転筋が骨盤を水平に保てない」点が共通している。",
+     "reference": "Wikipedia「Trendelenburg gait」https://en.wikipedia.org/wiki/Trendelenburg_gait"
+    },
+    {
+     "topic": "変形性股関節症の手術と外転筋",
+     "note": "末期の変形性股関節症で人工股関節置換術を受けた164人のランダム化試験では、術後24か月でTrendelenburgテスト陽性が残った割合が、直接側方進入で16%、前方進入で1%だった。進入法に関係なく、陽性の人は股関節の機能評価の点数が悪く、外転筋の機能を保つ大切さが示されている。",
+     "reference": "Mjaaland KE, et al. Clin Orthop Relat Res 2019;477(1):145-155（PubMed：要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30179928/"
+    },
+    {
+     "topic": "腰部脊柱管狭窄症の間欠性跛行",
+     "note": "歩いたり立っていたりすると殿部〜下腿が痛み・しびれ、立ち止まるだけでは楽にならず、前かがみや座ると和らぐのが神経性間欠性跛行（カートや歩行車を押すと楽）。血管が原因の間欠性跛行は、姿勢を変えなくても休むと楽になる点で区別する。神経根の領域に筋力低下や反射低下が出ることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Lumbar Spinal Stenosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku31-35national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題31〜35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A033",
+     "title": "第56回PT国試 午前第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A033.html",
+     "title": "理由で解く国試 第56回PT午前33（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trendelenburg_gait",
+     "title": "Trendelenburg gait（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30179928/",
+     "title": "Do Postoperative Results Differ in a Randomized Trial Between a Direct Anterior and a Direct Lateral Approach in THA?（Clin Orthop Relat Res 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10065884/",
+     "title": "Gait analysis before or after varus osteotomy of the femur for hip osteoarthritis（Biomed Mater Eng 1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis",
+     "title": "Lumbar Spinal Stenosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「下がる側」と「悪い側」が逆になる点に注意。右の外転筋が弱いと、右脚で立ったときに左の骨盤が下がる。腰部脊柱管狭窄症でも、神経根（L5など）の障害で外転筋が弱れば似た現象は起こりうるが、「生じやすい」病気として典型なのは股関節疾患。",
+   "memory_tip": "立っている脚の外転筋が骨盤の「つっかえ棒」。棒が弱いと反対側が落ちる、と立脚側を主語にして考える。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "神経系／脳の局在と症状",
+    "神経系／小脳性運動失調"
+   ],
+   "stem": "病巣と症状の組合せで正しいのはどれか。",
+   "choices": [
+    "延髄背外側 ── 片麻痺",
+    "内包前脚 ── 感覚障害",
+    "前頭葉 ── 半側空間無視",
+    "歯状核 ── 協調運動障害",
+    "視床 ── 嚥下障害"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "歯状核は小脳半球の深部にある最大の小脳核で、小脳からの出力を上小脳脚を通して視床・大脳へ送る。ここが障害されると運動の大きさ・タイミングの調整ができず、測定障害や企図振戦などの協調運動障害が出る。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "延髄背外側の障害はWallenberg症候群で、同側顔面と対側体幹・四肢の温痛覚障害、同側の小脳性運動失調、Horner症候群、嚥下障害・嗄声などが出る。錐体路は延髄の腹側（錐体）を通るので、片麻痺は通常出ない（片麻痺が出るのは延髄内側症候群）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "感覚の線維（視床から大脳皮質へ向かう体性感覚の線維）は内包の「後脚」の後ろ側を通る。前脚には前頭橋路や、前頭葉と視床を結ぶ線維が通る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半側空間無視の代表的な病巣は右の頭頂葉（下頭頂小葉、側頭頭頂接合部）で、左側の無視が出る。前頭葉の障害で典型的なのは、注意・遂行機能の障害や社会的行動の障害である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "歯状核は小脳半球の出力核。障害されると、測定障害（目標を行き過ぎる・届かない）、反復拮抗運動障害、企図振戦などの協調運動障害（小脳性運動失調）が起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "視床の障害で代表的なのは、対側の感覚障害と、あとから出てくる視床痛（Dejerine-Roussy症候群）。嚥下障害の主な病巣は延髄（疑核：球麻痺）や両側の大脳病変（偽性球麻痺）である。"
+     }
+    ],
+    "key_points": [
+     "歯状核＝小脳半球の出力核→上小脳脚→（赤核）→対側視床→大脳。障害で協調運動障害。",
+     "内包：錐体路は後脚の前半、感覚線維は後脚の後ろ側。前脚に感覚は通らない。",
+     "延髄外側（Wallenberg）は片麻痺なし、延髄内側は対側片麻痺。",
+     "半側空間無視は右頭頂葉、嚥下障害は延髄（球麻痺）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内包を通る線維",
+     "note": "前脚：視床と前頭葉を結ぶ線維、前頭橋路など。膝：顔や頭の運動を担う皮質延髄路。後脚：前半に皮質脊髄路（体部位局在あり）、後ろ側に体性感覚の視床皮質線維、さらに後方に視放線・聴放線。内包後脚の小さな梗塞でも、対側の強い片麻痺や感覚障害が出うる。",
+     "reference": "Wikipedia「Internal capsule」https://en.wikipedia.org/wiki/Internal_capsule"
+    },
+    {
+     "topic": "延髄外側症候群と延髄内側症候群",
+     "note": "延髄外側（Wallenberg）症候群：対側体幹・四肢と同側顔面の温痛覚障害、同側の運動失調、めまい・眼振、嚥下障害・嗄声（疑核）、Horner徴候など。延髄内側症候群：錐体が障害されて対側の片麻痺、内側毛帯の障害で対側の深部感覚障害、舌下神経の障害で舌が病巣側へ偏る。外側か内側かで「麻痺があるか」が決まる。",
+     "reference": "Wikipedia「Lateral medullary syndrome」https://en.wikipedia.org/wiki/Lateral_medullary_syndrome、「Medial medullary syndrome」https://en.wikipedia.org/wiki/Medial_medullary_syndrome"
+    },
+    {
+     "topic": "小脳性運動失調の症状",
+     "note": "代表は、足を広げてよろめく歩行、測定障害、反復拮抗運動障害、企図振戦、運動の分解、構音障害（断綴性言語）、筋緊張低下、眼振など。評価には指鼻試験・踵膝試験・回内回外試験などを使う。小脳の出力はすべて小脳核を経由し、歯状核はその中で最も大きく外側にある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Cerebellar Disorders」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/cerebellar-disorders、Wikipedia「Dentate nucleus」https://en.wikipedia.org/wiki/Dentate_nucleus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku31-35national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題31〜35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A034",
+     "title": "第56回PT国試 午前第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A034.html",
+     "title": "理由で解く国試 第56回PT午前34（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_capsule",
+     "title": "Internal capsule（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_medullary_syndrome",
+     "title": "Lateral medullary syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_medullary_syndrome",
+     "title": "Medial medullary syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dentate_nucleus",
+     "title": "Dentate nucleus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/cerebellar-disorders",
+     "title": "Cerebellar Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dejerine%E2%80%93Roussy_syndrome",
+     "title": "Dejerine–Roussy syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "延髄背外側（Wallenberg症候群）では「麻痺」がないのに、嚥下障害や運動失調があるので、重い症状＝片麻痺と思い込むと誤る。前頭葉の病変でも無視が出ることはあるが、国試で「代表的な病巣」として組み合わせるのは頭頂葉。",
+   "memory_tip": "脳の場所は「通り道」と「中継所」で覚える。錐体路は内包後脚→大脳脚→延髄の腹側（錐体）、感覚は視床→内包後脚の後ろ。外側を壊すWallenbergは錐体を外れるので麻痺なし。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "評価学／ASIA（ISNCSCI）",
+    "脊髄損傷／神経学的損傷高位"
+   ],
+   "stem": "ASIAの評価法について正しいのはどれか。",
+   "choices": [
+    "評価は座位で行う。",
+    "包括的な神経学的評価法である。",
+    "神経学的損傷高位を決定するにあたり深部腱反射を用いる。",
+    "感覚はNT〈not testable〉の場合を除くと3段階で評価する。",
+    "関節可動域に制限がある場合の運動はすべてNT〈not testable〉と記載する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ASIAの評価（ISNCSCI）では、感覚はkey sensory pointごとに、0（脱失）・1（変化あり：低下や過敏）・2（正常）の3段階で採点し、検査できないときはNTと書く。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "検査は背臥位で行うのが基本（運動レベルの定義も「背臥位での検査」を前提にしている）。急性期で座れない人も同じ方法で比べられるようにするためで、座位ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "key muscle（左右10筋ずつ）とkey sensory point（左右28点ずつ）、肛門周囲の検査に絞った評価で、損傷の高さと重さを分類するためのもの。反射や高次脳機能まで含む包括的な神経学的評価ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "神経学的損傷高位（NLI）は、感覚レベルと運動レベル（key muscleの筋力）から決める。深部腱反射は使わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "触覚（light touch）と痛覚（pin prick）を、それぞれ0・1・2の3段階で左右別に採点する。検査できない場合のみNT（not testable）とする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "NTにするのは、固定・強い痛み・切断や、正常可動域の50%を超える拘縮などで判定できないときだけ。可動域制限が軽ければ、動かせる範囲で0〜5の6段階で判定する。"
+     }
+    ],
+    "key_points": [
+     "感覚：触覚と痛覚を0・1・2の3段階（＋NT）、左右28点ずつ。",
+     "運動：key muscle左右10筋（C5〜T1、L2〜S1）を0〜5の6段階（＋NT）、背臥位で検査。",
+     "NLI＝感覚と運動が正常な最も尾側の髄節。反射は使わない。",
+     "重症度はAIS（A〜E）、完全か不全かは仙髄（S4-5）の機能が残るかで決める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ASIA機能障害尺度（AIS）",
+     "note": "A：完全（S4-5に感覚も運動も残らない）。B：感覚不全（感覚は残るが、運動は損傷高位より3髄節を超えて下に残らない）。C・D：運動不全で、損傷高位より下のkey muscleの半分以上が筋力3以上ならD、未満ならC。E：正常。Frankel分類を改良したもので、仙髄の機能が残るかどうかが完全・不全の境目になる。",
+     "reference": "ASIA/ISCOS「International Standards for Neurological Classification of SCI」ワークシート（2019年改訂）https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf"
+    },
+    {
+     "topic": "運動レベルとkey muscle",
+     "note": "運動レベルは、筋力3以上あるkey muscleのうち最も尾側のもので、その上の髄節のkey muscleが5（正常）であることが条件。key muscleは、C5肘屈筋、C6手関節伸筋、C7肘伸筋、C8中指の深指屈筋、T1小指外転筋、L2股屈筋、L3膝伸筋、L4足背屈筋、L5長母趾伸筋、S1足底屈筋。背臥位で検査するため、筋力3〜5の判定法は通常のMMTの教科書と違う部分がある。",
+     "reference": "ASIA「Motor Exam Guide」https://asia-spinalinjury.org/wp-content/uploads/2016/02/Motor_Exam_Guide.pdf"
+    },
+    {
+     "topic": "脊髄損傷以外の原因による点数の扱い（*）",
+     "note": "2019年改訂のワークシートでは、脊髄損傷以外の病気（末梢神経障害など）で点数が低いときは、0*や1*のように「*」を付け、理由をコメント欄に書く。分類のうえで正常とみなすかどうかも記録する。",
+     "reference": "ASIA/ISCOS ワークシート（2019年改訂）https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku31-35national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題31〜35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A035",
+     "title": "第56回PT国試 午前第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A035.html",
+     "title": "理由で解く国試 第56回PT午前35（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf",
+     "title": "International Standards for Neurological Classification of Spinal Cord Injury ワークシート（ASIA/ISCOS、2019年改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2016/02/Motor_Exam_Guide.pdf",
+     "title": "Motor Exam Guide（ASIA）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "感覚の「3段階」と運動の「6段階（0〜5）」を取り違えやすい。NTは「検査できない」ときの記号で、「可動域制限がある＝全部NT」ではない（正常可動域の50%を超える拘縮などに限る）。",
+   "memory_tip": "感覚は「ない・変・ふつう」の0・1・2、運動はMMTと同じ0〜5。NTは文字どおり「測れない」ときだけ、と覚える。"
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／骨格筋の構造",
+    "解剖学／筋節（サルコメア）"
+   ],
+   "stem": "骨格筋の筋線維で正しいのはどれか。",
+   "choices": [
+    "単核である。",
+    "ミトコンドリアをもたない。",
+    "筋原線維は筋節に細分化される。",
+    "筋小胞体はNa＋の貯蔵部位である。",
+    "ミオシンフィラメントは主にI帯に存在する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "骨格筋線維の中には筋原線維が走り、筋原線維はZ線（Z板）で区切られた筋節（サルコメア）が縦に連なってできている。筋節は収縮の最小単位なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨格筋線維は、発生の途中で多数の筋芽細胞が融合してできるため、1本の線維に核がたくさんある（多核）。単核なのは心筋や平滑筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "収縮には大量のATPが必要で、筋線維はミトコンドリアをもつ。特に遅筋線維（タイプⅠ）に多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "筋原線維は、Z線からZ線までの筋節（サルコメア）がくり返し並んだ構造。筋節が短くなることで筋が縮む。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋小胞体が貯めて放出するのはCa²⁺。放出されたCa²⁺がトロポニンに結合して収縮が始まる。Na⁺ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ミオシン（太いフィラメント）があるのはA帯。I帯は細いフィラメント（アクチン）だけの部分で、収縮すると短くなる。"
+     }
+    ],
+    "key_points": [
+     "骨格筋線維は多核で、ミトコンドリアをもつ（遅筋に多い）。",
+     "筋原線維＝筋節（Z線〜Z線）の連なり。筋節が収縮の単位。",
+     "A帯＝ミオシン（太い）、I帯＝アクチン（細い）だけ。収縮でI帯とH帯は短くなり、A帯の幅は変わらない。",
+     "筋小胞体はCa²⁺の貯蔵庫。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋節の帯（A帯・I帯・H帯）と滑り説",
+     "note": "A帯は太いフィラメント（ミオシン）がある範囲で、その中央の、細いフィラメントが届かない部分がH帯。I帯は細いフィラメントだけの部分。収縮ではフィラメント自体の長さは変わらず、細いフィラメントが中央へ滑り込むので、I帯とH帯が短くなり、A帯の幅はそのまま残る。",
+     "reference": "OpenStax Biology 2e「38.4 Muscle Contraction and Locomotion」https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion、OpenStax Anatomy and Physiology 2e「10.3 Muscle Fiber Contraction and Relaxation」https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    {
+     "topic": "興奮収縮連関とCa²⁺",
+     "note": "活動電位がT管を通って筋線維の奥へ伝わると、筋小胞体のチャネルが開いてCa²⁺が細胞質へ出る。Ca²⁺によりミオシン頭部がアクチンに結合できるようになり、収縮が起こる。弛緩ではCa²⁺が筋小胞体へ取り込まれる。筋小胞体は滑面小胞体が特殊化したもの。",
+     "reference": "OpenStax Anatomy and Physiology 2e「10.2 Skeletal Muscle」https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+    },
+    {
+     "topic": "筋線維タイプとミトコンドリア",
+     "note": "遅い酸化型（タイプⅠ）線維はミトコンドリアと毛細血管が多く、疲れにくい。速い解糖型線維はミトコンドリアが少なく、無酸素的な解糖に頼るため疲れやすい。多くの筋は複数のタイプが混ざり、どれが多いかは筋の働きで決まる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「10.5 Types of Muscle Fibers」https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot61-65national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A061",
+     "title": "第61回PT国試 午前第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM061/",
+     "title": "61AM061｜第61回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion",
+     "title": "OpenStax Biology 2e 38.4 Muscle Contraction and Locomotion",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+     "title": "OpenStax Anatomy and Physiology 2e 10.2 Skeletal Muscle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+     "title": "OpenStax Anatomy and Physiology 2e 10.5 Types of Muscle Fibers",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "OpenStax Anatomy and Physiology 2e 10.3 Muscle Fiber Contraction and Relaxation",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「I帯」と「A帯」の入れ替えに注意。I帯は細いフィラメントだけで、収縮で短くなる部分。Ca²⁺をNa⁺に、多核を単核に入れ替えるのも定番のひっかけ。",
+   "memory_tip": "収縮で長さが変わらないのは、ミオシンの長さそのものであるA帯だけ、と考えると、A帯にミオシンがあることとつながる。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／感覚受容器",
+    "解剖学／細胞小器官"
+   ],
+   "stem": "感覚受容器でないのはどれか。",
+   "choices": [
+    "筋紡錘",
+    "Golgi装置",
+    "Pacini小体",
+    "Ruffini終末",
+    "Meissner小体"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Golgi装置（ゴルジ体）は、細胞の中で蛋白質を加工・選別して送り出す細胞小器官で、刺激を受け取る感覚受容器ではない。名前の似た「Golgi腱器官」とまぎらわせるひっかけで、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋紡錘は筋の中にあり、筋の長さとその変化（伸張）を感じる受容器。伸張反射の入り口になる。感覚受容器なので「でない」には当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Golgi装置は、粗面小胞体から来た蛋白質などを修飾・選別し、小胞に詰めて運ぶ細胞小器官。感覚受容器ではない。腱で張力を感じるのは「Golgi腱器官」で、別のもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Pacini小体は真皮の深い層や皮下組織にある被包性の機械受容器で、深い圧や高い周波数の振動を感じる。感覚受容器である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ruffini終末は真皮や関節包にあり、皮膚や関節の伸張（持続的な圧・伸び）を感じる機械受容器。感覚受容器である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Meissner小体は指先や唇など無毛部の真皮乳頭にあり、軽い触覚や低い周波数の振動を感じる機械受容器。感覚受容器である。"
+     }
+    ],
+    "key_points": [
+     "Golgi装置＝細胞小器官（蛋白質の加工・輸送）。Golgi腱器官＝腱にある張力の受容器。",
+     "筋紡錘＝筋の長さ、Golgi腱器官＝腱の張力（固有受容器）。",
+     "皮膚の機械受容器：Meissner（軽い触覚・低周波振動）、Pacini（深い圧・高周波振動）、Ruffini（伸張）、Merkel（持続的な圧）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮膚の機械受容器の場所と役割",
+     "note": "Meissner小体は真皮乳頭にあり、軽い触覚と約50Hz以下の振動を感じる。Pacini小体は真皮深層〜皮下にあり、深い圧と約250Hz前後の高い周波数の振動を感じる。Ruffini小体は真皮や関節包にあり、皮膚や関節の伸張を感じる。場所（浅い・深い）と感じる刺激をセットで覚える。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.1 Sensory Perception」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "固有受容器（筋紡錘とGolgi腱器官）",
+     "note": "筋紡錘は筋線維と並んで存在し、筋の伸張を感じて、伸ばされすぎたときに筋を収縮させる反射を起こす。Golgi腱器官は腱にあり、腱の張力を感じる。どちらも姿勢や運動の調節に使われる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.1 Sensory Perception」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "細胞小器官（Golgi装置・小胞体）",
+     "note": "Golgi装置は膜で囲まれた細胞小器官で、粗面小胞体から受け取った蛋白質を修飾・選別し、細胞外へ出すものやリソソームへ送るものに分ける。滑面小胞体は脂質の合成やCa²⁺の貯蔵・調節にかかわり、筋ではこれが筋小胞体になっている。",
+     "reference": "OpenStax Anatomy and Physiology 2e「3.2 The Cytoplasm and Cellular Organelles」https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot61-65national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A062",
+     "title": "第61回PT国試 午前第62問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM062/",
+     "title": "61AM062｜第61回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e 3.2 The Cytoplasm and Cellular Organelles",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Golgi」と見て腱の張力受容器を思い浮かべると、全部が受容器に見えてしまう。「装置」は細胞の中の器官、「腱器官」は腱の受容器と、後ろの言葉まで読む。",
+   "memory_tip": "「装置」は細胞の中の工場、「器官」は体の中の受容器、と言葉の違いで分ける。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "運動学／持久力トレーニングの効果",
+    "生理学／最大心拍数"
+   ],
+   "stem": "長期にわたる持久力トレーニングの影響を受けにくいのはどれか。",
+   "choices": [
+    "心拍出量",
+    "最大心拍数",
+    "筋の脂肪代謝能",
+    "筋線維の毛細血管密度",
+    "速筋と遅筋線維の割合"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "最大心拍数は主に年齢で決まり、ふだんの運動量（トレーニングの有無）にほとんど左右されない。心拍出量・脂肪代謝・毛細血管・筋線維の性質は、持久力トレーニングで変わるので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "持久力トレーニングで心臓が大きくなり、血液量も増えて一回拍出量が増えるため、最大心拍出量が増える。影響を受けやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "最大心拍数は年齢とともに下がり、大規模な分析では性別やふだんの運動習慣の影響を受けなかった。トレーニングで下がるのは安静時心拍数（一回拍出量が増えるため）で、最大心拍数ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋のミトコンドリアと酸化系の酵素が増え、同じ強さの運動で脂肪をより多く燃料に使うようになる。影響を受けやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋の中の毛細血管が増え、酸素を受け渡す面積が広がる。影響を受けやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "持久力トレーニングで筋線維は酸化型（持久型）の方向へ変わる。初心者のマラソン練習でタイプⅠ線維の割合が増えた報告があり、速筋の中ではⅡx→Ⅱaの移行も起こるとされる。最大心拍数よりは変わりうる。ただし、変化の大きさや、Ⅱ型からⅠ型への転換がどこまで起こるかは、資料により書き方が違う。"
+     }
+    ],
+    "key_points": [
+     "持久力トレーニングで増える：一回拍出量、最大心拍出量、最大酸素摂取量、ミトコンドリア、毛細血管、脂肪の利用。",
+     "下がる：安静時心拍数、同じ負荷での心拍数。",
+     "ほぼ変わらない：最大心拍数（年齢で決まる。推定式220－年齢、または208－0.7×年齢）。",
+     "筋線維の性質は酸化型の方向へ変わりうるが、変化の大きさは研究により差がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "最大心拍数の推定式",
+     "note": "よく使われる「220－年齢」に対し、351研究・約1万8千人のメタ分析と514人の測定から「208－0.7×年齢」が提案された。220－年齢は高齢者で最大心拍数を低く見積もる。この研究では、性別やふだんの身体活動量による違いはみられなかった。",
+     "reference": "Tanaka H et al. Age-predicted maximal heart rate revisited. J Am Coll Cardiol 2001;37:153-156（Europe PMC の書誌・抄録データで確認）https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:11153730%20src:med&format=json&resultType=core"
+    },
+    {
+     "topic": "持久力トレーニングによる心臓・血管の適応",
+     "note": "最も大事な適応は最大心拍出量の増加で、心臓の拡大、収縮力の向上、血液量の増加による。筋の毛細血管網が広がり、酸素の受け渡しの距離が短く、面積が広くなる。総説の抄録のみ確認。",
+     "reference": "Hellsten Y, Nyberg M. Cardiovascular Adaptations to Exercise Training. Compr Physiol 2015;6(1):1-32（要約のみ確認）https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:26756625%20src:med&format=json&resultType=core"
+    },
+    {
+     "topic": "筋線維タイプはトレーニングで変わるか",
+     "note": "持久力トレーニングで筋線維は酸化型の方向へ移る。初心者が13週マラソン練習をした研究では、外側広筋のタイプⅠ線維が約43%から約49%に増えた。一方、長期の縦断データは少なく、変化の大きさは筋や練習歴で違う。「割合は生まれつきで決まり変わらない」と言い切る説明は、最近の総説とは合わない。",
+     "reference": "Plotkin DL et al. Muscle Fiber Type Transitions with Exercise Training: Shifting Perspectives. Sports (Basel) 2021;9:127（Europe PMC の本文データで確認）https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473039/fullTextXML"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot61-65national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A063",
+     "title": "第61回PT国試 午前第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM063/",
+     "title": "61AM063｜第61回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:11153730%20src:med&format=json&resultType=core",
+     "title": "Tanaka H et al. Age-predicted maximal heart rate revisited. J Am Coll Cardiol 2001",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:26756625%20src:med&format=json&resultType=core",
+     "title": "Hellsten Y, Nyberg M. Cardiovascular Adaptations to Exercise Training. Compr Physiol 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:6373687%20src:med&format=json&resultType=core",
+     "title": "Holloszy JO, Coyle EF. Adaptations of skeletal muscle to endurance exercise and their metabolic consequences. J Appl Physiol 1984",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473039/fullTextXML",
+     "title": "Plotkin DL et al. Muscle Fiber Type Transitions with Exercise Training: Shifting Perspectives. Sports (Basel) 2021",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「安静時心拍数」と「最大心拍数」の入れ替えに注意。安静時心拍数はトレーニングで下がるが、最大心拍数はほぼ変わらない。また、選択肢5の筋線維の割合は「変わりにくそう」に見えるが、最大心拍数と比べると変わりうる項目。",
+   "memory_tip": "トレーニングで変わるのは「1回に送る量」と「筋の使う力」。心臓が打てる上限の速さは年齢で決まる、と分けて考える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／自律神経系",
+    "解剖学／交感神経の経路"
+   ],
+   "stem": "交感神経で正しいのはどれか。",
+   "choices": [
+    "排尿筋が収縮する。",
+    "グリコーゲンの合成が促進される。",
+    "第1胸髄から第2腰髄の後根を通る。",
+    "副腎髄質は節後線維の直接支配を受ける。",
+    "節前線維末端からアセチルコリンが放出される。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "交感神経も副交感神経も、節前線維の末端から放出される伝達物質はアセチルコリンで、節後ニューロンのニコチン受容体に働く。交感神経の節後線維の多くはノルアドレナリンを出す。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交感神経は排尿筋の収縮を抑えて膀胱をゆるめ、尿をためる側に働く。排尿筋を収縮させて排尿させるのは、仙髄から出る副交感神経（骨盤神経）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "交感神経が働くと、副腎髄質からのアドレナリンなどにより、肝臓や筋のグリコーゲンが分解されて血糖が上がる。グリコーゲンの合成を進めるのはインスリン。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "交感神経の節前ニューロンは胸髄〜上部腰髄の側角にあり、その線維は前根を通って脊髄を出る。後根は感覚（求心性）線維の通り道。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副腎髄質は、節を経ずに交感神経の節前線維が直接届く例外的な器官。髄質のクロム親和性細胞そのものが節後ニューロンにあたり、アドレナリン・ノルアドレナリンを血中へ出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "自律神経の節前線維は、交感・副交感どちらもアセチルコリンを放出する。"
+     }
+    ],
+    "key_points": [
+     "節前線維はすべてアセチルコリン（ニコチン受容体）。交感神経の節後線維は主にノルアドレナリン（汗腺などはアセチルコリン）。",
+     "交感神経の出口は胸髄〜上部腰髄（胸腰髄）の側角→前根。副交感神経は脳幹と仙髄。",
+     "副腎髄質は節前線維が直接支配。髄質細胞＝節後ニューロン相当。",
+     "交感神経：蓄尿（排尿筋弛緩）、グリコーゲン分解・血糖上昇。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交感神経と副交感神経の構造の違い",
+     "note": "交感神経は胸腰髄から出て、脊柱の近くの神経節で乗り換えるため、節前線維が短く節後線維が長い。副交感神経は脳幹と仙髄から出て、標的器官の近くや中の神経節で乗り換えるため、節前線維が長く節後線維が短い。どちらも節前線維の伝達物質はアセチルコリン。",
+     "reference": "OpenStax Anatomy and Physiology 2e「15.1 Divisions of the Autonomic Nervous System」https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system"
+    },
+    {
+     "topic": "蓄尿と排尿の自律神経",
+     "note": "膀胱に尿がたまる間は、下腹神経を通る交感神経が排尿筋の収縮を抑える。膀胱が伸びると仙髄の反射で副交感神経が働き、排尿筋が収縮し、内尿道括約筋がゆるんで排尿する。",
+     "reference": "OpenStax Anatomy and Physiology 2e「25.2 Gross Anatomy of Urine Transport」https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+    },
+    {
+     "topic": "副腎髄質とカテコールアミン",
+     "note": "副腎髄質のクロム親和性細胞は、特殊な交感神経の節後ニューロンにあたり、アドレナリンとノルアドレナリンをおよそ4対1で血中に出す。これらは肝臓や骨格筋でグリコーゲンを分解させ、血糖を上げる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.6 The Adrenal Glands」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot61-65national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A064",
+     "title": "第61回PT国試 午前第64問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM064/",
+     "title": "61AM064｜第61回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 15.1 Divisions of the Autonomic Nervous System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+     "title": "OpenStax Anatomy and Physiology 2e 25.2 Gross Anatomy of Urine Transport",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "OpenStax Anatomy and Physiology 2e 17.6 The Adrenal Glands",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「交感神経＝ノルアドレナリン」と覚えていると、5を誤りと判断しやすい。ノルアドレナリンは主に節後線維の話で、節前線維はアセチルコリン。副腎髄質だけは節前線維が直接届く点も、4のひっかけになっている。",
+   "memory_tip": "「節前は交感・副交感ともアセチルコリン、違いが出るのは節後」と、線維の順に整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／血液凝固",
+    "内科学／止血と線溶"
+   ],
+   "stem": "血液凝固でフィブリノゲンをフィブリンに変化させるのはどれか。",
+   "choices": [
+    "血小板",
+    "コラーゲン",
+    "トロンビン",
+    "プラスミン",
+    "プロテインC"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "凝固の最終段階では、プロトロンビン（第Ⅱ因子）から活性化されたトロンビンが、フィブリノゲン（第Ⅰ因子）をフィブリンに変える。フィブリンの網が血球を包んで血餅になる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "血小板は傷ついた所に集まって血小板血栓（一次止血）をつくる細胞成分。凝固を助ける物質を出すが、フィブリノゲンを変える酵素ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コラーゲンは血管の内皮の下にある結合組織の線維。血管が傷つくと露出し、血小板が付着するきっかけになるが、凝固の酵素ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "第Ⅹ因子が活性化されるとプロトロンビンがトロンビンになり、トロンビンがフィブリノゲンをフィブリンに変える。内因系・外因系どちらの経路でも最後はここに集まる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プラスミンは線溶系の酵素で、プラスミノゲンから作られ、できたフィブリンを分解して血栓を溶かす。働きは凝固と逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "プロテインCは抗凝固系のたんぱく質で、活性化すると凝固因子（第Ⅴa・第Ⅷa因子）を不活化し、凝固が広がりすぎるのを抑える。"
+     }
+    ],
+    "key_points": [
+     "プロトロンビン（Ⅱ）→トロンビン、フィブリノゲン（Ⅰ）→フィブリン。変える酵素はトロンビン。",
+     "一次止血＝血小板（コラーゲンに付着）、二次止血＝凝固因子によるフィブリン形成。",
+     "線溶＝プラスミンがフィブリンを分解。抗凝固＝プロテインC、アンチトロンビンなど。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "止血の流れ（血管収縮→血小板血栓→凝固）",
+     "note": "血管が傷つくと、まず血管が収縮し、露出したコラーゲンに血小板が付着して血小板血栓ができる。von Willebrand因子がこれを安定させ、血小板はADPやセロトニンを出して仲間を集め、血管収縮を保つ。続いて凝固因子が働き、フィブリンの網で血栓が固まり、第ⅩⅢ因子がそれを安定させる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.5 Hemostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    },
+    {
+     "topic": "線溶系",
+     "note": "傷が治ると、血液中のプラスミノゲンがプラスミンに変わり、血栓のフィブリンを少しずつ分解して取り除く。血管を広げるブラジキニンも放出される。凝固と線溶はつり合いながら働いている。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.5 Hemostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    },
+    {
+     "topic": "抗凝固のしくみ",
+     "note": "凝固が傷の所だけで起こるように、血漿には抗凝固物質がある。プロテインC系は凝固因子を不活化し、組織因子経路インヒビターは外因系の第Ⅶ因子の活性化を止め、アンチトロンビンは第Ⅹ因子を不活化してトロンビンができるのを妨げる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.5 Hemostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot61-65national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A065",
+     "title": "第61回PT国試 午前第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM065/",
+     "title": "61AM065｜第61回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+     "title": "OpenStax Anatomy and Physiology 2e 18.5 Hemostasis",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "プラスミンも「フィブリンに作用する酵素」だが、働きは分解で逆向き。血小板やコラーゲンは止血に関わるが、フィブリノゲンを変える酵素ではない。",
+   "memory_tip": "「プロ（前の形）トロンビン→トロンビン」「フィブリノゲン（もとの形）→フィブリン」と、前駆体と活性体の名前の対応で整理する。"
+  }
+ ]
+}

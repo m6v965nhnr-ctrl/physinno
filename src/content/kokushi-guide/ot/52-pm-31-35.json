@@ -1,0 +1,496 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "神経内科学／Guillain-Barré症候群",
+    "臨床医学／脳神経麻痺"
+   ],
+   "stem": "次の症候のうちGuillain-Barré 症候群で最も頻度が高いのはどれか。",
+   "choices": [
+    "聴神経麻痺",
+    "視力障害",
+    "眼瞼下垂",
+    "顔面神経麻痺",
+    "Babinski徴候陽性"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の顔面神経麻痺。Guillain-Barré症候群は急に進む末梢神経の病気で、脳神経の障害では顔面神経麻痺（とくに両側）が代表的です。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "聴力はふつう保たれ、聴神経麻痺は代表的な症候ではありません。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視力もふつう保たれます。多い脳神経症状は、顔の筋や、飲み込み・発声に関わる筋の麻痺です。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "眼を動かす神経の障害で起こることはありますが、顔面神経麻痺より少ないとされます。外眼筋麻痺が目立つのは、亜型のFisher症候群です。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "脳神経の障害の中で代表的で、両側に出ることが特徴の一つです。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Babinski徴候は錐体路（上位運動ニューロン）の障害のサインです。この病気は末梢神経の障害で、腱反射は低下・消失します。足底の反射が伸展する場合は、別の病気も考える所見とされます。"
+     }
+    ],
+    "key_points": [
+     "末梢神経の病気なので、腱反射は低下・消失し、病的反射は基本的に出ない。",
+     "脳神経では顔面神経麻痺（両側）が代表。球麻痺（嚥下・構音の障害）も起こる。",
+     "Fisher症候群は、外眼筋麻痺・運動失調・腱反射消失の組み合わせ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "経過と検査の特徴",
+     "note": "脚のしびれや筋力低下で始まり、腕や脳神経の領域へ広がるのが典型で、症状が進む期間は4週以内です。脳脊髄液では、細胞は増えずに蛋白が高くなる（蛋白細胞解離）ことがありますが、蛋白が正常でも否定はできません。",
+     "reference": "Leonhard SE ほか Nat Rev Neurol 2019（PubMed Centralで本文を確認）https://doi.org/10.1038/s41582-019-0250-9"
+    },
+    {
+     "topic": "Fisher症候群などの亜型",
+     "note": "Fisher症候群は、外眼筋麻痺・運動失調・腱反射消失が特徴の亜型です。ほかに、のど・首・腕に弱さが出る型や、脚だけに出る型もあります。",
+     "reference": "同上 https://doi.org/10.1038/s41582-019-0250-9"
+    },
+    {
+     "topic": "呼吸と飲み込みの管理",
+     "note": "呼吸筋が弱くなり、人工呼吸が必要になることがあります。入院時の顔面や球の筋力低下は、呼吸不全の危険を見積もる指標の一つです。球麻痺では誤嚥、顔面神経麻痺では角膜の傷に注意します。",
+     "reference": "同上 https://doi.org/10.1038/s41582-019-0250-9"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou31-35national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B031",
+     "title": "第52回作業療法士国家試験 午後第31問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1131",
+     "title": "第52回作業療法士国家試験 午後31（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41582-019-0250-9",
+     "title": "Diagnosis and management of Guillain–Barré syndrome in ten steps（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs",
+     "title": "Guillain-Barré Syndrome（MSD Manual Professional）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼瞼下垂」も起こりうる症状なので迷いやすいですが、問われているのは「最も頻度が高い」ものです。Fisher症候群の眼の症状と混ぜないようにします。",
+   "memory_tip": "「末梢神経だから反射は弱くなる」「顔の両側がやられやすい」の2つで整理します。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "生理学／異常呼吸",
+    "内科学／糖尿病性ケトアシドーシス"
+   ],
+   "stem": "糖尿病性ケトアシドーシスに関連する呼吸はどれか。",
+   "choices": [
+    "下顎呼吸",
+    "起坐呼吸",
+    "Biot呼吸",
+    "Kussmaul呼吸",
+    "Cheyne-Stokes呼吸"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4のKussmaul呼吸。糖尿病性ケトアシドーシスでは血液が酸性に傾くため、二酸化炭素を多く吐き出して補おうと、深く大きい呼吸になります。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下顎を動かしてあえぐような呼吸で、死が近いときなど、呼吸中枢の働きが大きく落ちた状態でみられます。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "横になると苦しく、体を起こすと楽になる呼吸困難です。左心不全や喘息の発作などでみられます。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "呼吸と無呼吸が不規則に入れ替わる呼吸で、脳幹の障害や髄膜炎などでみられます。呼吸の深さの説明は、資料により表現が違います。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "代謝性アシドーシスを呼吸で補う、深く大きな呼吸です。糖尿病性ケトアシドーシスや尿毒症でみられます。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸がだんだん大きくなり、小さくなって無呼吸になる周期を繰り返します。心不全や脳卒中などでみられます。"
+     }
+    ],
+    "key_points": [
+     "代謝性アシドーシス（糖尿病性ケトアシドーシス、尿毒症）ではKussmaul呼吸。",
+     "Cheyne-Stokesは「漸増・漸減と無呼吸の周期」、Biotは「不規則と突然の無呼吸」。",
+     "起坐呼吸は姿勢で楽になる呼吸困難で、左心不全が代表。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病性ケトアシドーシスの症状",
+     "note": "高血糖の症状に加え、吐き気、嘔吐、腹痛（とくに子ども）、脱水による血圧低下や頻脈、アセトンによる甘酸っぱい息がみられます。強い眠気は重くなっているサインです。",
+     "reference": "MSD Manual Professional（本文を確認）https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka"
+    },
+    {
+     "topic": "Biot呼吸の定義",
+     "note": "深さがばらつく呼吸に、予測できない無呼吸がはさまる呼吸で、漸増・漸減がない点がCheyne-Stokesと違います。失調性呼吸と同じ意味で使われることもあり、用語は資料でそろっていません。",
+     "reference": "Badr El Din S ほか Cureus 2026 症例報告（PubMed Centralで本文を確認）https://doi.org/10.7759/cureus.113465"
+    },
+    {
+     "topic": "呼吸と酸塩基平衡",
+     "note": "血液の二酸化炭素が減ると、pHはアルカリ側に動きます。代謝性アシドーシスで呼吸が深くなるのは、この性質を使った補正（呼吸性代償）です。",
+     "reference": "OTカコモン https://st-toolbox.com/ot-kakomon/q/52-B032 ／ MSD Manual https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou31-35national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B032",
+     "title": "第52回作業療法士国家試験 午後第32問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1132",
+     "title": "第52回作業療法士国家試験 午後32（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka",
+     "title": "Diabetic Ketoacidosis（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.7759/cureus.113465",
+     "title": "A Case Report on Biot's Breathing（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "BiotとCheyne-Stokesはどちらも無呼吸が入ります。規則的な波のように大きさが変わればCheyne-Stokes、不規則ならBiotです。",
+   "memory_tip": "「酸を息で吐き出すために、深く大きく」がKussmaul呼吸です。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "呼吸リハビリテーション／排痰法",
+    "作業療法治療学／各種手技の区別"
+   ],
+   "stem": "排痰法はどれか。2つ選べ。",
+   "choices": [
+    "Mendelsohn手技",
+    "体位ドレナージ",
+    "スクイージング",
+    "口すぼめ呼吸",
+    "Jakobson法"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は2の体位ドレナージと3のスクイージング。どちらも、気道にたまった痰を中枢の太い気道へ移して出しやすくする方法です。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "メンデルソン手技は嚥下の訓練法です。喉頭が最も上がった位置で数秒保ち、喉頭の挙上や食道の入口の開きを助けます。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "痰がたまった部分が上になる姿勢をとり、重力で痰を中枢の気道へ流します。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "痰がたまった部位の胸郭を、息を吐くのに合わせて圧迫し、痰を中枢側へ移します。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "口をすぼめてゆっくり吐く呼吸法です。息切れを和らげるのが主な目的で、慢性閉塞性肺疾患などで使います。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Jacobson（ヤコブソン）の漸進的筋弛緩法で、筋に力を入れてから緩めることを繰り返すリラクセーション法です。"
+     }
+    ],
+    "key_points": [
+     "排痰法の例は、体位ドレナージ、スクイージング、ハフィング。",
+     "口すぼめ呼吸は呼吸法、メンデルソン手技は嚥下訓練、Jacobson法はリラクセーション。",
+     "体位ドレナージは「痰のある場所を上にする」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ハフィング（強制呼出）",
+     "note": "深く息を吸ってから、「ハッ」と強く吐いて痰を移動させる方法です。座位や横向きで行え、手で胸を圧迫して助けることもあります。",
+     "reference": "環境再生保全機構『上手に痰を出す方法』 https://www.erca.go.jp/yobou/zensoku/copd/sputum/03.html ／ 日本摂食・嚥下リハビリテーション学会『訓練法のまとめ（2014版）』https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf（本文を確認）"
+    },
+    {
+     "topic": "口すぼめ呼吸のやり方",
+     "note": "口を軽くすぼめてゆっくり吐き、吐く時間が吸う時間の約2倍になるようにします。すぼめ方が強すぎると腹筋が緊張し、かえって息苦しくなることがあります。",
+     "reference": "環境再生保全機構（本文を確認）https://www.erca.go.jp/yobou/zensoku/copd/effective/03.html"
+    },
+    {
+     "topic": "スクイージングの根拠には限界もある",
+     "note": "人工呼吸中の患者31人の無作為化交差試験では、気管吸引の前に胸郭圧迫を加えても、痰の除去量や酸素化に有意な差はありませんでした。対象を絞らない集団での結果で、すべての場面には当てはめられません。",
+     "reference": "Unoki T ほか Respir Care 2005（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/16253149/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou31-35national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B033",
+     "title": "第52回作業療法士国家試験 午後第33問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1133",
+     "title": "第52回作業療法士国家試験 午後33（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf",
+     "title": "訓練法のまとめ（2014版）（日本摂食・嚥下リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/effective/03.html",
+     "title": "口すぼめ呼吸（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/sputum/03.html",
+     "title": "上手に痰を出す方法（環境再生保全機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "口すぼめ呼吸は呼吸リハビリでよく出るため選びたくなりますが、痰を出す手技ではなく呼吸のしかたの練習です。",
+   "memory_tip": "手技の名前は「何を助けるか」で分けます。痰（体位ドレナージ・スクイージング）、息切れ（口すぼめ呼吸）、飲み込み（メンデルソン）、緊張をほぐす（Jacobson）。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "作業療法治療学／神経生理学的アプローチ（促通法）"
+   ],
+   "stem": "感覚受容器の刺激の対象が主に皮膚である促通法はどれか。",
+   "choices": [
+    "Brunnstrom法",
+    "Bobath法",
+    "Rood法",
+    "Fay法",
+    "PNF"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3のRood法。ブラッシングやアイシング、軽くなでる・たたくといった皮膚への刺激で感覚受容器を働かせ、筋の活動を促したり抑えたりします。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Brunnstrom法は、片麻痺の回復段階に合わせ、共同運動・連合反応・反射を利用して運動を引き出す方法です。主な対象を皮膚に絞ったものではありません。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Bobath法は神経発達学的な考えで、ハンドリングにより異常な姿勢反射や筋緊張を抑え、正常な姿勢反応と運動を促します。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "皮膚への刺激（ブラッシング、アイシング、触刺激など）を中心に、筋活動を促通・抑制します。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Fay法は、はう動きから立って歩くまでの系統発生的な運動パターンを使う方法です。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "PNFは固有受容性神経筋促通法で、主な刺激の対象は筋・腱・関節などの固有受容器です。伸張、抵抗、関節の圧縮・牽引などを使います。"
+     }
+    ],
+    "key_points": [
+     "Rood法は皮膚刺激（ブラッシング・アイシング）。",
+     "PNFは固有受容器の刺激と、対角線・らせんの運動パターン。",
+     "Brunnstromは共同運動と回復段階、Bobathは姿勢反応と抑制、Fayは系統発生。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "固有受容器の種類",
+     "note": "固有受容器には、筋紡錘（筋の長さの変化）、ゴルジ腱器官（腱の張力）、関節の受容器などがあります。PNFはこれらへの刺激を主に使います。",
+     "reference": "明日へブログ https://asitahe.com/52sagyou31-35national-examanation-pm/ ／ フィジスタ https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1134"
+    },
+    {
+     "topic": "Brunnstrom法の考え方",
+     "note": "脳卒中の片麻痺は、弛緩から共同運動を経て、分離した動きへ回復するという段階づけで捉えます。段階に合わせて訓練の内容を選びます。",
+     "reference": "OTカコモン https://st-toolbox.com/ot-kakomon/q/52-B034 ／ 明日へブログ https://asitahe.com/52sagyou31-35national-examanation-pm/"
+    },
+    {
+     "topic": "Fay法の順序",
+     "note": "腹ばい（同じ側の手足を使う型、反対側を使う型）、四つ這い、立って歩く、という順に進めます。小児の訓練に応用されてきました。",
+     "reference": "明日へブログ https://asitahe.com/52sagyou31-35national-examanation-pm/ ／ フィジスタ https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1134"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou31-35national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B034",
+     "title": "第52回作業療法士国家試験 午後第34問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1134",
+     "title": "第52回作業療法士国家試験 午後34（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "PNFも「感覚受容器を刺激する促通法」ですが、対象は皮膚ではなく固有受容器が中心です。Rood法も圧迫やタッピングを使いますが、問題文の「主に皮膚」で選びます。",
+   "memory_tip": "「Roodはこする・冷やす（皮膚）」「PNFは引っぱる・抵抗（筋と関節）」と対にします。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "作業療法治療学／頸髄損傷の急性期リハビリテーション",
+    "運動学／肩甲帯と頸椎"
+   ],
+   "stem": "頸椎に不安定性のある急性期頸髄損傷の関節可動域訓練で角度を制限する関節はどれか。",
+   "choices": [
+    "肩関節",
+    "手関節",
+    "股関節",
+    "膝関節",
+    "足関節"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の肩関節。肩を大きく動かすと肩甲骨も動き、肩甲骨と頸椎をつなぐ筋を介して、不安定な頸椎に力が伝わるおそれがあります。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "大きな屈曲・外転では肩甲骨が動き、僧帽筋や肩甲挙筋を通じて頸椎が引っぱられるため、角度を制限します。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手関節は頸椎から遠く、動かしても頸椎に力が伝わりにくいため、拘縮予防のために動かします。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股関節は、頸椎の不安定性を理由に角度を制限する関節としては挙げられません。拘縮予防のために動かします。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝関節の運動は頸椎に影響しにくく、制限の対象ではありません。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節も制限の対象ではありません。尖足などの拘縮を防ぐために動かします。"
+     }
+    ],
+    "key_points": [
+     "頸椎が不安定な急性期は、肩の大きな屈曲・外転を制限する。",
+     "理由は、肩甲骨の動きが僧帽筋・肩甲挙筋を介して頸椎に伝わるから。",
+     "他の関節は、拘縮予防のため早くから動かす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲骨と頸椎をつなぐ筋",
+     "note": "僧帽筋の上部は後頭部や頸部から鎖骨・肩甲骨へ、肩甲挙筋は上位の頸椎から肩甲骨へ付きます。肩甲骨が大きく動くと、これらの筋を通じて頸椎にも張力がかかります。",
+     "reference": "OTカコモン https://st-toolbox.com/ot-kakomon/q/52-B035 ／ 明日へブログ https://asitahe.com/52sagyou31-35national-examanation-pm/"
+    },
+    {
+     "topic": "頸部の固定装具",
+     "note": "頸椎が不安定な時期は、フィラデルフィアカラーやSOMI装具などで頸部を固定します。体位を変えるときも、頸部が動かないように配慮します。",
+     "reference": "明日へブログ https://asitahe.com/52sagyou31-35national-examanation-pm/ ／ フィジスタ https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1135"
+    },
+    {
+     "topic": "上肢の運動と脊柱への負荷",
+     "note": "対麻痺・四肢麻痺の患者で腰の椎間板内圧を測った古い研究では、重りを持つ肩の屈曲運動は、同じ負荷の外転運動より内圧を大きく上げました。腰椎での測定で、頸椎の数値ではありません。",
+     "reference": "Hein-Sørensen O ほか Scand J Rehabil Med 1979（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/419393/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou31-35national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B035",
+     "title": "第52回作業療法士国家試験 午後第35問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1135",
+     "title": "第52回作業療法士国家試験 午後35（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "手関節は「頸髄損傷で大事な関節」なので選びたくなりますが、問われているのは頸椎の安定性への影響です。胸腰椎の損傷で注意する関節とは分けて考えます。実際の制限角度は主治医の指示に従います。",
+   "memory_tip": "「背骨の壊れた場所に近い大きな関節ほど、力が伝わる」と考えます。頸椎なら肩です。"
+  }
+ ]
+}

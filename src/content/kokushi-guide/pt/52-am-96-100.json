@@ -1,0 +1,513 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／気分障害",
+    "臨床心理学／うつ病と双極性障害"
+   ],
+   "stem": "双極性障害と比較した場合のうつ病の特徴はどれか。",
+   "choices": [
+    "有病率が低い。",
+    "平均初発年齢が低い。",
+    "有病率の男女差が小さい。",
+    "一卵性双生児の罹患一致率が低い。",
+    "状況要因が誘因となって発症することが少ない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。双極性障害は遺伝の関与がとくに大きく、うつ病はそれより小さい。そのため、一卵性双生児が2人とも発症する割合（一致率）は、うつ病のほうが低い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "うつ病はよくみられる病気で、有病率は双極性障害より高い。10か国の調査でも、双極性障害の生涯有病率は0.3～1.5%で、多くの国でうつ病のほうがはるかに高かった。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "初めて発症する年齢は、双極性障害のほうが低い（若い）。10か国の調査では、双極性障害はうつ病より平均で約6年早かった。うつ病の特徴は「初発年齢が高い」である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "うつ病は女性に多く、男女差が大きい（目安は女性が男性の約2倍）。男女差がほとんどないのは双極性障害である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "遺伝の影響の大きさ（遺伝率）は、ある研究では双極性障害が約85%、うつ病の双生児研究のまとめでは約37%と報告されている。一卵性双生児の一致率も、うつ病のほうが低い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "うつ病は、身近な人との死別、病気、失業などのストレスになる出来事が、発症のきっかけになることが多い。「少ない」は逆。"
+     }
+    ],
+    "key_points": [
+     "うつ病は双極性障害に比べて、有病率が高い・女性に多い・初発年齢が高い。",
+     "双極性障害は遺伝の関与が大きく、男女差が小さく、若く発症しやすい。",
+     "うつ病はライフイベント（状況要因）が誘因になりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "疫学の比較（10か国調査）",
+     "note": "約3万8千人の地域調査では、うつ病はどの国でも女性に多かった。双極性障害は男女比がほぼ同じで、初発は平均約6年早かった。有病率の数値は国によって大きく違うので、大小関係で覚える。",
+     "reference": "Weissman MM, et al. JAMA 1996（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/8656541/"
+    },
+    {
+     "topic": "双生児研究と遺伝率",
+     "note": "一卵性双生児は遺伝子がほぼ同じなので、一致率が高いほど遺伝の影響が大きいと考える。フィンランドの調査では、双極I型の一致率は一卵性43%、二卵性6%だった（対象は少なく幅が大きい）。一卵性でも100%ではないので、環境の影響もある。",
+     "reference": "Kieseppä T, et al. Am J Psychiatry 2004 https://doi.org/10.1176/ajp.161.10.1814、McGuffin P, et al. Arch Gen Psychiatry 2003 https://doi.org/10.1001/archpsyc.60.5.497（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "ストレスになる出来事とうつ病",
+     "note": "女性の双生児を1年追った研究では、強いストレスになる出来事があった月は、うつ病が始まる見込みが高かった。ただし関連の一部は、もともと発症しやすい人が負担の大きい状況に置かれやすいためとも考えられている。",
+     "reference": "Kendler KS, et al. Am J Psychiatry 1999（要約のみ確認）https://doi.org/10.1176/ajp.156.6.837"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku96-100national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A096",
+     "title": "第52回PT国試 午前第96問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8656541/",
+     "title": "Cross-national epidemiology of major depression and bipolar disorder（JAMA 1996、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/archpsyc.60.5.497",
+     "title": "The heritability of bipolar affective disorder（2003、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1176/appi.ajp.157.10.1552",
+     "title": "Genetic epidemiology of major depression（2000、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1176/ajp.161.10.1814",
+     "title": "High concordance of bipolar I disorder in twins（2004、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1176/ajp.156.6.837",
+     "title": "Stressful life events and onset of major depression（1999、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「双極性障害と比較した場合の、うつ病の特徴」を問う文。主語を双極性障害と取り違えると、答えが逆になる。",
+   "memory_tip": "「若く・男女同じくらい・遺伝が強い」が双極性障害。うつ病はその反対、と対にして覚える。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "小児科学／自閉症",
+    "精神医学／神経発達症"
+   ],
+   "stem": "小児自閉症について正しいのはどれか。",
+   "choices": [
+    "学童期に発症する。",
+    "脊椎変形を生じる。",
+    "女児より男児に多く出現する。",
+    "精神遅滞を伴うことは稀である。",
+    "大部分の症例でてんかんを認める。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。小児自閉症は男児に多い。3歳以前に現れ、対人関係、コミュニケーション、限られた反復的な行動の3つの面に特徴がみられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小児自閉症は、3歳より前に発達の偏りや遅れが現れることが診断の条件。学童期に発症するのではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊椎変形は自閉症の特徴ではない。側弯が目立ちやすいものとしては、別の疾患のRett症候群がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "男児に多く、男女比はおよそ3～4対1とされる。米国の2022年の調査（8歳児の自閉スペクトラム症）でも3.4対1だった。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "知的な遅れ（精神遅滞、現在の用語では知的発達症）を伴うことは珍しくない。割合は資料で大きく違い、約8割とする解説もあるが、米国の2022年の調査では自閉スペクトラム症の8歳児の約4割だった。いずれにしても「稀」ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "てんかんは一般より合併しやすいが、大部分ではない。研究をまとめた報告では、知的な遅れがある場合で約22%、ない場合で約8%だった。"
+     }
+    ],
+    "key_points": [
+     "3歳以前に現れる。",
+     "男児に多い（およそ3～4対1）。",
+     "知的な遅れやてんかんを合併することがあるが、てんかんは一部にとどまる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小児自閉症と自閉スペクトラム症",
+     "note": "小児自閉症はICD-10の分類名で、対人関係、コミュニケーション、限局した反復的行動の3領域の特徴と、3歳以前の発現で定義される。現在は、より幅の広い「自閉スペクトラム症」という呼び方が使われる。分類が違うと、合併の割合の数字も変わる。",
+     "reference": "WHO ICD-10 F84.0 https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F84.0"
+    },
+    {
+     "topic": "てんかんの合併と知的な遅れ",
+     "note": "自閉症のてんかん合併は、知的な遅れがあるほど多い。女性のほうが合併しやすいという結果もある。支援の場面では、発作の既往を確認しておくことが大切である。",
+     "reference": "Amiet C, et al. Biol Psychiatry 2008（要約のみ確認）https://doi.org/10.1016/j.biopsych.2008.04.030"
+    },
+    {
+     "topic": "Rett症候群との区別",
+     "note": "Rett症候群は主に女児にみられ、多くはMECP2遺伝子の変化が原因。手もみのような常同運動、手の機能の低下、側弯、てんかんなどが問題になる。自閉症が男児に多いのと対照的である。",
+     "reference": "Vilvarajan S, et al. Genes 2023 https://doi.org/10.3390/genes14081607、Neul JL, et al. Ann Neurol 2010 https://doi.org/10.1002/ana.22124（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku96-100national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A097",
+     "title": "第52回PT国試 午前第97問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F84.0",
+     "title": "ICD-10（2019）F84.0 小児自閉症",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm",
+     "title": "CDC MMWR Surveillance Summaries（2022年調査）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.biopsych.2008.04.030",
+     "title": "Epilepsy in autism: meta-analysis（2008、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/genes14081607",
+     "title": "Multidisciplinary Management of Rett Syndrome（2023、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4と5は割合の言い方が決め手。知的な遅れは「稀ではない」、てんかんは「大部分ではない」。",
+   "memory_tip": "男児・3歳まで・3つの特徴、とまとめる。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／アルコール関連障害",
+    "内科学／アルコール離脱"
+   ],
+   "stem": "アルコールの離脱症候群はどれか。2つ選べ。",
+   "choices": [
+    "病的酩酊",
+    "けいれん発作",
+    "複雑酩酊",
+    "振戦せん妄",
+    "Wernicke脳症"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。離脱症候群は、長く大量に飲んでいた人が、飲むのをやめたり減らしたりしたときに起こる症状。けいれん発作と振戦せん妄がこれにあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "病的酩酊は、飲んでいる最中に起こる異常な酔い方（強い意識の障害と、後の健忘）。やめたときの症状ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "離脱けいれん。全身のけいれん発作で、飲酒をやめてからおよそ6～48時間に起こりやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "複雑酩酊は、飲酒中に興奮が強く長く続く酔い方。離脱症状ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "振戦せん妄は重い離脱症状。飲酒をやめて48～72時間ごろに始まりやすく、意識の混乱、ふるえ、幻視、発汗や頻脈などがみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Wernicke脳症は、ビタミンB1（チアミン）の欠乏で起こる脳の障害。大量飲酒者に多いが、離脱症状ではない。"
+     }
+    ],
+    "key_points": [
+     "酩酊の異常（病的酩酊・複雑酩酊）は「飲んでいる時」、離脱症状は「やめた後」。",
+     "離脱けいれんは早め（約6～48時間）、振戦せん妄は遅め（約48～72時間）。",
+     "Wernicke脳症はビタミンB1欠乏。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "離脱症状の時間経過",
+     "note": "やめて数時間で、ふるえ、不安、発汗などの軽い症状が出始める。幻覚が主で意識は保たれるアルコール幻覚症は12～24時間ごろ。意識の混乱を伴う振戦せん妄は、その後に起こる。",
+     "reference": "MSD Manual Professional（Alcohol Toxicity and Withdrawal）https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal"
+    },
+    {
+     "topic": "Wernicke脳症とKorsakoff症候群",
+     "note": "Wernicke脳症の主な症状は、意識の混乱、眼球運動の異常（眼振や外転神経麻痺など）、歩行の失調。治療が遅れると、記憶の障害が目立つKorsakoff症候群に進むことがある。ビタミンB1が足りない人に糖だけを与えると、発症のきっかけになりうる。",
+     "reference": "MSD Manual Professional（Wernicke Encephalopathy）https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/wernicke-encephalopathy"
+    },
+    {
+     "topic": "異常酩酊の分け方",
+     "note": "国試では、酩酊を単純酩酊と異常酩酊に分け、異常酩酊をさらに複雑酩酊と病的酩酊に分ける整理がよく使われる。複雑酩酊は興奮の程度や長さが目立つもの、病的酩酊は意識の質が大きく変わるもの、と区別する。",
+     "reference": "PTカコモン 第52回午前第98問 https://st-toolbox.com/pt-kakomon/q/52-A098"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku96-100national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A098",
+     "title": "第52回PT国試 午前第98問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal",
+     "title": "MSD Manual Professional: Alcohol Toxicity and Withdrawal",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/wernicke-encephalopathy",
+     "title": "MSD Manual Professional: Wernicke Encephalopathy",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Wernicke脳症はアルコールと関係が深いので選びたくなるが、原因は栄養の欠乏で、離脱ではない。",
+   "memory_tip": "「いつ起こるか」で分ける。飲んでいる時、やめた後、栄養不足の3つ。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／摂食障害",
+    "臨床心理学／神経性大食症"
+   ],
+   "stem": "神経性大食症について正しいのはどれか。",
+   "choices": [
+    "女性より男性に多い。",
+    "高カリウム血症がみられる。",
+    "神経性無食欲症からの移行はない。",
+    "カロリーの低いものを過食することが多い。",
+    "代償行動で最も多いのは自己誘発性嘔吐である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。神経性大食症（神経性過食症）は、むちゃ食いと、体重が増えないようにする代償行動をくり返す。代償行動で最も多いとされるのは、自分で吐くこと（自己誘発性嘔吐）である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多い。生涯にかかる割合は、女性で約0.5%、男性で約0.1%とする資料がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "嘔吐や下剤の使いすぎでカリウムが失われるため、問題になるのは低カリウム血症である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "神経性無食欲症（神経性やせ症）から移ることはある。女性を7年追った研究では、無食欲症の約3分の1が過食症へ移った（その後また戻ることも多い）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "むちゃ食いでは、甘いものや脂肪の多いものなど、高カロリーの食品を大量に食べることが多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "過食の後の代償行動には、嘔吐、下剤や利尿薬の乱用、絶食、過度の運動がある。国試では、このうち自己誘発性嘔吐が最も多いと扱う。"
+     }
+    ],
+    "key_points": [
+     "若い女性に多い。",
+     "嘔吐・下剤で低カリウム血症。",
+     "無食欲症から移行することがある。",
+     "代償行動は自己誘発性嘔吐が最多。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嘔吐をくり返すと出やすい所見",
+     "note": "歯のエナメル質が溶ける、唾液腺（耳下腺）が痛みなく腫れる、食道の炎症などがある。手の甲の吐きだこも手がかりになる。体重は正常かそれ以上のことが多く、見た目だけでは気づきにくい。",
+     "reference": "MSD Manual Professional（Bulimia Nervosa）https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/bulimia-nervosa"
+    },
+    {
+     "topic": "神経性無食欲症との違い",
+     "note": "一番の違いは体重で、無食欲症は明らかな低体重、大食症は正常かそれ以上のことが多い。無食欲症にも過食や嘔吐をするタイプがあるので、嘔吐の有無だけでは区別できない。",
+     "reference": "MSD Manual Professional https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/bulimia-nervosa、Eddy KT, et al. Am J Psychiatry 2008（要約のみ確認）https://doi.org/10.1176/appi.ajp.2007.07060951"
+    },
+    {
+     "topic": "診断名の移り変わり（クロスオーバー）",
+     "note": "同じ研究では、無食欲症の「制限するタイプ」と「過食・排出するタイプ」の間の移り変わりは半数を超えた。一方、大食症から無食欲症へ移る人は少なかった。",
+     "reference": "Eddy KT, et al. Am J Psychiatry 2008（要約のみ確認）https://doi.org/10.1176/appi.ajp.2007.07060951"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku96-100national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A099",
+     "title": "第52回PT国試 午前第99問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/bulimia-nervosa",
+     "title": "MSD Manual Professional: Bulimia Nervosa",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1176/appi.ajp.2007.07060951",
+     "title": "Diagnostic crossover in anorexia nervosa and bulimia nervosa（2008、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "無食欲症と大食症はまったく別で行き来しない、と考えると選択肢3で迷う。経過の中で移ることがある。",
+   "memory_tip": "吐く → カリウムが出ていく → 低カリウム、と流れで覚える。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "リハビリテーション／心理社会的治療"
+   ],
+   "stem": "再発に高EE〈Expressed Emotion〉が深く関与している統合失調症患者の治療に有効なのはどれか。",
+   "choices": [
+    "自律訓練法",
+    "認知行動療法",
+    "生活技能訓練",
+    "家族心理教育",
+    "レクリエーション"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。EE（感情表出）は、家族が本人に向ける批判、敵意、感情的な巻き込まれすぎをみる指標で、高いと再発しやすい。要因が家族の関わり方にあるので、家族に働きかける家族心理教育を選ぶ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "自律訓練法は、自己暗示で心身の緊張をゆるめるリラクセーション法。家族の関わり方には働きかけない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "認知行動療法は、本人の考え方や行動に働きかける治療。統合失調症にも使われることがあるが、家族の高EEを直接下げる方法ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "生活技能訓練（SST）は、本人の対人技能や生活技能を練習する方法。家族のEEへの介入が中心ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "病気や再発のサイン、接し方を家族が学び、負担を減らす支援。研究のまとめでは、家族への介入で再発が減り、家族のEEも下がる傾向が示されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レクリエーションは、気分転換や交流、生活リズムづくりに役立つ活動。高EEへの直接の治療ではない。"
+     }
+    ],
+    "key_points": [
+     "高EE＝批判的な言葉、敵意、情緒的な巻き込まれすぎ。",
+     "高EEは統合失調症の再発を予測する。",
+     "対応は家族心理教育（対象は家族）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "EEの中身",
+     "note": "EEは家族の面接などから評価し、高EEかどうかは主に批判、敵意、巻き込まれすぎで判断する。家族を責めるための言葉ではなく、支援が必要なサインとして理解する。",
+     "reference": "Pharoah F, et al. Cochrane Database Syst Rev 2010（要約のみ確認）https://doi.org/10.1002/14651858.CD000088.pub2"
+    },
+    {
+     "topic": "家族介入の効果と限界",
+     "note": "53の比較試験をまとめた報告では、家族への介入で再発が減る可能性があり、入院の減少や服薬の継続にも役立つ可能性が示された。ただし研究の質が十分でないものがあり、効果は大きめに出ているかもしれないとされる。",
+     "reference": "同上 https://doi.org/10.1002/14651858.CD000088.pub2"
+    },
+    {
+     "topic": "EEは統合失調症だけではない",
+     "note": "27の研究をまとめた報告で、EEは統合失調症の再発を確かに予測し、とくに経過の長い人で関連が強かった。気分障害や摂食障害では、関連がさらに強かった。",
+     "reference": "Butzlaff RL, Hooley JM. Arch Gen Psychiatry 1998（要約のみ確認）https://doi.org/10.1001/archpsyc.55.6.547"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku96-100national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A100",
+     "title": "第52回PT国試 午前第100問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD000088.pub2",
+     "title": "Family intervention for schizophrenia（Cochrane 2010、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/archpsyc.55.6.547",
+     "title": "Expressed emotion and psychiatric relapse: a meta-analysis（1998、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "SSTや認知行動療法も統合失調症で使われるが、この問題は「高EEが再発に関与」と指定している。働きかける相手が本人か家族かで選ぶ。",
+   "memory_tip": "EEは家族の問題として出る → 治療も家族へ。"
+  }
+ ]
+}

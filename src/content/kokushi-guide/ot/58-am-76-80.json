@@ -1,0 +1,561 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／貧血",
+    "栄養学／ビタミン欠乏症"
+   ],
+   "stem": "胃全摘出術後の巨赤芽球性貧血で欠乏する栄養素はどれか。",
+   "choices": [
+    "ニコチン酸",
+    "ビタミンA",
+    "ビタミンB₁",
+    "ビタミンB₁₂",
+    "ビタミンC"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4（ビタミンB₁₂）。ビタミンB₁₂は、胃の壁細胞が出す内因子とくっついて、小腸の終わり（回腸末端）で吸収される。胃を全部とると内因子が作られなくなり、B₁₂が吸収できず、DNAの合成がうまくいかなくなって、大きく未熟な赤血球が出る巨赤芽球性貧血になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ニコチン酸（ナイアシン）が不足すると、ペラグラになる。皮膚炎・下痢・認知機能の低下（認知症）が特徴で、巨赤芽球性貧血の原因ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ビタミンAが不足すると、暗い所で見えにくくなる夜盲症や、結膜・角膜の乾燥（眼球乾燥症）が起こる。胃の切除と内因子の関係もない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンB₁が不足すると、脚気（末梢神経障害や心不全）や、Wernicke脳症・Korsakoff症候群が起こる。貧血の型として問われるのはB₁ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "B₁₂の吸収には胃の壁細胞が出す内因子が必要で、吸収の場所は回腸末端。胃全摘後は内因子がなくなるため吸収できず、巨赤芽球性貧血になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンCが不足すると、コラーゲンがうまく作られず、歯ぐきの出血や皮下出血、傷の治りにくさなどの壊血病が起こる。"
+     }
+    ],
+    "key_points": [
+     "ビタミンB₁₂は「胃の内因子」＋「回腸末端」で吸収される。胃全摘・回腸の切除はどちらもB₁₂欠乏の原因になる。",
+     "巨赤芽球性貧血の原因は、ビタミンB₁₂欠乏と葉酸欠乏の2つ。",
+     "B₁₂欠乏は、貧血だけでなく、位置覚・振動覚の低下などの神経症状も起こしうる（貧血がなくても出ることがある）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンB₁₂の吸収のしくみ",
+     "note": "食べ物のB₁₂は、胃の壁細胞が出す内因子と結合し、回腸末端で吸収される。そのため、胃の手術（胃切除・胃バイパス）や回腸の病気・切除で欠乏が起こる。肝臓に多く蓄えられているので、摂取が止まってもすぐには不足せず、時間がたってから症状が出てくる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin B12 Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency（本文を確認）"
+    },
+    {
+     "topic": "B₁₂欠乏の神経症状",
+     "note": "B₁₂欠乏では、早いうちから位置覚・振動覚の低下、軽い筋力低下、反射の低下が出ることがあり、進むと痙性や運動失調も起こりうる。神経症状は貧血と関係なく出ることがあり、長く続くと元に戻りにくくなる。リハビリの場面では、胃切除の既往としびれ・ふらつきが結びつくことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin B12 Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency（本文を確認）"
+    },
+    {
+     "topic": "ビタミン欠乏症の組み合わせ",
+     "note": "ナイアシン欠乏＝ペラグラ（皮膚炎・下痢・認知症）、ビタミンA欠乏＝夜盲症・眼球乾燥症、ビタミンB₁欠乏＝脚気・Wernicke脳症・Korsakoff症候群、ビタミンC欠乏＝壊血病（毛細血管がもろくなり出血）。国試では、ビタミン名と欠乏症の組み合わせがよく問われる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Niacin Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/niacin-deficiency ／ Vitamin A Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency ／ Thiamin Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency ／ Vitamin C Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-c-deficiency（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通問題 午前76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A076",
+     "title": "第58回 午前76（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2278",
+     "title": "第58回作業療法士国家試験 午前76｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+     "title": "Vitamin B12 Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+     "title": "Thiamin Deficiency ほか Niacin・Vitamin A・Vitamin C の各ページ（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胃を切ったら鉄が吸収しにくくなる」（鉄欠乏性貧血）と混同しやすい。問題文が「巨赤芽球性」と貧血の型を指定しているので、B₁₂（または葉酸）を選ぶ。ビタミンB群の数字（B₁とB₁₂）の取り違えにも注意。",
+   "memory_tip": "胃（内因子）→回腸（吸収）の通り道で考える。胃をとる＝内因子がない＝B₁₂が入らない＝巨赤芽球性貧血、と一本の線でつなぐ。ほかのビタミンは「欠乏症の名前」と組で整理する（ナイアシン＝ペラグラ、A＝夜盲症、B₁＝脚気・Wernicke脳症、C＝壊血病）。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "神経内科学／末梢神経障害",
+    "神経内科学／脱髄疾患"
+   ],
+   "stem": "末梢神経の脱髄がみられるのはどれか。",
+   "choices": [
+    "多発性硬化症",
+    "de Quervain病",
+    "進行性核上性麻痺",
+    "腰部脊柱管狭窄症",
+    "Guillain-Barré症候群"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5（Guillain-Barré症候群）。感染のあとなどに免疫のしくみが末梢神経を攻撃する急性の病気で、典型的な型では末梢神経の髄鞘が壊れる（脱髄）。多発性硬化症も脱髄だが、場所は中枢神経なので×。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "多発性硬化症は脱髄疾患だが、脱髄が起こるのは脳・脊髄・視神経などの中枢神経。問題は「末梢神経の」脱髄を問うているので当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "de Quervain病は、手首の親指側（手背第1区画）で、短母指伸筋腱と長母指外転筋腱が通る腱鞘に起こる腱鞘炎。神経の病気ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "進行性核上性麻痺は、大脳基底核・脳幹・小脳の神経細胞が減っていく神経変性疾患で、タウの蓄積がみられる。脱髄の病気ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腰部脊柱管狭窄症は、背骨の変性などで腰の脊柱管が狭くなり、馬尾や神経根が圧迫される病気。症状は圧迫によるもので、脱髄疾患ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Guillain-Barré症候群は、急性に起こる免疫介在性の多発根神経炎で、末梢神経が障害される。代表的な型（急性炎症性脱髄性多発ニューロパチー）では末梢神経の脱髄が起こる。なお、軸索が障害される型もある。"
+     }
+    ],
+    "key_points": [
+     "脱髄の場所で分ける：中枢神経の脱髄＝多発性硬化症、末梢神経の脱髄＝Guillain-Barré症候群（ほかに慢性型のCIDPなど）。",
+     "Guillain-Barré症候群は、多くは発症前4週以内の感染のあとに起こり、両側の弛緩性麻痺、腱反射の消失、髄液の蛋白細胞解離が特徴。",
+     "Guillain-Barré症候群には脱髄型と軸索型がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Guillain-Barré症候群の特徴",
+     "note": "多くは発症前4週以内に上気道感染や下痢などの先行感染があり、両側性の弛緩性運動麻痺、腱反射の消失、比較的軽い感覚障害がみられる。経過は単相性で、4週以内に症状がピークに達し、その後よくなっていくことが多い。以前は脱髄型（AIDP）と考えられていたが、軸索型（AMAN など）があることも分かっている。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」Ⅰ-01 総論 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "髄液の蛋白細胞解離と急性期の注意",
+     "note": "髄液の蛋白が増えているのに細胞数は正常、という所見を蛋白細胞解離という。発症から1週間ほどたたないと出ないこともある。重症例では呼吸筋の麻痺で人工呼吸が必要になることがあり、急性期は呼吸機能の確認が重要とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Guillain-Barré Syndrome (GBS)」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barré-syndrome-gbs（本文を確認）"
+    },
+    {
+     "topic": "多発性硬化症（中枢神経の脱髄）",
+     "note": "中枢神経のあちこちに炎症による脱髄がまだらにでき、再発をくり返す。視神経（視力低下）、脳幹（複視・眼振）、小脳（失調）、脊髄（帯状のしびれ・排尿障害）など、病変の場所で症状が変わる。体温が上がると一時的に症状が悪くなるUhthoff現象がある。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎（指定難病13）」https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通問題 午前76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A077",
+     "title": "第58回 午前77（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2279",
+     "title": "第58回作業療法士国家試験 午前77｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 Ⅰ-01 総論（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barré-syndrome-gbs",
+     "title": "Guillain-Barré Syndrome (GBS)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4114",
+     "title": "進行性核上性麻痺（指定難病5）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/de_quervain_disease.html",
+     "title": "ドケルバン病（狭窄性腱鞘炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis",
+     "title": "Lumbar Spinal Stenosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱髄」という言葉だけで多発性硬化症を選ばないこと。問題文の「末梢神経の」が決め手。進行性核上性麻痺は名前に「麻痺」とあるが、神経細胞の変性による病気。",
+   "memory_tip": "「どこの脱髄か」をセットで覚える。多発性硬化症＝中枢（脳・脊髄・視神経）、Guillain-Barré症候群＝末梢（神経根・末梢神経）。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析"
+   ],
+   "stem": "性的な欲動をコントロールするために、性的なことを理論的に分析しようとする防衛機制はどれか。",
+   "choices": [
+    "抑圧",
+    "行動化",
+    "知性化",
+    "反動形成",
+    "スプリッティング"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（知性化）。知性化は、感情や衝動を直接感じる代わりに、知識や理屈で考える問題に置き換えて、気持ちの負担を遠ざける防衛機制。性的な衝動を、性について理論的に分析することで扱おうとするのは、その典型例。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "抑圧は、受け入れがたい欲求やつらい体験を、無意識の中に押し込めて意識しないようにする働き。理論的に分析するのではなく、意識から締め出す点が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "行動化は、言葉にしたり考えたりする代わりに、無意識の衝動や葛藤を行動（問題行動）として出してしまうこと。頭で分析する知性化とは逆の方向。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "知性化は、感情や衝動を観念や専門的な話に置き換え、情緒から切り離す機制。Anna Freudは思春期の知性化を取り上げ、この時期の衝動の扱い方として比較的ふつうに見られるものと考えた。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反動形成は、受け入れがたい衝動を抑え、意識や行動では正反対の態度をとること（例：好きな相手にわざと冷たくする）。分析するのではなく、反対の振る舞いになる点が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スプリッティング（分裂）は、自分や相手を「全部よい」「全部悪い」に分けてとらえ、両面を一つにまとめられない機制。境界性パーソナリティ障害でよく取り上げられる。"
+     }
+    ],
+    "key_points": [
+     "知性化＝感情を理屈・知識の問題に置き換える。「理論的に分析」「専門用語で語る」がキーワード。",
+     "反動形成＝正反対の行動、抑圧＝意識から締め出す、行動化＝行動で出す、スプリッティング＝白か黒かに分ける。",
+     "思春期の性的な衝動への防衛として、知性化（理屈っぽくなる）がよく例に挙がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "防衛機制の成熟度（Vaillantの分類）",
+     "note": "Vaillantは防衛機制を、精神病的・未熟・神経症的・成熟の4段階に分けた。この分類では、スプリッティングは精神病的なレベル、行動化は未熟なレベル、抑圧・反動形成・知性化は神経症的なレベルに入る。昇華やユーモアなどは成熟した防衛とされる。",
+     "reference": "Wikipedia日本語版「防衛機制」https://ja.wikipedia.org/wiki/防衛機制（本文を確認）"
+    },
+    {
+     "topic": "Anna Freudと思春期の知性化",
+     "note": "Anna Freudは『自我と防衛機制』（1937年）で「思春期の知性化」という章を設け、この時期に哲学的・知的な関心が強まることを、衝動を扱う比較的ふつうの方法とみた。知性化が心の生活全体を覆うほどになると、問題になると考えた。",
+     "reference": "Wikipedia英語版「Intellectualization」https://en.wikipedia.org/wiki/Intellectualization（本文を確認）／ APA Dictionary of Psychology「intellectualization」https://dictionary.apa.org/intellectualization（本文を確認）"
+    },
+    {
+     "topic": "よく出るほかの防衛機制",
+     "note": "Anna Freudが挙げた主要な防衛機制には、抑圧・反動形成・分裂（スプリッティング）が含まれ、知性化と行動化はその一覧には入っていない（知性化は思春期の章で別に論じられた）。国試では、短い場面の説明から機制の名前を選ばせる形が多いので、それぞれ一つずつ例を思い浮かべられるようにしておく。",
+     "reference": "Wikipedia日本語版「防衛機制」https://ja.wikipedia.org/wiki/防衛機制 ／ Wikipedia英語版「Intellectualization」https://en.wikipedia.org/wiki/Intellectualization（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通問題 午前76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A078",
+     "title": "第58回 午前78（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2280",
+     "title": "第58回作業療法士国家試験 午前78｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/防衛機制",
+     "title": "防衛機制（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intellectualization",
+     "title": "Intellectualization（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/intellectualization",
+     "title": "intellectualization（APA Dictionary of Psychology）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「コントロールする」という言葉から、抑圧や反動形成を選びたくなる。決め手は「理論的に分析する」という方法の部分。似た言葉の合理化（もっともらしい理由をつけて正当化する）とも区別する。",
+   "memory_tip": "名前どおり「知性（頭）で処理する」のが知性化。感情を頭の中の議論にすり替える、と考えると他と区別しやすい。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "人間発達学／Freudの心理性的発達論",
+    "臨床心理学／精神分析"
+   ],
+   "stem": "Freudの発達論において1 ～3歳ころはどれか。",
+   "choices": [
+    "口唇期",
+    "肛門期",
+    "性器期",
+    "潜在期",
+    "男根期"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（肛門期）。Freudの発達段階は、口唇期→肛門期→男根期→潜在期→性器期の順で、1〜3歳ころはトイレットトレーニングの時期にあたる肛門期。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "口唇期は生まれてから1歳ころ（資料により1歳半ころまで）。授乳などで口が快の中心になる時期で、1〜3歳ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肛門期は1〜3歳ころ（資料により1歳半〜3歳）。排泄をためる・出すことに関心が向き、トイレットトレーニングを通して、親の要求と自分の欲求のぶつかり合いを経験する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "性器期は思春期以降の最後の段階。他者との成熟した関係に向かう時期で、1〜3歳ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "潜在期は6歳ころ〜思春期（12歳ころ）。性的な関心が目立たなくなり、学習や友人関係にエネルギーが向く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "男根期は3〜6歳ころ（資料により3〜5歳）。性器への関心が高まり、エディプス・コンプレックスが生じる時期。"
+     }
+    ],
+    "key_points": [
+     "順番：口唇期（0〜1歳ころ）→肛門期（1〜3歳ころ）→男根期（3〜6歳ころ）→潜在期（6〜12歳ころ）→性器期（思春期以降）。",
+     "肛門期＝トイレットトレーニング、男根期＝エディプス・コンプレックス、が段階を見分ける手がかり。",
+     "年齢の区切りは資料によって少し違う（肛門期を1歳半からとする資料、1〜2歳ころとする辞典もある）。国試では順番と各段階の中心テーマで判断する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心理性的発達の5段階",
+     "note": "Freudは、性的なエネルギー（リビドー）が向かう体の部位が年齢とともに移ると考えた。口唇期は授乳と離乳、肛門期はトイレットトレーニング、男根期はエディプス・コンプレックス、潜在期は学業や友人関係、性器期は親からの自立と成熟した関係がテーマ。",
+     "reference": "Wikipedia英語版「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development（本文を確認）"
+    },
+    {
+     "topic": "肛門期の年齢は資料で幅がある",
+     "note": "多くの資料は1〜3歳ころとするが、1歳半からとする資料や、APAの辞典のように「おおよそ2年目（1〜2歳ころ）」とするものもある。いずれも口唇期の次、男根期の前という位置づけは同じ。固着すると几帳面・頑固などの「肛門性格」と結びつけて説明される。",
+     "reference": "APA Dictionary of Psychology「anal stage」https://dictionary.apa.org/anal-stage（本文を確認）／ Wikipedia英語版「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development（本文を確認）"
+    },
+    {
+     "topic": "男根期と潜在期・性器期",
+     "note": "男根期（3〜6歳ころ）は性器が関心の中心になり、男の子が母親をめぐって父親と張り合うエディプス・コンプレックスがテーマになる。潜在期（6歳〜思春期）は性的な衝動が表に出にくくなり、学校の勉強・友人・趣味にエネルギーが向く。性器期（思春期以降）は性的な関心が成熟し、親からの自立に向かう。",
+     "reference": "Wikipedia英語版「Psychosexual development」https://en.wikipedia.org/wiki/Psychosexual_development（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通問題 午前76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A079",
+     "title": "第58回 午前79（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2281",
+     "title": "第58回作業療法士国家試験 午前79｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Psychosexual_development",
+     "title": "Psychosexual development（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/anal-stage",
+     "title": "anal stage（APA Dictionary of Psychology）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「性器期」と「男根期」の名前が似ていて混同しやすい。男根期は幼児期（3〜6歳ころ）、性器期は思春期以降。また選択肢は年齢順に並んでいないので、自分で順番を並べ直してから選ぶ。",
+   "memory_tip": "体の部位が「口→おしり→性器」と上から下へ移り、潜在期でいったん休んで、思春期に性器期で完成する、という流れで覚える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "リハビリテーション概論／障害受容",
+    "臨床心理学／心理的適応過程"
+   ],
+   "stem": "障害受容に至る5つの過程において2番目に現れるのはどれか。",
+   "choices": [
+    "解決への努力期",
+    "ショック期",
+    "混乱期",
+    "受容期",
+    "否認期"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5（否認期）。国試で使われる障害受容の5段階は、ショック期→否認期→混乱期→解決への努力期→受容期の順で、2番目は否認期。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "解決への努力期は4番目。自分の努力で前に進もうとし、障害を抱えたままの生活に目を向け始める時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ショック期は1番目。受傷・発症の直後で、何が起きたのか実感がわかない時期。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "混乱期は3番目。障害が残る現実を否定できなくなり、怒り・悲しみ・抑うつなどが表に出る時期。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受容期は5番目（最後）。障害を自分の一部として受け入れ、新しい役割や生き方に価値を見いだす時期。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "否認期は2番目。障害が残るという現実を認めず、「元どおりに治る」と考えようとする時期。"
+     }
+    ],
+    "key_points": [
+     "障害受容の5段階：ショック期→否認期→混乱期→解決への努力期→受容期。",
+     "Kübler-Rossの「死の受容」5段階（否認→怒り→取引→抑うつ→受容）とは別物。混同しない。",
+     "段階は一方向に必ず進むとは限らず、行ったり来たりすることもある、と考えておく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "障害受容の段階説",
+     "note": "国試で出る5段階（ショック・否認・混乱・解決への努力・受容）は、日本のリハビリテーションで上田敏の段階説として紹介されている。各段階で関わり方が変わり、例えば混乱期は怒りや抑うつが出やすいため、感情を受け止める関わりが大切になる。",
+     "reference": "OTカコモン 第58回午前80 https://st-toolbox.com/ot-kakomon/q/58-A080（本文を確認。提唱者名はこの解説サイトのみで確認、一次文献は未確認）"
+    },
+    {
+     "topic": "Kübler-Rossの死の受容の5段階",
+     "note": "Kübler-Rossは『死ぬ瞬間（On Death and Dying）』（1969年）で、終末期の患者が自分の死を受け入れていく過程を、否認→怒り→取引→抑うつ→受容の5段階で示した。のちに遺族の悲嘆にも当てはめられた。本人も、段階は必ずしもこの順に進むものではないと述べている。",
+     "reference": "Wikipedia英語版「Five stages of grief」https://en.wikipedia.org/wiki/Five_stages_of_grief（本文を確認）"
+    },
+    {
+     "topic": "各段階の気持ちの特徴",
+     "note": "ショック期は実感がわかない時期、否認期は障害が残ることを認めず「元どおりに治る」と考える時期、混乱期は現実を否定できなくなって怒り・悲しみ・抑うつが表に出る時期、解決への努力期は自分の努力で前向きに取り組み始める時期、受容期は障害を自分の一部として受け入れる時期。段階の名前と気持ちの特徴をセットで覚えると、場面を説明する問題にも対応しやすい。",
+     "reference": "明日へブログ https://asitahe.com/58ptot76-80national-examanation-am/ ／ OTカコモン https://st-toolbox.com/ot-kakomon/q/58-A080 ／ フィジスタ https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2282（いずれも本文を確認。一次文献は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot76-80national-examanation-am/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通問題 午前76～80 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A080",
+     "title": "第58回 午前80（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2282",
+     "title": "第58回作業療法士国家試験 午前80｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Five_stages_of_grief",
+     "title": "Five stages of grief（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "Kübler-Rossの5段階は「否認」から始まるので、そちらで考えると否認が1番目になってしまう。この問題は障害受容の段階なので、最初は「ショック期」。",
+   "memory_tip": "「驚く（ショック）→認めない（否認）→乱れる（混乱）→動き出す（努力）→受け入れる（受容）」と、気持ちの流れとして並べる。"
+  }
+ ]
+}

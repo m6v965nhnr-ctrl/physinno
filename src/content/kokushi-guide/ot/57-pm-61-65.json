@@ -1,0 +1,550 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学・生化学／遺伝情報（転写・翻訳）",
+    "生化学／DNA・RNAの構造"
+   ],
+   "stem": "遺伝情報伝達について正しいのはどれか。",
+   "choices": [
+    "染色体のDNAは三重鎖らせん構造をしている。",
+    "DNAからtRNAへ塩基配列が転写される。",
+    "リボソームRNAはスプライシングを受ける。",
+    "mRNAの3つの塩基の組合せがアミノ酸を決定する。",
+    "ゲノム上のイントロンの遺伝情報が蛋白へ翻訳される。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。DNAの情報はmRNAに写し取られ（転写）、mRNAの塩基3つの組（コドン）ごとに1つのアミノ酸が決まって蛋白ができる（翻訳）。1は二重らせん、2はmRNA、3はmRNA前駆体、5はエキソン、と置き換えると正しい文になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "DNAは、2本の鎖が塩基どうし（AとT、GとC）でペアを作ってねじれた二重らせん構造。三重鎖ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "蛋白の設計図となる塩基配列を写し取るのはmRNA（伝令RNA）。tRNA自体もDNAから転写されてできるが、役割はアミノ酸を運び、アンチコドンでmRNAのコドンを読むことで、遺伝情報の受け手ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "スプライシング（イントロンを切り取り、エキソンをつなぐ加工）を受ける代表はmRNA前駆体。リボソームRNAは、リボソームの材料となるRNAで、前駆体から切り出されて成熟する加工を受ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "4種類の塩基を3つ並べると64通りになり、20種類のアミノ酸と「終止」の指定をまかなえる。この3塩基の組をコドンといい、翻訳ではリボソーム上でコドンが順に読まれてアミノ酸がつながる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "イントロンは転写はされるが、スプライシングで取り除かれるため、蛋白には翻訳されない。蛋白に翻訳されるのはエキソン由来の部分。"
+     }
+    ],
+    "key_points": [
+     "遺伝情報の流れは、DNA →（転写）→ mRNA →（翻訳）→ 蛋白。",
+     "コドン＝mRNAの連続する3塩基。1つのコドンが1つのアミノ酸（または終止）を指定する。",
+     "mRNA前駆体はスプライシングでイントロンが除かれ、エキソンだけがつながって成熟mRNAになる。",
+     "役割分担：mRNAは設計図の写し、tRNAはアミノ酸の運び役、rRNAはリボソームの材料。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "遺伝暗号（コドン）の数",
+     "note": "コドンは64通りで、そのうち61がアミノ酸を、3つが終止を指定する。AUGはメチオニンを指定し、翻訳の開始の目印にもなる。1つのアミノ酸に複数のコドンが対応することがある（縮重）。",
+     "reference": "OpenStax Biology 2e「15.1 The Genetic Code」https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code（本文を確認）"
+    },
+    {
+     "topic": "イントロンとエキソン",
+     "note": "イントロンは遺伝子の中にある部分だが、転写後のスプライシングで取り除かれ、成熟mRNAには残らない。そのため蛋白のアミノ酸配列には使われない。一方で、イントロンの中に遺伝子の働きを調節する配列が含まれることもある。",
+     "reference": "米国国立ヒトゲノム研究所（NHGRI）用語集「Intron」https://www.genome.gov/genetics-glossary/Intron（本文を確認）"
+    },
+    {
+     "topic": "スプライシングの種類",
+     "note": "代表は、スプライソソーム（RNAと蛋白の複合体）がmRNA前駆体のイントロンを除く反応。ほかに、RNA自身が酵素として働く自己スプライシングや、tRNAで見られるまれなスプライシングもある。国試では「スプライシングを受けるのはmRNA前駆体」と押さえれば足りる。",
+     "reference": "Wikipedia英語版「RNA splicing」https://en.wikipedia.org/wiki/RNA_splicing（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57ptot61-65national-expmanation-pm/",
+     "title": "第57回 理学療法士・作業療法士国家試験 共通 午後61～65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P061.html",
+     "title": "第57回理学療法士国家試験 午後61 解説（ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B061",
+     "title": "PTカコモン 第57回 午後61",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+     "title": "OpenStax Biology 2e 15.1 The Genetic Code",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Intron",
+     "title": "Intron（NHGRI Genetics Glossary）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "2は「tRNAも転写でできる」ことを知っていると迷いやすい。この問題は「蛋白の設計図（遺伝情報）がどこへ写されるか」を聞いており、その答えはmRNA。資料によって「転写されるのはmRNA」とだけ書くものと、「tRNAも転写されるが情報の受け手ではない」と補うものがある。",
+   "memory_tip": "3種類のRNAは、m＝message（設計図の写し）、t＝transfer（アミノ酸の運び役）、r＝ribosome（工場の材料）と、頭文字の意味で整理する。イントロンは「中に入っているが、外される部分」、エキソンは「外に出て使われる部分」。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／伸張反射・深部腱反射",
+    "神経生理学／筋紡錘とIa線維"
+   ],
+   "stem": "深部腱反射について正しいのはどれか。",
+   "choices": [
+    "感覚入力はⅢ群求心性線維を介する。",
+    "運動出力はα運動神経を介する。",
+    "錘外筋線維が受容器となる。",
+    "反射閾値は一定である。",
+    "高齢者では亢進する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。深部腱反射は、筋紡錘（受容器）→ Ia群線維（感覚の入り口）→ 脊髄でα運動ニューロンに直接つながる（単シナプス）→ α運動神経（運動の出口）→ 錘外筋の収縮、という伸張反射の経路で起こる。経路の名前を正しく言えるかが決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋紡錘からの感覚入力は、太くて伝導の速いIa群線維が運ぶ。Ⅲ群線維は細い線維で、痛み・温度・圧などを伝える。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Ia群線維が脊髄前角のα運動ニューロンに直接シナプスし、α運動神経が錘外筋線維を収縮させる。運動出力（遠心路）はα運動神経で正しい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "受容器は筋紡錘（中の錘内筋線維）。錘外筋線維は、命令を受けて縮み、力を出す側（効果器）である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反射の出やすさは一定ではない。γ運動神経による筋紡錘の感度調節、上位中枢の影響、緊張などで変わる。弱い反射をイェンドラシック（Jendrassik）手技で強められるのもその例。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高齢者では深部腱反射は弱くなりやすく、特にアキレス腱反射は低下・消失しやすい。反射の亢進は、上位運動ニューロン障害を示す所見。"
+     }
+    ],
+    "key_points": [
+     "伸張反射の経路：筋紡錘 → Ia群線維 → 脊髄（単シナプス）→ α運動神経 → 錘外筋。",
+     "γ運動神経は錘内筋を縮めて、筋紡錘の感度を調節する。",
+     "反射の亢進は上位運動ニューロン障害、減弱・消失は下位運動ニューロン（前角細胞・神経根・末梢神経）の障害を示唆する。",
+     "加齢では反射は弱くなる方向（特にアキレス腱反射）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "反射の亢進・減弱の意味",
+     "note": "深部腱反射の減弱は、下位運動ニューロン（前角細胞、脊髄根、末梢神経）の病変を示唆する。亢進は、上位運動ニューロンの病変を示唆する。左右差にも注意する。",
+     "reference": "MSDマニュアル プロフェッショナル版「反射の評価」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/反射の評価（本文を確認）"
+    },
+    {
+     "topic": "イェンドラシック（Jendrassik）手技",
+     "note": "下肢の腱反射を見るときは、患者に両手の指を組ませて左右に強く引かせ、その間に腱を叩く。上肢の腱反射では、両膝を閉じて押し合わせてもらう。出にくい反射を増強して、本当に出ないのかを確かめる方法。",
+     "reference": "MSDマニュアル プロフェッショナル版「反射の評価」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/反射の評価 ／ MSD Manual Professional「How to Assess Reflexes」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes（どちらも本文を確認）"
+    },
+    {
+     "topic": "γ運動ニューロンと筋紡錘の感度",
+     "note": "筋紡錘の錘内筋線維は、筋と並んで並び、長さとその変化の速さを感じ取る。γ運動ニューロンが錘内筋を縮めると、筋紡錘がぴんと張り、伸張反射の感度が上がる。筋が縮んでいる間も筋紡錘が働けるよう、αとγは一緒に働く（α-γ連関）。",
+     "reference": "Wikipedia英語版「Stretch reflex」https://en.wikipedia.org/wiki/Stretch_reflex（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57ptot61-65national-expmanation-pm/",
+     "title": "第57回 理学療法士・作業療法士国家試験 共通 午後61～65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P062.html",
+     "title": "第57回理学療法士国家試験 午後62 解説（ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B062",
+     "title": "PTカコモン 第57回 午後62",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/反射の評価",
+     "title": "反射の評価（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stretch_reflex",
+     "title": "Stretch reflex（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「錘外筋」と「錘内筋」の取り違えに注意。受容器は筋紡錘（錘内筋）で、錘外筋は縮む側。また、α運動神経（錘外筋へ）とγ運動神経（錘内筋へ）も入れ替えて出題されやすい。",
+   "memory_tip": "「センサーは筋紡錘、入り口はIa、出口はα」と、受容器・求心路・遠心路の3点セットで覚える。γは「感度のつまみ」。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／自律神経の二重支配",
+    "解剖学／交感神経のみの支配器官"
+   ],
+   "stem": "自律神経の二重支配を受けるのはどれか。",
+   "choices": [
+    "汗腺",
+    "膵臓",
+    "脾臓",
+    "立毛筋",
+    "副腎髄質"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の膵臓。膵臓は、迷走神経（副交感神経）と交感神経の両方に支配される。残りの汗腺・脾臓・立毛筋・副腎髄質は、交感神経だけの支配（単独支配）として覚える代表例。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "汗腺は交感神経だけの支配。ただし節後線維がアセチルコリンを出す、例外的な交感神経である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "膵臓は副交感神経（迷走神経）と交感神経の両方の支配を受ける。副交感神経は膵液やインスリンの分泌を促し、交感神経はインスリン分泌を抑える方向に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脾臓は交感神経の支配が主で、副交感神経の支配は受けないとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立毛筋は交感神経だけの支配。寒さや恐怖で縮み、鳥肌が立つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副腎髄質は、交感神経の節前線維が直接つながる特殊な器官で、刺激されるとアドレナリン・ノルアドレナリンを血中に出す。副交感神経の支配はない。"
+     }
+    ],
+    "key_points": [
+     "二重支配＝1つの器官が交感神経と副交感神経の両方に支配されること。多くの内臓（心臓・気管支・消化管・膵臓・膀胱・瞳孔など）は二重支配。",
+     "交感神経だけの支配：汗腺・立毛筋・副腎髄質・多くの血管・脾臓。",
+     "汗腺と立毛筋の交感神経の節後線維は、アセチルコリンを出す例外。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交感神経のコリン作動性線維",
+     "note": "交感神経の節後線維の多くはノルアドレナリンを出すが、汗腺と立毛筋へ行く線維はアセチルコリンを出す。手のひら・足の裏の汗腺は、ある程度アドレナリン作動性の刺激にも反応する。",
+     "reference": "MSD Manual Professional「Overview of the Autonomic Nervous System」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system（本文を確認）"
+    },
+    {
+     "topic": "膵臓の神経支配とホルモン分泌",
+     "note": "膵臓は腹腔神経節・膵神経叢を経る交感神経と、迷走神経の両方から入力を受ける。迷走神経はβ細胞からのインスリン分泌を促し、膵液の分泌にも関わる。交感神経の作用は受容体によって異なり、α受容体を介すると分泌が抑えられる。",
+     "reference": "Wikipedia英語版「Pancreas」https://en.wikipedia.org/wiki/Pancreas（神経支配の部分の本文を確認）"
+    },
+    {
+     "topic": "副交感神経の主な働き",
+     "note": "副交感神経は、消化液の分泌と消化管の動きを促し、心拍を遅くし、涙腺・唾液腺の分泌を促す。交感神経は心拍や気管支拡張、肝臓からの糖の放出を高め、すぐに必要でない消化の働きを抑える。",
+     "reference": "MSD Manual Professional「Overview of the Autonomic Nervous System」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57ptot61-65national-expmanation-pm/",
+     "title": "第57回 理学療法士・作業療法士国家試験 共通 午後61～65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P063.html",
+     "title": "第57回理学療法士国家試験 午後63 解説（ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B063",
+     "title": "PTカコモン 第57回 午後63",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "Overview of the Autonomic Nervous System（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pancreas",
+     "title": "Pancreas（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "汗腺は伝達物質がアセチルコリンなので、「副交感神経っぽい」と考えて二重支配と誤りやすい。伝達物質がアセチルコリンでも、神経は交感神経である。",
+   "memory_tip": "「皮膚まわり（汗腺・立毛筋・皮膚の血管）と副腎髄質は交感神経だけ」とまとめて覚え、それ以外の内臓は基本的に二重支配、と考える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／酸塩基平衡",
+    "内科学／アシドーシス・アルカローシス"
+   ],
+   "stem": "酸塩基平衡で正しいのはどれか。",
+   "choices": [
+    "正常の動脈血のpHは6.4である。",
+    "嘔吐では代謝性アシドーシスになる。",
+    "過換気では呼吸性アルカローシスになる。",
+    "呼吸性アルカローシスでは尿は酸性になる。",
+    "代謝性アルカローシスではKussmaul呼吸がみられる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。過換気で二酸化炭素（CO2）を吐き出しすぎると、動脈血のCO2分圧が下がり、pHが上がって呼吸性アルカローシスになる。原因が呼吸（CO2）か代謝（HCO3-）か、pHがどちらへ動くかで整理すると解ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正常な動脈血のpHは約7.4（7.35〜7.45）。7.35未満をアシデミア、7.45を超えるとアルカレミアという。6.4は生きていられない値。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "嘔吐では胃酸（塩酸）を失うため、体はアルカリ側に傾き、代謝性アルカローシスになる。代謝性アシドーシスは、下痢（HCO3-を失う）などで起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "過換気でCO2が出すぎると、動脈血CO2分圧が下がり、炭酸が減ってpHが上がる。原因が呼吸にあるので、呼吸性アルカローシス。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "呼吸性アルカローシスでは、腎臓が酸（H+）の排泄を減らし、HCO3-を尿へ逃がして代償する。そのため尿はアルカリ側に傾く。酸性尿は逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Kussmaul（クスマウル）呼吸は、深く大きな呼吸でCO2を吐き出して代償するもので、代謝性アシドーシス（糖尿病性ケトアシドーシスなど）でみられる。代謝性アルカローシスでは、逆に呼吸は抑えられる方向に働く。"
+     }
+    ],
+    "key_points": [
+     "正常な動脈血pHは7.35〜7.45（約7.4）。",
+     "過換気 → CO2低下 → 呼吸性アルカローシス。低換気 → CO2上昇 → 呼吸性アシドーシス。",
+     "嘔吐 → 胃酸喪失 → 代謝性アルカローシス。下痢 → HCO3-喪失 → 代謝性アシドーシス。",
+     "Kussmaul呼吸は代謝性アシドーシスの呼吸による代償。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸性アルカローシスの原因",
+     "note": "動脈血CO2分圧が一次的に下がる状態で、原因は過換気（呼吸の回数や深さが増えること）。低酸素、代謝性アシドーシス、発熱、痛み、不安などへの反応として起こることが多い。慢性では、腎臓の代償が2〜3日かけて強まる。",
+     "reference": "MSD Manual Professional「Respiratory Alkalosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis（本文を確認）"
+    },
+    {
+     "topic": "嘔吐による代謝性アルカローシス",
+     "note": "嘔吐や胃管からの吸引で胃酸（HClとCl-）を失うことが、代表的な原因。脱水でアルドステロンが働き、腎臓がHCO3-を再吸収することで、アルカローシスが続きやすくなる。重い場合はpHが7.6を超える。",
+     "reference": "MSD Manual Professional「Metabolic Alkalosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-alkalosis（本文を確認）"
+    },
+    {
+     "topic": "代謝性アシドーシスの呼吸（Kussmaul呼吸）",
+     "note": "代謝性アシドーシスで最も特徴的な所見は、深く長い呼吸で換気を増やす代償である。息苦しさを伴わないことが多い。この資料では呼吸の速さは正常と書かれており、「深く速い」と書く資料もある。",
+     "reference": "MSD Manual Professional「Metabolic Acidosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57ptot61-65national-expmanation-pm/",
+     "title": "第57回 理学療法士・作業療法士国家試験 共通 午後61～65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P064.html",
+     "title": "第57回理学療法士国家試験 午後64 解説（ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B064",
+     "title": "PTカコモン 第57回 午後64",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+     "title": "Acid-Base Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis",
+     "title": "Respiratory Alkalosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-alkalosis",
+     "title": "Metabolic Alkalosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis",
+     "title": "Metabolic Acidosis（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "嘔吐と下痢を逆にしない（嘔吐は酸を失う→アルカローシス、下痢はアルカリを失う→アシドーシス）。Kussmaul呼吸の呼吸数は、「深く速い」と書く資料と、「深く長い呼吸で、速さは正常」と書く資料がある。どちらでも「深く大きい呼吸＝代謝性アシドーシスの代償」という点は同じ。",
+   "memory_tip": "「呼吸が原因ならCO2、代謝が原因ならHCO3-」。代償は反対側の臓器が行う（呼吸の異常は腎臓が、代謝の異常は肺が埋め合わせる）と考える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／唾液の分泌と働き",
+    "消化器／糖質の消化"
+   ],
+   "stem": "唾液分泌について正しいのはどれか。",
+   "choices": [
+    "1日の分泌量は約100 mLである。",
+    "分泌速度が増すとpHは低下する。",
+    "加齢により分泌量は増加する。",
+    "唾液分泌中枢は中脳にある。",
+    "糖質を分解する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。唾液には唾液アミラーゼ（プチアリン）が含まれ、デンプンなどの糖質をマルトース（麦芽糖）などに分解する。量は1日約1〜1.5L、中枢は脳幹（延髄）、と数字と場所を押さえれば1〜4は外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "唾液の分泌量は1日約1〜1.5L。約100mLでは少なすぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "分泌速度が増すと唾液中の重炭酸イオン（HCO3-）が増え、pHはむしろ上がって中性〜弱アルカリ性に近づく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "加齢で唾液が増えることはない。一般に高齢者では減りやすく、口の乾きの一因になる。ただし、健康な高齢者では食事などの刺激による分泌は保たれやすいとする資料もあり、薬の影響も大きい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "唾液分泌の中枢は脳幹の唾液核で、国試では「延髄」と覚える。上唾液核は橋にあるとする資料もあるが、どちらにしても中脳ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "唾液アミラーゼ（プチアリン、αアミラーゼ）が、デンプンをマルトースやデキストリンに分解する。糖質の消化は口の中から始まる。"
+     }
+    ],
+    "key_points": [
+     "唾液は1日約1〜1.5L。",
+     "唾液アミラーゼ（プチアリン）がデンプン（糖質）を分解する。",
+     "分泌速度が上がるとHCO3-が増え、pHは上がる。",
+     "唾液分泌の中枢は延髄（脳幹の唾液核）。副交感神経（顔面神経・舌咽神経）で分泌が促される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "唾液腺と唾液アミラーゼ",
+     "note": "唾液の大部分は、耳下腺・顎下腺・舌下腺の3対の大唾液腺から出る。唾液アミラーゼはデンプンをマルトースやデキストリンに分解し、その多くは耳下腺から出る。胃に入って胃酸にさらされると、アミラーゼの働きは止まる。",
+     "reference": "Wikipedia日本語版「唾液」https://ja.wikipedia.org/wiki/唾液（本文を確認）／ OpenStax Anatomy and Physiology 2e「23.3 The Mouth, Pharynx, and Esophagus」https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus（本文を確認）"
+    },
+    {
+     "topic": "唾液分泌の神経による調節",
+     "note": "舌の味の刺激は、脳幹の上唾液核・下唾液核に伝わり、副交感神経（顔面神経・舌咽神経）を通って唾液を出させる。ストレスなどで交感神経が強く働くと唾液が減り、口が乾く。",
+     "reference": "OpenStax Anatomy and Physiology 2e「23.3 The Mouth, Pharynx, and Esophagus」https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus（本文を確認）／ Wikipedia英語版「Superior salivatory nucleus」https://en.wikipedia.org/wiki/Superior_salivatory_nucleus（上唾液核が橋にあることを確認）"
+    },
+    {
+     "topic": "唾液の緩衝作用",
+     "note": "唾液には重炭酸塩とリン酸塩による緩衝作用があり、口の中のpHが急に下がるのを防いで、むし歯の予防に役立つ。唾液のpHの値は、資料により6.35〜6.85、6.2〜7.4などと幅がある。",
+     "reference": "OpenStax Anatomy and Physiology 2e（上記URL、本文を確認）／ Wikipedia英語版「Saliva」https://en.wikipedia.org/wiki/Saliva（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57ptot61-65national-expmanation-pm/",
+     "title": "第57回 理学療法士・作業療法士国家試験 共通 午後61～65 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P065.html",
+     "title": "第57回理学療法士国家試験 午後65 解説（ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B065",
+     "title": "PTカコモン 第57回 午後65",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+     "title": "OpenStax Anatomy and Physiology 2e 23.3 The Mouth, Pharynx, and Esophagus",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/唾液",
+     "title": "唾液（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「唾液は消化に関係ない」と思っていると5で迷う。唾液が分解するのは糖質（デンプン）で、蛋白質や脂質ではない点もあわせて押さえる。",
+   "memory_tip": "唾液は「1日にペットボトル2〜3本分（1〜1.5L）」とイメージすると、100mLが少なすぎるとすぐ分かる。"
+  }
+ ]
+}

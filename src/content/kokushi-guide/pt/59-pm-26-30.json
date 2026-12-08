@@ -1,0 +1,573 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "リハビリテーション医学／ICF",
+    "ICF／環境因子と個人因子"
+   ],
+   "stem": "ICFの環境因子はどれか。",
+   "choices": [
+    "職業歴",
+    "屋外の移動",
+    "本人の性別",
+    "信仰する宗教",
+    "利用可能な保健サービス"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ICFの環境因子は、本人の外側にあって生活機能を後押ししたり妨げたりするもの（物・人・態度・サービスや制度）である。保健サービスは環境因子の「サービス・制度・政策」（e580 保健サービス・制度・政策）に入るので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "職業歴は、その人がどんな仕事をしてきたかという本人の背景で、個人因子にあたる。ICFの説明でも、個人因子の例に職業や過去の経験が挙げられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "屋外の移動は、本人が行う生活行為なので「活動と参加」の運動・移動の領域（d460 さまざまな場所での移動など）に入る。環境因子ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "性別は本人の属性で、個人因子の代表例。ICFの説明で個人因子の例として最初に挙げられている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "本人が信仰している宗教は、その人の価値観や背景にあたり、個人因子として扱う。宗教活動に参加すること自体は「活動と参加」（d930 宗教とスピリチュアリティ）でコード化されるが、どちらにしても環境因子ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "保健サービスは本人の外にある社会の仕組みで、使えるかどうかが生活機能を左右する。ICFの環境因子第5章「サービス・制度・政策」のe580にあたる。"
+     }
+    ],
+    "key_points": [
+     "背景因子＝環境因子＋個人因子。環境因子は本人の外側（物、自然環境、支援と関係、態度、サービス・制度・政策）。",
+     "個人因子は性別・年齢・人種・ライフスタイル・生育歴・教育歴・職業・経験など、本人に属するもの。ICFでは分類項目として作られていない。",
+     "「移動する」「歩く」など本人がすることは、因子ではなく「活動と参加」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICFの構成要素",
+     "note": "ICFは2001年にWHOで採択された生活機能の分類で、「心身機能・身体構造」「活動」「参加」と、それに影響する背景因子（環境因子・個人因子）で組み立てられている。以前のICIDHが障害（マイナス面）を中心にしていたのに対し、ICFは生活機能というプラス面から見る点と、環境因子を加えた点が特徴。",
+     "reference": "厚生労働省「『国際生活機能分類－国際障害分類改訂版－』（日本語版）の厚生労働省ホームページ掲載について」https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "環境因子の5つの章",
+     "note": "環境因子は、第1章 生産品と用具、第2章 自然環境と人間がもたらした環境変化、第3章 支援と関係、第4章 態度、第5章 サービス・制度・政策、に分かれる。福祉用具や住宅、家族の支援、周りの人の態度、保健・社会保障サービスなどがここに入る。環境因子は評価点で「促進因子」か「阻害因子」かを表せる。",
+     "reference": "厚生労働省「国際生活機能分類」日本語版（同上ページの分類一覧）https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "能力と実行状況",
+     "note": "ICFの「活動と参加」は、標準的な環境でできること（能力）と、今の環境で実際にしていること（実行状況）を分けて評価できる。たとえば移動に制限がある人が福祉用具を使えていれば、能力には制限があっても実行状況では問題がない、という書き分けになる。環境因子の影響を見るのに役立つ考え方。",
+     "reference": "厚生労働省「国際生活機能分類」日本語版（序論）https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B026",
+     "title": "第59回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM026/",
+     "title": "59PM026｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "国際生活機能分類－国際障害分類改訂版－（日本語版）（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「屋外」という言葉につられて環境と考えないこと。屋外を移動する行為は本人の活動である。また、宗教は個人因子の例示リストには書かれていないが、本人の信仰は本人側の特徴として個人因子と考えるのが一般的。",
+   "memory_tip": "「本人をその場所から連れ出しても、本人についてくるもの」は個人因子、「その場所に残るもの（サービス、建物、周りの人の態度）」は環境因子、と分けて考える。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "理学療法管理学／守秘義務",
+    "理学療法管理学／個人情報の取り扱い"
+   ],
+   "stem": "理学療法士の行動で適切なのはどれか。",
+   "choices": [
+    "患者の病状を許可なく友人に伝える。",
+    "患者に担当作業療法士の自宅住所を教える。",
+    "先輩職員に患者宅の家屋構造を伝えて住宅改修の相談をする。",
+    "患者の全身動画を自分のスマートフォンに保存して歩行を分析する。",
+    "利用者限定のSNS〈Social networking service〉に患者の個人情報を投稿する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "理学療法士には法律で守秘義務があり、患者の情報は、その患者の治療・支援に必要な範囲で、同じ施設の関係職員と共有するのが原則である。住宅改修の相談のために先輩職員へ家屋構造を伝えるのはこの範囲に入るので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "友人は業務と関係のない第三者。正当な理由なく患者の病状を伝えるのは、理学療法士及び作業療法士法第16条の守秘義務に反する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "職員の自宅住所は職員本人の個人情報で、患者に教えるものではない。患者からの連絡は施設の窓口を通して受けるのが原則。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "同じ事業者の中での情報のやり取りは第三者提供にあたらず、患者の医療サービスのために使うのは通常の利用目的の範囲内。住宅改修の検討という支援の目的で職員に相談するのは適切。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患者の映像は個人情報で、私物のスマートフォンに保存すると紛失や流出の危険が大きい。厚労省のガイダンスも、記録機能のある機器の接続制限など安全管理を求めている。撮影するなら本人の同意を得て、施設の管理する機器と規程に沿って扱う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "利用者を限定していても、SNSへの投稿は施設の外への情報提供で、いったん出ると広がりを止められない。個人データの第三者提供には、原則として前もって本人の同意が必要。"
+     }
+    ],
+    "key_points": [
+     "理学療法士及び作業療法士法第16条：正当な理由なく業務上知り得た人の秘密を漏らしてはならない。理学療法士でなくなった後も同じ。",
+     "同じ施設・同じ事業者の中で、治療や支援のために情報をやり取りするのは第三者提供ではない（本人同意なしで可）。",
+     "業務外の人に話す、私物端末に保存する、SNSに載せる、はいずれも不適切。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "守秘義務（理学療法士及び作業療法士法第16条）",
+     "note": "理学療法士・作業療法士は、正当な理由がある場合を除き、業務上知り得た人の秘密を他に漏らしてはならず、資格を失った後も同じ義務が続く。国試では「退職後は対象外」のような言い換えがひっかけになりやすい。",
+     "reference": "e-Gov法令検索「理学療法士及び作業療法士法」（昭和40年法律第137号）https://laws.e-gov.go.jp/api/1/lawdata/340AC0000000137"
+    },
+    {
+     "topic": "院内掲示による黙示の同意",
+     "note": "医療機関は、患者に医療を提供するために通常必要な情報の使い道を院内掲示などで示しておき、患者からはっきりした反対がなければ、その範囲での利用には同意があったものと考える。他の医療機関や介護事業者との連携、家族への病状説明なども、通常の利用目的の例として挙げられている。",
+     "reference": "厚生労働省「医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス」（令和8年4月1日施行版）https://www.mhlw.go.jp/content/001470633.pdf"
+    },
+    {
+     "topic": "個人データの安全管理措置",
+     "note": "ガイダンスでは、組織的・人的・物理的・技術的な安全管理措置を求めている。物理的な措置の例として、記録機能のある媒体の持ち込み・持ち出しの禁止や、スマートフォン・パソコンなど記録機能を持つ機器の接続制限が挙げられている。私物の端末で患者の画像を扱わないのはこのため。",
+     "reference": "厚生労働省「医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス」https://www.mhlw.go.jp/content/001470633.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B027",
+     "title": "第59回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM027/",
+     "title": "59PM027｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/api/1/lawdata/340AC0000000137",
+     "title": "理学療法士及び作業療法士法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001470633.pdf",
+     "title": "医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス（厚生労働省、令和8年4月1日施行）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3を「家屋構造は個人情報ではないから良い」と理由づけする説明もあるが、患者宅の情報は個人情報に含まれうる。正しいのは「治療・支援のために施設内の関係職員と共有しているから良い」という理由。資料によって説明の仕方が違うので、理由のほうで覚えておく。",
+   "memory_tip": "「誰に」「何のために」で判断する。施設の中の関係者に、患者のために伝えるなら可。外の人や、患者のためでない目的なら不可。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "生理学／H反射",
+    "評価学／神経生理検査"
+   ],
+   "stem": "H反射を導出するために刺激する神経で正しいのはどれか。",
+   "choices": [
+    "α運動神経線維",
+    "γ運動神経線維",
+    "Ia群求心性線維",
+    "Ib群求心性線維",
+    "Ⅱ群求心性線維"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "H反射は、末梢神経（例：膝窩での脛骨神経）を弱い電気刺激で刺激し、筋紡錘から出るIa群求心性線維を興奮させて、脊髄を介した単シナプス反射として筋の反応（H波）を記録するもの。刺激する対象はIa群求心性線維なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "α運動神経線維が電気刺激で直接興奮すると、脊髄を通らずに筋が反応する。これはM波で、H波とは別のもの。刺激を強くするとM波が大きくなり、H波は小さくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "γ運動神経線維は筋紡錘の中の錘内筋線維を支配する遠心性線維で、筋紡錘の感度を調節する。H反射で刺激する線維ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ia群求心性線維は筋紡錘の一次終末から出る太い線維で、電気刺激の閾値が低い。弱い刺激でまずこれが興奮し、脊髄でα運動ニューロンに単シナプス性に伝わってH波が出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ib群求心性線維はゴルジ腱器官から筋の張力の情報を伝える。介在ニューロンを介して同じ筋のα運動ニューロンを抑制する（Ib抑制・自原抑制）のが主な働きで、H反射を起こす線維ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅱ群求心性線維は筋紡錘の二次終末などからの情報を伝える。Ia群より細く、電気刺激の閾値も高いので、H反射の導出には使わない。"
+     }
+    ],
+    "key_points": [
+     "H波＝Ia群求心性線維→脊髄→α運動ニューロン→筋（反射性の遅い応答）。",
+     "M波＝α運動神経線維を直接刺激した筋の応答（脊髄を通らない早い応答）。",
+     "刺激を弱く始めるとH波が先に出て、強くするとM波が大きくなりH波は小さくなる。",
+     "Ib＝ゴルジ腱器官（張力・抑制）、Ia＝筋紡錘一次終末（長さの変化・伸張反射）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "H波とM波の関係",
+     "note": "H反射は、刺激が弱い段階ではM波がほとんど出ずにH波が最大になる点がある。刺激を強めるとM波が大きくなり、H波は小さくなって、最大上刺激では消える。H波は電気刺激で起こす単シナプス反射なので、筋紡錘を通らずに脊髄運動ニューロンの興奮性を比べる指標として使われる。",
+     "reference": "Wikipedia「H-reflex」https://en.wikipedia.org/wiki/H-reflex ／ Palmieri RM ら, J Athl Train 2004;39(3):268-77（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/16558683/"
+    },
+    {
+     "topic": "筋紡錘とゴルジ腱器官",
+     "note": "筋紡錘は筋の中にあって筋の長さとその変化を感じ、一次終末はIa群、二次終末はⅡ群線維が伝える。錘内筋はγ運動ニューロンが支配して感度を調節する。ゴルジ腱器官は筋と腱の移行部にあって筋の張力を感じ、Ib群線維が伝える。",
+     "reference": "Wikipedia「Muscle spindle」https://en.wikipedia.org/wiki/Muscle_spindle ／「Golgi tendon organ」https://en.wikipedia.org/wiki/Golgi_tendon_organ"
+    },
+    {
+     "topic": "末梢神経線維の分類（Ⅰa・Ⅰb・Ⅱ）",
+     "note": "筋からの求心性線維は、太いほうからⅠ群（Ⅰa・Ⅰb）、Ⅱ群、Ⅲ群、Ⅳ群と分けられる。筋紡錘の一次終末から出るIa群は太い線維で、二次終末から出るⅡ群はそれより細い。H反射では弱い電気刺激でIa群をまず興奮させ、刺激を強めるとα運動神経線維も興奮してM波が出てくる。",
+     "reference": "Wikipedia「Muscle spindle」（Ia群・Ⅱ群線維の太さと分布）https://en.wikipedia.org/wiki/Muscle_spindle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B028",
+     "title": "第59回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM028/",
+     "title": "59PM028｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/H-reflex",
+     "title": "H-reflex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Golgi_tendon_organ",
+     "title": "Golgi tendon organ（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_spindle",
+     "title": "Muscle spindle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16558683/",
+     "title": "The Hoffmann reflex: methodologic considerations and applications for use in sports medicine and athletic training research（J Athl Train 2004）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "電気刺激なので「運動神経（α）を刺激する」と考えがちだが、それはM波。H反射は感覚側（Ia）を入口にした反射である。また、Ib群を「腱反射に関わる」とする説明は誤りで、腱反射（深部腱反射）も伸張反射でIa群が担う。Ib群はゴルジ腱器官からの抑制系。",
+   "memory_tip": "「H反射は電気で起こす伸張反射」と覚える。伸張反射の入口はIa群なので、H反射の入口もIa群。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／バランス評価",
+    "評価学／Functional reach test"
+   ],
+   "stem": "動的バランス能力評価検査はどれか。",
+   "choices": [
+    "10 m歩行テスト",
+    "6分間歩行テスト",
+    "Trunk control test",
+    "Functional reach test",
+    "片脚立位バランステスト"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Functional reach testは、足の位置（支持基底面）を変えずに、腕をできるだけ前へ伸ばした距離を測る検査で、重心を前へ動かしても倒れずにいられる範囲＝動的バランスをみる。ほかは歩行速度・持久力・体幹機能・静的バランスの検査なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "10m歩行テストは、10mを歩く時間（や歩数）から歩行速度をみる歩行能力の検査。バランス能力そのものを測る検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "6分間歩行テストは、自分のペースで6分間に歩ける距離を測り、全身的な運動耐容能（持久力）をみる検査。バランスの検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Trunk control testは脳卒中後の体幹機能をみる検査で、寝返り（麻痺側・非麻痺側）、起き上がり、座位保持の4項目からなる。歩行能力の予後予測に使われるが、動的バランス検査として作られたものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "立位で腕を前方に上げ、足を動かさずに最大限前へ伸ばした距離を測る。腕の長さとの差を「安定性の余裕」とみなし、足圧中心の移動距離とも相関すると報告されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "片脚立位バランステストは、片脚で立った姿勢をどれだけ保てるか（時間）を測る、静的バランスの検査。運動器不安定症の診断に使われるバランス検査の1つでもある。"
+     }
+    ],
+    "key_points": [
+     "静的バランス＝支持基底面の中で重心を保つ（片脚立位など）。動的バランス＝支持基底面の中で重心を動かす（Functional reach testなど）。",
+     "Functional reach test：足を動かさずに前方へリーチした距離（腕の長さとの差）を測る。",
+     "10m歩行＝歩行速度、6分間歩行＝運動耐容能、Trunk control test＝脳卒中の体幹機能。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Functional reach testの成り立ち",
+     "note": "1990年にDuncanらが発表した検査で、支持基底面を固定したまま、腕の長さと最大前方リーチの差を測る。21〜87歳の128人で、足圧中心の移動距離との相関（r=0.71）や日をまたいだ再現性（ICC=0.81）が示され、年齢と身長が値に影響するとされた。持ち運びやすく安価な臨床検査として、バランス障害の発見や経過の追跡に使われる。",
+     "reference": "Duncan PW ら「Functional reach: a new clinical measure of balance」J Gerontol 1990;45(6):M192-7（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/2229941/"
+    },
+    {
+     "topic": "6分間歩行テスト",
+     "note": "自分のペースで6分間にできるだけ長く歩いた距離を測る。全身的な機能的運動能力をみる検査で、心臓・肺・血液・筋骨格のどこが原因かは区別できず、本人の努力の度合いも数値化できない。手術前評価や治療効果の判定などに使われる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Exercise Testing」https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/exercise-testing"
+    },
+    {
+     "topic": "片脚立位テストと運動器不安定症",
+     "note": "片脚立位（one-leg standing）テストは、2006年に日本の3学会が定義した運動器不安定症の診断に使うバランス検査の1つ。地域の高齢者では、片脚立位時間の短さが転倒やADL低下と関係するという観察研究があり、介入で時間が伸びることも報告されている。ただし測定手順が研究ごとにまちまちで、基準値の比較には注意が要る。",
+     "reference": "Michikawa T ら「One-leg standing test for elderly populations」J Orthop Sci 2009;14(5):675-85（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/19802686/"
+    },
+    {
+     "topic": "Trunk control test",
+     "note": "Collin と Wade が報告した、脳卒中後の運動機能をみる短い検査の1つ。妥当性と信頼性があり、最終的な歩行能力の予測に役立つとされた。動的バランス検査ではなく、体幹機能・基本動作の検査として覚える。",
+     "reference": "Collin C, Wade D「Assessing motor impairment after stroke: a pilot reliability study」J Neurol Neurosurg Psychiatry 1990;53(7):576-9（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/2391521/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B029",
+     "title": "第59回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM029/",
+     "title": "59PM029｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2229941/",
+     "title": "Functional reach: a new clinical measure of balance（J Gerontol 1990）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/exercise-testing",
+     "title": "Exercise Testing（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19802686/",
+     "title": "One-leg standing test for elderly populations（J Orthop Sci 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2391521/",
+     "title": "Assessing motor impairment after stroke: a pilot reliability study（J Neurol Neurosurg Psychiatry 1990）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "歩行テストは「動いている」ので動的バランスと思いやすいが、10m歩行は速度、6分間歩行は持久力を測る検査。何を数値にしているか（時間・距離・保持時間・リーチ距離）で目的を見分ける。",
+   "memory_tip": "「足は動かさず、重心だけ前へ」がFunctional reach。「足も重心も動かさず保つ」が片脚立位（静的）。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／脳神経の機能"
+   ],
+   "stem": "脳神経と働きの組合せで正しいのはどれか。",
+   "choices": [
+    "副神経 ― 僧帽筋の運動",
+    "滑車神経 ― 眼球の内転運動",
+    "顔面神経 ― 咀嚼筋の運動",
+    "三叉神経 ― 舌前2 / 3の味覚",
+    "舌下神経 ― 声帯の運動"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "副神経（第Ⅺ脳神経）は僧帽筋と胸鎖乳突筋を支配する運動神経なので、正答は1。ほかの選択肢は、働きを別の脳神経と入れ替えた組合せになっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "副神経は僧帽筋と胸鎖乳突筋を支配する。診察では、抵抗に逆らって肩をすくめる（僧帽筋上部）、頭を回す（胸鎖乳突筋）力をみる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑車神経（第Ⅳ脳神経）が支配するのは上斜筋だけで、上斜筋の働きは内旋（主）・下転・外転。眼球を内側へ向ける内転は、動眼神経（第Ⅲ脳神経）が支配する内直筋の働き。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面神経（第Ⅶ脳神経）が動かすのは表情筋。咀嚼筋（咬筋・側頭筋・内側翼突筋・外側翼突筋）は三叉神経（第Ⅴ脳神経）の下顎神経が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌の前2/3の味覚は顔面神経（鼓索神経）が伝える。三叉神経が舌の前2/3で伝えるのは、触覚や痛覚などの一般的な感覚。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌下神経（第Ⅻ脳神経）は舌の筋を動かす。声帯を動かす喉頭の筋は、迷走神経（第Ⅹ脳神経）の枝の反回神経が主に支配する（輪状甲状筋だけは上喉頭神経）。"
+     }
+    ],
+    "key_points": [
+     "副神経＝僧帽筋・胸鎖乳突筋。",
+     "眼球運動：動眼神経＝内直筋・上直筋・下直筋・下斜筋、滑車神経＝上斜筋、外転神経＝外直筋。",
+     "舌の前2/3：味覚は顔面神経（鼓索神経）、一般感覚は三叉神経。後1/3は舌咽神経。",
+     "咀嚼筋＝三叉神経、表情筋＝顔面神経、声帯＝迷走神経（反回神経）、舌の運動＝舌下神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上斜筋の作用と滑車神経麻痺",
+     "note": "上斜筋は滑車を回って眼球の後外側上面に付くため、主作用は内旋、次いで下転、外転に働く。下転の作用は眼球が内転しているときに最も強い。上斜筋の働きが落ちると、下を見るときに物が二重に見えやすい。",
+     "reference": "Wikipedia「Superior oblique muscle」（Medscapeを出典として引用）https://en.wikipedia.org/wiki/Superior_oblique_muscle"
+    },
+    {
+     "topic": "脳神経の診察のしかた",
+     "note": "三叉神経の運動は、歯をかみしめたときの咬筋の触診や、抵抗に逆らって口を開ける動きでみる。顔面神経では顔の左右差と、舌の前2/3の味覚をみる。副神経は胸鎖乳突筋と僧帽筋上部の筋力、舌下神経は舌を出したときの萎縮・線維束性収縮・偏位（障害側へ曲がる）をみる。",
+     "reference": "MSDマニュアル プロフェッショナル版「How To Assess the Cranial Nerves」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    },
+    {
+     "topic": "反回神経と嗄声",
+     "note": "反回神経は迷走神経の枝で、輪状甲状筋以外のすべての内喉頭筋を支配する。声門を開く唯一の筋である後輪状披裂筋もこの神経が支配する。左右で走り方が違い、胸の中の病変（大動脈瘤やリンパ腫など）で圧迫されると、声がかすれる（嗄声）ことがある。",
+     "reference": "Wikipedia「Recurrent laryngeal nerve」https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve ／ MSDマニュアル「How To Assess the Cranial Nerves」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B030",
+     "title": "第59回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM030/",
+     "title": "59PM030｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How To Assess the Cranial Nerves（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_oblique_muscle",
+     "title": "Superior oblique muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Chorda_tympani",
+     "title": "Chorda tympani（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve",
+     "title": "Recurrent laryngeal nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/superior-oblique-muscle",
+     "title": "Superior oblique muscle（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "滑車神経を「内下方を見るときの神経」と覚えていると、「内転」に引っかかりやすい。上斜筋の下に向ける働きが一番はっきり出るのが内転位なので、診察で内下方視をみるが、上斜筋そのものの働きは内旋・下転・外転で、内転ではない。",
+   "memory_tip": "選択肢ごとに「本当はどの神経か」を言い直す練習をする。内転＝動眼、咀嚼＝三叉、前2/3の味覚＝顔面、声帯＝迷走（反回）、と入れ替え先が言えれば、脳神経の組合せ問題はまとめて解ける。"
+  }
+ ]
+}

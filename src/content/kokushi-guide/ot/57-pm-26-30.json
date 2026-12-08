@@ -1,0 +1,574 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "リハビリテーション概論／ICF",
+    "ICF／環境因子"
+   ],
+   "stem": "ICFの構成要素である「環境因子」の第2レベルに分類されるのはどれか。2つ選べ。",
+   "choices": [
+    "コミュニケーション",
+    "資産",
+    "住居の入手",
+    "人権",
+    "福祉用具"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は2（資産）と5（福祉用具）。ICFでは、本人の外にある物・人・制度が「環境因子（e）」、本人がすること（〜を入手する、伝える、権利を享受する）が「活動と参加（d）」に入る。資産はe165という第2レベルの項目そのもので、福祉用具は環境因子の第1章「生産品と用具」の第2レベル（e115・e120・e125など）に含まれる物にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「コミュニケーション」は、活動と参加の第3章（d3）の名前で、第1レベル（章）にあたる。環境因子にあるのは「コミュニケーション用の生産品と用具（e125）」で、言葉が似ているので注意。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "「資産（e165）」は、環境因子の第1章「生産品と用具」の中の第2レベル項目。お金や財産は本人の外にあって生活に影響するので、環境因子に入る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「住居の入手（d610）」は、家を買う・借りるという本人の行為なので、活動と参加の第6章「家庭生活」の第2レベル項目。環境因子ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「人権（d940）」は、活動と参加の第9章「コミュニティライフ・社会生活・市民生活」の第2レベル項目。制度としての法律やサービスは環境因子（e5）だが、「人権」という項目名は活動と参加にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "福祉用具は本人の外にある物なので、環境因子の第1章「生産品と用具」に入る。第2レベルでは、目的ごとに「日常生活における個人用（e115）」「屋内外の移動と交通のため（e120）」「コミュニケーション用（e125）」などの生産品と用具に分けて扱う。なお第2レベルに「福祉用具」という名前そのものの項目はなく、資料によって説明の仕方が違う（用具の手入れという行為は活動と参加の「家庭用品の管理（d650）」側になる）。公式の正答では5を正答としている。"
+     }
+    ],
+    "key_points": [
+     "環境因子（e）は「本人の外にある物・人・制度・態度」、活動と参加（d）は「本人がすること」。",
+     "コードの桁で階層が分かる：e1のような章が第1レベル、e165のような3桁が第2レベル。",
+     "資産＝e165、住居の入手＝d610、人権＝d940、コミュニケーション＝d3（章）。",
+     "福祉用具は、e1「生産品と用具」の第2レベル（e115・e120・e125など）に含まれる物として扱う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICFの構成要素とコード",
+     "note": "ICFは、心身機能（b）、身体構造（s）、活動と参加（d）、環境因子（e）をコードで分類する。個人因子は構成要素に入っているが、分類（コード）はされていない。短縮版は第2レベルまで、完全版は第4レベルまである。",
+     "reference": "厚生労働省『国際生活機能分類−国際障害分類改訂版−（日本語版）』の掲載について https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html（本文を確認）"
+    },
+    {
+     "topic": "環境因子の5つの章",
+     "note": "環境因子は、第1章 生産品と用具、第2章 自然環境と人間がもたらした環境変化、第3章 支援と関係、第4章 態度、第5章 サービス・制度・政策、の5章。家族や友人は第3章、周囲の人の態度は第4章、福祉サービスや法律は第5章に入る。",
+     "reference": "厚生労働省 ICF日本語版の掲載ページ https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html（第2レベルまでの分類一覧を確認）"
+    },
+    {
+     "topic": "評価点と福祉用具（能力と実行状況）",
+     "note": "活動と参加の評価では、福祉用具や人的支援がある場合とない場合の両方を記録できる。福祉用具は機能障害をなくすわけではないが、生活の中の制限を取り除くことがある。環境因子は、促進因子（＋）にも阻害因子にもなる。",
+     "reference": "厚生労働省 ICF日本語版の掲載ページ https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html（本文の評価点の説明を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou26-30national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=126",
+     "title": "第57回作業療法士国家試験 午後26｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B026",
+     "title": "第57回OT午後26｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P026.html",
+     "title": "第57回作業療法士国家試験 午後26 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "「国際生活機能分類−国際障害分類改訂版−」（日本語版）の厚生労働省ホームページ掲載について",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「コミュニケーション」「人権」は、環境因子にも似た言葉（コミュニケーション用の生産品と用具、サービス・制度・政策）があるので迷いやすい。項目名そのものがどちらに載っているかで判断する。",
+   "memory_tip": "「物・お金・制度はe（環境）、〜する・〜を得る・〜を享受するはd（活動と参加）」と分けて考える。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "作業療法評価学／SIAS",
+    "脳卒中／機能障害評価"
+   ],
+   "stem": "SIASで使用する検査器具はどれか。2つ選べ。",
+   "choices": [
+    "音叉",
+    "握力計",
+    "打腱器",
+    "秒針付き時計",
+    "30 cmメジャー"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は2（握力計）と3（打腱器）。SIAS（脳卒中機能障害評価法）は、ほとんどの項目を手と目で評価するが、非麻痺側機能の「握力」は握力計でkgを測り、筋緊張の「腱反射」は打腱器で調べる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SIASの感覚の項目は「触覚」と「位置覚」の2つで、音叉を使う振動覚の項目はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "非麻痺側機能の「握力」で、麻痺のない側の握力を握力計で測り、kg数から点数をつける。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "筋緊張の「腱反射」の項目で、上肢・下肢の腱反射（上腕二頭筋・上腕三頭筋・膝蓋腱・アキレス腱など）を打腱器で調べる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SIASには時間を計る項目がないので、秒針付きの時計は使わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "視空間認知の項目では、テープ（巻尺）の真ん中を指でさしてもらい、中央からのずれをcmで測る。解説資料では使うのは50cmのテープとされ、30cmのメジャーではない。"
+     }
+    ],
+    "key_points": [
+     "SIASで道具を使うのは「握力（握力計）」と「腱反射（打腱器）」。視空間認知はテープを使い、ずれをcmで測る。",
+     "SIASの大きな枠は、運動機能・筋緊張・感覚・関節可動域・疼痛・体幹機能・高次脳機能（視空間認知・言語）・非麻痺側機能。",
+     "感覚は触覚と位置覚。振動覚（音叉）はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SIASの項目と点数のつけ方",
+     "note": "運動機能（膝・口テスト、手指テスト、股屈曲・膝伸展・足パッドテスト）、筋緊張、感覚（触覚・位置覚）、関節可動域（肩外転・足背屈）、疼痛、体幹機能（垂直性・腹筋）、視空間認知、言語、非麻痺側機能（大腿四頭筋・握力）からなる。多くの項目が0〜3点、運動機能は0〜5点で、点数が高いほど良い。",
+     "reference": "STROKE LAB『Stroke Impairment Assessment Set（SIAS）評価表』https://stroke-lab.com/wp-content/uploads/2023/07/SIAS-PDF.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "視空間認知の検査",
+     "note": "テープの中央を指してもらう課題（線分二等分に近い）を2回行い、中央からのずれが大きいほうで採点する。半側空間無視のスクリーニングとして使える。SIASの視空間認知の点数は、線分二等分や模写の課題の成績と相関すると報告されている。",
+     "reference": "STROKE LAB『SIAS評価表』https://stroke-lab.com/wp-content/uploads/2023/07/SIAS-PDF.pdf（PDF本文を確認）／ Liu M, et al. Psychometric properties of the Stroke Impairment Assessment Set (SIAS). Neurorehabil Neural Repair 2002 https://doi.org/10.1177/0888439002239279（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "SIASの使い道",
+     "note": "SIASは1990年に日本で作られた、脳卒中の機能障害をまとめて評価する方法。合計点は、年齢や入院時FIMと合わせて、退院時FIMの予測に役立つと報告されている。",
+     "reference": "Tsuji T, et al. The stroke impairment assessment set: its internal consistency and predictive validity. Arch Phys Med Rehabil 2000 https://doi.org/10.1053/apmr.2000.6275（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou26-30national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=127",
+     "title": "第57回作業療法士国家試験 午後27｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B027",
+     "title": "第57回OT午後27｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P027.html",
+     "title": "第57回作業療法士国家試験 午後27 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://stroke-lab.com/wp-content/uploads/2023/07/SIAS-PDF.pdf",
+     "title": "Stroke Impairment Assessment Set（SIAS）評価表（STROKE LAB）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1177/0888439002239279",
+     "title": "Liu M, et al. Psychometric properties of the SIAS. Neurorehabil Neural Repair 2002（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「メジャー」は視空間認知で使うテープと結びつくので選びたくなるが、長さが違う（30cmではない）。",
+   "memory_tip": "SIASの道具は「握る（握力計）」と「たたく（打腱器）」、それに視空間認知用のテープだけ、と整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "臨床医学／関節リウマチ",
+    "作業療法治療学／関節保護"
+   ],
+   "stem": "関節リウマチについて正しいのはどれか。",
+   "choices": [
+    "渦流浴は禁忌である。",
+    "家事の実施は午前中が良い。",
+    "疼痛の特徴として圧痛がある。",
+    "疼痛に対して装具は使用しない。",
+    "非ステロイド性抗炎症薬で疼痛は軽減しない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。関節リウマチは関節の滑膜に炎症が起こる病気で、炎症のある関節は押すと痛む（圧痛）。病気の勢い（活動性）をみるDAS28でも、圧痛のある関節の数を数える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "温熱療法は、こわばりや痛みをやわらげる目的で使われ、渦流浴（部分浴）も禁忌ではない。ただし、熱をもった急性炎症の関節は温めず、冷やすほうを選ぶ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "関節リウマチでは朝のこわばりが特徴的で、起きてからしばらく関節が動かしにくい。家事など負担のある作業は、こわばりがとれてから（午前中に集めずに）行うのがよい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "滑膜の炎症で関節が腫れ、押すと痛む（圧痛）。疾患活動性の指標DAS28は、圧痛関節数・腫脹関節数・赤沈・患者の全般評価で計算する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "装具（スプリント・足底板など）は、痛む関節の負担を減らす・関節を守る目的で使う。手関節の装具は、安静による痛みや腫れの軽減や、尺側偏位への対応に用いられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非ステロイド性抗炎症薬（NSAIDs）は、痛みやこわばりを軽くする。ただし病気の進行（関節破壊）は止めないので、メトトレキサートなどの抗リウマチ薬と組み合わせる。"
+     }
+    ],
+    "key_points": [
+     "関節リウマチの痛みは、滑膜炎による関節の腫れと圧痛。DAS28は圧痛関節数と腫脹関節数を数える。",
+     "朝のこわばりがあるので、負担の大きい家事は午前中に集めない。",
+     "温熱療法・装具・NSAIDsは、どれも痛みを和らげる手段。熱のある急性炎症の関節は温めない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの症状",
+     "note": "手足の指の関節が左右対称に腫れ、朝にこわばりやすい。朝のこわばりは起床後1時間以上続くことが多く、長く動かないでいた後にも起こる。進むと関節が壊れて変形し、首の骨のずれによる神経症状が出ることもある。",
+     "reference": "日本整形外科学会『関節リウマチ』https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html（本文を確認）／ MSDマニュアル プロフェッショナル版『Rheumatoid Arthritis (RA)』https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra（本文を確認）"
+    },
+    {
+     "topic": "リハビリテーション：温熱・寒冷・装具",
+     "note": "温熱療法は筋の緊張をゆるめ血流を良くして、痛みやこわばりを和らげる。全身浴・部分浴（渦流浴など）が使われる。熱感のある急性炎症の関節には寒冷療法を使う。装具には、関節の負担を減らす治療的な目的と、壊れやすい関節を守る予防的な目的がある。",
+     "reference": "日本リウマチ財団 リウマチ情報センター『リハビリテーション』https://www.rheuma-net.or.jp/rheuma/rheuma/rehabilitation/（本文を確認）"
+    },
+    {
+     "topic": "関節保護と日常生活",
+     "note": "重い鍋やコップは両手で持って手首の負担を減らす、長い家事は高めの椅子に座って足を休める、疲れたら休む、といった工夫をする。運動や作業のあと、翌日まで痛みや疲れが残るなら量を減らす。",
+     "reference": "日本リウマチ財団 リウマチ情報センター『日常生活の注意』https://www.rheuma-net.or.jp/rheuma/rheuma/dailycare/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou26-30national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=128",
+     "title": "第57回作業療法士国家試験 午後28｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B028",
+     "title": "第57回OT午後28｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P028.html",
+     "title": "第57回作業療法士国家試験 午後28 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "MSDマニュアル プロフェッショナル版 Rheumatoid Arthritis (RA)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rheuma-net.or.jp/rheuma/rheuma/rehabilitation/",
+     "title": "リハビリテーション（日本リウマチ財団 リウマチ情報センター）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「禁忌」「使用しない」「軽減しない」と強く言い切る選択肢は、まず疑う。急性炎症の関節に温熱を避ける、という部分的な注意を「渦流浴は禁忌」と広げてしまわないこと。",
+   "memory_tip": "関節リウマチの生活指導は「朝はゆっくり、関節は守る（装具・両手で持つ）、熱い関節は冷やす」。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "作業療法評価学／WeeFIM",
+    "発達障害／ADL評価"
+   ],
+   "stem": "WeeFIMについて正しいのはどれか。",
+   "choices": [
+    "5段階で評価される。",
+    "総得点は100点である。",
+    "対象年齢は0〜18歳である。",
+    "移動の「階段」を「伝い歩き」で評価する。",
+    "評価は生活場面の直接観察や聴取で行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。WeeFIMは子ども向けのFIMで、決められた課題をさせるのではなく、ふだんの生活で実際にしていることを、観察や養育者への聞き取りで採点する。18項目・7段階・18〜126点という基本の数字を押さえれば、1〜3は外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "FIMと同じ7段階（1：全介助〜7：完全自立）で採点する。5段階ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "18項目を1〜7点でつけるので、総得点は18〜126点。100点満点なのはバーセルインデックス。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "対象は、おおむね生後6か月〜7歳の子ども。発達に障害のある子どもでは、それより上の年齢（21歳まで）にも使えるとされる。0〜18歳ではない。資料によって「7歳未満」「7歳まで」と書き方が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "移動は「歩行・車椅子・這い這い」と「階段」の2項目。子ども向けに、歩行の項目では車椅子や這い這いでの移動も評価できるように変えてあるが、「階段を伝い歩きで評価する」という決まりはない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "WeeFIMは「している」ADLを評価する。生活場面を直接観察するか、養育者などから聞き取って採点する。"
+     }
+    ],
+    "key_points": [
+     "WeeFIMは18項目（セルフケア・移動・認知の3領域）、7段階、総得点18〜126点。",
+     "対象はおおむね6か月〜7歳。発達障害のある子どもでは21歳まで使える。",
+     "FIMと同じく「しているADL」を、観察や聞き取りで評価する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WeeFIMの構成",
+     "note": "セルフケア・移動（mobility）・認知の3つの領域、18項目からなる。1〜5点は介助者が必要な段階、6〜7点は介助者がいらない段階。6点は補助具を使う、時間がかかるなどの修正自立。",
+     "reference": "Wong V, et al. Functional Independence Measure (WeeFIM) for Chinese children: Hong Kong Cohort. Pediatrics 2002;109:e36 https://doi.org/10.1542/peds.109.2.e36（PubMedの要約を確認）"
+    },
+    {
+     "topic": "日本の子どもでのWeeFIM",
+     "note": "日本の健常児でも、合計点は年齢とともに上がり、60〜72か月ごろに頭打ちになり、アメリカのデータと似た経過をとる。評価者間の信頼性も高いと報告されている。",
+     "reference": "Liu M, et al. Functional Independence Measure for Children (WeeFIM): a preliminary study in nondisabled Japanese children. Am J Phys Med Rehabil 1998;77:36-44 https://doi.org/10.1097/00002060-199801000-00006（PubMedの要約を確認）"
+    },
+    {
+     "topic": "項目の難しさの順番",
+     "note": "日本の健常児では、運動項目のうち整容・入浴・排尿管理が難しく、階段・ベッド椅子移乗・歩行（車椅子）は易しい項目だった。認知項目では問題解決がいちばん難しい。",
+     "reference": "Tsuji T, et al. ADL structure for nondisabled Japanese children based on the WeeFIM. Am J Phys Med Rehabil 1999;78:208-12 https://doi.org/10.1097/00002060-199905000-00003（PubMedの要約を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou26-30national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=129",
+     "title": "第57回作業療法士国家試験 午後29｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B029",
+     "title": "第57回OT午後29｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P029.html",
+     "title": "第57回作業療法士国家試験 午後29 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1542/peds.109.2.e36",
+     "title": "Wong V, et al. WeeFIM for Chinese children: Hong Kong Cohort. Pediatrics 2002（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00002060-199801000-00006",
+     "title": "Liu M, et al. WeeFIM: a preliminary study in nondisabled Japanese children. Am J Phys Med Rehabil 1998（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "FIMと同じ数字（7段階・18項目・126点）なのに、100点満点のバーセルインデックスや5段階の尺度と混ぜてしまいやすい。",
+   "memory_tip": "「WeeFIMはFIMの子ども版。数字はFIMと同じ（18項目×7段階＝最高126点）」と覚えると、違いは対象年齢と項目の一部の変更だけになる。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "義肢装具学／上腕義手",
+    "義手の適合検査（チェックアウト）"
+   ],
+   "stem": "上腕能動義手の適合検査項目とその不適合の原因との組合せで正しいのはどれか。",
+   "choices": [
+    "義手装着時の肩関節可動域　肘プーリーユニット取り付け位置の不良",
+    "前腕部（肘継手）の屈曲可動域　ソケットのトリミング不良",
+    "肘の最大屈曲に要する肩関節の屈曲角度　ケーブルの長さの不良",
+    "回旋力に対する安定性　ハーネスの調整不良",
+    "引っ張り荷重（下垂力）に対する安定性　リテーナーの位置不良"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。上腕能動義手は、肩の動きでハーネスとコントロールケーブルを引いて肘を曲げる。ケーブルの長さが合わず（長すぎて）たるむと、そのぶん肩を余計に曲げないと肘が最後まで曲がらないので、この組合せが正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘プーリーユニットは肘まわりの部品で、肩の動きを直接じゃまする位置にはない。義手をつけて肩が動かしにくいときは、肩にかかるソケットのふち（トリミング）やハーネスを確かめる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕義手のソケットは肘継手より上にあるので、そのふちの切り方は肘継手の曲がる範囲の主な原因にならない。確かめるのは肘継手そのものと、曲げたときに上腕部と前腕部（ケーブルハウジングどうし）がぶつからないかである。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肘を最大まで曲げるのに必要な肩の屈曲は45°以内が基準。ケーブルが長すぎると、たるみを取る分だけ肩を大きく曲げる必要が出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "回旋の力でソケットがずれ回らないかは、主にソケットの形と断端の適合で決まる。海外の教科書にはハーネスも回旋を抑える働きをもつとあるが、日本の検査表では、ソケットが過度に回旋しないことを断端の収まりを見る項目で確かめる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リテーナーはケーブルハウジングの端を留める部品で、義手を吊り下げる役目はない。下に引っ張る力に耐える（懸垂する）のは、主にハーネスの支持バンドとソケットの適合である。"
+     }
+    ],
+    "key_points": [
+     "上腕能動義手は、肩の動きをハーネスとケーブルで肘継手・手先具に伝える。",
+     "基準の例：肘継手の屈曲は135°以上、肘の最大屈曲に要する肩の屈曲は45°以内。",
+     "回旋の安定はソケットの適合、下に引っ張る力への安定は懸垂（ハーネス・ソケット）を中心に考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "日本版の能動義手適合検査表（上腕義手）",
+     "note": "日本義肢装具学会の委員会がまとめた検査表は、身体機能・義手本体・装着・操作の段階に分かれる。操作の検査では、肘継手の屈曲135°以上、肘の最大屈曲に要する肩の屈曲45°以内、伝達効率70%以上などを確かめる。",
+     "reference": "浅見豊子ほか「『能動義手適合検査表 日本版』の経過報告」日本義肢装具学会誌39(4)、2023 https://www.jstage.jst.go.jp/article/jspo/39/4/39_361/_pdf/-char/ja（本文を確認）"
+    },
+    {
+     "topic": "下に引っ張る力への安定性の検査",
+     "note": "以前は20kgの荷重で行われていたが、新しい検査では10kgの重りを手先具に下げ、ソケット上縁のずれが1.0cm以内かを確かめる形に改められた。古い基準で出題された問題もあるので、版の違いに注意する。",
+     "reference": "妹尾勝利「能動義手の秘めたる可能性と義手操作適合検査について」日本義肢装具学会誌40(2)、2024 https://www.jstage.jst.go.jp/article/jspo/40/2/40_121/_pdf/-char/ja（本文を確認）"
+    },
+    {
+     "topic": "ハウジングのすき間とリフトレバー",
+     "note": "上腕義手のケーブルハウジングは上腕側と前腕側に分かれている。肘を最大に曲げたときのすき間が狭いと両者がぶつかり、屈曲が制限される。リフトレバーは、ケーブルの通り道を保ちながら、肘を曲げる力を生むてこになる。",
+     "reference": "高橋功次ほか「チャプター3 能動義手」日本義肢装具学会誌30(4)、2014 https://www.jstage.jst.go.jp/article/jspo/30/4/30_200/_pdf/-char/ja（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57sagyou26-30national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題26～30】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B030",
+     "title": "第57回OT午後30｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=130",
+     "title": "第57回作業療法士国家試験 午後30",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/39/4/39_361/_pdf/-char/ja",
+     "title": "「能動義手適合検査表 日本版」の経過報告（日本義肢装具学会誌39巻4号）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/40/2/40_121/_pdf/-char/ja",
+     "title": "能動義手の秘めたる可能性と義手操作適合検査について（日本義肢装具学会誌40巻2号）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/30/4/30_200/_pdf/-char/ja",
+     "title": "30巻記念企画 チャプター3「能動義手」（日本義肢装具学会誌30巻4号）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "http://www.oandplibrary.org/alp/chap06-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 6B: Harnessing and Controls for Body-Powered Devices",
+     "kind": "教科書"
+    },
+    {
+     "url": "http://www.oandplibrary.org/alp/chap09-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 9B: Elbow Disarticulation and Transhumeral Amputation: Prosthetic Principles",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "部品名はどれももっともらしい。部品の役目（ケーブル＝力を伝える、リテーナー＝ハウジングを留める、ハーネス＝吊り下げと力の伝達、ソケット＝断端と合わせる）に戻って組合せを確かめる。",
+   "memory_tip": "「肩をたくさん動かさないと肘が曲がらない」＝力の伝わりにムダがある＝ケーブルの長さ（たるみ）を見直す。"
+  }
+ ]
+}

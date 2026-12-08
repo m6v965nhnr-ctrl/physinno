@@ -1,0 +1,542 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "薬理学／オピオイドの副作用",
+    "内科学／便秘と下剤の種類"
+   ],
+   "stem": "便秘を最も生じやすい薬剤はどれか。",
+   "choices": [
+    "モルヒネ",
+    "グリセリン",
+    "センノシド",
+    "ラクツロース",
+    "酸化マグネシウム"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1のモルヒネ。モルヒネなどのオピオイドは、腸の動きを弱めるため、便秘がとても起こりやすい。2〜5は、どれも便を出しやすくする薬（下剤・浣腸）で、便秘の治療に使う側の薬。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "オピオイドは腸にある受容体に働き、腸のぜん動を弱める。便が腸にとどまる時間が長くなり、水分が吸われて硬くなる。長く使っても、便秘には体が慣れにくいとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "グリセリンは、浣腸や坐薬として肛門から入れ、直腸を刺激して排便を促す薬。便秘を起こす薬ではなく、便秘を治す側の薬。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "センノシド（センナの成分）は刺激性下剤。大腸で腸内細菌によって働く形に変わり、腸の粘膜や神経を刺激してぜん動を強める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ラクツロースは浸透圧性下剤。腸の中に水を引き込んで便を軟らかくする。肝性脳症で、アンモニアを減らす目的でも使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "酸化マグネシウムは塩類下剤（浸透圧性下剤）。腸の中に水を集めて便を軟らかくする。便秘の治療でよく使われる薬で、便秘の原因にはならない。"
+     }
+    ],
+    "key_points": [
+     "便秘を起こしやすい薬の代表は、オピオイド（モルヒネなど）。ほかに抗コリン作用のある薬、鉄剤、カルシウム拮抗薬なども挙がる。",
+     "下剤の種類：浸透圧性（酸化マグネシウム、ラクツロース）、刺激性（センノシド）、浣腸・坐薬（グリセリン）。",
+     "オピオイドの便秘は、使い続けても慣れ（耐性）が起こりにくいため、下剤を一緒に使うことが多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "オピオイドによる便秘",
+     "note": "オピオイドの便秘は、長く使っている人の90〜95％に起こると報告されている。便秘には、使い続けても体が慣れる（耐性ができる）ことが起こりにくい。そのため、長く使う人の多くは下剤を一緒に使う。リハビリの場面でも、食欲や腹部の張りの訴えに注意する。",
+     "reference": "Wikipedia『Opioid-induced constipation』https://en.wikipedia.org/wiki/Opioid-induced_constipation（本文の一部を確認）"
+    },
+    {
+     "topic": "便秘を起こしやすい薬",
+     "note": "オピオイドのほか、抗コリン作用のある薬（抗ヒスタミン薬、抗精神病薬、抗パーキンソン病薬など）、鉄・アルミニウム・カルシウムなどの陽イオンを含む薬、カルシウム拮抗薬などが挙げられる。薬を始めてすぐに便秘が出ることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版『Constipation』https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    },
+    {
+     "topic": "下剤の分類と働き方",
+     "note": "浸透圧性下剤（酸化マグネシウム、ラクツロース）は、腸の中に水を引き込み、便の量を増やしてぜん動を促す。刺激性下剤（センナ・センノシド）は、大腸で腸内細菌により活性型に変わり、腸の粘膜や神経を刺激する。グリセリンは浣腸・坐薬として直腸に使う。マグネシウム製剤では、マグネシウムがたまりすぎる副作用に注意が要る。",
+     "reference": "MSDマニュアル プロフェッショナル版『Constipation』https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回PT・OT国家試験 共通問題 午後86〜90 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "第59回作業療法士国家試験 午後 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation",
+     "title": "Constipation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Opioid-induced_constipation",
+     "title": "Opioid-induced constipation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最も生じやすい」と聞かれると、マグネシウムなど体に残りそうな薬が気になるが、2〜5はすべて便秘の治療薬。1つだけ性質の違う薬（鎮痛薬）を選べばよい。",
+   "memory_tip": "「痛み止めの麻薬は、腸の動きも止める」と覚える。選択肢に下剤が並んだら、下剤ではないものを探す。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "義肢装具学／装具の目的",
+    "運動療法／筋力増強"
+   ],
+   "stem": "装具療法の主たる目的でないのはどれか。",
+   "choices": [
+    "機能の補助",
+    "局所の免荷",
+    "筋力の強化",
+    "疼痛の軽減",
+    "変形の矯正"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の「筋力の強化」。装具は、体の外から支えたり、動きを制限・補助したりする道具で、筋肉そのものを鍛える働きはない。筋力を上げるのは、筋肉を実際に使う運動療法の役割。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "機能の補助は装具の主な目的の一つ。例：下垂足に短下肢装具を使い、足首を支えてつまずきを防ぐ。目的に含まれるので、この問いの答えではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "局所の免荷（体重がかからないようにする）は装具の主な目的。例：下腿の骨折後に、膝蓋腱で体重を受けるPTB式の免荷装具を使う。目的に含まれるので、答えではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "筋力を強くするには、筋肉が実際に力を出す運動が必要。装具は動きを支えたり制限したりするだけで、筋力を直接強くはしない。これが「主たる目的でない」もの。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "関節を固定したり、動く範囲を制限したり、かかる力を減らしたりすることで、痛みを和らげる。疼痛の軽減も装具の目的に含まれるので、答えではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "変形の矯正や、変形が進むのを防ぐことは、装具の代表的な目的。例：側弯症の体幹装具。目的に含まれるので、答えではない。"
+     }
+    ],
+    "key_points": [
+     "装具の目的：固定・保護、免荷、変形の矯正と予防、機能の補助・代償、疼痛の軽減。",
+     "筋力の強化は運動療法の役割で、装具の目的ではない。",
+     "治療用装具（固定・免荷・矯正が中心）と、更生用装具（機能の補助・代償・変形予防が中心）に分けられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "治療用装具と更生用装具",
+     "note": "治療用装具は、病気やけがの治療中に、患部の固定・免荷・変形の矯正などのために使う。更生用装具は、治療後に残った障害に対し、運動の補助・失われた機能の代わり・変形の予防などのために使う。同じ形の装具でも、使う時期と目的で呼び分ける。",
+     "reference": "Wikipedia『装具』https://ja.wikipedia.org/wiki/装具"
+    },
+    {
+     "topic": "装具の働き（英語圏での整理）",
+     "note": "装具は、関節や体の一部の動きを、制御・誘導・制限・固定する。特定の方向の動きを止める、動きを助ける、体重のかかる関節への負担を減らす、骨折の回復を助ける、体の形や働きを整えて動きやすくしたり痛みを減らしたりする、といった働きが挙げられている。筋肉を鍛えることは目的に入っていない。",
+     "reference": "Wikipedia『Orthotics』https://en.wikipedia.org/wiki/Orthotics（本文の一部を確認）"
+    },
+    {
+     "topic": "装具の例：短下肢装具とPTB式免荷装具",
+     "note": "短下肢装具（AFO）は、下垂足などで足首を支え、歩くときのつまずきを防ぐ（機能の補助）。PTB式の免荷装具は、膝の下の膝蓋腱のあたりで体重を受け、下腿や足の骨にかかる体重を減らす（免荷）。国試では、装具の名前と目的の組み合わせがよく問われる。",
+     "reference": "Wikipedia『装具』https://ja.wikipedia.org/wiki/装具 ／ 国試解説サイト2件（出典欄）で例として確認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回PT・OT国家試験 共通問題 午後86〜90 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "第59回作業療法士国家試験 午後 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/装具",
+     "title": "装具（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Orthotics",
+     "title": "Orthotics（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "装具を着けて歩けるようになると、結果として活動量が増え、筋力が保たれることはある。しかし、それは装具そのものの目的ではない。「装具が直接することか」で判断する。",
+   "memory_tip": "装具は「支える・止める・逃がす・直す・助ける」。「鍛える」は入らない。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "整形外科学／変形性股関節症の疫学",
+    "整形外科学／寛骨臼形成不全"
+   ],
+   "stem": "変形性股関節症で正しいのはどれか。",
+   "choices": [
+    "発症は遺伝の影響を受けない。",
+    "有病率は女性より男性が高い。",
+    "一次性の頻度は二次性より高い。",
+    "変形性膝関節症の合併リスクは低い。",
+    "重量物作業を伴う職業は発症のリスク要因である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。日本の診療ガイドラインでは、重量物作業の職業、寛骨臼（臼蓋）形成不全、発育性股関節形成不全（脱臼）の既往、肥満が、発症の危険因子として挙げられている。1〜4は、ガイドラインの記載と逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ガイドラインは「遺伝の影響はある」としている。発症に関わる遺伝子（GDF5など）も見つかっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "日本のX線での調査では、有病率は男性0〜2.0％、女性2.0〜7.5％で、女性のほうが高い。女性に多い寛骨臼形成不全が、主な原因になっているため。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "日本では、原因がはっきりしない一次性は15％程度と少なく、多くは二次性。二次性の原因の大部分（80％以上）は寛骨臼形成不全。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "変形性股関節症があると、歩くときに膝にかかる負担が増え、同じ側と反対側の両方で、変形性膝関節症が起こったり進んだりするリスクが高くなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "日本でも欧米でも、重い物を扱う仕事は発症の危険因子と報告されている。ほかに、寛骨臼形成不全、発育性股関節形成不全の既往、肥満も危険因子。"
+     }
+    ],
+    "key_points": [
+     "日本の変形性股関節症は、二次性が多い（一次性は15％程度）。原因の多くは寛骨臼（臼蓋）形成不全。",
+     "有病率は女性が高い（男性0〜2.0％、女性2.0〜7.5％：日本のX線調査）。",
+     "危険因子：重量物作業、寛骨臼形成不全、発育性股関節形成不全の既往、肥満。遺伝の影響もある。",
+     "股関節症があると、膝関節症のリスクも上がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "寛骨臼（臼蓋）形成不全",
+     "note": "骨盤側の受け皿（寛骨臼）が浅く、大腿骨頭を十分に覆えない状態。関節の一部に力が集中し、若いうちから軟骨がすり減りやすい。日本の二次性股関節症の原因の大部分を占める。用語は、最近のガイドラインでは「寛骨臼形成不全」と書かれ、国試や古い教科書では「臼蓋形成不全」と書かれることもある。",
+     "reference": "日本整形外科学会・日本股関節学会 監修『変形性股関節症診療ガイドライン2024（改訂第3版）』Minds掲載 https://minds.jcqhc.or.jp/summary/c00914/（本文PDFを確認）"
+    },
+    {
+     "topic": "重量物作業と股関節症（ガイドラインの補足）",
+     "note": "重量物作業と股関節症の関係を調べた2019年のシステマティックレビューでは、関係は男性でのみ見られたと報告されている。欧米では、長時間の立ち仕事や、高いレベルの競技スポーツ歴も危険因子とされる。",
+     "reference": "『変形性股関節症診療ガイドライン2024（改訂第3版）』Background Question 1-5 https://minds.jcqhc.or.jp/common/summary/pdf/c00914.pdf"
+    },
+    {
+     "topic": "股関節症と膝・足の関節",
+     "note": "日本のコホート研究では、股関節症と膝関節症の合併が8.5％と報告されている。股関節症では、特に反対側の膝に負担がかかりやすい。足関節症や外反母趾など、足の変形のリスクにもなる。",
+     "reference": "『変形性股関節症診療ガイドライン2024（改訂第3版）』Background Question 2-6 https://minds.jcqhc.or.jp/common/summary/pdf/c00914.pdf"
+    },
+    {
+     "topic": "患者さん向けの説明",
+     "note": "日本整形外科学会の一般向けページでは、患者の多くは女性で、子どもの頃の病気や発育の障害の後遺症が主な原因で、股関節症全体の80％といわれる、と説明されている。ガイドラインでは、初めは長く歩いた後のだるさや動き始めの痛みとして現れ、進むと関節の動く範囲が狭くなり、跛行が出るとされる。",
+     "reference": "日本整形外科学会『変形性股関節症』https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html ／『変形性股関節症診療ガイドライン2024（改訂第3版）』https://minds.jcqhc.or.jp/common/summary/pdf/c00914.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回PT・OT国家試験 共通問題 午後86〜90 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "第59回作業療法士国家試験 午後 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00914.pdf",
+     "title": "変形性股関節症診療ガイドライン2024（改訂第3版）日本整形外科学会・日本股関節学会（Minds掲載）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html",
+     "title": "変形性股関節症｜日本整形外科学会 症状・病気をしらべる",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/変形性股関節症",
+     "title": "変形性股関節症（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "欧米では一次性が多いが、日本では二次性が多い。日本の国試では「日本では二次性が多い」が基本。数字は資料によって幅があり（二次性の原因のうち寛骨臼形成不全は81〜89.7％と報告）、細かい数字より「二次性が多い・女性に多い」を押さえる。",
+   "memory_tip": "日本の股関節症は「女性・形成不全・二次性」の3点セット。そこに「重い物を運ぶ仕事」「肥満」が上乗せされる、と整理する。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／後縦靱帯骨化症",
+    "神経学／脊髄症と痙性麻痺"
+   ],
+   "stem": "後縦靱帯骨化症で正しいのはどれか。",
+   "choices": [
+    "日本人より欧米人に多い。",
+    "腰椎部に最も多く発生する。",
+    "進行すれば痙性麻痺を生じる。",
+    "発症は遺伝の影響を受けない。",
+    "有病率は男性より女性が高い。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。後縦靱帯骨化症は、背骨の中を縦に走る靱帯が骨のように硬くなり、脊髄を圧迫する病気。脊髄（上位運動ニューロン）が圧迫されるため、進むと足がつっぱる痙性麻痺が出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "日本人や東アジアの人に多く、欧米人には少ない。日本人など東アジア系では約2〜3.5％、ほかの人種では約0.16％という報告がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "最も多いのは頸椎。胸椎や腰椎にも起こるが、頸椎ほど多くない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨化した靱帯が脊髄を圧迫すると、手足のしびれ、手指の細かい動作の不器用さ、足のつっぱりによる歩行障害などが出る。脊髄の障害なので、筋緊張が高まる痙性麻痺になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "家族内での発症が多く、患者の兄弟に靱帯骨化症がみられる確率は約30％と報告されている。遺伝の関わりが有力とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "男女比は約2：1で、男性に多い。中年以降、特に50歳前後で見つかることが多い。"
+     }
+    ],
+    "key_points": [
+     "後縦靱帯骨化症は、日本人に多く、男性に多く（約2：1）、頸椎に多い。",
+     "家族内発症が多く、遺伝の関与が考えられている。糖尿病や肥満の人にも多いとされる。",
+     "脊髄が圧迫されるので、進むと痙性麻痺（上位運動ニューロン障害）になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後縦靱帯骨化症の基本（指定難病69）",
+     "note": "後縦靱帯は、椎体の後ろ側を縦に走り、脊柱管の前の壁をつくる靱帯。これが骨化して厚くなると、脊柱管が狭くなり、脊髄や神経根が圧迫される。一般外来の成人の頸椎X線で骨化が見つかる頻度は平均3％程度と報告されている。半数以上の人は、数年たっても症状が変わらないとされる。",
+     "reference": "難病情報センター『後縦靱帯骨化症(OPLL)（指定難病69）』https://www.nanbyou.or.jp/entry/98"
+    },
+    {
+     "topic": "頸髄症の症状（痙性麻痺）",
+     "note": "頸椎で脊髄が圧迫されると、手足のしびれ、箸やボタンなど手指の細かい動作のしにくさ、足のつっぱり・つまずきやすさ、階段の上り下りの怖さなどが出る。圧迫された高さより下では、筋緊張の亢進や腱反射の亢進が見られる。圧迫された高さの腕では、筋の萎縮が出ることもある。",
+     "reference": "日本整形外科学会『後縦靱帯骨化症』https://www.joa.or.jp/public/sick/condition/opll.html ／ MSDマニュアル プロフェッショナル版『Cervical Spondylosis and Spondylotic Cervical Myelopathy』https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    },
+    {
+     "topic": "ほかの靱帯骨化症との合併",
+     "note": "後縦靱帯骨化症は、黄色靱帯骨化症や前縦靱帯骨化症を合併しやすい。黄色靱帯は脊柱管の後ろ側にある靱帯なので、骨化すると後ろ側から脊髄を圧迫する。前後の両方から圧迫されることもある。",
+     "reference": "難病情報センター『後縦靱帯骨化症(OPLL)（指定難病69）』https://www.nanbyou.or.jp/entry/98（合併の記載を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回PT・OT国家試験 共通問題 午後86〜90 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "第59回作業療法士国家試験 午後 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/98",
+     "title": "後縦靱帯骨化症(OPLL)（指定難病69）- 難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/opll.html",
+     "title": "後縦靱帯骨化症｜日本整形外科学会 症状・病気をしらべる",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ossification_of_the_posterior_longitudinal_ligament",
+     "title": "Ossification of the posterior longitudinal ligament（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy",
+     "title": "Cervical Spondylosis and Spondylotic Cervical Myelopathy（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腰椎」の選択肢は、腰の病気（腰部脊柱管狭窄症など）と混同させるひっかけ。脊髄は腰のあたりで終わるため、頸椎・胸椎での圧迫が痙性麻痺につながる、と考えると判断しやすい。",
+   "memory_tip": "「日本人・男性・頸椎」の3つで覚える。脊髄が押される病気なので「つっぱる（痙性）」麻痺。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "内科学／骨粗鬆症の危険因子",
+    "内分泌学／副甲状腺・ステロイド"
+   ],
+   "stem": "骨粗鬆症の危険因子で誤っているのはどれか。",
+   "choices": [
+    "長期の臥床",
+    "ビタミンAの不足",
+    "エストロゲンの減少",
+    "原発性副甲状腺機能亢進症",
+    "副腎皮質ステロイドの長期投与"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の「ビタミンAの不足」。ビタミンAの不足で起こるのは、夜盲症や眼球乾燥症など、目や皮膚の症状。骨に関しては、むしろビタミンAのとりすぎが骨粗鬆症や骨折につながると言われている。1・3・4・5は、どれも骨粗鬆症の危険因子。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長く寝たままでいると、骨に体重や筋肉の力がかからず、骨が溶ける（骨吸収）ほうに傾いて骨量が減る。危険因子として正しいので、この問いの答えではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ビタミンAの不足は、骨粗鬆症の危険因子ではない。不足で起こるのは夜盲症や眼球乾燥症など。骨と関係が深いのは、ビタミンDやビタミンKの不足と、ビタミンAのとりすぎ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "エストロゲンは骨が溶けるのを抑える。閉経でエストロゲンが減ると骨量が急に減るため、閉経後の女性に骨粗鬆症が多い。危険因子として正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "原発性副甲状腺機能亢進症では、副甲状腺ホルモンが出すぎて骨からカルシウムが溶け出し、骨量が減る。続発性骨粗鬆症の原因として正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副腎皮質ステロイドを長く使うと、骨をつくる働きが落ち、骨量が減る。薬による骨粗鬆症の代表的な原因で、危険因子として正しい。"
+     }
+    ],
+    "key_points": [
+     "骨粗鬆症の危険因子：閉経（エストロゲン減少）、加齢、不動・長期臥床、ステロイドの長期使用、副甲状腺機能亢進症など。",
+     "ビタミンで骨と関係が深いのはDとK。Aは「とりすぎ」が骨に悪い。",
+     "ビタミンA欠乏の症状は、夜盲症・眼球乾燥症（目と皮膚・粘膜）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "続発性骨粗鬆症の原因",
+     "note": "ほかの病気や薬が原因で起こる骨粗鬆症を、続発性骨粗鬆症という。原因として、副腎皮質ステロイドの長期使用、副甲状腺機能亢進症、性腺機能の低下、不動（寝たきり・長く座りっぱなし）などが挙げられる。リハビリで長期臥床の人を担当するときは、骨折のリスクに注意する。",
+     "reference": "MSDマニュアル プロフェッショナル版『Osteoporosis』https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "ビタミンAの過剰と欠乏",
+     "note": "欠乏すると、暗い所で見えにくくなる夜盲症や、結膜・角膜が乾く眼球乾燥症、皮膚の乾燥などが起こる。一方、とりすぎが続くと、大人では1日あたり1,500μgRAE（4,500IU）を超える摂取で骨粗鬆症が起こりうる、とされ、高齢者では骨折しやすくなる。サプリメントの飲みすぎに注意する。",
+     "reference": "MSDマニュアル プロフェッショナル版『Vitamin A Deficiency』https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency ／『Vitamin A Toxicity』https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-toxicity"
+    },
+    {
+     "topic": "骨のつくりかえ（骨リモデリング）",
+     "note": "骨は、古い骨を溶かす骨吸収と、新しい骨をつくる骨形成をくり返している。このバランスが骨吸収のほうに傾くと、骨がもろくなる。骨粗鬆症は閉経後の女性に圧倒的に多く、女性ホルモンの減少と加齢が深く関わる。予防には、ビタミンD・ビタミンKなどの栄養をとること、運動、日光浴が勧められる。",
+     "reference": "日本整形外科学会『骨粗鬆症（骨粗しょう症）』https://www.joa.or.jp/public/sick/condition/osteoporosis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot86-90national-expmanation-pm/",
+     "title": "第59回PT・OT国家試験 共通問題 午後86〜90 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "第59回作業療法士国家試験 午後 解説 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency",
+     "title": "Vitamin A Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-toxicity",
+     "title": "Vitamin A Toxicity（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/osteoporosis.html",
+     "title": "骨粗鬆症（骨粗しょう症）｜日本整形外科学会 症状・病気をしらべる",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。ビタミン不足と聞くと「骨に悪そう」と思いがちだが、骨に関係するビタミンの不足はDとK。Aは逆に、過剰が問題になる。",
+   "memory_tip": "骨のビタミンは「D（カルシウムの吸収）とK（骨をつくる）」。Aは「目のビタミン」で、不足すると夜盲症。"
+  }
+ ]
+}

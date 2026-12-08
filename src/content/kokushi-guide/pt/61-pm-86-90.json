@@ -1,0 +1,622 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "薬理学／薬と食品の相互作用",
+    "内科学／抗凝固療法（ワルファリン）"
+   ],
+   "stem": "納豆を食べると作用が減弱するのはどれか。",
+   "choices": [
+    "アンジオテンシン変換酵素阻害剤",
+    "インスリン",
+    "カルシウム拮抗薬",
+    "ループ利尿薬",
+    "ワルファリン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5（ワルファリン）。ワルファリンはビタミンKの働きを妨げて、肝臓で作られる血液を固める因子を減らす薬である。納豆はビタミンK（K2）を多く含むため、食べるとワルファリンの働きが打ち消され、作用が弱まる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ACE阻害薬は、レニン・アンジオテンシン系のアンジオテンシン変換酵素を止めて血圧を下げる薬。納豆を食べて作用が弱まる薬としては挙げられていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "インスリンは膵臓のβ細胞から出るホルモン（またはその製剤）で、血糖を下げる。納豆で作用が弱まるという関係はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "カルシウム拮抗薬は血管の平滑筋のカルシウムの通り道をふさいで血管を広げ、血圧を下げる。食べ物で注意するのはグレープフルーツで、ジヒドロピリジン系（ニフェジピンなど）の血中濃度が上がり、作用が「強まる」。弱まるのではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ループ利尿薬は腎臓の尿細管でナトリウムの再吸収を抑え、尿を増やす薬。納豆で作用が弱まる薬ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ワルファリンはビタミンKを再利用する酵素を止め、ビタミンKに頼って作られる凝固因子（II・VII・IX・X）を減らす。納豆のビタミンKがこの働きと張り合うため、作用が弱まる。添付文書でも、納豆・クロレラ食品・青汁は避けるよう説明することになっている。"
+     }
+    ],
+    "key_points": [
+     "ワルファリン＝ビタミンKの働きを妨げる抗凝固薬。ビタミンKを多くとると作用が弱まる。",
+     "添付文書では、納豆・クロレラ食品・青汁は避ける。ほかのビタミンKを含む食品も、一時的に大量にとると作用が弱まることがある。",
+     "グレープフルーツは、カルシウム拮抗薬（ジヒドロピリジン系）の作用を「強める」。向きが逆なので区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンKと凝固因子",
+     "note": "ビタミンKは、肝臓で凝固因子II（プロトロンビン）・VII・IX・Xが作られるのに必要。プロテインC・SもビタミンKに頼って作られる。ビタミンK2（メナキノン類）は腸の細菌も作るが、その量だけでは必要量に足りない。ワルファリンなどのクマリン系の薬は、肝臓でビタミンKを再び使える形に戻す流れを止める。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin K Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency"
+    },
+    {
+     "topic": "ワルファリン服用中の食事と出血",
+     "note": "ビタミンKを含む食品は、週ごとに量を大きく変えず一定にとることがすすめられている。もっとも大事な副作用は出血で、止まりにくい出血や血尿・血便などがあればすぐ医師に連絡するよう説明される。効果は、もとからある凝固因子が減るまで数日かかって現れ、作用を戻すにはビタミンKを使う。",
+     "reference": "MedlinePlus（米国国立医学図書館）「Warfarin」https://medlineplus.gov/druginfo/meds/a682277.html、Wikipedia「Warfarin」https://en.wikipedia.org/wiki/Warfarin"
+    },
+    {
+     "topic": "グレープフルーツと薬の相互作用",
+     "note": "グレープフルーツに含まれるフラノクマリン類が、主に小腸の薬物代謝酵素CYP3A4を止めるため、この酵素で分解される薬の血中濃度が上がる。酵素の阻害は元に戻らないため、新しい酵素ができるまで影響が続く。フェロジピン・ニフェジピン・アムロジピンなどのジヒドロピリジン系カルシウム拮抗薬が代表例。",
+     "reference": "Wikipedia「Grapefruit–drug interactions」https://en.wikipedia.org/wiki/Grapefruit%E2%80%93drug_interactions"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-expmanation-pm/",
+     "title": "第61回（R8）PT・OT共通問題 午後86～90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B086",
+     "title": "第61回PT国試 午後第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM086/",
+     "title": "61PM086｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068210",
+     "title": "ワーファリン錠 添付文書（KEGG MEDICUS／JAPIC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency",
+     "title": "Vitamin K Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://medlineplus.gov/druginfo/meds/a682277.html",
+     "title": "Warfarin（MedlinePlus, 米国国立医学図書館）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Grapefruit%E2%80%93drug_interactions",
+     "title": "Grapefruit–drug interactions（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Natt%C5%8D",
+     "title": "Nattō（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "問われているのは作用が「弱まる」薬。グレープフルーツとカルシウム拮抗薬の組み合わせも有名だが、こちらは作用が「強まる」組み合わせなので、向きで切り分ける。",
+   "memory_tip": "納豆はビタミンKのかたまり、ワルファリンはビタミンKの邪魔をする薬。ぶつかり合う相手なので、納豆を食べると薬が負ける、と考える。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "臨床医学総論／感染対策",
+    "病院環境／空調（陽圧・陰圧）"
+   ],
+   "stem": "室内空調が陽圧に調整されているのはどれか。",
+   "choices": [
+    "一般病室",
+    "外来待合室",
+    "機能訓練室",
+    "集中治療室",
+    "感染症隔離室"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4（集中治療室）。陽圧室は、周りより室内の圧を高くして外の空気が入らないようにした部屋で、抵抗力が落ちた重症患者を外の微生物から守る目的がある。日本集中治療医学会の指針（2022年改訂版）は、集中治療部を準清潔区域（クラスⅢ）とし、陽圧の室内圧を求めている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一般病室は、清浄度を特別に高める区域ではなく、陽圧にする決まりはない。米国CDCの換気基準でも、一般病室の空気の流れの向きには指定がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外来待合室は陽圧にする部屋ではない。感染症の人がまじりうる場所なので、米国CDCの基準では救急外来や放射線科の待合室は、空気が室内へ流れ込む向き（周りより低い圧）に設定されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "機能訓練室（リハビリ室）も陽圧にする部屋ではない。米国CDCの基準では、理学療法・水治療の部屋は空気が室内へ流れ込む向きとされている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "集中治療部は準清潔区域（クラスⅢ）で、最小換気回数は全風量で毎時6回以上、外気量で毎時2回以上、陽圧の室内圧、比色法80％以上のフィルタ効率が必要とされる（日本集中治療医学会の指針）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "感染症隔離室（空気感染隔離室）は、病原体を室外へもらさないために陰圧にする。米国CDCの基準でも空気が室内へ流れ込む向きで、換気回数は毎時12回とされている。"
+     }
+    ],
+    "key_points": [
+     "陽圧＝外の空気を入れない部屋（中の患者を守る）：集中治療室、手術室、防護環境（造血幹細胞移植などの無菌室）。",
+     "陰圧＝中の空気を外に出さない部屋（周りの人を守る）：空気感染隔離室（結核・麻疹・水痘など）。",
+     "ICUは準清潔区域（クラスⅢ）、全風量6回/時以上・外気量2回/時以上・陽圧（日本集中治療医学会 2022）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICUの空調と個室（日本集中治療医学会の指針）",
+     "note": "2022年改訂の指針では、ICU全体を手術室並みに清浄にするよりも、患者ごとに個室で圧や清浄度を調整する考え方に改められた。HEPAフィルタで手術室と同じくらいの清浄度を保つ陽圧個室と、空気感染症にも対応できる陰圧個室を、ユニット内に適正な数そなえることが望ましいとされる。空気感染対策用の個室は別の空調とし、圧の差2.5～8パスカルで陽圧と陰圧を切り替えられるようにする。",
+     "reference": "日本集中治療医学会「集中治療部設置のための指針 2022年改訂版」https://www.jsicm.org/publication/pdf/ICU-kijun2022.pdf、同「空調設備に関する改訂方針と提言」https://www.jsicm.org/pdf/GuidelineIntensiveCareUnitEstablishment.pdf"
+    },
+    {
+     "topic": "空気感染隔離室と防護環境（米国CDCの基準）",
+     "note": "空気感染隔離室は空気が室内へ流れ込む向き（陰圧）で、全換気は毎時12回。造血幹細胞移植患者などのための防護環境の部屋は、空気が外へ流れる向き（陽圧）で毎時12回。手術室・防護環境などでは、隣の区域と少なくとも2.5パスカルの圧の差をつけることが求められる。",
+     "reference": "CDC「Guidelines for Environmental Infection Control in Health-Care Facilities, Appendix B: Air」https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html"
+    },
+    {
+     "topic": "換気回数とは",
+     "note": "換気回数は、部屋の空気を1時間に何回入れ替えるかを表す。米国CDCの表では、手術室は全換気毎時15回（外気3回）で空気が外へ流れる向き、ICUと一般病室は全換気毎時6回（外気2回）。日本の指針のICUの値（全風量6回・外気量2回）と同じ数字なので、あわせて覚えやすい。",
+     "reference": "CDC「Appendix B: Air」https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html、日本集中治療医学会「集中治療部設置のための指針 2022年改訂版」https://www.jsicm.org/publication/pdf/ICU-kijun2022.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-expmanation-pm/",
+     "title": "第61回（R8）PT・OT共通問題 午後86～90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B087",
+     "title": "第61回PT国試 午後第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM087/",
+     "title": "61PM087｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsicm.org/publication/pdf/ICU-kijun2022.pdf",
+     "title": "集中治療部設置のための指針 2022年改訂版（日本集中治療医学会、日集中医誌 2022;29:467-84）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jsicm.org/pdf/GuidelineIntensiveCareUnitEstablishment.pdf",
+     "title": "集中治療部設置のための指針：2021年改訂について－空調設備に関する改訂方針と提言（日本集中治療医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html",
+     "title": "Guidelines for Environmental Infection Control in Health-Care Facilities, Appendix B: Air（CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「感染症」と聞くと清潔な陽圧を思い浮かべやすいが、感染症隔離室は病原体を外に出さないための陰圧。なお、ICU全体の圧の決め方は国や基準で違い、米国CDCの換気表ではICUの圧の向きに指定はない。日本の国試は日本の指針（ICU＝陽圧）に沿って覚える。",
+   "memory_tip": "誰を守るかで決める。部屋の中の患者を守るなら陽圧（押し出す）、部屋の外の人を守るなら陰圧（吸い込む）。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "整形外科学／アキレス腱断裂",
+    "評価学／Thompsonテスト"
+   ],
+   "stem": "アキレス腱断裂で正しいのはどれか。",
+   "choices": [
+    "つま先立ちは可能である。",
+    "学童期に集中的に発生する。",
+    "Thompsonテスト陽性となる。",
+    "足関節背屈位でギプス固定する。",
+    "陳旧例は端々縫合術の適応である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。うつ伏せで膝を直角に曲げ、ふくらはぎを握っても足関節が底屈しなければThompsonテスト陽性で、アキレス腱の断裂を示す。治療の固定は、断端を寄せる底屈位で行う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アキレス腱は腓腹筋とヒラメ筋（下腿三頭筋）の力を踵骨に伝える腱。切れると力が伝わらず、患側の片脚でつま先立ちをすることはできなくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "学童期にはまれ。働き盛りの世代がスポーツのジャンプや蹴り出しで受傷することが多く、高齢者では日常生活中の受傷もある。腱の変性（いわゆる老化）が土台にある。好発年齢は資料により「30〜40歳代」「30〜50歳代」などと表現が違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腹臥位・膝90°屈曲でふくらはぎを握ると、正常では足関節が底屈する。断裂していると底屈が起こらない（Thompsonテスト陽性）。断裂部にはへこみ（陥凹）も触れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "背屈位にすると切れた腱の端どうしが離れてしまう。保存療法では足関節を底屈位（尖足位）にして断端を寄せ、ギプスや装具で固定し、段階的に中間位へ戻していく。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "陳旧例（受傷後おおむね4〜6週以降）では、断端が縮んで瘢痕になり、直接寄せて縫うのが難しいことが多い。腱移行（長母趾屈筋腱など）・腱延長・移植などの再建術が選ばれる。ただし、すき間が小さい（約2〜2.5cm未満）ときは端々縫合ができるとする報告もあり、「陳旧例は端々縫合の適応」と一律には言えない。"
+     }
+    ],
+    "key_points": [
+     "Thompsonテスト：腹臥位・膝90°屈曲で下腿三頭筋を握り、足関節が底屈しなければ陽性＝断裂。",
+     "患側の片脚つま先立ちができない。断裂部に陥凹を触れる。",
+     "保存療法の固定は底屈位（尖足位）から始め、段階的に中間位へ。背屈位は断端を引き離す。",
+     "陳旧例は断端の退縮・瘢痕化のため、再建術（腱移行・延長・移植）が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アキレス腱断裂の受傷のしかたと診断",
+     "note": "膝が伸びた状態でジャンプや蹴り出しをしたとき、腓腹筋・ヒラメ筋が急に縮んで起こることが多い。受傷時に「後ろから蹴られた」「ボールをぶつけられた」ように感じることが多い。若い人はスポーツで、高齢の人はスポーツ以外の日常活動中に受傷しやすい。コレステロール値が高い人やステロイド薬を使っている人は腱が変性しやすい。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    },
+    {
+     "topic": "保存療法と手術療法",
+     "note": "以前は保存療法のほうが再断裂しやすいとされたが、固定期間を短くして早めに適切に体重をかける方法で、再断裂率は手術と同じくらいになってきた。大規模な解析では、再断裂は手術2.3％・保存3.9％、合併症は手術4.9％・保存1.6％と報告されている。スポーツ復帰には手術でも少なくとも5〜6か月程度かかる。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf、Moore ML et al. Open Achilles Tendon Repair. JBJS Essent Surg Tech 2023 https://doi.org/10.2106/JBJS.ST.21.00054（要約のみ確認）"
+    },
+    {
+     "topic": "陳旧性アキレス腱断裂の再建",
+     "note": "受傷から4〜6週以上たってから見つかったものを陳旧性（慢性）断裂とよぶ。瘢痕を切り取ったあとのすき間の大きさで術式を選び、小さければ端々縫合、中くらいなら腱を延ばす方法（V-Y前進など）、大きければ腱移行や移植を使う。長母趾屈筋腱の移行がよく使われる。",
+     "reference": "Maffulli N, Ajis A. Management of chronic ruptures of the Achilles tendon. J Bone Joint Surg Am 2008 https://doi.org/10.2106/JBJS.G.01241（要約のみ確認）、Chen C, Hunt KJ. Foot Ankle Clin 2019 https://doi.org/10.1016/j.fcl.2019.04.002（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-expmanation-pm/",
+     "title": "第61回（R8）PT・OT共通問題 午後86～90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B088",
+     "title": "第61回PT国試 午後第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM088/",
+     "title": "61PM088｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s09-1.pdf",
+     "title": "スポーツ損傷シリーズ 9．アキレス腱断裂（日本整形外科スポーツ医学会、アキレス腱断裂診療ガイドライン2019を引用）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.2106/JBJS.ST.21.00050",
+     "title": "Martin KD et al. Minimally Invasive Mid-Substance Achilles Tendon Repair Using PARS. JBJS Essent Surg Tech 2022（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2106/JBJS.G.01241",
+     "title": "Maffulli N, Ajis A. Management of chronic ruptures of the Achilles tendon. J Bone Joint Surg Am 2008（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/24730114231200491",
+     "title": "Azam MT et al. Surgical Management of Chronic Achilles Tendon Ruptures: A Systematic Review. Foot Ankle Orthop 2023（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Achilles_tendon_rupture",
+     "title": "Achilles tendon rupture（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ギプスは良肢位（足関節0°）」という一般論に引っぱられない。アキレス腱断裂では、腱の端を寄せるために底屈位で固定する。",
+   "memory_tip": "切れたひもの両端を近づけるには、足首を下に向ける（底屈）。背屈はひもを引っぱって離す方向、と考える。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／骨折の合併症（偽関節）",
+    "整形外科学／手の舟状骨骨折"
+   ],
+   "stem": "骨折後に偽関節を生じやすいのはどれか。",
+   "choices": [
+    "鎖骨遠位部",
+    "手の舟状骨",
+    "橈骨遠位部",
+    "中手骨骨幹部",
+    "上腕骨骨幹部"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の手の舟状骨。舟状骨は血液が指先側（遠位）から手首側（近位）へ向かって流れるため、骨折すると手首側の骨片に血が届きにくく、骨がつきにくい。捻挫と思われて放置されやすいことも、偽関節の原因になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鎖骨遠位部は、ずれの大きい型を手術せずに治療すると偽関節が多いという報告があり、「起こらない」部位ではない。ただし起こりやすさは折れ方に左右される。部位そのものの血流の特徴から代表とされるのは舟状骨なので、この問題では選ばない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "血流が遠位から入るため、特に近位側に近い骨折では癒合が得られにくい。偽関節や骨壊死を起こしやすい代表的な骨。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "橈骨遠位部の骨折はよくみられるが、偽関節はごくまれ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中手骨の骨折で偽関節になることは、まれとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕骨骨幹部は、多くが装具などの保存療法で癒合する。偽関節の割合は報告により幅があり注意は必要だが、この選択肢の中で代表とされるのは舟状骨。合併症では橈骨神経麻痺が知られる。"
+     }
+    ],
+    "key_points": [
+     "偽関節は、骨折部がつかないまま、関節のように動いてしまう状態。血流の悪さや、骨折部にずれる力がかかることが原因になる。",
+     "手の舟状骨は血流が遠位から近位へ向かうので、近位側の骨片が血流不足になりやすい。",
+     "舟状骨骨折は通常のX線で見えにくく、見逃されることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "舟状骨骨折の見逃し",
+     "note": "手をついて転んだあとに起こりやすい。通常の撮り方のX線では見えにくく、捻挫と思ったまま放置されて偽関節になることがある。血行が悪く、治りにくい骨折の一つとされる。",
+     "reference": "日本整形外科学会「舟状骨骨折」 https://www.joa.or.jp/public/sick/condition/scaphoid_fracture.html"
+    },
+    {
+     "topic": "鎖骨骨折の偽関節",
+     "note": "保存療法を行った前向き研究では、24週時点の偽関節は全体で6.2％、外側端11.5％、骨幹部4.5％だった。ずれた遠位端骨折では癒合率がさらに低いという系統的レビューがある一方、肩の機能は保たれることが多いとされる。",
+     "reference": "Robinson CM, et al. J Bone Joint Surg Am 2004 https://doi.org/10.2106/00004623-200407000-00002 ／ Thurston D, et al. J Shoulder Elbow Surg 2024 https://doi.org/10.1016/j.jse.2023.12.006（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "上腕骨骨幹部骨折の治療と偽関節",
+     "note": "機能的装具などの保存療法で10週までに94％超が癒合するとする総説がある。一方、手術と比べた系統的レビューでは、偽関節は保存療法17.6％、固定術6.3％と報告されている。研究により数字に幅がある。",
+     "reference": "Pidhorz L. Orthop Traumatol Surg Res 2015 https://doi.org/10.1016/j.otsr.2014.07.034 ／ Sargeant HW, et al. Shoulder Elbow 2020 https://doi.org/10.1177/1758573218825477（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-expmanation-pm/",
+     "title": "第61回 PT・OT共通問題 解説【午後86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM089/",
+     "title": "第61回理学療法士国家試験 午後89（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/scaphoid_fracture.html",
+     "title": "舟状骨骨折（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.5312/wjo.v11.i11.475",
+     "title": "Cheema HS, Cheema AN. Radiographic evaluation of vascularity in scaphoid nonunions（2020、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2106/00004623-200407000-00002",
+     "title": "Robinson CM, et al. Risk of nonunion after clavicular fracture（2004、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2023.12.006",
+     "title": "Thurston D, et al. Displaced distal clavicle fractures, nonoperative management（2024、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.hcl.2023.08.002",
+     "title": "Bougioukli S, Chung KC. Distal Radius Nonunions（2024、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jhsa.2022.03.020",
+     "title": "Cogsil T, et al. Metacarpal Nonunion（2022、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.otsr.2014.07.034",
+     "title": "Pidhorz L. Humeral shaft fractures in adults（2015、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/1758573218825477",
+     "title": "Sargeant HW, et al. Humeral shaft fractures: systematic review（2020、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%81%BD%E9%96%A2%E7%AF%80",
+     "title": "偽関節（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "鎖骨遠位部や上腕骨骨幹部も、条件によっては偽関節になる。問題文にずれなどの条件がないので、血流の特殊さから偽関節の代表とされる舟状骨を選ぶ。",
+   "memory_tip": "舟状骨は「血が指先側から来る骨」。折れると、川下にあたる手首側が干上がる、と考える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／筋萎縮性側索硬化症（ALS）",
+    "臨床検査／針筋電図"
+   ],
+   "stem": "筋萎縮性側索硬化症で診断に最も有用な検査はどれか。",
+   "choices": [
+    "SPECT",
+    "頭部CT",
+    "針筋電図",
+    "頸部超音波",
+    "体性感覚誘発電位"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3（針筋電図）。ALSは上位と下位の運動ニューロンがともに障害される病気で、診断には下位運動ニューロンの障害を示すことが欠かせない。針筋電図は、筋力低下がはっきりしない筋でも脱神経と神経再支配の所見を捉えられ、診断基準でも使われる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SPECTは放射性の薬剤を使い、脳血流や心筋の血流などの「働き」を画像にする検査。認知症の原因の見分けなどに使われ、ALSの診断の決め手にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頭部CTは出血や腫瘍などの形の異常をみる検査。ALSに特有の所見は出ない。ALSでは似た症状を起こす脳・脊髄の病気を除外するための画像検査（主にMRI）が行われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "針筋電図では、進行性の脱神経所見（線維束自発電位・陽性鋭波・線維自発電位）と、慢性の脱神経所見（運動単位電位の減少・動員遅延、高振幅・長持続時間、多相性電位）をみる。これらは、指定難病の診断基準で下位運動ニューロン徴候の代わりとして使える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "頸部（頸動脈）超音波は、頸動脈の狭窄・閉塞・解離などをみる検査で、脳梗塞の原因を調べるときなどに使う。ALSの診断には役立たない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体性感覚誘発電位は、皮膚などへの刺激が大脳の感覚野に届くまでの感覚の通り道を調べる検査。ALSは運動ニューロンの病気で、感覚は通常保たれるため、診断の決め手にならない。"
+     }
+    ],
+    "key_points": [
+     "ALSの診断：上位運動ニューロン徴候＋下位運動ニューロン徴候（針筋電図で代用できる）＋進行性＋ほかの病気の除外。",
+     "針筋電図の脱神経所見：線維自発電位・陽性鋭波・線維束自発電位。神経再支配：高振幅・長持続の運動単位電位。",
+     "ALSでは感覚は保たれる（体性感覚誘発電位は役に立たない）。画像検査はほかの病気の除外に使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ALSの診断基準（指定難病）",
+     "note": "成人発症であること、経過が進行性であること、1つ以上の領域に上位運動ニューロン徴候があり、かつ2つ以上の領域に下位運動ニューロン徴候があること（または既知の遺伝子異常があり1領域以上に上位・下位の徴候があること）、鑑別すべき病気のどれでもないことを満たす。鑑別には頸椎症・後縦靱帯骨化症などの脊髄の病気、多巣性運動ニューロパチー、筋ジストロフィー・多発性筋炎などがある。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」診断基準 https://www.nanbyou.or.jp/entry/214"
+    },
+    {
+     "topic": "ALSで起こりにくい症状と経過",
+     "note": "病気が進んでも、視力・聴力・体の感覚は通常保たれる。目やまぶたを動かす筋、排尿・排便に関わる筋の症状は、発症早期には出にくい。男性にやや多く、60〜70代に最も多いとされる（好発年齢は資料により表現が違い、50歳代とするものもある）。呼吸筋の障害が主な死因で、発症から3年以内に約半数が亡くなるとする資料がある。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」https://www.nanbyou.or.jp/entry/52、MSDマニュアル プロフェッショナル版「Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds"
+    },
+    {
+     "topic": "針筋電図の所見の読み分け",
+     "note": "安静時の正常な筋は電気的に静か。神経が切れた筋線維（脱神経）では、線維自発電位や線維束自発電位などの異常な自発電位が出る。残った神経が枝を伸ばして筋線維を支配し直すと、運動単位が大きくなり巨大な電位になる（神経原性）。筋そのものの病気（筋原性）では電位の振幅が小さくなる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electromyography and Nerve Conduction Studies」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-and-nerve-conduction-studies"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-expmanation-pm/",
+     "title": "第61回（R8）PT・OT共通問題 午後86～90 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B090",
+     "title": "第61回PT国試 午後第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM090/",
+     "title": "61PM090｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/214",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）診断基準（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）一般向け（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds",
+     "title": "Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/other-neurologic-imaging-studies",
+     "title": "Other Neurologic Imaging Studies（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/measurement-of-evoked-responses",
+     "title": "Measurement of Evoked Responses（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Single-photon_emission_computed_tomography",
+     "title": "Single-photon emission computed tomography（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「神経の病気だから脳の検査」と考えて、SPECTや頭部CTを選ばない。ALSの決め手は、筋に刺した電極で下位運動ニューロンの障害をみる針筋電図。選択肢4は「頸部」超音波で、頸動脈をみる検査。",
+   "memory_tip": "ALSは「運動の神経だけが傷む」病気。だから感覚の検査（SEP）は外れ、運動単位を直接みる針筋電図が当たり、と整理する。"
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／手根骨",
+    "解剖学／手関節の骨の配列"
+   ],
+   "stem": "三角骨に接するのはどれか。",
+   "choices": [
+    "月状骨",
+    "舟状骨",
+    "小菱形骨",
+    "大菱形骨",
+    "有頭骨"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "三角骨は、手根骨の近位列で月状骨の尺側（小指側）に並ぶ骨で、月状骨と関節面で直接接している。選択肢のなかで三角骨に接するのは月状骨だけなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "近位列は橈側から舟状骨・月状骨・三角骨・豆状骨の順に並ぶ。三角骨の橈側にある平らな面で月状骨と接している。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "舟状骨は近位列のいちばん橈側（親指側）にあり、三角骨との間に月状骨が入る。三角骨とは接しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小菱形骨は遠位列で橈側から2番目にある骨。近位列の三角骨からは離れていて、接しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大菱形骨は遠位列のいちばん橈側（母指の根もと側）にあり、三角骨から最も遠い骨の一つ。接しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有頭骨は遠位列の中央にあり、三角骨との間に有鈎骨が入る。三角骨が遠位で接するのは有鈎骨である。"
+     }
+    ],
+    "key_points": [
+     "近位列（橈側→尺側）：舟状骨・月状骨・三角骨・豆状骨。遠位列（橈側→尺側）：大菱形骨・小菱形骨・有頭骨・有鈎骨。",
+     "三角骨が直接接する手根骨は、月状骨（橈側）・有鈎骨（遠位）・豆状骨（掌側）の3つ。",
+     "三角骨は尺骨とは直接接せず、間に三角形の関節円板がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根骨の並び方",
+     "note": "手根骨は8個で、近位列と遠位列の2段に並ぶ。近位列は舟状骨・月状骨・三角骨・豆状骨、遠位列は大菱形骨・小菱形骨・有頭骨・有鈎骨。「隣はどの骨か」を問う問題は、この2段の並びを橈側から尺側へ思い浮かべると解ける。",
+     "reference": "Wikipedia “Carpal bones” https://en.wikipedia.org/wiki/Carpal_bones（要約のみ確認）"
+    },
+    {
+     "topic": "三角骨の関節面",
+     "note": "三角骨はピラミッド型の骨で、橈側の面で月状骨、掌側の面で豆状骨、遠位の凹んだ面で有鈎骨と関節をつくる。上面は尺骨そのものとではなく、関節円板（三角線維軟骨）を介して間接的に尺骨とつながる。",
+     "reference": "Wikipedia “Triquetral bone” https://en.wikipedia.org/wiki/Triquetral_bone（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士 共通問題 51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A051",
+     "title": "第61回PT国試 午前第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM051/",
+     "title": "61AM051｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Triquetral_bone",
+     "title": "Triquetral bone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carpal_bones",
+     "title": "Carpal bones（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「橈側に月状骨、遠位に有鈎骨」と、隣り合う2つを覚えていても、有頭骨や小菱形骨など遠位列の骨を選びやすい。三角骨の遠位は有頭骨ではなく有鈎骨。",
+   "memory_tip": "近位列は橈側から舟・月・三角・豆の順に並べて考え、三角骨の左隣が月状骨、と位置から確かめる。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／腹壁の筋",
+    "解剖学／腹直筋と白線"
+   ],
+   "stem": "白線がある筋はどれか。",
+   "choices": [
+    "僧帽筋",
+    "上腕二頭筋",
+    "大胸筋",
+    "腹直筋",
+    "半膜様筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "白線は、腹部の正中で左右の腹直筋鞘が合わさってできる線維性の帯で、左右の腹直筋のあいだにある。白線に関係する筋は腹直筋なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽筋は背中の筋で、起始は後頭骨・項靱帯・頸椎と胸椎の棘突起。腹部の白線とは関係がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕二頭筋は上腕前面の筋で、肩甲骨から前腕（橈骨）に付く。白線とは関係がない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大胸筋は胸の前面の筋で、上腕骨に付く。腹直筋鞘の一部から起こる部分はあるが、白線をもつ筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "左右の腹直筋のあいだの正中を、剣状突起から恥骨結合まで白線が縦に走る。白線は、外腹斜筋・内腹斜筋・腹横筋の腱膜がつくる腹直筋鞘が正中で合わさった部分である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "半膜様筋は大腿後面のハムストリングスの1つ。坐骨結節から起こり脛骨内側に付く。腹部の構造とは関係がない。"
+     }
+    ],
+    "key_points": [
+     "白線＝腹直筋鞘が正中で合わさった線維性の帯。剣状突起から恥骨結合まで、左右の腹直筋のあいだにある。",
+     "腹直筋は、起始が恥骨（恥骨結合・恥骨稜）、停止が剣状突起と第5〜7肋軟骨。",
+     "腹直筋は腱画（けんかく）で横に区切られ、筋腹が数個に分かれて見える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "白線と腹直筋鞘",
+     "note": "白線は、腹壁の筋の腱膜がつくる腹直筋鞘が、正中で左右合わさった線維性の帯。ほとんどがコラーゲンで、白く見えるのが名前の由来。臍より下では幅が狭く、左右の腹直筋がほぼ接するが、臍より上では幅が広くなる。",
+     "reference": "Wikipedia “Linea alba (abdomen)” https://en.wikipedia.org/wiki/Linea_alba_(abdomen)、Wikipedia日本語版「白線 (解剖学)」https://ja.wikipedia.org/wiki/白線_(解剖学)（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "腹直筋の起始・停止・神経",
+     "note": "腹直筋は恥骨結合・恥骨稜・恥骨結節から起こり、剣状突起と第5〜7肋軟骨に停止する。腱画が筋を横に区切り、収縮すると腱画のあいだが盛り上がる。支配は第7〜11肋間神経と第12胸神経（肋下神経）。",
+     "reference": "Wikipedia “Rectus abdominis muscle” https://en.wikipedia.org/wiki/Rectus_abdominis_muscle（要約のみ確認）"
+    },
+    {
+     "topic": "腹直筋離開と妊娠中の黒線",
+     "note": "白線が異常に広がった状態を腹直筋離開という。妊娠中はホルモンの変化で白線の色が濃くなり（黒線）、これも多くの人で見られる。腹壁の評価や産後の運動指導で出てくる用語。",
+     "reference": "Wikipedia日本語版「白線 (解剖学)」https://ja.wikipedia.org/wiki/白線_(解剖学)（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士 共通問題 51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A052",
+     "title": "第61回PT国試 午前第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM052/",
+     "title": "61AM052｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Linea_alba_(abdomen)",
+     "title": "Linea alba (abdomen)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/白線_(解剖学)",
+     "title": "白線 (解剖学)（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle",
+     "title": "Rectus abdominis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "白線は筋そのものの構造ではなく、左右の腹直筋鞘が合わさってできる線維の帯。「白線がある筋」という言い方は、左右の腹直筋のあいだに白線が走る筋、という意味で読む。腱画（筋を横に区切る）と取り違えない。",
+   "memory_tip": "白線は、左右の腹直筋を分ける縦の線、腱画は腹直筋を区切る横の線、と縦と横で整理する。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／大脳皮質の機能局在",
+    "神経系／一次体性感覚野"
+   ],
+   "stem": "中心後回に位置するのはどれか。",
+   "choices": [
+    "一次運動野",
+    "一次嗅覚野",
+    "一次視覚野",
+    "一次聴覚野",
+    "一次体性感覚野"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "中心溝のすぐ後ろにある脳回が中心後回で、頭頂葉にあり、ここに一次体性感覚野（ブロードマンの3・1・2野）がある。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一次運動野は、中心溝をはさんで前側の中心前回（ブロードマン4野）にある。中心前回と中心後回を入れ替えた選択肢。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一次嗅覚野は、側頭葉の下内側部（梨状皮質など）にある。頭頂葉ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "一次視覚野は、後頭葉の内側面にある鳥距溝のまわり（17野）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "一次聴覚野は、側頭葉の上面にある横側頭回（ヘシュル回、41野など）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "中心後回は一次体性感覚野で、反対側の体の触覚・深部感覚を受ける。体の部位ごとに場所が決まっていて（体部位局在、ホムンクルス）、手や顔の領域は広い。"
+     }
+    ],
+    "key_points": [
+     "中心溝より前（中心前回）が運動、後ろ（中心後回）が感覚。",
+     "一次体性感覚野＝中心後回＝ブロードマン3・1・2野（頭頂葉）。",
+     "一次視覚野は後頭葉の鳥距溝周囲（17野）、一次聴覚野は側頭葉の横側頭回（41野など）、一次嗅覚野は側頭葉の下内側部。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中心後回と体部位局在（ホムンクルス）",
+     "note": "中心後回は頭頂葉の外側にあり、中心溝が前の境、中心後溝が後ろの境。体の各部位から来る感覚が決まった場所に投射され、感覚ホムンクルスの形で表される。研究者によって、一次体性感覚野を3野だけに限るという考え方もあるが、教科書や国試では3・1・2野をまとめて扱うのが一般的。",
+     "reference": "Wikipedia “Postcentral gyrus” https://en.wikipedia.org/wiki/Postcentral_gyrus（要約のみ確認）"
+    },
+    {
+     "topic": "一次運動野の位置",
+     "note": "一次運動野はブロードマン4野で、中心溝の前壁から中心前回にかけて広がる。資料によって「中心前回」と簡単に書く場合と、「中心溝の前壁と中心前回の一部」と細かく書く場合がある。国試では中心前回と答えればよい。第V層の大型錐体細胞（ベッツ細胞）が特徴。",
+     "reference": "Wikipedia “Primary motor cortex” https://en.wikipedia.org/wiki/Primary_motor_cortex（要約のみ確認）"
+    },
+    {
+     "topic": "一次聴覚野と一次嗅覚野",
+     "note": "一次聴覚野は上側頭回の上面（横側頭回、ブロードマン41・42野）。内側膝状体から聴放線を受ける。一次嗅覚野は側頭葉の下部で、梨状皮質や嗅結節などを含み、嗅覚は視床を経由せずにここへ入るのが他の感覚との違い。",
+     "reference": "Wikipedia “Auditory cortex” https://en.wikipedia.org/wiki/Auditory_cortex、同 “Primary olfactory cortex” https://en.wikipedia.org/wiki/Primary_olfactory_cortex（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士 共通問題 51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A053",
+     "title": "第61回PT国試 午前第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM053/",
+     "title": "61AM053｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Postcentral_gyrus",
+     "title": "Postcentral gyrus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primary_motor_cortex",
+     "title": "Primary motor cortex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Auditory_cortex",
+     "title": "Auditory cortex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primary_olfactory_cortex",
+     "title": "Primary olfactory cortex（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "運動と感覚の前後を取り違えやすい。「中心後回」と問われたら感覚野、「中心前回」と問われたら運動野。位置を問われたときに、他の感覚の一次野（嗅覚・視覚・聴覚）が頭頂葉にないことも確認する。",
+   "memory_tip": "中心溝をはさんで、前が運動（出力）、後ろが感覚（入力）と、前後で意味を結びつけて整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "神経系／伝導路（聴覚路）",
+    "神経系／毛帯と感覚伝導路"
+   ],
+   "stem": "外側毛帯が伝える感覚情報はどれか。",
+   "choices": [
+    "嗅覚",
+    "視覚",
+    "聴覚",
+    "痛覚",
+    "深部覚"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "外側毛帯は聴覚の伝導路で、蝸牛神経核などから起こり、脳幹を上って中脳の下丘に達する。その後、内側膝状体を経て聴覚野に伝わる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "嗅覚は、嗅細胞から嗅球・嗅索を経て嗅覚野に伝わる。毛帯は通らず、視床も経由しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視覚は、視神経・視交叉・視索・外側膝状体・視放線を経て一次視覚野に伝わる。外側毛帯ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外側毛帯は聴覚伝導路の主な線維束で、蝸牛神経核や上オリーブ核からの線維が下丘に向かう。下丘のあとは内側膝状体、聴覚野へと続く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "痛覚（と温度覚）は、脊髄の外側脊髄視床路を上行する。毛帯ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "意識にのぼる深部覚（位置覚・振動覚など）は、後索から内側毛帯を経て視床に伝わる。「内側」と「外側」を入れ替えた選択肢。"
+     }
+    ],
+    "key_points": [
+     "外側毛帯＝聴覚。内側毛帯＝深部覚・識別性触覚（後索系）。",
+     "聴覚路：蝸牛神経核→（上オリーブ核・台形体）→外側毛帯→下丘→内側膝状体→聴覚野（上側頭回）。",
+     "痛覚・温度覚は外側脊髄視床路、視覚は外側膝状体を経る。膝状体は外側が視覚、内側が聴覚。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "聴覚伝導路の流れ",
+     "note": "音の情報は、蝸牛神経→蝸牛神経核→台形体→上オリーブ核→外側毛帯→下丘→内側膝状体→聴放線→聴覚野の順に伝わる。外側毛帯は、左右の線維が交差しながら上るため、片側の障害で高度の難聴になりにくい。外側毛帯の途中にも小さな核がある。",
+     "reference": "Wikipedia “Lateral lemniscus” https://en.wikipedia.org/wiki/Lateral_lemniscus、同 “Auditory cortex” https://en.wikipedia.org/wiki/Auditory_cortex（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "内側毛帯（後索-内側毛帯系）",
+     "note": "後索（薄束・楔状束）を上った線維は、延髄の薄束核・楔状束核で交代し、交差して内側毛帯となり、視床の腹側後外側核に達する。触覚（細かい触覚）・振動覚・位置覚などを伝える。内側毛帯の障害では、振動覚や触圧覚が障害される。",
+     "reference": "Wikipedia “Medial lemniscus” https://en.wikipedia.org/wiki/Medial_lemniscus（要約のみ確認。位置覚の記載には出典未記載の注記あり）"
+    },
+    {
+     "topic": "脊髄視床路",
+     "note": "外側脊髄視床路は痛覚と温度覚、前脊髄視床路は粗大な触覚と圧覚を伝える。後角で交代した線維は脊髄の反対側に交差して前外側部を上り、視床の腹側後外側核に達して、体性感覚野に投射する。",
+     "reference": "Wikipedia “Spinothalamic tract” https://en.wikipedia.org/wiki/Spinothalamic_tract（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士 共通問題 51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A054",
+     "title": "第61回PT国試 午前第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM054/",
+     "title": "61AM054｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_lemniscus",
+     "title": "Lateral lemniscus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_lemniscus",
+     "title": "Medial lemniscus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinothalamic_tract",
+     "title": "Spinothalamic tract（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Auditory_cortex",
+     "title": "Auditory cortex（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「毛帯」という名前だけで感覚の伝導路と考え、深部覚を選びやすい。深部覚は内側毛帯で、外側毛帯は聴覚。毛帯は内側が体性感覚、外側が聴覚と、膝状体（外側が視覚、内側が聴覚）の対応が逆になる点も注意。",
+   "memory_tip": "毛帯は「内側＝体の感覚（深部覚）、外側＝聴覚」。膝状体は「外側＝視覚、内側＝聴覚」と、組み合わせを表にして整理する。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "生理学／循環（血管の構造と機能）",
+    "解剖学／動脈と静脈の比較"
+   ],
+   "stem": "動脈で正しいのはどれか。",
+   "choices": [
+    "弁がある。",
+    "容量血管とよばれる。",
+    "壁は3層の組織からなる。",
+    "静脈より血流速度は遅い。",
+    "血管の平滑筋には副交感神経が分布している。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "動脈の壁は、内膜・中膜・外膜の3層からなり、中膜に平滑筋と弾性線維が多い。弁・容量血管・血流速度・自律神経の4つの選択肢は、動脈と静脈の特徴を入れ替えたり、誤ったりしている。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "弁は、血液の逆流を防ぐために、四肢などの静脈にある。動脈は高い圧で血液が送られるため、弁を必要としない（心臓の出口の動脈弁は、心臓の構造）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "容量血管は、薄い壁と広い内腔で多くの血液をためられる静脈の呼び名。体の血液の約7割は静脈系にある。動脈は、弾性血管や抵抗血管とよばれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "動脈の壁は、内皮細胞でできた内膜、平滑筋と弾性線維でできた中膜、結合組織の外膜の3層。静脈も3層だが、中膜は動脈より薄い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血流速度は、血管の断面積の合計が大きいほど遅くなる。大動脈は約40cm/s、大静脈は約15cm/sで、動脈のほうが速い。最も遅いのは、断面積の合計が最大の毛細血管。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血管平滑筋は、主に交感神経（ノルアドレナリン）で調節され、緊張の強さで収縮・拡張が決まる。一部の臓器で副交感神経による血管拡張もあるが、局所的で、「動脈の平滑筋に副交感神経が分布する」とは言えない。"
+     }
+    ],
+    "key_points": [
+     "動脈の壁は内膜・中膜・外膜の3層で、中膜（平滑筋・弾性線維）が厚い。静脈も3層だが中膜は薄い。",
+     "静脈は容量血管（血液量の約7割を保持）で、四肢の静脈に弁がある。動脈には弁がない。",
+     "血流速度は、断面積の合計が最大の毛細血管で最も遅く、大動脈で最も速い。",
+     "血管平滑筋の調節は、主に交感神経による。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "動脈と静脈の壁・弁・容量",
+     "note": "動脈も静脈も、内膜・中膜・外膜の3層からなるが、静脈は中膜が薄く、内腔が広い。このため静脈は拡がって多くの血液を貯められ、容量血管とよばれる。中型・大型の静脈には2枚の弁があり、特に下腿に多く、骨格筋ポンプと合わせて血液を心臓へ戻す。胸部・腹部の静脈には弁がない。",
+     "reference": "Wikipedia “Vein” https://en.wikipedia.org/wiki/Vein、同 “Artery” https://en.wikipedia.org/wiki/Artery（いずれも前半のみ・要約のみ確認）"
+    },
+    {
+     "topic": "血流速度と断面積",
+     "note": "血流速度は、血管の断面積の合計に反比例する。大動脈は約40cm/s、毛細血管は約0.03cm/s、上・下大静脈は約15cm/s。毛細血管は断面積の合計が最も大きいため、物質交換に十分な時間がとれる。動脈では収縮期のほうが拡張期より速く、末梢へ行くほど拍動の差は小さくなる。",
+     "reference": "Wikipedia “Hemodynamics” https://en.wikipedia.org/wiki/Hemodynamics（ほぼ全体の要約のみ確認）"
+    },
+    {
+     "topic": "血管の自律神経支配",
+     "note": "細動脈の平滑筋は主に交感神経の血管運動神経で調節される。交感神経が強まると血管が収縮して血圧が上がり、弱まると拡張して血圧が下がる。副交感神経（アセチルコリン）は、血管内皮のM3受容体を介して一酸化窒素を出し、血管拡張を起こすことがあるが、作用は短く局所的とされる。資料により、副交感神経が分布する血管の範囲の書き方が違うため、国試では「血管は主に交感神経」と覚える。",
+     "reference": "Wikipedia “Artery” https://en.wikipedia.org/wiki/Artery、同 “Vasodilation” https://en.wikipedia.org/wiki/Vasodilation（いずれも前半のみ・要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot51-55national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士 共通問題 51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A055",
+     "title": "第61回PT国試 午前第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM055/",
+     "title": "61AM055｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Artery",
+     "title": "Artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vein",
+     "title": "Vein（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemodynamics",
+     "title": "Hemodynamics（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vasodilation",
+     "title": "Vasodilation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "動脈と静脈の特徴を入れ替えた選択肢が並ぶ。「弁」「容量血管」は静脈の特徴。「3層」は動脈にも静脈にも共通する特徴だが、動脈について述べた文としては正しい。血流速度は、動脈が速く、毛細血管が最も遅い。",
+   "memory_tip": "静脈は「弁あり・容量血管・壁が薄い」、動脈は「弁なし・弾性血管と抵抗血管・壁が厚い」と、対にして整理する。"
+  }
+ ]
+}

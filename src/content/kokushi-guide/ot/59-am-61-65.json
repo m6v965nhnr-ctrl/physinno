@@ -1,0 +1,541 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／伸張反射",
+    "生理学／筋紡錘とα・γ運動ニューロン"
+   ],
+   "stem": "伸張反射で正しいのはどれか。",
+   "choices": [
+    "侵害受容反射である。",
+    "多シナプス反射である。",
+    "求心性線維はIa群線維である。",
+    "α運動線維は筋紡錘内の錘内線維を支配する。",
+    "γ運動線維は伸張された筋の拮抗筋を支配する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。伸張反射は、筋紡錘が筋の伸びを感じ取り、その情報をIa群線維が脊髄へ運び、同じ筋のα運動ニューロンに直接（単シナプスで）つないで筋を縮める反射である。受容器・求心路・遠心路の組み合わせを正しく言えるかが決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "伸張反射のきっかけは「筋が引き伸ばされること」で、受容器は筋紡錘（固有受容器）。痛みなどの侵害刺激で起こるのは、手足を引っ込める屈曲反射（逃避反射）である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "伸張反射は、Ia群線維がα運動ニューロンに直接シナプスする単シナプス反射。間に介在ニューロンをはさむ多シナプス反射の代表は、屈曲反射である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "筋紡錘の一次終末（らせん形の終末）から出る求心性線維はIa群線維で、筋の長さと伸びる速さの情報を脊髄へ運ぶ。これが伸張反射の求心路になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "α運動線維が支配するのは、力を出すふつうの筋線維（錘外線維）。筋紡錘の中の錘内線維を支配するのはγ運動線維である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "γ運動線維は、同じ筋の筋紡錘の中にある錘内線維を支配し、筋紡錘の感度を調節する。拮抗筋がゆるむのは、Ia抑制性介在ニューロンを介して拮抗筋のα運動ニューロンが抑えられるため（相反抑制）で、γ運動線維の働きではない。"
+     }
+    ],
+    "key_points": [
+     "伸張反射＝受容器は筋紡錘、求心路はIa群線維、単シナプスで同じ筋のα運動ニューロンへ。",
+     "α運動線維→錘外線維（力を出す）、γ運動線維→錘内線維（筋紡錘の感度を調節）。",
+     "拮抗筋の抑制は、Ia抑制性介在ニューロンによる相反抑制（ここは多シナプス）。",
+     "侵害刺激で起こるのは屈曲反射で、多シナプス反射。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋紡錘の求心性線維（Ia群とII群）",
+     "note": "筋紡錘には、Ia群線維の一次終末と、II群線維の二次終末がある。Ia群は筋の長さと伸びる速さの両方に反応し、II群は主に長さに反応する。腱反射（膝蓋腱反射など）は、腱をたたいて筋を急に伸ばし、Ia群線維を介して起こす伸張反射である。",
+     "reference": "Wikipedia（英語）『Muscle spindle』https://en.wikipedia.org/wiki/Muscle_spindle（本文を確認）"
+    },
+    {
+     "topic": "γ運動ニューロンと筋紡錘の感度",
+     "note": "γ運動ニューロンは筋紡錘の中の錘内線維だけを支配し、筋の力そのものには加わらない。錘内線維を縮めて筋紡錘を張った状態に保つことで、伸張反射の感度を調節する。痙縮など反射の亢進を考えるときの基礎になる。",
+     "reference": "Wikipedia（英語）『Muscle spindle』https://en.wikipedia.org/wiki/Muscle_spindle ／『Stretch reflex』https://en.wikipedia.org/wiki/Stretch_reflex（どちらも本文を確認）"
+    },
+    {
+     "topic": "相反抑制（Ia抑制）",
+     "note": "Ia群線維は、同じ筋のα運動ニューロンを興奮させると同時に、Ia抑制性介在ニューロンを介して拮抗筋のα運動ニューロンを抑える。これにより、縮む筋の反対側の筋がゆるみ、動きがなめらかになる。",
+     "reference": "Wikipedia（英語）『Muscle spindle』https://en.wikipedia.org/wiki/Muscle_spindle（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A061",
+     "title": "第59回作業療法士国家試験 午前61｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM061/",
+     "title": "第59回作業療法士国家試験 午前61｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_spindle",
+     "title": "Muscle spindle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stretch_reflex",
+     "title": "Stretch reflex（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、αとγの支配先を入れ替えたり、相反抑制とγ運動線維を混ぜたりしたひっかけ。「錘内＝γ、錘外＝α」を先に確認すると迷わない。",
+   "memory_tip": "名前の順で整理する。筋紡錘の「中（錘内）」を調節するのがγ、筋そのもの（錘外）を動かすのがα。伸張反射は「伸ばされたら、その筋がすぐ縮む」最短ルートなので単シナプス、と考える。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／運動単位",
+    "生理学／動員とサイズの原理"
+   ],
+   "stem": "運動単位で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "運動単位には求心性線維が含まれる。",
+    "筋を徐々に収縮すると大きな運動単位が先に活動を始める。",
+    "筋が収縮する際に運動単位の数が増加していく過程を動員という。",
+    "細かい動きが要求される筋は一つの運動ニューロンが支配する筋線維数が多い。",
+    "一つの運動ニューロンを刺激すると、その支配下にある筋線維が同時に収縮する。"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。運動単位は「1つのα運動ニューロンと、それが支配する筋線維のまとまり」で、1つの運動ニューロンが興奮すると、その筋線維はまとめて縮む。働く運動単位の数が増えていくことを動員という。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動単位は、遠心性のα運動ニューロンと、その支配下の筋線維でできている。感覚を運ぶ求心性線維は含まれない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "力を少しずつ強めるときは、小さい運動単位（遅くて疲れにくい）から先に働き、必要に応じて大きい運動単位が加わる（ヘネマンのサイズの原理）。大きいほうが先ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "収縮が強くなるにつれて、働く運動単位の数が増えていく過程を動員（リクルートメント）という。筋の力は、動員と、各運動単位の発火頻度を上げること（発火頻度の調節）の両方で強められる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "細かい動きが必要な筋（眼を動かす筋や手の小さな筋など）は、1つの運動ニューロンが支配する筋線維数が少ない（神経支配比が小さい）。数が多いのは、大腿の筋のように大きな力を出す筋である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "1つの運動ニューロンが興奮すると、その支配下にある筋線維はすべていっしょに縮む。運動単位は、筋が収縮するときの最小の単位として働く。"
+     }
+    ],
+    "key_points": [
+     "運動単位＝1つのα運動ニューロン＋支配する筋線維（求心性線維は入らない）。",
+     "力を強める方法は2つ：動員（働く運動単位を増やす）と発火頻度を上げる。",
+     "サイズの原理：小さい運動単位から先に働く。",
+     "細かい動きの筋ほど、1つの運動ニューロンが支配する筋線維数は少ない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経支配比（1つの運動ニューロンが支配する筋線維数）",
+     "note": "眼を動かす筋では1つの運動単位あたり10本程度、大腿の筋では1000本程度と、筋によって大きく違う。手の第1背側骨間筋は約340本、下腿の内側腓腹筋は約1600本という測定値もある。数が少ない筋ほど、力をきめ細かく調節できる。",
+     "reference": "Wikipedia（英語）『Motor unit』https://en.wikipedia.org/wiki/Motor_unit（本文と表を確認）"
+    },
+    {
+     "topic": "ヘネマンのサイズの原理",
+     "note": "運動単位は、負荷に応じて小さいものから大きいものへ順に動員される。小さい運動単位は遅筋線維が多く疲れにくく、大きい運動単位は速筋線維が多く大きな力を出すが疲れやすい。弱い力の持続には小さい運動単位、強い力には大きい運動単位が加わる。",
+     "reference": "Wikipedia（英語）『Motor unit』https://en.wikipedia.org/wiki/Motor_unit（本文を確認）"
+    },
+    {
+     "topic": "伸張反射の求心路と運動単位の関係",
+     "note": "運動単位は出力（遠心性）側のまとまりで、筋紡錘からのIa群線維のような求心性線維は含まれない。反射の回路では、Ia群線維の入力を受けたα運動ニューロンが、自分の運動単位の筋線維をまとめて縮める。",
+     "reference": "Wikipedia（英語）『Muscle spindle』https://en.wikipedia.org/wiki/Muscle_spindle ／『Motor unit』https://en.wikipedia.org/wiki/Motor_unit（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A062",
+     "title": "第59回作業療法士国家試験 午前62｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM062/",
+     "title": "第59回作業療法士国家試験 午前62｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_unit",
+     "title": "Motor unit（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2と4は、正しい内容の大小を逆にしたひっかけ。「小さいほうから動員」「細かい筋ほど支配する線維数が少ない」と、どちらも「小さい・少ない」がキーワード。",
+   "memory_tip": "細かい作業ほど「1人の担当（運動ニューロン）が受け持つ数（筋線維）を少なく」すると、きめ細かく調節できる、と考える。力を少しずつ出すときは、小さい運動単位から順に参加する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "解剖学／自律神経（副交感神経）",
+    "解剖学／脳神経・脊髄神経"
+   ],
+   "stem": "副交感神経の機能を持つのはどれか。",
+   "choices": [
+    "横隔神経",
+    "骨盤神経",
+    "舌下神経",
+    "内耳神経",
+    "肋間神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の骨盤神経。副交感神経は脳幹と仙髄（S2〜S4）の2か所から出る（頭仙系）。仙髄から出て膀胱・直腸・生殖器に向かうのが骨盤神経で、ほかの4つは体性神経（運動や感覚の神経）である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "横隔神経は頸神経（C3〜C5、主にC4）から出て、横隔膜を動かす運動神経。自律神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "骨盤神経（骨盤内臓神経）は仙髄S2〜S4から出る副交感神経の節前線維を含み、膀胱・直腸・生殖器に分布する。排尿（膀胱の収縮）、排便、勃起などにかかわる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舌下神経は第XII脳神経で、舌の筋を動かす運動神経。副交感線維は含まない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内耳神経は第VIII脳神経で、聴覚と平衡覚を伝える感覚神経。副交感線維は含まない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肋間神経は胸神経の前枝で、肋間筋などの運動と、胸や腹の皮膚の感覚を担う体性神経。副交感神経の働きはない。"
+     }
+    ],
+    "key_points": [
+     "副交感神経の出どころは「脳幹」と「仙髄S2〜S4」（頭仙系）。交感神経は胸髄〜上部腰髄（胸腰系）。",
+     "副交感線維を含む脳神経はIII（動眼）・VII（顔面）・IX（舌咽）・X（迷走）の4つ。",
+     "仙髄からの副交感神経が骨盤神経で、膀胱・直腸・生殖器を支配する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副交感線維を含む4つの脳神経",
+     "note": "動眼神経（III）は毛様体神経節を経て瞳孔を縮め、顔面神経（VII）は涙腺や顎下腺・舌下腺、舌咽神経（IX）は耳下腺にかかわる。迷走神経（X）は、首・胸・腹部の大部分の内臓に副交感線維を送る最大の副交感神経である。",
+     "reference": "Wikipedia（英語）『Cranial nerves』https://en.wikipedia.org/wiki/Cranial_nerves ／『Parasympathetic nervous system』https://en.wikipedia.org/wiki/Parasympathetic_nervous_system（どちらも本文を確認）"
+    },
+    {
+     "topic": "骨盤神経と排尿・排便",
+     "note": "骨盤神経は仙髄S2〜S4から出て、膀胱の排出、直腸の動き、勃起などを調節する。横行結腸の遠位約3分の1から直腸までは骨盤神経、それより口側の消化管は迷走神経が副交感を担う。仙髄レベルの損傷で排尿・排便障害が出やすい理由の一つになる。",
+     "reference": "Wikipedia（英語）『Pelvic splanchnic nerves』https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves（本文を確認）"
+    },
+    {
+     "topic": "横隔神経（C3〜C5）",
+     "note": "横隔神経は頸神経C3〜C5（主にC4）から出て、横隔膜の運動をほぼ単独で担う。高位頸髄損傷で自発呼吸が保てるかどうかを考えるときに重要になる。",
+     "reference": "Wikipedia（英語）『Phrenic nerve』https://en.wikipedia.org/wiki/Phrenic_nerve（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A063",
+     "title": "第59回作業療法士国家試験 午前63｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM063/",
+     "title": "第59回作業療法士国家試験 午前63｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parasympathetic_nervous_system",
+     "title": "Parasympathetic nervous system（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves",
+     "title": "Pelvic splanchnic nerves（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cranial_nerves",
+     "title": "Cranial nerves（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Phrenic_nerve",
+     "title": "Phrenic nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intercostal_nerves",
+     "title": "Intercostal nerves（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "舌下神経・内耳神経は脳神経なので「脳神経だから副交感かも」と迷いやすい。副交感線維を含む脳神経はIII・VII・IX・Xだけ、と押さえておく。",
+   "memory_tip": "「副交感は頭とお尻」と整理する。頭（脳神経III・VII・IX・X）とお尻（仙髄S2〜S4の骨盤神経）。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／呼吸（肺拡散能）",
+    "内部障害／呼吸機能検査"
+   ],
+   "stem": "肺拡散能に影響を与えるのはどれか。2つ選べ。",
+   "choices": [
+    "ヘモグロビン",
+    "死腔換気量",
+    "肺胞表面積",
+    "気道抵抗",
+    "残気量"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と3。肺拡散能は、肺胞の気体が肺胞と毛細血管の間の膜を通って血液に入り、ヘモグロビンと結びつくまでの「通りやすさ」を表す。膜の面積（肺胞表面積）と、受け取る側のヘモグロビンの量が直接かかわる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肺拡散能（DLCO）は、膜を通った一酸化炭素が赤血球のヘモグロビンと結合する段階も含めて測る。ヘモグロビンが少ない貧血では低くなり、多血症では高くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "死腔換気量は、吸った空気のうちガス交換に加わらない分の量。肺胞に届く新しい空気（肺胞換気量）を減らす要因で、換気の効率の話であり、膜を通る拡散そのものの決め手ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "拡散で運ばれるガスの量は、交換に使える面積が広いほど多い（膜が薄いほど速い）。肺気腫などで肺胞が壊れて表面積が減ると、肺拡散能は下がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "気道抵抗は、気道を空気が流れるときの通りにくさで、喘息などの閉塞性の病気で高くなる。空気の出し入れ（換気）の指標で、肺胞と毛細血管の間の拡散を直接決めるものではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "残気量は、思い切り息を吐いたあとに肺に残る空気の量で、肺気量分画の一つ。拡散能を決める要素（面積・膜の厚さ・毛細血管の血液量とヘモグロビン）には入らない。"
+     }
+    ],
+    "key_points": [
+     "肺拡散能を決めるもの：肺胞表面積（広いほど上がる）、膜の厚さ（厚いほど下がる）、肺毛細血管の血液量とヘモグロビン量。",
+     "貧血ではDLCOが下がり、多血症では上がる。肺気腫・間質性肺炎でも下がる。",
+     "死腔・気道抵抗・残気量は「換気」側の指標で、拡散とは分けて考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺拡散能（DLCO）の考え方",
+     "note": "DLCOは、膜を通る段階（膜の拡散能）と、血液に取り込まれる段階（毛細血管の血液量×ヘモグロビンとの反応）が直列につながったものとして考えられる。どちらか一方が低下すると全体が下がる。肺塞栓や胸郭の変形で毛細血管の血液量が減ったときも低下しうる。",
+     "reference": "Wikipedia（英語）『Diffusing capacity』https://en.wikipedia.org/wiki/Diffusing_capacity（本文を確認）"
+    },
+    {
+     "topic": "肺胞の表面積と膜の薄さ",
+     "note": "肺胞の表面積は成人で約145平方メートルと非常に広く、血液と空気を隔てる膜は平均約2.2マイクロメートルと非常に薄い。面積が広く膜が薄いほど、短時間に多くのガスが拡散できる。",
+     "reference": "Wikipedia（英語）『Pulmonary gas exchange』https://en.wikipedia.org/wiki/Pulmonary_gas_exchange（本文を確認）"
+    },
+    {
+     "topic": "死腔と気道抵抗（換気側の指標）",
+     "note": "成人の死腔はおよそ150 mLで、死腔が増えると肺胞に届く新しい空気が減り、特に二酸化炭素がたまりやすくなる。気道抵抗は気道が狭くなる喘息や、細い気道がつぶれやすい肺気腫で高くなる。どちらも換気の効率や空気の流れを表す値である。",
+     "reference": "Wikipedia（英語）『Dead space (physiology)』https://en.wikipedia.org/wiki/Dead_space_(physiology) ／『Airway resistance』https://en.wikipedia.org/wiki/Airway_resistance（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A064",
+     "title": "第59回作業療法士国家試験 午前64｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM064/",
+     "title": "第59回作業療法士国家試験 午前64｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diffusing_capacity",
+     "title": "Diffusing capacity（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_gas_exchange",
+     "title": "Pulmonary gas exchange（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dead_space_(physiology)",
+     "title": "Dead space (physiology)（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Airway_resistance",
+     "title": "Airway resistance（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "死腔・気道抵抗・残気量は、どれも呼吸の病気で変化する値なので「影響しそう」に見える。問われているのは「膜を通る拡散」そのものを決める要素かどうか。",
+   "memory_tip": "拡散は「場（面積・膜の厚さ）」と「受け取り手（血液とヘモグロビン）」で決まる、と2つに分けて考える。空気の通り道や残り方（気道抵抗・死腔・残気量）は換気の話。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／血液凝固と線溶",
+    "生化学／止血のしくみ"
+   ],
+   "stem": "線維素溶解系で働く因子はどれか。",
+   "choices": [
+    "カルシウムイオン",
+    "フィブリノゲン",
+    "プラスミノゲン",
+    "プロトロンビン",
+    "von Willebrand因子"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3のプラスミノゲン。線維素溶解系（線溶系）は、固まったフィブリン（線維素）を溶かすしくみで、その中心はプラスミノゲンがt-PAなどでプラスミンになり、フィブリンを分解する流れである。ほかの4つは、血を固める側（凝固・一次止血）の因子である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "カルシウムイオンは凝固第IV因子で、凝固因子がリン脂質の上で反応するのに必要な補助因子。線溶系の因子ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "フィブリノゲンは凝固第I因子で、トロンビンによってフィブリンに変わり、血栓の網を作る材料になる。凝固系の因子である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "プラスミノゲンは肝臓で作られる不活性型の前駆体で、組織型プラスミノゲンアクチベーター（t-PA）やウロキナーゼによってプラスミンになる。プラスミンがフィブリンの網を切って血栓を溶かす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プロトロンビンは凝固第II因子で、活性化されるとトロンビンになり、フィブリノゲンをフィブリンに変える。凝固系の因子である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "von Willebrand因子は、傷ついた血管壁に血小板をくっつける（一次止血）働きと、第VIII因子を運んで守る働きをもつ。血を固める側の因子で、線溶系の中心ではない。"
+     }
+    ],
+    "key_points": [
+     "線溶系の流れ：プラスミノゲン →（t-PA・ウロキナーゼ）→ プラスミン → フィブリンを分解。",
+     "凝固系の番号：I＝フィブリノゲン、II＝プロトロンビン、IV＝カルシウムイオン。",
+     "von Willebrand因子は一次止血（血小板の粘着）と第VIII因子の保護。",
+     "フィブリンが分解されてできるのがFDP・Dダイマーで、線溶が起きたことの目安になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "線溶を止めるしくみ（PAI-1とα2-アンチプラスミン）",
+     "note": "t-PAやウロキナーゼはプラスミノゲンアクチベーターインヒビター1（PAI-1）で抑えられ、プラスミンそのものはα2-アンチプラスミンなどで抑えられる。血を溶かしすぎないよう、溶かす側にもブレーキがある。",
+     "reference": "Wikipedia（英語）『Fibrinolysis』https://en.wikipedia.org/wiki/Fibrinolysis ／『Plasmin』https://en.wikipedia.org/wiki/Plasmin（どちらも本文を確認）"
+    },
+    {
+     "topic": "FDPとDダイマー",
+     "note": "プラスミンがフィブリンを切ってできる断片をフィブリン分解産物（FDP）といい、その一つがDダイマーである。血液検査でこれらを測ると、体の中で線溶が起きたことが分かる。",
+     "reference": "Wikipedia（英語）『Fibrinolysis』https://en.wikipedia.org/wiki/Fibrinolysis（本文を確認）"
+    },
+    {
+     "topic": "凝固因子の番号と一次止血",
+     "note": "第I因子フィブリノゲンはフィブリンの糸になり、第II因子プロトロンビンは活性化されてトロンビンとなり、第IV因子カルシウムは凝固因子がリン脂質に結合するのに必要である。血管が傷つくとまず血小板が栓を作り（一次止血）、そのあとフィブリンが栓を補強する。",
+     "reference": "Wikipedia（英語）『Coagulation』https://en.wikipedia.org/wiki/Coagulation（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A065",
+     "title": "第59回作業療法士国家試験 午前65｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM065/",
+     "title": "第59回作業療法士国家試験 午前65｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibrinolysis",
+     "title": "Fibrinolysis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Plasmin",
+     "title": "Plasmin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coagulation",
+     "title": "Coagulation（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "フィブリノゲンは名前が「フィブリン」に似ていて、線溶と結びつけやすい。フィブリノゲンは血栓を作る材料（凝固系）、プラスミノゲンは血栓を溶かす側（線溶系）と分ける。",
+   "memory_tip": "「プラスミ」が付けば線溶系（プラスミノゲン・プラスミン・プラスミノゲンアクチベーター）、と名前でまとめる。"
+  }
+ ]
+}

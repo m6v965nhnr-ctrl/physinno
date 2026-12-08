@@ -1,0 +1,539 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "義肢装具学／大腿義足の部品",
+    "義肢装具学／ソケット・膝継手・足部"
+   ],
+   "stem": "義肢の写真（別冊No.2）を別に示す。使われている部品はどれか。",
+   "choices": [
+    "吸着式ソケット",
+    "ターンテーブル",
+    "多節リンク膝",
+    "トルク吸収装置",
+    "ドリンガー足部"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の吸着式ソケット。写真は大腿義足で、ソケットの下のほうの前面に空気を抜くためのバルブ（弁）が付いていることが決め手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "断端とソケットの内壁を密着させ、バルブから空気を抜いて蓋をすることで、義足がぶら下がる力（懸垂）を得るソケット。写真にはこのバルブが見える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ターンテーブルは、膝から下をソケットに対して回せるようにする部品で、あぐらや靴の着脱を楽にする。写真のソケットと膝継手の間には、この部品は見られない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多節リンク膝（多軸膝）は、複数のリンクと軸を組み合わせ、膝の回転の中心が動く膝継手。写真の膝継手は、リンクを組んだ構造ではなく単軸膝と読める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "トルク吸収装置は、ソケットと足部の間に入れて、歩くときの回旋方向のねじれを吸収する部品。写真の下腿部は支柱と接続部で、この装置は見られない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ドリンガー足部は農作業用の足部で、舟底のように丸く、前足部がない形が特徴。写真は足の指の形まである一般的な外観の足部である。"
+     }
+    ],
+    "key_points": [
+     "大腿義足の写真は、ソケット→膝継手→下腿→足部の順に見る。",
+     "ソケット下部のバルブは吸着式ソケットの目印。",
+     "単軸膝と多節リンク膝は、膝を横から見て、リンクと軸の組み方で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "吸着式ソケットと懸垂",
+     "note": "吸着式は、ソケット内を陰圧にして断端に吸い付かせる懸垂のしかた。肩や腰に回す懸垂帯に頼らずにすむ。断端とソケットが密着していることが前提になる。",
+     "reference": "PTカコモン 52-B006 https://st-toolbox.com/pt-kakomon/q/52-B006、明日へブログ https://asitahe.com/52rigaku6-10national-examanation-pm/"
+    },
+    {
+     "topic": "膝継手の種類",
+     "note": "単軸膝は1本の軸で回る単純な構造。多節リンク膝は軸が4つ以上あり、回転の中心が移動することで立脚期の安定に役立つとされる。",
+     "reference": "明日へブログ https://asitahe.com/52rigaku6-10national-examanation-pm/、PTカコモン https://st-toolbox.com/pt-kakomon/q/52-B006"
+    },
+    {
+     "topic": "義足の付加部品",
+     "note": "ターンテーブルは和式の生活動作を助け、トルク吸収装置は断端にかかる回旋の負担を和らげる。ドリンガー足部は、あぜ道や坂道、泥田での使いやすさを考えた足部。",
+     "reference": "明日へブログ https://asitahe.com/52rigaku6-10national-examanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B006",
+     "title": "第52回PT国試 午後第6問（PTカコモン）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "横から見た膝継手に丸い部分が2つあるため、多節リンク膝と思いやすい。1つはワイヤー（伸展を助けるひも）を掛ける所と読め、4本のリンクを組んだ形ではない。",
+   "memory_tip": "部品の名前は「何をするためのものか」とセットで覚える。吸着＝空気を抜いて懸垂、ターンテーブル＝回して座る、トルク吸収＝ねじれを逃がす、ドリンガー＝田畑で使う。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "義肢装具学／靴の補正",
+    "整形外科学／足部の障害"
+   ],
+   "stem": "病態と図に示す靴の補正との組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "踵骨骨棘 ── ①",
+    "外反扁平足 ── ②",
+    "外反膝 ── ③",
+    "内反足 ── ④",
+    "槌指 ── ⑤"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は1と5。①は踵にクッション素材を入れて接地の衝撃をやわらげる補正で踵骨骨棘に合い、⑤は中敷の中足骨パッドで槌指に使われる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "①はクッションヒール（SACHヒール）。踵が床に着くときの衝撃を吸収するので、踵に痛みが出る踵骨骨棘に合う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は踵の外側を張り出させた外側フレアヒールで、足が内反する（外側へ倒れる）のを抑える向きの補正。外反扁平足には、内側縦アーチの支え、内側ウェッジ、トーマスヒールなど内側を支える補正を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は踵の片側を前へ延ばしたヒール（トーマスヒールの仲間で、図では外側が延びた逆トーマスヒールと読める）。足部を支える補正で、外反膝（X脚）の代表的な補正ではない。外反膝には内側ウェッジが使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は靴底の前足部に付けるロッカーバー（中足骨バー）で、中足骨頭にかかる圧を減らすための補正。内反足には、外側フレアや外側ウェッジなど外側を支える補正を使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "⑤は中足骨頭の少し後ろに置く中足骨パッド。中足骨頭への圧を減らして横アーチを支えるもので、槌指（槌趾）の保存療法に使われる。"
+     }
+    ],
+    "key_points": [
+     "踵の痛み（踵骨骨棘）はクッションヒール。",
+     "外側フレア・外側ウェッジは内反に、内側の支えは外反扁平足に使う。",
+     "靴底のロッカーバー、中敷の中足骨パッドは、どちらも前足部の圧を逃がす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "槌趾などの足趾変形と中敷",
+     "note": "槌趾・鉤爪趾などには、つま先が広くゆとりのある靴、パッド、中足骨の圧を逃がす中敷が使われる。中足骨パッドを第2中足骨頭の少し手前に置くと最大圧が下がったという研究もまとめられている。ただし、装具で変形そのものが治るわけではない。",
+     "reference": "Colò G ら, Musculoskelet Surg（PubMed、要約のみ確認）https://doi.org/10.1007/s12306-024-00871-9、Park CH, Chang MC, Yeungnam Univ J Med 2019（要約のみ確認）https://doi.org/10.12701/yujm.2019.00185"
+    },
+    {
+     "topic": "膝の変形とウェッジ足底板",
+     "note": "内反膝を伴う内側型の膝OAには外側ウェッジ、外反膝を伴う外側型の膝OAには内側ウェッジが使われる。内側ウェッジで痛みと機能が改善したとする試験はあるが小規模で、外側ウェッジの結果も研究により分かれる。",
+     "reference": "Katz JN, Nat Clin Pract Rheumatol 2008（PubMed、要約のみ確認）https://doi.org/10.1038/ncprheum0926"
+    },
+    {
+     "topic": "中足骨痛への補正",
+     "note": "前足部（中足骨頭部）の痛みには、中足骨パッド、中足骨バー、前足部のクッションが使われる。モートン病でも中足骨バーや足底のパッドが役立つとされる。",
+     "reference": "Park CH, Chang MC, Yeungnam Univ J Med 2019（PubMed、要約のみ確認）https://doi.org/10.12701/yujm.2019.00185"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B007",
+     "title": "第52回PT国試 午後第7問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1007/s12306-024-00871-9",
+     "title": "The effectiveness of shoe modifications and foot orthoses in conservative treatment of lesser toe deformities（Musculoskelet Surg、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.12701/yujm.2019.00185",
+     "title": "Forefoot disorders and conservative treatment（Yeungnam Univ J Med 2019、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/ncprheum0926",
+     "title": "Do wedged insoles improve outcomes in patients with knee osteoarthritis?（2008、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "②は絵の張り出しが「外側」にある点を見落とすと、外反扁平足と組み合わせたくなる。④と⑤は似た位置だが、④は靴の外（靴底）、⑤は靴の中（中敷）。",
+   "memory_tip": "「痛い所は圧を逃がす」「倒れる側を支える」の2つの考え方に分けて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "整形外科学／脊柱側弯症",
+    "理学療法評価／前屈テスト（肋骨隆起）"
+   ],
+   "stem": "14歳の女子。第5胸椎を頂椎とする側弯症。Cobb角は18度である。体幹前屈時の様子を図に示す。正しいのはどれか。",
+   "choices": [
+    "右凸の側弯である。",
+    "手術療法の適応である。",
+    "側弯体操で矯正可能である。",
+    "Boston型装具の適応である。",
+    "第5胸椎の棘突起は凸側へ回旋している。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。図は前屈した姿を正面から見たもので、画像の左側（本人の右側）の背中が高く盛り上がっている。肋骨隆起は凸側に出るので、右凸の側弯と判断できる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "体幹を前屈すると、椎体の回旋で凸側の肋骨が後ろに押し出されて盛り上がる。図では本人の右の背部が高いので右凸。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手術はおおむねCobb角40〜50度以上（資料により目安が違う）で検討する。18度は対象ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "側弯体操（運動療法）の主な目的は、進行を防ぐ・抑えることで、弯曲を元どおりに矯正できるとはいえない。軽い側弯で角度が数度改善したとする研究もあるが、「矯正可能」とまではいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "装具療法は、成長期でおおむね25度以上（資料により20〜30度以上）が対象。18度はまず経過観察。また、脇の下までの型であるBoston型は、頂椎が第5胸椎のような高い位置のカーブは抑えにくいとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椎体は凸側へ回旋するため、後ろにある棘突起は反対の凹側を向く。"
+     }
+    ],
+    "key_points": [
+     "肋骨隆起が出る側＝凸側。",
+     "Cobb角の目安：25度未満は経過観察、25度以上（成長期）で装具、40〜50度以上で手術を検討（資料で幅がある）。",
+     "椎体は凸側へ、棘突起は凹側へ回旋する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Cobb角と治療の目安",
+     "note": "Cobb角10度以上を側弯症とする。25度以下は定期的にX線で進行を確認し、骨が成熟する前で25度以上なら進行予防の装具を検討し、40度以上では年齢も考えて手術を検討する、という目安を示す施設がある。装具は装着時間が長いほど効果が高いとされる。",
+     "reference": "総合せき損センター「側弯症」https://sekisonh.johas.go.jp/department/plastic/disease05"
+    },
+    {
+     "topic": "側弯の運動療法",
+     "note": "国際学会SOSORTの指針は、側弯に特化した運動療法を、進行を防ぐ・抑えるための最初の手段として勧めている。一方、成長期で25度を超える進行性の側弯には装具を勧め、運動だけで対応しないとしている。進行の危険は思春期の成長が大きい時期ほど高い。",
+     "reference": "Negrini S ら, 2016 SOSORT guidelines（本文の該当箇所を確認）https://doi.org/10.1186/s13013-017-0145-8"
+    },
+    {
+     "topic": "側弯の椎体の形と回旋",
+     "note": "側弯の椎体は、頂椎の近くほど変形が目立ち、凸側へ回旋し、凸側へ向かって楔状になる傾向がある。凹側の椎弓根は細く長い。横の曲がりだけでなく、ねじれを含む3次元の変形として理解する。",
+     "reference": "Labrom FR ら, Eur Spine J 2021（PubMed、要約のみ確認）https://doi.org/10.1007/s00586-021-06842-z"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B008",
+     "title": "第52回PT国試 午後第8問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sekisonh.johas.go.jp/department/plastic/disease05",
+     "title": "側弯症（総合せき損センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13013-017-0145-8",
+     "title": "2016 SOSORT guidelines（Scoliosis Spinal Disord、PubMed Central）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00586-021-06842-z",
+     "title": "Adolescent idiopathic scoliosis 3D vertebral morphology（Eur Spine J 2021、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00586-014-3241-y",
+     "title": "Active self-correction and task-oriented exercises ... mild adolescent idiopathic scoliosis（Eur Spine J 2014、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00007632-198305000-00009",
+     "title": "The Boston brace in thoracic scoliosis（Spine 1983、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "図は背中側からではなく正面から描かれている（足の爪が見える）。画像の左右と本人の左右が逆になる。",
+   "memory_tip": "回旋は「椎体は凸、棘突起は凹」。椎体と棘突起は前後で反対の位置にあるので、向く側も反対になる。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "神経内科学／高次脳機能障害（失行）",
+    "神経内科学／脳画像"
+   ],
+   "stem": "60歳の男性。右利き。脳梗塞を発症し、回復期リハビリテーション病棟に入院中である。食事時に右手でスプーンの柄を握りこんでしまい、うまくスプーン操作ができず、介助が必要になることが多いが、少しずつ食事動作が円滑にできる場面が増えてきている。頭部MRI（別冊No.3）を別に示す。この食事動作の病態として考えられるのはどれか。",
+   "choices": [
+    "観念失行",
+    "視覚性失認",
+    "運動維持困難",
+    "右上肢運動麻痺",
+    "右上肢深部覚障害"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の観念失行。MRIでは左の頭頂葉の後ろ寄り（角回の付近）を中心に高信号があり、右利きの人がスプーンという道具の使い方を誤っていることと合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "観念失行は、麻痺や感覚障害では説明できない、道具の使用や一連の動作の誤り。左頭頂葉の損傷で起こり、スプーンの柄を握りこんで使えない様子と合う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視覚性失認は、目で見た物が何か分からない状態（触れば分かる）。主に後頭葉から側頭葉の損傷で起こる。本例の問題は物の認識ではなく使い方である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動維持困難は、閉眼や舌を出すなど、ある姿勢や動作を保ち続けられない症状で、右半球の損傷で多い。本例の症状とも病巣の側とも合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "右上肢の運動麻痺は、中心前回や錐体路の損傷で起こる。この画像の病巣は後方が中心で、また麻痺では「道具の持ち方を誤る」ことを説明しにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "深部覚障害では手の位置や動きが分かりにくく動作がぎこちなくなる（目で見るとある程度補える）。頭頂葉の病変で合併する可能性は否定できないが、道具の使い方そのものの誤りを説明するものとしては観念失行が適切。"
+     }
+    ],
+    "key_points": [
+     "左頭頂葉の損傷＋道具の使い方の誤り→失行を考える。",
+     "失行は、麻痺・感覚障害・理解の障害では説明できないことが前提。",
+     "運動維持困難は右半球損傷で多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行と左半球のネットワーク",
+     "note": "手や道具を使う行為の障害（肢節の失行）は、左の側頭葉・頭頂葉・前頭葉をつなぐ道具使用のネットワークのどこが傷ついても起こりうる。なかでも左の下頭頂小葉は、道具や体の情報、動作の選択に関わるとされる。古くから観念失行と観念運動失行に分けられてきた。",
+     "reference": "Buxbaum LJ, Randerath J, Handb Clin Neurol 2018（PubMed、要約のみ確認）https://doi.org/10.1016/B978-0-444-63622-5.00017-6"
+    },
+    {
+     "topic": "左頭頂葉損傷で目立つ行為の障害",
+     "note": "臨床研究をまとめた総説では、左頭頂葉の損傷でとくに障害されるのは、意味のない身振りの模倣と、（より広い損傷を伴う場合の）実際の道具・物の使用だとしている。道具を使うまねの障害は、頭頂葉損傷では一定しないという。",
+     "reference": "Goldenberg G, Neuropsychologia 2009（PubMed、要約のみ確認）https://doi.org/10.1016/j.neuropsychologia.2008.07.014"
+    },
+    {
+     "topic": "運動維持困難",
+     "note": "一定の姿勢や運動を保ち続けられない症状で、左より右の半球の損傷で起こることが多い。脳梁の損傷で右手足に出た例も報告されている。",
+     "reference": "Kim HJ ら, Cogn Behav Neurol 2017（PubMed、要約のみ確認）https://doi.org/10.1097/WNN.0000000000000125"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B009",
+     "title": "第52回PT国試 午後第9問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-444-63622-5.00017-6",
+     "title": "Limb apraxia and the left parietal lobe（Handb Clin Neurol 2018、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.neuropsychologia.2008.07.014",
+     "title": "Apraxia and the parietal lobes（Neuropsychologia 2009、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/WNN.0000000000000125",
+     "title": "Callosal Motor Impersistence（Cogn Behav Neurol 2017、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "右手の症状なので麻痺や感覚障害を選びたくなるが、問われているのは「握りこんで操作できない」という使い方の誤り。画像の右・左の表示も確かめる（病巣は左）。",
+   "memory_tip": "観念失行は「道具・手順の誤り」、観念運動失行は「指示された身振りや模倣の誤り」と対にして覚える。資料により観念失行の説明は、道具の使用を重視するものと、一連の手順を重視するものがある。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "小児・神経筋疾患／Duchenne型筋ジストロフィー",
+    "理学療法評価／呼吸機能"
+   ],
+   "stem": "10歳の男児。Duchenne型筋ジストロフィー。独歩不可能で、屋外は車椅子で、室内では四つ這い移動が可能。上肢に拘縮はなく、座位で上肢の使用が可能である。この時期に優先して行うべき評価はどれか。",
+   "choices": [
+    "知能検査",
+    "深部腱反射",
+    "神経伝導速度",
+    "呼吸機能検査",
+    "前腕回内外試験"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の呼吸機能検査。独歩ができず四つ這いは可能な時期（厚生省の機能障害度分類でステージ5相当）で、歩けなくなる頃から呼吸機能の低下が進むため、定期的な評価が優先される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "知的障害を伴う子もいるが、この時期に進行して治療方針や生命に関わる点を追う検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋力低下とともに腱反射は弱くなるが、今の管理方針を決める評価ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Duchenne型は筋肉の病気で、末梢神経の伝導は基本的に保たれる。進行を追う指標にならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "呼吸筋が弱くなると肺活量が減り、息苦しさがなくても低下していることがある。定期的に測ることで、咳の介助や換気の補助を始める時期を判断できる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前腕の回内・回外をすばやく繰り返す検査は、反復拮抗運動障害（小脳の症状）をみるもの。筋疾患の評価としては優先しない。"
+     }
+    ],
+    "key_points": [
+     "四つ這いはできるが歩けない＝機能障害度ステージ5。",
+     "歩行を失う頃から呼吸機能の低下に注意する。心臓の定期評価も欠かせない。",
+     "呼吸機能は、自覚症状がなくても下がるので測って確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DMDの呼吸管理の目安",
+     "note": "国際的なケアの指針は、肺機能検査を5〜6歳から始め、歩行ができなくなったら努力性肺活量、咳の最大流量、最大吸気・呼気圧、SpO2を少なくとも6か月ごとに測ることを勧めている。努力性肺活量が予測値の60%以下で肺を膨らませる手技、50%未満で咳の介助や夜間の換気補助が目安とされる。",
+     "reference": "Birnkrant DJ ら, Lancet Neurol 2018（本文の該当箇所を確認）https://doi.org/10.1016/S1474-4422(18)30025-5"
+    },
+    {
+     "topic": "心臓の障害",
+     "note": "筋ジストロフィーでは心筋も障害され、心不全や不整脈が起こりうる。運動量が少ないため症状に気づきにくいので、症状がなくても定期的に調べる。DMDの指針は、10歳までは少なくとも年1回の心電図と画像検査を勧めている。",
+     "reference": "難病情報センター「筋ジストロフィー」https://www.nanbyou.or.jp/entry/4522、Birnkrant DJ ら 2018 https://doi.org/10.1016/S1474-4422(18)30025-5"
+    },
+    {
+     "topic": "機能障害度分類（厚生省研究班）",
+     "note": "歩行や移動の能力で8段階に分ける。ステージ4までは歩行（介助を含む）ができ、5は起立・歩行は不可で四つ這いが可能、6は四つ這いも不可でいざり移動、7はいざりもできず座位保持、8は座位保持も難しい段階。",
+     "reference": "明日へブログ https://asitahe.com/52rigaku6-10national-examanation-pm/、PTカコモン https://st-toolbox.com/pt-kakomon/q/52-B010"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku6-10national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B010",
+     "title": "第52回PT国試 午後第10問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/S1474-4422(18)30025-5",
+     "title": "Diagnosis and management of Duchenne muscular dystrophy, part 2（Lancet Neurol 2018、PubMed Central）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー（指定難病113）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「上肢が使える」「拘縮がない」という情報から上肢の検査を選びたくなるが、問われているのは優先する評価で、生命予後に関わる呼吸が先。",
+   "memory_tip": "DMDで歩けなくなったら「呼吸と心臓と背骨」を定期的にみる、と整理する。"
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／認知機能検査",
+    "評価学／高次脳機能"
+   ],
+   "stem": "語の流暢性課題を含む検査はどれか。",
+   "choices": [
+    "MMPI",
+    "MMSE",
+    "WCST",
+    "HDS-R",
+    "Rorschachテスト"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4のHDS-R（改訂長谷川式）。知っている野菜の名前をできるだけ多く挙げてもらう「言語の流暢性」の項目がある。MMSEにはこの項目がない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MMPIは、多数の質問に自分で答える質問紙法の人格検査。語を次々に挙げる課題ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMSEは見当識、記銘と再生、計算、物品呼称、復唱、口頭命令、読み書き、図形模写などからなり、語の流暢性はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "WCST（ウィスコンシンカード分類検査）は、カードの分け方の規則を推測して切り替える力をみる遂行機能検査。前頭葉の検査だが、語を挙げる課題ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "HDS-Rは年齢、見当識、3単語の記銘と遅延再生、計算、数字の逆唱、物品記銘、言語流暢性の9項目で、30点満点。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Rorschachテストは、インクのしみのような図版が何に見えるかを答えてもらう投映法の人格検査。"
+     }
+    ],
+    "key_points": [
+     "語の流暢性（野菜の名前）はHDS-Rにある。",
+     "図形模写・文章書字・口頭命令はMMSEにある（HDS-Rにはない）。",
+     "どちらも30点満点。認知症を疑う目安は、HDS-Rが20点以下、MMSEが23点以下。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "HDS-RとMMSEの違い",
+     "note": "MMSEは11項目、HDS-Rは9項目で、どちらも30点満点のスクリーニング検査。MMSEは図形模写や書字など手を使う項目を含む。点数だけで認知症の診断はできず、せん妄やうつの除外などが必要になる。",
+     "reference": "日本老年医学会「認知機能の評価法と認知症の診断」 https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_02.pdf"
+    },
+    {
+     "topic": "MoCAにも語想起がある",
+     "note": "MoCA（日本語版MoCA-J）は軽度認知障害のスクリーニングに使われる検査で、視空間・遂行機能、命名、記憶、注意、復唱、語想起、抽象概念、遅延再生、見当識からなる。25点以下が目安とされる。",
+     "reference": "日本老年医学会「認知機能の評価法と認知症の診断」 https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_02.pdf"
+    },
+    {
+     "topic": "点数が高くても生活に困ることがある",
+     "note": "HDS-RやMMSEの点数が高くても、段取りが立てられない遂行機能の障害があり、身の回りのことがうまくできない場合がある。検査の点だけでなく、生活の様子も合わせて確認する。",
+     "reference": "日本老年医学会「認知機能の評価法と認知症の診断」 https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku81-85national-examanation-am/",
+     "title": "第52回PT国試 解説 午前81～85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A081",
+     "title": "第52回PT国試 午前81（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_02.pdf",
+     "title": "認知機能の評価法と認知症の診断（日本老年医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「流暢性は前頭葉」と考えてWCSTを選びやすい。問われているのは、どの検査に語を挙げる課題が入っているか。",
+   "memory_tip": "HDS-Rは言葉で答える項目が中心で野菜の名前がある。MMSEは書く・描く・指示どおり動く項目がある。この違いで分ける。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "整形外科学／脊髄損傷",
+    "神経内科学／脊髄の不全損傷"
+   ],
+   "stem": "中心性脊髄損傷について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "高齢者に多い。",
+    "骨傷に伴って生じることが多い。",
+    "頸椎の過屈曲によって発生することが多い。",
+    "肛門括約筋の収縮が障害されることが多い。",
+    "下肢より上肢機能が強く障害されることが多い。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は1と5。中心性脊髄損傷は、脊柱管が狭くなった高齢者が転倒などで首を反らせて（過伸展）起こすのが典型で、下肢より上肢、とくに手の障害が強い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "頸椎症などで脊柱管が狭い高齢者に典型的。若い人でも、交通事故などの強い外力で起こることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "典型例は、明らかな骨折や脱臼を伴わない（非骨傷性）。もともとの狭窄や変性があるところに、比較的軽い外力が加わって起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多いのは過屈曲ではなく過伸展。転んで顎や額を打ち、首が後ろに反る場面が代表的。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "不全損傷で、仙髄の領域の働き（肛門の感覚や収縮）は残りやすい。ただし、排尿の障害が出ることはある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上肢の筋力低下が下肢より目立つのが、この損傷の特徴。"
+     }
+    ],
+    "key_points": [
+     "高齢者・過伸展・非骨傷性の3点をセットで覚える。",
+     "麻痺は上肢＞下肢。手の使いにくさが残りやすい。",
+     "不全損傷であり、仙髄領域の機能は残りやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上肢が強く障害される理由は、説明が見直されている",
+     "note": "以前は、皮質脊髄路の中で上肢の線維が内側、下肢や仙髄の線維が外側に並ぶため、中心の損傷では上肢が先にやられると説明された。近年の研究は脊髄内にそのようなはっきりした並びはないとし、皮質脊髄路が手の働きにとくに重要なため、全体の損傷でも手に強く出ると考えている。教科書によっては従来の説明のままなので、資料により表現が違う。",
+     "reference": "Levi AD, Schwab JM. J Neurosurg Spine 2022（要約のみ確認） https://doi.org/10.3171/2021.7.SPINE21546 ／ Lemon RN, Morecraft RJ. Brain 2023（要約のみ確認） https://doi.org/10.1093/brain/awac496"
+    },
+    {
+     "topic": "非骨傷性になりやすい背景",
+     "note": "頸椎症、椎間板の突出、後縦靱帯骨化症、脊柱管の狭窄があると、首が反ったときに脊髄が前後から挟まれやすい。CTで新しい骨の傷が見えないことも多く、脊髄の中の変化はMRIで調べる。",
+     "reference": "Martínez-Palacios K ほか. Brain Spine 2025 https://doi.org/10.1016/j.bas.2025.104281"
+    },
+    {
+     "topic": "重さには幅がある",
+     "note": "手と前腕の筋力低下だけの軽いものから、四肢がほとんど動かず仙髄領域の機能の残存だけが不全損傷の手がかりになる重いものまである。回復は不完全に終わることも少なくない。",
+     "reference": "Nowak DD ほか. J Am Acad Orthop Surg 2009（要約のみ確認） https://doi.org/10.5435/00124635-200912000-00004"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku81-85national-examanation-am/",
+     "title": "第52回PT国試 解説 午前81～85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A082",
+     "title": "第52回PT国試 午前82（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.bas.2025.104281",
+     "title": "Traumatic central cord syndrome（Brain Spine 2025、PubMed Centralで本文を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.5435/00124635-200912000-00004",
+     "title": "Central cord syndrome（J Am Acad Orthop Surg 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.neuchi.2013.12.002",
+     "title": "Acute traumatic central cord syndrome: a comprehensive review（Neurochirurgie 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「首のけがだから骨折や脱臼がある」「前に曲がって起こる」と考えると2・3を選んでしまう。上肢と下肢の重さを逆に覚えないこと。",
+   "memory_tip": "高齢者が転んで首が反る、骨は折れていないのに手が動かしにくい、という一場面で覚える。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "評価学／神経学的検査",
+    "リハビリテーション医学／運動障害の評価"
+   ],
+   "stem": "運動障害と評価方法の組合せで正しいのはどれか。",
+   "choices": [
+    "運動失調 ── 指鼻試験",
+    "筋力低下 ── Brunnstrom法ステージ",
+    "持久力低下 ── 徒手筋力テスト",
+    "錐体外路障害 ── Babinski反射",
+    "錐体路障害 ── Romberg試験"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。指鼻試験は、鼻と検者の指を交互に触れてもらい、測定のずれや企図振戦をみる協調運動の検査で、運動失調の評価に使う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "指鼻試験は運動失調（協調運動の障害）をみる代表的な検査。ただし筋力低下があっても異常になるので、他の所見と合わせて判断する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Brunnstrom法ステージは、脳卒中片麻痺の運動の回復段階（共同運動から分離運動へ）をみる評価。筋力低下の評価にはMMTや筋力計を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "徒手筋力テスト（MMT）は筋力をみる検査。持久力は、6分間歩行試験などの運動を続ける力の検査で評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Babinski反射は錐体路（上位運動ニューロン）の障害を示す徴候。錐体外路の障害は、固縮、振戦、無動、姿勢反射などでみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Romberg試験は、閉眼で立位が崩れるかをみて、主に下肢の深部感覚の障害を調べる。錐体路の検査ではない。"
+     }
+    ],
+    "key_points": [
+     "運動失調：指鼻試験、踵膝試験、手の回内・回外試験。",
+     "錐体路障害：Babinski反射、腱反射亢進、痙縮。",
+     "Romberg陽性は主に深部感覚の障害。",
+     "Brunnstromは回復段階、MMTは筋力。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Romberg試験の読み方",
+     "note": "足をそろえて立ち、目を閉じる。目を閉じると立っていられない場合は、下肢の位置覚の障害が疑われる。まれに、両側の前庭機能が強く失われた場合にも陽性になる。小脳の病気では、開眼でも足をそろえて立つのが難しいことがある。",
+     "reference": "MSD Manual Professional, How to assess sensation https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation"
+    },
+    {
+     "topic": "Babinski徴候",
+     "note": "足底の外側をこすると、母趾が背屈し、ほかの趾が開く反応。上位運動ニューロンの障害で、抑えられていた原始的な反射が再び現れたものと考えられる。",
+     "reference": "MSD Manual Professional, How to assess reflexes https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes"
+    },
+    {
+     "topic": "持久力をみる歩行試験",
+     "note": "6分間歩行試験は、運動を続ける能力をみる代表的な歩行試験で、慢性呼吸器疾患などで使われる。方法の小さな違いで結果が変わるため、手順をそろえることと、2回行うことが勧められている。",
+     "reference": "Holland AE ほか. ERS/ATS技術標準 Eur Respir J 2014（要約のみ確認） https://doi.org/10.1183/09031936.00150314"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku81-85national-examanation-am/",
+     "title": "第52回PT国試 解説 午前81～85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A083",
+     "title": "第52回PT国試 午前83（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-gait-stance-and-coordination",
+     "title": "How to assess gait, stance, and coordination（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to assess sensation（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+     "title": "How to assess reflexes（MSD Manual）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1097/MD.0000000000004508",
+     "title": "Brunnstrom recovery stagesの検証（Medicine 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "Romberg試験は「ふらつき＝失調の検査」とまとめて覚えると混乱する。みているのは、目で補えなくなると崩れるかどうかである。",
+   "memory_tip": "検査名ごとに「何をみるか」を1語で対応させる。指鼻は協調、Babinskiは錐体路、Rombergは深部感覚、MMTは筋力。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "神経内科学／高次脳機能障害",
+    "評価学／失行"
+   ],
+   "stem": "観念運動失行の検査はどれか。",
+   "choices": [
+    "「今、何時ですか」",
+    "「右手の薬指はどれですか」",
+    "「歯を磨くまねをしてください」",
+    "「紙を折って封筒に入れてください」",
+    "「このカードに描いてある絵を覚えてください」"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。観念運動失行は、道具なしで使うまねをする（パントマイム）や身ぶりの模倣がうまくできない失行で、「歯を磨くまねをしてください」がその検査にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "時刻を尋ねるのは、時間の見当識をみる質問。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "指の名前を指し示せるかをみるのは、手指失認の検査。左右の区別も混ざる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "実物の歯ブラシを持たず、口頭の指示で使う動作をまねる。観念運動失行で障害されやすい課題。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "複数の物を順序立てて扱う一連の動作は、観念失行の検査にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "絵を覚えてもらうのは、記憶（記銘）の検査。"
+     }
+    ],
+    "key_points": [
+     "観念運動失行：まね（パントマイム）や模倣ができない。",
+     "観念失行：道具や複数の物を使う、順序のある行為ができない。",
+     "失行は、麻痺や感覚障害、指示の理解不足では説明できない動作の障害をいう。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行の分類は、資料により表現が違う",
+     "note": "古典的には、観念運動失行は身ぶりやパントマイム、模倣の障害、観念失行は多段階の行為や行為の概念の障害とされる。ただし、観念失行にパントマイムの障害を含める文献もあり、近年は2分類よりも、どの課題でどんな誤りが出るかで調べる考え方が重視されている。",
+     "reference": "Buxbaum LJ, Randerath J. Handb Clin Neurol 2018 https://doi.org/10.1016/B978-0-444-63622-5.00017-6 ／ Rounis E, Humphreys G. Front Hum Neurosci 2015（要約のみ確認） https://doi.org/10.3389/fnhum.2015.00429"
+    },
+    {
+     "topic": "失行の検査でよく使う3つの条件",
+     "note": "意味のある動作や意味のない動作の模倣、実物なしでの道具使用のまね、道具だけを手に持って使い方を示す、の3つがよく使われる。道具を持つと手がかりが増えるので、条件を分けて比べる。主に左半球の側頭葉・頭頂葉・前頭葉のつながりの損傷で起こる。",
+     "reference": "Buxbaum LJ, Randerath J. Handb Clin Neurol 2018 https://doi.org/10.1016/B978-0-444-63622-5.00017-6"
+    },
+    {
+     "topic": "Gerstmann症候群",
+     "note": "手指失認、左右失認、失算、失書の4つがそろう状態。優位半球（多くは左）の頭頂葉、角回のあたりの損傷と関連づけられる。選択肢2のような質問は、手指失認と左右の区別を調べるときに使う。",
+     "reference": "Rusconi E. Handb Clin Neurol 2018（要約のみ確認） https://doi.org/10.1016/B978-0-444-63622-5.00020-6 ／ Vallar G. CNS Spectr 2007（要約のみ確認） https://doi.org/10.1017/s1092852900021271"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku81-85national-examanation-am/",
+     "title": "第52回PT国試 解説 午前81～85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A084",
+     "title": "第52回PT国試 午前84（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-444-63622-5.00017-6",
+     "title": "Limb apraxia and the left parietal lobe（PubMed Centralで本文を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fnhum.2015.00429",
+     "title": "Limb apraxia and the affordance competition hypothesis",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "4も「指示された動作」なので迷いやすい。道具を使わないまねか、物を順に扱う行為かで分ける。",
+   "memory_tip": "「まね」なら観念運動失行、「手順」なら観念失行、と国試の形で整理する。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "整形外科学／肘の障害",
+    "理学療法／テニス肘の生活指導"
+   ],
+   "stem": "上腕骨外側上顆炎について正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "高齢者に多い。",
+    "自発痛はない。",
+    "手関節伸筋腱の付着部の炎症である。",
+    "物を持ち上げる際は前腕回内位で行うようにする。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。上腕骨外側上顆炎は、外側上顆につく手関節の伸筋（主に短橈側手根伸筋）の付着部の障害である。物をつかんで持ち上げる、タオルを絞る動作で痛みが出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男女差はほとんどない。米国の地域調査では、年間の発生率は男女でほぼ同じ（女性がわずかに高い）で、男性に多いとはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "40～50歳代の中年に多い。高齢者に多い病気ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多くは動作時の痛みで安静時の痛みはないが、安静時や夜に痛むこともあるので「ない」とは言えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "手関節伸筋、とくに短橈側手根伸筋の起始部（腱の付着部）に起こる。近年は、炎症より腱の傷み（変性）が中心と考えられている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手のひらを下にする回内位で持ち上げると、手首を支える伸筋に負担がかかり痛みが出やすい。手のひらを上にする回外位で持つよう指導するのが基本。"
+     }
+    ],
+    "key_points": [
+     "原因の中心は短橈側手根伸筋の起始部。",
+     "中年に多く、男女差はほとんどない。",
+     "持ち上げるときは回内位を避け、回外位で。",
+     "誘発テストはThomsen、Chair、中指伸展。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痛みを誘発する3つのテスト",
+     "note": "Thomsen（手関節背屈）テストは抵抗に逆らって手首を反らす。Chairテストは肘を伸ばしたまま椅子を持ち上げる。中指伸展テストは抵抗に逆らって中指を伸ばす。いずれも肘の外側に痛みが出れば陽性。",
+     "reference": "日本手外科学会 手外科シリーズ7「テニス肘」 https://www.jssh.or.jp/ippan/sikkan/pdf/7tennis.pdf ／ 日本整形外科学会 https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html"
+    },
+    {
+     "topic": "年齢と性別の分布",
+     "note": "米国の1地域の調査（2000～2012年）では、診断時の平均は47歳、発生率は40歳代が最も高く、次いで50歳代だった。男女の発生率は1000人あたり年3.3と3.5でほぼ同じ。対象は白人が中心なので、ほかの集団にそのまま当てはまるとは限らない。",
+     "reference": "Sanders TL ほか. Am J Sports Med 2015 https://doi.org/10.1177/0363546514568087"
+    },
+    {
+     "topic": "回外位なら何でも安全、ではない",
+     "note": "仕事の負担を調べた研究では、前腕を回外した姿勢で重い物（4.5kg以上）を持ち上げる作業も、外側上顆炎と関連していた。回外位で持つ指導は伸筋の負担を減らすための工夫で、重さや回数を減らすことも合わせて考える。治療は、ストレッチ、作業やスポーツの調整、バンドなどの保存療法が基本。",
+     "reference": "Seidel DH ほか. Int J Environ Res Public Health 2019 https://doi.org/10.3390/ijerph16010130 ／ 日本整形外科学会 https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku81-85national-examanation-am/",
+     "title": "第52回PT国試 解説 午前81～85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A085",
+     "title": "第52回PT国試 午前85（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html",
+     "title": "テニス肘（上腕骨外側上顆炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jssh.or.jp/ippan/sikkan/pdf/7tennis.pdf",
+     "title": "手外科シリーズ7 テニス肘（日本手外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1177/0363546514568087",
+     "title": "The epidemiology and health care burden of tennis elbow（本文を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/",
+     "title": "Tennis Elbow（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.3390/ijerph16010130",
+     "title": "肘の作業関連障害の危険因子の系統的レビュー（本文の該当箇所を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「炎症」という言葉は問題文の表現。実際は変性が中心とされるが、4が誤りになるわけではない。回内と回外を逆に覚えないこと。",
+   "memory_tip": "手首を反らす筋が肘の外側から始まる。手のひら下で持つとその筋が頑張る、だから手のひらを上にする、と筋の働きで考える。"
+  }
+ ]
+}

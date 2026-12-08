@@ -1,0 +1,572 @@
+{
+ "prof": "ot",
+ "exam": 56,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／摂食嚥下スクリーニング",
+    "反復唾液嚥下テスト（RSST）"
+   ],
+   "stem": "反復唾液嚥下テストのカットオフ値は30秒間に何回か。",
+   "choices": [
+    "1回",
+    "3回",
+    "5回",
+    "7回",
+    "9回"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（3回）。反復唾液嚥下テスト（RSST）は、のどぼとけ（喉頭隆起）と舌骨に指を当て、30秒間に何回つばを飲み込めるか（空嚥下）を数える検査。30秒間に3回未満なら「陽性（嚥下に問題がありそう）」と判定する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1回はRSSTの判定の区切り（カットオフ）ではない。30秒で1回しか飲めなければ、3回未満なので陽性になるが、基準の数字そのものは3回。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "30秒間に3回未満を陽性とする。学会の評価法の資料でも、この基準が示されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "5回はRSSTの基準には使わない。改訂水飲みテストやフードテストの「5点」（評価点の最高点）と混同しないこと。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "7回はRSSTの基準には使わない。カットオフは30秒間に3回。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "9回はRSSTの基準には使わない。カットオフは30秒間に3回。"
+     }
+    ],
+    "key_points": [
+     "RSST：30秒間の空嚥下の回数を数え、3回未満で陽性（問題あり）。",
+     "数え方：喉頭隆起と舌骨が指を乗り越えて上がり、下がって元に戻った時点で1回と数える。",
+     "水や食べ物を使わないので、誤嚥の危険が少なく、最初のふるい分け（スクリーニング）に向く。指示が理解できない人では判定できない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "RSSTの方法と精度",
+     "note": "人差し指と中指の腹を喉頭隆起と舌骨に軽く当て、30秒間に何回空嚥下できるかを数える。喉頭が上に動いて元の位置に下がったところで1回と数える。誤嚥を見つける感度は高く（0.98）、特異度はやや低い（0.66）と報告されており、見落としは少ないが、陽性でも実際には誤嚥していない人が混じる。",
+     "reference": "日本摂食嚥下リハビリテーション学会 医療検討委員会『摂食嚥下障害の評価2019』https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "改訂水飲みテスト（MWST）",
+     "note": "冷水3mLを、舌の上ではなく口の底（口腔底）に入れて飲んでもらい、1〜5点で評価する。4点は「飲めて、呼吸良好、むせなし」、5点は「4点に加え、反復嚥下が30秒以内に2回可能」。カットオフを4点とした報告がある。",
+     "reference": "日本摂食嚥下リハビリテーション学会『摂食嚥下障害の評価2019』https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "水飲みテスト（30mL）とフードテスト",
+     "note": "水飲みテストは常温の水30mLを「いつもどおりに」飲んでもらい、飲む回数とむせで1〜5のプロフィールに分ける。フードテストはティースプーン1杯（約4g）のプリンを飲み込んでもらい、口の中の残り具合も見る。どれも量と道具（唾液・水3mL・水30mL・プリン）で区別して覚える。",
+     "reference": "日本摂食嚥下リハビリテーション学会『摂食嚥下障害の評価2019』https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou26-30national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A026",
+     "title": "OTカコモン 第56回午前26",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A026.html",
+     "title": "理由で解く 作業療法士 第56回午前26",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=226",
+     "title": "フィジスタ 第56回作業療法士国家試験 午前26",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf",
+     "title": "摂食嚥下障害の評価2019（日本摂食嚥下リハビリテーション学会 医療検討委員会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「30秒で3回」と「改訂水飲みテスト・フードテストの5点＝反復嚥下が30秒以内に2回可能」が混ざりやすい。RSSTは水を使わない検査で、数字は「30秒・3回」。",
+   "memory_tip": "RSSTは「30秒で3回」。3の字がそろう、と覚えておくと取り違えにくい。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／神経心理学的検査",
+    "知能検査（WAIS-Ⅲ）"
+   ],
+   "stem": "高次脳機能障害の評価として用いられる神経心理学的検査において、動作性検査（絵画完成、符号、積木模様、行列推理、絵画配列、記号探し、組み合わせ）と言語性検査（単語、類似、算数、数唱、知識、理解、語音整列）の14項目で構成される検査はどれか。",
+   "choices": [
+    "BADS",
+    "MMSE",
+    "SLTA",
+    "WMS-Ⅲ",
+    "WAIS-Ⅲ"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5（WAIS-Ⅲ）。問題文に並ぶ「動作性7項目＋言語性7項目＝14の下位検査」は、成人用の知能検査であるWAIS-Ⅲの構成そのもの。ほかの4つは、遂行機能・認知機能のふるい分け・失語症・記憶を調べる検査で、知能検査ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BADS（遂行機能障害症候群の行動評価）は、計画を立てて実行する力（遂行機能）を調べる検査。規則変換カード、行為計画、鍵探し、時間判断、動物園地図、修正6要素の6つの下位検査と質問紙からなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMSEは、見当識・記銘・注意と計算・再生・言語・図形模写などを30点満点で見る、認知機能のふるい分け（スクリーニング）検査。言語性・動作性に分かれた14項目の構成ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SLTA（標準失語症検査）は失語症の検査。聴く・話す・読む・書く・計算の面を、26の下位検査で調べる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WMS-Ⅲ（ウェクスラー記憶検査）は、同じウェクスラーの名前がつくが、記憶を調べる検査。知能検査のWAISと取り違えやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "WAIS-Ⅲ（ウェクスラー成人知能検査 第3版）は、言語性7・動作性7の計14下位検査からなり、言語性IQ・動作性IQ・全検査IQと、4つの群指数を出せる。問題文の項目名と一致する。"
+     }
+    ],
+    "key_points": [
+     "WAIS-Ⅲ＝成人の知能検査。言語性7＋動作性7＝14下位検査。言語性IQ・動作性IQ・全検査IQ・群指数（言語理解・知覚統合・作動記憶・処理速度）。",
+     "WMS＝記憶（Memory）、BADS＝遂行機能、SLTA＝失語症、MMSE＝認知機能のスクリーニング（30点満点）。",
+     "下位検査の名前（語音整列・行列推理・記号探しなど）から、検査名を逆にたどれるようにしておく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WAIS-Ⅲの構成と群指数",
+     "note": "言語性検査は知識・理解・算数・類似・単語・数唱・語音整列、動作性検査は絵画完成・符号・積木模様・行列推理・絵画配列・記号探し・組合せ。群指数は、言語理解（単語・類似・知識）、知覚統合（絵画完成・積木模様・行列推理）、作動記憶（算数・数唱・語音整列）、処理速度（符号・記号探し）。適用年齢は16〜89歳。",
+     "reference": "Wikipedia日本語版「ウェクスラー成人知能検査」https://ja.wikipedia.org/wiki/ウェクスラー成人知能検査（本文を確認）"
+    },
+    {
+     "topic": "WAIS-Ⅳでの変更",
+     "note": "WAIS-Ⅳでは、言語性IQ・動作性IQが廃止され、言語理解・知覚推理・ワーキングメモリー・処理速度の4つの指標が中心になった。絵画配列・組合せなどは外れた。国試では版によって構成が違う点に注意する（この問題はⅢ）。",
+     "reference": "Wikipedia英語版 “Wechsler Adult Intelligence Scale” https://en.wikipedia.org/wiki/Wechsler_Adult_Intelligence_Scale（本文を確認）"
+    },
+    {
+     "topic": "検査と、調べる機能の対応",
+     "note": "知能はWAIS（成人）、記憶はWMS、遂行機能はBADS、失語症はSLTA、認知機能のふるい分けはMMSE。高次脳機能障害の評価では、目的に合わせて組み合わせて使う。下位検査の名前を手がかりに、どの検査かを答えさせる出題が多い。",
+     "reference": "国試解説サイト（OTカコモン 56-A027 https://st-toolbox.com/ot-kakomon/q/56-A027 ／理由で解く 作業療法士 https://ahq-study.com/riyutoku/study/sagyo/O56A027.html）で本文を確認。各検査の公式マニュアルは未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou26-30national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A027",
+     "title": "OTカコモン 第56回午前27",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A027.html",
+     "title": "理由で解く 作業療法士 第56回午前27",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=227",
+     "title": "フィジスタ 第56回作業療法士国家試験 午前27",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ウェクスラー成人知能検査",
+     "title": "ウェクスラー成人知能検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "WAISとWMSは、どちらも「ウェクスラー」の検査で名前が似ている。問題文は「高次脳機能障害の評価」と書き出すので記憶検査や遂行機能検査に目が行きやすいが、決め手は「言語性・動作性」という知能検査の分け方。",
+   "memory_tip": "WMSの「M」はMemory（記憶）。WAISの「I」はIntelligence（知能）。言語性・動作性の2本立てはWAIS（Ⅲまで）の特徴。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "義肢装具学／上肢装具",
+    "静的装具と動的装具"
+   ],
+   "stem": "手関節を保持する装具の中で静的装具はどれか。2つ選べ。",
+   "choices": [
+    "長対立装具",
+    "RIC型把持装具",
+    "カックアップ装具",
+    "Thomas型懸垂装具",
+    "Oppenheimer型装具"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1（長対立装具）と3（カックアップ装具）。静的装具は、動く部品（ゴム・ばね・ピアノ線・継手）を持たず、関節を決まった位置に固定・保持する装具。長対立装具は手関節と母指を、カックアップ装具は手関節を軽い背屈位に固定するので静的。2・4・5は、ばねやゴム、手関節の動きを使って運動を助ける動的装具。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "長対立装具は、前腕から手までを覆い、手関節の動きを抑えて母指を対立位に保つ静的装具。正中神経麻痺（高位）などで母指の対立ができないときに使う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "RIC型把持装具は、手関節を背屈する力を使って、母指と示指・中指でつまむ動きを起こす（手関節駆動式）動的装具。手関節背屈が残る頸髄損傷（C6）などで使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "カックアップ（コックアップ）装具は、手関節を軽い背屈位（機能的な位置）に保つ静的装具。橈骨神経麻痺による下垂手や、手関節の安静・保護に使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thomas型懸垂装具は、橈骨神経麻痺に使い、ピアノ線やゴムの力で手関節・手指の伸展を助ける動的装具。同じ橈骨神経麻痺でも、カックアップ装具（静的）とは分類が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Oppenheimer型装具は、ばね鋼線（ピアノ線）の弾力で手関節の背屈や手指の伸展を助ける動的装具。これも橈骨神経麻痺に使う。"
+     }
+    ],
+    "key_points": [
+     "静的装具＝動く部品がなく、固定・安静・変形予防が目的（長対立装具、カックアップ装具など）。",
+     "動的装具＝ゴム・ばね・ピアノ線・継手などで動きを助ける（RIC型把持装具、Thomas型懸垂装具、Oppenheimer型装具など）。",
+     "橈骨神経麻痺には、静的（カックアップ）と動的（Thomas型・Oppenheimer型）の両方があるので、病名ではなく装具の仕組みで分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "JISの用語定義：静的装具・動的装具",
+     "note": "JISの義肢装具用語では、静的装具は「対象部位の固定と局所の安静」が目的の装具、動的装具は「主に拘縮の予防・改善」が目的で、対象部位に動きを持たせた装具と定義されている。国試の解説では「動く部品の有無」で説明されることが多く、考え方は同じ。",
+     "reference": "JIS T 0101『福祉関連機器用語－義肢・装具部門』（kikakurui.com掲載の本文を確認）https://kikakurui.com/t0/T0101-1997-01.html"
+    },
+    {
+     "topic": "対立装具（短対立・長対立）と把持装具",
+     "note": "対立装具は母指を対立位に保つ装具の総称で、手関節を抑えない短対立装具と、手関節の動きを制御する長対立装具がある。把持装具は、筋力低下でつまめないときに、母指と示指・中指の3点つまみを可能にする装具の総称で、手関節駆動式や電動式がある。",
+     "reference": "JIS T 0101『福祉関連機器用語－義肢・装具部門』https://kikakurui.com/t0/T0101-1997-01.html（本文を確認）"
+    },
+    {
+     "topic": "頸髄損傷のレベルと手の装具",
+     "note": "米国の脊髄損傷のガイドラインでは、C5レベルで長対立装具（long opponens splint）、C6レベルでテノデーシス（腱固定）を利用する装具や万能カフ（U-cuff）が、必要に応じた補助具として挙げられている。手関節背屈が使えるかどうかが、装具を選ぶ分かれ目になる。",
+     "reference": "Consortium for Spinal Cord Medicine『Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals』（PVA）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou26-30national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A028",
+     "title": "OTカコモン 第56回午前28",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A028.html",
+     "title": "理由で解く 作業療法士 第56回午前28",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=228",
+     "title": "フィジスタ 第56回作業療法士国家試験 午前28",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kikakurui.com/t0/T0101-1997-01.html",
+     "title": "JIS T 0101 福祉関連機器用語－義肢・装具部門（kikakurui.com）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「橈骨神経麻痺に使う装具＝静的」と覚えていると、Thomas型やOppenheimer型を選んでしまう。対象の病名ではなく、ばね・ゴムなどの動く部品があるかどうかで判断する。",
+   "memory_tip": "「ばね・ゴム・ピアノ線・手首の動きを使う」なら動的、「固めて保つだけ」なら静的、と仕組みで分ける。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "作業療法治療学／自助具",
+    "頸髄損傷のADL"
+   ],
+   "stem": "疾患と自助具の組合せで正しいのはどれか。",
+   "choices": [
+    "アテトーゼ型脳性麻痺―ソックスエイド",
+    "関節リウマチ―キーボードカバー",
+    "頸髄損傷―マウススティック",
+    "脊髄小脳変性症―リーチャー",
+    "Parkinson病―万能カフ"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（頸髄損傷―マウススティック）。高位の頸髄損傷で手が使えない人は、口にくわえたマウススティックで、キーボード操作やページめくりを行う。ほかの組合せは、自助具が補う困りごと（可動域の制限・不随意運動・握れないこと）と疾患の特徴が合っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ソックスエイドは、股関節や膝が曲がりにくく足先に手が届かない人（関節リウマチ、人工股関節の術後など）が靴下をはく道具。不随意運動があるアテトーゼ型脳性麻痺の対策ではなく、操作も難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "キーボードカバー（キーガード）は、不随意運動や失調・振戦によるキーの押し間違いを防ぐ道具で、アテトーゼ型脳性麻痺や脊髄小脳変性症に向く。関節リウマチの関節保護のための道具ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "マウススティックは、口にくわえて頭や首の動きで機器を操作する道具。上肢が使えない高位頸髄損傷（C4以上）の生活で使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リーチャーは、手の届かない物を取る道具で、関節リウマチや人工股関節術後など、体を曲げにくい人に向く。運動失調のある脊髄小脳変性症では、先端の細かい操作が難しく、失調の対策にもならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "万能カフは、手指で握れない人がスプーンやペンを手に固定するための道具で、頸髄損傷（C5〜C6）などに使う。Parkinson病は握ること自体はできることが多く、典型的な組合せではない。"
+     }
+    ],
+    "key_points": [
+     "マウススティック＝上肢が使えない高位頸髄損傷。",
+     "万能カフ＝握れない（頸髄損傷C5〜C6など）。キーボードカバー＝不随意運動・失調による押し間違い。",
+     "ソックスエイド・リーチャー＝体や関節を曲げにくい（関節リウマチ、人工股関節術後）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸髄損傷のレベルと補助具",
+     "note": "米国の脊髄損傷ガイドラインでは、C1〜C3・C4レベルの意思疎通の手段として、マウススティック、パソコンの特殊な入力、環境制御装置が挙げられている。C6レベルでは、万能カフ（U-cuff）、テノデーシスを使う装具、工夫した食器などが、必要に応じた補助具として挙げられている。",
+     "reference": "Consortium for Spinal Cord Medicine『Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals』（PVA）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "運動失調・不随意運動への工夫",
+     "note": "運動失調や不随意運動がある人には、細かい操作の道具より、動きを安定させる工夫が向く。キーボードカバーで押し間違いを減らす、重みのある食器や滑り止めマットを使う、などが解説で挙げられる。",
+     "reference": "国試解説サイト（OTカコモン 56-A029 https://st-toolbox.com/ot-kakomon/q/56-A029 ／理由で解く 作業療法士 https://ahq-study.com/riyutoku/study/sagyo/O56A029.html）で本文を確認。公的資料では未確認。"
+    },
+    {
+     "topic": "関節リウマチと自助具",
+     "note": "関節リウマチでは、関節の負担を減らし、曲げにくさを補う道具が中心になる。リーチャーやソックスエイド、太い柄の道具などが使われる。小さな関節に強い力をかける動作を避けるのが、関節保護の考え方。",
+     "reference": "国試解説サイト（明日へブログ https://asitahe.com/56sagyou26-30national-examanation-am/ ／OTカコモン https://st-toolbox.com/ot-kakomon/q/56-A029）で本文を確認。公的資料では未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou26-30national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A029",
+     "title": "OTカコモン 第56回午前29",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A029.html",
+     "title": "理由で解く 作業療法士 第56回午前29",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=229",
+     "title": "フィジスタ 第56回作業療法士国家試験 午前29",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの自助具も実在し、疾患名もよく出るものばかり。疾患名から連想せず、「その自助具はどんな困りごと（届かない・握れない・揺れる・手が使えない）を補うか」から組合せを確かめる。",
+   "memory_tip": "自助具は「何ができないのを補うか」で整理する：届かない→リーチャー・ソックスエイド、握れない→万能カフ、揺れる→キーボードカバー、手が使えない→マウススティック。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "小児／二分脊椎",
+    "Sharrard分類と歩行・装具"
+   ],
+   "stem": "二分脊椎のSharrardの分類で股関節屈曲・内転運動が正常で外転が作用し始め、短下肢装具を用いて杖歩行が可能となるのはどれか。",
+   "choices": [
+    "Ⅱ群",
+    "Ⅲ群",
+    "Ⅳ群",
+    "Ⅴ群",
+    "Ⅵ群"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（Ⅲ群）。Sharrard分類は、どの髄節の筋まで働くかで二分脊椎を分ける。Ⅲ群（おおむねL3〜L4）は股関節の屈曲・内転が十分に働き、膝の伸展（大腿四頭筋）も働き、股関節の外転が働き始める段階。膝を自分で支えられるので、足首を短下肢装具で補えば杖歩行ができる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅱ群（L1〜L2）は、股関節の屈曲・内転は働き始めるが、膝を伸ばす大腿四頭筋が働かない。膝を支えるために、股関節や膝をまたぐ長い装具と杖、または車椅子が必要になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Ⅲ群は、股関節の屈曲・内転が十分に働き、大腿四頭筋で膝を支えられ、外転が働き始める。短下肢装具と杖での歩行ができる段階で、問題文と一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ⅳ群（L5）は、Ⅲ群より下の髄節の筋まで働き、股関節外転はもう「働き始め」ではなく働いている段階。杖なしで歩けることが多い。足の装具は、短下肢装具や靴型装具など、資料によって表現が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅴ群（S1〜S2）は、さらに仙髄の筋（足関節の底屈など）まで働き、装具はほとんど要らずに歩ける段階。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅵ群（S3以下）は、下肢の運動麻痺がほとんどなく、健常児とほぼ同じように歩ける段階。"
+     }
+    ],
+    "key_points": [
+     "Ⅱ群とⅢ群の分かれ目は、大腿四頭筋（膝の伸展）が働くかどうか。働けば短下肢装具、働かなければ膝・股関節をまたぐ長い装具。",
+     "Ⅲ群（L3〜L4）：股関節の屈曲・内転は十分、外転が働き始める、短下肢装具＋杖で歩行。",
+     "群が下がる（Ⅳ→Ⅵ）ほど、外転・膝屈曲・足関節の筋が加わり、杖や装具が要らなくなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二分脊椎の機能レベルと歩行（総説での整理）",
+     "note": "英語の総説では、Sharrardの名前は使わず、胸髄・高位腰髄、低位腰髄、仙髄の3つで整理している。高位腰髄は股関節屈筋・内転筋は働くが大腿四頭筋が働かず、子どもは股関節をまたぐ装具が要り、成人では多くが車椅子を使う。低位腰髄は大腿四頭筋と内側ハムストリングスが働き、杖と短下肢装具で歩き、成人の約80%が屋外歩行を保つ。",
+     "reference": "Swaroop VT, Dias L. Orthopedic management of spina bifida. Part I: hip, knee, and rotational deformities. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/（本文を確認）"
+    },
+    {
+     "topic": "仙髄レベルの歩行",
+     "note": "同じ総説では、仙髄レベルは大腿四頭筋と中殿筋が働く。高位仙髄は足と足首の装具を使い、杖などの支えなしで歩く。低位仙髄は装具なしで、ほぼ正常に近い歩き方になる。中殿筋（股関節外転）が働くかどうかが、杖が要るかどうかの分かれ目になる。",
+     "reference": "Swaroop VT, Dias L. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/（本文を確認）"
+    },
+    {
+     "topic": "Sharrard分類の髄節の割り当ては資料で幅がある",
+     "note": "国試の解説では、Ⅰ群＝胸髄、Ⅱ群＝L1〜L2、Ⅲ群＝L3〜L4、Ⅳ群＝L5、Ⅴ群＝S1〜S2、Ⅵ群＝S3以下、と整理されることが多い。ただし、Ⅲ群を「おおむねL4」とする書き方や、各群の装具の表現（Ⅱ群を「車椅子と杖」または「長下肢装具と杖」、Ⅳ群を「短下肢装具」または「靴型装具」）や、足関節の背屈・底屈がどの群から働くかの書き方も、資料によって違う。髄節ごとの主な動き（L3膝伸展、L4足関節背屈、S1足関節底屈）と合わせて、群の順番と歩き方の関係で覚えるのが確実。",
+     "reference": "国試解説サイト（OTカコモン 56-A030 https://st-toolbox.com/ot-kakomon/q/56-A030 ／明日へブログ https://asitahe.com/56sagyou26-30national-examanation-am/ ／理由で解く 作業療法士 https://ahq-study.com/riyutoku/study/sagyo/O56A030.html ／国試プラス https://www.kokushiplus.net/2021/02/ot56am1-50.html）で本文を確認。髄節ごとの動きは Wikipedia英語版 “Myotome” https://en.wikipedia.org/wiki/Myotome（本文を確認）。Sharrardの原著は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou26-30national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Myotome",
+     "title": "Myotome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A030",
+     "title": "OTカコモン 第56回午前30",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A030.html",
+     "title": "理由で解く 作業療法士 第56回午前30",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=230",
+     "title": "フィジスタ 第56回作業療法士国家試験 午前30",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/",
+     "title": "Swaroop VT, Dias L. Orthopedic management of spina bifida. Part I（J Child Orthop 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短下肢装具」だけを見て、短下肢装具で歩くⅣ群を選びやすい。問題文の決め手は「外転が作用し始め」と「杖歩行」。外転が働き始めるのはⅢ群で、Ⅳ群では外転はもう働いている。",
+   "memory_tip": "Sharrard分類は「膝が伸ばせるか（大腿四頭筋）」でⅡとⅢを分け、「股関節の外転が働き始めたばかりか、もう働いているか」でⅢとⅣを分ける、と2つの分かれ目で考える。"
+  }
+ ]
+}

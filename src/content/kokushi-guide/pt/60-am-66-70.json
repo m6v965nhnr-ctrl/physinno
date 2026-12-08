@@ -1,0 +1,545 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／血液",
+    "生理学／免疫"
+   ],
+   "stem": "血球と機能の組合せで正しいのはどれか。",
+   "choices": [
+    "単球抗体産生",
+    "顆粒球酸素運搬",
+    "血小板止血",
+    "赤血球細胞性免疫",
+    "リンパ球細菌貪食"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "血小板は、血管が傷ついた所に集まって固まり、栓をつくって出血を止める（一次止血）。ほかの選択肢は、別の血球の働きと入れ替えてある。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "抗体をつくるのは、B細胞（リンパ球）が変化した形質細胞。単球は組織に出てマクロファージになり、異物や壊れた細胞を取り込んで（貪食して）処理する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "酸素を運ぶのは赤血球（ヘモグロビン）。顆粒球（好中球・好酸球・好塩基球）は体を守る働きで、特に好中球は細菌を貪食する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "血小板は出血した部位に集まって粘着・凝集し、血管の傷をふさぐ栓をつくる。さらに凝固を進める物質も出して、止血に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "赤血球の主な働きは酸素の運搬（二酸化炭素の運搬にも関わる）。細胞性免疫を担うのはT細胞（リンパ球）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "細菌を貪食するのは好中球や単球（マクロファージ）。リンパ球は、B細胞が抗体産生（体液性免疫）、T細胞が細胞性免疫を担う。"
+     }
+    ],
+    "key_points": [
+     "赤血球＝酸素運搬、血小板＝止血、白血球＝生体防御。",
+     "好中球・単球（マクロファージ）＝貪食。",
+     "B細胞（形質細胞）＝抗体産生、T細胞＝細胞性免疫。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "白血球の種類と役割",
+     "note": "白血球は好中球・リンパ球・単球・好酸球・好塩基球に分かれる。最も数が多いのは好中球で、細菌や真菌を殺して取り込む。単球は組織でマクロファージになり、死んだ細胞や異物の処理を担う。",
+     "reference": "MSDマニュアル家庭版「Components of Blood」https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood"
+    },
+    {
+     "topic": "体液性免疫と細胞性免疫",
+     "note": "B細胞は抗体をつくる細胞に変わり、抗体が侵入者にくっついて壊されやすくする（体液性免疫）。T細胞やNK細胞はウイルス感染細胞や一部のがん細胞を見つけて壊す（細胞性免疫）。国試では「抗体＝B細胞」「細胞性免疫＝T細胞」の対応がよく問われる。",
+     "reference": "MSDマニュアル家庭版「Components of Blood」https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood"
+    },
+    {
+     "topic": "止血のしくみ（一次止血と凝固）",
+     "note": "まず血小板が集まって固まり、栓をつくる（一次止血）。続いて血漿中の凝固因子（たんぱく質）が働いて、栓を固める。血小板の数や働きが落ちると出血しやすくなる。",
+     "reference": "MSDマニュアル家庭版「Components of Blood」https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A066",
+     "title": "第60回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM066/",
+     "title": "60AM066｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/blood-disorders/biology-of-blood/components-of-blood",
+     "title": "Components of Blood（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "誤りの選択肢は、どれも「実在する血球の働き」を別の血球にくっつけてある。働きの言葉だけを見て選ばず、主語の血球と正しく対応しているかを確かめる。",
+   "memory_tip": "「運ぶ（赤血球）・ふさぐ（血小板）・食べる（好中球・単球）・つくる（B細胞→抗体）・攻める（T細胞）」と、働きの動詞で血球を整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／消化",
+    "生理学／胆汁"
+   ],
+   "stem": "胆汁で正しいのはどれか。",
+   "choices": [
+    "アルカリ性である。",
+    "胆囊で産生される。",
+    "蛋白質を分解する。",
+    "リパーゼが含まれる。",
+    "主に大腸で再吸収される。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "胆汁は重炭酸イオンなどを含む弱アルカリ性の液で、胃から来た酸性の内容物の中和を助ける。産生は肝臓、消化酵素は含まず、胆汁酸は主に回腸で再吸収される。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胆汁は平均すると弱アルカリ性で、重炭酸などの電解質を含む。十二指腸で、胃から来た酸を膵液とともに中和する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胆汁をつくるのは肝臓（肝細胞）。胆囊は、食事のない間に胆汁をためて水分を吸収し、濃くする場所。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胆汁には消化酵素が入っていない。蛋白質を分解するのは、胃液のペプシンや膵液のトリプシンなど。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リパーゼ（脂肪分解酵素）は膵液に含まれる。胆汁は胆汁酸（胆汁酸塩）で脂肪を細かく分散（乳化）させ、リパーゼが働きやすくする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胆汁酸は主に回腸末端で約9割が再吸収され、門脈から肝臓に戻って再び分泌される（腸肝循環）。大腸ではない。"
+     }
+    ],
+    "key_points": [
+     "胆汁：肝臓でつくり、胆囊でためて濃縮する。",
+     "胆汁に消化酵素はない。働きは脂肪の乳化（吸収を助ける）。",
+     "胆汁酸は回腸末端で再吸収（腸肝循環）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腸肝循環",
+     "note": "肝臓から出た胆汁酸塩の多くは小腸上部ではあまり吸収されず、回腸末端で能動的に約90%が吸収されて門脈から肝臓に戻る。肝臓はそれを取り込み直して再び胆汁に出す。この循環は1日に10〜12回ほど繰り返される。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Biliary Function」https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/overview-of-biliary-function"
+    },
+    {
+     "topic": "胆汁の量と胆囊の働き",
+     "note": "肝臓は1日に約500〜600mLの胆汁をつくる。空腹時は胆汁の一部が胆囊に入り、胆囊は水分を最大約90%吸収して濃縮する。食事をすると、消化管ホルモンや神経の刺激で胆囊が収縮し、十二指腸へ胆汁を送り出す。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Biliary Function」https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/overview-of-biliary-function"
+    },
+    {
+     "topic": "胆汁の成分と排泄の役割",
+     "note": "胆汁には胆汁酸塩、電解質（ナトリウム・重炭酸など）、胆汁色素（ビリルビン）、コレステロールなどが含まれる。脂肪や脂溶性ビタミンの吸収を助けるほか、古い赤血球由来のビリルビンや余分なコレステロールを体外へ出す通り道にもなる。",
+     "reference": "MSDマニュアル家庭版「Gallbladder and Biliary Tract」https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/biology-of-the-liver-and-gallbladder/gallbladder-and-biliary-tract"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A067",
+     "title": "第60回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM067/",
+     "title": "60AM067｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/overview-of-biliary-function",
+     "title": "Overview of Biliary Function（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/biology-of-the-liver-and-gallbladder/gallbladder-and-biliary-tract",
+     "title": "Gallbladder and Biliary Tract（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bile",
+     "title": "Bile（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胆汁＝胆囊」と結びつけやすいが、胆囊は貯める・濃くする場所で、つくるのは肝臓。また脂肪の消化を助けるのでリパーゼを含むと考えがちだが、リパーゼは膵液の酵素。",
+   "memory_tip": "「肝臓がつくり、胆囊がためる、膵臓が分解する（酵素）、胆汁は混ぜる（乳化）」と役割を分けて覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／生殖・内分泌",
+    "生理学／月経周期"
+   ],
+   "stem": "月経で誤っているのはどれか。",
+   "choices": [
+    "分泌期は10日間である。",
+    "月経血は非凝固性である。",
+    "月経期は黄体の退縮により生じる。",
+    "エストロゲンは子宮内膜の再生に作用する。",
+    "プロゲステロンは子宮内膜の分泌活動に作用する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "分泌期（黄体期）は約14日で、周期による差が小さい。「10日間」は誤りなので、誤っているものとして選ぶのは1。そのほかの選択肢は正しい記述（選択肢の○は「選ぶもの」、×は「選ばないもの」を表す）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この記述が誤り（正答）。分泌期（黄体期）は10日間ではなく約14日間で、比較的一定。月経周期の長さの個人差は、主に増殖期（卵胞期）の長さの違いによる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述（選ばない）。子宮内膜に含まれるプラスミン（線溶系）の働きで、月経血はふつう固まりにくい。ただし出血量がとても多いときは塊（凝血）がまじることがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述（選ばない）。妊娠が成立しないと黄体は約14日で退縮し、エストロゲンとプロゲステロンが下がる。これにより子宮内膜の表層（機能層）がはがれて月経になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述（選ばない）。月経後、卵胞から出るエストロゲンが子宮内膜を再生・増殖させる（増殖期）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述（選ばない）。排卵後、黄体から出るプロゲステロンが内膜の腺の分泌を高め、受精卵の着床に備えた分泌期の内膜をつくる。"
+     }
+    ],
+    "key_points": [
+     "月経期→増殖期（卵胞期・エストロゲン）→排卵→分泌期（黄体期・プロゲステロン）。",
+     "分泌期（黄体期）は約14日でほぼ一定。周期の長短は増殖期の差。",
+     "黄体の退縮→ホルモン低下→内膜がはがれて月経。",
+     "月経血はプラスミン（線溶）の働きで固まりにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "月経周期の3つの時期",
+     "note": "月経周期は卵胞期（排卵前）・排卵期・黄体期（排卵後）に分けられる。卵胞期は平均13〜14日ほどだが長さのばらつきが最も大きく、閉経が近づくと短くなりやすい。黄体期は受精しなければ約14日続いて月経の直前で終わる。",
+     "reference": "MSDマニュアル家庭版「Menstrual Cycle」https://www.msdmanuals.com/home/women-s-health-issues/biology-of-the-female-reproductive-system/menstrual-cycle"
+    },
+    {
+     "topic": "プロゲステロンと基礎体温",
+     "note": "黄体から出るプロゲステロンは子宮内膜を厚く、栄養に富んだ状態にし、子宮頸管の粘液を濃くする。また基礎体温をわずかに上げ、月経が始まるまで高い状態が続く（二相性）。",
+     "reference": "MSDマニュアル家庭版「Menstrual Cycle」https://www.msdmanuals.com/home/women-s-health-issues/biology-of-the-female-reproductive-system/menstrual-cycle"
+    },
+    {
+     "topic": "月経血が固まりにくい理由",
+     "note": "子宮内膜に含まれるプラスミンという酵素（線溶系）が、血液の凝固を妨げる。このため月経血はふつう固まりにくいが、出血量が非常に多いと凝血塊がまじることがある。",
+     "reference": "Wikipedia英語版「Menstruation」https://en.wikipedia.org/wiki/Menstruation、MSDマニュアル家庭版「Menstrual Cycle」https://www.msdmanuals.com/home/women-s-health-issues/biology-of-the-female-reproductive-system/menstrual-cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A068",
+     "title": "第60回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM068/",
+     "title": "60AM068｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/women-s-health-issues/biology-of-the-female-reproductive-system/menstrual-cycle",
+     "title": "Menstrual Cycle（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Menstruation",
+     "title": "Menstruation（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。正しい内容が4つ並ぶので、数値（10日）に注意して選ぶ。また月経血は「固まりにくい」が、量が多いと塊が出ることもあり、「絶対に固まらない」という意味ではない。",
+   "memory_tip": "28日周期なら「排卵は14日目ごろ、そこから月経まで約14日」と、後半（黄体期）を14日の固定部分として考える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／運動単位",
+    "運動学／筋収縮"
+   ],
+   "stem": "運動単位で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "運動単位には求心性線維が含まれる。",
+    "神経支配比が大きいほど精密な動きができる。",
+    "活動電位の大きな運動単位が先に活動を始める。",
+    "同じ運動単位に属する筋線維は同期して興奮する。",
+    "運動ニューロンとそれに支配される筋線維群を運動単位という。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "運動単位は「1個の運動ニューロンと、それが支配する筋線維群」のこと（5）。1個のニューロンが興奮すると、その支配下の筋線維はそろって興奮・収縮する（4）。正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動単位は、運動ニューロン（脊髄前角細胞）・その軸索（遠心性線維）・支配される筋線維と神経筋接合部からなる。感覚を伝える求心性線維は含まれない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "向きが逆。神経支配比（1個の運動ニューロンが支配する筋線維の数）が小さいほど、力を細かく調整でき精密な動きに向く（外眼筋・手の内在筋など）。大きい筋（大腿など）は支配比が大きく、粗大な動きに向く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "サイズの原理（ヘネマンの原理）により、小さく閾値の低い運動単位（遅筋線維が多い）から先に動員され、力が必要になるにつれて大きな運動単位が加わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "1個の運動ニューロンの活動電位は、その支配下のすべての筋線維に伝わるので、同じ運動単位の筋線維は同期して興奮・収縮する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "運動単位の定義そのもの。"
+     }
+    ],
+    "key_points": [
+     "運動単位＝運動ニューロン1個＋支配する筋線維群（感覚線維は含まない）。",
+     "神経支配比が小さい＝精密（外眼筋）、大きい＝粗大（大腿の筋）。",
+     "サイズの原理：小さい運動単位から先に動員される。",
+     "同じ運動単位の筋線維は一斉に収縮する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サイズの原理（ヘネマンの原理）",
+     "note": "筋力を出すとき、運動単位は小さいものから大きいものへ順に動員される。先に働くのは、力は小さいが疲れにくい遅い筋線維の運動単位で、強い力が必要になると、速く大きな力を出す運動単位が加わる。",
+     "reference": "Wikipedia英語版「Motor unit」https://en.wikipedia.org/wiki/Motor_unit"
+    },
+    {
+     "topic": "神経支配比の例",
+     "note": "1個の運動単位に含まれる筋線維の数は筋によって大きく違い、大腿の筋では千本ほど、外眼筋では10本ほどとされる。運動単位が小さく数が多い筋ほど、力を細かく調整できる。",
+     "reference": "Wikipedia英語版「Motor unit」https://en.wikipedia.org/wiki/Motor_unit"
+    },
+    {
+     "topic": "運動単位の障害（運動ニューロン疾患・末梢神経障害）",
+     "note": "運動単位は前角細胞・運動軸索・神経筋接合部・筋線維からなるので、どこが障害されても筋力低下が起こる。前角細胞は脊髄灰白質にあり中枢神経に属するが、運動単位の一部として末梢神経の病気とあわせて扱われる。感覚線維の細胞体は脊髄の外の後根神経節にある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Peripheral Nervous System Disorders」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/overview-of-peripheral-nervous-system-disorders"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A069",
+     "title": "第60回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM069/",
+     "title": "60AM069｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/overview-of-peripheral-nervous-system-disorders",
+     "title": "Overview of Peripheral Nervous System Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_unit",
+     "title": "Motor unit（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「支配比が大きい＝よく支配されている＝精密」と読み違えやすい。支配比は1個のニューロンが受け持つ筋線維の数なので、大きいほど大まかな動きになる。",
+   "memory_tip": "支配比は「1人の先生が受け持つ生徒の数」と考える。少人数クラス（支配比が小さい）ほど細かく指導できる。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "生理学／呼吸",
+    "生理学／肺気量分画"
+   ],
+   "stem": "肺気量分画のうちの2つを用いて肺胞換気量を算出する場合、使用するのはどれか。2つ選べ。",
+   "choices": [
+    "残気量",
+    "1回換気量",
+    "死腔換気量",
+    "予備吸気量",
+    "予備呼気量"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "1回の呼吸で吸った空気のうち、気道（死腔）にとどまる分はガス交換に使われない。そのため肺胞換気量は「1回換気量−死腔量（死腔換気量）」で求め、1分あたりならこれに呼吸数を掛ける。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "残気量は、最大に吐き出した後も肺に残る空気の量。肺胞換気量の計算には使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "1回換気量は、安静時の1回の呼吸で出入りする空気の量（成人で約500mL）。肺胞換気量はここから死腔の分を引いて求める。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "死腔は、鼻・口から終末細気管支までのガス交換をしない部分（解剖学的死腔、成人で約150mL）。この分を1回換気量から差し引く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "予備吸気量は、安静吸気の後からさらに吸い込める最大の量。肺胞換気量の計算には使わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "予備呼気量は、安静呼気の後からさらに吐き出せる最大の量。肺胞換気量の計算には使わない。"
+     }
+    ],
+    "key_points": [
+     "肺胞換気量（1回あたり）＝1回換気量−死腔量。",
+     "分時肺胞換気量＝（1回換気量−死腔量）×呼吸数。",
+     "成人の目安：1回換気量約500mL、解剖学的死腔約150mL。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画と肺容量",
+     "note": "肺活量＝予備吸気量＋1回換気量＋予備呼気量、機能的残気量＝予備呼気量＋残気量、全肺気量＝肺活量＋残気量。残気量（と、それを含む機能的残気量・全肺気量）は、ふつうのスパイロメータでは測れない。",
+     "reference": "Wikipedia英語版「Lung volumes」https://en.wikipedia.org/wiki/Lung_volumes"
+    },
+    {
+     "topic": "解剖学的死腔と生理学的死腔",
+     "note": "解剖学的死腔は鼻・口・気管から終末細気管支までの空気の通り道。換気はされても血流が乏しくガス交換に使われない肺胞の分を肺胞死腔といい、両方を合わせて生理学的死腔という。死腔の1回換気量に対する割合は安静時で約3分の1とされる。",
+     "reference": "Wikipedia英語版「Dead space (physiology)」https://en.wikipedia.org/wiki/Dead_space_(physiology)"
+    },
+    {
+     "topic": "分時換気量と肺胞換気量",
+     "note": "分時換気量は1回換気量×呼吸数で、安静時は1分あたり約5〜8Lとされる。分時換気量＝肺胞換気量＋死腔換気量の関係があり、ガス交換の効率を考えるときは肺胞換気量のほうが大切。",
+     "reference": "Wikipedia英語版「Respiratory minute volume」https://en.wikipedia.org/wiki/Respiratory_minute_volume"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot66-70national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A070",
+     "title": "第60回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM070/",
+     "title": "60AM070｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lung_volumes",
+     "title": "Lung volumes（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dead_space_(physiology)",
+     "title": "Dead space (physiology)（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_minute_volume",
+     "title": "Respiratory minute volume（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肺活量の構成（予備吸気量＋1回換気量＋予備呼気量）と混同しやすい。肺胞換気量は「ガス交換に届いた量」なので、死腔を引く式だと考える。なお死腔はスパイロメトリーの通常の分画図には出てこない量で、問題文では便宜上「分画」と並べて扱っている。",
+   "memory_tip": "浅く速い呼吸では、1回換気量が減っても死腔（約150mL）は変わらないので、肺胞に届く量が大きく減る、と式で考えると理解が深まる。"
+  }
+ ]
+}

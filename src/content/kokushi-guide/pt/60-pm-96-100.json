@@ -1,0 +1,545 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／うつ病",
+    "精神医学／自殺の危険因子"
+   ],
+   "stem": "自殺危険率の高いうつ病患者の特徴でないのはどれか。",
+   "choices": [
+    "女性",
+    "精神科入院歴",
+    "自殺企図の既往",
+    "不安障害の合併",
+    "薬物依存の合併"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "うつ病の人で自殺の危険を高める特徴は、自殺企図の既往、精神科入院歴（重症であることの目安）、不安障害や物質（アルコール・薬物）の問題の合併、そして男性であること。自殺を図る人は女性にも多いが、亡くなる（既遂の）割合は男性のほうが高いので、「女性」は危険因子ではない。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "これが「特徴でない」もの。うつ病そのものは女性に多いが、自殺で亡くなる率は男性のほうが高い。うつ病の人を対象にしたメタ解析でも、危険因子として挙がったのは男性である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "精神科に入院したことがあるのは、症状が重かったことの目安になり、自殺の危険は高い。気分障害の研究では、入院歴のある人、とくに自殺の危険で入院した人ほど、生涯の自殺の割合が高かった。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "過去に自殺を図ったことは、最も強い危険因子のひとつ。うつ病の人のメタ解析でも、挙がった因子の中で最も関連が強かった。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "不安障害の合併は危険因子。強い不安や焦りが加わると、追い詰められた状態になりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルコールや薬物の乱用・依存の合併は危険因子。衝動を抑えにくくなり、危険が高まる。"
+     }
+    ],
+    "key_points": [
+     "うつ病の自殺の危険因子：男性、自殺企図の既往、重症のうつ（入院歴など）、絶望感、不安障害やアルコール・薬物の問題の合併、精神疾患の家族歴。",
+     "自殺を図る（未遂）のは女性にも多いが、亡くなる（既遂）のは男性が多い。「自殺危険率」は既遂で考える。",
+     "自殺企図の既往は、最も強い予測因子のひとつ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "うつ病の人の自殺の危険因子（メタ解析）",
+     "note": "うつ病の人を追った19研究をまとめた系統的レビューでは、男性、精神疾患の家族歴、自殺企図の既往、重いうつ、絶望感、不安の合併、アルコール・薬物の乱用が自殺と有意に関連した。中でも自殺企図の既往の関連が最も強かった（オッズ比約4.8）。因子どうしの重なりは調べられていない、という限界もある。",
+     "reference": "Hawton K, et al. Risk factors for suicide in individuals with depression: a systematic review. J Affect Disord 2013（PubMed要旨を確認）https://doi.org/10.1016/j.jad.2013.01.004"
+    },
+    {
+     "topic": "治療の場の強さと自殺の危険",
+     "note": "気分障害の人の生涯の自殺の割合は、自殺の危険で入院した人で約8.6%、それ以外の入院歴のある人で約4.0%、外来も含む集団で約2.2%と、入院の度合いが強いほど高かった。入院が必要になったこと自体が、危険が高いことの目安になる。",
+     "reference": "Bostwick JM, Pankratz VS. Affective disorders and suicide risk: a reexamination. Am J Psychiatry 2000（PubMed要旨を確認）https://doi.org/10.1176/appi.ajp.157.12.1925"
+    },
+    {
+     "topic": "自殺の男女差",
+     "note": "米国の2023年の統計では、男性の自殺死亡率は女性の4倍近かった。一方、成人の過去1年の自殺未遂の割合は男女でほぼ同じだった。男女差の大きさは国や年で違う。",
+     "reference": "NIMH「Suicide」統計ページ https://www.nimh.nih.gov/health/statistics/suicide"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot96-100national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B096",
+     "title": "第60回PT国試 午後第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM096/",
+     "title": "60PM096｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jad.2013.01.004",
+     "title": "Hawton K, et al. Risk factors for suicide in individuals with depression: a systematic review（J Affect Disord 2013, PubMed要旨）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1176/appi.ajp.157.12.1925",
+     "title": "Bostwick JM, Pankratz VS. Affective disorders and suicide risk: a reexamination（Am J Psychiatry 2000, PubMed要旨）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/statistics/suicide",
+     "title": "Suicide（NIMH 統計ページ）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/suicide",
+     "title": "Suicide（WHO ファクトシート）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「うつ病は女性に多い」から「女性は自殺の危険が高い」と結びつけてしまうひっかけ。うつ病の多さと、自殺で亡くなる多さは別。男性が何倍多いかは、国・年・対象によって資料の数字が違うので、倍率ではなく「男性が高い」という向きで覚える。",
+   "memory_tip": "「図るのは女性にも多い、亡くなるのは男性が多い」と、未遂と既遂を分けて整理する。危険因子は「過去（企図歴・入院歴）」と「重なり（不安・物質）」で考える。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "小児科学／染色体異常",
+    "遺伝／遺伝形式"
+   ],
+   "stem": "常染色体のトリソミーで引き起こされる疾患はどれか。",
+   "choices": [
+    "Down症候群",
+    "Kleinefelter症候群",
+    "Turner症候群",
+    "von Recklinghausen病",
+    "フェニルケトン尿症"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "常染色体（1〜22番）のどれかが3本になるのが常染色体トリソミー。Down症候群は21番染色体が3本ある21トリソミーで起こるので、正答は1。ほかは性染色体の数の異常か、1つの遺伝子の変異による病気である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "多くは21番染色体が3本ある21トリソミーによる。ほかに、21番の一部が別の染色体についた転座型や、一部の細胞だけが異常なモザイク型がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Klinefelter症候群は、男性でX染色体が余分にある性染色体の異常（代表的な核型は47,XXY）。常染色体の異常ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Turner症候群は、女性でX染色体が1本ない、または一部が欠けている性染色体の異常（代表的な核型は45,X）。トリソミーではなく、本数が足りない側の異常。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "von Recklinghausen病（神経線維腫症1型）は、NF1遺伝子の変異による常染色体顕性（優性）遺伝の病気。染色体の本数の異常ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "フェニルケトン尿症は、フェニルアラニンを分解する酵素の遺伝子（PAH）の変異による常染色体潜性（劣性）遺伝の代謝の病気。染色体の本数の異常ではない。"
+     }
+    ],
+    "key_points": [
+     "常染色体トリソミー：Down症候群（21番）、Edwards症候群（18番）、Patau症候群（13番）。",
+     "性染色体の数の異常：Klinefelter症候群（47,XXY、男性）、Turner症候群（45,X、女性）。",
+     "神経線維腫症1型は常染色体顕性遺伝、フェニルケトン尿症は常染色体潜性遺伝（どちらも単一遺伝子の病気）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Down症候群の型",
+     "note": "大半は、卵子や精子ができるときの細胞分裂の誤りで21番染色体が1本多くなる標準型のトリソミー。少数は、21番の一部が別の染色体についた転座型で、親が均衡型転座の保因者のことがある。ごく一部は、一部の細胞だけが異常なモザイク型。筋緊張低下や先天性心疾患を伴いやすく、PTでは運動発達の支援で関わる。",
+     "reference": "MedlinePlus Genetics「Down syndrome」https://medlineplus.gov/genetics/condition/down-syndrome/"
+    },
+    {
+     "topic": "Turner症候群とKlinefelter症候群",
+     "note": "Turner症候群は約半数がX染色体1本のみ（モノソミーX）で、ほかはXの一部欠失や再配列、モザイク。最も多い特徴は低身長で、卵巣の働きが弱く、多くはホルモン療法なしでは思春期が来ない。Klinefelter症候群は男性でX染色体が余分にあり、多くは親の生殖細胞ができるときの不分離による。",
+     "reference": "MedlinePlus Genetics「Turner syndrome」https://medlineplus.gov/genetics/condition/turner-syndrome/、「Klinefelter syndrome」https://medlineplus.gov/genetics/condition/klinefelter-syndrome/"
+    },
+    {
+     "topic": "神経線維腫症1型とフェニルケトン尿症",
+     "note": "神経線維腫症1型は常染色体顕性遺伝で、約半数は親から受け継ぎ、残りは家族歴のない新たな変異で起こる。ほぼ全員に多数のカフェオレ斑がみられる。フェニルケトン尿症は常染色体潜性遺伝で、治療しないと知的障害やけいれんにつながるが、新生児スクリーニングで見つけて早く食事療法を始めれば重い症状はまれ。",
+     "reference": "MedlinePlus Genetics「Neurofibromatosis type 1」https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/、「Phenylketonuria」https://medlineplus.gov/genetics/condition/phenylketonuria/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot96-100national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B097",
+     "title": "第60回PT国試 午後第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM097/",
+     "title": "60PM097｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/down-syndrome/",
+     "title": "Down syndrome（MedlinePlus Genetics, 米国国立医学図書館）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/klinefelter-syndrome/",
+     "title": "Klinefelter syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/turner-syndrome/",
+     "title": "Turner syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/",
+     "title": "Neurofibromatosis type 1（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/phenylketonuria/",
+     "title": "Phenylketonuria（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「常染色体」という言葉に引かれて、常染色体顕性・潜性遺伝の病気（4・5）を選ばないこと。問われているのは遺伝の形式ではなく、染色体の本数の異常（トリソミー）。",
+   "memory_tip": "まず「本数の異常か、遺伝子の変異か」で分け、本数の異常なら「常染色体か、性染色体か」で分ける、の2段階で考える。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "精神医学／陽性症状・陰性症状"
+   ],
+   "stem": "統合失調症の陽性症状はどれか。2つ選べ。",
+   "choices": [
+    "快感消失",
+    "会話の貧困",
+    "幻覚",
+    "注意の障害",
+    "連合弛緩"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "公式の扱いでは、この問題は「選択肢に不適切があるため」採点対象から除外された（正答値表のB098は空欄）。一般的な分類では、幻覚と連合弛緩（思考のまとまりの障害）が陽性症状、快感消失と会話の貧困が陰性症状、注意の障害は認知機能障害とされる。どの選択肢が不適切とされたかは公表されていない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の症状の3分類",
+     "note": "精神病症状（陽性症状）には、幻覚（幻聴が多い）、妄想、思考の障害（話が飛ぶ、途中で止まる、意味のない言葉を作る）がある。陰性症状には、喜びを感じ動機づけられることの難しさ、平板な話し方や乏しい表情、社会的なひきこもりがある。認知症状には、注意・集中の難しさ、覚えたばかりの情報を使う難しさ、意思決定の難しさがある。",
+     "reference": "NIMH「Schizophrenia」（冊子）https://www.nimh.nih.gov/health/publications/schizophrenia"
+    },
+    {
+     "topic": "認知機能と生活機能",
+     "note": "統合失調症では、認知機能の程度が日々の生活機能を最もよく予測する因子のひとつとされる。リハビリでは、幻覚・妄想が落ち着いた後も、注意や記憶の障害に合わせて作業の手順を分かりやすくする工夫が要る。",
+     "reference": "NIMH「Schizophrenia」（冊子）https://www.nimh.nih.gov/health/publications/schizophrenia"
+    },
+    {
+     "topic": "思考奪取などの自我障害",
+     "note": "自分の考えが抜き取られる（思考奪取）、考えを吹き込まれる（思考吹入）、考えが周りに伝わる（思考伝播）は、Schneiderの一級症状に含まれ、統合失調症を考える手がかりとなる精神病症状である。",
+     "reference": "Wikipedia「Thought withdrawal」https://en.wikipedia.org/wiki/Thought_withdrawal"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot96-100national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B098",
+     "title": "第60回PT国試 午後第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM098/",
+     "title": "60PM098｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/publications/schizophrenia",
+     "title": "Schizophrenia（NIMH 冊子）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thought_withdrawal",
+     "title": "Thought withdrawal（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点対象から除外する。（理由：選択肢に不適切があるため。）",
+   "trap": "注意の障害は、陽性症状でも陰性症状でもなく「認知機能障害」として別に扱われることが多い。陰性症状はうつ病の症状と見誤られやすい。",
+   "memory_tip": "陽性症状は「本来ないものが加わる」（幻覚・妄想・思考の混乱）、陰性症状は「本来あるものが減る」（意欲・喜び・会話・表情の乏しさ）と考える。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／うつ病",
+    "精神医学／思考の障害"
+   ],
+   "stem": "うつ病の症状はどれか。",
+   "choices": [
+    "観念奔逸",
+    "誇大妄想",
+    "思考奪取",
+    "思考途絶",
+    "無価値感"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "うつ病では、自分には価値がないと感じる無価値感や罪悪感がよくみられ、診断の項目にも入っている。ほかの選択肢は、躁状態（観念奔逸・誇大妄想）や統合失調症（思考奪取・思考途絶）の症状なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "観念奔逸は、考えが次々に湧いて話題がどんどん移る状態で、躁状態の症状。うつ病では反対に、考えが進みにくい思考制止がみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "誇大妄想は、自分を実際より偉い・才能があると確信する妄想で、躁状態（統合失調症でもみられる）の症状。うつ病では、罪業・貧困・心気などの自分を小さく見る妄想（微小妄想）がみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "思考奪取は、自分の考えが誰かに抜き取られると感じる体験で、統合失調症の自我障害（Schneiderの一級症状のひとつ）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "思考途絶は、話や考えの流れが急に止まる症状で、統合失調症に多い。うつ病の思考制止（ゆっくりで進みにくい）とは違い、急にぷつりと途切れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "無価値感は、自分には価値がないと感じる症状で、抑うつ気分・興味の喪失などと並んでうつ病の代表的な症状。"
+     }
+    ],
+    "key_points": [
+     "うつ病の思考面：思考制止、無価値感・罪悪感、微小妄想（罪業・貧困・心気）、自殺念慮。",
+     "躁状態：観念奔逸、誇大的な考え・誇大妄想、多弁、睡眠欲求の減少。",
+     "統合失調症：思考奪取・思考吹入・思考伝播（自我障害）、思考途絶、連合弛緩。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "うつ病の症状",
+     "note": "持続する悲しい・空虚な気分、絶望感、罪悪感・無価値感・無力感、興味や喜びの喪失、疲れやすさ・動きの遅さ、集中や決断の難しさ、早朝覚醒などの睡眠の変化、食欲・体重の変化、死や自殺についての考えなどがある。",
+     "reference": "NIMH「Depression」（冊子）https://www.nimh.nih.gov/health/publications/depression"
+    },
+    {
+     "topic": "躁状態の症状",
+     "note": "躁状態では、気分の高揚やいらだち、考えが速く巡る、いろいろな話題を早口で話す（観念奔逸）、自分が特別に重要・有能・強力だと感じる、睡眠が少なくても平気、などがみられる。双極性障害のうつ状態では、うつ病と同じく無価値感がみられる。",
+     "reference": "NIMH「Bipolar Disorder」（冊子）https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+    },
+    {
+     "topic": "思考途絶",
+     "note": "話している途中で突然止まり、しばらくして別の話題に移る症状。統合失調症で最もよくみられるが、ほかの状態でも起こりうる。",
+     "reference": "Wikipedia「Thought blocking」https://en.wikipedia.org/wiki/Thought_blocking"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot96-100national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B099",
+     "title": "第60回PT国試 午後第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM099/",
+     "title": "60PM099｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/publications/depression",
+     "title": "Depression（NIMH 冊子）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder",
+     "title": "Bipolar Disorder（NIMH 冊子）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thought_withdrawal",
+     "title": "Thought withdrawal（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thought_blocking",
+     "title": "Thought blocking（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "思考途絶（統合失調症、急に止まる）と思考制止（うつ病、遅く進みにくい）は字が似ていて取り違えやすい。観念奔逸（躁）とも区別する。",
+   "memory_tip": "うつ病は「自分を小さく見る」（無価値感・微小妄想）、躁状態は「自分を大きく見る」（誇大妄想）と、向きで対にして覚える。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／強迫症",
+    "精神医学／不安症関連"
+   ],
+   "stem": "強迫症〈強迫性障害〉の症状で正しいのはどれか。",
+   "choices": [
+    "強迫行為中の記憶は残らない。",
+    "家族を巻き込むことは稀である。",
+    "強迫観念は睡眠中も持続している。",
+    "強迫行為を命令する幻聴に怯えている。",
+    "強迫観念を不合理であると認識している。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "強迫症では、自分の考えだと分かっていて、しかも不合理・やりすぎだと多くの場合自覚しているのに、強迫観念が浮かび、強迫行為をやめられない。この「不合理だと分かっている」ことが典型的な特徴なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "強迫行為をしている間も意識ははっきりしており、行為の記憶は残る。記憶が残らないのは、解離やもうろう状態などでみられる特徴。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "家族に何度も確認を求めたり、手洗いや物の並べ方を家族にも強いたりする「巻き込み」はよくみられる。家族が症状に合わせてしまうこと（家族の巻き込み・家族の適応）は、治療で扱う大事な課題である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "強迫観念は、起きているときに意思に反して繰り返し浮かぶ考え・イメージである。睡眠中も続く症状ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "命令する幻聴は、統合失調症などの精神病症状。強迫観念は外から聞こえる声ではなく、自分の頭の中の考えとして体験される。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "多くの人は、強迫観念や強迫行為がやりすぎ・不合理だと分かっていながら、不安を下げるためにやめられない（自我違和的）。ただし自覚の程度には幅があり、とくに子どもや一部の人では自覚が乏しいこともある。"
+     }
+    ],
+    "key_points": [
+     "強迫観念：意思に反して繰り返し浮かぶ考え・イメージ。強迫行為：それによる不安を打ち消すための繰り返しの行動（手洗い・確認など）。",
+     "多くは不合理だと自覚している（自我違和的）。妄想は訂正できない確信である点で違う。",
+     "家族の巻き込みは多い。治療は曝露反応妨害法（認知行動療法の一つ）とSSRIが中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "強迫症の病識の程度",
+     "note": "診断基準では、病識が「良い・十分」「乏しい」「欠如（妄想的な確信）」に分けて記載される。病識がない型はまれ（4%以下とする記載がある）だが、確信が強いため精神病との区別が難しくなる。",
+     "reference": "Wikipedia「Obsessive–compulsive disorder」https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder"
+    },
+    {
+     "topic": "強迫症の治療",
+     "note": "曝露反応妨害法は、不安を起こすきっかけに少しずつ向き合い、強迫行為をしないで過ごす練習をする認知行動療法。薬物療法ではSSRIがよく使われ、効果が出るまで8〜12週かかることがあり、うつ病より多い量が必要なこともある。多くの大人は自分の強迫行為が理屈に合わないと分かっているが、子どもは自覚しないことがある。",
+     "reference": "NIMH「Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over」https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-take-over"
+    },
+    {
+     "topic": "家族の巻き込み（家族の適応）",
+     "note": "家族が確認に答え続ける、儀式に付き合うなど、症状に合わせてしまうことを家族の適応という。29研究のメタ解析では、家族を含めた心理療法は症状の改善効果が大きく、家族の適応を治療の標的にしたもののほうが機能の改善が大きかった。",
+     "reference": "Thompson-Hollands J, et al. Family involvement in the psychological treatment of obsessive-compulsive disorder: a meta-analysis. J Fam Psychol 2014（PubMed要旨を確認）https://doi.org/10.1037/a0036709"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot96-100national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B100",
+     "title": "第60回PT国試 午後第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM100/",
+     "title": "60PM100｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-take-over",
+     "title": "Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over（NIMH 冊子）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder",
+     "title": "Obsessive–compulsive disorder（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1037/a0036709",
+     "title": "Thompson-Hollands J, et al. Family involvement in the psychological treatment of OCD: a meta-analysis（J Fam Psychol 2014, PubMed要旨）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「不合理と認識している」は典型像であって、全員ではない。診断基準でも病識の程度（良い・乏しい・欠如）を区別しており、病識が乏しい人もいる。また、幻聴や記憶の欠落は別の病気の特徴で、強迫症の特徴として出てきたら×。",
+   "memory_tip": "強迫症は「自分の考え・分かっているのにやめられない」、統合失調症の幻聴や妄想は「外から来る・確信していて訂正できない」と、自覚の有無で対にして整理する。"
+  }
+ ]
+}

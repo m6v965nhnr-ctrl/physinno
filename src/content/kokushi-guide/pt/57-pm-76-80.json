@@ -1,0 +1,646 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／腫瘍の転移",
+    "臨床医学／骨転移"
+   ],
+   "stem": "骨転移を最も生じやすいのはどれか。",
+   "choices": [
+    "胃癌",
+    "肝臓癌",
+    "前立腺癌",
+    "大腸癌",
+    "膀胱癌"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "選択肢の中で骨転移を最も起こしやすいのは前立腺癌で、正答は3。前立腺癌は脊椎や骨盤などの骨に転移しやすく、骨をつくる方向の「造骨性」の転移が多い。胃癌・大腸癌などの消化管の癌は、門脈を通って肝臓へ転移しやすい点と見分ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃癌の転移は、リンパ節・腹膜（腹膜播種）・肝臓が中心。進行すれば骨転移も起こりうるが、起こりやすさは前立腺癌よりずっと低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肝臓癌（肝細胞癌）は、肝臓の中での広がり（肝内転移）や肺への転移が主。骨にも転移することはあるが、前立腺癌ほど骨に向かう傾向は強くない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前立腺癌は骨転移を起こしやすい代表的な癌。米国の約38万人の診療記録の研究では、診断から10年間で骨転移が見つかった割合は前立腺癌が約29%で、調べた癌の種類の中で最も高かった。転移は骨が硬く増える造骨性のことが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腸からの静脈血は門脈を通って肝臓へ流れるため、大腸癌は肝転移、次いで肺転移が中心。上の研究でも、大腸癌の骨転移は10年で約2.7%と低かった。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膀胱癌も進行すれば骨に転移することはあるが、リンパ節や肺などへの転移が中心で、前立腺癌ほど骨に転移しやすい癌ではない。"
+     }
+    ],
+    "key_points": [
+     "骨転移を起こしやすい癌は、前立腺癌・乳癌・肺癌・腎癌・甲状腺癌。",
+     "前立腺癌の骨転移は造骨性が多い。肺癌は溶骨性が多く、乳癌はどちらもありうる。",
+     "胃・大腸など消化管の癌は、門脈を通ってまず肝臓へ転移しやすい。",
+     "骨転移があると、病的骨折や脊髄の圧迫に注意して、荷重や運動の内容を決める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨転移の型（造骨性と溶骨性）",
+     "note": "骨転移には、骨が硬く増える造骨性（骨硬化性）と、骨が溶けて壊れる溶骨性がある。前立腺癌は造骨性が多く、肺癌は溶骨性が多く、乳癌はどちらもありうる。骨転移の元になる癌は、乳・肺・前立腺・腎・甲状腺などの癌腫が多く、どの骨にも起こりうる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Metastatic Bone Tumors」 https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/tumors-of-bones-and-joints/metastatic-bone-tumors"
+    },
+    {
+     "topic": "骨関連事象（SRE）とリハビリテーション",
+     "note": "骨転移に伴う病的骨折や、放射線治療・手術が必要になる脊髄圧迫などを、まとめて骨関連事象（SRE）と呼ぶ。SREを起こした人は、生活の質が下がり、その後の見通しも悪くなりやすいとされる。骨転移のある人の運動では、どこにどんな転移があるかを主治医と確認し、骨折を起こしにくい動き方・荷重を選ぶ。",
+     "reference": "Hernandez RK, et al. Incidence of bone metastases in patients with solid tumors. BMC Cancer 2018;18:44 https://doi.org/10.1186/s12885-017-3922-0"
+    },
+    {
+     "topic": "前立腺がんの進み方と症状",
+     "note": "前立腺がんは、進行すると精のう・膀胱・直腸など周りに広がり、リンパ節や骨に転移することがある。骨への転移によって腰痛が出ることもある。高齢男性の腰痛では、整形外科的な原因だけでなく、こうした病気の可能性も頭に置く（判断は医師が行う）。",
+     "reference": "国立がん研究センター がん情報サービス「前立腺がんについて」 https://ganjoho.jp/public/cancer/prostate/about.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08b_01.pdf",
+     "title": "第57回理学療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-expmanation-pm/",
+     "title": "第57回（R4）PT/OT共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B076",
+     "title": "第57回PT国試 午後第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P076.html",
+     "title": "理由で解く 理学療法士 QP57P076（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-76-80/",
+     "title": "第57回PT・OT国家試験PM共通問題・解説 76-80問（pop-step）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/tumors-of-bones-and-joints/metastatic-bone-tumors",
+     "title": "Metastatic Bone Tumors（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1186/s12885-017-3922-0",
+     "title": "Incidence of bone metastases in patients with solid tumors（BMC Cancer 2018、PMC5756362）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/prostate/about.html",
+     "title": "前立腺がんについて（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨転移の患者で最も多い元の癌」と「その癌が骨に転移する割合」は別の話。人数では乳癌が最も多いと書く資料が多いが、選択肢に乳癌はなく、癌ごとの起こりやすさでは前立腺癌が高い。資料によって「最も多い」の意味が違うので、どちらを聞いているかを読み分ける。",
+   "memory_tip": "骨転移しやすい5つ（前立腺・乳・肺・腎・甲状腺）は、男性なら前立腺、女性なら乳、と男女の代表から思い出す。消化管の癌は「静脈血の行き先＝肝臓」と、血液の流れで考える。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "内科学／呼吸機能検査",
+    "生理学／肺気量分画"
+   ],
+   "stem": "呼吸機能検査について正しいのはどれか。",
+   "choices": [
+    "呼吸筋力の低下で肺活量は低下する。",
+    "気道抵抗が増加すると1秒率は上昇する。",
+    "肺拡散能の低下では最大呼気流量は低下する。",
+    "肺コンプライアンスが低下すると機能的残気量は増加する。",
+    "換気血流比不均等では肺胞気－動脈血酸素分圧較差が低下する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。肺活量は、思いきり吸ってから思いきり吐き出せる空気の量なので、吸う筋・吐く筋の力が落ちると小さくなる（神経筋疾患などの拘束性換気障害）。ほかの選択肢は、増える・減るの向きが逆か、関係の薄い指標同士を結びつけている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肺活量＝予備吸気量＋一回換気量＋予備呼気量。いっぱいに吸うにも吐くにも呼吸筋の力が要るため、呼吸筋力が落ちると肺活量は低下する。吸気筋の筋力低下は、拘束性換気障害の原因の一つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "気道抵抗が増えると空気を速く吐き出せず、1秒量が減って1秒率（1秒量÷努力肺活量）は低下する。1秒率の低下は閉塞性換気障害の目印。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺拡散能は、肺胞から血液へのガスの移りやすさの指標。最大呼気流量は、気道の太さ・肺の弾性収縮力・努力で決まり、拡散能とは直接つながらない。たとえば肺線維症では拡散能が下がっても、1秒率は正常かむしろ高いことがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "機能的残気量は、縮もうとする肺と、広がろうとする胸郭の力がつり合う所の容量。肺が硬くなる（コンプライアンス低下）と縮む力が勝ち、機能的残気量は減少する。増えるのは、肺気腫などで空気がとらえこまれて肺が過膨張したとき。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "換気血流比不均等では、換気の足りない肺胞にも血液が流れるため酸素を十分に取り込めず、肺胞気－動脈血酸素分圧較差（A-aDO2）は開大（増加）する。"
+     }
+    ],
+    "key_points": [
+     "呼吸筋力の低下 → 肺活量の低下（拘束性換気障害）。",
+     "気道抵抗の増加 → 1秒率の低下（閉塞性換気障害）。拘束性では1秒率は正常か上昇。",
+     "肺が硬い（コンプライアンス低下）→ 機能的残気量など肺の容量は減る。肺気腫など閉塞性では増える。",
+     "換気血流比不均等・シャント・拡散障害 → A-aDO2は開大する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画（4つの量と4つの容量）",
+     "note": "基本の「量」は一回換気量・予備吸気量・予備呼気量・残気量の4つで、組み合わせた「容量」が最大吸気量・機能的残気量・肺活量・全肺気量の4つ。機能的残気量＝残気量＋予備呼気量、最大吸気量＝一回換気量＋予備吸気量、肺活量＝一回換気量＋予備吸気量＋予備呼気量。残気量を含む容量（機能的残気量・全肺気量）は、普通のスパイロメータでは測れず、ガス希釈法や体プレチスモグラフで測る。",
+     "reference": "MSDマニュアル プロフェッショナル版「Airflow, Lung Volumes, and Flow-Volume Loop」 https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop、Lutfi MF. Multidiscip Respir Med 2017;12:3 https://doi.org/10.1186/s40248-017-0084-5"
+    },
+    {
+     "topic": "拘束性と閉塞性の見分け方",
+     "note": "拘束性換気障害は、肺・胸郭・その両方が広がりにくくなり、肺の容量が減る状態。原因には、肺線維症などの肺そのものの病気と、呼吸筋の筋力低下・胸郭の変形・胸水・高度の肥満など肺の外の原因がある。閉塞性換気障害は気道が狭くなり、1秒率が下がる状態で、喘息・肺気腫・慢性気管支炎などが代表。閉塞性では残気量や機能的残気量が増え、空気がとらえこまれる。",
+     "reference": "Lutfi MF. The physiological basis and clinical significance of lung volume measurements. Multidiscip Respir Med 2017;12:3 https://doi.org/10.1186/s40248-017-0084-5"
+    },
+    {
+     "topic": "A-aDO2と肺拡散能（DLCO）",
+     "note": "A-aDO2は肺胞の酸素分圧と動脈血の酸素分圧の差で、ふつうは20mmHg未満、年齢や吸入酸素濃度が上がると大きくなる。開大する原因は、換気血流比の低い肺胞、右左シャント、高度の拡散障害。拡散能（DLCO）は、肺高血圧や肺塞栓など肺の血管の病気、肺気腫や肺線維症などで低下する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Measurement of Gas Exchange」 https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/measurement-of-gas-exchange"
+    },
+    {
+     "topic": "呼吸筋力の検査",
+     "note": "最大吸気圧（MIP）と最大呼気圧（MEP）は、閉じた回路に向かって力いっぱい吸う・吐くときの圧で、呼吸筋の筋力低下の評価に使う。ただし努力不足・筋力低下・神経の病気を区別できない。座位と臥位で肺活量を比べ、臥位で25%を超えて下がれば横隔膜の機能障害が疑われる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Tests of Respiratory Muscle Function」 https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/tests-of-respiratory-muscle-function"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08b_01.pdf",
+     "title": "第57回理学療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-expmanation-pm/",
+     "title": "第57回（R4）PT/OT共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B077",
+     "title": "第57回PT国試 午後第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P077.html",
+     "title": "理由で解く 理学療法士 QP57P077（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-76-80/",
+     "title": "第57回PT・OT国家試験PM共通問題・解説 76-80問（pop-step）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop",
+     "title": "Airflow, Lung Volumes, and Flow-Volume Loop（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/measurement-of-gas-exchange",
+     "title": "Measurement of Gas Exchange（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/tests-of-respiratory-muscle-function",
+     "title": "Tests of Respiratory Muscle Function（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1186/s40248-017-0084-5",
+     "title": "The physiological basis and clinical significance of lung volume measurements（Multidiscip Respir Med 2017、PMC5299792）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "肺活量の式を取り違えない。肺活量＝予備吸気量＋一回換気量＋予備呼気量（＝最大吸気量＋予備呼気量）。最大吸気量にはすでに一回換気量と予備吸気量が含まれるので、「最大吸気量＋一回換気量…」「最大吸気量＋予備吸気量」と足すのは誤り。解説資料の中にも式の書き方を誤っているものがあるので、肺気量分画の図で確かめる。",
+   "memory_tip": "指標を「量」「速さ」「ガス交換」に分ける。量（肺活量・機能的残気量）は肺と胸郭の広がりやすさと筋力、速さ（1秒率・最大呼気流量）は気道、ガス交換（拡散能・A-aDO2）は肺胞と血液。違う箱どうしを結ぶ選択肢は疑う。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "内科学／深部静脈血栓症",
+    "内科学／肺血栓塞栓症"
+   ],
+   "stem": "下肢の深部静脈血栓症により塞栓をきたすことが最も多い臓器はどれか。",
+   "choices": [
+    "脳",
+    "肺",
+    "肝臓",
+    "心臓",
+    "腎臓"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。下肢の深部静脈にできた血栓がはがれると、静脈の流れに乗って下大静脈→右心房→右心室→肺動脈と運ばれ、肺動脈に詰まる（肺血栓塞栓症）。肺塞栓のほとんどは、脚や骨盤の静脈の血栓から起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脳の塞栓は、心房細動などで心臓にできた血栓など、動脈側から流れてくるものが中心。静脈の血栓は肺の血管でせき止められるため、卵円孔開存を通る「奇異性塞栓」というまれな場合を除いて、脳には届かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "静脈血はすべて右心を通って肺動脈へ送られるため、下肢の静脈からはがれた血栓は、最初に出会う細い血管である肺動脈で詰まる。深部静脈血栓症と肺血栓塞栓症は、ひと続きの病気として静脈血栓塞栓症と呼ばれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝臓の血液は肝静脈から下大静脈へ出ていく側で、下肢から上ってきた血栓が肝臓に入る道筋はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血栓は右心房・右心室を通り過ぎて、その先の肺動脈で詰まる。心臓の筋肉を養う冠動脈は大動脈の根もとから出るので、静脈から来た血栓は入らない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腎臓に詰まる塞栓は、腎動脈を通ってくる動脈側の塞栓。腎静脈は下大静脈へ流れ込む側なので、下肢の静脈血栓は腎臓へは向かわない。"
+     }
+    ],
+    "key_points": [
+     "下肢の深部静脈血栓症 → 肺血栓塞栓症。両者をまとめて静脈血栓塞栓症と呼ぶ。",
+     "経路は、下肢の静脈 → 下大静脈 → 右心房 → 右心室 → 肺動脈。",
+     "心房細動など左心系の血栓は、脳・腎臓など全身の動脈に詰まる。",
+     "深部静脈血栓症の人の約半数に症状のない肺塞栓があり、肺塞栓の人の30%以上に深部静脈血栓が見つかる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部静脈血栓症の起こり方（Virchowの3要因）",
+     "note": "血栓は、血流の停滞・血管の内皮の傷・血液の固まりやすさ（凝固亢進）の組み合わせで起こる。脚や骨盤の静脈に最も多く、動けない状態や手術後、重い内科の病気のときに起こりやすい。深部静脈血栓症は肺塞栓の主な原因で、ほかの合併症に血栓後症候群がある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」 https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+     "topic": "肺血栓塞栓症",
+     "note": "血栓は主に下肢などの静脈の中で血液が固まって生じ、血流に乗って肺に達する。長時間座ったままで脚の血液が滞って起こる「エコノミークラス症候群」がよく知られている。日本では、1年間に人口100万人あたり62人発症するという報告がある。",
+     "reference": "日本呼吸器学会「肺血栓塞栓症」 https://www.jrs.or.jp/citizen/disease/f/f-01.html、MSDマニュアル プロフェッショナル版「Pulmonary Embolism (PE)」 https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism-pe/pulmonary-embolism-pe"
+    },
+    {
+     "topic": "奇異性塞栓（卵円孔開存）",
+     "note": "心房の壁に穴（卵円孔開存）が残っていると、静脈の血栓が右心から左心へ抜けて、脳など全身の動脈に詰まることがある。これを奇異性塞栓と呼び、まれだが、若い人の原因不明の脳梗塞の原因として知られる。静脈の血栓が脳に届くのは、このような例外の場合である。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」 https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-expmanation-pm/",
+     "title": "第57回（R4）PT/OT共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B078",
+     "title": "第57回PT国試 午後第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P078.html",
+     "title": "理由で解く 理学療法士 QP57P078（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-76-80/",
+     "title": "第57回PT・OT国家試験PM共通問題・解説 76-80問（pop-step）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism-pe/pulmonary-embolism-pe",
+     "title": "Pulmonary Embolism (PE)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt",
+     "title": "Deep Venous Thrombosis (DVT)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/f/f-01.html",
+     "title": "肺血栓塞栓症（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血栓は心臓を通るから心臓」と選ばない。通り道と、詰まる場所は違う。静脈の血栓は肺、心臓（左心）の血栓は脳、と出発点で行き先が分かれる。",
+   "memory_tip": "血液の流れを順にたどる。静脈の血栓は、最初に出会う細い血管の網＝肺で止まる。動脈側（左心）の血栓は、全身の動脈（脳・腎など）へ。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析"
+   ],
+   "stem": "欲求を満たせないときに、正反対の欲求を発展させ心的平衡を保とうとする防衛機制はどれか。",
+   "choices": [
+    "置き換え",
+    "合理化",
+    "反動形成",
+    "否認",
+    "抑圧"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。反動形成は、受け入れがたい欲求や感情を意識から追い払い、そのかわりに正反対の態度・行動を前に出して心のバランスを保つ防衛機制。問題文の「正反対の欲求を発展させる」が、そのまま当てはまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "置き換えは、怒りなどの感情を、本来の相手ではなく、より安全な別の相手や物に向ける機制。例：上司への不満を家族にぶつける。変えるのは「向ける先」で、正反対にはしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "合理化は、満たせなかった欲求や受け入れがたい行動に、もっともらしい理由をつけて正当化する機制。例：手に入らなかったものを「どうせ大したものではない」と言う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "反動形成では、受け入れがたい衝動を打ち消し、意識の上ではその反対の態度に置きかえる。例：心の中の偏見を隠すために寛容さを強く説く、拒否したい気持ちを打ち消すために子どもを過度に甘やかす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "否認は、つらい現実や出来事そのものを認めない機制。例：重い病気であることを受け入れようとしない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抑圧は、つらい体験や受け入れがたい欲求を、無意識のうちに意識の外へ押し込める機制で、防衛機制の基本。押し込めるだけで、正反対の態度を作り出すところまでは含まない。"
+     }
+    ],
+    "key_points": [
+     "反動形成＝本心と正反対の態度・行動をとる。",
+     "置き換え＝感情の向け先を変える。合理化＝理由をつけて正当化する。",
+     "否認＝現実を認めない。抑圧＝欲求や記憶を無意識へ押し込める。",
+     "防衛機制は無意識にはたらく心の守り方で、誰にでもあるが、使いすぎや未熟なものへのかたよりは問題になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "防衛機制とは",
+     "note": "防衛機制は、心の中の葛藤から生じる不安から自分を守るための、無意識の反応のパターン。フロイトが1894年に提唱した。新しい考え方では、日常の問題に対処するふつうのやり方ともみなされるが、一つに頼りすぎたり未熟なものを多用したりすると病的とされる。否認は未熟なもの、昇華は最も成熟したものの一つとされる。",
+     "reference": "APA Dictionary of Psychology「defense mechanism」 https://dictionary.apa.org/defense-mechanism"
+    },
+    {
+     "topic": "昇華",
+     "note": "昇華は、そのままでは受け入れられない性的・攻撃的な衝動を、社会的に認められる行動に向けかえる防衛機制。例として、攻撃的な衝動をスポーツで発揮することが挙げられる。置き換えと似ているが、向かう先が社会的に価値のある活動である点が違う。",
+     "reference": "APA Dictionary of Psychology「sublimation」 https://dictionary.apa.org/sublimation"
+    },
+    {
+     "topic": "抑圧と否認の関係",
+     "note": "抑圧は、つらい体験や受け入れがたい衝動を意識の外に置く基本の防衛機制で、ほかの防衛機制の土台にもなる。たとえば、いやな現実をまず抑圧しようとし、それがうまくいかないときに否認する、という説明がある。否認の例には、命にかかわる病気であることを認めない、などが挙げられる。",
+     "reference": "APA Dictionary of Psychology「repression」 https://dictionary.apa.org/repression、「denial」 https://dictionary.apa.org/denial"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-expmanation-pm/",
+     "title": "第57回（R4）PT/OT共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B079",
+     "title": "第57回PT国試 午後第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P079.html",
+     "title": "理由で解く 理学療法士 QP57P079（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-76-80/",
+     "title": "第57回PT・OT国家試験PM共通問題・解説 76-80問（pop-step）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/reaction-formation",
+     "title": "reaction formation（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/displacement",
+     "title": "displacement（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/rationalization",
+     "title": "rationalization（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/denial",
+     "title": "denial（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/repression",
+     "title": "repression（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/defense-mechanism",
+     "title": "defense mechanism（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/sublimation",
+     "title": "sublimation（APA Dictionary of Psychology）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "抑圧と反動形成は似ている。反動形成も初めに欲求を押し込めるが、そのうえで「正反対」を表に出す点が違う。否認は「外の現実」を認めないこと、抑圧は「自分の中の欲求や記憶」を意識から追い出すこと、と区別する。",
+   "memory_tip": "「何を変えるか」で整理する。向け先を変える＝置き換え、理由をつける＝合理化、反対にする＝反動形成、現実を見ない＝否認、意識から消す＝抑圧。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／リラクセーション法",
+    "臨床心理学／心理療法"
+   ],
+   "stem": "自己暗示により催眠状態を作り出し心身をリラックスさせる方法はどれか。",
+   "choices": [
+    "コラム法",
+    "自律訓練法",
+    "自由連想法",
+    "漸進的筋弛緩法",
+    "マインドフルネス"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。自律訓練法は、ドイツの神経科医シュルツが体系化した方法で、「両腕が重たい」「温かい」などの決まった言葉を心の中でくり返し、自分で催眠に近い状態に入って心身をゆるめる。手段が「自己暗示」である点が決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "コラム法は認知療法・認知行動療法の技法（認知再構成）。状況・気分・自動思考などを表（コラム）に書き出し、根拠を検討して、よりバランスのとれた考え方を見つける。暗示や催眠は使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "自律訓練法では、手足の重さ・温かさ、規則正しい心臓の拍動、おなかの温かさ、額の涼しさなどに順に注意を向け、自分で催眠に近い状態を作って深いリラックスを得る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自由連想法は精神分析の基本の技法。頭に浮かんだことを選ばずにそのまま話してもらい、無意識の中にある考えや感情を意識にのぼらせて解釈する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "漸進的筋弛緩法は、ジェイコブソンが考えたリラクセーション法。筋をわざと緊張させてからゆるめることを部位ごとにくり返し、全身をゆるめる。リラックスが目的なのは同じだが、手段は暗示ではなく筋の緊張と弛緩。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マインドフルネスは、いまの自分の内側の状態やまわりに、評価や反応をせずに気づいている状態、またその練習。マインドフルネスストレス低減法などの土台だが、催眠状態を作る方法ではない。"
+     }
+    ],
+    "key_points": [
+     "自律訓練法＝自己暗示（決まった言葉）で催眠に近い弛緩状態を作る（シュルツ）。",
+     "漸進的筋弛緩法＝筋を緊張させてからゆるめる（ジェイコブソン）。",
+     "コラム法＝認知療法の技法、自由連想法＝精神分析の技法。",
+     "マインドフルネス＝いまの体験に、評価せずに注意を向ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自律訓練法",
+     "note": "20世紀初めにドイツの神経科医シュルツが作ったリラクセーション法。自分で作る催眠に近い状態の中で、手足の重さ・温かさ、規則正しい拍動、おなかの温かさ、額の涼しさなどの感覚に注意を向ける。不安に伴う自律神経の高ぶりを抑え、ストレスを減らすことをねらう。",
+     "reference": "APA Dictionary of Psychology「autogenic training」 https://dictionary.apa.org/autogenic-training"
+    },
+    {
+     "topic": "認知療法・認知行動療法とコラム法",
+     "note": "認知療法・認知行動療法は、1970年代に米国のベックがうつ病の精神療法として開発した。気分や行動はものの考え方の影響を受けるので、自動的に浮かぶ考え（自動思考）のかたよりを見直して問題解決を助ける。コラム法では、まず「3つのコラム」（出来事・自動思考・気分）を書けるようにし、次に「7つのコラム」で根拠を検討して、よりバランスのとれた考え（適応的思考）を導く。",
+     "reference": "厚生労働省「うつ病の認知療法・認知行動療法 治療者用マニュアル」 https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf"
+    },
+    {
+     "topic": "精神分析と自由連想法",
+     "note": "自由連想法は、精神分析や精神力動的な治療の基本の技法。恥ずかしい・筋が通らない・関係ないと思うことでも、頭に浮かんだことをそのまま話してもらう。抑えこまれた考えや感情、つらい体験などを意識にのぼらせ、解釈につなげる。",
+     "reference": "APA Dictionary of Psychology「free association」 https://dictionary.apa.org/free-association"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-expmanation-pm/",
+     "title": "第57回（R4）PT/OT共通問題解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B080",
+     "title": "第57回PT国試 午後第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P080.html",
+     "title": "理由で解く 理学療法士 QP57P080（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-76-80/",
+     "title": "第57回PT・OT国家試験PM共通問題・解説 76-80問（pop-step）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/autogenic-training",
+     "title": "autogenic training（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/progressive-relaxation",
+     "title": "progressive relaxation（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/free-association",
+     "title": "free association（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/mindfulness",
+     "title": "mindfulness（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf",
+     "title": "うつ病の認知療法・認知行動療法 治療者用マニュアル（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "自律訓練法と漸進的筋弛緩法は、どちらもリラクセーション法なので混同しやすい。「自己暗示」「催眠」と出たら自律訓練法、「筋の緊張と弛緩」と出たら漸進的筋弛緩法、と手段で区別する。",
+   "memory_tip": "「自律」は自分の言葉で自分に暗示をかける、「漸進的」は筋を一つずつ順に、と名前の意味と手段を結びつける。"
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "評価学／WeeFIM",
+    "小児リハビリテーション／ADL評価"
+   ],
+   "stem": "WeeFIMで正しいのはどれか。",
+   "choices": [
+    "できる活動を評価する。",
+    "検査項目は15項目である。",
+    "適応年齢は8歳以上である。",
+    "介助の程度に応じて6段階で評価する。",
+    "社会的交流として、遊びへの参加を評価する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "WeeFIMは、子ども向けのFIMで、認知の領域に「社会的交流」の項目がある。子どもでは、遊びへの参加など、ほかの人とのかかわり方をここでみるので、正答は5。ほかの選択肢は、項目数（18）・段階（7）・対象年齢（6か月〜7歳）・評価の考え方（している活動）のどれかが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "WeeFIMは、FIMと同じく、ふだん実際に「している活動」（いつもの実行状況）を評価する。検査場面で「できる活動」（能力）をみる尺度ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "項目は18項目（セルフケア・移動などの運動13項目と、認知5項目）。FIMと同じ数で、15項目ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "対象は、おおむね生後6か月〜7歳。発達に障害がある子どもでは、それより上の年齢（21歳ごろまで）にも使われる。「8歳以上」が適応年齢というのは逆。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "介助の程度は7段階（7点＝完全自立〜1点＝全介助）で評価する。6段階ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "認知の5項目（理解・表出・社会的交流・問題解決・記憶）のうち、社会的交流で、遊びへの参加や、ほかの人と一緒に過ごせるかなど、人とのかかわりを評価する。"
+     }
+    ],
+    "key_points": [
+     "WeeFIM＝子ども版FIM。18項目（運動13・認知5）、7段階、している活動を評価する。",
+     "対象はおおむね生後6か月〜7歳（発達障害があれば21歳ごろまで使われる）。",
+     "認知5項目は、理解・表出・社会的交流・問題解決・記憶。子どもの社会的交流では遊びへの参加をみる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WeeFIMの7段階",
+     "note": "7＝完全自立、6＝修正自立（補助具を使う・時間がかかる）が「介助者なし」。5＝監視・準備、4＝最小介助、3＝中等度介助、2＝最大介助、1＝全介助が「介助者あり」。採点の区切り（6と5の間）が、介助者が要るかどうかの境目になる。",
+     "reference": "Wong V, et al. Functional Independence Measure (WeeFIM) for Chinese children: Hong Kong Cohort. Pediatrics 2002;109:e36（抄録のみ確認）https://doi.org/10.1542/peds.109.2.e36"
+    },
+    {
+     "topic": "WeeFIMの項目と自立の順番",
+     "note": "健常児の調査では、いす移乗と歩行が早く（18〜24か月ごろ）自立し、トイレ移乗・階段・表出・社会的交流が45か月ごろ、記憶・問題解決・トイレ動作は60か月ごろと遅かった。年齢とともに点が上がり、6歳ごろに頭打ちになる。発達の目安を知る参考になる（香港の子どもでの結果）。",
+     "reference": "Wong V, et al. Pediatrics 2002;109:e36（抄録のみ確認）https://doi.org/10.1542/peds.109.2.e36"
+    },
+    {
+     "topic": "子どものADL評価の使い分け",
+     "note": "WeeFIMは18項目・7段階で、介助量（介護の負担）を短時間でみる。PEDIは、セルフケア・移動・社会的機能の3領域を、機能的スキル（197項目、できるかどうか）、介助者による援助（20項目、0〜5）、調整（環境・道具の工夫）の3つの尺度で評価し、保護者の報告・面接・観察などで行う。PEDIの対象年齢は資料により表し方が違う（0〜8歳、6か月〜7歳半など）。",
+     "reference": "Shirley Ryan AbilityLab「Pediatric Evaluation of Disability Inventory」https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A031",
+     "title": "第60回PT国試 午前第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM031/",
+     "title": "60AM031｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1542/peds.109.2.e36",
+     "title": "Wong V, et al. Functional Independence Measure (WeeFIM) for Chinese children: Hong Kong Cohort. Pediatrics 2002",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory",
+     "title": "Pediatric Evaluation of Disability Inventory（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「できるADL／しているADL」の取り違えがねらわれやすい。FIM・WeeFIMは「している」、Barthel Indexは「できる」側の評価として扱われることが多い。数字は、FIMと同じ（18項目・7段階）と覚えると、15・6のひっかけを外せる。",
+   "memory_tip": "WeeFIMは、数字はFIMと同じ（18項目・7段階）、対象だけ子ども（6か月〜7歳）と覚える。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "老年医学／認知症の中核症状とBPSD",
+    "精神医学／認知症"
+   ],
+   "stem": "認知症の中核症状はどれか。2つ選べ。",
+   "choices": [
+    "失認",
+    "徘徊",
+    "妄想",
+    "抑うつ",
+    "見当識障害"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "認知症の症状は、脳の障害そのものから起こる認知機能の障害（中核症状）と、それをもとに体調・環境・心理の影響が加わって出る行動・心理症状（BPSD、周辺症状）に分けられる。失認と見当識障害は認知機能の障害なので、正答は1と5。徘徊・妄想・抑うつはBPSD。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "失認は、感覚そのものは保たれているのに、見たり触ったりしたものが何か分からない状態。認知機能の障害で、失語・失行と並ぶ中核症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "徘徊はBPSDの行動面の症状（異常行動）。背景に、道が分からなくなる見当識障害や記憶障害（中核症状）があることが多いが、徘徊そのものは周辺症状に分類される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "妄想（もの盗られ妄想など）はBPSDの心理症状。記憶障害などを背景に、心理的な要因が加わって起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "抑うつはBPSDの心理症状（感情面の症状）。もの忘れを自覚した不安や環境の影響などで起こりうる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "見当識障害は、時間・場所・人などが分からなくなる状態で、記憶障害と並ぶ代表的な中核症状。"
+     }
+    ],
+    "key_points": [
+     "中核症状（認知機能障害）：記憶障害、見当識障害、理解・判断力の低下、遂行（実行）機能障害、失語・失行・失認。",
+     "BPSD（行動・心理症状）：行動面＝徘徊・興奮・攻撃性・脱抑制など、心理面＝妄想・幻覚・抑うつ・不安・アパシーなど。",
+     "BPSDは、中核症状をもとに、体調・環境・心理の影響が加わって出る。だから環境調整や関わり方で軽くなりうる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BPSDの4つのまとまり",
+     "note": "診療ガイドラインでは、BPSDを、活動亢進（焦燥性興奮・易刺激性・脱抑制・徘徊などの異常行動）、精神病様症状（幻覚・妄想）、感情障害（不安・うつ）、アパシー（自発性・意欲の低下）の4つに整理して説明している。アパシーはうつと似るが、悲しさや自分を責める気持ちがない点で区別する。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 症候，評価尺度，検査，診断 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "レビー小体型認知症の幻視は中核側",
+     "note": "Alzheimer型認知症では、もの盗られ妄想が記憶障害を背景によくみられる。一方、レビー小体型認知症の幻視やレム睡眠行動異常は、BPSDというより中核的な症状ととらえられる、とガイドラインに書かれている。病型によって扱いが変わる例として覚えておく。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "中核症状の具体的な現れ方",
+     "note": "記憶障害は同じ話のくり返しや置き忘れ、見当識障害は日付や曜日が分からない・慣れた道で迷う、理解・判断力の低下は手続きやお金の管理が難しくなる、などの形で生活に出る。見当識障害は、記憶障害と並んで早い時期から生活に出やすい中核症状の1つ。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「認知症」https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A032",
+     "title": "第60回PT国試 午前第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM032/",
+     "title": "60AM032｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第2章 症候，評価尺度，検査，診断（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI",
+     "title": "認知症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia",
+     "title": "MSD Manual Professional Edition: Dementia",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "徘徊の背景には見当識障害（中核症状）があるため、つられて中核症状と答えやすい。「原因が中核症状でも、出てきた行動はBPSD」と区別する。なお、資料によって「中核症状」は「認知機能障害」と書かれることがある。",
+   "memory_tip": "「頭の働きそのものの障害（覚える・分かる・判断する・認識する）」が中核、「それに反応して出てくる行動や気分」が周辺（BPSD）、と分けて考える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "老年医学／フレイル",
+    "評価学／J-CHS基準"
+   ],
+   "stem": "フレイルの判定要件はどれか。2つ選べ。",
+   "choices": [
+    "骨密度の減少",
+    "柔軟性の低下",
+    "肺活量の低下",
+    "歩行速度の低下",
+    "身体活動量の減少"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "フレイルの判定（FriedらのCHS基準と、その日本版のJ-CHS基準）は、体重減少・筋力（握力）低下・疲労感・歩行速度の低下・身体活動の低下の5項目で行う。選択肢のうち5項目に入るのは歩行速度の低下と身体活動量の減少なので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨密度は骨粗鬆症の診断に使う指標で、フレイルの5項目には入らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "柔軟性はフレイルの5項目に入らない。筋の項目は「握力の低下」（男性28kg未満、女性18kg未満）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺活量などの呼吸機能は、フレイルの5項目に入らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "5項目の1つ。J-CHS基準では、ふだんの歩行速度が1.0m/秒未満で該当する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "5項目の1つ。J-CHS基準では、「軽い運動・体操」と「定期的な運動・スポーツ」のどちらも週に1回もしていない場合に該当する。"
+     }
+    ],
+    "key_points": [
+     "フレイル5項目：体重減少、疲労感、身体活動の低下、歩行速度の低下、握力の低下。",
+     "3項目以上でフレイル、1〜2項目でプレフレイル、0項目で健常。",
+     "J-CHS基準の数値：6か月で2kg以上の意図しない体重減少、握力 男性28kg未満・女性18kg未満、歩行速度1.0m/秒未満。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Friedのフレイル表現型（原法）",
+     "note": "地域の65歳以上5,317人の研究で、体重減少（1年で10ポンド）、自己申告の疲労感、握力低下、歩行速度低下、身体活動の低下のうち3つ以上をフレイルと定義した。フレイルは転倒・ADL障害・入院・死亡の発生を予測し、1〜2項目の中間の状態はフレイルに移りやすかった。日本版（J-CHS）は、この5項目を日本人向けの基準値に置きかえたもの。",
+     "reference": "Fried LP, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci 2001;56:M146-56（抄録のみ確認）https://doi.org/10.1093/gerona/56.3.m146"
+    },
+    {
+     "topic": "フレイルとサルコペニアの違い",
+     "note": "フレイルは5項目のうち3項目以上で判定する。サルコペニア（AWGS2019）は、筋量の低下が必須条件で、それに筋力（握力）か身体機能（歩行速度・5回椅子立ち上がり・SPPBのどれか）の低下が加わるとサルコペニア、両方なら重症サルコペニアとする。握力と歩行速度は両方の判定に出てくるので混同しやすい。",
+     "reference": "健康長寿ネット「サルコペニアの診断」https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html"
+    },
+    {
+     "topic": "J-CHS基準の判定",
+     "note": "5項目（体重減少、握力低下、疲労感、歩行速度低下、身体活動低下）のうち3項目以上でフレイル、1〜2項目でプレフレイル、該当なしで健常。疲労感は「ここ2週間、わけもなく疲れたような感じがする」に当てはまるかで判定する。",
+     "reference": "健康長寿ネット「フレイルの診断」https://www.tyojyu.or.jp/net/byouki/frailty/shindan.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A033",
+     "title": "第60回PT国試 午前第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM033/",
+     "title": "60AM033｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/shindan.html",
+     "title": "フレイルの診断（健康長寿ネット／長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/56.3.m146",
+     "title": "Fried LP, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci 2001",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html",
+     "title": "サルコペニアの診断（健康長寿ネット）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "骨密度・柔軟性・肺活量は、どれも高齢者で下がるので、それらしく見える。フレイルの判定は「5項目のどれか」だけで決まると割り切る。なお、歩行速度の基準は「1.0m/秒未満」で、「以下」と書く解説もあるので、数字の境目に注意。",
+   "memory_tip": "「体重・疲れ・活動・歩く速さ・握力」の5つ。体の量（体重）、気力（疲れ）、動く量（活動）、動きの質（速さ）、力（握力）と、性質の違う5つが1つずつ入っていると整理する。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "評価学／バランス評価",
+    "評価学／Functional Reach Test"
+   ],
+   "stem": "Functional Reach Testで正しいのはどれか。",
+   "choices": [
+    "歩行速度の簡易予測に用いる。",
+    "リーチ時に踵を浮かせてよい。",
+    "リーチ距離の水平成分を測定する。",
+    "両上肢をそろえて前方にリーチさせる。",
+    "SPPB〈Short Physical Performance Battery〉検査の一部である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Functional Reach Testは、立った姿勢で足の位置を動かさずに、片腕をできるだけ前へ伸ばし、そのとき手が前へ動いた水平の距離を測る、動的バランスの検査。測るのはリーチ距離の水平成分なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "立位で前方へ重心を移せる範囲（安定性の限界）をみる動的バランスの検査で、転倒リスクの目安に使われる。歩行速度を予測するための検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "原法は「支持基底面を固定したまま」前へ手を伸ばす検査。足を踏み出さず、踵も床から離さずに行う。踵を浮かせると支持面が変わり、距離を大きく測ってしまう。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "開始時（腕を前に上げた位置）と最大リーチ時の手の位置の差を、床と平行に置いた物差しで水平距離として読む。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "原法では、片方の腕を肩関節90°屈曲位に上げ、その腕で前へリーチする。両上肢をそろえるのではない（両腕で行う変法は、出題の原法とは別物）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SPPBは、立位バランス（閉脚・セミタンデム・タンデム）、歩行速度、椅子からの立ち上がり5回の3つで構成される。Functional Reach Testは含まれない。"
+     }
+    ],
+    "key_points": [
+     "FRT＝立位で片腕を肩90°屈曲に上げ、足を動かさずに前へ伸ばした水平距離を測る動的バランス検査。",
+     "目的は転倒リスクの評価。距離が短いほど転倒しやすい傾向。",
+     "SPPB＝バランス・歩行速度・椅子立ち上がりの3つ。FRTは入らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Functional Reachの成り立ち",
+     "note": "1990年にDuncanらが、腕の長さと、支持基底面を固定したまま前へ最大に伸ばした位置との差として考案した。実験室で測る足圧中心の移動範囲とよく相関し（r=0.71）、日を変えても再現性が高い。年齢と身長の影響を受ける。",
+     "reference": "Duncan PW, et al. Functional reach: a new clinical measure of balance. J Gerontol 1990;45:M192-7（抄録のみ確認）https://doi.org/10.1093/geronj/45.6.m192"
+    },
+    {
+     "topic": "転倒リスクの目安と、座位で行う変法",
+     "note": "地域の高齢男性の研究では、リーチできない人、6インチ（約15cm）以下の人で、くり返し転倒するリスクが高かった。虚弱高齢者では18.5cm未満、パーキンソン病では約32cm未満などが転倒リスクの目安として報告され、対象によって基準が違う。立てない人には、座って行う変法（Modified FRT）がある。",
+     "reference": "Duncan PW, et al. J Gerontol 1992;47:M93-8（抄録のみ確認）https://doi.org/10.1093/geronj/47.3.m93 ／ Shirley Ryan AbilityLab「Functional Reach Test / Modified Functional Reach Test」https://www.sralab.org/rehabilitation-measures/functional-reach-test-modified-functional-reach-test"
+    },
+    {
+     "topic": "SPPB（Short Physical Performance Battery）",
+     "note": "71歳以上の5,000人あまりで作られた下肢機能の検査。閉脚・セミタンデム・タンデムでの立位保持、短い距離の歩行時間、椅子からの立ち上がり5回の時間をそれぞれ点数化して合計する。自己申告では差が出ない元気な人でも、点数で死亡や施設入所のリスクが分けられた。原著の歩行は8フィートで、解説によっては4m歩行で説明される。",
+     "reference": "Guralnik JM, et al. A short physical performance battery assessing lower extremity function. J Gerontol 1994;49:M85-94（抄録のみ確認）https://doi.org/10.1093/geronj/49.2.m85"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A034",
+     "title": "第60回PT国試 午前第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM034/",
+     "title": "60AM034｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1093/geronj/45.6.m192",
+     "title": "Duncan PW, et al. Functional reach: a new clinical measure of balance. J Gerontol 1990",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/geronj/47.3.m93",
+     "title": "Duncan PW, et al. Functional reach: predictive validity in a sample of elderly male veterans. J Gerontol 1992",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/functional-reach-test-modified-functional-reach-test",
+     "title": "Functional Reach Test / Modified Functional Reach Test（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1093/geronj/49.2.m85",
+     "title": "Guralnik JM, et al. A short physical performance battery assessing lower extremity function. J Gerontol 1994",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「水平成分」という言い方が見慣れないため、正答を外しやすい。手の高さが下がっても、測るのは前への水平の移動量。SPPBやTUGなど、ほかのバランス・移動能力の検査の構成と混同しない。",
+   "memory_tip": "「片腕・90°・足は固定・水平に測る」の4点セットで、手順を思い浮かべる。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "内部障害／酸素療法",
+    "呼吸器／在宅酸素療法"
+   ],
+   "stem": "酸素療法機器で正しいのはどれか。",
+   "choices": [
+    "鼻カニュラは高流量系である。",
+    "高流量系機器は加湿不要である。",
+    "医療ガスの酸素ボンベは緑色である。",
+    "ベンチュリマスクは低流量系である。",
+    "在宅酸素療法では酸素濃縮器を用いる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "在宅酸素療法では、空気中の酸素と窒素を分けて酸素を取り出す酸素濃縮器がほとんどの場合に使われ、外出時は携帯用ボンベなどを使う。よって正答は5。鼻カニュラは低流量系、ベンチュリマスクは高流量系で、日本の酸素ボンベは黒色（緑は炭酸ガス）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鼻カニュラは低流量系。患者が吸う量より少ない酸素を流し、残りは室内の空気で薄まるので、吸入酸素濃度は呼吸の仕方で変わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "高流量系だから加湿が要らない、とは言えない。高流量系にはネブライザーや大きな加湿器で加湿したガスを送るものがあり、加湿の要否は器具・流量・酸素濃度で判断する。一方、低流量の鼻カニュラは、少ない流量（指針では4L/分以下）なら加湿しなくてよいとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "日本では、高圧ガスの容器の色が法令（容器保安規則）で決まっていて、酸素ガスは黒色、緑色は液化炭酸ガス。病院の壁の配管（アウトレット）の識別色では酸素が緑なので、ここと混同させるひっかけ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ベンチュリマスクは高流量系。酸素の噴流で周りの空気を一定の割合で引き込み、患者の吸気量より多いガスを流すので、設定した濃度（おおむね40%まで）を安定して送れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "在宅酸素療法では、空気から酸素を取り出す据え置き型の酸素濃縮器が主に使われる。液体酸素も使えるが、ほとんどは濃縮器。外出時は携帯用ボンベや携帯型濃縮器を使う。"
+     }
+    ],
+    "key_points": [
+     "低流量系＝鼻カニュラ・簡易マスク・リザーバー付きマスク（吸入濃度は呼吸で変わる）。高流量系＝ベンチュリマスク・ネブライザー式など（濃度が安定）。",
+     "酸素ボンベは黒（容器保安規則）。配管の識別色では酸素は緑（JIS）。緑のボンベは炭酸ガス。",
+     "在宅酸素療法の主役は酸素濃縮器。外出は携帯用ボンベ。火気の取り扱いに注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "酸素投与器具の目安",
+     "note": "指針では、鼻カニュラは成人で6L/分までで24〜40%程度、簡易マスクは5〜10L/分で35〜50%程度（呼気の再吸入を避けるため5L/分以上）、リザーバー付きマスクはさらに高い濃度を出せるが、いずれも低流量系とされる。ベンチュリ（空気取り込み）マスクは高流量系で、40%程度までの決まった濃度を正確に送れる。数値は資料によって少し幅がある。",
+     "reference": "AARC Clinical Practice Guideline: Oxygen Therapy for Adults in the Acute Care Facility—2002 Revision & Update（Respir Care 2002;47:717-20）https://www.aarc.org/wp-content/uploads/2014/08/06.02.717.pdf"
+    },
+    {
+     "topic": "高圧ガス容器の塗色（容器保安規則 第10条）",
+     "note": "容器の表面積の2分の1以上に、ガスの種類に応じた色を塗る決まりがある。酸素ガスは黒色、水素ガスは赤色、液化炭酸ガスは緑色、液化アンモニアは白色、液化塩素は黄色、アセチレンガスはかっ色、その他はねずみ色。米国では医療用酸素が緑で、国によって違う。",
+     "reference": "容器保安規則（昭和41年通商産業省令第50号）第10条（e-Gov法令検索）https://laws.e-gov.go.jp/law/341M50000400050"
+    },
+    {
+     "topic": "在宅酸素療法（HOT）",
+     "note": "空気中の酸素では血液中の酸素を保てない慢性呼吸不全の人が、自宅で酸素供給器からカニュラで酸素を吸う治療。適応基準を満たせば健康保険が使える。供給器は酸素濃縮器が大半で、携帯用ボンベや軽量の携帯型濃縮器で外出もできる。火気によるやけど・火災の事故があり、火の近くで使わないことが大切。",
+     "reference": "日本呼吸器学会「慢性呼吸不全」https://www.jrs.or.jp/citizen/disease/h/h-02.html ／ 日本産業・医療ガス協会「在宅酸素療法について」https://www.jimga.or.jp/hot/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku31-35national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A035",
+     "title": "第60回PT国試 午前第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM035/",
+     "title": "60AM035｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/341M50000400050",
+     "title": "容器保安規則 第10条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.aarc.org/wp-content/uploads/2014/08/06.02.717.pdf",
+     "title": "AARC Clinical Practice Guideline: Oxygen Therapy for Adults in the Acute Care Facility—2002 Revision & Update",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/h/h-02.html",
+     "title": "慢性呼吸不全（日本呼吸器学会 呼吸器の病気）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kikakurui.com/t7/T7101-2020-01.html",
+     "title": "JIS T 7101:2020 医療ガス設備（kikakurui.com掲載の本文）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jimga.or.jp/hot/",
+     "title": "在宅酸素療法について（日本産業・医療ガス協会）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「高流量＝流量が多い器具」と考えると、鼻カニュラ（数L/分）とベンチュリマスクの区別を誤る。高流量系とは、患者が吸う量を上回るガスを流して濃度を一定にする方式のこと。色は、ボンベ（黒）と配管（緑）でちがう決まりがある。",
+   "memory_tip": "「室内の空気で薄まるのが低流量、薄まらないよう多めに流すのが高流量」と仕組みで分ける。ボンベの色は「酸素は黒、炭酸は緑、水素は赤」。"
+  }
+ ]
+}

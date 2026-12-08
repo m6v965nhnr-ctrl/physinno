@@ -1,0 +1,504 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／内分泌（副腎）",
+    "生理学／カテコールアミン"
+   ],
+   "stem": "副腎髄質から分泌されるホルモンはどれか。2つ選べ。",
+   "choices": [
+    "アドレナリン",
+    "アルドステロン",
+    "アンドロゲン",
+    "コルチゾール",
+    "ノルアドレナリン"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "副腎は外側の皮質と内側の髄質で、つくるホルモンが違う。髄質はカテコールアミンであるアドレナリンとノルアドレナリンを分泌する。残りの3つ（アルドステロン・アンドロゲン・コルチゾール）はすべて皮質のホルモンなので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アドレナリンは副腎髄質の主なホルモン。交感神経の働きと連動して分泌され、心拍数や血圧を上げ、肝臓などでグリコーゲンからブドウ糖をつくる反応を進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アルドステロンは副腎皮質の球状層から出る鉱質コルチコイド。ナトリウムを保持してカリウムを排出し、血液量と血圧を調節する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アンドロゲン（男性ホルモン）は副腎皮質の網状層から少量分泌される。髄質のホルモンではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "コルチゾールは副腎皮質の束状層から出る糖質コルチコイド。血糖を高め、免疫反応を抑える。ストレスが長く続くときに働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ノルアドレナリンも副腎髄質から分泌される。髄質ではアドレナリンのほうが多く、ノルアドレナリンの約4倍とされる。"
+     }
+    ],
+    "key_points": [
+     "副腎髄質＝カテコールアミン（アドレナリン、ノルアドレナリン）。",
+     "副腎皮質＝ステロイドホルモン（球状層：アルドステロン、束状層：コルチゾール、網状層：アンドロゲン）。",
+     "髄質ホルモンは、交感神経の興奮で分泌が高まる（闘争・逃走反応）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副腎皮質の3層と対応するホルモン",
+     "note": "皮質は外側から、球状層（鉱質コルチコイド＝アルドステロン）、束状層（糖質コルチコイド＝コルチゾール）、網状層（アンドロゲン）の順に並ぶ。外側から「塩・糖・性」と整理すると、層とホルモンの対応を思い出しやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.6 The Adrenal Glands」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "急性ストレスと慢性ストレスでの働き分け",
+     "note": "髄質のホルモンは短時間のストレス（闘争・逃走反応）で心拍数と血圧を上げる。一方、皮質のコルチゾールは長く続くストレスで血糖を高め、免疫反応を抑える。時間の長さと、関わる臓器の部位をセットで覚えるとよい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.6 The Adrenal Glands」https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "ノルアドレナリンは交感神経の伝達物質でもある",
+     "note": "ノルアドレナリンは副腎髄質のホルモンであると同時に、交感神経の末端から出る伝達物質でもある。たとえば瞳孔では、交感神経がノルアドレナリンを放出して虹彩の放射状の筋を収縮させ、瞳孔を広げる。「ホルモンとして」と「神経伝達物質として」の2つの顔がある点が、国試では混同しやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「15.2 Autonomic Reflexes and Homeostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-am/",
+     "title": "第55回 理学療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A061",
+     "title": "第55回PT国試 午前第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "17.6 The Adrenal Glands（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+     "title": "15.2 Autonomic Reflexes and Homeostasis（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "アンドロゲンやコルチゾールは「ストレスや交感神経に関係しそう」と髄質に結びつけたくなるが、どちらも皮質のステロイドホルモン。「髄質＝カテコールアミン」と覚えて、ステロイドを除外する。",
+   "memory_tip": "「皮質はステロイド、髄質はカテコールアミン」と、物質の種類で2つに分ける。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／筋収縮",
+    "生理学／興奮収縮連関"
+   ],
+   "stem": "骨格筋の筋収縮において筋小胞体から放出されたCa2+が結合するのはどれか。",
+   "choices": [
+    "アクチン",
+    "ミオシン",
+    "トロポニン",
+    "ミオグロビン",
+    "トロポミオシン"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "筋小胞体から放出されたCa2+は、細いフィラメント上のトロポニン（トロポニンC）に結合する。するとトロポミオシンの位置がずれ、アクチン上のミオシン結合部位が露出して収縮が始まる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アクチンは細いフィラメントの本体で、ミオシン頭部と結合する相手。Ca2+とは直接結合しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ミオシンは太いフィラメントの成分で、頭部がATPを分解してアクチンを引き寄せる。Ca2+を受け取るのはミオシンではなく細いフィラメント側のトロポニン。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ca2+はトロポニンに結合する。これが収縮のスイッチで、結合するとトロポミオシンがずれてアクチンの結合部位があく。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ミオグロビンは筋の中で酸素を貯めるタンパク質で、収縮の調節には関わらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "トロポミオシンは、安静時にアクチンのミオシン結合部位を覆っているタンパク質。Ca2+が結合するのはトロポニンで、その結果としてトロポミオシンが動く。"
+     }
+    ],
+    "key_points": [
+     "Ca2+が結合する相手はトロポニン（サブユニットのトロポニンC）。",
+     "流れは、活動電位→T管→筋小胞体からCa2+放出→トロポニンに結合→トロポミオシンがずれる→ミオシン結合部位が露出→収縮。",
+     "トロポミオシンは安静時に結合部位を覆うブレーキ役。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "興奮収縮連関の流れ",
+     "note": "運動神経からアセチルコリンが出て筋線維の膜が脱分極し、活動電位がT管まで広がると、筋小胞体からCa2+が放出される。Ca2+がトロポニンに結合するとトロポミオシンがずれて、ミオシン頭部がアクチンに結合しクロスブリッジができる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「10.3 Muscle Fiber Contraction and Relaxation」https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    {
+     "topic": "トロポニンの3つのサブユニット",
+     "note": "トロポニンはC・I・Tの3つのサブユニットでできている。Ca2+と結合するのはトロポニンC。弛緩するときは、ATPを使うCa2+ポンプでCa2+が筋小胞体へ取り込まれ、ブレーキ（トロポミオシン）が結合部位を再び覆う。",
+     "reference": "PTカコモン 第55回午前第62問 https://st-toolbox.com/pt-kakomon/q/55-A062"
+    },
+    {
+     "topic": "ミオグロビンとヘモグロビンの違い",
+     "note": "ミオグロビンは筋細胞内で酸素を貯蔵するタンパク質、ヘモグロビンは赤血球内で酸素を運ぶタンパク質。名前が似ているので、「どこにあるか」と「役割（貯蔵か運搬か）」をセットで区別する。",
+     "reference": "PTカコモン 第55回午前第62問 https://st-toolbox.com/pt-kakomon/q/55-A062、OpenStax「18.3 Erythrocytes」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-am/",
+     "title": "第55回 理学療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A062",
+     "title": "第55回PT国試 午前第62問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "10.3 Muscle Fiber Contraction and Relaxation（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "title": "18.3 Erythrocytes（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ミオシンの頭がATPを使うから、Ca2+もミオシンに」と考えやすい。しかし骨格筋ではCa2+は細いフィラメント側のトロポニンに結合し、ミオシンの出番はそのあと。",
+   "memory_tip": "「Ca2+はトロポニンに結合 → トロポミオシンが動く」と、結合する物と動く物を分けて順番に覚える。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／自律神経",
+    "生理学／交感神経と副交感神経の作用"
+   ],
+   "stem": "交感神経の作用はどれか。",
+   "choices": [
+    "瞳孔を縮小させる。",
+    "排尿を促進させる。",
+    "気管支を拡張させる。",
+    "心拍数を減少させる。",
+    "胃腸の運動を促進させる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "交感神経は、体を活動に向ける「闘争・逃走」の神経で、気管支を広げて空気を取り込みやすくする。ほかの4つは副交感神経の作用、または交感神経と逆の内容。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交感神経は瞳孔を広げる（散瞳）。瞳孔を縮める（縮瞳）のは副交感神経の作用。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "排尿を起こすのは副交感神経。交感神経は排尿筋をゆるめ、膀胱の出口側を締めて、尿をためる方向に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "交感神経は気管支の平滑筋をゆるめ、気道を広げる。運動時などに換気しやすくする反応である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心拍数を減らすのは副交感神経（迷走神経）。交感神経は心拍数と心収縮力を高める。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胃腸の運動を高めるのは副交感神経。交感神経は胃腸の運動や消化液の分泌を抑える。"
+     }
+    ],
+    "key_points": [
+     "交感神経＝活動（闘争・逃走）：散瞳、気管支拡張、心拍数増加、消化管運動の抑制、蓄尿。",
+     "副交感神経＝休息・消化：縮瞳、気管支収縮、心拍数減少、消化管運動の促進、排尿。",
+     "臓器ごとに「交感か副交感か」を対で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交感神経と副交感神経の作用の対比",
+     "note": "瞳孔は交感で散大、副交感で縮小。気管支は交感で拡張、副交感で収縮。心拍は交感で増加、副交感で減少。消化管は交感で抑制、副交感で促進。膀胱は交感で蓄尿、副交感で排尿。この5つの対が国試で繰り返し問われる。",
+     "reference": "Wikipedia日本語版「交感神経」https://ja.wikipedia.org/wiki/交感神経、PTカコモン 第55回午前第63問 https://st-toolbox.com/pt-kakomon/q/55-A063"
+    },
+    {
+     "topic": "心臓は二重支配を受ける",
+     "note": "心臓は交感神経と副交感神経の両方から支配される。交感神経は心拍数を増やし、副交感神経は減らす。自律神経の働きは「どちらかだけ」ではなく、両者のバランスで臓器の状態が決まる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「15.1 Divisions of the Autonomic Nervous System」https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system"
+    },
+    {
+     "topic": "瞳孔を調節する筋と神経",
+     "note": "交感神経はノルアドレナリンを放出して虹彩の放射状の筋を収縮させ、瞳孔を広げる。副交感神経はアセチルコリンで輪状の筋（瞳孔括約筋）を収縮させ、瞳孔を縮める。暗い場所で広がり、明るい場所で縮むと、光の量の調節と結びつけて覚える。",
+     "reference": "OpenStax Anatomy and Physiology 2e「15.2 Autonomic Reflexes and Homeostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-am/",
+     "title": "第55回 理学療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A063",
+     "title": "第55回PT国試 午前第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/交感神経",
+     "title": "交感神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "title": "15.1 Divisions of the Autonomic Nervous System（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+     "title": "15.2 Autonomic Reflexes and Homeostasis（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「排尿」や「胃腸」は「活動するから促進」と考えてしまいがち。交感神経は活動のために、消化や排尿は後回し（抑制・蓄尿）にする。「交感神経の作用」と問われたら、闘争・逃走に不要な働きは抑えられる、と考える。",
+   "memory_tip": "交感神経は「いざという時のモード」。体を動かすために、瞳孔・気管支・心臓は強める方向、消化管と排尿は抑える方向、と整理する。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／呼吸",
+    "生理学／酸素解離曲線（Bohr効果）"
+   ],
+   "stem": "呼吸生理の説明で正しいのはどれか。",
+   "choices": [
+    "呼吸中枢は視床下部にある。",
+    "外肋間筋は安静呼吸の呼気筋として作用する。",
+    "内呼吸とは肺胞と毛細血管との間のガス交換をいう。",
+    "動脈血二酸化炭素分圧が上昇するとヘモグロビンから酸素が解離しやすくなる。",
+    "頸動脈小体は動脈血酸素分圧よりも動脈血二酸化炭素分圧の変化を感知しやすい。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "動脈血二酸化炭素分圧（PaCO2）が上がると、血液の水素イオンが増えてpHが下がり、ヘモグロビンの酸素親和性が下がる。酸素解離曲線は右へずれ、酸素を離しやすくなる（Bohr効果）。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸中枢は視床下部ではなく、脳幹の延髄（と橋）にある。視床下部は体温や摂食などの調節に関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外肋間筋は吸気筋で、肋骨を引き上げて胸郭を広げる。安静時の呼気は、肺の弾性で自然に戻る受動的な過程で、呼気筋は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺胞と毛細血管の間のガス交換は外呼吸。内呼吸は、組織の毛細血管と細胞の間のガス交換をいう。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "CO2が増えるとH+が増えてpHが下がり、ヘモグロビンから酸素が離れやすくなる。温度が高いときも離れやすくなる。活動中の組織に酸素を渡すのに都合のよい性質である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頸動脈小体などの末梢化学受容器は、主に動脈血酸素分圧（PaO2）の低下に反応する。CO2の上昇への反応は、延髄の中枢化学受容器（脳内のH+増加を感知）が主役。末梢でも、CO2やpHの変化に反応はするが、「O2よりCO2を感知しやすい」とはいえない。"
+     }
+    ],
+    "key_points": [
+     "PaCO2上昇・pH低下・温度上昇で、酸素解離曲線は右へ移動し、酸素を離しやすくなる（Bohr効果）。",
+     "呼吸中枢は延髄と橋。視床下部ではない。",
+     "外肋間筋と横隔膜は吸気筋。安静呼気は受動的。",
+     "末梢化学受容器（頸動脈小体など）はPaO2低下に敏感、中枢化学受容器（延髄）はCO2（H+）に敏感。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Bohr効果（酸素解離曲線の右方移動）",
+     "note": "血液のpHが下がると、ヘモグロビンは酸素を離しやすくなる。CO2が増えるとH+が生じてpHが下がるので、CO2は主にpHの低下を介して作用する。温度の上昇も酸素の解離を速める。活動が盛んな筋で酸素が多く渡されるのは、この性質のおかげである。",
+     "reference": "OpenStax Anatomy and Physiology 2e「22.5 Transport of Gases」https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+    },
+    {
+     "topic": "呼吸の調節（中枢と末梢の化学受容器）",
+     "note": "呼吸のリズムは延髄の腹側呼吸群がつくり、橋の呼吸群がそれを修飾する。末梢化学受容器（頸動脈小体・大動脈小体）は、溶存O2が約60mmHg以下に大きく下がると換気を増やし、H+の上昇にも反応する。CO2の増加は脳の細胞外液でH+を増やして中枢化学受容器を刺激し、呼吸を深く、速くする。資料により表の書き方（末梢でもPCO2を監視、など）が違うので、「O2は末梢、CO2は主に中枢」という役割分担で整理するとよい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「22.3 The Process of Breathing」https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    },
+    {
+     "topic": "頸動脈小体",
+     "note": "頸動脈小体は末梢化学受容器で、酸素分圧に最も敏感に反応する。CO2の増加はH+の上昇として、アシドーシスもあわせて感知する。情報は舌咽神経を通って延髄に送られ、呼吸と血圧の調節に使われる。",
+     "reference": "Wikipedia日本語版「頸動脈小体」https://ja.wikipedia.org/wiki/頸動脈小体"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-am/",
+     "title": "第55回 理学療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A064",
+     "title": "第55回PT国試 午前第64問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "22.3 The Process of Breathing（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "title": "22.5 Transport of Gases（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/頸動脈小体",
+     "title": "頸動脈小体（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は、「頸動脈小体は化学受容器だからCO2も感知する」という半分正しい知識で選びたくなる。「O2よりCO2のほうが感知しやすい」の部分が誤り。また選択肢3は、内呼吸と外呼吸の定義を入れ替えた典型的なひっかけ。",
+   "memory_tip": "「外呼吸＝外（空気）と血液のやりとり（肺）」「内呼吸＝血液と組織の細胞のやりとり」と、場所で分ける。化学受容器は「O2は末梢（頸動脈小体）、CO2は中枢（延髄）」と役割で整理。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／血液",
+    "生理学／血液凝固"
+   ],
+   "stem": "血液凝固因子はどれか。2つ選べ。",
+   "choices": [
+    "アルブミン",
+    "トロンビン",
+    "ヘモグロビン",
+    "フィブリノゲン",
+    "エリスロポエチン"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "血液凝固の最終段階では、不活性のプロトロンビンが活性型のトロンビンになり、トロンビンがフィブリノゲンをフィブリンに変えて血栓の網をつくる。この流れに関わるトロンビンとフィブリノゲンが凝固因子で、正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アルブミンは肝臓でつくられる血漿タンパク質で、膠質浸透圧の維持やホルモン・脂肪酸などの運搬を担う。凝固因子ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "トロンビンは、第Ⅱ因子（プロトロンビン）の活性型。フィブリノゲンをフィブリンに変えて凝固を進める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ヘモグロビンは赤血球の中で酸素を運ぶ色素タンパク質。凝固とは関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "フィブリノゲンは第Ⅰ因子で、肝臓でつくられる血漿タンパク質。トロンビンによってフィブリンとなり、血栓の骨格をつくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "エリスロポエチンは主に腎臓でつくられ、骨髄での赤血球の産生を促すホルモン。凝固因子ではない。"
+     }
+    ],
+    "key_points": [
+     "共通経路：プロトロンビン（Ⅱ）→トロンビン、フィブリノゲン（Ⅰ）→フィブリン。",
+     "ビタミンK依存性の凝固因子はⅡ・Ⅶ・Ⅸ・Ⅹ。",
+     "アルブミン、ヘモグロビン、エリスロポエチンは、凝固以外の役割をもつ物質。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンKと凝固因子",
+     "note": "ビタミンKは脂溶性ビタミンで、肝臓が第Ⅱ・Ⅶ・Ⅸ・Ⅹ因子をつくるのに必要。食べ物から取るほか、大腸の細菌も合成する。ワルファリンはこれらの因子の合成を妨げて血液を固まりにくくする薬だが、薬の使い方は医師・薬剤師の領域なので、ここでは名前と作用だけ知っておけばよい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.5 Hemostasis」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis、PTカコモン 第55回午前第65問 https://st-toolbox.com/pt-kakomon/q/55-A065"
+    },
+    {
+     "topic": "主な血漿タンパク質",
+     "note": "アルブミンは血漿の浸透圧の主な要因で、脂肪酸やステロイドホルモンを運ぶ。グロブリンのうちα・βは肝臓で、γ（抗体）は形質細胞でつくられる。フィブリノゲンは凝固に不可欠。肝臓の障害では、これらの産生が低下しうる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.1 An Overview of Blood」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood"
+    },
+    {
+     "topic": "エリスロポエチンと赤血球産生",
+     "note": "エリスロポエチンは腎臓の線維芽細胞から分泌され、赤血球の産生を促す。血中の酸素が不足すると増え、酸素が十分になると減る負のフィードバックで調節される。高地で赤血球が増えるのはこのためである。",
+     "reference": "OpenStax Anatomy and Physiology 2e「18.3 Erythrocytes」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-am/",
+     "title": "第55回 理学療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A065",
+     "title": "第55回PT国試 午前第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+     "title": "18.5 Hemostasis（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "title": "18.1 An Overview of Blood（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "title": "18.3 Erythrocytes（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "アルブミンとフィブリノゲンは、どちらも「肝臓でつくられる血漿タンパク質」なので混同しやすい。アルブミンは浸透圧の維持、フィブリノゲンは凝固、と役割で分ける。エリスロポエチンは「血」に関係するが、凝固ではなく赤血球の産生。",
+   "memory_tip": "血液の成分を「運ぶ（アルブミン・ヘモグロビン）」「固める（フィブリノゲン・トロンビン）」「赤血球を増やす（エリスロポエチン）」と、役割で3つに分ける。"
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "スポーツ理学療法／膝前十字靱帯損傷の予防",
+    "運動療法／バランストレーニング"
+   ],
+   "stem": "30歳の女性。バドミントンの選手である。\n膝前十字靱帯損傷を予防するための指導で最も適切なのはどれか。",
+   "choices": [
+    "後方重心を意識した動作を指導する。",
+    "体幹浅層の筋力トレーニングを指導する。",
+    "下肢遠位筋の協調性トレーニングを指導する。",
+    "ジャンプ着地時に膝が内反位にならないように指導する。",
+    "静的な姿勢保持からバランストレーニングに進めるように指導する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "前十字靱帯（ACL）損傷の予防では、やさしい課題から難しい課題へ段階的に進める神経筋トレーニングが基本になる。静的な姿勢保持から始め、動的なバランス、ジャンプや切り返しへと進めるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後方重心で踵から着地すると、膝が伸びたまま脛骨が前へ引き出される力がかかりやすく、ACLに負担がかかる。着地では膝と股関節を曲げ、重心をやや前に保って衝撃を吸収するよう指導する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大切なのは体幹の安定性（深層筋も含む）と下肢の筋力で、浅層筋の筋力だけに絞るのは予防の要点からずれる。着地のときに体幹が左右に大きく傾かないことがねらいである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝が内側に入る動き（外反）を制御するのは、主に股関節まわりの筋（外転筋・外旋筋）やハムストリングスなど近位の筋である。遠位筋だけでなく、体幹・股関節を含めた全身の協調性を扱う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ACL損傷を起こしやすいのは、膝が内側に入る外反位（knee-in、X脚の形）であって、内反位ではない。着地では膝とつま先の向きをそろえるよう指導する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "静的な姿勢保持から、重心移動を伴う動的なバランス、さらにジャンプ・着地や切り返しへと、段階的に難しくしていくのが予防プログラムの進め方である。"
+     }
+    ],
+    "key_points": [
+     "ACL損傷の危険な肢位は、着地や切り返しでの膝外反（knee-in）。内反ではない。",
+     "予防の着地は「膝と股関節を曲げて、やや前方重心、膝とつま先は同じ向き」。",
+     "膝外反の制御には、股関節の外転筋・外旋筋やハムストリングスなど近位の筋と体幹の安定性が大切。",
+     "トレーニングは静的→動的→競技に近い動作へと段階的に進める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ACL損傷が起こりやすい動きと女性アスリート",
+     "note": "ACL損傷の多くは、接触のない着地・切り返し・急停止で起こる。女子選手205人を追った前向き研究では、のちにACLを断裂した選手は、着地時の膝外転（外反）角度が約8度大きく、膝外転モーメントが約2.5倍だった。着地の膝外反の大きさが、損傷の予測因子になると報告されている。",
+     "reference": "Hewett TE, et al. Am J Sports Med 2005;33(4):492-501（PubMed要旨を確認）https://doi.org/10.1177/0363546504269591"
+    },
+    {
+     "topic": "予防プログラムに含めたい要素",
+     "note": "予防プログラムの要素として、下肢と体幹の筋力強化、プライオメトリクス（ジャンプ系）、正しいフォームへの繰り返しのフィードバック、十分な量、バランストレーニングが挙げられている。バランストレーニングだけでは損傷を大きく減らせず、ほかの運動と組み合わせると役立つ、とされる。ジャンプ系の練習では、膝外反を直すことに重点を置く。",
+     "reference": "Trojian T, et al. World J Orthop 2017;8(9):726-734（PubMed要旨を確認）https://doi.org/10.5312/wjo.v8.i9.726"
+    },
+    {
+     "topic": "神経筋トレーニングの効果",
+     "note": "女子選手を対象にしたメタアナリシスでは、神経筋トレーニングでACL損傷のオッズが約0.40に下がった。18歳未満、シーズン前とシーズン中の両方で行うこと、プライオメトリクスと筋力強化を含むことが、効果と関係していた。",
+     "reference": "Yoo JH, et al. Knee Surg Sports Traumatol Arthrosc 2010;18(6):824-830（PubMed要旨を確認）https://doi.org/10.1007/s00167-009-0901-2"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku1-5national-examanation-am/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A001",
+     "title": "第59回PT国試 午前第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM001/",
+     "title": "59AM001｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1177/0363546504269591",
+     "title": "Hewett TE, et al. Biomechanical measures of neuromuscular control and valgus loading of the knee predict ACL injury risk in female athletes (Am J Sports Med 2005)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.5312/wjo.v8.i9.726",
+     "title": "Trojian T, et al. Best practice features of ACL and lower limb injury prevention programs (World J Orthop 2017)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-009-0901-2",
+     "title": "Yoo JH, et al. A meta-analysis of the effect of neuromuscular training on the prevention of ACL injury in female athletes (KSSTA 2010)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は一見正しそうに見えるが、「内反」と「外反」が入れ替わっている。ACLで避けたいのは外反（knee-in）。",
+   "memory_tip": "危ないのは「膝が内に入る（knee-in）＝外反」。膝が内側へ入る見た目と、外反という言葉を結びつけて覚える。"
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "内科学／深部静脈血栓症",
+    "臨床検査／血液検査（Dダイマー）"
+   ],
+   "stem": "84歳の男性。心疾患の既往はない。転倒して右大腿骨近位部骨折を受傷し、緊急で骨接合術を受けた。翌日離床を目的に理学療法が処方されたが、右下腿の腫脹と圧痛を訴えている。\n最も優先的に確認すべき血液検査項目はどれか。",
+   "choices": [
+    "BNP",
+    "Dダイマー",
+    "HbA1c",
+    "PT-INR",
+    "SP-D"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "大腿骨近位部骨折の手術直後の高齢者で、片側の下腿の腫れと押したときの痛みがあれば、まず深部静脈血栓症（DVT）を疑う。DVTを調べる血液検査はDダイマーなので、正答は2。DVTがあるまま離床すると肺塞栓症につながるおそれがあるため、離床の前に確認が必要になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BNPは心室に負担がかかると上がる、心不全の指標。この人には心疾患の既往がなく、下腿の腫れと痛みの原因を調べる検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Dダイマーは、血栓が溶けるときにできる分解産物。感度が高いので、正常なら血栓の可能性を下げられる。ただし手術の後は手術そのもので上がることがあるため、高いときは下肢静脈エコーなどで確かめる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "HbA1cは過去1〜2か月の平均的な血糖の状態を表す指標で、糖尿病の診断や管理に使う。急に出た腫れや痛みの判断には使えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PT-INRは外因系の凝固機能をみる検査で、ワルファリンの効き具合の確認や出血傾向の評価に使う。血栓があるかどうかは判定できない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SP-Dは肺サーファクタント蛋白で、間質性肺炎の指標。下腿の症状とは関係が薄い。"
+     }
+    ],
+    "key_points": [
+     "下肢の骨折・手術・安静（不動）はDVTの危険因子。片側の下腿の腫脹・圧痛はDVTを疑うサイン。",
+     "DVTを疑ったときの血液検査はDダイマー。感度は高いが特異度は低い（陰性なら否定に役立つ）。",
+     "確定には下肢静脈エコー（圧迫法）を使う。",
+     "BNP＝心不全、HbA1c＝血糖、PT-INR＝ワルファリンの管理、SP-D＝間質性肺炎。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部静脈血栓症（DVT）の起こりやすさ",
+     "note": "DVTは、血流が滞る（安静・不動）、血管の内側が傷つく（下肢の骨折など）、血液が固まりやすい、の3つが重なると起こりやすい。入院中の高リスク患者では、症状のないDVTも多い。症状は下腿の腫れ・圧痛などで、左右のふくらはぎの周径差が3cmを超えることも手がかりになる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+     "topic": "Dダイマーと下肢静脈エコー",
+     "note": "Dダイマーは感度が約96%と高いが、手術後・外傷・炎症・妊娠・がんなどでも上がるため特異度は低い。陰性ならDVTの可能性を下げられ、陽性のときは画像で確かめる。圧迫法・デュプレックス法の超音波は、下肢DVTで感度約90%・特異度約98%とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+     "topic": "よく出る血液検査の対応",
+     "note": "BNPは心不全、HbA1cは過去1〜2か月の血糖、PT-INRはワルファリンなど抗凝固療法の管理、SP-D（とKL-6）は間質性肺炎の指標として使われる。症状と検査を結びつける問題は、何を知りたいのか（血栓・心不全・血糖・肺）を先に決めると解きやすい。",
+     "reference": "本問の解説サイト3つ（出典欄）で記載が一致することを確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku1-5national-examanation-am/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A002",
+     "title": "第59回PT国試 午前第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM002/",
+     "title": "59AM002｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt",
+     "title": "Deep Venous Thrombosis (DVT)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "PT-INRも「血の固まりやすさ」の検査なので選びたくなるが、これは抗凝固薬の管理や出血傾向をみるもので、血栓があるかどうかは分からない。",
+   "memory_tip": "「血栓ができた→溶ける→かけら（Dダイマー）が増える」と、血栓の結果として増えるものと覚えると、凝固の働きをみるPT-INRと区別しやすい。"
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "神経内科学／脳出血（被殻出血）",
+    "画像診断／頭部CT"
+   ],
+   "stem": "65歳の男性。入浴中、軽度の意識障害および左片麻痺が突然出現したため救急車で搬送された。救急外来到着時の頭部単純CT（別冊No. 1）を別に示す。\n考えられるのはどれか。",
+   "choices": [
+    "慢性硬膜下血腫",
+    "くも膜下出血",
+    "脳梗塞",
+    "脳挫傷",
+    "脳出血"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "CTでは、右の大脳基底核（被殻のあたり）の脳の実質の中に、境界のはっきりした白い塊（高吸収域）がある。急に起きた意識障害と左片麻痺（右の病変と反対側）にも合うので、脳出血と考えられ、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "慢性硬膜下血腫は、軽い頭のけがの数週間後から、ゆっくり症状が出る。CTでは頭蓋骨の内側に沿った三日月形の血腫で、多くは脳より黒っぽい（低吸収〜等吸収）。本例は脳の実質の中の病変で、発症も突然である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "くも膜下出血では、脳槽・シルビウス裂・脳溝に沿って白い影が広がり、突然の激しい頭痛で始まることが多い。本例のように脳の実質の中に限られた塊にはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳梗塞は、発症直後の単純CTでは異常がはっきりしないことが多く、時間がたつと黒い低吸収域として見えてくる。白い塊は出血を示すので、脳梗塞とは合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳挫傷は頭への外力で起こり、前頭葉の底や側頭葉の先端などに、出血とむくみが混じって見える。本例は入浴中の突然の発症で、けがの情報がない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "急性期の脳出血は、単純CTで白い高吸収域として写る。被殻は高血圧性脳出血がもっとも多い場所で、近くの内包が傷つくと反対側の片麻痺が出る。"
+     }
+    ],
+    "key_points": [
+     "単純CTで、急性期の出血は白（高吸収）、梗塞は時間がたってから黒（低吸収）。",
+     "高血圧性脳出血の好発部位は被殻がもっとも多い（ほかに視床・皮質下・小脳・橋）。",
+     "CTの画像は、向かって左が患者の右。右の病変なら左片麻痺。",
+     "形で見分ける：三日月形＝硬膜下血腫、凸レンズ形＝硬膜外血腫、脳槽に沿う＝くも膜下出血、実質内の塊＝脳出血。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高血圧性脳出血",
+     "note": "長く続く高血圧で脳の細い動脈がもろくなり、破れて起こる。高血圧による出血は被殻がもっとも多い。活動中に突然の頭痛で始まることが多いが、高齢者では頭痛が軽いこともある。診断はすぐのCTまたはMRIで、単純CTでは出血が高吸収域として写る。",
+     "reference": "MSDマニュアル プロフェッショナル版「Intracerebral Hemorrhage」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/intracerebral-hemorrhage"
+    },
+    {
+     "topic": "脳梗塞の早期CTとMRI",
+     "note": "脳梗塞は、発症から数時間のCTでは変化がわずかなことが多い。中〜大きな梗塞は、およそ6〜12時間で低吸収域として見えてくるとされる（資料によって時間の書き方は違う）。初めのCTは、主に出血などを除外するために撮る。拡散強調MRIは、CTより早く虚血をとらえられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    },
+    {
+     "topic": "硬膜下血腫・硬膜外血腫・脳挫傷",
+     "note": "急性硬膜下血腫は三日月形の高吸収、硬膜外血腫は凸レンズ形の高吸収で、縫合線を越えない。慢性硬膜下血腫は高齢者や抗血栓薬を飲んでいる人に多く、けがを覚えていないこともある。数週間かけて症状が出て、CTでは脳より低吸収（亜急性では等吸収で見落としやすい）。脳挫傷は前頭葉・側頭葉に起こりやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Traumatic Brain Injury (TBI)」https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku1-5national-examanation-am/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A003",
+     "title": "第59回PT国試 午前第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM003/",
+     "title": "59AM003｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/intracerebral-hemorrhage",
+     "title": "Intracerebral Hemorrhage（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+     "title": "Traumatic Brain Injury (TBI)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "CTは患者を足の側から見た向きで表示されるので、画面の左が患者の右になる。左片麻痺と右の病変の対応を取り違えないこと。",
+   "memory_tip": "「出血は白、梗塞はあとから黒」。まず白い所があるか、次にそれがどこ（実質の中か、脳の表面か、脳槽か）にあるかの順で見る。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "整形外科学／半月板損傷",
+    "画像診断／MRI"
+   ],
+   "stem": "50歳の女性。2日前に階段を下りた際に膝を捻った。その直後から左膝の痛みが続いているため受診した。左膝内側および膝窩部に痛みがあり、McMurrayテスト陽性であった。エックス線写真では明らかな異常所見を認めない。\n次に確認すべき検査はどれか。",
+   "choices": [
+    "関節造影",
+    "CT",
+    "MRI",
+    "PET〈positron emission tomography〉",
+    "SPECT〈single-photon emission computed tomography〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "膝をひねったあとの内側と膝窩部の痛み、McMurrayテスト陽性から、内側半月板損傷が疑われる。半月板は軟部組織でエックス線には写らないため、次は軟部組織をよく描き出せるMRIで確かめる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "関節造影は、関節の中に針を刺して造影剤や空気を入れて撮る、体に負担のある検査。半月板の評価にはMRIより劣り、今は最初に選ぶ検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "CTは骨の評価にはすぐれるが、半月板・靱帯などの軟部組織を見る力はMRIに劣る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "MRIは、半月板・靱帯・軟骨などの軟部組織を、体を傷つけずに詳しく描き出せる。エックス線で異常がない半月板損傷の確認に向いている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PETは、ブドウ糖の取り込みなど組織の代謝を見る検査で、主にがんの広がりを調べるのに使う。半月板の形の傷は評価できない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SPECTは、脳や心筋の血流などの分布を見る核医学検査で、半月板損傷の評価には使わない。"
+     }
+    ],
+    "key_points": [
+     "McMurrayテスト陽性＋ひねって受傷＋関節裂隙の痛み → 半月板損傷を疑う。",
+     "半月板・靱帯・軟骨などの軟部組織はエックス線に写らない。確認はMRI。",
+     "CTは骨、PETは代謝（腫瘍）、SPECTは血流、と目的で分けて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MRIによる半月板損傷の診断精度",
+     "note": "関節鏡を基準にした系統的レビューでは、MRIの感度・特異度は内側半月板で約89%・88%、外側半月板で約78%・95%だった。外側は内側より見落としが出やすい。研究の多くは偏りのリスクが高い、または不明とされている。",
+     "reference": "Phelan N, et al. Knee Surg Sports Traumatol Arthrosc 2016;24(5):1525-1539（PubMed要旨を確認）https://doi.org/10.1007/s00167-015-3861-8"
+    },
+    {
+     "topic": "身体所見とMRI",
+     "note": "13研究をまとめたメタアナリシスでは、MRIの半月板損傷の感度は約87%、特異度は約82%で、身体所見の診断能もMRIに近いとされた。McMurrayテストなどの徒手検査で疑い、MRIで確かめる流れを押さえる。",
+     "reference": "Jhonatan FY, et al. Curr Med Imaging 2023;19(11):1245-1257（PubMed要旨を確認）https://doi.org/10.2174/1573405619666221223090050"
+    },
+    {
+     "topic": "McMurrayテスト",
+     "note": "McMurrayテストは、半月板損傷を疑うときに使う徒手検査の一つ。陽性で、ひねって受傷した経過と膝の内側の痛みがそろえば、内側半月板損傷を考える。徒手検査で疑い、エックス線で骨の異常がないことを見たうえで、MRIで半月板を確かめる、という順番で整理する。",
+     "reference": "本問の解説サイト3つ（出典欄）で、半月板損傷を疑う所見として扱っていることを確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku1-5national-examanation-am/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A004",
+     "title": "第59回PT国試 午前第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM004/",
+     "title": "59AM004｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-015-3861-8",
+     "title": "Phelan N, et al. A systematic review and meta-analysis of the diagnostic accuracy of MRI for suspected ACL and meniscal tears of the knee (KSSTA 2016)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2174/1573405619666221223090050",
+     "title": "Jhonatan FY, et al. The Diagnostic Accuracy of Different MRI Sequences for Different Meniscus Lesions: A Meta-analysis (Curr Med Imaging 2023)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「エックス線で異常なし」は「けががない」ではない。半月板はもともとエックス線に写らないことを思い出す。",
+   "memory_tip": "検査を「形を見るもの（エックス線・CT・MRI）」と「働きを見るもの（PET・SPECT）」に分ける。形を見るもののうち、柔らかい組織に強いのがMRI。"
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "内部障害／心肺運動負荷試験（CPX）",
+    "運動療法／嫌気性代謝閾値（AT）と運動強度"
+   ],
+   "stem": "73歳の男性。身長170 cm、体重55 kg。糖尿病でインスリン治療導入中。運動強度の決定のため自転車エルゴメーターを用いて、1分間に20 Watts増加させるランプ負荷法で心肺運動負荷試験を行った。二酸化炭素排出量および酸素摂取量の変化のグラフ（別冊No. 2）を別に示す。\n指導すべき適切な運動強度はどれか。\nただし、1 METの酸素摂取量は3.5 mL/min/kgとする。",
+   "choices": [
+    "約3 METs",
+    "約4 METs",
+    "約5 METs",
+    "約6 METs",
+    "約7 METs"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "グラフは横軸が酸素摂取量、縦軸が二酸化炭素排出量（V-slope法）。点の並びの傾きが急になる所（青い印のあたり、酸素摂取量約1,200 mL/min）を嫌気性代謝閾値（AT）とし、AT程度の強さを指導する。1,200÷55 kg≒21.8 mL/min/kg、21.8÷3.5≒6.2 METsで、正答は4（約6 METs）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "3 METsは3×3.5×55≒580 mL/minで、ATよりかなり低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "4 METsは約770 mL/minで、ATに届かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "5 METsは約960 mL/minで、AT（約1,200 mL/min）より低い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ATの酸素摂取量約1,200 mL/minを体重55 kgで割ると約21.8 mL/min/kg、3.5で割ると約6.2 METs。もっとも近いのは約6 METs。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "7 METsは約1,350 mL/minで、ATを超える。ATを超えると血液が酸性に傾き、カテコラミンも増えやすく、安全な処方の範囲から外れる。"
+     }
+    ],
+    "key_points": [
+     "V-slope法：横軸VO2・縦軸VCO2のグラフで、傾きが急になる点がAT。",
+     "ATは最大まで追い込まなくても求められ、AT未満の運動はアシドーシスやカテコラミンの急な増加が起きにくく安全性が高い。",
+     "METs＝体重あたりの酸素摂取量（mL/min/kg）÷3.5。体重で割るのを忘れない。",
+     "身長・ランプの増え方（20 W/分）は計算には使わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ランプ負荷試験の指標の変化",
+     "note": "ランプ（直線的に負荷を増やす）負荷試験では、酸素摂取量はほぼ直線的に増えるが、二酸化炭素排出量はATから、分時換気量はATと呼吸性代償開始点（RC）から、増え方が強まる。ガス交換比（R＝VCO2/VO2）もATで増え始める。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」図4 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "運動強度の決め方",
+     "note": "運動負荷試験に基づく強度の決め方には、ATレベル、心拍数予備能（Karvonen法）、自覚的運動強度（Borg指数12〜13）などがある。ATは最大下の試験でも求められ、重症の人でも強度を決められる。中強度の目安は、peak VO2の46〜63%またはAT前後、とされている。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」表16・表17 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "METsと強度の区分",
+     "note": "1 METは安静座位の酸素摂取量で、3.5 mL/min/kgとして計算する。一般には3 METs未満が低強度、3以上6未満が中強度、6以上が高強度とよばれる。ただし心血管疾患などの運動療法では、この一般的な値ではなく、運動負荷試験で得た一人ひとりの値をもとに処方する。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」第3章1.3.2 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku1-5national-examanation-am/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A005",
+     "title": "第59回PT国試 午前第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM005/",
+     "title": "59AM005｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "酸素摂取量1,200 mL/minをそのまま3.5で割ると約343になり、どの選択肢にも合わない。まず体重（55 kg）で割って、体重あたりにしてから3.5で割る。",
+   "memory_tip": "計算は「VO2 → ÷体重 → ÷3.5」の2段階。どの選択肢が何mL/minにあたるかを逆算しておくと、読み取りの誤差があっても選びやすい。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q5-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "義肢装具学／上腕能動義手の適合検査",
+    "義肢装具学／肘離断と義手"
+   ],
+   "stem": "上腕能動義手の適合判定で、肘離断患者の場合に実施しない検査はどれか。",
+   "choices": [
+    "回旋力に対する安定性",
+    "ソケットの適合チェック",
+    "引っ張り荷重に対する安定性",
+    "ケーブルシステムの効率チェック",
+    "肘の最大屈曲に要する肩関節の屈曲角度"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。肘離断の断端は、上腕骨の内側・外側上顆（肘のでっぱり）が残っているので、ソケットがそこをつかんで回らないようになる。また肘の継手は、ターンテーブル（回旋の部品）のない外側ヒンジ継手を使う。そのため、上腕切断で行う「回旋力に対する安定性」の検査は、肘離断では行わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "これが「実施しない検査」。この検査は、肘を曲げた義手の前腕部に横向きの力をかけて、義手が断端の上やターンテーブルの部分で回ってしまわないかを見るもの。肘離断は上顆でソケットが回りにくく、ターンテーブルのあるブロック継手も使わないので、対象外になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ソケットの適合（当たって痛くないか、ずれないか）は、どの切断レベルでも必ず確認する基本の検査。肘離断では、上顆の出っぱりに合わせたソケットになるので、むしろ大事な項目。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "引っ張り荷重（下向きに引く力）に対する安定性は、物を持ったときに義手がずり落ちないか（懸垂できているか）を見る検査で、肘離断でも行う。新しい日本版の検査表でも「懸垂力に対する安定性」として、前腕・上腕の両方に入っている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ケーブルシステムの効率は、体の動きの力がどれだけ手先具まで伝わるかを見る検査で、ケーブルで動かす能動義手なら切断レベルにかかわらず行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肘離断の義手にも、ケーブルで曲げる肘の継手（ヒンジ継手）がある。肘を最後まで曲げるのに、肩をどれくらい曲げる必要があるかは、操作のしやすさを見るために確認する。"
+     }
+    ],
+    "key_points": [
+     "肘離断では、上腕骨の上顆が残るので、ソケットだけで回旋に強い（回りにくい）。",
+     "肘離断の義手は、断端が長いので、肘の継手は外側ヒンジ継手になる（ターンテーブル付きのブロック継手は入らない）。",
+     "ソケット適合・懸垂（引っ張り荷重）・ケーブル効率・肘を曲げる操作は、肘離断でも確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘離断の義手の特徴（ヒンジ継手と上顆）",
+     "note": "肘離断では、上顆の上でソケットをぴったり合わせることで、自己懸垂と回旋のコントロールが得られるとされる。一方、上腕骨の長さが全部残るため、肘の継手はソケットの外側に左右1対で付けるヒンジ継手になり、部品の耐久性や見た目は不利になる。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 9A（外科的原則）https://www.oandplibrary.org/alp/chap09-01.asp ／ Chapter 9B（義肢の原則）https://www.oandplibrary.org/alp/chap09-02.asp（どちらも本文を確認）"
+    },
+    {
+     "topic": "能動義手適合検査表 日本版（2023年）",
+     "note": "日本義肢装具学会が、身体機能検査表・義手検査表・義手装着適合検査表・義手操作適合検査表の4段階（計9枚）にまとめた。上腕義手の義手検査表には、肘継手の屈曲可動域（135度以上）、肘屈曲に必要な力（4.5kg以内）、ターンテーブルの固定性・可動性などの項目がある。",
+     "reference": "浅見豊子ほか『「能動義手適合検査表 日本版」の経過報告』日本義肢装具学会誌 39(4), 2023（PDF本文を確認）https://www.jstage.jst.go.jp/article/jspo/39/4/39_361/_pdf/-char/ja"
+    },
+    {
+     "topic": "義手操作適合検査（伝達効率・操作効率・懸垂力）",
+     "note": "新しい検査では、伝達効率の基準は前腕義手80％以上・上腕義手70％以上、懸垂力の検査は荷重を20kgから10kgに変え、ソケット上縁からのずれ1.0cm以内とした。ターンテーブルの検査は、上腕義手で肘ブロック継手を使うときに行う、と書かれている。教科書の版によって数値が違うことがあるので注意。",
+     "reference": "妹尾勝利『能動義手の秘めたる可能性と義手操作適合検査について』日本義肢装具学会誌 40(2), 2024（PDF本文を確認）https://www.jstage.jst.go.jp/article/jspo/40/2/40_121/_pdf/-char/ja"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM031/",
+     "title": "第59回作業療法士国家試験 午後31 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験の合格発表（採点除外等の取扱いの資料つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap09-01.asp",
+     "title": "Atlas of Limb Prosthetics Chapter 9A: Elbow Disarticulation and Transhumeral Amputation: Surgical Principles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap09-02.asp",
+     "title": "Atlas of Limb Prosthetics Chapter 9B: Elbow Disarticulation and Transhumeral Amputation: Prosthetic Principles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/40/2/40_121/_pdf/-char/ja",
+     "title": "妹尾勝利『能動義手の秘めたる可能性と義手操作適合検査について』日本義肢装具学会誌 40(2), 2024",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/39/4/39_361/_pdf/-char/ja",
+     "title": "浅見豊子ほか『「能動義手適合検査表 日本版」の経過報告』日本義肢装具学会誌 39(4), 2023",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肘が残っていないから肘の検査はしない」と考えると、5を選びたくなる。肘離断の義手にも、ケーブルで曲げる肘の継手はある。省かれるのは「回旋」に関する検査だけ。",
+   "memory_tip": "肘離断は「上顆があるから回らない、ヒンジ継手だから回す部品もない」→回旋の検査は不要、と整理する。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "小児疾患／二分脊椎",
+    "評価学／Hofferの歩行能力分類"
+   ],
+   "stem": "二分脊椎で正しいのはどれか。",
+   "choices": [
+    "上肢障害の合併が多い。",
+    "胸椎部に多く出現する。",
+    "脊髄髄膜瘤は神経症状が出ない。",
+    "移動能力評価はHofferの分類を使う。",
+    "脊髄係留症候群の好発年齢は2 ～3歳である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。二分脊椎（特に脊髄髄膜瘤）の移動能力は、Hofferの分類（地域内歩行・家庭内歩行・非実用的歩行・非歩行）で評価するのが定番。ほかは、部位（腰仙部が多い）、障害の出る場所（下肢・膀胱直腸）、脊髄係留症候群の時期（学童期以降に多い）が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "障害は、病変より下の部分に出るので、主に下肢の麻痺・感覚障害と、膀胱・直腸の障害（排尿・排便の障害）になる。上肢の障害は主な合併症ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊髄髄膜瘤は、腰仙部（腰から仙骨のあたり）の神経管が閉じないことで起こるものが中心。胸椎部は多くなく、胸髄レベルの高い病変ほど予後が悪いとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊髄髄膜瘤は、脊髄そのものが外に出て傷むので、生まれたときから下肢の麻痺・感覚障害・膀胱直腸障害などの神経症状が出る。水頭症やキアリII型奇形を伴うことも多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Hofferの分類は、二分脊椎の人の歩行能力を、地域内歩行（CA）・家庭内歩行（HA）・非実用的歩行（NFA）・非歩行（NA）の4段階に分ける。原著も脊髄髄膜瘤の患者を対象にした研究。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脊髄係留症候群は、成長で脊柱が伸びるときに、癒着した脊髄が引っ張られて症状が出る。手術を受けた人の報告では、学童期前後（中央値8〜9歳台）に係留解除の手術を受けていることが多く、2〜3歳に集中するものではない。"
+     }
+    ],
+    "key_points": [
+     "二分脊椎の障害は「下肢＋膀胱直腸」。上肢ではない。",
+     "好発部位は腰仙部。",
+     "移動能力の評価はHofferの4分類（CA・HA・NFA・NA）。",
+     "脊髄係留症候群は成長期（学童期以降）に、歩きにくさ・排尿排便の悪化・腰痛などで気づかれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Hofferの歩行能力分類",
+     "note": "Hofferら（1973年）が脊髄髄膜瘤の患者の歩行を調べた研究がもと。地域内歩行（屋外でも実用的に歩ける）、家庭内歩行（家の中だけ）、非実用的歩行（訓練のときだけ）、非歩行（車椅子）に分ける。胎児手術の研究でも、修正Hoffer分類が使われている。",
+     "reference": "Hoffer MM ほか. J Bone Joint Surg Am 1973;55(1):137-48（PubMedで書誌のみ確認、抄録なし）PMID 4570891 ／ Houtrow AJ ほか. JAMA Pediatr 2021（PubMedで要約のみ確認）https://doi.org/10.1001/jamapediatrics.2020.5674"
+    },
+    {
+     "topic": "脊髄髄膜瘤の合併症",
+     "note": "病変より下に麻痺と感覚障害が出て、神経因性膀胱（尿の逆流・水腎症・尿路感染）や排便の障害を伴う。キアリII型奇形があることが多く、そのため水頭症も多い。側弯はL3より高い病変で多いとされる。",
+     "reference": "MSD Manual Professional Edition『Spina Bifida』（本文を確認）https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida"
+    },
+    {
+     "topic": "脊髄係留症候群（二次性）",
+     "note": "脊髄髄膜瘤を生後に修復した人で、修復部の瘢痕に脊髄がくっついて引っ張られ、症状が出ることがある。主な症状は、排尿・排便障害の悪化、腰痛、下肢のしびれやつっぱり。報告では解除手術の年齢の中央値は8歳や9.5歳で、成人になってから見つかることもある。",
+     "reference": "Pouratian N ほか. Neurosurg Focus 2010（PubMedで要約のみ確認）https://doi.org/10.3171/2010.3.FOCUS09299 ／ Abrahamsson K ほか. J Urol 2007（PubMedで要約のみ確認）https://doi.org/10.1016/j.juro.2006.08.146"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM032/",
+     "title": "第59回作業療法士国家試験 午後32 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験の合格発表（採点除外等の取扱いの資料つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida",
+     "title": "MSD Manual Professional Edition: Spina Bifida",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1038/nrdp.2015.7",
+     "title": "Copp AJ ほか『Spina bifida』Nat Rev Dis Primers 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/4570891/",
+     "title": "Hoffer MM ほか『Functional ambulation in patients with myelomeningocele』J Bone Joint Surg Am 1973",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3171/2010.3.FOCUS09299",
+     "title": "Pouratian N ほか『Electrophysiologically guided untethering of secondary tethered spinal cord syndrome』Neurosurg Focus 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.juro.2006.08.146",
+     "title": "Abrahamsson K ほか『Urodynamic findings in children with myelomeningocele after untethering of the spinal cord』J Urol 2007",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "5は「何歳」という具体的な数字で迷わせる。係留症候群は成長に伴って起こるので、乳幼児期より学童期以降が中心、と考える。",
+   "memory_tip": "Hofferは「歩けるのは地域か、家の中か、練習だけか、歩けないか」の4段階、と場面で覚える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "がんのリハビリテーション／治療の合併症",
+    "内科学／化学療法誘発性末梢神経障害"
+   ],
+   "stem": "癌治療と合併症との組合せで正しいのはどれか。",
+   "choices": [
+    "化学療法　末梢神経障害",
+    "頸部郭清術　顔面神経麻痺",
+    "前立腺腹腔鏡下全摘除術　リンパ浮腫",
+    "乳房切除術　自律神経障害",
+    "放射線療法　唾液分泌過多"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。抗がん剤（白金製剤・タキサン系・ビンカアルカロイド系など）は、手足のしびれなどの末梢神経障害を起こしやすい。ほかの組合せは、代表的な合併症が違う（頸部郭清術は肩の運動障害、前立腺全摘は尿失禁と勃起障害、乳房切除の腋窩郭清は腕のリンパ浮腫、放射線は唾液が減って口が乾く）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "白金製剤（シスプラチン、オキサリプラチン）、タキサン系（パクリタキセルなど）、ビンカアルカロイド系（ビンクリスチンなど）は、末梢神経障害を起こしやすい。手足のしびれ・痛み、ボタンがとめにくい、つまずきやすい、などが出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頸部郭清術の代表的な後遺症は、肩の運動障害（腕が上げにくい）や首・肩の痛みで、副神経（僧帽筋を動かす神経）の障害が関わる。顔のむくみも起こるが、顔面神経麻痺が代表的な合併症ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前立腺全摘除術の代表的な合併症は、尿失禁と勃起障害（ほかに鼠径ヘルニア）。リンパ節を切除した場合に脚のリンパ浮腫が起こることはあるが、この手術の代表としては尿失禁・勃起障害を覚える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "乳房切除で腋窩（わきの下）のリンパ節を切除すると、切除した側の腕などにリンパ浮腫が起こりやすい。自律神経障害は代表的な合併症ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頭頸部への放射線治療では、唾液腺が傷んで唾液が出にくくなり、口が乾く（口腔乾燥）。「分泌過多」は逆。唾液が減ると口内炎・感染・むし歯が増える。"
+     }
+    ],
+    "key_points": [
+     "化学療法→末梢神経障害（しびれ）。白金製剤・タキサン系・ビンカアルカロイド系が代表。",
+     "頸部郭清術→副神経障害による肩の挙上障害。",
+     "前立腺全摘→尿失禁・勃起障害。乳房切除（腋窩郭清）→腕のリンパ浮腫。",
+     "頭頸部の放射線→唾液の減少（口腔乾燥）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "化学療法誘発性末梢神経障害（CIPN）",
+     "note": "感覚神経・運動神経・自律神経のどれも障害されうる。手袋をはめたような感覚、物を落とす、字が書きにくい、つまずきやすい、便秘など。作業療法では、手指の巧緻動作やADLの工夫、転倒予防が関わる。",
+     "reference": "国立がん研究センター がん情報サービス『しびれ』https://ganjoho.jp/public/support/condition/peripheral_neuropathy/index.html（本文を確認）"
+    },
+    {
+     "topic": "頸部郭清術後の肩の障害",
+     "note": "頸部郭清術のあとに、肩の痛みや肩の動きの低下が起こることがある。系統的レビューでは、郭清の範囲が広い手術ほど肩の痛みが多く、副神経を残しても危険は下がるがゼロにはならない、とされる。術後のリハビリで予防・改善を図る。",
+     "reference": "Gane EM ほか. Eur J Surg Oncol 2017（PubMedで要約のみ確認）https://doi.org/10.1016/j.ejso.2016.10.026 ／ がん情報サービス『喉頭がん 治療』https://ganjoho.jp/public/cancer/larynx/treatment.html（本文を確認）"
+    },
+    {
+     "topic": "リンパ浮腫が起こりやすい治療",
+     "note": "リンパ節を切除すると、そこより先の腕や脚にむくみが起こることがある。腋窩の郭清では切除側の腕・胸・背中、鼠径の郭清では脚や下腹部・陰部。リンパ節郭清のあとに放射線を当てると、さらに起こりやすい。",
+     "reference": "国立がん研究センター がん情報サービス『リンパ浮腫』https://ganjoho.jp/public/support/condition/lymphedema/index.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM033/",
+     "title": "第59回作業療法士国家試験 午後33 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験の合格発表（採点除外等の取扱いの資料つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/peripheral_neuropathy/index.html",
+     "title": "しびれ（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/larynx/treatment.html",
+     "title": "喉頭がん 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/tongue/treatment.html",
+     "title": "舌がん 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/prostate/treatment.html",
+     "title": "前立腺がん 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "リンパ浮腫（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.ejso.2016.10.026",
+     "title": "Gane EM ほか『Prevalence, incidence, and risk factors for shoulder and neck dysfunction after neck dissection: A systematic review』Eur J Surg Oncol 2017",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "合併症の名前がどれも「ありそう」に見えるように組み替えてある。リンパ浮腫は乳がん・婦人科がん・前立腺がんなどのリンパ節郭清で起こりうるので、3は「絶対に起こらない」わけではない。この問題では、それぞれの治療の代表的な合併症と結びつけて判断する。",
+   "memory_tip": "「どこを切る・どこに当てると、何が傷つくか」で考える。首のリンパ節→近くの副神経→肩。わきのリンパ節→リンパの流れ→腕のむくみ。前立腺→括約筋と神経→尿もれ・勃起障害。唾液腺に放射線→唾液が減る。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "関係法規／介護保険制度",
+    "地域作業療法／福祉用具と訪問リハビリテーション"
+   ],
+   "stem": "介護保険制度で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "体位変換器は特定福祉用具販売で購入する。",
+    "第2号被保険者の対象に慢性心不全がある。",
+    "介護保険料の支払いは40歳以上が対象である。",
+    "要介護認定結果は申請から60日以内に通知される。",
+    "訪問リハビリテーションの対象は要介護1以上である。"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は3と5。介護保険の被保険者は40歳以上（65歳以上が第1号、40〜64歳の医療保険加入者が第2号）で、保険料も40歳から払う。訪問リハビリテーションは要介護者（要介護1〜5）が対象で、要支援の人は「介護予防訪問リハビリテーション」という別のサービスになる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "体位変換器は「福祉用具貸与（レンタル）」の種目。購入（特定福祉用具販売）になるのは、腰掛便座・入浴補助用具・簡易浴槽・移動用リフトのつり具など、肌に直接触れたり、使うと形や品質が変わったりして再利用しにくい物。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第2号被保険者（40〜64歳）が介護保険を使えるのは、原因が16の特定疾病のときだけ。特定疾病には、末期がん・関節リウマチ・ALS・脳血管疾患・COPDなどがあるが、慢性心不全は入っていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "被保険者は、65歳以上（第1号）と、40歳以上65歳未満の医療保険加入者（第2号）。第1号は市町村が保険料を徴収し、第2号は医療保険の保険料と一緒に払う。どちらも40歳以上。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "要介護認定の結果（処分）は、原則として申請から30日以内に出す、と介護保険法で決まっている。調査に時間がかかるなど特別な理由があるときは、30日以内にその見込み期間と理由を知らせて延ばすことができる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "介護保険法で、訪問リハビリテーションは「居宅要介護者」が対象（主治医が必要と認めた人）。要支援1・2の人は「介護予防訪問リハビリテーション」を使う。"
+     }
+    ],
+    "key_points": [
+     "被保険者：第1号＝65歳以上、第2号＝40〜64歳の医療保険加入者。保険料は40歳から。",
+     "第2号が使えるのは16の特定疾病が原因のときだけ（慢性心不全は入らない）。",
+     "要介護認定は申請から原則30日以内。",
+     "体位変換器は貸与。購入は入浴・排泄など再利用しにくい物。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "特定疾病（16疾病）",
+     "note": "がん（末期）、関節リウマチ、ALS、後縦靱帯骨化症、骨折を伴う骨粗鬆症、初老期の認知症、パーキンソン病関連疾患、脊髄小脳変性症、脊柱管狭窄症、早老症、多系統萎縮症、糖尿病の3大合併症、脳血管疾患、閉塞性動脈硬化症、COPD、両側の膝・股関節の著しい変形性関節症。加齢との関係があり、要介護になりやすい病気が選ばれている。",
+     "reference": "厚生労働省『特定疾病の選定基準の考え方』https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    },
+    {
+     "topic": "福祉用具の貸与と販売",
+     "note": "貸与は、車いす、特殊寝台、床ずれ防止用具、体位変換器、手すり、スロープ、歩行器、歩行補助つえ、認知症老人徘徊感知機器、移動用リフト（つり具を除く）、自動排泄処理装置。販売は、腰掛便座、入浴補助用具、簡易浴槽、移動用リフトのつり具など。2024年度からは、固定用スロープ・歩行器（歩行車を除く）・一部の杖は、貸与と販売を選べるようになった。",
+     "reference": "厚生労働省『福祉用具・住宅改修』https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html（本文を確認）"
+    },
+    {
+     "topic": "要介護認定の期限（介護保険法第27条）",
+     "note": "申請に対する処分は、申請の日から30日以内にしなければならない。特別な理由があるときは、30日以内に見込み期間と理由を通知して延期できる。30日以内に処分も通知もないときは、申請が却下されたとみなすことができる。",
+     "reference": "介護保険法（e-Gov法令検索）https://laws.e-gov.go.jp/law/409AC0000000123（第8条・第8条の2・第9条・第27条・第150条の本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM034/",
+     "title": "第59回作業療法士国家試験 午後34 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験の合格発表（採点除外等の取扱いの資料つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/409AC0000000123",
+     "title": "介護保険法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+     "title": "特定疾病の選定基準の考え方（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html",
+     "title": "福祉用具・住宅改修（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "5は「要支援も訪問リハを受けられるのでは」と迷わせる。要支援の人が受けるのは「介護予防」訪問リハビリテーションで、名前の違う別のサービス。4の60日は、30日と取り違えないこと。",
+   "memory_tip": "購入は「肌に触れる・入浴と排泄・つり具」、それ以外はレンタル、と分けて覚える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "地域作業療法／地域包括ケアシステム",
+    "関係法規／高齢者保健福祉"
+   ],
+   "stem": "地域包括ケアシステムの構成要素でないのはどれか。",
+   "choices": [
+    "医療",
+    "介護",
+    "社会貢献",
+    "生活支援",
+    "予防"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。地域包括ケアシステムの構成要素は、「住まい」「医療」「介護」「予防」「生活支援」の5つ。「社会貢献」は入っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "医療（医療・看護）は構成要素の1つ。介護・予防とならぶ専門的なサービスとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "介護（介護・リハビリテーション）は構成要素の1つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "「社会貢献」は5つの構成要素に入らない。高齢者のボランティアや生きがい就労は、支え合いの区分（自助・互助・共助・公助）のうち「互助」の例として出てくるが、構成要素の名前ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "生活支援（生活支援・福祉サービス）は構成要素の1つ。食事の準備のようなサービスから、近所の声かけ・見守りまで含む。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "予防（保健・予防）は構成要素の1つ。"
+     }
+    ],
+    "key_points": [
+     "5つの構成要素：住まい・医療・介護・予防・生活支援。",
+     "植木鉢の図では、鉢が「住まい」、土が「生活支援・福祉サービス」、葉が「医療・看護」「介護・リハビリテーション」「保健・予防」。",
+     "支え合いの区分は、自助・互助・共助・公助の4つ（構成要素とは別の話）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "地域包括ケアシステムの目的",
+     "note": "高齢者の尊厳の保持と自立生活の支援が目的。重度の要介護状態になっても、住み慣れた地域で自分らしい暮らしを最後まで続けられるよう、住まい・医療・介護・予防・生活支援を一体的に提供する体制。団塊の世代が75歳以上になる2025年を目途に整備が進められた。",
+     "reference": "厚生労働省『地域包括ケアシステム』https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/（本文を確認）"
+    },
+    {
+     "topic": "自助・互助・共助・公助",
+     "note": "費用を誰が負担するかで分ける。公助は税、共助は介護保険など社会保険、自助は自分のことを自分でする（市場サービスの購入も含む）、互助は費用の負担が制度で裏付けられていない自発的な支え合い（ボランティア・住民組織の活動など）。",
+     "reference": "厚生労働省『地域包括ケアシステムの5つの構成要素と「自助・互助・共助・公助」』（地域包括ケア研究会報告書より）https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "植木鉢の図：5つの構成要素の中身",
+     "note": "「住まいと住まい方」は生活の土台で、本人の希望と経済力に合った住まいが前提。「生活支援・福祉サービス」は、食事の準備などのサービスから、近所の見守りのようなインフォーマルな支えまで幅広い。その上で「介護・リハビリテーション」「医療・看護」「保健・予防」が専門職によって一体的に提供される。鉢の下の皿は「本人・家族の選択と心構え」。",
+     "reference": "厚生労働省『地域包括ケアシステムの5つの構成要素と「自助・互助・共助・公助」』https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM035/",
+     "title": "第59回作業療法士国家試験 午後35 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験の合格発表（採点除外等の取扱いの資料つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf",
+     "title": "地域包括ケアシステムの5つの構成要素と「自助・互助・共助・公助」（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+     "title": "地域包括ケアシステム（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「社会貢献」はもっともらしい言葉だが、5つの構成要素にも、4つの「助」にも、その名前はない。選択肢に「住まい」がないので、5要素を全部思い出してから消去する。",
+   "memory_tip": "植木鉢の図を思い出す。鉢（住まい）→土（生活支援）→3枚の葉（医療・介護・予防）。"
+  }
+ ]
+}

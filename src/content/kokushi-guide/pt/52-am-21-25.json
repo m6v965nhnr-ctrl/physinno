@@ -1,0 +1,561 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "神経系／中枢神経の回復機序",
+    "生理学／神経の可塑性"
+   ],
+   "stem": "中枢神経障害の回復機序に関するアンマスキング〈unmasking〉の説明として適切なのはどれか。",
+   "choices": [
+    "神経損傷で抑制シナプスが活動しなくなったために機能が発現する。",
+    "脱神経のために受容体抗体ができ興奮性を高める。",
+    "神経線維が脱神経領域に伸びてシナプス形成する。",
+    "損傷部位より下位の組織が再編成されて機能する。",
+    "軸索切断後、近位部から神経線維が再生する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "アンマスキングは、もともとあったのに抑えられて働いていなかったシナプスや経路が、抑制が外れることで働き始める現象。抑制シナプスの活動がなくなって機能が現れる、と述べた1が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アンマスキングそのものの説明。新しい線維を作るのではなく、隠れていた経路が抑制から解放されて使われる。抑制性（GABA作動性）の調節が関わると考えられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "受容体への抗体ができることは回復の仕組みではない。脱神経のあとに受容体の感受性が高まる現象は「脱神経過敏」と呼ばれ、抗体ができるわけでも、アンマスキングでもない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "残った神経線維が枝を伸ばして新しいシナプスを作るのは、側芽形成（発芽、sprouting）。アンマスキングは、すでにあるシナプスを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "残った組織が組み直されて機能を担うのは、再組織化（機能の代行）の説明。抑制が外れて隠れた経路が現れる、という点が述べられていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "切れた軸索の近位部から線維が伸びるのは軸索再生。主に末梢神経でみられ、成人の中枢神経では再生は非常に限られる。"
+     }
+    ],
+    "key_points": [
+     "アンマスキング＝既存の隠れた経路が、抑制の解除で働き出す。",
+     "側芽形成（発芽）は、新しい枝とシナプスを作る。",
+     "軸索再生は末梢神経で起こりやすく、中枢神経では非常に限られる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳損傷後の回復の主な仕組み",
+     "note": "よく挙げられるのは、抑えられていた経路が現れる（アンマスキング）、残った神経からの発芽と新しいシナプス形成、別の回路が機能を引き受ける仕組み。数分で起こる急な変化はアンマスキング、時間をかけた変化には長期増強や発芽なども関わると考えられている。",
+     "reference": "Lee RG, van Donkelaar P. Can J Neurol Sci 1995（要約のみ確認）https://doi.org/10.1017/s0317167100039445 ／ Chen R et al. Neuroscience 2002（要約のみ確認）https://doi.org/10.1016/s0306-4522(02)00025-8"
+    },
+    {
+     "topic": "diaschisis（機能解離）の解除",
+     "note": "損傷部位から離れていても、そこと結びついた脳の領域は、一時的に代謝や血流が下がる。これは数日から数週で戻りうるため、脳卒中の早い時期の自然回復の一因と考えられている。",
+     "reference": "Nudo RJ. J Commun Disord 2011 https://doi.org/10.1016/j.jcomdis.2011.04.004"
+    },
+    {
+     "topic": "末梢神経と中枢神経の再生の違い",
+     "note": "成人の哺乳類では、末梢神経は軸索が長い距離を再生して機能がかなり戻ることがある。中枢神経では軸索再生は非常に限られ、周囲の環境と神経細胞自身の伸びる力の両方が影響する。",
+     "reference": "Huebner EA, Strittmatter SM. Results Probl Cell Differ 2009（要約のみ確認）https://doi.org/10.1007/400_2009_19"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A021",
+     "title": "第52回PT国試 午前第21問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1017/s0317167100039445",
+     "title": "Mechanisms underlying functional recovery following stroke (1995)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0306-4522(02)00025-8",
+     "title": "Nervous system reorganization following injury (2002)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jcomdis.2011.04.004",
+     "title": "Neural bases of recovery after brain injury (2011)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/400_2009_19",
+     "title": "Axon regeneration in the peripheral and central nervous systems (2009)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/ana.410050111",
+     "title": "Palatal myoclonus and denervation supersensitivity in the central nervous system (1979)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "3の「シナプス形成」も回復の仕組みとしては正しい話なので選びたくなる。問われているのは「アンマスキングの説明」。",
+   "memory_tip": "unmask は「覆面をとる」。隠れていたものが出てくるだけで、新しく作るのではない。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "救急医学／一次救命処置（BLS）",
+    "評価学／バイタルサイン"
+   ],
+   "stem": "成人に対する一次救命措置で正しいのはどれか。",
+   "choices": [
+    "呼吸数を測定する。",
+    "人工呼吸は10回以上連続して行う。",
+    "胸骨圧迫は1分間に10回の頻度で行う。",
+    "人工呼吸は胸が上がる程度の空気を吹き込む。",
+    "胸骨圧迫は胸が1cm程度沈む強さで圧迫する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "人工呼吸の1回の量は、胸が上がるのが分かる程度が目安なので4が正しい。呼吸は数を数えずに普段どおりかをみる。胸骨圧迫は約5cmの深さ、1分間に100〜120回、人工呼吸との比は30:2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸数は測らない。胸と腹の動きをみて、普段どおりの呼吸があるかを10秒以内で判断する。呼吸がない、普段どおりでない、迷う場合は胸骨圧迫を始める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "10回以上続けては行わない。胸骨圧迫30回に人工呼吸2回（30:2）を繰り返す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "10回では少なすぎる。1分間に100〜120回のテンポで圧迫する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "胸が上がるのを確認できる程度の量を、約1秒かけて吹き込む。入れすぎは避ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "1cmでは浅すぎる。成人は胸が約5cm沈むように圧迫し、6cmを超えないようにする。"
+     }
+    ],
+    "key_points": [
+     "呼吸の確認は10秒以内。数は数えない。",
+     "胸骨圧迫：約5cm（6cmを超えない）、100〜120回/分。",
+     "圧迫：人工呼吸＝30：2。吹き込みは約1秒、胸が上がる程度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "死戦期呼吸",
+     "note": "心停止の直後には、しゃくりあげるような不規則な呼吸がみられることがある。これは普段どおりの呼吸ではないので、心停止とみなして胸骨圧迫を始める。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "換気のしすぎを避ける理由",
+     "note": "吹き込みすぎると胸の中の圧が上がり、心臓に戻る血液が減って、心拍出量が下がる。強く送り込むと胃に空気が入るおそれもある。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "ガイドラインの版",
+     "note": "蘇生ガイドラインはおよそ5年ごとに改訂される。日本では2025年版の書籍が2026年7月に発刊された。この解説の数値は2020年版の本文で確認したもので、学ぶときは最新版もあわせて確認するとよい。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2025」案内ページ https://www.jrc-cpr.org/jrc-guideline-2025/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A022",
+     "title": "第52回PT国試 午前第22問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/jrc-guideline-2025/",
+     "title": "JRC蘇生ガイドライン2025 案内ページ",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「呼吸数を測定する」はバイタルサインの評価としては自然だが、一次救命処置では行わない。数字の選択肢は「10回」「1cm」とけたが違う。",
+   "memory_tip": "数字は「5cm・100〜120回・30対2・1秒・10秒」をひとまとめにする。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "公衆衛生学／疫学研究法",
+    "保健医療統計"
+   ],
+   "stem": "対象者を現在の生活習慣から喫煙群と非喫煙群とに分け、喫煙に起因する将来の脳血管障害の発生を明らかにする疫学研究法はどれか。",
+   "choices": [
+    "横断研究",
+    "記述的研究",
+    "コホート研究",
+    "症例対照研究",
+    "無作為化比較試験"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "いまの喫煙の有無で2群に分け、将来の脳血管障害の発生を追いかけて比べるのはコホート研究。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "横断研究は、ある一時点で要因と病気の有無を同時に調べる。将来の発生は追わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述的研究は、病気の頻度や分布を人・場所・時間ごとに記述して、原因の仮説を立てる段階の研究。2群を追跡して比べるものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "要因を持つ群と持たない群を追跡し、病気の発生や死亡の割合を比べる方法。問題文のとおり。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "病気のある群と無い群を先に選び、過去にさかのぼって要因を比べる。出発点が逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "研究者が介入を無作為に割り付ける介入研究。本問は本人の今の生活習慣で分けて観察しており、割り付けていない。"
+     }
+    ],
+    "key_points": [
+     "コホート研究：要因の有無 → 将来の発生を追う。",
+     "症例対照研究：病気の有無 → 過去の要因をさかのぼる。",
+     "介入（割り付け）があるかで、観察研究と介入研究を分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "相対危険と寄与危険",
+     "note": "コホート研究では発生の割合を直接比べられる。相対危険は要因との結びつきの強さをみる指標、寄与危険は要因を除くとどれだけ減らせそうかを考える指標で、公衆衛生の対策に役立つ。",
+     "reference": "日本疫学会 疫学用語の基礎知識「コホート研究」https://jeaweb.jp/glossary/glossary006.html"
+    },
+    {
+     "topic": "症例対照研究とオッズ比",
+     "note": "患者群と対照群で、過去に要因にさらされた割合を比べる。病気がまれで、集めた症例と対照が母集団を代表している場合、オッズ比は相対危険の近似値とみなせる。",
+     "reference": "日本疫学会 疫学用語の基礎知識「症例対照研究」https://jeaweb.jp/glossary/glossary005.html"
+    },
+    {
+     "topic": "介入研究",
+     "note": "観察で関連が推定された要因に、研究者が手を加え（除く・与える）、集団を追跡して病気の増減を確かめる方法。観察するだけの分析疫学とはここが違う。",
+     "reference": "日本疫学会 疫学用語の基礎知識「介入研究」https://jeaweb.jp/glossary/glossary007.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A023",
+     "title": "第52回PT国試 午前第23問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jeaweb.jp/glossary/glossary002.html",
+     "title": "疫学用語の基礎知識「記述疫学」（日本疫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://jeaweb.jp/glossary/glossary004.html",
+     "title": "疫学用語の基礎知識「横断研究と生態学的研究」（日本疫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://jeaweb.jp/glossary/glossary005.html",
+     "title": "疫学用語の基礎知識「症例対照研究」（日本疫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://jeaweb.jp/glossary/glossary006.html",
+     "title": "疫学用語の基礎知識「コホート研究」（日本疫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://jeaweb.jp/glossary/glossary007.html",
+     "title": "疫学用語の基礎知識「介入研究」（日本疫学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「群に分ける」だけで無作為化比較試験を選ばないこと。分けたのは研究者ではなく、もともとの生活習慣。",
+   "memory_tip": "まず「何で分けたか」を見る。要因で分ければコホート、病気で分ければ症例対照。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "生化学／解糖系とクエン酸回路"
+   ],
+   "stem": "嫌気的代謝の過程で生成される物質はどれか。",
+   "choices": [
+    "クエン酸",
+    "コハク酸",
+    "フマル酸",
+    "ピルビン酸",
+    "αケトグルタル酸"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "酸素を使わない代謝は解糖系で、グルコースはピルビン酸まで分解される。ほかの4つはミトコンドリアのクエン酸回路の物質なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "クエン酸はクエン酸回路の物質。アセチルCoAとオキサロ酢酸からできる。回路は酸素を使う代謝（好気的代謝）の一部。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コハク酸はクエン酸回路の途中の物質で、好気的代謝でできる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "フマル酸はクエン酸回路でコハク酸の次にできる物質で、好気的代謝に含まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "解糖系でグルコースからできる。酸素が足りない条件では、ここから乳酸になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "αケトグルタル酸はクエン酸回路の途中の物質で、好気的代謝でできる。"
+     }
+    ],
+    "key_points": [
+     "解糖系：細胞質で、酸素を使わずにグルコース→ピルビン酸。",
+     "クエン酸回路・電子伝達系：ミトコンドリアで、好気的代謝。",
+     "ピルビン酸は、乳酸になるか、アセチルCoAになって回路に入る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "乳酸は酸素不足だけでできるのではない",
+     "note": "乳酸は、十分に酸素がある状態でも作られ、ほかの細胞や臓器でエネルギー源や糖新生の材料として使われる。「乳酸＝酸素不足の老廃物」という理解は古いとされる。国試では「嫌気的代謝の産物」として問われることがある。",
+     "reference": "Brooks GA. Redox Biol 2020（要約のみ確認）https://doi.org/10.1016/j.redox.2020.101454"
+    },
+    {
+     "topic": "解糖はATPが少ないが重要",
+     "note": "解糖で得られるATPは、そのあとのピルビン酸の酸化的代謝よりずっと少ない。それでも、脳が短く強く活動するときには、酸化的代謝より解糖が大きく増えることが知られている。",
+     "reference": "Hertz L, Chen Y. Front Integr Neurosci 2017（要約のみ確認）https://doi.org/10.3389/fnint.2017.00018"
+    },
+    {
+     "topic": "クエン酸回路の順番",
+     "note": "アセチルCoAがオキサロ酢酸と結びつき、クエン酸→イソクエン酸→αケトグルタル酸→スクシニルCoA→コハク酸→フマル酸→リンゴ酸→オキサロ酢酸と一周する。順番を一度書いておくと、消去法に使える。",
+     "reference": "第52回PT国試 午前21～25の解説 https://asitahe.com/52rigaku21-25national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A024",
+     "title": "第52回PT国試 午前第24問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.redox.2020.101454",
+     "title": "Lactate as a fulcrum of metabolism (2020)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fnint.2017.00018",
+     "title": "Integration between glycolysis and glutamate-glutamine cycle flux (2017)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "ピルビン酸は酸素がある条件でもできる。「嫌気的な過程（解糖系）でできるもの」を選ぶと考える。",
+   "memory_tip": "クエン酸回路の仲間4つをまとめて消すと、残りがピルビン酸。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "老年学／フレイル",
+    "内科学／サルコペニア"
+   ],
+   "stem": "フレイルの説明で正しいのはどれか。",
+   "choices": [
+    "サルコペニアと関連がある。",
+    "体重は増加している者が多い。",
+    "虚弱高齢者とは区別される病態を有する。",
+    "地域在住高齢者での該当者は2％程度である。",
+    "精神的な活力の低下は判断の要素に含まれない。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "フレイルは、加齢で予備の力が減り、要介護などになりやすくなった状態。筋肉の量や力が落ちるサルコペニアはその原因の一つなので、1が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "サルコペニアはフレイルの原因の一つ。筋肉が減ると活動量や食事量が落ち、悪循環になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "増加ではなく減少。意図しない体重減少は、代表的な判定項目（Friedの基準）の一つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "区別しない。フレイル（Frailty）は以前「虚弱」と訳されていた言葉。日本老年医学会は、元に戻れる可能性や多面性が伝わるように「フレイル」という呼び方にした。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "2%より多い。日本の地域在住高齢者では、研究をまとめた値が7.4%、5104人の調査で11.3%と報告されている。基準や対象で幅がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "含まれる。判定項目には疲労感があり、フレイルは認知機能の低下やうつなどの精神・心理面も含む考え方。"
+     }
+    ],
+    "key_points": [
+     "フレイルは健常と要介護の中間で、対応により戻れる可能性がある。",
+     "Friedの5項目：体重減少、疲労感、筋力（握力）低下、歩行速度低下、身体活動低下。3つ以上でフレイル、1〜2つでプレフレイル。",
+     "身体面だけでなく、精神・心理面、社会面も含む。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "フレイルの3つの側面",
+     "note": "筋力低下で転びやすくなるといった身体の問題だけでなく、認知機能の低下やうつなどの精神・心理の問題、独居や経済的な困りごとなどの社会の問題も含む。早く気づいて対応すれば、健常な状態に戻れる可能性がある。",
+     "reference": "日本老年医学会「フレイルに関するステートメント」2014 https://jpn-geriat-soc.or.jp/info/topics/pdf/20140513_01_01.pdf"
+    },
+    {
+     "topic": "年齢別の割合",
+     "note": "日本の研究をまとめた解析では、フレイルは65〜69歳1.9%、70〜74歳3.8%、75〜79歳10.0%、80〜84歳20.4%、85歳以上35.1%と、年齢とともに増える。プレフレイルは全体で48.1%だった。",
+     "reference": "Kojima G et al. J Epidemiol 2017（要約のみ確認）https://doi.org/10.1016/j.je.2016.09.008"
+    },
+    {
+     "topic": "フレイルサイクル",
+     "note": "サルコペニアで筋肉が減ると基礎代謝が下がり、消費エネルギーと食欲が減って低栄養になる。すると筋力や身体機能がさらに落ちる。この悪循環を、運動と栄養などで断つことが大切とされる。",
+     "reference": "健康長寿ネット「フレイルの原因」https://www.tyojyu.or.jp/net/byouki/frailty/genin.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku21-25national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A025",
+     "title": "第52回PT国試 午前第25問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jpn-geriat-soc.or.jp/info/topics/pdf/20140513_01_01.pdf",
+     "title": "フレイルに関する日本老年医学会からのステートメント（2014）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/about.html",
+     "title": "健康長寿ネット「フレイルとは」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/genin.html",
+     "title": "健康長寿ネット「フレイルの原因」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/56.3.m146",
+     "title": "Frailty in older adults: evidence for a phenotype (2001)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.je.2016.09.008",
+     "title": "Prevalence of frailty in Japan: systematic review and meta-analysis (2017)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jamda.2013.03.010",
+     "title": "Combined prevalence of frailty and MCI in elderly Japanese (2013)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "該当者の割合は年齢で大きく違う。2%は65〜69歳の値（1.9%）に近いが、地域在住高齢者全体ではもっと多い。",
+   "memory_tip": "「やせる・疲れる・弱る・遅い・動かない」の5つで整理する。"
+  }
+ ]
+}

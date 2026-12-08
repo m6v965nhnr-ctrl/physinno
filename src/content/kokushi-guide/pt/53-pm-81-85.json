@@ -1,0 +1,596 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／心理療法",
+    "精神医学／精神療法"
+   ],
+   "stem": "無意識的な葛藤を洞察して精神症状を和らげようとするのはどれか。",
+   "choices": [
+    "催眠療法",
+    "行動療法",
+    "芸術療法",
+    "自律訓練法",
+    "精神分析療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の精神分析療法。無意識に抑え込まれた葛藤を本人が気づく（洞察する）ことで、症状を和らげようとする方法である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "催眠療法は、催眠状態で暗示が入りやすくなる性質を利用する方法。洞察を促す使い方もあるとされるが、中心は暗示で、「無意識の葛藤の洞察」を柱にする方法といえば精神分析療法である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "行動療法は学習理論（条件づけ）に基づき、観察できる行動を変える方法。無意識の葛藤は扱わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "芸術療法は、絵画などの表現活動を治療の手段にする方法。目的に洞察が挙げられることもあるが、特徴は表現活動を使う点にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自律訓練法は、シュルツが体系化した自己暗示による心身の訓練法。緊張や不安の軽減をねらうもので、葛藤の洞察が目的ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "精神分析療法はフロイトに始まり、自由連想などで無意識の葛藤を意識化し、洞察を通して症状の改善をめざす。"
+     }
+    ],
+    "key_points": [
+     "「無意識・葛藤・洞察」がそろえば精神分析療法。",
+     "行動療法は「学習理論で行動を変える」。",
+     "自律訓練法は「自己暗示でリラックス」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "精神分析療法の技法",
+     "note": "心に浮かんだことをそのまま話す自由連想が代表的な技法。過去の重要な人への感情を治療者に向ける「転移」や、治療の進展を無意識に拒む「抵抗」を解釈していく。",
+     "reference": "Wikipedia「精神分析療法」 https://ja.wikipedia.org/wiki/精神分析療法"
+    },
+    {
+     "topic": "行動療法の主な技法",
+     "note": "不安の対象に段階的に慣らす系統的脱感作、曝露法、望ましい行動に代用貨幣を与えるトークンエコノミー、手本を見せるモデリングなどがある。現在は認知療法と合わせた認知行動療法として使われることが多い。",
+     "reference": "Wikipedia「行動療法」 https://ja.wikipedia.org/wiki/行動療法"
+    },
+    {
+     "topic": "自律訓練法",
+     "note": "1932年にドイツの神経科医シュルツが体系化した。催眠中に報告される手足の温かさなどの感覚を、自己暗示で生じさせるという考えから生まれた。表記は「自立」ではなく「自律」。",
+     "reference": "日本自律訓練学会 https://www.jsoat.jp/contents/aboutat"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku81-85national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後81〜85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B081",
+     "title": "第53回PT国試 午後第81問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=981",
+     "title": "第53回理学療法士国家試験 午後81（理学療法士の勉強サイト pt-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/精神分析療法",
+     "title": "精神分析療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/行動療法",
+     "title": "行動療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/芸術療法",
+     "title": "芸術療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/催眠療法",
+     "title": "催眠療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jsoat.jp/contents/aboutat",
+     "title": "自律訓練法について（日本自律訓練学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "催眠療法や芸術療法でも洞察が話題になることはある。問題文の「無意識的な葛藤を洞察して」にいちばん当てはまる方法を選ぶ。",
+   "memory_tip": "何を変える・使う治療かで分ける。精神分析は無意識、行動療法は行動、自律訓練法は体の緊張。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "神経内科学／失語症",
+    "高次脳機能障害／失語の分類"
+   ],
+   "stem": "失語症分類と特徴の組合せで正しいのはどれか。（表の列：失語症／流暢性／理解）",
+   "choices": [
+    "Broca失語／非流暢／軽〜中等度の障害",
+    "Wernicke失語／流暢／良好",
+    "健忘失語／非流暢／良好",
+    "超皮質性運動失語／流暢／重度の障害",
+    "伝導失語／非流暢／中等〜重度の障害"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。Broca失語は発話が非流暢で、理解は発話に比べて保たれる（軽〜中等度の障害）。ほかの選択肢は、流暢性か理解の少なくとも一方が逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Broca失語は、努力が必要でたどたどしい非流暢な発話が特徴。理解は比較的保たれる。資料により「良好」「軽度の障害」など表現が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Wernicke失語は流暢だが、理解は強く障害される。「良好」が誤り。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "健忘失語は流暢で理解は良好。主な症状は言葉が出てこないこと（喚語困難）。「非流暢」が誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "超皮質性運動失語は非流暢で、理解は比較的良好、復唱が保たれる。「流暢」も「重度の障害」も誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "伝導失語は流暢で理解は比較的良好、復唱の障害が目立つ。「非流暢」も「中等〜重度の障害」も誤り。"
+     }
+    ],
+    "key_points": [
+     "非流暢：Broca、超皮質性運動、全失語。",
+     "理解が悪い：Wernicke、超皮質性感覚、全失語。",
+     "超皮質性の失語は復唱が保たれる。",
+     "伝導失語は復唱が苦手、健忘失語は呼称が苦手。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "復唱で見分ける",
+     "note": "Broca、Wernicke、伝導、全失語は復唱が障害される。超皮質性運動失語、超皮質性感覚失語、健忘失語は復唱が保たれる。国試では、流暢性と理解が同じ型を復唱で区別させることが多い。",
+     "reference": "MSD Manual Professional “Aphasia” https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "病変の場所",
+     "note": "Broca失語はBroca野を含む前頭葉から頭頂葉、Wernicke失語はWernicke野を含む側頭頭頂葉の病変で起こる。超皮質性の失語は、これらの言語野を外した周囲の病変で起こる。いずれも多くは左半球。",
+     "reference": "MSDマニュアル プロフェッショナル版「失語」 https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E8%91%89%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%8A%E3%82%88%E3%81%B3%E6%A9%9F%E8%83%BD%E9%9A%9C%E5%AE%B3/%E5%A4%B1%E8%AA%9E"
+    },
+    {
+     "topic": "超皮質性運動失語",
+     "note": "自分からの発話が乏しい一方で、長い文でも復唱できるのが目印。左の前大脳動脈領域の脳梗塞などで起こることがある。",
+     "reference": "Wikipedia “Transcortical motor aphasia” https://en.wikipedia.org/wiki/Transcortical_motor_aphasia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku81-85national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後81〜85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B082",
+     "title": "第53回PT国試 午後第82問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=982",
+     "title": "第53回理学療法士国家試験 午後82（理学療法士の勉強サイト pt-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSD Manual Professional Edition）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E8%91%89%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%8A%E3%82%88%E3%81%B3%E6%A9%9F%E8%83%BD%E9%9A%9C%E5%AE%B3/%E5%A4%B1%E8%AA%9E",
+     "title": "失語（MSDマニュアル プロフェッショナル版 日本語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/失語症",
+     "title": "失語症（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transcortical_motor_aphasia",
+     "title": "Transcortical motor aphasia（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Broca失語の理解は「まったく問題ない」わけではない。「軽〜中等度の障害」と書かれていても正しい組合せになる。",
+   "memory_tip": "流暢性、理解、復唱の順に3段階で分ける。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q82-1.webp"
+   ]
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "評価学／ADL評価（FIM）",
+    "リハビリテーション医学／FIM"
+   ],
+   "stem": "FIMで4点（最小介助）となるのはどれか。",
+   "choices": [
+    "アームスリングをつけてもらっている。",
+    "食器に残った食べ物をかき集めてもらう。",
+    "移乗時に介助者から軽く引き上げてもらう。",
+    "トイレットペーパーをあらかじめ折ってもらう。",
+    "シャワーを浴びる前にお湯の温度を調節してもらう。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。食べ物をかき集める動作は食事動作の一部で、そこだけを手伝ってもらい大部分を自分で行っているので4点になる。1・4・5は準備（5点）、3は持ち上げる介助（3点）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アームスリング（装具の扱い）をつけてもらうのは「準備」で、更衣（上半身）の他の部分が自立していれば5点。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "かき集める動作は食事の採点対象。ときどきの部分的な手伝いで、本人が75％以上行っていれば4点（最小介助）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "移乗で体を引き上げてもらう介助は、軽くても3点（中等度介助）。4点は、触れる程度の介助まで。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "使う前に紙を折っておいてもらうのは準備にあたり、5点（監視・準備）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "動作を始める前の湯温調節は準備にあたり、5点。"
+     }
+    ],
+    "key_points": [
+     "5点：監視・指示・準備（体の動作は手伝わない）。",
+     "4点：触れる程度の介助、本人が75％以上。",
+     "3点：本人が50％以上75％未満。移乗で軽く引き上げるのは3点。",
+     "装具をつけてもらうだけなら5点。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの7段階",
+     "note": "7点は完全自立、6点は時間がかかる・用具を使うなどの修正自立。5点は監視・準備、4点は最小介助（75％以上）、3点は中等度（50〜75％未満）、2点は最大（25〜50％未満）、1点は全介助（25％未満）。数字は主に運動項目の目安である。",
+     "reference": "島根県掲載「FIMによる評価マニュアル」 https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    },
+    {
+     "topic": "食事の採点範囲",
+     "note": "食事は、配膳された状態から、食べ物を口に運び、かんで飲み込むまでを評価する。配膳と下膳は含まない。肉を切る、ふたを開けるなどの手伝いは5点、食べ物を集める・口に運ぶなどの手伝いは4点以下になる。",
+     "reference": "同上 https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    },
+    {
+     "topic": "移乗の4点と3点",
+     "note": "米国の採点手引きでも、4点は触れる程度の介助、3点はそれを超える介助とされる。バランスを支えるために触れるだけなら4点、体を持ち上げる手伝いが要れば3点、大きく持ち上げる必要があれば2点と考える。",
+     "reference": "CMS IRF-PAI Training Manual https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku81-85national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後81〜85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B083",
+     "title": "第53回PT国試 午後第83問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=983",
+     "title": "第53回理学療法士国家試験 午後83（理学療法士の勉強サイト pt-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIMによる評価マニュアル（島根県）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf",
+     "title": "IRF-PAI Training Manual（米国CMS、2004年）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「軽く」引き上げる、という言葉につられて4点にしない。移乗では、体を持ち上げる力を借りた時点で3点と考える。",
+   "memory_tip": "始める前の用意なら5点、動作の途中で少し手を借りれば4点、持ち上げてもらえば3点。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "リハビリテーション医学／廃用症候群",
+    "生理学／安静臥床の影響"
+   ],
+   "stem": "廃用症候群によって低下しないのはどれか。",
+   "choices": [
+    "筋力",
+    "肺活量",
+    "心拍数",
+    "身体活動性",
+    "胃腸管運動"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の心拍数。安静臥床が続くと循環血液量と1回拍出量が減り、それを補うように心拍数はむしろ増える方向に変化する。ほかの4つは低下する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋力は低下する。特に姿勢の保持や歩行にかかわる抗重力筋で起こりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "呼吸筋の筋力低下や胸郭の動きの制限により、肺活量は低下する。数日の短い臥床では変化がなかったという研究もあるが、廃用症候群の症候としては低下とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "心拍数は低下せず、増加する方向に変化する。増え方は時期や測る条件で違いがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "不活動そのものが原因であり、身体活動性は低下する。活動が減るとさらに機能が落ちる悪循環になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腸のぜん動運動が低下し、便秘や食欲低下につながる。"
+     }
+    ],
+    "key_points": [
+     "廃用で心拍数は増える（1回拍出量の減少を補う）。",
+     "筋力・肺活量・腸の動き・活動性は低下する。",
+     "起立性低血圧と深部静脈血栓にも注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋力低下の速さ",
+     "note": "東京都の資料では、安静臥床のままだと初期に1日約1〜3％、週に10〜15％の割合で筋力が落ち、3〜5週間で約50％になるといわれる。維持には最大筋力の20〜30％の収縮を毎日数秒行うことが目安とされる。",
+     "reference": "東京都保健医療局「廃用症候群」 https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162"
+    },
+    {
+     "topic": "臥床と持久力",
+     "note": "臥床では最大酸素摂取量が下がる。最大運動時の心拍数は上がるが、1回拍出量と心拍出量の減少を補いきれないためである。血液量の減少が主な背景とされる。",
+     "reference": "Convertino VA. Med Sci Sports Exerc 1997（要約のみ確認） https://doi.org/10.1097/00005768-199702000-00005"
+    },
+    {
+     "topic": "そのほかの症候",
+     "note": "骨萎縮、関節拘縮、起立性低血圧、静脈血栓、沈下性肺炎、尿路結石・尿路感染、抑うつやせん妄など、全身に及ぶ。予防には早くから活動量を保つことが大切とされる。",
+     "reference": "東京都保健医療局「廃用症候群」 https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku81-85national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後81〜85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B084",
+     "title": "第53回PT国試 午後第84問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=984",
+     "title": "第53回理学療法士国家試験 午後84（理学療法士の勉強サイト pt-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/siryou162",
+     "title": "廃用症候群（東京都保健医療局）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8324411/",
+     "title": "Dittmer DK, Teasell R. Complications of immobilization and bed rest. Part 1. Can Fam Physician 1993",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00005768-199702000-00005",
+     "title": "Convertino VA. Cardiovascular consequences of bed rest. 1997",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1475-097X.2012.01155.x",
+     "title": "Guo Y, et al. Lung function during head-down bed rest. 2013",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「廃用＝何でも下がる」と考えない。心拍数、尿中カルシウム、血栓のできやすさなどは増える。",
+   "memory_tip": "心臓は1回に送る量が減るので、回数で補う。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "小児／発達の評価",
+    "臨床心理学／知能検査"
+   ],
+   "stem": "知能検査はどれか。",
+   "choices": [
+    "ADHD-RS〈attention deficit hyperactivity disorder rating scale〉",
+    "CARS〈childhood autism rating scale〉",
+    "JDDST-R〈改訂日本版デンバー式発達スクリーニング検査〉",
+    "PEP-3〈psychoeducational profile-3rd edition〉",
+    "WISC-Ⅲ"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5のWISC-Ⅲ。ウェクスラー式の児童用知能検査である。ほかは、ADHDや自閉症の評価、発達のスクリーニングに使う検査で、知能検査ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ADHD-RSは、不注意や多動・衝動性の症状の程度を、家族や教師の情報から評価する尺度。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "CARSは小児自閉症の評定尺度。15項目の行動観察から自閉症の程度をみる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "JDDST-Rは、6歳までの子どもの発達の遅れを早く見つけるためのスクリーニング検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PEP-3は、自閉スペクトラム症の子どもを対象に発達や行動の特徴を評価し、教育・支援の計画に役立てる検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "WISC-Ⅲは児童用の知能検査で、全検査IQ、言語性IQ、動作性IQなどを算出する。出題当時の版で、現在はより新しい版がある。"
+     }
+    ],
+    "key_points": [
+     "ウェクスラー式：WPPSI（幼児）、WISC（児童）、WAIS（成人）。",
+     "田中ビネーも知能検査。",
+     "デンバー式は発達検査、CARSは自閉症、ADHD-RSはADHDの尺度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WISCの版と対象",
+     "note": "WISC-ⅢとWISC-Ⅳの対象は5歳0か月〜16歳11か月。日本版WISC-Vも同じ年齢で、全般的な知能のFSIQと、言語理解・視空間・流動性推理・ワーキングメモリー・処理速度の5つの主要指標をもつ。",
+     "reference": "岡山大学の検査一覧 https://www.okayama-u.ac.jp/user/cneuro/download/NeuropsychologicalTests.pdf、日本文化科学社 https://www.nichibun.co.jp/kensa/detail/wisc5.html"
+    },
+    {
+     "topic": "ほかの知能検査",
+     "note": "田中ビネーVは2歳から成人が対象で、IQと精神年齢を出す。K-ABCは認知処理と習得度を分けて評価する。コース立方体組み合わせテストは、積み木を使う検査である。",
+     "reference": "岡山大学の検査一覧 https://www.okayama-u.ac.jp/user/cneuro/download/NeuropsychologicalTests.pdf"
+    },
+    {
+     "topic": "ADHDの評価尺度の使い方",
+     "note": "ADHD-RSなどの尺度は、家庭と学校など複数の場面での症状を整理するのに使う。ほかの発達や行動の問題と区別しきれないことがあり、尺度だけで診断はしない。",
+     "reference": "MSD Manual Professional “ADHD” https://www.msdmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku81-85national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後81〜85（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B085",
+     "title": "第53回PT国試 午後第85問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=985",
+     "title": "第53回理学療法士国家試験 午後85（理学療法士の勉強サイト pt-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.okayama-u.ac.jp/user/cneuro/download/NeuropsychologicalTests.pdf",
+     "title": "主な発達検査・知能検査（岡山大学）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/kensa/detail/wisc5.html",
+     "title": "WISC-V知能検査（日本文化科学社）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/learning-and-developmental-disorders/attention-deficit-hyperactivity-disorder-adhd",
+     "title": "Attention-Deficit/Hyperactivity Disorder（MSD Manual Professional Edition）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Childhood_Autism_Rating_Scale",
+     "title": "Childhood Autism Rating Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BA%E9%81%94%E6%A4%9C%E6%9F%BB",
+     "title": "発達検査（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1007/s10803-018-3827-z",
+     "title": "Yu L, et al. Validation of the Simplified Chinese PEP-3. 2019",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「発達の検査」と「知能検査」は別。PEP-3やデンバー式を知能検査にしない。",
+   "memory_tip": "Wの付くウェクスラー式は知能検査。WISCの最後のCはChildren（児童）。"
+  }
+ ]
+}

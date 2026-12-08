@@ -1,0 +1,504 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "臨床医学／泌尿器（尿失禁）",
+    "理学療法／骨盤底筋トレーニング"
+   ],
+   "stem": "腹圧性尿失禁で正しいのはどれか。",
+   "choices": [
+    "痩身に多い。",
+    "男性に多い。",
+    "膀胱の収縮を伴う。",
+    "持続的に失禁が生じる。",
+    "骨盤底筋体操は有効である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "腹圧性尿失禁は、せき・くしゃみ・重い物を持つなどで急にお腹の圧が上がった瞬間に、尿道を閉じる力が負けて漏れるタイプ。骨盤底の筋が弱っていることが背景にあるので、骨盤底筋体操で尿道を締める力を高めるのが治療の基本。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "やせている人ではなく、肥満の人に多い。お腹の中身が膀胱を上から押すため症状が強くなりやすく、減量で軽くなることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "女性に多い。妊娠・経腟分娩・加齢などで骨盤底が弱まることが関係する。男性では前立腺全摘除術のあとなどに起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腹圧性では膀胱は収縮しない。お腹の圧が尿道を閉じる力を上回って漏れる。膀胱が勝手に収縮して漏れるのは切迫性尿失禁。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腹圧がかかったときだけ漏れる。持続的にだらだら漏れるのは、膀胱が空にならずにあふれる溢流性尿失禁の特徴（前立腺肥大症・神経因性膀胱など）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "骨盤底筋を意識して締める練習（Kegel体操）で尿道を閉じる力が高まり、腹圧性尿失禁にとくに有効とされる。"
+     }
+    ],
+    "key_points": [
+     "腹圧性＝腹圧が上がった瞬間に漏れる。膀胱は収縮しない。女性・肥満・経産婦に多い。",
+     "切迫性＝膀胱の不随意収縮で、強い尿意のすぐあとに漏れる。",
+     "溢流性＝膀胱が空にならず、あふれて持続的に漏れる（男性に多い型）。",
+     "腹圧性の保存療法の柱は骨盤底筋体操と（肥満があれば）減量。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿失禁の主な型の見分け方",
+     "note": "腹圧性はせき・くしゃみ・持ち上げで少量〜中等量が漏れる。切迫性は我慢できない尿意の直後に中等量〜大量が漏れ、膀胱（排尿筋）の不随意収縮が原因。溢流性は出口の閉塞や排尿筋の働きの低下で膀胱が空にならず、少量ずつ持続的に漏れる。混合性（腹圧性＋切迫性）もある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    },
+    {
+     "topic": "骨盤底筋体操（Kegel体操）",
+     "note": "肛門・腟・尿道のまわりを締める骨盤底筋を、意識して繰り返し収縮させる練習。腹圧性尿失禁にとくに効果が出やすく、資料では8週間の練習で腹圧性尿失禁の女性の70%に改善がみられた研究が紹介されている。正しい筋を使えているかの確認が大切。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    },
+    {
+     "topic": "腹圧性尿失禁の危険因子",
+     "note": "複数回の経腟分娩による骨盤底や骨盤内の筋膜の弱化、肥満、子宮摘出などの骨盤手術、加齢による変化が挙げられる。男性では前立腺全摘除術後に起こることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku41-45national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A041",
+     "title": "第58回PT国試 午前第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults",
+     "title": "Urinary Incontinence in Adults（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「膀胱の収縮を伴う」は切迫性、「持続的に漏れる」は溢流性の特徴。型ごとの特徴を入れ替えて出してくる。",
+   "memory_tip": "型の名前が原因を表す、と考える。腹圧性＝お腹の圧、切迫性＝膀胱の急な収縮（尿意が切迫）、溢流性＝あふれる。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "摂食嚥下／嚥下訓練の手技",
+    "摂食嚥下／咽頭残留と姿勢調整"
+   ],
+   "stem": "摂食嚥下障害の病態と手技の組合せで正しいのはどれか。",
+   "choices": [
+    "鼻咽腔の閉鎖不全Shaker（シャキア）法",
+    "梨状窩の食物残留うなずき嚥下",
+    "喉頭蓋谷の食物残留横向き嚥下",
+    "食道入口部の開大不全Mendelsohn手技",
+    "舌骨上筋群の筋力低下輪状咽頭筋バルーン拡張法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Mendelsohn（メンデルソン）手技は、飲み込んでのどぼとけが一番上がったところで数秒止めておく方法。喉頭が上がっている時間が延びるぶん、食道入口部が開いている時間も延びるので、食道入口部の開大不全に用いる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Shaker法（頭部挙上訓練）は舌骨上筋群を鍛えて喉頭を前上方へ引き上げ、食道入口部を開きやすくする訓練。鼻咽腔閉鎖不全（鼻への逆流）に用いられるのはブローイング訓練など。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "梨状窩の残留には、横向き嚥下（頸部回旋）が用いられる。首を回した側の梨状窩が狭くなり、反対側が広がることを利用する。うなずき嚥下は喉頭蓋谷の残留に用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "喉頭蓋谷（舌の付け根と喉頭蓋の間のくぼみ）の残留には、うなずき嚥下や顎を引いた姿勢での嚥下が用いられる。横向き嚥下は梨状窩の残留や、咽頭機能の左右差に用いる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Mendelsohn手技は舌骨・喉頭の挙上を大きく長く保ち、食道入口部の開大時間を延ばす。対象は喉頭挙上不全や食道入口部開大不全などで咽頭残留がある人。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "輪状咽頭筋バルーン拡張法は、開かない食道入口部（上部食道括約筋）を風船で機械的に広げる方法で、筋力をつける訓練ではない。舌骨上筋群の筋力低下にはShaker法などを用いる。"
+     }
+    ],
+    "key_points": [
+     "食道入口部の開大不全 → Mendelsohn手技・Shaker法・バルーン拡張法（いずれも入口部を開く方向の手技）。",
+     "梨状窩の残留 → 横向き嚥下（頸部回旋）。喉頭蓋谷の残留 → うなずき嚥下・顎引き嚥下。",
+     "舌骨上筋群の筋力低下 → Shaker法（頭部挙上訓練）。",
+     "鼻咽腔閉鎖不全 → ブローイング訓練など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸部回旋（横向き嚥下）の2つの使い方",
+     "note": "首を回すと、回した側の梨状窩が狭くなり、反対側が広がって食道入口部の圧も下がる。飲む前から機能の悪い側へ回して食塊を良い側へ通す方法と、飲んだあとに梨状窩の残留を除くために残留していない側へ回して空嚥下する方法がある。首の病気がある人ではめまいなどに注意する。",
+     "reference": "日本摂食嚥下リハビリテーション学会 医療検討委員会「訓練法のまとめ（2014版）」日摂食嚥下リハ会誌18(1):55-89 https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf"
+    },
+    {
+     "topic": "頭部挙上訓練（Shaker法）",
+     "note": "あお向けで肩を床につけたまま、つま先が見えるまで頭を上げる。原法は1分保持・1分休みを3回と、頭の上げ下げ30回を1日3回、6週間。舌骨上筋群を鍛えて喉頭の前上方への動きを良くし、食道入口部の開大を図る。日本の患者には負荷が強すぎることがあり、負荷を減らした方法も提案されている。",
+     "reference": "日本摂食嚥下リハビリテーション学会「訓練法のまとめ（2014版）」https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf"
+    },
+    {
+     "topic": "バルーン法（バルーン拡張法）",
+     "note": "バルーンカテーテルで主に食道入口部を機械的に広げ、食塊の通過を良くする方法。対象はWallenberg症候群、多発性筋炎、輪状咽頭嚥下障害、頭頸部がん術後などで上部食道括約筋が開かない人。嚥下造影で通過障害があり、代償法の効果が低いと確認してから行う。",
+     "reference": "日本摂食嚥下リハビリテーション学会「訓練法のまとめ（2014版）」https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku41-45national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A042",
+     "title": "第58回PT国試 午前第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/18-1-p55-89.pdf",
+     "title": "訓練法のまとめ（2014版）（日本摂食嚥下リハビリテーション学会 医療検討委員会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "Shaker法もバルーン拡張法も「食道入口部」に関わる手技なので、病態だけ見て選ぶと迷う。組合せ問題なので、左右両方が正しいペアかを1つずつ確かめる。梨状窩と喉頭蓋谷の対応を入れ替えた選択肢（2と3）は定番のひっかけ。",
+   "memory_tip": "残留の場所で分ける。上のくぼみ（喉頭蓋谷）は首を前に曲げて押し出す、左右のくぼみ（梨状窩）は首を横に回して片側を閉じる、と位置と動きの向きをそろえて覚える。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "整形外科学／アキレス腱障害",
+    "スポーツ障害／足底板"
+   ],
+   "stem": "アキレス腱周囲炎で正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "手術療法が第一選択となる。",
+    "成人よりも小児で多くみられる。",
+    "Thompsonテストが陽性となる。",
+    "つま先部を高くした足底板が有効である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "アキレス腱周囲炎は、走る・跳ぶ動作の繰り返しによる使いすぎで、腱のまわりに炎症が起こる障害。成人の運動愛好者・競技者に多く、男性に多いとされる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ランニングやジャンプを繰り返す成人のスポーツ愛好者・競技者に多く、その層に男性が多いことが背景とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "使いすぎによる障害なので、第一選択は保存療法（負荷の調整、アイシング、ストレッチ、足底板、運動療法など）。手術は保存療法で治らない難治例で検討される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小児より成人に多い。小児のかかとの痛みで多いのは、骨の成長部に起こる踵骨骨端症（Sever病）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thompsonテスト（うつ伏せでふくらはぎをつまむと足が底屈するかをみる）は、アキレス腱の完全断裂で陽性になる。周囲炎では腱がつながっているので陰性。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "つま先を高くすると足関節が背屈して腱が引き伸ばされ、負担が増える。有効なのは、かかとを高くした足底板（ヒールリフト）で、腱の緊張をゆるめる。"
+     }
+    ],
+    "key_points": [
+     "アキレス腱周囲炎＝使いすぎによる障害。成人の走る競技者に多く、男性に多い。",
+     "治療の第一選択は保存療法。かかとを上げる足底板で腱の張力を減らす。",
+     "Thompsonテスト陽性＝アキレス腱の完全断裂。周囲炎では陰性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Thompsonテスト",
+     "note": "うつ伏せで足首をベッドの端から出し、ふくらはぎをつまむ。正常なら足が底屈する。底屈が起こらなければ陽性で、アキレス腱の完全断裂を示す。部分断裂では正常に近い結果になり見逃されることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Achilles Tendinopathy」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    },
+    {
+     "topic": "アキレス腱障害の保存療法",
+     "note": "上り坂・下り坂のランニングを避けるなど活動量を調整し、アイシング、やさしいふくらはぎのストレッチを行う。靴の中に一時的にかかとを上げる中敷きを入れると腱の張力が減る。症状が長引く場合は、遠心性収縮を中心としたふくらはぎの負荷運動を数か月かけて行う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Achilles Tendinopathy」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    },
+    {
+     "topic": "小児のかかとの痛み（踵骨骨端症）",
+     "note": "成長期の子どもでは、アキレス腱が付く踵骨の成長部分に負担がかかり、かかとが痛む踵骨骨端症（Sever病）が多い。成人のアキレス腱周囲炎と区別して覚える。",
+     "reference": "PTカコモン（st-toolbox）第58回午前第43問の解説 https://st-toolbox.com/pt-kakomon/q/58-A043（国試解説サイトの記載。教科書での確認は未実施）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku41-45national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A043",
+     "title": "第58回PT国試 午前第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy",
+     "title": "Achilles Tendinopathy（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「つま先を高く」と「かかとを高く」は逆の効果になる。足底板の問題は、その工夫で足関節が背屈するのか底屈するのか、腱が伸びるのかゆるむのかで判断する。",
+   "memory_tip": "アキレス腱は背屈で引き伸ばされる。腱を休ませたいときは、かかとを上げて底屈寄りにする、と覚える。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "生理学／酸塩基平衡",
+    "内科学／血液ガス"
+   ],
+   "stem": "呼吸性アシドーシスはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "呼吸性アシドーシスは、換気が足りずにCO2がたまり（PCO2上昇）、pHが下がる状態。表の3はpH 7.25と酸性に傾き、PCO2が55 mmHgと上がっているので当てはまる。HCO3－が30とやや高いのは腎臓による代償。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "pH 7.30で酸性だが、PCO2は25と低い。原因はHCO3－の低下（15）で、代謝性アシドーシス。PCO2の低下は呼吸で酸を吐き出そうとする代償と読む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "pH 7.40は正常範囲で、アシドーシスではない。PCO2もHCO3－も低いのにpHが正常なのは、代償だけではpHが完全には戻らないことから、2つの異常（代謝性アシドーシスと呼吸性アルカローシス）が重なった状態と考えられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "pHが低く（酸性）、PCO2が上がっている。pHを下げる向きに動いているのがPCO2なので、CO2の蓄積による呼吸性アシドーシス。HCO3－の上昇は腎臓の代償で、pHは戻りきっていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PCO2は40で正常範囲。CO2がたまっていないので呼吸性アシドーシスではない。HCO3－が30と高い（アルカリ側の変化）のにpHは正常下限の7.35で、単一の異常としてはきれいに説明できない値である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "pH 7.45はアルカリ側の上限で、HCO3－が35と高い。HCO3－の上昇が主体の代謝性アルカローシスで、PCO2の軽い上昇は呼吸による代償。"
+     }
+    ],
+    "key_points": [
+     "まずpHで酸性（7.35未満）かアルカリ性（7.45超）かを見る。",
+     "次に、PCO2とHCO3－のどちらがpHの変化を説明する向きに動いているかを見る。PCO2が上がるとpHは下がり、HCO3－が上がるとpHは上がる。",
+     "呼吸性アシドーシス＝pH低下＋PCO2上昇。慢性ではHCO3－が上がって代償する。",
+     "代償はpHを完全には正常に戻さない。pHが正常なのに両方とも異常なら、混合性の異常を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "血液ガスの基準値と4つの単純な酸塩基異常",
+     "note": "pHの基準は7.35〜7.45。代謝性アシドーシスはHCO3－低下、代謝性アルカローシスはHCO3－上昇、呼吸性アシドーシスはPCO2上昇、呼吸性アルカローシスはPCO2低下が一次変化。PCO2の基準は40 mmHg前後、HCO3－は24 mEq/L前後と覚えるとよい（資料により範囲の示し方が少し違う）。",
+     "reference": "MSDマニュアル プロフェッショナル版「Acid-Base Disorders」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders"
+    },
+    {
+     "topic": "呼吸性アシドーシスの代償と原因",
+     "note": "PCO2が10 mmHg上がるごとに、HCO3－は急性で1〜2 mEq/L、慢性（数日かけて腎臓が代償）で3〜4 mEq/L上がる。原因は換気低下で、脳幹の障害や薬による呼吸抑制、神経筋疾患による呼吸筋の筋力低下（Guillain-Barré症候群など）、COPD・喘息などの肺の病気がある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Respiratory Acidosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-acidosis、「Acid-Base Disorders」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders"
+    },
+    {
+     "topic": "代謝性アシドーシスの呼吸性代償",
+     "note": "代謝性アシドーシスでは、呼吸を増やしてCO2を吐き出し、pHの低下を和らげる（PCO2が下がる）。予測式としてWintersの式（PCO2＝1.5×HCO3－＋8±2）がある。予測から大きく外れる場合は、別の呼吸性の異常が重なっていると考える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Acid-Base Disorders」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku41-45national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A044",
+     "title": "第58回PT国試 午前第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+     "title": "Acid-Base Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-acidosis",
+     "title": "Respiratory Acidosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "HCO3－だけを見て「高いからアルカローシス」と判断しないこと。3のようにHCO3－が高くても、それが代償なら主な異常は呼吸性アシドーシス。逆に1のようにPCO2が低くても、代償なら主な異常は代謝性。",
+   "memory_tip": "「pHと同じ方向に説明できるのが主犯、逆向きは代償」と考える。CO2は酸の仲間（増えると酸性）、HCO3－は塩基（増えるとアルカリ性）。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q44-1.webp"
+   ]
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "神経内科学／Guillain-Barré症候群",
+    "理学療法／神経筋疾患のリハビリテーション"
+   ],
+   "stem": "Guillain-Barré 症候群の治療で正しいのはどれか。",
+   "choices": [
+    "ステロイド投与が第一選択である。",
+    "筋力低下の進行期には関節可動域練習より筋力増強運動を優先する。",
+    "人工呼吸管理の場合、早期から胸郭ストレッチを行う。",
+    "筋力低下の進行が停止すれば、早期から漸増抵抗運動を開始する。",
+    "約半数が発症6か月後の歩行障害に長下肢装具を必要とする。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Guillain-Barré症候群で呼吸筋が麻痺して人工呼吸管理になると、胸郭が動かず硬くなり、無気肺や肺炎も起こしやすい。早期から胸郭ストレッチなどの呼吸理学療法で胸郭の柔らかさを保ち、人工呼吸器からの離脱に備える。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ステロイドの単独投与は効果が示されておらず、行わないとされる。治療の中心は免疫グロブリン大量静注療法（IVIg）と血漿浄化療法（血漿交換など）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋力低下が進んでいる時期に強い筋力運動をすると、かえって筋力が落ちる（過用性筋力低下）おそれがある。この時期は関節可動域練習・良肢位保持による拘縮予防と呼吸管理を優先する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "呼吸筋麻痺で胸郭が動かないと、胸郭や肺の柔らかさが落ちる。早期から胸郭ストレッチなどを行い、合併症の予防と人工呼吸器からの離脱に備える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "回復し始めの筋に強い抵抗をかけると過用性筋力低下を起こしやすい。進行が止まったあとも、低い負荷から回復に合わせて段階的に上げる。ガイドラインでも、回復期に筋力負荷の強すぎる訓練は避けるとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多くは自然に回復する経過をとり、半数が6か月後に長下肢装具を必要とするような経過ではない。大規模な比較試験でも、治療開始48週後に歩行に介助が必要だったのは2割弱。"
+     }
+    ],
+    "key_points": [
+     "治療の中心はIVIgまたは血漿浄化療法。ステロイド単独は行わない。",
+     "進行期は拘縮予防（関節可動域練習・良肢位）と呼吸管理を優先。強い筋力運動は過用性筋力低下を招く。",
+     "人工呼吸管理中も早期から呼吸理学療法（胸郭ストレッチなど）を行う。",
+     "回復期も低負荷から段階的に。多くは回復するが、長期のリハビリが必要な例もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Guillain-Barré症候群の免疫治療",
+     "note": "免疫調整療法として、血漿浄化療法（単純血漿交換・二重膜濾過・免疫吸着）と経静脈的免疫グロブリン療法（IVIg）が強く勧められる。副腎皮質ステロイドは、複数のランダム化比較試験の結果から単独では行わないとされる。IVIgは急性増悪期で歩行が難しい重症例に用いられる。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」治療の章 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_05.pdf"
+    },
+    {
+     "topic": "Guillain-Barré症候群のリハビリテーション",
+     "note": "ガイドラインでは、筋力低下が著しい例では関節拘縮の予防と良肢位を心がけ、回復期でも筋力負荷の強すぎる訓練は避けるとされる。プログラムは画一的なものではなく、作業療法・心理的支援・嚥下訓練なども含めた多面的な介入が大切で、1〜2年を超える長期の介入が機能予後を改善しうるとされる。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」CQ17-8 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_05.pdf"
+    },
+    {
+     "topic": "Guillain-Barré症候群の予後",
+     "note": "補助呼吸が必要になると生命予後・機能予後とも悪くなる。補助呼吸が必要なければ、発症6か月以上たつと、歩行器や支持があれば5 m歩けるレベル以上への回復が期待できる。大規模試験では、治療開始48週後も歩行に介助が必要だったのは約17〜20%。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」臨床的事項の章 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku41-45national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A045",
+     "title": "第58回PT国試 午前第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_05.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 治療（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 臨床的事項（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「進行が止まったら早期から漸増抵抗運動」は一見積極的で正しそうに見える。Guillain-Barré症候群では「過用性筋力低下」がキーワードで、負荷をかけすぎないことが原則。",
+   "memory_tip": "末梢神経が回復途中の筋は疲れやすく壊れやすい、と考える。だから進行期は「守る（拘縮予防・呼吸）」、回復期は「少しずつ」。"
+  }
+ ]
+}

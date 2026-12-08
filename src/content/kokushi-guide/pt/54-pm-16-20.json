@@ -1,0 +1,565 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "人間発達学／低出生体重児のポジショニング",
+    "小児／NICU・発達ケア"
+   ],
+   "stem": "NICUにおける低出生体重児の腹臥位での姿勢を図に示す。この児に対するポジショニングで適切な肢位はどれか。2つ選べ。",
+   "choices": [
+    "頸部伸展位",
+    "体幹伸展位",
+    "肩関節内旋位",
+    "肩甲骨挙上位",
+    "股関節内転位"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "低出生体重児は筋緊張が低く、重力に負けて手足が外に開き、首や体幹は反り返る（伸展する）方向に傾きやすい。ポジショニングの目的は、胎内に近い「曲げた姿勢（屈曲）」と「体の真ん中に手足を集める姿勢（正中位）」に整えること。選択肢のうち、外に開きやすい肩と股関節を内側へ寄せる3（肩関節内旋位）と5（股関節内転位）が適切で、正答は3・5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸部が伸展すると反り返りが強まり、手を口元へ持っていく動きもじゃまする。頸部は軽く曲げた位置から中間位に保つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "低出生体重児は体幹が伸展しやすい。伸展を助けてしまう姿勢は不適切で、体幹は軽く丸めた（屈曲）姿勢にする。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩が外転・外旋のままだと肩甲帯が後ろへ引かれた姿勢が定着しやすい。肩を内旋・内転方向へ寄せ、腕を体の前（正中）へ集めると、手を口元へ運ぶ動きがしやすくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲骨を挙上（肩をすくめる形）にするのは、目標と逆。肩甲帯は下げて前方へ出す（下制・前方突出）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "股関節は外転・外旋（カエルのような形）に開きやすく、放置すると外転・外旋の拘縮につながる。曲げた位置で内転方向へ寄せ、ロールなどで両側から囲む。"
+     }
+    ],
+    "key_points": [
+     "低出生体重児は筋緊張が低く、手足は外転・外旋、頸部・体幹は伸展しやすい。",
+     "ポジショニングの原則は、屈曲＋正中位。伸展・外転・外旋をほどく方向に整える。",
+     "腹臥位では、頸部は軽度屈曲〜中間位、肩甲帯は下制・前方突出、肩は内旋・内転方向、股関節は屈曲して外に開かない位置に保つ。",
+     "股関節の表現は出題によって「内転位」「内外転中間位」と違う（意味は、外転・外旋に開かないこと）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "巣（ネスト）を使ったポジショニングの効果",
+     "note": "NICUで、丸みのある囲い（ネスト）を使って姿勢を整える方法をまとめた2024年のシステマティックレビュー（12研究）がある。長く続けると屈曲姿勢をとりやすくなり、正中位が促され、総睡眠時間も増える傾向があった。副作用は報告されていない。ただし質が高い研究は半数ほどで、効果は傾向として捉える。",
+     "reference": "Pediatr Res 2024「Nest positioning on motor development, sleep patterns, weight gain in preterm infants: systematic review」 https://doi.org/10.1038/s41390-023-02972-w （要約のみ確認）"
+    },
+    {
+     "topic": "在胎30週未満の児で、ネストが姿勢と動きに与える影響",
+     "note": "在胎30週未満の児17人を、ネストあり・なしの仰向けで撮影して比べた研究。ネストありでは体を丸めた姿勢（半屈曲）が増え、体の正中を越える動きが増え、反り返る（過伸展）動きが減った。全身の自発運動の質そのものは変わらなかった。小規模の研究である。",
+     "reference": "Childs Nerv Syst 2015「Posture and movement in very preterm infants at term age in and outside the nest」 https://doi.org/10.1007/s00381-015-2905-1 （要約のみ確認）"
+    },
+    {
+     "topic": "同じ型の問題：第61回 午前問題11",
+     "note": "在胎30週の児の腹臥位で、適切なポジショニングを2つ選ぶ同型の問題。公式の正答は3・5で、選択肢は「肩甲帯前方突出位」と「股関節内外転中間位」。頭部伸展位・体幹伸展位・肩関節外転位は×。第54回の「肩関節内旋位・股関節内転位」と同じ方向（外に開く・反り返るのをほどく）の考え方で解ける。",
+     "reference": "第61回理学療法士国家試験 正答（厚生労働省） https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf、問題文と選択肢の確認は https://st-toolbox.com/pt-kakomon/q/61-A011"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku16-20national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B016",
+     "title": "第54回PT国試 午後第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A011",
+     "title": "第61回PT国試 午前第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41390-023-02972-w",
+     "title": "Nest positioning on motor development, sleep patterns, weight gain in preterm infants: systematic review（Pediatr Res 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00381-015-2905-1",
+     "title": "Posture and movement in very preterm infants at term age in and outside the nest（Childs Nerv Syst 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内旋」「内転」は、いつでも良い姿勢という意味ではない。ここでは外転・外旋へ開きやすい児に対して、そちらへ寄せるのが正しいという相対的な問い。のちの回（第61回午前11）では、股関節は「内外転中間位」、肩は「肩甲帯前方突出位」と表現が変わって出題され、肩関節外転位は×だった。",
+   "memory_tip": "伸展・外転・外旋にほどけやすい児を、屈曲・正中位（内転・内旋方向）へ寄せて囲む、と向きで整理する。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "内科学／COPDと呼吸リハビリテーション",
+    "運動療法／運動強度の設定"
+   ],
+   "stem": "82歳の男性。15年前から動作時の息切れ及び咳や痰の増加がみられ、自宅近くの医療機関にて加療していた。徐々に動作時の呼吸困難感が強くなり、入浴動作で息切れを感じるようになっている。2年前から在宅酸素療法が開始されている。動脈血ガス分析はPaO2 65 Torr、PaCO2 47 Torr、HCO3⁻ 29.5 mEq/L、肺機能検査は、%VC 62%、FEV1%42％であった。吸入薬として長時間作用性β2刺激薬、長時間作用性抗コリン薬が処方されている。本症例に有酸素運動を行う場合の運動強度として最も適切なのはどれか。",
+   "choices": [
+    "7METs",
+    "修正Borg指数7",
+    "最大仕事量の75％",
+    "目標心拍数130/分",
+    "最大酸素摂取量の40％"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の「最大酸素摂取量の40%」。82歳の後期高齢者で、在宅酸素療法中、入浴でも息切れがある症例なので、低強度の負荷が適している。学会のステートメントでは、低強度は最高酸素摂取量の40〜60%とされ、高度な呼吸困難や後期高齢者が適応に挙げられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "7METsはジョギングに相当する強さ。入浴動作で息切れがある本症例には強すぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "修正Borg指数7は「とても強い」息苦しさ。呼吸リハビリテーションのマニュアルでは7〜9が運動を中止する目安とされ、目標にする強さではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "最大仕事量の60%を超える負荷は高強度にあたるので、75%は本症例には強すぎる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "推定最大心拍数は220−82＝138/分で、130/分はその約94%。ほぼ最大の負荷になり、中止の目安（年齢別最大心拍数の85%）も超える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "低強度（40〜60%）の範囲に入る。低強度負荷は、リスクが少なく、在宅で続けやすい。"
+     }
+    ],
+    "key_points": [
+     "高強度は最高酸素摂取量の60〜80%、低強度は40〜60%。",
+     "高度な呼吸困難、肺性心の合併、後期高齢者は低強度が適応。",
+     "高強度は体の能力の改善が大きいが、低強度でも息切れや生活の質の改善が期待できる。重症度や続けやすさで選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高強度負荷と低強度負荷の特徴",
+     "note": "高強度は生理学的な効果が高い反面、重症例では続けにくく、監視が必要になる。低強度は在宅で続けやすくリスクが少ないが、運動能力の改善は小さく、効果が出るまで時間がかかる。",
+     "reference": "呼吸リハビリテーションに関するステートメント（日本呼吸ケア・リハビリテーション学会ほか、2018） https://www.jsrcr.jp/publish/file/rehabilitation_statement2018_v2.pdf"
+    },
+    {
+     "topic": "自覚症状を使った強度の調整",
+     "note": "国際的な学会声明では、息切れや疲労のBorg指数4〜6が、運動の強さを調整する目安とされる。問題の選択肢の7はこれを超えている。",
+     "reference": "ATS/ERS Statement on Pulmonary Rehabilitation（2006） https://www.thoracic.org/statements/resources/respiratory-disease-adults/atserspr0606.pdf"
+    },
+    {
+     "topic": "運動を中止する目安",
+     "note": "呼吸リハビリテーションのマニュアルでは、呼吸困難がBorg指数7〜9、年齢別最大心拍数の85%に達する（肺性心を伴うCOPDでは65〜70%）、SpO2が90%未満、などが中止の目安に挙げられている。",
+     "reference": "看護roo!「呼吸リハビリテーションにおける運動の際の管理」（マニュアルの表の引用、要約のみ確認） https://www.kango-roo.com/learning/4550/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku16-20national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説 午後16〜20（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B017",
+     "title": "第54回PT国試 午後第17問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsrcr.jp/publish/file/rehabilitation_statement2018_v2.pdf",
+     "title": "呼吸リハビリテーションに関するステートメント（日本呼吸ケア・リハビリテーション学会ほか、2018）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.thoracic.org/statements/resources/respiratory-disease-adults/atserspr0606.pdf",
+     "title": "ATS/ERS Statement on Pulmonary Rehabilitation（2006）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/tools/wp/wp-content/themes/targis_mhlw/pdf/mets.pdf",
+     "title": "身体活動のメッツ表（厚生労働省 地域健康政策推進事業委託事業）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/4550/",
+     "title": "呼吸リハビリテーションにおける運動の際の管理（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/shintai-training/undou-kyoudo.html",
+     "title": "運動強度（健康長寿ネット）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "数字や単位がばらばらなので、まず「高強度か低強度か」にそろえて比べる。効果が大きいからと高い値を選ばない。",
+   "memory_tip": "7METsはジョギング、Borg 7は「とても強い」、心拍130は推定最大138の約94%。残る40%が低強度。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "内科学／心電図（心室期外収縮）",
+    "内科学／不整脈・Lown分類"
+   ],
+   "stem": "60歳の女性。心不全。運動療法中に心室期外収縮が確認された。このときの心電図（別冊No.1）を別に示す。この心室期外収縮について正しいのはどれか。",
+   "choices": [
+    "3段脈である。",
+    "P波がみられる。",
+    "Lownの分類4bである。",
+    "QRS幅は0.12秒未満である。",
+    "洞調律よりも早く出現する心室興奮である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図では、幅の狭いQRSの洞調律が続く中で、次の洞調律より早いタイミングで、先行するP波のない幅の広いQRSが出ている（正常4拍のあとに1回、計2回）。これは心室期外収縮で、洞結節の興奮より早く心室が自分で興奮したもの。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "3段脈は、正常のQRS2拍のあとに期外収縮が1回入る形が繰り返されるもの。図は正常4拍のあとに期外収縮が出ていて、3段脈ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心室期外収縮は心室で生じた興奮なので、直前に心房の興奮（P波）が先行しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lown分類4bは、心室期外収縮が3連発以上続く（非持続性心室頻拍に当たる）もの。図の期外収縮は単発で、連発していない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心室期外収縮は刺激伝導系を通らず心室の筋肉を伝わるため、QRS幅は広く、0.12秒（25mm/sの記録で小さな目盛り3つ）以上になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "期外収縮は、次に来るはずの洞調律より早く出る興奮。図でも、期外収縮は直前の拍から短い間隔で出て、そのあとに長い休止がある。"
+     }
+    ],
+    "key_points": [
+     "心室期外収縮：予定より早く出る、先行するP波がない、幅広く変形したQRS（0.12秒以上）、T波がQRSと逆向きになりやすい。",
+     "段脈：2段脈は正常1拍ごと、3段脈は正常2拍ごとに期外収縮が入る。",
+     "Lown分類：0＝なし、1＝散発（30個/時未満）、2＝多発（30個/時以上）、3＝多形性、4a＝2連発、4b＝3連発以上、5＝R on T。",
+     "心電図の目盛り：25mm/sでは1mm＝0.04秒、5mm＝0.2秒。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心室期外収縮の心電図の特徴",
+     "note": "心室期外収縮は、形が異常で幅が120ミリ秒（0.12秒）を超える、早く出たQRSとして定義される。通常は直前にP波がない。期外収縮の興奮が心房へ逆向きに伝わると、そのあとに代償性の休止が生じる。形がいろいろ違うもの（多源性・多形性）は予後が悪いリスクと関連するとされる。",
+     "reference": "Cureus 2020「The Ubiquitous Premature Ventricular Complex」 https://pmc.ncbi.nlm.nih.gov/articles/PMC7001138/ （本文を確認）"
+    },
+    {
+     "topic": "段脈と連発の呼び方",
+     "note": "正常のQRSのあとに期外収縮が交互に出るのが2段脈、正常2拍のあとに出るのが3段脈。続けて2回出るのが連発（couplet）、3回続けば3連発。3拍以上続いて自然に止まるものは、非持続性心室頻拍として扱う。",
+     "reference": "Cureus 2020（上と同じ） https://pmc.ncbi.nlm.nih.gov/articles/PMC7001138/ 、Front Cardiovasc Med 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC10150006/ （Lown 4bを3拍以上の非持続性心室頻拍と扱う記載を確認）"
+    },
+    {
+     "topic": "Lown分類は、今は使われ方が変わっている",
+     "note": "Lown分類は期外収縮の重症度を段階で表す古典的な方法で、国試では今も出る。ただし予後の予測力が示されたのは主に冠動脈疾患や心筋梗塞後の場合で、段階が上がるほど危険が増すとは限らない。近年の研究では、この分類は推奨されなくなったとして、Lown 4bかどうかで負荷の大小を分けている。",
+     "reference": "Front Cardiovasc Med 2023「Incidence and prognostic significance of malignant arrhythmias during (repetitive) Holter electrocardiograms」 https://pmc.ncbi.nlm.nih.gov/articles/PMC10150006/ （本文の該当部分を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku16-20national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B018",
+     "title": "第54回PT国試 午後第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7001138/",
+     "title": "The Ubiquitous Premature Ventricular Complex（Cureus 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10150006/",
+     "title": "Incidence and prognostic significance of malignant arrhythmias during Holter ECGs（Front Cardiovasc Med 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「3段脈」は正常が何拍ごとかで決まる。期外収縮の間にはさまる正常の拍数を数える。Lown分類の4bは「3連発以上」で、2連発は4a。",
+   "memory_tip": "心室期外収縮は「早い・P波なし・幅広い・T波が逆」の4つで見分ける。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q18-1.webp"
+   ]
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "内科学／放射線治療の有害事象",
+    "病理学・腫瘍学／急性期と晩期の副作用"
+   ],
+   "stem": "70歳の男性。食道がんを内視鏡的に切除した後に放射線療法を行ってから6か月が経過した。今後予測される放射線療法の副作用はどれか。",
+   "choices": [
+    "末梢神経障害",
+    "気道浮腫",
+    "食欲不振",
+    "皮膚炎",
+    "悪心"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "放射線治療の副作用は、治療中〜終了直後に出る急性期のものと、終了して半年から数年たって出る晩期のものに分かれる。問題は治療から6か月後に「今後予測される」副作用なので、晩期のものを選ぶ。選択肢のうち、急性期の症状である気道浮腫・食欲不振・皮膚炎・悪心を除くと、残る末梢神経障害が正答（1）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "放射線による神経の障害は、照射の数か月〜数年あとに現れる晩期の障害として知られ、進行しやすい。治療後6か月以降に予測される副作用として適切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "照射部位の気道粘膜の浮腫は、照射の炎症反応としておもに治療中〜直後の急性期に起こると扱う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "食欲不振は、治療中に出やすい急性期の症状。口・食道・胃・腸に放射線があたることで起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "放射線皮膚炎（乾燥・かゆみ・発赤・色素沈着など）は、治療中に出る急性期の代表的な症状で、多くは治療後2週間〜1か月ほどで改善する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "悪心（吐き気）も、治療中〜直後に出やすい急性期の症状。"
+     }
+    ],
+    "key_points": [
+     "放射線治療の副作用は、急性期（治療中〜直後）と晩期（終了して半年〜数年後）に分けて考える。",
+     "急性期の例：疲労感、食欲不振、放射線皮膚炎、悪心、照射部位の粘膜の炎症。",
+     "晩期の例：神経の障害、組織の線維化、二次がんなど。",
+     "問題文に「何か月たったか」があれば、急性期か晩期かを決める手がかりになる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "放射線治療の副作用：急性期と晩期",
+     "note": "国立がん研究センターの患者向け資料では、副作用の時期を、治療中または終了直後（急性期）と、終了して半年から数年たった後（晩期）に分けている。急性期には疲労感・食欲不振・骨髄抑制のほか、照射部位の皮膚の変化がある。晩期には二次がんなどがある。副作用が数か月以上たってから出ることもあるため、治療後も定期的な診察が必要とされる。",
+     "reference": "国立がん研究センター がん情報サービス「放射線治療」 https://ganjoho.jp/public/dia_tre/treatment/radiotherapy/rt_02.html （本文を確認）"
+    },
+    {
+     "topic": "放射線による末梢神経障害",
+     "note": "放射線による末梢神経の障害は、神経の根・神経叢・神経幹のどこが障害されるかで症状が違う。早い時期の症状は一過性のことが多いが、晩期のものはたいてい進行し、予後が悪いとされる。乳がんの照射後に起こる腕神経叢障害が最もよく知られている。血管の障害や線維化、炎症などが関わると考えられている。",
+     "reference": "Rev Neurol (Paris) 2012「Radiation-induced neuropathies: collateral damage of improved cancer prognosis」 https://doi.org/10.1016/j.neurol.2011.11.013 （要約のみ確認）"
+    },
+    {
+     "topic": "放射線皮膚炎",
+     "note": "照射した部位の皮膚に、乾燥・かゆみ・ヒリヒリ感・熱感・発赤・色素沈着・表皮剥離などが起こる。皮膚の基底細胞は、がん細胞と同じく分裂がさかんなため、放射線の影響を受けやすい。多くは照射終了後2週間〜1か月ほどで治療前の状態に戻るが、汗腺や脂腺の回復には時間がかかる。",
+     "reference": "国立がん研究センター がん情報サービス「放射線治療」 https://ganjoho.jp/public/dia_tre/treatment/radiotherapy/rt_02.html （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku16-20national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B019",
+     "title": "第54回PT国試 午後第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/dia_tre/treatment/radiotherapy/rt_02.html",
+     "title": "放射線治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.neurol.2011.11.013",
+     "title": "Radiation-induced neuropathies: collateral damage of improved cancer prognosis（Rev Neurol 2012）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "食道がんの照射だからといって、食道炎や悪心などの消化器症状（急性期）を選ばない。問われているのは「6か月後に今後予測される」副作用で、時間経過が決め手。",
+   "memory_tip": "「治療中に出る＝急性、半年以上あとに出る＝晩期」で時期を先に決め、症状を当てはめる。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "神経内科学／くも膜下出血と高次脳機能障害",
+    "神経内科学／記憶障害（前脳基底部健忘）"
+   ],
+   "stem": "65歳の男性。右利き。突然の意識障害で搬送された。くも膜下出血の診断で、破裂脳動脈瘤のクリッピング手術を施行された。発症後3か月の頭部CT（別冊No. 2）を別に示す。この患者に出現しやすい症状はどれか。",
+   "choices": [
+    "上着の左右を間違えて袖を通す。",
+    "ジェスチャーの模倣ができない。",
+    "移動する時に左側の人や物にぶつかりやすい。",
+    "知っている人なのに声を聞かないとわからない。",
+    "担当理学療法士に毎日初対面のように挨拶をする。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図のCTでは、前頭葉の内側〜底面（正中の前方、右に強い）に低吸収域がある。くも膜下出血の原因となった脳動脈瘤の手術後に、この部位（前脳基底部）が障害されると、新しい出来事を覚えられない前向性健忘が出やすい。担当の理学療法士に毎日初対面のように挨拶するのはその表れで、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上着の左右・上下を間違えるのは着衣失行で、おもに右頭頂葉（後方）の障害で起こる。前頭葉内側・底面の障害の症状ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ジェスチャーの模倣ができないのは観念運動失行で、右利きでは左頭頂葉（縁上回など）の障害で起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "左側の人や物にぶつかりやすいのは左半側空間無視で、おもに右頭頂葉の障害で起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "顔を見ても誰かわからず、声を聞くとわかるのは相貌失認で、右または両側の後頭葉〜側頭葉の下面（紡錘状回付近）の障害で起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "前脳基底部は記憶の回路にかかわり、ここが障害されると前向性健忘が起こる。毎日会っているのに初対面のようにふるまうのは、新しい記憶ができないことで説明できる。"
+     }
+    ],
+    "key_points": [
+     "前交通動脈瘤の破裂・手術後は、前脳基底部の障害により、健忘（前向性が中心）、作話、人格の変化などが出ることがある（前交通動脈症候群）。",
+     "右頭頂葉：左半側空間無視、着衣失行。左頭頂葉（右利き）：観念運動失行。",
+     "右または両側の後頭葉〜側頭葉の下面：相貌失認。",
+     "症状から障害部位を逆算して、選択肢の症状と部位が合うかを確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前交通動脈症候群（前脳基底部健忘）",
+     "note": "前交通動脈瘤の破裂後に、前向性健忘（逆行性も伴うことがある）、作話、人格の変化が出るものを、前交通動脈症候群という。MRIでは前脳基底部や眼窩前頭部の梗塞が見つかった例が報告されている。コリンエステラーゼ阻害薬の有効性は、症例によって結果が分かれる。",
+     "reference": "J Clin Neurosci 1999「Amnesia after basal forebrain damage due to anterior communicating artery aneurysm rupture」 https://doi.org/10.1016/s0967-5868(99)90013-9 （要約のみ確認）、Eur J Neurol 2005 https://doi.org/10.1111/j.1468-1331.2005.01063.x （要約のみ確認）"
+    },
+    {
+     "topic": "術後健忘と脳梁下動脈の梗塞",
+     "note": "前交通動脈瘤の手術後に健忘が出た10人のMRIでは、全員に、前交通動脈から出る細い血管（脳梁下動脈）の領域の梗塞があり、ほとんどが両側性だった。この動脈は左右に1本しかなく、片方が障害されると両側に及びやすいと考えられている。梗塞は脳弓柱や前交連、終板傍回などに及んでいた。",
+     "reference": "AJNR 2014「MR imaging of subcallosal artery infarct causing amnesia after surgery for anterior communicating artery aneurysm」 https://doi.org/10.3174/ajnr.A4057 （要約のみ確認）、Ann Nucl Med 2020 https://doi.org/10.1007/s12149-020-01436-z （要約のみ確認）"
+    },
+    {
+     "topic": "半側空間無視・相貌失認・失行の障害部位",
+     "note": "左半側空間無視は右半球の損傷で多く、右の下頭頂小葉がよく関わる。相貌失認には、後頭〜側頭葉の下面（右または両側）の損傷による型と、側頭葉前方の損傷による型がある。右利きの手足の行為（失行）は、左の頭頂葉を中心とした回路が関わる。着衣失行が右頭頂葉後方の障害で起こる点は、解説サイト2つの説明で、一次資料は未確認。",
+     "reference": "Ann Phys Rehabil Med 2017 https://doi.org/10.1016/j.rehab.2016.01.004 （要約のみ確認）、Can J Neurol Sci 2025 https://doi.org/10.1017/cjn.2024.295 （要約のみ確認）、Handb Clin Neurol 2018 https://doi.org/10.1016/B978-0-444-63622-5.00017-6 （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku16-20national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B020",
+     "title": "第54回PT国試 午後第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0967-5868(99)90013-9",
+     "title": "Amnesia after basal forebrain damage due to anterior communicating artery aneurysm rupture（J Clin Neurosci 1999）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3174/ajnr.A4057",
+     "title": "MR imaging of subcallosal artery infarct causing amnesia after surgery for anterior communicating artery aneurysm（AJNR 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.rehab.2016.01.004",
+     "title": "Attention and spatial cognition: Neural and anatomical substrates of visual neglect（Ann Phys Rehabil Med 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1017/cjn.2024.295",
+     "title": "The 2024 Richardson Lecture: Prosopagnosia（Can J Neurol Sci 2025）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-444-63622-5.00017-6",
+     "title": "Limb apraxia and the left parietal lobe（Handb Clin Neurol 2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "CTを見て「右の病変だから左側の症状（半側空間無視）」と考えて3を選ばない。半側空間無視は右の頭頂葉の病変で起こるのであって、右の前頭葉の病変では起こりにくい。また、解説資料の中には「前頭葉の損傷」を右前頭葉と言い切るものと、前頭葉底面・内側とするものがあったが、画像上は右優位の前頭葉内側〜底面の低吸収域と読める。",
+   "memory_tip": "前交通動脈瘤の術後は、記憶（前向性健忘）に注意。頭頂葉の症状（無視・着衣・行為）と後頭〜側頭の症状（相貌）は、病変がずれているので選択肢から外せる。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q20-1.webp"
+   ]
+  }
+ ]
+}

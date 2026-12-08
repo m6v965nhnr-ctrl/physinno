@@ -1,0 +1,616 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／脊柱の靱帯",
+    "解剖学／体幹の運動"
+   ],
+   "stem": "体幹の伸展運動を図に示す。\n伸展を制動する靱帯はどれか。",
+   "choices": [
+    "棘上靱帯",
+    "棘間靱帯",
+    "前縦靱帯",
+    "後縦靱帯",
+    "横突間靱帯"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は、体幹を後ろへ反らす（伸展する）運動。伸展すると、脊柱の前側にある靱帯が引き伸ばされて、動きにブレーキをかける。椎体の前面を縦に走る前縦靱帯がこれにあたるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上靱帯は、棘突起の先端どうしを結ぶ、脊柱のいちばん後ろ側の靱帯。前屈（屈曲）で引き伸ばされ、屈曲を制限する。C7より上では項靱帯に続く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘間靱帯は、となり合う棘突起の間を埋める薄い靱帯。これも脊柱の後ろ側にあり、屈曲を制限する。伸展ではゆるむ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前縦靱帯は、後頭骨・環椎から仙骨まで、椎体と椎間板の前面を縦に走る。体幹を反らすと前側が引き伸ばされるため、伸展（反りすぎ）を制動する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "後縦靱帯は、椎体の後面（脊柱管の中）を走る靱帯。後ろ側にあるので屈曲で緊張し、屈曲を制限する。伸展を止める靱帯ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "横突間靱帯は、となり合う横突起の間を結ぶ。側方にあるため、主に反対側への側屈（体を横に倒す動き）を制限する。"
+     }
+    ],
+    "key_points": [
+     "靱帯は「運動と反対側」にあるものが引き伸ばされて、その運動を止める。",
+     "伸展を止める：前縦靱帯（脊柱の前側）。",
+     "屈曲を止める：後縦靱帯・黄色靱帯・棘間靱帯・棘上靱帯（脊柱の後ろ側）。",
+     "側屈を止める：横突間靱帯。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊柱の靱帯と、制限する運動の一覧",
+     "note": "前縦靱帯は椎体の前面を走り、脊柱で伸展の過剰を防ぐ代表的な靱帯。後縦靱帯・黄色靱帯・棘間靱帯・棘上靱帯は後ろ側にあり、いずれも屈曲で緊張する。横突間靱帯は横突起の間を結び、側屈（資料によっては回旋も）を制限する。国試では「どの靱帯が、どの運動を止めるか」の組合せで問われやすい。",
+     "reference": "Kenhub「Anterior longitudinal ligament」https://www.kenhub.com/en/library/anatomy/anterior-longitudinal-ligament、Wikipedia「Supraspinous ligament」https://en.wikipedia.org/wiki/Supraspinous_ligament、Wikipedia「Intertransverse ligament」https://en.wikipedia.org/wiki/Intertransverse_ligament"
+    },
+    {
+     "topic": "後縦靱帯と椎間板ヘルニアの向き",
+     "note": "後縦靱帯は椎体の後面を走るが、幅が前縦靱帯よりずっと細い。そのため、椎間板の後方への突出は真後ろより、靱帯で覆われていない後外側に出やすいとされる。後外側に出たヘルニアは神経根を圧迫しやすく、下肢のしびれ・痛みの原因になる。",
+     "reference": "Wikipedia「Posterior longitudinal ligament」https://en.wikipedia.org/wiki/Posterior_longitudinal_ligament"
+    },
+    {
+     "topic": "棘上靱帯と項靱帯",
+     "note": "棘上靱帯はC7から仙骨まで、棘突起の先端を結ぶ。C7より上では、首の後ろの項靱帯に続く。体幹を深く前屈したときに緊張し、後縦靱帯・棘間靱帯・黄色靱帯とともに過度の屈曲を防ぐ。",
+     "reference": "Wikipedia「Supraspinous ligament」https://en.wikipedia.org/wiki/Supraspinous_ligament、Wikipedia「Interspinous ligament」https://en.wikipedia.org/wiki/Interspinous_ligament"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 午後71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM071/",
+     "title": "60PM071｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B071",
+     "title": "第60回PT国試 午後第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/anterior-longitudinal-ligament",
+     "title": "Anterior longitudinal ligament（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_longitudinal_ligament",
+     "title": "Posterior longitudinal ligament（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supraspinous_ligament",
+     "title": "Supraspinous ligament（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Interspinous_ligament",
+     "title": "Interspinous ligament（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intertransverse_ligament",
+     "title": "Intertransverse ligament（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "後縦靱帯は名前に「後」がつくが、場所は椎体の後面（脊柱管の前壁）。「後ろにある＝後ろへの動き（伸展）を止める」と逆に覚えないこと。後ろ側の靱帯は、前屈で引き伸ばされて屈曲を止める。",
+   "memory_tip": "体を反らしたとき、どこの皮膚や組織が突っ張るかを考える。反らせばおなか側（前）が伸びる。だから前側の前縦靱帯が伸展を止める。",
+   "figures": [
+    "/kokushi-guide/pt/60/pm-q71-1.webp"
+   ]
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／呼吸筋",
+    "内部障害／呼吸の仕組み"
+   ],
+   "stem": "努力性呼気時に働く筋で誤っているのはどれか。",
+   "choices": [
+    "腹直筋",
+    "肋下筋",
+    "外肋間筋",
+    "内腹斜筋",
+    "内肋間筋後部"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "「誤っているもの」を選ぶ問題。外肋間筋は肋骨を引き上げて胸郭を広げる吸気筋で、努力性呼気では働かない。ほかの4つはどれも呼気を助ける筋なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腹直筋は努力性呼気で働く（記述は正しいので、答えではない）。腹筋群は腹圧を高めて横隔膜を押し上げ、胸郭の前側を引き下げて息を押し出す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肋下筋は努力性呼気で働く（答えではない）。胸郭の下部の内面にあり、内肋間筋と同じ向きの線維で肋骨を引き下げ、呼気を助ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外肋間筋は吸気筋。肋骨を上・外へ引き上げて胸郭を広げる。安静吸気でも働くが、努力性呼気で働く筋ではないので、これが「誤っているもの」＝正答。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内腹斜筋は努力性呼気で働く（答えではない）。腹直筋・外腹斜筋・腹横筋とともに腹圧を高め、強く息を吐くのを助ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内肋間筋の後部（肋骨と肋骨の間の骨間部）は肋骨を引き下げ、努力性呼気で働く（答えではない）。"
+     }
+    ],
+    "key_points": [
+     "安静時の呼気は、肺と胸郭の弾性による受動的なもので、ふつう呼気筋はほとんど働かない。",
+     "努力性呼気の筋：腹筋群（腹直筋・内腹斜筋・外腹斜筋・腹横筋）、内肋間筋（骨間部）、肋下筋など。",
+     "吸気の筋：横隔膜と外肋間筋（安静時）。努力性吸気では胸鎖乳突筋・斜角筋などの補助吸気筋も加わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肋間筋の線維の向きと働き",
+     "note": "外肋間筋は、上の肋骨の下縁から下の肋骨の上縁へ、前下方に走る線維で、収縮すると肋骨が上・外へ持ち上がり胸郭が広がる。内肋間筋の骨間部は逆向きの線維で、肋骨を引き下げて胸郭をせまくする。内肋間筋の軟骨間部（傍胸骨部）は、外肋間筋と一緒に吸気を助ける。",
+     "reference": "Wikipedia「External intercostal muscles」https://en.wikipedia.org/wiki/External_intercostal_muscles、Wikipedia「Internal intercostal muscles」https://en.wikipedia.org/wiki/Internal_intercostal_muscles"
+    },
+    {
+     "topic": "腹筋群は主な呼気筋",
+     "note": "腹直筋・外腹斜筋・内腹斜筋・腹横筋は、腹部の臓器を横隔膜に押し上げ、胸の容積を小さくして息を吐き出す。咳や運動時など、強く吐くときに働く。肺の弾性が落ちた状態（肺気腫など）では、ふだんの呼気でも働くことがある。",
+     "reference": "Wikipedia「Muscles of respiration」https://en.wikipedia.org/wiki/Muscles_of_respiration"
+    },
+    {
+     "topic": "肋下筋",
+     "note": "胸郭の下部の内面にある薄い筋で、1つの肋骨の内面から2〜3本下の肋骨の内面へつく。線維の向きは内肋間筋と同じで、肋骨を引き下げて呼気を助ける。肋間神経に支配される。",
+     "reference": "Wikipedia「Subcostal muscles」https://en.wikipedia.org/wiki/Subcostal_muscles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 午後71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM072/",
+     "title": "60PM072｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B072",
+     "title": "第60回PT国試 午後第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_respiration",
+     "title": "Muscles of respiration（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_intercostal_muscles",
+     "title": "Internal intercostal muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/External_intercostal_muscles",
+     "title": "External intercostal muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subcostal_muscles",
+     "title": "Subcostal muscles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "内肋間筋は「呼気筋」とまとめて覚えるが、胸骨のそばの軟骨間部（傍胸骨部）は吸気に働くとされる。この問題が「内肋間筋後部」とわざわざ部位を書いているのは、そのため。後部（骨間部）は呼気、と区別しておく。",
+   "memory_tip": "「外」は外へ広げる＝吸気、「内」は内へすぼめる＝呼気、と線維の向きと一緒に整理する。肋下筋は内肋間筋と同じ向きなので呼気側。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／上肢の筋の作用",
+    "解剖学／肘・前腕"
+   ],
+   "stem": "上肢の筋と運動の組合せで正しいのはどれか。",
+   "choices": [
+    "烏口腕筋肩伸展",
+    "上腕二頭筋前腕回外",
+    "上腕筋肘伸展",
+    "腕橈骨筋肘伸展",
+    "長橈側手根伸筋前腕回内"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "上腕二頭筋は橈骨粗面に停止するため、肘の屈曲に加えて前腕を回外する強い作用をもつ。ほかの組合せは、作用の向きが逆、または別の筋の作用なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "烏口腕筋は、肩関節の屈曲と内転に働く（弱い屈筋・内転筋）。肩の伸展は、主に広背筋・三角筋後部線維（教科書により大円筋も）が行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕二頭筋は橈骨粗面につき、橈骨を回して前腕を回外する。肘を曲げた位置で回外作用が強くなる。肘屈曲にも働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕筋は尺骨粗面・鉤状突起につき、肘を屈曲する筋。橈骨につかないので、回内・回外には関わらない。肘伸展は主に上腕三頭筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腕橈骨筋は橈骨神経支配だが、作用は肘の屈曲。前腕が回内・回外の中間位のとき、屈筋として強く働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長橈側手根伸筋は、手関節の背屈（伸展）と橈屈に働く。前腕の回内は、円回内筋と方形回内筋が行う。"
+     }
+    ],
+    "key_points": [
+     "前腕の回外：上腕二頭筋（肘屈曲位で強い）と回外筋。回内：円回内筋と方形回内筋。",
+     "肘屈曲：上腕筋・上腕二頭筋・腕橈骨筋。肘伸展：上腕三頭筋（と肘筋）。",
+     "烏口腕筋は肩の屈曲・内転。名前の「烏口」は起始（烏口突起）を表す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上腕二頭筋の起始・停止と回外作用",
+     "note": "長頭は肩甲骨の関節上結節、短頭は烏口突起から起こり、橈骨粗面と上腕二頭筋腱膜に停止する。筋皮神経支配。強い回外作用は、肘が少なくとも少し曲がっているときに発揮され、肘を伸ばしきった位置では回外筋が主に働く。",
+     "reference": "Wikipedia「Biceps」https://en.wikipedia.org/wiki/Biceps"
+    },
+    {
+     "topic": "肘を曲げる3つの筋",
+     "note": "上腕筋は尺骨に停止し、前腕の向きに関係なく肘を曲げる。上腕二頭筋は回外位で、腕橈骨筋は回内・回外の中間位で、屈筋としてよく働く。上腕筋は筋皮神経が主で、多くの人で橈骨神経からも枝を受ける。",
+     "reference": "Wikipedia「Brachialis muscle」https://en.wikipedia.org/wiki/Brachialis_muscle、Wikipedia「Brachioradialis」https://en.wikipedia.org/wiki/Brachioradialis"
+    },
+    {
+     "topic": "肩関節の運動と主な筋",
+     "note": "屈曲は三角筋前部・大胸筋・烏口腕筋、伸展は広背筋・三角筋後部、内転は大胸筋・広背筋・大円筋・肩甲下筋、内旋は肩甲下筋・大円筋など、外旋は棘下筋・小円筋など。国試では作用の向きを逆にした選択肢が多い。",
+     "reference": "Wikipedia「Shoulder joint」https://en.wikipedia.org/wiki/Shoulder_joint、Wikipedia「Coracobrachialis muscle」https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 午後71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM073/",
+     "title": "60PM073｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B073",
+     "title": "第60回PT国試 午後第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Coracobrachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+     "title": "Brachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachioradialis",
+     "title": "Brachioradialis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+     "title": "Extensor carpi radialis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+     "title": "Shoulder joint（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
+     "title": "Pronator quadratus muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "腕橈骨筋は、伸筋群と同じ橈骨神経に支配されるため「伸ばす筋」と思いやすいが、作用は肘の屈曲。神経支配と作用をごちゃまぜにしないこと。",
+   "memory_tip": "「どの骨のどこに停止するか」から作用を考える。橈骨に停止する上腕二頭筋は橈骨を回せる（回外）。尺骨に停止する上腕筋は回せない（屈曲だけ）。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "神経科学／小脳"
+   ],
+   "stem": "運動学習で正しいのはどれか。",
+   "choices": [
+    "運動学習の過程には小脳が関与する。",
+    "運動学習の初期段階で手続き記憶が得られる。",
+    "覚醒レベルとパフォーマンス向上は比例関係である。",
+    "課題に習熟するとフィードバック制御で運動が行われる。",
+    "練習量と達成度の関係を示す学習曲線は逆U字型である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "小脳は、ねらった動きと実際の動きのずれ（誤差）をもとに運動を修正し、運動学習に深く関わる。ほかの選択肢は、手続き記憶の時期・覚醒との関係・熟練後の制御・学習曲線の形がそれぞれ違うので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "小脳は、誤差の情報で運動を修正し、動きの予測（内部モデル）をつくることで、技能の獲得と自動化を支える。大脳基底核も運動学習に関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "初期（認知段階）は、ことばや意識で手順を確かめながら動く時期。手続き記憶（体で覚えた、ことばにしにくい記憶）は、くり返し練習した後の自動化段階で得られる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "覚醒とパフォーマンスは比例しない。覚醒が中くらいのときに最もよく、低すぎても高すぎても下がる逆U字の関係（ヤーキーズ・ドッドソンの法則）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "習熟すると、結果を見てから直すフィードバック制御より、予測にもとづいて先に指令を出すフィードフォワード制御が中心になる。初心者ほどフィードバックに頼る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆U字は覚醒とパフォーマンスの関係。学習曲線は、練習とともに上がっていき、伸びがだんだん小さくなる（負の加速）形が代表的で、S字型や途中の停滞（プラトー）もある。"
+     }
+    ],
+    "key_points": [
+     "運動学習の3段階：認知段階 → 連合段階 → 自動化段階（Fitts と Posner）。手続き記憶は自動化段階。",
+     "小脳は誤差にもとづく修正と予測（内部モデル）で運動学習に関わる。",
+     "熟練するとフィードフォワード制御が中心、初心者はフィードバック制御が中心。",
+     "逆U字は「覚醒とパフォーマンス」。学習曲線は逆U字ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動学習の3段階",
+     "note": "認知段階では課題を理解し、やり方を考える。連合段階では動きがまとまり、誤りや余分な動きが減る。自動化段階では注意をあまり向けなくても、速く正確に動けるようになる。段階に応じて、指導やフィードバックの与え方を変える。",
+     "reference": "Wikipedia「Procedural memory」https://en.wikipedia.org/wiki/Procedural_memory、Wikipedia「Motor skill」https://en.wikipedia.org/wiki/Motor_skill"
+    },
+    {
+     "topic": "小脳と内部モデル",
+     "note": "小脳には、運動の結果を前もって予測する仕組み（内部モデル）があると考えられている。予測を使うと、感覚フィードバックの遅れを補って素早い運動ができる。運動学習には小脳と大脳基底核の両方が重要とされる。",
+     "reference": "Wolpert DM, Miall RC, Kawato M. Internal models in the cerebellum. Trends Cogn Sci 1998（PubMed、要約のみ確認）https://doi.org/10.1016/s1364-6613(98)01221-2、Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning"
+    },
+    {
+     "topic": "ヤーキーズ・ドッドソンの法則",
+     "note": "覚醒（緊張・興奮の度合い）が中くらいのときに成績が最もよくなる、という逆U字の関係。むずかしい課題ほど、最もよい覚醒レベルは低めになる。簡単でよく慣れた課題では、覚醒が高くても成績が下がりにくい。",
+     "reference": "Wikipedia「Yerkes–Dodson law」https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 午後71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM074/",
+     "title": "60PM074｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B074",
+     "title": "第60回PT国試 午後第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_learning",
+     "title": "Motor learning（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Procedural_memory",
+     "title": "Procedural memory（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+     "title": "Yerkes–Dodson law（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Learning_curve",
+     "title": "Learning curve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s1364-6613(98)01221-2",
+     "title": "Wolpert DM, Miall RC, Kawato M. Internal models in the cerebellum. Trends Cogn Sci 1998;2(9):338-47（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「逆U字」という言葉が選択肢3と5の両方に関係する。逆U字は覚醒とパフォーマンスの関係で、学習曲線の形ではない。学習曲線の代表的な形は資料により「負の加速曲線」「S字型」など書き方が違うが、どれも練習で下がっていく形ではない。",
+   "memory_tip": "初心者は「見て直す（フィードバック）」、上手な人は「先読みして動く（フィードフォワード）」。上手になるほど、意識しなくても体が動く（手続き記憶・自動化）、と一続きで覚える。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／免疫",
+    "臨床医学／免疫グロブリン"
+   ],
+   "stem": "免疫反応で最初に産生されるのはどれか。",
+   "choices": [
+    "IgA",
+    "IgD",
+    "IgE",
+    "IgG",
+    "IgM"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "初めて抗原に出会ったとき（一次免疫応答）、B細胞が最初につくって分泌する抗体はIgM。その後、クラススイッチによってIgGなどに切り替わっていくので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "IgAは、唾液・涙・母乳・腸液などの分泌液に多く、粘膜で病原体の侵入を防ぐ抗体。最初に産生される抗体ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "IgDは、主に成熟B細胞の表面にIgMと一緒に出ている抗原受容体で、血中にはごく微量しかない。最初に分泌される抗体ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "IgEは、肥満細胞や好塩基球に結合し、I型アレルギー（ヒスタミンの放出）や寄生虫への防御に関わる。血中で最も少ない抗体。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "IgGは血中で最も多く、胎盤を通る唯一の抗体。一次応答ではIgMの後に増え、二次応答（2回目以降）の主役になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "IgMは一次免疫応答で最初に産生される抗体。5つの単位がつながった五量体で、補体を活性化する力が強い。"
+     }
+    ],
+    "key_points": [
+     "一次応答で最初に出るのはIgM、遅れてIgGが増える。二次応答ではIgGが素早く大量に出る。",
+     "胎盤を通るのはIgGだけ。",
+     "粘膜・分泌液はIgA、アレルギー（I型）と寄生虫はIgE、B細胞表面の受容体はIgD（とIgM）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "クラススイッチ",
+     "note": "活性化したB細胞は、はじめはIgMをつくるが、サイトカインなどの刺激でIgG・IgA・IgEをつくるように切り替わる。変わるのは重鎖の定常部だけで、抗原とくっつく部分は同じなので、同じ抗原をねらい続けられる。",
+     "reference": "Wikipedia「Antibody」https://en.wikipedia.org/wiki/Antibody、Liu JC, et al. Immunoglobulin class-switch recombination: Mechanism, regulation, and related diseases. MedComm 2024（PubMed、要約のみ確認）https://doi.org/10.1002/mco2.662"
+    },
+    {
+     "topic": "新生児のIgMと母体からのIgG",
+     "note": "IgGは胎盤を通るので、生まれたばかりの赤ちゃんは母親のIgGで守られる。IgMは胎盤を通らないため、新生児の血液でIgMが見つかると、胎内での感染（先天性風疹症候群など）を疑う手がかりになる。",
+     "reference": "Wikipedia「Immunoglobulin M」https://en.wikipedia.org/wiki/Immunoglobulin_M"
+    },
+    {
+     "topic": "IgDのはたらき",
+     "note": "IgDは、B細胞が骨髄を出るころから表面に出始め、成熟B細胞ではIgMと一緒に受容体として働く。血清中の免疫グロブリンの約0.25%とごくわずか。好塩基球や肥満細胞を刺激して、気道の防御に関わるとも報告されている。",
+     "reference": "Wikipedia「Immunoglobulin D」https://en.wikipedia.org/wiki/Immunoglobulin_D"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通問題 午後71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM075/",
+     "title": "60PM075｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B075",
+     "title": "第60回PT国試 午後第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Immunoglobulin_M",
+     "title": "Immunoglobulin M（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Antibody",
+     "title": "Antibody（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Immunoglobulin_D",
+     "title": "Immunoglobulin D（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/mco2.662",
+     "title": "Liu JC, et al. Immunoglobulin class-switch recombination. MedComm 2024;5(8):e662（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血中で最も多い」IgGと、「最初に出る」IgMを取り違えやすい。量の多さと出る順番は別の話。",
+   "memory_tip": "抗体の出る順番は「まずM、あとからG」。IgMが高いことは、比較的最近の感染を考える手がかりになる、と検査の話とつなげて覚える。"
+  }
+ ]
+}

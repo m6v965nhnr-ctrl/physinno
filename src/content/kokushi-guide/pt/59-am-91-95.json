@@ -1,0 +1,549 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "評価学／脳卒中の評価尺度",
+    "評価学／疾患別の評価尺度"
+   ],
+   "stem": "脳卒中患者の身体機能評価に用いられる評価尺度はどれか。2つ選べ。",
+   "choices": [
+    "GMFCS",
+    "MMPI",
+    "NIHSS",
+    "SIAS",
+    "UPDRS"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "脳卒中の身体機能（機能障害）を点数にする尺度は、急性期の神経学的な重症度をみるNIHSSと、日本で作られ、運動・感覚・体幹・言語などを総合的にみるSIASの2つ。ほかの3つは、対象の病気か、評価する中身が違う。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GMFCSは、脳性麻痺の子どもの粗大運動能力を5段階（レベルⅠ〜Ⅴ）に分ける分類。対象は脳卒中ではなく、脳性麻痺児。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMPI（ミネソタ多面人格目録）は、質問紙に答えてもらう人格（性格）検査。身体機能の評価ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "NIHSSは、急性期の脳卒中の神経学的な重症度をみる尺度。意識、注視、視野、顔面麻痺、上下肢の運動、失調、感覚、言語、構音、無視などを点数にし、点が高いほど重い。手足の麻痺の項目も含む。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "SIASは日本で開発された脳卒中の機能障害の評価。麻痺側の運動に加え、筋緊張・腱反射、感覚、関節可動域、疼痛、体幹機能、視空間認知、言語、非麻痺側の機能まで、まとめて評価する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "UPDRSはパーキンソン病の症状と重症度をみる尺度。改訂版のMDS-UPDRSは、非運動症状の日常体験・運動の日常体験・運動の診察・運動合併症の4部からなる。"
+     }
+    ],
+    "key_points": [
+     "脳卒中の機能障害の尺度：NIHSS（急性期の重症度）、SIAS（日本製・総合的な機能障害）。",
+     "GMFCS＝脳性麻痺児の粗大運動の5段階分類、UPDRS＝パーキンソン病、MMPI＝人格検査。",
+     "尺度は「どの病気の・何を測るか」をセットで覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NIHSS（National Institutes of Health Stroke Scale）",
+     "note": "急性期の脳卒中治療の臨床試験で使うために作られた、神経学的診察の尺度。原著（1989年）は15項目で、神経内科医から救急外来の看護師まで、検者が違っても再現性が高かった。上下肢の運動のように、検者間の一致がやや低くても、梗塞の大きさや3か月後の転帰とよく関係する項目があると報告されている。",
+     "reference": "Brott T et al. Measurements of acute cerebral infarction: a clinical examination scale. Stroke 1989（PubMed、要約のみ確認）https://doi.org/10.1161/01.str.20.7.864"
+    },
+    {
+     "topic": "SIAS（Stroke Impairment Assessment Set）",
+     "note": "脳卒中の転帰研究のために日本で開発された機能障害の評価。項目には運動、腱反射などの筋緊張、関節可動域、疼痛、視空間認知、言語などが含まれる。入院患者190人の研究で、年齢・SIAS合計点・入院時FIMから退院時FIMをかなりよく予測できた（調整済みR²＝0.64）。",
+     "reference": "Tsuji T et al. The stroke impairment assessment set: its internal consistency and predictive validity. Arch Phys Med Rehabil 2000（PubMed、要約のみ確認）https://doi.org/10.1053/apmr.2000.6275"
+    },
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）",
+     "note": "脳性麻痺児の粗大運動能力を5段階に分ける分類で、医学の病期分類にならって作られた。理学療法士・作業療法士・小児科医など48人の専門家の合意で内容が決められた。検者間の一致は、2歳未満でκ＝0.55、2〜12歳でκ＝0.75と報告されている。",
+     "reference": "Palisano R et al. Development and reliability of a system to classify gross motor function in children with cerebral palsy. Dev Med Child Neurol 1997（PubMed、要約のみ確認）https://doi.org/10.1111/j.1469-8749.1997.tb07414.x"
+    },
+    {
+     "topic": "UPDRSとMDS-UPDRS",
+     "note": "国際パーキンソン病・運動障害学会（MDS）が、もとのUPDRSを改訂・拡張したのがMDS-UPDRS。4部（非運動症状の日常体験、運動の日常体験、運動の診察、運動合併症）からなり、全体の合計より各部ごとの合計点を使うことがすすめられている。項目数は版や数え方で違う（この論文ではUPDRS 55項目、MDS-UPDRS 65項目として比較）。",
+     "reference": "Goetz CG et al. MDS-UPDRS: scale presentation and clinimetric testing results. Mov Disord 2008（PubMed、要約のみ確認）https://doi.org/10.1002/mds.22340"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot91-95national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A091",
+     "title": "第59回PT国試 午前第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM091/",
+     "title": "59AM091｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1161/01.str.20.7.864",
+     "title": "Brott T et al. Measurements of acute cerebral infarction: a clinical examination scale. Stroke 1989",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1053/apmr.2000.6275",
+     "title": "Tsuji T et al. The stroke impairment assessment set: its internal consistency and predictive validity. Arch Phys Med Rehabil 2000",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.1997.tb07414.x",
+     "title": "Palisano R et al. Development and reliability of a system to classify gross motor function in children with cerebral palsy. Dev Med Child Neurol 1997",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.22340",
+     "title": "Goetz CG et al. Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS). Mov Disord 2008",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「身体機能評価」とあるので、運動の尺度ならどれでもよいと考えると、GMFCS（脳性麻痺）やUPDRS（パーキンソン病）を選んでしまう。問われているのは「脳卒中患者の」尺度。",
+   "memory_tip": "尺度名に病名の手がかりが入っているものは、そこから対象を決める：Stroke＝NIHSS（Stroke Scale）・SIAS（Stroke Impairment…）、Parkinson＝UPDRS、Cerebral palsy の子ども＝GMFCS。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "整形外科学／絞扼性神経障害",
+    "解剖学／正中神経・尺骨神経"
+   ],
+   "stem": "手根管症候群でみられる症候はどれか。",
+   "choices": [
+    "下垂手",
+    "骨間筋の萎縮",
+    "小指のしびれ",
+    "母指球筋の萎縮",
+    "Guyon管のTinel徴候陽性"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "手根管症候群は、手首の手根管の中で正中神経が圧迫される病気。進行すると、正中神経が支配する母指球筋がやせる。ほかの選択肢は、橈骨神経か尺骨神経の障害の所見。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下垂手は、手関節と指の伸筋が麻痺して手首が垂れる状態で、橈骨神経麻痺の症候。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨間筋は尺骨神経の支配。萎縮するのは肘部管症候群やGuyon管症候群など、尺骨神経の障害。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小指の感覚は尺骨神経の領域。手根管症候群のしびれは、示指・中指から始まり、母指〜環指の母指側半分（正中神経の領域）に出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "正中神経が支配する母指球筋（短母指外転筋など）が萎縮し、母指を手のひら側に開く・対立させる動きが弱くなる。母指と示指で丸（OKサイン）が作れない、細かいものをつまみにくい、といった困りごとが出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Guyon管は手首の小指側にあり、尺骨神経（と尺骨動脈）が通る。ここでTinel徴候が陽性ならGuyon管症候群（尺骨神経の障害）を考える。手根管症候群では、手根管の部分を叩いたときに陽性になる。"
+     }
+    ],
+    "key_points": [
+     "手根管症候群＝手根管で正中神経が圧迫される。",
+     "しびれは示指・中指から、母指〜環指の母指側半分へ。小指はしびれない。",
+     "進行すると母指球筋が萎縮（OKサインが作りにくい）。",
+     "手根管部のTinel様サイン、Phalenテストが陽性。Guyon管は尺骨神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根管症候群の症状と検査",
+     "note": "多くは原因不明（特発性）で、妊娠・出産期や更年期の女性に多い。明け方にしびれや痛みが強く、手を振ったり指を曲げ伸ばしたりすると楽になる。検査では、手首を叩いて指先へ響くTinel様サインと、手首を直角に曲げて手の甲どうしを合わせ、1分以内にしびれが強まるかをみるPhalenテストを使う。筋電図で手根管をはさんだ正中神経の伝導速度も調べる。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+    },
+    {
+     "topic": "手根管症候群の治療",
+     "note": "まずは飲み薬・塗り薬、手の使いすぎを減らす、シーネなどで手首を安静にする、手根管内への注射などの保存療法を行う。保存療法で良くならない例、母指球筋が萎縮した例、腫瘤がある例では手術を考える。手術は、内視鏡を使う方法や小さな切開で手根管を開く方法が行われている。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+    },
+    {
+     "topic": "手の末梢神経障害の見分け方",
+     "note": "橈骨神経麻痺は下垂手、尺骨神経障害は骨間筋の萎縮と小指側のしびれ、正中神経障害は母指球筋の萎縮（進行すると猿手）と母指〜環指の母指側のしびれ。障害される場所が、手根管（正中神経）とGuyon管（尺骨神経）のどちらかも、Tinel徴候が出る部位で見分ける。",
+     "reference": "第59回PT国試 午前第92問の解説（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/59-A092"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot91-95national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A092",
+     "title": "第59回PT国試 午前第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM092/",
+     "title": "59AM092｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Tinel徴候陽性」だけを見て選ぶとまちがう。叩く場所がGuyon管なら尺骨神経の所見で、手根管症候群の所見ではない。",
+   "memory_tip": "管の名前と神経をセットにする：手根管＝正中神経（母指側）、Guyon管＝尺骨神経（小指側）。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "生理学／酸塩基平衡",
+    "内科学／糖尿病性ケトアシドーシス"
+   ],
+   "stem": "ケトアシドーシスによってKussmaul呼吸が起こる理由で正しいのはどれか。",
+   "choices": [
+    "O2を取り込むため。",
+    "H＋が減少したため。",
+    "CO2を排出するため。",
+    "HCO3－が増加したため。",
+    "pHの上昇を基準値に戻すため。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ケトン体（酸）がたまって代謝性アシドーシスになると、体は呼吸を深く大きくしてCO2を吐き出し、血液が酸性に傾くのを和らげる（呼吸性代償）。これがKussmaul呼吸。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "酸素不足を補うための呼吸ではない。目的は、酸塩基平衡を保つためにCO2を出すこと。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ケトン体が増えるので、H＋は増えている（向きが逆）。H＋が減ればアルカリ側に傾き、呼吸はむしろ抑えられる方向に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "CO2を吐き出すと、H＋＋HCO3－ ⇄ H2CO3 ⇄ H2O＋CO2 の反応が右へ進み、H＋が減ってpHの低下が和らぐ。血液ガスでは、PaCO2の低下が代償として現れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "増えたH＋を中和（緩衝）するのにHCO3－が使われるので、HCO3－は減る。これが代謝性アシドーシスの一次的な変化。HCO3－が増えるのは代謝性アルカローシス。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ケトアシドーシスではpHは低下している。呼吸性代償は、低下したpHを基準値に近づける働きで、「pHの上昇を戻す」は向きが逆。"
+     }
+    ],
+    "key_points": [
+     "代謝性アシドーシス：一次変化はHCO3－の低下、pHは低下。",
+     "代償は呼吸：深く大きい呼吸でCO2を出し、PaCO2が下がる（Kussmaul呼吸）。",
+     "代償でpHの低下は和らぐが、向きは「下がったpHを上へ戻す」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代謝性アシドーシスの血液ガス",
+     "note": "動脈血pHが7.35未満を酸血症という。代謝性アシドーシスは、HCO3－が一次的に下がり、代償としてPaCO2が下がる状態。特徴的な所見は、ふつうの回数で深く長い呼吸（過呼吸）で、本人は息苦しさを感じないことが多い。呼吸による代償が十分かどうかは、Winterの式で予想されるPaCO2と比べて判断する。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）「Metabolic Acidosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis"
+    },
+    {
+     "topic": "糖尿病性ケトアシドーシス（DKA）のしくみ",
+     "note": "インスリンが足りず、グルカゴンなどの拮抗ホルモンが働くと、脂肪の分解が止まらなくなり、肝臓でケトン体（アセト酢酸・βヒドロキシ酪酸）がつくられる。これらは強い有機酸で、代謝性アシドーシスを起こす。診断の目安は、pH 7.30未満、血清HCO3－ 15〜18 mEq/L未満、アニオンギャップ10〜12 mEq/L超、ケトン体の存在など。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）「Diabetic Ketoacidosis (DKA)」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka"
+    },
+    {
+     "topic": "ケトアシドーシスを起こす状態とアニオンギャップ",
+     "note": "ケトアシドーシスは、アニオンギャップが開大する代謝性アシドーシスの代表。1型糖尿病でよくみられる合併症だが、アルコール使用障害、低栄養、程度は軽いが絶食でも起こる。どれも、エネルギー源がブドウ糖から脂肪に切り替わり、肝臓でケトン酸がつくられることが共通点。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）「Metabolic Acidosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot91-95national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A093",
+     "title": "第59回PT国試 午前第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM093/",
+     "title": "59AM093｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis",
+     "title": "Metabolic Acidosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka",
+     "title": "Diabetic Ketoacidosis (DKA)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「基準値に戻すため」という言葉で正しく見えるが、前提の「pHの上昇」がまちがい。ケトアシドーシスではpHは下がっている。この選択肢を「表現の問題」と扱う解説資料もあるが、pHの向きが逆なので×と判断できる。",
+   "memory_tip": "代謝の異常は呼吸で、呼吸の異常は腎臓（代謝）で埋め合わせる。酸がたまったら（代謝性アシドーシス）、CO2という「酸のもと」を呼吸で捨てる、と考える。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／急性冠症候群の診断",
+    "内科学／心臓の画像検査"
+   ],
+   "stem": "急性心筋梗塞が疑われる場合に最も優先度が低い検査はどれか。",
+   "choices": [
+    "心電図",
+    "心エコー",
+    "冠動脈CT",
+    "冠動脈造影",
+    "心筋シンチグラフィー"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "急性心筋梗塞が疑われたら、到着後10分以内に12誘導心電図をとり、心エコーや採血も短時間で行って、緊急冠動脈造影からのカテーテル治療（再灌流療法）につなげる。心筋シンチグラフィーは、梗塞の大きさや心筋が生きているか（バイアビリティ）を評価する検査で、急性期の初期診断では最も優先度が低い。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心電図は最優先の検査。到着後10分以内に記録し、ST上昇があればST上昇型心筋梗塞として、すぐ再灌流療法の判断に進む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心エコーはベッドサイドですぐ行え、壁運動の異常、機械的合併症、大動脈解離など他の病気との見分けに役立つ。ただし、再灌流療法を遅らせないよう短時間で行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "冠動脈CTは、造影剤を使って冠動脈の狭窄を体の外から調べる検査。閉塞が強く疑われるときは緊急冠動脈造影が優先で、ふつう最初に行う検査ではないが、心電図や血液検査で判断がつかない例では役立つことがある。心筋シンチグラフィーよりは優先度が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "緊急冠動脈造影は、詰まった場所を確定し、そのまま経皮的冠動脈インターベンション（PCI）で血流を再開させる治療につなげられる。治療に直結するので優先度は高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "心筋シンチグラフィーは放射性医薬品で心筋の血流をみる検査。診療ガイドラインでは主に梗塞の大きさの推定や心筋バイアビリティの評価に位置づけられ、急性期の初期診断や治療方針の決定に直結する検査ではない。"
+     }
+    ],
+    "key_points": [
+     "急性冠症候群が疑われたら、まず12誘導心電図（到着後10分以内）。",
+     "心エコー・採血は大切だが、再灌流療法を遅らせない。",
+     "緊急冠動脈造影は、診断と治療（PCI）に直結する。",
+     "心筋シンチグラフィーは、梗塞の大きさ・心筋バイアビリティの評価が主な役割。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ST上昇型心筋梗塞の時間の目標",
+     "note": "日本のガイドラインでは、到着後10分以内にバイタルサインの確認、心電図モニター、12誘導心電図の記録を行う。再灌流療法として血栓溶解療法を選ぶなら到着後30分以内に薬を投与し、PCIを選ぶなら最初の医療従事者（救急隊を含む）の接触から90分以内に最初のバルーンを広げることが目標。採血の結果を待って再灌流療法が遅れてはならない。",
+     "reference": "日本循環器学会ほか「急性冠症候群ガイドライン（2018年改訂版）」https://www.j-circ.or.jp/cms/wp-content/uploads/2018/11/JCS2018_kimura.pdf"
+    },
+    {
+     "topic": "心臓核医学検査（心筋シンチグラフィー）の役割",
+     "note": "心筋血流製剤には201Tlと99mTc製剤があり、左室を17または20の区画に分け、集まり具合を5段階で評価する。安静時の取り込み率がおおむね50〜60%以上なら心筋バイアビリティありと判断される。ただし、梗塞の急性期は血流が実際の残存心筋より低く写りやすく、バイアビリティを少なく見積もる傾向があるとされる。",
+     "reference": "日本循環器学会ほか「急性冠症候群ガイドライン（2018年改訂版）」12.2 心臓核医学検査 https://www.j-circ.or.jp/cms/wp-content/uploads/2018/11/JCS2018_kimura.pdf"
+    },
+    {
+     "topic": "急性冠症候群が疑われるときの冠動脈CT",
+     "note": "欧州心臓病学会の2023年ガイドラインでは、急性の冠動脈閉塞が疑われるときはCTの出番はほとんどなく、緊急の冠動脈造影が優先とされる。冠動脈CTを最初からいつも行う方法はすすめられていないが、心電図とトロポニンで判断がつかない例では役立つことがあり、正常なら急性冠症候群を否定する力が高い。一方、肺塞栓や大動脈解離など命に関わる別の病気を除外するときは、CTが第一選択になることが多い。",
+     "reference": "Byrne RA et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023 https://academic.oup.com/eurheartj/article/44/38/3720/7243210"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot91-95national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A094",
+     "title": "第59回PT国試 午前第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM094/",
+     "title": "59AM094｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2018/11/JCS2018_kimura.pdf",
+     "title": "急性冠症候群ガイドライン（2018年改訂版）（日本循環器学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://academic.oup.com/eurheartj/article/44/38/3720/7243210",
+     "title": "2023 ESC Guidelines for the management of acute coronary syndromes（Eur Heart J 2023）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最も優先度が低いもの」を選ぶ逆の問い。冠動脈造影は体に負担のある検査なので後回し、と考えるとまちがう。急性期は、治療（PCI）に直結する検査ほど優先される。",
+   "memory_tip": "急性期は「すぐ分かる・すぐ治療につながる」順：心電図→心エコー・採血→冠動脈造影（→PCI）。シンチは落ち着いてから、心筋の状態をみる検査。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "精神医学／認知症の種類と症状",
+    "神経内科学／Lewy小体型認知症"
+   ],
+   "stem": "Lewy小体型認知症の早期にみられる症状はどれか。",
+   "choices": [
+    "幻視",
+    "考想伝播",
+    "失語",
+    "人格変化",
+    "脱抑制"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Lewy小体型認知症では、人や子ども、小動物などがありありと見える幻視が、早い時期からくり返し起こりやすい。認知機能の変動、パーキンソニズム、レム睡眠行動障害とならぶ中核的な特徴。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "くり返す具体的な幻視は、Lewy小体型認知症の中核的特徴の一つで、最大で約80%の患者にみられるとされる。診断の手がかりになりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "考想伝播（自分の考えが他人に伝わってしまうと感じる）は自我障害の一つで、統合失調症でみられる症状。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lewy小体型認知症では、記憶や物の名前を言う力は比較的保たれ、注意・遂行機能・視空間認知の障害が目立つ。早くから失語が前に出るのは、前頭側頭葉変性症の言語型（意味性認知症・進行性非流暢性失語）。アルツハイマー型（進行してから）と結びつけて説明する資料もあり、挙げる病気は資料により違うが、Lewy小体型の早期症状でない点は共通。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "早い時期から人格変化が目立つのは、前頭側頭葉変性症（行動障害型前頭側頭型認知症）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脱抑制（礼節を欠く、自分本位な行動、万引きなど）は、行動障害型前頭側頭型認知症で発症初期から目立つ症状。"
+     }
+    ],
+    "key_points": [
+     "Lewy小体型認知症の中核的特徴：認知機能の変動、幻視、パーキンソニズム、レム睡眠行動障害。",
+     "早期は記憶より、注意・遂行機能・視空間認知の障害が目立つ。",
+     "人格変化・脱抑制は前頭側頭型、考想伝播は統合失調症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Lewy小体型認知症の診断の手がかり（国際基準2017）",
+     "note": "中核的特徴は、認知機能の変動、くり返す幻視、パーキンソニズム、レム睡眠行動障害の4つ。指標となるバイオマーカーには、基底核のドパミントランスポーターの取り込み低下（SPECT/PET）、MIBG心筋シンチグラフィーの取り込み低下、睡眠ポリグラフでの筋の緊張がとれないレム睡眠がある。中核的特徴が1つ以上あり、指標的バイオマーカーも1つ以上あれば「ほぼ確実（probable）」とされ、バイオマーカーだけでは「ほぼ確実」とは診断しない。",
+     "reference": "McKeith IG et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology 2017（PMC全文）https://doi.org/10.1212/WNL.0000000000004058"
+    },
+    {
+     "topic": "Lewy小体型認知症のパーキンソニズムと薬への過敏性",
+     "note": "薬や脳卒中によらないパーキンソニズムが、経過のなかで85%以上にみられる。パーキンソン病より抗パーキンソン病薬が効きにくく、幻覚などの精神症状が出やすくなることがある。抗精神病薬に重い過敏反応を起こすことがあり、できるだけ避けるべきとされる。転倒の危険がある人には、安全面の評価もすすめられている。",
+     "reference": "McKeith IG et al. Neurology 2017（PMC全文）https://doi.org/10.1212/WNL.0000000000004058"
+    },
+    {
+     "topic": "前頭側頭葉変性症の症状",
+     "note": "行動障害型では、脱抑制・反社会的な行動、毎日同じコースを歩くなどの常同行動、過食や甘い物を好むなどの食行動の変化、無関心が、発症初期からみられることが多い。意味性認知症では、物の名前を言えない・単語の意味が分からないことが中核で、本人や家族は「物忘れ」と訴えることがある。進行性非流暢性失語では、発話が減り、努力して話すようになる。",
+     "reference": "難病情報センター「前頭側頭葉変性症（指定難病127）」https://www.nanbyou.or.jp/entry/4841"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot91-95national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A095",
+     "title": "第59回PT国試 午前第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM095/",
+     "title": "59AM095｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/WNL.0000000000004058",
+     "title": "McKeith IG et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4841",
+     "title": "前頭側頭葉変性症（指定難病127）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "認知症というと記憶障害や失語を思い浮かべやすいが、Lewy小体型認知症の早期は、記憶より幻視や認知の変動が目立つ。人格変化・脱抑制は前頭側頭型の手がかり。",
+   "memory_tip": "病型ごとに「早期の顔」を1つずつ：Lewy小体型＝幻視（＋変動・パーキンソニズム・レム睡眠行動障害）、前頭側頭型＝人格変化・脱抑制、統合失調症＝考想伝播などの自我障害。"
+  }
+ ]
+}

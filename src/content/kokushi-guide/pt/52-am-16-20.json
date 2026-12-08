@@ -1,0 +1,520 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "神経内科学／末梢性顔面神経麻痺",
+    "解剖学／脳神経と支配筋"
+   ],
+   "stem": "46歳の男性。前日夜に冷たい風に当たり、翌朝目が覚めると右顔面の腫れぼったさを感じた。昼食時に食事が口からこぼれることに気が付き、近くの神経内科を受診した。開眼安静時の顔面の状態を図に示す。この患者で正常に保たれる運動はどれか。",
+   "choices": [
+    "額にしわを寄せる。",
+    "眉をひそめる。",
+    "まぶたを閉じる。",
+    "奥歯を嚙む。",
+    "口唇を閉じ突き出す。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "図では右の鼻唇溝が目立たず、口が左（健側）へ引かれており、経過とあわせて右の末梢性顔面神経麻痺と読める。奥歯を嚙む咀嚼筋は三叉神経（下顎神経）の支配なので保たれ、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "額にしわを寄せるのは前頭筋（顔面神経支配）。末梢性の麻痺では額も動きにくくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "眉をひそめるのは皺眉筋で、顔面神経支配の表情筋なので障害される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "まぶたを閉じるのは眼輪筋（顔面神経支配）。患側は閉じきれなくなる（兎眼）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "奥歯を嚙むのは咬筋・側頭筋などの咀嚼筋で、三叉神経の第3枝（下顎神経）が支配する。顔面神経の障害では保たれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "口唇を閉じて突き出すのは口輪筋（顔面神経支配）。食事が口からこぼれるのも、この麻痺による。"
+     }
+    ],
+    "key_points": [
+     "表情筋は顔面神経（第Ⅶ脳神経）、咀嚼筋は三叉神経の下顎神経（第Ⅴ脳神経第3枝）。",
+     "末梢性の顔面神経麻痺は、額を含む顔の片側全体が障害される。",
+     "中枢性（大脳側の障害）では、額の動きが保たれやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "顔面神経の枝と症状",
+     "note": "顔面神経は表情筋のほかに、アブミ骨筋、涙腺や唾液腺（耳下腺を除く）、舌の前3分の2の味覚にも関わる。そのため麻痺では、音が大きく響く、涙が減る、味が変わるといった症状を伴うことがある。障害の部位を考える手がかりになる。",
+     "reference": "Gardner S ら. Bell's Palsy: Description, Diagnosis, and Current Management. Cureus 2025 https://doi.org/10.7759/cureus.77656"
+    },
+    {
+     "topic": "ベル麻痺とラムゼイ・ハント症候群",
+     "note": "ベル麻痺は原因がはっきりしない急性の末梢性顔面神経麻痺で、単純ヘルペスウイルスなどの再活性化の関与が考えられている。水痘・帯状疱疹ウイルスによるものはラムゼイ・ハント症候群と呼ばれ、耳の穴の水疱を確認して区別する。",
+     "reference": "Gardner S ら. Cureus 2025 https://doi.org/10.7759/cureus.77656"
+    },
+    {
+     "topic": "診療ガイドラインの考え方",
+     "note": "米国耳鼻咽喉科・頭頸部外科学会のガイドライン（2013年）は、16歳以上では発症72時間以内の経口ステロイドを強く推奨し、抗ウイルス薬だけの治療は勧めていない。まぶたを閉じられない場合は、目の保護が必要とされる。",
+     "reference": "Baugh RF ら. Clinical practice guideline: Bell's palsy（要約のみ確認） https://doi.org/10.1177/0194599813505967"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku16-20national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A016",
+     "title": "第52回PT国試 午前第16問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.61872/sdj-2018-09-442",
+     "title": "The Face - A Musculoskeletal Perspective（Swiss Dent J 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/ar.23943",
+     "title": "Masticatory Muscles and Branches of Mandibular Nerve（Anat Rec 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37054419/",
+     "title": "Bell Palsy: Rapid Evidence Review（Am Fam Physician 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7759/cureus.77656",
+     "title": "Bell's Palsy: Description, Diagnosis, and Current Management（Cureus 2025）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/0194599813505967",
+     "title": "Clinical practice guideline: Bell's palsy（2013）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「顔の動き」はすべて顔面神経、とまとめない。嚙む動きだけは三叉神経。まぶたを「開ける」のは動眼神経支配の上眼瞼挙筋で、閉じる眼輪筋とは神経が違う。",
+   "memory_tip": "「表情をつくるのは顔面神経、嚙むのは三叉神経」と、役割で分けて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "整形外科学／人工股関節置換術と脱臼肢位",
+    "日常生活活動／靴下の着脱と自助具"
+   ],
+   "stem": "右人工股関節置換術（後方侵入）後の患者の靴下の着脱動作として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "後方侵入の人工股関節置換術後は、後方脱臼につながる股関節の深い屈曲・内転・内旋を避ける。股関節を外に開いて履く2と、自助具で前かがみにならずに履く4が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "椅子に座って体を深く前に倒し、床の足に手を伸ばしている。股関節が深く屈曲するので避ける。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "右足を左の太ももにのせ、右膝を外に開いている。股関節は外転・外旋位で、後方脱臼の方向（内転・内旋）と逆になる。膝同士を重ねて脚を組む姿勢とは違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "右膝が内側を向き、足が外へ出ている。股関節が屈曲したまま内旋するので、後方脱臼の危険がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ひも付きの自助具（ソックスエイド）を使っている。体を起こし、股関節を深く曲げずに履ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "床に座り、膝を立てて体を前に倒している。股関節が深く屈曲するので避ける。"
+     }
+    ],
+    "key_points": [
+     "後方侵入で避けるのは、屈曲（目安は90度を超える深い屈曲）・内転・内旋の組み合わせ。",
+     "足に手を届かせるなら、股関節を外に開く（外旋・外転）か、自助具を使う。",
+     "前方侵入では、伸展・内転・外旋に注意する（向きが変わる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節の動作制限の根拠",
+     "note": "後方侵入後は、90度を超える屈曲、正中を越える内転、内旋を避ける指導が広く行われてきた。一方、系統的レビューでは、制限の有無で脱臼率に明らかな差はみられていない（根拠の確実性は低い）。国試では従来の脱臼肢位で考え、実際の指導は主治医や施設の方針に従う。",
+     "reference": "Korfitsen CB ら. Acta Orthop 2023 https://doi.org/10.2340/17453674.2023.11958／Reimert J ら（要約のみ確認） https://doi.org/10.1080/09638288.2020.1845404"
+    },
+    {
+     "topic": "日常生活での注意",
+     "note": "英国NHSの案内では、回復期は股関節を直角より深く曲げない、脚を組まない、かがんで足や足首に触れない、低い椅子や便座を避ける、などを挙げている。靴下や靴の着脱は、退院前に理学療法士・作業療法士と方法を確認する。",
+     "reference": "NHS Recovering from a hip replacement https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/"
+    },
+    {
+     "topic": "よく使う自助具",
+     "note": "股関節を深く曲げずに生活するための道具に、ソックスエイド、長柄の靴べら、リーチャー、補高便座、浴室用の台などがある。研究でも、動作制限の指導とあわせて配られる道具として挙げられている。",
+     "reference": "Korfitsen CB ら. Acta Orthop 2023（本文の研究一覧） https://doi.org/10.2340/17453674.2023.11958"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku16-20national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A017",
+     "title": "第52回PT国試 午前第17問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/",
+     "title": "Recovering from a hip replacement（NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.2340/17453674.2023.11958",
+     "title": "Hip precautions after posterior-approach THA（Acta Orthop 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/09638288.2020.1845404",
+     "title": "Are hip movement precautions effective...（Disabil Rehabil）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "2は脚を持ち上げているので危なく見えるが、膝が外を向いている。3は膝が内を向く。膝と足の向きから、股関節の回旋を読み取る（足が外へ出れば股関節は内旋）。",
+   "memory_tip": "膝を曲げた姿勢では「足が外なら内旋、足が内なら外旋」。後方侵入は内旋を避ける。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q17-1.webp"
+   ]
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "運動学／歩行周期とロッカー機能",
+    "義肢装具学／短下肢装具の調整"
+   ],
+   "stem": "85歳の女性。脳梗塞による左片麻痺。歩行練習中に下肢装具の条件を変えて歩行を比較したところ、底屈制動を軽減して中足足根関節部以遠の可撓性を高めることで歩幅が増加した。改善に影響を与えた麻痺側の主な歩行周期はどれか。",
+   "choices": [
+    "荷重応答期",
+    "立脚中期",
+    "立脚後期",
+    "遊脚中期",
+    "遊脚後期"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "足の中ほどから先をしなやかにすると、踵が上がって前足部を支点に体が前へ進む局面が行いやすくなる。これは立脚後期（フォアフットロッカー）で、麻痺側が後ろに残ることで反対側の足を前に出しやすくなる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "荷重応答期は踵を支点にするヒールロッカーの時期。底屈制動は関係するが、このときはまだ前足部に体重が乗っておらず、前足部のしなやかさは主に働かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "立脚中期は足底全体がつき、足関節の背屈で下腿が前へ倒れる時期（アンクルロッカー）。前足部はまだ支点になっていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "立脚後期は踵が離れ、前足部を支点に体が前へ進む時期。前足部が曲がりやすいと股関節の伸展と前方への推進が出やすく、歩幅の増加につながる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "遊脚中期は足が床から離れている。前足部のしなやかさで蹴り出しを助ける場面ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遊脚後期は次の接地に向けて下腿を振り出す時期で、足は床についていないため、主な改善の場面ではない。"
+     }
+    ],
+    "key_points": [
+     "ヒールロッカー＝荷重応答期、アンクルロッカー＝立脚中期、フォアフットロッカー＝立脚後期。",
+     "前足部の硬さ・しなやかさが主に影響するのは、踵が離れた後。",
+     "麻痺側の立脚後期が出ると、非麻痺側の一歩を大きくしやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "短下肢装具の制御と歩行",
+     "note": "脳卒中片麻痺11人で2種類の短下肢装具を比べた研究では、Gait Solution Designは踵と足関節のロッカーを、前後両方向を制御するWalkOn Trimableは股関節伸展と立脚後期の割合を増やし、前足部のロッカーを助けた。どの局面に課題があるかで装具を選ぶ、という考え方につながる（小規模な研究）。",
+     "reference": "Mori Y ら. Prosthet Orthot Int（要約のみ確認） https://doi.org/10.1097/PXR.0000000000000479"
+    },
+    {
+     "topic": "片麻痺歩行の歩幅の左右差",
+     "note": "慢性期の片麻痺49人の研究では、麻痺側の推進力が小さい人ほど、非麻痺側にくらべて麻痺側の歩幅が長くなる傾向があった。麻痺側が後ろから体を押し出せないと、非麻痺側の一歩が小さくなりやすい。",
+     "reference": "Balasubramanian CK ら. Arch Phys Med Rehabil 2007（要約のみ確認） https://doi.org/10.1016/j.apmr.2006.10.004"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku16-20national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A018",
+     "title": "第52回PT国試 午前第18問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/PXR.0000000000000479",
+     "title": "The impact of dorsiflexion control on gait parameters...（Prosthet Orthot Int）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2006.10.004",
+     "title": "Relationship between step length asymmetry and walking performance...（2007）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「底屈制動」という言葉だけで荷重応答期を選ばない。問題の決め手は「中足足根関節部以遠の可撓性」、つまり足の先側が曲がること。",
+   "memory_tip": "支点が、踵、足関節、前足部の順に前へ移る流れで覚える。前足部の話なら立脚の後半。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "神経内科学／脊髄損傷の残存機能",
+    "理学療法／車椅子上の除圧動作"
+   ],
+   "stem": "脊髄損傷患者の車椅子上での除圧動作を図に示す。損傷レベルの上位から下位への順序で正しいのはどれか。",
+   "choices": [
+    "B→C→D→A",
+    "B→D→C→A",
+    "C→B→A→D",
+    "D →B→A→C",
+    "D→C→B→A"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "介助者が車椅子を後ろへ倒すB、体を前に倒すD、腕で支えて体を傾けるC、肘を伸ばして殿部を持ち上げるAの順に、必要な上肢の力が増える。上位から下位は B→D→C→A で、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "B→C→D→Aは、CとDが逆。前に倒れるDより、腕で体を支えて傾けるCの方が、肩まわりや肘を支える力を多く必要とする。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B（自力でできず介助）→D（前へ倒れ、手を車椅子にかけて戻る）→C（両手をついて体を傾ける）→A（プッシュアップ）の順。Aは肘を伸ばす上腕三頭筋（C7）が必要。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "最も上位は、自力で除圧できず介助が必要なB。Cが先頭になるのは誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Dが最上位ではない。また、最も下位はプッシュアップのAで、Cではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Dは自分で行う方法なので、介助のBより上位にはならない。"
+     }
+    ],
+    "key_points": [
+     "介助で車椅子を倒す（B）は、C4以上など自力で除圧できない高位。",
+     "肘を伸ばして体を持ち上げるプッシュアップは、おおむねC7以下。",
+     "C5・C6は、体を前や横に倒す方法を、手や腕を車椅子にかけて行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "損傷高位と鍵になる筋",
+     "note": "C5では三角筋・上腕二頭筋が使えるが、肘の伸展はできない。C6では手関節の背屈（橈側手根伸筋）や前鋸筋などが加わる。C7～8では上腕三頭筋による肘の伸展ができ、除圧や移乗の自立度が上がる。",
+     "reference": "Consortium for Spinal Cord Medicine, Outcomes Following Traumatic Spinal Cord Injury（機能予後の表） https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf"
+    },
+    {
+     "topic": "損傷高位ごとの除圧の自立度",
+     "note": "同じ指針の予測では、C4以上は介助が基本で、機器があれば自立できる場合がある。C5は電動のティルト・リクライニングなどの機器を使って自立、C6は機器や工夫した方法で自立、C7～8は自立とされる。",
+     "reference": "Consortium for Spinal Cord Medicine（機能予後の表） https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf"
+    },
+    {
+     "topic": "除圧の方法と肩の保護",
+     "note": "横に倒れる、前に倒れる、車椅子を傾ける、プッシュアップなどの方法があり、1回30～90秒保つ案内がある。プッシュアップは肩の腱板を痛めるおそれがあるため、ほかの方法ができないときに使うとされている。",
+     "reference": "MSKTC How to Do Pressure Reliefs https://msktc.org/sci/factsheets/how-do-pressure-reliefs-weight-shifts"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku16-20national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A019",
+     "title": "第52回PT国試 午前第19問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://msktc.org/sci/factsheets/how-do-pressure-reliefs-weight-shifts",
+     "title": "How to Do Pressure Reliefs (Weight Shifts)（MSKTC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "図の見た目の派手さではなく、「どの筋が必要か」で並べる。C5～C6の方法は重なりがあり、資料や個人の能力で表現が違うので、まず両端（Bが最上位、Aが最下位）を決める。",
+   "memory_tip": "介助（B）→前に倒れる（D）→横で支える（C）→持ち上げる（A）と、腕の仕事が増える順にたどる。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q19-1.webp"
+   ]
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺",
+    "人間発達学／姿勢反応と座位の獲得"
+   ],
+   "stem": "2歳の女児。痙直型四肢麻痺。臥位では頭部コントロール良好で、背臥位から腹臥位への寝返りが可能である。背臥位と腹臥位での様子を図に示す。この時期に優先して行う理学療法で最も適切なのはどれか。",
+   "choices": [
+    "下肢の筋力増強",
+    "介助下での歩行練習",
+    "椅子からの立ち上がり練習",
+    "立位での陽性支持反射の促通",
+    "座位での体幹の立ち直り反応の促通"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "頭部のコントロールと寝返りができる段階なので、次の目標は座位。座位を保つ土台になる体幹の立ち直り反応を促すのが最も適切で、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下肢の筋力が不要という意味ではないが、この時期の最優先は座位に必要な姿勢の制御。下肢の筋力増強は優先度が低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "座位がまだ課題の段階では、介助下の歩行練習は時期が早い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "椅子からの立ち上がりは、座位が安定してから進める課題。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "陽性支持反射は、足底が床につくと下肢が突っ張る原始的な反応。促すと下肢の過緊張や尖足を強めるおそれがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "立ち直り反応は、傾いた頭や体幹を元の位置に戻す反応。寝返りの次に目指す座位の安定に直結する。"
+     }
+    ],
+    "key_points": [
+     "今できること（頭部コントロール・寝返り）の、次の段階（座位）を選ぶ。",
+     "原始反射は促さず、立ち直り反応などの姿勢反応を育てる。",
+     "痙直型四肢麻痺は、四肢に加えて体幹や顔面にも影響が及ぶ重い型。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痙直型脳性麻痺の分布",
+     "note": "両麻痺は主に下肢が硬く、上肢は軽いか影響がない。片麻痺は体の片側で、腕の方が強いことが多い。四肢麻痺は最も重い型で、四肢・体幹・顔面に影響し、歩けないことが多く、知的障害やてんかんなどを伴うこともある。",
+     "reference": "CDC About Cerebral Palsy https://www.cdc.gov/cerebral-palsy/about/index.html"
+    },
+    {
+     "topic": "原始反射と姿勢反応",
+     "note": "脳性麻痺の乳幼児では、原始反射が残る・消えるのが遅れる、立ち直りなどの姿勢反応が異常または出ない、といった所見がみられる。両者をあわせて調べることは、早期に気づくための手がかりになる。",
+     "reference": "Zafeiriou DI. Pediatr Neurol 2004（要約のみ確認） https://doi.org/10.1016/j.pediatrneurol.2004.01.012"
+    },
+    {
+     "topic": "筋力トレーニングと痙縮",
+     "note": "かつては力を入れる運動で痙縮が強まると考えられていた。痙直型両麻痺の7～17歳を対象にした研究では、大腿四頭筋の最大努力の運動の直後に痙縮の変化はなかった。ただし1回の運動の研究で、この問題の幼児にそのまま当てはめるものではない。",
+     "reference": "Fowler EG ら. Phys Ther 2001（要約のみ確認） https://pubmed.ncbi.nlm.nih.gov/11380277/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku16-20national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A020",
+     "title": "第52回PT国試 午前第20問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cdc.gov/cerebral-palsy/about/index.html",
+     "title": "About Cerebral Palsy（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pediatrneurol.2004.01.012",
+     "title": "Primitive reflexes and postural reactions in the neurodevelopmental examination（2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11380277/",
+     "title": "Effect of quadriceps strengthening on spasticity in children with CP（Phys Ther 2001）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "2歳という年齢だけで歩行や立ち上がりを選ばない。暦の年齢ではなく、今の運動発達の段階で考える。",
+   "memory_tip": "首がすわる→寝返り→座る→立つ→歩く、の流れで「次の一段」を選ぶ。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q20-1.webp"
+   ]
+  }
+ ]
+}

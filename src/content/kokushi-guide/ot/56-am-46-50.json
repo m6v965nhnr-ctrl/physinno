@@ -1,0 +1,599 @@
+{
+ "prof": "ot",
+ "exam": 56,
+ "session": "am",
+ "from": 46,
+ "to": 50,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 46,
+   "topic_tags": [
+    "精神医学／注意欠如・多動性障害（ADHD）",
+    "発達障害／症状の年齢変化"
+   ],
+   "stem": "注意欠如・多動性障害について正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "低出生体重児の多くで発症する。",
+    "感情における衝動性の高さは改善しやすい。",
+    "約9割の患者は成人期早期までに寛解する。",
+    "青年期以降は運動性多動の症状は目立たなくなる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。ADHDの症状のうち、体を動かし続ける目に見える多動は、年齢とともに軽くなりやすく、青年期以降は目立たなくなる。一方で、不注意や、感情のコントロールの難しさは大人になっても残りやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ADHDは男性に多い。子どもでは、女子の診断は男子のおよそ半分弱で、大人になると男女差は小さくなるとされる。具体的な比の数字は資料によって少し違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "低出生体重（特に極低出生体重・早産）は、ADHDのなりやすさを高める要因の一つ。ただし、リスクが数倍になるという話で、低出生体重児の「多く」が発症するわけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感情面の衝動性（感情のコントロールの難しさ）は、子どもから大人まで続きやすく、生活の困りごとの大きな原因になる。改善しやすいとはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "成人期まで症状が残る人は多い。追跡研究のまとめでは、診断基準を全部満たす人だけ数えると25歳で約15%だが、困りごとを伴う症状が一部残る人まで含めると約65%になる。「約9割が寛解」とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "多動は、不注意より早く減りやすい。大人では、外から見える動き回る多動は目立たなくなり、そわそわした落ち着かなさのように、内側の感覚として残ることが多い。"
+     }
+    ],
+    "key_points": [
+     "ADHDは男性に多い（子どもで差が大きく、大人では差が縮まる）。",
+     "年齢とともに減りやすいのは、目に見える運動性の多動。不注意は残りやすい。",
+     "大人のADHDでは、多動は内側の落ち着かなさになり、感情のコントロールの難しさも残りやすい。",
+     "成人期まで残る割合は「どう数えるか」で大きく変わる（全基準なら少なく、部分的な残存まで含めると多い）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ADHDの症状は年齢でどう変わるか",
+     "note": "ADHDの男児を4年間追った研究では、年齢とともに多動・衝動性・不注意のどれも減ったが、不注意は寛解する人が少なかった。多動・衝動性のほうが早く減る、という臨床の印象を裏づける結果とされる。寛解の割合は「寛解」をどう定義するかで大きく違う。",
+     "reference": "Biederman J, et al. Am J Psychiatry. 2000;157(5):816-8. PubMed https://pubmed.ncbi.nlm.nih.gov/10784477/ （要約のみ確認）"
+    },
+    {
+     "topic": "大人のADHDと感情の調整の難しさ",
+     "note": "感情の調整の難しさ（感情の起伏が激しい、かっとなりやすい等）は、ADHDで生涯を通じてよく見られ、生活の困りごとの大きな原因になると総説でまとめられている。大人のADHDでは、多動が内側の落ち着かなさとして現れやすく、不注意が不安などに隠れて見えにくいこともある。",
+     "reference": "Shaw P, et al. Am J Psychiatry. 2014;171(3):276-93. PubMed https://pubmed.ncbi.nlm.nih.gov/24480998/ ／ Weibel S, et al. Encephale. 2020;46(1):30-40. PubMed https://pubmed.ncbi.nlm.nih.gov/31610922/ （どちらも要約のみ確認）"
+    },
+    {
+     "topic": "女性のADHDと低出生体重",
+     "note": "女子は男子に比べてADHDの診断基準を満たす率が半分弱で、大人になると男女差は小さくなる。女性では不注意が中心で、見落とされやすいと指摘されている。また、極低出生体重・早産で生まれた人は、ADHDと診断されるリスクが対照群のおよそ3倍というまとめがある（リスクが上がるという意味で、多くが発症するという意味ではない）。",
+     "reference": "Hinshaw SP, et al. J Child Psychol Psychiatry. 2022;63(4):484-496. PubMed https://pubmed.ncbi.nlm.nih.gov/34231220/ ／ Franz AP, et al. Pediatrics. 2018;141(1). PubMed https://pubmed.ncbi.nlm.nih.gov/29255083/ （どちらも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou46-50national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題46～50】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=246",
+     "title": "第56回作業療法士国家試験 午前46｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A046",
+     "title": "OTカコモン 第56回 午前46",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A046.html",
+     "title": "ahq-study 第56回作業療法士国家試験 午前46 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16420712/",
+     "title": "Faraone SV, et al. The age-dependent decline of ADHD: a meta-analysis of follow-up studies. Psychol Med 2006（DOI: 10.1017/S003329170500471X）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10784477/",
+     "title": "Biederman J, et al. Age-dependent decline of symptoms of ADHD. Am J Psychiatry 2000（DOI: 10.1176/appi.ajp.157.5.816）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24480998/",
+     "title": "Shaw P, et al. Emotion dysregulation in ADHD. Am J Psychiatry 2014（DOI: 10.1176/appi.ajp.2013.13070966）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34231220/",
+     "title": "Hinshaw SP, et al. ADHD in girls and women. J Child Psychol Psychiatry 2022（DOI: 10.1111/jcpp.13480）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29255083/",
+     "title": "Franz AP, et al. ADHD and very preterm/very low birth weight: a meta-analysis. Pediatrics 2018（DOI: 10.1542/peds.2017-1645）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は、数え方によっては「全部の基準を満たす人」は大人で少なくなるため、正しそうに見える。だが、症状の一部や困りごとが残る人は多く、「9割が寛解」は言いすぎ。選択肢3は「衝動性」という言葉で迷いやすいが、ここで問われているのは感情面の衝動性で、大人でも残りやすい。",
+   "memory_tip": "「動きは消えても、気持ちと注意は残る」。目に見える多動は年齢とともに目立たなくなり、不注意・感情面の問題は大人まで続きやすい、と整理する。"
+  },
+  {
+   "no": 47,
+   "topic_tags": [
+    "精神医学／せん妄",
+    "臨床作業療法／入院中の環境調整"
+   ],
+   "stem": "入院患者のせん妄発症を予防するための取り組みとして適切なのはどれか。2つ選べ。",
+   "choices": [
+    "処方内容を確認する。",
+    "家族との面会は謝絶する。",
+    "病室移動の頻度を増やす。",
+    "多職種で関わるのを避ける。",
+    "本人が見える位置に時計を置く。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。せん妄の予防は、原因になりうる薬を見直すことと、時計・カレンダーなどで今がいつかを分かりやすくすること（見当識の支援）が基本。面会を断る・部屋を頻繁に変える・関わる職種を減らすのは、どれも逆効果になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "薬はせん妄のよくある原因。特に何種類も薬を飲んでいる人では、薬の種類と数を見直すことが予防策として勧められている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "家族や友人の定期的な面会は、安心感や見当識（今がいつで、ここがどこか）を保つ助けになり、予防策として勧められている。謝絶は逆効果。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "病室や病棟の移動は環境の変化になり、せん妄を起こしやすくする。どうしても必要なとき以外は移動を避ける、とされている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "せん妄の誘因は、薬・脱水・睡眠・痛み・感覚障害など多くの領域にまたがる。そのため、多職種チームで複数の要因に同時に対応するのが基本。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "本人から見える位置に時計やカレンダーを置くことは、見当識を保つための代表的な環境調整で、予防策として勧められている。"
+     }
+    ],
+    "key_points": [
+     "せん妄予防の基本は、危険因子を減らす多面的な対策（見当識の支援、睡眠、脱水、感覚、動くこと、薬の見直し）。",
+     "時計・カレンダー・適切な明るさ・面会は、見当識を保つ手段。",
+     "環境の変化（病室移動・なじみのない担当者）は減らす。対応は多職種チームで。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NICEのせん妄予防の推奨",
+     "note": "英国のNICEガイドラインは、せん妄のリスクがある人に、入院後24時間以内に危険因子を評価し、多職種チームで多面的な予防策を行うよう勧めている。内容は、なじみの担当者で関わる・不要な病室移動を避ける、見当識の支援（時計・カレンダー・照明・面会）、脱水や便秘への対応、痛みの評価、多剤服用の見直し、睡眠の確保など。",
+     "reference": "NICE CG103 Delirium: prevention, diagnosis and management in hospital and long-term care, Recommendations 1.4 https://www.nice.org.uk/guidance/cg103/chapter/Recommendations （本文を確認）"
+    },
+    {
+     "topic": "多面的介入でせん妄を減らせるという研究",
+     "note": "70歳以上の入院患者852人で、認知障害・睡眠不足・不動・視覚障害・聴覚障害・脱水の6つの危険因子に標準的な対策をしたところ、せん妄の発症は介入群9.9%、通常ケア群15.0%で、介入群が少なかった。ただし、発症したせん妄の重さや再発率には差がなかった。予防が最も効果的な対策と考えられている。",
+     "reference": "Inouye SK, et al. N Engl J Med. 1999;340(9):669-76. PubMed https://pubmed.ncbi.nlm.nih.gov/10053175/ （要約のみ確認）"
+    },
+    {
+     "topic": "作業療法でできるせん妄予防の関わり",
+     "note": "日中に体を起こして活動する時間をつくる、昼夜のリズムを整える、回想など頭を使う活動を取り入れる、眼鏡や補聴器を使えるようにする、などは、ガイドラインの多面的な予防策と重なる。病棟の他職種と情報を共有し、同じ方針で関わることが大切。",
+     "reference": "NICE CG103 Recommendations 1.4.4〜1.4.13 https://www.nice.org.uk/guidance/cg103/chapter/Recommendations （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou46-50national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題46～50】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=247",
+     "title": "第56回作業療法士国家試験 午前47｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A047",
+     "title": "OTカコモン 第56回 午前47",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A047.html",
+     "title": "ahq-study 第56回作業療法士国家試験 午前47 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+     "title": "NICE CG103 Delirium: prevention, diagnosis and management in hospital and long-term care（Recommendations）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10053175/",
+     "title": "Inouye SK, et al. A multicomponent intervention to prevent delirium in hospitalized older patients. N Engl J Med 1999（DOI: 10.1056/NEJM199903043400901）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「面会謝絶」「刺激を減らす」は、安静のための正しい対応のように見えるが、せん妄予防ではむしろ逆。なじみの人・なじみの環境を保つ方向が正解。",
+   "memory_tip": "予防のキーワードは「なじみ」と「手がかり」。なじみの人（家族・同じ担当者）となじみの場所（部屋を変えない）を保ち、時計・カレンダーで今を確かめる手がかりを置く。薬は見直す。"
+  },
+  {
+   "no": 48,
+   "topic_tags": [
+    "精神障害作業療法／地域精神保健",
+    "ACT（包括型地域生活支援プログラム）"
+   ],
+   "stem": "ACT〈Assertive Community Treatment〉の特徴として正しいのはどれか。",
+   "choices": [
+    "日中に限定した支援を行う。",
+    "医療機関内でのみ援助を行う。",
+    "利用者の入院治療を推奨する。",
+    "精神障害が軽度な患者が対象である。",
+    "チームでのケアマネジメントを行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。ACTは、重い精神障害のある人が地域で暮らし続けられるよう、精神科医・看護師・精神保健福祉士・作業療法士などの多職種チームが、自宅などへ訪問して包括的に支える仕組み。夜間・休日も含めた支援、入院を減らすことが目標、重い障害の人が対象、が特徴。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "日中だけではない。夜間や休日の危機にも対応できる体制（24時間365日が原則とされる）をとる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "医療機関の中で待つのではなく、自宅や職場など生活の場へ出向いて支援する（アウトリーチ）のが特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ACTは入院に代わる地域での支援として生まれた。目標は入院を減らし、地域生活を続けられるようにすること。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "対象は、統合失調症などの重い精神障害があり、入退院を繰り返すなど、通常の通院中心の支援では地域生活を続けにくい人。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "多職種チーム全体で利用者を受け持ち、必要なサービスの多くをチームが直接提供する。チームによるケアマネジメントが中心的な特徴。"
+     }
+    ],
+    "key_points": [
+     "ACT＝重い精神障害の人を、多職種チームが、生活の場へ訪問して、包括的に支える。",
+     "夜間・休日も含めた危機対応がある（日中だけではない）。",
+     "目的は入院を減らし地域生活を続けること。対象は軽症ではなく重症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ACTの成り立ち（Stein と Test のモデル）",
+     "note": "1970年代に、精神科病院中心の治療に代わる地域での包括的な支援プログラムとして考えられた。比較研究では、地域プログラムを利用した人は入院の必要が大きく減り、地域での生活が続いた。一方、プログラムを止めると改善が失われ入院が増えたため、支援は包括的で継続的であるべき、と結論づけている。",
+     "reference": "Stein LI, Test MA. Arch Gen Psychiatry. 1980;37(4):392-7. PubMed https://pubmed.ncbi.nlm.nih.gov/7362425/ （要約のみ確認）"
+    },
+    {
+     "topic": "ACTの効果（システマティックレビュー）",
+     "note": "ACTはチームで行う支援で、利用者がサービスから途切れないようにし、入院を減らすことを目指す。通常の地域ケアと比べ、サービスとのつながりが保たれやすく、入院が少なく、住まい・就労・満足度で良い結果が出た。一方、精神症状や社会機能では差がなかった。",
+     "reference": "Marshall M, Lockwood A. Cochrane Database Syst Rev. 2000;(2):CD001089. PubMed https://pubmed.ncbi.nlm.nih.gov/10796415/ （要約のみ確認）"
+    },
+    {
+     "topic": "日本のACTと家族・地域の負担",
+     "note": "地域で重い精神障害の人を支えると家族や地域の負担が増えるのでは、という心配に対し、原型の研究では、家族の負担や逮捕・救急受診などの指標で、従来の短期入院＋アフターケアより負担が増えなかったと報告された。日本でもACT-Jのチームで、利用者の抗精神病薬の量の減少や、再入院を減らせる可能性が報告されている。",
+     "reference": "Test MA, Stein LI. Arch Gen Psychiatry. 1980;37(4):409-12. PubMed https://pubmed.ncbi.nlm.nih.gov/7362426/ ／ Satake N. Seishin Shinkeigaku Zasshi. 2011;113(6):612-8. PubMed https://pubmed.ncbi.nlm.nih.gov/21815472/ （どちらも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou46-50national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題46～50】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=248",
+     "title": "第56回作業療法士国家試験 午前48｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A048",
+     "title": "OTカコモン 第56回 午前48",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A048.html",
+     "title": "ahq-study 第56回作業療法士国家試験 午前48 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7362425/",
+     "title": "Stein LI, Test MA. Alternative to mental hospital treatment. I. Arch Gen Psychiatry 1980（DOI: 10.1001/archpsyc.1980.01780170034003）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10796415/",
+     "title": "Marshall M, Lockwood A. Assertive community treatment for people with severe mental disorders. Cochrane 2000（DOI: 10.1002/14651858.CD001089）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7362426/",
+     "title": "Test MA, Stein LI. Alternative to mental hospital treatment. III. Social cost. Arch Gen Psychiatry 1980（DOI: 10.1001/archpsyc.1980.01780170051005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21815472/",
+     "title": "Satake N. ACT-J利用者の抗精神病薬の変化と再入院の減少. 精神神経学雑誌 2011",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢はどれも「ACTと逆」のことを書いている。日中限定・病院内・入院推奨・軽症対象は、全部ひっくり返すとACTの特徴（24時間・訪問・地域生活・重症）になる。",
+   "memory_tip": "ACTの頭文字のとおり「Assertive（積極的に出向く）・Community（地域で）・Treatment（治療と生活支援）」。積極的に地域へ出向くチーム、と覚える。"
+  },
+  {
+   "no": 49,
+   "topic_tags": [
+    "地域作業療法／特別支援教育",
+    "発達障害／通級による指導"
+   ],
+   "stem": "特別支援教育について正しいのはどれか。",
+   "choices": [
+    "軽度知的障害は対象とならない。",
+    "特別支援学級は10名以上で編成する。",
+    "一人一人の障害レベルによらず標準的な指導を行う。",
+    "注意欠如・多動性障害は通級による指導の対象である。",
+    "広汎性発達障害（自閉スペクトラム症）は知的障害を伴う場合のみ対象となる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。学校教育法施行規則第140条は、通級による指導の対象として「注意欠陥多動性障害者」を明記している。通常の学級に在籍したまま、一部の時間だけ障害に応じた特別な指導を受ける仕組み。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "知的障害は、程度にかかわらず特別支援教育の対象。障害の程度によって、特別支援学校か、知的障害の特別支援学級などで学ぶ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "特別支援学級は少人数で、1学級の児童生徒の数は8人が標準（学級編制の標準を定める法律）。10名以上ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "特別支援教育は、一人一人の障害の状態や教育的ニーズに応じた指導が原則。個別の教育支援計画などを作って支援する。画一的な指導ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "学校教育法施行規則第140条で、通級による指導の対象に、学習障害者・注意欠陥多動性障害者・自閉症者などが挙げられている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "自閉スペクトラム症は、知的障害の有無にかかわらず対象。知的障害を伴わない場合も、通級による指導（自閉症）や、自閉症・情緒障害の特別支援学級の対象になる。"
+     }
+    ],
+    "key_points": [
+     "通級による指導の対象：言語障害・自閉症・情緒障害・弱視・難聴・学習障害・注意欠陥多動性障害など（学校教育法施行規則第140条）。",
+     "特別支援学級の1学級の標準は8人。",
+     "知的障害は軽度でも対象。自閉スペクトラム症は知的障害の有無を問わず対象。",
+     "特別支援教育は、一人一人のニーズに応じた個別の指導が原則。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "学びの場の4つ（通常の学級・通級・特別支援学級・特別支援学校）",
+     "note": "特別支援学校は、視覚障害・聴覚障害・知的障害・肢体不自由・病弱（身体虚弱を含む）の5つを対象とする（学校教育法第72条）。特別支援学級は、知的障害・肢体不自由・身体虚弱・弱視・難聴・その他（言語障害、自閉症・情緒障害など）が対象（第81条）。就学先は固定ではなく、発達や適応に応じて柔軟に見直す、とされている。",
+     "reference": "学校教育法（e-Gov法令検索）https://laws.e-gov.go.jp/law/322AC0000000026 ／ 文部科学省 25文科初第756号通知 https://www.mext.go.jp/a_menu/shotou/tokubetu/material/1340331.htm （どちらも本文を確認）"
+    },
+    {
+     "topic": "学級の人数の標準",
+     "note": "公立の小中学校の特別支援学級は1学級8人が標準。特別支援学校の小学部・中学部は1学級6人（障害を2つ以上併せもつ子の学級は3人）が標準。都道府県の教育委員会が、これを下回る数を定めることもできる。",
+     "reference": "公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律 第3条（e-Gov法令検索）https://laws.e-gov.go.jp/law/333AC0000000116 （本文を確認）"
+    },
+    {
+     "topic": "通級による指導の対象となるADHDの程度",
+     "note": "文部科学省の通知では、通級による指導の対象となる注意欠陥多動性障害者を、年齢や発達に不釣り合いな注意力、または衝動性・多動性があり、社会的な活動や学業に支障が出ていて、一部特別な指導を必要とする程度のもの、としている。自閉症者も、通常の学級での学習におおむね参加でき、一部特別な指導が必要な程度のものが通級の対象。",
+     "reference": "文部科学省「障害のある児童生徒等に対する早期からの一貫した支援について（通知）」25文科初第756号 https://www.mext.go.jp/a_menu/shotou/tokubetu/material/1340331.htm （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou46-50national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題46～50】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=249",
+     "title": "第56回作業療法士国家試験 午前49｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A049",
+     "title": "OTカコモン 第56回 午前49",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A049.html",
+     "title": "ahq-study 第56回作業療法士国家試験 午前49 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/322M40000080011",
+     "title": "学校教育法施行規則 第140条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/333AC0000000116",
+     "title": "公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律 第3条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/322AC0000000026",
+     "title": "学校教育法 第72条・第81条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mext.go.jp/a_menu/shotou/tokubetu/material/1340331.htm",
+     "title": "障害のある児童生徒等に対する早期からの一貫した支援について（通知）25文科初第756号（文部科学省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "通級による指導の対象に「知的障害」は入っていない（知的障害は特別支援学級や特別支援学校で学ぶ）。ADHD・LDは通級の対象、という組み合わせを取り違えないこと。",
+   "memory_tip": "「通級は、通常の学級にいながら一部だけ別指導」。だから、学習の大部分は通常の学級でこなせるADHD・LD・自閉症などが対象で、知的障害は含まれない、と考え方で整理する。"
+  },
+  {
+   "no": 50,
+   "topic_tags": [
+    "地域作業療法／障害者総合支援法",
+    "就労支援／就労定着支援"
+   ],
+   "stem": "就労定着支援事業について正しいのはどれか。",
+   "choices": [
+    "利用期間は1年である。",
+    "他の職場への斡旋を行う。",
+    "目的は職業上の適性を確認することである。",
+    "一般就労を6か月継続している者が対象である。",
+    "日常生活や社会生活上の相談・指導は行わない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。就労定着支援は、就労移行支援などを使って一般の会社に新たに雇われ、働き始めて6か月が過ぎた障害のある人が対象。利用できる期間は3年で、職場への定着のための連絡調整と、生活面の相談・指導・助言を行う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "利用できる期間は3年（施行規則で3年間と定められている）。支給決定は1年以内ごとに更新する形になるので、「1年」と混同しやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "新しい職場を紹介する事業ではない。今の職場で働き続けられるよう、会社・福祉事業所・医療機関などとの連絡調整を行う。職業紹介はハローワークなどの役割。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "職業上の適性の確認や、適性に応じた職場の開拓は、就職前の就労移行支援の役割。就労定着支援の目的は、就職した職場での就労の継続。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "対象は、就労移行支援などを利用した後、通常の事業所に新たに雇用され、就労を続けている期間が6か月を過ぎた障害者。最初の6か月は、就労移行支援などの事業所が定着の支援を行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "雇用されることに伴って起こる日常生活・社会生活上の問題（生活リズム、体調、お金の管理など）についての相談・指導・助言は、この事業の中心の一つ。"
+     }
+    ],
+    "key_points": [
+     "就労定着支援＝一般就労して6か月たった人が対象、期間は3年。",
+     "内容は、職場との連絡調整と、生活面の相談・指導・助言。新しい職場の紹介はしない。",
+     "就労移行支援（就職前の訓練・適性に応じた職場開拓、65歳未満が原則）と区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "就労系の障害福祉サービスの違い",
+     "note": "就労移行支援は、一般就労を希望し、雇用が見込まれる65歳未満の人（例外あり）に、訓練・求職活動の支援・適性に応じた職場開拓などを行う。就労継続支援A型は雇用契約を結んで働く場、B型は雇用契約なしで生産活動などの機会を提供する場。就労定着支援は、就職した後の定着を支える。",
+     "reference": "厚生労働省「障害福祉サービスの内容」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html （本文を確認）"
+    },
+    {
+     "topic": "就労定着支援の法令上の定め",
+     "note": "施行規則では、就労定着支援の対象となる「就労に向けた支援」は生活介護・自立訓練・就労移行支援・就労継続支援とされ、期間は3年間とされている。支援の内容は、事業主・障害福祉サービス事業者・医療機関などとの連絡調整と、雇用に伴う日常生活・社会生活上の問題についての相談・指導・助言。支給決定の有効期間は1か月〜12か月の範囲で市町村が定める。",
+     "reference": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則 第6条の10の2〜第6条の10の4ほか（e-Gov法令検索）https://laws.e-gov.go.jp/law/418M60000100019 （本文を確認）"
+    },
+    {
+     "topic": "休職からの復職も対象",
+     "note": "厚生労働省の説明では、病気や障害で休職し、就労移行支援などを利用して復職した人も、就労定着支援の対象に含まれるとされている。",
+     "reference": "厚生労働省「障害福祉サービスの内容」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html （本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou46-50national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題46～50】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=250",
+     "title": "第56回作業療法士国家試験 午前50｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A050",
+     "title": "OTカコモン 第56回 午前50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A050.html",
+     "title": "ahq-study 第56回作業療法士国家試験 午前50 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html",
+     "title": "障害福祉サービスの内容（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/418M60000100019",
+     "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則（e-Gov法令検索）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「6か月」と「3年」の組み合わせを取り違えないこと。支給決定の有効期間（1年以内ごとの更新）と、利用できる期間（3年）は別。",
+   "memory_tip": "就職まで＝就労移行支援、就職後の最初の6か月＝移行支援の事業所が支える、6か月以降の3年＝就労定着支援、と時間の流れで並べて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "内科学／糖尿病の運動療法",
+    "リスク管理／運動の中止・制限の基準"
+   ],
+   "stem": "52歳の男性。2型糖尿病。足のしびれと血糖値の上昇のため入院となった。検査結果では空腹時血糖305mg/dL、尿検査でケトン体陽性であった。虚血性心疾患と腎機能障害は認めない。この患者への対応で正しいのはどれか。",
+   "choices": [
+    "安静臥床とする。",
+    "1日200 kcalを消費させる運動を行う。",
+    "1RMの80％で下肢の筋力増強運動を行う。",
+    "病棟内歩行などの軽度な負荷にとどめる。",
+    "目標心拍数115/分で有酸素運動を20分間行う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。空腹時血糖305mg/dLで尿ケトン体も陽性なので、代謝の状態がかなり悪く、積極的な運動療法は控える時期である。ただし寝かせきりにはせず、病棟内歩行など日常生活レベルの活動にとどめる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動療法を控える状態でも、日常生活の活動まで止める必要はない。身体活動量はできるだけ下げないようにする。安静臥床は体力低下などの不利益が大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1日200kcal前後の消費は、代謝が落ち着いた患者の運動療法で使われる量の目安。高血糖とケトン体陽性がある今は、そのような目標を立てて運動させる段階ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1RMの80％は高強度のレジスタンス運動。高強度の運動は血糖をさらに上げることがあり、今の状態では行わない。代謝が改善した後でも、軽い負荷から始めて徐々に上げる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "高血糖・ケトーシスのときは運動を禁止または制限する一方、日常の活動は保つ。病棟内歩行程度の軽い負荷がこの考え方に合う。虚血性心疾患や腎機能障害がなくても、代謝の状態だけで制限の対象になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "目標心拍数を決めて20分行うのは、運動療法そのものを始める場合の処方。今は血糖とケトン体の改善が先である。なお、日本糖尿病学会の指針では、脈拍で設定する場合の簡便な目安は50歳以上で100拍/分未満とされている。"
+     }
+    ],
+    "key_points": [
+     "空腹時血糖250mg/dL以上、またはケトーシス（尿ケトン体の中等度以上陽性）は、運動を禁止・制限する代表的な状態。",
+     "運動療法を控えることと、安静臥床は別。日常生活の活動はできるだけ保つ。",
+     "ほかに、進んだ網膜症・腎症・自律神経障害、感染症、重い心肺の病気、足の潰瘍・壊疽でも制限する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ケトーシスと糖尿病性ケトアシドーシスの違い",
+     "note": "尿ケトン体が陽性というだけでは、ケトアシドーシスとは診断できない。糖尿病性ケトアシドーシスは、高血糖（250mg/dL超）、ケトーシスに加え、アシドーシス（動脈血pH7.30以下、重炭酸18mEq/L以下）をきたした状態で、緊急の対応が必要になる。インスリンの欠乏が背景にある。",
+     "reference": "日本糖尿病学会「糖尿病診療ガイドライン2024」20章 https://www.jds.or.jp/uploads/files/publications/gl2024/20.pdf"
+    },
+    {
+     "topic": "代謝が安定した後の運動療法の目安",
+     "note": "有酸素運動は中強度（最大酸素摂取量の40〜60％）で、週150分以上・週3回以上を目安に、軽い強度から徐々に増やす。レジスタンス運動は週2〜3日（連続しない日）で、10〜15回くり返せる程度か、それより軽い負荷から始める。息をこらえないようにする。",
+     "reference": "日本糖尿病学会「糖尿病診療ガイドライン2024」4章 運動療法 https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf"
+    },
+    {
+     "topic": "足のしびれがある患者の注意",
+     "note": "末梢神経障害があると痛みに気づきにくく、靴ずれや傷が悪化しやすい。足に合った靴を履き、毎日足を観察する。足に傷や潰瘍があるときは、体重をかける運動を制限する。自律神経障害があると、心拍数を運動強度の指標にしにくい。",
+     "reference": "日本糖尿病学会「糖尿病診療ガイドライン2024」4章 運動療法 https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B011",
+     "title": "第53回PT国試 午後第11問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dmic.jihs.go.jp/general/about-dm/040/040/03.html",
+     "title": "糖尿病の運動のはなし（糖尿病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf",
+     "title": "糖尿病診療ガイドライン2024 4章 運動療法（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/20.pdf",
+     "title": "糖尿病診療ガイドライン2024 20章 急性代謝失調（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908414/",
+     "title": "Colberg SR et al. Physical Activity/Exercise and Diabetes: A Position Statement of the ADA. Diabetes Care 2016",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「虚血性心疾患と腎機能障害は認めない」と書かれていると、運動してよいと考えがちだが、この問題の決め手は血糖値とケトン体。数字の条件を先に確認する。",
+   "memory_tip": "まず「今日、運動してよい代謝状態か」を判断し、そのあとで強度や時間を考える。順番を逆にしない。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "整形外科学／腰椎椎間板ヘルニア",
+    "評価学／整形外科的テスト"
+   ],
+   "stem": "50歳の男性。1か月前から腰痛と右殿部痛が生じ、徐々に右下肢の疼痛が増悪してきた。腰部MRI（別冊No.2）を別に示す。この病態で陽性になるのはどれか。",
+   "choices": [
+    "Apley test",
+    "Lasegue test",
+    "Lachman test",
+    "Thompson test",
+    "McMurray test"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。MRI（矢状断）では、いちばん下の腰椎と仙骨の間（L5/S1とみられる）の椎間板が後方の脊柱管へ突出している。腰痛と片側の下肢痛という経過も合わせて腰椎椎間板ヘルニアが考えられ、坐骨神経を伸ばすLasègue testが陽性になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Apley testは膝の半月板損傷を調べる検査。腹臥位で膝を90度曲げ、下腿を圧迫しながら回旋させる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "背臥位で下肢を挙上して坐骨神経と下位の神経根を伸ばし、下肢への痛みが誘発されるかをみる。下位腰椎の椎間板ヘルニアで陽性になりやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lachman testは膝の前十字靱帯損傷を調べる検査。膝を軽く曲げた位置で、脛骨を前方へ引き出す。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thompson testはアキレス腱断裂を調べる検査。腹臥位でふくらはぎを握り、足関節が底屈しなければ陽性。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "McMurray testは膝の半月板損傷を調べる検査。膝を深く曲げた位置から、下腿を回旋させながら伸ばして、痛みやクリックをみる。"
+     }
+    ],
+    "key_points": [
+     "腰痛に片側の殿部・下肢痛が加わり、MRIで椎間板が後ろに出ていれば、椎間板ヘルニアと神経根の圧迫を考える。",
+     "下位腰椎（L4/5、L5/S1）の病変は下肢伸展挙上（SLR・Lasègue）、上位腰椎の病変は大腿神経伸張テスト（FNST）。",
+     "半月板はMcMurray・Apley、前十字靱帯はLachman、アキレス腱はThompson。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腰椎椎間板ヘルニアの病態と診断",
+     "note": "椎間板は中心の髄核と周りの線維輪からできていて、その一部が出て神経を圧迫すると症状が出る。診断は下肢伸展挙上試験、感覚や筋力の確認に、X線やMRIを組み合わせる。MRIで椎間板がふくらんでいても、症状がなければ多くは問題にならない。",
+     "reference": "日本整形外科学会「整形外科シリーズ2 腰椎椎間板ヘルニア」 https://www.joa.or.jp/public/publication/pdf/joa_002.pdf"
+    },
+    {
+     "topic": "下肢伸展挙上テストの精度",
+     "note": "手術を受ける患者が中心の研究をまとめると、SLRは感度が高い（約0.92）一方、特異度は低くばらつく（約0.28）。反対側の脚を挙げて痛みが出る交差SLRは、特異度が高く（約0.90）感度が低い。ひとつのテストだけで診断はしない。",
+     "reference": "van der Windt DA et al. Cochrane Database Syst Rev 2010（要約のみ確認） https://europepmc.org/article/MED/20166095"
+    },
+    {
+     "topic": "上位腰椎のヘルニアと大腿神経伸張テスト",
+     "note": "上位腰椎の病変では大腿前面の痛みやしびれが出やすい。外側ヘルニアの手術例（L2/3〜L4/5）の研究では、大腿神経伸張テストは91〜95％で陽性、下肢伸展挙上テストの陽性は群により13〜87％と開きがあった。",
+     "reference": "Kido T et al. J Orthop Sci 2016（要約のみ確認） https://doi.org/10.1016/j.jos.2016.03.003"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B012",
+     "title": "第53回PT国試 午後第12問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/publication/pdf/joa_002.pdf",
+     "title": "整形外科シリーズ2 腰椎椎間板ヘルニア（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/20166095",
+     "title": "van der Windt DA et al. Physical examination for lumbar radiculopathy due to disc herniation. Cochrane 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jos.2016.03.003",
+     "title": "Kido T et al. Clinical diagnosis of upper lumbar disc herniation. J Orthop Sci 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2298/sarh1602111d",
+     "title": "Draca S. Dr. Lazarević と下肢伸展挙上テスト（Srp Arh Celok Lek 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2519/jospt.2007.2560",
+     "title": "Hegedus EJ et al. Physical examination tests for a torn meniscus. JOSPT 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3944/AOTT.2016.14.0283",
+     "title": "Huang W et al. Clinical examination of anterior cruciate ligament rupture. 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s09-1.pdf",
+     "title": "スポーツ損傷シリーズ9 アキレス腱断裂（日本整形外科スポーツ医学会監修）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "Lasègue testの手順は資料で説明が違う。膝を伸ばしたまま下肢を挙げる下肢伸展挙上テスト（SLR）とほぼ同じものとして扱う資料と、股関節と膝を曲げた位置から膝を伸ばす手順で説明する資料がある。どちらも坐骨神経を伸ばして下肢痛を誘発する点は同じ。",
+   "memory_tip": "選択肢を部位で分ける。膝が3つ（Apley・Lachman・McMurray）、足首の後ろが1つ（Thompson）、腰と坐骨神経が1つ（Lasègue）。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "物理療法／寒冷療法と温熱療法",
+    "整形外科学／肉離れ"
+   ],
+   "stem": "25歳の男性。野球の試合で走塁中に大腿後面に違和感と痛みが生じた。直後に整形外科を受診したところ、大腿部エックス線写真では骨折を認めなかった。この時点での物理療法で適切なのはどれか。",
+   "choices": [
+    "交代浴",
+    "極超短波",
+    "アイシング",
+    "ホットパック",
+    "パラフィン浴"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。走っていて大腿の後ろが痛くなり、骨折がないので、ハムストリングスの肉離れが考えられる。受傷直後は出血や腫れを抑えることが目的なので、アイシングを選ぶ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交代浴は温水と冷水に交互に浸す方法で、循環の改善などを目的にする。温める過程を含むため、受傷直後には適さない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "極超短波は深部を温める温熱療法。急性の炎症や出血がある部位には用いない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "冷却は腫れや痛みを抑える目的で行う。応急処置のRICE（安静・冷却・圧迫・挙上）の1つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ホットパックは表在の温熱療法。温めると血流が増え、出血や腫れが強まるおそれがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "パラフィン浴は主に手や足を温める温熱療法。急性の外傷には用いず、大腿後面の肉離れ直後にも合わない。"
+     }
+    ],
+    "key_points": [
+     "受傷直後の筋・腱の損傷は、RICE（安静・冷却・圧迫・挙上）。",
+     "急性炎症期は温熱を避ける。極超短波・ホットパック・パラフィン浴はすべて温熱。",
+     "冷却は長く当て続けず、時間を区切って皮膚の状態を確かめながら行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "RICE処置のやり方",
+     "note": "冷却は、氷を入れた袋などで15〜20分冷やし、感覚が鈍くなったら外し、痛みが出てきたらまた冷やすことをくり返す方法が紹介されている（1〜3日）。圧迫は出血と腫れを防ぐために軽く行い、指先の感覚や皮膚の色を確認する。挙上は患部を心臓より高くする。",
+     "reference": "日本整形外科スポーツ医学会監修「スポーツ損傷シリーズ3 スポーツ外傷の応急処置」 https://jsoa.or.jp/content/images/2023/05/s03.pdf"
+    },
+    {
+     "topic": "ハムストリングス肉離れの重症度の目安",
+     "note": "背臥位で他の人に下肢を挙げてもらい、伸ばされて痛む角度でおおよその程度をみる方法がある。目安は、70度以上まで挙がれば軽症、30〜70度で中等症、30度までで痛めば重症。実際の判断には医師の診察が必要。",
+     "reference": "日本整形外科スポーツ医学会監修「スポーツ損傷シリーズ5 肉離れ」 https://jsoa.or.jp/content/images/2023/05/s05.pdf"
+    },
+    {
+     "topic": "アイシングをめぐる研究の議論",
+     "note": "アイシングが筋の再生を妨げる可能性を示す動物実験がある一方、損傷が小さいモデルでは再生が促されたという動物実験もある。いずれもラットなどの研究で、人にそのまま当てはめられるかは分かっていない。国家試験では、受傷直後は冷却という整理で解く。",
+     "reference": "Miyazaki A et al. Histochem Cell Biol 2023 https://doi.org/10.1007/s00418-022-02143-8、Nagata I et al. Am J Physiol Regul Integr Comp Physiol 2023 https://doi.org/10.1152/ajpregu.00258.2022（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B013",
+     "title": "第53回PT国試 午後第13問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s03.pdf",
+     "title": "スポーツ損傷シリーズ3 スポーツ外傷の応急処置（日本整形外科スポーツ医学会監修）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s05.pdf",
+     "title": "スポーツ損傷シリーズ5 肉離れ（日本整形外科スポーツ医学会監修）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00418-022-02143-8",
+     "title": "Miyazaki A et al. Icing after skeletal muscle injury (rats). Histochem Cell Biol 2023",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/ajpregu.00258.2022",
+     "title": "Nagata I et al. Icing after skeletal muscle injury with small necrosis (animal). 2023",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「この時点で」という言葉が大事。炎症が落ち着いた後なら温熱が使われることもあるが、問われているのは受傷直後の対応。",
+   "memory_tip": "5つのうち、冷やすだけの方法はアイシングだけ。急性期かどうかを読んでから、温めるか冷やすかを決める。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "義肢装具学・生活環境／車椅子の寸法",
+    "評価学／身体計測"
+   ],
+   "stem": "身体計測の結果を図に示す。厚さ3cmのクッションを用いる場合の車椅子の基本寸法で正しいのはどれか。",
+   "choices": [
+    "背もたれ高：45cm",
+    "肘掛けの高さ：23cm",
+    "シート長（座長）：43cm",
+    "膝窩からフットプレート：38cm",
+    "座幅：40cm"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは複数正解で、2（肘掛けの高さ23cm）と5（座幅40cm）のどちらを選んでも正解とされる。理由は、正解が複数あるため。図の値では、肘掛けは肘までの高さ18cm＋約2cm＋クッション3cmで23cm、座幅は殿幅35cm＋約5cmで40cmと考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "図の値から考える各寸法の目安",
+     "note": "背もたれは腋の下より低くするので、45cmは図の42cmを超えて高すぎる。座長は座底長40cmより数cm短くするので、43cmは長すぎる。座シートからフットプレートまでは、下腿長38cmからクッション厚3cmを引いた35cmとする整理が一般的。ただし選択肢の「膝窩からフットプレート」という言い方は紛らわしく、解説の資料でも数値の説明が分かれる。",
+     "reference": "PTカコモン 第53回午後第14問 https://st-toolbox.com/pt-kakomon/q/53-B014"
+    },
+    {
+     "topic": "肘掛けと背もたれの合わせ方",
+     "note": "肘掛けは、座面から90度に曲げた肘の高さより2〜3cm高めが目安で、クッションを敷く場合は厚みを考える。自走する人の背もたれは、肩甲骨の下端までの高さを基準にする考え方もある。寸法の足し引きの数値はメーカーや教科書で少し幅がある。",
+     "reference": "松永製作所「車椅子の選び方」 https://www.matsunaga-w.co.jp/support/choose/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B014",
+     "title": "第53回PT国試 午後第14問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.matsunaga-w.co.jp/support/choose/",
+     "title": "車椅子の選び方（松永製作所）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[2], [5]]）。公式の扱い：複数の選択肢を正解として採点する。理由：複数の正解があるため。",
+   "trap": "クッションを敷くと座る面が3cm高くなる。肘掛けと背もたれは厚みを足し、座シートからフットプレートまでの長さは厚みを引いて考える。座幅と座長は厚みと関係しない。",
+   "memory_tip": "「上にあるもの（肘掛け・背もたれ）は足す、下にあるもの（足台）は引く」と、座る面が上がる様子を思い浮かべて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "内部障害・がん／リンパ浮腫",
+    "リスク管理／蜂窩織炎"
+   ],
+   "stem": "58歳の女性。5年前に子宮頸癌の手術を行った。2年前から右下肢にリンパ浮腫が出現し、弾性ストッキングを着用していた。1年前から安静臥位で右下肢を挙上しても浮腫が改善せず、皮膚が固くなり非圧窩性浮腫が認められたため、週1回外来で理学療法を実施していた。2日前に蜂窩織炎を発症し、現在、薬物療法中である。対応として適切なのはどれか。",
+   "choices": [
+    "患部の冷却",
+    "スキンケア休止",
+    "圧迫下での下肢運動",
+    "用手的リンパドレナージ",
+    "経皮的電気刺激療法〈TENS〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。蜂窩織炎は皮膚と皮下組織の急性の細菌感染で、発症2日目の今は炎症が強い時期である。抗菌薬の治療と並行して、患部を冷やしてなるべく動かさないようにし、リンパ浮腫に対する積極的な治療はいったん控える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "赤み・熱感・痛みのある部分は冷やし、なるべく動かさないようにするのが急性期の対応。薬物療法とあわせて行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "清潔・保湿・傷を作らないというスキンケアは、感染を防ぐための基本。中止せず、皮膚への刺激に注意しながら続ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "圧迫下の運動療法はリンパ浮腫の治療だが、急性の感染がある時期は患肢を安静にするため行わない。なお、圧迫そのものは我慢できる範囲で続けるとする海外の指針もあり、資料により扱いが違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "用手的リンパドレナージを含む複合的な治療は、急性の感染症があるときは行わない。炎症が治まってから再開する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "TENSは痛みを和らげる目的の電気刺激で、蜂窩織炎の感染や炎症への対応にはならない。この時期に選ぶ対応ではない。"
+     }
+    ],
+    "key_points": [
+     "リンパ浮腫の皮膚は傷つきやすく、蜂窩織炎を起こしやすい。",
+     "蜂窩織炎の急性期は、抗菌薬治療、冷却と安静。用手的リンパドレナージや運動はいったん控える。",
+     "スキンケアは、予防のためにも続ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蜂窩織炎の症状と予防",
+     "note": "皮膚が赤くなり、熱や痛みが出る。38度以上の発熱や寒気を伴うこともあり、抗菌薬の治療が必要になる。虫刺され、日焼け、やけど、すり傷を避け、皮膚を清潔にして保湿する。蜂窩織炎は、リンパ浮腫が起こったり悪化したりするきっかけにもなる。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」 https://ganjoho.jp/public/support/condition/lymphedema/index.html"
+    },
+    {
+     "topic": "リンパ浮腫の治療の組み合わせ",
+     "note": "圧迫療法、用手的リンパドレナージ、圧迫下の運動療法、スキンケアなどを組み合わせる。用手的リンパドレナージは、専門の教育を受けた医療者が医師の指示で行う医療的な手技で、美容目的のマッサージとは異なる。急性の感染症などは、この複合的な治療の禁忌とされる。",
+     "reference": "がん情報サービス「リンパ浮腫」 https://ganjoho.jp/public/support/condition/lymphedema/index.html、Godette K et al. J Soc Integr Oncol 2006（要約のみ確認） https://pubmed.ncbi.nlm.nih.gov/16737666/"
+    },
+    {
+     "topic": "Stemmer徴候と蜂窩織炎のときの圧迫",
+     "note": "足の第2趾の付け根の背側の皮膚をつまみ上げられないのがStemmer徴候で、リンパ浮腫に特徴的な所見とされる。フランスの原発性リンパ浮腫の診療指針では、蜂窩織炎の急性期も、患者が耐えられる間は圧迫を続けるとしている。実際の圧迫の中止・再開は医師の判断による。",
+     "reference": "Vignes S et al. Orphanet J Rare Dis 2021 https://pmc.ncbi.nlm.nih.gov/articles/PMC7789008/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説 午後11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B015",
+     "title": "第53回PT国試 午後第15問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "リンパ浮腫（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16737666/",
+     "title": "Godette K et al. Can manual treatment of lymphedema promote metastasis? J Soc Integr Oncol 2006",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7789008/",
+     "title": "Vignes S et al. Primary lymphedema French National Diagnosis and Care Protocol. Orphanet J Rare Dis 2021",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「週1回理学療法を実施していた」という流れから、いつもの治療（圧迫下の運動やドレナージ）を選びたくなる。2日前に蜂窩織炎を発症した、という一文で対応が変わる。",
+   "memory_tip": "熱をもって赤く腫れているときは「冷やす・動かさない・受診して薬」。落ち着いてから、いつもの治療に戻る。"
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "理学療法評価学／意識障害の評価",
+    "評価学／JCS"
+   ],
+   "stem": "36歳の男性。交通事故による外傷性脳損傷のため3日前に入院した。病室訪問時、呼びかけても閉眼しており、大きな声で呼びかけたが開眼せず、体を揺さぶって初めて開眼したがすぐに閉眼してしまう。JCS〈Japan coma scale〉で評価した意識レベルはどれか。",
+   "choices": [
+    "Ⅱ-10",
+    "Ⅱ-20",
+    "Ⅱ-30",
+    "Ⅲ-100",
+    "Ⅲ-200"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のⅡ-20。普通の呼びかけや大きな声では目を開けず、体を揺さぶって開眼し、すぐ閉じる。刺激すれば覚醒するのでⅡ桁で、「大きな声または体を揺さぶると開眼する」段階にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅱ-10は、普通の呼びかけで容易に開眼する状態。この患者は呼びかけでは開眼していない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Ⅱ-20は、大きな声または体を揺さぶることで開眼する状態。揺さぶって初めて開眼した本例に一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ⅱ-30は、痛み刺激を加えながら呼びかけを繰り返すと、かろうじて開眼する状態。本例は痛み刺激なしで開眼している。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅲ桁は刺激しても覚醒しない状態。Ⅲ-100は痛み刺激を払いのける動作をする段階で、開眼した本例は当てはまらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅲ-200は、痛み刺激で少し手足を動かしたり顔をしかめたりする段階。本例は開眼するのでⅢ桁ではない。"
+     }
+    ],
+    "key_points": [
+     "JCSは、Ⅰ桁＝刺激しなくても覚醒、Ⅱ桁＝刺激すると覚醒、Ⅲ桁＝刺激しても覚醒しない。",
+     "Ⅱ桁は、10＝普通の呼びかけ、20＝大きな声・体を揺さぶる、30＝痛み刺激＋呼びかけで開眼。",
+     "数字が大きいほど意識障害が重い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "JCSのⅠ桁",
+     "note": "Ⅰ桁は刺激しなくても覚醒している状態。1はだいたい清明だが今ひとつはっきりしない、2は見当識障害がある、3は自分の名前や生年月日が言えない。",
+     "reference": "Wikipedia日本語版「Japan Coma Scale」 https://ja.wikipedia.org/wiki/Japan_Coma_Scale"
+    },
+    {
+     "topic": "JCSの付加記号",
+     "note": "不穏はR、失禁はI、自発性の喪失はAを付けて表すことがある（例：JCS 20-R）。覚醒の段階に加えて、気になる状態を一緒に伝えられる。",
+     "reference": "Wikipedia日本語版「Japan Coma Scale」 https://ja.wikipedia.org/wiki/Japan_Coma_Scale"
+    },
+    {
+     "topic": "GCS（Glasgow Coma Scale）",
+     "note": "開眼（E）、言語（V）、運動（M）の3項目を別々に採点する。合計は3〜15点で、点が低いほど重症。JCSは数字が大きいほど重症なので、向きが逆になる。",
+     "reference": "Wikipedia日本語版「グラスゴー・コーマ・スケール」 https://ja.wikipedia.org/wiki/グラスゴー・コーマ・スケール"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B001",
+     "title": "第53回PT国試 午後第1問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P001.html",
+     "title": "第53回理学療法士国家試験 午後 問1（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=901",
+     "title": "第53回理学療法士国家試験 午後1（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/Japan_Coma_Scale",
+     "title": "Japan Coma Scale（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「大きな声で呼びかけても開かなかった」ことからⅡ-30を選びやすい。大きな声と揺さぶりは同じ20の段階で、30は痛み刺激が必要な場合。",
+   "memory_tip": "先に「開眼するか」で桁を決め、次に「どの強さの刺激で開眼したか」で数字を決める。"
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "生理学／運動時の代謝と呼吸",
+    "運動療法学／心肺運動負荷試験"
+   ],
+   "stem": "20歳の男性。自転車エルゴメーターを用いて、1分間に20ワット増加させるランプ負荷法にて心肺運動負荷試験を行った。その際の分時換気量、二酸化炭素排泄量および酸素摂取量の変化を図に示す。 ①から③までの期間および④と⑤の時点に生じている生体の変化として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "①では動脈血酸素分圧が上昇する。",
+    "②では乳酸が増加する。",
+    "③では動脈血pHが急激に上昇する。",
+    "④では無酸素性のATP産生が加わる。",
+    "⑤では動脈血酸素飽和度が低下し始める。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。図の④は二酸化炭素排泄量と分時換気量の増え方が急になる点で、嫌気性代謝閾値（AT）にあたる。ここから有酸素性に加えて解糖系による無酸素性のATP産生が増え、②の区間では乳酸が増えていく。⑤は換気だけがさらに急に増える呼吸性代償開始点。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①はATより前の区間。酸素の消費に合わせて換気も増えるため、健常者の動脈血酸素分圧はほぼ変わらず、上昇はしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "②はATから呼吸性代償開始点までの区間。血中の乳酸が増え、重炭酸で緩衝されるときに出る二酸化炭素が加わるので、二酸化炭素排泄量の傾きが急になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は呼吸性代償開始点より後。乳酸によるアシドーシスが進むのでpHは低下する。換気の急増は、その低下を抑えようとする反応。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "④はAT。有酸素性のATP産生は続いたまま、解糖系による無酸素性のATP産生が加わる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤で始まるのは換気の急な増加（呼吸性代償）で、酸素飽和度の低下ではない。健常者の酸素飽和度は運動中もおおむね保たれる。"
+     }
+    ],
+    "key_points": [
+     "AT（④）：二酸化炭素排泄量と分時換気量の増え方が急になる。乳酸が増え始める。",
+     "呼吸性代償開始点（⑤）：分時換気量がさらに急に増える。アシドーシスを換気で補う。",
+     "酸素摂取量はランプ負荷に対してほぼ直線的に増える。",
+     "健常者の動脈血酸素分圧・酸素飽和度は、運動しても大きくは下がらないのが基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ランプ負荷試験の指標の動き",
+     "note": "日本循環器学会などのガイドラインでは、酸素摂取量は直線的に増え、二酸化炭素排出量はATで、分時換気量はATと呼吸性代償開始点で増え方が強まると整理されている。二酸化炭素排出量と酸素摂取量の比（ガス交換比）もATから上がり始める。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "ATと運動処方",
+     "note": "AT未満の強度では、アシドーシスや血中カテコラミンの大きな増加が起こりにくく、安全性が高いとされる。ATは最大まで負荷をかけなくても評価できる。自覚的運動強度（Borg指数）では13「ややつらい」がATの目安として示されている。",
+     "reference": "同ガイドライン https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "V-slope法",
+     "note": "横軸に酸素摂取量、縦軸に二酸化炭素排泄量をとり、傾きが変わる点からATを求める方法。乳酸を重炭酸で緩衝するときに二酸化炭素が余分に出ることを利用している。",
+     "reference": "Wasserman K, et al. Circulation. 1990;81(1 Suppl):II14-30（PubMed、要約のみ確認） https://pubmed.ncbi.nlm.nih.gov/2403868/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B002",
+     "title": "第53回PT国試 午後第2問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P002.html",
+     "title": "第53回理学療法士国家試験 午後 問2（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=902",
+     "title": "第53回理学療法士国家試験 午後2（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23101643/",
+     "title": "Péronnet F, Aguilaniu B. Rev Mal Respir. 2012;29:1017-34 doi:10.1016/j.rmr.2012.09.005（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10601141/",
+     "title": "Dempsey JA, Wagner PD. J Appl Physiol. 1999;87:1997-2006 doi:10.1152/jappl.1999.87.6.1997（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33242298/",
+     "title": "Schwartz JC, et al. J Sports Sci. 2021;39:961-968 doi:10.1080/02640414.2020.1851927（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動で酸素を使うから血液の酸素が減る」と考えない。解説資料の中には①で酸素分圧が下がる、④あたりから酸素飽和度が下がるとするものもあるが、健常者ではほぼ保たれるとする文献に合わせた。鍛えた人などで高強度の運動中に酸素飽和度が下がる例はある。いずれの説明でも選択肢1・5は誤り。",
+   "memory_tip": "折れ目は2つ。1つ目（AT）は二酸化炭素と換気が曲がる。2つ目（呼吸性代償開始点）は換気だけが曲がる。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／頸部・体幹の基本軸と移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "頸部回旋",
+    "頸部側屈",
+    "胸腰部回旋",
+    "胸腰部側屈",
+    "胸腰部屈曲"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。頸部側屈と胸腰部側屈の図は、背面から見た基本軸と移動軸が基準どおりに描かれている。ほかの3つは、基本軸の置き方や角度のとり方が基準と違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "基本軸は「両側の肩峰を結ぶ線への垂直線」、移動軸は鼻梁と後頭結節を結ぶ線。図は横の線が耳のあたり（頭の幅）に引かれ、両肩峰を結ぶ線になっていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "基本軸は第7頸椎棘突起と第1仙椎の棘突起を結ぶ線、移動軸は頭頂と第7頸椎棘突起を結ぶ線。図はこのとおり。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "基本軸は両側の後上腸骨棘を結ぶ線、移動軸は両側の肩峰を結ぶ線で、この2本のなす角を測る。図は前後方向の線を0度にして角度をとっていて、基準と違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "基本軸はヤコビー線の中点に立てた垂直線、移動軸は第1胸椎棘突起と第5腰椎棘突起を結ぶ線。図はこのとおり。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "基本軸は仙骨後面、移動軸は第1胸椎棘突起と第5腰椎棘突起を結ぶ線。図の基本軸はまっすぐな垂直線で、仙骨後面に沿っていない。"
+     }
+    ],
+    "key_points": [
+     "頸部側屈：C7－S1の線が基本軸、頭頂－C7の線が移動軸。",
+     "胸腰部側屈：ヤコビー線の中点の垂直線が基本軸、Th1－L5の線が移動軸。",
+     "胸腰部回旋：後上腸骨棘の線と肩峰の線のなす角。座位で骨盤を固定する。",
+     "胸腰部屈曲・伸展：基本軸は仙骨後面。股関節の動きが入らないようにする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸部の参考可動域",
+     "note": "屈曲60度、伸展50度、左右の回旋は各60度、左右の側屈は各50度。屈曲・伸展は、肩峰を通る床への垂直線を基本軸、外耳孔と頭頂を結ぶ線を移動軸にして側面から測る。",
+     "reference": "日本整形外科学会・日本リハビリテーション医学会「関節可動域表示ならびに測定法」（2022年改訂） https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "胸腰部の参考可動域",
+     "note": "屈曲45度、伸展30度、左右の回旋は各40度、左右の側屈は各50度。屈曲は立位、腰かけ座位または側臥位で、体幹の側面から測る。",
+     "reference": "同上（2022年改訂） https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "胸腰部屈曲の別の測り方",
+     "note": "「その他の検査法」には、最大屈曲したときの指先と床の距離（cm）で表す方法も載っている。これは股関節の動きも含めた前屈の指標になる。",
+     "reference": "関節可動域表示ならびに測定法（平成7年4月改訂） https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B003",
+     "title": "第53回PT国試 午後第3問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P003.html",
+     "title": "第53回理学療法士国家試験 午後 問3（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=903",
+     "title": "第53回理学療法士国家試験 午後3（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf",
+     "title": "関節可動域表示ならびに測定法（平成7年4月改訂）リハビリテーション医学32巻4号",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "胸腰部屈曲の基本軸を「床への垂直線」にしない。体幹の測定の表で「床への垂直線」が基本軸なのは、頸部の屈曲・伸展（肩峰を通る線）。",
+   "memory_tip": "側屈は背中側から背骨の目印で、回旋は上から左右の骨の目印（肩峰・後上腸骨棘）で測る、と分けて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "理学療法評価学／徒手筋力テスト",
+    "採点除外"
+   ],
+   "stem": "Danielsらの徒手筋力テストにおける触診部位として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "腓腹筋",
+    "短腓骨筋",
+    "前脛骨筋",
+    "後脛骨筋",
+    "大腿筋膜張筋"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が採点対象から除外した。公表されている理由は「選択肢に誤りがあり、正解が得られないため」。公式の正答はないので、選択肢ごとの○×は示さない。なお図の5の名称は「大腿筋膜長筋」と書かれているが（筋の正しい名称は大腿筋膜張筋）、公式文書はどの箇所が誤りかまでは示していない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken08_09/dl/pmrigaku04.pdf",
+     "title": "第53回理学療法士国家試験における採点除外等の取扱いをした問題について 午後第4問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B004",
+     "title": "第53回PT国試 午後第4問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P004.html",
+     "title": "第53回理学療法士国家試験 午後 問4（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=904",
+     "title": "第53回理学療法士国家試験 午後4（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢に誤りがあり、正解が得られないため。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "整形外科学／末梢神経損傷",
+    "解剖学／上肢の神経支配"
+   ],
+   "stem": "車椅子乗車中に体幹を右に傾けたまま寝てしまい、アームレストに右上腕外側を長時間圧迫していた。目が覚めると、図のように右手の斜線部分に感覚鈍麻を認めた。絞扼性損傷を受けた神経はどれか。",
+   "choices": [
+    "腋窩神経",
+    "筋皮神経",
+    "尺骨神経",
+    "正中神経",
+    "橈骨神経"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の橈骨神経。橈骨神経は上腕の中央で上腕骨のすぐ後ろを通るため、外からの圧迫を受けやすい。斜線部は母指と示指の間を中心とした手背で、橈骨神経の感覚領域に一致する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腋窩神経は三角筋と小円筋を支配し、感覚は肩の外側（三角筋の下部あたり）を担う。手の感覚は支配しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋皮神経は上腕二頭筋・上腕筋・烏口腕筋を支配し、感覚は前腕の外側を担う。手背の斜線部とは合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尺骨神経の感覚は、手の小指側（小指と環指の尺側半分、その付近の手掌・手背）。斜線部は反対の母指側。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正中神経の感覚は、主に手掌の母指側と母指〜環指橈側半分の掌側。手背の母指・示指の間が中心の本例とは合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "橈骨神経は手背の母指側の感覚を担い、上腕部の圧迫で傷害されやすい。圧迫した場所と感覚の範囲の両方が合う。"
+     }
+    ],
+    "key_points": [
+     "上腕外側の圧迫（寝込み・腕枕など）→橈骨神経を考える。",
+     "橈骨神経の感覚は手背の母指側。母指と示指の間が目印。",
+     "上腕中央部の傷害では下垂手（手関節と指の付け根が伸ばせない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂手と下垂指",
+     "note": "上腕中央部で傷害されると下垂手になり、手背から前腕の母指側の感覚障害を伴う。肘の前面で後骨間神経（運動の枝）が傷害されると下垂指になり、手首は背屈でき、感覚障害はない。",
+     "reference": "日本整形外科学会「橈骨神経麻痺」 https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "橈骨神経溝での傷害と上腕三頭筋",
+     "note": "上腕三頭筋の長頭と外側頭への枝は、橈骨神経溝より中枢で分かれる。そのため溝の部分の傷害では、上腕三頭筋は弱くなることはあっても完全には麻痺しないとされる。",
+     "reference": "TeachMeAnatomy “The Radial Nerve” https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/"
+    },
+    {
+     "topic": "寝込みで起こる橈骨神経麻痺",
+     "note": "腕が圧迫された無理な姿勢で寝込むと起こり、サタデーナイト麻痺やハネムーン麻痺と呼ばれる。多くは自然回復が期待でき、回復を待つ間は関節が硬くならないようにし、装具で手首をやや反らせて保つことがある。",
+     "reference": "日本手外科学会 手外科シリーズ33「橈骨神経麻痺」 https://www.jssh.or.jp/ippan/sikkan/pdf/33toukotu.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B005",
+     "title": "第53回PT国試 午後第5問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P53P005.html",
+     "title": "第53回理学療法士国家試験 午後 問5（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=905",
+     "title": "第53回理学療法士国家試験 午後5（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jssh.or.jp/ippan/sikkan/pdf/33toukotu.pdf",
+     "title": "手外科シリーズ33 橈骨神経麻痺（日本手外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/",
+     "title": "The Axillary Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/musculocutaneous-nerve/",
+     "title": "The Musculocutaneous Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/median-nerve/",
+     "title": "The Median Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/ulnar-nerve/",
+     "title": "The Ulnar Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題は感覚の範囲を聞いている。母指だから正中神経、と決めない。正中神経は手掌側が中心。",
+   "memory_tip": "「圧迫された場所を通る神経」と「しびれの範囲」の2つが両方合うものを選ぶ。",
+   "figures": [
+    "/kokushi-guide/pt/53/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

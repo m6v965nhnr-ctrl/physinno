@@ -1,0 +1,537 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "内科学／肥満・BMI",
+    "内科学／糖尿病"
+   ],
+   "stem": "55歳の男性。2型糖尿病。身長170cm、体重85kg。 BMI〈body mass index〉を24にするために目標とすべき体重に最も近いのはどれか。",
+   "choices": [
+    "65 kg",
+    "67 kg",
+    "69 kg",
+    "71kg",
+    "73 kg"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "BMIは体重(kg)÷身長(m)の2乗なので、目標体重は「目標BMI×身長(m)の2乗」で逆算できる。24×1.7×1.7＝69.36 kgとなり、最も近いのは3の69 kg。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "65 kgはBMI約22.5。目標の24より低く、69.36 kgから4 kg以上離れている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "67 kgはBMI約23.2。24にするための体重（約69.4 kg）には、まだ2 kgあまり差がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "24×2.89＝69.36 kg。69 kgのBMIは約23.9で、選択肢の中で24に最も近い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "71 kgはBMI約24.6。目標の24を上回る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "73 kgはBMI約25.3。目標の24を超え、日本の基準では肥満（25以上）に入る。"
+     }
+    ],
+    "key_points": [
+     "BMI＝体重(kg)÷身長(m)の2乗。身長はcmではなくmに直す。",
+     "目標体重＝目標BMI×身長(m)の2乗。",
+     "標準体重はBMI 22で計算する。日本ではBMI 25以上が肥満。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病の食事療法と目標体重",
+     "note": "日本糖尿病学会の治療ガイドを参考にした病院の資料では、目標体重は65歳未満が身長(m)の2乗×22、65歳以上は×22〜25で示されている。この症例（55歳、170 cm）なら学習上の計算では約63.6 kgになるが、問題はBMI 24という指定の目標を聞いている。実際の目標は個別に決められる。",
+     "reference": "京都大学医学部附属病院 誌上糖尿病教室「糖尿病の食事療法①」https://eiyou.kuhp.kyoto-u.ac.jp/wp-content/uploads/2022/10/75ea109eb36fb5b73282f24e48a91e29.pdf"
+    },
+    {
+     "topic": "1日の摂取エネルギー量の目安",
+     "note": "目標体重(kg)に、活動量に応じた値をかけて求める。軽い労作（座位が中心）は25〜30 kcal/kg、普通の労作は30〜35 kcal/kg、重い労作は35 kcal/kg以上が目安として示されている。",
+     "reference": "京都大学医学部附属病院 誌上糖尿病教室「糖尿病の食事療法①」https://eiyou.kuhp.kyoto-u.ac.jp/wp-content/uploads/2022/10/75ea109eb36fb5b73282f24e48a91e29.pdf"
+    },
+    {
+     "topic": "BMIの判定",
+     "note": "18.5未満は低体重、18.5以上25未満は普通体重、25以上は肥満。22は統計的に病気にかかりにくい標準の値とされる。この症例の現在のBMIは85÷2.89で約29.4。",
+     "reference": "同志社大学の健康資料（日本肥満学会の判定基準を紹介）https://health.doshisha.ac.jp/attach/page/HEALTH-PAGE-JA-1/149086/file/p.7a.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-am/",
+     "title": "第53回理学療法士 国家試験解説 午前11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A011",
+     "title": "第53回PT国試 午前第11問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://eiyou.kuhp.kyoto-u.ac.jp/wp-content/uploads/2022/10/75ea109eb36fb5b73282f24e48a91e29.pdf",
+     "title": "誌上糖尿病教室 糖尿病の食事療法①（京都大学医学部附属病院）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://health.doshisha.ac.jp/attach/page/HEALTH-PAGE-JA-1/149086/file/p.7a.pdf",
+     "title": "BMIの判定（同志社大学の健康資料）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "標準体重の式（×22）をそのまま使うと約63.6 kgになる。問題が指定しているBMIは24なので、×24で計算する。",
+   "memory_tip": "「身長(m)を2回かけて、目標のBMIをかける」の順で考える。170 cmなら1.7×1.7＝2.89。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "整形外科学／足関節捻挫",
+    "評価学／整形外科的テスト"
+   ],
+   "stem": "21歳の女性。バレーボールで着地時に足関節痛を訴えた。検査法を図に示す。この検査で調べる靱帯損傷として正しいのはどれか。",
+   "choices": [
+    "三角靱帯損傷",
+    "踵腓靱帯損傷",
+    "前距腓靱帯損傷",
+    "前脛腓靱帯損傷",
+    "二分靱帯損傷"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は、下腿の遠位を片手で固定し、もう一方の手で踵を包んで前方へ引き出す足関節の前方引き出しテストである。このテストは距骨が前へずれるのを抑える前距腓靱帯をみるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "三角靱帯は足関節の内側の靱帯。主に外反方向の力（外反ストレス）で調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "踵腓靱帯は外側の靱帯だが、足関節を中間位にして内反させる検査（内反ストレステスト・距骨傾斜テスト）で調べるのが一般的。前に引き出す図とは負荷の向きが違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前方引き出しテストは前距腓靱帯の安定性をみる。踵を前へ引いて距骨が健側より大きく前にずれれば、損傷を疑う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前脛腓靱帯（前下脛腓靱帯）は脛骨と腓骨の下端を結ぶ靱帯。外旋ストレステストや下腿を内外から圧迫するスクイーズテストなどで調べる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "二分靱帯は踵骨から舟状骨と立方骨へY字に分かれる足部の靱帯。足関節の前方引き出しで調べる靱帯ではなく、圧痛の場所などで見分ける。"
+     }
+    ],
+    "key_points": [
+     "踵を前に引き出す＝前方引き出しテスト＝前距腓靱帯。",
+     "内反捻挫では、まず前距腓靱帯が傷みやすい。",
+     "内反ストレス（距骨傾斜）は踵腓靱帯、外反ストレスは三角靱帯、外旋ストレスは脛腓の靱帯結合と整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足関節捻挫の受傷のしかた",
+     "note": "多くは内反（内返し）による外側靱帯の損傷で、通常は前距腓靱帯から切れる。外反では内側の三角靱帯が強いため、靱帯より内果の剥離骨折になることがある。骨の上の圧痛が靱帯より強いときは、骨折を考える。",
+     "reference": "MSDマニュアル プロフェッショナル版「足関節捻挫」https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%8D%BB%E6%8C%AB%E3%81%8A%E3%82%88%E3%81%B3%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E8%BB%9F%E9%83%A8%E7%B5%84%E7%B9%94%E6%90%8D%E5%82%B7/%E8%B6%B3%E9%96%A2%E7%AF%80%E6%8D%BB%E6%8C%AB"
+    },
+    {
+     "topic": "high ankle sprain（脛腓靱帯結合の損傷）",
+     "note": "足の外旋や過度の背屈、外反などで、脛骨と腓骨の間の靱帯結合が傷むもの。外側靱帯の捻挫に合併することもある。外旋テストとスクイーズテストは、陽性なら疑いが強まるが、感度は低い（56例の研究で20%と30%）ので、陰性でも否定できない。",
+     "reference": "de César PC et al. Foot Ankle Int 2011（要約のみ確認）https://doi.org/10.3113/FAI.2011.1110、WikEM「Ankle syndesmosis injury」https://wikem.org/wiki/Ankle_syndesmosis_injury/ja"
+    },
+    {
+     "topic": "二分靱帯",
+     "note": "踵舟靱帯と踵立方靱帯の2本からなるY字形の靱帯。足を底屈して内返しする捻挫では、前距腓靱帯などとともに傷むことがあり、見落とされやすいと指摘されている。足首を捻ったという病歴だけで外果周りに決めつけないことが大切。",
+     "reference": "Kafka RM et al. Cureus 2019（要約のみ確認）https://doi.org/10.7759/cureus.3847"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-am/",
+     "title": "第53回理学療法士 国家試験解説 午前11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A012",
+     "title": "第53回PT国試 午前第12問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%8D%BB%E6%8C%AB%E3%81%8A%E3%82%88%E3%81%B3%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E8%BB%9F%E9%83%A8%E7%B5%84%E7%B9%94%E6%90%8D%E5%82%B7/%E8%B6%B3%E9%96%A2%E7%AF%80%E6%8D%BB%E6%8C%AB",
+     "title": "足関節捻挫（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.physiotutors.com/ja/wiki/talar-tilt-test/",
+     "title": "距骨傾斜テスト（Physiotutors）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://wikem.org/wiki/Ankle_syndesmosis_injury/ja",
+     "title": "Ankle syndesmosis injury（WikEM）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3113/FAI.2011.1110",
+     "title": "Comparison of MRI to physical examination for syndesmotic injury after lateral ankle sprain（Foot Ankle Int 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7759/cureus.3847",
+     "title": "Anatomico-radiological Study of the Bifurcate Ligament of the Foot（Cureus 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「外側の靱帯」というだけでは、前距腓靱帯と踵腓靱帯の2つが残る。図の矢印が「前方への引き出し」であることから決める。",
+   "memory_tip": "検査の力の向きと靱帯の走る向きを結びつける。前に引くなら「前」距腓靱帯。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "義肢装具学／長下肢装具",
+    "義肢装具学／継手と適合判定"
+   ],
+   "stem": "図に示す両側支柱付長下肢装具について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "外側支柱の高さは大転子から6cm下にする。",
+    "膝継手はオフセット式である。",
+    "下腿半月の位置は膝関節裂隙から2cm下にする。",
+    "足継手はダブルクレンザックである。",
+    "短下肢装具へと変更可能である。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "図の足継手は上部に前後2か所の調整部をもつダブルクレンザックで、下腿支柱にはネジで留めた継ぎ目があり、そこから上を外せば短下肢装具にできる。正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外側支柱（大腿の上の半月）の上端は、大転子から2〜3 cm下が目安。6 cm下では低すぎる。内側は会陰部から2〜3 cm下。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "図の膝継手は、輪を下ろして固定する輪止め（リングロック）式。オフセット式は継手の軸を支柱の線より後ろにずらしたもので、図とは形が違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下腿半月の位置は膝関節裂隙ではなく腓骨頭を基準にし、腓骨頭（下端）から2〜3 cm下にする。浅い所を通る腓骨神経の圧迫を避けるため。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ダブルクレンザックは継手の前後2か所にロッドやバネを入れ、底屈と背屈の両方を調整できる足継手。図の足継手の形と合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下腿部の支柱が重ねてネジ留めされていて、膝継手を含む上の部分を取り外せば短下肢装具として使える。"
+     }
+    ],
+    "key_points": [
+     "大腿の上端：外側は大転子から2〜3 cm下、内側は会陰部から2〜3 cm下。",
+     "下腿半月：腓骨頭から2〜3 cm下（腓骨神経を避ける）。",
+     "ダブルクレンザックは底屈・背屈の両方を調整できる。",
+     "下腿支柱にネジ留めの継ぎ目があれば、短下肢装具へ切り替えられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "支柱と継手の適合の目安",
+     "note": "大腿部では外側支柱を内側支柱より長くする。支柱と皮膚のすき間は原則5〜10 mm程度。足継手の軸は内果の後下方の端と外果の突出の中央に合わせ、床と平行にする。",
+     "reference": "（公社）埼玉県理学療法士会「長下肢装具の各パーツの役割とは？」https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/"
+    },
+    {
+     "topic": "膝継手の種類",
+     "note": "脳卒中の立位・歩行練習では、膝折れを防ぐロック機構のある膝継手がよく使われる。膝の屈曲拘縮がある場合はダイヤルロック、伸展の力が弱い場合は伸展補助のあるSPEX膝継手が選ばれることがある。",
+     "reference": "（公社）埼玉県理学療法士会「長下肢装具の各パーツの役割とは？」https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/"
+    },
+    {
+     "topic": "足部を矯正するストラップ",
+     "note": "Tストラップは外側から内側支柱へ引き、内反足の矯正に使う。Yストラップは内側から引き、外反足の矯正に使う。名前と矯正する変形の組合せは問われやすい。",
+     "reference": "（公社）埼玉県理学療法士会「長下肢装具の各パーツの役割とは？」https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-am/",
+     "title": "第53回理学療法士 国家試験解説 午前11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A013",
+     "title": "第53回PT国試 午前第13問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt53-am13/",
+     "title": "第53回理学療法士国家試験解説 AM-13（なぜなに。装具）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/",
+     "title": "長下肢装具の各パーツの役割（埼玉県理学療法士会）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nakayamashoten.jp/sample/pdf/978-4-521-74491-9.pdf",
+     "title": "装具の解説書の見本（中山書店）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3は「2 cm下」という数字が正しそうに見えるが、基準点が違う。膝関節裂隙ではなく腓骨頭。",
+   "memory_tip": "上端は「骨の出っ張りや会陰に当たらないよう2〜3 cm下」、下腿は「腓骨神経を守るため腓骨頭の下」と、理由とセットで覚える。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "運動生理学／酸素摂取量",
+    "内部障害／運動負荷試験"
+   ],
+   "stem": "最大酸素摂取量（mL/分）として正しいのはどれか。",
+   "choices": [
+    "1,000",
+    "1,500",
+    "2,500",
+    "3,500",
+    "4,000"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "最大酸素摂取量は、負荷を上げても酸素摂取量がそれ以上増えなくなったとき（頭打ち）の値である。図では350ワット付近で3,500 mL/分に達して横ばいになるので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1,000 mL/分は50ワット付近の値で、その後も負荷とともに増え続けている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1,500 mL/分は100ワット台の前半にあたる途中の値。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "2,500 mL/分は200ワットを少し超えた付近の途中の値で、まだ頭打ちではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "グラフの最高値は3,500 mL/分で、運動の終わりごろは負荷を上げても増えていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "4,000 mL/分は縦軸の上端の目盛りで、測定値はここまで達していない。"
+     }
+    ],
+    "key_points": [
+     "最大酸素摂取量＝負荷を上げても酸素摂取量が増えなくなったときの値。",
+     "グラフ問題では、終点近くの横ばいの高さを縦軸で読む。",
+     "最大酸素摂取量は全身持久力の指標。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "最大酸素摂取量の測り方",
+     "note": "呼気ガス分析法で、マスクを着けて自転車エルゴメーターやトレッドミルの負荷を少しずつ上げて測る。体力の比較には体重1 kgあたり（mL/kg/分）で表すことが多い。この問題のグラフは体重で割らないmL/分の表示。",
+     "reference": "長寿科学振興財団 健康長寿ネット「最大酸素摂取量」https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/sanso.html"
+    },
+    {
+     "topic": "最大酸素摂取量と最高酸素摂取量",
+     "note": "頭打ちがはっきりしないまま運動を終えた場合は、その中の最も高い値を最高酸素摂取量（peak）と呼んで区別する。厚生労働省の健康づくりの資料では、全身持久力の指標に最高酸素摂取量が使われている。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「全身持久力（最高酸素摂取量）について」https://kennet.mhlw.go.jp/information/information/exercise/s-00-010.html、PTカコモン 第53回午前14 https://st-toolbox.com/pt-kakomon/q/53-A014"
+    },
+    {
+     "topic": "全身持久力を高める運動",
+     "note": "有酸素性の身体活動を1回30分、週3回以上続けることが勧められている。強度は最高酸素摂取量の50〜75%程度、感覚では「ややきつい」くらいが目安。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「全身持久力（最高酸素摂取量）について」https://kennet.mhlw.go.jp/information/information/exercise/s-00-010.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-am/",
+     "title": "第53回理学療法士 国家試験解説 午前11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A014",
+     "title": "第53回PT国試 午前第14問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/sanso.html",
+     "title": "最大酸素摂取量（健康長寿ネット）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により14、15の問いに答えよ。19歳の男性。基礎疾患はない。自転車エルゴメーターを用いた運動強度を次第に上昇させて運動終点まで運動負荷試験を行ったときの酸素摂取量の測定結果を図に示す。酸素摂取量（mL/分）4,000 3,500 3,000 2,500 2,000 1,500 1,000 500 0 50 100 150 200 250 300 350運動負荷量（ワット）",
+   "trap": "縦軸のいちばん上の目盛り（4,000）や、グラフの途中の値を選ばない。点が実際に届いた高さを読む。",
+   "memory_tip": "「上げても増えない所が天井」と考える。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "運動生理学／運動処方",
+    "内部障害／運動負荷試験"
+   ],
+   "stem": "全身持久力改善のために必要な運動負荷量（ワット）として正しいのはどれか。",
+   "choices": [
+    "50",
+    "100",
+    "200",
+    "300",
+    "350"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "全身持久力の改善には、続けられる中くらいからやや高めの強度（最大の5割〜7割台が一つの目安）を使う。最大酸素摂取量3,500 mL/分の約6割は約2,100 mL/分で、図ではほぼ200ワットにあたるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "50ワットは約1,000 mL/分で、最大の約3割。19歳の健康な人の持久力を高めるには弱い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "100ワットは約1,300〜1,400 mL/分で、最大の約4割。目安の5割に届かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "200ワットは約2,200 mL/分で、最大の約6割。持久力を高める目安の範囲に入り、続けて行える強さ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "300ワットは約3,100 mL/分で、最大の約9割。持続して行う持久力トレーニングの目安より強すぎる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "350ワットは最大酸素摂取量に達した負荷そのもので、長く続けられない。"
+     }
+    ],
+    "key_points": [
+     "まず最大酸素摂取量を読み、目標の割合をかけて、その値に対応するワットをグラフで読む。",
+     "強度の目安は資料により50〜60%、50〜70%、50〜75%などと幅があるが、この問題ではどれでも200ワットになる。",
+     "厚生労働省の資料の目安は、最高酸素摂取量の50〜75%、「ややきつい」程度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "全身持久力向上の頻度・時間",
+     "note": "有酸素性の身体活動を1回30分、週3回以上、継続して行うことが勧められている。主観的には「ややきつい」と感じる強さが目安。病気のある人では、医師の指示に基づく別の設定が必要になる。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「全身持久力（最高酸素摂取量）について」https://kennet.mhlw.go.jp/information/information/exercise/s-00-010.html"
+    },
+    {
+     "topic": "Karvonen法（心拍数で強度を決める）",
+     "note": "目標心拍数＝（最大心拍数−安静時心拍数）×係数＋安静時心拍数。酸素摂取量を測れない場面で、強度の目安を心拍数に置き換える方法。係数は目的や体力に合わせて決める。",
+     "reference": "PTカコモン 第53回午前15（式の確認）https://st-toolbox.com/pt-kakomon/q/53-A015"
+    },
+    {
+     "topic": "全身持久力と健康",
+     "note": "最高酸素摂取量は、死亡や病気の起こりやすさを強く予測する指標とされ、低い人でも少し高めることで健康上の利益が得られるとされる。厚生労働省は、性・年代別の基準値を示して維持・向上を勧めている。",
+     "reference": "厚生労働省 健康日本21アクション支援システム「全身持久力（最高酸素摂取量）について」https://kennet.mhlw.go.jp/information/information/exercise/s-00-010.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku11-15national-examanation-am/",
+     "title": "第53回理学療法士 国家試験解説 午前11〜15（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A015",
+     "title": "第53回PT国試 午前第15問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/exercise/s-00-010.html",
+     "title": "全身持久力（最高酸素摂取量）について（厚生労働省 健康日本21アクション支援システム）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により14、15の問いに答えよ。19歳の男性。基礎疾患はない。自転車エルゴメーターを用いた運動強度を次第に上昇させて運動終点まで運動負荷試験を行ったときの酸素摂取量の測定結果を図に示す。酸素摂取量（mL/分）4,000 3,500 3,000 2,500 2,000 1,500 1,000 500 0 50 100 150 200 250 300 350運動負荷量（ワット）",
+   "trap": "ワットの割合（200÷350）で考えず、酸素摂取量の割合で考える。グラフは原点からの直線ではないので、2つの割合は同じにならない。",
+   "memory_tip": "「読む（最大）→かける（約6割）→戻る（ワット）」の3手順で解く。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q15-1.webp"
+   ]
+  }
+ ]
+}

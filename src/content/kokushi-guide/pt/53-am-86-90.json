@@ -1,0 +1,519 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "生理学／呼吸機能検査",
+    "内部障害／肺気量分画"
+   ],
+   "stem": "スパイロメトリーで計測できないのはどれか。",
+   "choices": [
+    "1秒量",
+    "予備吸気量",
+    "1回換気量",
+    "最大吸気量",
+    "機能的残気量"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "スパイロメトリーは、口から出入りする空気の量を測る検査である。機能的残気量は、吐ききっても肺に残る残気量を含むため測れない。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1秒量は、いっぱいに吸ってから勢いよく吐いたとき、最初の1秒間に出る量。口から出る空気なので測れる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "予備吸気量は、安静の吸気からさらに吸い込める量。口から入る空気なので測れる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1回換気量は、安静呼吸で1回に出入りする量。スパイロメトリーで直接測れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "最大吸気量は、安静の呼気位から目いっぱい吸える量（1回換気量＋予備吸気量）。測れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "機能的残気量は、安静に吐いた時点で肺に残る量（予備呼気量＋残気量）。残気量を含むのでスパイロメトリーだけでは測れず、ガス希釈法や体プレチスモグラフを使う。"
+     }
+    ],
+    "key_points": [
+     "測れないのは、残気量と、残気量を含む量（機能的残気量・全肺気量）。",
+     "機能的残気量＝予備呼気量＋残気量。",
+     "機能的残気量の測定法は、ヘリウム希釈法、窒素洗い出し法、体プレチスモグラフ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画の組み立て",
+     "note": "基本は、予備吸気量・1回換気量・予備呼気量・残気量の4つ。肺活量は残気量を除く3つの合計で、全肺気量は4つ全部の合計になる。最大吸気量は1回換気量と予備吸気量の合計である。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Airflow, Lung Volumes, and Flow-Volume Loop https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop"
+    },
+    {
+     "topic": "残気量を測る方法",
+     "note": "ヘリウム希釈法や窒素洗い出し法は、ガスの濃度変化から肺内の量を求める。気流制限が強いと、閉じ込められた空気にガスが届かず、少なく見積もることがある。体プレチスモグラフはボイルの法則を利用し、そのような場合にも正確とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Airflow, Lung Volumes, and Flow-Volume Loop https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop"
+    },
+    {
+     "topic": "1秒率と換気障害",
+     "note": "1秒量を努力肺活量で割った値（1秒率）が低下すると、閉塞性換気障害を考える。拘束性換気障害では、1秒率は正常か高めで、肺の容量が小さくなる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Airflow, Lung Volumes, and Flow-Volume Loop https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A086",
+     "title": "第53回PT国試 午前第86問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku86-90national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題86~90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop",
+     "title": "Airflow, Lung Volumes, and Flow-Volume Loop（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "名前に「残気」が入る機能的残気量だけでなく、全肺気量も残気量を含むので測れない。肺活量は残気量を含まないので測れる。",
+   "memory_tip": "肺気量の図を描き、いちばん下の「残気量」を含むかどうかで判断する。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "内科学・整形外科学／関節リウマチ"
+   ],
+   "stem": "関節リウマチについて正しいのはどれか。",
+   "choices": [
+    "股関節などの大関節に初発する。",
+    "間質性肺炎を合併することが多い。",
+    "罹患関節の症状は非対称性に現れる。",
+    "半数以上にリウマトイド結節が認められる。",
+    "血清アルカリフォスファターゼが高値となる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "関節リウマチは関節だけでなく全身に炎症が及ぶ病気で、肺の病変、特に間質性肺炎（間質性肺疾患）は代表的な関節外症状である。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "初発は股関節などの大関節ではなく、手関節や手指の付け根（MP関節）などの小さな関節に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肺は関節外症状が出やすい臓器で、間質性肺疾患の合併がよく知られる。頻度は調べ方で大きく変わるが、予後にも関わる重要な合併症である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "関節の症状は、左右対称に現れるのが特徴である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リウマトイド結節は肘など圧迫を受けやすい部位の皮下にできるが、多くても3割程度までで、半数以上ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルカリフォスファターゼ（ALP）は主に胆道や骨の異常で注目する値で、関節リウマチの特徴的な所見ではない。みるのはCRP、赤沈、リウマトイド因子、抗CCP抗体など。"
+     }
+    ],
+    "key_points": [
+     "小関節（手関節・MP関節・PIP関節・足趾）に、左右対称に起こる。DIP関節は侵されにくい。",
+     "関節外症状：間質性肺疾患、皮下結節、貧血など。",
+     "検査：リウマトイド因子、抗CCP抗体、CRP、赤沈。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチと肺",
+     "note": "肺の病変は関節外症状の中で最も多いとされ、間質性肺疾患のほか、胸水、細気管支の病変、肺結節などがある。間質性肺疾患は死亡の主な原因の一つである。運動療法では、息切れや運動時の酸素飽和度の低下にも注意を向ける。",
+     "reference": "Kadura S, Raghu G. Eur Respir Rev 2021（要約のみ確認） https://doi.org/10.1183/16000617.0011-2021"
+    },
+    {
+     "topic": "血液検査の目安",
+     "note": "リウマトイド因子の陽性は約7割で、陰性でも否定はできない。抗CCP抗体は特異度が約90%と高い。活動期の多くではCRPと赤沈が上がる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Rheumatoid Arthritis https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    },
+    {
+     "topic": "手の変形と好発部位",
+     "note": "手関節と第2・第3指のMP関節が最も侵されやすく、DIP関節は通常保たれる。進行すると尺側偏位、スワンネック変形、ボタン穴変形などが生じる。DIP関節の腫れが目立つ場合は、変形性関節症などを考える。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Rheumatoid Arthritis https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A087",
+     "title": "第53回PT国試 午前第87問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku86-90national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題86~90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1183/16000617.0011-2021",
+     "title": "Rheumatoid arthritis-interstitial lung disease（Eur Respir Rev 2021、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11926-024-01155-8",
+     "title": "RA-ILD: Update on Prevalence, Risk Factors, Pathogenesis, and Therapy（Curr Rheumatol Rep 2024、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「リウマトイド結節」は名前が特徴的なので多そうに見えるが、一部の患者にだけみられる。変形性関節症（DIP関節にも起こる）と混同しない。",
+   "memory_tip": "「小さい関節に、左右そろって、全身にも」と整理する。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "内科学・神経内科学／感染症",
+    "病理学／日和見感染"
+   ],
+   "stem": "免疫不全によって生じやすい疾患はどれか。",
+   "choices": [
+    "肝性脳症",
+    "ペラグラ脳症",
+    "Wernicke脳症",
+    "トキソプラズマ症",
+    "Creutzfeldt-Jakob病"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "トキソプラズマは健康な人ではほとんど症状を出さないが、免疫が落ちると脳炎などを起こす日和見感染の原因である。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肝性脳症は、肝臓の働きの低下で、アンモニアなどの有害物質が処理されずに脳へ影響する状態。免疫不全が原因ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ペラグラ脳症は、ナイアシン（ビタミンB3）の欠乏による。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Wernicke脳症は、ビタミンB1（チアミン）の欠乏による。アルコール多飲や栄養不良で起こりやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "トキソプラズマは原虫で、HIV感染症などで細胞性免疫が低下すると、脳炎（脳内の病変）を起こしやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Creutzfeldt-Jakob病は、異常なプリオン蛋白が原因。多くは原因不明の孤発性で、遺伝性や、移植などで伝わる獲得性もあるが、免疫不全によって生じる病気ではない。"
+     }
+    ],
+    "key_points": [
+     "免疫不全で問題になるのは日和見感染（トキソプラズマ、ニューモシスチス、サイトメガロウイルス、カンジダなど）。",
+     "ビタミン欠乏：B1はWernicke脳症、ナイアシンはペラグラ。",
+     "Creutzfeldt-Jakob病はプリオン病。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "トキソプラズマ症",
+     "note": "ネコの便に含まれるオーシストや、加熱が不十分な肉から感染し、胎盤を通じて胎児にも伝わる。免疫が低下した人では脳炎が多く、HIV感染症ではCD4陽性細胞が非常に少ないと危険が高い。先天性では網脈絡膜炎、脳内石灰化、水頭症などがみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Toxoplasmosis https://www.msdmanuals.com/professional/infectious-diseases/extraintestinal-protozoa/toxoplasmosis"
+    },
+    {
+     "topic": "Wernicke脳症",
+     "note": "眼の動きの障害、運動失調、意識の障害が手がかりになる。ブドウ糖の投与はチアミン欠乏を悪化させうるため、危険がある人では先にチアミンを投与する。Korsakoff症候群へつながることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Thiamin Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency"
+    },
+    {
+     "topic": "ペラグラの3つの症状",
+     "note": "皮膚炎、下痢、認知機能の低下（3D）が代表的である。ナイアシンとトリプトファンの摂取不足のほか、アルコール使用障害、肝硬変、慢性の下痢などでも起こる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）Niacin Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/niacin-deficiency"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A088",
+     "title": "第53回PT国試 午前第88問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku86-90national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題86~90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/extraintestinal-protozoa/toxoplasmosis",
+     "title": "Toxoplasmosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/80",
+     "title": "プリオン病（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+     "title": "Thiamin Deficiency（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/niacin-deficiency",
+     "title": "Niacin Deficiency（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "Creutzfeldt-Jakob病は「伝わることがある」ため感染症と結びつけやすいが、免疫の低下で発症しやすくなる日和見感染ではない。",
+   "memory_tip": "選択肢を原因で分ける。肝臓、ビタミンB3、ビタミンB1、病原体（日和見）、プリオン。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "精神医学・神経内科学／認知症"
+   ],
+   "stem": "Lewy小体型認知症に伴うことが多いのはどれか。",
+   "choices": [
+    "幻視",
+    "失語症",
+    "高血圧",
+    "聴覚障害",
+    "入眠障害"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Lewy小体型認知症では、人や動物などがありありと見える幻視が繰り返し現れる。診断基準の中核的な特徴の一つなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "繰り返す具体的な幻視は代表的な症状で、患者の最大8割にみられるとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "失語は代表的な特徴ではない。Lewy小体型では、注意・遂行機能・視覚認知の障害が目立ち、物の名前を言う力は比較的保たれやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "高血圧は代表的な特徴ではない。自律神経の障害で目立つのは起立性低血圧である（横になると血圧が高くなる臥位高血圧の報告はある）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "聴覚障害は、この病気の特徴として挙げられていない。感覚の症状で重要なのは幻視である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "睡眠の症状として代表的なのは入眠障害ではなく、夢の内容どおりに叫んだり動いたりするレム睡眠行動異常症である。"
+     }
+    ],
+    "key_points": [
+     "中核的特徴は4つ：認知機能の変動、繰り返す幻視、レム睡眠行動異常症、パーキンソニズム。",
+     "起立性低血圧などの自律神経症状があり、転倒に注意する。",
+     "抗精神病薬への過敏性がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中核的特徴の中身",
+     "note": "認知機能の変動は、注意や覚醒の状態が良い時と悪い時で揺れること。レム睡眠行動異常症は、ほかの症状より何年も前に始まることがある。パーキンソニズムは最終的に85%以上にみられる。",
+     "reference": "McKeith IG et al. Neurology 2017（PubMed Centralで本文確認） https://doi.org/10.1212/WNL.0000000000004058"
+    },
+    {
+     "topic": "起立性低血圧と転倒",
+     "note": "18研究をまとめた解析では、Lewy小体型認知症の患者662人の約51%に起立性低血圧があった。起き上がりや立位練習では、血圧の変化と症状を確かめることが大切である。",
+     "reference": "Isik AT et al. Clin Auton Res 2023（要約のみ確認） https://doi.org/10.1007/s10286-023-00933-1"
+    },
+    {
+     "topic": "パーキンソン病に伴う認知症との区別",
+     "note": "認知症がパーキンソニズムより先か、同じ頃に出ればLewy小体型認知症、パーキンソン病が先に1年以上続いてから認知症が出ればパーキンソン病認知症とする目安（1年ルール）がある。専門家の意見にもとづく区切りである。",
+     "reference": "McKeith IG et al. Neurology 2017（PubMed Centralで本文確認） https://doi.org/10.1212/WNL.0000000000004058"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A089",
+     "title": "第53回PT国試 午前第89問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku86-90national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題86~90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/WNL.0000000000004058",
+     "title": "Diagnosis and management of dementia with Lewy bodies（McKeith et al. Neurology 2017、PubMed）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s10286-023-00933-1",
+     "title": "Orthostatic hypotension in dementia with Lewy bodies: a meta-analysis（Clin Auton Res 2023、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/mdc3.70142",
+     "title": "Prevalence of Supine Hypertension in Alpha-Synucleinopathies（Mov Disord Clin Pract 2025、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "睡眠の症状は「入眠障害」ではなく「レム睡眠行動異常症」。血圧は「高血圧」ではなく「起立性低血圧」と、似た言葉に置き換えた選択肢に注意する。",
+   "memory_tip": "中核の4つを「変動・幻視・睡眠中の行動・パーキンソン症状」と並べて覚える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／ニューロパチー",
+    "理学療法・作業療法の対象疾患／Guillain-Barré症候群"
+   ],
+   "stem": "Guillain-Barré症候群について正しいのはどれか。",
+   "choices": [
+    "50%以上で再発する。",
+    "脱髄型と軸索型がある。",
+    "アルコール多飲が原因である。",
+    "ビタミンB1欠乏によって起こる。",
+    "歩行可能まで回復する症例は25％以下である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Guillain-Barré症候群は、感染などの後に免疫が末梢神経を攻撃する病気で、髄鞘が主に傷つく脱髄型と、軸索が主に傷つく軸索型がある。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "基本は一度きりの経過（単相性）で、再発は2〜5%程度とまれである。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "脱髄型（AIDP）と、軸索型（AMAN、AMSAN）がある。神経伝導検査が区別の手がかりになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アルコール多飲は原因ではない。カンピロバクター腸炎や上気道感染などの先行感染が引き金になる自己免疫性の病気である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ビタミンB1欠乏で起こるのは、脚気の末梢神経障害やWernicke脳症で、この病気ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "回復は比較的よく、発症6か月の時点で6〜8割ほどが自分で歩けるとされる。25%以下ではない。"
+     }
+    ],
+    "key_points": [
+     "先行感染の後、左右対称の弛緩性の筋力低下が進み、腱反射が低下・消失する。",
+     "脱髄型と軸索型がある。髄液は蛋白細胞解離（蛋白は増え、細胞数は正常）。",
+     "治療は免疫グロブリン静注療法か血漿交換。呼吸筋麻痺と自律神経障害に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸と自律神経のリスク",
+     "note": "約2割は呼吸不全となり人工呼吸が必要になる。不整脈や血圧の変動などの自律神経障害もよく起こる。理学療法では、呼吸状態、嚥下、血圧と脈の変化に注意する。",
+     "reference": "Leonhard SE et al. Nat Rev Neurol 2019（PubMed Centralで本文確認） https://doi.org/10.1038/s41582-019-0250-9"
+    },
+    {
+     "topic": "先行感染と検査所見",
+     "note": "関連が示されている病原体には、カンピロバクター・ジェジュニ、サイトメガロウイルス、E型肝炎ウイルス、マイコプラズマ、EBウイルス、ジカウイルスがある。発症の早い時期には、髄液の蛋白が正常のこともあるため、正常でも否定はできない。",
+     "reference": "Leonhard SE et al. Nat Rev Neurol 2019（PubMed Centralで本文確認） https://doi.org/10.1038/s41582-019-0250-9"
+    },
+    {
+     "topic": "治療とCIDPとの違い",
+     "note": "免疫グロブリン静注療法と血漿交換の効果が臨床試験で示されている一方、副腎皮質ステロイドは有効性が示されていない。再燃を繰り返して慢性の経過をとる場合は、慢性炎症性脱髄性多発根ニューロパチー（CIDP）を考える。",
+     "reference": "Leonhard SE et al. Nat Rev Neurol 2019（PubMed Centralで本文確認） https://doi.org/10.1038/s41582-019-0250-9"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A090",
+     "title": "第53回PT国試 午前第90問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku86-90national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題86~90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41582-019-0250-9",
+     "title": "Diagnosis and management of Guillain-Barré syndrome in ten steps（Leonhard et al. Nat Rev Neurol 2019、PubMed）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「予後がよい」は「全員が完全に治る」ではない。呼吸の管理が必要になる人や、後遺症が残る人もいる。",
+   "memory_tip": "「感染の後、一度きり、多くは歩けるまで回復、型は脱髄と軸索」と経過の順に整理する。"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "臨床医学／喀痰吸引（鼻腔吸引）",
+    "呼吸リハビリテーション／吸引の安全管理"
+   ],
+   "stem": "鼻腔からの喀痰吸引で正しいのはどれか。",
+   "choices": [
+    "吸気圧は16～20 kPaとする。",
+    "カテーテルは30 cm以上挿入する。",
+    "一回の吸引は30秒以上持続して行う。",
+    "口腔からの吸引に比べ嘔吐反射が出現しやすい。",
+    "経鼻胃管が留置されている患者には実施できない。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。吸引の圧は、上限を20 kPa（約150 mmHg）とするのが基本で、16〜20 kPaはその範囲に入る。2・3は長すぎ（深すぎ・時間が長すぎ）、4・5は事実と逆。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "問題文の「吸気圧」は、吸引するときにかける陰圧（吸引圧）のこと。学会の気管吸引の指針では、吸引圧は最大20 kPa（150 mmHg）を超えないように設定するとされ、16〜20 kPaはこの上限の内側に入る。圧が強すぎると、粘膜を傷つけたり出血したりする。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鼻からの吸引で30 cm以上入れるのは深すぎる。成人の鼻腔吸引では、のど（咽頭）までのおよそ15〜20 cmが目安と説明されることが多い。実際の長さは、本人ごとにあらかじめ決めておく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "吸引中は空気も一緒に吸い出され、息ができない状態になるので、30秒は長すぎる。指針では、陰圧をかけるのは1回10秒以内、カテーテルを入れ始めてから終わるまでを15秒以内とすることが勧められている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "鼻からのほうが口からより嘔吐反射が出やすい、とは言えない。口からの吸引は舌の奥やのどの奥に触れやすく、反射を起こしやすいと説明されることが多い。ただし、鼻からでも口からでも、のどの奥まで入れれば、敏感な人では嘔吐やむせが起こりうる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "経鼻胃管（鼻から胃に入れた栄養チューブ）があっても、鼻腔吸引はできる。胃管が抜けたりずれたりしないよう注意し、胃管の入っていない側の鼻から行う。吸引のあと、胃管が口の中に出てきていないかを確かめる。"
+     }
+    ],
+    "key_points": [
+     "吸引圧の上限は20 kPa（約150 mmHg）。",
+     "陰圧をかけるのは1回10秒以内、入れ始めから終わりまで15秒以内（気管吸引の指針）。",
+     "鼻腔吸引の深さは、のどまで（成人でおよそ15〜20 cmが目安）。長さは人ごとに決めておく。",
+     "経鼻胃管があっても吸引はできる。胃管のない側から行い、吸引後に胃管の位置を確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "気管吸引の指針（成人で人工気道のある患者）",
+     "note": "日本呼吸療法医学会の指針は、気管チューブや気管切開のある成人の気管吸引について、吸引圧の上限20 kPa、1回の陰圧10秒以内、挿入から終了まで15秒以内などを勧めている。カテーテルは気管分岐部に当たらない位置まで入れる。なお、この指針は気管吸引のためのもので、鼻腔・口腔吸引そのものの数値の指針ではない点に注意。",
+     "reference": "日本呼吸療法医学会『気管吸引ガイドライン2013（成人で人工気道を有する患者のための）』http://square.umin.ac.jp/jrcm/pdf/kikanguideline2013.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "介護職員等の喀痰吸引でできる範囲",
+     "note": "国の研修資料では、介護職員などの研修受講者が行う吸引は、のど（咽頭）の手前までにとどめるとしている。鼻腔吸引では、チューブを入れる向き、入りやすい側の鼻、入れる長さを人ごとに決めておけば、安全にできることが多いとされる。のどの奥まで入れると、出血や嘔吐・むせの危険がある。",
+     "reference": "厚生労働省『平成24年度 喀痰吸引等指導者講習 参考資料』https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/04_kensyuu_02-01-2-1.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "吸引の手順と観察（評価票）",
+     "note": "国の研修の評価票では、決められた吸引圧と深さを守ること、一か所に圧がかからないようチューブを静かに回すこと、吸引後に顔色・呼吸・鼻からの出血を観察することが挙がっている。経鼻経管栄養をしている人では、吸引後に栄養チューブが口の中に出てきていないかも確認する。",
+     "reference": "厚生労働省『喀痰吸引等研修 評価票（口腔内・鼻腔内吸引）』https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/04_kensyuu_02-01-2-5.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou26-30national-expmanation-pm/",
+     "title": "第59回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM026/",
+     "title": "第59回作業療法士国家試験 午後26 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B026",
+     "title": "OTカコモン 第59回 午後26",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "http://square.umin.ac.jp/jrcm/pdf/kikanguideline2013.pdf",
+     "title": "気管吸引ガイドライン2013（日本呼吸療法医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/04_kensyuu_02-01-2-1.pdf",
+     "title": "平成24年度 喀痰吸引等指導者講習 参考資料（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/04_kensyuu_02-01-2-5.pdf",
+     "title": "喀痰吸引等研修 評価票（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文は「吸気圧」と書いているが、聞いているのは吸引の圧。数字の単位（kPaとmmHg）が混ざっても、20 kPa ≒ 150 mmHg を覚えておけば迷わない。1回の吸引時間は、資料によって「10秒以内」「10〜15秒以内」と書き方が違うが、30秒が長すぎることは共通。",
+   "memory_tip": "「20 kPa・10秒・15秒」の3つをセットで覚える。圧は強すぎず、時間は短く、深さはのどまで。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "生理学／呼吸筋と呼吸運動",
+    "生理学／自律神経と換気障害"
+   ],
+   "stem": "呼吸機能で正しいのはどれか。",
+   "choices": [
+    "横隔膜の支配髄節は第3頸髄節である。",
+    "安静時の吸気は斜角筋の収縮が作用する。",
+    "安静時の呼気は腹直筋の弛緩が作用する。",
+    "副交感神経が優位になると分泌物が増加する。",
+    "呼吸補助筋の麻痺により閉塞性換気障害が生じる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。副交感神経（迷走神経）が優位になると、気管支が縮み、気道の分泌物が増える。1は支配髄節、2と3は安静時と努力時の呼吸筋、5は換気障害の型が問われている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "横隔膜を支配する横隔神経は第3～第5頸髄（C3～C5）から出て、中心はC4。第3頸髄節とするのは誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "教科書の整理では、安静時の吸気は横隔膜と外肋間筋が担い、斜角筋は努力吸気で加わる。ただし筋電図の研究では斜角筋は安静呼吸でも活動すると報告されており、資料により表現が違う。国試では前者の整理で判断する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "安静時の呼気は、吸気筋がゆるみ、肺が弾性で縮むことで受け身に起こる。腹直筋などの腹筋は、強く吐くときに収縮して働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "気道では副交感神経の伝達物質アセチルコリンが、ムスカリン受容体を介して気管支を収縮させ、粘液の分泌を増やす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸筋のまひでは肺を十分に広げられなくなるので、起こるのは拘束性換気障害。閉塞性換気障害は、気道が狭くなって息を吐き出しにくい状態。"
+     }
+    ],
+    "key_points": [
+     "横隔神経はC3～C5（中心はC4）。",
+     "安静吸気は横隔膜と外肋間筋、安静呼気は受け身。斜角筋は努力吸気、腹筋は努力呼気（教科書の整理）。",
+     "副交感神経は気管支収縮と分泌増加。",
+     "呼吸筋の障害は拘束性、気道の狭窄は閉塞性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "横隔神経（C3～C5）",
+     "note": "横隔神経はC3～C5の頸神経から起こり、中心はC4。横隔膜を動かす唯一の運動神経なので、両側が障害されると呼吸に大きく影響する。",
+     "reference": "Wikipedia（英語版）「Phrenic nerve」https://en.wikipedia.org/wiki/Phrenic_nerve"
+    },
+    {
+     "topic": "安静呼吸と努力呼吸の筋",
+     "note": "教科書では、安静吸気は横隔膜と外肋間筋、安静呼気は受け身とされ、努力呼吸で首の筋や腹筋が加わる。一方、健常者5人の筋電図研究では、斜角筋と傍胸骨肋間筋は安静呼吸でも常に活動していた。",
+     "reference": "OpenStax Anatomy and Physiology 2e 22.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing ／ De Troyer A, Estenne M. J Appl Physiol 1984 https://doi.org/10.1152/jappl.1984.57.3.899（要約のみ確認）"
+    },
+    {
+     "topic": "拘束性と閉塞性の換気障害",
+     "note": "拘束性は肺が広がりにくい状態で、肺活量が減り、1秒率は保たれやすい。肺の病気のほか、胸郭・胸膜・呼吸筋の病気でも起こる。閉塞性では1秒率が低下する。",
+     "reference": "Wikipedia（英語版）「Restrictive lung disease」https://en.wikipedia.org/wiki/Restrictive_lung_disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou26-30national-expmanation-pm/",
+     "title": "第59回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B027",
+     "title": "OTカコモン 第59回 午後27",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM027/",
+     "title": "第59回作業療法士国家試験 午後27 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1152/jappl.1984.57.3.899",
+     "title": "De Troyer & Estenne, J Appl Physiol 1984（要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.tips.2014.11.005",
+     "title": "Kistemaker & Gosens, Acetylcholine beyond bronchoconstriction（Trends Pharmacol Sci 2015、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Phrenic_nerve",
+     "title": "Phrenic nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Restrictive_lung_disease",
+     "title": "Restrictive lung disease（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3は「腹直筋の弛緩」という言い方がひっかけ。腹筋は努力呼気で収縮して働く筋。5は「呼吸補助筋」という言葉につられて閉塞性を選ばないこと。",
+   "memory_tip": "副交感神経は「休む」側。気道は細くなり、分泌は増える、と整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "作業療法治療学／筋ジストロフィー（デュシェンヌ型）",
+    "評価学／機能障害度分類（厚生省研究班）"
+   ],
+   "stem": "厚生省筋萎縮症研究班の機能障害度分類ステージ7の生活指導で正しいのはどれか。",
+   "choices": [
+    "片手で洗髪動作を行う。",
+    "自走式車椅子で移動する。",
+    "ソックスエイドを用いる。",
+    "上着はかぶりシャツを用いる。",
+    "スイッチを使ってパソコン操作をする。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。ステージ7は「這うことはできないが、座っている姿勢は保てる」段階で、腕を持ち上げる力も大きく落ちている。手指の小さな動きで使えるスイッチでパソコンを操作し、学習・連絡・余暇を続けるのが合う指導。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "洗髪は、腕を頭の上へ挙げ続ける動作。ステージ7では肩まわり（上肢の近位）の筋力が弱く、腕を持ち上げ続けるのは難しい。この時期の洗髪は介助で行い、本人の力は負担の少ない活動に使う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自走式車椅子は、ハンドリムを自分でこぐ腕の力が必要。ステージ7ではその力が足りないので、移動は電動車椅子を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ソックスエイドは、足元まで手が届かない人が使う自助具で、ひもを引き上げる腕の力と、座ったまま体を支える安定が要る。主に人工股関節の手術後などで使う道具で、ステージ7の指導には合わない。靴下の着脱は介助で行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "かぶりシャツは、腕を頭より上に挙げないと着られない。腕を挙げにくいステージ7では、前開きの上着のほうが着やすく、介助もしやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "手指の先の小さな動きは比較的あとまで残る。わずかな力で押せるスイッチやマウスを使えば、パソコンで学習、コミュニケーション、余暇を続けられる。パソコン入力や電動車椅子の操作は、この病気のADL評価でも確認する項目に入っている。"
+     }
+    ],
+    "key_points": [
+     "厚生省研究班の機能障害度分類（新分類）：5＝四つ這い、6＝ずり這い（いざり）、7＝座位保持可能、8＝座位保持不可能。",
+     "ステージ7は「座れるが這えない」。腕を持ち上げる動作（洗髪・かぶりシャツ・車椅子のこぎ）は難しい。",
+     "この時期の作業療法は、わずかな動きで使えるスイッチ・パソコン・電動車椅子で、できることを保つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "機能障害度分類（厚生省研究班・新分類）",
+     "note": "階段昇降（ステージ1・2）、椅子からの立ち上がり（3）、歩行（4）、四つ這い（5）、ずり這い（6）、座位保持可能（7）、座位保持不可能（8）の8段階。主に体幹と下肢の機能を見る分類で、上肢の機能は別の分類（松家の9段階法など）で評価する。海外では10段階のVignosスケールがよく使われる。",
+     "reference": "日本神経学会ほか『デュシェンヌ型筋ジストロフィー診療ガイドライン2014』3．検査・機能評価 https://www.neurology-jp.org/guidelinem/pdf/dmd_03.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "進行期のADL評価と代償手段",
+     "note": "進行した患者では、食事動作、書字、パソコン入力、電動車椅子操作、トイレ介助の方法、移乗方法などを聞き取り、状態に合わせて代償手段を指導する。代償運動が多く見落としやすいため、この病気に合わせて作られたADL検査表を使うと情報を集めやすい。",
+     "reference": "日本神経学会ほか『デュシェンヌ型筋ジストロフィー診療ガイドライン2014』3．検査・機能評価 https://www.neurology-jp.org/guidelinem/pdf/dmd_03.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "評価のばらつきへの注意",
+     "note": "筋力低下に加えて関節まわりの組織が短くなるので、関節の動きは自動・他動の両方で評価する。評価者によるばらつきが大きいため、進行の判定は同じ評価者が行うことが望ましいとされる。",
+     "reference": "日本神経学会ほか『デュシェンヌ型筋ジストロフィー診療ガイドライン2014』3．検査・機能評価 https://www.neurology-jp.org/guidelinem/pdf/dmd_03.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou26-30national-expmanation-pm/",
+     "title": "第59回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM028/",
+     "title": "第59回作業療法士国家試験 午後28 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B028",
+     "title": "OTカコモン 第59回 午後28",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_03.pdf",
+     "title": "デュシェンヌ型筋ジストロフィー診療ガイドライン2014 3．検査・機能評価（日本神経学会ほか）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "ステージ7を「寝たきり」と思い込まないこと。寝たきり（座位保持もできない）はステージ8。ステージ7は座れるので、座ってのパソコン操作が指導の中心になる。",
+   "memory_tip": "数字が大きいほど進行。5→6→7→8は「四つ這い→ずり這い→座れる→座れない」と、床での移動手段が一つずつ失われていく順番で覚える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "作業療法治療学／高次脳機能障害",
+    "認知リハビリテーション／記憶・注意の訓練法"
+   ],
+   "stem": "高次脳機能障害の作業療法で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "記憶障害に対しては間隔伸張法を用いる。",
+    "遂行機能障害に対してはPQRST法を用いる。",
+    "注意障害に対しては刺激の多い環境を設定する。",
+    "社会的行動異常に対しては周囲の人々に症状の理解を促す。",
+    "半側空間無視に対してはAPT〈Attention Process Training〉を用いる。"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と4。間隔伸張法は思い出すまでの間隔を少しずつ延ばす記憶障害の訓練法で、社会的行動障害では本人だけでなく家族や周りの人が症状を理解し、対応をそろえることが大切。PQRST法は記憶、APTは注意の訓練法で、2と5は対象が入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "間隔伸張法（spaced retrieval）は、覚えたことを思い出せたら、次に思い出すまでの間隔を少しずつ延ばしていく方法。思い出すのに成功する体験を重ねながら記憶を定着させるもので、記憶障害の訓練法として使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PQRST法は、文章を予習（Preview）・質問（Question）・精読（Read）・要約（State）・確認（Test）の順で読み、内容を覚えるための方法で、記憶障害に用いる。遂行機能障害には、目標管理訓練や問題解決訓練などを用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "注意障害では、余計な刺激が注意をそらすので、刺激を減らした静かで分かりやすい環境を整え、段階的に刺激を増やしていく。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "怒りっぽさ、抑えのきかなさ（脱抑制）、こだわりなどは、本人の性格やわがままと誤解されやすい。脳の損傷による症状だと家族や職場が理解し、支援者どうしで情報を共有して同じ対応をとることで、混乱やトラブルを減らせる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "APT（Attention Process Training）は、持続・選択・転換・配分といった注意の働きを段階的に練習する、注意障害の訓練プログラム。半側空間無視には、視覚探索訓練（見落とす側を意識して見る練習）やプリズム順応などを用いる。"
+     }
+    ],
+    "key_points": [
+     "記憶障害：間隔伸張法、PQRST法、誤りなし学習、メモ・スケジュール表などの外的補助。",
+     "注意障害：APT、刺激を減らした環境。",
+     "遂行機能障害：目標管理訓練、問題解決訓練。",
+     "社会的行動障害：周囲の理解、支援者の対応の統一、きっかけとなる刺激を減らす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "APT（Attention Process Training）",
+     "note": "脳損傷のある人の注意障害を改善するために作られた、段階的・多層的な訓練プログラム。最初の報告では、4人の脳損傷者が5〜10週間の注意訓練で注意の成績を伸ばした。",
+     "reference": "Sohlberg MM, Mateer CA. Effectiveness of an attention-training program. J Clin Exp Neuropsychol 1987;9:117-30. https://doi.org/10.1080/01688638708405352（PubMed 要約のみ確認）"
+    },
+    {
+     "topic": "PQRST法と間隔伸張法",
+     "note": "PQRST法は前頭前野損傷による軽い記憶障害の人で、ただ読み返すより内容をよく思い出せたと報告されている。間隔伸張法は、保たれていることの多い潜在記憶や誤りなし学習の考え方を使う記憶の訓練法として紹介されている。",
+     "reference": "Ciaramelli E, et al. Improving memory following prefrontal cortex damage with the PQRST method. Front Behav Neurosci 2015;9:211. https://doi.org/10.3389/fnbeh.2015.00211（PubMed 要約のみ確認）／ 原寛美. Brain Nerve 2018;70:829-840. https://doi.org/10.11477/mf.1416201084（PubMed 要約のみ確認）"
+    },
+    {
+     "topic": "高次脳機能障害の生活支援と環境調整",
+     "note": "環境調整の考え方は「構造化（分かりやすくすること）」で、ルールやスケジュールを一定にする。支援者は情報を共有して同じ助言をする、地域に理解者を増やす、家族に具体的な対応方法を伝える、社会的行動障害では行動のきっかけとなる言葉・物・状況を減らす、などが挙げられている。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター『生活支援について知りたい』https://www.rehab.go.jp/brain_fukyu/how06-1/（本文を確認）"
+    },
+    {
+     "topic": "認知リハビリテーションの根拠",
+     "note": "外傷性脳損傷や脳卒中後の認知リハビリテーションの系統的レビューでは、注意障害への訓練、右半球脳卒中後の無視への視覚走査訓練、軽い記憶障害への代償的な方法、遂行機能障害へのメタ認知的方法などが、最も強い推奨とされている。",
+     "reference": "Cicerone KD, et al. Evidence-Based Cognitive Rehabilitation: Systematic Review of the Literature From 2009 Through 2014. Arch Phys Med Rehabil 2019;100:1515-1533. https://doi.org/10.1016/j.apmr.2019.02.011（PubMed 要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou26-30national-expmanation-pm/",
+     "title": "第59回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM029/",
+     "title": "第59回作業療法士国家試験 午後29 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B029",
+     "title": "OTカコモン 第59回 午後29",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1080/01688638708405352",
+     "title": "Sohlberg MM, Mateer CA. Effectiveness of an attention-training program. J Clin Exp Neuropsychol 1987",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fnbeh.2015.00211",
+     "title": "Ciaramelli E, et al. Improving memory following prefrontal cortex damage with the PQRST method. Front Behav Neurosci 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.11477/mf.1416201084",
+     "title": "原寛美. 後天性脳損傷による健忘症への記憶リハビリテーション. Brain Nerve 2018",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/how06-1/",
+     "title": "生活支援について知りたい（国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2019.02.011",
+     "title": "Cicerone KD, et al. Evidence-Based Cognitive Rehabilitation. Arch Phys Med Rehabil 2019",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "PQRST法とAPTはどちらも実在する方法だが、選択肢では対象の障害が入れ替えられている。方法の名前だけで○にせず、「何の障害に使うか」までセットで確認する。",
+   "memory_tip": "PQRSTは「文章を読んで覚える手順」なので記憶。APTは名前に「Attention（注意）」が入っているので注意障害。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "評価学／FIM（食事）",
+    "評価学／ADL評価"
+   ],
+   "stem": "FIMの食事で6点はどれか。2つ選べ。",
+   "choices": [
+    "介助皿を使用する。",
+    "食事動作は自立しているが減塩食である。",
+    "醤油をかけてもらう。",
+    "スプーンで動作自立している。",
+    "配膳前の調理の段階で刻んでもらう。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。FIMの食事では、自助具（介助皿など）を使う、きざみ食など食べ物の形を工夫している、時間がかかる、のどれかがあり、人の手を借りずに食べていれば6点（修正自立）。食卓で醤油をかけてもらうような準備の手助けは5点。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "介助皿は、縁が高く食べ物をすくいやすくした自助具。自助具を使って、人の手を借りずに食べていれば6点（修正自立）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "減塩は栄養面の制限で、食べる動作を助けるための食形態の工夫（きざみ・ミキサーなど）ではない。食事動作が自立していれば7点（完全自立）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "醤油をかけてもらうのは、食卓での準備を人にしてもらうこと。ふたを開ける、肉を切る、飲み物を注ぐなどの準備を人が行う場合は5点（監視・準備）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "スプーンは普通の食器で、自助具ではない。スプーンで自分で食べられていれば7点（完全自立）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "調理の段階で刻んでもらうのは、食べやすくするための食形態の工夫（きざみ食）。FIMでは配膳後の食べる動作を評価するので、配膳前の調理は準備の介助に数えない。食形態の工夫が必要で、配膳後は自分で食べられるので6点。"
+     }
+    ],
+    "key_points": [
+     "FIMの食事は、配膳されたあとに、口へ運び、かんで、飲み込むまでを評価する。",
+     "6点（修正自立）：自助具を使う・時間がかかる・安全への配慮が要る・きざみ食やミキサー食などの食形態の工夫が要る。",
+     "5点（監視・準備）：ふたを開ける、肉を切る、注ぐ、調味料をかけるなど、食卓での準備や見守り、自助具を着けてもらうことが要る。",
+     "「調理の段階で刻む」は6点、「食卓で刻んでもらう」は5点。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの食事：7点・6点・5点の境目",
+     "note": "7点はいろいろな性状の食べ物を皿から食べ、ふたを開ける・パンにバターを塗る・肉を切る・注ぐも自分で行う。6点は長いストローや先割れスプーンなどの自助具、時間がかかる、安全への配慮、食形態の調整、経管栄養を自分で行う場合。5点は見守り・声かけ、装具や自助具を着けてもらう、ふたを開ける・肉を切る・注ぐを人にしてもらう場合。",
+     "reference": "米国CMS『IRF-PAI Training Manual』（Eatingの項）https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "日本語のFIM評価マニュアルでの食事の採点",
+     "note": "食事が適切に用意された状態（配膳・下膳は含まない）から、口に運び、かんで、飲み込むまでを評価する。自助具を使って自立、エプロンを自分でかける場合は6点、きざみ食や嚥下食など食事形態の工夫がある場合も6点。肉を切る・ふたを開けるなど内容への手助けは5点、口に運ぶ・かむ・飲み込むのを手伝う場合は4〜1点。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（本文を確認）"
+    },
+    {
+     "topic": "FIMの全体像",
+     "note": "FIMは運動13項目と認知5項目の計18項目を、1〜7点の7段階でつける。合計は18〜126点。6・7点は介助者のいない自立、5点以下は介助者が必要な段階。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou26-30national-expmanation-pm/",
+     "title": "第59回作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM030/",
+     "title": "第59回作業療法士国家試験 午後30 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B030",
+     "title": "OTカコモン 第59回 午後30",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf",
+     "title": "IRF-PAI Training Manual（米国CMS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIMによる評価マニュアル（島根県益田保健所）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「刻んでもらう」はどれも5点だと思い込まないこと。配膳前の調理で刻むのは食形態の工夫（6点）、食卓で人に刻んでもらうのは準備の介助（5点）。減塩食やスプーンは、点数を下げる理由にならない（7点）。",
+   "memory_tip": "「配膳の前か後か」で分ける。配膳の前（調理）は食形態の工夫で6点、配膳の後に人の手が入れば準備の介助で5点。"
+  }
+ ]
+}

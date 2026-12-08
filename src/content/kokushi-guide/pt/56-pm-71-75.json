@@ -1,0 +1,607 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／下腿の筋（腓骨筋）",
+    "運動学／足関節・足部の運動"
+   ],
+   "stem": "右下腿の外側面を図に示す。矢印の筋の作用で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "足の底屈",
+    "足の背屈",
+    "足の内がえし",
+    "足の外がえし",
+    "第2〜5指の伸展"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "図の矢印は、下腿の外側にある長腓骨筋（外側区画の筋）。腱が外果の後ろを回って足底へ入るため、足関節の底屈と外がえしに働く。正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "長腓骨筋の腱は外果のすぐ後ろ（足関節の運動軸より後方）を通るので、足を底屈させる。腓骨筋群（長・短）の作用の一つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "背屈は、足関節の前を通る前区画の筋（前脛骨筋・長趾伸筋・長母趾伸筋・第三腓骨筋）の作用。長腓骨筋は足関節の後ろを通るので背屈には働かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内がえしは足底が内側を向く動きで、後脛骨筋や前脛骨筋などが担う。長腓骨筋は足の外側から内側の足底へ回り込んで引くため、向きは逆（外がえし）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腱は足底を横切って内側楔状骨と第1中足骨底に付く。ここを引くことで足底の外側縁が持ち上がり、足底が外を向く外がえしになる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第2〜5趾の伸展は、前区画の長趾伸筋の作用。長腓骨筋は趾には付かない。"
+     }
+    ],
+    "key_points": [
+     "外側区画（長腓骨筋・短腓骨筋）は、底屈＋外がえし。支配は浅腓骨神経。",
+     "前区画（前脛骨筋・長趾伸筋・長母趾伸筋）は背屈。後区画の深層（後脛骨筋）は底屈＋内がえし。",
+     "外果の前を通る腱は背屈側、後ろを通る腱は底屈側に働く、と整理できる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腓骨筋群のなりたち",
+     "note": "長腓骨筋は腓骨頭と腓骨外側面の上部から起こり、外果の後ろの溝を短腓骨筋の腱と並んで通り、第1中足骨底と内側楔状骨に付く。浅腓骨神経（L5・S1）の支配。足のアーチ（特に横アーチ）を保つ働きもあるとされ、腱は足底を斜めに横切る。",
+     "reference": "Fibularis longus（英語版Wikipedia、本文を確認）https://en.wikipedia.org/wiki/Fibularis_longus、長腓骨筋（日本語版Wikipedia、短い記述のみ確認）https://ja.wikipedia.org/wiki/長腓骨筋"
+    },
+    {
+     "topic": "「内がえし／外がえし」の定義が変わった（2022年改訂）",
+     "note": "日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会は2022年4月から、外がえし・内がえしを「足関節・足部の前額面の運動（足底が外方／内方を向く動き）」と定義し直した。回内・回外は、背屈・外転・外がえし／底屈・内転・内がえしの複合運動となった。以前の（1995年）定義では、がえしは3平面の複合運動だったので、年度の古い問題集と用語の意味がずれることがある。この問いは、どちらの定義でも答えは変わらない。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法改訂について（2022年4月改訂）」https://www.jarm.or.jp/member/document/kadou/01.pdf（実際に開いて確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B071",
+     "title": "第56回PT国試 午後第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/長腓骨筋",
+     "title": "長腓骨筋（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/01.pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腓骨筋だから足が外側へ動く」ことだけで外がえしに飛びつき、底屈を見落としやすい。2つ選ぶ問題なので、外果の後ろを通る＝底屈にも働く、まで押さえる。",
+   "memory_tip": "足関節の運動軸に対して、腱が前を通れば背屈、後ろを通れば底屈。腓骨筋の腱は外果の後ろ→底屈、足底を内側へ横切る→外がえし。",
+   "figures": [
+    "/kokushi-guide/pt/56/pm-q71-1.webp"
+   ]
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／股関節周囲筋の作用",
+    "解剖学／深層外旋六筋"
+   ],
+   "stem": "筋と股関節への作用との組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "腸腰筋 ── 外旋",
+    "小殿筋 ── 内転",
+    "梨状筋 ── 外転",
+    "大腿方形筋 ── 屈曲",
+    "恥骨筋 ── 伸展"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "腸腰筋は主に股関節の屈曲筋だが、小転子に付くため外旋にも働く。梨状筋は主に外旋筋で、外転にも働く。この2つが正しい組合せ。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腸腰筋（大腰筋＋腸骨筋）は、屈曲が主作用。小転子に付き大腿骨頸部を巻くように走るので、外旋にも働くと説明される（外旋を弱い作用とみなす資料もある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小殿筋は外転と内旋の筋。内転ではない（むしろ骨盤を支えて内転側へ落ちるのを防ぐ側）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "梨状筋は仙骨前面から大転子に向かい、股関節の後方を通る外旋筋。股関節を伸ばした位置では外旋、屈曲位では外転にも働くとされ、教科書的には「外旋・外転」と書かれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿方形筋は深層外旋六筋の一つで、主作用は外旋（内転も補助）。屈曲には働かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "恥骨筋は股関節の前内側にあり、屈曲と内転の筋。伸展ではない。"
+     }
+    ],
+    "key_points": [
+     "腸腰筋：屈曲が主、外旋を伴う。梨状筋：外旋＋外転。",
+     "小殿筋：外転＋内旋。大腿方形筋：外旋。恥骨筋：屈曲＋内転。",
+     "深層外旋六筋＝梨状筋・上双子筋・下双子筋・内閉鎖筋・外閉鎖筋・大腿方形筋（主作用は外旋）。",
+     "股関節の筋の回旋作用は、屈曲角度で向きが変わることがある（資料により表現が違う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節の屈曲角度で、筋の回旋作用が変わる",
+     "note": "遺体を使った測定では、股関節を屈曲すると、多くの筋（18の筋束のうち15）で内旋方向の力が大きくなり、一部の筋は外旋から内旋へ作用が切り替わった。梨状筋は、伸展位では外旋、屈曲位では外転（さらに深い屈曲では内旋）に働くと説明されることが多い。このため、筋の作用は肢位つきで覚えると混乱しにくい。",
+     "reference": "Delp SL et al. J Biomech 1999（抄録を確認）https://europepmc.org/article/MED/10327003、Piriformis muscle（英語版Wikipedia、本文を確認）https://en.wikipedia.org/wiki/Piriformis_muscle"
+    },
+    {
+     "topic": "腸腰筋の回旋作用は、資料で書き方が分かれる",
+     "note": "腸腰筋は股関節屈曲の最も強い筋として共通するが、回旋については、「外旋にも働く」とする資料と、屈曲だけを挙げる資料がある。遺体研究では、停止部の巻き込みの構造が外旋に向く設計と報告されている。国試では、本問のように外旋を認める扱いなので、主作用の屈曲と、付随する外旋の両方を覚える。",
+     "reference": "Rajendran K. Anat Anz 1989（抄録を確認）https://europepmc.org/article/MED/2617298、Psoas major muscle（英語版Wikipedia）https://en.wikipedia.org/wiki/Psoas_major_muscle、Iliopsoas（英語版Wikipedia。屈曲のみ記載）https://en.wikipedia.org/wiki/Iliopsoas、Kenhub https://www.kenhub.com/en/library/anatomy/iliopsoas-muscle（いずれも本文を確認）"
+    },
+    {
+     "topic": "小殿筋・恥骨筋・大腿方形筋の作用",
+     "note": "小殿筋は外転が主作用で、股関節屈曲位では内旋にも働く（伸展位では外旋との記述もある）。恥骨筋は屈曲と内転が主で、内旋が副次的とする記述もある。大腿方形筋は外旋と内転で、大腿骨頭を寛骨臼に安定させる。小殿筋の外転・内旋は、トレンデレンブルグ徴候の理解にもつながる。",
+     "reference": "Gluteus minimus https://en.wikipedia.org/wiki/Gluteus_minimus、Pectineus muscle https://en.wikipedia.org/wiki/Pectineus_muscle、Quadratus femoris muscle https://en.wikipedia.org/wiki/Quadratus_femoris_muscle（英語版Wikipedia、いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B072",
+     "title": "第56回PT国試 午後第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Piriformis_muscle",
+     "title": "Piriformis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Psoas_major_muscle",
+     "title": "Psoas major muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/iliopsoas-muscle",
+     "title": "Iliopsoas muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/2617298",
+     "title": "Rajendran K. The insertion of the iliopsoas as a design favouring lateral rather than medial rotation at the hip joint. Anat Anz 1989",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/10327003",
+     "title": "Delp SL et al. Variation of rotation moment arms with hip flexion. J Biomech 1999",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_minimus",
+     "title": "Gluteus minimus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pectineus_muscle",
+     "title": "Pectineus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+     "title": "Quadratus femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "腸腰筋＝屈曲だけ、梨状筋＝外旋だけ、と覚えていると、選択肢1と3を「違う」と切ってしまう。この問題は、主作用ではなく「作用の一つとして正しいか」を問うているので、外旋・外転の作用も拾う。",
+   "memory_tip": "股関節の後ろにある筋（梨状筋・大腿方形筋など）は外旋、前外側の小殿筋は内旋、前内側の恥骨筋は屈曲＋内転、と位置から作用を推理する。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／脊柱の運動（回旋）",
+    "運動学／頸部の筋の作用"
+   ],
+   "stem": "脊椎の回旋運動について正しいのはどれか。",
+   "choices": [
+    "上位頸椎に比べ下位頸椎で可動域が大きい。",
+    "腰椎に比べ胸椎で可動域が小さい。",
+    "胸鎖乳突筋は同側回旋に働く。",
+    "頭板状筋は同側回旋に働く。",
+    "中斜角筋は対側回旋に働く。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "頭板状筋は、下位頸椎・上位胸椎の棘突起から外側上方へ走って乳様突起付近に付くため、片側が働くと頭を同側へ回旋させる。ほかの選択肢は、回旋の可動域の大小か、筋の回旋方向のどちらかが逆になっている。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸部の回旋は上位頸椎（特に環軸関節）が大きく、頸部全体の回旋の約半分近くを担う。下位頸椎の方が大きいのではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "回旋の可動域は、腰椎より胸椎の方が大きい。胸椎の椎間関節面は前額面に近く回旋しやすく、腰椎は矢状面に近く回旋が強く制限される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸鎖乳突筋は片側が働くと、頭を反対側へ回旋し、同側へ側屈する。回旋は対側。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "頭板状筋は片側収縮で、頭頸部を同側へ回旋（と側屈）させる。両側が働くと頭を伸展する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中斜角筋の主作用は、第1肋骨の挙上（吸気の補助）と同側への側屈。回旋は、動物とヒト遺体の実験（2002年）で同側回旋と報告されており、「対側回旋」とする選択肢は誤り。（教科書によって書き方に差がある筋）"
+     }
+    ],
+    "key_points": [
+     "頸部の回旋は環軸関節（C1-C2）で約半分。上位頸椎が大きい。",
+     "脊柱の回旋のしやすさ：頸椎＞胸椎＞腰椎（腰椎は関節面が矢状面に近く、回旋は小さい）。",
+     "胸鎖乳突筋は対側回旋＋同側側屈。頭板状筋・頸板状筋は同側回旋。",
+     "斜角筋の回旋方向は、資料により書き方が分かれる筋なので、主作用（肋骨挙上・側屈）で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環軸関節と頸部の回旋",
+     "note": "環軸関節は、頭部の軸回旋の約40〜70%を担うとされ、頸椎の中で最も回旋が大きい。日本の標準測定法では、頸部の回旋の参考可動域は左右とも60度（座位で、両肩峰を結ぶ線への垂直線を基本軸とする）。この60度は頸部全体の値で、環軸関節だけの値ではない。",
+     "reference": "Atlanto-axial joint（英語版Wikipedia）https://en.wikipedia.org/wiki/Atlanto-axial_joint、関節可動域表示ならびに測定法（2022年改訂）体幹測定 https://www.jarm.or.jp/member/document/kadou/03.pdf（いずれも本文を確認）"
+    },
+    {
+     "topic": "胸腰部の回旋",
+     "note": "標準測定法の胸腰部回旋は、左右とも0-40度（座位で骨盤を固定）。胸椎と腰椎を分けた値ではない。腰椎は1つの椎間で約2度とされ、腰椎全体で回旋の幅が小さい。腰椎の関節面の向きでは、屈曲・伸展が中心で、ねじりは強く制限される。胸椎の1椎間あたりの具体的な数値は、今回開いた資料では確認できていない。",
+     "reference": "関節可動域表示ならびに測定法 体幹測定 https://www.jarm.or.jp/member/document/kadou/03.pdf、Lumbar vertebrae（英語版Wikipedia）https://en.wikipedia.org/wiki/Lumbar_vertebrae、Kenhub https://www.kenhub.com/en/library/anatomy/lumbar-vertebrae（本文を確認）"
+    },
+    {
+     "topic": "斜角筋の回旋方向（資料の食い違い）",
+     "note": "斜角筋が回旋する向きは、「同側」とする教科書、「対側」とする教科書、筋ごとに違うとする教科書に分かれていた。マカクザルの電気刺激と、ヒト遺体の他動回旋（伸張）での検討では、前・中・後斜角筋のいずれも同側回旋を起こすと報告された（小規模な研究）。国試では、この3筋の主作用は肋骨の挙上と同側側屈として整理される。",
+     "reference": "Buford JA et al. J Orthop Sports Phys Ther 2002（抄録を確認）https://europepmc.org/article/MED/12403200、Scalene muscles（英語版Wikipedia）https://en.wikipedia.org/wiki/Scalene_muscles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B073",
+     "title": "第56回PT国試 午後第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）体幹測定（日本リハビリテーション医学会・日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Atlanto-axial_joint",
+     "title": "Atlanto-axial joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+     "title": "Sternocleidomastoid muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+     "title": "Splenius capitis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+     "title": "Scalene muscles（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/12403200",
+     "title": "Buford JA et al. Actions of the scalene muscles for rotation of the cervical spine in macaque and human. J Orthop Sports Phys Ther 2002",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/lumbar-vertebrae",
+     "title": "Lumbar vertebrae（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbar_vertebrae",
+     "title": "Lumbar vertebrae（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胸鎖乳突筋は同側回旋」と取り違えやすい。胸鎖乳突筋は耳の後ろから胸骨・鎖骨へ走るため、反対側へ顔を向ける。一方、板状筋は同側。左右の向きを筋ごとに区別する。",
+   "memory_tip": "胸鎖乳突筋は「反対を向く筋」、板状筋は「同じ側を向く筋」。可動域は、上（環軸）と胸椎が大きく、腰椎が小さい。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "神経系／腕神経叢",
+    "解剖学／上肢の神経支配"
+   ],
+   "stem": "腕神経叢後神経束の障害で筋力低下が生じるのはどれか。2つ選べ。",
+   "choices": [
+    "上腕二頭筋",
+    "上腕三頭筋",
+    "大胸筋",
+    "前鋸筋",
+    "三角筋"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "腕神経叢の後神経束からは、橈骨神経と腋窩神経が出る。橈骨神経が支配する上腕三頭筋と、腋窩神経が支配する三角筋が、後神経束の障害で弱くなる。正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕二頭筋は筋皮神経の支配。筋皮神経は外側神経束から出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕三頭筋は橈骨神経の支配。橈骨神経は後神経束の終枝なので、障害されると筋力が低下する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大胸筋は、外側胸筋神経（外側神経束）と内側胸筋神経（内側神経束）の支配。後神経束ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前鋸筋は長胸神経の支配。長胸神経はC5〜C7の神経根から直接出ていて、神経束より手前で分かれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "三角筋は腋窩神経の支配。腋窩神経は後神経束から出る。"
+     }
+    ],
+    "key_points": [
+     "後神経束：橈骨神経・腋窩神経（ほかに肩甲下神経・胸背神経）。",
+     "外側神経束：筋皮神経・外側胸筋神経・正中神経の外側根。内側神経束：尺骨神経・内側胸筋神経・正中神経の内側根。",
+     "長胸神経（前鋸筋）・肩甲背神経は、神経束より手前の根から出る。",
+     "神経束名は、腋窩動脈に対する位置（外側・内側・後方）で付けられている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕神経叢の構成",
+     "note": "C5〜T1の神経根から、上・中・下の3幹、前後の分枝を経て、外側・後・内側の3神経束になる。後神経束は、3つの幹の後枝が合わさったもの（C5〜T1）。ここから肩甲下神経、胸背神経、腋窩神経、橈骨神経が出る。外側神経束は上幹と中幹の前枝（C5〜C7）、内側神経束は下幹の前枝（C8・T1）に由来する。",
+     "reference": "Brachial plexus（英語版Wikipedia、本文を確認）https://en.wikipedia.org/wiki/Brachial_plexus、腕神経叢（日本語版Wikipedia、本文を確認）https://ja.wikipedia.org/wiki/腕神経叢"
+    },
+    {
+     "topic": "腋窩神経・橈骨神経の障害",
+     "note": "腋窩神経は三角筋と小円筋を支配する。障害されると、肩の外転・屈曲・伸展が弱くなる（三角筋）。橈骨神経は上腕三頭筋、腕橈骨筋、前腕の伸筋群などを支配し、障害では肘の伸展や手関節・指の伸展が弱くなる。後神経束の障害では、この両方がまとめて影響を受ける点が、末梢神経単独の障害との違い。",
+     "reference": "Brachial plexus（英語版Wikipedia）https://en.wikipedia.org/wiki/Brachial_plexus（支配筋の対応を確認。臨床症状は教科書で確認を）"
+    },
+    {
+     "topic": "神経の出どころ（根・幹・束）と支配筋の対応表",
+     "note": "神経根：長胸神経（前鋸筋）・肩甲背神経（菱形筋）。外側神経束：筋皮神経（上腕二頭筋）・外側胸筋神経。内側神経束：尺骨神経（手内筋）・内側胸筋神経。後神経束：橈骨神経（上腕三頭筋）・腋窩神経（三角筋）。表にしておくと、「どの束の障害でどの筋が落ちるか」を一度に整理できる。",
+     "reference": "Brachial plexus（英語版Wikipedia、神経束ごとの神経を本文で確認）https://en.wikipedia.org/wiki/Brachial_plexus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B074",
+     "title": "第56回PT国試 午後第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_plexus",
+     "title": "Brachial plexus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/腕神経叢",
+     "title": "腕神経叢（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "大胸筋は「束」で2つに分かれて支配されるため、後神経束と混同しない。前鋸筋は「束」ではなく「根」から出る長胸神経の支配。出どころの位置（根→幹→分枝→束）を意識する。",
+   "memory_tip": "後神経束は「後ろ（伸ばす側）の筋」：上腕三頭筋（橈骨神経）と三角筋（腋窩神経）。曲げる筋（上腕二頭筋）は外側＝筋皮神経。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／感染と発がん",
+    "内科学／がんの原因"
+   ],
+   "stem": "がんとその原因となる病原体との組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "膀胱癌 ── ヘリコバクター・ピロリ菌",
+    "肝細胞癌 ── B型肝炎ウイルス",
+    "子宮頸癌 ── ヒトパピローマウイルス",
+    "成人T細胞白血病 ── Epstein Barrウイルス",
+    "慢性骨髄性白血病 ── HTLV-I"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "B型肝炎ウイルスの持続感染は肝細胞癌の主な原因で、ヒトパピローマウイルス（HPV）は子宮頸癌の原因として知られる。ほかの組合せは病原体とがんが合っていない。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ヘリコバクター・ピロリ菌は、胃癌（と胃MALTリンパ腫）に関係する。膀胱癌の主な危険因子は喫煙と、一部の化学物質への長期の曝露。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B型・C型肝炎ウイルスの持続感染が、肝細胞癌の主な要因。感染による肝細胞の障害と再生が長く続くことで発がんにつながる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "子宮頸癌の多くは、HPVの持続感染が関連する。HPVは性交渉で感染し、多くは自然に消えるが、長く残ると数年〜十数年かけて前がん病変を経てがんになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "成人T細胞白血病（ATL）の原因はHTLV-I（HTLV-1）。EBウイルスは、バーキットリンパ腫や上咽頭癌などに関連する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "慢性骨髄性白血病は、フィラデルフィア染色体（BCR-ABL1融合遺伝子）が主な特徴の造血幹細胞の腫瘍。HTLV-Iが原因なのはATLで、組合せが入れ替わっている。"
+     }
+    ],
+    "key_points": [
+     "肝細胞癌：B型・C型肝炎ウイルス。子宮頸癌：HPV。胃癌：ピロリ菌。ATL：HTLV-I。上咽頭癌・バーキットリンパ腫：EBウイルス。",
+     "慢性骨髄性白血病は、病原体ではなくフィラデルフィア染色体（BCR-ABL1）。",
+     "膀胱癌は、喫煙と化学物質（ナフチルアミン、ベンジジンなど）が危険因子。",
+     "感染がきっかけでも、感染者の全員ががんになるわけではない（ATLは生涯発症が2〜5%程度と報告）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "がんと病原体の対応",
+     "note": "B型・C型肝炎ウイルス＝肝細胞癌、HPV＝子宮頸癌、ピロリ菌＝胃癌、HTLV-1＝成人T細胞白血病リンパ腫、EBウイルス＝上咽頭癌・バーキットリンパ腫。国試では、この対応表の「入れ替え」が定番のひっかけ。ピロリ菌は除菌で胃癌のリスクが下がるが、ゼロにはならず、除菌後も内視鏡検査が勧められる。",
+     "reference": "国立がん研究センター がん情報サービス（肝臓 https://ganjoho.jp/public/cancer/liver/prevention_screening.html、胃 https://ganjoho.jp/public/cancer/stomach/prevention_screening.html、上咽頭 https://ganjoho.jp/public/cancer/nasopharynx/prevention_screening.html、子宮頸 https://ganjoho.jp/public/cancer/cervix_uteri/prevention_screening.html、本文を確認）"
+    },
+    {
+     "topic": "成人T細胞白血病リンパ腫（ATL）とHTLV-1",
+     "note": "ATLは、HTLV-1に感染したT細胞ががん化して増える病気。主な感染経路は母乳による母子感染と性行為で、1986年以降は献血の検査があり、輸血による国内感染は現在ないとされる。感染者のうち、生涯に発症するのは2〜5%とされる。",
+     "reference": "国立がん研究センター がん情報サービス「成人T細胞白血病リンパ腫」https://ganjoho.jp/public/cancer/ATL/index.html（本文を確認）"
+    },
+    {
+     "topic": "慢性骨髄性白血病（CML）とフィラデルフィア染色体",
+     "note": "CMLの主な特徴は、フィラデルフィア染色体（BCR-ABL1融合遺伝子）。この遺伝子がつくるBCR-ABL1チロシンキナーゼが常に働き続け、白血病細胞が増える。感染症ではなく遺伝子の異常が発症の中心にある点を、ウイルス関連のがんと区別して覚える。",
+     "reference": "国立がん研究センター がん情報サービス「慢性骨髄性白血病」https://ganjoho.jp/public/cancer/CML/index.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B075",
+     "title": "第56回PT国試 午後第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/liver/prevention_screening.html",
+     "title": "肝臓がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/cervix_uteri/prevention_screening.html",
+     "title": "子宮頸がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/stomach/prevention_screening.html",
+     "title": "胃がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/bladder/prevention_screening.html",
+     "title": "膀胱がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/ATL/index.html",
+     "title": "成人T細胞白血病リンパ腫（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/CML/index.html",
+     "title": "慢性骨髄性白血病（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/nasopharynx/prevention_screening.html",
+     "title": "上咽頭がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「白血病＝HTLV-I」と大きく覚えていると選択肢5に引っかかる。HTLV-Iは成人T細胞白血病だけで、慢性骨髄性白血病は別の原因（フィラデルフィア染色体）。膀胱癌とピロリ菌のように、見たことのある病原体の名前だけで選ばない。",
+   "memory_tip": "病原体は「臓器・病気」とセットで覚える：HBV→肝、HPV→子宮頸部、ピロリ→胃、HTLV-1→ATL、EBV→上咽頭・バーキット。CMLだけは、感染でなく遺伝子（フィラデルフィア染色体）。"
+  }
+ ]
+}

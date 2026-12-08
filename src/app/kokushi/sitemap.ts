@@ -2,11 +2,12 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { supabasePublic } from "@/lib/supabasePublic";
 import { questionPath } from "@/lib/kokushi";
+import { guideSlug, listGuidePages, PROFS } from "@/lib/kokushiGuide";
 
 // 国家試験の過去問（回ごとの一覧と、1問ずつのページ。第41回以降で約4,000URL）。
 // ルートの sitemap.ts に入れていたときは、DBの読み込みに失敗しても空のまま公開されて気づけなかったため、
 // 別のサイトマップに分け、失敗したらやり直し、それでも失敗したらエラーにして、前の正常な版を残す。
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const FIRST_EXAM = 41; // 古い回はサイトマップに載せない（サーバー負荷を抑える）。個別ページは検索や内部リンクからは開ける
 
@@ -36,6 +37,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (q.excluded) continue; // 欠番・除外の問題は404になるため載せない
       entries.push({ url: `${SITE_URL}${questionPath(examNo, q.session, q.no)}`, lastModified: now, changeFrequency: "yearly", priority: 0.6 });
     }
+  }
+  // 解説ページ（1ページ5問。確認が済んだページだけ）
+  for (const prof of PROFS) {
+    const pages = listGuidePages(prof);
+    if (pages.length === 0) continue;
+    entries.push({ url: `${SITE_URL}/kokushi/${prof}`, lastModified: now, changeFrequency: "weekly", priority: 0.8 });
+    for (const p of pages) entries.push({ url: `${SITE_URL}/kokushi/${prof}/${guideSlug(p)}`, lastModified: new Date(p.checked_on), changeFrequency: "yearly", priority: 0.7 });
   }
   return entries;
 }

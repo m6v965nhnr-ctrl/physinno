@@ -1,0 +1,530 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／肩甲上腕リズム",
+    "運動学／肩関節の運動"
+   ],
+   "stem": "肩関節外転90°の時の肩甲骨上方回旋角度で正しいのはどれか。",
+   "choices": [
+    "15°",
+    "30°",
+    "45°",
+    "60°",
+    "75°"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "腕を横から上げるとき、肩甲上腕関節（腕の骨が肩甲骨からまわる動き）と肩甲骨の上方回旋は、おおよそ2：1の割合で分担する（肩甲上腕リズム）。外転90°なら上腕骨側が約60°、肩甲骨の上方回旋が約30°なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "15°だと肩甲骨の分担が少なすぎる。90°のうち肩甲骨が約1/3（30°）を受け持つという目安に合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "外転90°＝肩甲上腕関節の外転約60°＋肩甲骨の上方回旋約30°。2：1の割合と一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "45°は、肩甲上腕関節と肩甲骨が1：1で動いた場合の値。2：1の割合とは合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "60°は、外転90°のうち肩甲上腕関節が受け持つ角度。肩甲骨の上方回旋は、外転180°まで上げたときに約60°になる。90°の時点では多すぎる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "75°だと肩甲骨が動きの大半を担うことになり、2：1の割合から大きく外れる。"
+     }
+    ],
+    "key_points": [
+     "肩甲上腕リズム：挙上の動きを、肩甲上腕関節と肩甲骨の上方回旋でおよそ2：1に分担する。",
+     "外転90°＝肩甲上腕関節約60°＋肩甲骨上方回旋約30°。",
+     "外転180°＝肩甲上腕関節約120°＋肩甲骨上方回旋約60°。",
+     "あくまで全体としての目安。国試では「90°で30°」「180°で60°」をそのまま覚えて答える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節の参考可動域と外転の測り方",
+     "note": "肩関節の参考可動域は、屈曲（前方挙上）0-180°、外転（側方挙上）0-180°。外転では、体幹が側屈しないようにし、90°以上になったら前腕を回外するのが原則。これらの角度には肩甲骨の動きも含まれているので、肩甲上腕リズムとあわせて考える。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年4月改訂）上肢・下肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf（本文を確認）"
+    },
+    {
+     "topic": "肩甲骨の上方回旋に働く筋",
+     "note": "肩甲骨の上方回旋には、僧帽筋（上部・下部）と前鋸筋が働く。腕の外転そのものには、はじめに三角筋と棘上筋、90°以降は僧帽筋と前鋸筋が主に働くと説明する資料がある。資料により筋の説明のしかたは少し違うので、「肩甲骨の上方回旋＝僧帽筋と前鋸筋」をまず押さえる。",
+     "reference": "Shoulder joint（Wikipedia英語版）https://en.wikipedia.org/wiki/Shoulder_joint（本文の一部を確認）。上方回旋の筋は国試解説ページの記載（本文を確認）"
+    },
+    {
+     "topic": "肩甲骨の位置が変わると挙上が制限される",
+     "note": "肩甲骨が一緒に動くことで、腕は肩の高さを大きく超えて上がる。肩甲骨の位置を変えるような要因（筋力低下や癒着など）があると、この動きが損なわれ、挙上の範囲が小さくなる。肩の挙上制限をみるときは、肩甲上腕関節と肩甲骨を分けて観察する。",
+     "reference": "Shoulder joint（Wikipedia英語版）https://en.wikipedia.org/wiki/Shoulder_joint（本文の一部を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku71-75national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題71〜75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P071.html",
+     "title": "第54回 理学療法士国家試験 午後問71 解説（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B071",
+     "title": "第54回 理学療法士国家試験 午後 第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・下肢測定（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+     "title": "Shoulder joint（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "60°は肩甲骨ではなく、肩甲上腕関節が受け持つ外転角度。「どちらの角度を聞かれているか」を先に確認する。90°と180°の値も取り違えやすい。",
+   "memory_tip": "挙上のうち、肩甲骨は1／3、肩甲上腕関節は2／3と考える。90°なら30°と60°、180°なら60°と120°。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／下肢の筋の作用",
+    "解剖学／縫工筋・鵞足"
+   ],
+   "stem": "右膝の内側面を図に示す。矢印の筋の作用で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "股伸展",
+    "股内転",
+    "股外旋",
+    "膝伸展",
+    "膝屈曲"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "図で矢印が指すのは、膝の内側を斜めに横切る細長い帯状の筋で、縫工筋。縫工筋は、股関節では屈曲・外転・外旋、膝関節では屈曲（膝を曲げた状態では下腿の内旋）に働く。よって正答は3（股外旋）と5（膝屈曲）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "縫工筋は股関節の前を通るので、伸展ではなく屈曲に働く。股伸展は大殿筋やハムストリングスの作用。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "縫工筋は股関節の外転に働く（作用は弱い）。股内転は、同じ膝の内側にある薄筋や、内転筋群の作用。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "縫工筋は外側の上前腸骨棘から起こり、内側の脛骨へ向かって斜めに走る。この走り方から、大腿を外旋させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "縫工筋は膝の動く軸より後ろを回って脛骨の内側に付くため、膝を伸ばすのではなく曲げる。膝伸展は大腿四頭筋の作用。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "縫工筋は膝の内側後方を回って鵞足に付き、膝関節を屈曲させる。膝を曲げた位置では、下腿を内旋する作用もある。"
+     }
+    ],
+    "key_points": [
+     "縫工筋：上前腸骨棘から起こり、鵞足（脛骨の内側）に付く。支配神経は大腿神経。",
+     "作用：股関節の屈曲・外転・外旋、膝関節の屈曲（と下腿の内旋）。",
+     "同じ膝内側の薄筋は、股関節の内転や屈曲、膝屈曲に働き、支配神経は閉鎖神経。",
+     "鵞足を作る3つの筋の腱は、縫工筋・薄筋・半腱様筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "縫工筋の起始・停止・神経",
+     "note": "縫工筋は、上前腸骨棘と、そのすぐ下の切れ込みの一部から起こる。大腿の前面を内側へ斜めに走り、脛骨上部の内側（鵞足）に付く。人体で最も長い筋として知られる。支配神経は大腿神経で、他の大腿前面の筋と同じ。作用はどれも弱く、ほかの筋を助ける働きが主とされる。",
+     "reference": "Sartorius muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Sartorius_muscle（本文を確認）"
+    },
+    {
+     "topic": "薄筋との見分け",
+     "note": "薄筋は恥骨から起こり、膝の内側で縫工筋の腱の下側を通って鵞足に付く。支配神経は閉鎖神経（前枝）。作用は股関節の内転が中心で、屈曲・内旋にも働き、膝の屈曲も助ける。縫工筋が外転・外旋なのに対し、薄筋は内転なので、図の問題では作用の向きの違いで見分ける。",
+     "reference": "Gracilis muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Gracilis_muscle（本文を確認）"
+    },
+    {
+     "topic": "鵞足と鵞足部の痛み",
+     "note": "鵞足は、脛骨の上内側に縫工筋・薄筋・半腱様筋の腱が集まって付く所。膝の内側側副靭帯とは、滑液包で隔てられている。この滑液包や腱に炎症が起こると、膝内側の痛みの原因になる（鵞足炎）。膝を曲げる・下腿を内旋させる筋が共通して付くことを、あわせて覚える。",
+     "reference": "Sartorius muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Sartorius_muscle、Gracilis muscle https://en.wikipedia.org/wiki/Gracilis_muscle（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku71-75national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題71〜75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P072.html",
+     "title": "第54回 理学療法士国家試験 午後問72 解説（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B072",
+     "title": "第54回 理学療法士国家試験 午後 第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "膝の内側にある筋は薄筋・半腱様筋・縫工筋が並ぶので、「内側＝内転」と決めつけない。股内転を選ぶと薄筋の作用になる。図では、表面を斜めに走る帯状の筋が縫工筋。",
+   "memory_tip": "縫工筋は「あぐらをかく筋」と考える。あぐらは股関節の屈曲・外転・外旋に、膝の屈曲を合わせた形になる。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q72-1.webp"
+   ]
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／体幹の筋の作用",
+    "国試の扱い／採点除外"
+   ],
+   "stem": "体幹の伸展かつ右回旋に作用する筋はどれか。",
+   "choices": [
+    "右最長筋",
+    "右多裂筋",
+    "右半棘筋",
+    "右腰方形筋",
+    "右内腹斜筋"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、公式に採点の対象から除外された。理由は「選択肢において正解を得ることが困難なため」とされている。体幹の伸展と右回旋を同時に満たす筋として、はっきり選べる選択肢がなかった、という意味に読める。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku71-75national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題71〜75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B073",
+     "title": "第54回 理学療法士国家試験 午後 第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P073.html",
+     "title": "第54回 理学療法士国家試験 午後問73 解説（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢において正解を得ることが困難なため。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／立位姿勢",
+    "解剖学／脊柱の弯曲・骨盤"
+   ],
+   "stem": "成人の正常立位姿勢で正しいのはどれか。",
+   "choices": [
+    "腰仙角は約10度である。",
+    "胸椎と仙椎は前弯を示す。",
+    "矢状面上における重心は仙骨の後方に位置する。",
+    "矢状面における身体の重心線は足関節中心を通る。",
+    "両上前腸骨棘と恥骨結合を含む面は前額面とほぼ一致する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。正常な立位では、両側の上前腸骨棘と恥骨結合が、ほぼ同じ垂直な面（前額面）に並ぶ。ほかの選択肢は、角度、弯曲の向き、重心の位置、重心線の通り道のどれかが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腰仙角は、仙骨の上面と水平面がつくる角として約30°と説明されることが多く、X線の研究には平均40°前後の報告もある。第5腰椎と仙骨の間の角を指す説明もあり定義は一定でないが、どちらにしても約10°ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸椎と仙椎は後弯（背中側に凸）を示す。前弯を示すのは頸椎と腰椎。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "身体の重心は、仙骨の後方ではなく前方にある。目安は第2仙椎の前で、足底から身長の約55〜56%の高さ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "矢状面の重心線は、足関節の中心ではなく、それより前（外果の前方）を通る。外果から何cm前かは、資料により幅がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "正常な立位の骨盤は、上前腸骨棘と恥骨結合が同じ垂直面上にある。解剖学の教科書には、恥骨結節を目印にして同じように説明するものもある。"
+     }
+    ],
+    "key_points": [
+     "脊柱の弯曲は、頸椎が前弯、胸椎が後弯、腰椎が前弯、仙椎が後弯。",
+     "身体重心は第2仙椎の前方、足底から身長の約55〜56%の高さ。",
+     "矢状面の重心線は、耳垂、肩峰、大転子の付近、膝の前寄り、外果の前方を通る。",
+     "骨盤は、上前腸骨棘と恥骨結合が同じ前額面上にある状態が基準。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊柱の弯曲の角度の目安",
+     "note": "立位の目安として、頸椎の前弯は約30〜35°、胸椎の後弯は約40°、腰椎の前弯は約45°とする総説がある。角度は測り方や個人で変わるので、まず弯曲の向きを覚える。",
+     "reference": "竹井仁「姿勢の評価と治療アプローチ」脊髄外科 2013 https://www.jstage.jst.go.jp/article/spinalsurg/27/2/27_119/_pdf"
+    },
+    {
+     "topic": "重心線が足関節の前を通る意味",
+     "note": "重心線は股関節の後ろ寄り、膝関節と足関節の前を通る。そのため体は足首から前へ倒れようとし、ふくらはぎの筋がそれを抑えて立位を保っている。",
+     "reference": "Dartmouth大学 Basic Human Anatomy 第18章 https://humananatomy.host.dartmouth.edu/BHA/public_html/part_3/chapter_18.html"
+    },
+    {
+     "topic": "腰仙角にはいくつもの呼び名がある",
+     "note": "仙骨の上面と水平線のなす角は、腰仙角のほか、仙骨水平角、仙骨角、Ferguson角などと呼ばれる。報告されている正常値は研究によってかなり違う。数値を見るときは、どの線で測った角かを確かめる。",
+     "reference": "Measurement of Lumbosacral Angle in Normal Radiographs https://doi.org/10.4103/2141-9248.141548"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku71-75national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題71〜75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P074.html",
+     "title": "第54回 理学療法士国家試験 午後問74 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/spinalsurg/27/2/27_119/_pdf",
+     "title": "竹井仁「姿勢の評価と治療アプローチ」脊髄外科 27(2) 2013",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jkpt/16/0/16_3/_pdf",
+     "title": "渡邊裕文「立位姿勢の解釈」関西理学 16 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/cjpt/2007/0/2007_0_A0664/_article/-char/ja/",
+     "title": "両外果を結ぶ線の中央に重心の保持を意識させた際の静止立位重心位置（理学療法学Supplement、抄録）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.4103/2141-9248.141548",
+     "title": "Measurement of Lumbosacral Angle in Normal Radiographs（PubMed Central収載）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/仙骨",
+     "title": "仙骨（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_6/chapter_31.html",
+     "title": "Basic Human Anatomy 第31章 骨盤（Dartmouth大学）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_3/chapter_18.html",
+     "title": "Basic Human Anatomy 第18章 姿勢と移動（Dartmouth大学）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腰仙角」は資料によって指す角が違うので、問題では「10°は小さすぎる」と判断できればよい。重心線は「くるぶしの真上」ではなく、少し前を通る。",
+   "memory_tip": "弯曲は首から順に「前・後・前・後」（頸椎・胸椎・腰椎・仙椎）。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "神経内科学／脱髄疾患",
+    "神経内科学／神経変性疾患の病変部位"
+   ],
+   "stem": "疾患と病理学的変化の組合せで正しいのはどれか。",
+   "choices": [
+    "Parkinson病 ── 大脳白質の変性",
+    "多発性硬化症 ── 中枢神経の脱髄",
+    "Lewy小体型認知症 ── 大脳白質の虚血",
+    "筋萎縮性側索硬化症 ── 脊髄後索の変性",
+    "Guillain-Barré症候群 ── 脊髄前角の変性"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "多発性硬化症は、自己免疫的な炎症で、中枢神経（脳・脊髄・視神経）の髄鞘がこわれる脱髄疾患。病変が時間的・空間的に多発するのが特徴。「中枢神経の脱髄」の組合せが正しいので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Parkinson病の主な病変は、中脳黒質のドパミン神経細胞の変性。大脳白質の変性ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "多発性硬化症は、中枢神経の髄鞘が壊れる脱髄疾患。脱髄斑が脳・脊髄・視神経などに多発し、再発と寛解を繰り返すことが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lewy小体型認知症は、α-シヌクレインからなるLewy小体が大脳皮質などの神経細胞に広くみられる変性疾患。大脳白質の虚血は、血管性認知症で考える所見。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋萎縮性側索硬化症（ALS）は、上位運動ニューロン（皮質脊髄路の側索）と下位運動ニューロン（脊髄前角など）が障害される。感覚を伝える後索は、通常保たれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Guillain-Barré症候群は、末梢神経が自己免疫的に障害される疾患で、脱髄型が多いが軸索型もある。脊髄前角の変性ではない。"
+     }
+    ],
+    "key_points": [
+     "多発性硬化症：中枢神経の脱髄。脱髄斑が時間的・空間的に多発し、再発と寛解を繰り返す。",
+     "Parkinson病：中脳黒質のドパミン神経細胞の変性。",
+     "Lewy小体型認知症：Lewy小体（α-シヌクレイン）。白質の虚血ではない。",
+     "ALS：運動ニューロン（側索と前角）が障害され、感覚（後索）は保たれる。Guillain-Barré症候群は末梢神経の病気。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性硬化症と視神経脊髄炎",
+     "note": "多発性硬化症（MS）は、中枢神経の髄鞘が炎症でこわれる脱髄疾患。原因は完全にはわかっておらず、自己免疫が有力とされる。病変は視神経・脳幹・小脳・大脳・脊髄のどこにでも起こり、症状も多彩で、再発と寛解を繰り返す。視神経脊髄炎スペクトラム障害（NMOSD）は別の疾患として扱われ、AQP4抗体が関わる。",
+     "reference": "難病情報センター「多発性硬化症／視神経脊髄炎」https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    },
+    {
+     "topic": "筋萎縮性側索硬化症（ALS）",
+     "note": "ALSは、運動ニューロンが主に障害される病気で、筋力低下と筋萎縮が進む。感覚、眼球運動、排尿・排便の筋は、早期には保たれやすい。「側索」は上位運動ニューロンの経路（皮質脊髄路）、「前角」は下位運動ニューロンの細胞体の位置を表す。感覚を伝える後索とは区別して覚える。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）」https://www.nanbyou.or.jp/entry/52（本文を確認）。側索・前角の対応は国試解説ページの記載（本文を確認）"
+    },
+    {
+     "topic": "Parkinson病とLewy小体",
+     "note": "Parkinson病では、中脳の黒質緻密部のドパミン神経細胞が変性し、線条体のドパミンが減って運動の症状が出る。運動症状が出るころには、黒質のドパミン神経細胞の50〜80%が失われているとされる。Lewy小体（α-シヌクレインが固まったもの）は、Parkinson病でも、Lewy小体型認知症でもみられる。",
+     "reference": "Parkinson's disease（Wikipedia英語版）https://en.wikipedia.org/wiki/Parkinson%27s_disease、Dementia with Lewy bodies https://en.wikipedia.org/wiki/Dementia_with_Lewy_bodies（いずれも本文の一部を確認）"
+    },
+    {
+     "topic": "Guillain-Barré症候群のタイプ",
+     "note": "Guillain-Barré症候群は、末梢神経への免疫の攻撃で起こる。ミエリンが傷つく脱髄型（AIDP）と、軸索が傷つく軸索型（AMAN、AMSAN）がある。「末梢神経の脱髄が本態」と書く資料と、「脱髄型が多いが軸索型もある」と書く資料があり、表現に差がある。どちらも脊髄前角の変性ではない。",
+     "reference": "Guillain–Barré syndrome（Wikipedia英語版）https://en.wikipedia.org/wiki/Guillain%E2%80%93Barr%C3%A9_syndrome（本文の一部を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku71-75national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題71〜75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P075.html",
+     "title": "第54回 理学療法士国家試験 午後問75 解説（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B075",
+     "title": "第54回 理学療法士国家試験 午後 第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parkinson%27s_disease",
+     "title": "Parkinson's disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dementia_with_Lewy_bodies",
+     "title": "Dementia with Lewy bodies（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guillain%E2%80%93Barr%C3%A9_syndrome",
+     "title": "Guillain–Barré syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Multiple_sclerosis",
+     "title": "Multiple sclerosis（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱髄」という言葉は、中枢（多発性硬化症）と末梢（Guillain-Barré症候群）の両方で出てくる。選択肢2は「中枢神経」と書かれているので正しく、Guillain-Barré症候群を「脊髄前角の変性」とするのが誤り。",
+   "memory_tip": "「中枢の脱髄＝多発性硬化症」「末梢の脱髄＝Guillain-Barré症候群」。病名と病変部位の組合せは、病変が中枢か末梢か、細胞体か線維（髄鞘）かで整理する。"
+  }
+ ]
+}

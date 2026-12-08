@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／関節の分類",
+    "運動学／運動軸"
+   ],
+   "stem": "運動軸が2つの関節はどれか。",
+   "choices": [
+    "環軸関節",
+    "距腿関節",
+    "肩鎖関節",
+    "橈骨手根関節",
+    "腕尺関節"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "橈骨手根関節は楕円関節で、掌屈・背屈と橈屈・尺屈の2つの軸のまわりに動く2軸性の関節。ほかの選択肢は1軸の関節（車軸関節・蝶番関節）か、滑りが主の平面関節なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "環軸関節（正中環軸関節）は、軸椎の歯突起を軸にして環椎がまわる車軸関節。動きは回旋だけの1軸性。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "距腿関節は蝶番関節（資料によっては蝶番関節の変形の「らせん関節」）で、背屈・底屈を行う1軸性。底屈位ではわずかな遊びが出るが、2軸関節には分類しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩鎖関節は平面関節で、関節面どうしがわずかに滑る動きが中心。平面関節の軸の数は、資料により「多軸」とも「軸で数えない（滑りのみ）」とも書かれるが、いずれにしても2軸関節ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "橈骨手根関節は楕円関節（顆状関節）。楕円の長い軸と短い軸の2つのまわりに動き、掌屈・背屈と橈屈・尺屈ができる。楕円形のため、その場での回旋はできない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腕尺関節は蝶番関節（資料によってはらせん関節）で、肘の屈曲・伸展だけを行う1軸性。前腕の回内・回外は橈尺関節の動き。"
+     }
+    ],
+    "key_points": [
+     "1軸：蝶番関節（腕尺・指節間・距腿）、車軸関節（環軸・上下の橈尺）。らせん関節は蝶番関節の仲間で1軸。",
+     "2軸：楕円関節（橈骨手根関節）、鞍関節（母指の手根中手関節）。",
+     "多軸：球関節（肩・股）。平面関節（肩鎖・椎間関節など）は滑りが主で、2軸には入らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "滑膜性関節の形による分類",
+     "note": "平面関節・蝶番関節・車軸関節・楕円（顆状）関節・鞍関節・球関節に分けられ、例として肩鎖関節（平面）、腕尺関節（蝶番）、環軸関節・橈尺関節（車軸）、手関節（楕円）、母指CM関節・胸鎖関節（鞍）、肩・股関節（球）が挙げられる。楕円関節は直交する2軸が主で、3つ目の軸にはわずかな他動運動しかない。",
+     "reference": "Wikipedia「Synovial joint」https://en.wikipedia.org/wiki/Synovial_joint"
+    },
+    {
+     "topic": "距腿関節（足関節）",
+     "note": "脛骨・腓骨の遠位端と距骨がつくる滑膜性の蝶番関節で、主な動きは背屈と底屈。底屈位では距骨滑車の幅の狭い後部がはまるため、横方向の滑りや回旋がわずかに起こる。このため足関節は底屈位で不安定になりやすい。",
+     "reference": "Wikipedia「Ankle」https://en.wikipedia.org/wiki/Ankle"
+    },
+    {
+     "topic": "鞍関節の代表：母指CM関節",
+     "note": "鞍関節は向かい合う2つの鞍形の面でできた2軸関節で、楕円関節と同じ方向に、より大きく動ける。母指の手根中手関節（大菱形骨と第1中手骨）と胸鎖関節が例。2軸関節を選ぶ問題では、楕円関節とあわせて候補になる。",
+     "reference": "Wikipedia「Synovial joint」https://en.wikipedia.org/wiki/Synovial_joint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B051",
+     "title": "第57回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-51-55/",
+     "title": "第57回 理学療法士・作業療法士 国家試験 午後51-55 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P051.html",
+     "title": "第57回理学療法士国家試験 午後51（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Synovial_joint",
+     "title": "Synovial joint（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ankle",
+     "title": "Ankle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩鎖関節は「肩の関節だから動きが大きい」と考えると迷う。肩の大きな動きは肩甲上腕関節（球関節）が担い、肩鎖関節そのものは平面関節で動きはわずか。",
+   "memory_tip": "関節の形を思い浮かべて、動ける向きの数を数える。ちょうつがい・車輪は1方向、たまご形（楕円）と馬の鞍は2方向、ボール（球）は全方向。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／筋の形態（筋滑車）",
+    "解剖学／外眼筋・舌骨上筋"
+   ],
+   "stem": "筋滑車がみられる筋はどれか。2つ選べ。",
+   "choices": [
+    "烏口腕筋",
+    "顎二腹筋",
+    "示指伸筋",
+    "小胸筋",
+    "上斜筋"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "筋滑車は、腱が輪や溝を通って走る向きを変える仕組み。上斜筋は眼窩の内側上方にある滑車を、顎二腹筋は舌骨に付く線維性の輪を中間腱が通るので、正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "烏口腕筋は肩甲骨の烏口突起から上腕骨の内側面へ、ほぼまっすぐ走る。向きを変える滑車はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "顎二腹筋は前腹と後腹が中間腱でつながる二腹筋。中間腱は舌骨体・大角に付く線維性の輪（つり革のような輪）に通され、ここで走る向きが変わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "示指伸筋は尺骨の後面から起こり、示指の指背腱膜に付く。伸筋支帯の下を通るが、腱が折れ返って向きを変える筋滑車はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小胸筋は第3〜5肋骨から起こり、烏口突起へまっすぐ付く。筋滑車はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上斜筋の腱は、前頭骨の滑車窩に付く線維軟骨の輪（滑車）を通ったあと、後ろ外側へ折れ返って眼球に付く。このため眼球の上側に付きながら、内旋・下転（内転位で強い）・外転に働く。"
+     }
+    ],
+    "key_points": [
+     "筋滑車＝腱が輪を通って向きを変える構造。代表は上斜筋（滑車）と顎二腹筋（舌骨の線維性の輪）。",
+     "上斜筋は滑車神経（第IV脳神経）支配。主な作用は内旋、次に下転、外転。",
+     "顎二腹筋は前腹が三叉神経（下顎神経の枝）、後腹が顔面神経支配で、下顎を下げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上斜筋と滑車神経",
+     "note": "上斜筋は視神経管の近くから起こり、眼窩の内側上方にある滑車で向きを変えて、眼球の後外側に付く。滑車神経は上斜筋だけを支配する。腱が滑車で折れ返るため、眼球の上面に付いていても眼球を下に向ける働きをもつ（内転位で強い）。",
+     "reference": "Wikipedia「Superior oblique muscle」https://en.wikipedia.org/wiki/Superior_oblique_muscle"
+    },
+    {
+     "topic": "顎二腹筋の二重神経支配",
+     "note": "前腹は顎舌骨筋神経（三叉神経第3枝の下顎神経の枝）、後腹は顔面神経の二腹筋枝が支配する。中間腱は茎突舌骨筋を貫き、線維性の輪で舌骨に固定される。舌骨を舌骨下筋群で固定したとき、下顎を下げる働きが最もよく出る。",
+     "reference": "Wikipedia「Digastric muscle」https://en.wikipedia.org/wiki/Digastric_muscle"
+    },
+    {
+     "topic": "外眼筋と支配神経",
+     "note": "外眼筋のうち、上斜筋は滑車神経、外側直筋は外転神経、それ以外（上直筋・下直筋・内側直筋・下斜筋）と上眼瞼挙筋は動眼神経が支配する。脳神経の核の位置の問題（問53・54）ともつながる。",
+     "reference": "Wikipedia「Trochlear nerve」https://en.wikipedia.org/wiki/Trochlear_nerve、「Oculomotor nerve」https://en.wikipedia.org/wiki/Oculomotor_nerve（外転神経の部分は本文未確認のため一般的な説明）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B052",
+     "title": "第57回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-51-55/",
+     "title": "第57回 理学療法士・作業療法士 国家試験 午後51-55 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P052.html",
+     "title": "第57回理学療法士国家試験 午後52（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Digastric_muscle",
+     "title": "Digastric muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_oblique_muscle",
+     "title": "Superior oblique muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「滑車神経」が支配する上斜筋は覚えやすいが、顎二腹筋の中間腱の輪も筋滑車として扱われる。1つだけ選んで止めないこと（2つ選ぶ問題）。",
+   "memory_tip": "「腱が輪をくぐって曲がるか」で判断する。起始から停止までまっすぐ走る筋（烏口腕筋・小胸筋）は滑車なし。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経核",
+    "神経学／脳幹"
+   ],
+   "stem": "神経核が橋に位置するのはどれか。",
+   "choices": [
+    "副神経",
+    "滑車神経",
+    "顔面神経",
+    "舌咽神経",
+    "舌下神経"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "脳神経の核は、おおまかに中脳（III・IV）、橋（V・VI・VII・VIIIの一部）、延髄（IX・X・XI・XII）に並ぶ。顔面神経の運動核は橋の被蓋にあるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "副神経の核は、延髄の疑核（延髄根）と、上位頸髄の前角外側にある副神経核（脊髄根、およそC6まで）。橋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑車神経核は中脳（下丘の高さ）にある。線維は中脳の中で交叉し、脳幹の背側から出る唯一の脳神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "顔面神経核は橋の下部の被蓋にある。運動線維は外転神経核をまわり込んでから、橋と延髄の境目から脳を出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌咽神経に関係する核（疑核・孤束核・下唾液核）は延髄にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌下神経核は延髄（第四脳室底の正中近く）にある。神経はオリーブと錐体の間の溝から出る。"
+     }
+    ],
+    "key_points": [
+     "中脳：動眼神経（III）・滑車神経（IV）。",
+     "橋：三叉神経（V）の運動核・主感覚核、外転神経（VI）、顔面神経（VII）。",
+     "延髄：舌咽（IX）・迷走（X）・副神経（XI、脊髄根は上位頸髄）・舌下（XII）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "顔面神経麻痺の中枢性と末梢性",
+     "note": "顔面神経核より上（上位運動ニューロン）の障害では、反対側の顔の下半分が主に弱くなり、額のしわ寄せは保たれやすい。核や神経そのもの（下位運動ニューロン）の障害では、同じ側の顔の上下全体が麻痺する。原因がはっきりしない末梢性麻痺はベル麻痺と呼ばれる。",
+     "reference": "Wikipedia「Facial motor nucleus」https://en.wikipedia.org/wiki/Facial_motor_nucleus"
+    },
+    {
+     "topic": "副神経の2つの根",
+     "note": "副神経の脊髄根は、延髄との境からおよそC6までの前角外側にある副神経核から出て、胸鎖乳突筋と僧帽筋を支配する。延髄根は延髄の疑核から出る。運動性の神経だが、線維の性質（特殊内臓遠心性か一般体性遠心性か）は研究者により意見が分かれる。",
+     "reference": "Wikipedia「Accessory nerve」https://en.wikipedia.org/wiki/Accessory_nerve"
+    },
+    {
+     "topic": "滑車神経の特徴",
+     "note": "滑車神経は中脳の下丘の高さに核があり、中脳内で交叉して反対側の上斜筋を支配する。脳幹の背側から出る唯一の脳神経。",
+     "reference": "Wikipedia「Trochlear nerve」https://en.wikipedia.org/wiki/Trochlear_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B053",
+     "title": "第57回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-51-55/",
+     "title": "第57回 理学療法士・作業療法士 国家試験 午後51-55 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P053.html",
+     "title": "第57回理学療法士国家試験 午後53（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cranial_nerves",
+     "title": "Cranial nerves（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Facial_motor_nucleus",
+     "title": "Facial motor nucleus（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "三叉神経の核は中脳から上位頸髄まで長く広がる（中脳路核・主感覚核・運動核・脊髄路核）ので、「三叉神経＝橋」と単純に覚えすぎない。この問題の選択肢では、橋に核があるのは顔面神経だけ。",
+   "memory_tip": "脳神経の番号順に、上（中脳）から下（延髄）へ核が並ぶと考える。III・IVが中脳、V〜VIIが橋、IX以降が延髄。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脳神経の線維構成",
+    "神経学／脳神経"
+   ],
+   "stem": "運動神経線維のみの脳神経はどれか。2つ選べ。",
+   "choices": [
+    "滑車神経",
+    "三叉神経",
+    "顔面神経",
+    "舌咽神経",
+    "舌下神経"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "滑車神経は上斜筋だけを、舌下神経は舌の筋を支配する運動性の神経で、感覚や副交感の線維を含まない。三叉・顔面・舌咽神経は感覚と運動（顔面・舌咽は副交感も）を含む混合神経なので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "滑車神経は上斜筋だけを支配する純粋な運動神経（体性遠心性）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三叉神経は顔面・口の中の感覚を伝えるうえに、下顎神経が咀嚼筋を動かす混合神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面神経は表情筋の運動に加え、舌の前3分の2の味覚と、涙腺・顎下腺・舌下腺への副交感線維を含む混合神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌咽神経は舌の後ろ3分の1の味覚・一般感覚、咽頭の感覚、茎突咽頭筋の運動、耳下腺への副交感線維を含む混合神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "舌下神経は舌の筋（口蓋舌筋を除く内舌筋・外舌筋）を支配する運動神経。舌の固有感覚は舌神経など別の経路で運ばれる。"
+     }
+    ],
+    "key_points": [
+     "運動性の脳神経：滑車（IV）・外転（VI）・副（XI）・舌下（XII）。動眼神経（III）は運動＋副交感。",
+     "感覚性の脳神経：嗅（I）・視（II）・内耳（VIII）。",
+     "混合神経：三叉（V）・顔面（VII）・舌咽（IX）・迷走（X）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "動眼神経の副交感線維",
+     "note": "動眼神経には、エディンガー・ウェストファル核からの副交感線維が含まれ、毛様体神経節で乗り換えて瞳孔括約筋と毛様体筋に届く。瞳孔を縮める（縮瞳）と、近くを見るときの調節に働く。動眼神経の核は中脳の上丘の高さにある。",
+     "reference": "Wikipedia「Oculomotor nerve」https://en.wikipedia.org/wiki/Oculomotor_nerve"
+    },
+    {
+     "topic": "舌下神経の支配と障害",
+     "note": "舌下神経核は延髄にあり、オリーブと錐体の間の溝から出る。オトガイ舌筋・舌骨舌筋・茎突舌筋と内舌筋を支配し、口蓋舌筋だけは迷走神経が支配する。片側の障害では、舌を出すと障害側へ偏る。",
+     "reference": "Wikipedia「Hypoglossal nerve」https://en.wikipedia.org/wiki/Hypoglossal_nerve（偏位の向きは本文未確認の一般的説明）"
+    },
+    {
+     "topic": "脳神経ごとの核と線維構成",
+     "note": "三叉神経は主感覚核・脊髄路核・中脳路核・運動核の4つの核をもつ。顔面神経は運動核のほか味覚と副交感の線維、舌咽神経は感覚神経節と耳下腺への副交感線維をもつ。混合神経かどうかは、感覚の神経節や副交感の線維をもつかで整理するとよい。",
+     "reference": "Wikipedia「Cranial nerves」https://en.wikipedia.org/wiki/Cranial_nerves"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B054",
+     "title": "第57回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-51-55/",
+     "title": "第57回 理学療法士・作業療法士 国家試験 午後51-55 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P054.html",
+     "title": "第57回理学療法士国家試験 午後54（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cranial_nerves",
+     "title": "Cranial nerves（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypoglossal_nerve",
+     "title": "Hypoglossal nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oculomotor_nerve",
+     "title": "Oculomotor nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "動眼神経は「運動のみ」と分類する資料もあるが、瞳孔を縮める副交感線維（エディンガー・ウェストファル核由来）を含む。「運動神経線維のみ」を厳しく問われたら、IV・VI・XI・XIIを優先して考える。",
+   "memory_tip": "感覚（I・II・VIII）、混合（V・VII・IX・X）を先に覚え、残りを運動性とする。そのうえで動眼神経だけ副交感が混ざる、と例外を足す。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／脊髄",
+    "神経学／感覚の伝導路"
+   ],
+   "stem": "脊髄について正しいのはどれか。",
+   "choices": [
+    "体性感覚神経の一次ニューロンの細胞体は後根神経節に存在する。",
+    "白質はその大部分を神経細胞の細胞体が占める。",
+    "運動神経細胞は後角にある。",
+    "深部感覚は前索を上行する。",
+    "温痛覚は後索を上行する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "体性感覚の一次ニューロンは偽単極性の細胞で、その細胞体は脊髄の外の後根神経節にある。白質は神経線維、運動ニューロンは前角、深部感覚は後索、温痛覚は側索（前側索）なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "後根神経節（脊髄神経節）には、感覚の一次ニューロンの細胞体が集まる。偽単極性で、一方の突起が末梢の受容器へ、もう一方が後根を通って脊髄へ入る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "白質の大部分は有髄の神経線維（軸索）の束。神経細胞の細胞体が集まるのは中心部の灰白質。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨格筋を動かす運動ニューロン（下位運動ニューロン）の細胞体は前角にある。後角は感覚の情報を受ける場所。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "深部感覚（位置覚・振動覚）や識別性の触覚は、同じ側の後索（薄束・楔状束）を上行し、延髄で交叉する（後索-内側毛帯路）。前索ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "温痛覚は脊髄の中で反対側へ交叉し、側索（前側索）の外側脊髄視床路を上行する。後索ではない。"
+     }
+    ],
+    "key_points": [
+     "感覚の一次ニューロンの細胞体＝後根神経節。運動ニューロンの細胞体＝前角。",
+     "灰白質＝細胞体、白質＝神経線維（有髄軸索）。",
+     "深部感覚・識別性触覚＝後索（延髄で交叉）。温痛覚＝外側脊髄視床路（脊髄で交叉）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後索-内側毛帯路",
+     "note": "識別性の触覚・振動覚・二点識別覚・固有感覚を運ぶ。T6より下からの線維は薄束、上からは楔状束を通り、延髄で乗り換えて交叉し、内側毛帯として視床、さらに一次体性感覚野へ向かう。",
+     "reference": "Wikipedia「Dorsal column–medial lemniscus pathway」https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway"
+    },
+    {
+     "topic": "脊髄の半側障害（ブラウン-セカール症候群）",
+     "note": "交叉する高さの違いから、脊髄の片側が障害されると、障害側では深部感覚と運動が、反対側では温痛覚が障害される（解離性感覚障害）。後索は延髄で、脊髄視床路は脊髄（前白交連）で交叉することを当てはめると理解しやすい。",
+     "reference": "Wikipedia「Spinal cord」https://en.wikipedia.org/wiki/Spinal_cord、「Dorsal column–medial lemniscus pathway」（交叉の位置を確認。症候群の名前と症状の組み合わせは一般的な説明）"
+    },
+    {
+     "topic": "後根神経節の特徴",
+     "note": "後根神経節は椎間孔の中にあり、神経堤細胞から発生する。中の感覚ニューロンは偽単極性で、1本の突起が2つに分かれて末梢と中枢へ向かい、全体として1本の軸索のように働く。",
+     "reference": "Wikipedia「Dorsal root ganglion」https://en.wikipedia.org/wiki/Dorsal_root_ganglion"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B055",
+     "title": "第57回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-pm-ptot-51-55/",
+     "title": "第57回 理学療法士・作業療法士 国家試験 午後51-55 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P055.html",
+     "title": "第57回理学療法士国家試験 午後55（理由がわかる国試解説／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_root_ganglion",
+     "title": "Dorsal root ganglion（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinal_cord",
+     "title": "Spinal cord（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Dorsal column–medial lemniscus pathway（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "脳では灰白質（皮質）が外側、白質が内側だが、脊髄では逆に灰白質が中心（H字形）、白質が外側にある。位置が逆でも「細胞体＝灰白質」は同じ。",
+   "memory_tip": "「後ろ（後索）は深く（深部感覚）、横（側索）は熱く痛い（温痛覚）」と、索の位置と感覚を対にして整理する。"
+  }
+ ]
+}

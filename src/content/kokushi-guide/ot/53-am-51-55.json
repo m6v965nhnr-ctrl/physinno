@@ -1,0 +1,528 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／骨の構造",
+    "解剖学／骨の細胞と成長"
+   ],
+   "stem": "骨について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "長骨の骨幹には髄腔がある。",
+    "骨には緻密骨と海綿骨がある。",
+    "骨芽細胞は骨吸収に関与している。",
+    "骨の関節面は滑膜で覆われている。",
+    "骨膜は骨の長軸方向の成長に関わる。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と2。長骨の骨幹の中には髄腔があり、骨の組織は緻密骨と海綿骨に分けられる。3〜5は、細胞や膜の役割が入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "長骨の骨幹は、緻密骨の壁でできた筒のような形で、中に髄腔がある。髄腔には骨髄が入る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "骨の組織には、密で硬い緻密骨と、細い骨の柱が網目状に組まれた海綿骨がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨芽細胞は骨を作る（骨形成）細胞。骨を溶かして吸収するのは破骨細胞。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨の関節面を覆うのは関節軟骨。滑膜は関節包の内側を覆い、滑液を出す膜。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長軸方向（長さ）の成長は、骨端と骨幹の間にある骨端軟骨（成長軟骨）で起こる。骨膜は、主に太さ方向の成長に関わる。"
+     }
+    ],
+    "key_points": [
+     "骨芽細胞は「作る」、破骨細胞は「こわす（吸収）」、骨細胞は骨の中で骨の状態を保つ。",
+     "長さの成長は骨端軟骨、太さの成長は骨膜。",
+     "関節面は関節軟骨、関節包の内面は滑膜。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長骨の各部と骨髄",
+     "note": "長骨は、中央の骨幹と両端の骨端からなる。骨幹の髄腔には黄色骨髄が入り、血液を作る赤色骨髄は海綿骨のすき間にある。髄腔の内面は骨内膜、骨の外面は骨膜で覆われる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「6.3 Bone Structure」 https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+    },
+    {
+     "topic": "骨の長さと太さの成長",
+     "note": "長さは、骨端軟骨で軟骨が増え、骨幹側が骨に置き換わることで伸びる。成長が終わると骨端軟骨は骨端線になる。太さは、骨膜の下の骨芽細胞が外側に骨を足し、内側では破骨細胞が骨を削ることで増す。",
+     "reference": "OpenStax「6.4 Bone Formation and Development」 https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development"
+    },
+    {
+     "topic": "膜内骨化と軟骨内骨化",
+     "note": "膜内骨化は、結合組織の膜から直接骨ができる方式で、顔面や頭蓋の多くの扁平な骨、鎖骨が代表。軟骨内骨化は、軟骨のひな型が骨に置き換わる方式で、長骨や頭蓋底の骨が代表。",
+     "reference": "OpenStax「6.4 Bone Formation and Development」 https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=851",
+     "title": "第53回作業療法士国家試験 午前51（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "title": "OpenStax Anatomy and Physiology 2e 6.3 Bone Structure",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development",
+     "title": "OpenStax 6.4 Bone Formation and Development",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "title": "OpenStax 9.4 Synovial Joints",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「滑膜」と「関節軟骨」、「骨膜」と「骨端軟骨」の入れ替えに注意。「2つ選べ」なので、数も確認する。",
+   "memory_tip": "役割をペアで整理する。長さ＝骨端軟骨／太さ＝骨膜、表面＝関節軟骨／内張り＝滑膜、作る＝骨芽／こわす＝破骨。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学・運動学／関節の分類"
+   ],
+   "stem": "運動軸が2つの関節はどれか。",
+   "choices": [
+    "手指PIP関節",
+    "橈骨手根関節",
+    "腕尺関節",
+    "上橈尺関節",
+    "肩甲上腕関節"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の橈骨手根関節。楕円（顆状）関節で、掌屈・背屈と橈屈・尺屈の2つの軸で動く。ほかは1軸か、3軸（多軸）の関節。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手指のPIP関節は蝶番関節で、曲げ伸ばしの1軸。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "橈骨手根関節は楕円関節。掌屈・背屈と、橈屈・尺屈の2軸で動く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腕尺関節は蝶番関節（らせん関節と呼ぶ分類もある）で、肘の曲げ伸ばしの1軸。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上橈尺関節は車軸関節で、回内・回外の回旋の1軸。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肩甲上腕関節は球関節で、屈伸・内外転・内外旋ができる多軸性（3軸）の関節。"
+     }
+    ],
+    "key_points": [
+     "1軸は蝶番関節と車軸関節。",
+     "2軸は楕円（顆状）関節と鞍関節。代表は橈骨手根関節と母指の手根中手（CM）関節。",
+     "3軸（多軸）は球関節。肩甲上腕関節と股関節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橈骨手根関節をつくる骨",
+     "note": "近位側は橈骨の遠位端と関節円板、遠位側は舟状骨・月状骨・三角骨。尺骨は直接は関節面をつくらず、関節円板を介する。手首の橈屈・尺屈には、手根中央関節も加わって動く。",
+     "reference": "Wikipedia英語版「Wrist」 https://en.wikipedia.org/wiki/Wrist"
+    },
+    {
+     "topic": "滑膜関節の形と例",
+     "note": "車軸関節は上橈尺関節や環軸関節、蝶番関節は肘や指節間関節、顆状関節は橈骨手根関節や中手指節関節、鞍関節は母指の手根中手関節、球関節は肩や股関節。平面関節は手根間関節などで、すべるように動く。",
+     "reference": "OpenStax「9.4 Synovial Joints」 https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+    },
+    {
+     "topic": "滑膜関節の基本構造",
+     "note": "向かい合う骨の表面は薄い硝子軟骨（関節軟骨）で覆われ、全体を関節包が包む。関節包の内面の滑膜が滑液を出し、潤滑と軟骨への栄養を担う。関節軟骨には血管がない。",
+     "reference": "OpenStax「9.4 Synovial Joints」 https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=852",
+     "title": "第53回作業療法士国家試験 午前52（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "title": "OpenStax 9.4 Synovial Joints",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wrist",
+     "title": "Wrist（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "手の関節でも形が違う。指節間（PIP・DIP）関節は1軸、中手指節（MP）関節は一般に2軸の顆状関節に分類される。",
+   "memory_tip": "「蝶番・車軸は1、楕円・鞍は2、球は3」と、形と軸の数をセットにする。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／肩の筋と腋窩隙"
+   ],
+   "stem": "外側腋窩隙を構成する筋はどれか。",
+   "choices": [
+    "棘上筋",
+    "棘下筋",
+    "広背筋",
+    "大円筋",
+    "肩甲下筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の大円筋。外側腋窩隙は、ふつう後ろから見て、上が小円筋、下が大円筋、内側が上腕三頭筋長頭、外側が上腕骨で囲まれた四角形のすき間とされる。選択肢の中でこれに入るのは大円筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋は肩甲骨の棘上窩にある筋で、外側腋窩隙の縁はつくらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘下筋は棘下窩にある筋で、このすき間の縁はつくらない。上の縁になる後ろ側の筋は小円筋。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "広背筋は大円筋の近くを走るが、外側腋窩隙の縁には数えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大円筋は外側腋窩隙の下の縁をつくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "国試で使われる後ろから見た定義（小円筋・大円筋・上腕三頭筋長頭・上腕骨）には含まれない。ただし資料により表現が違い、前側の上の縁を肩甲下筋とする記載もある。この問題は1つ選ぶ形式で、公式の正答は大円筋。"
+     }
+    ],
+    "key_points": [
+     "外側腋窩隙は、小円筋・大円筋・上腕三頭筋長頭・上腕骨に囲まれる。",
+     "通るのは腋窩神経と後上腕回旋動脈（と伴う静脈）。",
+     "内側腋窩隙は、小円筋・大円筋・上腕三頭筋長頭の三角形で、肩甲回旋動脈が通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腋窩の3つのすき間",
+     "note": "外側腋窩隙（四辺形間隙）は腋窩神経と後上腕回旋動静脈、内側腋窩隙は肩甲回旋動静脈が通る。さらに下には、大円筋・上腕三頭筋長頭・上腕骨（または外側頭）に囲まれ、橈骨神経と上腕深動静脈が通るすき間がある。外側腋窩隙の上の縁は、後ろが小円筋、前が肩甲下筋、その間が肩関節包と説明する資料もある。",
+     "reference": "Wikipedia英語版「Axillary spaces」 https://en.wikipedia.org/wiki/Axillary_spaces"
+    },
+    {
+     "topic": "四辺形間隙症候群",
+     "note": "このすき間で腋窩神経や後上腕回旋動脈が圧迫される、まれな病態。外傷、線維性の帯、周りの筋の肥大などが原因になり、頭上の動作をくり返す競技者で報告がある。腋窩神経は三角筋と小円筋を支配するので、これらの筋力低下や萎縮が起こりうる。",
+     "reference": "Hangge PT ほか「Quadrilateral Space Syndrome: Diagnosis and Clinical Management」J Clin Med 2018（PubMed Centralで本文を確認） https://doi.org/10.3390/jcm7040086"
+    },
+    {
+     "topic": "大円筋の起始・停止と働き",
+     "note": "肩甲骨の下角あたりの後面から起こり、上腕骨の小結節稜に付く。主に下肩甲下神経に支配され、肩関節の内転・内旋と、屈曲位からの伸展に働く。同じ「円筋」でも、小円筋は腋窩神経支配の外旋筋。",
+     "reference": "Wikipedia英語版「Teres major muscle」 https://en.wikipedia.org/wiki/Teres_major_muscle （小円筋の神経支配は上記Hanggeらの本文で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=853",
+     "title": "第53回作業療法士国家試験 午前53（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Axillary_spaces",
+     "title": "Axillary spaces（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3390/jcm7040086",
+     "title": "Quadrilateral Space Syndrome: Diagnosis and Clinical Management（J Clin Med 2018, PubMed Central）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Teres_major_muscle",
+     "title": "Teres major muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "小円筋と大円筋の名前が似ていて、上下を逆にしやすい。小円筋が上、大円筋が下。肩甲下筋は、前から見た解剖の記述で上の縁に出てくることがある。",
+   "memory_tip": "「上は小円、下は大円、間を三頭筋長頭が仕切って、外側が四角（腋窩神経）」と図で覚える。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学・神経解剖学／錐体路（皮質脊髄路）"
+   ],
+   "stem": "錐体路について誤っているのはどれか。",
+   "choices": [
+    "大脳の運動皮質から始まる。",
+    "大脳の基底核を経由する。",
+    "大脳脚を経由する。",
+    "大多数は延髄で交差する。",
+    "脊髄の前角でシナプスを形成する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは2。錐体路は大脳皮質から放線冠、内包後脚、大脳脚を通って下り、大脳基底核で中継されない。内包は基底核の近くを通る白質で、基底核そのものではない。この問題では、○は「正答（誤った記述）」を表す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。錐体路は、一次運動野などの大脳皮質の錐体細胞から始まる（運動前野や感覚野から出る線維も含む）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "これが誤った記述（正答）。基底核は経由しない。錐体路が通るのは内包後脚で、レンズ核（基底核の一部）と視床の間にある白質の通り道。基底核でニューロンを乗り換えない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。中脳では大脳脚を通り、橋を経て延髄の錐体に至る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。大部分の線維は延髄の下端の錐体交叉で反対側へ移り、外側皮質脊髄路になる。割合は資料により約75〜90%と幅がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。脊髄の前角で、下位運動ニューロンにつながる。直接のシナプスのほか、介在ニューロンを介する線維も多い。"
+     }
+    ],
+    "key_points": [
+     "経路は、大脳皮質 → 放線冠 → 内包後脚 → 大脳脚 → 橋 → 延髄の錐体 → 錐体交叉 → 脊髄前角。",
+     "大部分は延髄で交叉する（外側皮質脊髄路）。交叉しない一部は前皮質脊髄路を下る。",
+     "大脳基底核は、錐体路の中継点ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内包と大脳基底核の位置関係",
+     "note": "内包は白質の束で、基底核（神経細胞が集まる灰白質）とは別の構造。後脚は視床とレンズ核の間にあり、皮質脊髄路の線維が通る。錐体路は基底核のそばを通り抜けるが、そこで乗り換えるわけではない。",
+     "reference": "Wikipedia英語版「Internal capsule」 https://en.wikipedia.org/wiki/Internal_capsule"
+    },
+    {
+     "topic": "外側皮質脊髄路と前皮質脊髄路",
+     "note": "延髄で交叉した線維は脊髄の側索を下り（外側皮質脊髄路）、主に手足の筋を担当する。交叉しなかった線維は前索を下り（前皮質脊髄路）、多くは目的の高さで反対側へ渡って、体幹の筋に関わる。",
+     "reference": "OpenStax「14.3 Motor Responses」 https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    },
+    {
+     "topic": "皮質核路（皮質延髄路）",
+     "note": "大脳皮質から脳幹の脳神経運動核へ向かう経路で、顔や口、のどなどの運動に関わる。脊髄までは下りず、脳幹で終わる。",
+     "reference": "Wikipedia日本語版「錐体路」 https://ja.wikipedia.org/wiki/%E9%8C%90%E4%BD%93%E8%B7%AF ／ OpenStax「14.3 Motor Responses」 https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=854",
+     "title": "第53回作業療法士国家試験 午前54（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corticospinal_tract",
+     "title": "Corticospinal tract（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E9%8C%90%E4%BD%93%E8%B7%AF",
+     "title": "錐体路（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_capsule",
+     "title": "Internal capsule（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "title": "OpenStax 14.3 Motor Responses",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "内包は基底核のすぐそばを通るので、「基底核を通る」と書かれた説明を見ることもある。国試では「内包後脚を通る。基底核は経由（中継）しない」と整理する。「誤っているもの」を選ぶ問題である点にも注意。",
+   "memory_tip": "上から「皮質・放線冠・内包後脚・大脳脚・橋・錐体・交叉・前角」と、順番で言えるようにする。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／脳の動脈とウィリス動脈輪"
+   ],
+   "stem": "内頸動脈から直接分岐しないのはどれか。",
+   "choices": [
+    "眼動脈",
+    "前大脳動脈",
+    "中大脳動脈",
+    "前交通動脈",
+    "後交通動脈"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "直接分岐しないのは4の前交通動脈。前交通動脈は、左右の前大脳動脈をつなぐ短い血管。ほかの4つは内頸動脈から直接分かれる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼動脈は内頸動脈の枝で、眼やその周りに血液を送る。直接分岐する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前大脳動脈は、内頸動脈が最後に分かれる終枝の1つ。直接分岐する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中大脳動脈も内頸動脈の終枝。直接分岐する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "前交通動脈は左右の前大脳動脈の間を結ぶ血管で、内頸動脈からは直接出ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "後交通動脈は内頸動脈から分かれ、後大脳動脈とつながる。直接分岐する。"
+     }
+    ],
+    "key_points": [
+     "内頸動脈の主な枝は、眼動脈、後交通動脈、前脈絡叢動脈、前大脳動脈、中大脳動脈。",
+     "前交通動脈は「前大脳動脈どうし」をつなぐ。",
+     "後大脳動脈は、ふつう脳底動脈（椎骨動脈系）から分かれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウィリス動脈輪",
+     "note": "脳の底で動脈が輪のようにつながったもの。前側は前大脳動脈と前交通動脈、後ろ側は後交通動脈と後大脳動脈がつくり、内頸動脈系と椎骨脳底動脈系を結ぶ。血液の回り道になりうる。中大脳動脈は輪そのものには含まれない。",
+     "reference": "OpenStax「20.5 Circulatory Pathways」 https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways ／ Wikipedia英語版「Internal carotid artery」 https://en.wikipedia.org/wiki/Internal_carotid_artery"
+    },
+    {
+     "topic": "椎骨脳底動脈系",
+     "note": "左右の椎骨動脈は大後頭孔から頭の中に入り、合流して脳底動脈になる。脳幹や小脳に血液を送り、先端で左右の後大脳動脈に分かれる。",
+     "reference": "OpenStax「20.5 Circulatory Pathways」 https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+    },
+    {
+     "topic": "前交通動脈と脳動脈瘤",
+     "note": "前交通動脈は、ウィリス動脈輪の中で動脈瘤ができやすい場所とされる。瘤が周りを圧迫すると視野の障害が、また前頭葉の機能の障害が生じることがある。",
+     "reference": "Wikipedia英語版「Anterior communicating artery」 https://en.wikipedia.org/wiki/Anterior_communicating_artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=855",
+     "title": "第53回作業療法士国家試験 午前55（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_carotid_artery",
+     "title": "Internal carotid artery（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+     "title": "OpenStax 20.5 Circulatory Pathways",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前交通」と「後交通」は名前が対になっているが、出どころが違う。後交通動脈は内頸動脈から、前交通動脈は前大脳動脈の間。「分岐しないもの」を選ぶので、○×の向きにも注意。",
+   "memory_tip": "内頸動脈の枝は「眼・後交通・前脈絡叢・前大脳・中大脳」。前交通はその1段先と考える。"
+  }
+ ]
+}

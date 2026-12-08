@@ -1,0 +1,532 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／神経の興奮伝導",
+    "生理学／跳躍伝導"
+   ],
+   "stem": "1本の神経線維を電気刺激した場合の興奮伝導の説明で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "興奮は一方向に伝わる。",
+    "興奮は減衰せずに伝わる。",
+    "興奮は太い線維ほど速く伝わる。",
+    "興奮は並走する別の線維に伝わる。",
+    "有髄線維では興奮が髄鞘に伝わる。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は2と3。活動電位は膜の先々で新しく作り直されるので弱まらずに伝わり、太い線維ほど電流が流れやすいので速く伝わる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1本の線維の途中を電気刺激すると、興奮は刺激した点から両側へ伝わる（両方向性伝導）。体の中でふだん一方向に見えるのは、興奮の出発点が端に近く、通ったばかりの部分が不応期で戻れないためで、情報の向きはシナプスでも決まる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "活動電位は隣の膜を脱分極させ、そこで同じ大きさの活動電位が新たに起こる。そのため距離が延びても小さくならない（不減衰伝導）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "太い軸索は内部の抵抗が小さく、電流が先まで流れやすいので伝導が速い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "1本の線維の興奮は、並んで走る別の線維には移らない（絶縁性伝導）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "髄鞘は絶縁体で、そこでは活動電位は起こらない。興奮は髄鞘の切れ目のランビエ絞輪から次の絞輪へ飛ぶように伝わる（跳躍伝導）。"
+     }
+    ],
+    "key_points": [
+     "伝導の3原則は、両方向性・絶縁性・不減衰。",
+     "伝導速度は、太いほど速い。有髄線維は無髄線維より速い。",
+     "有髄線維の興奮はランビエ絞輪で起こる（跳躍伝導）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "不応期と興奮の向き",
+     "note": "活動電位が起きた直後の膜は、すぐには次の興奮を起こせない（不応期）。このため興奮は、通ってきた方向へは戻らず先へ進む。途中を刺激した場合は、両隣がどちらも興奮前なので両側へ広がる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+    },
+    {
+     "topic": "髄鞘とランビエ絞輪",
+     "note": "有髄線維では、電位依存性Na+チャネルが絞輪の部分に集まっている。髄鞘のある区間は電流が通り抜け、次の絞輪で活動電位が作り直される。無髄線維は膜全体で順に興奮するので遅い。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+    },
+    {
+     "topic": "シナプスでの伝達",
+     "note": "神経と次の細胞のつなぎ目には、化学シナプスと電気シナプスがある。化学シナプスは、送り手側が神経伝達物質を出し、受け手側がそれを受け取る。電気シナプスは細胞同士が直接つながり、イオンが通る。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-pm/",
+     "title": "第52回PT国試 午後61～65の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B061",
+     "title": "第52回PT国試 午後第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q161/",
+     "title": "第52回PT国試 午後問61（kakomon-note）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P061.html",
+     "title": "第52回PT国試 午後問61（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "title": "OpenStax Anatomy and Physiology 2e 12.4 The Action Potential",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「体の中の神経は一方向」という印象で1を選びやすい。問われているのは、1本の線維を電気刺激した場合の性質。",
+   "memory_tip": "「途中を刺激したら、左右両方へ、弱まらず、隣には漏れない」と一つの場面で思い浮かべる。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／体性感覚の伝導路",
+    "解剖学／脊髄視床路と後索路"
+   ],
+   "stem": "四肢からの感覚神経伝導路について正しいのはどれか。",
+   "choices": [
+    "触覚の線維は中脳で交叉する。",
+    "圧覚の線維は脊髄視床路を通る。",
+    "温度覚の線維は脊髄節で交叉する。",
+    "一次ニューロンの細胞体は後角にある。",
+    "痛覚の伝導路は延髄で二次ニューロンになる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は3。温度覚の一次ニューロンは脊髄後角で二次ニューロンに乗り換え、二次ニューロンの線維が脊髄の中で反対側に渡る。交叉する高さは、感覚が入ってきた脊髄の高さ付近である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "触覚の線維は中脳では交叉しない。細かい触覚は後索を上がって延髄で交叉し、大まかな触覚は脊髄後角で乗り換え、反対側の前脊髄視床路を上がる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "圧覚の線維の多くは、脊髄視床路ではなく同じ側の後索を上がる。ただし大まかな触圧覚は前脊髄視床路を通るため、資料により表現が違う。公式の扱いは×で、迷わず正しい3を選ぶ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "温度覚は痛覚とともに脊髄後角で乗り換え、脊髄で反対側へ交叉して外側脊髄視床路を上がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "一次ニューロンの細胞体は後根神経節（脊髄神経節）にある。後角は、温痛覚などが二次ニューロンに乗り換える場所である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "痛覚は脊髄後角で二次ニューロンになる。延髄で二次ニューロンに乗り換えるのは後索路である。"
+     }
+    ],
+    "key_points": [
+     "温痛覚は脊髄後角で乗り換え、脊髄で交叉する。",
+     "後索路（細かい触覚・位置覚など）は延髄で乗り換えて交叉する。",
+     "触圧覚は、主に後索路、大まかなものは一部が前脊髄視床路を通る。",
+     "どちらの経路も、一次ニューロンの細胞体は後根神経節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2つの上行路の乗り換えと交叉",
+     "note": "後索路は、後根神経節の一次ニューロンが延髄まで上がり、そこで乗り換えて交叉する。脊髄視床路は脊髄で乗り換えて、入ってきた高さで交叉する。どちらも視床を経て大脳皮質へ向かう。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.2 Central Processing」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+     "topic": "触覚・圧覚は2つの経路に分かれる",
+     "note": "触覚・圧覚などを伝える線維は、多くが同じ側の後索を上がる。一部の大まかな触覚・圧覚は、後角でニューロンを変えて反対側の前脊髄視床路を上がる。",
+     "reference": "後藤淳「中枢神経系の機能解剖 －感覚入力系－」関西理学 5: 11-21, 2005 https://www.jstage.jst.go.jp/article/jkpt/5/0/5_0_11/_pdf/-char/ja"
+    },
+    {
+     "topic": "脊髄半側の損傷と感覚の左右差",
+     "note": "交叉する高さが違うため、脊髄の片側が傷つくと、損傷より下で、同じ側の後索路の感覚と、反対側の温痛覚が障害される（ブラウン・セカール症候群の考え方）。",
+     "reference": "OpenStax「14.2 Central Processing」の交叉部位の説明にもとづく整理 https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 午後61～65の解説（OTと共通の問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P062.html",
+     "title": "理由で解く理学療法士 第52回午後問62",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1162",
+     "title": "第52回作業療法士国家試験 午後62",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jkpt/5/0/5_0_11/_pdf/-char/ja",
+     "title": "後藤淳「中枢神経系の機能解剖 －感覚入力系－」（関西理学 2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "title": "OpenStax Anatomy and Physiology 2e 14.2",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E7%9F%A5%E8%A6%9A",
+     "title": "脳科学辞典「知覚」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2は、前脊髄視床路が大まかな触圧覚を伝えることを知っていると正しく見える。どの資料でもはっきり正しいと言える3を選ぶ。",
+   "memory_tip": "「どこで乗り換えるか」と「どこで交叉するか」をセットにする。温痛覚は脊髄、後索路は延髄。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／運動時の循環",
+    "運動生理学／血流の再配分"
+   ],
+   "stem": "運動時の循環反応で誤っているのはどれか。",
+   "choices": [
+    "脳血流量は減少する。",
+    "腎血流量は減少する。",
+    "静脈還流量は増加する。",
+    "分時心拍出量は増加する。",
+    "骨格筋の血流量は増加する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは1。脳の血流は運動中も保たれ（軽～中等度の運動ではむしろ増える）、減るとはいえない。腎臓の血流は減り、活動する筋の血流と心拍出量は増える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この選択肢が誤った記述なので、答えとして選ぶ。脳血流は自動調節などで保たれる。資料により表現が違い、「ほぼ一定」とするものと、中等度の強さまでは増え、激しい運動では安静時の値の方へ下がるとするものがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。交感神経の働きで腎臓の血管が縮み、血液が活動筋へ回るため、腎血流量は減る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。筋ポンプや呼吸ポンプなどで、心臓へ戻る血液は増える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。心拍数と1回拍出量が増え、1分間の心拍出量は増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。活動する筋では血管が広がり、血流が大きく増える。"
+     }
+    ],
+    "key_points": [
+     "運動時に増える：心拍出量、静脈還流量、活動筋の血流。",
+     "減る：腎臓や腹部内臓の血流。",
+     "脳血流は保たれる（減るとはしない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動中の脳血流",
+     "note": "最大酸素摂取量の約60%の強さまでは脳血流が増える。それ以上では過換気で動脈血の二酸化炭素分圧が下がり、脳の血管が縮んで、安静時の値の方へ下がると報告されている。",
+     "reference": "Ogoh & Ainslie, J Appl Physiol 2009（要約のみ確認） https://doi.org/10.1152/japplphysiol.00573.2009"
+    },
+    {
+     "topic": "運動時の筋の充血（運動性充血）",
+     "note": "収縮している筋の血流は大きく増える。筋で生じる複数の血管拡張因子が関わり、一つの仕組みだけでは説明できない。大きな筋群を使う激しい運動では、交感神経の血管収縮との調整で血圧が保たれる。",
+     "reference": "Joyner & Casey, Physiol Rev 2015（要約のみ確認） https://doi.org/10.1152/physrev.00035.2013"
+    },
+    {
+     "topic": "交感神経と循環",
+     "note": "交感神経は心拍数と心筋の収縮力を高める。運動中の心拍出量の増加を支える働きの一つで、副交感神経は反対に心拍数を下げる。",
+     "reference": "MSDマニュアル プロフェッショナル版「自律神経系の概要」 https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB%E3%81%AE%E6%A6%82%E8%A6%81"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-pm/",
+     "title": "第52回PT国試 午後61～65の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B063",
+     "title": "第52回PT国試 午後第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q163/",
+     "title": "第52回PT国試 午後問63（kakomon-note）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P063.html",
+     "title": "第52回PT国試 午後問63（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.00573.2009",
+     "title": "Cerebral blood flow during exercise: mechanisms of regulation（J Appl Physiol 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00035.2013",
+     "title": "Regulation of increased blood flow to muscles during exercise（Physiol Rev 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。この解説の○は「答えとして選ぶ」、×は「選ばない（記述自体は正しい）」の意味。",
+   "memory_tip": "血液は「働く所へ回し、後回しにできる所（腎臓・内臓）を減らし、脳は守る」と考える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／自律神経",
+    "解剖学／交感神経と副交感神経"
+   ],
+   "stem": "交感神経の作用はどれか。",
+   "choices": [
+    "瞳孔の縮小",
+    "膀胱の収縮",
+    "心拍数の減少",
+    "気管支の拡張",
+    "膵液の分泌促進"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。交感神経は「闘う・逃げる」ときに働き、気管支を広げて空気を通りやすくする。ほかの4つは副交感神経の作用。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交感神経は瞳孔を広げる（散瞳）。瞳孔を縮めるのは副交感神経。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "交感神経は排尿筋をゆるめ、膀胱の出口を締めて、尿をためる方に働く。膀胱を収縮させるのは副交感神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "交感神経は心拍数を増やす。減らすのは副交感神経（迷走神経）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "交感神経の働きで気管支の平滑筋がゆるみ、気管支は拡張する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膵液の分泌を促すのは副交感神経。交感神経は消化の働きを抑える。"
+     }
+    ],
+    "key_points": [
+     "交感神経：散瞳、心拍数増加、気管支拡張、蓄尿、消化の抑制。",
+     "副交感神経：縮瞳、心拍数減少、気管支収縮、排尿、消化液の分泌促進。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排尿の神経支配",
+     "note": "下腹神経（交感神経）は、β受容体を介して排尿筋をゆるめ、α受容体を介して尿道と膀胱頸部を締める。骨盤神経（副交感神経）は、アセチルコリンで排尿筋を収縮させる。蓄尿と排尿の仕組みは国試で繰り返し問われる。",
+     "reference": "Fowler CJ et al. Nat Rev Neurosci 2008 https://pmc.ncbi.nlm.nih.gov/articles/PMC2897743/"
+    },
+    {
+     "topic": "自律神経の二つの系",
+     "note": "交感神経と副交感神経は、多くの臓器で反対向きに働く。交感神経は心拍数・収縮力を高め、気管支を広げ、生命の維持に直ちに必要でない消化は抑える。副交感神経は消化管の分泌と蠕動を促す。",
+     "reference": "MSDマニュアル プロフェッショナル版「自律神経系の概要」 https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB%E3%81%AE%E6%A6%82%E8%A6%81"
+    },
+    {
+     "topic": "膵臓の内分泌と自律神経",
+     "note": "膵臓はインスリンの分泌も自律神経の影響を受ける。副交感神経は分泌を促し、ストレス時の交感神経は抑える。膵液（外分泌）とは分けて覚える。",
+     "reference": "Kiba T. Pancreas 2004（要約のみ確認） https://doi.org/10.1097/00006676-200408000-00019"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-pm/",
+     "title": "第52回PT国試 午後61～65の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B064",
+     "title": "第52回PT国試 午後第64問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q164/",
+     "title": "第52回PT国試 午後問64（kakomon-note）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P064.html",
+     "title": "第52回PT国試 午後問64（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C%E7%B3%BB%E3%81%AE%E6%A6%82%E8%A6%81",
+     "title": "自律神経系の概要（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2897743/",
+     "title": "The neural control of micturition（Nat Rev Neurosci 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "膀胱は「交感神経で収縮」と思いやすいが、収縮するのは排尿のときで副交感神経。交感神経が締めるのは出口側。",
+   "memory_tip": "走って逃げる場面を想像する。よく見る（散瞳）、息を吸う（気管支拡張）、心臓を速くする。食事と排尿は後回し。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "内科学／心不全",
+    "病態／右心不全と左心不全"
+   ],
+   "stem": "右心不全の症候として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "肺水腫",
+    "肝脾腫",
+    "起坐呼吸",
+    "下腿浮腫",
+    "チアノーゼ"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。右心不全では全身から戻る血液が右心の手前で滞り（体静脈のうっ血）、肝臓や脾臓の腫れ、下腿の浮腫が起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肺水腫は、左心の働きが落ちて肺の血管の圧が上がり、水分が肺胞へ漏れる状態。左心不全の所見。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "体静脈の圧が上がると肝臓がうっ血して腫れ、脾臓にもうっ血が及ぶ。肝腫大は右心不全の代表的な所見。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "起坐呼吸は、横になると呼吸が苦しく、座ると楽になる状態。肺うっ血によるもので、左心不全の症状。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "体静脈の圧の上昇で、重力のかかる下肢に水分がしみ出し、押すと跡が残る浮腫が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "チアノーゼは低酸素血症や末梢の血流低下で現れ、右心不全に特有の所見ではない。主に左心不全の所見として扱われるが、心不全が進めば右心不全を伴う例でもみられうる。"
+     }
+    ],
+    "key_points": [
+     "右心不全＝体循環のうっ血：頸静脈怒張、肝腫大、浮腫、腹水。",
+     "左心不全＝肺循環のうっ血：呼吸困難、起坐呼吸、肺水腫。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "右心不全の症状と所見",
+     "note": "足首の腫れと疲労感が多く、腹部の張り、食欲不振も起こる。診察では圧痕性浮腫、肝腫大、腹水、頸静脈圧の上昇がみられる。吸気で頸静脈圧が上がるクスマウル徴候も右心不全を示唆する。",
+     "reference": "MSDマニュアル プロフェッショナル版「心不全」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%BF%83%E4%B8%8D%E5%85%A8/%E5%BF%83%E4%B8%8D%E5%85%A8"
+    },
+    {
+     "topic": "左心不全の呼吸の症状",
+     "note": "労作時の呼吸困難から始まり、起座呼吸、発作性夜間呼吸困難が現れる。起座呼吸は座るとすぐ軽くなるのに対し、発作性夜間呼吸困難は就寝後しばらくして起こり、軽くなるまで時間がかかる。",
+     "reference": "MSDマニュアル プロフェッショナル版「心不全」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%BF%83%E4%B8%8D%E5%85%A8/%E5%BF%83%E4%B8%8D%E5%85%A8"
+    },
+    {
+     "topic": "中枢性と末梢性のチアノーゼ",
+     "note": "中枢性チアノーゼは舌や粘膜にも出て、重い低酸素血症を示す。末梢性チアノーゼは口唇や手足の指に出て、血流が悪く組織が酸素を多く取り出している状態を示す。",
+     "reference": "MSDマニュアル プロフェッショナル版「心不全」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%BF%83%E4%B8%8D%E5%85%A8/%E5%BF%83%E4%B8%8D%E5%85%A8"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-pm/",
+     "title": "第52回PT国試 午後61～65の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B065",
+     "title": "第52回PT国試 午後第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q165/",
+     "title": "第52回PT国試 午後問65（kakomon-note）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P065.html",
+     "title": "第52回PT国試 午後問65（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%BF%83%E4%B8%8D%E5%85%A8/%E5%BF%83%E4%B8%8D%E5%85%A8",
+     "title": "心不全（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "チアノーゼは心不全全般の印象で選びやすいが、2つ選ぶなら、体静脈のうっ血がそのまま現れる肝脾腫と下腿浮腫。",
+   "memory_tip": "「右は体、左は肺」。血液は戻る手前で渋滞する、と考える。"
+  }
+ ]
+}

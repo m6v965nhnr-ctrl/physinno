@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／アルコール依存症",
+    "精神医学／物質関連障害"
+   ],
+   "stem": "アルコール依存症で誤っているのはどれか。",
+   "choices": [
+    "依存性パーソナリティ障害は発症リスクを高める。",
+    "発症時はアルコール耐性が増大している。",
+    "断酒後、依存症状態に戻ることが多い。",
+    "アルコール幻覚症は幻聴を主とする。",
+    "発症には遺伝的影響がある。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "公式の扱いでは、この問題は採点対象から除外された（理由は「選択肢に正解がないため」）。「誤っているもの」を選ぶ問題だが、5つの選択肢はどれもアルコール依存症の説明として正しい内容と読めるため、選ぶべき誤りがなかったということである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "アルコール幻覚症",
+     "note": "長く大量に飲酒している人にみられる、アルコールで引き起こされる幻覚。おもに幻聴で、意識ははっきりしている。本人は幻覚と気づかず、狙われていると感じて攻撃的になることもある。",
+     "reference": "APA Dictionary of Psychology「alcoholic hallucinosis」https://dictionary.apa.org/alcoholic-hallucinosis"
+    },
+    {
+     "topic": "振戦せん妄（離脱せん妄）",
+     "note": "大量飲酒を急にやめたあとに起こる、命にかかわる離脱の状態。強い興奮や不安、幻視などの幻覚、見当識の障害、手の震え、発汗、頻脈、発熱、血圧上昇がみられる。最後の大量飲酒からおよそ3日以内に出ることが多いが、10日ほど遅れて出ることもある。",
+     "reference": "APA Dictionary of Psychology「delirium tremens」https://dictionary.apa.org/delirium-tremens"
+    },
+    {
+     "topic": "依存症の中核：耐性と再発",
+     "note": "同じ量では効きにくくなり飲酒量が増えること（耐性）は、依存症の特徴の一つとされる。断酒したあとに再び飲むと、短い期間で元の飲み方に戻りやすいため、治療の目標は節酒ではなく断酒の継続とされることが多い。この問題でも、これらはどちらも正しい記述として扱われている。",
+     "reference": "PTカコモン 第58回午前第96問 https://st-toolbox.com/pt-kakomon/q/58-A096、明日へブログ 第58回午前96〜100 https://asitahe.com/58ptot96-100national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A096",
+     "title": "第58回PT国試 午前第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58ptot96-100national-examanation-am/",
+     "title": "第58回（R5）共通問題 午前96〜100 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2298",
+     "title": "第58回作業療法士国家試験 午前96（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/alcoholic-hallucinosis",
+     "title": "APA Dictionary of Psychology: alcoholic hallucinosis",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/delirium-tremens",
+     "title": "APA Dictionary of Psychology: delirium tremens",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点対象から除外する。（理由：選択肢に正解がないため。）",
+   "trap": "アルコール幻覚症（意識ははっきりしたまま、おもに幻聴）と、振戦せん妄（意識が混濁し、幻視や震え・発汗・頻脈を伴う離脱症状）を取り違えやすい。どちらに幻聴・幻視が多いかが問われやすい。",
+   "memory_tip": "幻覚症は「意識はっきり・耳（幻聴）」、振戦せん妄は「意識くもる・目（幻視）・体の震え」と、意識の状態と感覚の種類をセットで整理する。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "精神医学／統合失調症の病型"
+   ],
+   "stem": "興奮や昏迷などの意志発動の異常が主体となる統合失調症の病型はどれか。",
+   "choices": [
+    "緊張型",
+    "残遺型",
+    "単純型",
+    "破瓜型",
+    "妄想型"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "興奮と昏迷は、行動を起こす・止めるという意志発動の異常で、これが前面に出る病型は緊張型である。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "緊張型は、激しく動き回る興奮と、ほとんど動かず反応しなくなる昏迷など、運動・意志発動の異常が中心の病型。同じ姿勢を保ち続ける、指示に逆らう、言葉や動作をまねる、といった症状もみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "残遺型は、幻覚・妄想などの目立つ症状がおさまったあとも、感情の平板化や意欲の低下などの陰性症状、軽い奇妙さが長く残る状態。興奮・昏迷が主体ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "単純型は、幻覚・妄想などの陽性症状がはっきりしないまま、ひきこもりや意欲の低下、感情の平板化がゆっくり進む病型。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "破瓜型（解体型）は、若い時期にはっきりしない始まり方で発症し、まとまりのない会話や行動、平板または場にそぐわない感情が目立つ病型。中心は意志発動の異常ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "妄想型は、被害妄想などの妄想や幻聴が中心の病型。ほかの病型より発症が遅めで、思考や感情は比較的保たれる。"
+     }
+    ],
+    "key_points": [
+     "緊張型＝興奮と昏迷（意志発動・運動の異常）。",
+     "妄想型＝妄想・幻聴が中心、発症は遅め、人格は比較的保たれる。",
+     "破瓜型＝若く発症、まとまりのなさと感情の平板化、ゆっくり進む。単純型＝陽性症状が乏しく陰性症状のみが進む。",
+     "残遺型＝急性期のあと陰性症状が残る状態。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の病型分類のいま",
+     "note": "妄想型・破瓜型（解体型）・緊張型・残遺型などの病型は、古い診断基準で使われていた分け方で、DSM-5以降は病型が廃止された。かわりに「緊張病を伴う」という特定用語が残されている。国試では、今も各病型の特徴が問われる。",
+     "reference": "APA Dictionary of Psychology「catatonic schizophrenia」https://dictionary.apa.org/catatonic-schizophrenia、「disorganized schizophrenia」https://dictionary.apa.org/disorganized-schizophrenia"
+    },
+    {
+     "topic": "陽性症状と陰性症状",
+     "note": "陽性症状は、本来ないものが現れる症状（幻覚、妄想、まとまりのない言動など）。陰性症状は、本来あるものが弱まる症状（感情の平板化、意欲低下、会話の減少、ひきこもりなど）。妄想型は陽性症状、単純型・残遺型は陰性症状が中心、と病型と結びつけて整理するとよい。",
+     "reference": "APA Dictionary of Psychology「paranoid schizophrenia」https://dictionary.apa.org/paranoid-schizophrenia、「residual schizophrenia」https://dictionary.apa.org/residual-schizophrenia、「simple schizophrenia」https://dictionary.apa.org/simple-schizophrenia"
+    },
+    {
+     "topic": "シュナイダーの一級症状",
+     "note": "考えが声になって聞こえる、自分を批評する声、考えが抜き取られる・広がる、妄想知覚、体や感情・行動が外から操られる体験（させられ体験）など。統合失調症を見分ける目安として提案されたが、ほかの病気でもみられることがわかっている。",
+     "reference": "APA Dictionary of Psychology「first-rank symptoms」https://dictionary.apa.org/first-rank-symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A097",
+     "title": "第58回PT国試 午前第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58ptot96-100national-examanation-am/",
+     "title": "第58回（R5）共通問題 午前96〜100 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2299",
+     "title": "第58回作業療法士国家試験 午前97（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/catatonic-schizophrenia",
+     "title": "APA Dictionary of Psychology: catatonic schizophrenia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/disorganized-schizophrenia",
+     "title": "APA Dictionary of Psychology: disorganized schizophrenia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/paranoid-schizophrenia",
+     "title": "APA Dictionary of Psychology: paranoid schizophrenia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/residual-schizophrenia",
+     "title": "APA Dictionary of Psychology: residual schizophrenia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/simple-schizophrenia",
+     "title": "APA Dictionary of Psychology: simple schizophrenia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「興奮」という言葉から、幻覚・妄想が派手な妄想型を選ばないこと。興奮と昏迷という正反対に見える状態が、どちらも意志発動の異常として緊張型にまとめられる。",
+   "memory_tip": "「体が固まる（昏迷）か、暴れる（興奮）か」は体の緊張の問題と考えて、緊張型に結びつける。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "神経内科学／てんかん",
+    "神経内科学／欠神発作"
+   ],
+   "stem": "欠神発作で正しいのはどれか。",
+   "choices": [
+    "心因性である。",
+    "高齢で発症する。",
+    "発作後に入眠する。",
+    "過呼吸で誘発される。",
+    "周囲の人に気付かれやすい。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "欠神発作は、数秒〜十数秒ほど意識が途切れて、すぐ元に戻る全般発作で、過呼吸で誘発されるのが大きな特徴である。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "欠神発作は、大脳の両側で同時に起こる異常な電気活動によるてんかん発作で、心因性ではない。脳波では約3Hzの全般性棘徐波複合がみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "高齢ではなく小児期に多い。小児欠神てんかんの発症はおよそ2〜13歳（多くは4〜10歳）で、女児にやや多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "始まりも終わりも突然で、発作後のもうろう状態や入眠はなく、すぐに元の活動に戻る。発作後に眠り込むのは強直間代発作の特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "欠神発作は過呼吸で誘発されやすい。そのため脳波検査では過呼吸をさせて（過呼吸賦活）、発作と特徴的な脳波を確かめる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "倒れたりけいれんしたりせず、一瞬ぼんやりするだけなので、周囲には気付かれにくい。授業中のぼんやりと見過ごされることがある。"
+     }
+    ],
+    "key_points": [
+     "欠神発作＝小児期に多い、数秒の意識消失、突然始まり突然終わる。",
+     "過呼吸で誘発される。脳波は約3Hzの全般性棘徐波複合。",
+     "発作後のもうろう・入眠はない（あれば別の発作を考える）。",
+     "倒れないので周囲に気付かれにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小児欠神てんかん",
+     "note": "1日に何回も欠神発作をくり返す小児のてんかん症候群。発症はおよそ2〜13歳（多くは4〜10歳）で、女児が6〜7割を占める。過呼吸で発作が誘発され、脳波では2.5〜4Hzの全般性棘徐波がみられる。約6割で発作がおさまるとされる。発症年齢は資料により表現が違い（「学童期」「5〜15歳」など）、ここでは国際抗てんかん連盟の資料の数値を使った。",
+     "reference": "ILAE EpilepsyDiagnosis.org「Childhood absence epilepsy」https://www.epilepsydiagnosis.org/syndrome/cae-overview.html"
+    },
+    {
+     "topic": "定型欠神発作の見分け方",
+     "note": "意識の変化が突然始まり、突然終わるのが特徴。1回の発作が45秒より長い場合や、発作後の状態（もうろうなど）がある場合は、焦点発作など別の発作を考えるきっかけになる。",
+     "reference": "ILAE EpilepsyDiagnosis.org「Absence seizure (typical)」https://www.epilepsydiagnosis.org/seizure/absence-typical-overview.html"
+    },
+    {
+     "topic": "強直間代発作との違い",
+     "note": "強直間代発作は、意識を失って体が硬くなり（強直）、続いてガクガクとけいれん（間代）し、発作のあとにもうろうとしたり眠り込んだりする。欠神発作は倒れず、発作後すぐ元に戻る点で対照的である。",
+     "reference": "PTカコモン 第58回午前第98問 https://st-toolbox.com/pt-kakomon/q/58-A098"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A098",
+     "title": "第58回PT国試 午前第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58ptot96-100national-examanation-am/",
+     "title": "第58回（R5）共通問題 午前96〜100 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2300",
+     "title": "第58回作業療法士国家試験 午前98（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.epilepsydiagnosis.org/syndrome/cae-overview.html",
+     "title": "ILAE EpilepsyDiagnosis.org: Childhood absence epilepsy",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.epilepsydiagnosis.org/seizure/absence-typical-overview.html",
+     "title": "ILAE EpilepsyDiagnosis.org: Absence seizure (typical)",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「失神」と「欠神」は字が似ているが別のもの。また、発作後に眠るのは強直間代発作で、欠神発作にはない。",
+   "memory_tip": "欠神は「意識が一瞬だけ欠ける」と読む。一瞬なので、倒れない・気付かれにくい・発作後もすぐ元通り、と性質がつながる。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "評価学／健康関連QOL",
+    "精神医学／統合失調症の評価尺度"
+   ],
+   "stem": "統合失調症患者の健康関連QOLの測定に用いることができるのはどれか。",
+   "choices": [
+    "BPRS〈Brief Psychiatric Rating Scale〉",
+    "NEO-PI-R",
+    "RDQ〈Roland-Morris Disability Questionnaire〉",
+    "SF-36",
+    "SFS〈Social Functioning Scale〉"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "SF-36は、病気を限定しない（包括的な）健康関連QOLの質問紙なので、統合失調症の人にも使える。ほかの選択肢は、症状・性格・腰痛による生活障害・社会機能を測るもので、健康関連QOLの尺度ではない。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BPRSは、面接と観察で精神症状（不安、幻覚、思考の障害、敵意など）の重さを7段階で評価する尺度。症状の評価であって、QOLの評価ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "NEO-PI-Rは、性格の5因子（神経症傾向・外向性・開放性・調和性・誠実性）を測る人格検査。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "RDQは、腰痛のために日常生活がどれだけ妨げられているかを測る、腰痛に特化した質問紙。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "SF-36は、身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康の8つの面から健康状態をみる包括的な健康関連QOL尺度。病気を限定しないので統合失調症の人にも使える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SFSは、統合失調症の人への家族介入の効果を測るために作られた、社会機能（対人関係、自立した生活、余暇活動など）の尺度。社会機能の評価で、健康関連QOLの尺度ではない。"
+     }
+    ],
+    "key_points": [
+     "SF-36＝包括的な健康関連QOL尺度、8つの下位尺度。病気を問わず使える。",
+     "BPRS＝精神症状の重症度、NEO-PI-R＝性格（5因子）。",
+     "RDQ＝腰痛による日常生活の障害、SFS＝統合失調症の社会機能。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SF-36（MOS 36-Item Short-Form Health Survey）",
+     "note": "医療の成果を調べる研究（Medical Outcomes Study）のために作られた36項目の質問紙。8つの健康概念を測り、14歳以上なら自分で記入でき、面接や電話でも行える。臨床や研究、一般住民の調査まで幅広く使われる。",
+     "reference": "Ware JE, Sherbourne CD. Med Care 1992;30:473-83（PubMed 1593914、抄録を確認）、RAND「36-Item Short Form Survey (SF-36)」https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form.html"
+    },
+    {
+     "topic": "包括的尺度と疾患特異的尺度",
+     "note": "SF-36のように病気を問わず使える尺度は、違う病気どうしや一般の人と比べられる。RDQのように特定の病気（腰痛）に絞った尺度は、その病気の変化をとらえやすい。目的に合わせて使い分ける。",
+     "reference": "Roland M, Morris R. Spine 1983;8:141-4（PubMed 6222486、書誌のみ確認）、RAND https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form.html"
+    },
+    {
+     "topic": "Social Functioning Scale（SFS）",
+     "note": "統合失調症の人への家族介入の効果を測るために開発された社会機能（社会適応）の尺度。信頼性・妥当性があり、変化に反応しやすいと報告されている。",
+     "reference": "Birchwood M, et al. Br J Psychiatry 1990;157:853-9（PubMed 2289094、抄録を確認）https://doi.org/10.1192/bjp.157.6.853"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A099",
+     "title": "第58回PT国試 午前第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58ptot96-100national-examanation-am/",
+     "title": "第58回（R5）共通問題 午前96〜100 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2301",
+     "title": "第58回作業療法士国家試験 午前99（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1593914/",
+     "title": "Ware JE, Sherbourne CD. The MOS 36-item short-form health survey (SF-36). I. Conceptual framework and item selection. Med Care 1992（PubMed 1593914）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form.html",
+     "title": "RAND: 36-Item Short Form Survey (SF-36)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/brief-psychiatric-rating-scale",
+     "title": "APA Dictionary of Psychology: Brief Psychiatric Rating Scale",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/neo-personality-inventory",
+     "title": "APA Dictionary of Psychology: NEO Personality Inventory",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1097/00007632-198303000-00004",
+     "title": "Roland M, Morris R. A study of the natural history of back pain. Part I: development of a reliable and sensitive measure of disability in low-back pain. Spine 1983（PubMed 6222486）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1192/bjp.157.6.853",
+     "title": "Birchwood M, et al. The Social Functioning Scale. Br J Psychiatry 1990（PubMed 2289094）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "SFSは統合失調症のために作られた尺度なので選びたくなるが、測るのは社会機能で、健康関連QOLではない。「統合失調症専用か」ではなく「何を測るか」で選ぶ。",
+   "memory_tip": "SF-36のSFは Short Form（短縮版）、SFSのSFは Social Functioning（社会機能）。同じ「SF」でも意味が違う。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／強迫性障害",
+    "臨床心理学／認知行動療法"
+   ],
+   "stem": "強迫性障害で正しいのはどれか。",
+   "choices": [
+    "薬物療法は無効である。",
+    "曝露反応妨害法が行われる。",
+    "強迫行為はさせられ体験による。",
+    "うつ病を合併することはまれである。",
+    "患者は強迫行為の不合理性を自覚していない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "強迫性障害の代表的な精神療法は、認知行動療法の一つである曝露反応妨害法である。不安を起こす場面にあえて身を置き、手洗いや確認などの強迫行為をしないで過ごすことで、強迫行為をしなくても不安は下がることを学ぶ。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "薬物療法は有効。最もよく使われるのはSSRI（選択的セロトニン再取り込み阻害薬）で、効果が出るまで8〜12週ほどかかることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "曝露反応妨害法は、きっかけ（汚れなど）に少しずつさらしながら、いつもの強迫行為をしないようにする方法。続けるうちに強迫行為が減っていく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "強迫観念・強迫行為は、自分の考え・自分の行為として体験される。外から操られているように感じる「させられ体験（作為体験）」は、統合失調症の症状である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "うつ病などの気分障害や不安障害を合併することは多く、まれではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多くの成人の患者は、強迫観念や強迫行為が過剰で不合理だとわかっていながら、やめられずに苦しむ。ただし子どもでは自覚がはっきりしないことがある。"
+     }
+    ],
+    "key_points": [
+     "治療は、曝露反応妨害法（認知行動療法）とSSRIなどの薬物療法。",
+     "不合理だと自覚しているのにやめられない（成人の多く）。",
+     "させられ体験は統合失調症。強迫性障害では自分の考え・行為として体験される。",
+     "うつ病などの合併は多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "強迫観念と強迫行為",
+     "note": "強迫観念は、くり返し浮かんでくる望まない考え・衝動・イメージ（汚染への恐れ、確認したかどうかの疑いなど）。強迫行為は、それを打ち消すためにくり返す行動（過剰な手洗い、確認、数を数える、順番にそろえるなど）。1日1時間以上を費やすなど、生活に支障が出る。",
+     "reference": "NIMH「Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over」https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-take-over、APA Dictionary of Psychology「obsessive-compulsive disorder」https://dictionary.apa.org/obsessive-compulsive-disorder"
+    },
+    {
+     "topic": "強迫性障害の分類の変化",
+     "note": "以前は不安障害の一つとされていたが、DSM-5からは「強迫症および関連症群」という独立した分類になった。身体醜形障害、ためこみ症、抜毛症、皮膚むしり症も同じグループに入る。",
+     "reference": "APA Dictionary of Psychology「obsessive-compulsive disorder」https://dictionary.apa.org/obsessive-compulsive-disorder"
+    },
+    {
+     "topic": "させられ体験（作為体験）",
+     "note": "自分の体や感情、行動が外の力に操られていると感じる体験で、シュナイダーが統合失調症の一級症状に挙げたものの一つ。強迫性障害の「自分でやめたいのにやめられない」体験とは、自分のものとして感じるかどうかで区別する。",
+     "reference": "APA Dictionary of Psychology「first-rank symptoms」https://dictionary.apa.org/first-rank-symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A100",
+     "title": "第58回PT国試 午前第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58ptot96-100national-examanation-am/",
+     "title": "第58回（R5）共通問題 午前96〜100 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2302",
+     "title": "第58回作業療法士国家試験 午前100（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-take-over",
+     "title": "NIMH: Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://dictionary.apa.org/obsessive-compulsive-disorder",
+     "title": "APA Dictionary of Psychology: obsessive-compulsive disorder",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/first-rank-symptoms",
+     "title": "APA Dictionary of Psychology: first-rank symptoms",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「自覚していない」「させられ体験」は統合失調症の特徴と混ぜたひっかけ。強迫性障害は「わかっているのにやめられない」病気と押さえる。",
+   "memory_tip": "曝露反応妨害法は名前の通り「曝露（不安の場面にさらす）」＋「反応妨害（強迫行為を止める）」の2段構え、と分けて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／認知行動療法（行動療法の技法）",
+    "臨床心理学／オペラント条件付けとレスポンデント条件付け"
+   ],
+   "stem": "オペラント条件付けが用いられる認知行動療法の技法はどれか。",
+   "choices": [
+    "系統的脱感作法",
+    "漸進的筋弛緩法",
+    "暴露反応妨害法",
+    "フラッディング法",
+    "トークンエコノミー法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "オペラント条件付けは、行動の直後に与えられる結果（報酬など）によって、その行動の起こりやすさが変わる学習。望ましい行動のたびにトークンを渡して強化するトークンエコノミー法が当てはまる。ほかの4つは、刺激に対する不安反応を弱める方法（レスポンデント条件付けの考え方）やリラクセーション法なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "系統的脱感作法は、不安を感じる場面を弱いものから強いものへ順に並べた表（不安階層表）をつくり、リラクセーションをしながら弱い刺激から慣らしていく方法。「不安とリラックスは同時に成り立たない」という逆制止の考え方で、レスポンデント（古典的）条件付けの側に整理される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "漸進的筋弛緩法（Jacobson）は、筋肉を緊張させてから緩める動作を部位ごとに繰り返し、全身の力みをとるリラクセーション法。行動の結果で行動を増やす仕組みではない。系統的脱感作法の中で、不安に拮抗するためにも使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "暴露反応妨害法（ERP）は、不安を起こす刺激にあえて触れ、そのあとの強迫行為（打ち消しの行為）をしないで過ごす方法で、強迫症の第一選択の心理療法とされる。しくみは、不安が自然に下がることを体験する「消去」（レスポンデント条件付け）で説明されることが多い。報酬で行動を増やす方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "フラッディング法は、段階を踏まずに、強い不安を起こす刺激に長時間さらし続ける曝露法。恐怖反応は時間が経つと下がるという考え方で、レスポンデント条件付けに基づく。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "トークンエコノミー法は、望ましい行動をしたときにトークン（代用貨幣）を与え、貯まったら好きな物や活動と交換できるようにする方法。行動の直後の報酬（強化子）でその行動を増やす、オペラント条件付けの代表的な応用である。"
+     }
+    ],
+    "key_points": [
+     "オペラント条件付け：行動のあとの結果（報酬・罰）で、その行動の頻度が変わる。代表はトークンエコノミー法。",
+     "レスポンデント（古典的）条件付け：刺激と反応の結びつき。系統的脱感作法・フラッディング法・暴露反応妨害法のしくみの説明に使われる。",
+     "漸進的筋弛緩法はリラクセーション法で、行動の結果で行動を増やす技法ではない。",
+     "「行動の直後にごほうびを与えて増やす」と読めたらオペラント、と判断する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "オペラント条件付けとレスポンデント条件付けの見分け方",
+     "note": "トークンエコノミーは、目標とする行動を系統的に強化する「随伴性マネジメント」で、オペラント条件付けの原理に基づくと説明される。トークンは別の報酬と交換できる強化子として働く。一方、系統的脱感作法はPavlovの研究と結びつけて説明される逆制止・拮抗条件付け、フラッディングはレスポンデント条件付けに基づく曝露法と説明される。国試では、技法名からどちらの条件付けかを選ばせる形が出やすい。",
+     "reference": "Wikipedia “Token economy” https://en.wikipedia.org/wiki/Token_economy、同 “Systematic desensitization” https://en.wikipedia.org/wiki/Systematic_desensitization、同 “Flooding (psychology)” https://en.wikipedia.org/wiki/Flooding_(psychology)（いずれも二次資料として確認）"
+    },
+    {
+     "topic": "曝露反応妨害法（ERP）と曝露療法",
+     "note": "ERPは、恐れている刺激に向き合い、逃げや打ち消しの行為をやめる曝露療法の一つで、強迫症の第一選択の心理療法とされる。ほかにPTSD、特定の恐怖症、社交不安症、全般不安症、パニック症（体の感覚への曝露）でも曝露療法が使われる。説明は「消去（レスポンデント条件付け）」が基本だが、近年は「もとの恐怖は残り、新しい学習がそれを抑える」という抑制学習モデルが有力とされる。資料により説明の枠組みが違う。",
+     "reference": "Wikipedia “Exposure and response prevention” https://en.wikipedia.org/wiki/Exposure_and_response_prevention（二次資料として確認。記事の最終部分は未読）"
+    },
+    {
+     "topic": "漸進的筋弛緩法と系統的脱感作法の関係",
+     "note": "漸進的筋弛緩法は、Jacobsonが1908年に紹介した、筋を緊張させてから緩める方法（薬を使わない）。Wolpeがこれを短くして、不安を打ち消すために用いた。系統的脱感作法では、リラクセーションを身につけたうえで、不安階層表の弱い刺激から順に曝露していく。",
+     "reference": "Wikipedia “Progressive muscle relaxation” https://en.wikipedia.org/wiki/Progressive_muscle_relaxation、“Systematic desensitization” https://en.wikipedia.org/wiki/Systematic_desensitization（二次資料として確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot81-85national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 午後問題81～85の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B081",
+     "title": "第56回PT国試 午後第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Token_economy",
+     "title": "Token economy（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Systematic_desensitization",
+     "title": "Systematic desensitization（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Exposure_and_response_prevention",
+     "title": "Exposure and response prevention（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flooding_(psychology)",
+     "title": "Flooding (psychology)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Progressive_muscle_relaxation",
+     "title": "Progressive muscle relaxation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "認知行動療法の技法は名前がどれも似ていて、全部オペラントに見えやすい。曝露法（暴露反応妨害法・フラッディング法）や脱感作法は「刺激に慣れて反応が弱まる」流れで、報酬で行動を増やす流れではない。",
+   "memory_tip": "行動のあとにごほうびを渡して、その行動を増やすならオペラント。刺激に慣れさせて反応を弱めるならレスポンデント、と二つに分けて整理する。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "神経系／小脳（小脳梗塞・運動失調）",
+    "神経系／小脳症状は同側に出る"
+   ],
+   "stem": "左小脳半球梗塞で生じやすい症状はどれか。",
+   "choices": [
+    "右半身感覚障害",
+    "右上下肢失調症",
+    "左片麻痺",
+    "聴覚障害",
+    "構音障害"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "小脳の障害は、障害されたのと同じ側に出る。麻痺や感覚障害は起こさず、協調運動の障害（運動失調）と、ろれつの乱れ（小脳性の構音障害）が主な症状になる。左小脳半球梗塞で選択肢の中から生じやすいのは構音障害で、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小脳は感覚の伝導路ではないので、半身の感覚障害は起こさない。半身の感覚障害は、視床や感覚の伝導路の障害で生じる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小脳半球は同じ側の四肢の協調運動を担う。左小脳半球の梗塞なら、失調が出るのは右ではなく左の上下肢である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動失調は、原則として筋力低下（麻痺）を伴わない。片麻痺は、錐体路（大脳から脊髄へ下る運動の経路）の障害で生じる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小脳は聴覚に関与しない。聴覚障害は、内耳・蝸牛神経・聴覚の伝導路の障害で起こる。前下小脳動脈の梗塞で内耳へ向かう血管の領域が巻き込まれたときに聴覚障害を伴うとする解説もあるが、それは小脳半球そのものの症状ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "発話に使う筋の協調が乱れ、とぎれとぎれの話し方（断綴性言語）や、爆発するような話し方（爆発性言語）になる。急性期の脳梗塞で構音障害を起こした小さな研究でも、小脳だけの梗塞では上小脳動脈領域の上部（虫部の脇）が責任部位だった。"
+     }
+    ],
+    "key_points": [
+     "小脳症状は同側に出る（大脳の病変は反対側）。左右の取り違えに注意。",
+     "小脳性の症状：四肢の協調運動障害、指鼻試験の誤り、測定障害、企図振戦、反復拮抗運動の障害、構音障害（断綴性・爆発性）、眼振など。",
+     "小脳だけの障害では、麻痺や感覚障害は出ない。",
+     "小脳半球は四肢の失調や患側へ寄っていく歩行、小脳虫部は体幹の失調が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小脳性運動失調の特徴",
+     "note": "小脳半球の障害では、指-指試験や指-鼻試験での誤り、測定障害、企図振戦、患側方向へ寄っていく歩行がみられる。運動失調は原則として筋力低下を伴わず、Romberg徴候が陰性であれば小脳性の失調と考える。小脳虫部の障害では体幹の失調（腰の動揺が目立つ歩行）が中心になる。解説の記述は、資料により「同側」と「患側」の言い方が違うが、意味は同じ。",
+     "reference": "Wikipedia日本語版「運動失調」https://ja.wikipedia.org/wiki/運動失調、同英語版 “Cerebellar ataxia” https://en.wikipedia.org/wiki/Cerebellar_ataxia（二次資料として確認）"
+    },
+    {
+     "topic": "構音障害と脳梗塞の部位",
+     "note": "突然の構音障害を起こした単一の脳梗塞68人（MRI/CTで確認）の検討では、梗塞の多くが錐体路に沿った部位にあり、橋底部が最多（30.9%）だった。小脳だけの梗塞で構音障害を起こしたものは、いずれも上小脳動脈領域の上部（虫部の脇）に病巣があった。構音障害は小脳に限らず、脳幹などの梗塞でも出る。",
+     "reference": "Urban PP et al. Neurology 2001 https://europepmc.org/article/MED/11320172（要約のみ確認）"
+    },
+    {
+     "topic": "小脳の血管とめまい・失調",
+     "note": "小脳の血流は、上小脳動脈・前下小脳動脈・後下小脳動脈の3本が主に支える。小脳梗塞では、めまい・頭痛・嘔吐・失調が典型的とされる。左右どちらの小脳半球かは、失調が出る側（同側）から考える。",
+     "reference": "Wikipedia “Cerebellar stroke syndrome” https://en.wikipedia.org/wiki/Cerebellar_stroke_syndrome（二次資料。症状の側性や構音障害の詳しい記載はなく、確認できたのは血管名と主要症状のみ）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot81-85national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 午後問題81～85の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B082",
+     "title": "第56回PT国試 午後第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/運動失調",
+     "title": "運動失調（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cerebellar_ataxia",
+     "title": "Cerebellar ataxia（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/11320172",
+     "title": "Urban PP et al. Dysarthria in acute ischemic stroke: lesion topography, clinicoradiologic correlation, and etiology. Neurology 2001",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢に「右」「左」が混ざっているので、まず小脳は同側と決めてから読む。感覚障害や片麻痺は大脳〜脳幹・視床の症状で、小脳梗塞の代表症状ではない。",
+   "memory_tip": "小脳は「同じ側」、大脳は「反対側」。小脳＝麻痺は出ないがバランスと協調がくずれる、と整理する。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "評価学／ASIA（ISNCSCI）の感覚検査点",
+    "神経系／デルマトーム（皮膚分節）"
+   ],
+   "stem": "ASIAの評価法における脊髄の髄節とその感覚支配領域検査ポイントの組合せで正しいのはどれか。",
+   "choices": [
+    "C5 鎖骨上窩",
+    "T4 乳頭",
+    "T12 臍",
+    "L3 鼠径靱帯",
+    "S4 膝窩"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ASIA（ISNCSCI）の感覚検査では、髄節ごとに決まった「キーセンサリーポイント」を調べる。T4は乳頭の高さ（第4肋間・鎖骨中線）なので、組合せが正しいのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鎖骨上窩はC3の検査点。C5の検査点は、肘窩の外側（橈側）で、肘のすぐ近位。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "T4は、鎖骨中線と第4肋間の交点で、乳頭の高さにあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "臍の高さ（第10肋間）の検査点はT10。T12は、鎖骨中線上の鼠径靱帯の中点。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "鼠径靱帯の中点はT12の検査点。L3の検査点は、大腿骨内側顆（膝の少し上の内側）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膝窩（の中央）はS2の検査点。S4-5は肛門の周り（粘膜皮膚移行部の近く）。"
+     }
+    ],
+    "key_points": [
+     "体幹の検査点は上から、T4＝乳頭、T10＝臍、T12＝鼠径靱帯の中点。",
+     "上肢・肩：C3＝鎖骨上窩、C4＝肩鎖関節の上、C5＝肘窩の外側。",
+     "下肢：L3＝大腿骨内側顆、S2＝膝窩の中央、S4-5＝肛門周囲。",
+     "各検査点で、軽い触覚と痛覚（ピンプリック）を調べ、0（なし）・1（異常）・2（正常）で採点する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ISNCSCIの感覚検査（キーセンサリーポイント）",
+     "note": "感覚は、C2からS4-5までの28髄節を左右で調べ、軽い触覚とピンプリックを、0＝なし、1＝低下または過敏などの異常、2＝正常、で採点する。各検査点は、C2＝後頭隆起の外側、C6＝母指、C7＝中指、C8＝小指（いずれも近位指節の背側）、T1＝肘窩の内側、T2＝腋窩の頂点、L2＝大腿の前内側、L4＝内果、L5＝足背の第3中足趾節関節、S1＝外側の踵、S3＝坐骨結節など。",
+     "reference": "Kirshblum SC et al. International standards for neurological classification of spinal cord injury (revised 2011) J Spinal Cord Med https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/（表を確認）、ASIA ISNCSCI worksheet 2019 https://asia-spinalinjury.org/wp-content/uploads/2019/04/ASIA-ISCOS-IntlWorksheet_2019.pdf（採点基準の文面を確認。検査点の位置は図で、文字からは読み取れない）"
+    },
+    {
+     "topic": "ASIA機能障害尺度（AIS）",
+     "note": "AISはAからEの5段階。A＝完全（仙髄S4-5に感覚・運動機能が残っていない）、B＝感覚不全（運動は残っていないが、S4-5を含め感覚が残る）、C・D＝運動不全（肛門括約筋の随意収縮などが残り、神経学的損傷高位より下の主要筋の半数未満がC、半数以上がDで筋力3以上）、E＝正常（もとは障害があった人で、検査がすべて正常）。分類は、感覚レベル→運動レベル→神経学的損傷高位→完全・不全、の順に決める。",
+     "reference": "ASIA ISNCSCI worksheet 2019 https://asia-spinalinjury.org/wp-content/uploads/2019/04/ASIA-ISCOS-IntlWorksheet_2019.pdf（本文の記述を確認）"
+    },
+    {
+     "topic": "デルマトームの目印",
+     "note": "体表の目印と髄節の対応は、国試で、検査点と組み合わせて問われる。T4は乳頭、T10は臍、T12は鼠径部、といった位置関係は、脊髄損傷や帯状疱疹の部位の判断にも使われる。",
+     "reference": "Wikipedia “Dermatome (anatomy)” https://en.wikipedia.org/wiki/Dermatome_(anatomy)（二次資料として確認。ISNCSCIの検査点を引用した表）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot81-85national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 午後問題81～85の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B083",
+     "title": "第56回PT国試 午後第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636/",
+     "title": "International standards for neurological classification of spinal cord injury（revised 2011）J Spinal Cord Med",
+     "kind": "論文"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2019/04/ASIA-ISCOS-IntlWorksheet_2019.pdf",
+     "title": "ISNCSCI worksheet（ASIA、2019）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dermatome_(anatomy)",
+     "title": "Dermatome (anatomy)（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "検査点の名前（鎖骨上窩・臍・鼠径靱帯・膝窩）は、どれも実在する検査点だが、髄節の組合せがひとつずつずらされている。「臍＝T10」「鼠径靱帯＝T12」「膝窩＝S2」「鎖骨上窩＝C3」と、位置から髄節を確認する。",
+   "memory_tip": "体幹は、胸の乳頭（T4）→おへそ（T10）→足の付け根（T12）と、下がるにつれて髄節の数字が大きくなる、と位置の順で覚える。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "老年医学／サルコペニア",
+    "老年医学／フレイル・ロコモ・メタボリックシンドロームの診断基準"
+   ],
+   "stem": "筋量減少が診断基準に含まれるのはどれか。",
+   "choices": [
+    "フレイル",
+    "サルコペニア",
+    "ポストポリオ症候群",
+    "メタボリックシンドローム",
+    "ロコモティブシンドローム"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "サルコペニアは、骨格筋量（または質）の低下に、筋力や身体機能の低下を合わせてみる概念。診断基準に筋量の減少が含まれる。フレイル・ポストポリオ症候群・メタボリックシンドローム・ロコモティブシンドロームの基準には、筋量そのものは含まれない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "フレイルは、体重減少・疲労感・歩行速度の低下・握力の低下・身体活動の低下の5項目で判定し、3項目以上でフレイル、1〜2項目でプレフレイルとするのが代表的な基準（Fried、日本の改訂J-CHS）。筋量は測らない。握力は筋力の指標。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "サルコペニアは、低筋量に、低筋力または低い身体機能が加わったときに診断する枠組み。欧州（EWGSOP2）では、筋力低下で「疑い」、筋量・質の低下が加わると「確定」とされる。アジア（AWGS 2019）の基準でも筋量の低下を診断に用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ポストポリオ症候群は、過去のポリオ罹患、長い安定期のあとに起こる新たな筋力低下・疲れやすさ・痛みなどで診断し、他の病気を除く。診断基準に筋量の測定は含まれない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "メタボリックシンドロームは、腹囲（男性85cm以上、女性90cm以上）が必須で、脂質・血圧・血糖のうち2つ以上が基準を超えたときに診断する（日本の2005年基準）。筋量は入らない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ロコモティブシンドロームは、立つ・歩くといった移動機能が低下した状態。ロコモ度テスト（立ち上がりテスト・2ステップテスト・ロコモ25）で判定し、筋量の測定は入らない。"
+     }
+    ],
+    "key_points": [
+     "筋量の低下が診断に入る概念はサルコペニア。",
+     "フレイル：体重減少・疲労・歩行速度低下・握力低下・活動量低下の5項目（3項目以上でフレイル）。",
+     "メタボリックシンドローム：腹囲が必須、さらに脂質・血圧・血糖のうち2つ以上。",
+     "ロコモ：移動機能の低下を、立ち上がり・2ステップ・ロコモ25で判定する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サルコペニアの診断の枠組み（EWGSOP2とAWGS 2019）",
+     "note": "EWGSOP2（2018）では、握力が男性27kg未満・女性16kg未満、または5回の椅子立ち上がりが15秒を超えると「疑い」。ここに、四肢骨格筋量（ASM）が男性20kg未満・女性15kg未満、または身長補正のASMが男性7.0kg/m²未満・女性5.5kg/m²未満という低筋量が加わると「確定」。さらに歩行速度0.8m/s以下などの低い身体機能が加わると「重度」。AWGS 2019は、診断アルゴリズムを改訂し、筋力低下または身体機能低下だけの「可能性のあるサルコペニア」をプライマリケア用に導入した。数値の基準は基準ごとに違う。",
+     "reference": "Cruz-Jentoft AJ et al. Age Ageing 2019（EWGSOP2）https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/（全文の前半を確認）、Chen LK et al. JAMDA 2020（AWGS 2019）https://europepmc.org/article/MED/32033882（要約のみ確認。AWGSの数値は未確認）"
+    },
+    {
+     "topic": "フレイルの基準（Fried表現型と改訂J-CHS）",
+     "note": "Friedの表現型は、意図しない体重減少・疲労感・筋力低下（握力）・歩行の遅さ・身体活動の低下の5項目で、3項目以上でフレイル。日本の改訂J-CHS基準は、歩行速度1.0m/s未満、握力が男性28kg未満・女性18kg未満、6か月で2〜3kgの体重減少、2週間続く疲労感、運動習慣がないこと、を各1点とし、0点＝ロバスト、1〜2点＝プレフレイル、3点以上＝フレイル。どちらも筋量の測定は含まない。",
+     "reference": "Wikipedia “Frailty syndrome” https://en.wikipedia.org/wiki/Frailty_syndrome（二次資料。Fried基準）、Geriatr Gerontol Int 論文（改訂J-CHSを使った研究）https://pmc.ncbi.nlm.nih.gov/articles/PMC13584653/（方法の記述を確認）"
+    },
+    {
+     "topic": "メタボリックシンドロームとロコモの診断基準",
+     "note": "メタボリックシンドロームの日本基準（2005年）は、腹囲男性85cm以上・女性90cm以上（内臓脂肪面積100cm²に相当）が必須で、脂質（中性脂肪150mg/dL以上かHDLコレステロール40mg/dL未満）、血圧（収縮期130mmHg以上か拡張期85mmHg以上）、血糖（空腹時110mg/dL以上）のうち2つ以上。ロコモは、移動機能が低下した状態で、40cmの椅子から片脚で立ち上がれるかなどで判定する。",
+     "reference": "厚生労働省 健康日本21 e-ヘルスネット（メタボリックシンドローム）https://kennet.mhlw.go.jp/information/information/metabolic/m-01-003.html、日本整形外科学会 ロコモ チャレンジ！ https://locomo-joa.jp/（立ち上がりテストの記述を確認。2ステップテスト・ロコモ25は同ページでは未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot81-85national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 午後問題81～85の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B084",
+     "title": "第56回PT国試 午後第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/",
+     "title": "Sarcopenia: revised European consensus on definition and diagnosis（EWGSOP2、Age Ageing 2019）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/32033882",
+     "title": "Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment（JAMDA 2020）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13584653/",
+     "title": "Association of Computer and Smartphone Use, Health Literacy, and Frailty Among Community-Dwelling Older Adults: The Higashiura Study（Geriatr Gerontol Int）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-01-003.html",
+     "title": "メタボリックシンドロームの診断基準（e-ヘルスネット、厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://locomo-joa.jp/",
+     "title": "ロコモチャレンジ！推進協議会（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frailty_syndrome",
+     "title": "Frailty syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Post-polio_syndrome",
+     "title": "Post-polio syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "フレイルとサルコペニアは「高齢者の衰え」として似ているが、サルコペニアは筋量が診断の中心で、フレイルは筋力・歩行速度・体重減少・疲労・活動量で判定する。握力は筋力であって、筋量ではない。",
+   "memory_tip": "「サルコ（筋肉）＋ペニア（減少）」という言葉の成り立ちどおり、サルコペニアは筋量の減少をみる。ほかは体重・腹囲・移動機能など、筋量以外のものさしで判定する、と整理する。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "人間発達学／姿勢反射・反応の中枢レベル",
+    "小児リハビリテーション／原始反射と姿勢反応"
+   ],
+   "stem": "中脳が中枢となるのはどれか。",
+   "choices": [
+    "Moro反射",
+    "Galant反射",
+    "Landau反応",
+    "陽性支持反射",
+    "非対称性緊張性頸反射"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。Landau反応は中脳レベルの反応と整理される。ほかの4つは、脊髄または脳幹を中枢とする反射とされ、中脳ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Moro反射は、頭が急に落ちるような刺激で両腕を広げ、続いて内側に寄せる反射。中枢は脳幹とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Galant反射は、背骨の脇をこすると体幹がその側へ曲がる反射。中枢は脊髄とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Landau反応は、腹臥位で胸腹部を支えて浮かせると、頭を上げ、体幹と下肢が伸びる反応。中枢は中脳とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "陽性支持反射は、足の裏が床につくと下肢が伸びて体を支える反射。資料により中枢を脊髄とするものと脳幹とするものがあるが、どちらでも中脳ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非対称性緊張性頸反射は、顔を一方に向けると、顔側の上下肢が伸び、後頭側の上下肢が曲がる反射。中枢は脳幹とされる。"
+     }
+    ],
+    "key_points": [
+     "脊髄レベル：Galant反射など。脳幹レベル：Moro反射、非対称性緊張性頸反射など。",
+     "中脳レベル：Landau反応（立ち直り反射も中脳が必要）。",
+     "発達とともに、反射・反応の中枢は脊髄から脳幹、中脳、大脳皮質へと高い方に移ると整理される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "立ち直り反射と中脳",
+     "note": "動物実験では、中脳を残した状態では立ち直り反射がみられて直立姿勢を保てるが、中脳より下だけを残した状態ではみられない。姿勢反射は主に延髄・脊髄のレベルで現れ、中脳が加わって統合される。",
+     "reference": "日本語版Wikipedia「姿勢反射」 https://ja.wikipedia.org/wiki/姿勢反射"
+    },
+    {
+     "topic": "Landau反応の見方",
+     "note": "乳児を腹臥位で胸を支えて保ち、頭が上がると背中と脚が伸びる。逆に頭を曲げると、背中と脚も曲がる。頭の位置につれて体幹と下肢が変わる点が特徴。",
+     "reference": "日本語版Wikipedia「姿勢反射」 https://ja.wikipedia.org/wiki/姿勢反射"
+    },
+    {
+     "topic": "原始反射が消える時期の目安",
+     "note": "Galant反射は出生時からあり生後4〜6か月ごろに、Moro反射は通常3〜4か月ごろ（長くて6か月）に、非対称性緊張性頸反射は4か月ごろに目立たなくなる。時期の数字は資料で幅がある。",
+     "reference": "英語版Wikipedia「Primitive reflexes」 https://en.wikipedia.org/wiki/Primitive_reflexes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56ptot81-85national-expmanation-pm/",
+     "title": "第56回 PT/OT共通問題解説【午後81～85】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=385",
+     "title": "第56回作業療法士国家試験 午後85 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B085",
+     "title": "第56回作業療法士国家試験 午後85 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/姿勢反射",
+     "title": "姿勢反射（日本語版Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primitive_reflexes",
+     "title": "Primitive reflexes（英語版Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "陽性支持反射は、資料で脊髄・脳幹と分かれるが、この問題では「中脳ではない」と分かれば消せる。",
+   "memory_tip": "「脊髄 → 脳幹 → 中脳 → 大脳皮質」の順に、発達の後の段階になると整理する。Landauは中脳。"
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "臨床医学／電気生理学的検査",
+    "整形外科学／絞扼性神経障害"
+   ],
+   "stem": "末梢神経伝導検査が診断に有用なのはどれか。",
+   "choices": [
+    "Parkinson病",
+    "手根管症候群",
+    "多系統萎縮症",
+    "筋ジストロフィー",
+    "閉塞性動脈硬化症"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "末梢神経伝導検査は、末梢神経を電気で刺激して、信号が伝わる速さや大きさを調べる検査。手首で正中神経が圧迫される手根管症候群では、手根管をはさんだ区間で伝導が遅れるので、診断と重症度の判断に役立つ。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Parkinson病は中脳黒質のドパミン神経が減る、中枢神経の病気。末梢神経の伝導はふつう保たれるので、この検査では診断できない。診断は症状と経過が中心。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "手根管の中で正中神経が圧迫される病気。手根管をはさんだ区間の伝導が遅れる（遠位潜時が延びる、伝導速度が下がる）ことを確かめられ、診断の確定や、ほかの神経障害との区別にも使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多系統萎縮症は、小脳・錐体外路・自律神経などが障害される中枢神経の変性疾患。末梢神経伝導検査で診断する病気ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋ジストロフィーは筋そのものが壊れていく病気（筋原性）。神経の伝導は基本的に保たれる。診断には血清CK、針筋電図、筋生検、遺伝子検査などを組み合わせる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉塞性動脈硬化症は、足の動脈が狭くなったり詰まったりする血管の病気。足関節上腕血圧比（ABI）や、血管の超音波・造影などで血流を調べる。"
+     }
+    ],
+    "key_points": [
+     "末梢神経伝導検査は「末梢神経そのもの」の障害（絞扼性神経障害、多発ニューロパチーなど）をみる検査。",
+     "手根管症候群＝手首での正中神経の圧迫。母指〜環指の母指側にしびれ、夜間・明け方に強い。進むと母指球がやせる。",
+     "中枢神経の病気（Parkinson病、多系統萎縮症）、筋の病気（筋ジストロフィー）、血管の病気（閉塞性動脈硬化症）は、この検査の主な対象ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根管症候群の診断",
+     "note": "多くは原因がはっきりしない特発性で、妊娠・出産期や更年期の女性に多い。手首をたたくと指先に響くTinel様サイン、手首を曲げて症状が強まるPhalenテストが誘発検査。神経伝導検査は、症状が重いときや診断に迷うときに、診断の確定と、多発ニューロパチーやもっと近い場所での圧迫を除外するために行う。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html、MSDマニュアル プロフェッショナル版 Carpal Tunnel Syndrome https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    },
+    {
+     "topic": "正中神経の支配と症状の出かた",
+     "note": "正中神経は手のひら側の母指・示指・中指と、環指の母指側半分の感覚を受け持つ。手根管症候群では、初めは示指・中指のしびれが目立ち、進むとこの範囲全体がしびれる。母指球筋がやせると、母指と示指で丸を作る（OKサイン）ことや細かいものをつまむことが難しくなる。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+    },
+    {
+     "topic": "病変の場所と検査の選び方",
+     "note": "Parkinson病・多系統萎縮症は中枢神経の変性疾患、筋ジストロフィーは筋の病気、閉塞性動脈硬化症は動脈の病気で、どれも末梢神経伝導検査の主な対象ではない。国試では、検査名と「どこの異常をみる検査か」を組み合わせて問われやすい。",
+     "reference": "PTカコモン 第60回午前86 https://st-toolbox.com/pt-kakomon/q/60-A086、コクシメイク 60AM086 https://kokushimake.com/physical-therapist/q/60AM086/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A086",
+     "title": "第60回PT国試 午前第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM086/",
+     "title": "60AM086｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/60ptot86-90national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome",
+     "title": "Carpal Tunnel Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "筋ジストロフィーは「筋電図」と結びつけて覚えていると、神経伝導検査と混同しやすい。筋の病気で役立つのは針筋電図（筋原性の波形）で、神経伝導検査は神経の病気のための検査。",
+   "memory_tip": "病変がどこにあるかで検査を分ける。末梢神経→神経伝導検査、筋→CK・針筋電図・筋生検、脳→症状と画像、血管→ABIと血管の画像。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "評価学／整形外科的テスト",
+    "評価学／Thomasテスト（股関節屈曲拘縮）"
+   ],
+   "stem": "股関節屈曲拘縮を調べるのはどれか。",
+   "choices": [
+    "Allisテスト",
+    "McMurrayテスト",
+    "Patrickテスト",
+    "Simmondsテスト",
+    "Thomasテスト"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Thomasテストは、背臥位で片方の股関節を深く曲げて腰椎の前弯を消し、もう片方の大腿が台から浮くかをみる検査。浮いた側の股関節屈曲拘縮（腸腰筋などの短縮）がわかる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Allisテストは、背臥位で両膝を立てて、膝の高さの左右差をみる検査。股関節脱臼や脚長差を疑うときに使い、屈曲拘縮はみない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "McMurrayテストは、膝を曲げて下腿をひねりながら伸ばし、クリック音や痛みをみる検査。膝の半月板損傷を調べる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Patrickテストは、股関節を屈曲・外転・外旋させて（あぐらのような形）痛みをみる検査。股関節や仙腸関節の障害を調べるもので、屈曲拘縮の検査ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Simmondsテストは、腹臥位でふくらはぎ（下腿三頭筋）をつかみ、足関節が底屈するかをみる検査。底屈しなければアキレス腱断裂を疑う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "反対側の股関節を胸に引き寄せて骨盤を後傾させると、腰椎の前弯でごまかせなくなる。股関節屈曲拘縮があると、検査側の大腿が台から浮く。"
+     }
+    ],
+    "key_points": [
+     "股関節屈曲拘縮＝Thomasテスト（片方を曲げると反対側が浮く）。",
+     "Allis＝膝の高さ（股関節脱臼・脚長差）、McMurray＝膝の半月板、Patrick＝股関節・仙腸関節の痛み、Simmonds（Thompson）＝アキレス腱断裂。",
+     "浮いたほうの脚が、屈曲拘縮のある側。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アキレス腱断裂とThompson（Simmonds）テスト",
+     "note": "アキレス腱は腓腹筋とヒラメ筋の腱が合わさったもの。若年層はスポーツで、高齢層は日常生活の中で切れることが多く、腱の変性が背景にある。うつ伏せで膝を直角に曲げてふくらはぎを握り、足関節が底屈しなければ陽性。断裂部にへこみを触れることもある。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    },
+    {
+     "topic": "股関節屈曲拘縮が起きやすい場面",
+     "note": "長く座っている・寝たきりなどで股関節を伸ばす機会が少ないと、腸腰筋などの屈筋が短くなり、屈曲拘縮が起こりやすい。屈曲拘縮があると、立つときに腰椎の前弯を強めて代償しやすい。Thomasテストは、その代償を止めて拘縮を見えるようにする検査。",
+     "reference": "PTカコモン 第60回午前87 https://st-toolbox.com/pt-kakomon/q/60-A087、コクシメイク 60AM087 https://kokushimake.com/physical-therapist/q/60AM087/"
+    },
+    {
+     "topic": "半月板損傷とMcMurrayテスト",
+     "note": "McMurrayテストは膝を深く曲げた位置から下腿を回旋させて伸ばし、クリックや痛みが出るかをみる。内側半月と外側半月で回旋の向きを変えて調べる。股関節の検査と混ぜて出題されることが多い。",
+     "reference": "明日へブログ 第60回共通 午前86～90 https://asitahe.com/60ptot86-90national-examanation-am/、PTカコモン 第60回午前87 https://st-toolbox.com/pt-kakomon/q/60-A087"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A087",
+     "title": "第60回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM087/",
+     "title": "60AM087｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/60ptot86-90national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s09-1.pdf",
+     "title": "スポーツ損傷シリーズ 9．アキレス腱断裂（日本整形外科スポーツ医学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「曲げた側」と「浮いた側」を取り違えやすい。拘縮があるのは浮いた側。また、アキレス腱断裂の検査は資料によりThompsonテストとも呼ばれる（どちらもふくらはぎをつかんで底屈をみる）。",
+   "memory_tip": "検査名は「どの関節の、何をみるか」の組で整理する。股関節の拘縮は、腰椎の前弯という逃げ道をふさいでから確かめる、と考えるとThomasテストの手順が思い出せる。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "内科学／貧血",
+    "内科学／ビタミン欠乏症"
+   ],
+   "stem": "胃全摘出術後の悪性貧血に関与するのはどれか。",
+   "choices": [
+    "ビタミンB1",
+    "ビタミンB2",
+    "ビタミンB12",
+    "ビタミンC",
+    "ビタミンD"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ビタミンB12は、胃の壁細胞が出す内因子と結合して、回腸の終わりの部分で吸収される。胃を全部とると内因子がなくなり、B12が吸収できず、巨赤芽球性貧血（いわゆる悪性貧血）になる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ビタミンB1が欠乏すると、脚気やWernicke脳症（Korsakoff症候群）が起こる。胃全摘後の貧血の原因ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ビタミンB2が欠乏すると、口角炎・口内炎・舌炎・皮膚炎などが起こる。貧血の主な原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "B12の吸収には胃の壁細胞から出る内因子が必要。胃全摘で内因子がなくなると吸収が落ち、DNA合成が障害されて大きく未熟な赤血球ができる（巨赤芽球性貧血）。しびれや歩行障害などの神経症状を伴うこともある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ビタミンCが欠乏すると壊血病（歯ぐきからの出血など）が起こる。鉄の吸収を助ける働きはあるが、悪性貧血とは関係しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンDはカルシウムの吸収を助け、欠乏すると、くる病（小児）や骨軟化症（成人）が起こる。貧血とは関係しない。"
+     }
+    ],
+    "key_points": [
+     "B12＋内因子（胃の壁細胞）→回腸末端で吸収。胃全摘で内因子がなくなる。",
+     "B12欠乏→巨赤芽球性貧血＋神経症状（深部感覚の低下、しびれ、歩行障害など）。",
+     "B12は肝臓に多く蓄えられているため、胃全摘のすぐ後ではなく、数年たってから欠乏が出てくる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンB12の吸収のしくみ",
+     "note": "食べ物のB12は胃酸で外れ、いったん別のたんぱく質と結合したあと、小腸で胃の壁細胞由来の内因子と結合し、回腸末端で吸収される。胃の手術（胃バイパス術を含む）は、内因子の出どころを失うため欠乏の原因になる。肝臓の貯蔵量が多く、摂取が止まっても数年は足りることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版 Vitamin B12 Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency"
+    },
+    {
+     "topic": "B12欠乏の神経症状（亜急性連合性脊髄変性症）",
+     "note": "B12欠乏では、貧血がなくても神経障害が起こりうる。初めは位置覚・振動覚の低下や軽い筋力低下、反射の低下がみられ、進むと痙性や運動失調が出る。長く続くと回復しにくくなるため、リハビリの場面でも胃切除の既往としびれ・歩行障害の組み合わせは見逃さないようにしたい。",
+     "reference": "MSDマニュアル プロフェッショナル版 Vitamin B12 Deficiency https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency"
+    },
+    {
+     "topic": "ビタミン欠乏症の組み合わせ",
+     "note": "B1→脚気・Wernicke脳症、B2→口角炎・舌炎、B12→巨赤芽球性貧血、C→壊血病、D→くる病・骨軟化症。国試ではこの対応がそのまま選択肢になることが多い。",
+     "reference": "PTカコモン 第60回午前88 https://st-toolbox.com/pt-kakomon/q/60-A088、コクシメイク 60AM088 https://kokushimake.com/physical-therapist/q/60AM088/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A088",
+     "title": "第60回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM088/",
+     "title": "60AM088｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/60ptot86-90national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+     "title": "Vitamin B12 Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "厳密には「悪性貧血」は、自己免疫による萎縮性胃炎で内因子が失われて起こるB12欠乏性貧血を指す。胃全摘後のものは「B12欠乏性の巨赤芽球性貧血」と呼ぶ資料もあり、資料により表現が違う。国試では、胃全摘後もB12欠乏による貧血として同じ仕組みで問われる。",
+   "memory_tip": "「胃がない→内因子がない→B12が入らない」の一本道で覚える。鉄欠乏（胃酸が減って鉄の吸収も落ちる）と区別し、悪性貧血は赤血球が大きくなる貧血、と結びつける。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／スポーツ障害",
+    "整形外科学／野球肘（離断性骨軟骨炎）"
+   ],
+   "stem": "肘離断性骨軟骨炎で誤っているのはどれか。",
+   "choices": [
+    "10～20代に多い。",
+    "投球を伴うスポーツで多い。",
+    "初期では保存療法が第一選択である。",
+    "超音波画像は初期診断に有用である。",
+    "学童期の野球選手の有病率は20～30 %である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "上腕骨小頭の離断性骨軟骨炎は、成長期の投球選手に起こる肘の外側の障害。学童期の野球選手での有病率は、超音波検診の報告でおよそ1〜3%前後であり、20〜30%は大きすぎる。誤っているのは5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。成長期（小学校高学年〜中学生ごろ）に多い。検診の報告でも10〜12歳ごろに見つかることが多く、「10〜20代に多い」は誤りとはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。投球をくり返すと、肘の外側で上腕骨小頭と橈骨頭がぶつかる負担がかかる。野球などの投球スポーツに多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。病巣がはがれていない初期は、投球を中止して安静にすれば治ることが期待できるので、保存療法が第一選択。進んで骨軟骨片がはがれた・遊離した場合は手術を考える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。超音波で上腕骨小頭の軟骨下骨の不整を早くとらえられる。被ばくがなく、野球肘検診で使われる。初期は痛みのない選手も多いので、検診での早期発見が大切。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤った記述なので、これが答え。学童期の野球選手の有病率は、超音波検診の報告で約1.4〜2.4%などと数%以下。20〜30%は大きすぎる。（20%台という数字は、肘の内側の骨端の異常の頻度と近いので、混ぜないようにする。）"
+     }
+    ],
+    "key_points": [
+     "肘離断性骨軟骨炎＝上腕骨小頭（肘の外側）の障害。成長期の投球選手に多い。",
+     "初期は痛みが少なく、超音波検診で早く見つけて投球中止（保存療法）で治すのが基本。",
+     "学童期野球選手の有病率は約1〜3%程度。20〜30%ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "野球肘の内側型と外側型",
+     "note": "野球肘は、投球のくり返しで肘に負担がかかって起こる。内側は引っぱられて骨端や靭帯が傷み、外側は骨どうしがぶつかって骨や軟骨がはがれる（離断性骨軟骨炎）。治療は投球の中止と安静が基本で、進んだ外側型では骨に穴をあける方法や軟骨の移植などの手術が行われる。",
+     "reference": "日本整形外科学会「野球肘」https://www.joa.or.jp/public/sick/condition/baseball_elbow.html"
+    },
+    {
+     "topic": "離断性骨軟骨炎の有病率と超音波検診",
+     "note": "10〜12歳の野球選手1,040人の超音波検診では、有病率は2.1%で、約3割は肘の痛みの経験がなかった。徳島での長期の検診では小学生選手で1.4%、小学4年生以降に増えていた。大規模な検診では男子2.4%、女子0.57%と報告されている。",
+     "reference": "Matsuura T, et al. Orthop J Sports Med 2014（PubMed、要約のみ確認）https://doi.org/10.1177/2325967114545298、Matsuura T, et al. JSES Int 2024（要約のみ確認）https://doi.org/10.1016/j.jseint.2024.01.011、Munemori M, et al. Orthop J Sports Med 2026（要約のみ確認）https://doi.org/10.1177/23259671261469729"
+    },
+    {
+     "topic": "早期発見と保存療法",
+     "note": "超音波検診は、身体所見だけの検診より発見の精度が高く、見つかった病巣の多くは初期（X線分類のstage I）だった。良い結果のためには、早く見つけて保存療法で治すことが大切とされる。1年間で新たに発生した割合は1.8%で、10〜11歳は6〜9歳より発生しやすかった。",
+     "reference": "Matsuura T, et al. JSES Int 2024（要約のみ確認）https://doi.org/10.1016/j.jseint.2024.01.011、Matsuura T, et al. Arthroscopy 2019（PubMed、要約のみ確認）https://doi.org/10.1016/j.arthro.2018.08.034"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A089",
+     "title": "第60回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM089/",
+     "title": "60AM089｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/60ptot86-90national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/baseball_elbow.html",
+     "title": "野球肘（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1177/2325967114545298",
+     "title": "Prevalence of Osteochondritis Dissecans of the Capitellum in Young Baseball Players: Results Based on Ultrasonographic Findings（Orthop J Sports Med 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jseint.2024.01.011",
+     "title": "Prevalence of osteochondritis dissecans of the capitellum in elementary school baseball players based on ultrasonographic screening: a 15-year overview in Tokushima, Japan（JSES Int 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/23259671261469729",
+     "title": "Prevalence of Capitellar Osteochondritis Dissecans and Medial Epicondylar Abnormalities in Female Youth Baseball Players（Orthop J Sports Med 2026）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.arthro.2018.08.034",
+     "title": "Cumulative Incidence of Osteochondritis Dissecans of the Capitellum in Preadolescent Baseball Players（Arthroscopy 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "解説資料によって有病率の書き方が「数%」「1〜3%」「2〜3%」と少しずつ違うが、どれも数%以下という点では一致している。また野球肘では、内側（内側上顆）の異常はずっと多く報告される（男子で約24%という大規模な検診報告もある）ので、内側と外側の数字を取り違えないこと。",
+   "memory_tip": "「外側の離断性骨軟骨炎は少ないが重い、内側の障害は多いが比較的軽い」と、頻度と重さを対にして整理する。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "整形外科学／肩関節疾患",
+    "臨床医学／肩関節周囲炎（五十肩）"
+   ],
+   "stem": "肩関節周囲炎で正しいのはどれか。",
+   "choices": [
+    "若年者に多い。",
+    "予後不良である。",
+    "感染性疾患である。",
+    "結髪動作が困難になる。",
+    "手術療法が優先される。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "肩関節周囲炎（いわゆる五十肩）は、中年以降に多い、加齢を背景にした肩の痛みと動きの制限。外転・外旋が制限されるため、頭の後ろに手を回す結髪動作が難しくなる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "若年者には少なく、中年以降（40〜60歳代、とくに50歳代）に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "多くは時間とともに、保存療法で軽快していく。ただし放置すると関節が癒着して動きが悪くなることがあり、一部で可動域制限が残る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "細菌やウイルスによる感染症ではない。肩の骨・軟骨・靭帯・腱などの加齢による変化を背景に、周りに炎症が起こると考えられている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "結髪動作には、肩の屈曲・外転・外旋が必要。肩関節周囲炎ではこれらが制限されるので、髪を整える動作が難しくなる。服の着替え（結帯動作）も難しくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第一選択は保存療法。痛みが強い時期は安静と消炎鎮痛薬・注射、その後に温熱療法や運動療法を行う。手術（関節鏡手術など）は保存療法で良くならない場合に考える。"
+     }
+    ],
+    "key_points": [
+     "肩関節周囲炎＝中年以降（とくに50歳代）、非感染性、加齢変化が背景。",
+     "痛みと可動域制限（とくに外転・外旋、内旋）→結髪・結帯動作が難しい、夜間痛。",
+     "治療は保存療法が基本。手術は保存療法で改善しない場合。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節周囲炎の経過と治療",
+     "note": "痛みが強い急性期は三角巾やアームスリングで安静にし、消炎鎮痛薬の内服や注射を行う。急性期を過ぎたら温熱療法や運動療法で拘縮を防ぎ、筋力をつける。保存療法で改善しない場合に、関節鏡手術などを考える。",
+     "reference": "日本整形外科学会「五十肩（肩関節周囲炎）」https://www.joa.or.jp/public/sick/condition/frozen_shoulder.html"
+    },
+    {
+     "topic": "病期の分け方",
+     "note": "経過は一般に、痛みが主体の時期（炎症期・痙縮期）、動きの制限が主体の時期（拘縮期）、徐々に動きが戻る時期（回復期）に分けて説明される。時期ごとに、安静・愛護的な可動域練習・ストレッチと、理学療法の重点が変わる。各時期の長さは資料によって幅がある。",
+     "reference": "明日へブログ 第60回共通 午前86～90 https://asitahe.com/60ptot86-90national-examanation-am/"
+    },
+    {
+     "topic": "Codman体操（振り子運動）",
+     "note": "体を前に倒して患側の腕を垂らし、振り子のように揺らす運動。肩の筋の力を抜いた状態で関節を動かせるので、痛みの強い時期の可動域の維持・拡大に使われる。",
+     "reference": "明日へブログ 第60回共通 午前86～90 https://asitahe.com/60ptot86-90national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A090",
+     "title": "第60回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM090/",
+     "title": "60AM090｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/60ptot86-90national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/frozen_shoulder.html",
+     "title": "五十肩（肩関節周囲炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "結髪動作（外転・外旋）と結帯動作（伸展・内旋）はどちらも難しくなる。「結帯動作のほうが制限されやすい」とする資料もあるが、この問題では結髪動作が難しくなることが正しい記述として問われている。",
+   "memory_tip": "「五十肩」という呼び名どおり、年代は中年以降。加齢変化→炎症→癒着（拘縮）→徐々に回復、という流れで覚えると、年齢・原因・予後・治療の選択肢をまとめて判断できる。"
+  }
+ ]
+}

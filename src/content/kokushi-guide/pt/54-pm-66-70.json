@@ -1,0 +1,508 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／排便のしくみ",
+    "解剖学／肛門括約筋の神経支配"
+   ],
+   "stem": "排便機構で正しいのはどれか。",
+   "choices": [
+    "排便中枢は胸髄にある。",
+    "外肛門括約筋は陰部神経支配である。",
+    "下行結腸では逆蠕動運動がみられる。",
+    "食事によって胃が拡張すると便意を生じる。",
+    "内肛門括約筋は副交感神経の緊張で収縮する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。外肛門括約筋は骨格筋（横紋筋）で、体性神経である陰部神経（S2〜S4由来）に支配され、意識して締めたりゆるめたりできる。ほかの4つは、排便中枢の高さ、逆蠕動のおきる場所、便意の刺激、内肛門括約筋の神経のどれかが違っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "排便中枢（排便反射の中枢）があるのは胸髄ではなく、仙髄（S2〜S4あたり）。直腸の伸展は骨盤神経から仙髄に伝わり、大脳にも伝わって便意になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "外肛門括約筋は、陰部神経（下直腸神経はその枝）に支配される随意筋。社会的に都合のよいときまで我慢でき、トイレで意識してゆるめられる。内肛門括約筋が不随意なのと対になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "逆蠕動（内容物を口側へ戻す動き）は、大腸の口側（上行結腸、資料により上行〜横行結腸）でみられ、内容物を留めて水分吸収を助ける。下行結腸は便をためて直腸側へ送る部分で、逆蠕動の場所ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "便意を直接起こす刺激は、便が直腸に送られて直腸壁が伸ばされること。食事で胃が広がると胃結腸反射で大腸の動きは強まり、結果として食後に便意を催しやすくなるが、「胃の拡張そのもの」が便意を生じるわけではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内肛門括約筋は平滑筋で、交感神経（下腹神経）の緊張で収縮し、副交感神経（骨盤神経）の作用でゆるむ。選択肢は「副交感で収縮」となっていて、向きが逆。"
+     }
+    ],
+    "key_points": [
+     "排便中枢は仙髄（S2〜S4）。副交感神経は骨盤神経、体性神経は陰部神経。",
+     "内肛門括約筋：平滑筋・不随意。交感神経で収縮、副交感神経でゆるむ。外肛門括約筋：横紋筋・随意。陰部神経支配。",
+     "便意の直接の刺激は直腸壁の伸展。直腸が伸ばされると内肛門括約筋が反射的にゆるむ（直腸肛門抑制反射）。",
+     "逆蠕動は大腸の口側（上行結腸付近）。下行結腸ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "直腸肛門抑制反射と排便の流れ",
+     "note": "便が直腸に入って壁が伸ばされると、内肛門括約筋が反射的にゆるみ（直腸肛門抑制反射）、直腸の内容が肛門管の上部に降りて、便意として意識される。ここで外肛門括約筋を意識して締めれば我慢でき、都合のよい時に外肛門括約筋と恥骨直腸筋をゆるめて排便する。脊髄より上の障害でも、この反射の回路が残ることが多い。",
+     "reference": "Wikipedia “Defecation”（要約のみ確認）https://en.wikipedia.org/wiki/Defecation、Mosiello 2021, J Clin Med https://pmc.ncbi.nlm.nih.gov/articles/PMC8069792/（本文の一部を確認）、Koo 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4951373/"
+    },
+    {
+     "topic": "肛門括約筋の神経支配と脊髄損傷",
+     "note": "内肛門括約筋の緊張は、L1〜2由来の交感神経（下腹神経叢）で高まり、S2〜4由来の副交感神経（骨盤神経）で下がる。外肛門括約筋はS2〜4由来の陰部神経で随意に調節される。上位運動ニューロン障害では、直腸が満ちたときの仙髄反射が亢進したり、便意を感じる力が下がったりする。神経因性腸障害の排便管理を考えるときの土台になる知識。",
+     "reference": "Koo BI et al. Ann Rehabil Med 2016;40(3):528-533 https://pmc.ncbi.nlm.nih.gov/articles/PMC4951373/（本文を確認）"
+    },
+    {
+     "topic": "胃結腸反射",
+     "note": "食べ物が胃に入ると、大腸が内容物を一気に送り出す動きが起きる。これを胃結腸反射といい、乳児が授乳のたびに排便することや、大人が朝食後に便意を催しやすいことの理由とされる。ただし「便意を起こす直接の刺激」は直腸が伸ばされることなので、国試では「胃の拡張で便意」とは言い切らない点に注意。",
+     "reference": "Wikipedia “Gastrocolic reflex” https://en.wikipedia.org/wiki/Gastrocolic_reflex（要約のみ確認）、Wikipedia「大腸」 https://ja.wikipedia.org/wiki/大腸（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B066",
+     "title": "第54回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4951373/",
+     "title": "Koo BI et al. Anorectal Manometric and Urodynamic Parameters According to the Spinal Cord Injury Lesion（Ann Rehabil Med 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6287516/",
+     "title": "Preziosi G et al. Neurogenic bowel dysfunction in patients with multiple sclerosis（Degener Neurol Neuromuscul Dis 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defecation",
+     "title": "Defecation（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "食後に便意が出やすいことから、選択肢4を正しいと思いやすい。しかし胃結腸反射は「大腸の動きを強める」反射で、便意そのものは直腸が伸ばされて生じる。また、内肛門括約筋の「交感で収縮、副交感でゆるむ」の向きを逆にしやすい。",
+   "memory_tip": "内（ないがわ）は自律神経・平滑筋・不随意、外（そとがわ）は体性神経（陰部神経）・横紋筋・随意、と対にして整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌（ホルモンの作用）",
+    "生理学／血糖の調節"
+   ],
+   "stem": "血糖を上昇させる作用のあるホルモンはどれか。",
+   "choices": [
+    "アドレナリン",
+    "アルドステロン",
+    "カルシトニン",
+    "パラトルモン",
+    "プロラクチン"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1のアドレナリン。副腎髄質から出るホルモンで、肝臓のグリコーゲン分解を進めてブドウ糖を血中に出し、インスリンの分泌も抑えるので、血糖が上がる。ほかの4つは、血糖ではなく電解質・血圧・カルシウム・乳汁分泌にかかわるホルモン。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アドレナリンは副腎髄質のホルモン。肝臓にはたらいてグリコーゲンを分解し、ブドウ糖を血中に放出させる。またα受容体を介して膵臓からのインスリン分泌を抑える。これらで血糖が上がる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アルドステロンは副腎皮質（球状層）の鉱質コルチコイド。腎臓でNa⁺の再吸収とK⁺の排泄を進めて、体液量や血圧を保つ。血糖を上げるのは、同じ副腎皮質でも糖質コルチコイド（コルチゾール）のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "カルシトニンは甲状腺の傍濾胞細胞（C細胞）のホルモンで、破骨細胞のはたらきを抑えて血中カルシウムを下げる。血糖には関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "パラトルモン（副甲状腺ホルモン、PTH）は上皮小体（副甲状腺）のホルモンで、骨吸収を促すなどして血中カルシウムを上げる。血糖を上げるホルモンではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "プロラクチンは下垂体前葉のホルモンで、乳腺の発育と乳汁産生を促す。血糖を上げる作用が主ではない。"
+     }
+    ],
+    "key_points": [
+     "血糖を上げるホルモン：グルカゴン、アドレナリン、成長ホルモン、コルチゾール。血糖を下げる代表はインスリン。",
+     "アドレナリンは副腎髄質。肝グリコーゲン分解とインスリン分泌抑制で血糖を上げる。",
+     "アルドステロン：Na⁺保持・K⁺排泄（血圧）。PTH：血中Ca↑。カルシトニン：血中Ca↓。プロラクチン：乳汁産生。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低血糖への防御（インスリン拮抗ホルモン）",
+     "note": "血糖が下がると、まずインスリン分泌が落ち、その次にグルカゴンとアドレナリンが多く出はじめ、さらに下がると成長ホルモン、最後にコルチゾールの分泌が増える、という順で防御がはたらく。数値の目安も解説されているが、個人差や状況で変わるので、国試では「どのホルモンが上げる側か」を押さえる。",
+     "reference": "Wikipedia「血糖値」 https://ja.wikipedia.org/wiki/血糖値（要約のみ確認）"
+    },
+    {
+     "topic": "アドレナリンの作用",
+     "note": "副腎髄質は循環血中のアドレナリンの大部分（90%超）をつくる。肝臓のグリコーゲン分解のほか、膵臓のα受容体を介してインスリン分泌を抑え、グルカゴン分泌や脂肪分解も加わって、血糖と遊離脂肪酸が上がる。運動やストレスで交感神経が活発なときに血糖が保たれる理由になる。",
+     "reference": "Wikipedia “Epinephrine” https://en.wikipedia.org/wiki/Epinephrine（本文の最初の約10万字を確認）"
+    },
+    {
+     "topic": "カルシウム調節（PTHとカルシトニン）",
+     "note": "PTHは骨吸収を促し、腎でビタミンDの活性化酵素を増やして、血中カルシウムを上げる。カルシトニンは破骨細胞を抑えて下げる側だが、ヒトでは通常のカルシウム調節への寄与は大きくないとされる。ホルモンの名前から「上げる」か「下げる」かを問う問題が多い。",
+     "reference": "Wikipedia “Parathyroid hormone” https://en.wikipedia.org/wiki/Parathyroid_hormone、“Calcitonin” https://en.wikipedia.org/wiki/Calcitonin（いずれも本文の最初の約10万字を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B067",
+     "title": "第54回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/血糖値",
+     "title": "血糖値（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Epinephrine",
+     "title": "Epinephrine（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aldosterone",
+     "title": "Aldosterone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcitonin",
+     "title": "Calcitonin（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_hormone",
+     "title": "Parathyroid hormone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Prolactin",
+     "title": "Prolactin（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "アルドステロンも副腎のホルモンなので選びたくなるが、皮質ホルモンでも「鉱質コルチコイド（Na・K）」と「糖質コルチコイド（血糖）」で役割が違う。副腎は髄質（アドレナリン）と皮質（コルチゾール・アルドステロン）に分けて覚える。",
+   "memory_tip": "低血糖になったとき、体は「血糖を上げるホルモン」を次々に出す（グルカゴン・アドレナリン→成長ホルモン→コルチゾール）。この4つを一組で覚え、下げるのはインスリン、と2グループに分ける。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／妊娠・分娩"
+   ],
+   "stem": "妊娠、出産で正しいのはどれか。",
+   "choices": [
+    "受精卵は着床してから分裂を開始する。",
+    "胎盤は着床前から形成が開始される。",
+    "妊娠中は、妊婦と胎児の血液の混合が起こる。",
+    "妊娠中はプロラクチン分泌が抑制されている。",
+    "分娩が始まるとオキシトシン分泌が減少する。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は採点除外で、公式の扱いは「採点対象から除外する」。理由は、選択肢に誤りがあって正解が得られないため。確認した資料でも、5つとも誤りとなる（卵割は着床前から始まる、胎盤は着床後に形成される、母体と胎児の血液は混ざらない、妊娠中はプロラクチンが増える、分娩が始まるとオキシトシンは増える）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "プロラクチンと妊娠中の乳汁分泌",
+     "note": "妊娠中はエストロゲンとプロゲステロンが高く、プロラクチンも大きく増える（10〜20倍との記載）。ただ、エストロゲンとプロゲステロンがプロラクチンの乳汁産生作用を抑えているので、乳汁は出ない。分娩でこれらが下がると、乳汁産生が始まる。「妊娠中はプロラクチンが抑制」という言い方は誤りで、抑えられているのは乳汁産生という作用のほう。",
+     "reference": "Wikipedia “Prolactin” https://en.wikipedia.org/wiki/Prolactin（本文の最初の約10万字を確認）"
+    },
+    {
+     "topic": "オキシトシンと分娩・乳汁射出",
+     "note": "オキシトシンは視床下部でつくられ、下垂体後葉から放出される。分娩の第2期・第3期の子宮収縮を起こし、収縮がさらにオキシトシンの放出を促すという正のフィードバックで、収縮が強まる。授乳でも、吸啜の刺激で放出されて乳汁を乳管へ送り出す。",
+     "reference": "Wikipedia “Oxytocin” https://en.wikipedia.org/wiki/Oxytocin（本文の最初の約10万字を確認）"
+    },
+    {
+     "topic": "着床と胎盤、胎盤関門",
+     "note": "胎盤は、胚盤胞が子宮内膜に着床したところから発生が始まる。外側の層は栄養膜（トロホブラスト）に由来する。母体血と胎児血は、胎盤の膜で隔てられていて、ふつうは直接混ざらない（胎盤関門）。物質は膜を通して交換される。",
+     "reference": "Wikipedia “Placenta” https://en.wikipedia.org/wiki/Placenta（本文の最初の約10万字を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B068",
+     "title": "第54回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Placenta",
+     "title": "Placenta（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Prolactin",
+     "title": "Prolactin（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxytocin",
+     "title": "Oxytocin（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢に誤りがあり、正解が得られないため。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／運動強度（METs）",
+    "内科学／運動処方"
+   ],
+   "stem": "通常歩行（4km/h）の代謝当量（METs）はどれか。",
+   "choices": [
+    "1～2METs",
+    "3～4METs",
+    "5～6METs",
+    "7～8METs",
+    "9～10METs"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。METs（メッツ）は、安静時を基準にして、その活動が何倍のエネルギーを使うかを表す値で、平地を時速4km程度で歩く通常歩行は約3.0METs。選択肢のうち「3〜4METs」に入る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1〜2METs台は、横になって静かにテレビを見る（1.0）、座って静かにする（1.3）や、時速3.2km未満のとてもゆっくりした歩行（2.0）などの強さ。時速4kmの歩行より弱い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "身体活動のメッツ表で、歩行（時速4.0km、平らで固い地面）は3.0METs。4km/hの通常歩行はこの範囲に入る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "5〜6METs台は、時速6.4kmのとても速い歩行（5.0）や、時速6.4kmのランニング（6.0）くらいの強さ。通常歩行では届かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "7〜8METs台は、ジョギング（7.0）や時速7.2kmの極めて速い歩行（7.0）の強さ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "9〜10METsは、歩行では届かない強さ。同じ表では、歩行は時速8.0kmでも8.3で、この範囲に入るのは、ランニング（時速8.4kmで9.0、9.7kmで9.8）など。"
+     }
+    ],
+    "key_points": [
+     "1MET＝安静時の強さ。METs＝活動時のエネルギー消費が安静時の何倍か。",
+     "平地を時速4kmで歩く通常歩行は3.0METs。速歩（時速5.6km）は4.3、ジョギングは7.0が目安。",
+     "歩く速さが上がるにつれ、METsも上がる（3.2km/h＝2.8、4.0km/h＝3.0、5.6km/h＝4.3、6.4km/h＝5.0）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "METsの表の読み方",
+     "note": "METsは、2011年の国際的な身体活動の分類表（Compendium）を基にした日本語版が、国立健康・栄養研究所から公開されている。同じ『歩行』でも速さ・路面・坂で値が変わり、たとえば平地は時速4.0kmで3.0、4.5〜5.1kmのほどほどの速さで3.5、5.6kmの速歩で4.3、上り坂（勾配1〜5%、4.7〜5.6km/時）では5.3になる。表の値は代表的な目安で、個人の体力などで実際の強さは変わる。",
+     "reference": "国立健康・栄養研究所「改訂版 身体活動のメッツ（METs）表」2012 https://www.nibn.go.jp/eiken/programs/2011mets.pdf（PDFの本文を確認）"
+    },
+    {
+     "topic": "歩行まわりのMETs値（理学療法でよく出る場面）",
+     "note": "同じ表では、階段を降りる3.5、階段をゆっくり上る4.0、階段を速く上る8.8、車いすを押す（仕事以外）3.8、松葉杖を使って歩く5.0とされている。松葉杖歩行は通常歩行より強度が高い点は、運動負荷や疲労を考える場面で役立つ。",
+     "reference": "国立健康・栄養研究所「改訂版 身体活動のメッツ（METs）表」2012 https://www.nibn.go.jp/eiken/programs/2011mets.pdf（PDFの本文を確認）"
+    },
+    {
+     "topic": "安静時の目安",
+     "note": "同じ表では、横になって静かにテレビを見るのが1.0、座って静かにするのが1.3、座ってそわそわすると1.5。『安静＝1MET』は基準の考え方で、実際の表では状況で少し幅がある。",
+     "reference": "国立健康・栄養研究所「改訂版 身体活動のメッツ（METs）表」2012 https://www.nibn.go.jp/eiken/programs/2011mets.pdf（PDFの本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B069",
+     "title": "第54回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nibn.go.jp/eiken/programs/2011mets.pdf",
+     "title": "改訂版『身体活動のメッツ（METs）表』（国立健康・栄養研究所、2012年4月）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「歩行なら1〜2METsくらい」と軽く見積もりやすい。通常歩行はすでに3METs。逆に、速い歩行を「ジョギング並み」と見ると高く見積もりすぎる。",
+   "memory_tip": "「座って静か＝約1、歩く＝3、ジョギング＝7」の3点を軸にして、そこから軽い・重いで当てはめる。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／外眼筋",
+    "解剖学／表情筋・咀嚼筋"
+   ],
+   "stem": "眼球運動を行う筋はどれか。",
+   "choices": [
+    "外側翼突筋",
+    "眼輪筋",
+    "頰筋",
+    "前頭筋",
+    "内側直筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の内側直筋。眼球を動かす筋は外眼筋（上直筋・下直筋・内側直筋・外側直筋・上斜筋・下斜筋）で、内側直筋は眼球を内側（鼻側）に向ける（内転）。ほかの4つは、咀嚼筋か表情筋で、眼球そのものは動かさない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外側翼突筋は咀嚼筋（三叉神経第3枝：下顎神経支配）。下顎を前に出し、口を開け、左右に動かす。眼球は動かさない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "眼輪筋は眼のまわりを囲む表情筋（顔面神経支配）で、まぶたを閉じる。「眼」とつくが、眼球を動かす筋ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "頰筋は表情筋（顔面神経支配）で、頰を引き締めて、吹く・吸う動作や咀嚼のときの食べ物の保持に働く。眼球は動かさない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前頭筋（後頭前頭筋の前頭腹）は表情筋（顔面神経支配）で、眉を上げ、額に横じわをつくる。眼球は動かさない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "内側直筋は外眼筋のひとつで、動眼神経に支配され、眼球を内転させる。"
+     }
+    ],
+    "key_points": [
+     "眼球を動かす外眼筋は6つ：上直筋・下直筋・内側直筋・外側直筋・上斜筋・下斜筋。",
+     "内側直筋＝内転、外側直筋＝外転（外転神経）。上斜筋は滑車神経。残り4つは動眼神経。",
+     "表情筋は顔面神経、咀嚼筋は三叉神経第3枝。どちらも眼球は動かさない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外眼筋の作用と神経支配",
+     "note": "内側直筋は内転（動眼神経）、外側直筋は外転（外転神経）。上直筋は主に挙上、下直筋は主に下制（どちらも動眼神経）。上斜筋は内方回旋（主作用）と下制（滑車神経）、下斜筋は外方回旋（主作用）と挙上（動眼神経）。眼球運動の障害から、どの脳神経が障害されたかを推定する考え方の基礎になる。",
+     "reference": "Wikipedia “Extraocular muscles” https://en.wikipedia.org/wiki/Extraocular_muscles（要約のみ確認）"
+    },
+    {
+     "topic": "上眼瞼挙筋",
+     "note": "外眼筋の分類には、眼球は動かさず上まぶたを持ち上げる上眼瞼挙筋が加わり、全部で7つとされることがある。眼輪筋（まぶたを閉じる）とは反対の動きになる。",
+     "reference": "Wikipedia “Extraocular muscles” https://en.wikipedia.org/wiki/Extraocular_muscles（要約のみ確認）"
+    },
+    {
+     "topic": "表情筋と咀嚼筋の見分け",
+     "note": "表情筋は顔面神経（第VII脳神経）の支配で、頭蓋骨から起こり顔の皮膚に付くため、収縮すると皮膚が動く。咀嚼筋は咬筋・側頭筋・内側翼突筋・外側翼突筋の4つで、三叉神経の下顎枝（V3）が支配する。下顎の運動をみるときは咀嚼筋、表情をみるときは表情筋、と分けて考える。",
+     "reference": "Wikipedia “Muscles of facial expression” https://en.wikipedia.org/wiki/Muscles_of_facial_expression、“Muscles of mastication” https://en.wikipedia.org/wiki/Muscles_of_mastication（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B070",
+     "title": "第54回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extraocular_muscles",
+     "title": "Extraocular muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_facial_expression",
+     "title": "Muscles of facial expression（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_mastication",
+     "title": "Muscles of mastication（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼輪筋」は名前に「眼」が入っているため選びたくなるが、まぶたを閉じる筋。眼球を動かすのは「直筋・斜筋」と名のつく外眼筋。",
+   "memory_tip": "外側直筋は外転神経（VI）、上斜筋は滑車神経（IV）だけを覚え、残りの外眼筋はすべて動眼神経（III）、と「例外2つ」で整理する。"
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "prof": "ot",
+ "exam": 55,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "精神医学／心理検査",
+    "臨床心理学／投影法・作業検査法"
+   ],
+   "stem": "心理検査と評価内容の組合せとして適切なのはどれか。",
+   "choices": [
+    "SCT―認知機能",
+    "WCST―自我状態",
+    "P-Fスタディ―認知症介護負担度",
+    "Rorschachテスト―自己効力感",
+    "内田・クレペリン精神テスト―性格・行動面の特徴"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5です。内田・クレペリン精神テストは、1桁の足し算を続ける作業の結果から、能力とともに性格・行動面の特徴をみる検査です。1〜4は検査と評価内容がずれています。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SCT（文章完成法）は、書きかけの文の続きを自由に書いてもらい、性格や心理状態をみる投影法の検査です。認知機能の検査ではありません。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "WCST（ウィスコンシンカード分類検査）は、カードの分類課題で遂行機能（前頭葉の働き）をみる神経心理学的検査です。自我状態をみる方法にはエゴグラムがあります。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "P-Fスタディは、欲求不満が起こる場面への言葉の反応から、攻撃性の向きや型をみる検査です。認知症の介護負担度を測るものではありません。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Rorschachテストは、インクのしみの図版が何に見えるかを答えてもらう投影法の性格検査です。自己効力感を測るものではありません。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "内田・クレペリン精神テストは、1分ごとの作業量の変化などから、能力面と性格・行動面の特徴を判断します。分類は作業検査法です。"
+     }
+    ],
+    "key_points": [
+     "投影法：SCT、P-Fスタディ、Rorschachテスト。",
+     "作業検査法：内田・クレペリン精神テスト。",
+     "WCSTは性格検査ではなく、遂行機能の検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内田・クレペリン検査の方法",
+     "note": "1桁の足し算を、前半15分、休憩5分、後半15分で行います。1分ごとの作業量の変化を線で結んだものを作業曲線とよび、典型的な曲線と比べて特徴をみます。",
+     "reference": "Wikipedia「内田クレペリン検査」https://ja.wikipedia.org/wiki/内田クレペリン検査"
+    },
+    {
+     "topic": "WCSTの限界",
+     "note": "WCSTは前頭前野の機能をみる代表的な検査ですが、成績だけでは前頭葉の損傷とそれ以外の損傷を区別できないという指摘があります。",
+     "reference": "Nyhus & Barceló. Brain Cogn 2009 https://doi.org/10.1016/j.bandc.2009.03.005（要約のみ確認）"
+    },
+    {
+     "topic": "エゴグラムと自我状態",
+     "note": "エゴグラムは、交流分析でいう自我状態（CP・NP・A・FC・AC）の強さをグラフにしたものです。妥当性は高くないという指摘もあります。",
+     "reference": "Wikipedia「エゴグラム」https://ja.wikipedia.org/wiki/エゴグラム"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-pm/",
+     "title": "第55回 午後問題81〜85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=581",
+     "title": "第55回作業療法士国家試験 午後81",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P55P081.html",
+     "title": "第55回理学療法士国家試験 午後81",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nsgk.co.jp/uk",
+     "title": "内田クレペリン検査（日本・精神技術研究所）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/内田クレペリン検査",
+     "title": "内田クレペリン検査（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/心理検査",
+     "title": "心理検査（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/文章完成法テスト",
+     "title": "文章完成法テスト（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ロールシャッハ・テスト",
+     "title": "ロールシャッハ・テスト（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/エゴグラム",
+     "title": "エゴグラム（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.bandc.2009.03.005",
+     "title": "The Wisconsin Card Sorting Test: a critical update. Brain Cogn 2009（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/1097-4679(197610)32:4<885::aid-jclp2270320434>3.0.co;2-r",
+     "title": "Aggressive behavior and the Rosenzweig Picture-Frustration Study 1976（PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "内田・クレペリンは計算の検査に見えますが、計算力だけでなく性格・行動面の特徴もみます。",
+   "memory_tip": "やり方で分けると整理しやすい。あいまいな刺激に自由に答える＝投影法、作業をさせる＝作業検査法。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "整形外科学／切断・幻肢"
+   ],
+   "stem": "切断後の幻肢で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "幼児の切断では強く現れる。",
+    "四肢末梢部ほど明確に感じる。",
+    "いったん出現した幻肢は消失しない。",
+    "術直後義肢装着法には予防効果がある。",
+    "上肢切断よりも下肢切断で強く現れる。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4です。幻肢は、手や足先のような末梢の部分ほどはっきり感じやすい現象です。術直後義肢装着法のように手術後早くから断端を管理して義肢を使うことは、予防に役立つとされています。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "幼い時期の切断で強く現れるわけではありません。子どもでも幻肢を感じることはありますが、10歳未満の切断では早く消えるとする教科書があり、幻肢痛も年齢が低いほど起こりにくいとされます。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "幻肢の感覚は、手や足といった最も末梢の部分に感じるのが一般的です。切断後の経過を追った研究でも、半年のうちに末梢中心の感覚へ変わっていました。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "出現した幻肢は、そのまま変わらず残るとは限りません。感じる頻度や時間は減っていき、短く縮んだり消えたりすることもあります。ただし、完全に消えるのはまれとする資料もあります。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "手術直後から断端を管理して義肢を使う方法は、幻肢の予防に役立つとされます。早期の断端の圧迫は幻肢の不快感を減らすこと、義肢をよく使うことは幻肢痛への対応に役立つことが教科書に書かれています。予防効果の大きさを示す質の高い研究は、今回は確認していません。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下肢切断のほうが幻肢が強く現れるとはいえません。幻肢の感覚の頻度は上肢と下肢で差がなかったという研究があり、上肢切断のほうが多いと説明する資料もあります。一方、幻肢「痛」は下肢切断で多いという研究もあるので、感覚と痛みは分けて考えます。"
+     }
+    ],
+    "key_points": [
+     "幻肢は、失った手足がまだあるように感じる現象。手や足などの末梢ほど感じやすい。",
+     "時間とともに頻度が減ったり、断端のほうへ縮んで感じられたり（テレスコーピング）する。",
+     "幼い時期の切断では、長く強く残る現象とはされない。",
+     "幻肢（感覚）と幻肢痛（痛み）は区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "テレスコーピング",
+     "note": "幻肢が時間とともに短くなり、手や足の部分が断端へ近づくように感じられる現象です。すべての人に起こるわけではありません。研究をまとめたレビューでは、幻肢の感覚に比べて頻度は低いと報告されています。",
+     "reference": "Atlas of Limb Prosthetics 第27章 http://www.oandplibrary.org/alp/chap27-01.asp ／ Stankevicius et al. Eur J Pain 2021 https://doi.org/10.1002/ejp.1657（要約のみ確認）"
+    },
+    {
+     "topic": "幻肢痛と切断部位",
+     "note": "切断者536人の調査では、幻肢痛の割合は下肢切断80%、上肢切断41%でした。この研究では、両側の切断と下肢の切断が幻肢痛の主な危険因子とされています。対象や調べ方で数字は大きく変わります。",
+     "reference": "Dijkstra et al. J Pain Symptom Manage 2002 https://doi.org/10.1016/s0885-3924(02)00538-9（要約のみ確認）"
+    },
+    {
+     "topic": "子どもの幻肢",
+     "note": "8〜18歳の四肢欠損・切断児の調査では、幻肢の感覚があると答えた割合は、先天性の欠損で7.4%、手術や外傷による切断で69.7%でした。子どもには起こらない、という意味ではありません。",
+     "reference": "Wilkins et al. Pain 1998 https://doi.org/10.1016/S0304-3959(98)00109-2（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 解説 午後81〜85",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.oandplibrary.org/alp/chap27-01.asp",
+     "title": "Atlas of Limb Prosthetics Chapter 27: Management of Pain in the Amputee",
+     "kind": "教科書"
+    },
+    {
+     "url": "http://www.oandplibrary.org/alp/chap23-01.asp",
+     "title": "Atlas of Limb Prosthetics Chapter 23: Physical Therapy Management of Adult Lower-Limb Amputees",
+     "kind": "教科書"
+    },
+    {
+     "url": "http://www.oandplibrary.org/alp/chap32-01.asp",
+     "title": "Atlas of Limb Prosthetics Chapter 32: Acquired Amputations in Children",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E5%B9%BB%E8%82%A2%E7%97%9B",
+     "title": "幻肢痛（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1600-0404.1984.tb00845.x",
+     "title": "Jensen et al. Non-painful phantom limb phenomena in amputees（Acta Neurol Scand 1984、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17457707/",
+     "title": "Uğur et al. 上肢と下肢の切断における幻肢痛・幻肢感覚の比較（Agri 2007、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0885-3924(02)00538-9",
+     "title": "Dijkstra et al. Phantom pain and risk factors（J Pain Symptom Manage 2002、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0304-3959(98)00109-2",
+     "title": "Wilkins et al. Phantom limb sensations and pain in child and adolescent amputees（Pain 1998、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/ejp.1657",
+     "title": "Stankevicius et al. Prevalence and incidence of phantom limb phenomena（Eur J Pain 2021、要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "幻肢と幻肢痛を混同すると、選択肢5で迷います。この問題で聞かれているのは幻肢です。研究によって数字が違う部分なので、確かな2と4を先に選びます。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "神経内科学／脊髄損傷・Brown-Séquard症候群",
+    "神経解剖学／脊髄の伝導路"
+   ],
+   "stem": "Brown-Séquard症候群で損傷髄節よりも下位の反対側に現れる症状はどれか。2つ選べ。",
+   "choices": [
+    "運動麻痺",
+    "触覚障害",
+    "痛覚障害",
+    "温度覚障害",
+    "深部覚障害"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4です。Brown-Séquard症候群は脊髄の片側の損傷で起こります。痛覚と温度覚の経路は脊髄の中で反対側へ渡るため、損傷より下の反対側でこの2つが障害されます。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動の主な経路（外側皮質脊髄路）は延髄で交叉してから脊髄を下ります。そのため、運動麻痺は損傷と同じ側に出ます。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "触覚は2つの経路で伝わります。細かい触覚は同じ側の後索を、粗い触覚は反対側へ渡る前脊髄視床路を通ります。資料により「同側の触覚低下」「反対側の粗い触覚の低下」と表現が分かれ、片側の損傷では目立ちにくいので、反対側の代表的な症状には数えません。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "痛覚は外側脊髄視床路を通ります。この経路は脊髄の中で交叉するため、損傷より下の反対側で痛覚が障害されます。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "温度覚も痛覚と同じ経路を通るため、損傷より下の反対側で障害されます。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "深部覚（位置覚・振動覚）は後索を通り、脊髄の中では交叉せずに上ります。そのため、損傷と同じ側で障害されます。"
+     }
+    ],
+    "key_points": [
+     "同じ側：運動麻痺、深部覚（位置覚・振動覚）の障害。",
+     "反対側：痛覚・温度覚の障害。損傷高位の2〜3髄節下から現れるとされる。",
+     "どこで交叉する経路かを考えると、左右が判断できる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Brown-Séquard症候群の原因と経過",
+     "note": "不全型の脊髄損傷の一つで、刺し傷などの貫通性の外傷でもみられます。外傷によるものは、脊髄損傷の中では回復がよい型とされています。",
+     "reference": "Surg Neurol Int 2022（症例報告と文献レビュー） https://pmc.ncbi.nlm.nih.gov/articles/PMC9699854/"
+    },
+    {
+     "topic": "脊髄の主な伝導路",
+     "note": "外側皮質脊髄路（手足の随意運動）と後索（細かい触覚・位置覚・振動覚）は、脊髄の中では交叉しません。脊髄視床路（痛覚・温度覚・粗い触覚）は脊髄の中で交叉します。",
+     "reference": "Brown-Séquard syndrome（Wikipedia英語版） https://en.wikipedia.org/wiki/Brown-S%C3%A9quard_syndrome"
+    },
+    {
+     "topic": "損傷した高さの症状",
+     "note": "温痛覚の障害は、損傷した髄節のすぐ下ではなく、少し下の髄節から始まるとされます。交叉する線維が数髄節かけて反対側へ移るためと理解すると覚えやすいです。",
+     "reference": "Surg Neurol Int 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC9699854/ ／ Brown-Séquard syndrome（Wikipedia英語版） https://en.wikipedia.org/wiki/Brown-S%C3%A9quard_syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 解説 午後81〜85",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699854/",
+     "title": "Brown-Sequard syndrome associated with a spinal cord injury caused by a retained screwdriver（Surg Neurol Int 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brown-S%C3%A9quard_syndrome",
+     "title": "Brown-Séquard syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「感覚障害はすべて反対側」と覚えると、深部覚を選んでしまいます。反対側で確実に選ぶのは痛覚と温度覚です。",
+   "memory_tip": "脊髄の中で反対側へ渡る「温度と痛み」だけが反対側、と交叉の場所で整理します。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "リハビリテーション医学／脊髄損傷の神経因性膀胱"
+   ],
+   "stem": "脊髄損傷で正しいのはどれか。",
+   "choices": [
+    "受傷直後は尿失禁状態となる。",
+    "排尿筋括約筋協調不全は生じない。",
+    "残尿が150 mLでは導尿は不要である。",
+    "核・核下型神経因性膀胱であれば尿道カテーテル長期留置を行う。",
+    "核上型神経因性膀胱であればトリガーポイントの叩打による反射性排尿を試みる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5です。核上型（仙髄の排尿中枢より上の損傷）では排尿の反射が残るため、下腹部（恥骨の上）を叩く刺激で排尿筋の収縮を引き出せることがあります。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "受傷直後の脊髄ショック期は反射が消え、尿が出せない尿閉になります。この時期は導尿などで膀胱を空にします。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "仙髄より上の損傷では、排尿筋が収縮するときに尿道括約筋がゆるまない排尿筋括約筋協調不全が起こります。膀胱の圧が高くなり、残尿も増えます。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "バランスのとれた膀胱の目安として、残尿100mL未満が使われます。150mLはこれを超えるので、「導尿は不要」とはいえません。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "核・核下型は排尿筋の収縮が弱い膀胱で、基本は清潔間欠導尿です。尿道カテーテルの長期留置は尿路感染などの問題が起こりやすい方法です。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "核上型では、恥骨の上を叩いて排尿筋の収縮を誘う反射性排尿が使われます。出しきれない場合は間欠導尿を併用します。"
+     }
+    ],
+    "key_points": [
+     "脊髄ショック期は尿閉。",
+     "核上型：排尿筋過活動と排尿筋括約筋協調不全。叩打による反射性排尿を使うことがある。",
+     "核・核下型：排尿筋の収縮が弱い。基本は清潔間欠導尿。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "膀胱管理の方法",
+     "note": "主な方法は、反射性排尿、清潔間欠導尿、留置カテーテル（尿道・膀胱瘻）です。間欠導尿は、膀胱内の圧が低く保たれ、十分な容量がある場合に望ましい方法とされます。",
+     "reference": "Long-Term Surveillance and Management of Urological Complications in Chronic Spinal Cord-Injured Patients（J Clin Med 2022） https://pmc.ncbi.nlm.nih.gov/articles/PMC9785560/"
+    },
+    {
+     "topic": "膀胱尿管逆流",
+     "note": "膀胱の圧が高い状態が続くと、尿が尿管や腎臓へ逆流することがあります。仙髄より上の損傷では、排尿筋過活動と協調不全のために起こりやすく、腎機能を守る観点で重要です。",
+     "reference": "J Clin Med 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC9785560/"
+    },
+    {
+     "topic": "間欠導尿の位置づけ",
+     "note": "清潔間欠導尿は、排尿筋が収縮しない、または弱い膀胱の人にとって欠かせない方法とされます。過活動膀胱で括約筋との協調不全があり、残尿が多い場合にも使われます。",
+     "reference": "Di Benedetto. Eur J Phys Rehabil Med 2011 https://pubmed.ncbi.nlm.nih.gov/22222962/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-pm/",
+     "title": "第55回理学療法士国家試験 解説 午後81〜85",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9785560/",
+     "title": "Long-Term Surveillance and Management of Urological Complications in Chronic Spinal Cord-Injured Patients（J Clin Med 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22222962/",
+     "title": "Clean intermittent self-catheterization in neuro-urology（Eur J Phys Rehabil Med 2011、要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "反射性排尿は、膀胱の圧が高くなりやすい方法でもあります。「叩けば安全に出せる」という意味ではなく、残尿や腎臓の状態の確認が必要です。",
+   "memory_tip": "反射の回路が残る核上型は「叩いて出す」、回路が壊れる核・核下型は「導尿で出す」と整理します。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "臨床医学／画像診断（MRI拡散強調像）",
+    "神経内科学／脳梗塞の画像診断"
+   ],
+   "stem": "診断においてMRI拡散強調像が最も有用なのはどれか。",
+   "choices": [
+    "頭蓋底骨折",
+    "脳室内出血",
+    "脳梗塞急性期",
+    "脳出血急性期",
+    "くも膜下出血急性期"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の脳梗塞急性期。拡散強調像（DWI）は水分子の動き（拡散）が低下した部分を写す撮り方で、CTでは変化がはっきりしない発症早期の脳梗塞をとらえやすい。骨折や急性期の頭蓋内出血では、まずCTが使われる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頭蓋底骨折のような骨折の診断にはCTを使う。頭蓋底の骨折が疑われるときは、薄い断面のCTを撮る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脳室内出血は頭蓋内の出血の一つで、急性期の出血はCTで調べるのが基本。DWIが最も役立つ場面ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "発症後数時間はCTの所見が乏しいことがある。DWIは早い時期の脳虚血を見つける感度が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳出血はCTまたはMRIですぐに調べる。急性期の頭蓋内出血を見つける力はCTとMRIで同程度との報告があり、DWIが特に勝る場面ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "くも膜下出血は発症早期の単純CTの感度が非常に高い。MRIの感度も同程度とされるが、すぐに撮れないことが多い。"
+     }
+    ],
+    "key_points": [
+     "急性期の脳梗塞の早期発見には、MRIの拡散強調像（DWI）が役立つ。",
+     "急性期の頭蓋内出血と頭蓋骨の骨折は、まずCTと覚える。",
+     "DWIの前に、あるいは並行して、CTやMRIで出血などがないかを確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳梗塞のCT所見の時間経過",
+     "note": "CTでは、発症後の数時間は大きな梗塞でも所見が乏しいことがある。早期には皮質と白質の境界の消失や、中大脳動脈が白く写る所見がみられることがある。中等度以上の梗塞は6〜12時間以内に低吸収域になるが、小さな梗塞はMRIでしか見えないことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「虚血性脳卒中」 https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%99%9A%E8%A1%80%E6%80%A7%E8%84%B3%E5%8D%92%E4%B8%AD"
+    },
+    {
+     "topic": "MRIとCTの比較研究",
+     "note": "急性脳卒中が疑われた356人の前向き研究では、急性の虚血性脳卒中が見つかった割合はMRIが46%、CTが10%だった。急性の頭蓋内出血の検出は両者で同程度だった。",
+     "reference": "Chalela JA et al. Lancet 2007 https://pubmed.ncbi.nlm.nih.gov/17258669/ （要約のみ確認）"
+    },
+    {
+     "topic": "頭蓋底骨折を疑う所見",
+     "note": "鼻や耳からの髄液の漏れ、鼓室内の血液、耳の後ろの皮下出血（バトル徴候）、目の周りの皮下出血などがある。",
+     "reference": "MSD Manual Professional Edition, Traumatic Brain Injury https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-09seitou.pdf",
+     "title": "第55回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-pm/",
+     "title": "第55回国家試験 解説【午後問題81～85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=55&question_id=585",
+     "title": "第55回作業療法士国家試験 午後85（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%99%9A%E8%A1%80%E6%80%A7%E8%84%B3%E5%8D%92%E4%B8%AD",
+     "title": "虚血性脳卒中（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah",
+     "title": "Subarachnoid Hemorrhage（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/intracerebral-hemorrhage",
+     "title": "Intracerebral Hemorrhage（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+     "title": "Traumatic Brain Injury（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17258669/",
+     "title": "MRI and CT in emergency assessment of suspected acute stroke（Chalela, Lancet 2007）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「MRIは何でもCTより優れる」と考えると迷う。出血や骨折ではCTが速くて確実。「拡散強調像」とあれば急性期の脳梗塞と結びつける。",
+   "memory_tip": "早期の梗塞はDWI、出血と骨はCT。"
+  }
+ ]
+}

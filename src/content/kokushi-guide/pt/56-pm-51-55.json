@@ -1,0 +1,597 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／脳血管（椎骨脳底動脈系）",
+    "神経系／Willis動脈輪"
+   ],
+   "stem": "脳底動脈から直接分岐する血管はどれか。2つ選べ。",
+   "choices": [
+    "前大脳動脈",
+    "中大脳動脈",
+    "後交通動脈",
+    "上小脳動脈",
+    "前下小脳動脈"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "脳底動脈から直接出る枝は、橋を取り巻く橋枝、前下小脳動脈、上小脳動脈、そして終枝の後大脳動脈。選択肢のうち該当するのは上小脳動脈と前下小脳動脈なので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前大脳動脈は内頸動脈の終枝の1つ。内頸動脈系（前方循環）の血管で、脳底動脈の枝ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中大脳動脈も内頸動脈の終枝。大脳半球の外側面の広い範囲に血液を送るが、脳底動脈とは別の系統である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "後交通動脈は、内頸動脈の終末の少し手前から出て、後大脳動脈とつながる。前方循環と後方循環を結ぶ橋渡しの血管で、脳底動脈の枝ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "上小脳動脈は、脳底動脈の終わり近く（後大脳動脈に分かれる手前）から直接出て、小脳の上面などに血液を送る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "前下小脳動脈は、延髄と橋の境目あたりで脳底動脈から直接出る。小脳の前下面や橋の外側部などに血液を送る。"
+     }
+    ],
+    "key_points": [
+     "脳底動脈の枝：前下小脳動脈・橋枝（・迷路動脈）・上小脳動脈、終枝は左右の後大脳動脈。",
+     "後下小脳動脈（PICA）は脳底動脈ではなく、椎骨動脈の枝。",
+     "前大脳動脈・中大脳動脈・後交通動脈は内頸動脈系。",
+     "動脈の名前だけでなく「どの親血管から出るか」で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳底動脈とその枝（後方循環）",
+     "note": "左右の椎骨動脈が合流して脳底動脈になり、橋の前面を上行する。尾側から頭側へ、前下小脳動脈、橋枝（細い枝が多数）、上小脳動脈の順に枝を出し、終わりで左右の後大脳動脈に分かれる。迷路動脈（内耳動脈）は前下小脳動脈から出ることが多いが、脳底動脈から直接出る人もいる。",
+     "reference": "Wikipedia “Basilar artery”（要約のみ確認）https://en.wikipedia.org/wiki/Basilar_artery、Kenhub “Basilar artery”（要約のみ確認）https://www.kenhub.com/en/library/anatomy/basilar-artery"
+    },
+    {
+     "topic": "Willis動脈輪と前方循環・後方循環",
+     "note": "Willis動脈輪は、前交通動脈・前大脳動脈・内頸動脈の先端・後交通動脈・後大脳動脈でできる輪。前大脳動脈と中大脳動脈は内頸動脈の終枝で、後交通動脈は内頸動脈の終末の手前から出て後大脳動脈につながる。これで前方（内頸動脈系）と後方（椎骨脳底動脈系）の血流が連絡する。",
+     "reference": "Wikipedia “Circle of Willis”（要約のみ確認）https://en.wikipedia.org/wiki/Circle_of_Willis"
+    },
+    {
+     "topic": "小脳動脈の親血管と血液を送る範囲",
+     "note": "後下小脳動脈は椎骨動脈の最大の枝。前下小脳動脈は、延髄と橋の境目で脳底動脈から出て、小脳の前下部、小脳片葉、中小脳脚、橋の下外側に血液を送る。上小脳動脈は脳底動脈の終わり近くで出て、小脳上面、橋、上髄帆などに血液を送る。上小脳動脈は動眼神経をはさんで後大脳動脈と隣り合う。",
+     "reference": "Wikipedia “Posterior inferior cerebellar artery”（要約のみ確認）https://en.wikipedia.org/wiki/Posterior_inferior_cerebellar_artery、同 “Anterior inferior cerebellar artery” https://en.wikipedia.org/wiki/Anterior_inferior_cerebellar_artery、同 “Superior cerebellar artery” https://en.wikipedia.org/wiki/Superior_cerebellar_artery、Kenhub “Basilar artery”（要約のみ確認）https://www.kenhub.com/en/library/anatomy/basilar-artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot51-55national-expmanation-pm/",
+     "title": "第56回 理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B0051",
+     "title": "第56回PT国試 午後第051問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basilar_artery",
+     "title": "Basilar artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Circle_of_Willis",
+     "title": "Circle of Willis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_inferior_cerebellar_artery",
+     "title": "Posterior inferior cerebellar artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_inferior_cerebellar_artery",
+     "title": "Anterior inferior cerebellar artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_cerebellar_artery",
+     "title": "Superior cerebellar artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/basilar-artery",
+     "title": "Basilar artery（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "小脳に行く動脈は3本（後下・前下・上）あるが、PICAだけは椎骨動脈から出る。「小脳動脈＝全部脳底動脈」と覚えると、後下小脳動脈が出たときに迷う。後交通動脈も名前に「後」が付くので脳底系と混同しやすいが、内頸動脈の枝である。",
+   "memory_tip": "小脳への3本は、下から順に「後下（椎骨動脈）→前下→上（この2本が脳底動脈）」と並べて、脳底動脈の側は前下と上、と整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／髄膜・脳室",
+    "神経系／硬膜と静脈洞"
+   ],
+   "stem": "脳構造について正しいのはどれか。",
+   "choices": [
+    "小脳テントは脳底槽にある。",
+    "脳静脈洞は硬膜下腔の中を通る。",
+    "大脳鎌はSylvius裂内に位置する。",
+    "くも膜と軟膜の間がくも膜下腔である。",
+    "透明中隔は第三脳室と第四脳室の間にある。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "髄膜は外側から硬膜・くも膜・軟膜の3層で、くも膜と軟膜の間の空間がくも膜下腔（脳脊髄液で満たされる）。正答は4。ほかの選択肢は、構造の位置を取り違えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小脳テントは、大脳と小脳の間に張る硬膜のひだ。脳底槽はくも膜下腔が広がった部分で、硬膜の構造ではないので、「テントが脳底槽にある」とは言えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脳静脈洞（硬膜静脈洞）は、硬膜の2層（骨膜層と髄膜層）が分かれてできた腔の中を通る。硬膜下腔を通るのは、脳表の静脈を静脈洞へつなぐ架橋静脈のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大脳鎌は、左右の大脳半球の間にある大脳縦裂に入り込む硬膜のひだ。Sylvius裂（外側溝）は、前頭葉・頭頂葉と側頭葉を分ける別の溝。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "髄膜の3層のうち、中間のくも膜と一番内側の軟膜の間がくも膜下腔で、脳脊髄液が流れ、大きな脳血管も通る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "透明中隔は、左右の側脳室（前角）の間を仕切る薄い膜。第三脳室と第四脳室の間は、中脳水道でつながっている。"
+     }
+    ],
+    "key_points": [
+     "髄膜は外から硬膜→くも膜→軟膜。くも膜と軟膜の間がくも膜下腔（脳脊髄液がある）。",
+     "硬膜静脈洞は硬膜の2層の間。硬膜下腔は通常は「ないに等しい」すき間で、架橋静脈が通る。",
+     "大脳鎌は大脳縦裂、小脳テントは大脳と小脳の間。",
+     "透明中隔は左右の側脳室の間、第三脳室と第四脳室は中脳水道でつながる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "髄膜と腔（くも膜下腔・硬膜下腔）",
+     "note": "くも膜下腔には脳脊髄液が満ち、脳の主な動脈・静脈が通り、ところどころ広がって脳槽をつくる。硬膜下腔は、ふだんは硬膜とくも膜がくっついていて実質的にない「潜在的な腔」で、外傷などで架橋静脈が切れると血液がたまり、硬膜下血腫になる。",
+     "reference": "Wikipedia “Meninges”（要約のみ確認）https://en.wikipedia.org/wiki/Meninges、Kenhub “Meninges”（要約のみ確認）https://www.kenhub.com/en/library/anatomy/meninges、Wikipedia “Subarachnoid cisterns”（要約のみ確認）https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+    },
+    {
+     "topic": "硬膜のひだ（大脳鎌・小脳テント）と硬膜静脈洞",
+     "note": "大脳鎌は左右の大脳半球の間（大脳縦裂）にあり、上・下矢状静脈洞を含む。小脳テントは大脳と小脳を分け、頭蓋内をテント上とテント下に分ける。横静脈洞・直静脈洞・上錐体静脈洞を含む。硬膜静脈洞は、硬膜の骨膜層と髄膜層の間にあり、最終的に主に内頸静脈へ血液を流す。",
+     "reference": "Kenhub “Meninges”（要約のみ確認）https://www.kenhub.com/en/library/anatomy/meninges、Wikipedia “Dural venous sinuses”（要約のみ確認）https://en.wikipedia.org/wiki/Dural_venous_sinuses、同 “Falx cerebri” https://en.wikipedia.org/wiki/Falx_cerebri、同 “Tentorium cerebelli” https://en.wikipedia.org/wiki/Tentorium_cerebelli"
+    },
+    {
+     "topic": "脳室と透明中隔、外側溝",
+     "note": "透明中隔は、正中にある薄い三角形の二重の膜で、左右の側脳室の前角を隔てる。中脳水道は、中脳を通る細い管で、第三脳室と第四脳室をつなぐ。外側溝（Sylvius裂）は、前頭葉・頭頂葉と側頭葉を分ける深い溝で、大脳鎌が入る大脳縦裂とは別の場所。",
+     "reference": "Wikipedia “Septum pellucidum”（要約のみ確認）https://en.wikipedia.org/wiki/Septum_pellucidum、同 “Cerebral aqueduct” https://en.wikipedia.org/wiki/Cerebral_aqueduct、同 “Lateral sulcus” https://en.wikipedia.org/wiki/Lateral_sulcus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot51-55national-expmanation-pm/",
+     "title": "第56回 理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B0052",
+     "title": "第56回PT国試 午後第052問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Meninges",
+     "title": "Meninges（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/meninges",
+     "title": "Meninges（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dural_venous_sinuses",
+     "title": "Dural venous sinuses（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Septum_pellucidum",
+     "title": "Septum pellucidum（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cerebral_aqueduct",
+     "title": "Cerebral aqueduct（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_sulcus",
+     "title": "Lateral sulcus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subarachnoid_cisterns",
+     "title": "Subarachnoid cisterns（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜腔」「〜槽」「〜洞」が似ていて混ざりやすい。硬膜の層の間（静脈洞）、硬膜とくも膜の間（硬膜下腔）、くも膜と軟膜の間（くも膜下腔・脳槽）、と「どの層の間か」で整理する。",
+   "memory_tip": "外から「硬・く・軟」の順に3層、層の間にある腔は「層の名前を並べて読む」（くも膜と軟膜の間＝くも膜下腔）。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／骨の構造",
+    "組織学／骨と軟骨の基質"
+   ],
+   "stem": "骨について正しいのはどれか。",
+   "choices": [
+    "皮質骨は骨梁から形成される。",
+    "幼児期の骨髄は黄色骨髄である。",
+    "海綿骨の表面は骨膜で覆われている。",
+    "皮質骨にはHavers（ハバース）管が存在する。",
+    "骨は軟骨よりもプロテオグリカンを豊富に含む。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "皮質骨（緻密骨）は、Havers管を中心に骨層板が同心円状に重なった骨単位（オステオン）が集まってできている。Havers管には血管が通る。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨梁（網目状の骨の柱）でできているのは海綿骨。皮質骨は、骨単位（オステオン）が密に集まった構造である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "幼児期の骨髄は、造血が盛んな赤色骨髄。成長とともに、長骨の骨幹部などから脂肪の多い黄色骨髄に置き換わっていく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨膜は、骨の外表面（関節軟骨で覆われる部分を除く）を覆う膜。海綿骨の骨梁の表面を覆い、骨髄腔に面するのは骨内膜である。資料により「海綿骨の外側は皮質骨で、さらにその外側に骨膜がある」「骨梁の表面は骨内膜」と説明のしかたは違うが、どちらも「海綿骨の表面が骨膜で覆われる」ではない点で同じ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "皮質骨にはHavers管があり、骨の長軸に沿って走る。横方向のVolkmann管でつながり、血管の通り道になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "プロテオグリカンが多いのは軟骨のほう。軟骨の基質はⅡ型コラーゲンとプロテオグリカン（水分を保つ）、骨の基質は主にⅠ型コラーゲンとハイドロキシアパタイト。骨にもプロテオグリカンは少量含まれるが、軟骨より豊富ではない。"
+     }
+    ],
+    "key_points": [
+     "皮質骨＝オステオン（Havers管＋骨層板）。海綿骨＝骨梁（網目）。",
+     "Havers管は縦（長軸方向）、Volkmann管は横（斜め）につなぐ。",
+     "幼児の骨髄は赤色（造血）。年齢とともに黄色（脂肪）が増える。",
+     "プロテオグリカンが豊富なのは軟骨。骨の基質の主役はⅠ型コラーゲンとハイドロキシアパタイト。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮質骨と海綿骨の違い",
+     "note": "皮質骨（緻密骨）は成人の骨量の約8割を占め、密で、オステオンを含む。海綿骨（骨梁骨）は、棒状・板状の骨梁が網目をつくる軽い骨で、容積あたりの表面積が大きい。海綿骨にはオステオンがない。皮質骨は外側を骨膜、内側（骨髄腔側）を骨内膜が覆う。",
+     "reference": "Wikipedia “Bone”（要約のみ確認）https://en.wikipedia.org/wiki/Bone、同 “Osteon”（要約のみ確認）https://en.wikipedia.org/wiki/Osteon"
+    },
+    {
+     "topic": "赤色骨髄と黄色骨髄",
+     "note": "赤色骨髄は造血が盛んで、黄色骨髄は脂肪が主体。新生児ではすべて赤色骨髄で、成長に伴い次第に黄色骨髄に変わる。成人の赤色骨髄は、骨盤・胸骨・頭蓋・肋骨・脊椎・肩甲骨など体の中心部と、大腿骨・上腕骨の端に多い。慢性の低酸素などでは、黄色骨髄が赤色に戻ることもある。",
+     "reference": "Wikipedia “Bone marrow”（要約のみ確認）https://en.wikipedia.org/wiki/Bone_marrow"
+    },
+    {
+     "topic": "骨と軟骨の基質の違い",
+     "note": "硝子軟骨は主にⅡ型コラーゲンとプロテオグリカンでできていて、プロテオグリカン（主にアグリカン）が水を保って圧縮に耐える。血管がなく、栄養は拡散で届く。骨の有機基質はⅠ型コラーゲンが90〜95%を占め、残りの基質にプロテオグリカンなどを含む。ハイドロキシアパタイトが骨の圧縮強度を支える。",
+     "reference": "Wikipedia “Articular cartilage”（要約のみ確認）https://en.wikipedia.org/wiki/Articular_cartilage、同 “Proteoglycan”（要約のみ確認）https://en.wikipedia.org/wiki/Proteoglycan、同 “Bone”（要約のみ確認）https://en.wikipedia.org/wiki/Bone"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot51-55national-expmanation-pm/",
+     "title": "第56回 理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B0053",
+     "title": "第56回PT国試 午後第053問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone",
+     "title": "Bone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Osteon",
+     "title": "Osteon（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_marrow",
+     "title": "Bone marrow（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Articular_cartilage",
+     "title": "Articular cartilage（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Proteoglycan",
+     "title": "Proteoglycan（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨梁＝皮質骨」と思い込みやすいが、骨梁は海綿骨の構造。また「骨膜」と「骨内膜」を入れ替えた誤りは出やすい。骨膜は外、骨内膜は内（骨髄腔側・骨梁表面）。",
+   "memory_tip": "「皮質はHavers（ハバース）、海綿は骨梁」と2つをセットにし、骨膜は外、骨内膜は内、と位置で整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／肩関節の筋",
+    "運動学／腱板（ローテーターカフ）"
+   ],
+   "stem": "腱板を構成する筋はどれか。",
+   "choices": [
+    "肩甲下筋",
+    "三角筋",
+    "上腕筋",
+    "僧帽筋",
+    "大円筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "腱板（回旋筋腱板）は、棘上筋・棘下筋・小円筋・肩甲下筋の4つの腱の集まり。選択肢のうち、腱板を構成するのは肩甲下筋だけなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肩甲下筋は、肩甲骨の前面（肩甲下窩）から起こり、上腕骨の小結節に付く。上腕骨頭の前方を覆い、内旋に働く。腱板を構成する4筋の1つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三角筋は腱板の外側を覆う浅い筋。鎖骨・肩峰・肩甲棘から起こり、上腕骨の三角筋粗面に付いて、主に肩関節の外転に働く。腱板には含まれない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕筋は肩関節をまたがない筋で、上腕骨前面から尺骨粗面へ付き、肘の屈曲に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "僧帽筋は後頭骨・項靱帯・胸椎棘突起から起こり、鎖骨・肩峰・肩甲棘に付く。上腕骨には付かず、肩甲骨を動かす筋。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大円筋は肩甲骨の下角付近から起こり、上腕骨の小結節稜に付く。内転・内旋・伸展に働く。名前が似た小円筋は腱板だが、大円筋は腱板に入らない。"
+     }
+    ],
+    "key_points": [
+     "腱板＝棘上筋・棘下筋・小円筋・肩甲下筋の4筋（頭文字でSITS）。",
+     "大円筋は腱板ではない。小円筋は腱板。",
+     "三角筋・僧帽筋は腱板の外側や別の部位にあり、腱板に含まれない。",
+     "腱板は上腕骨頭を肩甲骨の関節窩へ引きつけて、肩関節を安定させる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腱板の4筋と、そうでない肩の筋",
+     "note": "肩甲上腕筋のうち、腱板をつくるのは棘上筋・棘下筋・小円筋・肩甲下筋の4筋。三角筋と大円筋は同じく肩に付く筋だが、腱板には入らない。腱板の4筋はいずれも肩甲骨から起こり、上腕骨頭を包むように付くので、頭を関節窩へ引きつけ、関節を安定させる。",
+     "reference": "Wikipedia “Rotator cuff”（要約のみ確認）https://en.wikipedia.org/wiki/Rotator_cuff"
+    },
+    {
+     "topic": "腱板断裂",
+     "note": "日本整形外科学会の一般向けの説明では、腱板断裂の背景に、腱板が肩峰と上腕骨頭にはさまれる解剖学的な位置関係と、腱板の老化があるとされる。診察では棘下筋の萎縮の有無を調べ、あれば腱板断裂を疑う。（一般向けの説明なので、国試では機序・症状の基本を押さえる。）",
+     "reference": "日本整形外科学会「腱板断裂」https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html（要約のみ確認）"
+    },
+    {
+     "topic": "肩甲下筋と大円筋の付着・作用",
+     "note": "肩甲下筋は肩甲下窩から小結節へ付き、内旋に働く。大円筋は肩甲骨下角付近から小結節稜へ付き、内転・内旋・伸展に働く。付着が近く、どちらも内旋に関わるため、「腱板に入るのは肩甲下筋」という違いで区別する。（付着・作用は、解説サイトの記述による。）",
+     "reference": "PTカコモン（st-toolbox）第56回午後第54問 https://st-toolbox.com/pt-kakomon/q/56-B054"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot51-55national-expmanation-pm/",
+     "title": "第56回 理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B0054",
+     "title": "第56回PT国試 午後第054問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rotator_cuff",
+     "title": "Rotator cuff（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html",
+     "title": "腱板断裂（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「円筋」の字面で、大円筋を腱板と取り違える間違いが多い。小さいほう（小円筋）が腱板、大きいほう（大円筋）は腱板ではない。",
+   "memory_tip": "4筋の頭文字（Supraspinatus・Infraspinatus・Teres minor・Subscapularis）をつないで「SITS（シッツ）」と覚える。「小円筋は腱板、大円筋は入らない」と一緒に唱える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／下腿・足部の筋",
+    "運動学／足関節周囲の腱の走行"
+   ],
+   "stem": "足関節外側面において、外果の前方を走行する筋はどれか。",
+   "choices": [
+    "後脛骨筋",
+    "短腓骨筋",
+    "長腓骨筋",
+    "第3腓骨筋",
+    "長母指屈筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "外果の前方を通る筋は、足関節の前を通る背屈筋。選択肢の中では第3腓骨筋だけが、腱を外果の前方に通す。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後脛骨筋の腱は、内果の後方を通る。足関節の底屈と内がえしに働く。外側面の筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "短腓骨筋の腱は、外果の後方を通って第5中足骨粗面（底）に付く。底屈と外がえしに働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長腓骨筋の腱も外果の後方を通る（短腓骨筋と同じ溝）。その後、足底を斜めに横切って、第1中足骨底と内側楔状骨に付く。底屈と外がえしに働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "第3腓骨筋は、長趾伸筋の外側部から分かれた筋で、腱は伸筋支帯の下を通って外果の前方を走り、第5中足骨底の背側に付く。関節軸の前を通るので、背屈と外がえしに働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長母趾屈筋の腱は、内果の後方（足根管）を通って母趾の末節骨に付く。母趾の屈曲と足関節の底屈に働く。"
+     }
+    ],
+    "key_points": [
+     "外果の前方は第3腓骨筋、外果の後方は長腓骨筋・短腓骨筋。",
+     "内果の後方を通るのは、後脛骨筋・長趾屈筋・長母趾屈筋。",
+     "腱が関節軸の前を通れば背屈、後ろを通れば底屈に働く（目安）。",
+     "第3腓骨筋は前区画の筋で、深腓骨神経が支配する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足関節周囲の腱の通り道",
+     "note": "外果の前方を通るのは第3腓骨筋（長趾伸筋と同じ伸筋支帯の下）、外果の後方を通るのは長腓骨筋・短腓骨筋。内果の後方を通るのは後脛骨筋・長趾屈筋・長母趾屈筋。腱が関節の運動軸の前にあれば背屈、後ろにあれば底屈に働く、と整理すると、位置から作用が推測できる。",
+     "reference": "PTカコモン（st-toolbox）第56回午後第55問 https://st-toolbox.com/pt-kakomon/q/56-B055、Wikipedia “Fibularis longus”（要約のみ確認）https://en.wikipedia.org/wiki/Fibularis_longus、同 “Fibularis brevis” https://en.wikipedia.org/wiki/Fibularis_brevis、同 “Tibialis posterior muscle” https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+    },
+    {
+     "topic": "第3腓骨筋の特徴",
+     "note": "腓骨前面の下部などから起こり、第5中足骨底の背側に付く。弱い背屈筋・外がえし筋で、深腓骨神経（L5・S1）が支配する。ほかの腓骨筋と違って前区画にある。人によっては欠けていて、欠如の割合は報告により大きく異なる（約5〜72%）。欠けていても、目立つ運動障害は出ないことが多い。足背屈と外がえしを抵抗に逆らって行うと、外果の前のくぼみで腱が触れる。",
+     "reference": "Wikipedia “Fibularis tertius”（要約のみ確認）https://en.wikipedia.org/wiki/Fibularis_tertius、Kenhub “Fibularis tertius muscle”（要約のみ確認）https://www.kenhub.com/en/library/anatomy/fibularis-tertius-muscle"
+    },
+    {
+     "topic": "長腓骨筋と短腓骨筋の違い",
+     "note": "長腓骨筋の腱は、外果の後方を通ってから足底を斜めに横切り、第1中足骨底と内側楔状骨に付く。短腓骨筋の腱は、同じ溝を通って第5中足骨底に付く。どちらも浅腓骨神経が支配し、底屈と外がえしに働く。長腓骨筋は足底を横切るので、横アーチを保つ働きもある。",
+     "reference": "Wikipedia “Fibularis longus”（要約のみ確認）https://en.wikipedia.org/wiki/Fibularis_longus、同 “Fibularis brevis” https://en.wikipedia.org/wiki/Fibularis_brevis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot51-55national-expmanation-pm/",
+     "title": "第56回 理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B0055",
+     "title": "第56回PT国試 午後第055問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_tertius",
+     "title": "Fibularis tertius（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/fibularis-tertius-muscle",
+     "title": "Fibularis tertius muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_brevis",
+     "title": "Fibularis brevis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
+     "title": "Flexor hallucis longus muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "名前に「腓骨筋」とつく筋は外側区画で、外果の後方を通る長・短腓骨筋と同じグループと思いがち。第3腓骨筋だけは前区画に属し、外果の前方を走る。",
+   "memory_tip": "「外果は、前＝第3、後ろ＝長・短」と、前と後ろで1つずつ決めておく。内果の後方は「後脛・長趾屈・長母趾屈」の3本。"
+  }
+ ]
+}

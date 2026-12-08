@@ -1,0 +1,603 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "臨床医学／脳波検査",
+    "生理学／睡眠と脳波"
+   ],
+   "stem": "脳波検査について誤っているのはどれか。",
+   "choices": [
+    "開眼するとα波が抑制される。",
+    "周波数はα波よりβ波の方が大きい。",
+    "ノンレム睡眠では高振幅徐波が出現する。",
+    "小児では成人に比べて背景活動の周波数が低い。",
+    "成人の安静覚醒閉眼時の背景活動はθ帯域である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "成人が目を閉じて安静に起きているときの背景活動（基礎律動）は、後頭部を中心としたα帯域（おおよそ8〜13Hz）である。θ帯域（おおよそ4〜7Hz）は、成人では眠気や浅い睡眠で目立つ波なので、5が誤りで正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。目を閉じて安静にしているときに出るα波は、目を開けて視覚の情報が入ると弱まったり消えたりする（αブロッキング、α減衰）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。α波はおおよそ8〜13Hz、β波はそれより速い14Hz前後以上で、周波数はβ波のほうが大きい。β波は目を開けているときや、考えごと・注意を向けているときに増える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。ノンレム睡眠が深くなる（N3、徐波睡眠）ほど、δ波などのゆっくりで振幅の大きい波（高振幅徐波）が増える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。背景活動の周波数は脳の成熟とともに上がる。乳幼児は遅い波が多く、成長につれて成人のα帯域に近づいていくので、小児は成人より周波数が低い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤った記述なので、これが答え。成人の安静・覚醒・閉眼時の背景活動はα帯域（後頭部優位）であり、θ帯域ではない。成人の覚醒時にθ波が目立つときは、眠気や浅い睡眠、または脳の働きの低下を考える。"
+     }
+    ],
+    "key_points": [
+     "周波数の順：δ（4Hz未満）＜θ（4〜7Hz前後）＜α（8〜13Hz前後）＜β（14Hz前後以上）。",
+     "成人の安静・覚醒・閉眼時はα波（後頭部優位）。開眼でα波は抑制される（αブロッキング）。",
+     "深いノンレム睡眠では高振幅のδ波（徐波）が増える。",
+     "小児は成人より背景活動の周波数が低く、成長とともに速くなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳波の周波数帯と出現する状態",
+     "note": "δ波は深い睡眠、θ波は眠気・浅い睡眠、α波は安静閉眼、β波は開眼・精神活動で目立つ。成人で覚醒中にδ波やθ波が多いときは、意識の低下や脳症・認知症など、脳の働きが落ちている所見としてみられることがある。帯域の境目は資料により1Hz程度の差がある。",
+     "reference": "MSD Manual Professional Edition「Electroencephalography」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography"
+    },
+    {
+     "topic": "α波とαブロッキング",
+     "note": "α波は頭頂〜後頭部で、目を閉じてリラックスしているときに出やすい。脳波を発明したBergerが、目を開けるとα波が減りβ波が増えること（αブロッキング）を記載した。注意や考えごとでもα波は減る。",
+     "reference": "Wikipedia「Alpha wave」https://en.wikipedia.org/wiki/Alpha_wave"
+    },
+    {
+     "topic": "徐波睡眠（ノンレム睡眠N3）",
+     "note": "ノンレム睡眠の最も深い段階（N3）は徐波睡眠とも呼ばれ、振幅の大きいδ波が特徴。判定では、30秒の区間のうちδ波が20%以上を占めるとN3とする。",
+     "reference": "Wikipedia「Slow-wave sleep」https://en.wikipedia.org/wiki/Slow-wave_sleep"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-examanation-am/",
+     "title": "第57回（R4）共通問題 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A076",
+     "title": "第57回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-76-80/",
+     "title": "第57回国家試験 午前76〜80 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography",
+     "title": "Electroencephalography（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Alpha_wave",
+     "title": "Alpha wave（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Slow-wave_sleep",
+     "title": "Slow-wave sleep（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉眼」と「開眼」の入れ替えに注意。α波が出やすいのは目を閉じたときで、目を開けると抑えられる。また、帯域の境目の数値は資料によって少し違う（α波を8〜12Hzとする資料も、8〜13Hzとする資料もある。θ波も4〜7Hzと4〜8Hzがある）ので、数値の細かさより「速さの順番」と「どんな状態で出るか」で覚える。",
+   "memory_tip": "遅い順に δ・θ・α・β と並べ、「深い睡眠→眠気→目を閉じて安静→目を開けて活動」と状態を一つずつ対応させる。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "薬理学／非ステロイド性抗炎症薬（NSAIDs）",
+    "薬理学／副腎皮質ステロイドの副作用"
+   ],
+   "stem": "非ステロイド性抗炎症薬の副作用として正しいのはどれか。",
+   "choices": [
+    "胃潰瘍",
+    "多幸感",
+    "低血糖",
+    "骨粗鬆症",
+    "中心性肥満"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "NSAIDsはシクロオキシゲナーゼ（COX）を抑えてプロスタグランジンを減らす。胃の粘膜を守る働きのあるプロスタグランジンも減るため、胃潰瘍などの消化性潰瘍が代表的な副作用になる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "NSAIDsは胃粘膜を守るプロスタグランジンの産生も抑えるため、胃潰瘍・消化管出血を起こしやすい。高齢者では特に危険が高い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "多幸感は副腎皮質ステロイドでみられる精神症状の一つ（ほかに不眠、抑うつ、せん妄など）。NSAIDsの代表的な副作用ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "低血糖はインスリンやスルホニル尿素薬など、血糖を下げる薬の副作用。ステロイドではむしろ高血糖（ステロイド糖尿病）になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨粗鬆症は副腎皮質ステロイドを長く使ったときの代表的な副作用（ステロイド性骨粗鬆症）。NSAIDsの代表的な副作用ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中心性肥満は満月様顔貌（ムーンフェイス）や野牛肩とともに、ステロイドの長期使用でみられる医原性クッシング症候群の所見。"
+     }
+    ],
+    "key_points": [
+     "NSAIDs：COXを阻害しプロスタグランジンを減らす → 鎮痛・解熱・抗炎症。",
+     "NSAIDsの主な副作用：消化性潰瘍（胃潰瘍）・消化管出血、腎機能障害、むくみ・血圧上昇、喘息発作の誘発など。",
+     "多幸感・高血糖・骨粗鬆症・中心性肥満は、副腎皮質ステロイドの副作用として整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NSAIDsの作用と副作用",
+     "note": "NSAIDsはCOX-1とCOX-2を抑える。COX-2を主に抑える薬（コキシブ系）は胃腸障害が比較的少ないが、腎機能障害は同じように起こりうる。65歳を超えると潰瘍・消化管出血の危険は中年の3〜4倍とされ、心筋梗塞・脳卒中・心不全のリスクにも注意が要る。",
+     "reference": "MSD Manual Professional Edition「Treatment of Pain」https://www.msdmanuals.com/professional/neurologic-disorders/pain/treatment-of-pain"
+    },
+    {
+     "topic": "副腎皮質ステロイドの主な副作用",
+     "note": "長期使用で高血糖・糖尿病、ステロイド性骨粗鬆症、医原性クッシング症候群（満月様顔貌、中心性肥満、野牛肩）、精神症状（多幸感、抑うつ、精神病症状）などが起こりうる。リハビリでは、骨粗鬆症による骨折のしやすさに気をつける。",
+     "reference": "Wikipedia「Corticosteroid」https://en.wikipedia.org/wiki/Corticosteroid"
+    },
+    {
+     "topic": "低血糖を起こす薬",
+     "note": "低血糖は、インスリンやスルホニル尿素薬など、血糖を下げる働きの強い糖尿病の薬で起こりやすい。運動療法の前後や食事の量が少ないときは、冷や汗・ふるえ・動悸などの低血糖症状に注意する。",
+     "reference": "PTカコモン 第57回午前第77問の解説 https://st-toolbox.com/pt-kakomon/q/57-A077（国試解説サイト）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-examanation-am/",
+     "title": "第57回（R4）共通問題 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A077",
+     "title": "第57回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-76-80/",
+     "title": "第57回国家試験 午前76〜80 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/treatment-of-pain",
+     "title": "Treatment of Pain（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corticosteroid",
+     "title": "Corticosteroid（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2〜5はどれもステロイドの副作用（低血糖だけは「高血糖」の入れ替え）。「抗炎症薬」という言葉だけでステロイドと混同しないこと。なお消化性潰瘍はステロイドの副作用としても教科書に挙がるが、NSAIDsのほうが代表的で、ステロイド単独での潰瘍の根拠は高用量・長期の場合以外は弱いとする資料もある。",
+   "memory_tip": "NSAIDsは「胃と腎臓」、ステロイドは「見た目（中心性肥満・満月様顔貌）・骨・血糖・こころ」と、副作用の出る場所で分けて覚える。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／記憶の分類",
+    "神経科学／記憶と脳の部位"
+   ],
+   "stem": "記憶と関係部位の組合せで正しいのはどれか。",
+   "choices": [
+    "長期記憶 視床",
+    "手続き記憶 扁桃体",
+    "プライミング 小脳",
+    "エピソード記憶 松果体",
+    "ワーキングメモリー 前頭葉"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ワーキングメモリーは、情報を短い時間保ちながら同時に操作する働きで、前頭前野（とくに外側・背外側の部分）が中心となる。ほかの組合せは、記憶の種類と主な部位が合っていないので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長期記憶のうち、出来事や知識の記憶（陳述記憶）の形成には海馬を含む内側側頭葉が中心で、固まった記憶は大脳皮質に広く保存される。視床は感覚の中継が主な働きで、長期記憶の代表的な部位としては扱わない（視床の損傷で健忘が起こることはある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自転車の乗り方のような手続き記憶には、小脳と大脳基底核が中心的に関わる。扁桃体は恐怖などの情動や、情動を伴う記憶に関わる部位。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "プライミング（前に見たものが、あとの判断を無意識に速めたり変えたりする現象）は、主に大脳皮質の働きと説明される。小脳は手続き記憶や運動学習に関わる部位。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "エピソード記憶（自分が体験した出来事の記憶）は海馬・内側側頭葉が中心。松果体はメラトニンを分泌して睡眠・概日リズムに関わる部位で、記憶の部位ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ワーキングメモリーは、計算や会話・思考のために数秒〜数十秒、情報を保ちながら操作する働き。前頭前野（外側・背外側）が中心で、頭頂葉などとのネットワークで働く。"
+     }
+    ],
+    "key_points": [
+     "ワーキングメモリー ― 前頭前野（前頭葉）。",
+     "エピソード記憶・陳述記憶の形成 ― 海馬・内側側頭葉。保存は大脳皮質。",
+     "手続き記憶 ― 小脳・大脳基底核。プライミング ― 大脳皮質。",
+     "扁桃体は情動、松果体はメラトニン（概日リズム）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エピソード記憶と健忘",
+     "note": "エピソード記憶は、いつ・どこで・何をしたかという体験の記憶で、陳述記憶に入る。中心は海馬・海馬傍回などの内側側頭葉で、視床・乳頭体などの間脳や前脳基底部、脳弓の損傷でも健忘が起こる。前頭前野の損傷では、覚え方や思い出し方の工夫が苦手になる。",
+     "reference": "脳科学辞典「エピソード記憶」https://bsd.neuroinf.jp/wiki/エピソード記憶"
+    },
+    {
+     "topic": "手続き記憶",
+     "note": "反復で身につき、意識せずに働く非陳述記憶。運動・知覚・認知の技能に分けられ、大脳基底核と小脳が中心。海馬の損傷でエピソード記憶が障害されても手続き記憶は保たれることがあり、パーキンソン病や小脳変性症では障害されることが報告されている。",
+     "reference": "脳科学辞典「手続き記憶」https://bsd.neuroinf.jp/wiki/手続き記憶"
+    },
+    {
+     "topic": "ワーキングメモリー",
+     "note": "Baddeleyらのモデルでは、中央実行系の下に音韻ループと視空間スケッチパッドがある。若い人で同時に保てるのは4つ前後とされる。前頭前野が中心だが、後頭頂皮質などとのネットワークで働き、海馬の影響は比較的小さいとされる。",
+     "reference": "脳科学辞典「作業記憶」https://bsd.neuroinf.jp/wiki/作業記憶"
+    },
+    {
+     "topic": "扁桃体と情動記憶",
+     "note": "扁桃体は大脳辺縁系にあり、情動の発現や、恐怖条件づけのような情動を伴う学習に関わる。損傷すると、恐怖の対象が変わるなどの情動の異常が起こる。",
+     "reference": "脳科学辞典「扁桃体」https://bsd.neuroinf.jp/wiki/扁桃体"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-examanation-am/",
+     "title": "第57回（R4）共通問題 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A078",
+     "title": "第57回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-76-80/",
+     "title": "第57回国家試験 午前76〜80 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/作業記憶",
+     "title": "脳科学辞典「作業記憶」（平林敏行）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/手続き記憶",
+     "title": "脳科学辞典「手続き記憶」（川﨑伊織・藤井俊勝）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/エピソード記憶",
+     "title": "脳科学辞典「エピソード記憶」（川﨑伊織・藤井俊勝）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/プライミング",
+     "title": "脳科学辞典「プライミング」（鈴木麻希・藤井俊勝）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/扁桃体",
+     "title": "脳科学辞典「扁桃体」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Pineal gland（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "視床（とくに背内側核）や乳頭体などの間脳の損傷でも健忘は起こるため、「視床は記憶と無関係」と覚えるのは行き過ぎ。この問題は「記憶の種類と、その中心となる部位」の組合せを問うており、長期記憶の中心は海馬・内側側頭葉と大脳皮質と整理する。",
+   "memory_tip": "記憶を「意識して思い出せる（陳述）＝海馬」「体が覚える（手続き）＝小脳・基底核」「作業台（ワーキングメモリー）＝前頭葉」の3つに分けて、部位を1つずつ対応させる。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "精神医学／好発年齢",
+    "人間発達学／ライフサイクル"
+   ],
+   "stem": "成人期中期に発症しやすいのはどれか。",
+   "choices": [
+    "うつ病",
+    "統合失調症",
+    "血管性認知症",
+    "社交不安障害",
+    "神経性無食欲症"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "成人期中期（中年期、おおよそ40〜65歳前後）は、役割の変化や喪失体験、体の衰えが重なりやすく、うつ病の発症が問題になる時期とされる。ほかの4つは、好発年齢が思春期〜青年期、または老年期なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "うつ病はどの年代でも起こり、若い世代でも多いが、中年期は昇進・転勤・子の独立・親の介護や死別など、ストレスや喪失が重なりやすく、発症しやすい時期とされる。選択肢の中で成人期中期に当てはまるのはうつ病だけ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "統合失調症は思春期後期〜青年期（10代後半〜30代前半）に発症が多い。男性は20代前半〜半ば、女性は20代半ば〜後半が平均的な発症年齢とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血管性認知症は脳梗塞などの脳血管障害が原因で、脳卒中が増える老年期（60〜70歳以降）に多く、男性に多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "社交不安障害（社交不安症）は小児期〜思春期の発症が多く、平均発症年齢は10〜13歳前後。25歳以降の発症はまれとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "神経性無食欲症（神経性やせ症）は思春期〜青年期の女性に多く、40歳以降の発症はまれ。"
+     }
+    ],
+    "key_points": [
+     "思春期〜青年期に多い：統合失調症、社交不安障害、神経性無食欲症。",
+     "老年期に多い：血管性認知症（脳血管障害の後）。",
+     "うつ病は全年代で起こるが、選択肢の中で成人期中期（中年期）に当てはまるのはうつ病。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "うつ病の疫学と発症のきっかけ",
+     "note": "日本では100人に約6人が生涯のうちにうつ病を経験するとされ、女性は男性の1.6倍ほど多い。つらい出来事だけでなく、結婚・就職・引っ越しなど喜ばしい出来事のあとに発症することもある。女性では妊娠・出産・更年期に関連する抑うつにも注意が要る。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「うつ病」https://kokoro.ncnp.go.jp/disease.php?@uid=9D2BdBaF8nGgVLbL"
+    },
+    {
+     "topic": "統合失調症の発症年齢",
+     "note": "生涯有病率は約0.7%で、男女差はほとんどない。男性は20代前半〜半ばの発症が多く、最大40%が20歳前に初発する。女性は20代半ば〜後半に多く、30代にもう一つの山がある。",
+     "reference": "MSD Manual Professional Edition「Schizophrenia」https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia"
+    },
+    {
+     "topic": "神経性無食欲症（神経性やせ症）",
+     "note": "発症はふつう思春期で、40歳以降はまれ。生涯有病率は女性で約1.5%、男性で約0.1%とされ、若い女性に多い。",
+     "reference": "MSD Manual Professional Edition「Anorexia Nervosa」https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/anorexia-nervosa"
+    },
+    {
+     "topic": "エリクソンの発達段階（成人期中期）",
+     "note": "エリクソンの心理社会的発達段階では、成人期中期（およそ40〜65歳）の課題は「世代性（生殖性）対 停滞」。次の世代を育てることに関わる時期とされる。年齢の区切りは資料により少し違う。",
+     "reference": "Wikipedia「Erikson's stages of psychosocial development」https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-examanation-am/",
+     "title": "第57回（R4）共通問題 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A079",
+     "title": "第57回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-76-80/",
+     "title": "第57回国家試験 午前76〜80 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/vascular-dementia",
+     "title": "Vascular Cognitive Impairment and Dementia（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Social_anxiety_disorder",
+     "title": "Social anxiety disorder（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/anorexia-nervosa",
+     "title": "Anorexia Nervosa（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=9D2BdBaF8nGgVLbL",
+     "title": "うつ病（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+     "title": "Erikson's stages of psychosocial development（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "うつ病の「典型的な発症年齢」は、10代半ば〜30代と書く資料もあり、中年期だけに多い病気ではない。この問題は、選択肢の中で成人期中期に起こりやすいものを選ぶ形なので、ほかの4つの好発年齢が成人期中期から外れていることで判断する。成人期中期の年齢の区切りも資料により違う（40〜65歳、45〜65歳など）。",
+   "memory_tip": "人生の時期ごとに並べる：思春期（神経性無食欲症・社交不安障害）→青年期（統合失調症）→中年期（うつ病）→老年期（血管性認知症）。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／リエゾン精神医学",
+    "医療コミュニケーション／ベッドサイドマナー"
+   ],
+   "stem": "リエゾン精神医学における医療スタッフのベッドサイドマナーとして適切でないのはどれか。",
+   "choices": [
+    "笑顔で接する。",
+    "座って対応する。",
+    "心配なことを聞く。",
+    "抽象的な情報を与える。",
+    "患者が誇りに思うことを称賛する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "身体の病気で入院している患者の不安を和らげるには、病状や今後の見通しを具体的で分かりやすく伝え、役に立つ情報を持ち帰ってもらうことが大切。抽象的であいまいな情報は不安を残すので、4が適切でなく正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適切な対応なので、答えではない。おだやかな笑顔は、相手との心理的な距離を縮め、話しやすい雰囲気をつくる。重い病気の患者に対しても勧められる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "適切な対応なので、答えではない。ベッドのそばに座ると、目線の高さがそろい、見下ろす形にならない。患者は時間をとってもらえたと感じやすい。座るときは患者の許可を得るとよい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "適切な対応なので、答えではない。今いちばん心配なことを尋ねて聴くことで、患者の気持ちを受け止められ、どこに支援が必要かも分かる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "適切でない対応なので、これが答え。抽象的・あいまいな情報は、先の見えない不安をかえって強める。適切なのは、具体的で分かりやすく、患者にとって役に立つ情報を伝えること。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "適切な対応なので、答えではない。病気で自信を失いやすい患者に対し、その人が誇りに思っている活動や業績を知って認めることは、自尊心を支える心理的な支援になる。"
+     }
+    ],
+    "key_points": [
+     "リエゾン精神医学：身体疾患の治療中の患者の心の問題に、身体科のスタッフと連携して関わる。",
+     "ベッドサイドマナーの例：座る、笑顔、触れる、心配を尋ねる、誇りを認める、役に立つ情報を伝える。",
+     "情報は「抽象的」ではなく「具体的・分かりやすく・役に立つ」ものを伝える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ベッドサイドマナーの12の提案（Yager）",
+     "note": "精神科医Yagerが1989年に、総合病院でのリエゾン・コンサルテーションの場面で使える具体的なベッドサイドマナーを12項目にまとめた。国試の選択肢（座る・笑顔・心配を尋ねる・誇りを称賛する・有益な情報を伝える）はこの考え方に沿っている。原著の本文は確認できておらず、項目の内容は解説サイトの記載と、著者自身の後年の記事による。",
+     "reference": "Yager J. Psychosomatics 1989;30(2):209-12（PubMed 書誌情報のみ確認）https://pubmed.ncbi.nlm.nih.gov/2710920/、Yager J.「Improving my bedside manner as a patient」The Pharos 2023 https://www.alphaomegaalpha.org/wp-content/uploads/2023/02/improving-bedside-WIN23.pdf"
+    },
+    {
+     "topic": "リエゾン精神看護（リエゾンナース）",
+     "note": "精神看護専門看護師（リエゾンナース）は、精神看護の技術を身体科の看護に生かし、身体疾患をもつ患者・家族へのケアの質を高めるとともに、病棟の看護師やチームを支える。患者への面接、病棟看護師からの相談への助言、教育などを行う。",
+     "reference": "西川律子「精神看護専門看護師の活動」日本医科大学医学会雑誌 2012;8:228-229 https://www.nms.ac.jp/sh/jmanms/pdf/008030228.pdf"
+    },
+    {
+     "topic": "患者の側からのベッドサイドマナー",
+     "note": "Yagerは自身が入院患者となった経験から、患者側も、医療者の名前を呼ぶ、症状を具体的に簡潔に伝える、気になることは前もって書き出して質問する、感謝を伝える、といった工夫で関係をよくできると述べている。具体的に伝え合うことの大切さは、医療者と患者のどちらの側にも当てはまる。",
+     "reference": "Yager J.「Improving my bedside manner as a patient」The Pharos 2023 https://www.alphaomegaalpha.org/wp-content/uploads/2023/02/improving-bedside-WIN23.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot76-80national-examanation-am/",
+     "title": "第57回（R4）共通問題 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A080",
+     "title": "第57回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-76-80/",
+     "title": "第57回国家試験 午前76〜80 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2710920/",
+     "title": "Yager J. Specific components of bedside manner in the general hospital psychiatric consultation: 12 concrete suggestions. Psychosomatics 1989",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.alphaomegaalpha.org/wp-content/uploads/2023/02/improving-bedside-WIN23.pdf",
+     "title": "Improving my bedside manner as a patient（Yager J., The Pharos 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nms.ac.jp/sh/jmanms/pdf/008030228.pdf",
+     "title": "精神看護専門看護師の活動（西川律子、日本医科大学医学会雑誌 2012）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題。1・2・3・5はどれも患者に寄り添う行動なので、情報の伝え方の質（抽象的か具体的か）に目を向ける。",
+   "memory_tip": "「座って・笑顔で・心配を聴き・誇りを認め・最後に役立つ具体的な情報を渡す」と、面会の流れの順に並べて覚える。"
+  }
+ ]
+}

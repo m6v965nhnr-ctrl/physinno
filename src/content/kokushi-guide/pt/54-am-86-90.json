@@ -1,0 +1,551 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "人間発達学／発達検査",
+    "小児／JDDST-R（デンバー式）"
+   ],
+   "stem": "改訂日本版デンバー式発達スクリーニング検査〈JDDST-R〉の個人一社会領域で最も早く可能になるのはどれか。",
+   "choices": [
+    "手を洗ってふく。",
+    "簡単なお手伝い。",
+    "コップから飲む。",
+    "上着などを脱ぐ。",
+    "ビスケットを自分で食べる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。デンバー式の個人－社会領域では、手に持った物を自分で食べる項目は乳児期に通過し、ほかの4つより早い。順番は「自分で食べる→コップで飲む→簡単なお手伝い→上着を脱ぐ→手を洗ってふく」となる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手を洗ってふくは、5つの中でいちばん後の項目。水を使って洗い、ふくまでの手順が必要になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "簡単なお手伝いは、自分で食べる項目やコップで飲む項目より後に通過する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "コップから飲むは、お手伝いや更衣・手洗いよりは早いが、ビスケットを自分で食べるよりは後。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上着などを脱ぐは身のまわりの動作の項目で、お手伝いより後、手洗いより前に位置する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "手に持ったビスケットを口に運ぶ動作は乳児期に身につき、5つの中で最も早い。"
+     }
+    ],
+    "key_points": [
+     "領域は、個人－社会、微細運動－適応、言語、粗大運動の4つ。",
+     "個人－社会は、食べる→飲む→手伝う→脱ぐ→手を洗う、の順に進む。",
+     "通過月齢の数字より、まず項目の前後関係を押さえる。後継版のDENVER IIの記録票でも同じ順番になっている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "標準枠の読み方",
+     "note": "記録票の各項目は横長の枠で示され、通過率25・50・75・90%にあたる年月齢が読み取れる。枠が左にある項目ほど早い時期に通過する。DENVER IIは診断ではなく、発達に問題がありそうな子どもを早く見つけるための判定法。",
+     "reference": "住吉智子「デンバー発達判定法 DENVER II」（新潟大学サイトの資料） http://www.clg.niigata-u.ac.jp/~sumi/rabo/denver.pdf"
+    },
+    {
+     "topic": "4領域が見ているもの",
+     "note": "個人－社会は自立と人との協調、微細運動－適応は目と手の協調や小さい物の扱い、言語は聞く・理解する・使う力、粗大運動は座る・歩く・跳ぶなど体全体の動きを見る。問題文の領域名を確認してから項目を比べる。",
+     "reference": "住吉智子「デンバー発達判定法 DENVER II」 http://www.clg.niigata-u.ac.jp/~sumi/rabo/denver.pdf"
+    },
+    {
+     "topic": "DENVER IIの個人－社会の流れ",
+     "note": "米国版の記録票では、自分で食べる項目のあと、コップで飲む、家の手伝い、衣服を脱ぐ、手を洗ってふく、の順に並ぶ。さらに後には、介助なしで服を着るなどの項目がある。",
+     "reference": "Denver II Developmental Screening Test 記録票（Thomson Delmar Learningの教材に転載） https://ccmpediatrics.com/assets/pdf/1428352937_171971.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku86-90national-examanation-am/",
+     "title": "第54回理学療法士国家試験 解説 午前86～90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A086",
+     "title": "第54回PT国試 午前第86問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.clg.niigata-u.ac.jp/~sumi/rabo/denver.pdf",
+     "title": "デンバー発達判定法 DENVER II（住吉智子）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ccmpediatrics.com/assets/pdf/1428352937_171971.pdf",
+     "title": "Children's Development（Denver II記録票を含む教材）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最も早い」を「最も遅い」と読み違えないこと。コップで飲む動作やお手伝いも早そうに見えるが、手づかみで食べる動作のほうが先になる。",
+   "memory_tip": "生活の流れで「食べる→飲む→手伝う→脱ぐ→洗う」と並べる。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "内科学／感染症（帯状疱疹）",
+    "皮膚科学／ウイルス感染症"
+   ],
+   "stem": "帯状疱疹で正しいのはどれか。",
+   "choices": [
+    "発疹は左右対称にみられる。",
+    "感染後数日で発症する。",
+    "Koplik斑が出現する。",
+    "アロディニアを伴う。",
+    "帯状絞扼感を伴う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "帯状疱疹は、水痘（みずぼうそう）のあと神経節に潜んでいた水痘・帯状疱疹ウイルスが、年月をへて再び活動して起こる。神経の障害による痛みで、軽く触れるだけで痛むアロディニアを伴うことがある。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "皮疹は、再活性化した神経が支配する皮膚の領域（デルマトーム）に沿って、体の片側に帯状に出る。左右対称にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "水痘にかかったあと、ウイルスは感覚神経の根元にある神経節に長く潜む。加齢や免疫低下などをきっかけに再び活動して発症するので、「感染後数日」ではなく、年単位（数年〜数十年）で起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Koplik斑は麻疹で、発疹の前に口の中（頬粘膜）にできる白い小さな斑点。帯状疱疹では出ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "帯状疱疹の痛みは神経障害性の痛みで、軽い刺激でも強く痛むアロディニアや痛覚過敏を伴う。皮疹が治ったあとも続く帯状疱疹後神経痛（3か月以上続く痛み）になることがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "帯状絞扼感は、胸髄などの脊髄障害でみられる、胴を帯で締めつけられるような感覚。帯状疱疹の「帯状」は皮疹の並び方を指すだけで、この感覚を伴うわけではない。"
+     }
+    ],
+    "key_points": [
+     "帯状疱疹は水痘・帯状疱疹ウイルス（VZV）の再活性化。皮疹は片側の神経支配領域に沿って帯状に出る。",
+     "痛みは神経障害性で、アロディニアを伴うことがあり、治癒後に帯状疱疹後神経痛が残ることがある（3か月以上続くものをいう）。",
+     "Koplik斑は麻疹、帯状絞扼感は脊髄障害、と病名と所見を対にして覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "帯状疱疹の発症の仕組みと皮疹の経過",
+     "note": "水痘のあと、ウイルスは感覚神経の後根神経節に潜む。加齢（50歳以上が最大の要因）、疲労、免疫低下、悪性腫瘍、手術、放射線照射などをきっかけに再活性化する。多くは、片側の神経分布に沿った神経痛のような痛み・知覚異常・かゆみが数日から1週間ほど続いたあと、赤み（紅斑）と小さな水ぶくれが出る。皮疹はその後1週間ほど新しくでき続ける。",
+     "reference": "日本皮膚科学会「皮膚科Q＆A ヘルペスと帯状疱疹」Q11・Q13 https://qa.dermatol.or.jp/qa5/q11.html 、https://qa.dermatol.or.jp/qa5/q13.html（本文を確認）／CDC「About Shingles」https://www.cdc.gov/shingles/about/index.html（本文を確認）"
+    },
+    {
+     "topic": "帯状疱疹後神経痛（PHN）とアロディニア",
+     "note": "皮疹が治ったあとも痛みが残り、3か月以上続くものを帯状疱疹後神経痛という。発生率は約10〜20%で、60歳以上、皮疹が重かった人、初診時の痛みが強かった人に起こりやすい。アロディニアは「ふつうは痛くない刺激で痛みを感じる」状態で、PHNの患者を調べた研究では、全員で刷毛でなでる刺激による痛み（アロディニア）がみられた（アロディニアのある人を選んだ研究のため、頻度そのものは示さない）。リハビリでは、痛い部位への触刺激に慣らす脱感作を行うことがある。",
+     "reference": "日本皮膚科学会Q＆A Q20 https://qa.dermatol.or.jp/qa5/q20.html（本文を確認）／MSDマニュアル プロフェッショナル版「Neuropathic Pain」https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain（本文を確認）／Rowbotham & Fields, Brain 1996 https://doi.org/10.1093/brain/119.2.347（要旨のみ確認）"
+    },
+    {
+     "topic": "Koplik斑と麻疹",
+     "note": "Koplik斑は、口の中にできる小さな白い斑点で、麻疹の症状が始まって2〜3日後ごろに出て、発疹（症状開始の3〜5日後ごろ）より先に見られる。麻疹の診断の手がかりになる所見で、国試では「Koplik斑＝麻疹」の対応が問われる。",
+     "reference": "CDC「Measles Signs and Symptoms」https://www.cdc.gov/measles/signs-symptoms/index.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku86-90national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A087",
+     "title": "第54回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54A087.html",
+     "title": "第54回理学療法士国家試験 午前問87（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://qa.dermatol.or.jp/qa5/q11.html",
+     "title": "皮膚科Q＆A ヘルペスと帯状疱疹 Q11（日本皮膚科学会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://qa.dermatol.or.jp/qa5/q13.html",
+     "title": "皮膚科Q＆A ヘルペスと帯状疱疹 Q13（日本皮膚科学会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://qa.dermatol.or.jp/qa5/q20.html",
+     "title": "皮膚科Q＆A ヘルペスと帯状疱疹 Q20（日本皮膚科学会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/shingles/about/index.html",
+     "title": "About Shingles（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain",
+     "title": "Neuropathic Pain（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1093/brain/119.2.347",
+     "title": "Rowbotham MC, Fields HL. The relationship of pain, allodynia and thermal sensation in post-herpetic neuralgia. Brain 1996",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.cdc.gov/measles/signs-symptoms/index.html",
+     "title": "Measles Signs and Symptoms（CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「帯状」という名前から、胴を締めつけるような感覚（帯状絞扼感）を連想しやすい。帯状疱疹の「帯状」は、皮疹が神経に沿って帯のように並ぶことを指す。",
+   "memory_tip": "帯状疱疹は「片側・神経に沿って・年をへて再活性化・痛みは触れても痛い（アロディニア）」とそろえて覚える。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "整形外科学／骨折（人名のついた骨折）",
+    "整形外科学／骨盤骨折"
+   ],
+   "stem": "骨折の名称と部位との組合せで正しいのはどれか。",
+   "choices": [
+    "Bennett骨折 ── 脛骨",
+    "Duverney骨折 ── 橈骨",
+    "Jefferson骨折 ── 大腿骨",
+    "Malgaigne骨折 ── 骨盤",
+    "Smith骨折 ── 上腕"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Malgaigne（マルゲーニュ）骨折は、骨盤輪の前方と後方が同じ側で離れ、半骨盤が上方へずれる不安定な骨盤骨折。部位が「骨盤」の4が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Bennett（ベネット）骨折は脛骨ではなく、第1中手骨（親指の付け根の骨）基部の関節内骨折（脱臼骨折）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Duverney（デュベルネ）骨折は橈骨ではなく、腸骨翼（骨盤の上の広い部分）の単独骨折。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Jefferson（ジェファーソン）骨折は大腿骨ではなく、第1頸椎（環椎）の骨折。頭の上から軸方向の力が加わって起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Malgaigne骨折は、恥骨枝などの前方と、腸骨または仙腸関節の後方が同じ側で破綻し、垂直方向にずれる骨盤の骨折。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Smith（スミス）骨折は上腕骨ではなく、橈骨遠位端の骨折で、手首側の骨片が手のひら側へずれるもの。手の甲側へずれるColles骨折の逆の形。"
+     }
+    ],
+    "key_points": [
+     "Bennett＝第1中手骨基部、Jefferson＝環椎（第1頸椎）、Smith＝橈骨遠位端（掌側転位）。",
+     "Duverney＝腸骨翼、Malgaigne＝骨盤輪の前後の二重の骨折。どちらも骨盤の骨折。",
+     "Colles（背側転位）とSmith（掌側転位）は同じ橈骨遠位端で、ずれる向きが逆。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橈骨遠位端骨折（Colles骨折とSmith骨折）",
+     "note": "手首側の骨片が手の甲の方向にずれるものをColles骨折、手のひら側にずれるものをSmith骨折という。どちらも橈骨遠位端の骨折で、転倒して手をついたときに多い。国試では、名前と転位の向きの組合せが問われる。",
+     "reference": "日本整形外科学会「橈骨遠位端骨折」https://www.joa.or.jp/public/sick/condition/distal_radius_fracture.html（本文を確認）／Wikipedia「List of eponymous fractures」https://en.wikipedia.org/wiki/List_of_eponymous_fractures（本文を確認）"
+    },
+    {
+     "topic": "骨盤骨折の分け方",
+     "note": "骨盤骨折は、股関節の受け皿である寛骨臼の骨折と、それ以外の骨盤輪骨折に大きく分けられる。骨盤輪の前方と後方がどちらも壊れると不安定になり、出血も多く重症になりやすい。Malgaigne骨折は、その代表的な不安定型のひとつ。なお、人名のついた骨折の定義は資料によって表現が少し違うため、教科書の記載で確認するとよい。",
+     "reference": "日本整形外科学会「骨盤骨折」https://www.joa.or.jp/public/sick/condition/pelvic_fracture.html（本文を確認。Malgaigneの名前は載っていない）"
+    },
+    {
+     "topic": "Jefferson骨折と環椎",
+     "note": "Jefferson骨折は環椎（第1頸椎）の前弓と後弓が割れる骨折で、頭の上から垂直に力が加わる（浅い水への飛び込みなど）ことで起こる。環椎は椎体を持たない輪の形の骨で、環椎と軸椎（第2頸椎）の間で首の回旋が起こる。頸椎の損傷では、脊髄症状の有無の確認が大切。",
+     "reference": "Wikipedia「Jefferson fracture」https://en.wikipedia.org/wiki/Jefferson_fracture（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku86-90national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A088",
+     "title": "第54回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54A088.html",
+     "title": "第54回理学療法士国家試験 午前問88（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_eponymous_fractures",
+     "title": "List of eponymous fractures（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/distal_radius_fracture.html",
+     "title": "橈骨遠位端骨折（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jefferson_fracture",
+     "title": "Jefferson fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/pelvic_fracture.html",
+     "title": "骨盤骨折（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "人名と部位を入れ替えた組合せで出題される。Duverney骨折とMalgaigne骨折はどちらも骨盤の骨折なので、本問のように選択肢にDuverneyが出ても、部位が「橈骨」になっていれば誤り。",
+   "memory_tip": "Bennett＝親指の付け根、Jefferson＝首の一番上、Smith＝手首（手のひら側へ）、Duverney＝骨盤の上の羽根、Malgaigne＝骨盤の前と後ろ、と部位を絵で結びつける。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "神経内科学／脳血管障害の画像検査",
+    "画像診断／MRIの撮像法"
+   ],
+   "stem": "脳血管障害に対して行われる検査で、誤っているのはどれか。",
+   "choices": [
+    "頸動脈狭窄の検索に頸部MRAが用いられる。",
+    "出血病変の検索にMRIのT2*（スター）強調像が用いられる。",
+    "陳旧性梗塞の検索にMRIの拡散強調像が用いられる。",
+    "脳塞栓の原因検索にHolter心電図が用いられる。",
+    "脳動脈瘤の検索に脳血管撮影が用いられる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "MRIの拡散強調像（DWI）は、発症からまもない急性期の梗塞を高信号で示すのが得意で、時間がたった陳旧性梗塞の検索には向かない。陳旧性梗塞はT2強調像やFLAIR像で見る。誤りは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸部MRAは、造影剤を使わなくても頸部の動脈を描き出せるため、頸動脈の狭窄を調べるのに使われる。正しい記述なので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "T2*（スター）強調像は、出血で沈着したヘモジデリンなどに鋭敏で、微小出血や古い出血を低信号として見つけやすい。正しい記述なので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "DWIで高信号が目立つのは、主に発症早期（急性期）の梗塞。時間がたつと信号は目立たなくなるため、陳旧性梗塞の検索には、T2強調像やFLAIR像が使われる。ここが誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心原性脳塞栓の原因になる発作性心房細動などは、短い心電図では見つけにくい。長時間記録するHolter心電図で探す。正しい記述なので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脳血管撮影は、脳動脈瘤の有無・形・大きさを詳しく調べられる検査で、動脈瘤の検索に使われる。正しい記述なので、「誤っているもの」には当たらない。"
+     }
+    ],
+    "key_points": [
+     "拡散強調像（DWI）＝急性期の脳梗塞、T2強調像・FLAIR像＝陳旧性の梗塞や白質病変。",
+     "T2*強調像＝出血（微小出血・ヘモジデリン）に鋭敏。",
+     "MRA＝血管の狭窄・閉塞・動脈瘤、脳血管撮影＝動脈瘤の詳しい評価、Holter心電図＝塞栓の原因となる不整脈。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "拡散強調像（DWI）と急性期脳梗塞",
+     "note": "DWIは水分子の動きやすさを画像にするMRIの撮像法。脳梗塞では細胞が腫れて水分子の動きが制限されるため、発症後まもなく（数分〜）から高信号になり、CTよりも早く梗塞を見つけられる。小さな梗塞や脳幹・小脳の梗塞も見つけやすい。信号が時間とともに目立たなくなる点が、陳旧性の梗塞を調べるのに向かない理由になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke（本文を確認）／Wikipedia「Diffusion MRI」https://en.wikipedia.org/wiki/Diffusion_MRI（前半を確認。信号の経時変化の記載はなかった）"
+    },
+    {
+     "topic": "血管を調べる検査（MRA・CTA・脳血管撮影）",
+     "note": "MRAとCTAは、カテーテルを使わずに脳・頸部の動脈を描き出せる検査。くも膜下出血の原因となる動脈瘤の診断では、CTAが頭蓋内の動脈瘤の診断で脳血管撮影の多くに置き換わってきた。脳血管撮影は、もっとも情報が多い一方、体への負担があるため、必要な場面に絞って行う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Subarachnoid Hemorrhage」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah（本文を確認）／同「Magnetic Resonance Imaging (MRI)」https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging-mri（本文を確認）"
+    },
+    {
+     "topic": "脳塞栓の原因を探る検査",
+     "note": "脳梗塞の原因検索では、心電図、Holterなどの長時間の心電図、心エコーを行う。心エコーでは心臓内の血栓、弁の病気、卵円孔開存などを調べる。原因が分からない脳梗塞では、体内に埋め込む心臓モニターで心房細動を見つけることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku86-90national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A089",
+     "title": "第54回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54A089.html",
+     "title": "第54回理学療法士国家試験 午前問89（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging-mri",
+     "title": "Magnetic Resonance Imaging（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah",
+     "title": "Subarachnoid Hemorrhage（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diffusion_MRI",
+     "title": "Diffusion MRI（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "MRIの撮像法の名前だけを見て「DWIは脳梗塞の検査」と覚えていると、「陳旧性」という時期の条件に気づかず選んでしまう。DWIが得意なのは急性期。",
+   "memory_tip": "DWIは「いま起きた梗塞」を光らせる検査、古い梗塞はT2強調像・FLAIR像で見る、と時期で分けて覚える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "神経内科学／運動失調との鑑別"
+   ],
+   "stem": "Parkinson病でみられないのはどれか。",
+   "choices": [
+    "便秘",
+    "運動失調",
+    "動作緩慢",
+    "静止時振戦",
+    "レム睡眠行動障害"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Parkinson病は、中脳の黒質のドパミン神経が減ることで起こり、静止時振戦・筋強剛・動作緩慢（無動）・姿勢保持障害が運動症状。便秘やレム睡眠行動障害などの非運動症状も出る。運動失調は主に小脳などの障害でみられ、Parkinson病の症状ではない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "便秘は、自律神経障害による非運動症状で、Parkinson病でよくみられる。運動症状より前に出ることもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "運動失調は、小脳や脊髄後索、前庭系の障害で起こる協調運動の障害。Parkinson病の症状としては挙げられない。Parkinson病では運動が遅く小さくなる（動作緩慢）のが中心。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "動作緩慢（運動緩慢・無動）は、静止時振戦・筋強剛と並ぶ、Parkinson病の中心的な運動症状。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "静止時振戦は、安静にしているときに出て、動かすと弱まる震え。丸薬を丸めるような動きが典型で、初発症状として最も多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レム睡眠行動障害は、夢の内容に合わせて叫んだり手足を動かしたりする睡眠の異常で、Parkinson病でみられ、運動症状に先行することもある。"
+     }
+    ],
+    "key_points": [
+     "Parkinson病の運動症状は、静止時振戦・筋強剛・動作緩慢（無動）・姿勢保持障害。",
+     "非運動症状は、便秘、起立性低血圧、嗅覚低下、レム睡眠行動障害、抑うつなど。",
+     "運動失調は小脳・脊髄後索・前庭系の障害。Parkinson病とは区別して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Parkinson病の運動症状と非運動症状",
+     "note": "運動症状は、静止時振戦、筋強剛、運動緩慢・無動、姿勢保持障害。姿勢保持障害は発症から数年後に出るのが一般的で、初発症状としては出ない。非運動症状には、便秘・頻尿・発汗異常・起立性低血圧などの自律神経症状、嗅覚低下、意欲低下・認知機能障害・幻覚、昼間の過眠やレム睡眠行動異常症がある。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/314（本文を確認。レム睡眠行動異常症の記載は同ページにあるが、診断基準の欄に小脳症状は出てこない）／MSDマニュアル プロフェッショナル版「Parkinson Disease」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease（本文を確認）"
+    },
+    {
+     "topic": "運動失調（小脳性・感覚性）",
+     "note": "運動失調は、筋力が保たれているのに、動きの協調がうまくいかない状態。小脳の障害による小脳性、脊髄後索の障害による感覚性（深部感覚障害）、前庭系の障害による前庭性がある。Parkinson病の診断基準には小脳の所見は含まれず、小脳症状が目立つ場合は別の疾患を考える。",
+     "reference": "解説サイト（PTカコモン・理由がわかる国試対策）の記述を確認。公的資料では、運動失調がParkinson病の症状として出てこないこと（難病情報センター・MSDマニュアル）を確認。"
+    },
+    {
+     "topic": "Parkinson症候群との区別",
+     "note": "発症から2年以内に姿勢保持障害が出る場合は、進行性核上性麻痺などのParkinson症候群の可能性がある、と難病情報センターに書かれている。MSDマニュアルでも、早期の姿勢の不安定さや早期の転倒は、別の診断を考える手がかりとされる。診断基準は、パーキンソニズム、CT・MRIでの他疾患を示す異常がないこと、薬の影響がないこと、抗パーキンソン病薬への反応、の4項目。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/314（本文を確認）／MSDマニュアル「Parkinson Disease」（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku86-90national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A090",
+     "title": "第54回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54A090.html",
+     "title": "第54回理学療法士国家試験 午前問90（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+     "title": "Parkinson Disease（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Parkinson病の歩行（すくみ足・小刻み歩行）や姿勢の乱れを見て、「ふらつく＝運動失調」と考えてしまいやすい。Parkinson病の歩行障害は無動・姿勢反射障害によるもので、小脳性の運動失調とは別。",
+   "memory_tip": "Parkinson病は「動きが小さく遅くなる（錐体外路・黒質線条体）」、運動失調は「動きの協調がずれる（小脳など）」と、障害の部位で分けて考える。"
+  }
+ ]
+}

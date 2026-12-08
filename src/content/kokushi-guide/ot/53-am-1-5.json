@@ -1,0 +1,528 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "神経内科学／脳梗塞の画像（MRI拡散強調像）",
+    "評価学／高次脳機能障害の病巣"
+   ],
+   "stem": "85歳の女性。右利き。突然の意識消失のため救急搬入された。入院後、意識は回復した。発症後2時間のMRI拡散強調像（別冊No.1）を別に示す。今後この患者に生じる可能性の高い症状はどれか。",
+   "choices": [
+    "拮抗失行",
+    "左右失認",
+    "運動性失語",
+    "社会的行動障害",
+    "左半側空間無視"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の左半側空間無視。拡散強調像では、右大脳半球の側脳室の外側に白く光る部分（急性期の脳梗塞）がある。右利きの人の右半球の損傷では、左側に注意が向きにくくなる半側空間無視が起こりやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "拮抗失行は、一方の手の動きに、もう一方の手が逆らうように動く症状で、脳梁の損傷による半球どうしの連絡の途絶で起こる。この画像の病変は脳梁ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左右失認はゲルストマン症候群の症状の一つで、主に左（優位半球）の角回の周辺の損傷で起こる。この例の病変は右にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動性失語は、言葉を滑らかに話せなくなる失語で、言語を担う半球（右利きではふつう左）の前頭葉の損傷で起こる。右の病変では起こりにくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "社会的行動障害（感情や行動の抑えがきかない、意欲が出ないなど）は、主に前頭葉などの損傷と関係する。この画像の主な病変は側脳室の横の深い部分で、可能性が最も高い症状とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "右半球の損傷では、反対側（左）の空間にあるものを見落とす左半側空間無視が起こりやすい。深い白質の損傷でも、前頭葉と頭頂葉をつなぐ線維が切れることで起こりうる。"
+     }
+    ],
+    "key_points": [
+     "頭部の横断像は、向かって左が患者の右。",
+     "拡散強調像では、急性期の脳梗塞は白く（高信号に）写る。",
+     "右半球の損傷は左半側空間無視、左半球の損傷は失語やゲルストマン症候群、脳梁の損傷は拮抗失行。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "拡散強調像（DWI）と急性期の脳梗塞",
+     "note": "脳梗塞の発症直後はCTの変化が分かりにくいことがある。MRIの拡散強調像は、急性期の病変を高信号としてはっきり示すので、早い時期の診断に役立つ。",
+     "reference": "日本神経学会『臨床神経学』48巻 教育講演「脳梗塞急性期の診断と治療」（本文を確認） https://www.neurology-jp.org/Journal/public_pdf/048110866.pdf"
+    },
+    {
+     "topic": "半側空間無視と白質の線維",
+     "note": "右半球の脳梗塞で左半側空間無視が出た患者の研究では、上縦束などの前頭葉と頭頂葉を結ぶ線維の損傷との関係が示されている。皮質だけでなく、深い白質の病変にも注意する。",
+     "reference": "Hattori T ほか. Brain Imaging Behav 2018（PubMed、要約のみ確認） https://doi.org/10.1007/s11682-017-9698-7"
+    },
+    {
+     "topic": "ゲルストマン症候群の4つの症状",
+     "note": "手指失認、左右失認、失書、失算の4つ。左の角回の周辺との関係が知られるが、正確な病巣には議論もある。",
+     "reference": "Ardila A. Curr Neurol Neurosci Rep 2020（PubMed、要約のみ確認） https://doi.org/10.1007/s11910-020-01069-9"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題1～5】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A001",
+     "title": "第53回 作業療法士国家試験 午前 第1問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=801",
+     "title": "第53回作業療法士国家試験 午前1（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1093/brain/119.3.859",
+     "title": "Diagonistic dyspraxia（Tanaka Y ほか, Brain 1996, PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11910-020-01069-9",
+     "title": "Gerstmann Syndrome（Ardila A, 2020, PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11682-017-9698-7",
+     "title": "Structural connectivity in spatial attention network（Hattori T ほか, PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nidcd.nih.gov/health/aphasia",
+     "title": "Aphasia（米国NIDCD）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ir.kagoshima-u.ac.jp/record/5893/files/p19-25_24.pdf",
+     "title": "社会的行動障害に関する原著論文（鹿児島大学医学部保健学科紀要）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.neurology-jp.org/Journal/public_pdf/048110866.pdf",
+     "title": "脳梗塞急性期の診断と治療（臨床神経学）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "画像の左右を逆に読むと、左半球の症状（運動性失語・左右失認）を選んでしまう。画像の「右」「左」の表示を最初に確かめる。",
+   "memory_tip": "「どちら側の脳か」→「その側で起こりやすい症状か」の順に絞る。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "人間発達学／原始反射",
+    "小児科学／哺乳に関わる反射"
+   ],
+   "stem": "図は探索反射を検査している場面である。正しいのはどれか。",
+   "choices": [
+    "反応は生涯続く。",
+    "満腹時には出現しにくい。",
+    "生後2か月ごろに出現する。",
+    "刺激されると嚥下反射が起こる。",
+    "刺激と反対側へ頭部が回旋する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。探索反射は、口の周りに触れると、触れた側へ顔を向けて口を開く、哺乳のための原始反射。空腹のときに出やすく、満腹のときは出にくい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "原始反射の一つで、生涯は続かない。一般に生後4〜6か月ごろまでに見られなくなる（資料により時期に幅がある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "乳を探すための反射なので、授乳の前（空腹時）に出やすく、満腹のときは出にくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "生後2か月ごろに現れるのではなく、出生時からみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "刺激で起こるのは、刺激側へ顔を向けて口を開く反応。嚥下は、口に乳首が入って吸い、乳が口の中に入ったあとに続く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頭は、刺激と反対側ではなく、刺激された側へ向く。"
+     }
+    ],
+    "key_points": [
+     "探索反射：口の周りへの刺激 → 刺激側へ顔を向け、口を開く。",
+     "出生時からあり、生後4〜6か月ごろまでに目立たなくなる。",
+     "空腹時に出やすく、満腹時は出にくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "吸啜反射との順番",
+     "note": "探索反射で乳首の方を向き、乳首などが口の中（上あご）に触れると吸啜反射が起こって吸う。向く→くわえる→吸う→飲み込む、の順で整理するとよい。",
+     "reference": "Cleveland Clinic『Rooting Reflex』 https://my.clevelandclinic.org/health/articles/23257-rooting-reflex"
+    },
+    {
+     "topic": "哺乳反射の減弱と離乳の開始",
+     "note": "哺乳に関わる反射は、通常、生後5〜7か月ごろにかけて弱まり、消えていく。スプーンを舌で押し出すことが少なくなるのは、離乳を始める目安の一つとされる。",
+     "reference": "厚生労働省の離乳の支援に関する資料（2007年、PDFを確認） https://www.mhlw.go.jp/shingi/2007/03/dl/s0314-10_20.pdf"
+    },
+    {
+     "topic": "探索反射は空腹のサインか",
+     "note": "新生児7人を保護者が観察した研究では、探索反射は授乳の前の確認で出る割合が高く、比較に使った手の把握反射は、時間帯による差が目立たなかった。少人数の研究である。",
+     "reference": "Glodowski KR ほか. J Appl Behav Anal 2019（PubMed、要約のみ確認） https://doi.org/10.1002/jaba.512"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題1～5】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A002",
+     "title": "第53回 作業療法士国家試験 午前 第2問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=802",
+     "title": "第53回作業療法士国家試験 午前2（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://my.clevelandclinic.org/health/articles/23257-rooting-reflex",
+     "title": "Rooting Reflex（Cleveland Clinic）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/jaba.512",
+     "title": "The rooting reflex as an infant feeding cue（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/shingi/2007/03/dl/s0314-10_20.pdf",
+     "title": "離乳の支援に関する資料（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "頭の向きを「反対側」にした選択肢に注意。乳首を探す反射なので、触れた側へ向く。",
+   "memory_tip": "「おっぱいを探す反射」と考える。触れた方を向く、お腹がいっぱいなら探さない、飲めるように生まれたときからある。",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "運動学／肩・前腕の筋"
+   ],
+   "stem": "Danielsらの徒手筋力テストの段階5及び4の検査で、検査者の抵抗をかける手の位置で正しいのはどれか。2つ選べ。ただし、矢印は検査者の加える力の方向を示す。",
+   "choices": [
+    "（図の1）肩甲骨内転",
+    "（図の2）肩関節外転",
+    "（図の3）肩関節水平内転",
+    "（図の4）肩関節内旋",
+    "（図の5）前腕回内"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は2と4。肩関節外転は肘のすぐ上の上腕を下へ押し、肩関節内旋は手首のすぐ上の前腕（掌側）に外旋の方向へ抵抗をかける。1・3・5は、図の手の位置が基本の方法と合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "図は肘より先の前腕を持っている。肩甲骨内転は、腹臥位で肩90度外転・肘屈曲とし、肘をまたがない上腕の遠位部などで床の方向へ抵抗をかける。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "座位で肩を90度外転し、肘のすぐ近位の上腕に下向き（内転の方向）の抵抗をかける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図の手は肘のすぐ先の前腕にある。抵抗の位置は資料により表現が違い、「肘のすぐ上の上腕」とするものと「手首のすぐ上の前腕」とするものがあるが、図はどちらにも当たらない。抵抗の向きは水平外転の方向。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腹臥位で肩90度外転とし、前腕を台の端から垂らす。手首のすぐ上の前腕の掌側に抵抗をかけ、反対の手で肘を支える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図は握手のように手を握り、手首をまたいでいる。基本の方法は、肘を曲げた姿勢で手首の近くの前腕を持ち、回外の方向へ抵抗をかける。握手の形を別法として挙げる解説もあるが、この問題の公式の扱いは×。"
+     }
+    ],
+    "key_points": [
+     "肩外転：肘のすぐ上の上腕を、下へ。",
+     "肩内旋：腹臥位で、手首のすぐ上の前腕（掌側）に抵抗。",
+     "前腕回内の基本：手は握らず、手首の近くの前腕を持つ。",
+     "図の問題は、抵抗の手がどの関節をまたいでいるかを確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大胸筋は線維の向きで分けて検査する",
+     "note": "水平内転は、背臥位で肩90度外転・肘90度屈曲から行う。鎖骨部は60度外転から斜め上内方へ、胸肋部は120度外転から反対の股関節の方へ斜め下内方に動かす。",
+     "reference": "Vijian K ほか. Malays J Med Sci 2023（PubMed / PubMed Central、本文を確認） https://doi.org/10.21315/mjms2023.30.1.17"
+    },
+    {
+     "topic": "肩関節内旋に働く筋",
+     "note": "肩甲下筋、大胸筋、広背筋などが働く。段階2以下の確認では、肩甲下筋の腱を腋窩の奥で触れる。",
+     "reference": "Vijian K ほか. Malays J Med Sci 2023（PubMed / PubMed Central、本文を確認） https://doi.org/10.21315/mjms2023.30.1.17"
+    },
+    {
+     "topic": "肩甲骨内転（僧帽筋中部と大菱形筋）",
+     "note": "僧帽筋中部線維と大菱形筋をみる。腹臥位で行い、反対側の肩甲帯を押さえて体幹が回らないようにする。",
+     "reference": "Vijian K ほか. Malays J Med Sci 2023（PubMed / PubMed Central、本文を確認） https://doi.org/10.21315/mjms2023.30.1.17"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題1～5】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=803",
+     "title": "第53回作業療法士国家試験 午前3",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984099/",
+     "title": "Manual Muscle Testing of the Scapula and the Upper Limb through Bedside Examination（PMC）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://at.uwa.edu/mmt/Elbow.htm",
+     "title": "University of West Alabama Manual Muscle Testing: Elbow",
+     "kind": "その他"
+    },
+    {
+     "url": "https://physioapproach.com/blog-entry-542.html",
+     "title": "徒手筋力テスト（MMT）のやり方（上肢・下肢・体幹）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "figures": [
+    "/kokushi-guide/ot/53/am-q3-1.webp"
+   ],
+   "trap": "肩の回旋は前腕の手首寄りを持つので、「肩の検査なのに手首の近くを持つのは誤り」と考えないようにする。",
+   "memory_tip": "外転は上腕を押す。回旋は、肘を曲げた前腕を長いてことして使う。"
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "評価学／神経心理学的検査",
+    "臨床医学／外傷性脳損傷の高次脳機能障害"
+   ],
+   "stem": "29歳の男性。バイク転倒事故による右前頭葉脳挫傷および外傷性くも膜下出血。事故から2週後に意識清明となり、作業療法が開始された。運動麻痺と感覚障害はない。礼節やコミュニケーション能力は保たれているが、感情表出は少なく、ぼんやりとしていることが多い。既知の物品操作方法は覚えているが、事故後の出来事に関する情報は忘れやすい。作業療法開始時間までに支度を整えることが難しく、しばしば時間に遅れる。この患者の状態を評価するために適切と考えられる評価法はどれか。2つ選べ。",
+   "choices": [
+    "BADS",
+    "RBMT",
+    "SLTA",
+    "SPTA",
+    "VPTA"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は1のBADSと2のRBMT。支度が間に合わず時間に遅れるのは遂行機能の問題、事故後の出来事を忘れやすいのは記憶の問題が考えられる。遂行機能はBADS、日常の記憶はRBMTで評価する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BADS（遂行機能障害症候群の行動評価）は、目標を立て、計画して実行する力をみる。段取りがつかず時間に遅れる様子に合う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "RBMT（リバーミード行動記憶検査）は、名前や約束、道順など日常生活で必要な記憶をみる。事故後の出来事を忘れやすい様子に合う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SLTA（標準失語症検査）は失語症の検査。この例はコミュニケーション能力が保たれている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SPTA（標準高次動作性検査）は失行の検査。この例は運動麻痺がなく、知っている道具の使い方も覚えている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "VPTA（標準高次視知覚検査）は視覚失認や視空間の認知の検査。本文にそれを疑う様子はない。"
+     }
+    ],
+    "key_points": [
+     "段取り・時間管理の困難 → 遂行機能 → BADS。",
+     "新しい出来事を忘れる → 日常記憶 → RBMT。",
+     "SLTAは失語、SPTAは失行、VPTAは視知覚の失認。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "RBMTの点数の目安",
+     "note": "人名、顔、日用品、約束、道順など、生活に近い内容を覚える課題でみる。東京都の資料では、標準プロフィール点は24点満点で、9点以下は日常の行動に見守りが必要、計画的な行動ができるのは17点以上とされる。",
+     "reference": "東京都の高次脳機能障害支援ハンドブック 第2章（PDF） https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/2022handbook-2shou-3"
+    },
+    {
+     "topic": "行政上の高次脳機能障害",
+     "note": "行政的な診断基準では、記憶障害、注意障害、遂行機能障害、社会的行動障害などが主な対象。外傷性脳損傷では外から分かりにくいことがあるので、生活場面の様子と検査を合わせてみる。",
+     "reference": "東京都の高次脳機能障害支援ハンドブック 第2章（PDF） https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/2022handbook-2shou-3"
+    },
+    {
+     "topic": "VPTAでみる範囲",
+     "note": "標準高次視知覚検査は、視覚失認や視空間失認を調べる検査。標準化データの分析では、物体・画像・色・記号の認知と、図形・顔の認知というまとまりが示された。",
+     "reference": "J-STAGE『高次視知覚機能の構造，標準高次視知覚検査のデータ解析から』（要約のみ確認） https://www.jstage.jst.go.jp/article/apr/18/4/18_4_271/_article/-char/ja"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題1～5】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A004",
+     "title": "第53回 作業療法士国家試験 午前 第4問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=804",
+     "title": "第53回作業療法士国家試験 午前4（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/2022handbook-2shou-3",
+     "title": "東京都の高次脳機能障害支援ハンドブック 第2章（PDF）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.pref.miyagi.jp/documents/20056/koujinouhyoukaitiran.pdf",
+     "title": "高次脳機能障害の評価の一覧（宮城県）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/apr/18/4/18_4_271/_article/-char/ja",
+     "title": "高次視知覚機能の構造（J-STAGE）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前頭葉の損傷だからBADSだけ」と考えず、症例文の症状を一つずつ検査に対応させる。「物品操作は覚えている」は、失行を疑わない手がかり。",
+   "memory_tip": "症状を先に言葉にする（遅れる＝遂行機能、忘れる＝記憶）。そのあと検査の略語を結びつける。"
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "義肢装具学／能動義手の適合検査"
+   ],
+   "stem": "上腕能動義手の適合検査において、コントロールケーブルシステムの操作効率をチェックする計算式を以下に示す。\nコントロールケーブルシステムの操作効率（%）＝A/B×100\nAにあたる計測はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省により採点対象から除外された。公表された理由は「設問が不適切で正解が得られないため」。公式の正答はないので、選択肢ごとの○×は付けない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken08_09/dl/amsagyou05.pdf",
+     "title": "第53回作業療法士国家試験の採点除外等の取扱い 午前第5問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-am/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午前問題1～5】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A005",
+     "title": "第53回 作業療法士国家試験 午前 第5問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=805",
+     "title": "第53回作業療法士国家試験 午前5（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "excluded": "公式: 採点対象から除外（設問が不適切で正解が得られないため）",
+   "figures": [
+    "/kokushi-guide/ot/53/am-q5-1.webp"
+   ]
+  }
+ ]
+}

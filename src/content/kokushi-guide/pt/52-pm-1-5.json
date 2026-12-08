@@ -1,0 +1,552 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "運動学／歩行の筋活動",
+    "解剖学／下肢の筋"
+   ],
+   "stem": "健常成人の平地歩行時の下肢筋活動を図に示す。下腿三頭筋の筋活動に相当するのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "下腿三頭筋は、立脚中期から少しずつ活動が高まり、立脚終期（歩行周期の40〜50%ごろ）に最大になる。遊脚相ではほとんど働かないので、この形の②が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "立脚相の初め（約10%）に最大となり、40%ごろまで続いて、遊脚の終わりに再び働く。片脚で立つときに骨盤が反対側へ落ちないようにする中殿筋など、股関節外転筋の形。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "立脚の約10%から徐々に増え、45%ごろに最大となって、足が離れるころに消える。前に傾く下腿を制御し、最後に蹴り出す下腿三頭筋の形。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "立脚の初めと、立脚から遊脚へ移るころの2か所に山があり、遊脚の終わりにも働く。股関節内転筋の形。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "接地の直後に最大となり、1周期を通じて活動が続く。接地で足がパタンと落ちないようにし、遊脚でつま先が引っかからないようにする前脛骨筋の形。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "立脚の初めに大きな山があり（膝の衝撃を受け止める）、足が離れるころに小さな山、遊脚の終わりに再び働く。大腿四頭筋の形。"
+     }
+    ],
+    "key_points": [
+     "下腿三頭筋は立脚中期〜終期が主役。前半は下腿が前に倒れるのを遠心性に抑え、終わりに蹴り出す。",
+     "前脛骨筋は接地の直後と遊脚相。下腿三頭筋とは働く時期がほぼ逆になる。",
+     "大腿四頭筋と中殿筋は、立脚の初め（荷重を受ける時期）に山がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿三頭筋の構成と支配神経",
+     "note": "下腿三頭筋は腓腹筋（内側頭・外側頭）とヒラメ筋で、共通のアキレス腱で踵骨につく。どちらも強い足関節底屈筋で、脛骨神経（S1・S2）が支配する。腓腹筋は大腿骨から始まるので膝もまたぐが、ヒラメ筋は下腿から始まる。",
+     "reference": "University of Washington Muscle Atlas（腓腹筋 https://rad.uw.edu/muscle-atlas/gastrocnemius/ ／ヒラメ筋 https://rad.uw.edu/muscle-atlas/soleus/）"
+    },
+    {
+     "topic": "収縮の種類の移り変わり（底屈筋）",
+     "note": "底屈筋は、立脚中期には遠心性に働いて、足の上を下腿が前へ進むのを制御する。35〜40%ごろに等尺性となり、前遊脚期には求心性に働いて蹴り出しをつくる。時期と収縮の種類をセットで覚えると応用がきく。",
+     "reference": "D. Thompson, University of Oklahoma 講義資料 https://ouhsc.edu/bserdac/dthompso/web/gait/kinetics/mmactsum.htm"
+    },
+    {
+     "topic": "背屈筋が弱いとどうなるか",
+     "note": "背屈筋は荷重応答期に遠心性に働き、足底が急に床へ落ちるのを防ぐ。遊脚初期には求心性に働いて、前足部が床に当たらないようにする。そのため背屈筋が弱いと、接地直後と遊脚相の両方に問題が出やすい。",
+     "reference": "D. Thompson, University of Oklahoma 講義資料 https://ouhsc.edu/bserdac/dthompso/web/gait/kinetics/mmactsum.htm"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ouhsc.edu/bserdac/dthompso/web/gait/kinetics/mmactsum.htm",
+     "title": "Summary of muscle activity during gait（University of Oklahoma 講義資料）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/gastrocnemius/",
+     "title": "Gastrocnemius（UW Muscle Atlas）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/soleus/",
+     "title": "Soleus（UW Muscle Atlas）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「蹴り出し」の言葉だけで、足が離れる瞬間（60%ごろ）に山がある③を選ばないこと。下腿三頭筋の山は、それより手前の立脚終期にある。",
+   "memory_tip": "まず山の位置で分ける。接地直後に山があれば、ブレーキ役（前脛骨筋・大腿四頭筋・外転筋）。立脚の後半に1つだけ大きな山があれば、下腿三頭筋。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "神経学／感覚の伝導路",
+    "評価学／感覚検査"
+   ],
+   "stem": "図1の検査で異常がみられた場合、図2の脊髄横断面の模式図において損傷が考えられる部位はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図1は音叉を内くるぶしに当てる振動覚の検査。振動覚は脊髄の後索を上行するので、異常があるときに考える損傷部位は後索の⑤。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は前索。粗い触覚などを伝える前脊髄視床路や、姿勢に関わる下行路などが通る。振動覚の主な通り道ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は前角（灰白質）。骨格筋へ出ていく下位運動ニューロンの細胞体がある場所で、障害されると筋力低下や筋萎縮が起こる。錐体路そのもの（白質の下行路）ではなく、振動覚も通らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は側索の外側から前外側にあたる部分で、温痛覚を伝える外側脊髄視床路や、脊髄小脳路が通る領域。模式図の点がどの伝導路を指すかは説明に幅があるが、いずれにしても振動覚の主な通り道ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は側索の後外側にあたる部分で、随意運動を伝える外側皮質脊髄路（表面側には脊髄小脳路）の領域。振動覚の主な通り道ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "⑤は後索。振動覚、位置覚・運動覚、識別性の触覚は後索を同じ側のまま上行し、延髄でニューロンを替えてから反対側へ交叉する。"
+     }
+    ],
+    "key_points": [
+     "振動覚・位置覚・識別性触覚は後索を通り、延髄で交叉する（後索−内側毛帯系）。",
+     "温痛覚は脊髄に入ってまもなく交叉し、反対側の脊髄視床路を上がる。",
+     "下肢からの線維は後索の内側（薄束）、上肢からの線維は外側（楔状束）を通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄の片側が損傷されたときの感覚障害",
+     "note": "後索は同じ側の情報を運ぶので、損傷した側の振動覚・位置覚が低下する。温痛覚は脊髄内で交叉しているので、反対側で低下する。このように左右で感覚の種類が分かれるのは、交叉する高さが違うためである。",
+     "reference": "Neuroscience Online（UTHealth）Touch/pain pathways https://nba.uth.tmc.edu/neuroscience/m/s2/chapter04.html"
+    },
+    {
+     "topic": "薄束と楔状束",
+     "note": "尾髄から胸髄の中ほど（T7あたり）までに入る線維は薄束を、それより上の胸髄・頸髄に入る線維は楔状束を上る。後索の中では、仙髄の線維が正中の近くにあり、高い高さの線維ほど外側に加わる。",
+     "reference": "Neuroscience Online（UTHealth） https://nba.uth.tmc.edu/neuroscience/m/s2/chapter04.html ／ https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+    },
+    {
+     "topic": "後索が残る解離性の感覚障害",
+     "note": "脊髄の前の方が障害されても後索が保たれると、温痛覚や運動は障害されるのに、振動覚や位置覚は残る。反対に後索だけが障害されると、振動覚や位置覚が落ちて温痛覚は保たれる。どの伝導路が脊髄のどこを通るかから考える。",
+     "reference": "Neuroscience Online（UTHealth） https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html ／ https://nba.uth.tmc.edu/neuroscience/m/s2/chapter04.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html",
+     "title": "Neuroscience Online: Anatomy of the Spinal Cord（UTHealth）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter04.html",
+     "title": "Neuroscience Online: Somatosensory Pathways（UTHealth）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "図1が「何の検査か」を読み落とすと解けない。音叉を骨の出た所に当てるのは振動覚で、温痛覚の経路（脊髄視床路）と取り違えないこと。",
+   "memory_tip": "「ふるえ（振動）と位置は、後ろ（後索）をまっすぐ上がる。痛みと温度は、すぐ反対側へ渡る」と、2本の道で整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／四肢長の測定",
+    "整形外科学／股関節の画像"
+   ],
+   "stem": "患者の股関節部エックス線写真（別冊No.1）を別に示す。大腿骨および下腿骨に骨折はなく、膝関節の変形や可動域制限はない。右大腿長44.0cm、両側の下腿長35.5cm、右下肢の棘果長83.0cmであった。左下肢の肢長検査で正しいのはどれか。",
+   "choices": [
+    "81.0cm ── 79.5cm",
+    "81.0cm ── 78.5cm",
+    "81.0cm ── 77.5cm",
+    "83.0cm ── 79.5cm",
+    "83.0cm ── 77.5cm"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "X線では左の大腿骨頭と頸部がほぼ失われ、大腿骨が上にずれているので、左の棘果長は右の83.0cmより短い81.0cm。骨折も膝の異常もないので、左の転子果長は大腿長44.0cm＋下腿長35.5cm＝79.5cmとなり、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "棘果長81.0cmは、股関節で左下肢が短くなっていることに合う。転子果長79.5cmは、大腿長44.0cm＋下腿長35.5cmと一致する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘果長の短縮は合うが、転子果長78.5cmは合わない。大腿骨にも下腿骨にも骨折がないので、大転子から外果までの長さは79.5cmのはず。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘果長の短縮は合うが、転子果長77.5cmは合わない。股関節で短くなった分は、大転子より下の長さには影響しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "転子果長79.5cmは合うが、棘果長83.0cmは右と同じ値。左は股関節で大腿骨が上にずれているので、右と同じにはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "棘果長が右と同じで、転子果長が短くなっていて、実際の状態と逆の組み合わせ。短くなるのは股関節をまたぐ棘果長のほう。"
+     }
+    ],
+    "key_points": [
+     "棘果長は上前腸骨棘から内果まで。股関節をまたぐので、股関節の脱臼や骨頭の破壊で短くなる。",
+     "転子果長は大転子から外果まで。股関節より下だけを測るので、股関節の病変では変わらない。",
+     "大腿長（大転子〜膝関節外側裂隙）＋下腿長（膝関節外側裂隙〜外果）は、膝がまっすぐなら転子果長にあたる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下肢の長さの測り方",
+     "note": "棘果長は上前腸骨棘から内果、大腿長は大腿骨の大転子から膝関節外側裂隙、下腿長は膝関節外側裂隙から外果までを測る。転子果長は大転子から外果まで。資料により、果の「下端」まで測ると明記するものもある。",
+     "reference": "櫻井ら 理学療法科学 2017 https://www.jstage.jst.go.jp/article/rika/32/2/32_171/_pdf/-char/ja ／第41回日本理学療法学術大会抄録 2006（要約のみ確認）https://www.jstage.jst.go.jp/article/cjpt/2006/0/2006_0_A1260/_article/-char/ja"
+    },
+    {
+     "topic": "見かけの脚長差と骨盤の傾き",
+     "note": "臍から内果までの臍果長は、骨盤の左右の傾きの影響を受ける。健常者22人に骨盤を片側挙上させた研究では、左右差は臍果長で大きく出て、臍果長と股関節外転角度の間に相関があった。棘果長に差がないのに臍果長に差があるときは、骨盤の傾きや股関節の拘縮を考える。",
+     "reference": "第41回日本理学療法学術大会抄録 2006（要約のみ確認）https://www.jstage.jst.go.jp/article/cjpt/2006/0/2006_0_A1260/_article/-char/ja"
+    },
+    {
+     "topic": "大転子の測定点はばらつきやすい",
+     "note": "理学療法士33人に大腿骨の模型で測定点を示してもらった研究では、多くは大転子の最も外へ出た所の付近だったが、上端・下部・後部を選ぶ人もいて、範囲が広かった。転子果長を比べるときは、同じ点を使う取り決めが大切になる。",
+     "reference": "形態・機能「転子果長測定における大転子測定点に関する調査」（要約のみ確認）https://www.jstage.jst.go.jp/article/keitaikinou/15/2/15_48/_article/-char/ja"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/rika/32/2/32_171/_pdf/-char/ja",
+     "title": "最大一歩幅や歩行動作における下肢筋群の加齢に伴う役割の変化（理学療法科学 32巻2号, 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/cjpt/2006/0/2006_0_A1260/_article/-char/ja",
+     "title": "骨盤傾斜による脚長差の評価（第41回日本理学療法学術大会抄録, 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/keitaikinou/15/2/15_48/_article/-char/ja",
+     "title": "転子果長測定における大転子測定点に関する調査",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "左の股関節が悪いからといって、左の測定値を全部短くしないこと。測る区間に股関節が入るかどうかで考える。右大腿長は、左大腿長の代わりに使える（左右の大腿骨に骨折がないため）。",
+   "memory_tip": "始点で区別する。「棘」は骨盤の点なので股関節の影響を受ける。「転子」は大腿骨の点なので受けない。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q3-1.webp",
+    "/kokushi-guide/pt/52/pm-q3-2.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "運動学／異常歩行",
+    "評価学／関節可動域"
+   ],
+   "stem": "右股関節の可動域を表に示す。快適速度で直線路を歩行した場合に予想される特徴はどれか。",
+   "choices": [
+    "歩隔の増加",
+    "右の歩幅の減少",
+    "左の遊脚時間の延長",
+    "右立脚時の体幹の左側屈",
+    "左立脚時の左股関節外転角度の増加"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "右股関節の内転が−10度ということは、脚を中央まで戻せず、少なくとも10度外転した位置にある（外転拘縮）。右足が外側に着きやすくなるので、歩隔が広がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "右下肢が外へ開いた向きで固定されるため、右足は体の中央から離れた位置に着き、左右の足の間隔（歩隔）が広くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "歩幅に主に関わる前後の動きは、屈曲50度・伸展15度ある。伸展は参考可動域どおりで、屈曲も平地を快適な速さで歩く分には足りるため、右の歩幅が減る理由にはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "左の遊脚時間は、右脚だけで支えている時間にあたる。示された可動域には、右の支持時間や左脚の振り出しを長引かせる理由がない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "右足が外側に着くと、体の重みを右脚に乗せるには体を右へ寄せることになる。右立脚時に体幹が左へ側屈する理由はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "右の外転拘縮は、左股関節の外転を増やす理由にならない。両脚をそろえようとすると骨盤が右下がりになり、左股関節はむしろ内転の向きになりやすい。"
+     }
+    ],
+    "key_points": [
+     "内転がマイナス＝中間位まで戻せない＝外転拘縮。",
+     "片側の股関節外転拘縮では、歩隔の増加、骨盤の傾きと見かけの脚長差（患側が長くなったように見える）が起こりうる。",
+     "屈曲50度は参考可動域（125度）より少ないが、平地歩行にすぐ困る値ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "可動域のマイナス表示と股関節の参考可動域",
+     "note": "可動域は基本肢位を0度として表し、0度まで届かない場合はマイナスで示す。例えば屈曲位20度で固まって伸ばしきれない股関節は、伸展−20度と書く。股関節の参考可動域は屈曲125度、伸展15度、外転45度、内転20度。",
+     "reference": "日本整形外科学会・日本リハビリテーション医学会「関節可動域表示ならびに測定法」（2022年改訂）https://www.jarm.or.jp/member/document/kadou/02.pdf ／ https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "片側の殿筋拘縮と骨盤の傾き",
+     "note": "片側の殿筋が拘縮した41例の報告では、主な症状は跛行と歩き方の異常で、骨盤の傾きと、臍から内果までで測った見かけの脚の長さの左右差（平均2.1cm）がみられた。別の症例報告では、股関節を外転・外旋させたまま足を運ぶ歩き方が記録されている。",
+     "reference": "Chen X ら 2011（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/21675106/ ／ Pathak A ら J Orthop Case Rep 2013 https://pmc.ncbi.nlm.nih.gov/articles/PMC4719227/"
+    },
+    {
+     "topic": "股関節の病気と歩行中の角度",
+     "note": "人工股関節全置換術を受けた45人の研究では、快適な歩行中の股関節の最大屈曲は、手術前が約23度、手術3か月後が約26度だった。歩行で使う角度は、参考可動域の上限よりずっと小さい。対象は手術を受ける患者なので、健常者の基準値ではない。",
+     "reference": "Zeni J ら J Electromyogr Kinesiol 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC5808892/（https://doi.org/10.1016/j.jelekin.2017.11.004）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（原則）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（測定表）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4719227/",
+     "title": "Idiopathic Bilateral Gluteus Maximus Contracture in Adolescent Female: A Case Report",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21675106/",
+     "title": "Diagnosis and treatment of unilateral gluteal muscle contracture（2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5808892/",
+     "title": "The effect of surgical approach on gait mechanics after total hip arthroplasty（2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "屈曲の50度という大きな制限に目が行きやすいが、歩行に響くのは内転の−10度。可動域の表は「歩くのに必要な分が足りるか」で読む。",
+   "memory_tip": "マイナスの付いた運動は「そこまで戻れない」。内転に戻れないなら、脚は開いたまま、足の幅も開く。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "評価学／MMT",
+    "運動学／肩関節の筋"
+   ],
+   "stem": "Danielsらの徒手筋力テストで肩関節屈曲（前方挙上）の段階3の測定をする際、図のような代償がみられた。代償動作を生じさせている筋はどれか。",
+   "choices": [
+    "回外筋",
+    "上腕二頭筋",
+    "前鋸筋",
+    "肩甲下筋",
+    "広背筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図は、上腕を外旋させながら腕を前に上げている。こうすると肩をまたぐ上腕二頭筋が屈曲を助けやすくなるので、代償を生じさせている筋は上腕二頭筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "回外筋は上腕骨の外側上顆・尺骨から橈骨につき、肩をまたがない。前腕を回外することはできても、肩を屈曲させる代償はできない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕二頭筋は肩甲骨から始まり肩と肘をまたぐので、肩の屈曲にも働く。上腕を外旋すると活動が高くなり、三角筋の弱さを補う形になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前鋸筋は肩甲骨を前外方へ引き、上方に回旋させる筋。腕を上げるときに肩甲骨を支えるが、図のように上腕を外旋させて持ち上げる代償の原因ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲下筋は上腕を内旋させる筋。図の外旋とは逆の向き。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "広背筋は上腕を伸展・内転・内旋させる筋。肩の屈曲とは反対の働きで、前に上げる代償にはならない。"
+     }
+    ],
+    "key_points": [
+     "肩屈曲の主動作筋は三角筋前部と烏口腕筋。",
+     "上腕二頭筋の代償は、上腕を外旋させて肩を屈曲する形で現れる。",
+     "段階3は、抵抗をかけずに、重力に抗して屈曲90度まで上げられるかをみる。肘を軽く曲げ、前腕は回内位で行い、外旋させないように注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上腕二頭筋の起始・停止と作用",
+     "note": "長頭は肩甲骨の関節上結節、短頭は烏口突起から始まり、橈骨粗面と前腕の筋膜につく。前腕の回外と肘の屈曲が主な働きで、支配神経は筋皮神経（C5・C6）。",
+     "reference": "University of Washington Muscle Atlas https://rad.uw.edu/muscle-atlas/biceps-brachii/"
+    },
+    {
+     "topic": "上腕二頭筋の肩での働き（研究）",
+     "note": "健常男性11人の筋電図研究では、肘の影響を抑えた条件でも上腕二頭筋は肩の屈曲・外転で活動し、多くの動きで内旋位より外旋位の方が活動が高かった。一方、13人の別の研究では活動の量は低めで、負荷を加えると屈曲90度などで増えた。肩では補助的な筋と考えるとよい。",
+     "reference": "Sakurai G ら Clin Orthop Relat Res 1998（要約のみ確認）https://doi.org/10.1097/00003086-199809000-00015 ／ Chalmers PN ら Orthop J Sports Med 2014（要約のみ確認）https://doi.org/10.1177/2325967114523902"
+    },
+    {
+     "topic": "肩甲下筋と広背筋の支配神経",
+     "note": "肩甲下筋は肩甲下窩から小結節につき、上腕を内旋・内転させ、上腕骨頭を関節窩に保つ（肩甲下神経）。広背筋は下位胸椎・腰背部・腸骨稜などから上腕骨の結節間溝につき、伸展・内転・内旋に働く（胸背神経）。",
+     "reference": "University of Washington Muscle Atlas https://rad.uw.edu/muscle-atlas/subscapularis/ ／ https://rad.uw.edu/muscle-atlas/latissimus-dorsi/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/00003086-199809000-00015",
+     "title": "Electromyographic analysis of shoulder joint function of the biceps brachii muscle during isometric contraction（1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/2325967114523902",
+     "title": "Glenohumeral Function of the Long Head of the Biceps Muscle: An Electromyographic Analysis（2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/biceps-brachii/",
+     "title": "Biceps brachii（UW Muscle Atlas）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/supinator/",
+     "title": "Supinator（UW Muscle Atlas）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/serratus-anterior/",
+     "title": "Serratus anterior（UW Muscle Atlas）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/subscapularis/",
+     "title": "Subscapularis（UW Muscle Atlas）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/latissimus-dorsi/",
+     "title": "Latissimus dorsi（UW Muscle Atlas）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前腕の向きに注目して「回外筋」を選ばないこと。問われているのは肩を屈曲させる代償なので、肩をまたぐ筋でないと答えにならない。",
+   "memory_tip": "代償の筋を選ぶときは、(1)その関節をまたぐか、(2)図の動き（外旋）と向きが合うか、の2つで絞る。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "神経疾患／ポリオ後症候群",
+    "神経疾患／Halsteadらの診断基準"
+   ],
+   "stem": "成人期に発症するポリオ後症候群のHalsteadらの診断基準にないのはどれか。",
+   "choices": [
+    "感覚障害",
+    "関節痛",
+    "筋萎縮",
+    "筋肉痛",
+    "疲労"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "ポリオ後症候群の診断基準は、「新たな筋力低下や筋の疲れやすさ」を中心に、全身の疲労・筋萎縮・筋肉痛や関節痛を伴うことがある、という内容である。感覚障害は基準の項目に入っていないので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ポリオは脊髄前角の運動ニューロンが傷つく病気なので、後から出る症状も運動ニューロン（筋力低下・筋の疲れやすさ）が中心になる。診断基準の項目に感覚障害は入っていない。基準には「ほかの原因を除外する」項目があり、運動ニューロンでは説明しにくい症状があるときは、別の病気を考える手がかりになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋肉痛・関節痛は、基準に「伴うことがある症状」として挙がっている。関節痛は、筋力のアンバランスによる姿勢の乱れや使いすぎから起こると説明されることが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋萎縮（全身の筋のやせ）は、新たな筋力低下や疲れやすさに伴うことがある症状として基準に含まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋肉痛は、関節痛とならんで基準に挙がっている症状である。使いすぎによる痛みと説明されることが多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "疲労は基準に含まれ、実際にもいちばん多く、生活への影響も大きい訴えとされる。「普通でない疲れやすさ（持久力の低下）」として基準に入っている。"
+     }
+    ],
+    "key_points": [
+     "ポリオ後症候群は、急性ポリオから長い年月（目安は15年以上の安定期）のあとに、新たな筋力低下・筋の疲れやすさなどが出てくる病態。",
+     "基準に挙がる症状は、筋力低下・疲れやすさ・全身の疲労・筋萎縮・筋肉痛・関節痛。感覚障害は入っていない。",
+     "診断は「ほかの原因の除外」が前提で、症状が1年以上続くことも条件になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Halsteadらの診断基準（1991年）の中身",
+     "note": "欧州神経学会連合（EFNS）の作業部会は、Halsteadの1991年の定義を診断基準として勧めている。要点は、(a)過去に下位運動ニューロンの障害があったと確認できる、(b)その後に一部〜ほぼ完全に回復し、少なくとも15年は機能が安定していた、(c)筋の疲れやすさが新たに出る（全身の筋萎縮や筋肉痛・関節痛を伴うことがある）、(d)筋力低下が徐々に、または急に始まり1年以上続く、(e)同じ症状を起こす他の病気がない、の5つである。",
+     "reference": "Farbu E et al. EFNS guideline on diagnosis and management of post-polio syndrome. Eur J Neurol 2006（要約のみ確認）https://doi.org/10.1111/j.1468-1331.2006.01385.x、基準の5項目はOluwasanmi OJ et al. Int J Appl Basic Med Res 2019 の本文で確認 https://doi.org/10.4103/ijabmr.IJABMR_333_18"
+    },
+    {
+     "topic": "非麻痺型ポリオとの関係",
+     "note": "Halsteadらは2000年に、はっきりした麻痺の既往がなくても、病歴・診察・検査でポリオウイルスによる中枢神経の障害と矛盾しなければ、診断基準に含めるよう改めることを提案した。40歳をこえて原因不明の新たな筋力低下・疲労・筋肉痛や関節痛が出た人では、この可能性も考える、という趣旨である。基準が学会の合意で見直されうることを示す例として知っておくとよい。",
+     "reference": "Halstead LS, Silver JK. Nonparalytic polio and postpolio syndrome. Am J Phys Med Rehabil 2000（要約のみ確認）https://doi.org/10.1097/00002060-200001000-00005"
+    },
+    {
+     "topic": "ポリオ後症候群のリハビリテーションの考え方",
+     "note": "症状の中心は筋力低下・疲れやすさ・全身の疲労・痛みである。リハビリテーションでは、使わないこと（廃用）も使いすぎ（過用）も避けるよう助言し、個別に調整した運動や筋トレ、必要に応じて装具・補助具の検討を行う、という多職種での関わりが勧められている。国内の調査（北九州市）では、ポリオ経験者の約85%が階段昇降の困難・筋力低下・歩行困難・疲労などの新たな問題を訴えていた。",
+     "reference": "Gonzalez H et al. Management of postpolio syndrome. Lancet Neurol 2010（要約のみ確認）https://doi.org/10.1016/S1474-4422(10)70095-8、Takemura J et al. J Rehabil Med 2004（要約のみ確認）https://doi.org/10.1080/16501970310017423"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku36-40national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.4103/ijabmr.IJABMR_333_18",
+     "title": "Postpolio Syndrome: A Review of Lived Experiences of Patients（Int J Appl Basic Med Res 2019、PMC本文）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1468-1331.2006.01385.x",
+     "title": "EFNS guideline on diagnosis and management of post-polio syndrome（Eur J Neurol 2006）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1097/00002060-200001000-00005",
+     "title": "Nonparalytic polio and postpolio syndrome（Halstead & Silver, 2000）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/S1474-4422(10)70095-8",
+     "title": "Management of postpolio syndrome（Lancet Neurol 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/16501970310017423",
+     "title": "Prevalence of post-polio syndrome based on a cross-sectional survey in Kitakyushu, Japan（J Rehabil Med 2004）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ポリオ＝感覚は保たれる運動の病気」という整理ができていないと、感覚障害を症状の一つとして選んでしまう。逆に、疲労・痛みなど「運動の病気らしくない」症状は基準にしっかり入っているので、消去法で迷いやすい。",
+   "memory_tip": "ポリオは運動ニューロンの病気。基準は「新たな筋力低下・疲れやすさ」を軸に、疲労・筋萎縮・筋肉痛・関節痛が加わる。感覚は軸に入らない、と整理する。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "内科学／糖尿病（低血糖）",
+    "内科学／糖尿病の急性合併症"
+   ],
+   "stem": "糖尿病患者において低血糖発作時にみられる症状はどれか。",
+   "choices": [
+    "嘔吐",
+    "胸痛",
+    "口渇",
+    "発汗",
+    "腹痛"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "低血糖では、血糖が下がるのを体が打ち消そうとして交感神経が働くため、発汗・動悸・ふるえなどが出る。選択肢のなかで低血糖の症状は発汗なので、正答は4。口渇・腹痛・吐き気は、高血糖側（ケトアシドーシスなど）の症状である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "吐き気・嘔吐は、糖尿病ケトアシドーシスなど高血糖側の急性合併症でみられる症状。糖尿病情報センターの解説でも、ケトアシドーシスの症状として腹痛に伴う吐き気が挙がっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸痛は低血糖の典型的な症状ではない。低血糖で挙がるのは、頭痛・動悸（脈が速い・乱れる）・ふるえ・空腹感・めまい・混乱など。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "口渇（のどの渇き）は、高血糖で尿量が増え、脱水になっていくときの症状。ケトアシドーシスでも急に強くのどが渇くとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "発汗は、低血糖のときの交感神経症状（血糖がおよそ70mg/dL以下で出るとされる）の一つ。冷や汗として現れる。夜間の低血糖でも、寝具がしめるほどの汗が目安になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腹痛は、ケトアシドーシスの症状として挙がるもの。低血糖の症状ではない。"
+     }
+    ],
+    "key_points": [
+     "低血糖の症状は、交感神経症状（発汗・動悸・ふるえ・空腹感）と、中枢神経症状（頭痛・混乱・意識の低下）に分けて覚える。",
+     "血糖値の目安（資料の記載）：およそ70mg/dL以下で交感神経症状、およそ50mg/dL程度で中枢神経症状、50mg/dL未満で昏睡など。",
+     "口渇・多飲・多尿・腹痛・吐き気は、高血糖（ケトアシドーシスなど）の側の症状。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低血糖の症状：交感神経症状と中枢神経症状",
+     "note": "糖尿病情報センターの解説では、血糖がおよそ70mg/dL以下で交感神経症状、およそ50mg/dL程度で中枢神経症状があらわれ、50mg/dL未満では昏睡など意識のない危険な状態（重症低血糖）になることがあるとされる。症状の出方には個人差があり、くり返すと症状が出にくくなる人もいる、という点も国試では問われやすい。ここでの数字は資料の目安で、診断の基準値ではない。",
+     "reference": "国立国際医療研究センター 糖尿病情報センター「低血糖」https://dmic.jihs.go.jp/general/about-dm/040/050/05.html（症状の図は読み取れず、本文のみ確認）"
+    },
+    {
+     "topic": "糖尿病ケトアシドーシスの症状",
+     "note": "インスリンの作用が極端に足りなくなると、急にのどが渇く・水をたくさん飲む・尿が増える・全身がだるい・腹痛・吐き気といった症状が出て、重くなると昏睡になることがある。低血糖と対になる急性合併症として、症状を表にして比べて覚えるとよい。",
+     "reference": "国立国際医療研究センター 糖尿病情報センター「糖尿病の急性合併症のはなし（ケトアシドーシス）」https://dmic.jihs.go.jp/general/about-dm/060/010/01.html"
+    },
+    {
+     "topic": "夜間の低血糖のサイン",
+     "note": "米国の公的機関（NIDDK）の説明では、起きているときの症状として、ふるえ・空腹・だるさ・めまい・混乱・いらいら・動悸・頭痛・見えにくさや話しにくさが挙がる。眠っている間は、悪夢や大声、寝具がしめるほどの汗、起きたあとのだるさや混乱が手がかりになるとされる。",
+     "reference": "NIDDK “Low Blood Glucose (Hypoglycemia)” https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku36-40national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dmic.jihs.go.jp/general/about-dm/040/050/05.html",
+     "title": "低血糖（糖尿病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://dmic.jihs.go.jp/general/about-dm/060/010/01.html",
+     "title": "糖尿病の急性合併症のはなし（糖尿病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+     "title": "Low Blood Glucose (Hypoglycemia)（NIDDK）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「糖尿病＝のどが渇く・多尿」と覚えていると、口渇を選びたくなる。口渇は高血糖の症状で、低血糖では逆に、交感神経症状（発汗・動悸・ふるえ）が出る。",
+   "memory_tip": "「高血糖はじわじわ渇く、低血糖はさっと汗が出る」と、症状の出方を対にして整理する。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "運動学／ストレッチング（二関節筋）",
+    "運動療法／筋の伸張"
+   ],
+   "stem": "他の筋への影響を最小限にして伸張運動を行う場合、伸張筋と運動方向の組合せで適切なのはどれか。",
+   "choices": [
+    "薄筋 ── 股関節伸展位、膝関節屈曲位で股関節外転",
+    "中間広筋 ── 股関節伸展位・内外旋中間位で膝関節屈曲",
+    "ヒラメ筋 ── 膝関節伸展位、足部内外反中間位で足関節背屈",
+    "三角筋前部 ── 肩関節内外旋中間位、肘関節伸展位で肩関節伸展",
+    "長橈側手根伸筋 ── 肘関節伸展位、前腕回内位、手関節尺屈位で掌屈"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "二関節筋を伸ばすときは、またぐ両方の関節を伸ばす向きに動かす。単関節筋を伸ばすときは、そのとなりの二関節筋が一緒に伸びないよう、二関節筋が緩む肢位にしておく。長橈側手根伸筋は肘と手関節をまたぐ筋なので、肘伸展位で手関節を掌屈・尺屈すると、この筋を狙って伸ばせる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "薄筋は股関節（内転・屈曲）と膝関節（屈曲）をまたぐ二関節筋。外転で股関節側は伸びるが、膝を屈曲位にすると膝関節側で緩んでしまう。膝関節伸展位で股関節を外転（できれば伸展も加える）のが適切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中間広筋は膝関節だけをまたぐ単関節筋で、膝屈曲で伸びる。ただし股関節伸展位だと、二関節筋の大腿直筋が一緒に伸ばされてしまう。大腿直筋を緩めるため、股関節は屈曲位にして行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ヒラメ筋は膝をまたがない単関節筋。膝伸展位で背屈すると、膝をまたぐ腓腹筋が先に伸ばされる。腓腹筋を緩めるため、膝屈曲位で背屈する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "三角筋前部は肩関節（屈曲・内旋など）をまたぐ筋で、肩伸展で伸びる。ただし肘伸展位だと、肩と肘をまたぐ上腕二頭筋も一緒に伸ばされる。上腕二頭筋を緩めるため、肘は屈曲位にして行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "長橈側手根伸筋は、上腕骨の外側（外側顆上稜）から第2中手骨底につき、手関節を背屈・橈屈させる。起始側は肘より上にあるので、肘伸展位にして、手関節を掌屈＋尺屈すると両端が引き離される。前腕の回内外は、確認できた資料に作用としての記載がなく、決め手は肘と手関節の肢位である。"
+     }
+    ],
+    "key_points": [
+     "二関節筋のストレッチは、両方の関節を伸ばす向きに。単関節筋のストレッチは、となりの二関節筋を緩める肢位で。",
+     "大腿直筋（股・膝）を避けるなら股関節屈曲位、腓腹筋（膝・足）を避けるなら膝屈曲位、上腕二頭筋（肩・肘）を避けるなら肘屈曲位。",
+     "長橈側手根伸筋は、肘伸展位・手関節の掌屈＋尺屈で伸ばす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿直筋と中間広筋（広筋群）",
+     "note": "大腿直筋は股関節と膝関節の両方をまたぎ、股関節を曲げ、膝を伸ばす。股関節伸展位で膝を曲げると強く伸ばされる。一方、中間広筋は大腿骨から起こって膝だけをまたぐ単関節筋で、作用は膝伸展のみである。このため、中間広筋を狙うときは、大腿直筋が伸びないように股関節を屈曲位にする。",
+     "reference": "Wikipedia “Rectus femoris muscle”、“Vastus intermedius muscle”（取得結果の要点のみ確認）https://en.wikipedia.org/wiki/Rectus_femoris_muscle、https://en.wikipedia.org/wiki/Vastus_intermedius_muscle"
+    },
+    {
+     "topic": "ヒラメ筋と腓腹筋",
+     "note": "ヒラメ筋は脛骨・腓骨から踵骨につき、膝をまたがない。腓腹筋は大腿骨から起こるため、膝をまたいで足関節を底屈させる。膝を曲げると腓腹筋はたるみ、底屈の主役がヒラメ筋に移る。ヒラメ筋を伸ばすときに膝を曲げるのは、この性質を使っている。",
+     "reference": "Wikipedia “Soleus muscle”（取得結果の要点のみ確認）https://en.wikipedia.org/wiki/Soleus_muscle"
+    },
+    {
+     "topic": "上腕二頭筋と三角筋前部",
+     "note": "上腕二頭筋は肩関節と肘関節の2つをまたぎ、主な作用は肘屈曲（前腕回外位で強い）と前腕の回外、肩関節では屈曲を弱く助ける。三角筋前部は肩関節をまたぎ、肩屈曲と内旋を助ける。肩を伸展させて三角筋前部を伸ばすとき、肘が伸びていると上腕二頭筋も同時に引かれるので、肘を曲げておく。",
+     "reference": "Wikipedia “Biceps brachii”、“Deltoid muscle”（取得結果の要点のみ確認）https://en.wikipedia.org/wiki/Biceps_brachii、https://en.wikipedia.org/wiki/Deltoid_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku36-40national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+     "title": "Vastus intermedius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectus_femoris_muscle",
+     "title": "Rectus femoris muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Soleus_muscle",
+     "title": "Soleus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deltoid_muscle",
+     "title": "Deltoid muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps_brachii",
+     "title": "Biceps brachii（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+     "title": "Extensor carpi radialis longus muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2・3・4は、どれも「伸ばしたい単関節筋の位置」は合っているのに、となりの二関節筋が一緒に伸びる肢位になっている。伸ばしたい筋だけを見て答えず、「ほかにどの二関節筋が同時に伸びるか」を確認する。",
+   "memory_tip": "単関節筋は「となりの二関節筋を緩めてから伸ばす」、二関節筋は「両端を引き離す」。筋ごとに、またぐ関節と作用を書き出して判断する。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "運動生理学／運動負荷試験（ランプ負荷）",
+    "運動生理学／呼吸循環応答"
+   ],
+   "stem": "ランプ負荷法を用いて軽い負荷強度から最大運動強度まで運動強度を漸増した場合、運動強度に比例して直線的に増加するのはどれか。",
+   "choices": [
+    "呼吸数",
+    "酸素摂取量",
+    "分時換気量",
+    "1回心拍出量",
+    "二酸化炭素排泄量"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ランプ負荷では、酸素摂取量（VO2）が仕事率に対してほぼ直線的に増える（傾きはおよそ10〜11mL/分/W）。分時換気量・呼吸数・二酸化炭素排泄量は、無酸素性作業閾値（AT）や呼吸性代償点を境に増え方が急になり、1回心拍出量は早めに頭打ちになる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸数は直線的には増えず、第1換気閾値あたりから不釣り合いに急に増える。軽い負荷では主に1回換気量で換気を増やし、強度が上がってから呼吸数が増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ランプ負荷中の酸素摂取量は、仕事率の増加にほぼ比例して増える。健常成人のランプ負荷で、傾きは約10〜11mL/分/Wとされ、閾値の上下で大きく変わらないという報告がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "分時換気量は、ある強度（AT）をこえると仕事率の増加よりも急に増える。この非直線的な増加を利用して、ATを推定する方法もある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "1回拍出量は、運動強度が最大に近づく前に頭打ちになる（最大強度の約40〜50%）とされてきた。その後の心拍出量の増加は、主に心拍数に頼る。近年は、最大近くまで増え続けるとする報告もあるが、いずれにしても強度に比例して直線的に増えるとは書かれていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "二酸化炭素排泄量は、ATをこえると、重炭酸による緩衝で余分なCO2が出るため、酸素摂取量に対する増え方が変わる。VO2とVCO2の関係に折れ曲がりが現れる点をATとみなす方法（V-slope法）もある。"
+     }
+    ],
+    "key_points": [
+     "ランプ負荷法は、一定の割合で負荷を連続的に増やす方法。軽い負荷から最大運動強度まで、短時間で運動耐容能を調べられる。",
+     "酸素摂取量は仕事率にほぼ比例して直線的に増える。換気量・呼吸数・CO2排泄量は、AT以降に急に増える。",
+     "1回拍出量は、軽〜中等度の負荷で増えたあとは頭打ちになりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ランプ負荷運動の特徴",
+     "note": "ランプ負荷は、仕事率を連続的に直線で上げていく方法で、運動耐容能の低い人にも負担が小さい。酸素摂取量は、仕事率の変化に少し遅れて追いつく形で上がり、AT未満では結果の再現性が高い。一方、AT以降の酸素摂取量の動きは、はっきりしない部分もあり、総説は集団間の差を解釈するときの注意を促している。別の研究では、AT前後で傾きがほぼ同じ（約10〜11mL/分/W）で、いわゆる「遅い成分」は見られなかった。資料により表現が違うので、「AT未満では直線的」と覚えておくのが安全である。",
+     "reference": "Boone J, Bourgois J. Sports Med 2012（要約のみ確認）https://doi.org/10.2165/11599690-000000000-00000、Özyener F et al. J Sports Sci Med 2011（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/24150637/"
+    },
+    {
+     "topic": "換気閾値（AT）と呼吸性代償点",
+     "note": "仕事率を上げていくと、換気量がある点から非直線的に増え始める（AT）。さらに強度が上がると、換気量がCO2排泄量より不釣り合いに増える点（呼吸性代償点）が現れる。ある研究では、ATは最大酸素摂取量の約50%、呼吸性代償点は約80%の強度にあったと報告されている（対象は妊婦と産後の女性で、数字は目安）。呼吸数の増え方も非直線的で、第1換気閾値あたりから急に増える。",
+     "reference": "Simon J et al. J Appl Physiol 1983（要約のみ確認）https://doi.org/10.1152/jappl.1983.54.1.13、Lotgering FK et al. J Appl Physiol 1995（要約のみ確認）https://doi.org/10.1152/jappl.1995.78.5.1772、Nicolò A et al. Front Physiol 2017（本文確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC5732209/"
+    },
+    {
+     "topic": "1回拍出量は頭打ちになるか",
+     "note": "従来は、1回拍出量は最大酸素摂取量の約40%で頭打ちになると考えられてきた。近年は、鍛錬者・非鍛錬者ともに最大近くまで増え続けるという報告もあり、年齢・性別・鍛錬の程度の影響も指摘されている。一方、健常の若い男性で、最大の約40〜50%で頭打ちになったという研究もある。いずれの見方でも、心拍出量は酸素摂取量に対して直線ではなく、非直線的に増える。",
+     "reference": "Vella CA, Robergs RA. Br J Sports Med 2005（要約のみ確認）https://doi.org/10.1136/bjsm.2004.013037、Stöhr EJ et al. Am J Physiol Heart Circ Physiol 2011（要約のみ確認）https://doi.org/10.1152/ajpheart.00314.2011、Stringer WW et al. Eur J Appl Physiol 2005（要約のみ確認）https://doi.org/10.1007/s00421-004-1258-3"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku36-40national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2165/11599690-000000000-00000",
+     "title": "The oxygen uptake response to incremental ramp exercise（Boone & Bourgois, Sports Med 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24150637/",
+     "title": "Oxygen uptake kinetics during incremental- and decremental-ramp cycle ergometry（Özyener et al., J Sports Sci Med 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00421-004-1258-3",
+     "title": "Non-linear cardiac output dynamics during ramp-incremental cycle ergometry（Stringer et al., 2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1136/bjsm.2004.013037",
+     "title": "A review of the stroke volume response to upright exercise in healthy subjects（Vella & Robergs, 2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/ajpheart.00314.2011",
+     "title": "Left ventricular mechanical limitations to stroke volume in healthy humans during incremental exercise（Stöhr et al., 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5732209/",
+     "title": "Respiratory frequency during exercise: the neglected physiological measure（Nicolò et al., Front Physiol 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/jappl.1983.54.1.13",
+     "title": "Lactate accumulation relative to the anaerobic and respiratory compensation thresholds（Simon et al., 1983）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/jappl.1995.78.5.1772",
+     "title": "Anaerobic threshold and respiratory compensation in pregnant women（Lotgering et al., 1995）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動強度が上がれば、呼吸も心拍出量も一緒に比例して増える」と思いがちだが、換気系はAT以降で急に増え、1回拍出量は頭打ちになる。直線的なのは、酸素摂取量（と心拍数）という整理で覚える。",
+   "memory_tip": "「VO2は仕事率に比例、換気系はATで折れ曲がる、1回拍出量は早めに頭打ち」と、3つのグループに分けて整理する。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "義肢装具学／PTB式（膝蓋腱支持）",
+    "義肢装具学／荷重部と除圧部"
+   ],
+   "stem": "PTB式免荷装具の除圧部位はどれか。2つ選べ。",
+   "choices": [
+    "脛骨内側面",
+    "脛骨粗面",
+    "膝蓋靱帯",
+    "前脛骨筋部",
+    "腓骨頭"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "PTB式は、膝蓋靭帯などの耐圧に強い部位で体重を支え、骨が浮き出て圧に弱い部位を除圧する。除圧するのは、脛骨粗面と腓骨頭（ほかに脛骨稜・脛骨遠位端・ハムストリングス腱など）。脛骨内側面・膝蓋靭帯・前脛骨筋部は、圧を受ける側である。正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脛骨内側面（内側の脛骨フレア）は、大きな圧に耐えられる部位で、荷重・支持に使う側。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "脛骨粗面は骨が前に出ていて圧に弱く、除圧する部位の一つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝蓋靭帯は、PTB（膝蓋腱支持）という名前のとおり、主な荷重面である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前脛骨筋部（下腿の前外側の筋の部分）は、側方から支えて安定させる圧を受ける部位。除圧するところではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "腓骨頭は骨が出ていて、近くを総腓骨神経が通るため圧に弱く、外側壁で除圧する部位。"
+     }
+    ],
+    "key_points": [
+     "荷重（耐圧）部：膝蓋靭帯、内側の脛骨フレア（脛骨内側面）、前脛骨筋部（側方の安定）、膝窩部など。",
+     "除圧部：脛骨稜、脛骨粗面、外側の脛骨フレア、脛骨遠位端、腓骨頭、総腓骨神経、ハムストリングス腱。",
+     "「骨が浮き出ている所・神経が浅い所」は除圧、「筋や靭帯で覆われた所」は荷重、と整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PTBソケットの荷重部・除圧部の整理",
+     "note": "義足の解説書（Atlas of Limb Prosthetics）では、PTBソケットは膝蓋靭帯を主な荷重面とし、内側の脛骨フレアも大きな圧に耐えると述べる。前脛骨筋の部分には、側方から安定させる圧をかける。除圧する部位には、脛骨稜、脛骨粗面、外側の脛骨フレア、脛骨遠位端、腓骨頭、総腓骨神経、ハムストリングス腱が挙がる。この資料は義足のソケットの記載で、免荷装具も同じ膝蓋靭帯などで荷重を受ける考え方であり、解説サイトも同じ部位で整理している。",
+     "reference": "Kapp S, Cummings D. Transtibial Amputation: Prosthetic Management. Atlas of Limb Prosthetics, Chapter 18B（本文確認）https://www.oandplibrary.org/alp/chap18-02.asp"
+    },
+    {
+     "topic": "腓骨頭と総腓骨神経",
+     "note": "腓骨頭の近くを総腓骨神経が通る。ソケットの除圧部位の一覧に、腓骨頭とならんで総腓骨神経が挙がっている。切断高位が非常に短い断端では、腓骨頭が「ボールのように」ソケット内で痛みを起こすことがあるため、切除が有利な場合があるという記載もある。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18A「Transtibial Amputation: Surgical Procedures」（本文確認）https://www.oandplibrary.org/alp/chap18-01.asp、18B（上記）"
+    },
+    {
+     "topic": "下腿切断の高位と脛骨粗面",
+     "note": "有用な最短の下腿断端は、大腿四頭筋による膝伸展を保つため、脛骨粗面を含む長さが必要とされる。つまり、脛骨粗面は膝伸展機構の付着部として残す重要な部位であり、ソケットでは除圧する。また、有限要素解析の1研究では、断端の遠位前方の先端で圧が最も高く、吸着式ソケットでは最大圧が大きく下がったと報告されている。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18A（本文確認）https://www.oandplibrary.org/alp/chap18-01.asp、Quesada P, Skinner HB. J Rehabil Res Dev 1991（要約のみ確認）https://doi.org/10.1682/jrrd.1991.07.0001"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku36-40national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap18-02.asp",
+     "title": "Transtibial Amputation: Prosthetic Management（Atlas of Limb Prosthetics, Chapter 18B）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap18-01.asp",
+     "title": "Transtibial Amputation: Surgical Procedures and Immediate Postsurgical Management（Atlas of Limb Prosthetics, Chapter 18A）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1682/jrrd.1991.07.0001",
+     "title": "Analysis of a below-knee patellar tendon-bearing prosthesis: a finite element study（Quesada & Skinner, 1991）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「PTB＝膝蓋靭帯で支える」だけ覚えていると、脛骨粗面も「前に出た硬い所だから荷重」と思ってしまう。出っ張った骨（脛骨粗面・脛骨稜・腓骨頭）は除圧、と部位ごとに整理する。「2つ選べ」なので、2つに絞れているかも確認する。",
+   "memory_tip": "「骨が出ている所と神経が浅い所は逃がす（除圧）、筋・靭帯に覆われた所と内側の面で支える（荷重）」と考え方を整理する。"
+  }
+ ]
+}

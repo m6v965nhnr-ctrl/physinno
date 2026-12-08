@@ -1,0 +1,542 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "義肢装具学／上肢装具",
+    "作業療法治療学／装具の目的"
+   ],
+   "stem": "上肢装具と目的について正しいのはどれか。",
+   "choices": [
+    "ウェブスペーサ―母指外転筋短縮予防",
+    "Thomasスプリント―手関節中間位固定",
+    "指用ナックルベンダー―PIP関節屈曲補助",
+    "肘屈曲型アームスリング―肩関節外転位保持",
+    "フレクサーヒンジ・スプリント―手関節屈曲機能を利用した把持動作"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。指用ナックルベンダーは、ゴムなどの力でPIP関節を曲げる方向に引く、指の動的装具。ほかの選択肢は、筋の名前・関節の向き・利用する動きのどれかが入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ウェブスペーサは母指と示指の間を広げて保つ装具。防ぎたいのは母指が内側に寄ったまま固まること（内転拘縮）なので、短縮予防の対象は母指内転筋で、外転筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Thomasスプリント（トーマス型懸垂装具）は、橈骨神経麻痺に使う動的装具で、ゴムの力で手関節の背屈やMP関節の伸展を助ける。手関節を中間位で固定する装具ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "指用ナックルベンダーは、PIP関節の屈曲を補助する。PIP関節が伸びたまま固くなった状態（伸展拘縮）などに使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肘屈曲型アームスリングは、肘を曲げて腕を吊り、腕の重みを支える。肩は内転・内旋位になり、外転位には保てない。肩を外転位に保つのは肩外転装具。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "フレクサーヒンジ・スプリントは、手関節の背屈（伸展）の力で指を閉じ、母指と示指・中指でつまむ装具。使うのは屈曲ではなく背屈。"
+     }
+    ],
+    "key_points": [
+     "指用ナックルベンダーはPIP関節の屈曲補助。「指用」が付かないナックルベンダーはMP関節の屈曲に使う。",
+     "フレクサーヒンジ（手関節駆動式把持装具）は、手関節の背屈で指が閉じる動き（テノデーシス）を利用する。代表的な対象はC6レベルの頸髄損傷。",
+     "ウェブスペーサは母指と示指の間を保つ（母指内転拘縮の予防）。アームスリングは肩を外転させる装具ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "指の装具と手の装具の用語（JIS）",
+     "note": "日本の規格では、指のIP関節を曲げる「IP屈曲補助装具」は伸展拘縮のある場合などに使い、MP関節を曲げる「MP屈曲補助装具」とは別に定義されている。逆向きの「伸展補助装具」は、屈曲拘縮のある場合に使う。",
+     "reference": "JIS T 0101:2015 福祉関連機器用語［義肢・装具部門］（規格を転載しているサイト kikakurui.com の本文を確認）https://kikakurui.com/t0/T0101-2015-01.html"
+    },
+    {
+     "topic": "頸髄損傷C6と把持装具",
+     "note": "C6では手関節の背屈ができ、背屈すると指が曲がり、掌屈すると重力で指が開く（テノデーシス）。この仕組みを使うのが手関節駆動式把持装具で、RIC型・ランチョ型・エンゲン型などがある。実際には、大きさや着脱の手間から使う頻度は低いとする報告もある。",
+     "reference": "野上雅子「頸髄損傷の上肢装具」日本義肢装具学会誌28(1), 2012（PDF本文を確認）https://www.jstage.jst.go.jp/article/jspo/28/1/28_29/_pdf/-char/ja"
+    },
+    {
+     "topic": "アームスリングと肩外転装具の違い",
+     "note": "アームスリングは主に布製で上肢全体を吊り、上腕骨頭を肩関節の求心位に保つ装具。肩を外転位に保つ「肩外転装具」は、別の装具として定義されている。",
+     "reference": "JIS T 0101:2015 福祉関連機器用語［義肢・装具部門］（規格を転載しているサイト kikakurui.com の本文を確認）https://kikakurui.com/t0/T0101-2015-01.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou36-40national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題36〜40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B036",
+     "title": "第52回 作業療法士国家試験 午後 第36問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1136",
+     "title": "第52回作業療法士国家試験 午後36（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kikakurui.com/t0/T0101-2015-01.html",
+     "title": "JIS T 0101:2015 福祉関連機器用語［義肢・装具部門］（kikakurui.com掲載）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/28/1/28_29/_pdf/-char/ja",
+     "title": "野上雅子「頸髄損傷の上肢装具」日本義肢装具学会誌28(1), 2012",
+     "kind": "論文"
+    },
+    {
+     "url": "https://be-therapist.com/kokushi-splint/",
+     "title": "国試に出るスプリントの解説（be-therapist.com）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「外転と内転」「屈曲と背屈」「固定と補助」の入れ替えに注意。また「指用」の有無で、対象の関節（PIPかMPか）が変わる。Thomasスプリントを、どの高さの橈骨神経麻痺に使うとするかは、資料により書き方が違う。",
+   "memory_tip": "装具は「どの関節を、どちら向きに、止めるのか助けるのか」の3点で整理すると、入れ替えに気づきやすい。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "作業療法治療学／視覚障害のリハビリテーション",
+    "地域・生活支援／移動の介助と福祉用具"
+   ],
+   "stem": "視覚障害者への対応で正しいのはどれか。",
+   "choices": [
+    "伝い歩きをするときは障害者の手掌を周囲に接触させる。",
+    "点字の利用では読む面と書く面を同じにする。",
+    "歩行時に介助者は障害者の後方に位置する。",
+    "白杖は2歩先の状況が分かる長さとする。",
+    "視覚の代償手段として義眼がある。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。白杖は、足を置くより先の路面の様子を知るための道具で、およそ2歩先の状況が分かる長さを目安にする。ほかは、触れる面・点字の面・介助の位置・義眼の役割が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "伝い歩きでは、手のひらではなく手の甲（指の背側）を壁などに軽く触れて進む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "点字盤（点筆）で書くときは、紙の裏から点を打ち、裏返して表の出っ張りを読む。読む面と書く面は反対で、左右も逆になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手引きでは、介助者は後ろではなく半歩前に立ち、本人に肘の少し上あたりを持ってもらう。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "白杖は、2歩ほど先の段差や障害物が分かり、止まる余裕ができる長さにする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "義眼は、眼球を失ったり萎縮したりした場合に、見た目や眼窩・まぶたの形を整えるもので、見る機能は代わりにできない。視覚の代わりになる手段は、白杖、点字、音声読み上げなど。"
+     }
+    ],
+    "key_points": [
+     "手引きは「介助者が半歩前、本人は肘の少し上を持つ」。",
+     "伝い歩きは手の甲。白杖は約2歩先が分かる長さ。",
+     "点字盤は裏から打って表を読む。義眼は視覚の代わりにはならない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "白杖の役割と長さ",
+     "note": "白杖の役割は、路面の情報を集めること、障害物や段差を見つけて身を守ること、周りに視覚障害があると知らせることの3つ。長さの目安は資料により幅があり、身長から40〜45cm、または40〜50cm引いた長さなどとされる。実際は本人の歩き方に合わせて決める。",
+     "reference": "Wikipedia日本語版「白杖」https://ja.wikipedia.org/wiki/%E7%99%BD%E6%9D%96 ／ フィジスタ 午後37 https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1137"
+    },
+    {
+     "topic": "点字を書く道具",
+     "note": "点字は6つの点の組み合わせで表す。点字盤は用紙の裏から点筆で打つので、読む形と左右が逆になる。点字タイプライターには6点に対応したキーがあり、裏から打つ型と、打った面で確かめられる型がある。",
+     "reference": "Wikipedia日本語版「点字」（該当箇所を確認）https://ja.wikipedia.org/wiki/%E7%82%B9%E5%AD%97"
+    },
+    {
+     "topic": "視覚障害と補装具",
+     "note": "補装具は、失われた体の部分や機能を補い、長く使う用具。障害者総合支援法の支給の対象には、視覚障害者の安全つえ、義眼、眼鏡などが含まれる。",
+     "reference": "Wikipedia日本語版「補装具」https://ja.wikipedia.org/wiki/%E8%A3%9C%E8%A3%85%E5%85%B7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou36-40national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題36〜40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B037",
+     "title": "第52回 作業療法士国家試験 午後 第37問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1137",
+     "title": "第52回作業療法士国家試験 午後37（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%9D%96",
+     "title": "白杖（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%82%B9%E5%AD%97",
+     "title": "点字（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%A9%E7%9C%BC",
+     "title": "義眼（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E8%A3%9C%E8%A3%85%E5%85%B7",
+     "title": "補装具（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "義眼は、制度上は視覚障害の補装具に含まれるが、「視覚の代償手段」ではない。点字は、点字タイプライターの種類によっては打った面がそのまま読めるものもある。問題の基本は、点字盤の「裏から打って表を読む」。",
+   "memory_tip": "「安全に先を知る」で考える。介助者は先に立つ、白杖は先を探る、手は傷つきにくい甲で触れる。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "脊髄損傷／残存レベルと福祉機器",
+    "作業療法治療学／頸髄損傷の装具・自助具"
+   ],
+   "stem": "慢性期頸髄損傷の残存機能レベルと使用する機器の組合せで正しいのはどれか。",
+   "choices": [
+    "第3頸髄節―環境制御装置",
+    "第4頸髄節―人工呼吸器",
+    "第5頸髄節―チンコントロール電動車椅子",
+    "第6頸髄節―BFO",
+    "第7頸髄節―コックアップスプリント"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。第3頸髄節まで残るレベルでは、腕や手は使えず、首の曲げ・回旋などで操作することになるため、環境制御装置が生活の手段になる。ほかは、機器が必要となるレベルがずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "第3頸髄節残存では上肢が使えないので、呼気・あご・声などで操作できる環境制御装置で、照明や家電などを操作する。呼吸には人工呼吸器が必要になることが多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第4頸髄節残存では横隔膜が働き、自分で呼吸できるので、慢性期にふつう人工呼吸器は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "あごで操作する（チンコントロール）電動車椅子は、主に第4頸髄節レベルの機器。第5頸髄節では肩と肘の屈曲が使えるので、手で操作する電動車椅子や、工夫した車椅子の自走を考える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "BFO（腕を支えて小さな力で動かせるようにする装具）は、肩や肘の力が弱い第4〜5頸髄節レベルが対象。第6頸髄節では肩の周りの筋がより働き、手関節も背屈できるので、ふつう必要ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "コックアップスプリント（手関節を背屈位に保つ装具）は、橈骨神経麻痺の下垂手のほか、手関節が動かせない第5頸髄節などの頸髄損傷でも使う。第7頸髄節では手関節を自分で動かせるので、ふつう必要ない。"
+     }
+    ],
+    "key_points": [
+     "C3まで：上肢は使えず、人工呼吸器と環境制御装置。C4：自発呼吸ができ、あご操作の電動車椅子。",
+     "C5：肘を曲げられる。BFOなどの腕の支えと、手関節を固定する装具。",
+     "C6：手関節の背屈（テノデーシス）。C7：手関節の運動と手指の伸展ができる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "残存レベルと上肢の動き",
+     "note": "C1〜4は上肢の機能が失われる。C3では胸鎖乳突筋が働いて首の屈曲・回旋ができ、C4では横隔膜が働いて自発呼吸と肩甲骨の挙上ができる。C5は肩の運動と肘の屈曲、C6は手関節の背屈、C7は手関節の運動と手指の伸展が加わる。",
+     "reference": "野上雅子「頸髄損傷の上肢装具」日本義肢装具学会誌28(1), 2012（PDF本文を確認）https://www.jstage.jst.go.jp/article/jspo/28/1/28_29/_pdf/-char/ja"
+    },
+    {
+     "topic": "頸髄損傷の上肢装具（Zancolli分類と対応）",
+     "note": "C5ではポータブルスプリングバランサーやBFO、手関節背屈位保持装具などが挙げられる。C6では手関節駆動式把持装具、C7ではユニバーサルカフや短対立装具などが挙げられる。道具を固定する自助具の土台には、C5〜6でカックアップ型・手関節固定用の装具がよく選ばれる。",
+     "reference": "野上雅子「頸髄損傷の上肢装具」日本義肢装具学会誌28(1), 2012（PDF本文を確認）https://www.jstage.jst.go.jp/article/jspo/28/1/28_29/_pdf/-char/ja"
+    },
+    {
+     "topic": "あごで操作する装置",
+     "note": "あごで操作する入力装置は、高位の頸髄損傷の人が、介助者なしで電動車椅子や周りの機器を操作する手段として開発されてきた。",
+     "reference": "Schmeisser G, Seamone W. Johns Hopkins Med J 1979（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/470293/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou36-40national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題36〜40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B038",
+     "title": "第52回 作業療法士国家試験 午後 第38問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1138",
+     "title": "第52回作業療法士国家試験 午後38（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/28/1/28_29/_pdf/-char/ja",
+     "title": "野上雅子「頸髄損傷の上肢装具」日本義肢装具学会誌28(1), 2012",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/470293/",
+     "title": "Schmeisser G, Seamone W. An assistive equipment controller for quadriplegics. 1979",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "コックアップスプリントは橈骨神経麻痺だけの装具ではない。手関節が使えないレベルの頸髄損傷でも使うので、「どのレベルで必要か」で判断する。肘の伸展がどのレベルから使えるかは、分類や資料により表現が違う。",
+   "memory_tip": "「そのレベルで足りない動きを、その機器が補っているか」で考える。できる動きを補う機器の組合せは×。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "作業療法評価学／精神症状の評価尺度",
+    "精神医学／評価尺度"
+   ],
+   "stem": "幻覚の精神症状評価を含む尺度はどれか。2つ選べ。",
+   "choices": [
+    "BPRS",
+    "CDR",
+    "FAST",
+    "LASMI",
+    "PANSS"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。BPRSとPANSSは精神症状そのものを評価する尺度で、どちらにも幻覚の項目がある。CDRとFASTは認知症の重症度、LASMIは社会生活の力をみる尺度。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BPRS（簡易精神症状評価尺度）は、幅広い精神症状を面接や観察で評価する尺度で、幻覚による行動の項目がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "CDR（臨床認知症評価法）は、記憶・見当識などの6領域から認知症の重症度を判定する。幻覚を評価する項目はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "FASTは、生活機能の状態から、アルツハイマー型認知症の進み具合を7段階で判定する。幻覚の評価尺度ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "LASMI（精神障害者社会生活評価尺度）は、日常生活、対人関係、労働や課題の遂行などをみる尺度で、精神症状の評価が目的ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "PANSS（陽性・陰性症状評価尺度）は、統合失調症の症状を30項目で評価し、陽性尺度に幻覚の項目がある。"
+     }
+    ],
+    "key_points": [
+     "幻覚などの精神症状をみるのは、BPRSとPANSS。",
+     "CDRとFASTは認知症（重症度・病期）、LASMIは社会生活能力。",
+     "PANSSは陽性7・陰性7・総合精神病理16の30項目。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BPRSとPANSSの構成",
+     "note": "BPRSは18項目の版がよく知られ、各項目を7段階で評価する（もとは16項目で、後に2項目が加わった。拡張版もある）。PANSSは陽性尺度7項目、陰性尺度7項目、総合精神病理尺度16項目の30項目で、幻覚は陽性尺度に入る。",
+     "reference": "Wikipedia英語版 Brief Psychiatric Rating Scale https://en.wikipedia.org/wiki/Brief_Psychiatric_Rating_Scale ／ Positive and Negative Syndrome Scale https://en.wikipedia.org/wiki/Positive_and_Negative_Syndrome_Scale"
+    },
+    {
+     "topic": "CDRの6領域と判定",
+     "note": "CDRは、記憶、見当識、判断力と問題解決、地域社会での活動、家庭生活と趣味、身の回りの世話の6領域をみる。総合判定は0（なし）、0.5（ごく軽度）、1（軽度）、2（中等度）、3（重度）。",
+     "reference": "Wikipedia英語版 Clinical Dementia Rating https://en.wikipedia.org/wiki/Clinical_Dementia_Rating"
+    },
+    {
+     "topic": "LASMIでみる領域",
+     "note": "LASMIは、日常生活、対人関係、労働または課題の遂行、持続性・安定性、自己認識の5領域で社会生活の力をみる。研究では、労働の下位尺度を就労に関わる機能の指標として使った例がある。",
+     "reference": "According to PubMed: Watanabe Y, et al. Neuropsychopharmacol Rep 2023（要約のみ確認）https://doi.org/10.1002/npr2.12322 ／ 5領域はフィジスタ 午後39 https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1139"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou36-40national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題36〜40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B039",
+     "title": "第52回 作業療法士国家試験 午後 第39問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1139",
+     "title": "第52回作業療法士国家試験 午後39（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brief_Psychiatric_Rating_Scale",
+     "title": "Brief Psychiatric Rating Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Positive_and_Negative_Syndrome_Scale",
+     "title": "Positive and Negative Syndrome Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Clinical_Dementia_Rating",
+     "title": "Clinical Dementia Rating（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/npr2.12322",
+     "title": "Watanabe Y, et al. Neuropsychopharmacol Rep 2023",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「精神科で使う尺度」というだけで選ばない。何を測る尺度か（症状か、認知症の重症度か、生活の力か）で分ける。",
+   "memory_tip": "略語を3つの箱に分ける。症状＝BPRS・PANSS、認知症＝CDR・FAST、生活＝LASMI。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "精神医学／アルコール依存症",
+    "作業療法評価学／離脱症状・耐性・スクリーニング"
+   ],
+   "stem": "アルコール依存症の患者の離脱症状を示す発言はどれか。",
+   "choices": [
+    "「自分は飲酒量を減らさなければならない」",
+    "「二日酔いで子供の運動会に行けなかった」",
+    "「飲酒した晩の翌朝、迎え酒をすると汗がおさまる」",
+    "「妻が自分の飲酒についてあれこれ言うのが不愉快だ」",
+    "「自分は昔に比べて、ずいぶん酒が強くなったと思う」"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。飲酒をやめて時間がたつと出る発汗が、迎え酒でおさまるのは、離脱症状があることを示す発言。ほかは、減酒の必要感、生活上の問題、批判への不快感、耐性を表している。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "飲酒量を減らす必要を感じている発言。スクリーニング法CAGEのC（減らすべきと思ったことがあるか）にあたり、離脱症状ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "飲酒のせいで家庭の役割を果たせなかったという、生活上の問題を述べた発言。二日酔いは飲んだ後の不調で、依存による離脱症状を示すとはいえない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "翌朝の発汗が飲酒でおさまるのは、体がアルコールのある状態に慣れ、切れると症状が出ていること（身体依存・離脱症状）を示す。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "飲酒を指摘されて不快という発言。CAGEのA（飲酒を批判されて腹が立ったことがあるか）にあたり、問題を認めにくい心理（否認）がうかがえる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "酒が強くなったのは、同じ量では効きにくくなる「耐性」を示す。離脱症状とは別。"
+     }
+    ],
+    "key_points": [
+     "離脱症状は「酒が切れると出て、飲むとおさまる」症状。発汗、手のふるえ、不眠、不安など。",
+     "耐性は「同じ量で効かなくなり、量が増える」こと。離脱症状と区別する。",
+     "CAGEは、減らすべき・批判が不快・後ろめたい・迎え酒の4項目。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "依存が進む流れ（耐性・精神依存・身体依存）",
+     "note": "習慣的に飲むと同じ量では効きにくくなり（耐性）、酒が欠かせないと感じるようになる（精神依存）。長く飲み続けると、中止や減量で不眠、発汗、手のふるえ、血圧の上昇、不安、いらいらなどの離脱症状が出て（身体依存）、重い場合は幻覚やけいれん発作も起こる。",
+     "reference": "厚生労働省の健康情報サイト（アルコール依存症の解説ページ、本文を確認）https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html"
+    },
+    {
+     "topic": "離脱症状の時期と振戦せん妄",
+     "note": "離脱症状は、最後の飲酒から6〜24時間ほどで始まるとされる。重いものが振戦せん妄で、見当識の障害、ふるえ、幻覚、意識の障害などがみられる。時間の目安は資料により幅がある。",
+     "reference": "Wikipedia日本語版「アルコール離脱症候群」https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB%E9%9B%A2%E8%84%B1%E7%97%87%E5%80%99%E7%BE%A4"
+    },
+    {
+     "topic": "CAGE（ケージ）",
+     "note": "4つの質問で問題のある飲酒を拾い上げる方法。Cut down（減らすべき）、Annoyed（批判が不快）、Guilty（後ろめたい）、Eye-opener（朝の迎え酒）で、2項目以上当てはまると詳しい評価が勧められる。診断を確定するものではない。",
+     "reference": "Wikipedia英語版 CAGE questionnaire https://en.wikipedia.org/wiki/CAGE_questionnaire"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou36-40national-examanation-pm/",
+     "title": "第52回作業療法士国家試験 解説【午後問題36〜40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B040",
+     "title": "第52回 作業療法士国家試験 午後 第40問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1140",
+     "title": "第52回作業療法士国家試験 午後40（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+     "title": "アルコール依存症の解説ページ（厚生労働省の健康情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB%E9%9B%A2%E8%84%B1%E7%97%87%E5%80%99%E7%BE%A4",
+     "title": "アルコール離脱症候群（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/CAGE_questionnaire",
+     "title": "CAGE questionnaire（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「二日酔い」と離脱症状を混同しやすい。決め手は、再び飲むと症状がおさまるかどうか。",
+   "memory_tip": "「切れて出る＝離脱」「効かなくなる＝耐性」の2つを分けて覚える。"
+  }
+ ]
+}

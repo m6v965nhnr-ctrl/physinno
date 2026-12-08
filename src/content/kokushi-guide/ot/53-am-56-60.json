@@ -1,0 +1,556 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／上肢の筋と支配神経",
+    "解剖学／末梢神経"
+   ],
+   "stem": "筋と支配神経の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "円回内筋―尺骨神経",
+    "深指屈筋―橈骨神経",
+    "長掌筋―正中神経",
+    "長母指伸筋―後骨間神経",
+    "腕橈骨筋―前骨間神経"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。長掌筋は前腕の屈筋で正中神経、長母指伸筋は前腕の伸筋で橈骨神経の枝である後骨間神経に支配される。「屈筋側は正中・尺骨神経、伸筋側は橈骨神経」と分けると、誤りの組合せを外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "円回内筋の支配神経は正中神経。尺骨神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "深指屈筋は二重支配で、示指・中指側は正中神経（の枝の前骨間神経）、環指・小指側は尺骨神経。橈骨神経は関わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "長掌筋は正中神経に支配される。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長母指伸筋は、橈骨神経の枝の後骨間神経に支配される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腕橈骨筋は橈骨神経の支配。前骨間神経は正中神経の枝で、前腕の屈筋側の深い筋を支配する。"
+     }
+    ],
+    "key_points": [
+     "前腕の伸筋側は橈骨神経（その枝が後骨間神経）。",
+     "前骨間神経は正中神経の枝で、長母指屈筋・方形回内筋・深指屈筋の橈側を支配する。",
+     "深指屈筋は正中神経と尺骨神経の二重支配。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前骨間神経が支配する3つの筋",
+     "note": "正中神経の枝の前骨間神経は、長母指屈筋、方形回内筋、深指屈筋の橈側半分（示指・中指側）を支配する。深指屈筋の尺側半分は尺骨神経が支配する。",
+     "reference": "TeachMeAnatomy（前腕の屈筋群）https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    },
+    {
+     "topic": "後骨間神経",
+     "note": "橈骨神経の枝で、前腕の伸筋側の深い層にある、母指や示指を動かす筋（長母指伸筋など）を支配する。腕橈骨筋は橈骨神経の支配として区別して覚える。",
+     "reference": "TeachMeAnatomy（前腕の伸筋群）https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/"
+    },
+    {
+     "topic": "長母指伸筋の腱と嗅ぎタバコ入れ",
+     "note": "長母指伸筋の腱は、解剖学的嗅ぎタバコ入れの尺側の縁になる。橈側の縁は短母指伸筋と長母指外転筋の腱で、母指を伸ばすと自分の手で確かめやすい。",
+     "reference": "TeachMeAnatomy（嗅ぎタバコ入れ）https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回（H30）理学療法士 国家試験解説【午前問題56〜60】- 明日へブログ（PT・OT共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=856",
+     "title": "第53回作業療法士国家試験 午前56｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A056",
+     "title": "第53回OT国試 午前第56問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles in the Anterior Compartment of the Forearm - TeachMeAnatomy",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/",
+     "title": "Muscles in the Posterior Compartment of the Forearm - TeachMeAnatomy",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前骨間神経」と「後骨間神経」は名前が似ているが、親の神経が違う。前は正中神経の枝、後は橈骨神経の枝。腕橈骨筋は肘を曲げる働きがあるが、支配は橈骨神経。",
+   "memory_tip": "前（手のひら側）の骨間神経は正中神経から、後ろ（手の甲側）の骨間神経は橈骨神経から、と位置で整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／リンパ系",
+    "生理学／循環"
+   ],
+   "stem": "リンパ系について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "脾臓はリンパ液を濾過する。",
+    "胸管は右鎖骨下静脈に流入する。",
+    "腸管由来のリンパ液を乳糜という。",
+    "リンパ管には弁機構が存在しない。",
+    "右下肢のリンパ液は胸管に流入する。"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。小腸で吸収した脂肪を含む白く濁ったリンパ液を乳糜という。胸管は左右の下肢を含む下半身全体と左上半身のリンパを集めるので、右下肢のリンパも胸管に入る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "リンパ液を濾過するのはリンパ節。脾臓が濾過するのは血液である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸管は、左の内頸静脈と鎖骨下静脈の合流部（左静脈角）付近に注ぐ。資料により「左鎖骨下静脈」とも書かれるが、いずれも左側である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腸のリンパ管（中心乳び管）が脂肪を取り込むので、リンパ液が乳白色になり、乳糜と呼ばれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リンパ管には逆流を防ぐ弁があり、リンパ液は一方向に流れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下肢のリンパは左右とも乳び槽を経て胸管に集まる。右側でも下半身は胸管が受け持つ。"
+     }
+    ],
+    "key_points": [
+     "胸管が集めるのは「下半身全体＋左上半身」。右リンパ本幹は「右上半身」だけ。",
+     "胸管は左の静脈角、右リンパ本幹は右の静脈角に注ぐ。",
+     "リンパを濾過するのはリンパ節、血液を濾過するのは脾臓。",
+     "リンパ管には弁がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "乳び槽と中心乳び管",
+     "note": "乳び槽は横隔膜のすぐ下にある袋状の部分で、胸管の始まりになる。下腹部・骨盤・下肢のリンパが流れ込む。小腸のリンパ毛細管（中心乳び管）は、食事の脂質や脂溶性ビタミンを運ぶ。",
+     "reference": "OpenStax Anatomy and Physiology 2e 21.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+    },
+    {
+     "topic": "リンパ液を流す仕組み",
+     "note": "リンパには心臓のようなポンプがなく、体の動き、骨格筋の収縮、呼吸の動きで運ばれる。半月状の弁が逆流を防ぐ。",
+     "reference": "OpenStax Anatomy and Physiology 2e 21.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+    },
+    {
+     "topic": "脾臓とリンパ節の役割の違い",
+     "note": "リンパ節はリンパの通り道にあり、マクロファージなどがリンパ中の病原体を取り込む。脾臓は血液の通り道にあり、血液中の微生物や古くなった赤血球を処理する。",
+     "reference": "OpenStax Anatomy and Physiology 2e 21.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回（H30）理学療法士 国家試験解説【午前問題56〜60】- 明日へブログ（PT・OT共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=857",
+     "title": "第53回作業療法士国家試験 午前57｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A057",
+     "title": "第53回OT国試 午前第57問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+     "title": "Anatomy of the Lymphatic and Immune Systems - OpenStax",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/",
+     "title": "Components of the Lymphatic System - SEER Training (NCI)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右」という字につられて、右下肢のリンパは右側の本幹に入ると考えやすい。左右で分かれるのは上半身だけ。",
+   "memory_tip": "右リンパ本幹の担当は「右の上半身」だけ。それ以外は全部胸管、と覚える。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／呼吸器",
+    "生理学／呼吸"
+   ],
+   "stem": "呼吸器の解剖について正しいのはどれか。",
+   "choices": [
+    "細気管支には軟骨がある。",
+    "胸膜腔は吸気時に拡大する。",
+    "肺の栄養血管は肺動脈である。",
+    "肺尖は鎖骨と同じ高さに位置する。",
+    "右主気管支は左主気管支よりも短い。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。右主気管支は左主気管支より短く、太く、垂直に近い。左主気管支は大動脈弓の下を通って左の肺門へ向かうので、長くなる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気管支は枝分かれして細くなると軟骨が減り、細気管支には軟骨がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸膜腔は、壁側胸膜と臓側胸膜の間の、少量の液しかないごく狭いすき間。吸気で大きくなるのは胸郭と肺で、胸膜腔はほぼ変わらず、中の圧がより陰圧になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺の組織に栄養を送るのは気管支動脈。肺動脈はガス交換のための血液を運ぶ血管（機能血管）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺尖は鎖骨より上、首の付け根まで出ている。鎖骨より約2〜3cm上とされる（資料により数値の表現が違う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "右主気管支は短く太く、垂直に近い。左主気管支は長い。"
+     }
+    ],
+    "key_points": [
+     "右主気管支は「短い・太い・垂直に近い」。異物が入りやすい。",
+     "肺の栄養血管は気管支動脈、機能血管は肺動脈と肺静脈。",
+     "細気管支には軟骨がない。",
+     "肺尖は鎖骨より上にある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸膜腔内圧",
+     "note": "胸膜腔の液の圧は大気圧より低い。ある総説では、安静の呼気終末で約−5cmH2O、吸気でさらに低くなるとされる。この陰圧が、肺と胸壁を一緒に動かす。",
+     "reference": "Solari E, et al. Biology (Basel). 2022（PubMed掲載、本文を確認）https://doi.org/10.3390/biology11030419"
+    },
+    {
+     "topic": "胸膜液の量",
+     "note": "胸膜腔の液はごくわずかで、約0.3mL/kgとされる。作られる量と、壁側胸膜のリンパ管からの吸収の釣り合いが崩れると、胸水がたまる。",
+     "reference": "Miserocchi G. Eur Respir J. 1997（PubMed掲載、要約のみ確認）https://doi.org/10.1183/09031936.97.10010219"
+    },
+    {
+     "topic": "誤嚥した異物と右主気管支",
+     "note": "右主気管支は左より太く、垂直に近い向きで下るので、吸い込んだ異物が入りやすい。",
+     "reference": "TeachMeAnatomy（気管と気管支）https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/"
+    },
+    {
+     "topic": "気管支動脈",
+     "note": "下行大動脈から分かれ、気管支、肺の根元、臓側胸膜、肺の支持組織に血液を送る。肺動脈とは役割が違う。",
+     "reference": "TeachMeAnatomy（肺）https://teachmeanatomy.info/thorax/organs/lungs/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回（H30）理学療法士 国家試験解説【午前問題56〜60】- 明日へブログ（PT・OT共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=858",
+     "title": "第53回作業療法士国家試験 午前58｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A058",
+     "title": "第53回OT国試 午前第58問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "title": "Organs and Structures of the Respiratory System - OpenStax",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/",
+     "title": "The Tracheobronchial Tree - TeachMeAnatomy",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/lungs/",
+     "title": "The Lungs - TeachMeAnatomy",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+     "title": "The Lungs - OpenStax",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.3390/biology11030419",
+     "title": "Solari E, et al. Draining the Pleural Space. Biology (Basel). 2022（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「吸気で胸が広がるから胸膜腔も広がる」と考えやすいが、広がるのは胸郭と肺。胸膜腔で変わるのは圧である。",
+   "memory_tip": "右の気管支は「まっすぐ・太く・短い」から異物が落ち込みやすい、と形で覚える。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／手根骨",
+    "運動学／体表解剖（触診）"
+   ],
+   "stem": "解剖学的“嗅ぎタバコ入れ”で触診できるのはどれか。",
+   "choices": [
+    "月状骨",
+    "三角骨",
+    "舟状骨",
+    "小菱形骨",
+    "有頭骨"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の舟状骨。解剖学的嗅ぎタバコ入れは、母指を伸ばすと手首の親指側の背面にできるくぼみで、底には舟状骨と大菱形骨がある。選択肢の中でここにあるのは舟状骨だけ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "月状骨は近位手根列で舟状骨の尺側にあり、嗅ぎタバコ入れの底にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三角骨は手首の小指側にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "舟状骨は近位手根列の最も橈側（親指側）にあり、嗅ぎタバコ入れの底で触れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小菱形骨は遠位手根列で第2中手骨の根元にあり、嗅ぎタバコ入れの底ではない。同じ「菱形骨」でも、底にあるのは大菱形骨。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有頭骨は手根の中央にあり、第3中手骨の根元にある。"
+     }
+    ],
+    "key_points": [
+     "嗅ぎタバコ入れの底は舟状骨と大菱形骨。",
+     "尺側の縁は長母指伸筋の腱、橈側の縁は短母指伸筋と長母指外転筋の腱。",
+     "ここの圧痛は舟状骨骨折の手がかり。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "舟状骨骨折",
+     "note": "舟状骨は手根骨の中で最も骨折しやすく、手を伸ばして転んだときに多い。血液は遠位側から入って戻るように流れるため、中央部で折れると近位側が壊死することがある。",
+     "reference": "TeachMeAnatomy（嗅ぎタバコ入れ）https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    },
+    {
+     "topic": "嗅ぎタバコ入れを通る構造",
+     "note": "底を橈骨動脈が横切り、皮下には橈骨神経の浅枝と橈側皮静脈がある。人によっては、ここで橈骨動脈の脈を触れる。",
+     "reference": "TeachMeAnatomy（嗅ぎタバコ入れ）https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    },
+    {
+     "topic": "くぼみの境界",
+     "note": "尺側は長母指伸筋の腱、橈側は短母指伸筋と長母指外転筋の腱、近位は橈骨の茎状突起。",
+     "reference": "TeachMeAnatomy（嗅ぎタバコ入れ）https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回（H30）理学療法士 国家試験解説【午前問題56〜60】- 明日へブログ（PT・OT共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=859",
+     "title": "第53回作業療法士国家試験 午前59｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A059",
+     "title": "第53回OT国試 午前第59問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/",
+     "title": "The Anatomical Snuffbox - TeachMeAnatomy",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「小菱形骨」と「大菱形骨」の取り違えに注意。底にあるのは大のほう。",
+   "memory_tip": "嗅ぎタバコ入れは親指の付け根側にあるので、手根骨も親指側の「舟状骨・大菱形骨」。小指側や中央の骨は外れる。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "生理学／細胞",
+    "解剖学／細胞内小器官"
+   ],
+   "stem": "細胞内小器官の働きで正しいのはどれか。",
+   "choices": [
+    "滑面小胞体はATPを合成する。",
+    "Golgi装置は蛋白質を修飾する。",
+    "ミトコンドリアはグリコーゲンを分解する。",
+    "ライソソームは蛋白質を合成する。",
+    "リボソームは細胞内の物質を分解する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。Golgi装置は、粗面小胞体から届いた蛋白質に糖鎖を付けるなどの修飾をして、行き先ごとに仕分けて送り出す。ほかの選択肢は、別の小器官の働きと入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ATPを主に合成するのはミトコンドリア。滑面小胞体は脂質の合成、解毒、Ca2+の貯蔵などを担う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Golgi装置は蛋白質を受け取り、修飾・選別して送り出す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "グリコーゲンの分解は主に細胞質で行われる。ミトコンドリアは栄養のエネルギーからATPをつくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ライソソームは消化酵素で不要な物や異物を分解する。蛋白質を合成するのはリボソーム。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リボソームは蛋白質を合成する場所。細胞内の分解を担うのはライソソーム。"
+     }
+    ],
+    "key_points": [
+     "リボソーム＝蛋白質の合成。",
+     "Golgi装置＝蛋白質の修飾・仕分け・発送。",
+     "ライソソーム＝分解。",
+     "ミトコンドリア＝ATPの合成。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蛋白質の流れ（粗面小胞体からGolgi装置へ）",
+     "note": "粗面小胞体の表面のリボソームで作られた蛋白質は、小胞で運ばれてGolgi装置に届き、修飾・包装されて細胞の内外へ送られる。ライソソームもGolgi装置で作られる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 3.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    },
+    {
+     "topic": "ポンペ病（ライソソームとグリコーゲン）",
+     "note": "グリコーゲンの一部はライソソーム内の酸性α-グルコシダーゼで分解される。この酵素が欠けるとグリコーゲンがたまり、心筋や骨格筋の障害が起こる（糖原病II型）。",
+     "reference": "Meena NK, Raben N. Biomolecules. 2020（PubMed掲載、要約のみ確認）https://doi.org/10.3390/biom10091339"
+    },
+    {
+     "topic": "ペルオキシソーム",
+     "note": "酵素を含む小器官で、脂質の代謝と解毒に関わる。できた過酸化水素は、内部の酵素が水と酸素に変える。",
+     "reference": "OpenStax Anatomy and Physiology 2e 3.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回（H30）理学療法士 国家試験解説【午前問題56〜60】- 明日へブログ（PT・OT共通問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=860",
+     "title": "第53回作業療法士国家試験 午前60｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A060",
+     "title": "第53回OT国試 午前第60問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "The Cytoplasm and Cellular Organelles - OpenStax",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.3390/biom10091339",
+     "title": "Meena NK, Raben N. Pompe Disease. Biomolecules. 2020（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「合成」と「分解」、「滑面」と「粗面」を入れ替えた選択肢に注意。粗面小胞体はリボソームが付いて蛋白質に関わり、滑面小胞体は付かず脂質などに関わる。",
+   "memory_tip": "工場にたとえる。リボソームが作り、Golgi装置が仕上げて発送し、ライソソームが片付け、ミトコンドリアが電力（ATP）を供給する。"
+  }
+ ]
+}

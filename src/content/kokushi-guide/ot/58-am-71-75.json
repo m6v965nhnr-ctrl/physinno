@@ -1,0 +1,625 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／ストレッチ（筋の伸張肢位）",
+    "解剖学／股関節・大腿の筋"
+   ],
+   "stem": "右下肢の筋を伸張している様子を図に示す。\n最も伸張される筋はどれか。",
+   "choices": [
+    "薄筋",
+    "中間広筋",
+    "半膜様筋",
+    "大腿方形筋",
+    "大腿筋膜張筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の大腿筋膜張筋。図では、右脚を伸ばしたまま、立てた左脚の向こう側（体の反対側）へ右脚を寄せていて、右の股関節が内転位になっている。筋は作用と反対の方向へ関節を動かすと伸びるので、股関節の外転に働く大腿筋膜張筋が最も伸張される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "薄筋は恥骨から起こり、脛骨の内側に付く。股関節の内転と膝関節の屈曲に働くので、伸ばすには股関節を外転し膝を伸ばす。図のように股関節を内転させると、むしろゆるむ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中間広筋は大腿骨の前面から起こり、大腿四頭筋の腱を通って膝の下に付く、膝関節だけをまたぐ筋（膝の伸展）。伸ばすには膝を深く曲げる必要があり、図の右膝は伸びているので伸張されない。股関節をまたぐのは大腿四頭筋のうち大腿直筋だけ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半膜様筋は坐骨結節から脛骨の内側に付き、股関節の伸展と膝関節の屈曲に働く。伸ばすには股関節を曲げ、膝を伸ばす（SLRのような肢位）。図の決め手は、右脚を反対側へ寄せる股関節の内転で、それで最も伸びるのは外転筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿方形筋は坐骨結節から大腿骨の後ろ（転子間稜のあたり）に付く、股関節の外旋筋（内転にも働く）。伸ばすには股関節を内旋させる。内転させる図の肢位では、最も伸張される筋ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "大腿筋膜張筋は上前腸骨棘のあたりから起こり、腸脛靱帯を通って脛骨の外側に付く。股関節の屈曲・外転・内旋に働くので、伸ばすには伸展・内転・外旋の方向へ動かす。図の右股関節は内転位なので、起始と停止が離れて伸ばされる。"
+     }
+    ],
+    "key_points": [
+     "筋を伸ばすには、その筋の作用と反対の方向へ関節を動かす（外転筋なら内転、屈筋なら伸展）。",
+     "大腿筋膜張筋：股関節の屈曲・外転・内旋。伸張は股関節の伸展・内転・外旋。片脚を反対側へ交差させる肢位で伸びる。",
+     "二関節筋は2つの関節を同時に逆へ動かすと伸びる（ハムストリングスは股関節屈曲＋膝伸展）。中間広筋は膝だけの筋なので、膝の屈曲だけで伸びる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿筋膜張筋と腸脛靱帯",
+     "note": "大腿筋膜張筋は、腸骨稜の前部・上前腸骨棘の外面から起こり、腸脛靱帯の2枚の層の間に入り、最終的に脛骨外側顆に付く。股関節の屈曲・外転・内旋に働き、腸脛靱帯を張って膝の外側を支える。伸ばすには、膝を体の内側へ交差させる（内転）。",
+     "reference": "Wikipedia「Tensor fasciae latae muscle」https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle（本文を確認）"
+    },
+    {
+     "topic": "大腿四頭筋：単関節筋（広筋群）と二関節筋（大腿直筋）",
+     "note": "中間広筋は大腿骨の前面・外側面の上2/3から起こり、大腿四頭筋腱の深い部分になる。働きは膝の伸展だけで、股関節の伸展では伸ばせない。股関節の伸展で伸ばせるのは、骨盤から起こる大腿直筋。",
+     "reference": "Wikipedia「Vastus intermedius muscle」https://en.wikipedia.org/wiki/Vastus_intermedius_muscle（本文を確認）"
+    },
+    {
+     "topic": "ハムストリングス・薄筋・大腿方形筋の作用",
+     "note": "半膜様筋は坐骨結節から脛骨内側顆に付き、股関節の伸展と膝の屈曲。薄筋は恥骨から脛骨の内側面上部に付き、股関節の内転と膝の屈曲。大腿方形筋は坐骨結節外縁から大腿骨の方形結節に付き、強い外旋筋で内転にも働く。それぞれ作用の逆向きが伸張肢位になる。",
+     "reference": "Wikipedia「Semimembranosus muscle」https://en.wikipedia.org/wiki/Semimembranosus_muscle ／「Gracilis muscle」https://en.wikipedia.org/wiki/Gracilis_muscle ／「Quadratus femoris muscle」https://en.wikipedia.org/wiki/Quadratus_femoris_muscle（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A071",
+     "title": "第58回 作業療法士国家試験 午前 第71問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2273",
+     "title": "第58回作業療法士国家試験 午前71｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
+     "title": "Tensor fasciae latae muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+     "title": "Vastus intermedius muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Semimembranosus_muscle",
+     "title": "Semimembranosus muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+     "title": "Quadratus femoris muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "座って膝を伸ばしているので、ハムストリングス（半膜様筋）が伸びると考えたくなる。しかしこの図の工夫は「右脚を反対側へ寄せる（内転）」所。図の中で、どの関節がどの方向に動いているかを先に読むこと。",
+   "memory_tip": "「作用の逆が伸張肢位」。大腿筋膜張筋は「曲げる・開く・内にねじる」筋なので、「伸ばす・閉じる・外にねじる」で伸びる。",
+   "figures": [
+    "/kokushi-guide/ot/58/am-q71-1.webp"
+   ]
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／手の内在筋（虫様筋・骨間筋）",
+    "運動学／手指の運動"
+   ],
+   "stem": "手指の筋と作用の組合せで正しいのはどれか。",
+   "choices": [
+    "掌側骨間筋　MP関節伸展",
+    "浅指屈筋　DIP関節屈曲",
+    "短母指伸筋　IP関節伸展",
+    "虫様筋　MP関節屈曲",
+    "背側骨間筋　PIP関節屈曲"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。虫様筋は深指屈筋の腱から起こり、MP関節の手のひら側を通って指背腱膜に付く。そのため、MP関節を屈曲させ、同時にPIP・DIP関節を伸展させる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "掌側骨間筋も、MP関節の手のひら側を通って指背腱膜に付くので、MP関節は屈曲させる（伸展ではない）。ほかに、指を中指の方へ寄せる内転と、IP関節の伸展に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "浅指屈筋の腱は中節骨に付き、末節骨までは届かない。働きはPIP関節の屈曲（MP関節・手関節の屈曲も助ける）。DIP関節を曲げるのは、末節骨に付く深指屈筋。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短母指伸筋は母指の基節骨の底に付き、母指のMP関節とCM関節の伸展・外転に働く。IP関節を伸ばすのは、末節骨に付く長母指伸筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "虫様筋は、MP関節では屈曲、IP関節では伸展に働く。組合せは正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "背側骨間筋は、指を中指から離す外転、MP関節の屈曲、IP関節の伸展に働く。PIP関節を曲げるのは浅指屈筋と深指屈筋。"
+     }
+    ],
+    "key_points": [
+     "手の内在筋（虫様筋・掌側骨間筋・背側骨間筋）は、どれも「MP関節屈曲＋IP関節伸展」。",
+     "掌側骨間筋は内転（中指へ寄せる）、背側骨間筋は外転（中指から離す）。",
+     "浅指屈筋は中節骨に付いてPIP屈曲、深指屈筋は末節骨に付いてDIP屈曲。短母指伸筋は基節骨でMP伸展、長母指伸筋は末節骨でIP伸展。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "虫様筋の起始・停止・神経支配",
+     "note": "虫様筋は深指屈筋の腱の橈側から起こり、指背腱膜に付く。MP関節を屈曲し、IP関節を伸展する。神経は、橈側の2本が正中神経、尺側の2本が尺骨神経の深枝という形が一般的（約60％の人）。",
+     "reference": "Wikipedia「Lumbricals of the hand」https://en.wikipedia.org/wiki/Lumbricals_of_the_hand（本文を確認）"
+    },
+    {
+     "topic": "掌側骨間筋と背側骨間筋",
+     "note": "掌側骨間筋は動かす指の中手骨から起こり、指を中指の方へ寄せる。背側骨間筋は隣り合う中手骨から2頭で起こり、示指・中指・環指を外へ広げる（中指には2つ付く）。どちらもMP関節の屈曲・IP関節の伸展を助け、尺骨神経の深枝が支配する。",
+     "reference": "Wikipedia「Palmar interossei muscles」https://en.wikipedia.org/wiki/Palmar_interossei_muscles ／「Dorsal interossei of the hand」https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand（どちらも本文を確認）"
+    },
+    {
+     "topic": "外在筋：浅指屈筋・深指屈筋・母指の伸筋",
+     "note": "浅指屈筋は中節骨の底に付き、主にPIP関節を曲げる（正中神経、C7〜T1）。深指屈筋は末節骨の底に付き、DIP・PIP関節を曲げる。長母指伸筋は末節骨の底に付き、母指のIP関節を伸ばす（後骨間神経）。短母指伸筋は基節骨の底に付き、MP・CM関節の伸展と外転。",
+     "reference": "Wikipedia「Flexor digitorum superficialis muscle」https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle ／「Flexor digitorum profundus muscle」https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle ／「Extensor pollicis longus muscle」https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle ／「Extensor pollicis brevis muscle」https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A072",
+     "title": "第58回 作業療法士国家試験 午前 第72問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2274",
+     "title": "第58回作業療法士国家試験 午前72｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand",
+     "title": "Lumbricals of the hand - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles",
+     "title": "Palmar interossei muscles - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+     "title": "Dorsal interossei of the hand - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+     "title": "Flexor digitorum superficialis muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+     "title": "Flexor digitorum profundus muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
+     "title": "Extensor pollicis brevis muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+     "title": "Extensor pollicis longus muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は、どれも「となりの関節」や「よく似た名前の筋」と作用を入れ替えてある（浅指屈筋と深指屈筋、短母指伸筋と長母指伸筋）。どの骨に付くか（停止）を思い出すと、どの関節を動かすかが決まる。",
+   "memory_tip": "停止で考える：中節骨に付く浅指屈筋はPIPまで、末節骨に付く深指屈筋はDIPまで。骨間筋の内転・外転は、英語の覚え方「PAD（Palmar ADduct）・DAB（Dorsal ABduct）」がよく使われる。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／筋収縮の様式（遠心性収縮）",
+    "解剖学／肩関節の筋"
+   ],
+   "stem": "鉄棒に肩関節屈曲90°、肘関節屈曲90°の肢位で懸垂している状態からゆっくりと体を下降させているとき、遠心性収縮をする筋はどれか。",
+   "choices": [
+    "棘上筋",
+    "広背筋",
+    "烏口腕筋",
+    "三角筋前部",
+    "大胸筋鎖骨部"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の広背筋。懸垂の姿勢からゆっくり体を下ろすと、腕は体に対して頭の方へ上がっていき、肩関節の屈曲が大きくなる（肘は伸びていく）。この動きにブレーキをかけるのは、反対の働きをもつ肩関節の伸展筋で、伸ばされながら力を出す遠心性収縮になる。選択肢で肩関節の伸展筋は広背筋だけ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋は肩関節の外転と、上腕骨頭を関節窩に引きつけて安定させる働き。下降時の肩関節屈曲にブレーキをかける伸展筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "広背筋は肩関節の伸展・内転・内旋に働く。下降時は肩関節の屈曲が増えて広背筋が伸ばされるが、力を出し続けて下降の速さを調節する（遠心性収縮）。体を引き上げるときは、同じ筋が求心性収縮をする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "烏口腕筋は肩関節の屈曲・内転に働く。下降時に肩関節の屈曲が増えるとき、この筋は短くなる側で、遠心性収縮でブレーキをかける筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "三角筋の前部は肩関節の屈曲に働く（後部は伸展）。肩関節の屈曲が増える下降時には、前部は短くなる側。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大胸筋の鎖骨部は、肩関節の屈曲・水平内転に働く。屈曲方向の筋なので、下降時のブレーキ役ではない。大胸筋のうち伸展に働くのは胸肋部（ただし解剖学的肢位まで）。"
+     }
+    ],
+    "key_points": [
+     "遠心性収縮は、筋が伸ばされながら力を出す収縮。重力などの外の力で起こる動きに、ブレーキをかけるときに起こる。",
+     "解き方：①関節がどちらへ動くか（下降時は肩関節の屈曲が増える）→②その動きに逆らう作用の筋（伸展筋）→③その筋が遠心性収縮。",
+     "懸垂の下降時に遠心性収縮をするのは、肩関節の伸展筋（広背筋など）と肘関節の屈筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋収縮の3つの様式",
+     "note": "等尺性収縮は長さを変えずに張力を出す（物を握って止めている）。求心性収縮は負荷に勝って筋が短くなる（ダンベルを持ち上げる）。遠心性収縮は負荷に負けて伸ばされながら力を出し、動きにブレーキをかける（ゆっくり下ろす）。遠心性収縮は求心性より大きな力を出せるが、強く行うと筋の損傷や1〜2日後の筋肉痛が起こりやすい。",
+     "reference": "Wikipedia「Muscle contraction」https://en.wikipedia.org/wiki/Muscle_contraction（本文を確認）"
+    },
+    {
+     "topic": "広背筋",
+     "note": "第7胸椎以下の棘突起・胸腰筋膜・腸骨稜・下位の肋骨・肩甲骨下角から起こり、上腕骨の結節間溝に付く。肩関節の内転・伸展・内旋に働き、腕を頭上で固定すると体幹を引き上げる。神経は胸背神経（C6〜C8）。",
+     "reference": "Wikipedia「Latissimus dorsi muscle」https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle（本文を確認）"
+    },
+    {
+     "topic": "肩関節の屈筋：三角筋前部・大胸筋鎖骨部・烏口腕筋",
+     "note": "三角筋の前部は大胸筋とともに肩関節を屈曲し、後部は広背筋とともに伸展する。大胸筋は鎖骨部が屈曲、胸肋部が伸展（解剖学的肢位まで）と、部位で働きが逆になる。烏口腕筋は烏口突起から上腕骨内側面に付き、屈曲・内転を助ける。",
+     "reference": "Wikipedia「Deltoid muscle」https://en.wikipedia.org/wiki/Deltoid_muscle ／「Pectoralis major muscle」https://en.wikipedia.org/wiki/Pectoralis_major_muscle ／「Coracobrachialis muscle」https://en.wikipedia.org/wiki/Coracobrachialis_muscle（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A073",
+     "title": "第58回 作業療法士国家試験 午前 第73問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2275",
+     "title": "第58回作業療法士国家試験 午前73｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+     "title": "Latissimus dorsi muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+     "title": "Supraspinatus muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Coracobrachialis muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deltoid_muscle",
+     "title": "Deltoid muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pectoralis_major_muscle",
+     "title": "Pectoralis major muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_contraction",
+     "title": "Muscle contraction - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「体が下がる＝下に引く筋が働く」と考えると混乱する。手は鉄棒に固定されているので、体を基準に腕がどう動くかを見る。体が下がると、腕は体に対して上がる（肩関節の屈曲）。",
+   "memory_tip": "「ゆっくり下ろす動きは、持ち上げた筋がブレーキ役」。懸垂で体を引き上げる筋（広背筋・肘の屈筋）が、下ろすときに遠心性収縮をする。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／歩行周期と筋活動",
+    "運動学／筋収縮の様式（遠心性収縮）"
+   ],
+   "stem": "正常歩行で遠心性収縮をする筋はどれか。2つ選べ。",
+   "choices": [
+    "踵接地から足底接地までの前脛骨筋",
+    "足底接地から立脚中期までの下腿三頭筋",
+    "立脚中期から踵離地までの大殿筋",
+    "加速期から遊脚中期までの内側広筋",
+    "遊脚中期から減速期までの腸腰筋"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と2。踵が着いてから足の裏が着くまで、足関節は底屈していき、背屈筋の前脛骨筋が伸ばされながらブレーキをかける。足の裏が着いてから立脚中期までは、下腿が前へ倒れて足関節が背屈していき、底屈筋の下腿三頭筋が伸ばされながらその動きを制御する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "踵接地のあと、足関節は底屈して足の裏が床に着く。背屈筋の前脛骨筋は、伸ばされながら働いて、足の裏が床にバタンと打ち付けられないようにゆっくり下ろす（遠心性収縮）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "足底接地から立脚中期にかけて、下腿が足の上を前へ倒れていき、足関節は背屈していく。底屈筋の下腿三頭筋は、伸ばされながら働いて、下腿が前へ倒れすぎないよう制御する（遠心性収縮）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "この時期、股関節は伸展していく。伸展筋の大殿筋は、たとえ働いても短くなる方向なので、遠心性収縮にはならない。大殿筋がはっきり働くのは踵接地の前後（股関節を安定させる）で、平地の歩行ではこの時期の活動は小さい（資料により「わずかに求心性」「ほとんど働かない」と表現が違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "加速期（遊脚初期）は膝が最も曲がるところまで、そのあとの遊脚中期は膝が伸びていく時期で、膝の動きは主に下肢の振り子のような勢いによる。内側広筋を含む大腿四頭筋が遠心性収縮をするのは、踵接地から足底接地にかけて膝の曲がりを受け止めるとき。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腸腰筋などの股関節屈筋が主に働くのは、前遊脚期から遊脚初期で、脚を前へ振り出す求心性収縮。遊脚の終わり（減速期）に、前へ振り出される脚にブレーキをかけるのはハムストリングス。"
+     }
+    ],
+    "key_points": [
+     "遠心性収縮は「関節が、その筋の作用と逆の方向へ動いているときに、筋が働いてブレーキをかける」こと。まず、その時期に関節がどちらへ動くかを考える。",
+     "踵接地〜足底接地：前脛骨筋（足関節の底屈を制御）と大腿四頭筋（膝の屈曲を受け止める）が遠心性。",
+     "足底接地〜立脚中期以降：下腿三頭筋が遠心性で下腿の前傾を制御し、踵離地以降は蹴り出し（求心性）へ。減速期はハムストリングスが遠心性で脚を止める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期の区分",
+     "note": "1歩行周期は、同じ足の踵接地から次の踵接地まで。立脚相は初期接地・荷重応答期・立脚中期・立脚終期・前遊脚期、遊脚相は遊脚初期（膝が最も曲がるまで）・遊脚中期（脛骨が垂直になるまで）・遊脚終期に分ける。従来の呼び方の「加速期」「減速期」は、おおむね遊脚初期・遊脚終期にあたる。",
+     "reference": "Orthobullets「Gait Cycle」https://www.orthobullets.com/foot-and-ankle/7001/gait-cycle（公開部分の本文を確認）"
+    },
+    {
+     "topic": "歩行の時期ごとの主な筋活動",
+     "note": "初期接地では股関節伸展筋が股関節を安定させ、大腿四頭筋と前脛骨筋が遠心性に働く。立脚中期は中殿筋と下腿の筋が遠心性。前遊脚期〜遊脚初期は股関節屈筋が脚を振り出し、遊脚終期はハムストリングスが大腿の前方への動きを減速する。大殿筋は、平地歩行では活動が小さいとされる。",
+     "reference": "Orthobullets「Gait Cycle」https://www.orthobullets.com/foot-and-ankle/7001/gait-cycle ／ Wikipedia「Gluteus maximus」https://en.wikipedia.org/wiki/Gluteus_maximus（どちらも本文を確認）"
+    },
+    {
+     "topic": "前脛骨筋の2つの役割",
+     "note": "前脛骨筋は足の最大の背屈筋。接地の時期には遠心性収縮で足関節を安定させ、遊脚相では求心性収縮で足先を持ち上げて床に引っかからないようにする。弱くなると、接地で足の裏が打ち付けられたり、遊脚でつま先が引っかかったりしやすい。",
+     "reference": "Wikipedia「Tibialis anterior muscle」https://en.wikipedia.org/wiki/Tibialis_anterior_muscle（本文を確認。弱くなったときの説明は、接地・遊脚での働きからの整理）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A074",
+     "title": "第58回 作業療法士国家試験 午前 第74問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2276",
+     "title": "第58回作業療法士国家試験 午前74｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthobullets.com/foot-and-ankle/7001/gait-cycle",
+     "title": "Gait Cycle - Orthobullets",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_maximus",
+     "title": "Gluteus maximus - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、膝・股関節の動く向きだけで考えると「遠心性かも」と迷いやすい。ポイントは、その時期にその筋がそもそも主に働いているか。加速期〜遊脚中期の広筋群、遊脚中期〜減速期の腸腰筋は、主役ではない（減速期の主役はハムストリングス）。",
+   "memory_tip": "「接地直後は前（前脛骨筋）、立脚中期は後ろ（下腿三頭筋）、振り出しの終わりは太ももの裏（ハムストリングス）がブレーキ役」と、時期ごとのブレーキ役で覚える。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学概論／退行性病変と進行性病変",
+    "病理学概論／細胞の適応（萎縮・肥大・過形成・化生）"
+   ],
+   "stem": "退行性病変はどれか。",
+   "choices": [
+    "萎縮",
+    "化生",
+    "肥大",
+    "異形成",
+    "過形成"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の萎縮。病変は、細胞や組織の量や働きが減る方向の「退行性病変」（萎縮・変性・壊死など）と、増えたり別の形に作り変わったりする「進行性病変」（肥大・過形成・化生・再生など）に分けて整理される。萎縮は、いったん正常の大きさまで育った臓器・組織が小さくなる変化で、退行性病変の代表。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "萎縮は、正常の大きさまで育った臓器・組織の容積が減ること。細胞が小さくなる単純萎縮と、細胞の数が減る数的萎縮がある。退行性病変に入る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "化生は、成熟したある細胞が、別の種類の成熟した細胞の形に変わること（例：喫煙者の気管支で、線毛のある上皮が重層扁平上皮に変わる）。進行性病変に分類される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肥大は、細胞の数は増えずに、一つ一つの細胞が大きくなって、組織・臓器が大きくなること（例：心肥大、運動による筋肥大）。進行性病変。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "異形成は、細胞の形や並び方に乱れ（異型）が出た状態で、がんの手前の病変（前がん病変）や、良性と悪性の境界の病変として扱われる。量や働きが減る退行性病変ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "過形成は、刺激に応じて細胞の数が増え、組織が大きくなること。腫瘍と違い、細胞や並び方に異型はない。進行性病変。"
+     }
+    ],
+    "key_points": [
+     "退行性病変：萎縮・変性・壊死（アポトーシスを含める資料もある）。「減る・弱る・こわれる」方向。",
+     "進行性病変：肥大・過形成・化生・再生・修復。「増える・大きくなる・作り変わる」方向。",
+     "肥大は細胞が大きくなる、過形成は細胞の数が増える。萎縮にも、細胞が小さくなる単純萎縮と、数が減る数的萎縮がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "萎縮の種類",
+     "note": "萎縮は、形の違いで、細胞が小さくなる単純萎縮と、細胞の数が減る数的萎縮に分ける。原因の違いでは、生理的（加齢など）、栄養障害性、神経性、圧迫性、不使用性（廃用）、内分泌性、貧血性などに分ける。もともと正常の大きさまで育たないものは低形成（形成不全）とよび、萎縮とは区別する。",
+     "reference": "Wikipedia日本語版「萎縮」https://ja.wikipedia.org/wiki/萎縮（本文を確認）"
+    },
+    {
+     "topic": "変性",
+     "note": "変性は退行性病変の一つで、細胞や組織に、ふつうは存在しない物質がたまったり、ふつうにある物質でも量や場所が異常にたまったりする状態をいう。萎縮・壊死とならぶ、退行性病変の柱。",
+     "reference": "Wikipedia日本語版「変性 (医学)」https://ja.wikipedia.org/wiki/変性_(医学)（本文を確認）"
+    },
+    {
+     "topic": "化生・異形成・過形成・肥大の違い",
+     "note": "化生は成熟した細胞が別の成熟した細胞の形に変わる可逆的な変化で、続くと異形成が起こりやすくなる。異形成は異型をもつ細胞の病変で、高度なものは前がん病変・境界病変とされる。過形成は細胞の数が増えるが異型はなく、可逆的。肥大は細胞が大きくなるもので、過形成と同時に起こることが多い。",
+     "reference": "Wikipedia日本語版「化生」https://ja.wikipedia.org/wiki/化生 ／「異形成」https://ja.wikipedia.org/wiki/異形成 ／「過形成」https://ja.wikipedia.org/wiki/過形成 ／「肥大」https://ja.wikipedia.org/wiki/肥大（いずれも本文を確認。過形成のページには出典不足の注記あり）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題71～75】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A075",
+     "title": "第58回 作業療法士国家試験 午前 第75問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2277",
+     "title": "第58回作業療法士国家試験 午前75｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/萎縮",
+     "title": "萎縮 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/変性_(医学)",
+     "title": "変性 (医学) - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/化生",
+     "title": "化生 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/異形成",
+     "title": "異形成 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/肥大",
+     "title": "肥大 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/過形成",
+     "title": "過形成 - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "異形成は、退行性・進行性のどちらとも言いにくく、資料によって「進行性病変」に入れたり、「前がん病変（腫瘍の手前）」として別に扱ったりする。どちらにしても、退行性病変ではない。",
+   "memory_tip": "「退く（しりぞく）＝減る・こわれる」が退行性、「進む＝増える・変わる」が進行性。萎縮は「縮む」なので退行性。"
+  }
+ ]
+}

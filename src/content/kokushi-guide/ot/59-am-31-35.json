@@ -1,0 +1,540 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "運動学・解剖学／末梢神経の筋支配",
+    "評価学／深部腱反射"
+   ],
+   "stem": "腱反射における筋と神経の組合せで正しいのはどれか。",
+   "choices": [
+    "腓腹筋　腓骨神経",
+    "腕橈骨筋　正中神経",
+    "上腕二頭筋　筋皮神経",
+    "上腕三頭筋　腋窩神経",
+    "大腿四頭筋　閉鎖神経"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。上腕二頭筋は筋皮神経が支配し、上腕二頭筋反射はこの神経（髄節はC5・C6）を通る。ほかの選択肢は、筋と支配神経の組合せがずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腓腹筋を支配するのは脛骨神経（坐骨神経の枝）。アキレス腱反射で調べる。腓骨神経は主に下腿の前と外側の筋（足を上げる・外に返す筋）を支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腕橈骨筋を支配するのは橈骨神経。腕橈骨筋反射は橈骨神経を通る（髄節はC5・C6）。正中神経は主に前腕の屈筋群などを支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "上腕二頭筋は筋皮神経が支配する。上腕二頭筋反射の髄節はC5・C6で、組合せとして正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕三頭筋を支配するのは橈骨神経。上腕三頭筋反射は橈骨神経を通り、髄節はC7（資料によりC7・C8）。腋窩神経が支配するのは三角筋と小円筋。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大腿四頭筋を支配するのは大腿神経（L2〜L4）。膝蓋腱反射で調べる。閉鎖神経は主に股関節の内転筋群を支配する。"
+     }
+    ],
+    "key_points": [
+     "上腕二頭筋＝筋皮神経、腕橈骨筋・上腕三頭筋＝橈骨神経、大腿四頭筋＝大腿神経、腓腹筋＝脛骨神経。",
+     "反射の髄節の目安：上腕二頭筋C5・C6、腕橈骨筋C6（C5・C6）、上腕三頭筋C7、膝蓋腱L4（L2〜L4）、アキレス腱S1。",
+     "腋窩神経は三角筋・小円筋、閉鎖神経は内転筋群。選択肢の神経が「その筋の近くを通る別の神経」になっていないかを見る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部腱反射と髄節",
+     "note": "反射の診察では、反射ごとに主にかかわる髄節を覚えておくと、障害の高さの見当がつけやすい。上腕二頭筋反射はC5・C6、腕橈骨筋反射はC6、上腕三頭筋反射はC7、膝蓋腱反射はL4、アキレス腱反射はS1とされる。資料によって幅を持たせた書き方（例：膝蓋腱反射L2〜L4）もある。",
+     "reference": "MSDマニュアル プロフェッショナル版「反射の評価」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/反射の評価（本文を確認）／ Wikipedia英語版 Patellar reflex https://en.wikipedia.org/wiki/Patellar_reflex（本文を確認）"
+    },
+    {
+     "topic": "腋窩神経が支配する筋",
+     "note": "腋窩神経は三角筋と小円筋を支配する。肩関節の脱臼や上腕骨の外科頸骨折で傷つきやすく、肩の外転の力が落ちる。上腕三頭筋の長頭に枝を出す例も解剖の研究で報告されているが、国試では「上腕三頭筋は橈骨神経」で覚える。",
+     "reference": "Wikipedia英語版 Axillary nerve https://en.wikipedia.org/wiki/Axillary_nerve（本文を確認。外傷の記述は一般的な解剖学の知識）"
+    },
+    {
+     "topic": "下腿の神経：脛骨神経と腓骨神経",
+     "note": "坐骨神経は膝の裏あたりで脛骨神経と総腓骨神経に分かれる。腓腹筋など下腿の後ろの筋は脛骨神経、足首を上げる前脛骨筋などは深腓骨神経が支配する。アキレス腱反射は脛骨神経とS1を通る。",
+     "reference": "Wikipedia英語版 Gastrocnemius muscle https://en.wikipedia.org/wiki/Gastrocnemius_muscle ／ Ankle jerk reflex https://en.wikipedia.org/wiki/Ankle_jerk_reflex（どちらも本文を確認。前脛骨筋の支配は一般的な解剖学の知識）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-examanation-am/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午前問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A031",
+     "title": "第59回 作業療法士国家試験 午前 第31問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM031/",
+     "title": "第59回 作業療法士国家試験 午前31｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/反射の評価",
+     "title": "反射の評価（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachioradialis_reflex",
+     "title": "Brachioradialis reflex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Triceps_reflex",
+     "title": "Triceps reflex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Quadriceps_femoris_muscle",
+     "title": "Quadriceps femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
+     "title": "Gastrocnemius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Axillary_nerve",
+     "title": "Axillary nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "腓骨神経と脛骨神経、腋窩神経と橈骨神経のように、場所が近い神経に入れ替えてある。上腕三頭筋は肩の後ろに付くので腋窩神経と思いやすいが、支配は橈骨神経。",
+   "memory_tip": "上肢の伸ばす側（上腕三頭筋・腕橈骨筋）は橈骨神経、曲げる側の上腕二頭筋は筋皮神経、と分けて整理する。下肢は「前の太もも＝大腿神経、ふくらはぎ＝脛骨神経」。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "人間発達学／粗大運動の発達"
+   ],
+   "stem": "正常の運動発達で獲得する年齢が最も高いのはどれか。",
+   "choices": [
+    "座位",
+    "高這い",
+    "寝返り",
+    "飛行機肢位",
+    "つかまり立ち"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が「複数の正解があるため」として、2（高這い）と5（つかまり立ち）のどちらを選んでも正解として採点した。どちらも生後8〜11か月ごろに獲得する動作で、獲得時期がほぼ重なり、どちらが遅いかを1つに決められないためと考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "採点除外等の扱い",
+     "note": "第59回の作業療法士国家試験では、午前第32問は「複数の選択肢を正解として採点する」扱いになった。理由は「複数の正解があるため」。正答値表でも、AM32の正答欄に2と5が並んでいる。",
+     "reference": "厚生労働省 別紙（午前第32問）https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/OT_AM32.pdf（PDFを確認）／ 正答値表 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf（PDFを確認）"
+    },
+    {
+     "topic": "粗大運動の発達の順番",
+     "note": "選択肢の動作は、おおむね寝返り・飛行機肢位（腹ばいで手足と体を反らす姿勢）→座位→高這い・つかまり立ち、の順に獲得する。月齢は資料によって幅があり、寝返りと飛行機肢位の前後関係も書き方が分かれるので、月齢の数字より順番で覚えるのが安全。",
+     "reference": "明日へブログ https://asitahe.com/59sagyou31-35national-examanation-am/ ／ OTカコモン https://st-toolbox.com/ot-kakomon/q/59-A032 ／ コクシメイク https://kokushimake.com/occupational-therapist/q/59AM032/（いずれも国試解説サイト、本文を確認。月齢の値はサイトごとに違う）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/OT_AM32.pdf",
+     "title": "第59回作業療法士国家試験における採点除外等の取扱いをした問題について（午前第32問）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回理学療法士国家試験及び第59回作業療法士国家試験の合格発表について（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-examanation-am/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午前問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A032",
+     "title": "第59回 作業療法士国家試験 午前 第32問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM032/",
+     "title": "第59回 作業療法士国家試験 午前32｜コクシメイク",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（2 / 5）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "運動学／立位姿勢と重心線",
+    "運動学／重心動揺"
+   ],
+   "stem": "立位姿勢時の重心で正しいのはどれか。",
+   "choices": [
+    "重心は閉眼すると後方に移動する。",
+    "重心動揺は閉眼時において減少する。",
+    "重心動揺は左右より前後方向が小さい。",
+    "重心線は膝関節中心の後方1 ～2 cmを通る。",
+    "重心動揺面積は老年期には加齢に伴い増大する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。立位の重心動揺は、60歳ごろから年齢とともに大きくなり、動揺の面積も増える。閉眼で動揺が増える、動揺は前後方向が大きい、重心線は膝関節の少し前を通る、が正しい知識。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "閉眼で目立って変わるのは、重心の位置よりも重心動揺の大きさ（増える）。「閉眼で重心が後方に移る」とはされていない。国試対策では「閉眼でやや前方に移りやすい」と説明されることが多いが、この向きは今回確認した公的資料・論文では確かめられなかった。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "閉眼すると視覚による姿勢の手がかりがなくなり、重心動揺は増える（減らない）。どの年代でも、閉眼で動揺の指標がはっきり大きくなったという研究がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "静かに立っているときの動揺は、前後方向のほうが左右方向より大きい。体は足首を軸に前後に揺れやすく、選択肢は大小が逆。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "重心線は膝関節の中心の少し前を通る（後ろではない）。健康な成人の計測では、膝関節は重心線の約2.4cm後ろにあった。重心線が膝の前を通るので、膝は伸びる方向の力を受け、少ない筋活動で立っていられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "高齢になると、重心動揺の面積や速さが年齢とともに大きくなる。研究では、60歳ごろから増え始め、高齢群ではどの条件でも若年群より大きかった。"
+     }
+    ],
+    "key_points": [
+     "閉眼で重心動揺は増える（視覚の補助がなくなる）。開眼と閉眼の比をロンベルグ率という。",
+     "静止立位の動揺は、左右より前後が大きい。",
+     "重心線（矢状面）：耳垂のやや後ろ→肩峰→大転子→膝関節の少し前→外果の少し前。膝の「前」を通る。",
+     "重心動揺の面積・軌跡長は、加齢（特に60歳ごろ以降）で増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "立位の重心線の通り道",
+     "note": "横から見た理想的な立位では、重心線（垂直線）は耳の付近から頸椎、肩関節、体幹の中央、大転子、膝関節の中央の少し前、外果の少し前を通るとされる。健康な成人136人の計測では、股関節の軸は重心線の1.4cm前、膝関節は2.4cm後ろ、足関節は4.8cm後ろにあった。",
+     "reference": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf（PDF本文を確認）／ Hasegawa K, et al. J Anat 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/（本文を確認）"
+    },
+    {
+     "topic": "加齢と重心動揺",
+     "note": "20〜82歳の健康な人を調べた研究では、足圧中心の揺れの大きさ・速さ・面積は年齢とともに増え、増え方は60歳ごろからはっきりした。閉眼や柔らかいマットの上では揺れがさらに増え、高齢群で最も大きかった。",
+     "reference": "Abrahamová D, Hlavačka F. Age-Related Changes of Human Balance during Quiet Stance. Physiol Res 2008;57:957-964 https://www.biomed.cas.cz/physiolres/pdf/57/57_957.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "ロンベルグ率と障害部位",
+     "note": "ロンベルグ率は閉眼時と開眼時の動揺の比で、外周面積で計算することが多い。深部感覚の通り道（脊髄後索）の障害では閉眼で動揺が大きく増え、小脳の障害では一般に閉眼でもあまり増えない（目を開けていても揺れる）。",
+     "reference": "Wikipedia日本語版「重心動揺計」https://ja.wikipedia.org/wiki/重心動揺計（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-examanation-am/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午前問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A033",
+     "title": "第59回 作業療法士国家試験 午前 第33問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM033/",
+     "title": "第59回 作業療法士国家試験 午前33｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/",
+     "title": "Hasegawa K, et al. Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans. J Anat 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf",
+     "title": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.biomed.cas.cz/physiolres/pdf/57/57_957.pdf",
+     "title": "Abrahamová D, Hlavačka F. Age-Related Changes of Human Balance during Quiet Stance. Physiol Res 2008;57:957-964",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/重心動揺計",
+     "title": "重心動揺計（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「重心（位置）」と「重心動揺（揺れの大きさ）」を混ぜて問うている。選択肢1は位置、2・3・5は揺れの話。重心線は膝の「前」、股関節ではやや「後ろ」を通るので、関節ごとに前後を取り違えないこと。",
+   "memory_tip": "閉眼・高齢・足元が不安定、のように感覚の手がかりが減る条件では、揺れは「増える」と考える。重心線は「膝の前・くるぶしの前」。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "評価学／Barthel Index",
+    "ADL評価"
+   ],
+   "stem": "Barthel Indexで「部分介助」の判定がない項目はどれか。",
+   "choices": [
+    "更衣",
+    "食事",
+    "整容",
+    "階段昇降",
+    "トイレ動作"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（整容）。Barthel Indexの整容は「自立5点／全介助0点」の2段階だけで、部分介助の段階がない。更衣・食事・階段昇降・トイレ動作は、10点・5点（部分介助）・0点の3段階がある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "更衣（着替え）は10点・5点・0点の3段階。5点は、部分介助が要るが少なくとも半分以上は自分でできる場合。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "食事は10点・5点・0点の3段階。5点は、食べ物を切ってもらうなど介助が要る場合。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "整容（洗面・歯磨き・整髪・ひげそり）は、自立5点か全介助0点の2段階だけで、部分介助の判定がない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "階段昇降は10点・5点・0点の3段階。5点は介助または監視を要する場合。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "トイレ動作は10点・5点・0点の3段階。5点は、体を支える、トイレットペーパーの使用を手伝うなどの部分介助が要る場合。"
+     }
+    ],
+    "key_points": [
+     "Barthel Indexは10項目・100点満点。",
+     "2段階（5点／0点）だけの項目は「整容」と「入浴」。",
+     "15点満点の項目は「移乗」と「歩行（移動）」で、15・10・5・0の4段階。ほかの項目は10・5・0の3段階。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Barthel Indexの10項目と配点",
+     "note": "食事10、移乗15、整容5、トイレ動作10、入浴5、歩行15、階段昇降10、更衣10、排便コントロール10、排尿コントロール10の合計100点。歩行ができない場合でも、車椅子を操作して45m以上動ければ歩行の項目で5点がつく。",
+     "reference": "厚生労働省 別添資料「ADL：Barthel Index」https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）"
+    },
+    {
+     "topic": "「できるADL」を見る評価",
+     "note": "Barthel Indexは、各動作が自立しているか、どの程度の介助が要るかを点数にする評価で、高齢者での検者間信頼性や、本人が記入する方法でも信頼性が保たれることが報告されている。介護報酬の評価などにも使われている。",
+     "reference": "厚生労働省 別添資料「ADL：Barthel Index」https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）"
+    },
+    {
+     "topic": "入浴の判定",
+     "note": "入浴は、浴槽につかる・シャワーを使うことが一人でできれば5点、そうでなければ0点。整容と同じく、部分介助の段階はない。",
+     "reference": "厚生労働省 別添資料「ADL：Barthel Index」https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-examanation-am/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午前問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A034",
+     "title": "第59回 作業療法士国家試験 午前 第34問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM034/",
+     "title": "第59回 作業療法士国家試験 午前34｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/12300000/001239045.docx",
+     "title": "ADL：Barthel Index（厚生労働省 別添資料）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "資料の説明文に「各項目を自立・部分介助・全介助の3段階で評価」と書かれていることがあるが、配点表を見ると整容と入浴は5点か0点の2段階しかない。項目ごとの点数で覚える。",
+   "memory_tip": "「身だしなみ（整容）とお風呂（入浴）は5点の2択」「移る・歩くは15点」と、例外の項目だけ覚えれば残りは10点の3段階。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "作業療法概論／生活行為向上マネジメント（MTDLP）"
+   ],
+   "stem": "MTDLPで正しいのはどれか。",
+   "choices": [
+    "遂行度を聞き取る。",
+    "家族に聞き取りを行う。",
+    "ICIDHの視点を用いている。",
+    "精神障害患者には適用しない。",
+    "ADLに関する客観的な評価は用いない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。MTDLPの「生活行為聞き取りシート」には、本人への質問に加えて「ご家族の方へ」の欄があり、家族にも、できるようになってほしい生活行為を聞く。MTDLPはICFを基礎にし、ADLの観察による評価も使い、精神科領域でも活用されている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "聞き取りシートで本人に聞くのは「実行度」（どのくらい実行できているか、頻度）と「満足度」（内容・充実感）で、それぞれ1〜10点で答えてもらう。「遂行度」という言葉は使わない。国試対策の解説では、遂行度と満足度はCOPM（カナダ作業遂行測定）の用語として区別される。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "生活行為聞き取りシートには「ご家族の方へ」の欄があり、本人にもっとうまくできるようになってほしい生活行為を家族に聞く。目標を立てるときも、本人だけでなく家族やキーパーソンの要望をふまえる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MTDLPは、WHOが2001年に採択したICF（国際生活機能分類）を基礎にした考え方で作られている。ICIDH（国際障害分類）はICFの前の分類。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "精神障害のある人にも用いる。日本作業療法士協会の臨床実習ガイドには、精神科領域でMTDLPを活用するときの指導のポイントがまとめられている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ADLを観察して「しているADL」を評価し、生活行為課題分析シートで基本動作・ADL・IADL・社会参加を一つずつ分析する。聞き取りだけでなく、客観的な評価も使う。"
+     }
+    ],
+    "key_points": [
+     "生活行為聞き取りシート：本人の目標（2つほど）について、実行度と満足度を1〜10点で自己評価。家族の欄もある。",
+     "MTDLPはICFが基礎（ICIDHではない）。",
+     "対象は高齢者に限らず、精神障害のある人なども含む。ADLの観察評価や課題分析も行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "生活行為聞き取りシートの中身",
+     "note": "本人に、困っている・もっとうまくできるようになりたい生活行為を2つほど挙げてもらい、それぞれ実行度（頻度）と満足度（内容・充実感）を1〜10点で答えてもらう。初回と最終で同じ点数をつけ、変化を見る。目標が思い浮かばないときは、興味・関心チェックシートを参考にする。",
+     "reference": "日本作業療法士協会「生活行為聞き取りシート」https://www.jaot.or.jp/document/dl/bc649ac381fb54734954c9fe836312ba（文書本文を確認）"
+    },
+    {
+     "topic": "MTDLPのシートの構成",
+     "note": "生活行為聞き取りシート、興味・関心チェックシート、生活行為アセスメント演習シート、生活行為向上プラン演習シート、生活行為課題分析シート、生活行為申し送り表などがある。臨床では、第1〜3段階をひとつにまとめた生活行為向上マネジメントシートも使える。",
+     "reference": "日本作業療法士協会「生活行為向上マネジメントのプロセスとシート」https://www.jaot.or.jp/mtdlp/management_process_sheet（ページを確認）"
+    },
+    {
+     "topic": "MTDLPのねらい",
+     "note": "対象者が「したい・する必要がある・することが期待されている」生活行為に焦点を当て、目標を共有しながら生活の課題を解決していく、日本作業療法士協会が開発した手法。医療・介護の専門職だけでなく、家族や近隣住民など生活にかかわる人との協働を重視する。",
+     "reference": "日本作業療法士協会「MTDLPとは？」https://www.jaot.or.jp/mtdlp/what（ページを確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou31-35national-examanation-am/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午前問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A035",
+     "title": "第59回 作業療法士国家試験 午前 第35問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM035/",
+     "title": "第59回 作業療法士国家試験 午前35｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jaot.or.jp/document/dl/bc649ac381fb54734954c9fe836312ba",
+     "title": "生活行為聞き取りシート（日本作業療法士協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jaot.or.jp/files/page/kyouikubu/youseikyouiku/mtdlp/MTDLP.guide.pdf",
+     "title": "MTDLPを活用した作業療法参加型臨床実習ガイド（日本作業療法士協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jaot.or.jp/mtdlp/what",
+     "title": "MTDLPとは？（日本作業療法士協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jaot.or.jp/mtdlp/management_process_sheet",
+     "title": "生活行為向上マネジメントのプロセスとシート（日本作業療法士協会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「遂行度」と「実行度」の言い換えに注意。MTDLPは実行度・満足度、COPMは遂行度・満足度。言葉が似ているので、どちらの評価の用語かで判断する。",
+   "memory_tip": "MTDLPのシートの流れ（聞き取り→アセスメント→プラン→申し送り）と、「本人と家族の両方に聞く」「ICFで整理する」をセットで覚える。"
+  }
+ ]
+}

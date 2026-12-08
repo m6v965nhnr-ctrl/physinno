@@ -1,0 +1,519 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／足関節・足部の参考可動域"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で、足・足部の参考可動域角度が30°である運動方向はどれか。",
+   "choices": [
+    "外転",
+    "内転",
+    "内がえし",
+    "外がえし",
+    "背屈（伸展）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "関節可動域表示ならびに測定法（2022年4月改訂）の足関節・足部で、参考可動域角度が30°なのは内がえしだけ。外転10°、内転20°、外がえし20°、背屈20°なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "足部の外転は0-10°。基本軸・移動軸ともに第2中足骨長軸で、膝関節屈曲位・足関節0度で測る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足部の内転は0-20°。30°ではない。外転（10°）より内転（20°）が大きいことをセットで覚える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "内がえしは0-30°。基本軸は前額面における下腿軸への垂直線、移動軸は足底面で、膝関節屈曲位・足関節0度で測る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外がえしは0-20°。内がえし（30°）のほうが10°大きい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "背屈（伸展）は0-20°。底屈（屈曲）が0-45°である。どちらも膝関節屈曲位で測る。"
+     }
+    ],
+    "key_points": [
+     "足関節・足部の参考可動域：背屈20°・底屈45°、外がえし20°・内がえし30°、外転10°・内転20°。",
+     "30°になるのは内がえしだけ。",
+     "内がえし・外がえしは、基本軸が前額面における下腿軸への垂直線、移動軸が足底面。",
+     "外転・内転は、基本軸・移動軸ともに第2中足骨長軸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足関節・足部の測定肢位",
+     "note": "背屈・底屈は膝関節屈曲位で行う。外転・内転と内がえし・外がえしは、膝関節屈曲位・足関節0度で測る。基本軸と移動軸の組み合わせは国試でよく問われる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法（2022年4月改訂）」下肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "第1趾（母趾）・趾の参考可動域",
+     "note": "第1趾はMTP屈曲35°・伸展60°、IP屈曲60°・伸展0°。第2-5趾はMTP屈曲35°・伸展40°、PIP屈曲35°、DIP屈曲50°。趾の運動は、原則として趾の背側に角度計をあてる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法（2022年4月改訂）」https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "膝・股関節の参考可動域（あわせて覚える）",
+     "note": "膝は屈曲130°・伸展0°（屈曲は股関節屈曲位で行う）。股関節は屈曲125°・伸展15°・外転45°・内転20°・外旋45°・内旋45°。下肢の数値はまとめて表で覚えると混同しにくい。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法（2022年4月改訂）」https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A031",
+     "title": "第58回PT国試 午前第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）下肢測定（日本リハビリテーション医学会・日本整形外科学会ほか）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内」がつく方向（内がえし30°、内転20°）が、それぞれ「外」より10°大きい。内がえしと内転を取り違えないこと。背屈と手関節の伸展（背屈、70°）も混同しやすい。",
+   "memory_tip": "足部は「内が外より10°大きい」と組で覚える（外がえし20→内がえし30、外転10→内転20）。背屈20・底屈45は別に覚える。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "評価学／運動失調の評価",
+    "神経内科学／脊髄小脳変性症"
+   ],
+   "stem": "脊髄小脳変性症の運動失調を評価するのはどれか。",
+   "choices": [
+    "BADS",
+    "EDSS〈Expanded Disability Status Scale〉",
+    "QMG score〈Quantitative Myasthenia Gravis score〉",
+    "SARA",
+    "UPDRS"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "SARA（Scale for the Assessment and Rating of Ataxia）は、脊髄小脳変性症などの小脳性運動失調の重さを点数で表す評価尺度。ほかの選択肢は、遂行機能・多発性硬化症・重症筋無力症・Parkinson病の評価なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BADSは遂行機能障害症候群の行動評価で、高次脳機能（計画・問題解決など）をみる検査。運動失調の評価ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "EDSSは多発性硬化症の障害度を、機能別の障害と歩行能力から0〜10で表す尺度。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "QMG scoreは重症筋無力症の筋力低下・易疲労性を定量的に評価する尺度。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "SARAは運動失調の重症度を評価する尺度で、脊髄小脳失調症の患者で信頼性・妥当性が確かめられている。歩行・立位・座位・言語障害・指追い試験・鼻-指試験・手の回内回外運動・踵-すね試験の8項目からなり、点数が高いほど失調が重い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "UPDRSはParkinson病の症状（精神機能、日常生活動作、運動症状など）を評価する尺度。"
+     }
+    ],
+    "key_points": [
+     "SARA＝運動失調（脊髄小脳変性症など）の重症度評価。8項目、点数が高いほど重い。",
+     "EDSS＝多発性硬化症、QMG＝重症筋無力症、UPDRS＝Parkinson病。",
+     "BADS＝遂行機能障害（高次脳機能）の検査。",
+     "疾患名と評価尺度の組み合わせで解く問題。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SARAの特徴",
+     "note": "2006年に作られた運動失調の評価尺度で、脊髄小脳失調症の患者で、評価者間の信頼性が高く（ICC 0.98）、Barthel Indexとも強く相関した。実施時間は平均14分程度。日本語版も作られ、脊髄小脳変性症66例で信頼性が確かめられている（指追い試験・手の回内回外運動の評価者間信頼性はやや低め）。",
+     "reference": "Schmitz-Hübsch T, et al. Neurology 2006;66:1717-20 https://doi.org/10.1212/01.wnl.0000219042.60538.92（PubMed要約のみ確認）、佐藤和則ほか Brain Nerve 2009;61:591-5 https://pubmed.ncbi.nlm.nih.gov/19514520/（要約のみ確認）"
+    },
+    {
+     "topic": "脊髄小脳変性症の重症度分類（指定難病）",
+     "note": "指定難病としての医療費助成の判定には、SARAではなく、modified Rankin Scale・食事栄養・呼吸の3つの尺度を使い、いずれかが3以上を対象とする。リハビリの効果判定に使う尺度と、制度の判定に使う尺度は別なので区別する。",
+     "reference": "難病情報センター「脊髄小脳変性症（多系統萎縮症を除く）（指定難病18）」https://www.nanbyou.or.jp/entry/4880"
+    },
+    {
+     "topic": "疾患別の主な評価尺度",
+     "note": "多発性硬化症はEDSS、重症筋無力症はQMG score、Parkinson病はUPDRS、運動失調はSARA（ほかにICARS）。国試では疾患と尺度の対応がよく問われる。",
+     "reference": "Schmitz-Hübsch T, et al. Neurology 2006 https://doi.org/10.1212/01.wnl.0000219042.60538.92（要約のみ確認。ICARSとの関係は日本語版論文の要約で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A032",
+     "title": "第58回PT国試 午前第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/01.wnl.0000219042.60538.92",
+     "title": "Scale for the assessment and rating of ataxia: development of a new clinical scale（Neurology 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19514520/",
+     "title": "日本語版SARAの信頼性（Brain Nerve 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4880",
+     "title": "脊髄小脳変性症（多系統萎縮症を除く）（指定難病18）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの尺度も略語なので、略語のまま覚えると混乱しやすい。「A＝Ataxia（失調）」がSARAに入っていることを手がかりにする。",
+   "memory_tip": "SARAの正式名 Scale for the Assessment and Rating of Ataxia の最後の Ataxia（運動失調）に注目する。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／整形外科的検査",
+    "整形外科学／腱板損傷"
+   ],
+   "stem": "腱板損傷の検査で正しいのはどれか。",
+   "choices": [
+    "Chairテスト",
+    "Jacksonテスト",
+    "Spurlingテスト",
+    "Thomsenテスト",
+    "Drop armテスト"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Drop armテストは、他動的に外転させた腕をゆっくり下ろしてもらい、保てずに落ちれば陽性とする腱板（特に棘上筋）断裂の検査。ほかは上腕骨外側上顆炎（テニス肘）や頸椎神経根障害の検査なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Chairテストは、肘伸展・前腕回内位で椅子を持ち上げさせ、外側上顆部の痛みをみる。上腕骨外側上顆炎（テニス肘）の検査。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Jacksonテストは、頸部を後屈させて頭部を下方へ圧迫し、上肢への放散痛をみる。頸椎の神経根障害の検査。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Spurlingテストは、頸部を後屈・患側へ側屈させて頭部を圧迫し、放散痛をみる。これも頸椎の神経根障害の検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thomsenテストは、手関節の背屈に抵抗を加えて外側上顆部の痛みをみる。上腕骨外側上顆炎の検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "腱板が断裂していると、外転位を保ったままゆっくり下ろす力が出ず、腕が落ちる。これを陽性とする腱板損傷の検査。"
+     }
+    ],
+    "key_points": [
+     "腱板損傷の検査：Drop armテスト（ほかに有痛弧徴候、外旋ラグ徴候など）。",
+     "Chair・Thomsen＝上腕骨外側上顆炎（テニス肘）。",
+     "Jackson・Spurling＝頸椎の神経根障害（頸部の圧迫で放散痛）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腱板損傷の徒手検査の精度",
+     "note": "腱板疾患の診察所見を集めた系統的レビューでは、Drop armテスト陽性の陽性尤度比は3.3（95%信頼区間1.0-11）で、腱板疾患を疑う助けになる程度とされた。全層断裂の診断には外旋・内旋のラグ徴候が最も正確で、有痛弧徴候も腱板疾患の検出に役立った。単一の検査だけで決めず、組み合わせて判断する。",
+     "reference": "Hermans J, et al. JAMA 2013;310:837-47 https://doi.org/10.1001/jama.2013.276187（PubMed要約のみ確認）"
+    },
+    {
+     "topic": "腱板の検査は精度が高くないものが多い",
+     "note": "別の系統的レビューでは、腱板病変の徒手検査の多くは単独では正確でないとされ、触診、Drop armテスト、lift-off・belly-pressテストなどが陽性なら断裂の疑いを強める、とまとめている。国試では検査名と対象の組み合わせが問われるが、臨床では画像検査と合わせて判断される。",
+     "reference": "Hughes PC, et al. Aust J Physiother 2008;54:159-70 https://doi.org/10.1016/s0004-9514(08)70022-9（PubMed要約のみ確認）"
+    },
+    {
+     "topic": "腱板（回旋筋腱板）",
+     "note": "棘上筋・棘下筋・小円筋・肩甲下筋の4つの筋の腱からなり、上腕骨頭を関節窩に引きつけて肩を安定させる。Drop armテストは、とくに棘上筋の断裂で、外転位から腕をゆっくり下ろせなくなることをみる検査として説明される。",
+     "reference": "第58回PT国試 午前第33問の解説（st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-A033（棘上筋に多い点）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A033",
+     "title": "第58回PT国試 午前第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.2013.276187",
+     "title": "Does this patient with shoulder pain have rotator cuff disease? The Rational Clinical Examination systematic review（JAMA 2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0004-9514(08)70022-9",
+     "title": "Most clinical tests cannot accurately diagnose rotator cuff pathology: a systematic review（Aust J Physiother 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "ThomsenとThomas（股関節屈曲拘縮）は名前が似ているが別の検査。Thomsenは手関節背屈への抵抗でテニス肘をみる。",
+   "memory_tip": "部位で3つに分ける：肩（腱板）＝Drop arm、肘（外側上顆）＝Chair・Thomsen、首（神経根）＝Jackson・Spurling。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "義肢装具学／下腿義足のアライメント",
+    "義肢装具学／静的アライメント"
+   ],
+   "stem": "静的立位で下腿義足の足部外側が床から浮き上がった。\n原因はどれか。",
+   "choices": [
+    "後方バンパーが硬すぎる。",
+    "初期屈曲角が大きすぎる。",
+    "初期内転角が大きすぎる。",
+    "足部のトウブレークの位置が近位すぎる。",
+    "足部に対しソケットが後方に位置しすぎている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "足部の外側（または内側）が床から浮くのは、前額面（左右方向）のアライメントの問題。選択肢のうち前額面の設定は初期内転角だけで、これが大きすぎると足部が傾いて外側が浮くので、正答は3。ほかは矢状面（前後方向）の設定で、膝の曲がりやすさ・反張に関係する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後方バンパー（踵クッション）が硬すぎると、踵接地で底屈しにくく、下腿義足では踵接地後に膝が急に・大きく曲がりやすくなる。歩行時の矢状面の問題で、静的立位で外側が浮く原因ではない（大腿義足では踵接地時の足部の回旋の原因として挙げられる）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "初期屈曲角（ソケットの前傾）は矢状面の設定。大きすぎると踵接地後に膝が過度に曲がりやすく、立脚後期にも早く膝が曲がる。足部の外側の浮きには関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "初期内転角は前額面でソケットに付ける角度。大きすぎると、断端を自然な向きにして立ったとき足部が前額面で傾き、足底の外側が床から浮く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "トウブレーク（キール）の位置は矢状面の要素。近位（後方）すぎると立脚後期に早く膝が曲がる（ドロップオフ）。静的立位で外側が浮く原因ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足部に対してソケットが後方すぎると、膝が曲がりにくく、反張膝の方向に押される。前後の位置関係（矢状面）の問題で、外側の浮きは生じない。"
+     }
+    ],
+    "key_points": [
+     "足部の内側・外側が浮く＝前額面（ソケットの内転・外転角、足部の内外側の位置）の問題。",
+     "つま先・踵の浮きや膝の屈曲・反張＝矢状面（初期屈曲角、ソケットの前後位置、踵の硬さ、トウブレーク）の問題。",
+     "初期内転角が大きすぎる→足部外側が浮く。",
+     "ソケットが足部に対し前方すぎる・踵が硬すぎる・初期屈曲角が大きすぎる→膝が曲がりやすい。後方すぎる→反張膝の方向。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿義足の歩行時の逸脱と原因（矢状面）",
+     "note": "踵接地後の膝屈曲が大きすぎる原因として、ソケットの前傾（屈曲）過大、ソケットの前方偏位、踵クッション・底屈バンパーの硬すぎが挙げられる。逆に、ソケットが足部に対し後方すぎると膝屈曲が不足し、反張の方向に押される。トウブレークやキールが後方すぎると、立脚後期に早く膝が曲がる（ドロップオフ）。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 14 \"Analysis of Amputee Gait\"（O&P Virtual Library）https://www.oandplibrary.org/alp/chap14-01.asp"
+    },
+    {
+     "topic": "下腿義足の前額面アライメントと足部のインセット",
+     "note": "足部を少し内側に置く（インセット）と、立脚中期に正常に近い内反（genu varum）モーメントが生じ、脛骨内側フレアに適切に荷重できる。インセットを減らすと断端へのねじれは減るが、歩隔が広がりエネルギー消費が増える。足部が内側に寄りすぎると、立脚期に膝が外へ押される（ラテラルスラスト）原因になる。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18B \"Transtibial Amputation: Prosthetic Management\" https://www.oandplibrary.org/alp/chap18-02.asp、Chapter 14 https://www.oandplibrary.org/alp/chap14-01.asp"
+    },
+    {
+     "topic": "踵（後方バンパー）の硬さと膝",
+     "note": "踵クッションは衝撃を吸収し、荷重応答期の膝屈曲の始まりを助ける。踵が硬いほど踵接地で膝を曲げる力が大きくなり、衝撃吸収が減る。踵が柔らかいほど膝を曲げる力は小さくなる。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18B https://www.oandplibrary.org/alp/chap18-02.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A034",
+     "title": "第58回PT国試 午前第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap14-01.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 14: Analysis of Amputee Gait（O&P Virtual Library）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap18-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 18B: Transtibial Amputation: Prosthetic Management",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "後方バンパーが硬すぎるときの現象は、資料により下腿義足と大腿義足で書き分けられている（下腿義足では踵接地後の過度の膝屈曲、大腿義足では踵接地時の足部の回旋）。どちらも歩行中の矢状面・回旋の問題で、静的立位の左右の傾きとは別もの。",
+   "memory_tip": "「どの面がずれたか」で考える。左右に浮く＝前額面＝内転・外転角。前後や膝の動き＝矢状面＝屈曲角・前後位置・踵・トウブレーク。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "脊髄損傷／合併症",
+    "整形外科学／異所性骨化"
+   ],
+   "stem": "脊髄損傷で異所性化骨の好発部位はどれか。",
+   "choices": [
+    "肩関節",
+    "肘関節",
+    "手関節",
+    "股関節",
+    "足関節"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "脊髄損傷後の異所性化骨（神経原性異所性骨化）は、麻痺域の大関節に起こり、なかでも股関節が最も多い。膝・肩・肘にも起こるが股関節より少ないので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節にも起こることはあるが、脊髄損傷での好発部位は股関節。肩は股関節よりずっと少ない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘関節にも起こりうるが、脊髄損傷では股関節のほうが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "異所性化骨は大関節の周りに起こりやすく、手関節のような小さな関節はまれ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "脊髄損傷の異所性化骨は股関節に最も多い（脊髄損傷では股関節の前方に多いという報告もある）。進むと股関節の屈曲が制限され、座位保持や移乗の妨げになる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節はまれ。好発部位は股関節で、次いで膝関節とされる。"
+     }
+    ],
+    "key_points": [
+     "脊髄損傷の異所性化骨は、麻痺域の大関節（股＞膝）に多い。",
+     "股関節に多く、屈曲制限で座位・移乗が難しくなる。",
+     "受傷後2〜3か月ごろに起こりやすい。関節の腫れ・熱感・可動域の低下が手がかり。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "異所性化骨（異所性骨化）とは",
+     "note": "本来骨がない関節周囲の軟部組織に骨ができる状態。後天性のものは、筋骨格系の外傷、脊髄損傷、頭部外傷などの中枢神経損傷のあとに多く、人工股関節置換術後にもみられる。初期は発熱・腫れ・発赤があり、蜂窩織炎・骨髄炎・血栓性静脈炎との区別が難しいことがある。",
+     "reference": "Shehab D, et al. Heterotopic ossification. J Nucl Med 2002;43:346-53 https://pubmed.ncbi.nlm.nih.gov/11884494/（PubMed要約のみ確認）"
+    },
+    {
+     "topic": "脊髄損傷後の異所性化骨の時期と予防",
+     "note": "脊髄損傷の異所性化骨は主に股関節に起こり、受傷後2〜3か月ごろに起こりやすい。系統的レビューでは、急性期の非ステロイド性抗炎症薬が予防に役立つ可能性が示され、成熟して関節が固まった例では切除術が行われるが術後感染が多い。痙縮・完全麻痺・尿路感染・褥瘡などが危険因子として挙げられている。",
+     "reference": "Schincariol CYN, et al. Acta Ortop Bras 2023;31:e267451 https://pmc.ncbi.nlm.nih.gov/articles/PMC10353873/"
+    },
+    {
+     "topic": "股関節の神経原性異所性骨化と生活への影響",
+     "note": "神経原性異所性骨化は膝・肩・肘にも起こるが股関節が多く、座位をとれない・歩行の再開を妨げる原因になる。脊髄損傷では股関節の前方にできることが多く（約55%）、手術の目的は安定した座位や自己導尿ができるようにすることが多い。",
+     "reference": "de l'Escalopier N, et al. EFORT Open Rev 2019;4:263-268 https://pmc.ncbi.nlm.nih.gov/articles/PMC6549106/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A035",
+     "title": "第58回PT国試 午前第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549106/",
+     "title": "Resection of heterotopic ossification around the hip after trauma（EFORT Open Rev 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10353873/",
+     "title": "Heterotopic ossification after spinal cord injury: prevention and treatment - a systematic review（Acta Ortop Bras 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11884494/",
+     "title": "Heterotopic ossification（J Nucl Med 2002）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "2位以下の順位（膝の次に肘か肩か）は資料によって書き方が違う。確実なのは「股関節が最も多い」「麻痺域の大関節」の2点。",
+   "memory_tip": "脊髄損傷の麻痺は下半身に出やすく、異所性化骨も麻痺域の大きな関節、つまり股関節に出る、と結びつける。"
+  }
+ ]
+}

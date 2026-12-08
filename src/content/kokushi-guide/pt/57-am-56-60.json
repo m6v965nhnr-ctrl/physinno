@@ -1,0 +1,579 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-04",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／心臓の弁",
+    "解剖学／冠動脈と冠静脈"
+   ],
+   "stem": "心臓について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "右房室弁は三尖弁である。",
+    "冠静脈洞は左心房に開口する。",
+    "大動脈弁には腱索が付着する。",
+    "Valsalva洞は肺動脈の起始部に位置する。",
+    "左冠動脈は心室中隔前方2/3に血液を送る。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "右心房と右心室の間の弁（右房室弁）は三尖弁で、左冠動脈の枝（左前下行枝）は心室中隔の前方約2/3を養う。正答は1と5。冠静脈洞の開口先（右心房）、腱索の付く弁（房室弁だけ）、Valsalva洞の場所（大動脈の根もと）をおさえれば残りを消せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "右房室弁は弁尖が3枚の三尖弁。左房室弁は2枚の僧帽弁（二尖弁）である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "冠静脈洞は心臓の後面を走り、心臓の静脈血を集めて右心房に開口する。左心房ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腱索と乳頭筋をもつのは房室弁（三尖弁・僧帽弁）だけ。大動脈弁は半月弁で、腱索は付かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Valsalva洞（大動脈洞）は大動脈弁のすぐ上、大動脈の起始部のふくらみ。左右の冠動脈はここから出る。肺動脈の起始部ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左冠動脈の左前下行枝から出る中隔枝が、心室中隔の前方約2/3を養う。後方約1/3は後室間枝（後下行枝）が養う。"
+     }
+    ],
+    "key_points": [
+     "房室弁：右は三尖弁、左は僧帽弁。腱索・乳頭筋は房室弁だけにある。",
+     "冠静脈洞は右心房に開く。",
+     "冠動脈は大動脈起始部のValsalva洞（大動脈洞）から出る。",
+     "心室中隔：前方約2/3は左前下行枝、後方約1/3は後室間枝（多くの人で右冠動脈から出る）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の4つの弁の位置",
+     "note": "三尖弁は右心房と右心室の間、肺動脈弁は右心室の出口、僧帽弁は左心房と左心室の間、大動脈弁は左心室の出口にある。房室弁（三尖弁・僧帽弁）には腱索と乳頭筋があり、半月弁（肺動脈弁・大動脈弁）は3枚の半月形の弁尖でできている。",
+     "reference": "MSDマニュアル家庭版「心臓の生物学」https://www.msdmanuals.com/ja-jp/home/06-心臓と血管の病気/心臓と血管の生物学/心臓の生物学 ／ Kenhub \"Heart valves\" https://www.kenhub.com/en/library/anatomy/heart-valves"
+    },
+    {
+     "topic": "冠動脈の枝と養う範囲",
+     "note": "左冠動脈は左前下行枝と回旋枝に分かれる。左前下行枝は前室間溝を下り、心室中隔の前部と左心室前壁を養う。回旋枝は左心室の後壁側を、右冠動脈は右心室や心臓の下壁、多くの人で房室結節を養う。後下行枝を出す側を「優位」と呼び、多くの人は右冠動脈優位である。",
+     "reference": "MSDマニュアル プロフェッショナル版「冠動脈疾患の概要」（冠動脈の解剖）https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/冠動脈疾患/冠動脈疾患の概要 ／ Kenhub \"Blood supply of the heart\" https://www.kenhub.com/en/library/anatomy/blood-supply-of-the-heart"
+    },
+    {
+     "topic": "心臓の静脈還流",
+     "note": "心筋を通った血液は心臓の静脈に集まり、心臓の後面にある太い冠静脈洞に合流して右心房に戻る。開口部には冠静脈洞弁という小さなひだがある。",
+     "reference": "MSDマニュアル家庭版「心臓の生物学」https://www.msdmanuals.com/ja-jp/home/06-心臓と血管の病気/心臓と血管の生物学/心臓の生物学 ／ Kenhub \"Blood supply of the heart\" https://www.kenhub.com/en/library/anatomy/blood-supply-of-the-heart"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08a_01.pdf",
+     "title": "第57回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot56-60national-examanation-am/",
+     "title": "第57回（R4）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A056",
+     "title": "第57回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/06-心臓と血管の病気/心臓と血管の生物学/心臓の生物学",
+     "title": "MSDマニュアル家庭版「心臓の生物学」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/heart-valves",
+     "title": "Kenhub \"Heart valves\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/blood-supply-of-the-heart",
+     "title": "Kenhub \"Blood supply of the heart\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/冠動脈疾患/冠動脈疾患の概要",
+     "title": "MSDマニュアル プロフェッショナル版「冠動脈疾患の概要」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「冠静脈洞」は名前に「静脈」とあるとおり静脈血の集まる所なので、全身の静脈血と同じく右心房へ戻る。「冠動脈が出るのは大動脈洞」と名前が似ているので混同しない。",
+   "memory_tip": "腱索は、心房と心室の間の弁が心房側へめくれ返らないように引っ張るひも、と役割で覚えると、心室の出口にある半月弁には不要だと分かる。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／胃の区分",
+    "生理学／胃腺と胃酸分泌"
+   ],
+   "stem": "胃の解剖について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "胃体部に胃底腺がある。",
+    "食道と胃の境に噴門が位置する。",
+    "角切痕から近位部が幽門前庭である。",
+    "胃酸を分泌する腺は胃底部に多くみられる。",
+    "大弯は肝胃間膜によって肝臓と結合している。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "胃底腺は胃底部から胃体部まで広く分布し、噴門は食道と胃の境にある。正答は1と2。胃の区分（角切痕より口側が胃体部、肛門側が幽門部）と、小網・大網の付く側を整理しておくと残りを消せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胃底腺は名前と違い、胃底部だけでなく胃体部にも広く分布する。壁細胞（塩酸）、主細胞（ペプシノーゲン）、副細胞（粘液）を含む。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "噴門は食道が胃に入る入口（食道と胃の境）。反対側の出口で十二指腸につながる所が幽門。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "角切痕（小弯のくびれ）は胃体部と幽門部の境の目印。角切痕より近位（口側）は胃体部で、幽門前庭は角切痕より遠位（幽門側）にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "胃酸を出す壁細胞は、胃の近位約2/3にあたる胃体部に多い。胃底部より面積の広い胃体部が胃酸分泌の主な場所である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肝臓と胃を結ぶ肝胃間膜（小網の一部）が付くのは小弯。大弯からは大網が垂れ下がり、横行結腸側へつながる。"
+     }
+    ],
+    "key_points": [
+     "胃の区分：噴門部・胃底部・胃体部・幽門部（幽門前庭＋幽門管）。角切痕が胃体部と幽門部の境。",
+     "胃底腺は胃底部〜胃体部に分布。壁細胞＝塩酸、主細胞＝ペプシノーゲン、副細胞＝粘液。",
+     "胃酸を出す壁細胞は胃体部（近位約2/3）に多く、ガストリンを出すG細胞は前庭部にある。",
+     "小網（肝胃間膜）は小弯、大網は大弯に付く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃酸分泌の調節",
+     "note": "胃酸は胃体部の壁細胞から分泌される。前庭部のG細胞が出すガストリンは、胃体部の細胞からのヒスタミン放出を促し、ヒスタミンがH2受容体を介して壁細胞を刺激する。酸でpHが下がると前庭部のD細胞からソマトスタチンが出てガストリンを抑える（負のフィードバック）。",
+     "reference": "MSDマニュアル プロフェッショナル版「胃酸分泌の概要」https://www.msdmanuals.com/ja-jp/professional/01-消化管疾患/胃炎および消化性潰瘍/胃酸分泌の概要"
+    },
+    {
+     "topic": "胃底腺の細胞と分泌物",
+     "note": "主細胞はペプシノーゲンを出し、塩酸のもとでペプシンになってタンパク質を分解する。壁細胞は塩酸と内因子を出し、内因子は回腸でのビタミンB12吸収に必要。副細胞（頸部粘液細胞）は粘液を出して胃粘膜を守る。",
+     "reference": "看護roo!「胃の消化作用」https://www.kango-roo.com/learning/2270/ ／ MSDマニュアル家庭版「胃」https://www.msdmanuals.com/ja-jp/home/03-消化器系の病気/消化器系の生物学/胃"
+    },
+    {
+     "topic": "小網と大網",
+     "note": "小網は小弯と十二指腸の始まりから肝臓へ張る腹膜で、肝胃間膜と肝十二指腸間膜からなる。大網は大弯から前掛けのように垂れ下がり、折り返して横行結腸（横行結腸間膜）につながる。",
+     "reference": "Kenhub \"Greater and lesser omentum\" https://www.kenhub.com/en/library/anatomy/greater-and-lesser-omentum"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot56-60national-examanation-am/",
+     "title": "第57回（R4）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A057",
+     "title": "第57回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/the-stomach",
+     "title": "Kenhub \"The stomach\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/01-消化管疾患/胃炎および消化性潰瘍/胃酸分泌の概要",
+     "title": "MSDマニュアル プロフェッショナル版「胃酸分泌の概要」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/greater-and-lesser-omentum",
+     "title": "Kenhub \"Greater and lesser omentum\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2270/",
+     "title": "看護roo!「胃の消化作用」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/03-消化器系の病気/消化器系の生物学/胃",
+     "title": "MSDマニュアル家庭版「胃」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胃底腺」という名前から「胃底部に多い」と思いがちだが、胃体部にも広く分布し、胃酸を出す壁細胞が多いのは胃体部。名前と分布を分けて覚える。",
+   "memory_tip": "小網は「小弯と肝臓」、大網は「大弯からエプロンのように垂れる」と、小は小、大は大でそろえる。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／副腎",
+    "生理学／内分泌"
+   ],
+   "stem": "副腎髄質から分泌されるホルモンはどれか。",
+   "choices": [
+    "レニン",
+    "アンドロゲン",
+    "コルチゾール",
+    "アルドステロン",
+    "ノルアドレナリン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "副腎髄質はカテコールアミン（アドレナリン・ノルアドレナリン）を分泌するので、正答は5。アンドロゲン・コルチゾール・アルドステロンは副腎皮質のステロイドホルモン、レニンは腎臓から出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "レニンは腎臓（傍糸球体細胞）から分泌される。血圧低下などで分泌され、レニン・アンジオテンシン・アルドステロン系を動かす。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アンドロゲン（弱い男性ホルモン）は副腎皮質の網状帯から分泌される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "コルチゾール（糖質コルチコイド）は副腎皮質の束状帯から分泌される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "アルドステロン（鉱質コルチコイド）は副腎皮質の球状帯から分泌される。ナトリウムを保持しカリウムを排出させる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "副腎髄質のクロム親和性細胞は、交感神経の刺激でアドレナリン（主）とノルアドレナリンを分泌する。"
+     }
+    ],
+    "key_points": [
+     "副腎髄質＝カテコールアミン（アドレナリンが主、ノルアドレナリンは少量）。",
+     "副腎皮質は外から球状帯（アルドステロン）・束状帯（コルチゾール）・網状帯（アンドロゲン）。",
+     "レニンは腎臓のホルモン（酵素）で、副腎のアルドステロン分泌を間接的に調節する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副腎髄質と交感神経",
+     "note": "副腎髄質のクロム親和性細胞は、軸索をもたない交感神経節後ニューロンが変化したものと考えられ、交感神経節前線維（主に大内臓神経）が直接届いている。ストレス時の「闘争か逃走か」の反応で、心拍数・心収縮力の増加、気管支拡張、血糖上昇（グリコーゲン分解）などを起こす。",
+     "reference": "Kenhub \"Adrenal glands\" https://www.kenhub.com/en/library/anatomy/adrenal-glands ／ MSDマニュアル プロフェッショナル版「副腎機能の概要」https://www.msdmanuals.com/ja-jp/professional/10-内分泌疾患と代謝性疾患/副腎疾患/副腎機能の概要"
+    },
+    {
+     "topic": "レニン・アンジオテンシン・アルドステロン系",
+     "note": "血圧の低下、腎臓でのナトリウム低下、交感神経（β1受容体）の刺激でレニンが分泌される。レニンはアンジオテンシンの産生を進め、アンジオテンシンは血管を収縮させ、副腎皮質からのアルドステロン分泌を増やす。アルドステロンは腎臓でナトリウムと水を保持させ、体液量と血圧を上げる。",
+     "reference": "Cleveland Clinic \"Renin\" https://my.clevelandclinic.org/health/body/22506-renin ／ MSDマニュアル家庭版「副腎の大まかな説明」https://www.msdmanuals.com/ja-jp/home/12-ホルモンと代謝の病気/副腎疾患/副腎の大まかな説明"
+    },
+    {
+     "topic": "副腎皮質ホルモンの働き",
+     "note": "コルチゾールは抗炎症作用や肝臓での糖新生の亢進にかかわる。アルドステロンは腎臓でカリウムと引き換えにナトリウムを保持させる。アルドステロンが不足すると低ナトリウム・高カリウムになりやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「副腎機能の概要」https://www.msdmanuals.com/ja-jp/professional/10-内分泌疾患と代謝性疾患/副腎疾患/副腎機能の概要"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot56-60national-examanation-am/",
+     "title": "第57回（R4）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A058",
+     "title": "第57回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/adrenal-glands",
+     "title": "Kenhub \"Adrenal glands\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/10-内分泌疾患と代謝性疾患/副腎疾患/副腎機能の概要",
+     "title": "MSDマニュアル プロフェッショナル版「副腎機能の概要」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/12-ホルモンと代謝の病気/副腎疾患/副腎の大まかな説明",
+     "title": "MSDマニュアル家庭版「副腎の大まかな説明」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://my.clevelandclinic.org/health/body/22506-renin",
+     "title": "Cleveland Clinic \"Renin\"",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "レニンとアルドステロンは同じ「レニン・アンジオテンシン・アルドステロン系」に出てくるため、どちらも副腎と思いやすい。レニンは腎臓、アルドステロンは副腎皮質と、出どころを分ける。",
+   "memory_tip": "副腎皮質は外側から「塩（アルドステロン）→糖（コルチゾール）→性（アンドロゲン）」の順、と働きで並べると層とホルモンが結びつく。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／眼球の構造",
+    "生理学／視覚の光路"
+   ],
+   "stem": "光が角膜から網膜に達する経路で正しいのはどれか。",
+   "choices": [
+    "硝子体 ― 前眼房 ― 瞳孔 ― 水晶体",
+    "水晶体 ― 瞳孔 ― 前眼房 ― 硝子体",
+    "前眼房 ― 瞳孔 ― 硝子体 ― 水晶体",
+    "前眼房 ― 瞳孔 ― 水晶体 ― 硝子体",
+    "瞳孔 ― 前眼房 ― 水晶体 ― 硝子体"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "光は角膜を通ったあと、前眼房 → 瞳孔 → 水晶体 → 硝子体の順に進んで網膜に届く。正答は4。眼球の前から順に構造を並べられれば解ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "硝子体は水晶体の後ろから網膜までを満たすゼリー状の組織で、網膜の直前に最後に通る所。最初に来ることはない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "水晶体は虹彩（瞳孔）のすぐ後ろにある。角膜のすぐ後ろは前眼房なので、水晶体が最初に来ることはない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "水晶体と硝子体の順が逆。水晶体を通ってから、その後ろの硝子体を通る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "角膜の後ろは前眼房（角膜と虹彩の間）、次に虹彩の中央の穴である瞳孔、その後ろの水晶体、最後に硝子体を通って網膜に達する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前眼房は角膜と虹彩の間にあるので、瞳孔より前に通る。瞳孔が先に来るのは誤り。"
+     }
+    ],
+    "key_points": [
+     "光の通り道：角膜 → 前眼房 → 瞳孔 → 水晶体 → 硝子体 → 網膜。",
+     "前眼房は角膜と虹彩の間、後眼房は虹彩と水晶体の間。どちらも房水で満たされる。",
+     "水晶体は毛様体筋の働きで厚さを変えて焦点を合わせる（近くを見るときに厚くなる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "房水の流れ",
+     "note": "房水は主に後眼房（毛様体）でつくられ、瞳孔を通って前眼房へ流れ、虹彩と角膜が交わる隅角の流出路から眼の外へ出る。房水は眼の内部に栄養を与える。眼球は中を満たす液体の圧力で形が保たれている。",
+     "reference": "MSDマニュアル家庭版「目の構造と機能」https://www.msdmanuals.com/ja-jp/home/20-眼の病気/眼の生物学/目の構造と機能"
+    },
+    {
+     "topic": "水晶体と調節",
+     "note": "水晶体は虹彩のすぐ後ろにあるレンズで、毛様体筋の働きで厚さを変える。近くを見るときは厚く、遠くを見るときは薄くなり、網膜上に焦点を合わせる。",
+     "reference": "MSDマニュアル家庭版「目の構造と機能」https://www.msdmanuals.com/ja-jp/home/20-眼の病気/眼の生物学/目の構造と機能"
+    },
+    {
+     "topic": "瞳孔と虹彩",
+     "note": "虹彩は瞳孔を囲む色の付いた部分で、瞳孔の大きさを変えて眼に入る光の量を調節する。光は瞳孔を通って水晶体へ進むので、瞳孔の大きさが網膜に届く光の量を決める。",
+     "reference": "MSDマニュアル家庭版「目の構造と機能」https://www.msdmanuals.com/ja-jp/home/20-眼の病気/眼の生物学/目の構造と機能"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08a_01.pdf",
+     "title": "第57回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot56-60national-examanation-am/",
+     "title": "第57回（R4）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A059",
+     "title": "第57回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/20-眼の病気/眼の生物学/目の構造と機能",
+     "title": "MSDマニュアル家庭版「目の構造と機能」",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「瞳孔」は虹彩の真ん中の穴で、空間そのものではない。角膜のすぐ後ろに瞳孔があると思うと5を選んでしまう。角膜と虹彩の間に前眼房がある。",
+   "memory_tip": "カメラにたとえると、角膜と前眼房が前のカバー、瞳孔が絞り、水晶体がレンズ、硝子体が中の空間、網膜がフィルム（センサー）。前から順に並べれば迷わない。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／手の伸筋腱",
+    "運動学／解剖学的嗅ぎタバコ入れ"
+   ],
+   "stem": "右手背部の写真（別冊No. 6）を別に示す。矢印が示す腱はどれか。",
+   "choices": [
+    "短母指伸筋腱",
+    "長母指伸筋腱",
+    "母指内転筋腱",
+    "短母指外転筋腱",
+    "長母指外転筋腱"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "写真の矢印は、手関節の橈側から母指の付け根へ斜めに走る腱の盛り上がりで、解剖学的嗅ぎタバコ入れの尺側の縁をつくる長母指伸筋腱。正答は2。母指を伸ばしたときに手背で一番はっきり浮き出る腱である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "短母指伸筋腱は長母指外転筋腱と並んで、嗅ぎタバコ入れの橈側の縁（母指側）をつくる。母指基節骨底に付く。矢印より橈側を走る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "長母指伸筋腱は尺骨後面・骨間膜から起こり、手背を斜めに走って母指末節骨底に付く。嗅ぎタバコ入れの尺側の縁をつくり、写真で矢印が指す盛り上がりにあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "母指内転筋は手掌の深い所にある手内筋（尺骨神経支配）。手背に浮き出る長い腱はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "短母指外転筋は母指球をつくる手掌側の手内筋（正中神経支配）。手背には見えない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長母指外転筋腱は橈骨の外側を通って第1中手骨底に付き、嗅ぎタバコ入れの橈側の縁をつくる。手背を斜めに横切る腱ではない。"
+     }
+    ],
+    "key_points": [
+     "嗅ぎタバコ入れ：尺側の縁＝長母指伸筋腱、橈側の縁＝短母指伸筋腱＋長母指外転筋腱。",
+     "停止：長母指伸筋＝母指末節骨、短母指伸筋＝母指基節骨、長母指外転筋＝第1中手骨底。",
+     "3つとも後骨間神経（橈骨神経深枝）支配。",
+     "嗅ぎタバコ入れの底には舟状骨と大菱形骨があり、橈骨動脈が通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "解剖学的嗅ぎタバコ入れ",
+     "note": "母指を伸ばしたときに手関節の橈側にできるくぼみ。尺側の縁は長母指伸筋腱、橈側の縁は長母指外転筋腱と短母指伸筋腱。底には舟状骨と大菱形骨があり、橈骨動脈が横切るため脈を触れることができる。",
+     "reference": "Kenhub \"Anatomical snuffbox\" https://www.kenhub.com/en/library/anatomy/anatomical-snuffbox ／ Kenhub \"Extensor pollicis brevis muscle\" https://www.kenhub.com/en/library/anatomy/extensor-pollicis-brevis-muscle"
+    },
+    {
+     "topic": "母指の外在伸筋群（長母指伸筋・短母指伸筋・長母指外転筋）",
+     "note": "長母指伸筋は尺骨後面中部と骨間膜から起こり母指末節骨底へ、短母指伸筋は橈骨後面遠位と骨間膜から起こり母指基節骨底へ、長母指外転筋は橈骨・尺骨後面と骨間膜から起こり第1中手骨底へ付く。いずれも後骨間神経支配（C7・C8）。長母指外転筋と短母指伸筋は同じ第1区画を通る。",
+     "reference": "Kenhub \"Extensor pollicis longus muscle\" https://www.kenhub.com/en/library/anatomy/extensor-pollicis-longus-muscle ／ Kenhub \"Abductor pollicis longus muscle\" https://www.kenhub.com/en/library/anatomy/abductor-pollicis-longus-muscle"
+    },
+    {
+     "topic": "母指の手内筋（母指内転筋・短母指外転筋）",
+     "note": "母指内転筋は有頭骨・第2〜3中手骨の掌側から起こり母指基節骨底に付き、尺骨神経深枝支配。短母指外転筋は屈筋支帯と舟状骨・大菱形骨結節から起こり母指基節骨底の橈側に付き、正中神経の反回枝（母指球枝）支配。どちらも手掌側にあり、手背には腱が見えない。",
+     "reference": "Kenhub \"Adductor pollicis muscle\" https://www.kenhub.com/en/library/anatomy/adductor-pollicis-muscle ／ Kenhub \"Abductor pollicis brevis muscle\" https://www.kenhub.com/en/library/anatomy/abductor-pollicis-brevis-muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot56-60national-examanation-am/",
+     "title": "第57回（R4）理学療法士/作業療法士 共通問題解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A060",
+     "title": "第57回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/anatomical-snuffbox",
+     "title": "Kenhub \"Anatomical snuffbox\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/extensor-pollicis-longus-muscle",
+     "title": "Kenhub \"Extensor pollicis longus muscle\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/extensor-pollicis-brevis-muscle",
+     "title": "Kenhub \"Extensor pollicis brevis muscle\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/abductor-pollicis-longus-muscle",
+     "title": "Kenhub \"Abductor pollicis longus muscle\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/adductor-pollicis-muscle",
+     "title": "Kenhub \"Adductor pollicis muscle\"",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/abductor-pollicis-brevis-muscle",
+     "title": "Kenhub \"Abductor pollicis brevis muscle\"",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "写真の手は右手で、母指が下側に写っている。向きを取り違えると、橈側の縁（短母指伸筋腱・長母指外転筋腱）と尺側の縁（長母指伸筋腱）を逆にしてしまう。矢印の腱は手背側に回り込んで斜めに走っている点に注目する。",
+   "memory_tip": "「長い」伸筋は、手背を遠回りして母指の一番先（末節骨）まで届くので、嗅ぎタバコ入れの手背側（尺側）の縁になる、と走行で覚える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q60-1.webp"
+   ]
+  }
+ ]
+}

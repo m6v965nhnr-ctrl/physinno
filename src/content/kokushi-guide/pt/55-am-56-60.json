@@ -1,0 +1,546 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／静脈系（下大静脈）",
+    "解剖学／門脈系"
+   ],
+   "stem": "下大静脈に直接入るのはどれか。2つ選べ。",
+   "choices": [
+    "肝静脈",
+    "胃静脈",
+    "脾静脈",
+    "空回腸静脈",
+    "腎静脈"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "下大静脈に「直接」注ぐのは、肝静脈と腎静脈。胃・脾・小腸の静脈は、いったん門脈に集まって肝臓に入り、そのあと肝静脈を通って下大静脈へ入るので、直接ではない。正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肝静脈は、肝臓の中の血液を集めて、肝臓のすぐ後ろ（横隔膜の下）で下大静脈へ直接注ぐ。門脈から入った血液も、肝臓を通ったあとは肝静脈から出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃静脈（左・右胃静脈）は門脈の枝。胃の血液は門脈→肝臓→肝静脈→下大静脈の順で戻るので、下大静脈には直接入らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脾静脈は膵臓の後ろで上腸間膜静脈と合流して門脈をつくる。門脈系の静脈で、下大静脈には直接入らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "空腸静脈・回腸静脈は上腸間膜静脈に注ぎ、さらに門脈へ入る。下大静脈には直接入らない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "腎静脈は左右とも下大静脈に直接注ぐ。下大静脈は体の右寄りを通るので、左腎静脈は右より長く、大動脈の前を横切って下大静脈に入る。"
+     }
+    ],
+    "key_points": [
+     "下大静脈に直接注ぐ主な枝は、肝静脈・腎静脈・腰静脈・右の副腎静脈・右の精巣（卵巣）静脈・下横隔静脈。",
+     "胃・小腸・大腸・脾・膵の静脈血は、門脈に集まって肝臓を通ってから戻る。",
+     "左の精巣（卵巣）静脈と左の副腎静脈は、左腎静脈に注ぐ（右は下大静脈へ直接）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "門脈系と、そこに入る静脈",
+     "note": "門脈は、上腸間膜静脈と脾静脈が合流してつくられる。脾静脈には短胃静脈・左胃大網静脈・膵静脈・下腸間膜静脈が注ぎ、上腸間膜静脈には右胃大網静脈・膵十二指腸静脈・空腸静脈・回腸静脈・結腸の静脈が注ぐ。左右の胃静脈や胆嚢静脈は門脈に直接注ぐ。腸で吸収された栄養や薬は、まず肝臓に運ばれる。",
+     "reference": "Wikipedia “Portal vein”（内容を確認。出典として Gray’s Anatomy 1901 などを引用）https://en.wikipedia.org/wiki/Portal_vein"
+    },
+    {
+     "topic": "左腎静脈の走り方とナットクラッカー症候群",
+     "note": "左腎静脈は約7.5cmと、右（約2.5cm）より長い。大動脈の前、上腸間膜動脈の後ろを通るため、この間が狭くなると左腎静脈が挟まれて血流が悪くなることがあり、ナットクラッカー症候群とよばれる。左腎静脈には、左の副腎静脈・精巣（卵巣）静脈・下横隔静脈がしばしば注ぐ。",
+     "reference": "Wikipedia “Renal vein”（内容を確認。出典として Gray’s Anatomy 等を引用。教科書そのものは未確認）https://en.wikipedia.org/wiki/Renal_vein"
+    },
+    {
+     "topic": "下大静脈の枝と流入する高さ",
+     "note": "肝静脈と下横隔静脈は第8胸椎の高さ、右副腎静脈と腎静脈は第1腰椎の高さ、右精巣（卵巣）静脈は第2腰椎の高さで下大静脈に入る。腰静脈は第1〜5腰椎の高さで入り、左右の総腸骨静脈が第5腰椎の高さで合流して下大静脈になる。数字までは国試で問われにくいが、肝静脈が最も上、という順は整理しておくとよい。",
+     "reference": "Wikipedia “Inferior vena cava”（内容を確認）https://en.wikipedia.org/wiki/Inferior_vena_cava、同 “Hepatic veins” https://en.wikipedia.org/wiki/Hepatic_veins"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku56-60national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A056",
+     "title": "第55回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Portal_vein",
+     "title": "Portal vein（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hepatic_veins",
+     "title": "Hepatic veins（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Renal_vein",
+     "title": "Renal vein（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inferior_vena_cava",
+     "title": "Inferior vena cava（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肝静脈は「肝臓の静脈だから門脈系」と思いがちだが、門脈は肝臓に入る側、肝静脈は肝臓から出る側で、下大静脈に直接注ぐ。逆に、腹部の消化管・脾の静脈は、名前に「静脈」とあっても、下大静脈ではなく門脈に集まる。",
+   "memory_tip": "「お腹の消化管と脾臓の血は、肝臓を通ってから戻る（門脈経由）」「肝臓と腎臓の静脈は、そのまま下大静脈へ」と、2つの流れに分けて整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／気管・気管支",
+    "解剖学／食道の狭窄部"
+   ],
+   "stem": "気管支について正しいのはどれか。",
+   "choices": [
+    "気管支には平滑筋がある。",
+    "左主気管支は右主気管支より短い。",
+    "気管支の内表面は扁平上皮で覆われる。",
+    "気管分岐部は食道の第1狭窄部にある。",
+    "気管の延長線に対する気管支の分岐角度は左より右の方が大きい。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "気管支の壁には平滑筋があり、自律神経で収縮・弛緩して気道の太さを変える。ほかの選択肢は、左右の違い・上皮の種類・食道の狭窄部の番号のいずれかが違う。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "気管支の粘膜の下には平滑筋の層がある。副交感神経で収縮して気道が細くなり、交感神経のβ2受容体の刺激で緩んで広がる。気管支喘息での気道の狭まりにも、この平滑筋の収縮が関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左右が逆。右主気管支は太くて短く、左主気管支は細くて長い（左は約5cm、右はずっと短い）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "気管支の内面は扁平上皮ではなく、線毛をもつ多列（偽重層）線毛円柱上皮で、杯細胞が混じる。線毛が異物を口のほうへ運ぶ。扁平上皮は口腔・食道・腟などにある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "気管分岐部は食道の第2狭窄部にあたる。第1狭窄部は食道の入口部、第3狭窄部は横隔膜を貫く部分。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "左右が逆。気管の延長線に対する角度は、右のほうが小さく（垂直に近い）、左のほうが大きい（心臓を避けて横に寝る）。右に異物が入りやすいのは、このため。"
+     }
+    ],
+    "key_points": [
+     "気管支の壁には平滑筋がある（副交感神経で収縮、交感神経β2で弛緩）。",
+     "右主気管支は、太い・短い・分岐角度が小さい（垂直に近い）。左はその逆。",
+     "気管・気管支の上皮は線毛をもつ多列円柱上皮（杯細胞を含む）。",
+     "食道の狭窄部は、第1が入口部、第2が気管分岐部、第3が横隔膜貫通部。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "右主気管支に異物が入りやすい理由",
+     "note": "右主気管支は太く短く、気管からほぼまっすぐ下りるため、誤嚥した食べ物や異物が入りやすい。左は細く長く、心臓や大血管を避けるため気管から大きな角度で分かれる。誤嚥性肺炎が右の下葉に多いこととも結びつけて覚えておく。",
+     "reference": "Wikipedia “Bronchus”（内容を確認。右主気管支の長さの出典として Robinson 1989, Can J Surg などを引用）https://en.wikipedia.org/wiki/Bronchus"
+    },
+    {
+     "topic": "食道の3つの狭窄部（資料により数え方が違う）",
+     "note": "日本の教科書・国試では、食道入口部（輪状軟骨の高さ）・気管分岐部・横隔膜貫通部の3か所を、上から第1・第2・第3狭窄部とよぶ。気管分岐部のところは、大動脈弓と左主気管支が食道に接する場所である。英語の資料では、大動脈弓と左主気管支を別々に数えて4か所とするものもあり、資料により表現が違う。国試は、日本の数え方（3か所）で出題される。",
+     "reference": "Wikipedia（日本語）“食道” https://ja.wikipedia.org/wiki/食道（河原・佐々木『カラー図解 人体の正常構造と機能 Ⅲ 消化管』を引用）、Wikipedia “Esophagus” https://en.wikipedia.org/wiki/Esophagus（4か所とする記述）"
+    },
+    {
+     "topic": "気管支の壁の構造と、気管支が細くなるときの変化",
+     "note": "気管支の壁は、内側から粘膜（線毛上皮）・平滑筋・軟骨・外膜の順に重なる。気管支が枝分かれして細くなるほど、軟骨は減り、平滑筋の割合が増える。細気管支では軟骨がなくなり、平滑筋の働きで内腔の太さが変わるため、喘息などでの気道狭窄が起こる場所になる。",
+     "reference": "Wikipedia “Bronchus”（内容を確認）https://en.wikipedia.org/wiki/Bronchus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku56-60national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A057",
+     "title": "第55回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchus",
+     "title": "Bronchus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/食道",
+     "title": "食道（Wikipedia 日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Esophagus",
+     "title": "Esophagus（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右が太くて短い・角度が小さい」を、左右逆に覚えていると2と5で迷う。また、気管支の上皮を扁平上皮と思い込むと3を選びやすい（気道の上皮は線毛上皮）。第1狭窄部と第2狭窄部の取り違え（気管分岐部は第2）も起こりやすい。",
+   "memory_tip": "右は「太く・短く・まっすぐ」、左は「細く・長く・横に寝る」と、3つの形容詞をセットで覚える。食道の狭窄部は「入口・分岐・横隔膜」の順に1・2・3。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／腹膜と後腹膜臓器",
+    "解剖学／膵臓"
+   ],
+   "stem": "後腹膜腔に存在するのはどれか。",
+   "choices": [
+    "胃",
+    "空腸",
+    "膵臓",
+    "横行結腸",
+    "S状結腸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "膵臓は、腹膜の後ろにあって後腹壁に固定された後腹膜臓器。胃・空腸・横行結腸・S状結腸は、腹膜に包まれて間膜をもつ腹腔内臓器。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃は腹膜に包まれ、大網・小網でつながる腹腔内臓器。よく動く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "空腸は小腸間膜をもつ腹腔内臓器。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "膵臓は胃の後ろで後腹壁に固定され、腹膜は前面にしかかからない後腹膜臓器。（尾部は脾臓の近くで腹膜に包まれるとする説明もある。）"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "横行結腸は横行結腸間膜をもつ腹腔内臓器。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "S状結腸はS状結腸間膜をもつ腹腔内臓器。"
+     }
+    ],
+    "key_points": [
+     "後腹膜臓器は、腎臓・副腎・尿管・膵臓・十二指腸（大部分）・上行結腸・下行結腸・大動脈・下大静脈。",
+     "間膜をもつ腹腔内臓器は、胃・空腸・回腸・横行結腸・S状結腸など。",
+     "結腸は「上行・下行は後腹膜、横行・S状は腹腔内」と交互に覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次性と二次性の後腹膜臓器",
+     "note": "はじめから後腹膜にある臓器（腎臓・副腎・尿管・大動脈・下大静脈など）を一次性、はじめは腹腔内にあったが発生の途中で後腹壁にくっついた臓器（十二指腸の大部分・上行結腸・下行結腸・膵臓）を二次性とよぶ。十二指腸の最初の部分（上部）は腹膜内で動きやすい。",
+     "reference": "Wikipedia “Retroperitoneal space”（内容を確認。出典として Gray’s Anatomy for Students 等を引用。教科書そのものは未確認）https://en.wikipedia.org/wiki/Retroperitoneal_space"
+    },
+    {
+     "topic": "膵臓の位置と周りの臓器",
+     "note": "膵臓は頭部・体部・尾部に分けられ、体部は胃の後ろを横切り、尾部は脾臓に接する。頭部は十二指腸に囲まれる。膵臓の腫瘍で背中の痛みが出やすいのは、後腹壁に近い位置にあるためと説明される。",
+     "reference": "Wikipedia “Pancreas”（位置関係の部分のみ確認。出典 Gray’s 2016）https://en.wikipedia.org/wiki/Pancreas"
+    },
+    {
+     "topic": "腎臓の周りの後腹膜腔の区分",
+     "note": "後腹膜腔は、腎周囲腔・前腎傍腔・後腎傍腔に分けられる。画像診断で使われる用語。区分ごとにどの臓器が入るかまでは、確認した資料では分からなかった。国試では、まず「後腹膜にある臓器を挙げられるか」を問われる。",
+     "reference": "Wikipedia “Retroperitoneal space”（区分の存在のみ確認）https://en.wikipedia.org/wiki/Retroperitoneal_space"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku56-60national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A058",
+     "title": "第55回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Retroperitoneal_space",
+     "title": "Retroperitoneal space（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pancreas",
+     "title": "Pancreas（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胃の後ろにある膵臓は腹腔内」と思いがちだが、胃の後ろ（網嚢の後ろ）で後腹壁に固定されている。逆に、結腸は全部が同じと思い込んで、横行結腸やS状結腸を後腹膜と誤りやすい。",
+   "memory_tip": "「間膜がある＝動く＝腹腔内」「間膜がなく後ろに固定＝後腹膜」と、間膜の有無で分ける。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／三叉神経の皮膚支配",
+    "解剖学／脳神経"
+   ],
+   "stem": "左顔面を図に示す。網かけ部分を支配している感覚神経はどれか。",
+   "choices": [
+    "眼神経",
+    "顔面神経",
+    "鼓室神経",
+    "耳介側頭神経",
+    "上顎神経"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "網かけは、下まぶたから頬・鼻の側面・上唇にかけてと、目の外側からこめかみへ細く伸びる部分。これは三叉神経の第2枝、上顎神経（V2）の皮膚の支配域に一致する。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼神経（V1）の領域は、額・上まぶた・鼻背など、目より上と鼻の中央。網かけは下まぶたより下が中心なので合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "顔面神経は、表情筋の運動が主で、舌の前方2/3の味覚や涙腺・唾液腺の分泌にも関わる。顔の皮膚の感覚は主に三叉神経が担当する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鼓室神経は舌咽神経の枝で、中耳の粘膜の感覚と、耳下腺へ向かう副交感線維を通す。顔面の皮膚は支配しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "耳介側頭神経は下顎神経（V3）の枝で、耳の前方から側頭部の皮膚を支配する。網かけは耳より前方の、目の下の領域なので違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上顎神経（V2）は、眼窩下神経が下まぶた・鼻の側面・上唇を、頬骨神経（頬骨顔面枝・頬骨側頭枝）が頬とこめかみの前方を支配する。図の網かけと一致する。"
+     }
+    ],
+    "key_points": [
+     "三叉神経の皮膚支配は、V1（額・上まぶた・鼻背）、V2（下まぶた・頬・鼻の側面・上唇）、V3（下唇・オトガイ・下顎・耳の前から側頭部）。",
+     "V2のこめかみ側の細い帯は、頬骨神経の枝（頬骨側頭神経）によるもの。",
+     "顔の皮膚の感覚は三叉神経。顔面神経は運動と味覚・分泌が主。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "三叉神経の3枝と、領域の見分け方",
+     "note": "眼神経（V1）は頭皮・額・上まぶた・鼻（鼻尖を含む）、上顎神経（V2）は下まぶた・頬・鼻孔の側面・上唇・上顎の歯と歯肉・口蓋、下顎神経（V3）は下唇・オトガイ・下顎の歯と歯肉・外耳の一部を担当する。境界ははっきりしていて、重なりは少ない。下顎角のあたりだけは三叉神経ではなく頸神経（大耳介神経）の領域になる。",
+     "reference": "Wikipedia “Trigeminal nerve”（内容を確認。出典として Gray’s Anatomy 42版・Snell’s clinical neuroanatomy を引用。教科書そのものは未確認）https://en.wikipedia.org/wiki/Trigeminal_nerve"
+    },
+    {
+     "topic": "上顎神経の皮膚枝（眼窩下神経・頬骨神経）",
+     "note": "眼窩下神経は眼窩下孔から顔に出て、下まぶた・鼻の外側・上唇の皮膚を支配する。頬骨神経は頬骨顔面枝と頬骨側頭枝に分かれ、頬骨側頭神経は、こめかみの頬骨弓より上の小さな範囲の皮膚に感覚を送る。資料により、支配する範囲の書き方（こめかみ／前頭部の側方）に少し違いがある。",
+     "reference": "Wikipedia “Maxillary nerve” https://en.wikipedia.org/wiki/Maxillary_nerve、同 “Zygomaticotemporal nerve” https://en.wikipedia.org/wiki/Zygomaticotemporal_nerve（皮膚の支配範囲の記述に食い違いがあると本文に注記あり）"
+    },
+    {
+     "topic": "三叉神経痛と顔面の感覚障害の見方",
+     "note": "顔面の感覚が落ちたり痛んだりしたとき、障害された範囲がV1・V2・V3のどの領域にあたるかを見ると、障害のある枝を推定できる。国試では、顔の図に領域を示して、神経名を選ばせる形で出やすい。",
+     "reference": "Wikipedia “Trigeminal nerve”（領域の説明のみ確認。臨床の記述は未確認）https://en.wikipedia.org/wiki/Trigeminal_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku56-60national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A059",
+     "title": "第55回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trigeminal_nerve",
+     "title": "Trigeminal nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Maxillary_nerve",
+     "title": "Maxillary nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Zygomaticotemporal_nerve",
+     "title": "Zygomaticotemporal nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「下まぶた・頬だから顔面神経」と考えやすいが、顔の皮膚の感覚は三叉神経で、顔面神経は運動の神経。また、こめかみの細い帯まで含めてV2だと気づかないと、V3の耳介側頭神経と迷う（耳介側頭神経は耳の前から後ろ寄りの側頭部）。",
+   "memory_tip": "三叉神経は上から「眼・上顎・下顎」＝V1・V2・V3。顔の図で、まぶたの上＝V1、下まぶたから上唇＝V2、下唇から下顎＝V3と、まぶたと口を目印に区切る。",
+   "figures": [
+    "/kokushi-guide/pt/55/am-q59-1.webp"
+   ]
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "組織学／上皮組織",
+    "解剖学／女性生殖器"
+   ],
+   "stem": "線毛上皮があるのはどれか。",
+   "choices": [
+    "腟",
+    "子宮",
+    "尿管",
+    "膀胱",
+    "卵管"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "線毛上皮があるのは卵管。卵管の粘膜は線毛をもつ単層円柱上皮で、線毛の動きが卵子や受精卵を子宮のほうへ運ぶ。腟は重層扁平上皮、尿管と膀胱は移行上皮、子宮内膜は単層円柱上皮（線毛上皮の代表は卵管）。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腟は、角化しない重層扁平上皮で覆われる。摩擦や感染に強い構造。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "子宮内膜の上皮は単層円柱上皮で、線毛上皮の代表としては扱われない。（資料により、内膜の上皮に線毛細胞が少し混じるとする書き方もあるが、本問は、線毛上皮がある代表を卵管として答えを決めている。）"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尿管は、尿の量で伸び縮みできる移行上皮（尿路上皮）で覆われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膀胱も移行上皮。尿がたまると上皮が薄く伸びて、容量が増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "卵管の上皮には線毛細胞があり、線毛が子宮の方向に動いて卵子（受精卵）を運ぶ。卵管采の線毛は卵巣の方向に動いて、排卵された卵子を取り込む。"
+     }
+    ],
+    "key_points": [
+     "線毛上皮の代表は、気道（鼻腔〜気管支）と卵管。",
+     "移行上皮（尿路上皮）は、腎盂・尿管・膀胱・尿道の一部で、伸び縮みに対応する。",
+     "重層扁平上皮は、口腔・食道・腟・皮膚など、摩擦を受ける場所。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "卵管の上皮と線毛",
+     "note": "卵管の粘膜は単層円柱上皮で、線毛細胞・分泌細胞・peg細胞（分泌細胞の変異型）からなる。解説資料では、線毛細胞は約25%、分泌細胞は約60%とされ、線毛は卵管采と膨大部で多く、エストロゲンが線毛の形成を促す。卵管の線毛が炎症などで傷つくと、卵子や精子の移動が妨げられることがある。",
+     "reference": "Wikipedia “Fallopian tube”（内容を確認。細胞の割合は Medscape の記述を引用しているとされる。一次資料は未確認）https://en.wikipedia.org/wiki/Fallopian_tube"
+    },
+    {
+     "topic": "上皮組織の種類と、場所の対応",
+     "note": "線毛上皮は、気管・気管支・卵管。移行上皮は、腎盂・尿管・膀胱。重層扁平上皮は、口腔・食道・腟・皮膚（皮膚は角化する）。単層円柱上皮は、胃・腸・子宮内膜など吸収や分泌を行う場所。形（扁平・立方・円柱）と層の数、線毛の有無を、臓器の働きと結びつけて覚える。",
+     "reference": "Wikipedia “Transitional epithelium” https://en.wikipedia.org/wiki/Transitional_epithelium、“Vagina” https://en.wikipedia.org/wiki/Vagina、“Endometrium” https://en.wikipedia.org/wiki/Endometrium"
+    },
+    {
+     "topic": "腟の上皮とpH",
+     "note": "腟の上皮は角化しない重層扁平上皮で、エストロゲンの作用で表層の細胞にグリコーゲンがたまる。乳酸桿菌がこれを分解して乳酸をつくるため、腟内は酸性（pH約3.8〜4.5）に保たれ、感染を防ぐ。閉経後はエストロゲンが減って上皮が薄くなり、グリコーゲンが減る。",
+     "reference": "Wikipedia “Vagina”（本文の一部のみ確認）https://en.wikipedia.org/wiki/Vagina"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku56-60national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A060",
+     "title": "第55回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fallopian_tube",
+     "title": "Fallopian tube（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Endometrium",
+     "title": "Endometrium（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vagina",
+     "title": "Vagina（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transitional_epithelium",
+     "title": "Transitional epithelium（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "子宮も卵管も生殖器なので、同じ上皮と思いがち。線毛上皮の代表は卵管で、子宮内膜は単層円柱上皮と整理する。また、尿管と膀胱は「管だから円柱上皮」ではなく、伸び縮みする移行上皮。",
+   "memory_tip": "「運ぶ場所に線毛」と考える。気道は異物を、卵管は卵子を運ぶ。尿路は「伸びる」ので移行上皮、腟は「こすれる」ので重層扁平上皮、と働きで覚える。"
+  }
+ ]
+}

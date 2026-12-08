@@ -1,0 +1,497 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "整形外科学／関節リウマチ",
+    "理学療法／装具・関節保護"
+   ],
+   "stem": "関節リウマチの症状と理学療法の組合せで正しいのはどれか。",
+   "choices": [
+    "肩関節痛 ── 持続伸張運動",
+    "手指の変形 ── 超音波療法",
+    "足の外反母指 ── 金属支柱付短下肢装具",
+    "膝関節外反変形 ── 外側ウェッジ",
+    "環軸関節亜脱臼 ── 頸椎前屈姿勢の予防"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。関節リウマチでは首の一番上（環軸関節）を支える靱帯がゆるみ、前にずれることがある。首を前に曲げる姿勢はずれを強め、脊髄を圧迫するおそれがあるので避ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "痛みや炎症のある関節に持続的な伸張を加えると、関節や周りの組織を傷め、炎症を強めるおそれがある。痛みの出ない範囲の可動域運動や、関節を動かさない等尺性運動などが基本。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "超音波療法は変形を直す手段ではない（痛みやこわばりなどを目的に研究されている）。手指の変形には、スプリント（装具）や関節保護の指導で対応する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "金属支柱付短下肢装具は足関節の動きを支え、制限する装具で、足の親指の変形には合わない。外反母趾には、足底挿板、外反母趾用の装具、つま先にゆとりのある靴などを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外側ウェッジ（足底の外側を高くする）は、内反変形（O脚）の膝に使う。外反変形（X脚）には内側ウェッジを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "環軸関節亜脱臼は、首を前に曲げるとずれが大きくなりやすい。うつむき姿勢を避け、必要に応じて頸椎カラーを使う。"
+     }
+    ],
+    "key_points": [
+     "関節リウマチの環軸関節亜脱臼は、首の前屈を避ける。",
+     "ウェッジは、内反膝（O脚）に外側、外反膝（X脚）に内側。",
+     "炎症のある関節には、強い持続伸張や大きな負荷を避ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "リウマチの頸椎病変",
+     "note": "頸椎の病変では、環軸関節の前方亜脱臼が最も多いとされる。ほかに、頭蓋底へのめり込み（垂直性亜脱臼）や、中下位頸椎の亜脱臼もある。前後屈のX線で不安定性を確認し、神経症状の変化を定期的にみる。全身麻酔の前の確認も重要。",
+     "reference": "Wasserman BR et al. Bull NYU Hosp Jt Dis 2011（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/22035393/"
+    },
+    {
+     "topic": "外反型の変形性膝関節症と内側ウェッジ",
+     "note": "外反変形のある膝OAの女性30人を対象にした8週間の無作為化試験では、内側ウェッジの足底挿板を使った群で、痛みと機能の指標が改善した。人数が少なく、足首のサポーターも併用した研究である点に注意。",
+     "reference": "Rodrigues PT et al. Arthritis Rheum 2008（PubMed、要約のみ確認）https://doi.org/10.1002/art.23560"
+    },
+    {
+     "topic": "外反母趾の保存療法",
+     "note": "先の細い靴やヒールの高い靴が主な原因とされ、扁平足や中足骨の開き（開張足）も関わる。保存療法は、足に合う靴、足の指を開く体操、親指と人差し指の間にはめる装具など。進行して痛みが強い場合は手術が検討される。",
+     "reference": "日本整形外科学会「外反母趾」https://www.joa.or.jp/public/sick/condition/hallux_valgus.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku41-45national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前41～45（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A041",
+     "title": "第52回PT国試 午前第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD003787",
+     "title": "Therapeutic ultrasound for the treatment of rheumatoid arthritis（Cochrane 2002、PubMed要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は「外反だから外側」と言葉をそろえて選びやすいが、逆。外反膝には内側ウェッジ。",
+   "memory_tip": "ウェッジは膝にかかる偏りを戻す向きで考える。O脚には外側、X脚には内側。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "義肢装具学／義足足部"
+   ],
+   "stem": "エネルギー蓄積機能によって大きな推進力を得る目的で使われる義足の足部はどれか。",
+   "choices": [
+    "単軸足",
+    "SAFE足",
+    "SACH足",
+    "フレックス足",
+    "Greissinger足"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。フレックス足はカーボン製の板ばねのような足部で、荷重でたわんで力をため、蹴り出すときに戻して推進を助ける、代表的なエネルギー蓄積型足部。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "単軸足は、1本の軸で底屈・背屈し、前後のゴム（バンパー）で動きを抑える足部。力をためて返すことが主な目的ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SAFE足は、軸のない柔らかい芯（キール）をもち、不整地になじみやすいことが特徴。資料によりエネルギー蓄積型の仲間に数えることもあるが、大きな推進力を狙う足部としてはフレックス足を選ぶ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SACH足は軸がなく、踵のクッションがつぶれて衝撃を吸収し、底屈の代わりをする。単純な構造で、大きな推進力は得られない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "フレックス足はカーボン製で、たわみと復元を利用する。活動量の高い人やスポーツ用に向く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Greissinger足は、底背屈のほか内外がえしや回旋にも動く多軸足。主な目的は不整地への適応。"
+     }
+    ],
+    "key_points": [
+     "大きな推進力を狙うエネルギー蓄積型は、フレックス足。",
+     "SACH足は無軸で踵クッション、単軸足は1軸、Greissinger足は多軸。",
+     "SAFE足は柔軟なキールで不整地向き。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エネルギー蓄積型足部の効果と限界",
+     "note": "切断者9人でFlex Foot、Seattle Foot、SACH足を比べた研究では、Flex Footは前足部が最もたわみ、足関節の角度変化が大きかった。蹴り出しがよい傾向もあったが、歩行や走行の酸素消費（代謝）には有意な差がなかった。推進力の設計と省エネ効果は分けて考える。",
+     "reference": "Lehmann JF et al. Arch Phys Med Rehabil 1993（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/8239969/"
+    },
+    {
+     "topic": "研究結果と使用者の実感",
+     "note": "エネルギー蓄積型と従来型の足部を比べた研究は、差がはっきりしない結果も多い。一方で、歩く速さや動作の傾向は使用者の実感とよく合うと整理されている。速い歩行、階段、不整地など、使う場面で評価することが大切とされる。",
+     "reference": "Hafner BJ et al. Clin Biomech 2002（PubMed、要約のみ確認）https://doi.org/10.1016/s0268-0033(02)00020-7"
+    },
+    {
+     "topic": "足部の選び方の考え方",
+     "note": "足部は、活動量、歩く場所、膝の安定性などに合わせて選ぶ。不整地が多ければ多軸足や柔らかいキール、構造の単純さや軽さを重視すればSACH足、活発な活動にはエネルギー蓄積型、という整理が国試では役に立つ。",
+     "reference": "明日へブログ（第52回午前42の解説）https://asitahe.com/52rigaku41-45national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku41-45national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前41～45（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A042",
+     "title": "第52回PT国試 午前第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8239969/",
+     "title": "Comprehensive analysis of energy storing prosthetic feet（1993、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "SAFE足もたわむ足部なので迷いやすい。問題文の「大きな推進力」に注目する。",
+   "memory_tip": "「軸の数」（無軸・単軸・多軸）と「ばねで返すか」の2つの軸で整理する。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺",
+    "評価学／GMFCS"
+   ],
+   "stem": "3歳6か月の脳性麻痺児で、ロフストランド杖などの手に持つ移動器具を使用して歩行可能である。この児のGMFCSのレベルはどれか。",
+   "choices": [
+    "Ⅰ",
+    "Ⅱ",
+    "Ⅲ",
+    "IV",
+    "V"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3（レベルⅢ）。GMFCSのレベルⅢは「手に持つ移動器具（杖・歩行器など）を使って歩く」段階で、問題文の説明がそのまま当てはまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "レベルⅠは制限なしに歩く段階。移動器具は必要としない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "レベルⅡは制限を伴って歩く段階で、4歳以降は手に持つ器具を必要としないことが目安。ただし2～4歳では器具を使って歩く子もレベルⅡの説明に含まれる。本問は、レベルⅢの見出しの表現に沿って判断する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "手に持つ移動器具を使って歩くのはレベルⅢ。2～4歳では、操作に大人の手助けを受けながら短い距離を歩く姿が説明されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "レベルⅣは自力移動に制限がある段階で、車椅子での移送や電動の移動手段が中心になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レベルⅤは手動車椅子で移送される段階。頭や体幹の制御も難しい。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ：制限なく歩く。Ⅱ：制限を伴って歩く。",
+     "Ⅲ：手に持つ移動器具を使って歩く。",
+     "Ⅳ：制限を伴う自力移動（電動可）。Ⅴ：手動車椅子で移送。",
+     "GMFCSは年齢帯ごとに説明が違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFCSの年齢帯",
+     "note": "拡張・改訂版（E&R）は、2歳未満、2～4歳、4～6歳、6～12歳、12～18歳に分けて説明がある。最もよくできたときではなく、ふだんの実行状況で判定する。",
+     "reference": "CanChild「GMFCS-E&R」https://canchild.ca/resources/42-gmfcs-e-r"
+    },
+    {
+     "topic": "手の機能・コミュニケーションの分類",
+     "note": "脳性麻痺では、GMFCSのほかに、手で物を扱う能力のMACS、日常のコミュニケーションのCFCS、食べる・飲む能力のEDACSがある。いずれも5段階で、数字が大きいほど制限が大きい。",
+     "reference": "Paulson A, Vargus-Adams J. Children 2017 https://doi.org/10.3390/children4040030"
+    },
+    {
+     "topic": "GMFCSとGMFMの違い",
+     "note": "GMFCSは粗大運動の能力を5段階に「分類」するもの。GMFM（粗大運動能力尺度）は、運動課題を採点して変化をみる「評価尺度」。名前が似ているので区別する。",
+     "reference": "PTカコモン（第52回午前43の解説）https://st-toolbox.com/pt-kakomon/q/52-A043"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku41-45national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前41～45（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A043",
+     "title": "第52回PT国試 午前第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3390/children4040030",
+     "title": "Overview of Four Functional Classification Systems Commonly Used in Cerebral Palsy（Children 2017、PMC全文）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "旧版の見出しではⅡを「補助具なしで歩く」と表すなど、版や年齢帯で言い方が違う。2～4歳はⅡでも器具を使うことがある点に注意。",
+   "memory_tip": "ⅡとⅢの境目は「手に持つ器具が必要か」。年齢が小さいときは、大人の手助けの有無もみる。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "内科学／慢性腎臓病",
+    "理学療法／腎臓リハビリテーション"
+   ],
+   "stem": "慢性腎不全患者に対する運動療法として正しいのはどれか。",
+   "choices": [
+    "運動によって腎血流は増加する。",
+    "血液透析日にも運動療法が行われる。",
+    "運動療法によって糸球体濾過量が改善する。",
+    "下肢の浮腫には起立台での起立練習が有効である。",
+    "病期分類ステージ5の症例では5〜6METsの運動が適応となる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。血液透析の患者にも運動療法が推奨されていて、透析日や透析中に行う方法もある。腎機能の改善が確実というわけではなく、主な狙いは体力、歩行能力、生活の質の向上。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動中は血液が活動する筋へ多く回り、腎血流は減る。強い運動ほど減り方が大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "維持血液透析の患者には運動療法が推奨されており、透析中に下肢の自転車こぎなどを行う方法が広く研究されている。体調確認のうえで行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動療法で糸球体濾過量（GFR）が改善するとは確立していない。保存期では小さな改善を示す解析もあるが、人数が少なく結論は早いとされる。資料により扱いが違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "起立台で立ち続けると、重力で下肢に水分がたまりやすい。浮腫には、原因（水・塩分の貯留）への管理と、下肢の挙上などで対応する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ステージ5では運動能力が大きく低下していることが多く、5～6METsを一律の適応とはできない。低～中等度から、体力や合併症に合わせて決める（目安の数値は資料により違う）。"
+     }
+    ],
+    "key_points": [
+     "運動中の腎血流は減る。",
+     "血液透析患者にも運動療法は推奨される（透析中の運動もある）。",
+     "GFRの改善は確立した効果ではない。",
+     "強度は一律に決めず、個別に設定する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腎臓リハビリテーションの推奨",
+     "note": "日本の腎臓リハビリテーションのガイドライン（英語版）では、保存期CKDには年齢と身体機能を考えた中等度の運動療法を推奨（2C）、血液透析患者には運動耐容能・歩行能力・身体的QOLの改善が示唆されるとして推奨（1B）している。腹膜透析は根拠がまだ限られる。",
+     "reference": "Yamagata K et al. Renal Replacement Therapy 2019 https://doi.org/10.1186/s41100-019-0209-8"
+    },
+    {
+     "topic": "運動と腎臓の血流・尿蛋白",
+     "note": "激しい運動では腎血漿流量が大きく下がり、GFRも低下する。運動後には一時的に尿蛋白が増え、その量は時間より強度に関係する。腎疾患のある人では、尿蛋白への影響が加わるとされる。",
+     "reference": "Poortmans JR. Néphrologie 1995（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/7630470/"
+    },
+    {
+     "topic": "透析患者の運動能力",
+     "note": "血液透析患者の最高酸素摂取量はとても低い。貧血を改善しても伸びは小さく、心拍出量の反応や筋の酸素利用の問題も関係すると考えられている。強度を個別に決める理由になる。",
+     "reference": "Painter P, Moore GE. Adv Ren Replace Ther 1994（PubMed、要約のみ確認）https://doi.org/10.1016/s1073-4449(12)80022-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku41-45national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前41～45（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A044",
+     "title": "第52回PT国試 午前第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1186/s41100-019-0209-8",
+     "title": "Clinical practice guideline for renal rehabilitation（日本腎臓リハビリテーション学会、2019）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41598-020-75405-x",
+     "title": "Effects of exercise on kidney and physical function in non-dialysis CKD（Sci Rep 2020、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動は体によい」から3の腎機能改善を選ばないこと。確実に言えるのは、運動耐容能や身体機能への効果。",
+   "memory_tip": "腎臓リハは「腎臓を治す」より「体力と生活を守る」と考える。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "がんのリハビリテーション／緩和ケア",
+    "整形外科学／骨転移"
+   ],
+   "stem": "がん患者の緩和ケア病棟におけるリハビリテーションで正しいのはどれか。",
+   "choices": [
+    "QOLより機能回復を優先する。",
+    "肺癌では呼吸介助は禁忌となる。",
+    "疼痛に対して温熱療法は禁忌である。",
+    "病名告知を前提として理学療法を行う。",
+    "骨転移の有無に合わせて理学療法の内容を変更する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。骨転移があると、荷重やねじりで骨折したり、背骨では脊髄が圧迫されたりするおそれがある。有無と場所を確かめ、運動の内容や負荷を変える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "緩和ケアでは、苦痛を和らげ、生活の質（QOL）を保つことが目的。機能回復をQOLより優先しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺癌でも、呼吸困難を和らげる目的で呼吸介助や体位の工夫が行われる。一律の禁忌ではない（胸郭などに骨転移がある場合は圧迫に注意）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "温熱療法は一律の禁忌ではなく、痛みの緩和に使われることがある。腫瘍のある部位への直接の温熱は避けるとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "本人に病名が告知されていない場合もあり、告知は理学療法の前提条件ではない。本人の理解や希望に配慮して関わる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "骨転移の場所や状態に合わせて、免荷、ねじりを避ける動作指導、装具などを選ぶ。"
+     }
+    ],
+    "key_points": [
+     "緩和ケアのリハは、QOLと苦痛の緩和が中心。",
+     "骨転移は病的骨折と脊髄圧迫に注意し、内容を調整する。",
+     "呼吸介助や温熱は一律の禁忌ではなく、部位と状態で判断する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "緩和ケアの定義",
+     "note": "WHOは緩和ケアを、命を脅かす病気に直面する患者と家族の、身体・心理・社会・スピリチュアルな問題に対応してQOLを改善する取り組みとしている。終末期だけのものではなく、病気の早い時期から考えると効果的とされる。",
+     "reference": "WHO「Palliative care」https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+    },
+    {
+     "topic": "長管骨転移の骨折リスク（Mirelsのスコア）",
+     "note": "長管骨の転移で病的骨折の危険を、X線所見と臨床所見の4項目で点数化する方法。原著では8点以上は放射線照射の前に予防的な固定が必要、7点以下は骨折の危険なく照射できると提案された。後ろ向き研究にもとづく目安である。",
+     "reference": "Mirels H. Clin Orthop Relat Res 1989（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/2684463/"
+    },
+    {
+     "topic": "骨転移がある人の運動",
+     "note": "骨転移があっても、病変の場所を考えて個別に調整し、監督のもとで行う運動は、安全に実施できたという報告が増えている。安静一辺倒ではなく、危険の評価と調整が大切。研究の対象は状態が比較的安定した人が多い点に注意。",
+     "reference": "Sheill G et al. PM R 2018（PubMed、要約のみ確認）https://doi.org/10.1016/j.pmrj.2018.02.006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku41-45national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前41～45（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A045",
+     "title": "第52回PT国試 午前第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pmrj.2018.02.006",
+     "title": "Considerations for Exercise Prescription in Patients With Bone Metastases（PM R 2018、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「がんだから温熱や呼吸介助は全部禁忌」と考えない。禁忌と言い切る選択肢は、部位や状態の条件を確かめる。",
+   "memory_tip": "緩和ケアは「やめる」ではなく「安全に合わせて続ける」と整理する。"
+  }
+ ]
+}

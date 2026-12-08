@@ -1,0 +1,538 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／ショックの分類",
+    "内科学／血液分布異常性ショック"
+   ],
+   "stem": "末梢血管抵抗が低下するショックをきたす病態はどれか。2つ選べ。",
+   "choices": [
+    "アナフィラキシー",
+    "消化管出血",
+    "心筋梗塞",
+    "心タンポナーデ",
+    "敗血症"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "末梢血管抵抗が下がるのは、血管が広がって血液が末梢にたまる「血液分布異常性（血管拡張性）ショック」で、代表がアナフィラキシーと敗血症。ほかの3つは、血圧を保とうとして末梢血管が縮むため、末梢血管抵抗はむしろ上がる。正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アレルギー反応で放出されるヒスタミンなどにより全身の血管が広がり、血管の透過性も高まる。血管が広がるので末梢血管抵抗は下がる（血液分布異常性ショック）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "出血で血液の量そのものが減る循環血液量減少性ショック。交感神経が働いて末梢血管が収縮するため、末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心臓のポンプ機能が落ちる心原性ショック。心拍出量の低下を補うために末梢血管が収縮し、末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心膜にたまった液で心臓が広がれなくなる閉塞性（心外閉塞・拘束性）ショック。こちらも代償的に末梢血管が収縮し、末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "感染に対する全身の反応で、一酸化窒素などにより血管が広がる。血液分布異常性ショックの代表で、末梢血管抵抗は下がる。"
+     }
+    ],
+    "key_points": [
+     "ショックは4つ：循環血液量減少性・心原性・閉塞性・血液分布異常性（血管拡張性）。",
+     "末梢血管抵抗が下がるのは血液分布異常性だけ。代表はアナフィラキシー・敗血症・高位脊髄損傷（神経原性）。",
+     "出血・心筋梗塞・心タンポナーデでは、代償として末梢血管が縮み、末梢血管抵抗は上がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショックの4分類",
+     "note": "循環血液量減少性（出血、熱傷、嘔吐・下痢など）、心原性（心筋梗塞、不整脈、心筋炎など）、閉塞性（緊張性気胸、心タンポナーデ、肺塞栓など）、血液分布異常性（アナフィラキシー、敗血症、高位脊髄損傷など）に分けられる。いくつかの型が同時に起こることもある。国試では「どの病態がどの分類か」がよく問われる。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）“Shock” https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    },
+    {
+     "topic": "敗血症性ショックのしくみ",
+     "note": "敗血症では、血液をためる静脈側の血管が広がって血液が末梢にたまり、一酸化窒素が増えることで血管も広がる。そのため末梢血管抵抗が下がり、体液の量が保たれていても血圧が下がる。血管拡張が原因である点が、出血によるショックとの大きな違い。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）“Shock” https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    },
+    {
+     "topic": "代償性の血管収縮",
+     "note": "出血などで血圧が下がると、圧受容器を介して交感神経が働き、末梢血管の収縮と頻脈で心拍出量・血圧を保とうとする。心原性・閉塞性ショックでも、この代償性の血管収縮のために毛細血管再充満時間が延びる。皮膚が冷たく青白いのは、こうした血管収縮の表れ。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）“Shock” https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A076",
+     "title": "第59回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM076/",
+     "title": "59AM076｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock",
+     "title": "Shock（MSDマニュアル プロフェッショナル版、英語）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ショック＝血圧が下がる＝血管抵抗も下がる」と考えると間違える。血圧が下がっても、多くのショックでは体が血管を締めて抵抗を上げて耐えようとする。下がるのは「血管が広がることが原因」のショックだけ。",
+   "memory_tip": "原因が「血管が広がる」なら抵抗は下がる、原因が「血が足りない・心臓が弱い・心臓が押さえつけられる」なら、体が血管を締めるので抵抗は上がる、と原因から考える。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "内科学／尿失禁の分類",
+    "老年学／排尿障害"
+   ],
+   "stem": "咳をしたときに生じる尿失禁はどれか。",
+   "choices": [
+    "溢流性",
+    "機能性",
+    "切迫性",
+    "反射性",
+    "腹圧性"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "咳やくしゃみ、重い物を持つときなど、おなかに力が入った瞬間に漏れるのは腹圧性尿失禁。骨盤底筋（尿道括約筋を含む）がゆるみ、腹圧に負けて尿道を閉じておけなくなるのが原因。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "尿を出したいのに出せず（排尿障害）、膀胱にたまりすぎた尿が少しずつあふれ出るもの。代表的な原因は前立腺肥大症。咳で誘発されるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "排尿の機能そのものは保たれているが、歩行障害でトイレに間に合わない、認知症でトイレで排尿できないなど、身体機能や認知機能の低下で漏れるもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "急に強い尿意が起こり、我慢できずに漏れるもの。膀胱が勝手に収縮すること（過活動膀胱）が背景にある。咳とは関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脊髄損傷など神経の障害で、尿意を感じないまま膀胱が反射的に収縮して漏れるもの。腹圧の上昇がきっかけではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "咳・くしゃみ・笑う・走る・持ち上げるなど、腹圧が急に上がる動作で漏れる。出産や加齢などで骨盤底筋がゆるむことが主な原因。"
+     }
+    ],
+    "key_points": [
+     "腹圧性＝咳・くしゃみ・重い物で漏れる。骨盤底筋のゆるみ。女性に多い。",
+     "切迫性＝急な強い尿意で間に合わない（過活動膀胱）。",
+     "溢流性＝出せずにたまってあふれる（前立腺肥大症など）。機能性＝排尿機能は正常で、歩行障害や認知症のためトイレで排尿できない。",
+     "反射性＝脊髄損傷などで尿意のないまま反射的に漏れる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿失禁の4分類（日本泌尿器科学会）",
+     "note": "一般向けの説明では、腹圧性・切迫性・溢流性・機能性の4つに分けている。溢流性には必ず排尿障害が前提にあり、男性の前立腺肥大症が代表。機能性の対策には、治療だけでなく介護や生活環境の見直しも含まれる。",
+     "reference": "日本泌尿器科学会「尿が漏れる・尿失禁がある」 https://www.urol.or.jp/public/symptom/04.html"
+    },
+    {
+     "topic": "腹圧性尿失禁と骨盤底筋",
+     "note": "女性では出産・骨盤の手術・加齢による骨盤底のゆるみが主な原因で、男性では前立腺全摘除術の後に起こりやすい。肥満も悪化させる。重労働や排便時の強いいきみ、ぜんそくの咳も骨盤底筋を傷める要因とされる。理学療法では骨盤底筋の訓練が関わる領域。",
+     "reference": "日本泌尿器科学会「尿が漏れる・尿失禁がある」 https://www.urol.or.jp/public/symptom/04.html、MSDマニュアル プロフェッショナル版（英語）“Urinary Incontinence in Adults” https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    },
+    {
+     "topic": "溢流性尿失禁の原因（出口の閉塞と排尿筋の収縮不全）",
+     "note": "尿の出口がふさがる場合（前立腺肥大症、前立腺がん、尿道狭窄、便秘による便のつまりなど）と、膀胱を縮める排尿筋の力が弱い場合（脊髄損傷、糖尿病による神経障害、抗コリン薬やオピオイドなどの薬）がある。漏れる量は少ないが、ほぼ絶えず漏れることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）“Urinary Incontinence in Adults” https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A077",
+     "title": "第59回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM077/",
+     "title": "59AM077｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.urol.or.jp/public/symptom/04.html",
+     "title": "尿が漏れる・尿失禁がある（日本泌尿器科学会 一般のみなさま）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults",
+     "title": "Urinary Incontinence in Adults（MSDマニュアル プロフェッショナル版、英語）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "機能性と反射性の説明を取り違えやすい。機能性は「膀胱は正常で、体や認知の問題でトイレに行けない」、反射性は「神経の障害で尿意がないまま膀胱が反射的に縮む」。解説資料によっては反射性を独立した型として挙げず、4分類（腹圧性・切迫性・溢流性・機能性）で説明するものもある。",
+   "memory_tip": "「何がきっかけで漏れるか」で分ける。腹圧（咳）→腹圧性、強い尿意→切迫性、たまりすぎ→溢流性、トイレまでたどり着けない→機能性、尿意なしで勝手に→反射性。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／心理検査",
+    "臨床心理学／投影法"
+   ],
+   "stem": "左右対称のインクのシミでできた図版を順番に提示する検査はどれか。",
+   "choices": [
+    "バウムテスト",
+    "MMPI",
+    "P-Fスタディ",
+    "Rorschachテスト",
+    "WPPSI"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "インクのしみでできた図版を1枚ずつ見せ、「何に見えるか」を答えてもらうのはRorschach（ロールシャッハ）テスト。図版は10枚で、答え方から人格の特徴をみる投影法の検査。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「実のなる木」を描いてもらい、その絵から人格をみる描画による投影法。インクのしみの図版は使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "たくさんの質問文に「あてはまる・あてはまらない」で答える質問紙法の人格検査。図版は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "欲求不満の場面を描いたマンガ風の絵を見せ、登場人物のせりふを書き込んでもらう投影法。インクのしみではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "左右対称のインクのしみの図版（10枚、半分は黒・灰色、半分は色つき）を順に見せ、何に見えるかを答えてもらう。色・動き・形などの観点で反応を整理して、人格を調べる投影法。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "幼児を対象としたウェクスラー式の知能検査。人格をみる投影法ではない。"
+     }
+    ],
+    "key_points": [
+     "Rorschachテスト＝左右対称のインクのしみの図版10枚、何に見えるかを答える投影法。",
+     "バウムテスト＝実のなる木を描く。P-Fスタディ＝欲求不満場面の絵にせりふを書く。どちらも投影法。",
+     "MMPI＝はい/いいえで答える質問紙法。WPPSI＝幼児向けウェクスラー式知能検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Rorschachテストの中身",
+     "note": "形のはっきりしない10枚のインクのしみを使う投影法。半分は黒と灰色、半分は色が入っている。1枚ずつ見せて「何に見えるか」をたずね、色・動き・部分か全体か・形・人や動物が出てくるかなどの観点で反応を整理する。",
+     "reference": "APA Dictionary of Psychology “Rorschach Inkblot Test” https://dictionary.apa.org/rorschach-inkblot-test"
+    },
+    {
+     "topic": "質問紙法と投影法のちがい",
+     "note": "質問紙法は決まった質問に答えてもらう方法で、MMPIは「あてはまる／あてはまらない」の二択で答える自己報告式の人格検査。投影法はあいまいな刺激（インクのしみ、絵など）への反応から人格をみる方法で、Rorschach・バウムテスト・P-Fスタディが代表。",
+     "reference": "APA Dictionary of Psychology “Minnesota Multiphasic Personality Inventory” https://dictionary.apa.org/minnesota-multiphasic-personality-inventory、APA Dictionary of Psychology “Rorschach Inkblot Test” https://dictionary.apa.org/rorschach-inkblot-test"
+    },
+    {
+     "topic": "ウェクスラー式知能検査の対象年齢",
+     "note": "WPPSIは2歳6か月〜7歳7か月の子ども向けの知能検査で、ワーキングメモリー・処理速度・言語理解・視空間・流動性推理などの下位検査をもつ。初版は1967年、現行はWPPSI-IV（2012年）。学齢期の子ども向けはWISC、成人向けはWAISと、年齢で使い分ける。",
+     "reference": "APA Dictionary of Psychology “Wechsler Preschool and Primary Scale of Intelligence” https://dictionary.apa.org/wechsler-preschool-and-primary-scale-of-intelligence（WISC・WAISの名称は一般的な知識として記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A078",
+     "title": "第59回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM078/",
+     "title": "59AM078｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/rorschach-inkblot-test",
+     "title": "APA Dictionary of Psychology: Rorschach Inkblot Test（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/minnesota-multiphasic-personality-inventory",
+     "title": "APA Dictionary of Psychology: Minnesota Multiphasic Personality Inventory（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/wechsler-preschool-and-primary-scale-of-intelligence",
+     "title": "APA Dictionary of Psychology: Wechsler Preschool and Primary Scale of Intelligence（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "P-Fスタディも「絵を見せる」投影法なので迷いやすい。P-Fは場面が描かれた絵にせりふを書き込む検査で、インクのしみではない。",
+   "memory_tip": "検査を「何を見せる・させるか」で並べて覚える。インクのしみ→Rorschach、木を描く→バウム、欲求不満の場面の絵→P-F、質問に答える→MMPI、課題を解く→WPPSIなどの知能検査。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／転移・逆転移",
+    "臨床心理学／治療関係"
+   ],
+   "stem": "陽性転移はどれか。",
+   "choices": [
+    "医療者が患者に過剰な親近感を抱く。",
+    "医療者が患者に怒りの感情を示す。",
+    "患者が医療者に好意を寄せる。",
+    "患者が医療者を強く軽蔑する。",
+    "患者が医療者を嫌悪する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "転移は「患者が医療者に向ける感情」、逆転移は「医療者が患者に向ける感情」。そのうち好意・信頼・理想化などの好ましい感情が陽性、怒り・敵意などの否定的な感情が陰性。患者が医療者に好意を寄せるのは陽性転移なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "感情の向きが医療者から患者なので、転移ではなく逆転移。好ましい感情なので陽性の逆転移にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "医療者から患者への感情なので逆転移。怒りは否定的な感情なので陰性の逆転移にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "患者が医療者に向ける好ましい感情（好意・愛着・理想化など）なので陽性転移。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患者から医療者への感情なので転移だが、軽蔑は否定的な感情なので陰性転移。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "患者から医療者への嫌悪は否定的な感情なので陰性転移。"
+     }
+    ],
+    "key_points": [
+     "転移＝患者→医療者、逆転移＝医療者→患者。",
+     "陽性＝好意・信頼・理想化などの好ましい感情、陰性＝怒り・敵意・嫌悪などの否定的な感情。",
+     "転移は、子どものころに親など大切な人に向けていた感情が、医療者に向け直されるものと考えられている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "転移とは",
+     "note": "精神分析の考え方で、患者が、子どものころに親など大切な人に向けていた無意識の感情や願いを、治療者に向け直すこと。隠れていた感情が表に出てくるため、治療の中で扱える材料にもなる。より広く、人が昔の関係のパターンを新しい相手との間でくり返すことを指す場合もある。",
+     "reference": "APA Dictionary of Psychology “transference” https://dictionary.apa.org/transference"
+    },
+    {
+     "topic": "陽性転移と陰性転移",
+     "note": "陽性転移は、愛着・愛情・理想化などの好ましい感情を治療者に向けるもの。陰性転移は、怒りや敵意を治療者に向けるもの。どちらも、もとは幼いころの大切な人に向けていた感情が向け直されたものと考えられている。",
+     "reference": "APA Dictionary of Psychology “positive transference” https://dictionary.apa.org/positive-transference、APA Dictionary of Psychology “negative transference” https://dictionary.apa.org/negative-transference"
+    },
+    {
+     "topic": "逆転移と医療者の向き合い方",
+     "note": "逆転移は、治療者自身の欲求や葛藤から生まれる、患者や患者の転移への反応（無意識のことも意識的なこともある）。昔は治療の妨げとされたが、現在は患者が周りの人にどう影響するかを知る手がかりとも考えられる。どちらの立場でも、医療者が自分の反応に気づいて振り返ることが大切とされる。",
+     "reference": "APA Dictionary of Psychology “countertransference” https://dictionary.apa.org/countertransference"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A079",
+     "title": "第59回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM079/",
+     "title": "59AM079｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/positive-transference",
+     "title": "APA Dictionary of Psychology: positive transference（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/negative-transference",
+     "title": "APA Dictionary of Psychology: negative transference（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/countertransference",
+     "title": "APA Dictionary of Psychology: countertransference（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「好意」という言葉だけで選ぶと、選択肢1（医療者が患者に親近感を抱く）にひっかかる。まず「だれからだれへの感情か」で転移か逆転移かを決め、そのあとで陽性か陰性かを判断する。",
+   "memory_tip": "2段階で判断する。1段目は向き（患者→医療者なら転移、逆なら逆転移）、2段目は中身（好ましいなら陽性、否定的なら陰性）。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／行動療法",
+    "臨床心理学／認知行動療法の技法"
+   ],
+   "stem": "他者の模範行動を観察して、自らの行動変容をきたすようにする治療法はどれか。",
+   "choices": [
+    "系統的脱感作法",
+    "行動活性化技法",
+    "マインドフルネス",
+    "モデリング法",
+    "問題解決技法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "他者（モデル）の行動を見て、それをまねることで新しい行動を身につけたり行動を変えたりする方法はモデリング法。観察と模倣による学習を重視する社会的学習理論（Banduraらが代表）にもとづく。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "まず筋のリラクセーションを身につけ、不安の弱い場面から強い場面へ段階的に向き合って不安を減らす行動療法（Wolpeが考案）。他者の観察ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "目標を決めて、本人にとって価値のある活動や楽しめる活動を増やしていく方法。うつ病などに用いられる。他者の行動の観察が中心ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "今この瞬間の自分の考え・感情・体験に、評価や反応をせずに気づく練習。行動をまねることが目的ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "モデルの行動を観察し、まねることで行動の獲得や変容をめざす行動療法・認知行動療法の技法。治療者がほめるなどの強化をしなくても、観察と模倣だけで学習が起こるとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "問題をはっきりさせ、解決策をいくつも出し、結果を比べて選び、実行して評価するという手順で問題に対処する力を育てる認知行動的な方法。"
+     }
+    ],
+    "key_points": [
+     "モデリング＝他者の行動を観察してまねる学習。社会的学習理論（Bandura）。",
+     "系統的脱感作法＝リラクセーション＋段階的に不安場面へ（Wolpe）。",
+     "行動活性化＝価値ある活動を増やす。問題解決技法＝問題の明確化→解決策の案出→選択→実行・評価。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "社会的学習理論とモデリング",
+     "note": "学習の多くは、モデリング（観察）や模倣など人とのかかわりから生じる、という考え方。Albert BanduraとJulian Rotterの名がよく挙がり、Banduraはのちに認知の要素を加えて社会的認知理論へ発展させた。子どもにとっては、親や友だち、本やテレビの登場人物などもモデルになる。",
+     "reference": "APA Dictionary of Psychology “social learning theory” https://dictionary.apa.org/social-learning-theory、APA Dictionary of Psychology “modeling” https://dictionary.apa.org/modeling"
+    },
+    {
+     "topic": "系統的脱感作法",
+     "note": "Wolpeが考案した行動療法。深い筋のリラクセーションを覚えたあと、不安を起こす場面を弱い順から強い順に並べ、リラックスしながら順に向き合う。リラックスと不安は同時に起こりにくいことを利用して、その場面への不安反応を弱めていく（逆条件づけ）。",
+     "reference": "APA Dictionary of Psychology “systematic desensitization” https://dictionary.apa.org/systematic-desensitization"
+    },
+    {
+     "topic": "問題解決療法の5つのスキル",
+     "note": "ストレスの多い出来事に対処する力を育てる、根拠のある認知行動的な方法。①問題に前向きに取り組む、②問題を具体的にする、③解決策の候補を出す、④結果を比べて選ぶ、⑤実行して結果を評価する、の5つを練習する。うつ・不安や慢性疾患にともなう苦痛などに使われてきた。",
+     "reference": "APA Dictionary of Psychology “problem-solving therapy” https://dictionary.apa.org/problem-solving-therapy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A080",
+     "title": "第59回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM080/",
+     "title": "59AM080｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/modeling",
+     "title": "APA Dictionary of Psychology: modeling（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/social-learning-theory",
+     "title": "APA Dictionary of Psychology: social learning theory（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/systematic-desensitization",
+     "title": "APA Dictionary of Psychology: systematic desensitization（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/behavioral-activation",
+     "title": "APA Dictionary of Psychology: behavioral activation（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/mindfulness",
+     "title": "APA Dictionary of Psychology: mindfulness（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/problem-solving-therapy",
+     "title": "APA Dictionary of Psychology: problem-solving therapy（米国心理学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "モデリングの提唱者を問われたらBandura。社会的学習理論はBanduraとRotterの名前が挙がることがあるが、モデリング（観察学習）と結びつけて問われるのはBandura。",
+   "memory_tip": "問題文のキーワードで選ぶ。「観察してまねる」→モデリング、「段階的に不安へ慣らす」→系統的脱感作、「活動を増やす」→行動活性化、「今に気づく」→マインドフルネス、「解決策を出して選ぶ」→問題解決技法。"
+  }
+ ]
+}

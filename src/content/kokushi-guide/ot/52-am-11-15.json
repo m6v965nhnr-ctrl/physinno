@@ -1,0 +1,565 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "内科学／多発性筋炎",
+    "臨床医学／血液検査"
+   ],
+   "stem": "49歳の女性。多発性筋炎で入院中である。ステロイドによる寛解を認め、ベッドサイドでのリハビリテーションが開始された。\nこの患者の運動負荷を調節する際に指標となる血液検査はどれか。",
+   "choices": [
+    "総ビリルビン",
+    "クレアチニン",
+    "血中尿素窒素",
+    "クレアチンキナーゼ",
+    "アルカリフォスファターゼ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4のクレアチンキナーゼ（CK）。多発性筋炎は筋に炎症が起こる病気で、筋が壊れるとCKが血液中に増える。運動のあとの値の動きを見れば、負荷が強すぎないかを考える手がかりになる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "総ビリルビンは、肝臓や胆道の働き、赤血球が壊れること（溶血）を見る指標。筋の壊れ具合は分からない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "クレアチニンは主に腎臓の働きを見る指標。筋肉の量の影響は受けるが、筋の炎症の勢いを追う検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血中尿素窒素は主に腎臓の働きを見る指標で、脱水などでも変わる。筋炎の指標ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "CKは筋に多い酵素で、筋が壊れると血液中で高くなる。多発性筋炎の診断や重症度の判断にも使われ、運動負荷を調節するときの指標になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルカリフォスファターゼ（ALP）は、胆道の異常や骨の代謝で高くなる指標。筋炎の評価には使わない。"
+     }
+    ],
+    "key_points": [
+     "筋が壊れているかを見る代表はCK（アルドラーゼも筋原性酵素）。",
+     "腎臓はクレアチニンと血中尿素窒素、胆道はALPとビリルビン、と分けて覚える。",
+     "回復が始まってからの運動は、疲れすぎない程度にする。CKだけでなく、筋力・筋の痛み・疲れも合わせて見る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性筋炎・皮膚筋炎の特徴",
+     "note": "体幹や太もも・肩まわりなど、体の中心に近い筋の力が落ちる自己免疫の病気。典型的な皮疹（ヘリオトロープ疹、ゴットロン徴候など）があれば皮膚筋炎と呼ぶ。特に注意する合併症は間質性肺炎と悪性腫瘍で、運動時の息切れや咳にも気をつける。",
+     "reference": "難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」一般向け https://www.nanbyou.or.jp/entry/4079 ／ 難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」概要・診断基準 https://www.nanbyou.or.jp/entry/4080"
+    },
+    {
+     "topic": "ステロイドミオパチーとの見分け",
+     "note": "ステロイドを長く使うと、薬の影響で筋力が落ちることがある。この場合、CKはふつう正常か軽い上昇にとどまり、筋炎の再燃とは検査の動きが違う。力が落ちたときは、CKの変化も手がかりになる。",
+     "reference": "Solé G, et al. Rev Med Interne. 2026（PubMed、要約のみ確認）https://doi.org/10.1016/j.revmed.2026.03.439"
+    },
+    {
+     "topic": "筋炎の運動は安全か",
+     "note": "昔は安静が重視されたが、近年の研究では、病状に合わせた運動はCKや炎症を悪化させずに機能を改善しうると報告されている。一方で、過度の運動は筋の傷みを悪化させる可能性があり、強さは主治医の管理のもとで決める。",
+     "reference": "Ramdharry GM, Anderson M. Best Pract Res Clin Rheumatol. 2022（要約のみ確認）https://doi.org/10.1016/j.berh.2022.101772 ／ Alexanderson H, et al. Scand J Rheumatol. 2000（要約のみ確認）https://doi.org/10.1080/030097400447679 ／ 難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」一般向け https://www.nanbyou.or.jp/entry/4079"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou11-15national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A011",
+     "title": "第52回OT国試 午前第11問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1011",
+     "title": "第52回作業療法士国家試験 午前11（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4080",
+     "title": "皮膚筋炎／多発性筋炎（指定難病50）概要・診断基準（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4079",
+     "title": "皮膚筋炎／多発性筋炎（指定難病50）一般向け（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「クレアチニン」と「クレアチンキナーゼ」は名前が似ているが別物。クレアチニンは腎臓、クレアチンキナーゼは筋。",
+   "memory_tip": "「筋が壊れたらCK」。ほかの4つは、肝臓・胆道か腎臓の検査、と仲間分けして消す。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "作業療法評価学／高次脳機能障害",
+    "神経内科学／脳卒中（右半球損傷）"
+   ],
+   "stem": "70歳の男性。右利き。右内頸動脈閉塞による左片麻痺のため回復期リハビリテーション病棟に入院中。意識清明。日用物品の使用に不便はないが、右側を向いていることが多く、左側の対象物への気付きが遅れることがある。物事には積極的に取り組む一方で、他者へ脈絡なくたびたび話しかけてしまう。\nこの時期の患者の評価法として適切なのはどれか。2つ選べ。",
+   "choices": [
+    "Apathy scale",
+    "BIT",
+    "FAB",
+    "GATB",
+    "WAB"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のBITと3のFAB。右内頸動脈の閉塞は右大脳半球の損傷で、右ばかり向いて左に気付きにくいのは左半側空間無視（→BIT）。脈絡なく人に話しかけるのは、注意や行動の抑えが弱いことを疑わせる所見で、前頭葉の働きを見るFABが合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Apathy scaleは意欲の低下（アパシー）を見る尺度。この人は物事に積極的に取り組んでいて、意欲低下の所見がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "BIT（行動性無視検査）は半側空間無視の検査。抹消や模写などの通常検査と、日常生活の場面に近い行動検査がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "FABは、ベッドサイドで短時間にできる前頭葉機能の検査。抑制や干渉への強さなどを見るので、脈絡なく話しかける様子の評価に合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "GATB（一般職業適性検査）は職業に関わる適性を測る検査で、対象は中学生から45歳程度の成人とされる。70歳で回復期の高次脳機能を調べる目的には合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WABは失語症の検査。右利きで右半球の損傷では失語は起こりにくく、問題文にも言葉の障害の記載がない。"
+     }
+    ],
+    "key_points": [
+     "右内頸動脈の閉塞→右半球の損傷→左片麻痺・左半側空間無視。",
+     "半側空間無視はBIT、前頭葉の働きはFAB。",
+     "意欲の低下はApathy scale、失語はWAB、職業適性はGATB。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半側空間無視とBIT",
+     "note": "半側空間無視は、損傷した脳と反対側の空間にある物に気付きにくくなる症状。BITは、机上の検査だけでは分かりにくい日常の困りごとも拾えるように、生活場面に近い課題を取り入れて作られた。",
+     "reference": "Wilson B, et al. Arch Phys Med Rehabil. 1987（PubMed PMID 3813864、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/3813864/"
+    },
+    {
+     "topic": "FABの6つの下位項目",
+     "note": "概念化（類似）、思考の柔軟性（語の流暢性）、運動のプログラミング、干渉への抵抗、抑制のコントロール、環境の刺激に左右されにくさ、の6つを調べる。約10分でできる。",
+     "reference": "Dubois B, et al. Neurology. 2000（要約のみ確認。かっこ内の課題名は一般的な呼び方）https://doi.org/10.1212/wnl.55.11.1621"
+    },
+    {
+     "topic": "高次脳機能障害の行政上の主な症状",
+     "note": "行政的な診断基準では、記憶障害、注意障害、遂行機能障害、社会的行動障害が主な症状とされる。学術的には、失語・失行・失認なども含めて高次脳機能障害と呼ぶ。",
+     "reference": "国立障害者リハビリテーションセンター「高次脳機能障害を理解する」 https://www.rehab.go.jp/brain_fukyu/rikai/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou11-15national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A012",
+     "title": "第52回OT国試 午前第12問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1012",
+     "title": "第52回作業療法士国家試験 午前12（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1212/wnl.55.11.1621",
+     "title": "The FAB: a Frontal Assessment Battery at bedside",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3813864/",
+     "title": "Development of a behavioral test of visuospatial neglect",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1161/01.str.24.11.1625",
+     "title": "Apathy following cerebrovascular lesions",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1044/jshd.4503.308",
+     "title": "Reliability and validity characteristics of the Western Aphasia Battery",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jil.go.jp/institute/seika/tools/GATB.html",
+     "title": "厚生労働省編 一般職業適性検査（労働政策研究・研修機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右側を向いている」は、右が悪いのではなく、左に注意が向かないサイン。「脈絡なく話しかける」を失語と取り違えない。この様子は、資料により「注意障害」とも「抑制の障害」とも説明される。",
+   "memory_tip": "症例文の手がかりを1つずつ検査に結びつける。左を見落とす→BIT、抑えがきかない→FAB。"
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "作業療法治療学／住環境整備（トイレの手すり）",
+    "日常生活活動／脳卒中片麻痺"
+   ],
+   "stem": "78歳の女性。脳梗塞による左片麻痺。身長160 cm。発症後7か月経過。便座上座位保持時、立ち上がり時および立位保持時には手すりが必要で、下衣着脱は手すりに右肩を当てて行う。トイレに図のようなL型手すりを設置する。\n設置位置の寸法で適切なのはどれか。",
+   "choices": [
+    "a：40 cm、b：50 cm、c：120 cm",
+    "a：65 cm、b：75 cm、c：150 cm",
+    "a：65 cm、b：25 cm、c：150 cm",
+    "a：80 cm、b：75 cm、c：150 cm",
+    "a：80 cm、b：25 cm、c：120 cm"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（a：65 cm、b：25 cm、c：150 cm）。横手すりは便座の高さより20〜25 cmほど上、縦手すりは便座の先端から25 cmほど前が目安。縦手すりの上端は、身長160 cmの人が立って右肩を当てられる高さまで必要になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "aの40 cmは便座とほぼ同じ高さで、座った姿勢で体を支えにくい。bの50 cmは遠く、cの120 cmは立ったときの肩より低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "aとcは合うが、bの75 cmは前に離れすぎて、座った位置から縦手すりに手が届きにくい。目安は25 cm程度。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "aは便座の高さ＋20〜25 cm、bは便座の先端から25 cm程度という目安に合う。cが150 cmあれば、立位で肩を当てて下衣の着脱ができる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "aの80 cmは座った姿勢には高すぎ、bの75 cmは遠すぎる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "bは合うが、aの80 cmは高すぎ、cの120 cmは低くて立位で肩を当てにくい。"
+     }
+    ],
+    "key_points": [
+     "横手すり（a）は、便座の高さ＋20〜25 cm。",
+     "縦手すり（b）は、便座（便器）の先端から25 cm程度前。25〜30 cmと幅をもたせる資料もある。",
+     "縦手すりの上端（c）は、立ったときの動作に合わせる。この問題では肩を当てるので150 cm。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "公的な設計の目安",
+     "note": "国の建築設計標準では、横手すりは便座の高さ＋20〜25 cm程度、縦手すりは便座の先端から25 cm程度が使いやすいとされる。公共的な建物向けの目安なので、自宅の改修では本人の体格と動作を実際に確かめて決める。",
+     "reference": "国土交通省「高齢者、障害者等の円滑な移動等に配慮した建築設計標準」（令和7年5月）本編 https://www.mlit.go.jp/jutakukentiku/content/001892119.pdf（118ページ、136ページの図）"
+    },
+    {
+     "topic": "車椅子使用者用の便房の寸法",
+     "note": "便座の高さは、移乗しやすいように、ふたのない状態で42〜45 cm程度とされる。手すりは便座の両側に設け、壁と反対側は跳ね上げ式にする。左右の手すりの間隔は70〜75 cm程度が図に示されている。",
+     "reference": "国土交通省「高齢者、障害者等の円滑な移動等に配慮した建築設計標準」（令和7年5月）本編 https://www.mlit.go.jp/jutakukentiku/content/001892119.pdf（108ページ、136ページの図）"
+    },
+    {
+     "topic": "L型手すりの使い分け",
+     "note": "横の部分は、座っているときの姿勢の支えや、手で押して立つときに使う。縦の部分は、体を前に移しながら握って立ち上がるときや、立った姿勢の保持に使う。国の設計標準でも、壁側の手すりは水平と垂直の両方を取り付けるとされる。",
+     "reference": "国土交通省「高齢者、障害者等の円滑な移動等に配慮した建築設計標準」（令和7年5月）本編 https://www.mlit.go.jp/jutakukentiku/content/001892119.pdf（108ページ）。動作ごとの使い分けは一般的な考え方"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou11-15national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A013",
+     "title": "第52回OT国試 午前第13問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1013",
+     "title": "第52回作業療法士国家試験 午前13（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mlit.go.jp/jutakukentiku/content/001892119.pdf",
+     "title": "高齢者、障害者等の円滑な移動等に配慮した建築設計標準（国土交通省、令和7年5月）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "bは後ろの壁からではなく、便器の先端からの距離。cは「立って肩を当てる」という症例文の条件を見落とさない。左片麻痺なので、図の手すりは座った人から見て右側（麻痺のない側）にある。",
+   "memory_tip": "横は「座面より少し上」、縦は「便器の先より少し前」、上は「立った肩より上」。",
+   "figures": [
+    "/kokushi-guide/ot/52/am-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "作業療法評価学／アルコール依存症",
+    "精神医学／依存症の回復"
+   ],
+   "stem": "32歳の女性。アルコール依存症。美容師として働く兼業主婦。25歳ごろから飲酒量が増えた。現時点では、仕事や家事に大きな支障はない。このまま飲酒を続けていると大変なことになると思い、飲酒量を減らそうと努力しているが、飲み始めるといつも深酒してしまう。1人の力では断酒できないと悩み、自ら精神科病院を受診し入院治療を受けることになった。\n回復を目的とした作業療法の評価で最も重要度が高いのはどれか。",
+   "choices": [
+    "見当識",
+    "基礎体力",
+    "金銭管理",
+    "自己評価",
+    "日常生活能力"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の自己評価。仕事や家事は大きな支障なくできていて、困っているのは「減らそうとしても飲み始めると止まらない」こと。回復を目指すには、本人が自分の状態や力をどう受けとめているかをつかむことが最も大切になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "意識や記憶の障害を思わせる記載はない。見当識の評価は、飲酒による脳の障害（Wernicke脳症やKorsakoff症候群など）が疑われるときに重要になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "仕事と家事を続けられていて、体力の低下は示されていない。必要がないわけではないが、この選択肢の中では優先度が低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "借金や浪費など、金銭の問題は書かれていない。生活の乱れがある場合には評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "自分を低く見て自信を失っていないか、逆に「もう大丈夫」と過信していないかは、治療を続けることに関わる。資料により重点の説明は違うが、自分の問題や力の受けとめ方を評価するという点は共通する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "仕事や家事に大きな支障はないので、日常生活能力は保たれていると考えられる。"
+     }
+    ],
+    "key_points": [
+     "飲酒を自分でコントロールできないことが、依存症の中心的な特徴。",
+     "生活の力が保たれている人では、身体や生活動作より、自分の状態の受けとめ方を重視する。",
+     "再飲酒は病気の特徴の一つで、本人の心の弱さのせいではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "依存症の主な特徴",
+     "note": "やめたくてもやめられない（コントロールの障害）、放置すると進行する、生活の中で飲酒などが最優先になる、問題を否認する、家族を巻き込む、などが挙げられる。長くやめていても、以前のようなコントロールは戻らないとされる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「依存症」 https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5"
+    },
+    {
+     "topic": "依存症の治療",
+     "note": "個別の精神療法、認知行動療法の考え方を使った集団療法、自助グループへの参加などがある。アルコール依存症では抗酒薬や飲酒量低減薬が使われることもあるが、特効薬ではなく、本人に合う方法で続けることが大切。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「依存症」 https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5"
+    },
+    {
+     "topic": "Korsakoff症候群",
+     "note": "Wernicke脳症のあとに残る症候群で、強い記憶障害が中心。作り話（作話）、遂行機能の障害、意欲の低下もみられる。大きな原因はビタミンB1（チアミン）の不足で、多量飲酒はその主な背景になる。",
+     "reference": "Arts NJM, et al. Neuropsychiatr Dis Treat. 2017（要約のみ確認）https://doi.org/10.2147/NDT.S130078"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou11-15national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A014",
+     "title": "第52回OT国試 午前第14問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1014",
+     "title": "第52回作業療法士国家試験 午前14（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5",
+     "title": "依存症（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの項目も依存症の評価で見ることはある。問われているのは「この症例で」「回復を目的として」最も重要なもの。",
+   "memory_tip": "症例文で「支障がない」と書かれた領域は後回しにして、「悩んでいること」に関わる項目を選ぶ。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "精神医学／不安症（パニック症）",
+    "精神医学／ストレス関連障害"
+   ],
+   "stem": "51歳の女性。パート勤務。職場で突然、動悸がして息苦しくなり口をパクパク開けて過呼吸となった。「出勤するとまた発作が起こりそうだ」と言って自宅に閉じこもっている。\nこの患者の症状で考えられるのはどれか。",
+   "choices": [
+    "適応障害",
+    "身体化障害",
+    "解離性昏迷",
+    "パニック障害",
+    "急性ストレス反応"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4のパニック障害。突然の動悸・息苦しさ・過呼吸はパニック発作の形で、「また起こりそうだ」という予期不安と、そのために外に出ない回避が続いている。実際の診断は発作の繰り返しなどを医師が確かめて行うが、選択肢の中では最も合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適応障害は、生活の大きな変化やつらい出来事というはっきりしたストレスに適応する中で、抑うつや不安が出る状態。この問題文にはそうした出来事が書かれていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "身体化障害は、いろいろに変わる多くの身体症状が長く（WHOの分類では2年以上）続くもの。突然の発作と予期不安という経過とは違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "解離性昏迷は、体の原因がないのに、自分で動くことや刺激への反応がほとんどなくなる状態。この人の症状とは合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "パニック障害は、急な強い不安と身体症状の発作が繰り返し起こる病気。また起こるのではという予期不安から、行動が制限される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性ストレス反応は、並外れて強いストレスの直後に起こる一時的な反応で、数時間から数日でおさまる。そのような出来事は書かれていない。"
+     }
+    ],
+    "key_points": [
+     "パニック発作：突然の動悸、息苦しさ、めまい、死ぬのではという恐怖。",
+     "発作＋予期不安＋回避、でパニック障害を考える。",
+     "ストレスになる出来事がはっきりあるなら、適応障害や急性ストレス反応を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "広場恐怖症との関係",
+     "note": "すぐに逃げ帰れないような場面（公共交通機関、建物の中、1人の外出など）を恐れて避けるのが広場恐怖症。パニック障害と一緒にみられることが多い。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「不安症」 https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX ／ WHO ICD-10 F40.0 https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F41.0"
+    },
+    {
+     "topic": "パニック症という呼び方と発作",
+     "note": "現在は「パニック症」とも呼ばれる。パニック発作は、予想できる状況で起こるものと予想できないものがあり、薬などの物質や、うつ病などほかの精神疾患に伴って起こることもある。身体の病気が原因でないかの確認も大切。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「不安症」 https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX"
+    },
+    {
+     "topic": "急性ストレス反応と急性ストレス障害",
+     "note": "WHOのICD-10の急性ストレス反応は、数分以内に症状が出て、2〜3日以内（多くは数時間）で消える。名前の似た急性ストレス障害（米国の診断基準）は、症状が3日から1か月続くものを指す。資料によって期間の書き方が違うので、どの診断名の話かを確かめる。",
+     "reference": "WHO ICD-10 F43.0 https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F43.0 ／ MSDマニュアル Professional版「Acute Stress Disorder」 https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/acute-stress-disorder-asd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou11-15national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A015",
+     "title": "第52回OT国試 午前第15問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1015",
+     "title": "第52回作業療法士国家試験 午前15（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F41.0",
+     "title": "ICD-10 F41.0 Panic disorder（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F43.0",
+     "title": "ICD-10 F43.0 Acute stress reaction（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F43.2",
+     "title": "ICD-10 F43.2 Adjustment disorders（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F44.2",
+     "title": "ICD-10 F44.2 Dissociative stupor（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F45.0",
+     "title": "ICD-10 F45.0 Somatization disorder（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX",
+     "title": "不安症（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「職場で起きた」から適応障害、と飛びつかない。職場は発作が起きた場所で、原因となる出来事は書かれていない。",
+   "memory_tip": "「突然」「また起こりそう」「出かけない」の3点セットで覚える。"
+  }
+ ]
+}

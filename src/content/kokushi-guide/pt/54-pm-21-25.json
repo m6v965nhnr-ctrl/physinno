@@ -1,0 +1,571 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "評価学／研究デザインとエビデンスレベル",
+    "研究法／EBPT"
+   ],
+   "stem": "最もエビデンスレベルが高いのはどれか。",
+   "choices": [
+    "無作為化比較試験",
+    "コホート研究",
+    "症例集積研究",
+    "症例対照研究",
+    "症例報告"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "対象者を無作為に介入群と対照群へ分けて比べる無作為化比較試験（RCT）は、既知・未知の交絡が両群に散らばりやすく、示された研究デザインの中で最も偏りが少ない。診療ガイドラインでよく使われる分類（Minds型）でも、RCTはコホート研究・症例対照研究・症例報告より上位。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "無作為割り付けにより、年齢や重症度など測れていない要因も含めて、両群のばらつきがそろいやすい。そのため介入の効果を最も偏りなく比べられる。Minds型の分類ではレベルⅡ（システマティックレビューやメタ解析のレベルⅠがこの選択肢にないため、ここでは最上位）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コホート研究は、曝露の有無で集団を分けて追跡する観察研究（Minds型ではレベルⅣa）。無作為割り付けがないので、交絡の影響を受けやすく、RCTより下位。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "症例集積研究（ケースシリーズ）は、複数の症例の経過を記述する研究で、比べる対照群がない。Minds型ではレベルⅤ（記述研究）で、効果の判断には向かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "症例対照研究は、疾患のある人とない人を集めて、過去の曝露を振り返って比べる観察研究（Minds型ではレベルⅣb）。思い出し方の違い（想起バイアス）や対照の選び方の偏りが入りやすく、RCTより下位。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "症例報告は、1例から数例の経過を述べるもので、対照群がない。症例集積研究と同じレベルⅤで、一般化しにくい。"
+     }
+    ],
+    "key_points": [
+     "Minds型の分類：Ⅰ システマティックレビュー／メタ解析、Ⅱ RCT、Ⅲ 非ランダム化比較試験、Ⅳa コホート研究、Ⅳb 症例対照研究・横断研究、Ⅴ 症例報告・ケースシリーズ、Ⅵ 専門家の意見。",
+     "上位になる条件は「無作為割り付けがあるか」「比べる対照群があるか」。",
+     "症例報告と症例集積研究（ケースシリーズ）は、どちらも記述研究で、同じ段。",
+     "選択肢にシステマティックレビュー／メタ解析があれば、RCTより上位。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Mindsなどの診療ガイドラインでのエビデンスレベル（研究デザイン別）",
+     "note": "日本の診療ガイドラインでは、研究デザインごとにレベルⅠ〜Ⅵで分ける表がよく使われる。Ⅰがシステマティックレビュー／メタ解析、Ⅱが1つ以上のRCT、Ⅲが非ランダム化比較試験、Ⅳaがコホート研究、Ⅳbが症例対照研究・横断研究、Ⅴが症例報告・ケースシリーズ、Ⅵが専門家委員会や個人の意見。なお、この分類はデザインの目安で、個々の研究の質（バイアスの大きさ）は別に評価する。",
+     "reference": "Isaka Y et al. Clin Exp Nephrol 2020（造影剤腎症ガイドライン2018、Minds 2007の表を引用）https://europepmc.org/article/MED/31709463 、Idani H et al. Ann Gastroenterol Surg（日本ヘルニア学会ガイドライン2024の表）https://europepmc.org/article/MED/42990815"
+    },
+    {
+     "topic": "研究デザインの階層（ピラミッド）という考え方",
+     "note": "診療ガイドライン、メタ解析、RCT、コホート研究、症例対照研究、症例報告、といった順に並べる図がよく使われる。上に行くほど、バイアスをおさえた比較ができ、結論の信頼性が高いとされる。ただし図は目安で、RCTでもサンプルが小さい・脱落が多いなど質が低ければ、信頼性は下がる。",
+     "reference": "Wikipedia「エビデンスレベル」（ピラミッド図の階層を確認。Minds分類の記載はなし）https://ja.wikipedia.org/wiki/エビデンスレベル"
+    },
+    {
+     "topic": "システマティックレビューとメタ解析の例",
+     "note": "RCTを集めて統合する研究がシステマティックレビュー／メタ解析で、分類ではRCTより上位に置かれる。たとえば、運動トレーニングの効果を調べた160件のRCT（成人7,487人）をまとめたメタ解析では、運動群で最大酸素摂取量が高く、中性脂肪やHOMA-IRが低いと報告された。1つ1つのRCTより、全体の傾向を見やすい。",
+     "reference": "Lin X et al. J Am Heart Assoc 2015 https://europepmc.org/article/MED/26116691"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku21-25national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P021.html",
+     "title": "第54回理学療法士国家試験 午後 問21 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B021",
+     "title": "第54回PT国試 午後第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/31709463",
+     "title": "Guideline on the use of iodinated contrast media in patients with kidney disease 2018（Clin Exp Nephrol 2020）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/42990815",
+     "title": "The Japanese Hernia Society (JHS) Guidelines for Adult Groin Hernia Management 2024（Ann Gastroenterol Surg）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/エビデンスレベル",
+     "title": "エビデンスレベル（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/26116691",
+     "title": "Effects of Exercise Training on Cardiorespiratory Fitness and Biomarkers of Cardiometabolic Health: A Systematic Review and Meta-Analysis of RCTs（J Am Heart Assoc 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "症例対照研究（後ろ向きに曝露を比べる）とコホート研究（追跡する）の上下を逆にしやすい。また症例報告と症例集積研究は同じレベルなので、「どちらが上か」で迷わせる選択肢が出ても、この問題ではRCTが明確に最上位。",
+   "memory_tip": "比べる相手（対照）があるほど強く、さらに無作為に分けるほど強い、と整理する：RCT＞コホート＞症例対照＞記述（症例集積・症例報告）。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "内科学／呼吸器（COPD）",
+    "評価学／呼吸機能検査"
+   ],
+   "stem": "慢性閉塞性肺疾患の呼吸機能検査の所見で低下がみられるのはどれか。",
+   "choices": [
+    "PaCO2",
+    "残気率",
+    "全肺気量",
+    "肺拡散能",
+    "肺コンプライアンス"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "COPDでは、肺胞壁とその毛細血管が壊れてガス交換の面積が減るので、肺拡散能（DLCO）が低下する。残気率・全肺気量・肺コンプライアンスはむしろ増え、PaCO2も進行すると上がる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "進行すると肺胞低換気になり、CO2がたまってPaCO2は上昇する（Ⅱ型呼吸不全）。低下ではなく上昇なので誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "息を吐くときに末梢気道がつぶれ、空気が肺に残る（エアトラッピング）。残気量が増え、残気率（残気量÷全肺気量）も増加する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "過膨張のため、全肺気量は増加する（正常にとどまる場合もある）。全肺気量が低下するのは拘束性換気障害のほう。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "とくに肺気腫では肺胞壁と毛細血管床が壊れ、ガス交換できる面積が減る。そのため肺拡散能（DLCO）は低下する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "弾性線維が壊れて肺が縮む力（弾性収縮力）が弱まり、肺は膨らみやすくなる。肺コンプライアンスは増加する。低下するのは肺線維症などの拘束性疾患。"
+     }
+    ],
+    "key_points": [
+     "COPDで低下：1秒率、1秒量、肺活量、肺拡散能（DLCO）、PaO2。",
+     "COPDで増加：残気量、残気率、機能的残気量、全肺気量（または正常）、肺コンプライアンス、進行期のPaCO2。",
+     "「閉塞性換気障害」と「拘束性換気障害」では、全肺気量・コンプライアンスの向きが逆になる。",
+     "DLCOは、肺胞とそのまわりの毛細血管の状態を反映する検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DLCOの読み方（肺胞気量との組み合わせ）",
+     "note": "DLCOは、肺胞気量（VA）とあわせて解釈する。DLCOが低く、VAが保たれている場合は、肺気腫、間質性肺疾患、肺血管病変などを疑う。肺気腫では、スパイロメトリーの異常が出る前から低下することがある。",
+     "reference": "Rodríguez Guzmán MJ et al. Pulmonary Function Testing. Open Respir Arch 2026 https://pmc.ncbi.nlm.nih.gov/articles/PMC13769082/"
+    },
+    {
+     "topic": "肺気量分画：過膨張とエアトラッピング",
+     "note": "静的肺気量の測定では、閉塞性疾患の空気とらえこみ（エアトラッピング）と過膨張を数値で示せる。エアトラッピングが強いと、残気量が増え、全肺気量は正常か軽度の増加となる（見かけ上の拘束、いわゆる偽拘束パターン）。ガス希釈法は、換気が不均一な閉塞性疾患では肺気量を過小評価しやすく、体プレチスモグラフィーが基準とされる。",
+     "reference": "Rodríguez Guzmán MJ et al. Pulmonary Function Testing. Open Respir Arch 2026 https://pmc.ncbi.nlm.nih.gov/articles/PMC13769082/"
+    },
+    {
+     "topic": "COPD診療ガイドライン",
+     "note": "日本呼吸器学会のCOPDガイドライン（第6版は2022年）には、病態生理（気流閉塞と動的肺過膨張）、検査（肺気量分画、肺拡散能力、動脈血ガス分析）、高二酸化炭素血症をともなう安定期COPDへのNPPV（CQ15）などの章がある。国試のCOPD問題は、このあたりの病態と検査の整理がそのまま出やすい。",
+     "reference": "日本呼吸器学会 COPD診断と治療のためのガイドライン2022［第6版］（目次のみ確認。本文は未確認）https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku21-25national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P022.html",
+     "title": "第54回理学療法士国家試験 午後 問22 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B022",
+     "title": "第54回PT国試 午後第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769082/",
+     "title": "Pulmonary Function Testing（Open Respir Arch 2026）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html",
+     "title": "COPD診断と治療のためのガイドライン2022［第6版］（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉塞性」だから何でも低下する、と考えがち。気流は流れにくいが、肺は過膨張で、全肺気量・残気量・コンプライアンスは増える。低下するのは流量の指標（1秒率など）と、肺胞の面積を反映するDLCO。",
+   "memory_tip": "COPDは「空気がたまって、肺がだらんと広がった状態」と考える。体積と伸びやすさは増え、流れと交換の力（1秒率・DLCO）は下がる。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "運動学／運動生理（持久力トレーニング）",
+    "内科学／脂質・糖代謝"
+   ],
+   "stem": "継続的な持久力運動で低下するのはどれか。",
+   "choices": [
+    "中性脂肪",
+    "筋内毛細血管数",
+    "最大酸素摂取量",
+    "インスリン感受性",
+    "筋内ミトコンドリア量"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "持久力運動を続けると、筋の毛細血管・ミトコンドリア・最大酸素摂取量・インスリン感受性はいずれも高まる。一方、血中の中性脂肪は、脂肪酸がエネルギー源として使われるなどして低下する方向に動く。「低下」を選ぶ問題なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "有酸素運動を続けると脂肪酸の利用が増え、筋のリポ蛋白リパーゼ活性も高まって、血中の中性脂肪は下がる方向に変化する。ただし、下がり方は運動の強度や量によって差がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋への酸素の供給を増やす適応として、毛細血管が増える。筋線維あたりの毛細血管数が増加する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心拍出量の増加と、筋での酸素利用能の向上により、最大酸素摂取量は増加する。持久力トレーニングの効果を判定する代表的な指標。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋の糖輸送体（GLUT4）が増えるなどして、糖の取り込みがよくなり、インスリン感受性は高まる。運動療法が2型糖尿病に使われる根拠の1つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有酸素的なエネルギー産生の場であるミトコンドリアの数や容積が増え、酸化系酵素の活性も上がる。"
+     }
+    ],
+    "key_points": [
+     "持久力トレーニングで増えるもの：最大酸素摂取量、筋の毛細血管密度、ミトコンドリア量、酸化系酵素活性、インスリン感受性、HDLコレステロール。",
+     "持久力トレーニングで下がるもの：血中の中性脂肪（下がり方は運動の強度・量による）。",
+     "問題文が「低下するもの」を問うているので、ふつうは増える項目の中から、例外を1つ探す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動トレーニングが心肺機能・代謝指標に与える影響（メタ解析）",
+     "note": "160件のRCT（成人7,487人）を統合したメタ解析では、運動群で最大酸素摂取量が有意に増え、中性脂肪、空腹時インスリン、HOMA-IR（インスリン抵抗性の指標）、HbA1cが低く、HDLコレステロールが高かった。効果は、50歳未満、男性、2型糖尿病・高血圧・脂質異常症・メタボリックシンドロームをもつ人で大きい傾向があった。",
+     "reference": "Lin X et al. J Am Heart Assoc 2015 https://europepmc.org/article/MED/26116691（SR・MA。本文の前半のみ確認）"
+    },
+    {
+     "topic": "有酸素運動と中性脂肪（脂質プロフィール）",
+     "note": "有酸素運動のトレーニングは中性脂肪を下げる方向に働くが、効果の大きさは研究によって異なる。ある総説では、中性脂肪の低下が最もはっきり出るのは、運動の強度・量が大きいときで、研究ごとの規模は小さく、エビデンスには限りがあるとまとめている。たとえば、51の介入（12週以上、約4,700人）の統合では、平均で約3.7%の低下だった。",
+     "reference": "Mann S et al. Sports Med 2014（ナラティブレビュー）https://europepmc.org/article/MED/24174305"
+    },
+    {
+     "topic": "持久力トレーニングによる骨格筋の適応",
+     "note": "持久系の選手では、ミトコンドリア量と毛細血管密度が高く、遅筋（酸化系）線維の割合が大きい。心臓の1回拍出量も大きく、最大酸素摂取量は、一般の人の2〜3倍に達する選手もいる。これらの適応が重なって、疲れにくさと有酸素能力が高まる。",
+     "reference": "Furrer R et al. The molecular athlete: exercise physiology from mechanisms to medals. Physiol Rev 2023（総説。冒頭部分のみ確認）https://europepmc.org/article/MED/36603158"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku21-25national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P023.html",
+     "title": "第54回理学療法士国家試験 午後 問23 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B023",
+     "title": "第54回PT国試 午後第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/26116691",
+     "title": "Effects of Exercise Training on Cardiorespiratory Fitness and Biomarkers of Cardiometabolic Health: A Systematic Review and Meta-Analysis of RCTs（J Am Heart Assoc 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/24174305",
+     "title": "Differential effects of aerobic exercise, resistance training and combined exercise modalities on cholesterol and the lipid profile（Sports Med 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/36603158",
+     "title": "The molecular athlete: exercise physiology from mechanisms to medals（Physiol Rev 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「低下するのはどれか」と問われているのに、「運動＝何でも良くなる」と考えて全部を増加の側に置いてしまいやすい。選択肢のうち4つが増加、1つだけが低下という並びで、低下するのは血中の中性脂肪。なお、中性脂肪の低下は小さめで、運動の強度や量に左右される。",
+   "memory_tip": "「持久力運動で、体の燃焼装置（ミトコンドリア・毛細血管・酸素摂取量）と、糖の取り込み（インスリン感受性）が強くなり、燃料の脂（中性脂肪）は減る」と流れで整理する。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "神経学／病的反射（錐体路徴候）",
+    "評価学／反射検査"
+   ],
+   "stem": "病的反射と刺激方法の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Chaddock反射 ── 足の内果の下方を後ろから前へこする。",
+    "Gonda反射 ── 足の第4指をつまみ下方へ引っ張る。",
+    "Gordon反射 ── アキレス腱を強くつまむ。",
+    "Oppenheim反射 ── 脛骨内縁を上方から下方へこすりおろす。",
+    "Schaeffer反射 ── 足底面の外縁を踵から上へ向かってこすりあげる。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "Gonda反射は第4趾を下方へ引っ張って急に離す刺激、Oppenheim反射は脛骨の内側面を上から下へこすりおろす刺激で、問題の記述が正しい。Chaddock（外果の下）・Gordon（ふくらはぎ）・Schaeffer（アキレス腱）は、刺激部位が違う。正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Chaddock反射は、外果の下方（足の外側縁）を、後ろから前（かかとから小趾のほう）へこする刺激。選択肢は「内果」としていて、内と外が逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Gonda反射は、第4趾をつかんで下方（足底側）へ引っ張り、急に離す刺激。錐体路障害があれば、Babinski反射と同じく母趾の背屈が起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Gordon反射は、ふくらはぎ（腓腹筋・下腿三頭筋）を強くつかむ刺激。アキレス腱をつまむのはSchaeffer反射。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Oppenheim反射は、脛骨の前内側面（脛骨内縁）を、膝の下から足首に向かって強くこすりおろす刺激。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Schaeffer反射は、アキレス腱を強くつまむ刺激。足底の外縁をかかとから前へこする刺激は、Babinski反射（やChaddock反射）に近い刺激で、Schaeffer反射ではない。"
+     }
+    ],
+    "key_points": [
+     "Babinski反射：足底外側をかかとから小趾側へ、母趾の付け根に向かってこする。",
+     "Chaddock：外果の下（足の外側縁）を後ろから前へ。Oppenheim：脛骨内縁を上から下へ。",
+     "Gordon：ふくらはぎをつかむ。Schaeffer：アキレス腱をつかむ。Gonda：第4趾を下へ引いて離す。",
+     "どれも錐体路障害で、母趾の背屈（＋他趾の開扇）が出れば陽性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Babinski反射と、その仲間（Babinski群反射）",
+     "note": "足底を刺激すると、正常では足趾が底屈する。皮質脊髄路（錐体路）の障害があると、母趾が背屈し、他の4趾が開く（開扇）ことがある。Babinski、Chaddock、Oppenheim、Gordon、Gonda、Schaefferなどは、これと同じ反応を別の刺激で引き出す方法。足底への刺激ができないときや、結果がはっきりしないときに使われる。",
+     "reference": "Zakaria Z et al. The Neurological Exam of a Comatose Patient. Malays J Med Sci 2020（表5を確認）https://europepmc.org/article/MED/33154707 、Janecek J, Kushlaf H. Gordon Reflex. StatPearls（要約のみ確認）https://europepmc.org/article/MED/30020715"
+    },
+    {
+     "topic": "各反射の刺激方法（表で整理）",
+     "note": "Babinski：かかと〜足底外側から母趾の付け根へ。Bing：足背を軽く針でつつく。Chaddock：足の外側縁をかかとから小趾へ。Oppenheim：脛骨の前内側面を膝の下から足首へ。Gordon：ふくらはぎをつかむ。Gonda：第4趾を外下方へ引いて急に離す。Schaeffer：アキレス腱を強くつまむ。刺激部位をそのまま覚えるのが一番確実。",
+     "reference": "Zakaria Z et al. Malays J Med Sci 2020（Table 5 Methods to elicit plantar response）https://europepmc.org/article/MED/33154707"
+    },
+    {
+     "topic": "Gordon反射が使われる場面",
+     "note": "Gordon反射は、ふくらはぎをつかんで母趾の背屈を見る検査で、道具がいらず、ベッドサイドですぐできる。足底への刺激がきちんとできない、痛みで受けにくい、判定があいまいなときに補助として使われる。脳卒中、脊髄損傷、多発性硬化症、脳腫瘍など、上位運動ニューロンの障害の検出に役立つ。",
+     "reference": "Janecek J, Kushlaf H. Gordon Reflex (Archived). StatPearls（要約のみ確認）https://europepmc.org/article/MED/30020715"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku21-25national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P024.html",
+     "title": "第54回理学療法士国家試験 午後 問24 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B024",
+     "title": "第54回PT国試 午後第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/33154707",
+     "title": "The Neurological Exam of a Comatose Patient: An Essential Practical Guide（Malays J Med Sci 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/30020715",
+     "title": "Gordon Reflex (Archived)（StatPearls）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "刺激部位が、似た名前の反射どうしで入れ替わる。Gordon（ふくらはぎ）とSchaeffer（アキレス腱）、Chaddock（外果）と内果の取り違えを狙った選択肢。2つ選ぶ問題で、選択肢1の「内果」のような1文字違いにも注意。",
+   "memory_tip": "刺激する場所を、足の上から下へ並べて整理する：Oppenheim（すね）→Gordon（ふくらはぎ）→Schaeffer（アキレス腱）→Chaddock（外果の下）→Babinski（足底外側）→Gonda（第4趾）。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "評価学／身体計測",
+    "評価学／形態測定（四肢長・周径）"
+   ],
+   "stem": "身体計測で正しいのはどれか。",
+   "choices": [
+    "体重の測定は午後6時ころが望ましい。",
+    "身長は両足前方を開角せずに測定する。",
+    "胸囲は安静呼吸の呼気の終わりに測定する。",
+    "棘果長は上前腸骨棘から外果までの長さを測定する。",
+    "手長は尺骨茎状突起から第3指先端までの長さを測定する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3です。胸囲は呼吸で値が変わるため、安静呼吸で息を吐いたところにそろえて測ります。ほかの選択肢は、測定の時刻、足の開き、基準点のどれかが誤っています。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "体重は食事、排泄、運動で変わるので、影響の少ない条件で、毎回そろえて測ります。望ましい時刻は、資料により「午前10時ごろ」「起床後・排尿後の朝食前」などと表現が違いますが、午後6時ごろを勧めるものではありません。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "身長は、両かかとをつけ、つま先を約30〜40度開いて立って測ります。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胸囲は、乳頭の直上と肩甲骨下角の直下を通る水平な周径を、安静呼吸の呼気の終わりに測ります。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "棘果長は、上前腸骨棘から内果までの長さです。外果ではありません。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手長は、橈骨と尺骨の茎状突起を結ぶ線（その中点）から中指の先端までの長さです。尺骨茎状突起だけを始点にはしません。"
+     }
+    ],
+    "key_points": [
+     "胸囲：乳頭の直上と肩甲骨下角の直下、安静呼気の終わり。",
+     "棘果長は上前腸骨棘から内果、転子果長は大転子から外果。",
+     "手長：両茎状突起を結ぶ線の中点から中指先端。",
+     "身長はかかとをそろえて、つま先を開く。体重は同じ条件でそろえて測る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下肢長の2つの測り方",
+     "note": "棘果長（SMD）は上前腸骨棘から内果まで、転子果長（TMD）は大転子から外果までを測ります。始点と終点の組み合わせで名前が決まります。",
+     "reference": "Wikipedia「身体計測」（棘果長を確認）https://ja.wikipedia.org/wiki/身体計測 、転子果長は国試解説の本文で確認 https://st-toolbox.com/pt-kakomon/q/54-B025"
+    },
+    {
+     "topic": "手長の定義",
+     "note": "人体寸法の規格では、橈骨と尺骨の茎状突起の遠位端を結んだ線から、中指先端までの直線距離とされています。手のひらを上にして、手と前腕を水平に伸ばして測ります。",
+     "reference": "JIS Z 8500:2002 人間工学－設計のための基本人体測定項目 https://kikakurui.com/z8/Z8500-2002-01.html"
+    },
+    {
+     "topic": "体重測定の条件",
+     "note": "看護技術の教科書では、食事・排泄・運動の影響を考えて午前10時ごろが安定するとし、難しい場合は排泄後など条件と時刻をそろえるとされています。学校の健康診断のマニュアルでも、食後すぐや激しい運動の直後は避けるとされています。",
+     "reference": "看護roo!（『根拠から学ぶ基礎看護技術』の転載）https://www.kango-roo.com/learning/2584/ 、児童生徒等の健康診断マニュアル https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/documents/h270030kenkosindan.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku21-25national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題21～25】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P025.html",
+     "title": "第54回理学療法士国家試験 午後 問25 解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B025",
+     "title": "第54回理学療法士国家試験 午後 第25問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kikakurui.com/z8/Z8500-2002-01.html",
+     "title": "JIS Z 8500:2002 人間工学－設計のための基本人体測定項目",
+     "kind": "その他"
+    },
+    {
+     "url": "https://media.nurse-senka.com/articles/categories/physicalassessment/000233910/",
+     "title": "身体（身長・体重・胸囲・腹囲）計測の目的・方法",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/2584/",
+     "title": "体重測定は一定の時刻に行なうほうがよいのはなぜ？",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/documents/h270030kenkosindan.pdf",
+     "title": "児童生徒等の健康診断マニュアル（日本学校保健会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/身体計測",
+     "title": "身体計測（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "棘果長の終点は内果、転子果長の終点は外果です。内果と外果を入れ替えた選択肢に注意します。",
+   "memory_tip": "棘果長は「上前腸骨棘から内果」、転子果長は「大転子から外果」と、始点と終点を組で覚える。"
+  }
+ ]
+}

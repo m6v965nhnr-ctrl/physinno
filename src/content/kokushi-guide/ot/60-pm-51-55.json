@@ -1,0 +1,566 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学・生理学／骨代謝",
+    "整形外科学／骨粗鬆症"
+   ],
+   "stem": "骨代謝で正しいのはどれか。",
+   "choices": [
+    "骨芽細胞が分化して骨細胞になる。",
+    "破骨細胞は間葉系幹細胞に由来する。",
+    "骨形成が優位になると骨粗鬆症になる。",
+    "副甲状腺ホルモンは骨形成を促進する。",
+    "骨に負荷がかかると骨吸収が促進される。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。骨芽細胞は、自分が作った骨の材料（骨基質）の中に埋まって、骨細胞になる。破骨細胞の出身（血液の細胞の仲間）、骨粗鬆症（壊す＞作る）、副甲状腺ホルモン（ふだんは骨を壊す方向）、骨への負荷（作る方向）を押さえれば、2〜5を外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "骨芽細胞は骨基質を分泌し、その基質の中に閉じ込められたものが骨細胞になる。骨細胞は骨の中で負荷を感じ取るセンサーとして働き、骨芽細胞と破骨細胞の働きを調節する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "間葉系幹細胞から生まれるのは骨芽細胞のほう。破骨細胞は造血幹細胞に由来し、単球・マクロファージ系の細胞が融合してできる、核をいくつも持つ大きな細胞。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨粗鬆症は、骨を壊す働き（骨吸収）が骨を作る働き（骨形成）を上回り、骨量が減っていく状態。骨形成が優位なら、骨量は増える方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副甲状腺ホルモン（PTH）は血中カルシウムを上げるホルモンで、骨では骨芽細胞に働きかけて破骨細胞を増やし、骨吸収を進める（破骨細胞にはPTHの受容体がないので、間接的な作用）。ただし、1日1回の注射のように間欠的に使うと骨形成が上回るため、PTH製剤（テリパラチド）が骨粗鬆症の治療に使われる。PTH本来の働きとしては「骨形成を促進する」は誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨はかかる負荷に合わせて作り変えられ（Wolffの法則）、負荷が増えると骨形成が進んで強くなる。反対に、寝たきりや無重力などで負荷が減ると骨吸収が優位になり、骨量が減る。"
+     }
+    ],
+    "key_points": [
+     "骨芽細胞＝間葉系幹細胞の出身で骨を作り、骨基質に埋まると骨細胞になる。破骨細胞＝造血幹細胞（単球・マクロファージ系）の出身で骨を壊す。",
+     "骨粗鬆症は、骨吸収が骨形成を上回るアンバランスで起こる。",
+     "PTHのふだんの働きは、骨吸収を進めて血中カルシウムを上げること。間欠的に投与したときだけ骨形成が上回る（治療薬として使われる理由）。",
+     "負荷が増える→骨形成が進む。負荷が減る（不動・無重力）→骨吸収が進む。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨のリモデリング（骨の作り変え）",
+     "note": "骨は一度できたら終わりではなく、破骨細胞が壊し、骨芽細胞が作る、を一生くり返している。骨の中の骨細胞は負荷を感じ取り、この2つの細胞の働きを調節する。壊す量が作る量を上回る状態が続くと、骨がスカスカになり骨粗鬆症につながる。",
+     "reference": "日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html ／ Wikipedia「Osteocyte」https://en.wikipedia.org/wiki/Osteocyte"
+    },
+    {
+     "topic": "PTHの持続的な作用と間欠的な作用",
+     "note": "PTHは骨芽細胞に働いてRANKLという物質を増やし、破骨細胞を増やすことで骨吸収を進め、血中カルシウムを上げる。PTHが高い状態が続くと骨は減る。一方、1日1回の注射のように間欠的に使うと骨芽細胞が破骨細胞より強く活性化され、骨密度が上がるため、PTHの一部（テリパラチド）が骨粗鬆症の治療薬になっている。",
+     "reference": "Wikipedia「Parathyroid hormone」https://en.wikipedia.org/wiki/Parathyroid_hormone ／ Wikipedia「Teriparatide」https://en.wikipedia.org/wiki/Teriparatide"
+    },
+    {
+     "topic": "Wolffの法則と不動による骨量低下",
+     "note": "健康な骨は、かかる負荷に合わせて形や強さを変える。負荷が減ると骨の密度が下がり、宇宙飛行士の骨密度低下や、人工関節が力を肩代わりして周りの骨が減る現象（ストレスシールディング）が例に挙がる。リハビリで荷重や運動をすすめる理由の一つ。",
+     "reference": "Wikipedia「Wolff's law」https://en.wikipedia.org/wiki/Wolff%27s_law"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot51-55national-expmanation-pm/",
+     "title": "第60回 理学・作業療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM051/",
+     "title": "60PM051｜第60回 作業療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B051",
+     "title": "第60回OT国試 午後第51問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/osteoporosis.html",
+     "title": "骨粗鬆症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Osteoclast",
+     "title": "Osteoclast（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Osteocyte",
+     "title": "Osteocyte（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_hormone",
+     "title": "Parathyroid hormone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Teriparatide",
+     "title": "Teriparatide（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wolff%27s_law",
+     "title": "Wolff's law（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は、PTH製剤が骨粗鬆症の治療薬だと知っていると迷いやすい。骨形成が勝つのは「間欠的に投与したとき」で、PTHそのものの働き（血中カルシウムを上げる）は骨吸収の促進。資料によって、骨吸収だけを書くものと、持続的・間欠的の両面を書くものがあるが、どちらも「ふだんの働きは骨吸収」という点は同じ。",
+   "memory_tip": "細胞の出身で分けて整理する。作る側（骨芽細胞）は間葉系幹細胞の出身、壊す側（破骨細胞）は血液の細胞（マクロファージ）の仲間。作る側が骨に埋まったものが骨細胞。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／関節の形状分類",
+    "運動学／上肢の関節"
+   ],
+   "stem": "関節と構造の組合せで正しいのはどれか。",
+   "choices": [
+    "腕尺関節　らせん関節",
+    "手根間関節　鞍関節",
+    "肩甲上腕関節　楕円関節",
+    "橈骨手根関節　平面関節",
+    "母指手根中手関節　球関節"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。腕尺関節は蝶番関節の仲間で、曲げ伸ばしにつれて動く面が少しずつずれるため「らせん関節」に分類される。2〜5は、手根間関節＝平面関節、肩甲上腕関節＝球関節、橈骨手根関節＝楕円関節、母指手根中手関節＝鞍関節、を入れ替えた組合せ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腕尺関節は肘の曲げ伸ばしを担う1軸性の関節。らせん関節は蝶番関節の変形で、動くにつれて運動の面がらせん階段のようにずれていく。辞典や教科書によっては腕尺関節を単に「蝶番関節」と書くが、らせん関節は蝶番関節の一種なので矛盾はしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手根間関節は、平らに近い関節面どうしがわずかに滑るだけの平面関節。鞍関節の代表は母指の手根中手関節（ほかに胸鎖関節）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲上腕関節は、球状の上腕骨頭が浅い関節窩と向き合う球関節で、多方向に動く。楕円関節ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "橈骨手根関節は、楕円形の関節頭と関節窩からなる楕円関節で、2つの軸（掌屈・背屈と橈屈・尺屈）で動く。平面関節ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "母指手根中手関節は、向き合う2つの関節面がどちらも馬の鞍の形をした鞍関節。球関節の代表は肩関節と股関節。"
+     }
+    ],
+    "key_points": [
+     "球関節＝肩甲上腕関節・股関節、楕円関節＝橈骨手根関節、鞍関節＝母指手根中手関節（・胸鎖関節）。",
+     "蝶番関節＝指節間関節・腕尺関節。らせん関節は蝶番関節の変形で、腕尺関節が代表例。",
+     "車軸関節＝上・下橈尺関節、正中環軸関節。平面関節＝手根間関節・椎間関節・肩鎖関節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "滑膜性関節の形による分類",
+     "note": "球関節（肩・股）はほぼ全方向に動く。楕円関節（手関節＝橈骨手根関節）は直交する2軸で動く。鞍関節（母指CM・胸鎖関節）は関節面が互いに反対向きに曲がっていて、楕円関節より大きく動ける。蝶番関節（肘・指節間）は1平面の曲げ伸ばし、車軸関節（環軸・橈尺）は一方の骨がもう一方の周りを回る、平面関節（手根骨どうし・肩鎖関節）は滑るだけ。",
+     "reference": "Wikipedia「Synovial joint」https://en.wikipedia.org/wiki/Synovial_joint ／ コトバンク「関節」（日本大百科全書・世界大百科事典）https://kotobank.jp/word/関節"
+    },
+    {
+     "topic": "らせん関節（螺旋関節）",
+     "note": "蝶番関節の変形で、回転にともなって運動の面が少しずつずれていく関節。腕尺関節が代表例として挙げられる。辞典類では腕尺関節を「蝶番関節」の例として載せるものもあり、どちらの表現も見かける。",
+     "reference": "Wikipedia「人間の関節一覧」https://ja.wikipedia.org/wiki/人間の関節一覧（螺旋関節の説明と腕尺関節の分類を確認。一覧の並び方には乱れがあるため、この2点のみ参考にした） ／ コトバンク「関節」（日本大百科全書：腕尺関節を蝶番関節の例として記載）https://kotobank.jp/word/関節"
+    },
+    {
+     "topic": "肘関節は複関節",
+     "note": "肘関節は、上腕骨・橈骨・尺骨の3つの骨がつくる腕尺関節・腕橈関節・上橈尺関節が、1つの関節包に入った複関節。肘の曲げ伸ばしは主に腕尺関節が担い、前腕を回す動き（回内・回外）は上・下橈尺関節（車軸関節）が担う。",
+     "reference": "Wikipedia「肘関節」https://ja.wikipedia.org/wiki/肘関節 ／ コトバンク「関節」（世界大百科事典：肘関節の本来の働きは腕尺関節／日本大百科全書：上・下橈尺関節は車軸関節）https://kotobank.jp/word/関節"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot51-55national-expmanation-pm/",
+     "title": "第60回 理学・作業療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM052/",
+     "title": "60PM052｜第60回 作業療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B052",
+     "title": "第60回OT国試 午後第52問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Synovial_joint",
+     "title": "Synovial joint（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kotobank.jp/word/関節",
+     "title": "関節（コトバンク：日本大百科全書・世界大百科事典ほか）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/人間の関節一覧",
+     "title": "人間の関節一覧（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2〜5は、正しい関節と形の組合せを入れ替えたもの。「母指CM＝鞍」「橈骨手根＝楕円」「肩甲上腕＝球」の入れ替えは定番。また、腕尺関節を「蝶番関節」と覚えていると1を×にしそうになるが、らせん関節は蝶番関節の一種。資料により「蝶番関節」「らせん関節」と表現が違う所なので、両方の呼び方を知っておく。",
+   "memory_tip": "形と動く軸の数をセットで整理する。1軸＝蝶番・らせん・車軸、2軸＝楕円・鞍、多軸＝球。平面関節は「すべるだけ」。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "生理学／味覚"
+   ],
+   "stem": "味覚を支配する脳神経はどれか。",
+   "choices": [
+    "三叉神経",
+    "舌咽神経",
+    "迷走神経",
+    "副神経",
+    "舌下神経"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いでは、正しい選択肢が2つ（2 舌咽神経と3 迷走神経）あったため、どちらを選んでも正解として採点された（厚生労働省の別紙：複数の選択肢を正解として採点、理由は複数の正解があるため）。味覚を伝える脳神経は顔面神経・舌咽神経・迷走神経の3つで、選択肢に顔面神経がないため、舌咽神経と迷走神経の2つが当てはまった。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "味覚を伝える3つの脳神経",
+     "note": "顔面神経は、鼓索神経で舌の前2/3の味覚を、大錐体神経で軟口蓋の味覚を伝える。舌咽神経は舌の後ろ1/3の味覚を、迷走神経は喉頭蓋のあたりの味覚を伝える。三叉神経は食べ物の触感や香辛料のピリピリ感を伝えるが、味覚そのものの神経ではない。",
+     "reference": "Wikipedia「Taste」https://en.wikipedia.org/wiki/Taste ／ TeachMeAnatomy「The Cranial Nerves - Summary」https://teachmeanatomy.info/head/cranial-nerves/summary/"
+    },
+    {
+     "topic": "舌の一般感覚と運動の神経",
+     "note": "舌の前2/3の一般感覚（触・痛・温）は三叉神経、後ろ1/3の一般感覚は舌咽神経が伝える。舌を動かす筋は、口蓋舌筋を除いて舌下神経が支配する。味覚・一般感覚・運動で神経が分かれていることが、国試でよく問われる。",
+     "reference": "TeachMeAnatomy「The Cranial Nerves - Summary」https://teachmeanatomy.info/head/cranial-nerves/summary/"
+    },
+    {
+     "topic": "副神経と迷走神経の運動",
+     "note": "副神経は僧帽筋と胸鎖乳突筋を支配する運動神経で、感覚の線維はない。迷走神経は咽頭・喉頭の筋の多くを動かし、胸部・腹部の内臓に副交感神経として分布する。",
+     "reference": "TeachMeAnatomy「The Cranial Nerves - Summary」https://teachmeanatomy.info/head/cranial-nerves/summary/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/kyoutu_PM53.pdf",
+     "title": "第60回PT・OT国家試験 採点除外等の取扱いをした問題について（午後第53問・別紙、厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-expmanation-pm/",
+     "title": "第60回 理学・作業療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM053/",
+     "title": "60PM053｜第60回 作業療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B053",
+     "title": "第60回OT国試 午後第53問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Taste",
+     "title": "Taste（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/summary/",
+     "title": "The Cranial Nerves - Summary（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（2 / 3）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」",
+   "trap": "三叉神経は舌の前2/3の触覚・痛覚・温度覚を伝えるが、味覚は伝えない（舌の前2/3の味覚は顔面神経の枝の鼓索神経）。副神経と舌下神経は運動神経で、味覚には関わらない。",
+   "memory_tip": "舌を前から後ろへ順に並べる。前2/3は「味＝顔面神経、一般感覚＝三叉神経」、後1/3は「味も一般感覚も舌咽神経」、さらに奥の喉頭蓋のあたりは迷走神経。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／消化器（胃）",
+    "解剖学／椎体レベルの目安"
+   ],
+   "stem": "胃で正しいのはどれか。",
+   "choices": [
+    "幽門には弁がある。",
+    "胃底は噴門より下部にある。",
+    "噴門は第1腰椎レベルにある。",
+    "幽門は第11胸椎レベルにある。",
+    "胃切痕は大彎の遠位1 / 3にある。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。幽門では筋の層（輪走筋）が厚くなって幽門括約筋をつくり、粘膜とともに内側へ張り出して、弁のように胃の内容物の出口を調節する。3と4は、噴門＝第11胸椎、幽門＝第1腰椎の高さを入れ替えたもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "幽門には幽門括約筋があり、粘膜とともに輪状に張り出して幽門弁となる。収縮と弛緩で、十二指腸へ送り出す量を調節する。資料によっては「弁」という語を使わず「括約筋が弁のように働く」と書くものもあり、表現に幅があるが、公式の正答は1。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃底は、噴門より上（左上）にドーム状にふくらむ部分で、横隔膜に接し、ガスがたまりやすい。「底」という名前だが、噴門より下ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第1腰椎の高さにあるのは幽門（幽門平面）。噴門はおよそ第11胸椎の高さにある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "第11胸椎の高さにあるのは噴門。幽門はおよそ第1腰椎の高さにある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胃切痕（角切痕）は大彎ではなく小彎にあるくぼみで、小彎の幽門寄りにあり、胃体と幽門部の境の目安になる。"
+     }
+    ],
+    "key_points": [
+     "噴門＝およそ第11胸椎、幽門＝およそ第1腰椎（幽門平面）。",
+     "胃底は噴門より上にある。名前にだまされない。",
+     "角切痕（胃切痕）は小彎側の、幽門寄りにある。",
+     "幽門には幽門括約筋があり、弁のように出口を調節する（幽門弁）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃の区分",
+     "note": "胃は、食道とつながる噴門部、噴門の左上にふくらむ胃底、まん中の胃体、十二指腸へ続く幽門部に分けられる。右側の短いカーブが小彎、左側の長いカーブが大彎で、小彎の一番下のくぼみ（角切痕）が胃体と幽門部の境の目安。",
+     "reference": "TeachMeAnatomy「The Stomach」https://teachmeanatomy.info/abdomen/gi-tract/stomach/ ／ Wikipedia「胃」https://ja.wikipedia.org/wiki/胃"
+    },
+    {
+     "topic": "幽門平面（第1腰椎の高さ）",
+     "note": "幽門平面は、体の表面から内臓の位置をつかむための横の目安線で、第1腰椎の高さを通り、胃の幽門を通る。ただし胃は間膜でつり下げられていて動きやすいので、位置はおよその目安。",
+     "reference": "Wikipedia「Transpyloric plane」https://en.wikipedia.org/wiki/Transpyloric_plane ／ TeachMeAnatomy「The Stomach」https://teachmeanatomy.info/abdomen/gi-tract/stomach/"
+    },
+    {
+     "topic": "幽門括約筋の働き",
+     "note": "幽門管の終わりにある平滑筋の強い輪で、胃の内容物を十二指腸へ送り出す量を調節する。資料によって「幽門弁」と呼んだり、「括約筋が弁のように働く」と書いたりする。",
+     "reference": "Wikipedia「Pylorus」https://en.wikipedia.org/wiki/Pylorus ／ Wikipedia「幽門」https://ja.wikipedia.org/wiki/幽門"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot51-55national-expmanation-pm/",
+     "title": "第60回 理学・作業療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM054/",
+     "title": "60PM054｜第60回 作業療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B054",
+     "title": "第60回OT国試 午後第54問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/gi-tract/stomach/",
+     "title": "The Stomach（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transpyloric_plane",
+     "title": "Transpyloric plane（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Angular_incisure",
+     "title": "Angular incisure（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pylorus",
+     "title": "Pylorus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/胃",
+     "title": "胃（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3と4は、高さを入れ替えただけ。「上の入口（噴門）は高い位置＝胸椎、下の出口（幽門）は低い位置＝腰椎」と考えれば迷わない。5は「小彎」を「大彎」にすり替えている。なお胃は姿勢・呼吸・中身の量で動くので、椎体の高さはおよその目安。",
+   "memory_tip": "入口は上（噴門・第11胸椎）、出口は下（幽門・第1腰椎）。胃底は「底」でも一番上。くぼみ（角切痕）は内側のカーブ（小彎）。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／平衡聴覚器（耳）",
+    "生理学／聴覚・平衡覚"
+   ],
+   "stem": "平衡聴覚器で正しいのはどれか。",
+   "choices": [
+    "蝸牛は内耳にある。",
+    "内リンパと外リンパは交通している。",
+    "耳管により内耳と咽頭は交通している。",
+    "骨半規管は2つの半規管で構成される。",
+    "鼓膜に付着している耳小骨はキヌタ骨である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。内耳は、聴覚の蝸牛と、平衡覚の前庭・3つの半規管からなる。耳管がつなぐのは中耳と咽頭、鼓膜に付くのはツチ骨、という基本を押さえれば2〜5を外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "蝸牛は前庭・半規管とともに、側頭骨の中の骨迷路（内耳）をつくり、中に聴覚の受容器がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内リンパは膜迷路の中を、外リンパは膜迷路と骨迷路のすき間を満たしていて、膜迷路で隔てられ交通しない。成分も違い、内リンパはカリウムが多く、外リンパはナトリウムが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "耳管がつなぐのは中耳（鼓室）と咽頭（上咽頭）で、中耳の圧を外とそろえる働きがある。内耳ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨半規管は前・後・外側の3つで、互いにほぼ直角に並ぶ。2つではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "鼓膜に付くのはツチ骨（ツチ骨の柄の部分）。振動はツチ骨→キヌタ骨→アブミ骨の順に伝わり、アブミ骨が内耳の前庭窓（卵円窓）に付く。"
+     }
+    ],
+    "key_points": [
+     "外耳＝耳介・外耳道、中耳＝鼓室・耳小骨・耳管（鼓膜が外耳との境）、内耳＝蝸牛・前庭・半規管。",
+     "耳管は中耳と咽頭をつなぐ。",
+     "半規管は前・後・外側の3つ。",
+     "耳小骨は鼓膜の側からツチ骨→キヌタ骨→アブミ骨。内リンパと外リンパは交通しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨迷路と膜迷路",
+     "note": "内耳は、側頭骨の中の骨のトンネル（骨迷路：蝸牛・前庭・3つの半規管）と、その中に入っている膜の管（膜迷路：蝸牛管・半規管・卵形嚢・球形嚢）の二重構造。骨迷路と膜迷路のすき間は外リンパ、膜迷路の中は内リンパで満たされている。",
+     "reference": "TeachMeAnatomy「The Inner Ear」https://teachmeanatomy.info/head/organs/ear/inner-ear/"
+    },
+    {
+     "topic": "内リンパと外リンパの違い",
+     "note": "内リンパはカリウムが多くナトリウムが少ない、細胞の中に近い成分で、蝸牛の血管条から分泌される。外リンパはナトリウムが多く、血漿や脳脊髄液に近い成分で、蝸牛小管を通じて脳脊髄液とつながっている。この成分の違いが、有毛細胞が音や動きを電気信号に変える仕組みに使われる。",
+     "reference": "Wikipedia「Endolymph」https://en.wikipedia.org/wiki/Endolymph ／ Wikipedia「Perilymph」https://en.wikipedia.org/wiki/Perilymph"
+    },
+    {
+     "topic": "中耳：耳小骨と耳管",
+     "note": "耳小骨は鼓膜と前庭窓（卵円窓）を鎖のようにつなぎ、鼓膜の振動を内耳へ伝える。ツチ骨がいちばん大きく、アブミ骨は人体でいちばん小さい骨。耳管は中耳と上咽頭をつなぎ、中耳の圧を外の圧とそろえる。",
+     "reference": "TeachMeAnatomy「The Middle Ear」https://teachmeanatomy.info/head/organs/ear/middle-ear/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot51-55national-expmanation-pm/",
+     "title": "第60回 理学・作業療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM055/",
+     "title": "60PM055｜第60回 作業療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B055",
+     "title": "第60回OT国試 午後第55問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/inner-ear/",
+     "title": "The Inner Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/middle-ear/",
+     "title": "The Middle Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Endolymph",
+     "title": "Endolymph（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Perilymph",
+     "title": "Perilymph（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3は「中耳」を「内耳」に、5は「ツチ骨」を真ん中の「キヌタ骨」に、すり替えただけのひっかけ。4の「2つ」も、3方向の回転を感じるために3つ必要、と考えれば外せる。",
+   "memory_tip": "耳は外から内へ、外耳→中耳→内耳と、音の通り道の順に並べる。耳小骨も、鼓膜に近い順にツチ→キヌタ→アブミ。半規管は「前後・左右・上下の3方向に1本ずつ」で3つ。"
+  }
+ ]
+}

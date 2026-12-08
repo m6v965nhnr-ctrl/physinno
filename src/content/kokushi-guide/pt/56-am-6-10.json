@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "評価学／運動耐容能（6分間歩行テスト）",
+    "内部障害／肺がん術後"
+   ],
+   "stem": "75歳の男性。肺がん根治術後。退院時の全身持久性の評価として適切なのはどれか。",
+   "choices": [
+    "片脚立位時間",
+    "6分間歩行テスト",
+    "10m最大歩行速度",
+    "five times sit to stand test",
+    "Timed Up and Go Test（TUG）"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "全身持久性（運動耐容能）は、ある程度長い時間、続けて体を動かせる力のこと。6分間歩行テストは、6分間にできるだけ長く歩いた距離で、この力をみる検査なので、正答は2。ほかの4つは、バランス・歩行速度・下肢筋力・移動能力を短い時間でみる検査である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "片脚で立っていられる時間を測る、静的バランスの検査。持久性はみていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "6分間という続けた運動で歩けた距離を測るので、呼吸と循環の余力（運動耐容能）を反映する。呼吸器の病気や心臓の病気など、幅広い対象で使われ、肺の手術後の評価にも合う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "10mをできるだけ速く歩くときの速さ（歩行速度）を測る検査。数秒〜十数秒の短い課題で、持久性の指標ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椅子からの立ち座りを5回くり返す時間を測る検査で、主に下肢の筋力（立ち上がる力）をみる。持久性の検査ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椅子から立ち上がり、3m先で向きを変えて戻り、座るまでの時間を測る検査。移動能力・動的バランス・転倒の危険をみるもので、持久性の指標ではない。"
+     }
+    ],
+    "key_points": [
+     "全身持久性＝運動耐容能。臨床で手軽に測る代表が6分間歩行テスト。",
+     "6分間歩行は、決められた時間にどれだけ歩けたか（距離）をみる。息切れや酸素の値もあわせて記録することが多い。",
+     "片脚立位＝静的バランス、10m歩行＝歩行速度、5回立ち座り＝下肢筋力、TUG＝移動能力と転倒の危険、と対応させて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "6分間歩行テスト",
+     "note": "最大の力を出し切る検査ではなく、自分のペースでできるだけ長く歩く「最大下」の運動の検査。呼吸器の病気、心不全、脳卒中、パーキンソン病、高齢者など、幅広い対象で使われる。歩いた距離のほか、途中で休んだか、息切れの程度や酸素飽和度の変化もあわせて記録すると、退院後にどのくらい動けそうかの目安になる。",
+     "reference": "Shirley Ryan AbilityLab Rehabilitation Measures Database「6 Minute Walk Test」https://www.sralab.org/rehabilitation-measures/6-minute-walk-test"
+    },
+    {
+     "topic": "Timed Up and Go Test（TUG）",
+     "note": "肘かけ椅子に座った姿勢から、合図で立ち上がり、3m先まで歩いて向きを変え、戻って座るまでの時間を測る。移動能力・バランス・歩行能力・転倒の危険をまとめてみる検査で、主に高齢者に使う。立つ・歩く・回る・座るがまとめて入るのが特徴。",
+     "reference": "Shirley Ryan AbilityLab Rehabilitation Measures Database「Timed Up and Go」https://www.sralab.org/rehabilitation-measures/timed-and-go"
+    },
+    {
+     "topic": "5回立ち座りテストと10m歩行テスト",
+     "note": "5回立ち座りテストは、座る⇔立つの移り変わりを5回くり返す時間で、下肢の筋力（機能的な脚の強さ）や、立ち上がり方の工夫をみる。10m歩行テストは、短い距離を歩く速さ（m/秒）を測り、ふだんの速さと最大の速さの両方を測ることがある。加速と減速の区間は、計測に含めないのが一般的。",
+     "reference": "Shirley Ryan AbilityLab「Five Times Sit to Stand Test」https://www.sralab.org/rehabilitation-measures/five-times-sit-stand-test、同「10 Meter Walk Test」https://www.sralab.org/rehabilitation-measures/10-meter-walk-test"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A006",
+     "title": "第56回PT国試 午前第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A006.html",
+     "title": "第56回理学療法士国家試験 午前 問6（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/6-minute-walk-test",
+     "title": "6 Minute Walk Test（Shirley Ryan AbilityLab Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/timed-and-go",
+     "title": "Timed Up and Go（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/five-times-sit-stand-test",
+     "title": "Five Times Sit to Stand Test（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/10-meter-walk-test",
+     "title": "10 Meter Walk Test（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "10m最大歩行速度やTUGも「歩く」検査だが、どちらも短い時間の課題。「歩く検査だから持久性」と短絡しない。",
+   "memory_tip": "「何分も続けて動けるか」を見る検査はどれか、と考える。選択肢の中で時間の長い課題は6分間歩行だけ。"
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "整形外科学／大腿骨近位部骨折",
+    "画像評価／単純エックス線"
+   ],
+   "stem": "78歳の女性。自宅玄関で転倒してから起立歩行不能となり救急搬送された。来院時の単純エックス線画像（別冊No.2）を別に示す。最も考えられるのはどれか。",
+   "choices": [
+    "股関節脱臼",
+    "大腿骨頸部骨折",
+    "大腿骨骨頭骨折",
+    "大腿骨転子下骨折",
+    "大腿骨転子部骨折"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "左股関節の正面像で、大腿骨頭は寛骨臼の中に収まり、頸部の輪郭も保たれている。骨折線は大転子のあたりから小転子のほうへ斜めに走り、転子部（大転子と小転子の間）にあるので、正答は5の大腿骨転子部骨折。高齢女性が転倒して立てなくなった経過とも合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨頭は寛骨臼の中にあり、外れていない。脱臼なら骨頭が臼から外れた位置に見える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頸部骨折は、骨頭と転子部の間の細い部分（関節包の中）で折れる骨折。この画像の骨折線は、頸部より膝側の転子部にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨頭そのものが割れる骨折で、骨頭の輪郭に骨折線が見える。この画像の骨頭の輪郭は保たれている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "転子下骨折は、小転子より遠位（骨幹部の上のほう）で折れる骨折。この画像の主な骨折線は小転子より近位の転子部にある。小転子のまわりにも骨片が見えるため、転子下と迷いやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "大転子と小転子の間を斜めに横切る骨折線がある。関節包の外の骨折で、高齢者の転倒で起こる代表的な骨折の1つ。"
+     }
+    ],
+    "key_points": [
+     "大腿骨近位部の骨折は、上から骨頭→頸部（ここまで関節包の中）→転子部→転子下（関節包の外）の順に名前が変わる。",
+     "転子部骨折は大転子と小転子の間、転子下骨折は小転子より下、と小転子を目印に分ける。",
+     "頸部骨折は骨頭への血流が絶たれやすく、くっつきにくい・骨頭壊死が起こりやすい。転子部骨折は関節包の外で、骨はくっつきやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿骨近位部骨折の分け方（関節包の内と外）",
+     "note": "関節包の中の骨折（骨頭骨折・頸部骨折）と、関節包の外の骨折（転子部骨折・転子下骨折など）に分ける。転子部骨折は大転子と小転子の間の骨折を指す。頸部の骨折と転子部の骨折が、どちらも多いタイプである。",
+     "reference": "Hip fracture（Wikipedia英語版）https://en.wikipedia.org/wiki/Hip_fracture、MSD Manual Professional「Hip Fractures」https://www.msdmanuals.com/professional/injuries-poisoning/fractures/hip-fractures"
+    },
+    {
+     "topic": "頸部骨折と骨頭壊死",
+     "note": "頸部骨折では骨頭への血流が途切れやすく、骨癒合しにくい（偽関節）ことや、あとで骨頭がつぶれる骨頭壊死に注意が要る。ずれの大きい頸部骨折ほど起こりやすい。治療法の選び方（骨をつなぐか、人工骨頭にするか）にもこの違いが関わる。",
+     "reference": "MSD Manual Professional「Hip Fractures」https://www.msdmanuals.com/professional/injuries-poisoning/fractures/hip-fractures、日本整形外科学会「大腿骨頚部骨折」https://www.joa.or.jp/public/sick/condition/femoral_neck_fracture.html"
+    },
+    {
+     "topic": "資料による呼び方の違い（頸部内側骨折・頸部外側骨折）",
+     "note": "日本整形外科学会の一般向け解説では、関節包の内側で折れる「頸部内側骨折」と、その少し膝側の関節包の外で折れる「頸部外側骨折」に分けて説明している。外側の骨折は骨がくっつきやすい一方、内出血が多く全身状態に影響しやすいとされる。国試では「頸部骨折」「転子部骨折」の名前で出ることが多いので、関節包の内か外かで対応させて読む。",
+     "reference": "日本整形外科学会「大腿骨頚部骨折」https://www.joa.or.jp/public/sick/condition/femoral_neck_fracture.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A007",
+     "title": "第56回PT国試 午前第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A007.html",
+     "title": "第56回理学療法士国家試験 午前 問7（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/hip-fractures",
+     "title": "Hip Fractures（MSD Manual Professional Edition）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hip_fracture",
+     "title": "Hip fracture（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/femoral_neck_fracture.html",
+     "title": "大腿骨頚部骨折（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "高齢者の転倒＝「大腿骨頸部骨折」と決めつけない。画像で骨折線が頸部か、転子部か、小転子より下かを見て答える。",
+   "memory_tip": "小転子を目印にする。小転子より上で大転子との間なら転子部、小転子より下なら転子下、骨頭のすぐ下の細い所なら頸部。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "小児／二分脊椎",
+    "評価学／Sharrardの分類"
+   ],
+   "stem": "6歳の男児。潜在性二分脊椎。足部の変形を図に示す。MMTを行ったところ、大腿四頭筋の筋力は5、内側ハムストリングスは3、前脛骨筋は3、後脛骨筋は2であった。Sharrardの分類による障害レベルはどれか。",
+   "choices": [
+    "Ⅰ群",
+    "Ⅱ群",
+    "Ⅲ群",
+    "Ⅳ群",
+    "Ⅴ群"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "大腿四頭筋がMMT5で膝の伸展はしっかり働き、内側ハムストリングスと前脛骨筋も3で働いている。一方、次の段階（L5）の筋である後脛骨筋は2と弱い。大腿四頭筋〜前脛骨筋の段階まで働くのはⅢ群（L3〜L4）なので、正答は3。群は足の形ではなく、どの筋まで働くか（MMT）で決める。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅰ群は最も重い群で、下肢の筋の随意的な動きがほとんどない（胸髄レベルとする資料が多い）。本例は大腿四頭筋が5で働いている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅱ群（L1〜L2）は、股関節の屈筋・内転筋は働くが、大腿四頭筋は働かないか弱い段階。本例は大腿四頭筋が5なので、これより下の段階まで働いている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Ⅲ群（L3〜L4）は、大腿四頭筋による膝伸展ができ、内側ハムストリングスや前脛骨筋も働く段階。後脛骨筋などL5の筋が弱いという本例の筋力の分布に合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅳ群（L5）は、中殿筋や後脛骨筋・長趾伸筋なども働く段階。本例は後脛骨筋が2で、そこまで届いていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅴ群（S1〜S2）は、下腿三頭筋（足関節の底屈）や大殿筋まで働き、装具がほとんど要らない段階。本例はL5の筋の段階ですでに弱い。"
+     }
+    ],
+    "key_points": [
+     "Sharrardの分類は、二分脊椎の麻痺をどの髄節の筋まで働くかで6群に分ける（Ⅰ群が最も重く、Ⅵ群が最も軽い）。",
+     "分かれ目の筋を覚える：大腿四頭筋が働けばⅢ群以上、中殿筋・後脛骨筋まで働けばⅣ群、下腿三頭筋まで働けばⅤ群。",
+     "大腿四頭筋が働くかどうかで、歩行の見通し（股関節をまたぐ装具が要るか）が大きく変わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二分脊椎の機能レベルと歩行",
+     "note": "海外の整形外科の総説では、胸髄・高位腰髄（大腿四頭筋が働かない）、低位腰髄（大腿四頭筋と内側ハムストリングスが働き、中殿筋・大殿筋は働かない）、仙髄の3つに分けている。低位腰髄は杖と短下肢装具で歩くことが多く、約8割が成人後も屋外を歩ける。L4とL3では歩行能力に大きな差がある、とされる。",
+     "reference": "Swaroop VT, Dias L. Orthopedic management of spina bifida. Part I: hip, knee, and rotational deformities. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/"
+    },
+    {
+     "topic": "二分脊椎の足部変形と髄節レベル",
+     "note": "踵足（足関節が背屈位に固まる）はL4・L5レベルで最も多く、背屈筋が働くのに底屈筋が弱いことが原因とされる。尖足は胸髄・高位腰髄に多く、凹足内反は仙髄レベルに多い。内反足は胸髄・腰髄レベルの約9割にみられる。筋のアンバランスで変形の型が変わるので、どの筋が働いているかと合わせて考える。",
+     "reference": "Swaroop VT, Dias L. Orthopaedic management of spina bifida—part II: foot and ankle deformities. J Child Orthop 2011 https://pmc.ncbi.nlm.nih.gov/articles/PMC3221758/"
+    },
+    {
+     "topic": "Sharrardの分類の髄節の書き方は資料で違う",
+     "note": "国試の解説では、Ⅰ群＝胸髄、Ⅱ群＝L1〜L2、Ⅲ群＝L3〜L4、Ⅳ群＝L5、Ⅴ群＝S1〜S2、Ⅵ群＝S3以下とするものが多いが、群の境目を1髄節ずらして書く資料もある。各群で働く筋の名前（大腿四頭筋・中殿筋・下腿三頭筋など）とセットで覚えると、表の違いに惑わされにくい。",
+     "reference": "国試解説サイト3つ（明日へブログ https://asitahe.com/56rigaku6-10national-examanation-am/、PTカコモン https://st-toolbox.com/pt-kakomon/q/56-A008、理由で解く 理学療法士 https://ahq-study.com/riyutoku/study/rigaku/P56A008.html）を比較。公的資料での確認はできていない。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A008",
+     "title": "第56回PT国試 午前第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A008.html",
+     "title": "第56回理学療法士国家試験 午前 問8（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/",
+     "title": "Orthopedic management of spina bifida. Part I（Swaroop VT, Dias L. J Child Orthop 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3221758/",
+     "title": "Orthopaedic management of spina bifida—part II: foot and ankle deformities（Swaroop VT, Dias L. J Child Orthop 2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "hold",
+   "trap": "MMT3を「弱いから働いていない」と読まない。3は重力に抗して動かせる段階で、その筋は働いていると考える。また、図の足の形だけで群を決めない（足部変形は同じ群の中でも人によって違う）。",
+   "memory_tip": "上から順に「股関節を曲げる筋→膝を伸ばす筋（大腿四頭筋）→股関節を外に開く筋・足を内に返す筋→ふくらはぎ（下腿三頭筋）」と、働く筋が1段ずつ下に増えていく、と考える。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "薬理／L-dopaの長期服用による症状の変動"
+   ],
+   "stem": "75歳の女性。16年前に左上肢の安静時振戦が出現し、その後左下肢にも認められ動作緩慢となった。近医脳神経内科を受診しParkinson病と診断されL-dopaの内服治療が開始された。開始当初はL-dopaの効果を認めたが、パーキンソニズムの増悪に伴い徐々にL-dopaを増量された。最近L-dopa服用後30分程度で突然動けなくなり、1日の中で突然の無動を何度も繰り返すという。この現象はどれか。",
+   "choices": [
+    "wearing-off現象",
+    "Westphal現象",
+    "pusher現象",
+    "on-off現象",
+    "frozen現象"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "L-dopaを長く飲み続けたParkinson病で、薬を飲んだ時刻と関係なく、スイッチが切れるように突然動けなくなる（オフ）・動けるようになる（オン）を1日に何度もくり返すのがon-off現象。本例の「突然の無動を1日に何度もくり返す」はこれに当たるので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "wearing-off現象は、L-dopaの効く時間が短くなり、次の服薬の前に効果が切れて症状が悪くなる現象。薬が切れる時間帯に合わせて悪くなるので予測しやすい。服用後まもなく突然動けなくなる本例とは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Westphal現象は、筋を他動的に縮めたときに、その筋が収縮してその姿勢が保たれる現象（短縮反応）。例として足関節を他動的に背屈すると前脛骨筋が収縮する。Parkinson病の筋強剛に関連してみられるが、1日の中の症状の変動を表す言葉ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "pusher現象は、脳卒中後に、麻痺のない側の手足で床や座面を押して麻痺側へ傾き、まっすぐに直そうとすると抵抗する現象。Parkinson病の薬の効き方の変動ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "L-dopaの長期服用で現れる運動症状の変動の1つ。服薬の時刻とはっきり結びつかず、予測できない形で、突然のオフ（無動）とオン（動ける）を1日に何度もくり返す。本例の経過に合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「すくみ（freezing）」のことを指すと考えられる。歩き始めや方向転換、狭い所などで足が床に張りついたように出なくなる現象で、服薬の効き方が突然切り替わるon-offとは別のもの。"
+     }
+    ],
+    "key_points": [
+     "wearing-off：薬の効く時間が短くなり、次の服薬前に切れる（服薬時刻と関係があり予測できる）。",
+     "on-off：服薬時刻と関係なく、突然オンとオフが切り替わる（予測できない）。",
+     "どちらもL-dopaを長く飲み続けたあとに出てくる運動症状の変動。ジスキネジア（薬が効いている時の不随意運動）も同じ仲間。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "wearing-off現象の仕組み",
+     "note": "L-dopaは血液中から早く消える薬である。病気が進んでドパミン神経が減ると、脳の中にドパミンをためておけなくなり、服薬から2〜3時間ほどで効果が切れて動けなくなることがある。これがwearing-off。L-dopaの服薬期間が長くなるほど、薬の効き方の変動が大きな問題になる（何時間で切れるかの書き方は資料によって少し違う）。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "on-off現象とすくみ",
+     "note": "L-dopaを数年続けると、服薬間隔の終わりに効果が切れるwearing-offが出てきて、さらに、効いている状態と効いていない状態の間を予測できない形で行き来するon-offが出ることがある。すくみ（freezing）は、歩行中などに前触れなく足や動作が止まってしまう現象で、加速歩行に続いて起こることもある。",
+     "reference": "MSD Manual Professional「Parkinson Disease」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease"
+    },
+    {
+     "topic": "pusher現象（押す現象）",
+     "note": "脳卒中後に、麻痺のない側から体を押しやって麻痺側へ倒れる現象。研究では、患者は体が麻痺のない側へ約18度傾いた状態を「まっすぐ」と感じており、目で見た垂直の感じ方は保たれていた。体の傾きの感じ方（重力の向きの感じ方）の障害と考えられている。",
+     "reference": "Karnath HO, Ferber S, Dichgans J. The origin of contraversive pushing. Neurology 2000（PubMedの抄録を確認）https://doi.org/10.1212/wnl.55.9.1298"
+    },
+    {
+     "topic": "Westphal現象（短縮反応）とParkinson病",
+     "note": "Parkinson病の患者17人で筋の反応を調べた研究で、足関節を背屈させると、縮められた前脛骨筋に収縮が起こる「短縮反応」がよくみられた。筋強剛の強さと最もよく関係したのは、伸ばされたときの長い潜時の反射の大きさだった。",
+     "reference": "Berardelli A, Sabra AF, Hallett M. Physiological mechanisms of rigidity in Parkinson's disease. J Neurol Neurosurg Psychiatry 1983（PubMedの抄録を確認）https://doi.org/10.1136/jnnp.46.1.45"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A009",
+     "title": "第56回PT国試 午前第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A009.html",
+     "title": "第56回理学療法士国家試験 午前 問9（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+     "title": "Parkinson Disease（MSD Manual Professional Edition）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1212/wnl.55.9.1298",
+     "title": "The origin of contraversive pushing（Karnath HO ほか, Neurology 2000）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1136/jnnp.46.1.45",
+     "title": "Physiological mechanisms of rigidity in Parkinson's disease（Berardelli A ほか, J Neurol Neurosurg Psychiatry 1983）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文に「服用後30分程度で」とあるので時間と関係があると読み、wearing-offを選びやすい。wearing-offは「次の服薬の前に切れる」。服用してまだ効いているはずの時間に、突然スイッチが切れるようにくり返す点がon-offの特徴。",
+   "memory_tip": "wearing-offは「すり減る（効き目が早く切れる）」、on-offは「スイッチのオン・オフ（突然切り替わる）」と、言葉の意味で区別する。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "運動療法／バランス練習の段階づけ",
+    "内部障害・老年／廃用症候群"
+   ],
+   "stem": "52歳の女性。廃用による身体機能の全般的な低下によりバランス能力低下があり、バランス能力の改善を目的とした運動療法を行っている。開始当初、立位保持も困難であったが、現在は立位で物的な介助がなくても左右前後の重心移動が可能となってきている。歩行は平行棒内で両手を支持して軽介助である。次に行うバランス練習として最も適切なのはどれか。",
+   "choices": [
+    "杖歩行練習",
+    "上肢支持なしのタンデム歩行練習",
+    "上肢支持なしの立位で外乱を加える練習",
+    "片側上肢を支持した立位で下肢のステップ練習",
+    "両上肢でボールを保持しながら立位重心移動練習"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "本例は、支えなしの立位で前後左右の重心移動はできるが、歩行は平行棒内で両手支持・軽介助の段階。次は、片手の支えで安全を確保しながら、足を踏み出して支持基底面を作り直すステップ練習が一段上の課題として合うので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "平行棒内で両手支持でも介助が要る段階では、杖歩行は難しすぎ、転倒の危険が高い。平行棒内歩行が安定してから進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足を一直線に置くタンデム歩行は支持基底面がとても狭く、上肢支持なしでは難易度が高い。今の段階ではまだ早い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外から押すなどの外乱への反応を練習するのは、支えなしの立位や、足を踏み出して立て直す動きが安定してから。今の段階では転倒の危険が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "片手で支えて安全を保ちながら、足を踏み出して新しい支持基底面に体重を移す練習ができる。両手支持の歩行から一段進めた、歩行の一歩ごとの体重移動につながる課題である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足を動かさずに重心を動かす課題のままで、すでにできている練習の延長にとどまる。両手がふさがるので、崩れたときに手で支えにくいという面もある。次に進めたいのは足を踏み出す課題である。"
+     }
+    ],
+    "key_points": [
+     "バランス練習は「いまできる課題より一段だけ難しく、安全にできる課題」を選ぶ。",
+     "難しくする方向：支えを減らす（両手→片手→なし）、支持基底面を狭める（開脚→足をそろえる→タンデム→片脚）、止まった課題→足を動かす課題→外乱への反応。",
+     "問題文から「いまできること」と「まだ介助が要ること」を読み取り、難しすぎる選択肢とすでにできる選択肢を外す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "バランス練習の難易度の段階づけ",
+     "note": "健康な成人20人の研究で、両脚立位→足を前後にずらした立位→タンデム立位→片脚立位と支持基底面を狭めるほど、また柔らかい床や閉眼で感覚情報を減らすほど、体の揺れが大きくなった。この結果から、バランス練習の課題を難易度の段階に並べて、少しずつ進める方法が提案されている。",
+     "reference": "Muehlbauer T, et al. An exercise sequence for progression in balance training. J Strength Cond Res 2012（PubMedの抄録を確認）https://doi.org/10.1519/JSC.0b013e318225f3c4"
+    },
+    {
+     "topic": "Berg Balance Scale（BBS）",
+     "note": "14項目の課題（足をそろえて立つ、片足を前に出して立つ、片脚立位、台に交互に足をのせる など）を各0〜4点で採点し、合計56点満点で静的・動的バランスと転倒の危険をみる。高齢者では45点未満で転倒の危険が高いとする報告がある。項目の並びは、バランス練習の課題を選ぶ参考にもなる。",
+     "reference": "Shirley Ryan AbilityLab Rehabilitation Measures Database「Berg Balance Scale」https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku6-10national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A010",
+     "title": "第56回PT国試 午前第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A010.html",
+     "title": "第56回理学療法士国家試験 午前 問10（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1519/JSC.0b013e318225f3c4",
+     "title": "An exercise sequence for progression in balance training（Muehlbauer T ほか, J Strength Cond Res 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/berg-balance-scale",
+     "title": "Berg Balance Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「バランス改善が目的」と聞くと外乱練習やタンデム歩行を選びたくなるが、歩行がまだ両手支持で介助の段階であることを見落とさない。逆に、ボールを持つ重心移動は新しく見えて、実は足を動かさない今の課題の延長である。",
+   "memory_tip": "支え・足の幅・動き、の3つのうち1つだけを一段上げる、と考える。本例は「両手→片手」に減らしつつ「足を動かす」課題に進めた選択肢4が当てはまる。"
+  }
+ ]
+}

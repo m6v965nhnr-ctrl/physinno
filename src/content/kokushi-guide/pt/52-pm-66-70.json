@@ -1,0 +1,503 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化と吸収",
+    "生理学／消化酵素"
+   ],
+   "stem": "消化酵素について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "αアミラーゼはマルトースをブドウ糖に分解する。",
+    "トリプシンはトリペプチドをアミノ酸に分解する。",
+    "ペプシンは蛋白質をポリペプチドに分解する。",
+    "マルターゼはデンプンをデキストリンに分解する。",
+    "リパーゼは脂肪を脂肪酸とグリセリンに分解する。"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。ペプシンは胃で蛋白質を大まかに切ってポリペプチドにし、リパーゼは脂肪を分解する。1・2・4は、分解する相手（基質）と、できる物がすり替えられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "αアミラーゼ（唾液・膵液）が分解するのはデンプンで、マルトースやデキストリンなどができる。マルトースをブドウ糖にするのはマルターゼ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "トリプシン（膵液）は、蛋白質やポリペプチドを、より短いペプチドに切る酵素。トリペプチドなどをアミノ酸にするのは、小腸の刷子縁などのペプチダーゼ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胃の主細胞が出すペプシノゲンが、胃酸でペプシンになる。蛋白質の消化は胃で始まり、ペプシンは蛋白質をポリペプチドに分解する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "マルターゼ（小腸）は、マルトースをブドウ糖に分解する。デンプンをデキストリンなどに分解するのはアミラーゼ。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "国試では、リパーゼは脂肪を脂肪酸とグリセリンに分解すると覚えてよい。ただし生理学の教科書では、膵リパーゼは中性脂肪を主に脂肪酸2つとモノグリセリドに分ける、と書かれる（資料により表現が違う）。"
+     }
+    ],
+    "key_points": [
+     "デンプン→（アミラーゼ）→マルトースなど→（マルターゼ）→ブドウ糖。",
+     "蛋白質→（ペプシン・トリプシン）→ポリペプチドや短いペプチド→（ペプチダーゼ）→アミノ酸。",
+     "脂肪の分解は、主に膵リパーゼが小腸で行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蛋白質分解酵素は、働く前の形で分泌される",
+     "note": "ペプシンはペプシノゲンとして胃の主細胞から出て、塩酸で活性化される。膵臓のトリプシンもトリプシノゲンとして出て、小腸のエンテロペプチダーゼで活性化される。自分の組織を消化しにくい仕組みと考えると覚えやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e（胃） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach ／（化学的消化） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    },
+    {
+     "topic": "脂肪の消化と吸収",
+     "note": "舌や胃からもリパーゼは出るが、脂肪の消化の大部分は、膵リパーゼによって小腸で行われる。吸収された脂肪酸とモノグリセリドは、小腸の上皮で再び中性脂肪になり、カイロミクロンとしてリンパ管に入る。",
+     "reference": "OpenStax Anatomy and Physiology 2e（化学的消化） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    },
+    {
+     "topic": "糖質の最後の分解は小腸の刷子縁",
+     "note": "マルターゼ、スクラーゼ、ラクターゼは小腸の刷子縁にあり、二糖などを単糖にする。ラクターゼが足りないと、乳糖不耐症の原因になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e（化学的消化） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-pm/",
+     "title": "第52回 理学療法士国家試験 解説【午後問題66～70】（明日へブログ。午後66～70はPT・OT共通の問題文）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B066",
+     "title": "第52回 理学療法士国家試験 午後 第66問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+     "title": "OpenStax Anatomy and Physiology 2e 23.7 Chemical Digestion and Absorption",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "title": "OpenStax Anatomy and Physiology 2e 23.4 The Stomach",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "酵素の名前は合っていても、「何を」「何にする」が1段ずれている選択肢が多い。アミラーゼとマルターゼ、トリプシンとペプチダーゼの受け持ちを入れ替えないこと。",
+   "memory_tip": "「大きく切る係」（アミラーゼ・ペプシン・トリプシン）と「最後に1つずつにする係」（マルターゼ・ペプチダーゼ）に分けて整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／排便の仕組み",
+    "生理学／自律神経と反射"
+   ],
+   "stem": "排便機構について正しいのはどれか。",
+   "choices": [
+    "外肛門括約筋は平滑筋である。",
+    "結腸壁が伸展されることで便意が生じる。",
+    "内肛門括約筋を収縮させることで排便する。",
+    "排便中枢は大脳皮質からの抑制を受けている。",
+    "食物で胃が伸展されると大腸の蠕動運動が抑制される。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。排便の反射の中枢は仙髄にあり、大脳の働きで抑えられるため、便意があっても我慢できる。便意のきっかけは、結腸ではなく直腸の壁が伸ばされること。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外肛門括約筋は横紋筋（骨格筋）で、自分の意思で締められる。平滑筋なのは内肛門括約筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "便意は、便が直腸に送られ、直腸の壁が伸ばされることで起こる。結腸の壁ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "排便するときは、内肛門括約筋は反射でゆるむ。収縮すると肛門は閉じる。あわせて外肛門括約筋も意識してゆるめる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "仙髄の排便中枢は、上位の脳（大脳皮質）から調節を受ける。時と場所を選ぶまで、排便を抑えておける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食べ物で胃が伸ばされると、胃結腸反射で大腸の運動は活発になる（抑制ではない）。"
+     }
+    ],
+    "key_points": [
+     "流れは、直腸の伸展→便意と排便反射（仙髄）→内肛門括約筋がゆるむ→外肛門括約筋を意識してゆるめる。",
+     "内肛門括約筋は平滑筋（不随意）、外肛門括約筋は骨格筋（随意）。",
+     "胃に食べ物が入ると、大腸が動きやすくなる（胃結腸反射）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排便反射と我慢の仕組み",
+     "note": "大蠕動で便が直腸に入ると、直腸の壁が伸ばされ、脊髄を中枢とする副交感神経の反射が起こる。直腸とS状結腸が縮み、内肛門括約筋はゆるむ。外肛門括約筋を締めたままにすると排便は延期され、長く延期すると水分がさらに吸収されて便が硬くなる。",
+     "reference": "OpenStax Anatomy and Physiology 2e（小腸と大腸） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    },
+    {
+     "topic": "大腸の動きの種類",
+     "note": "大腸には、ゆっくりしたハウストラの分節運動、蠕動運動、大蠕動がある。大蠕動は1日に3～4回ほど、食事中や食後に起こりやすく、胃結腸反射がこれを強める。",
+     "reference": "OpenStax Anatomy and Physiology 2e（小腸と大腸） https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-pm/",
+     "title": "第52回 理学療法士国家試験 解説【午後問題66～70】（明日へブログ。午後66～70はPT・OT共通の問題文）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B067",
+     "title": "第52回 作業療法士国家試験 午後 第67問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+     "title": "OpenStax Anatomy and Physiology 2e 23.5 The Small and Large Intestines",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2は「直腸」を「結腸」に変えただけ。部位の1文字違いを読み落とさないこと。",
+   "memory_tip": "「内は勝手に（平滑筋）、外は自分で（骨格筋）」と、括約筋を2つに分けて覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／内分泌",
+    "生理学／乳汁分泌"
+   ],
+   "stem": "分娩後の乳汁分泌に作用するホルモンはどれか。",
+   "choices": [
+    "ドパミン",
+    "エストロゲン",
+    "プロラクチン",
+    "プロゲステロン",
+    "ゴナドトロピン"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3のプロラクチン。下垂体前葉から出て、乳腺に乳汁を作らせる。乳汁を押し出すのは、下垂体後葉のオキシトシン。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ドパミンは視床下部から出て、プロラクチンの分泌を抑える側に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "エストロゲンは、妊娠中に乳管の発達にかかわる。胎盤から出る分などは妊娠中の乳汁の産生を抑えており、分娩後の乳汁分泌を起こすホルモンではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "プロラクチンは、分娩後に乳腺へ働いて乳汁を作らせる。赤ちゃんが乳首を吸うたびに分泌が高まる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プロゲステロンは妊娠の維持や、乳腺の腺房の発育にかかわる。妊娠中は乳汁の産生を抑える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ゴナドトロピン（FSH・LH）は性腺刺激ホルモンで、卵胞の発育や排卵などを調節する。乳汁分泌の直接の担当ではない。"
+     }
+    ],
+    "key_points": [
+     "乳汁を作る＝プロラクチン（下垂体前葉）。出す＝オキシトシン（下垂体後葉）。",
+     "ドパミンはプロラクチンを抑える。",
+     "分娩で胎盤が出ると、エストロゲン・プロゲステロンによる抑えが外れて、乳汁の産生が始まる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "射乳反射とオキシトシン",
+     "note": "赤ちゃんが乳首を吸うと、その刺激が神経を通じて伝わり、下垂体後葉からオキシトシンが出る。オキシトシンは腺房のまわりの筋上皮細胞を縮ませ、乳汁を乳管へ押し出す。",
+     "reference": "OpenStax Anatomy and Physiology 2e（授乳） https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation"
+    },
+    {
+     "topic": "プロラクチンの調節",
+     "note": "妊娠していない時期のプロラクチン分泌は、視床下部のドパミン（プロラクチン抑制ホルモン）によって抑えられている。多くの下垂体ホルモンと違い、「ふだんは抑えられている」点が問われやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e（下垂体と視床下部） https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    },
+    {
+     "topic": "性腺刺激ホルモン（FSH・LH）",
+     "note": "下垂体前葉から出る。FSHは卵胞の発育を、LHは排卵と、卵巣でのエストロゲン・プロゲステロンの産生を促す。精巣ではLHがテストステロンの産生を促す。",
+     "reference": "OpenStax Anatomy and Physiology 2e（下垂体と視床下部。本文中の生殖の解説を含む） https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-pm/",
+     "title": "第52回 理学療法士国家試験 解説【午後問題66～70】（明日へブログ。午後66～70はPT・OT共通の問題文）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B068",
+     "title": "第52回 作業療法士国家試験 午後 第68問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation",
+     "title": "OpenStax Anatomy and Physiology 2e 28.6 Lactation",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+     "title": "OpenStax Anatomy and Physiology 2e 17.3 The Pituitary Gland and Hypothalamus",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "エストロゲンとプロゲステロンは「乳腺を育てる」ので正しく見えるが、聞かれているのは分娩後の乳汁分泌。",
+   "memory_tip": "「プロラクチンで作る、オキシトシンで出す」。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "運動学／運動強度の指標"
+   ],
+   "stem": "代謝について正しいのはどれか。",
+   "choices": [
+    "エネルギー代謝率〈RMR〉は基礎代謝量を基準とした運動強度である。",
+    "基礎代謝量〈BM〉は同性で同年齢ならば体重に比例する。",
+    "呼吸商〈RQ〉は摂取する栄養素によらず一定である。",
+    "代謝当量〈MET〉は安静臥位時の代謝量を基準とした運動強度である。",
+    "特異動的作用〈SDA〉とは食物摂取後の消費エネルギーの減少である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。エネルギー代謝率（RMR）は、活動で増えたエネルギー消費が基礎代謝量の何倍かで、運動や作業の強さを表す。METは安静座位を基準にする点と区別する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "RMR＝（活動時の代謝量－安静時の代謝量）÷基礎代謝量。基礎代謝量を基準（分母）にした強度の指標。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "国試では、基礎代謝量は同性・同年齢なら体表面積に比例すると覚える。体格や体組成（除脂肪量）の影響を受け、体重だけに単純には比例しない。食事摂取基準では体重1kg当たりの基準値から推定するが、体重が基準から大きく外れる場合は注意が必要とされる（資料により表現が違う）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "呼吸商（二酸化炭素の産生量÷酸素の消費量）は、使われる栄養素で変わる。糖質は1.0、脂質は約0.7、蛋白質は約0.8。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "METの基準は臥位ではなく、静かに座っている状態（安静座位）。これを1として、何倍かで表す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "特異動的作用（食事誘発性熱産生）は、食後に消化・吸収・代謝のため熱の産生とエネルギー消費が増えること。減少ではない。"
+     }
+    ],
+    "key_points": [
+     "RMRの分母は基礎代謝量、METの基準は安静座位。",
+     "基礎代謝は早朝空腹時、目覚めた安静仰臥位で測る。",
+     "呼吸商は糖質1.0、蛋白質約0.8、脂質約0.7。",
+     "食後はエネルギー消費が増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "基礎代謝量の推定（食事摂取基準）",
+     "note": "基礎代謝量は、早朝空腹時に快適な環境で、仰向けで目覚めた状態で測る。「日本人の食事摂取基準（2025年版）」では、体重1kg当たりの基礎代謝量基準値に参照体重をかけて示している。例として18～29歳の基準値は、男性23.7、女性22.1kcal/kg/日。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」エネルギー https://www.mhlw.go.jp/content/10904750/001316461.pdf"
+    },
+    {
+     "topic": "メッツの目安",
+     "note": "メッツは、安静座位を1とした身体活動の強度の単位。立っている状態は2メッツ程度、歩行は3メッツ程度、ゆっくりしたジョギングは6メッツ程度とされる。",
+     "reference": "厚生労働省 e-ヘルスネット「メッツ」 https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html"
+    },
+    {
+     "topic": "身体活動レベル",
+     "note": "身体活動レベルは、1日のエネルギー消費量を基礎代謝量で割った値。食事摂取基準では、成人（18～64歳）の代表値を、低い1.50、ふつう1.75、高い2.00としている。RMRやMETと同じく「何で割るか」を意識する。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」エネルギー https://www.mhlw.go.jp/content/10904750/001316461.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-pm/",
+     "title": "第52回 理学療法士国家試験 解説【午後問題66～70】（明日へブログ。午後66～70はPT・OT共通の問題文）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B069",
+     "title": "第52回 作業療法士国家試験 午後 第69問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/questions-about-metabolism/",
+     "title": "代謝（計算式）についての問題まとめ（明日へブログ。上の解説と同じサイト）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/001316461.pdf",
+     "title": "日本人の食事摂取基準（2025年版）エネルギー（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.fao.org/4/y5686e/y5686e04.htm",
+     "title": "Human energy requirements 2. Principles and definitions（FAO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html",
+     "title": "メッツ / METs（厚生労働省 e-ヘルスネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「基礎代謝は仰向け」「METは座位」が入れ替えて出される。また、基礎代謝の「体重」と「体表面積」の言い換えにも注意。",
+   "memory_tip": "指標は「何を1にするか（分母）」で整理する。RMRは基礎代謝、METは座った安静。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩関節の筋",
+    "解剖学／回旋筋腱板"
+   ],
+   "stem": "肩関節の運動とそれに作用する筋の組合せで正しいのはどれか。",
+   "choices": [
+    "屈曲 ——— 棘上筋",
+    "伸展 ——— 大円筋",
+    "外転 ——— 棘下筋",
+    "外旋 ——— 肩甲下筋",
+    "内旋 ——— 小円筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。大円筋は肩甲骨から上腕骨の前側に付き、肩関節の伸展・内転・内旋に働く。ほかは、回旋筋腱板の主な作用が入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋の主な作用は外転。屈曲の主役は三角筋の前部や烏口腕筋。屈曲の補助に加わるとする資料もあるが、屈曲の主動作筋とはしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大円筋は上腕を伸展させ、内転と内旋も助ける。広背筋と似た働きをする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘下筋の主な作用は外旋。上部の線維が外転を助けるとする資料もあるが、外転の主動作筋は三角筋中部と棘上筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲下筋は内旋筋。外旋するのは棘下筋と小円筋。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "小円筋は外旋筋。内旋には肩甲下筋、大円筋などが働く。"
+     }
+    ],
+    "key_points": [
+     "回旋筋腱板は、棘上筋（外転）、棘下筋（外旋）、小円筋（外旋）、肩甲下筋（内旋）。",
+     "大円筋は伸展・内転・内旋。腱板には含まれない。",
+     "小円筋は外旋、大円筋は内旋で、名前は似ていても回旋の向きが逆。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "回旋筋腱板（ローテーターカフ）",
+     "note": "棘上筋、棘下筋、小円筋、肩甲下筋の4つの腱が肩関節を取り囲み、関節を安定させる。投球のように腕を上げる動きを繰り返すと、挟み込みや炎症、断裂が起こることがある。",
+     "reference": "OpenStax Anatomy and Physiology 2e（上肢帯と上肢の筋） https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    },
+    {
+     "topic": "三角筋と烏口腕筋",
+     "note": "三角筋は肩の外転の主な筋で、線維の部位により屈曲・内旋や、伸展・外旋にも働く。烏口腕筋は肩の屈曲と内転に働く。",
+     "reference": "OpenStax Anatomy and Physiology 2e（上肢帯と上肢の筋） https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-pm/",
+     "title": "第52回 理学療法士国家試験 解説【午後問題66～70】（明日へブログ。午後66～70はPT・OT共通の問題文）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B070",
+     "title": "第52回 作業療法士国家試験 午後 第70問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "OpenStax Anatomy and Physiology 2e 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "大円筋と小円筋の混同に注意。また、棘上筋や棘下筋には補助の作用を書く資料もあるが、国試では主な作用で選ぶ。",
+   "memory_tip": "腱板は付着部で整理する。後ろ側の大結節に付く棘下筋・小円筋は外旋、前の小結節に付く肩甲下筋は内旋。"
+  }
+ ]
+}

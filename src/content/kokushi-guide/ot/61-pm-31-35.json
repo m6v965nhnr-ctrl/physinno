@@ -1,0 +1,524 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "内科学／ビタミン欠乏症",
+    "神経内科学／Wernicke脳症"
+   ],
+   "stem": "欠乏すると中枢神経障害を引き起こすのはどれか。",
+   "choices": [
+    "ビタミンA",
+    "ビタミンB₁",
+    "ビタミンC",
+    "ビタミンD",
+    "ビタミンK"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のビタミンB₁。B₁（チアミン）が足りなくなると、脚気（末梢神経障害・心不全）のほかに、脳が障害されるWernicke脳症や、記憶障害が中心のKorsakoff症候群が起こる。ほかのビタミンの欠乏症は、目・血管・骨・血液の固まりやすさの障害が中心。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ビタミンAの欠乏では、夜盲症（暗い所で見えにくい）や、目の乾燥（眼球乾燥症）、皮膚の角化が起こる。中枢神経障害は代表的な症状に入らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B₁の欠乏で、Wernicke脳症（意識障害、眼球運動の障害や眼振、運動失調など）が起こり、慢性になるとKorsakoff症候群（新しいことを覚えられない、作話）につながる。アルコールの多飲や、精製した炭水化物にかたよった食事が危険因子。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンCの欠乏は壊血病。コラーゲンが作れず、歯ぐきの出血や皮下出血、歯のぐらつきなどが起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ビタミンDの欠乏では、骨の石灰化がうまくいかず、子どもではくる病、大人では骨軟化症になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンKは血液を固める因子（プロトロンビンなど）を作るのに必要で、欠乏すると出血しやすくなる。新生児の出血症が代表例。"
+     }
+    ],
+    "key_points": [
+     "ビタミンB₁欠乏＝脚気（末梢神経障害・心不全）＋Wernicke脳症・Korsakoff症候群（中枢神経）。",
+     "A＝夜盲症・眼球乾燥症、C＝壊血病、D＝くる病・骨軟化症、K＝出血傾向。",
+     "アルコール多飲の人の栄養障害では、まずB₁欠乏を思い浮かべる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Wernicke脳症とKorsakoff症候群",
+     "note": "Wernicke脳症では、動きや反応が遅くなる・ぼんやりする、眼振、運動失調、眼球運動の麻痺、意識障害がみられ、治療しないと昏睡や死亡に至ることがある。くり返したり慢性になったりすると、最近のことを覚えられない、作話などのKorsakoff症候群が残る。2つを合わせてWernicke-Korsakoff症候群とよぶ。",
+     "reference": "MSDマニュアル プロフェッショナル版『Thiamine Deficiency』（本文を確認） https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency"
+    },
+    {
+     "topic": "脚気（乾性・湿性）と乳児脚気",
+     "note": "乾性脚気は、主に両足から左右対称に始まる末梢神経障害（足先のしびれ、夜の足の灼熱感、ふくらはぎのこむら返り、振動覚の低下）。湿性脚気は心臓・血管の障害で、頻脈や、のちに心不全・むくみが出る。乳児脚気は、B₁不足の母親の母乳で育つ乳児に起こり、心不全や声が出ない、腱反射の消失がみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Thiamine Deficiency』（本文を確認） https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency"
+    },
+    {
+     "topic": "神経症状を起こすほかのビタミン欠乏",
+     "note": "ビタミンB₁₂の欠乏では、巨赤芽球性貧血のほかに、錯乱・感覚異常・運動失調などの神経症状が出る。ナイアシンの欠乏はペラグラで、皮膚炎・舌炎・消化器症状に加えて中枢神経の障害が起こる。神経症状のあるビタミン欠乏はB₁だけではない、と整理しておく。",
+     "reference": "MSDマニュアル プロフェッショナル版『Overview of Vitamins』のビタミン一覧表（本文を確認） https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/overview-of-vitamins"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou31-35national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験　解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B031",
+     "title": "第61回OT国試 午後第31問｜OTカコモン（st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM031/",
+     "title": "61PM031｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/overview-of-vitamins",
+     "title": "Overview of Vitamins（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+     "title": "Thiamine Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「中枢神経障害を起こすのはB₁だけ」と覚えるのは危ない。B₁₂の欠乏（錯乱・感覚異常・運動失調など）や、ナイアシンの欠乏（ペラグラ）でも神経の症状は出る。この問題では、それらが選択肢にないのでB₁を選ぶ。",
+   "memory_tip": "ビタミンは「欠乏でどこが困るか」で整理する。A＝目、B₁＝神経と心臓、C＝血管（出血）、D＝骨、K＝血液の固まり。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "高次脳機能障害／失行",
+    "高次脳機能障害／半側空間無視・失認・遂行機能障害"
+   ],
+   "stem": "高次脳機能障害で正しいのはどれか。",
+   "choices": [
+    "遂行機能障害は計画立案が保たれる。",
+    "半側空間無視は視野欠損が原因である。",
+    "視覚失認では濃い色の物品は呼称できる。",
+    "観念失行は道具の一連の操作は可能である。",
+    "観念運動失行は検者が行う「敬礼」の模倣ができない。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。観念運動失行では、手足の力や動きは保たれているのに、「敬礼」「バイバイ」のような慣れた動作を、言われて（口頭命令で）や真似して（模倣で）行うことができない。1〜4は、それぞれの障害の中身が逆か、原因の取り違え。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "遂行機能障害では、目標を決める・計画を立てる・実行する・やりながら修正する、という一連の働きが障害される。計画立案はその中心で、「自分で計画を立てて物事を実行できない」ことが代表的な症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "半側空間無視は、主に右の頭頂葉などの損傷で、反対側（多くは左）に注意が向かなくなる障害。視覚の通り道が切れて見えなくなる視野欠損（半盲）とは別物で、視野欠損がなくても起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視覚失認では、見えているのに、見ただけでは物が何か分からない（呼称できない）。色の濃さで分かるようになるわけではない。触ったり、音を聞いたりと、ほかの感覚を使うと分かることが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "観念失行では、道具を使う動作や、いくつかの動作を正しい順番で行うこと（例：急須でお茶をいれる一連の動作）が障害される。「一連の操作は可能」は逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "観念運動失行では、敬礼やバイバイなどの慣れた身ぶりを、指示されても、検者の動作を見て真似しても、うまく行えない。一方、日常の自然な場面では同じ動作が出ることがある。"
+     }
+    ],
+    "key_points": [
+     "観念運動失行＝慣れた動作（敬礼・バイバイ）を、口頭命令や模倣で行えない。",
+     "観念失行＝道具の使用や、一連の動作の順番が分からなくなる。",
+     "半側空間無視は注意の障害で、視野欠損（半盲）とは別。",
+     "視覚失認は「見て分からないが、触る・聞くと分かる」。遂行機能障害は計画立案から障害される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行の調べ方",
+     "note": "診察では、敬礼する、髪をとかすまねをする、マッチをする、鍵やはさみを使う、などの慣れた動作を、指示して行ってもらったり、真似してもらったりする。その前に、筋力や関節の動く範囲を調べて、まひや運動器の問題で動けないのではないことを確かめる。家族や介護者から、食具・歯ブラシなどの道具の使い方を聞くことも役に立つ。",
+     "reference": "MSDマニュアル プロフェッショナル版『Apraxia』（本文を確認） https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia"
+    },
+    {
+     "topic": "半側空間無視と半盲の違い",
+     "note": "半盲は、目から脳の視覚野までの通り道が傷ついて、視野の半分の情報が脳に届かない状態。半側空間無視は、情報は届いているのに、その側に十分な注意が向かない状態で、右半球、特に頭頂葉の後ろ側の損傷で起こりやすい。2つが同時にある人もいるので、評価では分けて考える。",
+     "reference": "Wikipedia英語版『Hemispatial neglect』（本文を確認） https://en.wikipedia.org/wiki/Hemispatial_neglect ／ MSDマニュアル プロフェッショナル版『Overview of Cerebral Function』（非優位側の頭頂葉の損傷で反対側の無視、の記載を確認） https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/overview-of-cerebral-function"
+    },
+    {
+     "topic": "失認と、遂行機能障害（前頭葉の働き）",
+     "note": "失認は、1つ以上の感覚を使って物が何か分からない状態で、多くは1つの感覚だけが障害される。診断の前に、視力や触覚などの基本的な感覚の障害がないことを確かめる。遂行機能は計画・抽象化などの働きで、前頭葉は目的のある行動の計画と実行に欠かせない。",
+     "reference": "MSDマニュアル プロフェッショナル版『Agnosia』（本文を確認） https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/agnosia ／ 国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター『高次脳機能障害を理解する』（本文を確認） https://www.rehab.go.jp/brain_fukyu/rikai/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou31-35national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験　解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B032",
+     "title": "高次脳機能障害で正しいのはどれか。｜第61回OT国試 午後第32問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM032/",
+     "title": "61PM032｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia",
+     "title": "Apraxia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/agnosia",
+     "title": "Agnosia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/overview-of-cerebral-function",
+     "title": "Overview of Cerebral Function（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/",
+     "title": "高次脳機能障害を理解する（国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "観念失行と観念運動失行の取り違えが一番のひっかけ。「道具・順番」が観念失行、「身ぶりの命令・模倣」が観念運動失行。なお、観念失行の定義は資料によって表現が違い、「一連の動作の順番の障害」とするものと、「道具の使用の障害」とするものがある（海外の資料では、道具の使用の障害を別の名前で分けることもある）。どちらにしても、選択肢4は×になる。",
+   "memory_tip": "観念「運動」失行は「身ぶり（運動）の再現ができない」、観念失行は「やり方（観念）が分からない」と考えると区別しやすい。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "作業療法治療学／リンパ浮腫",
+    "がんのリハビリテーション／生活指導"
+   ],
+   "stem": "リンパ浮腫への対応で正しいのはどれか。",
+   "choices": [
+    "運動療法は禁忌である。",
+    "重い物を持つ動作を制限する。",
+    "圧迫療法は発症初期には行わない。",
+    "締め付けの強い下着の着用を勧める。",
+    "保湿は浮腫を悪化させるため避ける。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。リンパ浮腫では、患肢に負担をかけすぎないように、重い荷物は小分けにする・キャリーバッグを使うなどの生活指導をする。運動・圧迫・保湿はどれも治療の柱で、締め付けの強い衣類は避けるので、1・3・4・5は逆のことを言っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動療法は禁忌ではなく、治療の柱の1つ。弾性着衣や弾性包帯で圧迫した状態で体を動かすと、筋肉のポンプ作用でリンパの流れがよくなる。ガイドラインでは積極的な導入が勧められている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "患肢に負担をかけすぎないことは、日常生活指導の基本。重い荷物は小分けにしたりキャリーバッグを使ったりし、腕に長く食い込む・あとでだるさが残るような持ち方を避ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "圧迫療法は治療の中心で、発症初期（国際リンパ学会の病期分類Ⅰ期）は弾性着衣のよい適応とされる。早めに始めるのが基本。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "締め付けの強い下着や袖口のゴムは、局所でリンパの流れを妨げるので避ける。体を締め付けない、ゆったりした衣類を選ぶよう指導する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "保湿は勧められるケア。患肢の皮膚は乾燥しやすく、傷から蜂窩織炎などの感染が起こると浮腫が悪化するので、清潔と保湿で皮膚を守る。"
+     }
+    ],
+    "key_points": [
+     "治療は複合的治療：圧迫療法・圧迫下の運動療法・用手的リンパドレナージ・スキンケア・日常生活指導を組み合わせる。",
+     "圧迫は初期（Ⅰ期）からよい適応。運動は禁忌ではなく勧められる。",
+     "生活指導：重い荷物を避ける（小分け）、締め付ける衣類・指輪・時計を避ける、保湿と傷の予防で感染を防ぐ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "国際リンパ学会（ISL）の病期分類",
+     "note": "0期は、リンパの流れは障害されているが、むくみが目に見えない状態。Ⅰ期は、むくみがあるが初期で、手足を挙げると軽くなる。Ⅱ期は、挙げるだけではほとんど改善せず、押した跡（圧痕）がはっきりする。Ⅱ期後期は組織が線維化して圧痕が出にくくなり、Ⅲ期では象皮病や表皮が厚くなるなどの皮膚の変化がみられる。Ⅰ期と形のゆがみのないⅡ期は、弾性着衣のよい適応とされる。",
+     "reference": "日本リンパ浮腫学会『リンパ浮腫診療ガイドライン』総論（PDF本文を確認） https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    },
+    {
+     "topic": "圧迫療法が使えない場合",
+     "note": "圧迫療法の前には、手足の動脈の血流が悪くないかを確かめる（上腕と足関節の血圧の比など）。動脈の閉塞がある場合は圧迫が禁忌、または圧を弱める。重い心不全、重い末梢神経障害、患肢の急な炎症のときも、治療の禁忌に挙げられている。",
+     "reference": "日本リンパ浮腫学会『リンパ浮腫診療ガイドライン』総論（PDF本文を確認） https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    },
+    {
+     "topic": "日常生活の注意（患者さん向けの指導の例）",
+     "note": "皮膚の観察・清潔・保湿、やけど・虫刺され・小さな傷を避ける、締め付けない衣類と、きつすぎない指輪・時計、疲れたら手足を心臓より高くして休む、重い荷物は小分けにする、適度な運動と体重管理、などが挙げられている。セルフケアで最も大事なのは、感染（蜂窩織炎）の予防と体重の管理とされる。",
+     "reference": "国立がん研究センター中央病院 看護部『お知らせしたいリンパ浮腫の知識』（2023年改訂、PDF本文を確認） https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf ／ 国立がん研究センター がん情報サービス『リンパ浮腫』（本文を確認） https://ganjoho.jp/public/support/condition/lymphedema/index.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou31-35national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験　解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B033",
+     "title": "リンパ浮腫への対応で正しいのはどれか。｜第61回OT国試 午後第33問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM033/",
+     "title": "61PM033｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf",
+     "title": "リンパ浮腫診療ガイドライン 総論（日本リンパ浮腫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf",
+     "title": "お知らせしたいリンパ浮腫の知識（国立がん研究センター中央病院 看護部）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "リンパ浮腫（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動は禁忌」と「重い物を制限」は、どちらも患肢を守る方向の言い方なので迷いやすい。避けるのは「負担のかけすぎ」で、運動そのものではない。ガイドラインでは、弾性着衣をつけて管理された条件で行う負荷運動は、発症を増やさず、むしろ機能を高めるとされている。重さの何kgまでという決まった目安はない。また、発症前に予防目的でスリーブをつけることや、予防のためのマッサージは、効果の根拠が十分でないとされており、「発症したら早めに圧迫」と分けて覚える。",
+   "memory_tip": "リンパ浮腫の対応は「圧迫して動かす・肌を守る・締め付けない・無理しない」。逆のことを言っている選択肢は×。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "発達障害学／Down症候群",
+    "小児科学／染色体異常の合併症"
+   ],
+   "stem": "Down症候群の特徴的な合併症でないのはどれか。",
+   "choices": [
+    "近視",
+    "てんかん",
+    "外反扁平足",
+    "環軸椎亜脱臼",
+    "先天性心疾患"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省の正答表で正答が空欄になっており、採点の対象から除外された。厚生労働省の示した理由は「設問および選択肢が不十分なため」。近視・てんかん・外反扁平足・環軸椎亜脱臼・先天性心疾患は、どれもDown症候群でみられうる合併症で、「特徴的でないもの」を1つに決められなかったと考えられる（これは解説サイトの見立てで、公式の説明ではない）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "Down症候群の主な合併症",
+     "note": "先天性心疾患は約半数にみられ、心室中隔欠損と房室中隔欠損が多い。目の問題（先天性白内障、緑内障、斜視、屈折異常）は約6割にみられる。ほかに、環軸椎の不安定性、関節のゆるさ、甲状腺機能低下症、白血病のリスクの上昇、若い年齢でのAlzheimer病のリスクなどがある。",
+     "reference": "MSDマニュアル プロフェッショナル版『Down Syndrome (Trisomy 21)』（本文を確認） https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21"
+    },
+    {
+     "topic": "筋緊張低下と関節のゆるさ（作業療法・理学療法で大事な点）",
+     "note": "新生児期から筋緊張の低下が典型的で、関節や靱帯がゆるい。そのため足のアライメントが崩れて外反扁平足になりやすく、上位頸椎（環軸椎）が不安定になることがある。首を強く曲げる運動では脊髄を圧迫するおそれがあるので注意する、と説明されることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版『Down Syndrome (Trisomy 21)』（筋緊張低下・関節のゆるさ・環軸椎不安定性の記載を確認。外反扁平足の記載はない） https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21 ／ 外反扁平足と頸部の運動の注意は、国試解説サイト2件の解説で一致（https://asitahe.com/61sagyou31-35national-expmanation-pm/ ／ https://st-toolbox.com/ot-kakomon/q/61-B034）。"
+    },
+    {
+     "topic": "Down症候群の染色体の型と母親の年齢",
+     "note": "21番染色体が1本多い標準型トリソミーが大部分（約95%）で、転座型が約4%、ほかにモザイク型がある。母親の年齢が上がると出生の確率が上がり、20歳で約1/1476、35歳で約1/352、40歳で約1/85とされる（米国の資料）。数字は資料によって少しずつ違う。",
+     "reference": "MSDマニュアル プロフェッショナル版『Down Syndrome (Trisomy 21)』（本文を確認） https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou31-35national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験　解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B034",
+     "title": "Down症候群の特徴的な合併症でないのはどれか。｜第61回OT国試 午後第34問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM034/",
+     "title": "61PM034｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/chromosome-and-gene-anomalies/down-syndrome-trisomy-21",
+     "title": "Down Syndrome (Trisomy 21)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表で空欄（採点対象から除外）。厚労省の別紙：採点上の取り扱い「採点対象から除外する。」理由「設問および選択肢が不十分なため。」"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "義肢装具学／上肢切断と義手",
+    "義肢装具学／肘継手の種類"
+   ],
+   "stem": "倍動肘ヒンジ継手が適応となる切断レベルで最も適切なのはどれか。",
+   "choices": [
+    "上腕切断標準断端",
+    "肘離断",
+    "前腕極短断端",
+    "前腕短断端",
+    "前腕長断端"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の前腕極短断端。倍動肘ヒンジ継手は、歯車やリンクのしくみで、残った肘の小さな曲げ角度を大きくして義手の前腕に伝える継手。前腕がごく短く、肘を十分曲げられない人に、ソケットと前腕部を分けたスプリットソケットと組み合わせて使う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕切断では自分の肘関節がないので、義手側に肘の代わりになる肘継手が必要。肘から5cmほど以上の余裕がある標準的な上腕切断では、ロック機構を内部に持つブロック型の肘継手（能動単軸ブロック肘継手など）が使われる。倍動肘ヒンジ継手は、肘が残る前腕切断のための継手。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘離断も自分の肘関節がない。残った上腕骨が長く、ブロック型の継手を入れる余裕がないため、外側に付けるヒンジ型の肘継手（ケーブルで固定・解除できる能動単軸ヒンジ肘継手など）を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前腕極短断端では、ソケットの縁が肘に近くなり、残った肘を十分に曲げられない。倍動肘ヒンジ継手は肘の曲げ角度を約2倍に広げて義手の前腕を動かすので、短い断端の小さな動きを補える。代わりに、断端には約2倍の力が要る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前腕短断端では、単軸または多軸ヒンジ肘継手がよく使われる。多軸ヒンジは肘を曲げたときに軟らかい組織が挟まりにくく、曲げられる範囲を広げる。断端自体で義手を動かせるので、倍動は通常いらない（資料によっては短断端にも倍動を使うとするものがあるが、「最も適切」は極短断端）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前腕長断端では、残っている前腕の回内・回外を生かすため、ソケットと上腕カフを柔らかくつなぐ、たわみ肘継手を使う。回旋のおよそ半分を手先具に伝えられるとされる。"
+     }
+    ],
+    "key_points": [
+     "前腕切断の肘継手は断端の長さで選ぶ：長断端＝たわみ肘継手、短断端＝単軸・多軸ヒンジ肘継手、極短断端＝倍動ヒンジ肘継手（スプリットソケット）。",
+     "倍動ヒンジ肘継手は、肘の曲げ角度を約2倍に広げる代わりに、約2倍の力が要る。",
+     "上腕切断（標準）は肘ブロック継手、肘離断は外側ヒンジの肘継手（肘の代わりを義手が担う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "JISの肘継手の用語",
+     "note": "JISでは、たわみ肘継手（前腕義手のソケットと上腕カフをつなぎ、肘の曲げ伸ばしでたわむ）、単軸ヒンジ肘継手、倍動ヒンジ肘継手（歯車またはリンクで肘の屈曲角を拡大する）、能動単軸ヒンジ肘継手、能動単軸ブロック肘継手（ケーブル操作で屈曲角の固定・解除）、多軸ヒンジ肘継手などが定義されている。スプリットソケットは、前腕切断短断端に使う、ソケットと前腕支持部が分かれた構造とされる。",
+     "reference": "JIS T 0101『福祉関連機器用語－義肢・装具部門』（kikakurui.comの本文を確認） https://kikakurui.com/t0/T0101-1997-01.html"
+    },
+    {
+     "topic": "断端の長さと肘継手の選び方",
+     "note": "前腕の長い断端では回旋が残るので、たわみ式で回旋を手先具に伝える。短い断端ではソケットの縁が肘に近くなり、曲げにくくなるので多軸ヒンジで補う。肘を全範囲曲げる必要があるのに断端がごく短いときは、倍動ヒンジとスプリットソケットを使う。肘離断は専用の外側ロック式の継手、肘から約5cm以上上の上腕切断は内部ロック式の肘継手（屈曲の角度を何段階かで固定できる）を使う。",
+     "reference": "Fryer CM, Michael JW『Upper-Limb Prosthetics: Body-Powered Components』Atlas of Limb Prosthetics, Chapter 6A（O&P Virtual Libraryで本文を確認） https://www.oandplibrary.org/alp/chap06-01.asp"
+    },
+    {
+     "topic": "能動義手のしくみ（ハーネスとケーブル）",
+     "note": "能動義手は、ハーネスとコントロールケーブルで、肩や肩甲骨の動きを手先具の開閉や肘継手の曲げ・固定に変える。上腕義手では、同じケーブルで肘の曲げと手先具の開閉を行い、別のケーブルで肘継手の固定・解除を切り替える。肘を曲げた位置で固定する操作が、上腕義手で難しい操作とされる。",
+     "reference": "日本義肢装具学会誌 Vol.30 No.4『能動義手』（J-STAGEのPDF本文を確認） https://www.jstage.jst.go.jp/article/jspo/30/4/30_200/_pdf/-char/ja"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou31-35national-expmanation-pm/",
+     "title": "第61回（R8）作業療法士国家試験　解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B035",
+     "title": "倍動肘ヒンジ継手が適応となる切断レベルで最も適切なのはどれか。｜第61回OT国試 午後第35問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM035/",
+     "title": "61PM035｜第61回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kikakurui.com/t0/T0101-1997-01.html",
+     "title": "JIS T 0101 福祉関連機器用語－義肢・装具部門（kikakurui.com）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap06-01.asp",
+     "title": "Upper-Limb Prosthetics: Body-Powered Components（Atlas of Limb Prosthetics, Chapter 6A）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/30/4/30_200/_pdf/-char/ja",
+     "title": "日本義肢装具学会誌 Vol.30 No.4『能動義手』（J-STAGE）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「倍動」は「肘の動きを倍にする」なので、肘が残っている前腕切断に使う。肘のない上腕切断や肘離断には使えない。また、標準の上腕切断で使う継手をヒンジ型と書いている解説もあるが、内部ロック式のブロック型の肘継手が一般的（肘離断・上腕長断端は、ブロック型を入れる余裕がないので外側ヒンジ型）。資料により継手の呼び方（「倍動肘ヒンジ継手」と「倍動ヒンジ肘継手」など）も違う。",
+   "memory_tip": "前腕の断端が短くなるほど、継手の助けが増える：長い→たわみ（回旋を生かす）、短い→ヒンジ、ごく短い→倍動（動きを増やす）。"
+  }
+ ]
+}

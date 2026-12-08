@@ -1,0 +1,536 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "関係法規・管理運営／職場のパワーハラスメント",
+    "作業療法管理学／臨床実習指導"
+   ],
+   "stem": "職場のハラスメントに該当するのはどれか。",
+   "choices": [
+    "能力に応じて業務量を調整する。",
+    "業務とは関係ない雑用を指示する。",
+    "無断欠勤を繰り返す職員を指導する。",
+    "守秘義務を厳守するよう実習生に指導する。",
+    "育成のため現状より少し高いレベルの業務を任せる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。厚生労働省の指針では、「業務とは関係のない私的な雑用の処理を強制的に行わせること」が、パワハラの6つの型のうち「過大な要求」に当たる例として挙げられている。1・3・5は、同じ指針で「該当しないと考えられる例」にそのまま挙がっている内容で、4は法律で決められた義務についての、必要な指導。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "指針では、「労働者の能力に応じて、一定程度業務内容や業務量を軽減すること」は「過小な要求」に当たらない例とされている。能力に合わせた仕事の配分は、ふつうの業務管理。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "業務と関係のない雑用を強制することは、指針で「過大な要求」（業務上明らかに不要なことの強制）に当たる例として明記されている。業務上の必要性がないので、適正な範囲を超えた指示になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "指針では、遅刻など社会のルールを欠いた行動が続き、何度注意しても直らない人に、一定程度強く注意することは「精神的な攻撃」に当たらない例とされている。無断欠勤を繰り返す職員への指導は、業務上必要な指導。ただし、人格を否定する言い方や、長時間の叱責は別の問題になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "作業療法士には、業務上知った人の秘密を漏らしてはならない義務がある（理学療法士及び作業療法士法 第16条）。実習生にそれを守るよう教えるのは、業務上必要で適正な指導。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "指針では、「労働者を育成するために現状よりも少し高いレベルの業務を任せること」は「過大な要求」に当たらない例とされている。到底できないレベルを、教育なしに課して叱ることとは区別する。"
+     }
+    ],
+    "key_points": [
+     "職場のパワハラは、①優越的な関係を背景にした言動、②業務上必要かつ相当な範囲を超えたもの、③就業環境が害されるもの、の3つを全て満たすもの。適正な指示・指導は当たらない。",
+     "6つの型：身体的な攻撃、精神的な攻撃、人間関係からの切り離し、過大な要求、過小な要求、個の侵害。",
+     "「業務と関係のない私的な雑用の強制」は過大な要求。「少し高いレベルの業務を任せる」「能力に応じて業務量を減らす」「ルール違反を繰り返す人への強めの注意」は、指針がはっきり『当たらない』としている例。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "パワハラの6類型と「該当しない例」",
+     "note": "精神的な攻撃：人格否定や、他の人の前での大声の威圧的な叱責の繰り返しは該当する。人間関係からの切り離し：新人を育成のため短期間、別室で集中研修するのは該当しない。過大な要求：繁忙期に必要から通常より一定程度多い業務を任せるのは該当しない。例は限られたものではなく、個別の事情で判断される。",
+     "reference": "厚生労働省『事業主が職場における優越的な関係を背景とした言動に起因する問題に関して雇用管理上講ずべき措置等についての指針』（令和2年厚生労働省告示第5号）https://www.mhlw.go.jp/content/11900000/000605661.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "パワハラの定義（3要素）",
+     "note": "優越的な関係は、上司から部下だけでなく、同僚や部下からでも、その人の協力がないと業務がうまく進まない場合なども含む。業務上必要かつ相当な範囲を超えるかは、社会通念に照らして判断する。身体的・精神的な苦痛で、能力の発揮に重大な悪影響が出る程度かどうかも見る。",
+     "reference": "厚生労働省『あかるい職場応援団』パワーハラスメント https://www.no-harassment.mhlw.go.jp/foundation/harassment_list/power-hara/（ページ本文を確認）／ 同僚・部下からの言動の扱いは、指針（令和2年厚生労働省告示第5号）https://www.mhlw.go.jp/content/11900000/000605661.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "作業療法士の守秘義務",
+     "note": "理学療法士及び作業療法士法 第16条で、正当な理由がある場合を除き、業務上知り得た人の秘密を他に漏らしてはならないと定められている。作業療法士でなくなった後も同じ義務がある。臨床実習でも、患者情報の扱いは指導の重要な柱になる。",
+     "reference": "e-Gov法令検索『理学療法士及び作業療法士法』（昭和40年法律第137号）https://laws.e-gov.go.jp/law/340AC0000000137（第16条の条文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou36-40national-expmanation-pm/",
+     "title": "第61回作業療法士国家試験 解説【午後問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B036",
+     "title": "OTカコモン 第61回 午後36",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM036/",
+     "title": "コクシメイク 第61回作業療法士国家試験 午後36",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/11900000/000605661.pdf",
+     "title": "パワーハラスメント防止のための指針（令和2年厚生労働省告示第5号）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.no-harassment.mhlw.go.jp/foundation/harassment_list/power-hara/",
+     "title": "あかるい職場応援団 パワーハラスメント（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/340AC0000000137",
+     "title": "理学療法士及び作業療法士法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「雑用」は『程度の低い仕事』に聞こえるので、「過小な要求」と結びつけてしまいやすい（解説によっても分類が分かれていた）。指針では、業務と関係ない私的な雑用の強制は「過大な要求」の例。過小な要求は、「退職させるために誰でもできる仕事だけをさせる」「嫌がらせで仕事を与えない」といったもの。",
+   "memory_tip": "指針の例は「該当する例」と「該当しない例」が対になっている。この問題の×の選択肢は、ほぼ『該当しない例』の言い回しそのまま。迷ったら『業務上の必要性があるか』『育成や管理の目的があるか』で考える。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "臨床判断／感度・特異度・尤度比",
+    "評価学／検査の性能"
+   ],
+   "stem": "感度0.8、特異度0.7である検査の陽性尤度比はどれか。ただし、小数点以下第3位を四捨五入すること。",
+   "choices": [
+    "0.38",
+    "0.88",
+    "1.14",
+    "2.67",
+    "3.50"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。陽性尤度比は「感度 ÷（1 − 特異度）」で求める。0.8 ÷（1 − 0.7）＝ 0.8 ÷ 0.3 ＝ 2.666…で、小数点以下第3位を四捨五入すると2.67になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "0.38は、0.3 ÷ 0.8（＝0.375）で、正しい式の分子と分母を逆にした値。なお陰性尤度比は（1 − 感度）÷ 特異度 ＝ 0.2 ÷ 0.7 ≒ 0.29で、これとも違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "0.88は、特異度 ÷ 感度（0.7 ÷ 0.8 ＝ 0.875）にあたる値で、尤度比の式ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1.14は、感度 ÷ 特異度（0.8 ÷ 0.7 ≒ 1.143）。分母は特異度ではなく、偽陽性率（1 − 特異度）を使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "感度 ÷（1 − 特異度）＝ 0.8 ÷ 0.3 ≒ 2.67。病気のある人で陽性になる割合が、病気のない人で陽性になる割合の約2.7倍、という意味。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "3.50は、特異度 ÷（1 − 感度）＝ 0.7 ÷ 0.2 で、陰性尤度比（0.2 ÷ 0.7）の逆数にあたる。陽性尤度比ではない。"
+     }
+    ],
+    "key_points": [
+     "陽性尤度比（LR+）＝ 感度 ÷（1 − 特異度）＝ 真陽性率 ÷ 偽陽性率。",
+     "陰性尤度比（LR−）＝（1 − 感度）÷ 特異度 ＝ 偽陰性率 ÷ 真陰性率。",
+     "LR+は大きいほど、陽性の結果が診断の助けになる。LRが1なら、検査結果は病気の見込みを変えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感度と特異度",
+     "note": "感度は、病気のある人が検査で陽性になる割合（真陽性率）。特異度は、病気のない人が検査で陰性になる割合（真陰性率）。感度が高い検査は、陰性のとき病気を除外する助けになり、特異度が高い検査は、陽性のとき病気を確かめる助けになる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Testing』（Clinical Decision Making）https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing（本文を確認）"
+    },
+    {
+     "topic": "尤度比の目安",
+     "note": "MSDマニュアルでは、LR+が10を超える検査の陽性は診断を強く支持し、LR−が0.1未満の検査の陰性は診断を強く否定する、と説明されている。この問題のLR+ 2.67は、陽性でも見込みを少し上げる程度の検査ということになる。尤度比はオッズとして働くので、検査前の見込み（検査前確率）と組み合わせて使う。目安の数字は資料によって表現が違うことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版『Testing』https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing（本文を確認）"
+    },
+    {
+     "topic": "尤度比と有病率の関係",
+     "note": "感度・特異度・尤度比は、検査そのものの性質で、対象集団の有病率では基本的に変わらない。一方、陽性的中率・陰性的中率は有病率で大きく変わる。国試では、2×2表から感度・特異度・的中率・尤度比を計算させる問題がよく出るので、表の縦と横を区別して計算する。",
+     "reference": "MSDマニュアル プロフェッショナル版『Testing』https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou36-40national-expmanation-pm/",
+     "title": "第61回作業療法士国家試験 解説【午後問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B037",
+     "title": "OTカコモン 第61回 午後37",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM037/",
+     "title": "コクシメイク 第61回作業療法士国家試験 午後37",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing",
+     "title": "MSD Manual Professional Version: Testing",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は、式の分子・分母を入れ替えた値や、陰性尤度比に関係する値が並んでいる。「1 − 特異度」を使うのを忘れて感度 ÷ 特異度にすると1.14、逆数にすると0.38になる。",
+   "memory_tip": "陽性尤度比は「本当の陽性の率 ÷ 間違った陽性の率」。病気の人で陽性（感度）を、病気でない人で陽性（1 − 特異度）で割る、と言葉で覚えると式を取り違えにくい。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "作業療法管理学／診療報酬（精神科作業療法 I007）",
+    "精神障害作業療法学"
+   ],
+   "stem": "精神科作業療法で正しいのはどれか。",
+   "choices": [
+    "外来患者は対象でない。",
+    "届け出た専用の施設以外で実施できない。",
+    "作業に必要な材料費は患者の個人負担である。",
+    "実施時間は患者1人当たり1日40分を標準とする。",
+    "1人の作業療法士の取扱い患者数は1日50人以内を標準とする。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。診療報酬の精神科作業療法（I007）の通知で、取扱い患者数は「概ね25人を1単位として、1人の作業療法士の取扱い患者数は1日2単位50人以内を標準とする」とされている。実施時間は1日2時間が標準で、材料費は医療機関の負担。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "通知では、対象は「精神疾患を有する者」で、入院患者に限る決まりはない。外来の患者にも実施できる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "算定には施設基準の届出が必要だが、通知に「治療上の必要がある場合には、病棟や屋外など、専用の施設以外において当該療法を実施することも可能」と書かれている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "通知で、「当該療法に要する消耗材料及び作業衣等については、当該保険医療機関の負担とする」とされている。患者の個人負担ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "実施時間は、作業の種類にかかわらず「患者1人当たり1日につき2時間を標準」とされている。40分ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "1人の作業療法士の取扱い患者数は、概ね25人を1単位として、1日2単位50人以内が標準。通知の文言と一致する。"
+     }
+    ],
+    "key_points": [
+     "精神科作業療法（I007）：1日につき算定、施設基準の届出が必要。",
+     "時間は1人1日2時間が標準。取扱いは概ね25人で1単位、1人のOTで1日2単位50人以内。",
+     "治療上必要なら病棟・屋外など専用施設以外でも実施できる。材料費・作業衣は医療機関の負担。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "精神科作業療法（I007）の通知の要点",
+     "note": "精神疾患を有する者の社会生活機能の回復を目的とする。1人の作業療法士が実施した場合に算定する。実施した場合は、その要点を個々の患者の診療録等に記載する。点数は改定で変わることがあるので、最新の点数表で確認する（確認時点の令和8年版で220点）。",
+     "reference": "しろぼんねっと『Ｉ００７ 精神科作業療法（１日につき）』令和8年 医科診療報酬点数表 https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa8/r08i28_sec1/r08i281_I007.html（注と通知(1)〜(4)の本文を確認）"
+    },
+    {
+     "topic": "精神科専門療法での作業療法士の位置づけ",
+     "note": "精神科作業療法は、精神科デイ・ケアなどと同じ第8部「精神科専門療法」に置かれている。同じ第8部には、通院集団精神療法、入院生活技能訓練療法、精神科ショート・ケア、ナイト・ケア、デイ・ナイト・ケアも並んでいる。疾患別リハビリテーション料とは仕組みが違い、集団での実施を前提にした時間と人数の基準になっている。",
+     "reference": "しろぼんねっと 令和8年 医科診療報酬点数表 第2章第8部 精神科専門療法 https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa8/（目次を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou36-40national-expmanation-pm/",
+     "title": "第61回作業療法士国家試験 解説【午後問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B038",
+     "title": "OTカコモン 第61回 午後38",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM038/",
+     "title": "コクシメイク 第61回作業療法士国家試験 午後38",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa8/r08i28_sec1/r08i281_I007.html",
+     "title": "Ｉ００７ 精神科作業療法（１日につき）令和8年 医科診療報酬点数表（しろぼんねっと）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の「40分」は、身体障害のリハビリの「単位」の感覚で考えると、もっともらしく見える。精神科作業療法は、単位の時間ではなく「1日2時間が標準」、人数は「25人＝1単位、1日2単位50人」と別の決まり方をしている。",
+   "memory_tip": "精神科作業療法は「2」でそろえる：1日2時間、1日2単位（1単位は概ね25人）で50人以内。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "内科学／ビタミン欠乏症（ペラグラ）",
+    "精神医学／器質性・症状性精神障害"
+   ],
+   "stem": "ナイアシン（ニコチン酸）の欠乏が原因となるのはどれか。",
+   "choices": [
+    "ペラグラ",
+    "橋本脳症",
+    "Cushing症候群",
+    "Creutzfeldt-Jakob病",
+    "抗N-methyl-D-aspartate〈NMDA〉受容体抗体脳炎"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。ペラグラは、ナイアシン（ニコチン酸）と、その材料になるトリプトファンの不足で起こる病気で、皮膚炎・下痢・認知症（精神神経症状）の「3つのD」が特徴。2〜5は、自己免疫・ホルモン過剰・プリオンが原因で、ビタミン欠乏ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ペラグラはナイアシン欠乏症。日光の当たる所の左右対称の皮膚炎、下痢などの消化器症状、認知機能の低下や錯乱などの精神神経症状が出る。アルコール使用障害などで起こりやすく、ニコチン酸アミドで治療する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "橋本脳症は、橋本病（慢性甲状腺炎）に伴って起こる、自己免疫が関わると考えられている脳症。精神症状や神経症状を起こし、ステロイドで改善する例がある。ビタミン欠乏が原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Cushing症候群は、コルチゾール（糖質コルチコイド）が長く多すぎる状態で起こる。満月様顔貌、中心性肥満、皮膚線条、筋力低下などがみられ、精神症状も多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Creutzfeldt-Jakob病は、異常なプリオン蛋白によるプリオン病。急速に進む認知症とミオクローヌスが特徴で、進行が速い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抗NMDA受容体抗体脳炎は、神経細胞のNMDA受容体に対する自己抗体で起こる自己免疫性脳炎。若い女性の卵巣奇形腫に伴う例として最初に報告されたが、性別・年齢を問わず起こりうる。"
+     }
+    ],
+    "key_points": [
+     "ナイアシン欠乏＝ペラグラ。3つのD：皮膚炎（Dermatitis）、下痢（Diarrhea）、認知症（Dementia）。",
+     "原因は、トウモロコシ中心の食事などの摂取不足のほか、アルコール使用障害、慢性の下痢、肝硬変、カルチノイド症候群、Hartnup病など。",
+     "精神症状を起こす身体の病気（症状性精神障害）として、ビタミン欠乏・内分泌・自己免疫・プリオンを区別して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ペラグラの原因と治療",
+     "note": "ナイアシンは、肝臓・肉・魚・鶏肉・豆類・全粒穀物などに含まれ、体内でトリプトファンからも作られる。トウモロコシのナイアシンは結合型で吸収されにくく、トウモロコシのたんぱく質はトリプトファンも少ない。治療はニコチン酸アミドの内服で、ほかのビタミンB群の不足も合わせて補う。",
+     "reference": "MSDマニュアル プロフェッショナル版『Niacin Deficiency』https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/niacin-deficiency（本文を確認）"
+    },
+    {
+     "topic": "Creutzfeldt-Jakob病（プリオン病）",
+     "note": "ヒトのプリオン病で最も多く、約85%は原因の分からない孤発性。記憶障害や錯乱で始まることが多く、中期以降に音などの刺激で起こるミオクローヌスが出る。発症から数か月〜2年ほどで亡くなることが多く、病気の進行を止める治療はない。変異型は不安・抑うつなどの精神症状で始まることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版『Creutzfeldt-Jakob Disease (CJD)』https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd（本文を確認）"
+    },
+    {
+     "topic": "自己免疫性脳炎・脳症（抗NMDA受容体抗体脳炎、橋本脳症）",
+     "note": "抗NMDA受容体抗体脳炎は、ウイルス性脳炎とよく似た症状で発症し、単純ヘルペス脳炎の後に起こることもある。橋本脳症は、決め手になる検査がなく診断が難しい病気で、抗TPO抗体が陰性なら否定に役立つとされる。ステロイドの効果は約6割で、再発もあると報告されている。",
+     "reference": "MSDマニュアル プロフェッショナル版『Encephalitis』https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis（本文を確認）／ Difficulties in the Diagnostics and Treatment of Hashimoto's Encephalopathy: A Systematic and Critical Review. Int J Mol Sci. 2024;25(13):7101. doi:10.3390/ijms25137101 https://pubmed.ncbi.nlm.nih.gov/39000209/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou36-40national-expmanation-pm/",
+     "title": "第61回作業療法士国家試験 解説【午後問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B039",
+     "title": "OTカコモン 第61回 午後39",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM039/",
+     "title": "コクシメイク 第61回作業療法士国家試験 午後39",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/niacin-deficiency",
+     "title": "MSD Manual Professional Version: Niacin Deficiency",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/cushing-syndrome",
+     "title": "MSD Manual Professional Version: Cushing Syndrome",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd",
+     "title": "MSD Manual Professional Version: Creutzfeldt-Jakob Disease",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis",
+     "title": "MSD Manual Professional Version: Encephalitis",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39000209/",
+     "title": "Difficulties in the Diagnostics and Treatment of Hashimoto's Encephalopathy: A Systematic and Critical Review (Int J Mol Sci 2024)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "2〜5も全て精神症状や認知機能の低下を起こしうる病気なので、「精神症状が出る病気」で選ぶと迷う。問われているのは『原因』。ビタミン欠乏が原因なのはペラグラだけ。",
+   "memory_tip": "ビタミンと欠乏症を対で整理する：B1→脚気・Wernicke脳症、ナイアシン→ペラグラ（3つのD）、B12→巨赤芽球性貧血・亜急性連合性脊髄変性症。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "精神障害作業療法学／統合失調症の心理社会的介入",
+    "社会認知（SCIT）"
+   ],
+   "stem": "SCITが焦点を当てているのはどれか。",
+   "choices": [
+    "運動機能",
+    "社会認知",
+    "言語流暢性",
+    "機能的キャパシティ",
+    "ワーキングメモリー"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。SCITは Social Cognition and Interaction Training（社会認知ならびに対人関係のトレーニング）の略で、統合失調症の人の社会認知の障害を和らげて、社会生活の機能を高めることを目指すグループ治療。焦点は、名前のとおり社会認知。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動機能（筋力・巧緻性など）を訓練するプログラムではない。SCITは、表情から感情を読み取る、相手の意図を推し量る、出来事の原因の考え方の偏りに気づく、といった社会認知を扱う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "SCITは、社会認知の障害を和らげることで社会機能を改善しようとする、マニュアルに沿った集団介入。日本の多施設研究でも、外来の統合失調症の人で社会認知の改善が報告されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "言語流暢性は、神経認知（いわゆる認知機能）の領域の一つで、BACS（統合失調症認知機能簡易評価尺度）の評価項目に入っている。SCITの主な標的ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "機能的キャパシティは、買い物・金銭管理など生活の課題を、模擬的な場面でどれだけこなせるかという力で、UPSA-Bなどで評価する。SCITの焦点ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ワーキングメモリーも神経認知の領域の一つ（BACSの評価項目）。主に認知機能リハビリテーション（認知矯正療法）が標的にする領域で、SCITの焦点ではない。"
+     }
+    ],
+    "key_points": [
+     "SCIT＝Social Cognition and Interaction Training。統合失調症の社会認知（感情の読み取り、他者の意図の推測、原因の帰属など）に焦点を当てた集団プログラム。",
+     "神経認知（記憶・ワーキングメモリー・注意・言語流暢性・遂行機能など）と、社会認知は別のもの。神経認知の評価はBACS、生活の課題をこなす力（機能的キャパシティ）はUPSA-Bなど。",
+     "社会認知を扱う→SCIT、神経認知を扱う→認知機能リハビリテーション、と対応させる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SCITの実施形態（日本の多施設研究）",
+     "note": "日本の多施設ランダム化比較試験では、外来の統合失調症または統合失調感情障害の人を対象に、SCITを週1回のグループで行った。1グループは臨床家2〜3人と患者4〜8人。継続率は88.9%、平均出席率は87.0%で、通常治療と比べて社会認知の指標でより良い改善がみられたと報告されている。",
+     "reference": "Kanie A, et al. The Feasibility and Efficacy of Social Cognition and Interaction Training for Outpatients With Schizophrenia in Japan: A Multicenter Randomized Clinical Trial. Front Psychiatry. 2019;10:589. doi:10.3389/fpsyt.2019.00589 https://pubmed.ncbi.nlm.nih.gov/31507463/（要約のみ確認）"
+    },
+    {
+     "topic": "BACS（統合失調症認知機能簡易評価尺度）",
+     "note": "統合失調症の神経認知を短時間で評価する検査。言語性記憶、ワーキングメモリー、運動速度、言語流暢性、注意、遂行機能を評価する。日本語版（BACS-J）の信頼性・妥当性も報告されている。",
+     "reference": "Kaneda Y, et al. Brief assessment of cognition in schizophrenia: validation of the Japanese version. Psychiatry Clin Neurosci. 2007;61(6):602-9. doi:10.1111/j.1440-1819.2007.01725.x https://pubmed.ncbi.nlm.nih.gov/18081619/（要約のみ確認）"
+    },
+    {
+     "topic": "機能的キャパシティとUPSA-B",
+     "note": "UPSA-B（UCSD Performance-based Skills Assessment-Brief）は、統合失調症の人の機能的キャパシティ（生活に必要な技能を、模擬場面で実際にやってみせる力）を評価する検査。日本語版では、合計点が神経認知の総合点と関連することが報告されている。",
+     "reference": "Sumiyoshi C, et al. Utility of the UCSD Performance-based Skills Assessment-Brief Japanese version. Schizophr Res Cogn. 2014;1(3):137-143. doi:10.1016/j.scog.2014.08.002 https://pubmed.ncbi.nlm.nih.gov/29379746/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61sagyou36-40national-expmanation-pm/",
+     "title": "第61回作業療法士国家試験 解説【午後問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B040",
+     "title": "OTカコモン 第61回 午後40",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM040/",
+     "title": "コクシメイク 第61回作業療法士国家試験 午後40",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31507463/",
+     "title": "Kanie A, et al. Feasibility and Efficacy of SCIT for Outpatients With Schizophrenia in Japan (Front Psychiatry 2019)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18081619/",
+     "title": "Kaneda Y, et al. BACS Japanese version (Psychiatry Clin Neurosci 2007)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29379746/",
+     "title": "Sumiyoshi C, et al. UPSA-B Japanese version (Schizophr Res Cogn 2014)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "3〜5は、どれも統合失調症の認知の問題で出てくる言葉なので、「認知に関係するものは全部SCIT」と考えると迷う。言語流暢性・ワーキングメモリーは『神経認知』、機能的キャパシティは『生活の課題をこなす力』で、どれも社会認知とは別の領域。",
+   "memory_tip": "略語の頭2文字「SC」＝Social Cognition（社会認知）。名前に答えが入っている。"
+  }
+ ]
+}

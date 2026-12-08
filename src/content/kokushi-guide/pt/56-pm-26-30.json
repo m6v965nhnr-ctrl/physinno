@@ -1,0 +1,552 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-06",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／QOL評価（SF-36）",
+    "評価学／ADL・IADL・社会的不利の評価尺度"
+   ],
+   "stem": "8つの下位尺度で構成されているQOL評価はどれか。",
+   "choices": [
+    "TMT",
+    "SF-36",
+    "Katz Index",
+    "ESCROW Profile",
+    "老研式活動能力指標"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "8つの下位尺度で構成されるQOL評価はSF-36。36項目の質問票で、身体面と精神面を合わせた8つの領域を点数にし、疾患を問わず比べられる包括的な健康関連QOL評価である。ほかの4つはQOLの尺度ではない（注意機能の検査、基本的ADL、社会的不利、高次の生活機能）。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TMT（Trail Making Test）は、数字や文字を順に線で結ぶ検査。注意機能や遂行機能をみる神経心理学的検査で、QOL評価ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "SF-36は36項目で、身体機能、身体的な日常役割機能、体の痛み、全体的健康感、活力、社会生活機能、精神的な日常役割機能、心の健康の8つの下位尺度からなる（日本語版での呼び方）。疾患を限定せずに使える包括的な健康関連QOL尺度。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Katz Indexは、入浴・更衣・トイレ・移乗・排泄の自制・食事の6項目で基本的ADLの自立度をみる指標。QOLの下位尺度は持たない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ESCROW Profileは、環境・社会的関係・家族・経済力・精神的自立性（見通し）・仕事／学校／退職後の状態の6項目を、それぞれ4段階で判定する尺度。在宅障害者の心理・社会面の問題（社会的不利）を大まかにつかむもので、8下位尺度ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "老研式活動能力指標は、「はい・いいえ」で答える13項目。手段的自立（5項目）、知的能動性（4項目）、社会的役割（4項目）の3領域で、地域高齢者の高次の生活機能をみる。QOLの8下位尺度ではない。"
+     }
+    ],
+    "key_points": [
+     "SF-36＝36項目・8下位尺度の、疾患を問わない包括的QOL評価。",
+     "Katz Index＝基本的ADL（6項目）。老研式活動能力指標＝高次の生活機能（13項目・3領域）。",
+     "ESCROW Profile＝在宅障害者の社会的不利を6項目でみる尺度。TMT＝注意・遂行機能の検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SF-36の構成",
+     "note": "SF-36は36項目で、身体機能、身体的健康問題による役割制限、精神的問題による役割制限、活力、心の健康、社会生活機能、体の痛み、全体的健康感の8つの下位尺度を持つ（RAND版の呼び方。日本語版では「日常役割機能（身体）」「日常役割機能（精神）」などと呼ぶ）。身体面と精神面の両方を含み、健常者・疾患のある人を同じ物差しで比べられるのが特徴。",
+     "reference": "RAND「36-Item Short Form Survey (SF-36) Scoring Instructions」https://rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html"
+    },
+    {
+     "topic": "Katz Indexと老研式活動能力指標（ADLの段階）",
+     "note": "Katz Indexは、入浴・更衣・トイレ・移乗・排泄の自制・食事の6項目で、基本的ADLの自立度を調べる。老研式活動能力指標は、手段的自立5項目（バス・電車での外出、買い物、食事の用意、請求書の支払い、預貯金の出し入れ）、知的能動性4項目、社会的役割4項目の計13項目を、はい（1点）・いいえ（0点）で答える。基本的ADLよりも高い水準の生活能力をみる。",
+     "reference": "Katz Index of Independence in ADL（Hartford Institute版の様式）https://www.dementiaresearch.org.au/wp-content/uploads/2016/06/K-ADL.pdf 、老研式活動能力指標（古谷野ら、日本公衆衛生雑誌1987；長寿科学振興財団の掲載）https://www.tyojyu.or.jp/NET/BYOUKI/rounensei/pdf/rokenkatsudonouryokusihyo.pdf"
+    },
+    {
+     "topic": "ESCROW Profile（社会的不利の評価）",
+     "note": "在宅障害者の心理・社会的な問題を大まかに整理し、作業療法などによる変化を総合的に判定するための指標。E（環境）、S（社会的関係）、C（家族）、R（経済力）、O（精神的自立性。「見通し」と訳す資料もある）、W（仕事・学校・退職後の状態）の6項目を、各4段階で判定する。国試では「社会的不利の評価」としてよく問われる。",
+     "reference": "「作業療法評価におけるESCROW機能スケールの有効性について」『理学療法と作業療法』21巻4号（冒頭の導入部のみ確認）https://webview.isho.jp/journal/detail/abs/10.11477/mf.1518103775"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B026",
+     "title": "第56回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html",
+     "title": "36-Item Short Form Survey (SF-36) Scoring Instructions（RAND）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.dementiaresearch.org.au/wp-content/uploads/2016/06/K-ADL.pdf",
+     "title": "Katz Index of Independence in Activities of Daily Living（様式）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/NET/BYOUKI/rounensei/pdf/rokenkatsudonouryokusihyo.pdf",
+     "title": "老研式活動能力指標（健康長寿ネット／長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1518103775",
+     "title": "作業療法評価におけるESCROW機能スケールの有効性について（理学療法と作業療法 21巻4号）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「8つの下位尺度」という数字に目がいくが、選択肢はどれも評価の種類（QOL・ADL・高次生活機能・社会的不利・注意機能）が違う。尺度の名前を、何を測るかとセットで覚えていないと、ESCROW Profileなどの聞き慣れない名前に迷う。",
+   "memory_tip": "評価尺度は「何を測るか」で仕分ける：QOL＝SF-36、基本的ADL＝Katz Index、高次の生活機能＝老研式、社会的不利＝ESCROW Profile、注意・遂行機能＝TMT。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／形態測定（四肢周径）",
+    "評価学／筋萎縮・浮腫の評価"
+   ],
+   "stem": "四肢の周径測定法として正しいのはどれか。",
+   "choices": [
+    "記録は1cm単位とする。",
+    "メジャーは皮膚に密着させる。",
+    "寒い時期は着衣の上から測定する。",
+    "大腿周径の測定時には、膝関節を45°屈曲位とする。",
+    "下腿周径の測定時には、下腿後面をベッドに密着させる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "周径は、筋萎縮や浮腫を、左右差や経過で比べるために測る。そのため、毎回同じ条件でぶれなく測ることが原則で、メジャーを皮膚に密着させる（浮かせたり食い込ませたりしない）のが正しい。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1cm単位は粗すぎて、小さな変化がとらえられない。周径は0.1～0.5cm単位で記録する（資料により0.1cm単位とも0.5cm単位ともされるが、1cm単位とする資料はない）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "メジャーが浮くと実際より大きく、食い込むと小さく出る。皮膚に隙間なく密着させ、締めつけない一定の張力で巻くことで、再現性が保たれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "着衣の厚みが誤差になる。寒い時期でも、原則として衣服を脱いで（皮膚の上から）測る。室温や掛け物で寒さに配慮する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿周径は、膝関節を伸ばした肢位（背臥位など）で、膝蓋骨上縁から一定の距離（5・10・15cmなど）の位置を測る。45°屈曲位では、筋の形や測定点がずれてしまう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下腿周径は、最も太い部分（最大周径）で測る。下腿後面をベッドに密着させると、ふくらはぎが押しつぶされて形が変わるため、膝を軽く曲げるなどして下腿三頭筋が圧迫されない肢位にする。"
+     }
+    ],
+    "key_points": [
+     "周径は、筋萎縮・浮腫の左右差や経過を比べる検査。毎回同じ条件（肢位・測定点・張力）で測るのが原則。",
+     "メジャーは、衣服を除いた皮膚に、浮かさず締めつけすぎず密着させる。",
+     "大腿周径は膝伸展位で、膝蓋骨上縁から一定の距離の位置。下腿周径は最大周径で、筋を圧迫しない肢位。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "周径の測定点と記録のしかた",
+     "note": "身体障害者診断書の計測法では、上腕周径・前腕周径・下腿周径は「最大周径」、大腿周径は「膝蓋骨上縁10cmの周径」とされる。臨床では、基準点（膝蓋骨上縁など）と、そこからの距離（5・10・15cmなど）を決めて記録し、左右で同じ位置を測る。測定点にペンで印をつけて毎回そろえる方法もある。",
+     "reference": "身体障害者診断書（肢体不自由）の計測法（千葉県）https://www.pref.chiba.lg.jp/shoufuku/techou/documents/04-2shitai0603.pdf 、形態測定の方法（リハビリくんブログ）https://rehabilikunblog.com/morphometric-measurements/"
+    },
+    {
+     "topic": "記録単位と誤差の目安",
+     "note": "周径は、0.5cm以内の差は誤差、1cm以上の差は実際の差と考える、とする解説がある。下腿周径の研究では、座位で下腿の長軸に垂直な面にメジャーを巻き、0.5cm単位で記録した例がある。0.1cm単位まで記録する場合もあり、施設の手順にそろえる。",
+     "reference": "大腿周径の評価ポイント（PT臨床ブログ）https://pt-rinshou.com/archives/110 、通所リハ利用の高齢女性における下腿周径カットオフ値の研究（理学療法学・J-STAGE、方法の記載のみ確認）https://www.jstage.jst.go.jp/article/rigaku/53/1/53_25-12642/_html/-char/en"
+    },
+    {
+     "topic": "周径でわかること・わからないこと",
+     "note": "周径には、筋だけでなく皮下脂肪や骨、浮腫などの軟部組織も含まれる。周径が増減しても、その原因が筋量なのか、体脂肪なのか、浮腫なのかを見分けにくい。筋萎縮の評価では、周径の変化だけで筋量の増減とは決めず、筋力や他の評価とあわせて考える。",
+     "reference": "岸川由紀ら「体脂肪量と上腕の皮下脂肪厚および周径に関する研究」西九州リハビリテーション学会誌（抄録・はじめにを確認）https://nisikyu-u.repo.nii.ac.jp/record/218/files/14-08.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B027",
+     "title": "第56回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.chiba.lg.jp/shoufuku/techou/documents/04-2shitai0603.pdf",
+     "title": "身体障害者診断書（肢体不自由）の計測法（千葉県）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://rehabilikunblog.com/morphometric-measurements/",
+     "title": "形態測定の方法｜四肢長・周径の測定点と誤差を減らすコツ（リハビリくんブログ）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pt-rinshou.com/archives/110",
+     "title": "大腿周径の３つの評価ポイントとは？（PT臨床ブログ）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/rigaku/53/1/53_25-12642/_html/-char/en",
+     "title": "下腿周径カットオフ値の研究（理学療法学 53巻1号）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://nisikyu-u.repo.nii.ac.jp/record/218/files/14-08.pdf",
+     "title": "体脂肪量と上腕の皮下脂肪厚および周径に関する研究（西九州リハビリテーション学会誌）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「寒いから着衣のまま」「ベッドに足をつけたほうが安定する」など、一見やさしさや安定を理由にした選択肢が並ぶが、周径測定では測定値のぶれを減らすことが最優先。記録単位も、数字が細かいほど変化を拾いやすい。",
+   "memory_tip": "周径測定の3条件：素肌に・同じ点で・同じ肢位で。メジャーは「浮かさず、締めず、肌に沿わせる」。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／関節可動域測定（足関節背屈）",
+    "評価学／二関節筋の短縮の判別"
+   ],
+   "stem": "膝関節伸展位で足背屈の関節可動域測定をしたところ、可動域制限が認められた。次に、膝関節屈曲位で測定したところ可動域制限は認められなかった。短縮している筋はどれか。",
+   "choices": [
+    "大腿直筋",
+    "大腿二頭筋長頭",
+    "半膜様筋",
+    "腓腹筋",
+    "ヒラメ筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "膝を伸ばした肢位では足背屈が制限され、膝を曲げると制限が消えるのは、膝関節と足関節の両方をまたぐ二関節筋が短縮しているため。この筋は腓腹筋で、膝を曲げると緩み、背屈できるようになる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大腿直筋は股関節と膝関節をまたぐ二関節筋で、足関節をまたがない。短縮すると、腹臥位で膝を曲げたときに殿部が持ち上がる（尻上がり現象）、Ely testで陽性になる。足背屈の制限とは関係しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腿二頭筋長頭はハムストリングスの一つで、股関節と膝関節をまたぐ。短縮すると、膝伸展位での股関節屈曲（SLR）が制限される。足関節をまたがないので、足背屈の制限は説明できない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半膜様筋もハムストリングスで、股関節と膝関節をまたぐ。短縮はSLRの制限として現れる。足背屈の制限とは関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腓腹筋は大腿骨の内側顆・外側顆から起こり、踵骨に付く二関節筋（膝・足関節）。膝伸展位では伸ばされて背屈が制限され、膝屈曲位では緩んで制限が消える。問題文の所見と一致する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヒラメ筋は脛骨・腓骨から起こり、足関節だけをまたぐ単関節筋。短縮していれば、膝の角度に関係なく背屈が制限される。本症例は膝屈曲位で制限が消えたので、ヒラメ筋の短縮ではない。"
+     }
+    ],
+    "key_points": [
+     "膝伸展位で足背屈が制限され、膝屈曲位で改善する → 腓腹筋の短縮（膝をまたぐため、膝を曲げると緩む）。",
+     "膝屈曲位でも制限が残る → ヒラメ筋（または足関節そのもの）の問題。",
+     "足関節背屈の通常の関節可動域測定（参考可動域0～20度）は、膝関節を屈曲位で行う。",
+     "大腿直筋・ハムストリングスは足関節をまたがないので、足背屈の制限とは関係しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腓腹筋とヒラメ筋（下腿三頭筋）",
+     "note": "腓腹筋の内側頭は大腿骨内側顆の後面、外側頭は外側顆から起こり、ヒラメ筋の深部の腱とともにアキレス腱をつくって踵骨の後面に付く。強力な足関節の底屈筋で、起始が大腿骨にあるため膝関節もまたぐ。ヒラメ筋は脛骨・腓骨から起こって膝をまたがないため、足関節の底屈だけに働く。",
+     "reference": "UW Radiology Muscle Atlas「Gastrocnemius」https://rad.uw.edu/muscle-atlas/gastrocnemius （ヒラメ筋の起始と単関節筋であることは、問題の解説ページの記載による）"
+    },
+    {
+     "topic": "Silfverskiöld test（腓腹筋の短縮の確認）",
+     "note": "膝伸展位では足関節が背屈できず（尖足位になり）、膝屈曲位では背屈できるようになる所見で、腓腹筋の短縮（tightness）を診断する検査。検者は後足部・前足部を固定して、背屈が足関節だけで起こるようにして測る。陽性とする基準（膝屈曲位との差が10°以上など）は、報告により定義が一定しない。",
+     "reference": "Clinical diagnosis of gastrocnemius tightness（2014、Europe PMCの抄録）https://europepmc.org/article/MED/25456715 、PMC6996460「One-hand vs Two-hand technique in the Silfverskiöld Test」https://pmc.ncbi.nlm.nih.gov/articles/PMC6996460"
+    },
+    {
+     "topic": "関節可動域測定と二関節筋のきまり",
+     "note": "関節可動域測定では、多関節筋が関わる場合、原則その影響を除いた肢位で測る（例：股関節屈曲では膝を曲げてハムストリングをゆるめる。足関節背屈でも膝を屈曲位にする）。逆に、筋や腱の短縮を調べる目的で多関節筋を緊張させた肢位（膝伸展位など）で測ってもよいが、測定値を＜＞で囲み、肢位を明記する。大腿直筋の短縮はEly test、ハムストリングスの短縮はSLRで調べる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」総論 https://www.jarm.or.jp/member/document/kadou/02.pdf 、下肢測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B028",
+     "title": "第56回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（日本リハビリテーション医学会・日本整形外科学会）下肢測定表",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（同・総論部分）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/25456715",
+     "title": "Clinical diagnosis of gastrocnemius tightness（2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6996460",
+     "title": "Clinical Implications of a One-hand Versus Two-hand Technique in the Silfverskiöld Test for Gastrocnemius Equinus",
+     "kind": "論文"
+    },
+    {
+     "url": "https://rad.uw.edu/muscle-atlas/gastrocnemius",
+     "title": "Gastrocnemius（UW Radiology Muscle Atlas）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「二関節筋＝全部あやしい」と考えて大腿直筋やハムストリングスを選びたくなるが、足背屈に関わるのは足関節をまたぐ筋だけ。まず足関節をまたぐ筋（腓腹筋・ヒラメ筋）に絞り、膝の肢位で変わるかどうかで二関節筋か単関節筋かを決める。",
+   "memory_tip": "膝の曲げ伸ばしで制限が変わる＝膝をまたぐ筋（腓腹筋）。変わらない＝足関節だけの筋（ヒラメ筋）。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "神経系／小脳性運動失調",
+    "評価学／協調運動検査"
+   ],
+   "stem": "反復拮抗運動障害の検査法はどれか。",
+   "choices": [
+    "線引き試験",
+    "継ぎ足歩行",
+    "片足立ち検査",
+    "示指一耳朶試験",
+    "前腕回内外試験"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "反復拮抗運動障害（dysdiadochokinesia）は、回内と回外のように、反対向きの動きを素早く交互に繰り返せない小脳症状。それをみる検査が前腕回内外試験。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "線引き試験は、2本の線の間に横線を引かせて、行き過ぎ・届かなさ（測定障害）をみる検査。反復拮抗運動の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "継ぎ足歩行は、かかとをつま先につけて一直線上を歩く検査。体幹・下肢の失調や平衡の障害をみる。軽い歩行失調の発見に向く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "片足立ち検査は、片脚立位の保持時間などで静的バランスをみる検査で、反復拮抗運動の検査ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "示指－耳朶試験は、指鼻試験と同じ種類の、示指で自分の耳朶に触れさせる協調運動検査。到達の正確さ（測定障害）をみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "前腕の回内・回外を素早く交互に繰り返させ、動きの遅さ・不規則さ・リズムの乱れをみる。主動作筋と拮抗筋の切り替えがうまくいかないことを調べる検査で、反復拮抗運動障害の検査にあたる。"
+     }
+    ],
+    "key_points": [
+     "反復拮抗運動障害＝回内外のような反対向きの動きを素早く交互に繰り返せない小脳症状。検査は前腕（手）回内外試験（下肢では足のタッピング）。",
+     "測定障害（距離・方向の誤り）は、指鼻試験・踵膝試験・線引き試験・示指－耳朶試験で調べる。",
+     "継ぎ足歩行・片足立ちは、平衡や体幹・歩行の失調をみる検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小脳症状と検査の対応表",
+     "note": "交互反復運動（手の回内外、足のタッピング）の異常が反復拮抗運動障害。指鼻試験・指指試験や、踵膝試験（踵をすねに沿って滑らせる）の異常が測定障害（dysmetria）で、目標に届かない・行き過ぎる所見。立位や歩行では、足を大きく開いたふらつく歩行（wide-based gait）が急性の小脳失調でみられる。",
+     "reference": "Stanford Medicine 25「Cerebellar Exam」https://stanfordmedicine25.stanford.edu/the25/cerebellar.html 、Utah大学 NeuroLogic Exam「Coordination: Abnormal」https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html"
+    },
+    {
+     "topic": "小脳の障害部位と症状の出かた",
+     "note": "小脳の正中部（虫部）の病変では、体幹の失調が強く、立位や座位を保つのが難しくなることがある。踵膝試験の異常は、正中部・半球のどちらの病変でも出うる。",
+     "reference": "Stanford Medicine 25「Cerebellar Exam」https://stanfordmedicine25.stanford.edu/the25/cerebellar.html 、Utah大学 NeuroLogic Exam「Coordination: Abnormal」https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html"
+    },
+    {
+     "topic": "継ぎ足歩行（タンデム歩行）",
+     "note": "かかとをつま先につけて一直線に歩く検査で、軽い、見逃されやすい歩行失調を見つけるのに役立つ。小脳性の失調では、足幅の広い（wide-based）、ふらつく歩行がみられる。平衡の障害は、継ぎ足歩行・片足立ちなどで調べる。",
+     "reference": "Utah大学 NeuroLogic Exam「Coordination: Abnormal」https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html 、Stanford Medicine 25「Gait Abnormalities」https://stanfordmedicine25.stanford.edu/the25/gait.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B029",
+     "title": "第56回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://stanfordmedicine25.stanford.edu/the25/cerebellar.html",
+     "title": "Cerebellar Exam（Stanford Medicine 25）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://neurologicexam.med.utah.edu/adult/html/coordination_abnormal.html",
+     "title": "NeuroLogic Examination: Coordination, abnormal findings（Utah大学）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "小脳症状の検査はどれも似た名前に見えるが、「何がうまくできないか」で分ける。「交互に素早く繰り返せない」＝反復拮抗運動障害、「目標に届かない・行き過ぎる」＝測定障害、「ふらつく・まっすぐ歩けない」＝平衡・歩行失調。",
+   "memory_tip": "症状の言葉をそのまま検査に当てる：「反復」＝繰り返す＝回内外を何度も、「拮抗」＝反対の動き＝回内と回外。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "神経系／歩行障害のパターン",
+    "評価学／歩行分析（異常歩行）"
+   ],
+   "stem": "歩行障害とその原因の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "frozen gait ── 小脳性運動失調",
+    "scissors gait ── パーキンソニズム",
+    "steppage gait ── 総腓骨神経麻痺",
+    "waddling gait ── 下肢帯の筋力低下",
+    "wide-based gait ── 両下肢の痙縮"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "鶏歩（steppage gait）は総腓骨神経麻痺などによる下垂足（足背屈筋の麻痺）、動揺性歩行（waddling gait）は下肢帯（骨盤まわり）の筋力低下で生じる。この2つの組合せが正しい。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "frozen gait（すくみ足）の原因は、小脳性運動失調ではなくパーキンソニズム。歩き始めや方向転換のときに、足が床に張りついたように出なくなる。小脳性運動失調は、足幅の広いふらつく歩行（wide-based gait）になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "scissors gait（はさみ足歩行）は、パーキンソニズムではなく、両下肢の痙縮（痙性対麻痺、脳性麻痺など）でみられる。股関節内転筋の痙縮で、両膝が交差する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "総腓骨神経麻痺では足関節の背屈筋が働かず下垂足になる。つま先が床にひっかからないよう、股・膝関節を大きく曲げて足を高く上げて歩く（鶏歩）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "中殿筋など下肢帯の筋力が低下すると、立脚期に骨盤を水平に保てず、体を左右に揺らして歩く（動揺性歩行、waddling gait）。筋ジストロフィーなどの筋疾患でみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "wide-based gait（開脚歩行）は、小脳性運動失調など平衡が悪いときに、足幅を広げて安定を得ようとする歩行。両下肢の痙縮でみられるのは、はさみ足歩行（scissors gait）。"
+     }
+    ],
+    "key_points": [
+     "歩行障害は、名前の意味と原因をセットで覚える：鶏歩＝下垂足（総腓骨神経麻痺など）、動揺性歩行＝下肢帯・骨盤周囲の筋力低下、はさみ足＝両下肢の痙縮、開脚歩行＝小脳性運動失調、すくみ足＝パーキンソニズム。",
+     "「2つ選べ」の問題。選択肢1・2・5は、それぞれ正しい原因が別の選択肢のものに入れ替わっている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "異常歩行のパターンと原因",
+     "note": "steppage gait（鶏歩）：足背屈筋の筋力低下による下垂足で、つまずかないよう足を高く上げる。waddling gait（動揺性歩行）：股関節周囲の筋の筋力低下で、筋ジストロフィーなどのミオパチーでみられる。scissors gait：股関節内転筋の痙縮で脚が交差し、脳性麻痺の痙直型両麻痺など。wide-based（失調性）gait：主に小脳疾患。Parkinson歩行：小刻み、歩き始めの困難、突進現象（festination）。",
+     "reference": "Stanford Medicine 25「Gait Abnormalities」https://stanfordmedicine25.stanford.edu/the25/gait.html"
+    },
+    {
+     "topic": "すくみ足（freezing of gait）",
+     "note": "歩き始めや方向転換のときに、短時間、足が出なくなる、または極端な小刻みになる現象で、パーキンソニズム（パーキンソン症候群）の症状の一つ。前頭葉、大脳基底核、中脳の歩行中枢の障害が原因と考えられている。薬物、脳深部刺激、リハビリテーション手技で軽くなる人もいるが、進行した例では効果が乏しい。",
+     "reference": "Nutt JG et al. “Freezing of gait: moving forward on a mysterious clinical phenomenon” 2011（Europe PMC抄録）https://europepmc.org/article/MED/21777828"
+    },
+    {
+     "topic": "下垂足の原因と動揺性歩行・Trendelenburg徴候",
+     "note": "下垂足（足背屈筋の麻痺）は、片側では総腓骨神経麻痺やL5神経根の障害、両側では筋萎縮性側索硬化症、シャルコー・マリー・トゥース病、糖尿病などの末梢神経障害でみられる。片側の股関節外転筋（中殿筋）が弱いと、反対側（遊脚側）の骨盤が下がる（Trendelenburg徴候）。両側が弱いと左右に体を揺らすアヒルのような動揺性歩行になる。",
+     "reference": "Stanford Medicine 25「Gait Abnormalities」https://stanfordmedicine25.stanford.edu/the25/gait.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B030",
+     "title": "第56回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://stanfordmedicine25.stanford.edu/the25/gait.html",
+     "title": "Gait Abnormalities（Stanford Medicine 25）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/21777828",
+     "title": "Freezing of gait: moving forward on a mysterious clinical phenomenon（Nutt JG ら、2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "正しい組合せの2つ（鶏歩・動揺性歩行）は、原因が筋・神経の末梢の障害。ほかの3つは中枢神経の障害（パーキンソニズム・小脳・痙縮）で、原因が互いに入れ替わっている。「痙縮」と「失調」と「パーキンソニズム」を取り違えないようにする。",
+   "memory_tip": "歩行の見た目と原因を一対一で結ぶ：足を高く上げる＝下垂足、体を左右に振る＝骨盤の筋が弱い、足が交差する＝痙縮、足幅が広い＝失調、足が出ない＝パーキンソニズム。"
+  }
+ ]
+}

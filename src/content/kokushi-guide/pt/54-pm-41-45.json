@@ -1,0 +1,602 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "評価学／高次脳機能障害の検査",
+    "リハビリテーション医学／注意障害・遂行機能障害"
+   ],
+   "stem": "高次脳機能障害と検査の組合せで正しいのはどれか。",
+   "choices": [
+    "失語 ── かな拾いテスト",
+    "注意障害 ── TMT",
+    "記憶障害 ── Kohs立方体組み合わせ検査",
+    "遂行機能障害 ── BIT",
+    "半側空間無視 ── BADS"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。TMT（Trail Making Test）は、数字（や仮名）を順に線で結ぶ課題で、注意の選択・切り替えと処理速度を見る検査なので、注意障害と組み合わせて正しい。ほかの選択肢は、検査と見たい機能の対応が入れ替わっているか、別の機能の検査である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "かな拾いテストは、物語を読んで内容を理解しながら、決められた仮名（母音）を拾う課題で、注意（とくに同時に二つのことへ注意を配る力）を見る検査。失語の評価ではなく、失語はSLTA（標準失語症検査）やWAB失語症検査で調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "TMTは、数字を順に結ぶ（A）、数字と仮名を交互に結ぶ（B）などの課題で、所要時間から注意の持続・選択・切り替えと処理速度を見る。注意障害の代表的な検査として対応づけられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Kohs立方体組み合わせ検査は、色のついた立方体を組み合わせて見本の模様を作る課題で、視空間の構成能力や非言語性の知的能力を見る。記憶障害の評価にはWMS-RやRBMT（リバーミード行動記憶検査）などを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "BIT（行動性無視検査）は、半側空間無視の検査。遂行機能障害の評価には、BADS（遂行機能障害症候群の行動評価）やWCST（ウィスコンシンカード分類検査）などを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "BADSは、日常場面に近い課題で遂行機能を見る検査。半側空間無視の評価はBITや線分抹消試験などで行う。選択肢4とBITとBADSが入れ替わっている。"
+     }
+    ],
+    "key_points": [
+     "注意障害：TMT、かな拾いテスト（どちらも注意を見る検査）。",
+     "半側空間無視：BIT（行動性無視検査）、線分抹消試験。遂行機能障害：BADS、WCST。",
+     "失語：SLTA、WAB。記憶障害：WMS-R、RBMT。Kohs立方体は視空間構成・非言語性知能。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "TMTは何を見ているか",
+     "note": "TMT-Aは主に視覚的な探索の力、TMT-Bは作業記憶と、二つの系列（数字と文字）を切り替える力を反映するとされる。B−Aの差は、これらの要素を引いた実行機能の指標として使えるという報告がある。成績は所要時間で表す。",
+     "reference": "Sánchez-Cubillo et al., J Int Neuropsychol Soc 2009 https://pubmed.ncbi.nlm.nih.gov/19402930/（要約のみ確認）"
+    },
+    {
+     "topic": "かな拾いテスト（分配性注意）",
+     "note": "物語を読んで内容を理解しながら、同時に母音の仮名を拾い出す課題で、日本で成人・小児の注意（とくに注意を分配する力）の評価に広く使われてきた。拾う作業だけでなく内容の理解度も採点する。",
+     "reference": "Mizuno et al., Neuropsychologia 2012 https://pubmed.ncbi.nlm.nih.gov/22571931/（要約のみ確認）"
+    },
+    {
+     "topic": "BITとBADSの位置づけ",
+     "note": "BITは通常検査（線分二等分など）と行動検査からなる半側空間無視の検査で、線分二等分課題は日常場面の無視の重さと関連しやすいという報告がある。BADSは「日常で困る遂行機能の問題」を見るための検査バッテリーで、脳損傷の患者で低下する。",
+     "reference": "Luukkainen-Markkula et al., Neuropsychol Rehabil 2011 https://pubmed.ncbi.nlm.nih.gov/21128166/、Evans et al., Psychol Med 1997 https://pubmed.ncbi.nlm.nih.gov/9153684/（どちらも要約のみ確認）"
+    },
+    {
+     "topic": "高次脳機能障害の主要症状",
+     "note": "行政上の診断基準では、記憶障害・注意障害・遂行機能障害・社会的行動障害が主要な症状とされ、診断では神経心理学的検査の所見を参考にできるとされる。検査は「何の機能を見るか」とセットで覚える。",
+     "reference": "高次脳機能障害情報・支援センター（国立障害者リハビリテーションセンター）https://www.rehab.go.jp/brain_fukyu/rikai/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B041",
+     "title": "第54回PT国試 午後第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P041.html",
+     "title": "第54回理学療法士国家試験 午後 問41 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19402930/",
+     "title": "Construct validity of the Trail Making Test（J Int Neuropsychol Soc 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22571931/",
+     "title": "The neural substrates associated with attentional resources...（Neuropsychologia 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21128166/",
+     "title": "Comparison of the Behavioural Inattention Test and the Catherine Bergego Scale（Neuropsychol Rehabil 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9153684/",
+     "title": "Assessment of the dysexecutive syndrome in schizophrenia（Psychol Med 1997）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/",
+     "title": "高次脳機能障害とは（高次脳機能障害情報・支援センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "BITとBADSは略称が似ていて、選択肢4と5のように入れ替えて出題される。かな拾いテストを「仮名＝言語＝失語」と連想しがちだが、見ているのは注意。",
+   "memory_tip": "検査名の英語をたどると整理しやすい。BIT＝Behavioural Inattention Test（不注意＝無視）、BADS＝Behavioural Assessment of the Dysexecutive Syndrome（遂行機能障害）。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "整形外科学／小児の股関節疾患",
+    "病理学／阻血性壊死"
+   ],
+   "stem": "Perthes病で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "女子に多い。",
+    "大腿骨頭の阻血性壊死である。",
+    "発症年齢が高いほど予後が良い。",
+    "免荷を目的とした装具療法が行われる。",
+    "片側性に比べ両側性に発症することが多い。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。Perthes病は、小児期に大腿骨頭への血流が途絶えて骨端核が壊死する阻血性壊死で、治療では壊死した骨頭が体重でつぶれたり臼蓋から外れたりしないよう、骨頭を臼蓋におさめた状態に保つ（containment）ために、免荷・外転位を保つ装具が使われる。女子に多い、年長ほど予後が良い、両側性が多い、はいずれも誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男児に多い。男女比は資料によって4対1から5対1ほどと書かれている。好発年齢は資料によって幅があるが、学童前後の小児期である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大腿骨頭の血流が何らかの原因で途絶え、骨が壊死する疾患。その後、壊死した骨が吸収され、新しい骨に置き換わっていく経過をたどる。血流が途絶える根本的な原因は、はっきり分かっていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "年齢が高いほど骨頭の修復・リモデリング（形を整える力）が低く、変形が残りやすいので、予後は悪くなる。発症年齢と、壊死の範囲（lateral pillar分類やCatterall分類）が、予後を左右する主な要因とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "免荷し、骨頭を臼蓋におさめる外転位を保つ装具が用いられる。資料により、「免荷のため」と説明するものと、「骨頭を包み込む（containment）のが主目的」と説明するものがある。日本の報告でも、荷重をかけない外転装具をcontainment法として評価している。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多くは片側性で、両側性は少ない。両側例の割合は約10％とする報告がある。両側の場合も、時期をずらして反対側に出ることが多い。"
+     }
+    ],
+    "key_points": [
+     "Perthes病＝小児の大腿骨頭の阻血性壊死。男児に多く、多くは片側性（両側は約10％とする報告）。",
+     "発症年齢が低いほど予後は良い（修復・リモデリングの力が高いため）。",
+     "治療の考え方はcontainment（骨頭を臼蓋におさめる）。外転位・免荷の装具などを使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "予後を決める因子（発症年齢と分類）",
+     "note": "総説では、発症年齢と、側面から骨頭の高さを見るlateral pillar分類が、予後を予測する主な二つの因子とされている。成長が終わった後の最終的な形はStulberg分類で評価し、骨頭と臼蓋のあいだの不適合が大きいほど、将来の変形性股関節症のリスクが高い。",
+     "reference": "Leroux et al., Orthop Traumatol Surg Res 2018 https://pubmed.ncbi.nlm.nih.gov/29155310/（要約のみ確認）"
+    },
+    {
+     "topic": "非荷重の外転装具の成績",
+     "note": "日本の130股の報告では、非荷重の外転装具で、長期の評価が良好だったのは63％だった。良い成績には、発症年齢が若いことが関係し、目安となる年齢の境は約8.4歳だった。6〜8歳で発症した例では、手術（Salter骨盤骨切り術）のほうが、臼蓋の形と骨頭の位置が良かったという報告もある。",
+     "reference": "Iwamoto et al., J Orthop Sci 2018 https://pubmed.ncbi.nlm.nih.gov/28982606/、Kaneko et al., J Pediatr Orthop B 2020 https://pubmed.ncbi.nlm.nih.gov/31856043/（どちらも要約のみ確認）"
+    },
+    {
+     "topic": "好発年齢・男女比・両側例の数字（資料による違い）",
+     "note": "好発年齢は、資料により「3〜10歳」「4〜8歳」「5〜8歳」「6〜7歳」と書き方が違う。台湾の57例の報告では、発症の平均は男児6.6歳・女児7.1歳、男女比は5対1、両側は10％で、6歳を過ぎて発症した例は治療成績が下がりやすかった。国試では、細かな年齢より「男児・小児期・片側が多い」という方向を押さえるとよい。",
+     "reference": "Wang et al., J Formos Med Assoc 1990 https://pubmed.ncbi.nlm.nih.gov/1982536/、Schwert, Radiologie 2023 https://pubmed.ncbi.nlm.nih.gov/37422572/（どちらも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B042",
+     "title": "第54回PT国試 午後第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P042.html",
+     "title": "第54回理学療法士国家試験 午後 問42 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29155310/",
+     "title": "Legg-Calvé-Perthes disease（Leroux, OTSR 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28982606/",
+     "title": "Clinical outcomes of conservative treatment with a non-weight-bearing abduction brace for LCPD（J Orthop Sci 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31856043/",
+     "title": "Salter osteotomy versus a non-weight-bearing hip flexion-abduction brace（J Pediatr Orthop B 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1982536/",
+     "title": "Legg-Calve-Perthes disease: clinical analysis of 57 cases（J Formos Med Assoc 1990）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37422572/",
+     "title": "Legg-Calvé-Perthes disease（Radiologie 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ペルテス病",
+     "title": "ペルテス病（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「年齢が高いほど予後が良い」と逆に覚えやすい。予後は、年が若いほど良い。また装具の目的は、資料により「免荷」と「containment」のどちらを強調するかが違うが、この問題では、免荷を目的とした装具療法が行われること自体は正しい扱いである。",
+   "memory_tip": "「男の子・片側・血流が途絶えて壊死・若いほど治りやすい」の4点セットで整理する。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "神経内科学／延髄外側症候群（Wallenberg症候群）",
+    "解剖学／感覚の伝導路"
+   ],
+   "stem": "左延髄外側症候群で正しいのはどれか。",
+   "choices": [
+    "右Horner徴候",
+    "右角膜反射低下",
+    "右上下肢の運動失調",
+    "右上下肢の温痛覚障害",
+    "右上下肢の深部感覚障害"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。左の延髄外側が障害されると、外側脊髄視床路が傷つく。この線維は脊髄で反対側に交叉しているため、反対側（右）の体幹・上下肢で温痛覚が低下する。ほかの症状は、病巣と同じ側（左）に出るか、延髄外側症候群では出ない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Horner徴候は、交感神経の下行路の障害で起こり、病巣と同じ側（左）に出る。右ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "角膜反射の低下は、三叉神経の脊髄路（脊髄路核）の障害で起こり、病巣と同じ側（左）の顔面の感覚障害と一緒に出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動失調は、下小脳脚の障害による小脳症状で、病巣と同じ側（左）の上下肢に出る。右ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "外側脊髄視床路は、脊髄で交叉したあと延髄の外側を上行する。左の病巣では、反対側の右の体幹・上下肢に温痛覚の障害が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "深部感覚を伝える経路（後索から内側毛帯）は延髄の内側を通るため、外側の病変では通常保たれる。温痛覚だけが障害される（解離性感覚障害）。深部感覚が障害されるのは、延髄の内側の障害のほうである。"
+     }
+    ],
+    "key_points": [
+     "延髄外側症候群：病巣側の顔面の温痛覚障害・Horner徴候・小脳性の運動失調・角膜反射低下、反対側の体幹・上下肢の温痛覚障害（交叉性の感覚障害）。",
+     "顔面は同側、体幹・四肢は反対側。三叉神経の線維は交叉する前の段階で障害されるが、体の温痛覚線維は脊髄で交叉済みだから。",
+     "深部感覚（内側毛帯）と錐体路は、通常保たれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原因と症状の全体像",
+     "note": "後下小脳動脈（PICA）の領域の梗塞で起こる臨床像で、めまい・眼振・複視、病巣側のHorner症候群、嚥下障害・構音障害・嗄声、病巣側の失調、味覚障害、病巣側の顔面の温痛覚障害、角膜反射の低下、反対側の体幹・四肢の温痛覚障害などが組み合わさる。",
+     "reference": "Gasca-González et al., Cir Cir 2020 https://pubmed.ncbi.nlm.nih.gov/32539005/（要約のみ確認）"
+    },
+    {
+     "topic": "嚥下障害（疑核の障害）",
+     "note": "疑核（舌咽・迷走神経の運動核）の障害で球麻痺症状が出る。延髄外側症候群の嚥下障害は、多くは比較的よく回復するが、重い例では数か月から年単位で経管栄養が必要になる例もあると総説で述べられている。誤嚥性肺炎・低栄養に関わるため、PTも嚥下の情報を共有することが大切。",
+     "reference": "Jang & Kim, Dysphagia 2021 https://pubmed.ncbi.nlm.nih.gov/32654058/（要約のみ確認）、ja.wikipedia.org/wiki/延髄外側症候群（要約ツール経由で確認）"
+    },
+    {
+     "topic": "延髄内側と外側の違い",
+     "note": "外側症候群では温痛覚だけが障害され、深部感覚は保たれる。深部感覚を伝える内側毛帯は延髄の内側を走るので、深部感覚の障害は内側の障害で見られる、と解説サイトにも整理されている。外側と内側で、障害される伝導路が違うことを表にして覚えるとよい。",
+     "reference": "PTカコモン 第54回午後43問 https://st-toolbox.com/pt-kakomon/q/54-B043"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B043",
+     "title": "第54回PT国試 午後第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P043.html",
+     "title": "第54回理学療法士国家試験 午後 問43 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32539005/",
+     "title": "Neuroanatomical basis of Wallenberg syndrome（Cir Cir 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32654058/",
+     "title": "Dysphagia in Lateral Medullary Syndrome: A Narrative Review（Dysphagia 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/延髄外側症候群",
+     "title": "延髄外側症候群（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右」「左」の向きを問う問題。病巣が左なので、同側＝左、反対側＝右。同側の症状（Horner・角膜反射・失調）に「右」とつけて誤りにする選択肢が並ぶ。",
+   "memory_tip": "「顔は同じ側、体は反対側」と、まず一言で整理し、あとは伝導路の交叉の位置（顔面の経路は交叉前に障害、体幹・四肢の温痛覚は脊髄で交叉済み）で説明がつく。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "内科学／多発性筋炎・皮膚筋炎",
+    "神経筋疾患／炎症性筋疾患"
+   ],
+   "stem": "多発性筋炎で正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "心筋は障害されない。",
+    "高い室温では筋力が低下する。",
+    "四肢の遠位筋優位に障害される。",
+    "間質性肺炎を合併すると予後が悪い。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。多発性筋炎は自己免疫性の炎症性筋疾患で、間質性肺炎の合併は生命予後に関わる予後不良の因子とされる。男性ではなく女性に多く、心筋も障害されうる。また、障害されるのは遠位筋ではなく近位筋である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多い。日本の多発筋炎・皮膚筋炎をあわせた集計では、男女比はおよそ1対2.7で、中年期の発症が多いとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心筋にも炎症が及び、心筋炎・不整脈・伝導障害・心不全などの心臓の合併がありうる。成人の多発筋炎・皮膚筋炎の系統的総説では、心臓の関与は研究により9〜72％と幅があり、心臓が死因になることもあると述べられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "室温の高さで筋力が落ちるというのは、多発性筋炎の特徴ではない。資料によって、取り違えやすい疾患の例（多発性硬化症のUhthoff現象、神経筋接合部の疾患など）は違うが、多発性筋炎の特徴ではないという点は一致している。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "障害されるのは、頸部・体幹・四肢の近位筋で、左右対称に起こる。遠位筋優位（非対称のことも）の障害は、封入体筋炎の特徴である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "間質性肺炎は多発性筋炎・皮膚筋炎の代表的な肺の合併症で、死亡率の上昇と関連する。急速に進む型では、呼吸不全に至ることがある。"
+     }
+    ],
+    "key_points": [
+     "多発性筋炎・皮膚筋炎：女性に多い。近位筋優位・左右対称の筋力低下（起立・階段・腕の挙上が困難）。血清CKが上がる。",
+     "心筋炎・不整脈などの心臓の合併と、間質性肺炎の合併に注意。間質性肺炎は予後不良の因子。",
+     "遠位筋優位・非対称の筋力低下は、封入体筋炎。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "封入体筋炎との違い",
+     "note": "特発性炎症性筋疾患（多発性筋炎・皮膚筋炎・壊死性ミオパチーなど）は、近位筋優位で左右対称の筋力低下が共通する特徴で、封入体筋炎だけは遠位筋の障害や左右差を伴う。血清CKの上昇の程度はいろいろで、筋電図は非特異的な筋原性変化を示す。",
+     "reference": "Dimachkie & Barohn, Semin Neurol 2012 https://pubmed.ncbi.nlm.nih.gov/23117947/（要約のみ確認）"
+    },
+    {
+     "topic": "間質性肺炎と抗体（抗MDA5抗体など）",
+     "note": "多発性筋炎・皮膚筋炎・筋症状の乏しい皮膚筋炎に伴う間質性肺炎は、死亡率の上昇と関連する。とくに抗MDA5抗体は、予後不良の強い予測因子とされ、皮膚筋炎でみられやすい。抗合成酵素抗体では、ステロイドに反応しやすい一方、再燃が多いとされる。",
+     "reference": "Fujisawa, Medicina 2021 https://pubmed.ncbi.nlm.nih.gov/33916864/（要約のみ確認）"
+    },
+    {
+     "topic": "心臓・嚥下の合併と病名の整理",
+     "note": "心臓の関与は、症状が出ないまま進む例も多く、死因の一つになりうる。咽頭筋が障害されると嚥下障害や発声の障害が出て、誤嚥性肺炎を繰り返すことがある。なお近年は、病理学的に厳密に多発性筋炎と診断される例は少なくなり、皮膚筋炎・抗合成酵素症候群・封入体筋炎・免疫介在性壊死性ミオパチーに分ける考え方が主流になっていると解説されている。",
+     "reference": "Zhang et al., Clin Cardiol 2012 https://pubmed.ncbi.nlm.nih.gov/22847365/（要約のみ確認）、ja.wikipedia.org/wiki/多発性筋炎（要約ツール経由で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B044",
+     "title": "第54回PT国試 午後第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P044.html",
+     "title": "第54回理学療法士国家試験 午後 問44 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23117947/",
+     "title": "Idiopathic inflammatory myopathies（Semin Neurol 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33916864/",
+     "title": "Management of Myositis-Associated Interstitial Lung Disease（Medicina 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22847365/",
+     "title": "Cardiac involvement in adult polymyositis or dermatomyositis: a systematic review（Clin Cardiol 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/多発性筋炎",
+     "title": "多発性筋炎（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「筋疾患＝遠位から」と思い込まず、炎症性筋疾患（多発性筋炎・皮膚筋炎）は近位筋優位と覚える。室温と筋力の組み合わせは、ほかの神経疾患の知識と混ざりやすいが、この疾患の特徴ではない。",
+   "memory_tip": "「筋炎は近位筋（体幹に近い側）から、立つ・上がる・挙げるが苦手になる」と、日常動作で結びつける。合併症は「心臓と肺」の二つ。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "人間発達学／Down症候群の運動発達",
+    "小児科学／筋緊張低下"
+   ],
+   "stem": "Down症候群の子どもの運動発達の特徴で適切なのはどれか。",
+   "choices": [
+    "後弓反張",
+    "はさみ脚歩行",
+    "スカーフ徴候陰性",
+    "シャフリング移動",
+    "緊張性迷路反射亢進"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。Down症候群の子どもは、全身の筋緊張が低く関節がゆるいため、四つ這いの姿勢を保ちにくく、座ったままお尻をずらして進む「シャフリング移動」が見られやすい。ほかの選択肢は、筋緊張が高い（痙性・緊張亢進）状態の所見で、低緊張のDown症候群には合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後弓反張は、体幹が強く反り返る姿勢で、伸筋の緊張が強いときに見られる（脳性麻痺などの重い脳の障害）。低緊張のDown症候群の特徴ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "はさみ脚歩行は、股関節の内転筋の痙性で両脚が交差する歩行で、痙直型両麻痺などで見られる。Down症候群は筋緊張が低く、関節がゆるいので当てはまらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "スカーフ徴候は、手を反対側の肩へ引いたとき、肘が体の中心線をどこまで越えるかを見る検査。低緊張だと肘が中心線を容易に越えるので、Down症候群では陽性になりやすい。「陰性」は、正常から緊張が高い状態で見られる所見で、誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "低緊張のため、四つ這いなどで体を支えにくく、座位のまま殿部を使って移動する様式（シャフリング）が見られやすい。Down症候群の運動発達の特徴に合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "緊張性迷路反射の亢進は、筋緊張が高い病態（痙直型・アテトーゼ型の脳性麻痺など）で見られる所見。Down症候群の中心は、筋緊張の低下と運動発達の遅れなので、合わない。"
+     }
+    ],
+    "key_points": [
+     "Down症候群の運動発達：筋緊張低下と関節の弛緩性が土台で、運動発達は全般に遅れる。",
+     "低緊張の所見：シャフリング移動、スカーフ徴候の陽性（肘が中心線を越える）。",
+     "後弓反張・はさみ脚歩行・緊張性反射の亢進は、緊張亢進（脳性麻痺など）の所見。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Down症候群の運動発達の遅れ",
+     "note": "Down症候群の子どもは、定型発達の子どもよりも運動の発達の節目（寝返り・座位・つかまり立ち・歩行など）に達する時期が遅れるが、順序は予測できる並びで進むとされる。体の比率（頭囲と出生体重の比）によって、節目の獲得時期が変わるという報告もある。",
+     "reference": "Rota Čeprnja et al., Children (Basel) 2022 https://pubmed.ncbi.nlm.nih.gov/36670564/（要約のみ確認）"
+    },
+    {
+     "topic": "低緊張の乳幼児への介入",
+     "note": "低緊張のある0〜6歳の子どもへの理学療法・作業療法を整理した系統的レビューでは、Down症候群の乳児に対するトレッドミル練習（歩行の獲得を促す）とマッサージが、効果が示されたものとして挙げられている。装具は、歩ける子どもでは足部のアライメントに有効だが、まだ歩けない時期の使用は運動発達に不利になりうると述べられている。",
+     "reference": "Paleg et al., J Pediatr Rehabil Med 2018 https://pubmed.ncbi.nlm.nih.gov/29630564/（要約のみ確認）"
+    },
+    {
+     "topic": "シャフリング移動はDown症候群だけではない",
+     "note": "シャフリングは、独立して歩く前に一部の乳児が用いる移動の方法で、一般には予後は良好と考えられてきた。ただし、シャフリングをしていた子どもを追跡した日本の報告では、脳性麻痺やDown症候群を除いた48人のうち42％が後に自閉スペクトラム症と診断されたため、社会性や認知面にも目を配る必要があるとされている。国試ではDown症候群との組み合わせで出るが、所見だけで疾患は決まらない。",
+     "reference": "Okai et al., Brain Dev 2021 https://pubmed.ncbi.nlm.nih.gov/32878720/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B045",
+     "title": "第54回PT国試 午後第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P045.html",
+     "title": "第54回理学療法士国家試験 午後 問45 解説（ahq-study／理由と得点）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36670564/",
+     "title": "Impact of Neonatal Body (Dis)Proportionality ... Gross Motor Development in Children with Down Syndrome（Children 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29630564/",
+     "title": "Interventions to improve sensory and motor outcomes for young children with central hypotonia（J Pediatr Rehabil Med 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32878720/",
+     "title": "Shuffling babies and autism spectrum disorder（Brain Dev 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ダウン症候群",
+     "title": "ダウン症候群（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢が筋緊張の「高い・低い」の二つに分かれている。「発達が遅い＝反射が強く残る」と連想せず、まず低緊張か緊張亢進かで仕分ける。スカーフ徴候の「陽性・陰性」と筋緊張の高低の向きを取り違えやすい。",
+   "memory_tip": "低緊張＝ぐにゃっとして関節がゆるい→スカーフで肘が中心線を越える（陽性）、立てず座ったまま移動（シャフリング）。緊張亢進＝反る・交差する・反射が強い。"
+  }
+ ]
+}

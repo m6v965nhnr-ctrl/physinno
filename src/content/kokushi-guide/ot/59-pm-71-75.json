@@ -1,0 +1,554 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／膝関節の構造と運動",
+    "解剖学／膝の靱帯・半月"
+   ],
+   "stem": "膝関節で正しいのはどれか。",
+   "choices": [
+    "膝関節は顆状関節である。",
+    "内側半月はO字状の形状である。",
+    "外側側副靱帯は屈曲時に緊張する。",
+    "前十字靱帯は脛骨の後方への逸脱を防いでいる。",
+    "完全伸展位に近づくと脛骨は大腿に対し外旋する。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式には、1と5のどちらを選んでも正解として採点された問題（複数の正解があるため）。5の「伸展の最後に脛骨が外旋する（終末強制回旋）」は確実に正しい。1の膝関節の分類は、教科書により「らせん関節（蝶番関節の一種）」とするものと「顆状関節」とするものがあり、これも正解として扱われた。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "膝の半月板と十字靱帯",
+     "note": "内側半月はC字状で、外側半月はより円に近い形をしている。内側半月は内側側副靱帯の深い層とつながるため動きにくく、外側半月はよく動く。前十字靱帯は脛骨が前へずれるのを、後十字靱帯は後ろへずれるのを止める。",
+     "reference": "TeachMeAnatomy『The Knee Joint』https://teachmeanatomy.info/lower-limb/joints/knee-joint/（本文を確認。半月の形は「どちらもC字」とだけ書かれ、外側がO字に近い点は解説サイトで確認）"
+    },
+    {
+     "topic": "終末強制回旋運動（スクリューホームムーブメント）",
+     "note": "膝を伸ばしきる直前に、脛骨が大腿骨に対して外旋し、膝が伸展位でしっかり固定される。大腿骨の内側顆の関節面が外側顆より長いことが理由の一つとされる。屈曲を始めるときは、逆に脛骨が内旋してこの固定がゆるむ。",
+     "reference": "OTカコモン 第59回午後71 https://st-toolbox.com/ot-kakomon/q/59-B071 ／ 明日へブログ https://asitahe.com/59ptot71-75national-expmanation-pm/（どちらも本文を確認）"
+    },
+    {
+     "topic": "膝の側副靱帯",
+     "note": "内側側副靱帯は外反（膝が内に入る方向）を、外側側副靱帯は内反を止める。どちらも伸展位で緊張し、屈曲するとゆるむ。そのため、膝を曲げた姿勢では、膝の回旋が少しできるようになる。",
+     "reference": "TeachMeAnatomy『The Knee Joint』https://teachmeanatomy.info/lower-limb/joints/knee-joint/（本文を確認）／ コクシメイク 第59回午後71 https://www.kokushimake.com/occupational-therapist/q/59PM071/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/about.html",
+     "title": "第59回PT・OT国家試験 合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-expmanation-pm/",
+     "title": "第59回（R6）午後問題71～75 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM071/",
+     "title": "第59回作業療法士国家試験 午後71 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B071",
+     "title": "第59回 午後71 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/",
+     "title": "The Knee Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（1 / 5）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」",
+   "trap": "膝関節の分類は、教科書によって「らせん関節」「顆状関節」と書き方が違う。この問題はそのために正解が2つになった。ほかの選択肢（2〜4）は、左右・前後・屈伸が入れ替えてあるだけなので、正しい形で覚えておけば見分けられる。",
+   "memory_tip": "膝のひっかけは「入れ替え」に注意。内側半月はC字（外側がO字に近い）、側副靱帯は伸展で張る、前十字は脛骨の前方へのずれを止める、伸展の最後は脛骨が外旋（スクリューホーム）。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／足関節周囲の腱の位置",
+    "運動学／下腿筋の作用"
+   ],
+   "stem": "距骨上面の高さの足関節部と下腿筋との位置関係を図に示す。\n正しいのはどれか。",
+   "choices": [
+    "①　長腓骨筋",
+    "②　前脛骨筋",
+    "③　長指伸筋",
+    "④　後脛骨筋",
+    "⑤　第3腓骨筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。図は足を上から見たもので、親指（母趾）のある左側が内側、つま先側が前。前の内側にある腱②は、前面の腱の中で一番内側を通る前脛骨筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は②のすぐ外側の、足首の前の腱なので長母指伸筋。長腓骨筋は、外くるぶし（外果）の後ろを通るので、前面にはない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "②は足首の前面で一番内側にある腱で、前脛骨筋。内側楔状骨と第1中足骨底に付き、足関節の背屈と内がえしをする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は内くるぶし（内果）の後ろの腱の中で一番前にあるので、後脛骨筋。長指伸筋は足首の前面、長母指伸筋より外側を通る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は足首の前面の外側にある腱で、長指伸筋〜第3腓骨筋の位置（④が指す外側の点は第3腓骨筋とする解説が多い）。後脛骨筋は内果の後ろを通るので、ここではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は外果の後ろを通る腱で、腓骨筋（長腓骨筋・短腓骨筋）の位置。第3腓骨筋は足首の前面を、長指伸筋と同じ通り道で通る。"
+     }
+    ],
+    "key_points": [
+     "足首の前面の腱は、内側から「前脛骨筋 → 長母指伸筋 → 長指伸筋 → 第3腓骨筋」。",
+     "内果の後ろは、前から「後脛骨筋 → 長指屈筋 → （血管・脛骨神経）→ 長母指屈筋」。",
+     "外果の後ろを通るのは、長腓骨筋と短腓骨筋。第3腓骨筋は前面を通るので、名前に「腓骨」がついても位置が違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足根管（内果の後ろの通り道）",
+     "note": "内果の後ろには、前から後脛骨筋腱、長指屈筋腱、後脛骨動静脈と脛骨神経、長母指屈筋腱が並ぶ。この通り道を足根管という。ここで脛骨神経が圧迫されると、足の裏のしびれなどが出る（足根管症候群）。",
+     "reference": "Wikipedia『Tarsal tunnel』https://en.wikipedia.org/wiki/Tarsal_tunnel（本文を確認）"
+    },
+    {
+     "topic": "前脛骨筋と長母指伸筋",
+     "note": "前脛骨筋は下腿前面で一番内側の筋で、内側楔状骨と第1中足骨に付き、背屈と内がえしをする最大の背屈筋。長母指伸筋は前脛骨筋と長指伸筋の間にあり、母趾を伸ばし、背屈を助ける。前脛骨筋が働かないと、歩くときにつま先が下がる（下垂足）。",
+     "reference": "Wikipedia『Tibialis anterior muscle』https://en.wikipedia.org/wiki/Tibialis_anterior_muscle ／『Extensor hallucis longus muscle』https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle（どちらも本文を確認）"
+    },
+    {
+     "topic": "腓骨筋のなかま（長・短・第3）",
+     "note": "長腓骨筋と短腓骨筋は外果の後ろを同じ溝で通り、底屈と外がえしをする。長腓骨筋は足の裏を横切って第1中足骨と内側楔状骨に付き、横アーチを支える。第3腓骨筋は前面を長指伸筋と同じ通り道で通り、第5中足骨に付いて、背屈と外がえしを助ける。",
+     "reference": "Wikipedia『Fibularis longus』https://en.wikipedia.org/wiki/Fibularis_longus ／『Fibularis tertius』https://en.wikipedia.org/wiki/Fibularis_tertius（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-expmanation-pm/",
+     "title": "第59回（R6）午後問題71～75 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B072",
+     "title": "第59回 午後72 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM072/",
+     "title": "第59回作業療法士国家試験 午後72 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarsal_tunnel",
+     "title": "Tarsal tunnel（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "まず図の向き（どちらが内側・前か）を決めること。母趾のある側が内側。「腓骨筋」という名前でも、第3腓骨筋だけは前面（背屈・外がえし）、長・短腓骨筋は外果の後ろ（底屈・外がえし）と、通る場所が違う。",
+   "memory_tip": "前面は「内から 前脛骨 → 母指 → 指 → 第3腓骨」。くるぶしの後ろを通る腱は底屈に働き、前を通る腱は背屈に働く、と位置と作用を結びつけて覚える。",
+   "figures": [
+    "/kokushi-guide/ot/59/pm-q72-1.webp"
+   ]
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／立位姿勢と重心",
+    "解剖学／脊柱の弯曲"
+   ],
+   "stem": "成人の正常立位姿勢で正しいのはどれか。",
+   "choices": [
+    "仙骨は前弯を示す。",
+    "腰仙角は約5度である。",
+    "重心の位置は小児より相対的に頭部に近い。",
+    "矢状面における重心は仙骨の前方に位置する。",
+    "矢状面上における身体の重心線は大転子の前方を通る。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。成人の立位では、身体の重心は骨盤の中、第2仙椎のやや前方にある。つまり矢状面で見ると、重心は仙骨の前に位置する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "仙骨は後ろに凸の弯曲（後弯）を示す。前弯を示すのは頸椎と腰椎。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腰仙角を仙骨の上面と水平面のなす角とすると、約30度、あるいは立位X線で平均37度ほどという値が示されており、5度よりずっと大きい。別の測り方で約130〜140度を挙げる解説もあるが、いずれにしても約5度ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小児は体に対して頭が大きいので、重心が相対的に高い（頭に近い）。成人の重心は、小児より相対的に低い位置にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "成人の立位の重心は第2仙椎のやや前方にあるため、矢状面では仙骨の前方に位置する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "標準的な立位姿勢では、重心線は大転子を通り、膝関節中央と外果の少し前を通る。大転子については「やや後方」と書く資料もあるが、前方ではない。"
+     }
+    ],
+    "key_points": [
+     "成人の立位の重心は、第2仙椎のやや前方（骨盤の中）。",
+     "脊柱は、頸椎・腰椎が前弯、胸椎・仙骨が後弯。",
+     "小児は頭が大きく、重心が相対的に高い。",
+     "重心線は「耳垂付近 → 肩 → 大転子 → 膝関節中央のやや前 → 外果のやや前」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊柱の一次弯曲と二次弯曲",
+     "note": "胸部と仙骨部の後弯は胎児のころからある一次弯曲。頸部と腰部の前弯は、首を起こし、座り、歩くようになる過程で生後にできる二次弯曲。",
+     "reference": "Wikipedia『Vertebral column』https://en.wikipedia.org/wiki/Vertebral_column"
+    },
+    {
+     "topic": "標準的な立位姿勢（側面）の垂直線",
+     "note": "Kendallの基本姿勢では、横から見た垂直線が耳、頸椎の椎体、肩関節、体幹の中央、大転子、膝関節中央の少し前、外果の少し前を通るとされる。",
+     "reference": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf"
+    },
+    {
+     "topic": "実際に測った重心線と骨の位置",
+     "note": "健康な成人136人をX線と床反力計で測った研究では、股関節の軸は重心線の平均1.4cm前、膝関節は2.4cm後ろ、足関節は4.8cm後ろにあった。仙骨上面の中心は重心線のすぐ後ろだった。",
+     "reference": "Hasegawa K, et al. J Anat 2017. https://doi.org/10.1111/joa.12586（PubMed、要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-expmanation-pm/",
+     "title": "第59回 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B073",
+     "title": "OTカコモン 第59回 午後73",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM073/",
+     "title": "第59回作業療法士国家試験 午後73（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.7759/cureus.72453",
+     "title": "Singh S, et al. Relationship of Lumbar Lordosis With Non-specific Acute Low Back Pain. Cureus 2024（PubMed Central）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf",
+     "title": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/joa.12586",
+     "title": "Hasegawa K, et al. Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans. J Anat 2017（要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+     "title": "Vertebral column（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「重心」（身体の質量の中心となる点）と「重心線」（重心を通る鉛直線）を混同しない。4は重心の位置、5は重心線の通り道を聞いている。",
+   "memory_tip": "重心線は「耳・肩・大転子」はそのまま通り、「膝・外果」は少し前を通る、と2つのグループに分けて覚える。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "作業療法治療学／フィードバックと誤りなし学習"
+   ],
+   "stem": "運動学習で最も適切なのはどれか。",
+   "choices": [
+    "学習初期から二重課題法を取り入れる。",
+    "学習課題の難易度は高いほど効果がある。",
+    "療法士の助言は内在的フィードバックである。",
+    "記憶障害がある場合は試行錯誤学習を適応する。",
+    "運動技能が向上すればエネルギー効率が良くなる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "最も適切なのは5。運動技能が上達すると、必要な筋だけが必要なタイミングで働くようになり、むだな筋活動が減るので、同じ動作に使うエネルギーが少なくてすむ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "学習の初期は、動作そのものに注意を向ける必要があるので、一つの課題に集中させる。二重課題（歩きながら計算するなど）は、動作がある程度自動化してから取り入れる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "難しすぎる課題は失敗が続き、学習が進みにくい。本人の能力に合わせ、努力すれば成功できる程度の難しさが良いとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "療法士の助言は、外から与えられる情報なので外在的（付加的）フィードバック。内在的フィードバックは、本人が自分の感覚（固有感覚・視覚など）で得る情報。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記憶障害があると、自分の誤りを覚えておいて次に生かすことが難しく、誤った反応のほうが残ってしまうことがある。そのため、はじめから誤りをさせない誤りなし学習（エラーレスラーニング）が勧められる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "技能が上達すると、動作がむだなく滑らかになり、主動筋と拮抗筋の協調も良くなる。不要な筋活動が減るので、エネルギー効率が良くなる。"
+     }
+    ],
+    "key_points": [
+     "運動学習は、認知段階 → 連合段階 → 自動化段階と進む。自動化すると注意が少なくてすみ、動作の効率が良くなる。",
+     "療法士の声かけ・結果の知らせ（KR）・動作の質の知らせ（KP）は外在的フィードバック。",
+     "記憶障害には誤りなし学習。",
+     "課題の難しさは「努力すれば成功できる」程度。二重課題は自動化の後。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "フィードバックの種類（内在的・外在的、KRとKP）",
+     "note": "内在的フィードバックは、動いたときに自然に得られる感覚の情報。外在的（付加的）フィードバックは、外から付け加える情報で、結果の知識（KR：目標を達成できたか）と、パフォーマンスの知識（KP：動きの質や関節の動き方）がある。練習中にKRを与えすぎると、それに頼ってしまい、練習の外で生かしにくくなるという考え方（ガイダンス仮説）がある。",
+     "reference": "Wikipedia『Motor learning』https://en.wikipedia.org/wiki/Motor_learning（本文を確認）"
+    },
+    {
+     "topic": "誤りなし学習（エラーレスラーニング）",
+     "note": "学習の途中で誤りを起こさせないように、手がかりを多めに与えて少しずつ減らしていく方法。記憶障害のある人は、誤りを覚えて修正することが難しく、誤った反応が残りやすいので、この方法が役に立つとされる。健忘のある人で、誤りなしで学ぶほうが成績が良いという研究がある。",
+     "reference": "Wikipedia『Errorless learning』https://en.wikipedia.org/wiki/Errorless_learning（本文を確認）"
+    },
+    {
+     "topic": "運動学習の3段階",
+     "note": "認知段階では課題を理解してやり方を考え、誤りが多い。連合段階では動きがつながって滑らかになっていく。自動化段階では、あまり注意を向けなくても動作ができ、ほかの課題と同時に行えるようになる。",
+     "reference": "明日へブログ https://asitahe.com/59ptot71-75national-expmanation-pm/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-expmanation-pm/",
+     "title": "第59回（R6）午後問題71～75 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM074/",
+     "title": "第59回作業療法士国家試験 午後74 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B074",
+     "title": "第59回 午後74 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_learning",
+     "title": "Motor learning（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Errorless_learning",
+     "title": "Errorless learning（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内在的」は本人の内側の感覚から得る情報のこと。療法士という「人」が関わっていても、外から与える情報は外在的になる。",
+   "memory_tip": "上手になるほど「むだが減る → 楽になる → 注意も少なくてすむ」。だから二重課題は上手になってから。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "神経内科学／神経疾患の病因分類",
+    "病理学／脱髄・変性・プリオン"
+   ],
+   "stem": "疾患と病因・病理学的変化の組合せで正しいのはどれか。",
+   "choices": [
+    "Creutzfeldt Jakob病　神経変性疾患",
+    "Parkinson病　腫瘍性疾患",
+    "肝性脳症　感染性疾患",
+    "多系統萎縮症　脳血管疾患",
+    "多発性硬化症　脱髄疾患"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。多発性硬化症は、中枢神経の髄鞘（ミエリン）が炎症で壊される脱髄疾患。ほかは、病因の分類が入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Creutzfeldt-Jakob病は、異常プリオン蛋白によるプリオン病（伝達性海綿状脳症）で、病因で分けると感染性（伝播しうる）疾患に入る。神経細胞が壊れていく病気なので、資料によっては神経変性疾患と書くこともあるが、この問題の公式正答は5のみで、1は誤りとされている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Parkinson病は、中脳の黒質のドパミン神経細胞が減っていく神経変性疾患。αシヌクレインという蛋白がたまることが関わると考えられている。腫瘍ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝性脳症は、肝臓の働きが落ちて、アンモニアなどの物質が処理されずに脳に作用して起こる代謝性の脳症。感染症はきっかけ（誘因）にはなるが、病気そのものは感染症ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多系統萎縮症は、αシヌクレインがグリア細胞（オリゴデンドロサイト）にたまり、小脳・脳幹・線条体などが変性する神経変性疾患。脳血管の障害で起こる病気ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "多発性硬化症は、自己免疫による炎症で中枢神経の髄鞘が壊れる脱髄疾患。病変が場所と時間を変えて多発し、再発と寛解をくり返すのが特徴。"
+     }
+    ],
+    "key_points": [
+     "多発性硬化症＝中枢神経の脱髄疾患（若い成人に多く、再発と寛解）。",
+     "Parkinson病・多系統萎縮症＝神経変性疾患（どちらもαシヌクレインが関わる）。",
+     "Creutzfeldt-Jakob病＝プリオン病（伝播しうる）。",
+     "肝性脳症＝肝機能低下による代謝性の脳症（アンモニア）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "プリオン病（Creutzfeldt-Jakob病）",
+     "note": "異常プリオン蛋白が脳にたまり、神経細胞の働きが障害される。多くは原因の分からない孤発性で、ほかに遺伝性、硬膜移植などによる獲得性がある。認知症が数か月で急に進み、ミオクローヌスを伴うことが多く、半年ほどで寝たきりになることが多い。",
+     "reference": "難病情報センター『プリオン病（指定難病23）』https://www.nanbyou.or.jp/entry/80（本文を確認）"
+    },
+    {
+     "topic": "多発性硬化症",
+     "note": "中枢神経の髄鞘が炎症で壊れ、脳や脊髄にあちこち脱髄の病変ができる。自己免疫が主な原因と考えられている。視力低下・複視・手足の力の低下・感覚障害などが、再発と寛解をくり返して出る。発症は若い成人に多く、女性に多い。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    },
+    {
+     "topic": "多系統萎縮症",
+     "note": "パーキンソニズム、小脳性運動失調、自律神経障害（立ちくらみ・排尿障害など）が組み合わさって進む神経変性疾患。どの症状が目立つかで、パーキンソン型（MSA-P）と小脳型（MSA-C）に分ける。Parkinson病と違い、ドパミンを補う薬が効きにくい。",
+     "reference": "Wikipedia『Multiple system atrophy』https://en.wikipedia.org/wiki/Multiple_system_atrophy（本文を確認）"
+    },
+    {
+     "topic": "肝性脳症",
+     "note": "肝不全で、血中のアンモニアなどが処理されずに脳に作用し、意識の障害が起こる。感染、消化管出血、便秘、電解質の異常、薬などがきっかけになる。治療は、きっかけへの対応と、ラクツロース（腸でのアンモニアの吸収を減らす）が中心。",
+     "reference": "Wikipedia『Hepatic encephalopathy』https://en.wikipedia.org/wiki/Hepatic_encephalopathy（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-expmanation-pm/",
+     "title": "第59回（R6）午後問題71～75 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/q/59PM075/",
+     "title": "第59回作業療法士国家試験 午後75 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B075",
+     "title": "第59回 午後75 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/80",
+     "title": "プリオン病（指定難病23）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Creutzfeldt–Jakob_disease",
+     "title": "Creutzfeldt–Jakob disease（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Multiple_system_atrophy",
+     "title": "Multiple system atrophy（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hepatic_encephalopathy",
+     "title": "Hepatic encephalopathy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Creutzfeldt-Jakob病は神経細胞が壊れていくため「変性」とまぎらわしい。病因で分ける問題では「プリオン（伝播しうる）」を選ぶ。資料により神経変性疾患に含める書き方もあるので、問題文が何で分けているか（病因か、症状の経過か）を見る。",
+   "memory_tip": "「病因」で分ける：脱髄＝多発性硬化症、変性＝Parkinson病・多系統萎縮症、プリオン＝CJD、代謝＝肝性脳症。"
+  }
+ ]
+}

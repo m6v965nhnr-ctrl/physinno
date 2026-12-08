@@ -1,0 +1,550 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "神経内科学／脳出血",
+    "画像／頭部CT"
+   ],
+   "stem": "突然の右不全片麻痺を呈して搬送された患者の発症後6時間の頭部CT（別冊No. 5）を別に示す。最も考えられるのはどれか。",
+   "choices": [
+    "視床出血",
+    "被殻出血",
+    "皮質下梗塞",
+    "くも膜下出血",
+    "慢性硬膜下血腫"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "CTでは、左の被殻のあたり（画像の向かって右側、内包の外側）に、白い高吸収域がある。突然の右不全片麻痺（病巣と反対側の麻痺）とも合うので、最も考えられるのは左の被殻出血で、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床出血なら、白い部分は第三脳室のすぐ横（内包の内側）にできる。この画像の高吸収域は、それより外側にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "内包の外側の被殻に、まとまった高吸収域がある。被殻は高血圧性の脳出血が最も多い部位で、すぐ内側の内包が傷つくと反対側の片麻痺が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳梗塞はCTで黒っぽい低吸収域になり、白くはならない。発症後数時間は変化がごく軽いことも多く、この画像の高吸収域は出血を示す。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "くも膜下出血では、脳の溝や脳底部の槽など、脳脊髄液のある場所に沿って高吸収域が広がる。この画像は脳の中身（実質）にかたまった出血である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "慢性硬膜下血腫は、頭蓋骨の内側に沿う三日月形で、典型的には低吸収（時期により等吸収）。経過もゆっくりで、突然の発症や画像の形と合わない。"
+     }
+    ],
+    "key_points": [
+     "CTでは、新しい出血は白（高吸収）、脳梗塞は黒（低吸収）で、梗塞は発症直後ほど分かりにくい。",
+     "画像の「右」「左」の表示を確認する。この問題では向かって右側が患者の左。",
+     "被殻は内包の外側、視床は内包の内側（第三脳室の横）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高血圧性脳出血の好発部位",
+     "note": "脳出血は、被殻・視床・小脳・脳幹などの深い場所に起こりやすく、高血圧による出血で最も多いのは被殻。高齢者では、脳アミロイド血管症による脳の表面近くの出血もある。",
+     "reference": "MSDマニュアル プロフェッショナル版「脳内出血」https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%84%B3%E5%86%85%E5%87%BA%E8%A1%80、国立循環器病研究センター「脳卒中」https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/"
+    },
+    {
+     "topic": "超急性期の脳梗塞のCT所見",
+     "note": "大きな梗塞でも最初の数時間は変化が軽く、脳溝や島皮質の境界がぼやける、皮質と白質の境が消える、中大脳動脈が白く見える、などの所見にとどまることがある。早い段階の虚血は、MRIの拡散強調画像がとらえやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「虚血性脳卒中」https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%99%9A%E8%A1%80%E6%80%A7%E8%84%B3%E5%8D%92%E4%B8%AD"
+    },
+    {
+     "topic": "頭蓋内血腫の形と濃さ",
+     "note": "急性硬膜外血腫は凸レンズ形の高吸収、急性硬膜下血腫は三日月形の高吸収。慢性硬膜下血腫は硬膜下の低吸収域で、その途中の亜急性期は等吸収になる。形と濃さの組み合わせで問われやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「外傷性脳損傷（TBI）」https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E5%A4%96%E5%82%B7%E6%80%A7%E8%84%B3%E6%90%8D%E5%82%B7-tbi/%E5%A4%96%E5%82%B7%E6%80%A7%E8%84%B3%E6%90%8D%E5%82%B7-tbi"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後76〜80（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B076",
+     "title": "第52回PT国試 午後第76問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P076.html",
+     "title": "第52回 午後 問76（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q176/",
+     "title": "第52回 午後 問76（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%84%B3%E5%86%85%E5%87%BA%E8%A1%80",
+     "title": "脳内出血（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B3%E5%8D%92%E4%B8%AD/%E8%99%9A%E8%A1%80%E6%80%A7%E8%84%B3%E5%8D%92%E4%B8%AD",
+     "title": "虚血性脳卒中（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E5%A4%96%E5%82%B7%E6%80%A7%E8%84%B3%E6%90%8D%E5%82%B7-tbi/%E5%A4%96%E5%82%B7%E6%80%A7%E8%84%B3%E6%90%8D%E5%82%B7-tbi",
+     "title": "外傷性脳損傷（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/",
+     "title": "脳卒中（国立循環器病研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "画像の向かって右側を「右脳」と読まないこと。また、慢性硬膜下血腫の三日月形は、急性のもの（高吸収）と濃さが違う。慢性を高吸収とする説明も見かけるが、典型は低吸収。",
+   "memory_tip": "「内包をはさんで、外が被殻、内が視床」と位置で整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/pm-q76-1.webp"
+   ]
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "薬理学／抗凝固薬",
+    "内科学／血液凝固"
+   ],
+   "stem": "ワルファリンの作用を減弱させるのはどれか。",
+   "choices": [
+    "ビタミンA",
+    "ビタミンB6",
+    "ビタミンB12",
+    "ビタミンC",
+    "ビタミンK"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ワルファリンは、ビタミンKの働きをじゃまして、肝臓でビタミンK依存性の凝固因子が作られるのを抑える薬。ビタミンKをとると、この作用が打ち消されて弱まるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ビタミンAは視覚や皮膚・粘膜の維持に関わるビタミン。ワルファリンの作用を打ち消す相手はビタミンKである。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ビタミンB6はアミノ酸の代謝などに関わる。ワルファリンが拮抗しているビタミンではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンB12は赤血球を作ることや神経の働きに関わる。凝固因子を作る段階でワルファリンと拮抗するのはビタミンKである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ビタミンCはコラーゲンの合成や抗酸化に関わる。ワルファリンの作用を打ち消す相手はビタミンKである。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "添付文書でも、ビタミンKはワルファリンの作用を弱めるとされる。ビタミンK依存性凝固因子の合成を抑える作用と、拮抗するためである。"
+     }
+    ],
+    "key_points": [
+     "ワルファリンはビタミンK拮抗薬。ビタミンKで作用が弱まる。",
+     "影響を受ける凝固因子は、第II（プロトロンビン）・VII・IX・X因子。",
+     "納豆・クロレラ食品・青汁は避けることが望ましいとされる。",
+     "効き具合はプロトロンビン時間（PT-INR）などで確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンK以外でワルファリンの作用に影響する薬",
+     "note": "薬の飲み合わせでも作用は変わる。例えばフェノバルビタールは肝臓の代謝酵素を増やして作用を弱めることがあり、コレスチラミンは腸で吸着して吸収を妨げる。作用を強めて出血につながる薬も多い。",
+     "reference": "ワルファリンK錠 添付文書（KEGG MEDICUS）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059164"
+    },
+    {
+     "topic": "過量投与のとき",
+     "note": "ワルファリンが効きすぎて出血した場合は、ビタミンK製剤の静脈内投与が有効で、一般に数時間以内に回復するとされる。ビタミンKが拮抗する、という同じしくみの応用である。",
+     "reference": "ワルファリンK錠 添付文書（KEGG MEDICUS）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059164"
+    },
+    {
+     "topic": "リハビリでの注意点",
+     "note": "抗凝固薬を服用している人は出血しやすいので、転倒や打撲を防ぐことが大切。皮下の内出血や、急な頭痛・意識の変化などに気づいたら、医療チームに伝える。",
+     "reference": "ワルファリンK錠 添付文書（出血の副作用と注意）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059164"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後76〜80（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B077",
+     "title": "第52回PT国試 午後第77問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P077.html",
+     "title": "第52回 午後 問77（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q177/",
+     "title": "第52回 午後 問77（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059164",
+     "title": "ワルファリンK錠「トーワ」添付文書情報（KEGG MEDICUS）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「作用を減弱させる」を「出血しやすくなる」と読み違えない。ビタミンKで薬が弱まると、血は固まりやすい方向に戻る。",
+   "memory_tip": "ワルファリンは「ビタミンKのじゃま役」。じゃまする相手を増やせば、薬が負ける、と考える。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "病理学／創傷治癒",
+    "理学療法／褥瘡"
+   ],
+   "stem": "正常な肉芽の特徴はどれか。",
+   "choices": [
+    "感染しやすい。",
+    "乾燥している。",
+    "出血しやすい。",
+    "白色である。",
+    "分泌物が多い。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正常な（良性の）肉芽は、できたばかりの毛細血管がとても多い組織なので、赤く、湿っていて、出血しやすい。したがって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "良性の肉芽には好中球やマクロファージなどの免疫細胞が集まり、傷を感染から守る方向に働く。感染しやすいのは正常の特徴ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正常な肉芽は、みずみずしく適度に湿っている。乾燥しているのは正常の特徴ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "壁の薄い新しい毛細血管が密に入りこんでいるため、傷つくと出血しやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血流が豊富なので、色は鮮やかな赤〜ピンク。白っぽいのは血流が乏しいなど、よくない状態を考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正常な肉芽は適度に湿っている程度。滲出液が多く、むくんでもろい肉芽は、細菌が増えかけている状態などを疑う。"
+     }
+    ],
+    "key_points": [
+     "良性肉芽：赤い・細かい粒状・適度に湿潤・毛細血管が多く出血しやすい。",
+     "不良肉芽：白っぽい、むくんでいる、滲出液が多い、などが手がかり。",
+     "少し触れただけでもろく出血する肉芽は、感染の兆しとして扱う資料もある。出血のしやすさだけで良し悪しは決めない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DESIGN-R2020の肉芽の評価",
+     "note": "日本褥瘡学会の褥瘡評価では、G（肉芽組織）を、良性肉芽が創面に占める割合で採点する（90%以上なら1点、まったくなければ6点）。炎症/感染の項目の「臨界的定着疑い」は、創面のぬめり、多い滲出液、むくんでもろい肉芽が例に挙がる。",
+     "reference": "日本褥瘡学会「DESIGN-R2020 褥瘡経過評価用」https://www.jspu.org/medical/design-r/docs/design-r2020.pdf"
+    },
+    {
+     "topic": "肉芽組織の中身と役割",
+     "note": "肉芽組織は、線維芽細胞、新しい毛細血管、炎症細胞などからなり、傷の底から欠損を埋める。はじめはIII型コラーゲンが多く、のちにI型コラーゲンの瘢痕に置きかわる。",
+     "reference": "Wikipedia（英語版）Granulation tissue https://en.wikipedia.org/wiki/Granulation_tissue"
+    },
+    {
+     "topic": "慢性の傷の感染を見分ける手がかり",
+     "note": "慢性創36例の研究では、痛みの増強、もろい肉芽、悪臭、創の離開が、感染の指標として妥当性を示した。赤み・熱感などの典型的な炎症の徴候だけでは、見落とすことがある。",
+     "reference": "Gardner SE et al. Wound Repair Regen 2001（PubMed、要約のみ確認）https://doi.org/10.1046/j.1524-475x.2001.00178.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後76〜80（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B078",
+     "title": "第52回PT国試 午後第78問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P078.html",
+     "title": "第52回 午後 問78（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q178/",
+     "title": "第52回 午後 問78（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0049-3848(08)70024-0",
+     "title": "Hoffman M. Thromb Res 2008（PubMed、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1046/j.1524-475x.2001.00178.x",
+     "title": "Gardner SE et al. Wound Repair Regen 2001（PubMed、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jspu.org/medical/design-r/docs/design-r2020.pdf",
+     "title": "DESIGN-R2020 褥瘡経過評価用（日本褥瘡学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Granulation_tissue",
+     "title": "Granulation tissue（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「出血しやすい＝悪い状態」と考えて外しやすい。国試では正常な肉芽の特徴とされる。ただし創傷ケアの研究では、もろくて出血しやすい肉芽は慢性創の感染の兆しにも挙げられ、資料により表現が違う。色・むくみ・滲出液・においなどと合わせて見る。",
+   "memory_tip": "肉芽は「新しい血管のかたまり」。だから赤くて、湿っていて、出血する、と一続きで考える。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／記憶",
+    "高次脳機能／記憶の分類"
+   ],
+   "stem": "意識することなく再生される記憶はどれか。",
+   "choices": [
+    "即時記憶",
+    "意味記憶",
+    "近時記憶",
+    "手続き記憶",
+    "エピソード記憶"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "手続き記憶は、自転車の乗り方や楽器の演奏のように、くり返して身についた技能の記憶。いったん身につくと、意識しなくても自動的に働くので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "即時記憶は、数字の復唱のように、覚えた直後に（ほかのことをはさまずに）思い出す記憶。意識して再生する。時間の目安は資料により違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "意味記憶は、言葉の意味や一般的な知識の記憶。陳述記憶の一つで、内容を意識に呼び起こして言葉にできる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "近時記憶は、ほかのことをはさんでから思い出す記憶（目安は数分〜数日、明確な定義はない）。前夜の食事を尋ねるように、意識して思い出す。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "非陳述記憶の一つで、形成されると意識的な処理なしに自動で働き、長く保たれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "エピソード記憶は、いつ・どこで何をしたかという自分の体験の記憶。陳述記憶の一つで、意識して思い出す。"
+     }
+    ],
+    "key_points": [
+     "陳述記憶（意識して思い出す）：エピソード記憶・意味記憶。",
+     "非陳述記憶（意識にのぼらない）：手続き記憶・プライミングなど。",
+     "即時・近時・遠隔記憶は、思い出すまでの条件や時間による分け方で、内容による分け方とは別の軸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手続き記憶に関わる脳",
+     "note": "手続き記憶では大脳基底核と小脳が中心的な役割をもつ。内側側頭葉の損傷による健忘では保たれやすい一方、パーキンソン病や小脳変性症では障害されることがある。運動学習を考えるうえで理学療法とも関係が深い。",
+     "reference": "脳科学辞典「手続き記憶」https://bsd.neuroinf.jp/wiki/%E6%89%8B%E7%B6%9A%E3%81%8D%E8%A8%98%E6%86%B6"
+    },
+    {
+     "topic": "心理学の分け方と臨床の分け方",
+     "note": "心理学では感覚記憶・短期記憶・長期記憶、臨床神経学では即時記憶・近時記憶・遠隔記憶と呼び分ける。臨床の即時と近時は、思い出すまでに干渉（別の作業など）が入るかどうかで区別する。",
+     "reference": "脳科学辞典「記憶の分類」https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E"
+    },
+    {
+     "topic": "プライミング",
+     "note": "前に見聞きした経験が、あとで同じものや関連するものを認識する速さなどに影響する現象。手続き記憶と同じく非陳述記憶に含まれる。",
+     "reference": "脳科学辞典「記憶の分類」https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後76〜80（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B079",
+     "title": "第52回PT国試 午後第79問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P079.html",
+     "title": "第52回 午後 問79（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q179/",
+     "title": "第52回 午後 問79（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E6%89%8B%E7%B6%9A%E3%81%8D%E8%A8%98%E6%86%B6",
+     "title": "手続き記憶（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%88%86%E9%A1%9E",
+     "title": "記憶の分類（脳科学辞典）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "即時記憶・近時記憶（時間などによる分類）と、陳述・非陳述（内容による分類）を混ぜないこと。",
+   "memory_tip": "「体で覚えたことは、考えなくても出る」＝手続き記憶。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "人間発達学／Eriksonの発達段階",
+    "臨床心理学／老年期"
+   ],
+   "stem": "Eriksonによる発達段階で老年期に獲得すべき課題はどれか。",
+   "choices": [
+    "親密",
+    "統合",
+    "勤勉",
+    "自律",
+    "同一性"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Eriksonの心理社会的発達理論で、老年期の課題は「統合（対：絶望）」。自分の歩んできた人生をふり返り、意味のあるものとして受け入れることなので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "親密（対：孤立）は、成人前期の課題。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "老年期の課題は「統合 対 絶望」。人生を受け入れられると統合に向かい、受け入れられないと絶望に傾く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "勤勉（対：劣等感）は、学童期の課題。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自律（対：恥・疑惑）は、幼児前期の課題。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "同一性（対：同一性の拡散・役割の混乱）は、青年期の課題。"
+     }
+    ],
+    "key_points": [
+     "順番：信頼 → 自律 → 自主性（積極性） → 勤勉 → 同一性 → 親密 → 生殖性（世代性） → 統合。",
+     "老年期は「統合 対 絶望」。",
+     "段階の呼び名（成人期・成人前期・壮年期など）は資料により違うので、並び順で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "8段階と対になる危機",
+     "note": "乳児期：基本的信頼 対 不信。幼児前期：自律 対 恥・疑惑。幼児後期：自主性 対 罪悪感。学童期：勤勉 対 劣等感。青年期：同一性 対 役割の混乱。成人前期：親密 対 孤立。成人期：生殖性 対 停滞。老年期：統合 対 絶望。",
+     "reference": "Wikipedia（英語版）Erikson's stages of psychosocial development https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development"
+    },
+    {
+     "topic": "各段階で得られる力（徳）",
+     "note": "危機を乗りこえると得られる力として、順に、希望、意志、目的、有能感、忠誠、愛、世話、英知が挙げられている。老年期の「統合」に対応するのは英知。",
+     "reference": "Wikipedia（英語版）Erikson's stages of psychosocial development https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development"
+    },
+    {
+     "topic": "第9の段階",
+     "note": "Eriksonの妻のJoan Eriksonは、さらに高齢の時期を第9の段階として示し、それまでの8つの危機にもう一度向き合うとした。国試の基本は8段階。",
+     "reference": "Wikipedia（英語版）Erikson's stages of psychosocial development https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku76-80national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後76〜80（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B080",
+     "title": "第52回PT国試 午後第80問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P080.html",
+     "title": "第52回 午後 問80（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q180/",
+     "title": "第52回 午後 問80（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+     "title": "Erikson's stages of psychosocial development（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「親密」は成人前期、「生殖性（世代性）」はその次の段階で、どちらも老年期ではない。",
+   "memory_tip": "人生の流れに沿って、「信じる→自分でやる→始める→励む→自分を知る→人と親しむ→次を育てる→まとめる」と整理する。"
+  }
+ ]
+}

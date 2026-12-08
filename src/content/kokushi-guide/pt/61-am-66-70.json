@@ -1,0 +1,613 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／カルシウム代謝",
+    "内科学／ステロイド性骨粗鬆症"
+   ],
+   "stem": "腸管におけるカルシウム吸収を低下させるのはどれか。2つ選べ。",
+   "choices": [
+    "エストロゲン",
+    "蛋白質",
+    "ビタミンD",
+    "副腎皮質ホルモン",
+    "リン"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "腸からのカルシウム吸収を下げるのは、副腎皮質ホルモン（糖質コルチコイド）と、とりすぎたリン。糖質コルチコイドは腸での吸収を抑えて尿への排泄を増やし、リンは腸の中でカルシウムと結び付いて吸収されにくくする。正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "エストロゲンは骨吸収を抑えて骨量を保つ側に働くホルモン。閉経でエストロゲンが減ると腸のカルシウム吸収も下がるとする報告がある（短期のエストロゲン投与で吸収が変わらなかった研究もある）。どちらにしても、吸収を下げる因子ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "蛋白質は吸収を下げる因子ではない。健康な女性で食事の蛋白質を増やすと、腸のカルシウム吸収率が約19%から約26%に上がった研究があり、低蛋白食ではむしろ吸収が下がる。資料により「関係は小さい」とも「むしろ吸収を助ける」とも書かれるが、「下げる」ではない点は共通。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンD（活性型）は小腸でのカルシウム吸収を促す代表的な因子。不足すると吸収が下がり、副甲状腺ホルモンが増えて骨吸収が進む。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "糖質コルチコイド（ステロイド）は腸からのカルシウム吸収を抑え、腎臓からのカルシウム排泄を増やす。骨をつくる骨芽細胞も抑えるため、長く使うとステロイド性骨粗鬆症の原因になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "リンをとりすぎると、腸の中でカルシウムと結び付いて溶けにくい塩になり、カルシウムの吸収が抑えられる。食後に血中のリンが急に上がると、血中カルシウムイオンが減り、副甲状腺ホルモンも上がる。"
+     }
+    ],
+    "key_points": [
+     "腸のカルシウム吸収を上げる代表：活性型ビタミンD。",
+     "腸のカルシウム吸収を下げる代表：糖質コルチコイド（ステロイド）と、リンのとりすぎ。",
+     "成人のカルシウム吸収率は25〜30%程度と低く、年齢・妊娠・授乳・ほかの食品成分で変わる。",
+     "エストロゲンと蛋白質は「下げる」因子ではない（むしろ吸収や骨量を保つ側）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ステロイド性骨粗鬆症",
+     "note": "糖質コルチコイドを長く使うと起こる、続発性骨粗鬆症の代表。骨芽細胞が抑えられて骨形成が減ることが中心で、腸のカルシウム吸収の低下、腎からのカルシウム排泄の増加、性ホルモンの低下も加わる。骨量の減少は投与開始後の最初の数か月で特に速い。予防の基本は、十分なカルシウム摂取とビタミンD不足を避けること、運動など。",
+     "reference": "Pennisi P et al. Glucocorticoid-induced osteoporosis and its treatment. Clin Orthop Relat Res 2006（PubMed要約のみ確認）https://doi.org/10.1097/01.blo.0000200238.29931.1f、Laurent MR et al. Front Endocrinol 2022（ベルギー骨クラブの推奨、PubMed要約のみ確認）https://doi.org/10.3389/fendo.2022.908727"
+    },
+    {
+     "topic": "ビタミンDとカルシウム・骨",
+     "note": "ビタミンDは小腸でのカルシウム吸収を促し、骨の石灰化を進める。欠乏すると小児ではくる病、成人では骨軟化症になる。体内のビタミンDの指標は血中25-ヒドロキシビタミンD濃度で、日本の判定指針では20 ng/mL未満を欠乏、20以上30 ng/mL未満を不足としている。ビタミンDは食事のほか、日光（紫外線）を浴びて皮膚でもつくられる。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 骨粗鬆症の章 https://www.mhlw.go.jp/content/10904750/001316479.pdf"
+    },
+    {
+     "topic": "リンとカルシウムのバランス",
+     "note": "リンは骨（ハイドロキシアパタイト）やATPの材料。血清リンの基準範囲は2.5〜4.5 mg/dLで、見かけの吸収率は成人で60〜70%とカルシウムより高い。加工食品の添加物から多くとっている可能性があり、不足より「とりすぎ」に注意が向けられている。とりすぎると腸のカルシウム吸収を抑え、副甲状腺ホルモンを上げる。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 多量ミネラル（カルシウム・リン）の章 https://www.mhlw.go.jp/content/10904750/001316468.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A066",
+     "title": "第61回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM066/",
+     "title": "61AM066｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/001316468.pdf",
+     "title": "日本人の食事摂取基準（2025年版）多量ミネラル（カルシウム・リン）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/001316479.pdf",
+     "title": "日本人の食事摂取基準（2025年版）骨粗鬆症",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1097/01.blo.0000200238.29931.1f",
+     "title": "Pennisi P, Trombetti A, Rizzoli R. Glucocorticoid-induced osteoporosis and its treatment. Clin Orthop Relat Res 2006（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fendo.2022.908727",
+     "title": "Laurent MR et al. Prevention and Treatment of Glucocorticoid-Induced Osteoporosis in Adults: Consensus Recommendations From the Belgian Bone Club. Front Endocrinol 2022（PubMed要約）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1210/jc.2004-0179",
+     "title": "Kerstetter JE et al. The impact of dietary protein on calcium absorption and kinetic measures of bone turnover in women. J Clin Endocrinol Metab 2005（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/ajcn/68.4.859",
+     "title": "Kerstetter JE et al. Dietary protein affects intestinal calcium absorption. Am J Clin Nutr 1998（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1017/S000711450733674X",
+     "title": "Holloway L et al. Effects of oligofructose-enriched inulin on intestinal absorption of calcium and magnesium ... in postmenopausal women. Br J Nutr 2007（PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "エストロゲンは骨粗鬆症とセットで覚えるため、つい選びたくなる。骨粗鬆症になるのはエストロゲンが「減った」とき。ホルモンそのものは骨を守る側に働く。",
+   "memory_tip": "「ステロイドを長く使うと骨がもろくなる」理由の一つが、腸のカルシウム吸収の低下、と病気とつなげて覚える。リンは「腸の中でカルシウムを抱え込んで外に出してしまう」とイメージする。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌（副腎皮質ホルモン）",
+    "生理学／血圧の調節"
+   ],
+   "stem": "昇圧作用を持つのはどれか。2つ選べ。",
+   "choices": [
+    "アルドステロン",
+    "インスリン",
+    "カルシトニン",
+    "コルチゾール",
+    "ソマトスタチン"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "昇圧作用をもつのは、アルドステロンとコルチゾール。アルドステロンは腎臓でナトリウムと水を体に残して循環血液量を増やし、コルチゾールは血管がカテコールアミンに反応できる状態を保つなどして血圧の維持・上昇に働く。正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アルドステロンは副腎皮質から出る鉱質コルチコイド。腎臓（集合管など）でナトリウムの再吸収とカリウムの排泄を促し、水も一緒に保たれて循環血液量が増え、血圧が上がる。過剰になる原発性アルドステロン症では、高血圧と低カリウム血症が起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "インスリンは膵島のβ細胞から出て、血糖を下げ、脂肪の合成を進めるホルモン。昇圧ホルモンには入らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "カルシトニンは甲状腺から出て、破骨細胞のはたらきを抑え、血中カルシウムを下げるホルモン。血圧を上げるはたらきはない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "コルチゾールは副腎皮質から出る糖質コルチコイド。血管がカテコールアミンに反応できる状態を保つ（許容作用）などで、血圧の維持に欠かせない。過剰になるクッシング症候群では約8割に高血圧がみられ、逆に副腎不全では昇圧薬が効きにくい低血圧が起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ソマトスタチンは視床下部や膵島（δ細胞）から出て、成長ホルモン・インスリン・グルカゴン・ガストリンなどの分泌を抑えるホルモン。昇圧作用はない。"
+     }
+    ],
+    "key_points": [
+     "アルドステロン（鉱質コルチコイド）：Na・水の再吸収↑、K排泄↑ → 循環血液量↑ → 血圧↑。",
+     "コルチゾール（糖質コルチコイド）：血糖↑、抗炎症、血圧の維持（カテコールアミンへの許容作用）。過剰でクッシング症候群（高血圧）。",
+     "インスリン・カルシトニン・ソマトスタチンは、それぞれ血糖↓・血中Ca↓・ホルモン分泌の抑制で、昇圧作用はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原発性アルドステロン症",
+     "note": "副腎からアルドステロンが勝手に出すぎる病気で、二次性高血圧で最も多い。一般診療の高血圧患者の約4%、専門施設に紹介される患者の約10%と推定されている。ナトリウム貯留、レニンの抑制、カリウム排泄の増加（低カリウム血症）が特徴で、スクリーニングにはアルドステロン／レニン比を使う。同じ血圧の本態性高血圧より、心血管の病気が多い。",
+     "reference": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. Arch Endocrinol Metab 2017（PubMed要約のみ確認）https://doi.org/10.1590/2359-3997000000274"
+    },
+    {
+     "topic": "クッシング症候群と高血圧",
+     "note": "糖質コルチコイドに長く過剰にさらされる病気で、高血圧は約80%にみられる特徴的な所見。しくみとして、ナトリウム・水の貯留、鉱質コルチコイド様の作用、血管や腎臓への作用が挙げられている。治癒した後も約30%で高血圧が残る。ステロイド薬の長期使用でも、同じような副作用（高血圧・糖尿病・骨粗鬆症など）が起こる。",
+     "reference": "Baid S, Nieman LK. Glucocorticoid excess and hypertension. Curr Hypertens Rep 2004（PubMed要約のみ確認）https://doi.org/10.1007/s11906-004-0046-0、Pofi R et al. Endocr Rev 2023（PubMed要約のみ確認）https://doi.org/10.1210/endrev/bnad016"
+    },
+    {
+     "topic": "副腎の病気と血圧（上がる・下がる）",
+     "note": "副腎のホルモンが多すぎると血圧は上がる：アルドステロン過剰（高血圧と電解質異常）、褐色細胞腫などのカテコールアミン過剰。逆に副腎不全では低血圧になり、昇圧薬が効きにくいため、ヒドロコルチゾールの補充が必要になる。血圧の問題を見たら、副腎のどのホルモンかを考える。",
+     "reference": "Bridwell RE, April MD. Adrenal Emergencies. Emerg Med Clin North Am 2023（PubMed要約のみ確認）https://doi.org/10.1016/j.emc.2023.06.006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A067",
+     "title": "第61回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM067/",
+     "title": "61AM067｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1590/2359-3997000000274",
+     "title": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. Arch Endocrinol Metab 2017（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1524-6175.2006.06107.x",
+     "title": "Pimenta E, Calhoun DA. Primary aldosteronism: diagnosis and treatment. J Clin Hypertens 2006（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11906-004-0046-0",
+     "title": "Baid S, Nieman LK. Glucocorticoid excess and hypertension. Curr Hypertens Rep 2004（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.emc.2023.06.006",
+     "title": "Bridwell RE, April MD. Adrenal Emergencies. Emerg Med Clin North Am 2023（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1034/j.1399-3011.2001.00873.x",
+     "title": "Janecka A et al. Somatostatin analogs. J Pept Res 2001（PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "同じ副腎皮質ホルモンでも、アルドステロンは「鉱質コルチコイド」、コルチゾールは「糖質コルチコイド」。名前の区別を問う問題と混ざらないようにする。どちらも昇圧に働く点は共通。",
+   "memory_tip": "副腎皮質ホルモンの「過剰でどうなるか」から考える：アルドステロン過剰（原発性アルドステロン症）も、コルチゾール過剰（クッシング症候群）も、高血圧になる。だから両方とも昇圧作用あり。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／エネルギー代謝（基礎代謝）",
+    "運動生理学／METs・食事誘発性熱産生"
+   ],
+   "stem": "基礎代謝で正しいのはどれか。",
+   "choices": [
+    "安静立位で計測する。",
+    "体温の上昇によって減少する。",
+    "同性、同年齢ならば体表面積に反比例する。",
+    "代謝当量〈METs〉は、作業時代謝量と安静時代謝量との差で表す。",
+    "食後の消費エネルギー増加は、脂質摂取に比べ蛋白質摂取で大きい。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "食べたあとに増えるエネルギー消費（食事誘発性熱産生）は、蛋白質で最も大きく、脂質で最も小さい。ほかの選択肢は、測定姿勢・体温・体表面積・METsの定義のどこかが逆になっている。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "基礎代謝量は、早朝の空腹時に、快適な室温で、安静仰臥位・覚醒状態で測る。立位では測らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体温が上がると代謝は増える。発熱すると安静時のエネルギー消費量が増えることが、重症患者などの測定で報告されている。「減少」は逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "同性・同年齢なら、基礎代謝量は体表面積にほぼ比例する（体が大きいほど大きい）。反比例ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "METs（メッツ）は、活動時の代謝量が安静座位時の代謝量の何倍かを表す「比」。差ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "食事誘発性熱産生は、食べたエネルギーに対して蛋白質で20〜30%、糖質で5〜10%、脂質で0〜3%程度とされ、蛋白質が最も大きい。資料により数値は少し違う（蛋白質約30%・糖質約6%・脂質約4%と書くものもある）が、蛋白質＞糖質＞脂質の順は同じ。"
+     }
+    ],
+    "key_points": [
+     "基礎代謝の測定条件：早朝・空腹・快適な室温・安静仰臥位・覚醒。",
+     "基礎代謝は体温が上がると増え、同性・同年齢なら体表面積にほぼ比例する。",
+     "METs＝活動時の代謝量÷安静座位時の代謝量（安静座位＝1メッツ）。差ではなく比（倍数）。",
+     "食事誘発性熱産生：蛋白質＞糖質＞脂質。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "メッツと身体活動量のめやす",
+     "note": "メッツは安静座位を1メッツとし、その何倍のエネルギーを使うかで活動の強さを表す。歩行は3メッツで、3メッツ以上が中強度以上。消費エネルギー(kcal)は、メッツ×時間(h)×体重(kg)で推定できる。成人には、3メッツ以上の身体活動を週23メッツ・時以上（歩行なら1日約60分、約6,000歩に相当）が勧められている。座位や臥位で1.5メッツ以下の行動は「座位行動」と呼ぶ。",
+     "reference": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」https://www.mhlw.go.jp/content/001194020.pdf"
+    },
+    {
+     "topic": "基礎代謝量とエネルギー必要量",
+     "note": "1日のエネルギー消費量は、基礎代謝・食後の熱産生・身体活動の3つに分けられる。食事摂取基準では、体重1 kgあたりの基礎代謝量基準値に参照体重をかけて基礎代謝量を求め、さらに身体活動レベル（エネルギー消費量÷基礎代謝量）をかけて推定エネルギー必要量を出す。なお、1 kcal＝4.184 kJ。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 エネルギーの章 https://www.mhlw.go.jp/content/10904750/001316461.pdf"
+    },
+    {
+     "topic": "食事誘発性熱産生（DIT）",
+     "note": "DITは、食後のエネルギー消費の増加分を、食べたエネルギーで割った割合で表す。ふつうの混合食では、1日のエネルギー消費の約10%（5〜15%）を占める。アルコールと蛋白質で高く、蛋白質のDITは満腹感にも関わると考えられている。食後の増加は数時間続き、測り方（時間・方法）で値が変わる。",
+     "reference": "Westerterp KR. Diet induced thermogenesis. Nutr Metab 2004 https://doi.org/10.1186/1743-7075-1-5（PubMed Centralで本文確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A068",
+     "title": "第61回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM068/",
+     "title": "61AM068｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/001316461.pdf",
+     "title": "日本人の食事摂取基準（2025年版）エネルギー",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001194020.pdf",
+     "title": "健康づくりのための身体活動・運動ガイド2023（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1186/1743-7075-1-5",
+     "title": "Westerterp KR. Diet induced thermogenesis. Nutr Metab 2004",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00003246-199803000-00033",
+     "title": "Bruder N et al. Influence of body temperature ... on energy expenditure in severe head-injured patients. Crit Care Med 1998（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/archsurg.138.2.169",
+     "title": "Gore DC et al. Influence of fever on the hypermetabolic response in burn-injured children. Arch Surg 2003（PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は「作業時代謝量と安静時代謝量」という正しい材料を使い、「差」の一語だけを変えている。言葉の組み合わせは合っていても、比か差かを最後まで読む。",
+   "memory_tip": "蛋白質は消化・吸収・代謝（アミノ酸の分解など）に手間がかかるぶん、食後に熱として多く出る、と理由で覚える。METsは「安静に座っている状態の何倍か」と言い換えて覚える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／力学の基礎",
+    "物理／SI単位"
+   ],
+   "stem": "力学で誤っているのはどれか。",
+   "choices": [
+    "ワットは仕事の単位である。",
+    "ニュートンは力の単位である。",
+    "力は質量と加速度との積である。",
+    "仕事は力と移動距離との積である。",
+    "仕事率は単位時間当たりの仕事である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤りは1。ワット（W）は仕事率（1秒あたりの仕事）の単位で、仕事の単位はジュール（J）。力＝質量×加速度、仕事＝力×距離、仕事率＝仕事÷時間の3つの式と単位をセットで押さえれば解ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この文が誤りなので、これが正答。ワットは仕事率の単位で、1 W＝1 J/s。仕事（エネルギー）の単位はジュールで、1 J＝1 N·m。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい文なので答えではない。ニュートンは力の単位で、1 Nは質量1 kgの物体に1 m/s²の加速度を生じさせる力（kg·m/s²）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい文なので答えではない。ニュートンの運動の第2法則で、力＝質量×加速度（F＝ma）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい文なので答えではない。仕事＝力×力の向きに動いた距離（W＝F·s）。単位はジュール。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい文なので答えではない。仕事率＝仕事÷時間（P＝W/t）で、単位時間あたりの仕事を表す。"
+     }
+    ],
+    "key_points": [
+     "力：F＝ma、単位N（＝kg·m/s²）。",
+     "仕事：力×距離、単位J（＝N·m）。",
+     "仕事率：仕事÷時間、単位W（＝J/s）。",
+     "「仕事」と「仕事率」の単位の取り違えが定番のひっかけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SI組立単位（力・仕事・仕事率）",
+     "note": "SIでは、力のニュートンはm·kg·s⁻²、エネルギー・仕事・熱量のジュールはN·m（m²·kg·s⁻²）、仕事率のワットはJ/s（m²·kg·s⁻³）と決められている。基本単位（m・kg・s）に戻して確かめると、どれが何の単位か迷わない。",
+     "reference": "NIST Special Publication 811, Chapter 4（SI組立単位の表）https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+    },
+    {
+     "topic": "力のモーメント（トルク）",
+     "note": "関節を回す力の大きさは、力×モーメントアーム（回転軸から力の作用線までの距離）で表す。SIでは力のモーメントの単位はニュートンメートル（N·m）で、ジュールは使わないと明記されている。運動学では、関節トルクと筋力の関係の問題によく出る。",
+     "reference": "NIST Special Publication 811, Chapter 4（4.2.2 と表4）https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+    },
+    {
+     "topic": "ジュールとキロカロリー",
+     "note": "エネルギーの単位は、SIではジュール（J）だが、栄養学ではキロカロリー（kcal）がよく使われる。日本人の食事摂取基準では、1 kcal＝4.184 kJとして換算している。運動中のエネルギー消費の問題では、この換算を使うことがある。",
+     "reference": "厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書 エネルギーの章 https://www.mhlw.go.jp/content/10904750/001316461.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A069",
+     "title": "第61回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM069/",
+     "title": "61AM069｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+     "title": "NIST Guide to the SI, Chapter 4: The Two Classes of SI Units and the SI Prefixes（NIST SP 811）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "トルク（力のモーメント）も単位はN·mで、仕事（J＝N·m）と形が同じ。しかしSIではトルクの単位はジュールではなくニュートンメートルと書く決まりで、別の量として扱う。",
+   "memory_tip": "「ワットは電球の明るさ＝1秒あたりにどれだけ仕事をするか（率）」と身近な例で、ワット＝仕事率と結び付ける。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／関節の分類と運動軸",
+    "解剖学／上肢の関節"
+   ],
+   "stem": "運動軸が1つの関節はどれか。2つ選べ。",
+   "choices": [
+    "腕尺関節",
+    "母指IP関節",
+    "示指MP関節",
+    "肩甲上腕関節",
+    "橈骨手根関節"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "運動軸が1つ（1軸性）なのは、屈曲・伸展だけを行う腕尺関節と母指IP関節。示指MP関節と橈骨手根関節は2軸、肩甲上腕関節は3軸。正答は1と2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腕尺関節（上腕骨滑車と尺骨の滑車切痕）は、屈曲・伸展だけを行う1軸性の関節。教科書により「蝶番関節」とも、その変形の「らせん関節」とも書かれる（屈伸の途中でわずかにねじれるように動くため）が、どちらも運動軸は1つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "母指IP関節は蝶番関節で、屈曲・伸展だけを行う1軸性の関節。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "示指MP関節は顆状関節で、屈曲・伸展と内転・外転の2方向に動く2軸性の関節（わずかな回旋も伴う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲上腕関節は球関節で、屈曲・伸展、外転・内転、内旋・外旋を行う3軸性（多軸性）の関節。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "橈骨手根関節は楕円（顆状）関節で、掌屈・背屈と橈屈・尺屈を行う2軸性の関節。"
+     }
+    ],
+    "key_points": [
+     "1軸性：蝶番関節（腕尺関節、指のIP関節、母指IP関節）、車軸関節（上橈尺関節＝回内・回外）。",
+     "2軸性：顆状・楕円関節（MP関節、橈骨手根関節）。",
+     "3軸性（多軸）：球関節（肩甲上腕関節）。",
+     "同じ指でも、IP関節は1軸、MP関節は2軸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘の3つの関節",
+     "note": "肘は1つの関節包の中に、腕尺関節・腕橈関節・上橈尺関節を含む複関節。腕尺関節と腕橈関節が肘の屈曲・伸展（蝶番のような動き）を担い、上橈尺関節は車軸関節で、橈骨頭が輪状靭帯の中で回って前腕の回内・回外を行う。屈曲は上腕筋・上腕二頭筋・腕橈骨筋、伸展は上腕三頭筋・肘筋。",
+     "reference": "TeachMeAnatomy「The Elbow Joint」https://teachmeanatomy.info/upper-limb/joints/elbow-joint/、「The Radioulnar Joints」https://teachmeanatomy.info/upper-limb/joints/radioulnar-joints/"
+    },
+    {
+     "topic": "腕尺関節の「らせん運動」",
+     "note": "腕尺関節は昔から左右対称の1軸の蝶番関節として単純化されてきたが、屈伸の途中にわずかな内反・外反を伴う、らせん状の動きがあるとされる。CTから作った骨の形のモデルでは、上腕骨滑車の溝がらせん状で、伸展で最も外反、深い屈曲で最も内反になった。日本の教科書で「らせん関節」と呼ぶのは、この動きを指している。",
+     "reference": "Herregodts J et al. Anatomical explanation of the screw motion of the elbow joint. J Shoulder Elbow Surg 2026（PubMed要約のみ確認）https://doi.org/10.1016/j.jse.2025.08.018"
+    },
+    {
+     "topic": "指の関節（MP・IP）の動き",
+     "note": "MP関節は顆状関節で、屈曲・伸展、外転・内転（と分回し、わずかな回旋）ができる2平面の関節。IP関節は蝶番関節で、屈曲・伸展の1方向だけに動く。母指IP関節は、基節骨の頸部を横に通る軸のまわりで曲げ伸ばしをする。可動域の数値は資料によって違うので、国試では日本リハビリテーション医学会などの「関節可動域表示ならびに測定法」の参考可動域で覚える。",
+     "reference": "TeachMeAnatomy「The Metacarpophalangeal Joint」https://teachmeanatomy.info/upper-limb/joints/metacarpophalangeal/、Kenhub「Interphalangeal joints of the hand」https://www.kenhub.com/en/library/anatomy/interphalangeal-joints-of-the-hand"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-examanation-am/",
+     "title": "第61回（R8）理学療法士/作業療法士 共通問題解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A070",
+     "title": "第61回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM070/",
+     "title": "61AM070｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/elbow-joint/",
+     "title": "The Elbow Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/interphalangeal-joints-of-the-hand",
+     "title": "Interphalangeal joints of the hand（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/metacarpophalangeal/",
+     "title": "The Metacarpophalangeal Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/shoulder/",
+     "title": "The Shoulder (Glenohumeral) Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/wrist-joint/",
+     "title": "The Wrist Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2025.08.018",
+     "title": "Herregodts J et al. Anatomical explanation of the screw motion of the elbow joint. J Shoulder Elbow Surg 2026（PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「指の関節」とひとまとめにしない。MP関節は指を開く・閉じる（内転・外転）もできる2軸、IP関節は曲げ伸ばしだけの1軸。腕尺関節を「らせん関節」と書く資料があっても、軸が1つであることは変わらない。",
+   "memory_tip": "関節を実際に動かして、動く方向の数を数える：肘（腕尺）は曲げ伸ばしだけ＝1、手首は上下と左右＝2、肩はぐるぐる回る＝3。"
+  }
+ ]
+}

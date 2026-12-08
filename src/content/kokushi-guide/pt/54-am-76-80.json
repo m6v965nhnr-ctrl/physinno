@@ -1,0 +1,575 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／ショック",
+    "運動学・生理学／自律神経と脊髄損傷"
+   ],
+   "stem": "神経原性ショックの特徴はどれか。",
+   "choices": [
+    "交感神経の緊張",
+    "徐脈",
+    "心拍出量の増加",
+    "中心静脈圧の上昇",
+    "皮膚温の低下"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。神経原性ショックは、高位の脊髄損傷などで交感神経の指令が途切れ、血管が広がって血圧が下がるショックである。心臓の脈を速める交感神経も働かず、ブレーキ役の副交感神経（迷走神経）が相対的に優位になるので、血圧が低いのに頻脈にならず、徐脈になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交感神経は「緊張」するのではなく、脊髄から先への指令が途切れて働きが落ちる。交感神経が強まって代償するのは、出血性ショックなどのほうである。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "心臓への交感神経の働きが失われ、副交感神経が相対的に優位になるため徐脈になる。低血圧と徐脈がそろうのが、神経原性ショックの典型的な見え方である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血管が広がると心臓に戻る血液（静脈還流）が減り、徐脈も加わるので、心拍出量はふつう減る。なお、実際の患者では血管抵抗の低下が主な人、血管にたまる血液量の増加が主な人など、血行動態には幅があると報告されている。国試では「増加」にはならないと押さえる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中心静脈圧は上がらず、下がる。血管が広がって末梢（とくに静脈）に血液がたまり、右心房に戻る血液が減るためである。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "皮膚温は下がらない。末梢血管が広がっているので、皮膚は温かく乾いている。皮膚が冷たく湿るのは、交感神経で血管が縮む出血性（循環血液量減少性）ショックである。"
+     }
+    ],
+    "key_points": [
+     "神経原性ショックは血液分布異常性ショックの一つ。交感神経の遮断が本態で、血管拡張による低血圧が起こる。",
+     "典型は「低血圧＋徐脈」。皮膚は温かく乾燥、心拍出量は低下、中心静脈圧は低下。",
+     "出血性ショックは逆で、交感神経が亢進して頻脈、皮膚は冷たく湿る。",
+     "障害されやすいのは頸髄・上位胸髄（目安はT6より上）の損傷。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経原性ショックの血行動態は一様ではない",
+     "note": "神経原性ショックは「血管抵抗が下がる分布異常性ショック」と説明されるが、外傷で受診した9人を調べた研究では、原因が末梢血管抵抗の低下だった人、血管容量の増大だった人、両方が混ざった人、心臓（徐脈）が主だった人に分かれた。診断は、ほかの原因（出血など）を除いた「低血圧と徐脈」で下される除外診断とされる。国試は典型像を問うが、臨床ではばらつきがあると知っておく。",
+     "reference": "Summers RL et al. J Crit Care 2013 “Characterization of the spectrum of hemodynamic profiles in trauma patients with acute neurogenic shock” https://pmc.ncbi.nlm.nih.gov/articles/PMC4043212/ （全文を確認）"
+    },
+    {
+     "topic": "脊髄ショックとの違い・交感神経の出口（T1〜L2）",
+     "note": "交感神経の細胞はT1〜L2の脊髄側角にあり、脊髄損傷でここへの脳からの指令が途切れると、損傷より下の交感神経の働きが落ち、迷走神経の働きが相対的に強く出る。頸髄・上位胸髄の損傷で徐脈や、まれに心停止が起こりうる。「脊髄ショック」は損傷直後に損傷部より下の機能と反射が一時的に止まる状態で、神経原性ショック（低血圧＋徐脈）とは別の概念として整理される。",
+     "reference": "Grigorean VT et al. J Med Life 2009 “Cardiac dysfunctions following spinal cord injury” https://pubmed.ncbi.nlm.nih.gov/20108532/ （要約のみ確認）"
+    },
+    {
+     "topic": "自律神経過反射（慢性期の脊髄損傷）",
+     "note": "神経原性ショックが起こる急性期とは逆に、慢性期に、T5〜T6より上の脊髄損傷で、下から入る刺激（膀胱の充満など）に対して交感神経が過剰に反応し、急な高血圧が起こることがある。同じ「交感神経の異常」でも、急性期は低血圧・徐脈、慢性期は高血圧発作と、血圧の向きが逆になる点が国試で比べられやすい。",
+     "reference": "Grigorean VT et al. J Med Life 2009 https://pubmed.ncbi.nlm.nih.gov/20108532/ （要約のみ確認）"
+    },
+    {
+     "topic": "発症の時期と損傷レベル",
+     "note": "救急外来の記録を調べた報告では、神経原性ショックの87%が受傷後2時間以内に起こり、T6より下の損傷では少ないものの、起こった例もあった。前触れなく、病院到着前にも起こりうるため、脊髄損傷では損傷レベルにかかわらず注意が必要とされる。小規模な研究（神経原性ショック15例）なので、傾向として読む。",
+     "reference": "Taylor MP et al. Emerg Med J 2017 “Presentation of neurogenic shock within the emergency department” https://pubmed.ncbi.nlm.nih.gov/27697845/ （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A076",
+     "title": "第54回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku76-80national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043212/",
+     "title": "Characterization of the spectrum of hemodynamic profiles in trauma patients with acute neurogenic shock（J Crit Care 2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20108532/",
+     "title": "Cardiac dysfunctions following spinal cord injury（J Med Life 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27697845/",
+     "title": "Presentation of neurogenic shock within the emergency department（Emerg Med J 2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ショックなら頻脈で皮膚は冷たい」という出血性ショックの型で覚えていると、2を見て「脈が遅いのはおかしい」と迷う。神経原性ショックは交感神経が切れているので、脈は遅く、皮膚は温かい。選択肢1の「交感神経の緊張」は、出血性ショックの特徴を混ぜたひっかけ。",
+   "memory_tip": "「交感神経が切れる」と考えて、心臓は加速できず脈が遅い、血管は開いて血圧が下がり皮膚は温かい、と順に導く。出血性ショックはその逆、と対にして整理する。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "呼吸器学／肺気量分画",
+    "評価学／呼吸機能検査"
+   ],
+   "stem": "肺気量で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "1秒率＝1秒量÷%肺活量",
+    "機能的残気量＝予備吸気量＋残気量",
+    "最大吸気量＝1回換気量＋予備吸気量",
+    "残気量＝全肺気量－肺活量",
+    "肺活量＝予備吸気量＋予備呼気量"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4。肺気量は「1回換気量（TV）・予備吸気量（IRV）・予備呼気量（ERV）・残気量（RV）」の4つを基本の量として、組み合わせで容量を作る。最大吸気量＝TV＋IRV、残気量＝全肺気量−肺活量が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1秒率の分母は「努力性肺活量（FVC）」で、1秒率＝1秒量÷努力性肺活量×100。％肺活量は、年齢・性・身長から出した予測値に対する肺活量の割合のことで、体積ではないので分母にならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "機能的残気量（FRC）は、安静に息を吐いたところ（安静呼気位）に肺に残る量で、予備呼気量＋残気量。予備吸気量ではなく予備呼気量を足す。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "最大吸気量（IC）は、安静呼気位から息を吸える最大量なので、1回換気量＋予備吸気量になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "全肺気量（TLC）は肺活量と残気量の和（TLC＝VC＋RV）。移項すると、残気量＝全肺気量−肺活量になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肺活量（VC）は、予備吸気量＋1回換気量＋予備呼気量。1回換気量が抜けている。「最大吸気量＋予備呼気量」と書くこともできる。"
+     }
+    ],
+    "key_points": [
+     "VC＝IRV＋TV＋ERV ＝ IC＋ERV。",
+     "IC＝TV＋IRV、FRC＝ERV＋RV、TLC＝VC＋RV（＝IRV＋TV＋ERV＋RV）。",
+     "1秒率＝1秒量÷努力性肺活量×100（％肺活量ではない）。",
+     "残気量を含むもの（RV・FRC・TLC）はスパイロメータだけでは測れない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画の全体像",
+     "note": "教科書では、1回換気量（安静時に出入りする量、約500mL）、予備呼気量、予備吸気量、残気量が基本の量とされ、肺活量は「残気量を除いた全部（TV＋ERV＋IRV）」、最大吸気量は「TVとIRVの和」、機能的残気量は「ERVとRVの和」、全肺気量は「4つすべての和」と説明される。図を一度自分で描いて、どの容量がどの量の組み合わせかを確認すると、式を丸暗記せずにすむ。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing （本文を確認）"
+    },
+    {
+     "topic": "1秒率と閉塞性・拘束性換気障害",
+     "note": "スパイロメトリーでは、1秒率（FEV1/FVC）が低いと気流閉塞（閉塞性）を疑う。成人では0.7（70%）未満、または正常下限（5パーセンタイル）未満が目安とされる。一方、FVCが低く1秒率が保たれていれば拘束性、両方低ければ混合性のパターンと読む。日本の国試では、閉塞性換気障害は「1秒率70%未満」、拘束性は「％肺活量80%未満」と整理されることが多い。基準値の数値は資料により表現が違うので、授業で使う教科書の記載とあわせて覚える。",
+     "reference": "Johnson JD, Theurer WM. Am Fam Physician 2014 “A stepwise approach to the interpretation of pulmonary function tests” https://pubmed.ncbi.nlm.nih.gov/24695507/ （要約のみ確認）"
+    },
+    {
+     "topic": "残気量・機能的残気量・全肺気量の測り方",
+     "note": "息を吐き切っても肺に残る空気は、息を吐く動きを記録するスパイロメータでは測れない。ヘリウムなどの気体を使うガス希釈法、窒素洗い出し法、体プレチスモグラフ法で測る。換気量の標準化に関する国際的な声明は、この3つの方法を扱っている。肺気腫などで残気量・機能的残気量が増えることも、あわせて整理しておく。",
+     "reference": "Wanger J et al. Eur Respir J 2005 “Standardisation of the measurement of lung volumes” https://pubmed.ncbi.nlm.nih.gov/16135736/ （書誌情報とキーワードのみ確認。本文・要約は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A077",
+     "title": "第54回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku76-80national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "Anatomy and Physiology 2e, 22.3 The Process of Breathing（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24695507/",
+     "title": "A stepwise approach to the interpretation of pulmonary function tests（Am Fam Physician 2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2は「予備吸気量」と「予備呼気量」のすり替え、選択肢5は「1回換気量」の抜け落とし、選択肢1は「努力性肺活量」と「％肺活量」のすり替え。文字が似ているところに差が隠れている。",
+   "memory_tip": "機能的残気量は「安静に吐いたあとに残る量」なので、吐く側（予備呼気量）と残気量を足す、と考える。最大吸気量は「安静に吐いた位置から吸える量」なので、吸う側（1回換気量＋予備吸気量）。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／心理療法の創始者",
+    "精神医学／認知行動療法・SST"
+   ],
+   "stem": "正しい組合せはどれか。",
+   "choices": [
+    "A. Beck ── 愛着理論",
+    "J. Bowlby ── 認知療法",
+    "R. Liberman ── 系統的脱感作",
+    "C. Rogers ── 来談者中心療法",
+    "J. Wolpe ── 社会生活技能訓練"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。Rogers（ロジャース）は、治療者の共感的理解と無条件の肯定的関心を軸に、来談者の自ら成長する力を支える来談者中心療法を提唱した。ほかの4つは、人名と理論・技法がずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Beckはうつ病などへの認知療法（認知行動療法）の創始者。愛着理論はBowlby。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Bowlbyは、乳幼児と養育者の結びつきを扱う愛着理論の提唱者。認知療法はBeck。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Libermanは、統合失調症などの人への社会生活技能訓練（SST）の体系化で知られる。系統的脱感作はWolpe。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Rogersは、来談者中心療法（のちにパーソン・センタード・アプローチ）を提唱した。傾聴し、共感し、あるがままに受け止める態度で、来談者が自分で気づき、成長するのを助ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Wolpeは、リラクセーションと、不安の弱い場面から強い場面へ段階的に慣らす系統的脱感作（行動療法）を考案した。SSTはLiberman。"
+     }
+    ],
+    "key_points": [
+     "Beck：認知療法　／　Bowlby：愛着理論　／　Liberman：SST　／　Rogers：来談者中心療法　／　Wolpe：系統的脱感作。",
+     "認知療法・SST・系統的脱感作は、行動療法・認知行動療法の流れに入る技法。",
+     "来談者中心療法は、助言や指示を中心にしない「非指示的」な関わりが特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "社会生活技能訓練（SST）とLiberman",
+     "note": "SSTは、行動の技法を使って、対人関係や服薬・症状の自己管理、地域での生活技能を身につける学習活動。統合失調症など重い精神障害のある人で、有効性を支える研究が増えている。練習した技能を実生活に移すには、練習の機会、励まし、強化が必要とされる。LibermanはSST研究の中心人物で、Kopelowiczらとのレビューが公表されている。",
+     "reference": "Kopelowicz A, Liberman RP, Zarate R. Schizophr Bull 2006 “Recent advances in social skills training for schizophrenia” https://pmc.ncbi.nlm.nih.gov/articles/PMC2632540/ （要約のみ確認）"
+    },
+    {
+     "topic": "系統的脱感作とWolpe",
+     "note": "系統的脱感作は、不安や恐怖を引き起こす場面を弱いものから順に並べ、リラックスした状態で段階的に慣らしていく方法で、Joseph Wolpeが正式に紹介したとされる。現在の曝露療法や、仮想現実を使った恐怖症の治療も、この「段階的に慣らす」考え方の延長にある。",
+     "reference": "Wiederhold BK, Wiederhold MD. Cyberpsychol Behav 1999 “Clinical observations during virtual reality therapy for specific phobias” https://pubmed.ncbi.nlm.nih.gov/19178253/ （要約のみ確認）"
+    },
+    {
+     "topic": "愛着理論とBowlby、Ainsworth",
+     "note": "愛着理論は、Bowlbyが、乳幼児と養育者の情緒的な結びつき（愛着）が人格の発達に重要だと唱えたもの。Ainsworthは、愛着を測る「ストレンジ・シチュエーション法」を作った。人名と理論の組合せは、臨床心理学・発達の分野で繰り返し問われるので、BowlbyとAinsworthをセットで押さえる。",
+     "reference": "Stevenson-Hinde J. Attach Hum Dev 2007 “Attachment theory and John Bowlby: some reflections” https://pubmed.ncbi.nlm.nih.gov/18049930/ ／ Van Rosmalen L et al. J Hist Behav Sci 2015 “Ainsworth’s Strange Situation Procedure” https://pubmed.ncbi.nlm.nih.gov/25990818/ （いずれも要約のみ確認）"
+    },
+    {
+     "topic": "認知療法とBeck",
+     "note": "Beckは、考え方（認知）のゆがみが気分や行動に影響するとして、うつ病などに認知療法を発展させた。自分の論文では、認知療法を、理論、治療の原則・技法、効果を支えるデータをそろえた心理療法の体系と位置づけ、行動療法との交流で発展してきたと述べている。",
+     "reference": "Beck AT. J Consult Clin Psychol 1993 “Cognitive therapy: past, present, and future” https://pubmed.ncbi.nlm.nih.gov/8473571/ （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A078",
+     "title": "第54回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku76-80national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16885207/",
+     "title": "Recent advances in social skills training for schizophrenia（Schizophr Bull 2006）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19178253/",
+     "title": "Clinical observations during virtual reality therapy for specific phobias（Cyberpsychol Behav 1999）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18049930/",
+     "title": "Attachment theory and John Bowlby: some reflections（Attach Hum Dev 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8473571/",
+     "title": "Cognitive therapy: past, present, and future（J Consult Clin Psychol 1993, Beck AT）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17098715/",
+     "title": "遺伝カウンセリングの心理療法モデル（Yi Chuan 2006）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "BeckとBowlby、LibermanとWolpeは、名前の響きが似ていて取り違えやすい。「Wolpe＝系統的脱感作」「Liberman＝SST」の2つが入れ替わった選択肢（3と5）が、そろって置かれている。",
+   "memory_tip": "理論名から人名を引くのではなく、「治療の場面」で覚える。うつの考え方を直す→Beck、生活の練習をする→Liberman、不安に段階的に慣れる→Wolpe、話をじっくり聴く→Rogers、親子の絆→Bowlby。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／ライフステージと発達課題",
+    "人間発達学／加齢と認知機能"
+   ],
+   "stem": "ライフステージにおける成人期後期（50～60歳ころ）の特徴で適切なのはどれか。",
+   "choices": [
+    "親しい人の死を経験し、自分の死についても受容的になる。",
+    "心理社会的な猶予期間（モラトリアム）といえる時期である。",
+    "仕事や家庭を持つようになり、社会人としての成長をみせる。",
+    "経験の蓄積により判断力は向上を続けるが記憶力は低下を示す。",
+    "社会的役割の減少や身体的不自由など多くの喪失体験がみられる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。成人期後期（50〜60歳ごろ）は、経験や知識に支えられた判断力は保たれ、さらに伸びる一方、新しく覚える力（記憶）や処理の速さは落ち始める時期とされる。ほかの選択肢は、青年期・成人期前期・老年期の特徴である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "親しい人の死が重なり、自分の死を受け入れていく課題は、一般に老年期の特徴。成人期後期に親の死などを経験することはあっても、自分の死の受容が中心になる時期とは扱われない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心理社会的モラトリアム（社会的な責任を猶予されて、自分らしさを探す時期）は、Eriksonが青年期の特徴として述べたもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "就職・結婚で仕事と家庭を持ち、社会人として成長していくのは、成人期前期（20〜40歳ごろ）の特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "加齢では、知識や経験の積み重ねによる能力（結晶性知能）は高齢まで保たれやすく、記憶や処理の速さといった能力（流動性知能）は早くから低下する。この時期に「判断力は保たれ・伸び、記憶力は低下」と言えるのは、この対比に合うため。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "役割の減少（退職など）や身体の不自由といった、多くの喪失体験が重なるのは、一般に老年期の特徴。成人期後期にも体力の衰えの自覚などは始まるが、この問題の区分では老年期に当たる。"
+     }
+    ],
+    "key_points": [
+     "青年期：アイデンティティの模索（モラトリアム）。成人期前期：就職・結婚で社会人として成長。",
+     "成人期後期：判断力・知識（結晶性知能）は保たれ、記憶・処理の速さ（流動性知能）は低下しはじめる。",
+     "老年期：役割や健康などの喪失体験、死の受容。",
+     "結晶性知能は保たれ、流動性知能は低下する、が加齢変化の基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "流動性知能と結晶性知能",
+     "note": "流動性知能は、速さや新しい問題を解く力など、脳の働きそのものに近い能力で、成人早期から低下が見られる。結晶性知能は、知識や経験にもとづく能力で、高齢まで保たれるか、増え続ける。加齢で何が落ち、何が保たれるかを分ける、いちばん基本の考え方である。",
+     "reference": "Anstey KJ, Low LF. Aust Fam Physician 2004 “Normal cognitive changes in aging” https://pubmed.ncbi.nlm.nih.gov/15532151/ ／ Baltes PB. Gerontologist 1993 “The aging mind: potential and limits” https://pubmed.ncbi.nlm.nih.gov/8225002/ （いずれも要約のみ確認）"
+    },
+    {
+     "topic": "認知能力のピークは能力ごとに違う",
+     "note": "約4万8千人のオンライン調査と標準化された検査の標準値を調べた研究では、認知能力が下がり始める時期は能力ごとにばらばらだった。処理の速さ（符号の課題）は10代後半、短い記憶は20代前半、作業記憶は30歳ごろにピークで、語彙は40〜60代にピークだった。語彙のピークは、検査標準値で約50歳、オンライン調査で約65歳と、データで差があった。「いつから下がる」と一つに言い切れない点に注意する。",
+     "reference": "Hartshorne JK, Germine LT. Psychol Sci 2015 “When does cognitive functioning peak?” https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/ （本文を確認）"
+    },
+    {
+     "topic": "Eriksonの心理社会的発達段階",
+     "note": "Eriksonは、青年期の課題を「アイデンティティ対役割拡散」、成人期前期を「親密性対孤立」、成人期（中年）を「世代性対停滞」、老年期を「統合対絶望」とした。年齢の目安は資料により違い、ある解説では青年期12〜18歳、成人期前期19〜29歳、中年期40〜65歳、老年期65歳以上とされる。この問題の「成人期後期（50〜60歳ごろ）」のような区分も教科書により違うので、使う教科書の区分を確認して覚える。",
+     "reference": "Erikson's stages of psychosocial development（Wikipedia英語版）https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development （本文の大部分を確認。百科事典的な資料なので、教科書とあわせて確認する）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A079",
+     "title": "第54回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku76-80national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15532151/",
+     "title": "Normal cognitive changes in aging（Aust Fam Physician 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8225002/",
+     "title": "The aging mind: potential and limits（Gerontologist 1993）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/",
+     "title": "When does cognitive functioning peak?（Psychol Sci 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+     "title": "Erikson's stages of psychosocial development（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "年齢の幅が近いため、「老年期の喪失体験」（選択肢5）が正しく見えやすい。この問題は、成人期後期を「保たれる力」と「落ち始める力」の両面で述べた4を選ばせる。選択肢2の「モラトリアム」は青年期、というキーワード対応を落とさない。",
+   "memory_tip": "「経験で伸びる力（知識・判断）は保たれ、速さで勝負する力（記憶・処理）は落ちる」と、加齢変化を2つに分けて、時期ごとのキーワード（モラトリアム＝青年期、社会人としての成長＝成人期前期、喪失＝老年期）を重ねる。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／投影"
+   ],
+   "stem": "交通事故により下肢を骨折したが、リハビリテーションの回数が少ないことで、治療者に強い不満をぶつけてしまった。その後「先生は私を嫌っている」と考える防衛機制はどれか。",
+   "choices": [
+    "回避",
+    "投影",
+    "否認",
+    "抑圧",
+    "合理化"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。治療者への強い不満（怒りや敵意）を自分のものとして受け止めるかわりに、「先生のほうが私を嫌っている」と相手の気持ちにすり替えている。自分の受け入れがたい感情を他人のものとして感じる防衛機制が、投影である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "回避は、不安や恐怖を生む状況・人・物を避けて近づかないこと。この例では患者は治療者に不満をぶつけており、避けてはいない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "投影は、自分の受け入れがたい感情や衝動を、他人が持っているものとして感じること。「私は先生に腹が立つ」を「先生が私を嫌っている」に置き換えており、典型的な例。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "否認は、不快な事実や感情を、存在しないかのように認めないこと。この例では、不満も「嫌われている」という考えも、はっきり意識している。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "抑圧は、受け入れがたい欲求や感情、記憶を無意識に押し込めて、意識にのぼらせないこと。この例では不満を表に出している。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "合理化は、満たされなかった欲求や失敗に、もっともらしい理由をつけて自分を納得させること。例として「すっぱい葡萄」が挙げられる。この例では理屈づけではなく、感情の向きの入れ替えが起きている。"
+     }
+    ],
+    "key_points": [
+     "投影：自分の受け入れがたい感情を、相手が持っていると感じる（「私が憎い」→「相手が私を憎んでいる」）。",
+     "否認＝事実を認めない、抑圧＝無意識に押し込める、合理化＝もっともらしい理屈をつける。",
+     "問題文の「不満をぶつけた」→「嫌っていると考える」という流れが、感情の向きの入れ替えを示すキーワード。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "投影の定義と例",
+     "note": "投影は、自分の持つ性質・感情・衝動を他人や集団のものとして感じることで、特に不快な衝動や責任を相手に帰す場合に防衛機制とされる。例として、怒りを表すのが怖い人が「私は彼らを憎む」を「彼らは私を憎む」に変えることが挙げられる。重い場合は、他人が自分を陥れようとしていると信じる妄想に発展することもある。",
+     "reference": "APA Dictionary of Psychology “projection” https://dictionary.apa.org/projection （本文を確認）"
+    },
+    {
+     "topic": "否認・抑圧・合理化のちがい",
+     "note": "否認は、不快な考え・感情・願望・出来事を無視して、意識に入れないこと。抑圧は、古典的な精神分析で、つらい経験や受け入れがたい衝動を意識から締め出す基本的な防衛機制とされる。合理化は、無意識の衝動から出た受け入れがたい行為に、もっともらしい説明をつけること。三つとも似て見えるが、「事実を認めない」「意識から消す」「理屈で納得させる」と、働き方で見分ける。",
+     "reference": "APA Dictionary of Psychology “denial” https://dictionary.apa.org/denial 、“repression” https://dictionary.apa.org/repression 、“rationalization” https://dictionary.apa.org/rationalization （いずれも定義の部分を確認）"
+    },
+    {
+     "topic": "「回避」「逃避」の言い方",
+     "note": "回避は、不安や恐怖を引き起こす状況・人・物から離れること。心理学辞典では、対処の方法、恐怖や恥への反応、パーソナリティの型、不安症の要素など、いろいろな文脈で扱われる。国試対策の解説では、「回避」を、病気や空想に逃げ込む「逃避」と近い意味で説明する場合もあり、資料により表現が違う。選択肢に出たときは、「近づかない」「逃げ込む」という動きのある防衛機制で、感情の向きを入れ替える投影とは別、と整理する。",
+     "reference": "APA Dictionary of Psychology “avoidance” https://dictionary.apa.org/avoidance （定義を確認）／防衛機制（Wikipedia日本語版）https://ja.wikipedia.org/wiki/防衛機制 （要約として確認。百科事典的な資料）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A080",
+     "title": "第54回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku76-80national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/projection",
+     "title": "projection（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/denial",
+     "title": "denial（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/repression",
+     "title": "repression（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/rationalization",
+     "title": "rationalization（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/avoidance",
+     "title": "avoidance（APA Dictionary of Psychology）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/防衛機制",
+     "title": "防衛機制（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「不満をぶつける」という行動だけを見て、攻撃的な行動を指す語（置き換えなど）と迷いやすい。この問題で見るのは、その後の「先生は私を嫌っている」という考え。自分の敵意が相手の気持ちとして感じられていることが、投影の決め手になる。",
+   "memory_tip": "「投影＝自分の気持ちを、スクリーンに映すように相手に写す」と考える。「私が嫌い」が「あなたが私を嫌い」に見えたら投影。"
+  }
+ ]
+}

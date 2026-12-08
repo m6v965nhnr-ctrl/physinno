@@ -1,0 +1,517 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／反射",
+    "解剖学／脳神経"
+   ],
+   "stem": "反射と脳神経の組合せで正しいのはどれか。",
+   "choices": [
+    "角膜反射 ── 視神経",
+    "対光反射 ── 動眼神経",
+    "前庭動眼反射 ── 三叉神経",
+    "下顎反射 ── 顔面神経",
+    "咽頭反射 ── 副神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "対光反射は、光の情報が視神経から入り、動眼神経（副交感神経線維）を通って瞳孔を縮める反射。出口の神経が動眼神経なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "角膜反射は、角膜に触れると両目がまばたきする反射。入口は三叉神経、出口は顔面神経で、視神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "対光反射の入口は視神経、出口は動眼神経。動眼神経の副交感神経線維が瞳孔を縮める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前庭動眼反射は、頭の動きと逆向きに眼を動かす反射。入口は内耳神経（前庭神経）、出口は動眼神経や外転神経などの眼を動かす神経で、三叉神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下顎反射はかむ筋の伸張反射で、入口も出口も三叉神経。顔面神経ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "咽頭反射の入口は舌咽神経、出口は迷走神経。副神経は胸鎖乳突筋と僧帽筋を支配する神経。"
+     }
+    ],
+    "key_points": [
+     "角膜反射：三叉神経 → 顔面神経。",
+     "対光反射：視神経 → 動眼神経。",
+     "下顎反射：三叉神経 → 三叉神経。",
+     "咽頭反射：舌咽神経 → 迷走神経。前庭動眼反射の入口は内耳神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "対光反射の直接反応と間接反応",
+     "note": "片目に光を当てると、当てた側の瞳孔（直接対光反射）だけでなく、反対側の瞳孔（間接対光反射）も縮む。左右の反応を比べることで、入口の視神経と出口の動眼神経のどちらに問題があるかを考える手がかりになる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「The Cranial Nerve Exam」https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+    },
+    {
+     "topic": "下顎反射は三叉神経だけで回る伸張反射",
+     "note": "下あごを軽くたたくと、かむ筋が伸ばされて口が閉じる方向に動く。膝蓋腱反射と同じ伸張反射の仲間で、神経生理の検査では三叉神経の働きを調べるのに使われる。",
+     "reference": "Kennelly KD. Neurol Clin 2012（要約のみ確認）https://doi.org/10.1016/j.ncl.2011.12.014"
+    },
+    {
+     "topic": "角膜反射は両目に出る",
+     "note": "一方の角膜に触れると、顔面神経が左右の眼輪筋を働かせて両目が閉じる。左右それぞれを刺激して反応を比べると、入口（三叉神経）と出口（顔面神経）のどちら側の問題かを考えやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「Motor Responses」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題61~65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A061",
+     "title": "第53回PT国試 午前第61問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam",
+     "title": "The Cranial Nerve Exam（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "title": "Motor Responses（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.ncl.2011.12.014",
+     "title": "Electrodiagnostic approach to cranial neuropathies（Neurol Clin 2012）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼の反射だから視神経」と考えると1を選びやすい。角膜反射の刺激は「触れた感覚」なので三叉神経。まぶしい光でまばたきする反応は視神経が入口だが、角膜反射とは分けて覚える。",
+   "memory_tip": "反射は「入口（感じる神経）→ 出口（動かす神経）」の2つをセットで書き出して覚える。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／脊髄反射",
+    "生理学／筋紡錘"
+   ],
+   "stem": "伸張反射について正しいのはどれか。",
+   "choices": [
+    "侵害受容反射である。",
+    "単シナプス反射である。",
+    "求心性線維はIb群線維である。",
+    "遠心性線維はγ運動線維である。",
+    "筋紡錘内の錘内線維を支配するのはα運動線維である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "伸張反射は、筋紡錘からのIa群線維が、同じ筋のα運動ニューロンに直接つながる反射。シナプスが1つの単シナプス反射なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "伸張反射の刺激は筋が伸ばされることで、受け取るのは筋紡錘。痛みや組織を傷つける刺激で起こる侵害受容反射（屈曲反射など）ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "求心性線維が介在ニューロンをはさまず、α運動ニューロンに直接シナプスをつくる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "主な求心性線維はIa群線維。Ib群線維はゴルジ腱器官からの線維。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋を収縮させる遠心性線維はα運動線維。γ運動線維は筋紡錘の感度を調節する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "錘内線維を支配するのはγ運動線維。α運動線維が支配するのは錘外線維。"
+     }
+    ],
+    "key_points": [
+     "伸張反射：筋紡錘 → Ia群線維 → α運動線維 → 同じ筋が収縮。単シナプス。",
+     "α運動線維は錘外筋、γ運動線維は錘内筋。",
+     "Ib群線維はゴルジ腱器官。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "γ運動ニューロンと筋紡錘の感度",
+     "note": "γ運動ニューロンが働くと錘内筋の両端が縮み、中央の感覚部分が引っぱられて、伸張に反応しやすくなる。錘内筋の収縮そのものは筋の力をほとんど増やさない。γには動的と静的の2種類がある。",
+     "reference": "脳科学辞典「筋紡錘」https://bsd.neuroinf.jp/wiki/%E7%AD%8B%E7%B4%A1%E9%8C%98"
+    },
+    {
+     "topic": "拮抗筋はゆるむ（相反抑制）",
+     "note": "伸張反射で伸ばされた筋が収縮するとき、反対の働きをする拮抗筋は抑制性の介在ニューロンを介して抑えられる。伸ばされた筋への経路はシナプス1つだが、拮抗筋を抑える経路は2シナプスになる。",
+     "reference": "脳科学辞典「伸張反射」https://bsd.neuroinf.jp/wiki/%E4%BC%B8%E5%BC%B5%E5%8F%8D%E5%B0%84"
+    },
+    {
+     "topic": "ゴルジ腱器官とIb群線維",
+     "note": "ゴルジ腱器官は筋と腱の移行部にある受容器で、Ib群線維につながる。主に筋が収縮して生じる張力に反応し、力の急な変化をよく伝える。筋の長さの変化を受け取る筋紡錘と対にして覚える。",
+     "reference": "Jami L. Arch Int Physiol Biochim 1988（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/2463816/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題61~65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A062",
+     "title": "第53回PT国試 午前第62問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%BC%B8%E5%BC%B5%E5%8F%8D%E5%B0%84",
+     "title": "伸張反射（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E7%AD%8B%E7%B4%A1%E9%8C%98",
+     "title": "筋紡錘（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2463816/",
+     "title": "Functional properties of the Golgi tendon organs（1988）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "IaとIb、αとγの入れ替えが典型。「筋紡錘内の」と問われたら錘内線維なのでγ。",
+   "memory_tip": "Ia＝筋紡錘（長さ）、Ib＝腱器官（張力）。外の筋はα、中（紡錘の中）はγ。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／運動単位",
+    "生理学／筋収縮"
+   ],
+   "stem": "運動単位について正しいのはどれか。",
+   "choices": [
+    "運動単位には求心性線維が含まれる。",
+    "1つの筋は単一の運動単位で構成される。",
+    "神経支配比が小さいほど微細な運動ができる。",
+    "随意運動時には大きな運動単位ほど先に活動を始める。",
+    "伸張反射では弱い刺激で活動を開始するのは速筋である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "運動単位は、1個のα運動ニューロンと、それが支配する筋線維のまとまり。神経支配比（1個のニューロンが支配する筋線維の数）が小さいほど力を細かく調節できるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動単位は運動ニューロン（遠心性）と支配される筋線維で成り立つ。求心性線維は含まない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1つの筋は多数の運動単位でできている。活動する運動単位の数を増減することなどで力を調節する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "1個のニューロンが受け持つ筋線維が少ないほど、力を少しずつ変えられる。眼を動かす筋や手指の筋がその例。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "随意運動では、ふつう小さな運動単位から先に活動し、力が必要になるほど大きな運動単位が加わる（サイズの原理）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "弱い刺激で先に活動するのは、小さい運動ニューロンが支配する遅筋の運動単位。速筋はより強い刺激で加わる。"
+     }
+    ],
+    "key_points": [
+     "運動単位＝α運動ニューロン1個＋支配する筋線維全部。",
+     "神経支配比が小さい＝細かい運動向き、大きい＝大きな力向き。",
+     "動員は小さい（遅筋）ものから大きい（速筋）ものへ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動単位の型と動員の順番",
+     "note": "運動単位は、遅くて疲れにくい型（S）、速くて疲れにくい型（FR）、中間の型、速くて疲れやすい型（FF）に分けられ、一般にこの順に動員される。弱く長く使う場面ではS型が中心になる。根拠には動物実験の結果が多い。",
+     "reference": "Sypert GW, Munson JB. Neurosurgery 1981（要約のみ確認）https://doi.org/10.1227/00006123-198105000-00020"
+    },
+    {
+     "topic": "力の調節の2つの方法",
+     "note": "筋の力は、活動する運動単位を増やすこと（動員）と、発火の頻度を上げること（発火頻度の調節）で大きくなる。サイズの原理は、動員の順番についての決まりである。",
+     "reference": "Gordon T et al. Can J Physiol Pharmacol 2004（要約のみ確認）https://doi.org/10.1139/y04-081"
+    },
+    {
+     "topic": "神経支配比の大きい筋と小さい筋",
+     "note": "眼を動かす筋では、1個の運動ニューロンが支配する筋線維は数本程度とされる。太ももや背中の筋では、1個で非常に多くの筋線維を支配し、大きな力を出すのに向いている。",
+     "reference": "OpenStax Anatomy and Physiology 2e「Nervous System Control of Muscle Tension」https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題61~65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A063",
+     "title": "第53回PT国試 午前第63問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+     "title": "Nervous System Control of Muscle Tension（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1227/00006123-198105000-00020",
+     "title": "Basis of segmental motor control: motoneuron size or motor unit type?（1981）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1139/y04-081",
+     "title": "The resilience of the size principle（2004）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「神経支配比が小さい」は「支配する筋線維が少ない」という意味。数が小さいほど細かい、と向きを取り違えないようにする。",
+   "memory_tip": "細かい仕事は少人数の班、力仕事は大人数の班。呼ばれる順は小さい班から。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／免疫",
+    "生理学／血液"
+   ],
+   "stem": "抗体を産生するのはどれか。",
+   "choices": [
+    "好酸球",
+    "好中球",
+    "好塩基球",
+    "形質細胞",
+    "マクロファージ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "抗体を作って分泌するのは、B細胞（Bリンパ球）が分化した形質細胞。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "好酸球は寄生虫への防御やアレルギー反応に関わる白血球で、抗体は作らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "好中球は細菌などを取り込んで処理（貪食）する白血球で、抗体は作らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "好塩基球はヒスタミンなどを出し、炎症やアレルギー反応に関わる。抗体は作らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "形質細胞はB細胞が分化した細胞で、抗体（免疫グロブリン）を分泌する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マクロファージは単球から分化し、貪食と抗原提示を行う。抗体は作らない。"
+     }
+    ],
+    "key_points": [
+     "抗体を作るのはB細胞由来の形質細胞。",
+     "抗体による免疫は液性免疫。",
+     "好中球・マクロファージは貪食、マクロファージは抗原提示も行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "抗体の5つのクラス",
+     "note": "IgMは最初の免疫反応で早く作られる大型の抗体。IgGは血中の中心で胎盤を通る。IgAは唾液・涙・母乳などの分泌液に多く、IgEは肥満細胞に結合してアレルギーに関わる。IgDは未感作B細胞の受容体として働く。",
+     "reference": "OpenStax Anatomy and Physiology 2e「B Lymphocytes and Antibodies」https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    {
+     "topic": "一次応答と二次応答",
+     "note": "B細胞が活性化すると、形質細胞のほかに記憶B細胞もできる。初めての抗原では抗体が増えるまで数日かかるが、2回目以降は速く、多くの抗体が作られる。ワクチンはこの性質を利用している。",
+     "reference": "OpenStax Anatomy and Physiology 2e「B Lymphocytes and Antibodies」https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    {
+     "topic": "白血球の役割分担",
+     "note": "好中球は感染の場に早く集まって細菌を貪食する。好酸球は寄生虫に有害な物質を持ち、好塩基球はヒスタミンやヘパリンを出す。単球は血管の外に出てマクロファージになる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「Leukocytes and Platelets」https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題61~65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A064",
+     "title": "第53回PT国試 午前第64問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+     "title": "The Adaptive Immune Response: B lymphocytes and Antibodies（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+     "title": "Leukocytes and Platelets（OpenStax A&P 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "抗原提示をするマクロファージは免疫の始まりに関わるが、抗体を作る細胞ではない。",
+   "memory_tip": "B細胞 → 形質細胞 → 抗体、の一本道で覚える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／消化と吸収",
+    "解剖学／肝・胆道"
+   ],
+   "stem": "胆汁について正しいのはどれか。",
+   "choices": [
+    "脂肪の吸収を抑制する。",
+    "消化酵素が含まれる。",
+    "食物の摂取によって分泌が増加する。",
+    "胆汁酸塩の大部分は大腸で再吸収される。",
+    "胆嚢で産生される。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "食事をとると、コレシストキニンの働きなどで胆嚢が収縮し、十二指腸へ出る胆汁が増える。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胆汁酸塩は脂肪を細かく分散させ（乳化）、ミセルをつくって、脂肪の消化と吸収を助ける。抑制ではなく促進。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胆汁に消化酵素は含まれない。脂肪を分解する酵素（リパーゼ）は主に膵液から出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "食物が十二指腸に入るとコレシストキニンが分泌され、胆嚢が収縮して胆汁が送り出される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "胆汁酸塩の大部分は回腸（特に終末回腸）で再吸収され、門脈を通って肝臓に戻る（腸肝循環）。大腸ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胆汁を作るのは肝臓。胆嚢は胆汁をためて濃くする場所。"
+     }
+    ],
+    "key_points": [
+     "胆汁は肝臓で作り、胆嚢で濃縮して貯える。",
+     "消化酵素はないが、脂肪の乳化と吸収を助ける。",
+     "胆汁酸塩の大部分は回腸で再吸収（腸肝循環）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "コレシストキニンの働き",
+     "note": "コレシストキニンは、脂肪酸やアミノ酸に反応して小腸上部から分泌されるホルモン。胆嚢を収縮させ、オッディ括約筋をゆるめて胆汁を流すほか、膵酵素の分泌を促し、胃からの排出を遅らせる。",
+     "reference": "Grider JR. J Nutr 1994（要約のみ確認）https://doi.org/10.1093/jn/124.suppl_8.1334S"
+    },
+    {
+     "topic": "腸肝循環",
+     "note": "胆汁酸の約95％は終末回腸で能動的に取り込まれ、門脈を経て肝臓に戻って再び使われる。大腸に届くのは残りの約5％で、その一部は腸内細菌の作用を受けたあと受動的に吸収される。",
+     "reference": "Cai JS, Chen JH. J Membr Biol 2014（要約のみ確認）https://doi.org/10.1007/s00232-014-9715-3"
+    },
+    {
+     "topic": "脂肪の消化とミセル",
+     "note": "脂肪の分解は主に膵リパーゼが小腸で行う。胆汁酸塩はレシチンとともにミセルをつくり、分解された脂肪酸などや脂溶性ビタミンを小腸の表面まで運ぶ。",
+     "reference": "OpenStax Anatomy and Physiology 2e「Chemical Digestion and Absorption」https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku61-65national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題61~65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A065",
+     "title": "第53回PT国試 午前第65問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "title": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+     "title": "Your Digestive System & How it Works（NIDDK）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+     "title": "Chemical Digestion and Absorption（OpenStax A&P 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1093/jn/124.suppl_8.1334S",
+     "title": "Role of cholecystokinin in the regulation of gastrointestinal motility（1994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00232-014-9715-3",
+     "title": "The mechanism of enterohepatic circulation in the formation of gallstone disease（2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胆嚢」と「肝臓」の役割の入れ替え、「回腸」と「大腸」の入れ替えに注意。",
+   "memory_tip": "肝臓で作る → 胆嚢にためる → 食事で出す → 回腸で回収して肝臓へ。"
+  }
+ ]
+}

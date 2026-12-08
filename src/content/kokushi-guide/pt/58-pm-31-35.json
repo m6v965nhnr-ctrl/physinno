@@ -1,0 +1,522 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "義肢装具学／下腿義足（PTB式ソケット）",
+    "義肢装具学／荷重部と除圧部"
+   ],
+   "stem": "PTB式下腿義足のソケットにおける荷重部位で正しいのはどれか。",
+   "choices": [
+    "脛骨稜",
+    "脛骨粗面",
+    "脛骨末端",
+    "脛骨前内側面",
+    "脛骨顆部隆起部"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "PTB式ソケットは、圧に耐えられる部分で体重を受け、圧に弱い部分は圧を逃がす（除圧する）設計である。脛骨の内側の面は圧に耐えられる荷重部なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脛骨稜はすねの前面にある骨の稜線で、圧が集まると痛みや傷になりやすい。荷重部ではなく除圧部である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脛骨粗面は膝蓋腱が付く骨の出っ張りで、除圧部である。体重を受けるのは、そのすぐ上の膝蓋腱の部分。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脛骨の末端（切った骨の先）は圧に弱く、除圧部である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "脛骨の内側の面（内側フレアから骨幹の内側面）は圧に耐えられる部分で、膝蓋腱とともにPTB式の代表的な荷重部である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "顆部の骨の出っ張りは除圧する側で、たとえば外側の張り出し（外側フレア）は除圧部とされる。内側のなだらかな張り出し面（内側フレア）は荷重部に数えられるので、区別しておく。"
+     }
+    ],
+    "key_points": [
+     "主な荷重部：膝蓋腱、脛骨の内側フレアと内側面、腓骨の骨幹の外側面、下腿の前方と後方の筋の部分。",
+     "主な除圧部：脛骨稜、脛骨粗面、脛骨外側フレア、脛骨の末端、腓骨頭。",
+     "考え方は「骨の出っ張りや神経の通り道は逃がし、腱・平らな面・筋の部分で受ける」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ソケットの形で圧を振り分ける",
+     "note": "PTB式のソケットは、荷重する面の上は内側へ押し込む形にし、敏感な部分の上はくぼみを作って逃げをとる。こうして断端の組織に、場所ごとに違う強さで体重をかける。",
+     "reference": "Atlas of Limb Prosthetics 第18B章（O&P Virtual Library） https://www.oandplibrary.org/alp/chap18-02.asp"
+    },
+    {
+     "topic": "腓骨は場所で扱いが違う",
+     "note": "同じ腓骨でも、腓骨頭は除圧部、骨幹の外側面は荷重部とされる。「腓骨」とだけ覚えず、部位まで確認する。",
+     "reference": "Atlas of Limb Prosthetics 第18B章（O&P Virtual Library） https://www.oandplibrary.org/alp/chap18-02.asp"
+    },
+    {
+     "topic": "骨以外の除圧部",
+     "note": "除圧するのは骨だけではない。腓骨神経、ハムストリングスの腱、膝蓋骨も、圧を逃がす部位に挙げられている。",
+     "reference": "Atlas of Limb Prosthetics 第18B章（O&P Virtual Library） https://www.oandplibrary.org/alp/chap18-02.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 午後問題31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B031",
+     "title": "第58回PT国試 午後第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap18-02.asp",
+     "title": "Atlas of Limb Prosthetics 第18B章 下腿義足（O&P Virtual Library）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "脛骨粗面は膝蓋腱が付く所なので荷重部と勘違いしやすい。体重を受けるのは膝蓋腱そのもので、骨の出っ張りである粗面は除圧部。",
+   "memory_tip": "出っ張った骨（稜・粗面・腓骨頭・末端）は逃がす、平らな面と腱は受ける、と形で分ける。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "整形外科学／骨折の合併症",
+    "整形外科学／大腿骨頸部骨折と骨頭壊死"
+   ],
+   "stem": "骨壊死を合併しやすい骨折はどれか。",
+   "choices": [
+    "鎖骨遠位部骨折",
+    "上腕骨外科頸骨折",
+    "中手骨骨幹部骨折",
+    "大腿骨頸部骨折",
+    "膝蓋骨骨折"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "大腿骨頭への血流は、主に頸部に沿って関節包の中を上っていく血管から来る。頸部（関節包内）で折れるとこの血流が途切れやすく、骨頭壊死や偽関節が起こりやすいので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鎖骨遠位部骨折は、骨壊死が代表的な合併症ではない。ずれが大きい型（烏口鎖骨靱帯の損傷を伴うもの）では偽関節が問題になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外科頸は結節より下の部分で、骨頭への血流は保たれることが多い。骨頭壊死が心配なのは、解剖頸の骨折や、骨片の多い・脱臼を伴う骨折である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中手骨の骨幹部は周りの軟部組織から血流を受けやすく、骨壊死は起こりにくい。問題になるのは回旋変形や短縮である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "関節包内の頸部骨折では、骨頭へ向かう血管が傷つきやすく、骨頭壊死と偽関節が起こりやすい。骨折のずれが大きいほど危険が高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膝蓋骨骨折で主に問題になるのは、膝を伸ばす仕組み（伸展機構）の破綻と、術後の膝の可動域制限である。骨壊死は代表的な合併症とはいえない。"
+     }
+    ],
+    "key_points": [
+     "骨壊死が起こりやすい骨折：大腿骨頸部（内側＝関節包内）、手の舟状骨、距骨頸部、上腕骨解剖頸。",
+     "共通点は「骨片への血流が、骨折線の向こう側から来る」こと。骨折で血管が切れると骨片が栄養を失う。",
+     "大腿骨頸部骨折は、ずれ（転位）が大きいほど骨頭壊死が多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿骨頸部骨折後の骨頭壊死の頻度",
+     "note": "内固定をした大腿骨頸部骨折の研究をまとめた解析では、骨頭壊死の平均頻度は、転位のある骨折で約21%、転位のない骨折で約5%だった。ずれの大きい骨折では、人工骨頭置換術などが選ばれる理由の一つになる。",
+     "reference": "Konarski W et al. The Risk of Avascular Necrosis Following the Stabilization of Femoral Neck Fractures（Int J Environ Res Public Health 2022）https://doi.org/10.3390/ijerph191610050（要約のみ確認）"
+    },
+    {
+     "topic": "上腕骨近位部骨折と骨頭の血流",
+     "note": "上腕骨近位部骨折を手術で調べた研究では、解剖頸での骨折、内側の骨皮質（カルカー）の骨片が短いこと、内側のヒンジが壊れていることが、骨頭の血流不足を予測する良い指標だった。これらがそろうと陽性的中率は最大97%と報告されている。",
+     "reference": "Hertel R et al. Predictors of humeral head ischemia after intracapsular fracture of the proximal humerus（J Shoulder Elbow Surg 2004）https://doi.org/10.1016/j.jse.2004.01.034（要約のみ確認）"
+    },
+    {
+     "topic": "大腿骨転子部骨折との違い",
+     "note": "転子部骨折は関節包の外で起こり、血流が豊富なため骨癒合しやすく、骨頭壊死はまれ（系統的レビューで2年以内の頻度は約1.4%）。頸部骨折（関節包内）と転子部骨折（関節包外）の違いは、治療法の選び方や国試の頻出点になる。",
+     "reference": "Barquet A et al. Avascular necrosis of the femoral head following trochanteric fractures in adults: a systematic review（Injury 2014）https://doi.org/10.1016/j.injury.2014.10.054（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 午後問題31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B032",
+     "title": "第58回PT国試 午後第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3390/ijerph191610050",
+     "title": "The Risk of Avascular Necrosis Following the Stabilization of Femoral Neck Fractures: A Systematic Review and Meta-Analysis（Konarski W et al., 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2004.01.034",
+     "title": "Predictors of humeral head ischemia after intracapsular fracture of the proximal humerus（Hertel R et al., 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.injury.2014.10.054",
+     "title": "Avascular necrosis of the femoral head following trochanteric fractures in adults: a systematic review（Barquet A et al., 2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕骨は「外科頸」と「解剖頸」を取り違えやすい。骨頭壊死が問題になりやすいのは解剖頸のほうで、外科頸は高齢者に多い骨折だが骨頭の血流は保たれやすい。",
+   "memory_tip": "「骨の端で、血管が骨折線の向こうから入ってくる所」は壊死しやすい、と血流の向きで考える（大腿骨頭・舟状骨の近位・距骨体部・上腕骨頭）。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／Brunnstrom法ステージ",
+    "神経障害理学療法／片麻痺の評価"
+   ],
+   "stem": "上肢・下肢のBrunnstrom法ステージとテスト動作の組合せで正しいのはどれか。",
+   "choices": [
+    "上肢Ⅳ 座位にて肘伸展位で前腕を回内・回外する。",
+    "上肢Ⅴ 座位にて肘伸展位で前方水平位に上げる。",
+    "下肢Ⅳ 座位にて股関節・膝関節・足関節を同時に屈曲する。",
+    "下肢Ⅴ 立位にて股伸展位で膝関節のみ屈曲する。",
+    "下肢Ⅵ 立位にて膝伸展位で足関節のみ屈曲する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "立位で股関節を伸ばしたまま膝だけを曲げる動きは、共同運動（屈筋共同運動では股・膝が一緒に曲がる）から外れた分離運動で、下肢ステージⅤのテスト動作である。組合せが正しいのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘を伸ばしたままの前腕の回内・回外は、上肢ステージⅤのテスト。上肢Ⅳでは、肘を90度曲げた位置で回内・回外する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘を伸ばしたまま腕を前方水平位まで上げるのは、上肢ステージⅣのテスト。上肢Ⅴでは、肘を伸ばしたまま側方水平位に上げる、頭上に上げる、などを見る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股・膝・足関節が一緒に曲がるのは屈筋共同運動で、下肢ステージⅢの段階。下肢Ⅳでは、座位で膝を90度より深く曲げて足を後ろへ引く、踵を床につけたまま足関節を背屈する、などを見る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "股関節を伸ばしたまま膝だけを曲げるのは、共同運動にない組合せの分離運動で、下肢ステージⅤのテスト動作に合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "立位で膝を伸ばしたまま足関節だけを動かす（背屈する）のは、下肢ステージⅤのテスト。下肢Ⅵでは、立位で骨盤の挙上を超えて股関節を外転する、座位で下腿を内旋・外旋する、などを見る。ステージⅥとの組合せが誤り。"
+     }
+    ],
+    "key_points": [
+     "ステージⅢ＝共同運動が最も強い、Ⅳ＝共同運動から少し離れた動きが出る、Ⅴ＝さらに分離が進む、Ⅵ＝ほぼ正常な分離運動。",
+     "上肢の回内外：Ⅳは肘90度屈曲位、Ⅴは肘伸展位。上肢の挙上：Ⅳは前方水平位、Ⅴは側方水平位・頭上。",
+     "下肢Ⅴ：立位で股伸展位のまま膝屈曲、立位で膝伸展位のまま足関節背屈。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "共同運動パターン",
+     "note": "片麻痺の回復過程では、まず共同運動（いくつかの関節が決まった組合せでしか動かない状態）が現れる。下肢の屈筋共同運動は股・膝・足関節が一緒に曲がる動き、伸筋共同運動は一緒に伸びる動き。分離運動は、この組合せから外れて一つの関節を単独で動かすこと。",
+     "reference": "PTカコモン（st-toolbox）第58回午後第33問 https://st-toolbox.com/pt-kakomon/q/58-B033 、明日へブログ 第58回午後31～35 https://asitahe.com/58rigaku31-35national-expmanation-pm/"
+    },
+    {
+     "topic": "足関節の運動の名前",
+     "note": "現在の関節可動域表示（2022年改訂）では、足関節の運動を「背屈（0〜20度）」「底屈（0〜45度）」と書く。国試の選択肢で「屈曲」とだけ書かれていると、どちらの向きか迷うことがあるので、ステージと動作の組合せ全体で判断する。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法」（2022年改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "下肢ステージⅣ〜Ⅵのテスト動作の整理",
+     "note": "下肢Ⅳは座位で行う動き（膝を90度より深く曲げて足を後ろへ引く、踵を床につけたまま足関節を背屈する）。下肢Ⅴは立位で行う分離運動（股伸展位で膝屈曲、膝伸展位で足関節背屈）。下肢Ⅵは立位で骨盤挙上の範囲を超えて股関節を外転する、座位で下腿を内旋・外旋する。座位→立位、組合せ→単独、と難しくなる順に並べると覚えやすい。",
+     "reference": "PTカコモン（st-toolbox）第58回午後第33問 https://st-toolbox.com/pt-kakomon/q/58-B033 、明日へブログ 第58回午後31～35 https://asitahe.com/58rigaku31-35national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 午後問題31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B033",
+     "title": "第58回PT国試 午後第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年改訂）測定表",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5の動き自体は実在するテスト（膝伸展位での足関節背屈）だが、ステージがⅤでなくⅥと書かれている。動作だけ見て「ある」と判断しないこと。また「屈曲」が底屈・背屈のどちらを指すか紛らわしい書き方にも注意する。",
+   "memory_tip": "同じ動き（回内外・挙上・足関節背屈）でも、「肘や膝を伸ばしたまま」「立って」行うほど難しく、ステージが一つ上がる、と整理する。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "神経内科学／Duchenne型筋ジストロフィー",
+    "小児理学療法／進行性筋疾患"
+   ],
+   "stem": "Duchenne型筋ジストロフィーで正しいのはどれか。",
+   "choices": [
+    "知的障害はまれである。",
+    "筋萎縮は遠位筋から始まる。",
+    "発症初期から関節拘縮が生じやすい。",
+    "5歳ごろまでに歩行不能になることが多い。",
+    "筋力低下が進行すればGowers徴候がみられる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Duchenne型は腰まわり・太ももなど近位の筋から弱くなるため、床から立ち上がるときに手で膝や太ももを押して体を起こす（Gowers徴候、登攀性起立）。筋力低下が進むとこの徴候がみられるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ジストロフィンは神経細胞にもあり、その欠損で脳の働きにも影響が出る。約3分の1が知的障害のレベルにあるとされ、まれではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋力低下・筋萎縮は、腰帯や大腿などの近位筋から始まる。遠位から始まるのは、筋強直性ジストロフィーや遠位型ミオパチーなどである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "関節拘縮や側弯は、運動能力が落ちるにつれて出現し、進行する（特に歩けなくなってから目立つ）。ただし幼児期から足関節の背屈制限は出てくるため、早めに可動域を保つ運動を始める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "3〜5歳ごろに転びやすい・走れないことで気づかれ、5歳ごろに運動能力のピークを迎える。歩けなくなるのは多くが10歳前後である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "近位筋（股関節伸展筋や大腿四頭筋）が弱るため、床からの立ち上がりで手を膝や太ももについてよじ登るように体を起こす。これがGowers徴候である。"
+     }
+    ],
+    "key_points": [
+     "X連鎖（劣性）遺伝で主に男児。ジストロフィンの欠損。血清CKが著しく高い。",
+     "近位筋優位の筋力低下、Gowers徴候、動揺性歩行、腰椎前弯の増強、腓腹筋の仮性肥大。",
+     "経過：3〜5歳で気づかれる→5歳ごろ運動能力のピーク→10歳前後で歩行不能→その後、呼吸不全・心筋症。",
+     "約3分の1が知的障害のレベル。発達障害・学習障害の合併も多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Duchenne型の臨床経過と合併症",
+     "note": "一般に10歳以降に呼吸不全や心筋症がみられるようになり、心筋症の合併は避けられず、現在の最大の死因は心不全とされる。歩行能を失った後に7割以上が20度以上の側弯を呈するため、歩行能喪失時から側弯の定期的な確認が勧められている。呼吸管理などの進歩で、生命予後は30歳を超えるようになってきた。",
+     "reference": "日本神経学会ほか「デュシェンヌ型筋ジストロフィー診療ガイドライン2014」第1章 総論 https://www.neurology-jp.org/guidelinem/pdf/dmd_01.pdf"
+    },
+    {
+     "topic": "筋強直性ジストロフィーとの違い",
+     "note": "筋強直性ジストロフィーは常染色体優性遺伝で、成人で最も多い筋ジストロフィー。遠位筋優位の筋萎縮、ミオトニア（筋が収縮した後にすぐゆるまない）、斧状の顔つき、心伝導障害、白内障、耐糖能異常などがみられる。Duchenne型（近位筋優位・小児期）と対で問われやすい。",
+     "reference": "難病情報センター「筋ジストロフィー（指定難病113）」https://www.nanbyou.or.jp/entry/4522（病型の分類を確認）、明日へブログ 第58回午後31～35 https://asitahe.com/58rigaku31-35national-expmanation-pm/（筋強直性ジストロフィーの比較表。公的資料での細部の確認はしていない）"
+    },
+    {
+     "topic": "Gowers徴候と動揺性歩行",
+     "note": "Gowers徴候は、床から立ち上がるときに四つ這い→手で膝・太ももを順に押して体を起こす動き。股関節周りの筋（特に中殿筋・大殿筋）が弱いと、歩くときに骨盤が左右に揺れる動揺性歩行になる。どちらも近位筋の筋力低下を示すサインである。",
+     "reference": "PTカコモン（st-toolbox）第58回午後第34問 https://st-toolbox.com/pt-kakomon/q/58-B034 、明日へブログ 第58回午後31～35 https://asitahe.com/58rigaku31-35national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 午後問題31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B034",
+     "title": "第58回PT国試 午後第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_01.pdf",
+     "title": "デュシェンヌ型筋ジストロフィー診療ガイドライン2014 第1章 総論（日本神経学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー（指定難病113）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「5歳」は歩けなくなる年齢ではなく、運動能力のピーク（症状に気づかれる時期の終わりごろ）。歩行不能は10歳前後。",
+   "memory_tip": "「5歳で頂上、10歳で歩行不能」と、経過を山の形で覚える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "内科学／熱傷の病態",
+    "熱傷の理学療法／合併症の時期"
+   ],
+   "stem": "広範囲Ⅲ度熱傷の受傷後12時間以内に生じやすいのはどれか。",
+   "choices": [
+    "集中治療室獲得性筋力低下〈ICU-AW〉",
+    "骨化性筋炎",
+    "肥厚性瘢痕",
+    "関節拘縮",
+    "浮腫"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "広い範囲の熱傷では、受傷直後から毛細血管から血漿が漏れ出し、数時間のうちに強い浮腫が進む。12時間以内という早い時期に起こるのは浮腫だけで、ほかは数日〜数か月たってから問題になる合併症なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ICU-AWは、重い病気でICUにいる間に、炎症・臓器不全・安静や鎮静などが重なって起こる筋力低下である。受傷直後の数時間で起こるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "熱傷後の異所性骨化（骨化性筋炎）は、関節の周り（特に肘の後ろ）に骨ができるもので、受傷後数週以上たってから、関節の痛みと可動域の急な低下で気づかれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肥厚性瘢痕は、傷が治っていく過程でコラーゲンが過剰に作られてできる、盛り上がった傷あと。傷がふさがった後の数週〜数か月で目立ち、長いと1〜2年かけて変化する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "関節拘縮は、瘢痕の縮みや、動かさない期間が続くことで、亜急性期から回復期にかけて起こる。予防のため、急性期から良い肢位と可動域運動を行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "広範囲熱傷では毛細血管の透過性が高まり、血漿が組織のすき間へ漏れて、受傷後早期から浮腫が急速に進む。循環血液量が減る（熱傷ショック）ため、大量の輸液が行われる。"
+     }
+    ],
+    "key_points": [
+     "熱傷の合併症は時期で分ける：受傷直後〜数日＝浮腫・熱傷ショック、数日〜数週＝感染・ICU-AWなど、数週〜数か月＝肥厚性瘢痕・瘢痕拘縮・関節拘縮・異所性骨化。",
+     "浮腫の原因は毛細血管透過性の亢進と、組織側の圧の変化。浮腫が強いと、四肢ではコンパートメント症候群の原因にもなる。",
+     "Ⅲ度熱傷は皮下組織まで達し、痛みがなく、白く乾いた（または炭化した）見た目。広いものは植皮が必要。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "熱傷浮腫と熱傷ショック",
+     "note": "熱傷後の大量の組織浮腫は、毛細血管のたんぱく透過性の亢進だけでなく、組織間質の強い陰圧や、間質の広がりやすさの増加も関わる。この浮腫が、蘇生期に大量の輸液が必要になる理由であり、局所ではコンパートメント症候群の原因にもなる。輸液の目安としてParkland式（最初の24時間に4 mL/kg/熱傷面積%）が広く使われてきた。",
+     "reference": "Demling RH. The burn edema process: current concepts（J Burn Care Rehabil 2005）https://pubmed.ncbi.nlm.nih.gov/15879742/（要約のみ確認）、Carleton SC. Cardiac problems associated with burns（Cardiol Clin 1995）https://pubmed.ncbi.nlm.nih.gov/7614515/（要約のみ確認）"
+    },
+    {
+     "topic": "熱傷後の異所性骨化",
+     "note": "熱傷センターの連続入院1,066人を調べた報告では、異所性骨化は12人（1.2%）で、主に肘関節の後方にでき、発症は受傷後平均12週だった。初めのサインは関節の局所的な痛みと可動域の急な低下で、骨化が進んでいる時期に痛みを超えて他動的に伸ばすと悪化しうると報告されている。",
+     "reference": "Crawford CM et al. Heterotopic ossification: are range of motion exercises contraindicated?（J Burn Care Rehabil 1986）https://doi.org/10.1097/00004630-198607000-00005（要約のみ確認）"
+    },
+    {
+     "topic": "ICU-AW（集中治療室獲得性筋力低下）",
+     "note": "重症患者に起こる多発ニューロパチー・ミオパチーによる、四肢と呼吸筋の筋力低下。危険因子は年齢、重症度、臓器不全、筋や神経に悪い薬、不動など。人工呼吸の期間や入院の長期化、長期的な身体機能の低下につながる。高血糖を避ける・鎮静を最小限にするなどの予防効果が試験で示されている。",
+     "reference": "Vanhorebeek I et al. ICU-acquired weakness（Intensive Care Med 2020）https://doi.org/10.1007/s00134-020-05944-4（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku31-35national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 午後問題31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B035",
+     "title": "第58回PT国試 午後第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15879742/",
+     "title": "The burn edema process: current concepts（Demling RH, J Burn Care Rehabil 2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.bpa.2016.10.004",
+     "title": "Hemodynamic coherence in patients with burns（Soussi S, Legrand M, 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00004630-198607000-00005",
+     "title": "Heterotopic ossification: are range of motion exercises contraindicated?（Crawford CM et al., 1986）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00134-020-05944-4",
+     "title": "ICU-acquired weakness（Vanhorebeek I et al., Intensive Care Med 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/20595131211029206",
+     "title": "Use of tape for the management of hypertrophic scar development: A comprehensive review（O'Reilly S et al., 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Ⅲ度熱傷→瘢痕・拘縮」と結びつけて3や4を選びやすいが、問われているのは「受傷後12時間以内」という時期。時間の条件を必ず確認する。",
+   "memory_tip": "時間軸で並べる：時間単位＝浮腫、日単位＝ICU-AW・感染、週〜月単位＝瘢痕・拘縮・異所性骨化。"
+  }
+ ]
+}

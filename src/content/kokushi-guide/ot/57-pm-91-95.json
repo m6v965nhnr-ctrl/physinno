@@ -1,0 +1,543 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-04",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "内科学／呼吸器疾患",
+    "気胸"
+   ],
+   "stem": "原発性自然気胸について正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "肥満者に多い。",
+    "再発は稀である。",
+    "低身長者に多い。",
+    "60歳以上に多い。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。原発性自然気胸は、肺の病気がない人に、肺の先端（肺尖部）にある小さな袋（ブレブ・ブラ）が破れて起こる。典型は「やせ型・背の高い・10〜20歳代の男性」で、2〜5はこの典型と逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "男性に多い。典型は、背が高くやせた若い男性とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "多いのは、やせ型の人。肥満は典型的な体格ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "再発は少なくない。1年以内に約2〜3割が再発したという大規模な報告があり、さらに高い割合を挙げる資料もある。再発をくり返す場合は、胸腔鏡でブレブを切り取る手術が検討される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多いのは、背の高い人。低身長ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "原発性は10〜20歳代（若い人）に多い。高齢者に多いのは、COPDなど肺の病気があって起こる「続発性（二次性）気胸」のほう。"
+     }
+    ],
+    "key_points": [
+     "原発性自然気胸＝肺の病気がない人に、肺尖部のブレブ・ブラが破れて起こる。",
+     "典型像は「やせ型・高身長・10〜20歳代・男性」。喫煙も危険因子とされる。",
+     "再発は多い。高齢者で多いのは、COPDなどが元にある続発性気胸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "続発性（二次性）気胸",
+     "note": "肺の病気が元にある気胸。重いCOPDの人で、ブラが破れて起こることが最も多い。もともと肺の予備力が少ないため、原発性より重くなりやすく、再発も原発性より多いとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pneumothorax」https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax（本文を確認）"
+    },
+    {
+     "topic": "原発性自然気胸の再発率",
+     "note": "大規模な研究では、初回から1年での再発は約19〜29%とされる。資料によって数字は違い（追跡期間などによる）、もっと高い割合を挙げる解説もあるが、どの資料でも「再発は珍しくない」という点は同じ。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pneumothorax」https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax（本文を確認）"
+    },
+    {
+     "topic": "気胸の症状と緊張性気胸",
+     "note": "突然の胸の痛みと息苦しさが主な症状。もれた空気で胸の中の圧が高くなり、血圧が下がるものを緊張性気胸といい、すぐに空気を抜く処置が必要な緊急状態である。リハビリ中に急な胸痛・呼吸困難が出たら、運動を中止して医師に報告する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pneumothorax」https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-expmanation-pm/",
+     "title": "第57回PT・OT国家試験 解説【午後問題91〜95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B091",
+     "title": "PTカコモン 第57回 午後 第91問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=191",
+     "title": "第57回作業療法士国家試験 午後91｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax",
+     "title": "Pneumothorax（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「原発性」と「続発性」を混同しない。60歳以上に多いのは、COPDなどの肺の病気を背景にした続発性気胸で、原発性は若い人に多い。",
+   "memory_tip": "原発性自然気胸の典型像は、「若い・やせ・のっぽ・男性」とまとめて覚える。選択肢の「肥満・低身長・60歳以上」は、全部この逆になっている。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／糖尿病の合併症",
+    "腎臓病・透析"
+   ],
+   "stem": "糖尿病性腎症で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "血尿が特徴的である。",
+    "糸球体の硬化が起こる。",
+    "低血糖発作が原因となる。",
+    "糖尿病の初期からみられる。",
+    "透析導入の原因疾患として最も多い。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と5。糖尿病性腎症は、高血糖が長く続いて糸球体が硬くなる（糸球体硬化）病気で、日本では新しく透析を始める人の原因として最も多い。血尿ではなく、たんぱく尿（初めは微量アルブミン尿）が目印になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "特徴は、たんぱく尿（早い段階では微量アルブミン尿）。はっきりした血尿は、むしろ別の腎臓病を疑うきっかけになる所見とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "高血糖が長く続くと、糸球体の基底膜が厚くなり、メサンギウムが広がって、糸球体の硬化・線維化が進む。結節状の病変はキンメルスティール・ウィルソン病変と呼ばれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "原因は、長く続く高血糖。低血糖発作は、薬による治療の副作用として起こるもので、腎症の原因ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "糖尿病になってから何年もかけて現れる、慢性の合併症である。2型糖尿病では、診断の時点ですでに腎症がみられることもあるが、これは糖尿病が気づかれないまま何年も続いていたためと説明されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "日本透析医学会の統計で、透析を新しく始める人（導入患者）の原疾患は、糖尿病性腎症が第1位。ただし、その割合は近年少しずつ減っており、2019年以降は腎硬化症が第2位になっている。"
+     }
+    ],
+    "key_points": [
+     "糖尿病性腎症＝長く続く高血糖による糸球体硬化。初めのサインは微量アルブミン尿、血尿は特徴ではない。",
+     "糖尿病になって何年もたってから出る慢性合併症（三大合併症：神経障害・網膜症・腎症）。",
+     "日本の透析導入の原疾患で最も多いのは糖尿病性腎症（第2位は腎硬化症）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病性腎症の進み方",
+     "note": "早い段階は症状がなく、尿中の微量アルブミン（1日30〜300mg）が最初の警告サインになる。その後、はっきりしたたんぱく尿、腎機能の低下へと進み、腎不全に至ると透析が必要になる。2型糖尿病では、腎不全まで10〜20年ほどかかるとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Diabetic Nephropathy」https://www.msdmanuals.com/professional/genitourinary-disorders/glomerular-disorders/diabetic-nephropathy（本文を確認）"
+    },
+    {
+     "topic": "日本の透析患者の原疾患（日本透析医学会の統計）",
+     "note": "2024年末の調査では、導入患者の原疾患は糖尿病が第1位、2019年以降は腎硬化症が第2位。腎硬化症の割合は増えており、導入患者に占める糖尿病性腎症の割合は近年減り続けている。導入患者の平均年齢は70歳を超えている。",
+     "reference": "日本透析医学会「わが国の慢性透析療法の現況（2024年12月31日現在）」総括 https://docs.jsdt.or.jp/overview/file/2024/pdf/conclusion.pdf（PDFを確認）"
+    },
+    {
+     "topic": "糸球体の構造（基底膜とメサンギウム）",
+     "note": "糸球体は毛細血管のかたまりで、基底膜を通して血液をろ過する。糖尿病性腎症では、基底膜が厚くなり、血管の間を支えるメサンギウムが広がって、ろ過の働きが落ちる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Diabetic Nephropathy」https://www.msdmanuals.com/professional/genitourinary-disorders/glomerular-disorders/diabetic-nephropathy（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-expmanation-pm/",
+     "title": "第57回PT・OT国家試験 解説【午後問題91〜95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B092",
+     "title": "PTカコモン 第57回 午後 第92問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=192",
+     "title": "第57回作業療法士国家試験 午後92｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/glomerular-disorders/diabetic-nephropathy",
+     "title": "Diabetic Nephropathy（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://docs.jsdt.or.jp/overview/file/2024/pdf/conclusion.pdf",
+     "title": "わが国の慢性透析療法の現況（2024年12月31日現在）総括（日本透析医学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血尿」と「たんぱく尿」を取り違えない。また「低血糖」と「高血糖」の入れ替えにも注意。原因は高血糖で、低血糖ではない。",
+   "memory_tip": "「長く続く高血糖が、何年もかけて糸球体を硬くする」と一つの流れで覚える。そうすれば、血尿ではなくたんぱく尿、低血糖ではなく高血糖、初期からではなく何年もたってから、と3つの×が一度に見分けられる。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／血液疾患",
+    "多発性骨髄腫"
+   ],
+   "stem": "多発性骨髄腫にみられるのはどれか。",
+   "choices": [
+    "肝障害",
+    "病的骨折",
+    "赤血球増多",
+    "血清総蛋白量減少",
+    "低カルシウム血症"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。多発性骨髄腫は、形質細胞ががん化して増える病気で、骨を溶かす働き（破骨細胞）が強まるため、骨がもろくなって病的骨折が起こりやすい。ほかの選択肢は、実際の所見（腎障害・貧血・血清総蛋白の増加・高カルシウム血症）と逆か、関係が薄い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "主に障害されるのは腎臓（軽鎖が尿細管に沈着する、高カルシウム血症など）。肝臓が腫れることは少ない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "骨が溶ける病変（打ち抜き像）や骨粗鬆症のような変化が多くの人にみられ、病的骨折が起こりやすい。背骨の圧迫骨折で脊髄が圧迫されることもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨髄が腫瘍細胞で占められて、正常な血液を作る力が落ちるため、増えるのではなく貧血になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腫瘍細胞が同じ種類の免疫グロブリン（M蛋白）を大量に作るため、血清総蛋白は増えることが多い。ただし、軽鎖（ベンス・ジョーンズ蛋白）だけを作るタイプでは総蛋白が増えないこともあり、資料によって「増加」「増えることも減ることもある」と表現が違う。いずれにしても、減少が特徴とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨が溶けてカルシウムが血液中に出るため、低カルシウム血症ではなく高カルシウム血症になる。"
+     }
+    ],
+    "key_points": [
+     "多発性骨髄腫の4大所見は「CRAB」：高カルシウム血症（C）、腎障害（R）、貧血（A）、骨病変（B）。",
+     "骨病変は打ち抜き像（溶骨性病変）・病的骨折。腰背部痛が多い。",
+     "M蛋白が増えるので、血清総蛋白は多くは増加。尿にベンス・ジョーンズ蛋白が出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性骨髄腫の骨病変とリハビリでの注意",
+     "note": "骨格の検査で、打ち抜き像や骨粗鬆症のような変化が約80%にみられるとされる。骨盤・背骨・肋骨・大腿骨・上腕骨・頭蓋骨に多い。運動療法では病的骨折に注意し、背骨の圧迫骨折による脊髄圧迫（まひ）の症状にも気をつける。",
+     "reference": "MSDマニュアル プロフェッショナル版「Multiple Myeloma」https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/multiple-myeloma（本文を確認）"
+    },
+    {
+     "topic": "M蛋白とベンス・ジョーンズ蛋白",
+     "note": "血清の蛋白電気泳動で、約80〜90%の人にM蛋白が見つかる。残りの10〜20%は軽鎖だけを作るタイプで、血液の遊離軽鎖の検査や尿の検査で見つかる。尿に出る軽鎖がベンス・ジョーンズ蛋白。",
+     "reference": "MSDマニュアル プロフェッショナル版「Multiple Myeloma」https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/multiple-myeloma（本文を確認）"
+    },
+    {
+     "topic": "多発性骨髄腫の年齢と頻度の高い所見",
+     "note": "診断時の平均年齢は約69歳で、やや男性に多い。貧血は経過中に約80%、高カルシウム血症は診断時に約10%にみられるとされる。原因のはっきりしない骨の痛みが続く40歳以上の人では、この病気も考えるとされている。",
+     "reference": "MSDマニュアル プロフェッショナル版「Multiple Myeloma」https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/multiple-myeloma（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-expmanation-pm/",
+     "title": "第57回PT・OT国家試験 解説【午後問題91〜95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B093",
+     "title": "PTカコモン 第57回 午後 第93問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=193",
+     "title": "第57回作業療法士国家試験 午後93｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/multiple-myeloma",
+     "title": "Multiple Myeloma（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「赤血球増多」「総蛋白減少」「低カルシウム血症」は、どれも実際の所見の逆。逆向きの言葉を選ばせる形なので、増えるか減るかを一つずつ確認する。",
+   "memory_tip": "CRAB（カニ）で覚える。Calcium（高Ca）・Renal（腎）・Anemia（貧血）・Bone（骨）。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／内分泌疾患",
+    "ホルモンの過剰と不足"
+   ],
+   "stem": "症候と内分泌異常の組合せで正しいのはどれか。",
+   "choices": [
+    "先端巨大症　下垂体前葉ホルモン欠損",
+    "中心性肥満　副腎皮質機能低下",
+    "テタニー　副甲状腺機能低下",
+    "尿崩症　抗利尿ホルモン分泌亢進",
+    "頻脈　甲状腺機能低下"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。副甲状腺の働きが落ちると、副甲状腺ホルモン（PTH）が足りず、血液中のカルシウムが下がって、神経や筋肉が興奮しやすくなり、テタニーが起こる。ほかの選択肢は、ホルモンの「過剰」と「不足」が逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "先端巨大症は、下垂体前葉の腺腫から成長ホルモンが出すぎて起こる。欠損ではなく過剰。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中心性肥満（体幹の肥満・満月様顔貌）は、コルチゾールが多すぎるクッシング症候群の所見。副腎皮質の働きが落ちるのはアジソン病で、体重減少や色素沈着がみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "副甲状腺機能低下症では、PTHが足りず低カルシウム血症になる。手足や口のまわりのしびれ、手足の筋のけいれん（テタニー）が起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尿崩症は、抗利尿ホルモン（ADH・バソプレシン）が足りない（中枢性）か、腎臓がADHに反応しない（腎性）ために、薄い尿が大量に出る病気。分泌亢進ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頻脈は、甲状腺機能亢進症（バセドウ病など）の症状。甲状腺機能低下症では、逆に徐脈になる。"
+     }
+    ],
+    "key_points": [
+     "テタニー＝低カルシウム血症の症状。原因の代表が副甲状腺機能低下（PTH不足）。",
+     "先端巨大症＝成長ホルモン過剰、中心性肥満＝コルチゾール過剰（クッシング症候群）。",
+     "尿崩症＝ADHの不足または作用不全、頻脈＝甲状腺機能亢進（低下なら徐脈）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低カルシウム血症とテタニーの診察所見",
+     "note": "重い低カルシウム血症で、唇・舌・指・足のしびれ、長く続く痛い手足のけいれんが起こる。顔面神経を軽くたたくと顔の筋がぴくつくクボステック徴候、腕を血圧計の帯で締めると手がけいれんするトルソー徴候で、隠れたテタニーを見つけられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Hypocalcemia」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypocalcemia（本文を確認）"
+    },
+    {
+     "topic": "尿崩症の中枢性と腎性",
+     "note": "中枢性は視床下部・下垂体の病気でADHが足りないもの、腎性は腎臓がADHに反応しないもの。1日に3〜30Lもの薄い尿が出て、のどが渇き、夜間の排尿もほぼ必ずある。MSDでは、中枢性を「アルギニンバソプレシン欠乏症」という名前でも呼んでいる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Arginine Vasopressin Deficiency (Central Diabetes Insipidus)」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/central-diabetes-insipidus（本文を確認）"
+    },
+    {
+     "topic": "甲状腺機能の亢進と低下",
+     "note": "亢進症では、動悸・頻脈・体重減少・暑がり・手のふるえがみられ、心房細動を起こすこともある。低下症では、甲状腺ホルモンと交感神経の刺激が減るため徐脈になる。脈の速さは運動前の確認でも大事な情報になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Hyperthyroidism」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism ／「Hypothyroidism」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-expmanation-pm/",
+     "title": "第57回PT・OT国家試験 解説【午後問題91〜95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B094",
+     "title": "PTカコモン 第57回 午後 第94問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=194",
+     "title": "第57回作業療法士国家試験 午後94｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypocalcemia",
+     "title": "Hypocalcemia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/gigantism-and-acromegaly",
+     "title": "Gigantism and Acromegaly（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/cushing-syndrome",
+     "title": "Cushing Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/central-diabetes-insipidus",
+     "title": "Arginine Vasopressin Deficiency (Central Diabetes Insipidus)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism",
+     "title": "Hyperthyroidism（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism",
+     "title": "Hypothyroidism（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "症状の名前は正しいのに、「欠損／亢進」「低下／亢進」が逆に組み合わせてある。症状が出るのはホルモンが多すぎるからか、足りないからかを、一つずつ確かめる。",
+   "memory_tip": "「この症状はホルモンが多すぎるせいか、足りないせいか」を考える。テタニーはカルシウム不足の症状なので、カルシウムを上げるホルモン（PTH）の不足とつなげる。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "社会保障制度／介護保険",
+    "特定疾病"
+   ],
+   "stem": "介護保険法に規定される特定疾病はどれか。2つ選べ。",
+   "choices": [
+    "間質性肺炎",
+    "拡張型心筋症",
+    "脊髄小脳変性症",
+    "変形性肘関節症",
+    "閉塞性動脈硬化症"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。介護保険の特定疾病は、介護保険法施行令第2条に16の病名が列挙されており、脊髄小脳変性症と閉塞性動脈硬化症はその中に入っている。間質性肺炎・拡張型心筋症・変形性肘関節症は入っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "間質性肺炎は特定疾病にない。肺の病気で入っているのは、慢性閉塞性肺疾患（COPD）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "拡張型心筋症など心臓の病気は特定疾病にない。血管の病気で入っているのは、脳血管疾患と閉塞性動脈硬化症。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "脊髄小脳変性症は、特定疾病の一つとして明記されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "変形性関節症で入っているのは、「両側の膝関節または股関節に著しい変形を伴う変形性関節症」だけ。肘は含まれない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "閉塞性動脈硬化症は、特定疾病の一つとして明記されている。"
+     }
+    ],
+    "key_points": [
+     "特定疾病は16種類。40〜64歳の人（第2号被保険者）は、要介護状態の原因がこの16のどれかのときに介護保険のサービスを使える。",
+     "呼吸器はCOPDだけ、関節は両側の膝・股関節の著しい変形を伴う変形性関節症と関節リウマチ、血管は脳血管疾患と閉塞性動脈硬化症。",
+     "神経の病気は、ALS、パーキンソン病関連疾患、脊髄小脳変性症、多系統萎縮症など多く入っている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "特定疾病16種類の一覧",
+     "note": "がん（回復の見込みがないと医師が判断したもの）、関節リウマチ、筋萎縮性側索硬化症、後縦靱帯骨化症、骨折を伴う骨粗鬆症、初老期における認知症、進行性核上性麻痺・大脳皮質基底核変性症・パーキンソン病、脊髄小脳変性症、脊柱管狭窄症、早老症、多系統萎縮症、糖尿病性神経障害・腎症・網膜症、脳血管疾患、閉塞性動脈硬化症、慢性閉塞性肺疾患、両側の膝関節または股関節に著しい変形を伴う変形性関節症。",
+     "reference": "厚生労働省「特定疾病の選定基準の考え方」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    },
+    {
+     "topic": "特定疾病の選定基準",
+     "note": "体の加齢による変化と医学的な関係がある病気で、①65歳以上に多いが40〜64歳でも発生し、加齢との関係が認められ、病気の定義がはっきりしているもの、②3〜6か月以上続けて要介護・要支援の状態になる割合が高いもの、の両方を満たすものから選ばれている。",
+     "reference": "厚生労働省「特定疾病の選定基準の考え方」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    },
+    {
+     "topic": "平成18年4月の追加・見直し",
+     "note": "がん（末期）、関節リウマチ、パーキンソン病関連疾患、多系統萎縮症は、平成18年（2006年）4月に追加または見直しがされた項目として示されている。古い資料では、病名の表記が今と違うことがある。",
+     "reference": "厚生労働省「特定疾病の選定基準の考え方」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+     "title": "特定疾病の選定基準の考え方（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-expmanation-pm/",
+     "title": "第57回PT・OT国家試験 解説【午後問題91〜95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B095",
+     "title": "PTカコモン 第57回 午後 第95問",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=195",
+     "title": "第57回作業療法士国家試験 午後95｜フィジスタ",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "似た分野の病気でも、決まった名前のものしか入らない。肺ならCOPDだけ（間質性肺炎は×）、関節なら膝・股関節だけ（肘は×）、心臓病は入っていない。",
+   "memory_tip": "特定疾病は「加齢と関係があり、3〜6か月以上介護が必要になりやすい病気」という選び方をされている。肺・関節・血管は「どの病名が入っているか」を一つずつ押さえる。"
+  }
+ ]
+}

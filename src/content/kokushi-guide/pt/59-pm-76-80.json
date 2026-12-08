@@ -1,0 +1,539 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "神経内科学／高次脳機能障害",
+    "神経解剖学／大脳皮質の機能局在"
+   ],
+   "stem": "前頭葉の損傷による高次脳機能障害で生じるのはどれか。2つ選べ。",
+   "choices": [
+    "視覚失調",
+    "肢節運動失行",
+    "触覚失認",
+    "相貌失認",
+    "Broca失語"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "前頭葉には、運動をつくる領域（中心前回・運動前野）と、話すための領域（Broca野＝優位半球の下前頭回）がある。ここが壊れて出るのが肢節運動失行とBroca失語なので、正答は2と5。ほかの3つは頭頂葉・後頭葉・側頭葉など、前頭葉より後ろの損傷で起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視覚失調は、目で見た物に手を正確に伸ばせない症状（Bálint症候群の一つ）。原因は頭頂葉（頭頂葉と後頭葉の境目あたり）の損傷で、前頭葉ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肢節運動失行は、麻痺は軽いのに、損傷と反対側の手指の細かい動き（ボタンかけ、つまみ動作など）がぎこちなくなる状態。中心前回や運動前野など、中心溝の前後の領域の損傷で起こり、前頭葉の損傷に含まれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "触覚失認は、触った感じは分かるのに、触った物が何か分からない状態。体性感覚の情報をまとめる頭頂葉の損傷で起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "相貌失認は、よく知っている人の顔を見ても誰か分からない状態。側頭葉と後頭葉の下面（紡錘状回）の損傷で起こり、右側の損傷が重視される。声や服装からなら分かるのが特徴。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Broca失語は、優位半球（多くは左）の下前頭回後部（Broca野）を含む損傷で起こる。話し方がたどたどしく（非流暢）、言葉の理解は比較的保たれる運動性の失語。"
+     }
+    ],
+    "key_points": [
+     "前頭葉の損傷で出やすいもの：肢節運動失行、Broca失語（運動性失語）、遂行機能障害、脱抑制など。",
+     "頭頂葉：視覚失調・触覚失認・観念運動失行・観念失行。側頭葉と後頭葉の下面：相貌失認。",
+     "Broca野は優位半球の下前頭回（弁蓋部・三角部、おもにBrodmann 44野）にある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行の種類と病巣",
+     "note": "肢節運動失行は中心溝の周りの損傷で、反対側の手の細かい動きが拙くなる。観念運動失行は、ふだん無意識にできる動作を、命令や模倣ではうまくできない状態で、左頭頂葉の損傷が代表。観念失行は、道具を使う一連の動作の順序が崩れる状態で、左の頭頂葉後方の損傷が代表とされる。",
+     "reference": "Wikipedia「失行」https://ja.wikipedia.org/wiki/失行 、APA Dictionary of Psychology “apraxia” https://dictionary.apa.org/apraxia"
+    },
+    {
+     "topic": "Broca野とBroca失語",
+     "note": "Broca野は前頭葉の下前頭回の弁蓋部と三角部にあり、多くの人で左半球が優位。Broca失語では、文法の整わない短い言い方（電文体）になりやすいが、言葉の理解はおおむね保たれ、本人も話しにくさを自覚していることが多い。理解が悪く話し方が流暢なWernicke失語（側頭葉）と対比して覚える。",
+     "reference": "Wikipedia「ブローカ野」https://ja.wikipedia.org/wiki/ブローカ野 、APA Dictionary of Psychology “Broca's aphasia” https://dictionary.apa.org/brocas-aphasia"
+    },
+    {
+     "topic": "視覚性の症状（視覚失調・相貌失認）",
+     "note": "視覚失調は、見えている物に手を正しく向けられない症状で、頭頂葉の皮質の損傷が原因とされる。相貌失認は、顔の認識だけが特にできなくなる視覚性失認の一つで、側頭葉・後頭葉の紡錘状回（顔の識別にかかわる領域）が関わる。どちらも前頭葉の症状ではない。",
+     "reference": "APA Dictionary of Psychology “optic ataxia” https://dictionary.apa.org/optic-ataxia 、Wikipedia「相貌失認」https://ja.wikipedia.org/wiki/相貌失認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot76-80national-expmanation-pm/",
+     "title": "第59回（R6）理学・作業療法士国家試験 解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B076",
+     "title": "第59回PT国試 午後第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM076/",
+     "title": "59PM076｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/失行",
+     "title": "失行（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ブローカ野",
+     "title": "ブローカ野（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://dictionary.apa.org/optic-ataxia",
+     "title": "optic ataxia（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/相貌失認",
+     "title": "相貌失認（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肢節運動失行の病巣は、資料によって「中心前回・中心後回（中心溝の周り）」と書くものと「運動前野」と書くものがある。どちらでも前頭葉（中心前回・運動前野）を含むので、この問題では○になる。視覚「失調」は運動の失調（小脳）ではなく、頭頂葉の症状である点にも注意。",
+   "memory_tip": "前頭葉は「出す側」（体を動かす・言葉を話す）、頭頂葉・後頭葉・側頭葉は「受け取ってまとめる側」（触った物、見た物、顔が分からない）と分けて考えると整理しやすい。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "病理学／細胞死（アポトーシス・ネクローシス）",
+    "病理学／炎症"
+   ],
+   "stem": "アポトーシスによる細胞の変化はどれか。",
+   "choices": [
+    "核の融解",
+    "細胞の膨化",
+    "細胞内容の放出",
+    "散在性の細胞死",
+    "周囲の炎症反応"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "アポトーシスは、細胞が自分でプログラムに沿って死ぬしくみで、組織の中で1個ずつ（散らばって）起こる。細胞は縮み、中身はもらさず小さな袋（アポトーシス小体）に包まれて食べられるので、炎症も起きない。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "核が溶けてなくなる（核融解）のはネクローシス（壊死）でみられる変化。アポトーシスでは、核は小さく固まり（濃縮）、断片に分かれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "細胞がふくらむ（膨化）のはネクローシスの特徴。アポトーシスでは細胞は縮む。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "細胞膜が破れて中身が周りに出るのはネクローシス。アポトーシスでは膜が保たれ、中身はアポトーシス小体に包まれたまま、マクロファージなどに取り込まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "アポトーシスは、組織の中の個々の細胞（または小さなまとまり）に散らばって起こる。ネクローシスは、隣り合う細胞がまとまって広い範囲で死ぬのが普通。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "周りに炎症が起きるのは、中身がもれ出るネクローシス。アポトーシスは中身がもれないので、ふつう炎症を起こさない。"
+     }
+    ],
+    "key_points": [
+     "アポトーシス：プログラムされた細胞死。散在性（1個ずつ）、細胞は縮小、核は濃縮・断片化、膜は保たれる、炎症なし。",
+     "ネクローシス：外からの強い傷害による受け身の死。広い範囲、細胞は膨化、膜が破れて中身が出る、炎症あり。",
+     "アポトーシス小体はマクロファージなどに貪食されて片づけられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アポトーシスとネクローシスの比較",
+     "note": "アポトーシスはエネルギーを使って制御された死で、細胞は縮み、クロマチンが凝縮して核が断片化し、膜で包まれたアポトーシス小体になる。ネクローシスは制御されない受け身の死で、細胞が膨れ、膜が壊れて内容物がもれ、ふつう炎症を伴う。病理学の基本の対比として、各特徴を左右に並べて覚えるとよい。",
+     "reference": "Elmore S. “Apoptosis: A Review of Programmed Cell Death” Toxicol Pathol 2007（Table 1）https://pmc.ncbi.nlm.nih.gov/articles/PMC2117903/"
+    },
+    {
+     "topic": "アポトーシスの経過と役割",
+     "note": "アポトーシスでは、細胞が縮んで丸くなり、核が崩れて断片化し、DNAも規則的な大きさに切られる（電気泳動で「はしご状」に見える）。最後は小胞状のアポトーシス小体に分かれて食細胞に取り込まれ、周りの細胞を傷つけずに片づけられる。発生の過程や、古くなった細胞の入れかえなど、体の中で日常的に起きている。",
+     "reference": "Wikipedia「アポトーシス」https://ja.wikipedia.org/wiki/アポトーシス"
+    },
+    {
+     "topic": "炎症が起こるかどうか",
+     "note": "炎症は、細胞の内容物が組織にもれ出ることなどをきっかけに起こる。アポトーシスでは膜が最後まで保たれ、内容物がもれないため炎症反応がふつう起きない。この「炎症の有無」は、国試で両者を見分ける選択肢として出やすい。",
+     "reference": "Elmore S. Toxicol Pathol 2007 https://pmc.ncbi.nlm.nih.gov/articles/PMC2117903/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot76-80national-expmanation-pm/",
+     "title": "第59回（R6）理学・作業療法士国家試験 解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B077",
+     "title": "第59回PT国試 午後第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM077/",
+     "title": "59PM077｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2117903/",
+     "title": "Apoptosis: A Review of Programmed Cell Death（Elmore, Toxicol Pathol 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/アポトーシス",
+     "title": "アポトーシス（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の1・2・3・5は、どれもネクローシスの特徴を並べたもの。「細胞が死ぬ＝炎症」と考えると迷うが、炎症が起きるのは中身がもれるネクローシスのほう。",
+   "memory_tip": "アポトーシスは「静かに1人ずつ縮んで片づけられる死」、ネクローシスは「まとめて腫れて破れて周りを巻きこむ死」と対にして覚える。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "神経内科学／筋ジストロフィー",
+    "臨床医学／遺伝性疾患"
+   ],
+   "stem": "Duchenne型筋ジストロフィーで正しいのはどれか。",
+   "choices": [
+    "幼少期に発症する。",
+    "心筋障害はまれである。",
+    "下肢に伸展拘縮をきたす。",
+    "常染色体劣性遺伝である。",
+    "筋形質膜にジストロフィン蛋白がみられる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Duchenne型筋ジストロフィーは、ジストロフィンがほとんど作られないX連鎖劣性遺伝の病気で、幼児期（3〜5歳ころ）に転びやすさ・走れないなどで気づかれる。選択肢1は、試験後の正誤表で「幼少期に発症する」に訂正されており、これが正しい。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "症状は多くが5歳より前（幼児期）に出はじめ、歩き始めの遅れや転びやすさで気づかれる。問題冊子では「学童期」と印刷されていたが、正誤表で「幼少期」に訂正された。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心筋障害は多い合併症。思春期ころから心筋症（拡張型心筋症）が進み、呼吸不全と並んで命にかかわる原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "起こりやすいのは伸展拘縮ではなく、股関節・膝関節の屈曲拘縮と尖足（アキレス腱の短縮による足関節の底屈拘縮）。車いす生活で座る時間が長くなると、屈曲拘縮が進みやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "常染色体劣性ではなく、X連鎖劣性遺伝。ジストロフィン遺伝子はX染色体にあり、発症するのはほぼ男児。約3分の1は親から受け継がない新しい変異とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋形質膜のジストロフィンは欠損している（免疫染色でほとんど染まらない）。短いながら働くジストロフィンが残るのは、より軽いBecker型。"
+     }
+    ],
+    "key_points": [
+     "X連鎖劣性遺伝、ほぼ男児。幼児期に発症し、転びやすい・走れない・登はん性起立（Gowers徴候）・ふくらはぎの仮性肥大が手がかり。",
+     "筋細胞膜のジストロフィンが欠損（Becker型は量・質が不十分だが一部ある）。",
+     "拘縮は屈曲拘縮（股・膝）と尖足。合併症は心筋症と呼吸不全で、これが予後を左右する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Duchenne型の経過",
+     "note": "筋力低下は幼児期から目立ち、立ち上がるときに手で脚をよじ登るように起きるGowers徴候、つま先歩き、転びやすさがみられる。多くは12〜13歳ころまでに歩けなくなる。死因は呼吸不全が最も多く、心筋症による心不全がそれに続く。",
+     "reference": "Wikipedia「デュシェンヌ型筋ジストロフィー」https://ja.wikipedia.org/wiki/デュシェンヌ型筋ジストロフィー 、MedlinePlus Genetics “Duchenne and Becker muscular dystrophy” https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/"
+    },
+    {
+     "topic": "心筋症と呼吸",
+     "note": "心臓の病気はふつう思春期ころに始まり、拡張型心筋症へ進む。心機能は、活動量が少ないことや人工呼吸器の使用のために、目立つ症状がないまま落ちていることがある。リハビリでは、呼吸機能と心機能を定期的に確かめながら負荷を決めることが大切になる。",
+     "reference": "MedlinePlus Genetics https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/ 、難病情報センター「筋ジストロフィー」https://www.nanbyou.or.jp/entry/4522"
+    },
+    {
+     "topic": "ジストロフィンとBecker型",
+     "note": "ジストロフィンは筋線維の細胞膜を支えるたんぱく質。ないと、筋を使うたびに膜が傷つき、筋線維が壊れて脂肪や結合組織に置きかわる（ふくらはぎが太く見える仮性肥大の正体）。Becker型では、短くても働きを保つジストロフィンが作られるため、Duchenne型より軽い。",
+     "reference": "Wikipedia「デュシェンヌ型筋ジストロフィー」https://ja.wikipedia.org/wiki/デュシェンヌ型筋ジストロフィー"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+     "title": "第59回理学療法士・作業療法士国家試験 正誤表（午後冊子 問題78 選択肢）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot76-80national-expmanation-pm/",
+     "title": "第59回（R6）理学・作業療法士国家試験 解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B078",
+     "title": "第59回PT国試 午後第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM078/",
+     "title": "59PM078｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/",
+     "title": "Duchenne and Becker muscular dystrophy（MedlinePlus Genetics, NIH）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/デュシェンヌ型筋ジストロフィー",
+     "title": "デュシェンヌ型筋ジストロフィー（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題冊子の選択肢1は「学童期に発症する」と印刷されていて、そのままでは正しくない。正誤表で「幼少期」に直された選択肢であることを知らないと、正答が見つからず迷う。古い問題集や画像では「学童期」のまま載っていることがある。",
+   "memory_tip": "Duchenne型は「X（男の子）・幼児期に発症・ジストロフィンなし・心臓と呼吸が予後を決める」と4点セットで覚える。Becker型は同じX連鎖で、ジストロフィンが一部あり、発症が遅く軽い。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "臨床心理学／防衛機制",
+    "精神医学／精神分析"
+   ],
+   "stem": "無意識の願望と思考を意識的に気付きから排除する防衛機制はどれか。",
+   "choices": [
+    "昇華",
+    "統制",
+    "抑圧",
+    "抑制",
+    "歪曲"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いでは、この問題は「設問が不明確で、複数の選択肢が正解と考えられる」として、3（抑圧）と4（抑制）のどちらを選んでも正解として採点された。抑圧は受け入れがたい願望や記憶を無意識のうちに意識から締め出すもの、抑制は不快な考えを意識的に考えないようにするもので、問題文が「無意識の」と「意識的に」の両方を含むため、どちらとも読めたことが理由と考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "抑圧と抑制",
+     "note": "精神分析では、抑圧は、つらい体験や受け入れがたい衝動を意識から締め出す、もっとも基本的な防衛機制とされ、本人は気づいていない。抑制は、不快な考えや体験を意識的に頭から追い出す努力で、抑圧とは別の概念として扱われる。",
+     "reference": "APA Dictionary of Psychology “repression” https://dictionary.apa.org/repression 、“suppression” https://dictionary.apa.org/suppression"
+    },
+    {
+     "topic": "防衛機制の成熟度（Vaillantの分類）",
+     "note": "防衛機制を成熟度で並べる分類では、歪曲は精神病的な防衛、抑圧や統制は神経症的な防衛、抑制や昇華は成熟した防衛に入れられる。抑制が「成熟した」側に入るのは、自分の気持ちに気づいたうえで先送りできるため。",
+     "reference": "Wikipedia「防衛機制」https://ja.wikipedia.org/wiki/防衛機制"
+    },
+    {
+     "topic": "そのほかの防衛機制",
+     "note": "昇華は、社会的に望ましくない欲求を、芸術やスポーツなど価値のある行動へ向けかえるもの。歪曲は、内面の欲求に合わせて外の現実を作りかえて受け取るもの。統制は、不安を減らすために周りの出来事や人を過度に管理しようとするもの。国試では、定義文と名称の組み合わせで問われやすい。",
+     "reference": "Wikipedia「防衛機制」https://ja.wikipedia.org/wiki/防衛機制"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+     "title": "第59回理学療法士・作業療法士国家試験 採点除外等の取扱いをした問題（午後第79問）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot76-80national-expmanation-pm/",
+     "title": "第59回（R6）理学・作業療法士国家試験 解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B079",
+     "title": "第59回PT国試 午後第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM079/",
+     "title": "59PM079｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/repression",
+     "title": "repression（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/suppression",
+     "title": "suppression（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/防衛機制",
+     "title": "防衛機制（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：設問が不明確で複数の選択肢が正解と考えられるため。） 認められる解答：3 または 4",
+   "trap": "抑圧と抑制の違いは「本人が気づいているか」。抑圧は無意識（本人は気づいていない）、抑制は意識的（わかっていて考えないようにする）。昇華（社会的に認められる活動へ向けかえる）、統制（周りを過度に管理する）、歪曲（現実を都合よく作りかえる）は、気づきから排除する機制ではない。",
+   "memory_tip": "抑「圧」は無意識に押し込める、抑「制」は自分でブレーキをかける、と字の意味で区別する。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "臨床心理学／発達理論（Freud・Piaget）",
+    "人間発達学／発達段階"
+   ],
+   "stem": "Freudの発達論で6 ～12歳ころはどれか。",
+   "choices": [
+    "感覚運動期",
+    "形式的操作期",
+    "性器期",
+    "潜在期",
+    "前操作期"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Freudの心理性的発達論は、口唇期→肛門期→男根期→潜在期→性器期の順で、6歳ころから思春期まで（おおよそ6〜12歳）が潜在期にあたる。正答は4。感覚運動期・前操作期・形式的操作期はPiagetの認知発達論の用語なので、まず理論の違いで外せる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "感覚運動期はPiagetの認知発達の最初の段階で、0〜2歳ころ。Freudの用語ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "形式的操作期はPiagetの最後の段階で、11〜12歳ころ以降。抽象的・論理的に考えられるようになる時期で、Freudの用語ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "性器期はFreudの最後の段階だが、思春期以降（12歳ころ〜）にあたる。6〜12歳ころはその一つ前の潜在期。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "潜在期はエディプス・コンプレックスが解消する6歳ころから思春期の始まりまで。性的な関心が表に出にくくなり、学校での学習や同性の友人との活動に関心が向く時期とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前操作期はPiagetの段階で、2〜7歳ころ。言葉やイメージで考えられるようになるが、まだ論理的な操作は難しい。Freudの用語ではない。"
+     }
+    ],
+    "key_points": [
+     "Freud：口唇期（0〜1歳半ころ）→肛門期（〜3歳ころ）→男根期（〜5・6歳ころ）→潜在期（6〜12歳ころ）→性器期（思春期以降）。",
+     "Piaget：感覚運動期（0〜2歳）→前操作期（2〜7歳）→具体的操作期（7〜11・12歳）→形式的操作期（11・12歳以降）。",
+     "「〜期」の名前が「操作」「感覚運動」ならPiaget、「口唇・肛門・男根・潜在・性器」ならFreud。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Freudの心理性的発達段階",
+     "note": "Freudは、リビドー（性的エネルギー）の向かう場所が年齢とともに移ると考え、口唇期・肛門期・男根期・潜在期・性器期の5段階に分けた。潜在期は、エディプス・コンプレックスが解消する6歳ころから思春期の始まりまでで、性的な関心は表に出ず、技能の習得や同性の仲間との活動に向かうとされる。",
+     "reference": "APA Dictionary of Psychology “psychosexual development” https://dictionary.apa.org/psychosexual-development 、“latency stage” https://dictionary.apa.org/latency-stage"
+    },
+    {
+     "topic": "Piagetの認知発達段階",
+     "note": "Piagetは子どもの考え方の発達を、感覚運動期（0〜2歳）、前操作期（2〜7歳）、具体的操作期（7〜12歳ころ）、形式的操作期（12歳ころ以降）の4段階に分けた。具体的操作期は目の前の具体物なら論理的に考えられる時期、形式的操作期は仮説や抽象的なことも考えられる時期。具体的操作期の終わりを11歳とする資料もある。",
+     "reference": "Wikipedia「ジャン・ピアジェ」https://ja.wikipedia.org/wiki/ジャン・ピアジェ"
+    },
+    {
+     "topic": "発達理論の並べ方",
+     "note": "国試では、Freud（心理性的）、Piaget（認知）、Erikson（心理社会的）の段階名や年齢を入れかえた選択肢がよく出る。まずどの理論の用語かを見分け、次に年齢の順番を確認すると解きやすい。",
+     "reference": "PTカコモン 第59回午後第80問（FreudとPiagetの対照表）https://st-toolbox.com/pt-kakomon/q/59-B080"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot76-80national-expmanation-pm/",
+     "title": "第59回（R6）理学・作業療法士国家試験 解説【午後問題76～80】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B080",
+     "title": "第59回PT国試 午後第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM080/",
+     "title": "59PM080｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://dictionary.apa.org/latency-stage",
+     "title": "latency stage（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://dictionary.apa.org/psychosexual-development",
+     "title": "psychosexual development（APA Dictionary of Psychology）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ジャン・ピアジェ",
+     "title": "ジャン・ピアジェ（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢にPiagetの段階名が3つ混ぜてある。6〜12歳はPiagetなら具体的操作期にあたるが、問われているのはFreudの理論。各段階の年齢の区切りは資料によって1歳ほど違う（男根期の終わりを5歳とするか6歳とするか、形式的操作期の始まりを11歳とするか12歳とするか）ので、順番と大まかな年齢で覚える。",
+   "memory_tip": "Freudは「体のどこに関心が向くか」の名前（口・肛門・男根→いったん潜む→性器）、Piagetは「考え方がどこまでできるか」の名前（感覚と運動→操作の前→具体的な操作→形式的な操作）と、名前のつけ方で区別する。"
+  }
+ ]
+}

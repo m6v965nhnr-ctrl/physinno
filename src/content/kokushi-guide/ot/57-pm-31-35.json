@@ -1,0 +1,598 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "臨床医学／Alzheimer型認知症",
+    "老年期障害／軽度認知障害（MCI）"
+   ],
+   "stem": "Alzheimer型認知症について正しいのはどれか。",
+   "choices": [
+    "男性に多い。",
+    "階段状に増悪する。",
+    "意味記憶の障害で発症することが多い。",
+    "人物の見当識より時間の見当識が障害されやすい。",
+    "軽度認知障害の約80 %はAlzheimer型認知症に移行する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。Alzheimer型認知症では、記憶障害に続いて見当識障害が加わり、その障害は「時間→場所→人」の順に進むことが多い。だから、人物より時間の見当識が先に、また障害されやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Alzheimer型認知症は女性に多い。米国の資料では、患者のおよそ3分の2が女性とされる。男性に多い傾向があるのは血管性認知症のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Alzheimer型は、気づかないうちに始まり、ゆっくり（緩徐に）進む。階段状に悪くなるのは、脳卒中のたびに悪化する血管性認知症の典型的な経過。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Alzheimer型は、近時記憶（最近の出来事の記憶＝エピソード記憶）の障害で始まることが多い。言葉の意味や物の知識（意味記憶）が先に失われるのは、前頭側頭葉変性症の一つである意味性認知症の特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "見当識障害は、時間→場所→人の順に進むことが多い。日付や曜日のように毎日変わる情報から分からなくなり、身近な人が誰かは比較的あとまで保たれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MCIから認知症に移るのは、年に5〜15％程度とされる。逆に、年16〜41％は正常に戻るという報告もあり、「約80％が移行する」は多すぎる。5年でみると約半数が移行するという資料もある（数え方の期間で数字が違う）。"
+     }
+    ],
+    "key_points": [
+     "Alzheimer型：女性に多い、緩徐に進行、近時記憶（エピソード記憶）の障害で始まる。",
+     "見当識障害は「時間→場所→人」の順に進む。",
+     "階段状の悪化は血管性認知症、意味記憶の障害で始まるのは意味性認知症（前頭側頭葉変性症）。",
+     "MCIから認知症への移行は年5〜15％程度で、正常に戻る人もいる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Alzheimer型認知症の症状の特徴",
+     "note": "潜行性に発症して緩徐に進み、近時記憶障害で始まることが多い。進むにつれて見当識障害・遂行機能障害・視空間障害が加わる。遠隔記憶は比較的保たれ、病初期から目立つ局所の神経症状（麻痺など）はまれ。病識の低下や取り繕い反応もみられる。",
+     "reference": "日本神経学会『認知症疾患診療ガイドライン2017』第6章 Alzheimer型認知症 CQ6-1（PDF本文を確認）https://www.neurology-jp.org/guidelinem/degl/degl_2017_06.pdf"
+    },
+    {
+     "topic": "軽度認知障害（MCI）のコンバートとリバート",
+     "note": "MCIは、正常と認知症の間の状態。ガイドラインでは、認知症への移行（コンバート）は年5〜15％程度、正常への回復（リバート）は年16〜41％程度とされる。41研究のまとめでは、専門医の追跡で年9.6％、地域研究で年4.9％。別の公的サイトでは「約半数は5年以内に移行する」と書かれており、年率か累積かで表現が違う。",
+     "reference": "日本神経学会『認知症疾患診療ガイドライン2017』第4章 CQ4B-2（PDF本文を確認）https://www.neurology-jp.org/guidelinem/degl/degl_2017_04.pdf ／ 国立精神・神経医療研究センター『こころの情報サイト 認知症』（本文を確認）https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI"
+    },
+    {
+     "topic": "認知症の主な病型と見分けのポイント",
+     "note": "日本の2010年代前半の全国調査では、Alzheimer型67.6％、血管性19.5％、Lewy小体型など4.3％。血管性認知症は脳卒中のたびに階段状に悪化するのが典型だが、小血管病ではゆっくり進むこともある。意味性認知症は側頭葉前部の萎縮で、言葉の意味や物・人の知識が失われる。",
+     "reference": "日本神経学会『認知症疾患診療ガイドライン2017』第1章・第8章・第14章（PDF本文を確認）https://www.neurology-jp.org/guidelinem/degl/degl_2017_01.pdf 、https://www.neurology-jp.org/guidelinem/degl/degl_2017_08.pdf 、https://www.neurology-jp.org/guidelinem/degl/degl_2017_14.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou31-35national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P031.html",
+     "title": "第57回作業療法士国家試験 午後31（理由で解く）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B031",
+     "title": "第57回 作業療法士国家試験 午後31｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=131",
+     "title": "第57回作業療法士国家試験 午後31｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_04.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第4章 経過と治療（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_06.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第6章 Alzheimer型認知症（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_14.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第14章 血管性認知症（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI",
+     "title": "認知症｜こころの情報サイト（国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.alz.org/alzheimers-dementia/facts-figures",
+     "title": "Alzheimer's Disease Facts and Figures（Alzheimer's Association）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「移行することがある」という正しい方向の話に、大きすぎる数字（約80％）を混ぜている。数字は年率なのか、何年間の累積なのかも意識する。選択肢2・3は、他の認知症の特徴とのすり替え。",
+   "memory_tip": "見当識は「いつ→どこ→だれ」の順に分からなくなる。毎日変わる情報ほど早く失われる、と考えると覚えやすい。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "義肢装具学／義手の種類",
+    "身体障害作業療法／上肢切断"
+   ],
+   "stem": "切断部位と義手の組合せで正しいのはどれか。",
+   "choices": [
+    "上腕骨頸部切断　上腕義手",
+    "上腕骨70 %残存での切断　肘義手",
+    "橈尺骨35 %残存での切断　前腕義手",
+    "手関節離断　手部義手",
+    "手根骨レベルの離断　指義手"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。橈骨・尺骨が35％残っている切断は、前腕部での切断（前腕の短断端）なので、前腕義手を使う。義手の名前は「どの高さで切断・離断したか」で決まる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕骨頸部（肩のすぐ下）での切断は、断端がとても短く、上腕義手のソケットで支えられない。国の補装具の基準でも、上腕骨頸部切断は肩義手の対象とされている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕骨が70％残る切断は、上腕部での切断なので上腕義手。肘義手は、肘関節で離断した場合に使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "橈尺骨35％残存は、前腕部での切断（短めの断端）にあたり、前腕義手を使う。肘関節は残っているので、肘の動きを生かせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手関節離断に使うのは手義手（JISの用語では手関節義手）。手部義手は、手根部から中手骨までの範囲の切断に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手根骨レベルの離断は手部の切断にあたり、手部義手を使う。指義手（手指義手）は、手指の切断に使う。"
+     }
+    ],
+    "key_points": [
+     "肩義手：肩甲胸郭間切断・肩関節離断・上腕骨頸部切断。",
+     "上腕切断→上腕義手、肘関節離断→肘義手、前腕切断→前腕義手。",
+     "手関節離断→手義手、手根部〜中手骨の切断→手部義手、手指切断→手指義手。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "国の補装具基準での義手の種類",
+     "note": "補装具の基準では、肩義手（肩甲胸郭間切断・肩関節離断・上腕骨頸部切断）、上腕義手（上腕切断）、肘義手（肘関節離断）、前腕義手（前腕切断）、手義手（手関節離断）、手部義手（手根中手切断）、手指義手（手指切断）に分けている。",
+     "reference": "厚生労働省告示『補装具の種目、購入等に要する費用の額の算定等に関する基準』https://www.mhlw.go.jp/content/001744061.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "JISの切断部位と義手の用語",
+     "note": "JIS T 0101では、手部切断を「手根部から中手骨までの範囲の切断」と定め、手部義手はその切断に使う義手とする。肩義手は肩関節離断と上腕短断端切断に使う、とされる。手関節離断用は「手関節義手」と呼び、補装具基準の「手義手」と呼び名が違う。",
+     "reference": "JIS T 0101:2015『福祉関連機器用語－義肢・装具部門』（kikakurui.comの掲載本文を確認）https://kikakurui.com/t0/T0101-1997-01.html"
+    },
+    {
+     "topic": "能動式・電動式・その他（装飾用・作業用）",
+     "note": "能動式は、肩甲帯・体幹・切断側上肢の動きを力源にし、コントロールケーブルなどで継手や手先具を動かす。電動式は電気の力で動かし、ハイブリッド式は電動式として扱う。装飾用は見た目の回復を、作業用は特定の作業の機能を優先する。",
+     "reference": "厚生労働省告示『補装具の種目、購入等に要する費用の額の算定等に関する基準』https://www.mhlw.go.jp/content/001744061.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou31-35national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P032.html",
+     "title": "第57回作業療法士国家試験 午後32（理由で解く）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B032",
+     "title": "第57回 作業療法士国家試験 午後32｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=132",
+     "title": "第57回作業療法士国家試験 午後32｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001744061.pdf",
+     "title": "補装具の種目、購入等に要する費用の額の算定等に関する基準（厚生労働省告示）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kikakurui.com/t0/T0101-1997-01.html",
+     "title": "JIS T 0101:2015 福祉関連機器用語－義肢・装具部門",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手義手」と「手部義手」の取り違えが一番のひっかけ。手関節で離断したら手義手、手の中（手根・中手）で切ったら手部義手。上腕骨頸部は「上腕」という言葉につられて上腕義手を選ばないこと。",
+   "memory_tip": "義手の名前は「断端が終わる場所」ではなく「切断した部位」で付く。ただし上腕骨頸部のように断端が極端に短いと、一つ上の関節（肩）の義手になる、と整理する。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "身体障害作業療法／脳卒中片麻痺",
+    "評価学／Brunnstrom法ステージ"
+   ],
+   "stem": "脳卒中による片麻痺Brunnstrom法ステージ上肢Ⅲ、手指Ⅲ、下肢Ⅳの患者における治療について正しいのはどれか。",
+   "choices": [
+    "緊張性頸反射を利用する。",
+    "立位時は麻痺側下肢に荷重を促す。",
+    "長下肢装具使用による歩行訓練を行う。",
+    "麻痺側上肢では重錘を用いた反復運動を行う。",
+    "非麻痺側上肢を拘束し麻痺側を強制的に使用させる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。下肢ステージⅣは、共同運動から少し離れた動き（座って膝を90°以上曲げる、踵をつけたまま足首を上げる）ができる段階で、麻痺側の足で体重を支える練習を進められる。上肢Ⅲ・手指Ⅲは共同運動と痙縮が最も強い時期なので、重い負荷やCI療法は合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "緊張性頸反射などの反射を使って動きを引き出すのは、随意運動がほとんどないステージⅠ〜Ⅱの考え方。上肢Ⅲでは共同運動を自分で起こせるので、そこから分離運動を促すことが目標になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "下肢Ⅳでは麻痺側の足である程度体重を支えられる。非麻痺側ばかりに頼ると麻痺側の支持が育たないので、立位で麻痺側に荷重を促すことは、歩行や立ち上がりの練習につながる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長下肢装具（膝から足まで固定する装具）は、膝を支えられない重い麻痺の人の歩行練習に使う。下肢Ⅳでは、短下肢装具や装具なしの歩行練習が中心になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上肢Ⅲは痙縮と共同運動が最も強い時期で、重錘で強い負荷をかけると、共同運動や筋緊張を強めやすい。まずは負荷をかけずに分離運動を引き出す練習を優先する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非麻痺側を拘束するCI療法は、麻痺側の手首と指をある程度自分で伸ばせる人が対象。手指Ⅲは集団で握ることはできても、自分で指を伸ばして離すことができないので、適応にならない。"
+     }
+    ],
+    "key_points": [
+     "上肢Ⅲ：共同運動を随意的に起こせる、痙縮が最強。手指Ⅲ：集団屈曲・鉤型握りはできるが離せない。",
+     "下肢Ⅳ：座位で膝90°以上の屈曲、踵をつけたままの背屈ができる→麻痺側への荷重練習を進める。",
+     "CI療法は、手首・指の自動伸展がある程度ある人が対象。長下肢装具は重い麻痺向け。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Brunnstrom法ステージの中身",
+     "note": "Ⅰは弛緩、Ⅱは痙縮と共同運動が出始める、Ⅲは共同運動を随意的に起こせて痙縮が最強、Ⅳは共同運動の影響が弱まり一部分離運動ができる、Ⅴはより自由な分離運動、Ⅵはほぼ正常。上肢・手指・下肢それぞれで判定する。",
+     "reference": "フィジオアプローチ『ブルンストロームステージ』https://physioapproach.com/brunnstrom-stage.html（本文を確認）／ Wikipedia英語版『Brunnstrom Approach』https://en.wikipedia.org/wiki/Brunnstrom_Approach（本文を確認）"
+    },
+    {
+     "topic": "CI療法（constraint-induced movement therapy）",
+     "note": "非麻痺側の手をミトンなどで拘束し、麻痺側の手で課題練習を集中的に行う方法。手首と指を自分で伸ばせない人は、研究の対象から外されるのが一般的。3〜9か月後の脳卒中患者で、上肢機能の改善が1年続いたという多施設の臨床試験がある。",
+     "reference": "Wikipedia英語版『Constraint-induced movement therapy』https://en.wikipedia.org/wiki/Constraint-induced_movement_therapy（本文を確認）／ Wolf SL, et al. JAMA 2006;296:2095-104（EXCITE試験）https://doi.org/10.1001/jama.296.17.2095（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "下肢装具の選び方（長下肢装具と短下肢装具）",
+     "note": "回復期の脳卒中患者を調べた研究では、長下肢装具で歩行練習をした群は運動麻痺が重く（SIASの下肢運動0〜1）、短下肢装具の群は比較的軽かった（2.5〜3）。長下肢装具は重い麻痺の人の練習に、短下肢装具は膝の支えがある人に使われることが多い。",
+     "reference": "Fujii R, et al. Prog Rehabil Med 2020;5:20200023 https://doi.org/10.2490/prm.20200023（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou31-35national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P033.html",
+     "title": "第57回作業療法士国家試験 午後33（理由で解く）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B033",
+     "title": "第57回 作業療法士国家試験 午後33｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=133",
+     "title": "第57回作業療法士国家試験 午後33｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://physioapproach.com/brunnstrom-stage.html",
+     "title": "ブルンストロームステージ（フィジオアプローチ）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Constraint-induced_movement_therapy",
+     "title": "Constraint-induced movement therapy（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.2490/prm.20200023",
+     "title": "Fujii R, et al. Effects of Different Orthoses Used for Gait Training on Gait Function among Patients with Subacute Stroke. Prog Rehabil Med 2020",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "上肢・手指と下肢でステージが違う問題。治療は部位ごとのステージに合わせて考える。上肢Ⅲの印象で全体を重く見積もり、長下肢装具を選ばないこと。",
+   "memory_tip": "ステージⅠ〜Ⅱは「反射で引き出す」、Ⅲは「共同運動を使いながら分離へ」、Ⅳ以降は「分離運動と実用動作」。手指が伸ばせないうちはCI療法は使えない。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "臨床医学・神経内科学／多発性硬化症",
+    "神経内科学／脱髄疾患"
+   ],
+   "stem": "多発性硬化症について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "男性に多い。",
+    "脱髄病変がみられる。",
+    "発症は70代以上に多い。",
+    "神経症状の進行は稀である。",
+    "視力低下が出現する頻度が高い。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と5。多発性硬化症は、脳・脊髄・視神経に脱髄病変が時間と場所を変えて多発する病気で、視神経炎による視力低下はよくみられる症状の一つ。女性・若年成人に多く、再発と寛解を繰り返したり、しだいに進行したりする。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多く、男女比はおよそ1：2〜3とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "中枢神経の脱髄疾患の代表。炎症で神経の髄鞘が壊れ（脱髄）、MRIでは白質に複数の病変がみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "若年成人に多く、平均の発病年齢は30歳前後。典型的には20〜40歳代で、70代以上の発症は多くない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多くは再発と寛解を繰り返しながら慢性に経過し、一部は最初から、または途中から、しだいに進行する（一次性進行型・二次性進行型）。神経症状の進行は稀ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "球後視神経炎による視力低下・視野障害（中心暗点）は、よくみられる初期症状の一つ。眼球を動かしたときの痛みを伴うこともある。"
+     }
+    ],
+    "key_points": [
+     "多発性硬化症：中枢神経の脱髄、女性に多い（1：2〜3）、平均発病年齢30歳前後。",
+     "症状は多彩：視力低下（視神経炎）、感覚障害、筋力低下、小脳失調、膀胱直腸障害など。",
+     "経過は再発寛解型が多いが、進行型もある。体温上昇で症状が悪くなるウートフ現象に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性硬化症の基本（指定難病13）",
+     "note": "中枢神経の脱髄疾患の一つで、女性に多く男女比は1：2〜3程度、平均発病年齢は30歳前後。通常型の多くは再発と寛解を繰り返しながら慢性に経過し、一部はしだいに進行する。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』https://www.nanbyou.or.jp/entry/3806（本文を確認）"
+    },
+    {
+     "topic": "症状と診断の手がかり（ウートフ現象・レルミット徴候）",
+     "note": "視神経炎では中心暗点が特徴的で、片側の視力低下が数日で進むことが多い。ウートフ現象は体温上昇で症状が一時的に悪くなる現象で、日本ではMS患者の39〜48％にみられるとされる。レルミット徴候は、首を前に曲げると背中へ電気が走るような痛みが広がる現象。",
+     "reference": "日本神経学会『多発性硬化症・視神経脊髄炎診療ガイドライン2017』第4章 症状 https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "経過の型",
+     "note": "再発寛解型、一次性進行型、二次性進行型、進行再発型（まれ）に分けられる。最もよくみられる初期症状は、しびれなどの錯感覚、筋力低下や手の不器用さ、視覚障害。リハビリでは、疲れやすさや体温上昇による悪化に配慮する。",
+     "reference": "MSDマニュアル プロフェッショナル版『多発性硬化症（MS）』https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脱髄疾患/多発性硬化症-ms（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou31-35national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題31～35】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P034.html",
+     "title": "第57回作業療法士国家試験 午後34（理由で解く）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B034",
+     "title": "第57回 作業療法士国家試験 午後34｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=134",
+     "title": "第57回作業療法士国家試験 午後34｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/msgl/koukasyo_onm_2017_05.pdf",
+     "title": "多発性硬化症・視神経脊髄炎診療ガイドライン2017 第4章 症状（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脱髄疾患/多発性硬化症-ms",
+     "title": "多発性硬化症（MS）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「男性に多い」「70代以上」は、パーキンソン病やALSなど他の神経疾患の印象と混ざりやすい。多発性硬化症は「若い女性の病気」と押さえる。",
+   "memory_tip": "多発性硬化症は「時間と場所を変えて多発する脱髄」。若い女性、視神経、再発と寛解、の3点セットで覚える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "身体障害作業療法／頸髄損傷（C4）",
+    "福祉用具／意思伝達・環境制御"
+   ],
+   "stem": "頸髄損傷完全麻痺（第4頸髄節まで機能残存）に使用しないのはどれか。",
+   "choices": [
+    "万能カフ",
+    "電動車椅子",
+    "透明文字盤",
+    "環境制御装置",
+    "食事支援ロボット"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "使用しないのは3の透明文字盤。第4頸髄節まで残っていれば横隔膜が働き、息を吸って声を出せるので、話して意思を伝えられる。透明文字盤は、話すことが難しい人が、視線などで文字を示して伝えるための道具。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "使うことがある。万能カフはスプーンなどを手に固定する道具で、食事に使う例はC5・C6以下として示されることが多い。ただしC4～C5でも、肩や肘の筋にわずかな力があれば、腕を支える装置（モービルアームサポート、BFO）を併用して食事ができる場合があり、そのとき組み合わせて使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "使う。腕で操作できなくても、顎・頭・息で操作する方式の電動車椅子なら、自分で移動できる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "使わない。C4では横隔膜が働くので発声して会話ができ、文字盤で意思を伝える必要がない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "使う。環境制御装置は、息などのわずかな動作でスイッチを入れ、テレビなど身の回りの電化製品を操作する装置で、C4の生活で活用される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "使う。食事支援ロボット（食事ロボット）は、腕を使わなくても食べ物を口元まで運べる機器で、C4の人の食事に使われる。"
+     }
+    ],
+    "key_points": [
+     "C4で働く主な筋は横隔膜・僧帽筋上部・頸部の筋。首の動き、肩をすくめる動き、吸気ができる。",
+     "C4の道具：顎・頭・息で操作する電動車椅子、マウススティックや口で操作するマウス、環境制御装置、食事支援ロボット。",
+     "透明文字盤は「話すことが難しい人」の道具。C4は話せるので要らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "C4完全損傷で期待される機能（米国のガイドライン）",
+     "note": "働く筋は僧帽筋上部・横隔膜・頸部の筋で、人工呼吸器なしで呼吸できることもある。頭・顎・息で操作する電動車椅子は自立でき、意思伝達にはマウススティックや環境制御装置が挙げられる。食事は全介助とされ、万能カフはC6の食事の道具の例に挙がっている。",
+     "reference": "Consortium for Spinal Cord Medicine／PVA『Outcomes Following Traumatic Spinal Cord Injury』Table 6 https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf（本文を確認）"
+    },
+    {
+     "topic": "損傷の高さごとの生活の例",
+     "note": "国の施設の資料では、C4の生活の例として電動車いす、食事ロボットでの食事、口で操作するマウスでのパソコン、環境制御装置が示されている。自助具（カフ）を使った食事はC5の例に載っている。",
+     "reference": "国立障害者リハビリテーションセンター別府重度障害者センター『訓練生活と効果』 http://www.rehab.go.jp/beppu/book/pdf/life_effect_beppu.pdf（本文を確認）"
+    },
+    {
+     "topic": "モービルアームサポート（MAS）",
+     "note": "経験のある作業療法士への調査では、C4～C5の四肢麻痺の人が、MASを使うことで食事や歯みがきなど、使わないとできない活動を行えたと報告されている。使うには三角筋と上腕二頭筋に最小限の力があることが重要とされた。",
+     "reference": "Atkins MS, et al. J Spinal Cord Med. 2008;31(4):388-393 https://doi.org/10.1080/10790268.2008.11760741（PubMed、要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57sagyou31-35national-expmanation-pm/",
+     "title": "第57回作業療法士国家試験 解説【午後問題31～35】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=135",
+     "title": "第57回作業療法士国家試験 午後35",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B035",
+     "title": "第57回OT午後35｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.rehab.go.jp/beppu/book/pdf/life_effect_beppu.pdf",
+     "title": "別府重度障害者センターでの訓練生活と効果（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1080/10790268.2008.11760741",
+     "title": "Mobile arm supports: evidence-based benefits and criteria for use（J Spinal Cord Med 2008、要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/01952307.1992.11761522",
+     "title": "Bipolar latissimus dorsi transposition and FNS in C4 quadriplegia（J Am Paraplegia Soc 1992、要約。C4の人が万能カフと肩の支えを使い食事した症例）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（難病情報センター。話しにくい人の文字盤の利用）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「C4＝重い四肢麻痺」から、意思伝達の道具まで必要と思い込みやすい。万能カフに迷っても、「話せる人に文字盤は要らない」のほうがはっきりしている。",
+   "memory_tip": "「C3・4・5が横隔膜を動かす」。C4が残れば息ができて声が出る、だから文字盤は要らない。"
+  }
+ ]
+}

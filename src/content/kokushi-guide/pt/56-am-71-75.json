@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学／舌骨上筋群・舌骨下筋群",
+    "運動学／嚥下"
+   ],
+   "stem": "嚥下反射時に活動する筋の中で舌骨下降作用があるのはどれか。",
+   "choices": [
+    "顎舌骨筋",
+    "顎二腹筋",
+    "茎突舌骨筋",
+    "甲状舌骨筋",
+    "オトガイ舌骨筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "舌骨を下げる（下降させる）のは、舌骨より下に付く舌骨下筋群である。選択肢の中で舌骨下筋群に入るのは甲状舌骨筋だけなので、正答は4。ほかの4つはすべて舌骨上筋群で、舌骨を引き上げる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "顎舌骨筋は舌骨上筋群。口の底（口腔底）をつくり、舌骨と口腔底を持ち上げて、舌を上あごに押しつけ食べ物を奥へ送るのを助ける。舌骨を下げる筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "顎二腹筋は舌骨上筋群。前腹・後腹とも、飲み込むときに舌骨と喉頭を持ち上げる。舌骨が固定されていれば下顎を引き下げる（口を開ける）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "茎突舌骨筋は舌骨上筋群。舌骨を後ろ上方へ引き、喉頭の挙上を助ける。下降作用はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "甲状舌骨筋は舌骨下筋群で、甲状軟骨と舌骨を結ぶ。甲状軟骨側を支点にすると舌骨を引き下げて固定し、舌骨側を支点にすると甲状軟骨（喉頭）を引き上げて、嚥下時の喉頭挙上を助ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "オトガイ舌骨筋は舌骨上筋群。舌骨を前上方へ引き、のどの入り口を広げる。舌骨が固定されていれば下顎を引き下げる。"
+     }
+    ],
+    "key_points": [
+     "舌骨上筋群＝顎舌骨筋・顎二腹筋・茎突舌骨筋・オトガイ舌骨筋。基本は舌骨を「上げる」。",
+     "舌骨下筋群＝胸骨舌骨筋・肩甲舌骨筋・胸骨甲状筋・甲状舌骨筋。基本は舌骨（と喉頭）を「下げる」。",
+     "甲状舌骨筋は舌骨を下げる一方、舌骨が固定されると甲状軟骨を引き上げ、嚥下時の喉頭挙上に働く（両方向の作用がある）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嚥下の流れと舌骨・喉頭の動き",
+     "note": "飲み込む瞬間（咽頭期）には、舌骨上筋群が舌骨と喉頭を前上方へ引き上げ、喉頭蓋が気道の入り口をふさぐ。この動きは誤嚥を防ぐうえで大切で、のちの局面では舌骨下筋群が舌骨を元の位置へ戻す。舌骨の上下の動きは、上下の筋群の協調で起こる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 11.3 Axial Muscles of the Head, Neck, and Back https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+    },
+    {
+     "topic": "甲状舌骨筋の神経支配",
+     "note": "甲状舌骨筋は第1頸神経（C1）の線維が舌下神経に沿って走り、そこから分かれて支配される。ほかの舌骨下筋群が頸神経ワナ（ansa cervicalis）から支配されるのと違う点で、解剖学の問題で問われることがある。",
+     "reference": "Wikipedia「Thyrohyoid muscle」https://en.wikipedia.org/wiki/Thyrohyoid_muscle"
+    },
+    {
+     "topic": "舌骨上筋群と開口",
+     "note": "顎二腹筋・オトガイ舌骨筋・顎舌骨筋は、舌骨が固定されていると下顎を引き下げ、口を開ける働きもする。同じ筋でも、どちら側が固定されているかで動く骨が変わる、という考え方は甲状舌骨筋と共通である。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 11.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A071",
+     "title": "第56回PT国試 午前第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A071.html",
+     "title": "第56回理学療法士国家試験 午前71（理由がわかる国試対策／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+     "title": "OpenStax Anatomy and Physiology 2e 11.3",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+     "title": "Thyrohyoid muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「嚥下反射時に活動する」という前置きから、喉頭を上げる筋＝舌骨上筋群を選びたくなる。問われているのは「舌骨下降作用」なので、名前に「甲状」「胸骨」「肩甲」が付く舌骨下筋群を探す。",
+   "memory_tip": "筋の名前は「付着部＋舌骨」の形が多い。舌骨より上の部位（顎・茎状突起・オトガイ）の名が付けば上筋群、下の部位（甲状軟骨・胸骨・肩甲骨）の名が付けば下筋群と、付く場所で上下を判断する。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "評価学／関節可動域測定（体幹）",
+    "評価学／基本軸・移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）における胸腰部回旋の基本軸で正しいのはどれか。",
+   "choices": [
+    "仙骨後面",
+    "肩峰を通る床への垂直線",
+    "両側の上後腸骨棘を結ぶ線",
+    "ヤコビー〈Jacoby〉線の中心に立てた垂直線",
+    "第7頸椎棘突起と第1仙椎の棘突起を結ぶ線"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "胸腰部回旋は、座位で骨盤を固定して測り、基本軸は両側の上後腸骨棘（後上腸骨棘）を結ぶ線、移動軸は両側の肩峰を結ぶ線である。よって正答は3。ほかの選択肢は、頸部や胸腰部のほかの運動の基本軸である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "仙骨後面は胸腰部の屈曲・伸展の基本軸（移動軸は第1胸椎棘突起と第5腰椎棘突起を結ぶ線）。回旋の基本軸ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩峰を通る床への垂直線は、頸部の屈曲・伸展の基本軸であり、肩関節の屈曲・伸展・外転・内転の基本軸でもある。胸腰部回旋には使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胸腰部回旋の基本軸そのもの。骨盤側を基準にして、両肩峰を結ぶ線（移動軸）とのなす角を測る。参考可動域は左右とも0〜40度。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ヤコビー線の中点に立てた垂直線は、胸腰部側屈の基本軸（移動軸は第1胸椎棘突起と第5腰椎棘突起を結ぶ線）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第7頸椎棘突起と第1仙椎の棘突起を結ぶ線は、頸部側屈の基本軸（移動軸は頭頂と第7頸椎棘突起を結ぶ線）。胸腰部の軸ではない。"
+     }
+    ],
+    "key_points": [
+     "胸腰部回旋：基本軸＝両側の上後腸骨棘を結ぶ線、移動軸＝両側の肩峰を結ぶ線、座位で骨盤を固定、参考可動域0〜40度。",
+     "胸腰部屈曲・伸展の基本軸は仙骨後面、側屈はヤコビー線の中点に立てた垂直線。",
+     "頸部の屈曲・伸展の基本軸は肩峰を通る床への垂直線、側屈は第7頸椎棘突起と第1仙椎の棘突起を結ぶ線。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体幹の関節可動域（参考可動域）",
+     "note": "2022年改訂の測定法では、頸部は屈曲0〜60度・伸展0〜50度・回旋各0〜60度・側屈各0〜50度、胸腰部は屈曲0〜45度・伸展0〜30度・回旋各0〜40度・側屈各0〜50度。胸腰部の屈曲・伸展は股関節の運動が入らないように行う。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "頸部回旋の基本軸",
+     "note": "頸部回旋は腰かけ座位で、基本軸は両側の肩峰を結ぶ線への垂直線、移動軸は鼻梁と後頭結節を結ぶ線。胸腰部回旋の「移動軸」が両肩峰を結ぶ線なので、頸部と胸腰部の回旋で肩峰の使い方が違う点が混同しやすい。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "ヤコビー線",
+     "note": "左右の腸骨稜の最も高い点を結ぶ線で、腰部の高さの目印に使われる。可動域測定では、この線の中点に立てた垂直線が胸腰部側屈の基本軸になり、移動軸は第1胸椎棘突起と第5腰椎棘突起を結ぶ線。側屈は体幹の背面から、腰かけ座位または立位で測る。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A072",
+     "title": "第56回PT国試 午前第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A072.html",
+     "title": "第56回理学療法士国家試験 午前72（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）測定表（日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年改訂）総論部分",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "第7頸椎と第1仙椎を結ぶ線は「胸腰部」にまたがるので胸腰部の軸と思いがちだが、これは頸部側屈の基本軸。また「上後腸骨棘」と「後上腸骨棘」は同じ骨の場所の言い方の違い（測定法の表は後上腸骨棘と表記）。",
+   "memory_tip": "回旋は「骨盤（腰の左右の出っぱり）を基準に、肩の線がどれだけねじれたか」をみる、と動きのイメージで覚える。左右の点を結ぶ線どうしの角度なので、基本軸も移動軸も「両側の〜を結ぶ線」になる。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／上肢の筋の作用",
+    "解剖学／前腕の回内・回外"
+   ],
+   "stem": "上肢の筋と作用の組合せで正しいのはどれか。",
+   "choices": [
+    "上腕二頭筋 ── 肩関節外旋",
+    "上腕三頭筋 ── 肩関節内旋",
+    "腕橈骨筋 ── 前腕回内",
+    "円回内筋 ── 肘関節伸展",
+    "上腕筋 ── 前腕回外"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "腕橈骨筋は肘を曲げる筋だが、前腕を回外位から中間位へ戻す方向（回内）にも、回内位から中間位へ戻す方向（回外）にも働く。このため「前腕回内」の組合せは正しいとされ、正答は3。ほかの組合せは、どれも主な作用と合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕二頭筋の主な作用は肘関節屈曲と前腕回外（強力な回外筋）。肩では屈曲の補助などに働くが、外旋は作用として挙げられない。肩関節外旋の主な筋は棘下筋・小円筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕三頭筋の主な作用は肘関節伸展。長頭は肩関節の伸展・内転に働くが、内旋には働かない。肩関節内旋の主な筋は肩甲下筋・大円筋・広背筋・大胸筋。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腕橈骨筋は上腕骨外側顆上稜から橈骨茎状突起の付け根に付く。肘関節屈曲が主で、中間位で最も力を出す。前腕が回外位にあれば回内方向へ、回内位にあれば回外方向へ働き、中間位へ戻す。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "円回内筋は前腕回内の主動作筋で、肘関節屈曲も弱く助ける。肘関節伸展には働かない（伸展は上腕三頭筋・肘筋）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕筋は尺骨（尺骨粗面・鉤状突起）に付くため、前腕の回内・回外には働かず、肘関節屈曲だけを行う。前腕回外の主な筋は回外筋と上腕二頭筋。"
+     }
+    ],
+    "key_points": [
+     "前腕を回す（回内・回外）筋は、橈骨に付く筋。尺骨に付く上腕筋は回旋に関与しない。",
+     "腕橈骨筋：肘屈曲（中間位で最大）＋前腕を中間位へ戻す（回外位からは回内、回内位からは回外）。",
+     "回内筋＝円回内筋・方形回内筋、回外筋＝回外筋・上腕二頭筋。",
+     "肩の外旋＝棘下筋・小円筋、内旋＝肩甲下筋・大円筋・広背筋・大胸筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕橈骨筋の付着と特徴",
+     "note": "腕橈骨筋は上腕骨外側顆上稜から起こり、橈骨の遠位（茎状突起の付け根）に付く。橈骨に付くので前腕の回旋にも関わり、前腕中間位で肘屈曲の力がもっとも強い。回内位では回外方向に、回外位では回内方向に働く。",
+     "reference": "Wikipedia「Brachioradialis」https://en.wikipedia.org/wiki/Brachioradialis"
+    },
+    {
+     "topic": "上腕二頭筋の作用",
+     "note": "上腕二頭筋は肘関節屈曲（特に回外位で強い）と前腕回外の主力。肩関節には屈曲の弱い補助として働き、外旋位では外転に、短頭は水平内転にも関わるとされる。肩の回旋は作用として挙げられていない。資料により肩への作用の書き方（長頭は外転・短頭は内転など）が違うが、外旋筋ではない点は共通。",
+     "reference": "Wikipedia「Biceps」https://en.wikipedia.org/wiki/Biceps"
+    },
+    {
+     "topic": "肘関節の屈筋と伸筋",
+     "note": "肘の主な屈筋は上腕筋・上腕二頭筋・腕橈骨筋で、円回内筋も弱く助ける。伸筋は上腕三頭筋（長頭は肩関節の伸展・内転にも働く）と肘筋。上腕筋は尺骨に付くため前腕の回旋に関係しない「純粋な肘屈筋」である。",
+     "reference": "Wikipedia「Brachialis muscle」https://en.wikipedia.org/wiki/Brachialis_muscle、「Triceps」https://en.wikipedia.org/wiki/Triceps、「Pronator teres muscle」https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A073",
+     "title": "第56回PT国試 午前第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A073.html",
+     "title": "第56回理学療法士国家試験 午前73（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachioradialis",
+     "title": "Brachioradialis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Triceps",
+     "title": "Triceps（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle",
+     "title": "Pronator teres muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+     "title": "Brachialis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "腕橈骨筋は「回内にも回外にも働く」ため、どちらかだけを覚えていると迷う。この問題では回外位から中間位へ戻す働きを「回内」として正答にしている。上腕二頭筋の作用（回外）が選択肢5の上腕筋に付け替えられている点にも注意。",
+   "memory_tip": "腕橈骨筋は、前腕をどちらに回していても「中間位（親指が上）に戻す」筋、とまとめて覚える。ビールジョッキを持ち上げる肢位で最も強い、とイメージするとよい。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "運動学／フィードバック（KR・KP）"
+   ],
+   "stem": "運動学習におけるパフォーマンスの知識はどれか。",
+   "choices": [
+    "フィギュアスケートの得点",
+    "投球のストライク判定",
+    "50m平泳ぎのタイム",
+    "サッカーのゴール数",
+    "宙返りの空中姿勢"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "パフォーマンスの知識（KP）は、動きの質やフォーム（関節の動き・姿勢など）についての情報である。宙返りの空中姿勢は動きそのものの特徴なのでKPにあたり、正答は5。ほかの4つは得点・判定・タイム・ゴール数という結果の情報で、結果の知識（KR）にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "得点は演技を終えた後の成果を数値で示す情報なので、結果の知識（KR）。どの動きが良かったかは得点だけでは分からない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ストライクかどうかは、投げた結果が目標を達成したかの情報なのでKR。投球フォームの情報ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "タイムは泳ぎ終えた結果の値なのでKR。手足のかき方などの動きの情報はKPになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ゴール数は試合の成果を示す情報なのでKR。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "空中姿勢は、運動中の体の位置関係やフォームといった動きの質の情報なので、パフォーマンスの知識（KP）。KPは運動学的フィードバックとも呼ばれる。"
+     }
+    ],
+    "key_points": [
+     "外からのフィードバック（付加的フィードバック）には、結果の知識（KR）とパフォーマンスの知識（KP）がある。",
+     "KR＝運動の結果・目標の達成度（得点、タイム、成功か失敗か）。",
+     "KP＝運動の質・やり方（フォーム、姿勢、関節の動き、速さの配分）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内在的フィードバックと付加的フィードバック",
+     "note": "内在的フィードバックは、動いた本人が視覚・固有感覚・聴覚などから自分で得る情報。付加的（外在的）フィードバックは、指導者の声かけや映像など外から与える情報で、KRとKPはどちらもこちらに含まれる。リハビリの場面では、療法士の言葉かけや鏡・動画が付加的フィードバックにあたる。",
+     "reference": "Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning"
+    },
+    {
+     "topic": "KPの具体例",
+     "note": "KPは動きのパターンや質についての情報で、関節の動き、速度、変位などが含まれる。例として、歩行練習で「踏み出しのとき膝が伸びきっていない」と伝える、動画で姿勢を見せる、などがKPにあたる。",
+     "reference": "Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning"
+    },
+    {
+     "topic": "KRが重複になりうる場面",
+     "note": "日常の動作では、結果（物を取れたか、転ばずに歩けたか）は本人にも見えて分かることが多く、KRが内在的フィードバックと重なることがある。そのような課題では、動き方を伝えるKPのほうが新しい情報になりやすい。",
+     "reference": "Wikipedia「Motor learning」https://en.wikipedia.org/wiki/Motor_learning"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A074",
+     "title": "第56回PT国試 午前第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A074.html",
+     "title": "第56回理学療法士国家試験 午前74（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_learning",
+     "title": "Motor learning（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "フィギュアスケートの得点は演技の出来ばえで決まるので「動きの評価」に見えるが、受け取る情報は点数という結果なのでKR。情報が「結果」か「動き方」かで分ける。",
+   "memory_tip": "「何が起きたか（結果）」がKR、「どう動いたか（やり方）」がKP。数字や成否で言えるものはKR、映像や言葉で姿勢・フォームを指摘するものはKP、と整理する。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "内科学／心電図",
+    "内科学／房室ブロック"
+   ],
+   "stem": "心電図の房室ブロックの所見で正しいのはどれか。",
+   "choices": [
+    "Wenckebach型房室ブロックではPR間隔が不変である。",
+    "第1度房室ブロックではQRS波は脱落しない。",
+    "第1度房室ブロックではPR間隔が0.1秒以上になる。",
+    "第3度房室ブロックではP波が完全に脱落している。",
+    "Mobitz II型房室ブロックではPR間隔が徐々に延長する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "第1度房室ブロックは、心房から心室への伝わりが遅れるだけで途切れないため、P波のあとに必ずQRS波が続き、脱落しない。PR間隔の延長（0.20秒を超える）だけがみられる。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Wenckebach型（MobitzⅠ型）では、PR間隔が1拍ごとに少しずつ延びていき、ついにQRS波が1拍抜ける。PR間隔は不変ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "第1度ではすべてのP波が心室に伝わるので、QRS波は脱落しない。P波とQRS波は1対1で対応し、PR間隔が延びているだけである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第1度房室ブロックはPR間隔が0.20秒を超えるもの。0.1秒以上では正常のPR間隔まで含んでしまう。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "第3度（完全）房室ブロックでは、P波は規則正しく出ているが心室に伝わらず、P波とQRS波がばらばらのリズムで現れる（房室解離）。脱落しているのは伝導で、P波そのものではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MobitzⅡ型では、PR間隔は一定のまま、前ぶれなく突然QRS波が脱落する。PR間隔が徐々に延びるのはWenckebach型。"
+     }
+    ],
+    "key_points": [
+     "第1度：PR間隔が0.20秒を超えて延長、QRSの脱落なし。",
+     "第2度Wenckebach型（MobitzⅠ型）：PR間隔が徐々に延長→QRSが1拍脱落、をくり返す。",
+     "第2度MobitzⅡ型：PR間隔は一定のまま、突然QRSが脱落する。",
+     "第3度（完全）：P波はあるが、QRSと無関係に出る（房室解離）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PR間隔の正常値",
+     "note": "PR間隔は、心房の興奮が始まってから心室の興奮が始まるまでの時間。正常の上限は0.20秒で、これを超えると第1度房室ブロックとされる。下限は資料により0.10秒または0.12秒と書かれる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electrocardiography」https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography"
+    },
+    {
+     "topic": "高度房室ブロックと第3度ブロックの補充調律",
+     "note": "P波が2つ以上続けて伝わらないものは高度房室ブロックと呼ばれる。第3度では心房からの興奮が心室に届かないため、心室は補充調律で動く。房室接合部からの補充調律はおよそ毎分35〜50回、心室からはおよそ毎分20〜40回と遅く、P波の数がQRS波の数より多くなる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrioventricular Block」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block"
+    },
+    {
+     "topic": "2:1房室ブロック",
+     "note": "P波2つに1つだけQRSが続く2:1ブロックでは、PR間隔の変化を連続して見られないため、Wenckebach型かMobitzⅡ型かを心電図だけで確実に区別できない。国試では、PR間隔が「徐々に延びる」か「一定」かで型を見分ける問題が多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrioventricular Block」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot71-75national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A075",
+     "title": "第56回PT国試 午前第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A075.html",
+     "title": "第56回理学療法士国家試験 午前75（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block",
+     "title": "Atrioventricular Block（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography",
+     "title": "Electrocardiography（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1と5は、Wenckebach型とMobitzⅡ型の特徴を入れ替えたもの。選択肢4は「伝導がなくなる」を「P波がなくなる」にすり替えている。第1度の基準値は「0.20秒を超える」と「0.20秒以上」と、資料により表現が違うが、0.1秒でないことは確か。",
+   "memory_tip": "数字が大きいほど伝わりが悪い、と並べて考える。第1度は「遅れるだけ」、第2度は「ときどき抜ける」（徐々に延びて抜けるのがWenckebach、いきなり抜けるのがMobitzⅡ）、第3度は「まったく伝わらず心房と心室が別々に動く」。"
+  }
+ ]
+}

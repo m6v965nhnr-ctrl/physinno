@@ -1,0 +1,443 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "解剖学・生理学／細胞の構造",
+    "生化学／細胞内小器官"
+   ],
+   "stem": "細胞内小器官の働きで正しいのはどれか。",
+   "choices": [
+    "中心小体は転写を開始する。",
+    "リソゾームはATPを合成する。",
+    "粗面小胞体で蛋白質が合成される。",
+    "Golgi装置で細胞内の物質を分解する。",
+    "ミトコンドリアは細胞分裂において染色体の分離を担う。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。表面にリボソームが付いている粗面小胞体は、蛋白質を作る場所。ほかの選択肢は、働きが別の小器官と入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "転写（DNAの情報をRNAに写す）は核の中で行われ、中心小体の仕事ではない。中心小体は、細胞分裂のときに紡錘体を作る土台になり、染色体を両側の細胞へ分けるのに関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ATPを作るのはミトコンドリア。リソソーム（リソゾーム）は分解酵素を持ち、細胞内の不要な物質や取り込んだ物質を分解する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "粗面小胞体の表面にはリボソームが付いていて、ここで蛋白質が合成される。作られた蛋白質は、次にGolgi装置へ運ばれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "物質を分解するのはリソソーム。Golgi装置は、粗面小胞体から届いた蛋白質に糖を付けるなどの加工をして、小胞に包んで行き先ごとに送り出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "細胞分裂で染色体の分離に関わるのは中心小体（中心体）。ミトコンドリアはATPを作る「発電所」。"
+     }
+    ],
+    "key_points": [
+     "粗面小胞体（リボソーム付き）＝蛋白質合成。",
+     "Golgi装置＝蛋白質の加工（糖の付加など）と仕分け・送り出し。",
+     "リソソーム＝分解。ミトコンドリア＝ATP合成。中心小体＝細胞分裂（染色体の分離）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "蛋白質ができて運ばれるまでの流れ",
+     "note": "粗面小胞体のリボソームで作られた蛋白質は、Golgi装置に送られて糖が付くなどの加工を受け、小胞に包まれて細胞の外や他の場所へ運ばれる。小器官を「工場の流れ作業」として覚えると、入れ替えのひっかけに強くなる。",
+     "reference": "第58回 PT/OT共通問題解説 午前61〜65（明日へブログ）https://asitahe.com/58ptot61-65national-examanation-am/ ／ 第58回OT国試 午前61（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2263（どちらも本文を確認）"
+    },
+    {
+     "topic": "ミトコンドリアとATP",
+     "note": "ミトコンドリアは、TCA回路などで栄養素からATPを作り、細胞のエネルギー源を供給する。筋肉のように多くのエネルギーを使う細胞では、とくに重要になる。",
+     "reference": "第58回 PT/OT共通問題解説 午前61〜65（明日へブログ）https://asitahe.com/58ptot61-65national-examanation-am/（本文を確認）"
+    },
+    {
+     "topic": "中心小体と細胞分裂",
+     "note": "中心小体は、細胞分裂のときに紡錘体の形成に関わり、複製された染色体を2つの細胞に分ける働きを助ける。転写は核の中でRNAポリメラーゼなどが行う仕事で、中心小体とは関係しない。",
+     "reference": "第58回OT国試 午前61（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2263 ／ 明日へブログ https://asitahe.com/58ptot61-65national-examanation-am/（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2263",
+     "title": "第58回作業療法士国家試験 午前61｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も、実在する小器官と実在する働きの組み合わせだが、相手が入れ替えてある。小器官と働きを1対1で言えるかを試している。",
+   "memory_tip": "蛋白質の流れで並べると覚えやすい。粗面小胞体で作る → Golgi装置で加工して送り出す → 要らなくなったらリソソームで分解。エネルギー（ATP）はミトコンドリア。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／伸張反射・深部腱反射",
+    "神経生理／γ運動ニューロン"
+   ],
+   "stem": "深部腱反射で誤っているのはどれか。",
+   "choices": [
+    "錘内筋線維が受容器となる。",
+    "感覚入力はⅠa線維を介する。",
+    "運動出力はα運動ニューロンを介する。",
+    "Renshaw細胞はα運動ニューロンから入力を受ける。",
+    "γ運動ニューロンの興奮により深部腱反射は減弱する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは5。γ運動ニューロンが興奮すると、筋紡錘の中の錘内筋が縮んで筋紡錘が伸びに敏感になるので、深部腱反射は強くなる（亢進する）。「減弱する」は逆。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。深部腱反射（伸張反射）の受容器は筋紡錘で、その中の錘内筋線維に感覚神経の終末が巻き付いて伸びを感じ取る。設問では正しい記述として扱われている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。筋紡錘からの情報は、太くて速いⅠa線維（一次終末から出る線維）で脊髄に入る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。Ⅰa線維はα運動ニューロンに直接つながり（単シナプス）、α運動ニューロンが同じ筋（錘外筋）を収縮させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。Renshaw細胞は、α運動ニューロンの軸索の枝（側枝）から入力を受け、そのα運動ニューロンを抑え返す（反回抑制）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "これが誤った記述（答え）。γ運動ニューロンは錘内筋を縮めて、筋紡錘の伸びへの感度を上げる。そのため、γ運動ニューロンが興奮すると反射は亢進し、抑制されると減弱する。"
+     }
+    ],
+    "key_points": [
+     "反射の経路：筋紡錘（錘内筋）→ Ⅰa線維 → α運動ニューロン → 錘外筋が収縮。",
+     "γ運動ニューロンは錘内筋を支配し、筋紡錘の感度を調節する。興奮で反射は亢進。",
+     "Renshaw細胞は、α運動ニューロンの側枝から入力を受けて、α運動ニューロンを抑える（反回抑制）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋紡錘とγ運動ニューロン（感度の調節）",
+     "note": "筋紡錘は筋の長さと、その変化の速さを感じ取る受容器で、一次終末と二次終末の2種類の感覚終末を持つ。ほかの受容器と違い、γ運動ニューロンという運動神経の支配を受け、それによって伸びへの感度が調節される。",
+     "reference": "Macefield VG, Knellwolf TP. Functional properties of human muscle spindles. J Neurophysiol 2018. https://doi.org/10.1152/jn.00071.2018（PubMedで要約のみ確認）"
+    },
+    {
+     "topic": "Renshaw細胞と反回抑制",
+     "note": "α運動ニューロンの軸索は、筋へ向かう途中で枝を出し、脊髄内のRenshaw細胞を興奮させる。Renshaw細胞は、元のα運動ニューロンを抑え返し、出力が出すぎないようにする。この仕組みを反回抑制という。",
+     "reference": "第58回 PT/OT共通問題解説 午前61〜65（明日へブログ）https://asitahe.com/58ptot61-65national-examanation-am/ ／ 第58回OT国試 午前62（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2264（どちらも本文を確認）"
+    },
+    {
+     "topic": "深部腱反射は単シナプス反射",
+     "note": "腱をたたいて筋が急に伸びると、筋紡錘からⅠa線維を通って脊髄に入った信号が、α運動ニューロンに直接伝わって同じ筋が縮む。間に介在ニューロンを挟まないので単シナプス反射とよばれる。",
+     "reference": "第58回OT国試 午前62（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2264 ／ 明日へブログ https://asitahe.com/58ptot61-65national-examanation-am/（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2264",
+     "title": "第58回作業療法士国家試験 午前62｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1152/jn.00071.2018",
+     "title": "Functional properties of human muscle spindles (J Neurophysiol 2018)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。1〜4は全部正しい記述なので、γ運動ニューロンの働きの向き（感度を上げる）を逆に覚えていないかが勝負。",
+   "memory_tip": "γ運動ニューロンは筋紡錘の「感度のつまみ」。つまみを上げる（興奮）と、少しの伸びにも反応して反射が強くなる。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／消化と吸収",
+    "生化学／消化酵素"
+   ],
+   "stem": "消化酵素で正しいのはどれか。",
+   "choices": [
+    "αアミラーゼはデンプンをデキストリンに分解する。",
+    "トリプシンは蛋白質をポリペプチドに分解する。",
+    "ペプシンはトリグリセリドを脂肪酸に分解する。",
+    "マルターゼはスクロースをブドウ糖に分解する。",
+    "ラクターゼは乳糖をマルトースに分解する。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が採点上の取り扱いをした問題。正しい選択肢が2つ（1：αアミラーゼがデンプンをデキストリンに分解、2：トリプシンが蛋白質をポリペプチドに分解）あったため、1と2のどちらを選んでも正解として採点された。3〜5は、それぞれ別の酵素の働きや、分解されてできる物が違う（3の脂肪の分解はリパーゼ、4のマルターゼはマルトースを分解、5のラクターゼは乳糖をブドウ糖とガラクトースに分解）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "三大栄養素と主な消化酵素",
+     "note": "炭水化物はアミラーゼ（唾液・膵液）でデキストリンや麦芽糖に、蛋白質は胃のペプシンや膵液のトリプシンでポリペプチドに、脂肪（トリグリセリド）は膵液のリパーゼで脂肪酸とモノグリセリドに分解される。酵素名と、分解する相手・できる物をセットで覚える。",
+     "reference": "第58回 PT/OT共通問題解説 午前61〜65（明日へブログ）https://asitahe.com/58ptot61-65national-examanation-am/ ／ 第58回OT国試 午前63（フィジスタ）https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2265（どちらも本文を確認）"
+    },
+    {
+     "topic": "二糖類を分解する酵素",
+     "note": "マルターゼは麦芽糖（マルトース）をブドウ糖2つに、スクラーゼ（サッカラーゼ）はショ糖（スクロース）をブドウ糖と果糖に、ラクターゼは乳糖をブドウ糖とガラクトースに分解する。酵素名は、分解する糖の名前から作られている。",
+     "reference": "第58回 PT/OT共通問題解説 午前61〜65（明日へブログ）https://asitahe.com/58ptot61-65national-examanation-am/（本文を確認）"
+    },
+    {
+     "topic": "採点除外等の取り扱い",
+     "note": "第58回の午前63は、「複数の選択肢を正解として採点する」と公表された。理由は「複数の正解があるため」。問題文は「1つ選べ」だが、1と2のどちらも正しい内容だった。",
+     "reference": "厚生労働省『採点除外等の取扱いをした問題について 午前第63問』https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/kyoutu_AM63.pdf（PDFを確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/kyoutu_AM63.pdf",
+     "title": "第58回PT・OT国家試験 採点除外等の取扱いをした問題について 午前第63問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot61-65national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2265",
+     "title": "第58回作業療法士国家試験 午前63｜フィジスタ",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（1 / 2）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／心臓の刺激伝導系",
+    "内科学／心電図の基礎"
+   ],
+   "stem": "心臓の刺激伝導系で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "洞房結節は心室中隔にある。",
+    "房室結節の伝導速度はHis束より速い。",
+    "房室結節の興奮はHis束より先に生じる。",
+    "刺激伝導系の細胞は活動電位を生成できる。",
+    "洞房結節の活動電位持続時間はPurkinje線維より長い。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。興奮は洞房結節 → 房室結節 → His束 → 左脚・右脚 → Purkinje線維の順に伝わるので、房室結節はHis束より先に興奮する。また刺激伝導系の細胞（特殊心筋）は自分で活動電位を作り出し、伝えることができる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "洞房結節は右心房にあり、上大静脈が右心房に入る付近にある。心室中隔を通るのはHis束や左脚・右脚。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "房室結節は伝導がとても遅く、ここで興奮がわずかに遅れる（心房が縮み終わってから心室が縮むため）。His束やPurkinje線維はそれより速く伝える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "伝わる順番は、洞房結節 → 房室結節 → His束 → 左脚・右脚 → Purkinje線維 → 心室筋。房室結節はHis束より上流にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "刺激伝導系の細胞は特殊心筋で、活動電位を生み出し、次へ伝えることができる。洞房結節は自動的に興奮をくり返し、ペースメーカーとして働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "活動電位の持続時間は、Purkinje線維のほうが洞房結節より長い。洞房結節のほうが短いので、「長い」は逆。"
+     }
+    ],
+    "key_points": [
+     "順番：洞房結節 → 房室結節 → His束 → 左脚・右脚 → Purkinje線維。",
+     "洞房結節は右心房（上大静脈の入り口付近）。ペースメーカー。",
+     "房室結節は伝導が遅い（興奮をためる場所）。Purkinje線維は速い。",
+     "活動電位の持続時間は、Purkinje線維のほうが洞房結節より長い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "洞房結節の位置と自動能",
+     "note": "洞房結節は、右心房と上大静脈のつなぎ目付近の心外膜の下にある、三日月形の構造。拡張期に膜電位がゆっくり上がる（第4相の脱分極）ことで、自分でくり返し活動電位を出し、心拍のリズムを作る。",
+     "reference": "Park DS, Fishman GI. The cardiac conduction system. Circulation 2011;123:904-15. https://doi.org/10.1161/CIRCULATIONAHA.110.942284（PMCで本文を確認）"
+    },
+    {
+     "topic": "伝導の速さ：房室結節は遅く、Purkinje線維は速い",
+     "note": "房室結節では伝導がゆっくりで、心房から心室への興奮が遅れる。一方、Purkinje線維の束は秒速およそ3〜4mと速く、興奮を心室筋へ一気に広げる。この差が、心房と心室が順番に縮む仕組みを支えている。",
+     "reference": "Sung RK, et al. Diagnosis and Management of Complex Reentrant Arrhythmias Involving the His-Purkinje System. Arrhythm Electrophysiol Rev 2021. https://doi.org/10.15420/aer.2021.22 ／ Park DS, Fishman GI. Circulation 2011. https://doi.org/10.1161/CIRCULATIONAHA.110.942284（どちらもPMCで本文を確認）"
+    },
+    {
+     "topic": "WPW症候群（副伝導路）",
+     "note": "通常は房室結節で伝導が遅れるが、心房と心室を直接つなぐ余分な経路（Kent束）があると、心室が早めに興奮する。心電図ではPR間隔が短く、QRSの立ち上がりがなだらかになる（デルタ波）。",
+     "reference": "Park DS, Fishman GI. The cardiac conduction system. Circulation 2011. https://doi.org/10.1161/CIRCULATIONAHA.110.942284（PMCで本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2266",
+     "title": "第58回作業療法士国家試験 午前64｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1161/CIRCULATIONAHA.110.942284",
+     "title": "Park DS, Fishman GI. The cardiac conduction system. Circulation 2011 (PMC3064561)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.15420/aer.2021.22",
+     "title": "Sung RK, et al. Arrhythm Electrophysiol Rev 2021 (PMC8576512)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "2の「速い／遅い」、5の「長い／短い」のように、比べる向きを逆にした選択肢が2つある。房室結節は「遅い」が正しい（ここでわざと遅らせることに意味がある）。",
+   "memory_tip": "房室結節は「関所」。心房の血液が心室へ送られ終わるまで、興奮をいったん待たせる。だから伝導は遅い。関所を抜けたHis束・Purkinje線維は、心室全体へ一気に速く伝える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "免疫学／免疫グロブリン",
+    "病理学／アレルギーの分類"
+   ],
+   "stem": "Ⅰ型アレルギーに関与する抗体はどれか。",
+   "choices": [
+    "IgA",
+    "IgD",
+    "IgE",
+    "IgG",
+    "IgM"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3のIgE。Ⅰ型アレルギー（即時型）は、IgEがマスト細胞（肥満細胞）の表面に結合し、そこへアレルゲンがくっつくと、ヒスタミンなどが放出されて起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "IgAは、唾液や母乳などの分泌液や粘膜の表面に多く、粘膜で病原体や毒素を防ぐ。Ⅰ型アレルギーの主役ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "IgDは血中にはごくわずかで、主に成熟したB細胞の表面にIgMと一緒に出ている。血中のIgDの働きは、まだよく分かっていない部分が多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "IgEは、マスト細胞や好塩基球の受容体（FcεRI）にとても強く結合する。アレルゲンが結合すると、ヒスタミンやロイコトリエンが放出され、じんましんや花粉症などの症状が出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "IgGは血中で最も多い抗体で、胎盤を通って胎児に移る。Ⅰ型アレルギーの中心はIgEで、IgGは主にⅡ型・Ⅲ型アレルギーに関わる抗体として扱われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "IgMは、感染したときに最初に作られる抗体で、5つがつながった五量体の形をしている。Ⅰ型アレルギーの主役ではない。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ型（即時型）アレルギー＝IgE＋マスト細胞（肥満細胞）＋ヒスタミン。",
+     "IgG：血中で最多、胎盤を通る。IgM：最初に作られる、五量体。IgA：粘膜・分泌液（母乳）。",
+     "IgD：血中にごく少量、B細胞の表面にある。働きは不明な点が多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Ⅰ型アレルギーの仕組み",
+     "note": "卵・スギ花粉・ダニ・ハチ毒などのアレルゲンに対してIgEが作られ、マスト細胞に結合する。次にアレルゲンが入ってくると、マスト細胞からヒスタミンやロイコトリエンが出て症状が起こる。症状は、おおむね2時間以内に出る即時型。食物アレルギーや花粉症は、一般にⅠ型に分類される。",
+     "reference": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）『アレルギーとは』https://allergyportal.jp/knowledge/about/（本文を確認）"
+    },
+    {
+     "topic": "5種類の抗体（免疫グロブリン）の特徴",
+     "note": "血中の割合はIgGが約75%と最も多く、IgAが約15%、IgDは0.5%未満、IgEは0.01%未満とごくわずか。胎盤を通るのはIgG。IgMは最初の免疫応答（一次応答）で働く五量体。IgAは粘膜で働き、初乳のたんぱく質の多くを占める。",
+     "reference": "Schroeder HW, Cavacini L. Structure and Function of Immunoglobulins. J Allergy Clin Immunol 2010. https://doi.org/10.1016/j.jaci.2009.09.046（PMCで本文・表を確認）"
+    },
+    {
+     "topic": "Ⅳ型アレルギー（IgEが関わらない型）",
+     "note": "Ⅳ型はIgEではなくリンパ球（T細胞）が関わる型で、金属アレルギーや接触皮膚炎が例に挙がる。Ⅰ型と違い、抗体ではなく細胞が主役になる。",
+     "reference": "アレルギーポータル『アレルギーとは』https://allergyportal.jp/knowledge/about/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2267",
+     "title": "第58回作業療法士国家試験 午前65｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://allergyportal.jp/knowledge/about/",
+     "title": "アレルギーとは - アレルギーポータル（日本アレルギー学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jaci.2009.09.046",
+     "title": "Schroeder HW, Cavacini L. Structure and Function of Immunoglobulins. J Allergy Clin Immunol 2010 (PMC3670108)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "IgGは「一番多い抗体」なので、アレルギーにも一番関わりそうに見える。Ⅰ型だけはIgEと覚えておく。",
+   "memory_tip": "Ⅰ型は「E」mergency（すぐに起こる）のIgE、と整理すると思い出しやすい。即時型＝症状がすぐ出る＝IgE。"
+  }
+ ]
+}

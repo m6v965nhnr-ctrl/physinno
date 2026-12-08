@@ -1,0 +1,560 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "解剖学／運動面"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で前額面上の角度を測定するのはどれか。",
+   "choices": [
+    "肩甲帯挙上",
+    "肩内旋",
+    "膝伸展",
+    "頸部屈曲",
+    "胸腰部回旋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "肩甲帯の挙上は、両側の肩峰を結ぶ線を基本軸、肩峰と胸骨上縁を結ぶ線を移動軸にして、背面から測る。体を前や後ろから見た面（前額面）の角度になるので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "基本軸は両側の肩峰を結ぶ線、移動軸は肩峰と胸骨上縁を結ぶ線で、背面から測定する。動きは前額面上で起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "基本の肢位（上腕を体幹につけ、肘90度屈曲）では、肘を通る前額面への垂直線と尺骨の角度を測るので、水平面の角度になる。肩を90度外転して測る別法でも、前額面ではなく矢状面になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝の屈曲・伸展は、大腿骨と腓骨（腓骨頭と外果を結ぶ線）の角度を横から測る。矢状面の運動。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "頸部の屈曲・伸展は、頭部体幹の側面で、肩峰を通る床への垂直線と、外耳孔と頭頂を結ぶ線の角度を測る。矢状面の運動。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胸腰部の回旋は、両側の後上腸骨棘を結ぶ線と、両側の肩峰を結ぶ線の角度を測る。水平面の運動。"
+     }
+    ],
+    "key_points": [
+     "屈曲・伸展は矢状面、外転・内転や側屈は前額面、回旋は水平面が基本。",
+     "肩甲帯は、挙上・下制が前額面（背面から測る）、屈曲・伸展が水平面（頭の上から見る）。",
+     "迷ったら、基本軸と移動軸がどの方向から見える線かを考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲帯の測り方と参考可動域",
+     "note": "参考可動域は、屈曲0～20度、伸展0～20度、挙上0～20度、下制0～10度。屈曲・伸展の移動軸は頭頂と肩峰を結ぶ線、挙上・下制の移動軸は肩峰と胸骨上縁を結ぶ線で、基本軸はどちらも両側の肩峰を結ぶ線。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "肩の内外旋は肢位で値が変わる",
+     "note": "上腕を体幹につけて測ると、参考可動域は外旋0～60度、内旋0～80度。肩を90度外転して測る方法では、外旋0～90度、内旋0～70度。どちらの肢位の数値かを区別して覚える。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "前額面で測るそのほかの運動",
+     "note": "肩の外転・内転、頸部と胸腰部の側屈、股関節の外転・内転は、前から見て（または背面から）角度を測る運動。足部の内がえし・外がえしは、基本軸が「前額面における下腿軸への垂直線」と表の中に明記されている。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A026",
+     "title": "第53回PT国試 午前第26問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・下肢・体幹の測定表",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "同じ肩甲帯でも、屈曲・伸展は前額面ではない。部位の名前だけで決めず、運動方向まで読む。",
+   "memory_tip": "前から（後ろから）見て分かる動きが前額面、横から見て分かる動きが矢状面、上から見て分かる動きが水平面。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "運動学／肩関節"
+   ],
+   "stem": "Danielsらの肩関節の徒手筋力テストにおける段階と測定肢位の組合せで正しいのはどれか。",
+   "choices": [
+    "屈曲の段階2 ── 背臥位",
+    "伸展の段階3 ── 座位",
+    "外旋の段階4 ── 座位",
+    "水平内転の段階2 ── 腹臥位",
+    "水平外転の段階2 ── 側臥位"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は3。ほかの4つは、その段階で使う検査肢位と合わない。なお肩の外旋は、腹臥位で示す資料と座位で示す資料があり、版や資料により扱いが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "屈曲の段階2は背臥位ではなく、座位または側臥位で調べる。どちらを挙げるかは資料により違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "伸展（腕を後ろへ上げる動き）の段階3は、腕の重さに逆らう形になる腹臥位で調べる。座位ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外旋は、座位で肘を90度に曲げ、前腕に抵抗を加えて段階5・4を判定する方法がある。一方、第8版にもとづく一覧表では腹臥位で示されており、第10版で座位が基本になったとする解説もある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "水平内転の段階2は腹臥位ではなく、背臥位または座位（腕を支える）で調べる。段階3～5は背臥位。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "水平外転の段階2は側臥位ではなく、座位で腕を支えて水平の動きをみる。段階3～5は腹臥位。"
+     }
+    ],
+    "key_points": [
+     "段階3は重力に逆らう肢位、段階2は重力の影響を除いた（減らした）肢位が基本。",
+     "伸展の段階3は腹臥位。水平内転の段階3以上は背臥位、水平外転の段階3以上は腹臥位。",
+     "水平外転の段階2は座位、水平内転の段階2は背臥位か座位。",
+     "肩の外旋は版や資料で肢位の示し方が違うので、使っている教科書の版を確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ほかの肩の動きの検査肢位",
+     "note": "第8版にもとづく一覧表では、肩甲骨面挙上は座位、外転の段階3～5は座位で段階2以下は座位か背臥位、内旋は腹臥位とされている。版が変わると示し方が変わることがある。",
+     "reference": "徒手筋力テスト（上肢）記録表・新・徒手筋力検査法原著第8版にもとづく https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_u.pdf"
+    },
+    {
+     "topic": "肩の回旋の版による違い",
+     "note": "肩の内旋・外旋は、第9版では腹臥位で、第10版では座位が基本になり腹臥位は座れない場合の別法になった、とする解説がある。過去問は出題当時の版を前提にしている点にも注意する。",
+     "reference": "第58回理学療法士国家試験の解説記事 https://note.com/sixty_valley/n/n124718f4907e"
+    },
+    {
+     "topic": "第10版のそのほかの変更",
+     "note": "第10版では、足関節背屈の段階3～5が座位から背臥位に変わった。前腕の回内・回外の段階2も、肘を伸ばした肢位から肘90度屈曲に変わった。",
+     "reference": "MMT第10版の変更点の解説記事 https://ptotskillupnote.com/2020/06/28/mmt%E7%AC%AC10%E7%89%88%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B%EF%BC%9F%E3%80%80%E7%90%86%E5%AD%A6%E7%99%82%E6%B3%95%E5%A3%AB%E3%83%BB%E4%BD%9C/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kana-ot.jp/wpm/tips/files/2011/09/mmt8_u.pdf",
+     "title": "徒手筋力テスト（上肢）記録表（原著第8版にもとづく検査肢位）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q27/",
+     "title": "第53回 午前問27（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://physioapproach.com/blog-entry-507.html",
+     "title": "肩関節のMMT（徒手筋力テスト）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://lts-seminar.jp/2024/08/08/uchikawa-11/",
+     "title": "棘下筋の評価（原著第10版を参考文献に挙げる解説）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://note.com/sixty_valley/n/n124718f4907e",
+     "title": "第58回理学療法士国家試験 午後1-5の解説（note）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ptotskillupnote.com/2020/06/28/mmt%E7%AC%AC10%E7%89%88%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B%EF%BC%9F%E3%80%80%E7%90%86%E5%AD%A6%E7%99%82%E6%B3%95%E5%A3%AB%E3%83%BB%E4%BD%9C/",
+     "title": "MMT第10版はどこが変わったのか（解説記事）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "外旋を「腹臥位」だけで覚えていると、座位の選択肢を誤りと考えやすい。ほかの4つが明らかに合わないことを先に確かめる。",
+   "memory_tip": "腕の重さが邪魔になる向き（段階3以上）と、ならない向き（段階2）を分けて整理する。水平の動きは、うつ伏せで外へ（水平外転）、仰向けで内へ（水平内転）持ち上げると重力に逆らえる。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "内科学・整形外科学／疾患と主症状"
+   ],
+   "stem": "痛みを主症状とする疾患はどれか。2つ選べ。",
+   "choices": [
+    "Basedow病",
+    "Buerger病",
+    "Ménière病",
+    "強直性脊椎炎",
+    "急性灰白髄炎"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "Buerger病は手足の血流が悪くなることによる痛み、強直性脊椎炎は腰・背中・殿部の炎症による痛みが中心の症状になる。正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Basedow病は甲状腺ホルモンが過剰になる病気で、動悸、体重減少、手指のふるえ、暑がり・多汗、甲状腺の腫れ、眼球突出などが主な症状。痛みが中心ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Buerger病（閉塞性血栓血管炎）は手足の末梢の動脈が詰まる病気。間欠性跛行、進行すると安静時の痛みや潰瘍が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ménière病の中心は、繰り返す回転性めまいの発作と、難聴・耳鳴り・耳が詰まる感じ。痛みではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "強直性脊椎炎は、仙腸関節や脊椎の炎症で腰背部痛や殿部痛が出る。安静で強くなり、動くと楽になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性灰白髄炎（ポリオ）の主症状は、急に起こる弛緩性麻痺で、左右非対称に出やすく、感覚の障害は伴わない。発症の時期に筋肉痛が出ることはあるが、中心の症状ではない。"
+     }
+    ],
+    "key_points": [
+     "Buerger病：喫煙と強く関係し、若年～中年の男性に多い。冷感・しびれ・間欠性跛行・安静時痛・潰瘍。",
+     "強直性脊椎炎：若い男性に多く、安静で悪化し運動で軽くなる腰背部痛。",
+     "ポリオ：非対称性の弛緩性麻痺、腱反射は低下・消失、感覚は保たれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Buerger病（指定難病）",
+     "note": "患者の多くは喫煙者で、喫煙が最大の危険因子。30～40歳代に多く、男女比は約8対1と男性が多い。禁煙が治療の基本で、受動喫煙も避ける。",
+     "reference": "難病情報センター「バージャー病」https://www.nanbyou.or.jp/entry/170"
+    },
+    {
+     "topic": "強直性脊椎炎（指定難病）",
+     "note": "10～20歳代の発症が多く、男女比は約3対1。HLA-B27との関連が強いが、持っていても発症するのは一部。付着部炎や前部ぶどう膜炎を伴うことがあり、進むと脊椎が骨でつながって曲げにくくなる。",
+     "reference": "難病情報センター「強直性脊椎炎」https://www.nanbyou.or.jp/entry/4847"
+    },
+    {
+     "topic": "ポリオ（急性灰白髄炎）",
+     "note": "ポリオウイルスによる感染症で、多くの感染者ははっきりした症状が出ない。麻痺型では、発熱に続いて弛緩性麻痺が下肢を中心に現れ、腱反射は低下・消失し、知覚の異常は伴わない。感染症法の届出の対象。",
+     "reference": "国立健康危機管理研究機構「ポリオ」https://id-info.jihs.go.jp/diseases/ha/polio/index.html、厚生労働省 届出基準 https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou11/01-02-01.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A028",
+     "title": "第53回PT国試 午前第28問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/170",
+     "title": "バージャー病（指定難病47）難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4847",
+     "title": "強直性脊椎炎（指定難病271）難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://id-info.jihs.go.jp/diseases/ha/polio/index.html",
+     "title": "ポリオ（国立健康危機管理研究機構 感染症情報）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou11/01-02-01.html",
+     "title": "急性灰白髄炎の届出基準（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-18-poliomyelitis.html",
+     "title": "Poliomyelitis（CDC Pink Book）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.j-endo.jp/modules/patient/index.php?content_id=40",
+     "title": "バセドウ病（日本内分泌学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/ear,-nose,-and-throat-disorders/inner-ear-disorders/meniere-disease",
+     "title": "Meniere Disease（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "ポリオの麻痺を「左右対称」と覚えない。公的な解説では非対称性とされる。",
+   "memory_tip": "「何がいちばん困る症状か」で分ける。ホルモン（Basedow）、めまい（Ménière）、麻痺（ポリオ）、痛み（Buerger・強直性脊椎炎）。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／高次脳機能検査"
+   ],
+   "stem": "記憶障害の評価法はどれか。",
+   "choices": [
+    "BADS〈behavioural assessment of the dysexecutive syndrome〉",
+    "BIT",
+    "CAT〈clinical assessment for attention〉",
+    "RBMT",
+    "WCST"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "RBMT（リバーミード行動記憶検査）は、日常生活に近い場面で記憶の障害をみる検査。ほかは遂行機能、半側空間無視、注意の検査なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BADSは遂行機能障害（計画を立てて実行する力の障害）をみる検査。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "BIT（行動性無視検査）は半側空間無視の検査。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "CAT（標準注意検査法）は注意障害の検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "RBMTは記憶障害の検査。名前や約束など、日常で起こる記憶の問題に近い課題を使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WCST（ウィスコンシン・カード分類検査）は、考え方の切り替えなど遂行機能をみる検査。"
+     }
+    ],
+    "key_points": [
+     "記憶：RBMT、WMS-R、三宅式記銘力検査、ベントン視覚記銘力検査など。",
+     "注意：CAT。半側空間無視：BIT。遂行機能：BADS、WCST。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "記憶障害の種類",
+     "note": "発症した後の新しい出来事を覚えられないのが前向性健忘、発症より前の出来事を思い出せないのが逆向性健忘。作話や見当識の障害を伴うこともある。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター「主要症状の解説」https://www.rehab.go.jp/brain_fukyu/rikai/shoujou"
+    },
+    {
+     "topic": "RBMTの特徴",
+     "note": "日常の記憶の困りごとをとらえるために作られた短い検査で、4つの並行版があり、繰り返しの評価に使える。健常者と脳損傷者で検討され、妥当性と信頼性が高いと報告された。約束を覚えて後で実行する力（展望記憶）をみる課題も含まれる。",
+     "reference": "Wilson B ほか J Clin Exp Neuropsychol 1989（PubMed、要約のみ確認）https://doi.org/10.1080/01688638908400940"
+    },
+    {
+     "topic": "症状と検査の組合せ",
+     "note": "注意障害はCAT、半側空間無視はBIT・線分二等分・線分抹消、遂行機能障害はBADS・WCST。国試は「症状と検査の組合せ」を入れ替えて繰り返し問える形なので、表にして覚える。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター「主要症状の解説」https://www.rehab.go.jp/brain_fukyu/rikai/shoujou"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A029",
+     "title": "第53回PT国試 午前第29問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/shoujou",
+     "title": "高次脳機能障害の主要症状の解説（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1080/01688638908400940",
+     "title": "Wilson B et al. The development and validation of a test battery for detecting and monitoring everyday memory problems（1989、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "BADSとBITは名前が似て見える。BADSのDは dysexecutive（遂行機能の障害）、BITのIは inattention（無視）。",
+   "memory_tip": "略語は元の言葉で覚える。RBMTのMは Memory（記憶）、CATのAは Attention（注意）。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "神経内科学／高次脳機能障害",
+    "解剖学／大脳の機能局在"
+   ],
+   "stem": "右頭頂葉障害で特徴的な症状はどれか。",
+   "choices": [
+    "警官の敬礼のまねができない。",
+    "顔を見ただけでは誰か分からない。",
+    "歯ブラシで歯を磨くことができない。",
+    "料理を段取り良く行うことができない。",
+    "服の左右の袖に腕を通すことができない。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "服の左右の袖に腕を通せないのは着衣失行（着衣障害）の症状で、右頭頂葉の障害でみられる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "敬礼のまねのような、道具を使わない身ぶりができないのは観念運動失行にあたり、おもに左半球（左頭頂葉）の障害でみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "顔を見ても誰か分からないのは相貌失認。右の後頭葉内側（紡錘状回など）が重視され、両側の病変の例も多い。頭頂葉の症状ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歯ブラシという道具をうまく使えないのは、古典的な分類では観念失行にあたり、左半球の障害でみられる。失行の用語の使い方は資料で違うことがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "料理を段取りよく進められないのは遂行機能障害の症状で、おもに前頭葉の障害と結びつけて考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "服と自分の体の向きや位置を対応させられず、うまく着られない。右頭頂葉の障害で特徴的とされる。"
+     }
+    ],
+    "key_points": [
+     "右頭頂葉：着衣失行、左半側空間無視、構成障害など、空間に関わる症状。",
+     "左半球（左頭頂葉）：観念運動失行、観念失行。",
+     "相貌失認は後頭葉～側頭葉の下面、遂行機能障害は前頭葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失行の分類と用語",
+     "note": "古典的には、道具や一連の手順の考え方が崩れるのを観念失行、考えは分かっていても身ぶりがうまく出せないのを観念運動失行と分けてきた。ただし用語の使い方には資料ごとのずれがあり、両方が同じ人に出ることも多い。左半球の側頭・頭頂・前頭葉のネットワークの損傷で起こる。",
+     "reference": "Buxbaum LJ, Randerath J. Handb Clin Neurol 2018（PubMed Central）https://doi.org/10.1016/B978-0-444-63622-5.00017-6"
+    },
+    {
+     "topic": "半側空間無視",
+     "note": "右半球の損傷のあとに左側を見落とす形が大半を占める。下頭頂小葉の付近が古くから重視されるが、前頭葉や視床などの病巣でも起こり、注意のネットワークの障害と考えられている。同名半盲とは区別する。",
+     "reference": "脳科学辞典「半側空間無視」https://bsd.neuroinf.jp/wiki/%E5%8D%8A%E5%81%B4%E7%A9%BA%E9%96%93%E7%84%A1%E8%A6%96"
+    },
+    {
+     "topic": "相貌失認",
+     "note": "知っている人を顔だけでは見分けられないが、声を聞けば分かるのが典型。片側の病変では軽く一時的なことが多く、両側の病変では重く続きやすい。",
+     "reference": "脳科学辞典「相貌失認」https://bsd.neuroinf.jp/wiki/%E7%9B%B8%E8%B2%8C%E5%A4%B1%E8%AA%8D"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A030",
+     "title": "第53回PT国試 午前第30問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q30/",
+     "title": "第53回 午前問30（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/overview-of-cerebral-function",
+     "title": "Overview of Cerebral Function（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-444-63622-5.00017-6",
+     "title": "Buxbaum LJ, Randerath J. Limb apraxia and the left parietal lobe（2018、PubMed Central）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E7%9B%B8%E8%B2%8C%E5%A4%B1%E8%AA%8D",
+     "title": "相貌失認（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/shoujou",
+     "title": "高次脳機能障害の主要症状の解説（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「失行」とつけば何でも右頭頂葉、と考えない。身ぶりや道具の失行は左、着衣の失行は右。",
+   "memory_tip": "右は「空間」（着る向き・左側の見落とし）、左は「言葉と道具の使い方」と分けて整理する。"
+  }
+ ]
+}

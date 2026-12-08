@@ -1,0 +1,512 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "地域作業療法学／障害者総合支援法",
+    "社会保障制度／補装具と日常生活用具"
+   ],
+   "stem": "障害者の日常生活及び社会生活を総合的に支援するための法律〈障害者総合支援法〉について正しいのはどれか。",
+   "choices": [
+    "障害程度区分が示されている。",
+    "難病は障害者の範囲に含まれている。",
+    "在宅介護の対象に精神障害は含まない。",
+    "実施主体は都道府県に一元化されている。",
+    "電動車椅子は日常生活用具支給の対象となる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。障害者総合支援法の「障害者」には、身体障害者・知的障害者・精神障害者（発達障害者を含む）に加えて、政令で定める難病などの人も含まれる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "示されているのは「障害支援区分」。必要とされる支援の度合いを総合的に示す区分で、以前の「障害程度区分」から改められた。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "法の定義に、治療方法が確立していない疾病その他の特殊の疾病（政令で定めるもの）による障害がある18歳以上の人が含まれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "精神障害者（発達障害者を含む）も法の対象で、自宅で入浴・排せつ・食事などの介護を行う「居宅介護」の対象になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "実施の中心は市町村（特別区を含む）。都道府県は、市町村への助言・援助や、専門的な相談などを担う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "電動車椅子は「補装具」で、補装具費の支給対象。日常生活用具は、介護・訓練支援用具やストーマ装具などの排泄管理支援用具など、別の枠組み。"
+     }
+    ],
+    "key_points": [
+     "障害者の範囲は、身体・知的・精神（発達障害を含む）と難病など。",
+     "区分の名前は「障害支援区分」（障害程度区分は旧称）。",
+     "実施の中心は市町村。",
+     "車椅子・電動車椅子は補装具。日常生活用具とは分けて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "補装具費支給制度",
+     "note": "種目には義肢、装具、姿勢保持装置、車椅子、電動車椅子、歩行器、歩行補助つえ（T字状・棒状を除く）、補聴器などがある。実施主体は市町村で、利用者負担は原則1割、所得に応じた月額上限がある。",
+     "reference": "厚生労働省『補装具費支給制度の概要』https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html"
+    },
+    {
+     "topic": "日常生活用具給付等事業",
+     "note": "市町村の地域生活支援事業の必須事業。種目は、介護・訓練支援、自立生活支援、在宅療養等支援、情報・意思疎通支援、排泄管理支援の各用具と、居宅生活動作補助用具（住宅改修費）の6つ。利用者負担は市町村の判断による。",
+     "reference": "厚生労働省『日常生活用具給付等事業の概要』https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html"
+    },
+    {
+     "topic": "対象となる難病など",
+     "note": "対象は政令で定める疾病で、対象疾病は見直されてきた。難病の人には、特性に配慮した障害支援区分の認定マニュアルも用意されている。",
+     "reference": "厚生労働省『障害者総合支援法の対象疾病（難病等）』https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/hani/index.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou21-25national-examanation-pm/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=921",
+     "title": "第53回作業療法士国家試験 午後21｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/api/1/lawdata/417AC0000000123",
+     "title": "障害者の日常生活及び社会生活を総合的に支援するための法律（e-Gov法令API）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html",
+     "title": "補装具費支給制度の概要（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html",
+     "title": "日常生活用具給付等事業の概要（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/hani/index.html",
+     "title": "障害者総合支援法の対象疾病（難病等）（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「障害程度区分」は旧称なので、もっともらしく見えても×。電動車椅子は日常で使う道具だが、制度上は日常生活用具ではなく補装具。",
+   "memory_tip": "「体の働きを補うもの（義肢・装具・車椅子など）は補装具、暮らしを便利にする用具は日常生活用具」と分けて整理する。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "研究法／記述統計と推測統計"
+   ],
+   "stem": "記述統計に用いる手法はどれか。",
+   "choices": [
+    "χ2検定",
+    "度数分布",
+    "分散分析",
+    "多変量解析",
+    "Mann-WhitneyのU検定"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。記述統計は、集めたデータそのものの特徴を、表・グラフ・平均などで整理して示す方法で、度数分布はその代表。ほかは主に、差や関連を検定したり、複数の変数の関係を分析したりする手法。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "χ²（カイ二乗）検定は、名義尺度などの分類データの間に関連があるかを調べる検定。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "度数分布は、データを区間（階級）に分けて、それぞれに入る個数（度数）を数えて分布を示す。データの整理・要約そのもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "分散分析は、主に3群以上などで平均値に差があるかを調べる検定。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多変量解析は、複数の変数の関係をまとめて分析する手法の総称。この問題で記述統計の手法として選ぶのは、データを直接まとめる度数分布。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Mann-WhitneyのU検定は、対応のない2群の差を、順位を使って調べるノンパラメトリック検定。"
+     }
+    ],
+    "key_points": [
+     "記述統計は「手元のデータをまとめて示す」：度数分布、ヒストグラム、平均、標準偏差など。",
+     "名前に「検定」「分析」が付いて、差や関連を判断するものは、この問題では選ばない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "度数分布表の読み方",
+     "note": "階級は集計の区間、度数はその区間に入るデータの数。相対度数は全体に占める割合、累積相対度数はその階級までの相対度数を足したもの。",
+     "reference": "統計WEB『度数分布と累積度数分布』https://bellcurve.jp/statistics/course/1625.html"
+    },
+    {
+     "topic": "尺度の4種類",
+     "note": "名義尺度（区別のみ）、順序尺度（順序に意味）、間隔尺度（間隔が等しい）、比例尺度（0に絶対的な意味があり比が取れる）に分ける。名義・順序は質的変数、間隔・比例は量的変数で、使える統計量が違う。",
+     "reference": "統計WEB『変数の尺度』https://bellcurve.jp/statistics/course/1562.html"
+    },
+    {
+     "topic": "分散分析と等分散性の検定",
+     "note": "分散分析は3群以上などの平均値の差を、データのばらつきとF分布を使って調べる。2群の分散が等しいかを調べる検定もF分布を使うが、目的が違う。",
+     "reference": "統計WEB『分散分析とは』https://bellcurve.jp/statistics/course/10006.html／『等分散性の検定』https://bellcurve.jp/statistics/course/9934.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou21-25national-examanation-pm/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=922",
+     "title": "第53回作業療法士国家試験 午後22｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bellcurve.jp/statistics/course/1625.html",
+     "title": "2-1. 度数分布と累積度数分布（統計WEB）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bellcurve.jp/statistics/course/10006.html",
+     "title": "29-1. 分散分析とは（統計WEB）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bellcurve.jp/statistics/course/9934.html",
+     "title": "28-4. 等分散性の検定（統計WEB）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "分散分析の「分散」は記述統計の言葉に見えるが、分散分析は平均値の差の検定。2つの分散が等しいかを調べるF検定とも別のもの。",
+   "memory_tip": "記述は「まとめて見せる」、検定は「差があるか判断する」。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "神経内科学／神経学的徴候",
+    "整形外科学／尺骨神経麻痺"
+   ],
+   "stem": "上肢の末梢神経障害でみられるのはどれか。",
+   "choices": [
+    "Barré徴候",
+    "Froment徴候",
+    "Kernig徴候",
+    "Lasègue徴候",
+    "Romberg徴候"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。Froment（フローマン）徴候は、尺骨神経麻痺でみられる。母指と示指で紙をつまんで引っ張り合うと、母指の第1関節（IP関節）が曲がれば陽性。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Barré（バレー）徴候は、錐体路の障害（中枢性）による軽い運動麻痺をみる。上肢では、前に伸ばして保った麻痺側の腕が回内して下がる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "尺骨神経麻痺で手の中の筋が弱くなり、つまむときに母指のIP関節を曲げて代償する。上肢の末梢神経障害の徴候。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Kernig（ケルニッヒ）徴候は髄膜刺激症状の一つ。股関節と膝を曲げた姿勢から膝を伸ばし、抵抗があって十分に伸びなければ陽性。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Lasègue（ラセーグ）徴候は、膝を伸ばしたまま下肢を持ち上げて痛みをみる検査で、坐骨神経痛（腰椎椎間板ヘルニアなど）の評価に使う。下肢の徴候。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Romberg（ロンベルグ）徴候は、足をそろえて立ち、目を閉じると揺れが強くなるもの。主に位置覚の障害を示す立位の検査で、上肢の徴候ではない。"
+     }
+    ],
+    "key_points": [
+     "Froment徴候＝尺骨神経麻痺（母指のIP関節が曲がる）。",
+     "Barréは錐体路、Kernigは髄膜刺激、Lasègueは坐骨神経、Rombergは深部感覚（位置覚）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尺骨神経麻痺の症状",
+     "note": "主な原因に肘部管症候群やギヨン管症候群、外傷、腫瘤がある。小指と環指の小指側の感覚障害、手の中の筋の萎縮による細かい動作の障害、かぎ爪変形（鷲手）がみられる。障害の高さで症状が違う。",
+     "reference": "日本整形外科学会『尺骨神経麻痺』https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html"
+    },
+    {
+     "topic": "Romberg徴候の意味と限界",
+     "note": "目を閉じて足をそろえて立てないことは、下肢の位置覚の障害を示す。まれに両側の高度な前庭機能の低下でも陽性になる。感覚性ニューロパチーを対象にした研究では、目を開けていても揺れが大きいため、この検査だけで患者と健常者を分ける力は高くなかった。",
+     "reference": "MSD Manual Professional『How to Assess Sensation』https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation／PubMed: Anagnostouら 2024（要約のみ確認）https://doi.org/10.1016/j.neucli.2024.102999"
+    },
+    {
+     "topic": "尺骨神経と手の筋",
+     "note": "尺骨神経は、母指球筋の大部分を除く手の中の筋を主に支配する。そのため麻痺すると、指を開く・閉じる動きや、母指と示指のつまみが弱くなる。",
+     "reference": "日本整形外科学会『尺骨神経麻痺』https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou21-25national-examanation-pm/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=923",
+     "title": "第53回作業療法士国家試験 午後23｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html",
+     "title": "尺骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to Assess Sensation（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.neucli.2024.102999",
+     "title": "Romberg's test revisited（Neurophysiol Clin 2024, PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s10072-025-08767-7",
+     "title": "Romberg test: Differentiating vestibular from somatosensory ataxia（Neurol Sci 2026, PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "Romberg徴候は、末梢神経の感覚障害でも陽性になりうる（資料により「末梢神経障害ではみられない」とする説明もあるが、感覚性ニューロパチーでは位置覚が障害される）。ただし、立って行う検査なので「上肢の」徴候ではない。",
+   "memory_tip": "「どこの、何の障害をみる徴候か」を、部位（上肢か下肢か）とセットで覚える。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "基礎作業療法学／作業分析と段階付け"
+   ],
+   "stem": "作業における段階付けと目標機能の組合せで正しいのはどれか。",
+   "choices": [
+    "塗り絵の色の多さ―遂行機能",
+    "織物の模様の複雑さ―注意機能",
+    "ビーズの指輪のビーズの大きさ―記憶機能",
+    "陶芸の粘土の硬さ―手指巧緻性",
+    "革細工の革の厚さ―視覚運動協応"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。織物の模様が複雑になるほど、色や順番を確かめ続ける必要があり、注意機能への負荷が段階的に上がる。ほかの組合せは、変える条件と、主に負荷がかかる機能が合っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "色の数を増やすと、主に色を選び分ける・複数に気を配るといった注意への負荷が増える。遂行機能（計画を立てて実行する力）の段階付けとしては合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "模様が複雑になるほど、集中を保つ、必要な情報を選ぶ、複数に気を配るといった注意機能が多く必要になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビーズの大きさを変えると、変わるのは指先の細かい操作（手指巧緻性）や目と手の協調の難しさ。記憶の段階付けではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "粘土の硬さを変えると、主に必要な力（手指・上肢や体幹の筋力）が変わる。巧緻性の段階付けとしては合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "革の厚さを変えると、主に切る・打つのに必要な筋力が変わる。視覚運動協応は、線や模様の細かさで段階付けする方が合う。"
+     }
+    ],
+    "key_points": [
+     "硬さ・厚さ・重さは、主に筋力の段階付け。",
+     "物の小ささは、主に巧緻性・目と手の協調の段階付け。",
+     "模様や手順の複雑さは、注意などの認知機能の段階付け。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "注意障害の現れ方",
+     "note": "ぼんやりしてミスが多い、2つのことを同時にすると混乱する、作業を長く続けられない、などの形で現れる。作業の段階付けでは、時間・同時に気を配る対象の数・模様の複雑さなどが手がかりになる。",
+     "reference": "国立障害者リハビリテーションセンター『高次脳機能障害を理解する』https://www.rehab.go.jp/brain_fukyu/rikai/（段階付けの手がかりは学習上の整理）"
+    },
+    {
+     "topic": "遂行機能障害と記憶障害",
+     "note": "遂行機能障害では、自分で計画を立てて実行できない、指示がないと動けない、などがみられる。記憶障害では、物の置き場所を忘れる、新しい出来事を覚えられない、などがみられる。",
+     "reference": "同上 https://www.rehab.go.jp/brain_fukyu/rikai/"
+    },
+    {
+     "topic": "高次脳機能障害の診断基準（行政上）",
+     "note": "脳の器質的病変の原因となる受傷や発症が確認され、記憶・注意・遂行機能・社会的行動などの認知障害が主な原因で生活に制約があることが主要な要件。先天性疾患や発達障害、進行性疾患などによる場合は除かれる。",
+     "reference": "同上 https://www.rehab.go.jp/brain_fukyu/rikai/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou21-25national-examanation-pm/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=924",
+     "title": "第53回作業療法士国家試験 午後24｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/",
+     "title": "高次脳機能障害を理解する（国立障害者リハビリテーションセンター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの作業も複数の機能を使うので「関係はある」と考えると迷う。変えた条件で「一番大きく変わる負荷」を選ぶ。",
+   "memory_tip": "「何を変えると、何がきつくなるか」を実際に作業する場面で想像する。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "評価学／感覚検査"
+   ],
+   "stem": "感覚検査について正しいのはどれか。",
+   "choices": [
+    "位置覚検査は手指では側面を把持して行う。",
+    "温冷覚検査は80°Cの温水と0°Cの冷水を用いる。",
+    "触覚検査は触れる時間間隔を一定にする。",
+    "振動覚検査は筋腹に音叉を当てる。",
+    "静的2点識別覚検査は左右の同じ部位に同時に刺激を加える。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。手指の位置覚検査では、指の側面をつまんで動かす。上下（背側と掌側）をつまむと、押される感覚で動いた方向が分かってしまうため。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "側面を持つことで、皮膚への圧の手がかりをできるだけ減らし、位置覚そのものを調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "80℃は熱すぎる。一般に43℃以上の熱は痛みを起こすので、温かさを調べる刺激にならず危険でもある。温水40～45℃、冷水10℃前後などの例があるが、使う温度は資料により違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "間隔が一定だと次の刺激を予測できる。間隔は不規則にする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "振動覚は、くるぶしなど骨が皮膚の近くにある部位（骨の突出部や関節の上）に音叉を当てて調べる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "静的2点識別覚は、1か所に1点または2点の刺激を加えて、2点と分かる最小の距離を調べる。左右同時に刺激する検査ではない。"
+     }
+    ],
+    "key_points": [
+     "位置覚は指の側面を持つ。",
+     "刺激の間隔は不規則にして、予測させない。",
+     "振動覚は骨の上に音叉を当てる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "位置覚と振動覚の調べ方",
+     "note": "位置覚は、目を閉じた状態で指や足趾の末節を少しだけ上下に動かし、分からなければ動きを大きくする。振動覚は、指の関節の下に検者の指を当て、上から128Hzの音叉を当てて、感じなくなる時点を比べる。",
+     "reference": "MSD Manual Professional『How to Assess Sensation』https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation"
+    },
+    {
+     "topic": "2点識別覚と皮質性の感覚",
+     "note": "指先に近接した1点または2点の刺激を加えて区別できるかをみる。2点識別覚は大脳皮質の働きを反映する感覚の検査に含まれ、触れた感覚そのものが保たれていることを確かめた上で解釈する。",
+     "reference": "MSD Manual Professional『How to Assess Sensation』https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation"
+    },
+    {
+     "topic": "温度と痛み",
+     "note": "温度の刺激は、熱すぎても冷たすぎても痛みになる。一般に43℃以上の熱刺激と17℃以下の冷刺激は痛みを生じるとされる。温冷覚の検査では、温度の違いが分かるかをみるので、極端な温度は使わないようにする。",
+     "reference": "中川貴之「温度と痛み・しびれの関係」温度生物学ハンドブック（生理学研究所）https://www.nips.ac.jp/thermalbio/handbook/2-15v2.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53sagyou21-25national-examanation-pm/",
+     "title": "第53回（H30）作業療法士国家試験 解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=925",
+     "title": "第53回作業療法士国家試験 午後25｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to Assess Sensation（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nips.ac.jp/thermalbio/handbook/2-15v2.pdf",
+     "title": "温度と痛み・しびれの関係（温度生物学ハンドブック、生理学研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://toaru-comedical.com/jissyu/wp-content/uploads/2021/12/%E6%84%9F%E8%A6%9A%E6%A4%9C%E6%9F%BB%E8%A9%95%E4%BE%A1%E7%94%A8%E7%B4%99%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
+     "title": "感覚検査 評価用紙（詳細版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://healthcaresciencesocw.wayne.edu/sensory/8_1.htm",
+     "title": "Test to be performed - Temperature（Wayne State University）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "左右の同じ部位を同時に刺激するのは、片側の刺激に気づかなくなる現象（消去現象）をみる方法で、2点識別覚とは別。",
+   "memory_tip": "感覚検査は「ほかの手がかりを与えない・予測させない」で考える。"
+  }
+ ]
+}

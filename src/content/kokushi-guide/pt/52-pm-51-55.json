@@ -1,0 +1,541 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／回旋筋腱板",
+    "解剖学／上肢の筋の停止"
+   ],
+   "stem": "上腕骨小結節に付着する筋はどれか。",
+   "choices": [
+    "棘下筋",
+    "棘上筋",
+    "肩甲下筋",
+    "小円筋",
+    "上腕二頭筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "上腕骨の小結節に停止するのは肩甲下筋なので、正答は3。回旋筋腱板の4筋のうち、肩甲下筋だけが小結節につき、残りの3つは大結節につく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は肩甲骨の棘下窩から起こり、上腕骨の大結節につく。主な働きは肩関節の外旋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘上筋は棘上窩から起こり、大結節（上部）につく。主な働きは肩関節の外転。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩甲下筋は肩甲骨の前面（肋骨面）の肩甲下窩から起こり、小結節につく。主な働きは肩関節の内旋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小円筋は肩甲骨の外側縁の近くから起こり、大結節（下部）につく。主な働きは外旋。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕二頭筋は肩甲骨（長頭は関節上結節、短頭は烏口突起）から起こり、橈骨粗面と上腕二頭筋腱膜に停止する。ふつうは上腕骨に付着しない。"
+     }
+    ],
+    "key_points": [
+     "小結節につくのは肩甲下筋（内旋）。",
+     "大結節につくのは棘上筋・棘下筋・小円筋。",
+     "上腕二頭筋の長頭腱は結節間溝を通るだけで、そこで骨に停止するわけではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "回旋筋腱板の支配神経と作用",
+     "note": "棘上筋と棘下筋は肩甲上神経、小円筋は腋窩神経、肩甲下筋は肩甲下神経（上・下）が支配する。作用は、棘上筋が外転、棘下筋と小円筋が外旋、肩甲下筋が内旋。停止とセットで覚えると解きやすい。",
+     "reference": "TeachMeAnatomy「The Intrinsic Muscles of the Shoulder」https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/"
+    },
+    {
+     "topic": "大結節の中の停止の並び",
+     "note": "大結節につく3筋は、上から棘上筋、棘下筋、小円筋の順に並ぶ。棘上筋の腱は肩峰の下を通り、肩関節の関節包に混ざるように停止する。",
+     "reference": "Wikipedia（英語版）Rotator cuff https://en.wikipedia.org/wiki/Rotator_cuff"
+    },
+    {
+     "topic": "上腕二頭筋の付着",
+     "note": "上腕二頭筋は肩と肘の両方をまたぐ筋で、起始は肩甲骨、停止は前腕にある。まれに上腕骨から起こる第3の頭をもつ人もいるが、これは変異である。",
+     "reference": "Wikipedia（英語版）Biceps https://en.wikipedia.org/wiki/Biceps"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午後問題51〜55（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B051",
+     "title": "第52回PT国試 午後第51問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/",
+     "title": "The Intrinsic Muscles of the Shoulder（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rotator_cuff",
+     "title": "Rotator cuff（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕二頭筋の長頭腱は大結節と小結節の間の溝を通るため、付着と取り違えやすい。「通る」と「付着する」を分けて考える。",
+   "memory_tip": "肩甲下筋は肩甲骨の前側にあるので、上腕骨でも前側の小結節につき、内旋にはたらく、と位置でつなげる。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／筋の層構造",
+    "評価学／触診"
+   ],
+   "stem": "皮下組織の直下に筋腹を触知する筋はどれか。",
+   "choices": [
+    "棘上筋",
+    "方形回内筋",
+    "小殿筋",
+    "中間広筋",
+    "長腓骨筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "皮膚と皮下組織のすぐ下に筋腹があるのは、他の筋に覆われていない浅層の筋。選択肢では下腿外側の長腓骨筋だけがこれに当たり、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋は棘上窩にあり、表面を僧帽筋が覆う。皮下組織のすぐ下にあるのは僧帽筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "方形回内筋は前腕遠位の深層にあり、深指屈筋と長母指屈筋の腱などに覆われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小殿筋は中殿筋の下（深層）にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中間広筋は大腿四頭筋の一つで、大腿直筋の下（深層）にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "長腓骨筋は下腿外側の浅層の筋で、腓骨の上部から起こる。皮下で筋腹に触れることができる。"
+     }
+    ],
+    "key_points": [
+     "「皮下組織の直下に触れる」は、浅層の筋を選ぶという意味。",
+     "深層の代表：棘上筋（僧帽筋の下）、小殿筋（中殿筋の下）、中間広筋（大腿直筋の下）、方形回内筋（前腕の深層）。",
+     "下腿外側では長腓骨筋が浅く、短腓骨筋はその深いほうにある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長腓骨筋と短腓骨筋",
+     "note": "どちらも浅腓骨神経の支配で、腱は外果の後ろを通る。長腓骨筋は足底を回って内側楔状骨と第1中足骨につき、短腓骨筋は第5中足骨につく。長腓骨筋は外がえしと底屈にはたらき、足のアーチも支える。",
+     "reference": "TeachMeAnatomy「Muscles in the Lateral Compartment of the Leg」https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/"
+    },
+    {
+     "topic": "方形回内筋の位置と支配神経",
+     "note": "方形回内筋は前腕の前面の最も深い層にある四角い筋。支配は正中神経の枝である前骨間神経。",
+     "reference": "TeachMeAnatomy「Muscles in the Anterior Compartment of the Forearm」https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    },
+    {
+     "topic": "殿部の筋の重なり",
+     "note": "浅いほうから大殿筋、中殿筋、小殿筋の順に重なる。中殿筋と小殿筋の間を上殿神経と血管が走り、どちらも股関節の外転にはたらく。",
+     "reference": "Wikipedia（英語版）Gluteus minimus https://en.wikipedia.org/wiki/Gluteus_minimus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午後問題51〜55（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B052",
+     "title": "第52回PT国試 午後第52問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/supraspinatus-muscle",
+     "title": "Supraspinatus muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles in the Anterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_minimus",
+     "title": "Gluteus minimus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+     "title": "Vastus intermedius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/",
+     "title": "Muscles in the Lateral Compartment of the Leg（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "棘上筋は触診の練習でよく扱うが、僧帽筋ごしに触れる筋なので、この問題の条件には合わない。",
+   "memory_tip": "選択肢ごとに「その上に何がかぶさっているか」を言ってみる。何も言えないのが長腓骨筋。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "解剖学／末梢神経"
+   ],
+   "stem": "腕神経叢の後神経束から分岐する神経はどれか。",
+   "choices": [
+    "腋窩神経",
+    "筋皮神経",
+    "尺骨神経",
+    "正中神経",
+    "長胸神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "腋窩神経は腕神経叢の後神経束から分かれるので、正答は1。後神経束の主な枝は、腋窩神経・橈骨神経・肩甲下神経・胸背神経。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腋窩神経（C5・C6）は後神経束から出て、上腕骨外科頸の後ろを回り、三角筋と小円筋を支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋皮神経は外側神経束から出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尺骨神経は内側神経束から出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正中神経は外側神経束と内側神経束の両方からの線維が合わさってできる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長胸神経は神経束ではなく、神経根（C5〜C7）から直接出て、前鋸筋を支配する。"
+     }
+    ],
+    "key_points": [
+     "後神経束：腋窩神経・橈骨神経・肩甲下神経（上・下）・胸背神経。",
+     "外側神経束：筋皮神経と正中神経の外側根。内側神経束：尺骨神経と正中神経の内側根。",
+     "長胸神経と肩甲背神経は、神経根から出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腋窩神経の走行と損傷",
+     "note": "腋窩神経は四辺形間隙を通って上腕骨外科頸を回る。外科頸骨折や肩関節脱臼で傷つくことがあり、三角筋と小円筋の筋力と、肩の外側の皮膚の感覚に影響する。",
+     "reference": "TeachMeAnatomy「The Axillary Nerve」https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/"
+    },
+    {
+     "topic": "橈骨神経",
+     "note": "橈骨神経は後神経束がそのまま続いた枝で、C5〜T1の線維を含む。腋窩神経と並んで、後神経束の代表として問われる。",
+     "reference": "TeachMeAnatomy「The Radial Nerve」https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/"
+    },
+    {
+     "topic": "長胸神経の麻痺と翼状肩甲",
+     "note": "長胸神経は走行が長く浅いため、外力や引き伸ばしで傷つくことがある。前鋸筋が麻痺すると肩甲骨が浮き上がる翼状肩甲が起こり、腕を前に上げたり壁を押したりすると目立つ。",
+     "reference": "Wikipedia（英語版）Long thoracic nerve https://en.wikipedia.org/wiki/Long_thoracic_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午後問題51〜55（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B053",
+     "title": "第52回PT国試 午後第53問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/",
+     "title": "The Brachial Plexus（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/",
+     "title": "The Axillary Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/",
+     "title": "The Radial Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/musculocutaneous-nerve/",
+     "title": "The Musculocutaneous Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/median-nerve/",
+     "title": "The Median Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/ulnar-nerve/",
+     "title": "The Ulnar Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "長胸神経は「後ろのほうの筋に行きそう」と考えて後神経束を選びやすいが、束になる前の神経根から出る。",
+   "memory_tip": "後神経束の枝は、腕の後ろ側や肩の後ろの筋（三角筋、上腕三頭筋、広背筋など）へ向かうもの、とまとめて整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／舌下神経"
+   ],
+   "stem": "舌下神経について正しいのはどれか。",
+   "choices": [
+    "舌筋を支配する。",
+    "両側支配である。",
+    "神経核は橋にある。",
+    "脳の背側から出る。",
+    "味覚の求心路である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "舌下神経（第XII脳神経）は舌の筋を動かす運動神経なので、正答は1。神経核は延髄にあり、延髄の腹側から出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "舌下神経は内舌筋と外舌筋を支配する。例外は口蓋舌筋で、これは迷走神経の支配。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左右の舌下神経は、それぞれ同じ側の舌を支配する。大脳皮質から神経核への指令は両側から届くが、反対側が優位なので、国試では両側支配とは扱わない（資料により表現が違う）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舌下神経核は橋ではなく延髄にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "延髄の腹側（前面）の、錐体とオリーブの間の溝から出る。背側から出る脳神経は滑車神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌下神経は運動神経で、味覚は伝えない。味覚は主に顔面神経（舌の前3分の2）と舌咽神経（後ろ3分の1）が伝える。"
+     }
+    ],
+    "key_points": [
+     "舌下神経は舌の運動神経（口蓋舌筋だけは迷走神経）。",
+     "神経核は延髄。錐体とオリーブの間から出る。",
+     "末梢性（核・神経）の麻痺では舌を出すと麻痺側へ、核より上の障害では病巣と反対側へ偏ることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "舌の偏位が起こるしくみ",
+     "note": "左右のオトガイ舌筋は舌を前に出し、片側だけがはたらくと舌先は反対側へ向く。そのため一側の舌下神経が麻痺すると、舌を出したとき麻痺側へ偏り、萎縮や線維束性収縮がみられることがある。核より上の障害では病巣の反対側へ偏り、萎縮はみられない。",
+     "reference": "Wikipedia（英語版）Hypoglossal nerve https://en.wikipedia.org/wiki/Hypoglossal_nerve"
+    },
+    {
+     "topic": "大脳から舌への指令は両側にある",
+     "note": "健常者40人を磁気刺激で調べた研究では、片側の大脳を刺激すると左右両方の舌の筋が反応し、反対側の反応のほうが大きかった。片側の脳梗塞のあと舌の麻痺が出る人と出ない人がいるのは、同じ側への経路の使え方の違いと考えられている。",
+     "reference": "Muellbacher W et al. J Neurol Neurosurg Psychiatry 1998（PubMed、要約のみ確認）https://doi.org/10.1136/jnnp.65.5.755"
+    },
+    {
+     "topic": "舌下神経と一緒に走る頸神経",
+     "note": "頸神経（C1・C2）の線維が舌下神経の鞘の中を一緒に走り、オトガイ舌骨筋や甲状舌骨筋などへ向かう。見かけは舌下神経の枝でも、舌下神経核から出た線維ではない。",
+     "reference": "TeachMeAnatomy「The Hypoglossal Nerve」https://teachmeanatomy.info/head/cranial-nerves/hypoglossal/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午後問題51〜55（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B054",
+     "title": "第52回PT国試 午後第54問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/hypoglossal/",
+     "title": "The Hypoglossal Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypoglossal_nerve",
+     "title": "Hypoglossal nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tongue",
+     "title": "Tongue（Wikipedia英語版、前半を確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1136/jnnp.65.5.755",
+     "title": "Muellbacher W et al. Motor evoked potentials in unilateral lingual paralysis after monohemispheric ischaemia. JNNP 1998（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「舌」とあるので味覚を選びたくなるが、舌の運動と、舌の感覚・味覚は担当する神経が違う。",
+   "memory_tip": "舌は「動かすのは舌下、味は顔面と舌咽（奥のほうは迷走も）」と、運動と味覚を分けて整理する。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／下腿の筋の付着",
+    "解剖学／下肢の筋"
+   ],
+   "stem": "脛骨と腓骨の両方に付着する筋はどれか。",
+   "choices": [
+    "大腿二頭筋",
+    "半腱様筋",
+    "前脛骨筋",
+    "後脛骨筋",
+    "短腓骨筋"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "この問題は、公式の採点で、1（大腿二頭筋）と4（後脛骨筋）のどちらを選んでも正解とされた。後脛骨筋は脛骨・腓骨・下腿骨間膜から起こり、大腿二頭筋は主に腓骨頭につくが脛骨外側顆にも一部がつくため、2つとも条件に当てはまると考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿二頭筋の停止と支配神経",
+     "note": "停止の中心は腓骨頭で、小さい束が脛骨の外側顆にもつく。長頭は脛骨神経、短頭は総腓骨神経の支配で、2つの頭で神経が違う点はよく問われる。",
+     "reference": "Wikipedia（英語版）Biceps femoris muscle https://en.wikipedia.org/wiki/Biceps_femoris_muscle"
+    },
+    {
+     "topic": "後脛骨筋",
+     "note": "脛骨神経の支配で、腱は内果の後ろを通り、主に舟状骨粗面につくほか、楔状骨や中足骨底などに広がる。内がえしと底屈にはたらき、内側縦アーチを支える。",
+     "reference": "Wikipedia（英語版）Tibialis posterior muscle https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+    },
+    {
+     "topic": "長腓骨筋と短腓骨筋の付着",
+     "note": "どちらも腓骨から起こる下腿外側の筋で、浅腓骨神経が支配する。長腓骨筋は内側楔状骨と第1中足骨、短腓骨筋は第5中足骨につく。",
+     "reference": "TeachMeAnatomy「Muscles in the Lateral Compartment of the Leg」https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-pm/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午後問題51〜55（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B055",
+     "title": "第52回PT国試 午後第55問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+     "title": "Biceps femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/",
+     "title": "Muscles in the Lateral Compartment of the Leg（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[1], [4]]）。公式の扱い：複数の選択肢を正解として採点する。理由：複数の正解があるため。"
+  }
+ ]
+}

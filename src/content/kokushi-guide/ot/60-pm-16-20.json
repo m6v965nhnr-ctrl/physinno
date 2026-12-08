@@ -1,0 +1,542 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "精神障害作業療法／うつ病の初期評価",
+    "精神医学／うつ病の回復段階"
+   ],
+   "stem": "30歳の女性。事務職。元来仕事熱心で上司の信頼が厚かった。指導していた新人の部下が突然退職し、自分の指導方針が誤っていたためではないかと自責の念にかられた。その後、抑うつ気分、意欲低下、食欲低下および睡眠障害が出現し、仕事上のミスが増えたため、精神科を受診した。うつ病と診断され、希死念慮も認められたため入院となった。入院2週目に作業療法が開始された。\n作業療法開始時に収集すべき情報で適切でないのはどれか。",
+   "choices": [
+    "睡眠の状態",
+    "日中の過ごし方",
+    "病気に対する認識",
+    "疲労感",
+    "復職の希望時期"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは5の「復職の希望時期」。入院2週目で希死念慮もある時期は、休養と症状・生活リズムの回復が先で、復職の話は回復が進んでから扱う。早い段階で復職時期を話題にすると、自責的なこの人には焦りや負担になりやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "収集すべき情報なので、この問題の答えではない。不眠はうつ病の代表的な症状で、改善の程度が回復の目安にもなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "収集すべき情報。病棟で日中どう過ごしているか（横になっている時間、活動量、生活リズム）は、作業療法でどれくらいの活動から始めるかを決める土台になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "収集すべき情報。病気をどう受け止めているか（怠けだと自分を責めていないか等）は、治療への参加の仕方や、関わり方を考えるのに役立つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "収集すべき情報。疲れやすさ・気力の低下はうつ病の症状の一つで、活動の量や時間を決めるときの大事な目安になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "これが適切でない（＝正答）。作業療法開始時は休養と回復が優先の時期。復職は、主治医が復帰可能と判断したあとに職場と調整して進める段階の課題で、開始時から希望時期を聞くと、仕事熱心で自責的なこの人には焦りや重荷になりやすい。"
+     }
+    ],
+    "key_points": [
+     "うつ病の作業療法開始時（急性期〜回復初期）は、休養・睡眠・生活リズム・疲労感など、今の状態を把握する情報が中心。",
+     "復職の話は、症状が回復してから。早すぎる話題は焦りや負担を強めることがある。",
+     "仕事熱心・責任感が強い・自責的という病前性格の人は、「早く戻らなければ」と無理をしやすい点に注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "職場復帰支援の5つのステップ（厚生労働省の手引き）",
+     "note": "第1ステップは病気休業開始と休業中のケアで、本人が安心して療養に専念できるよう、経済的な保障や相談先などの情報を提供する。第2ステップで主治医が職場復帰可能と判断し、第3ステップで復帰の可否の判断と支援プラン作成、第4ステップで最終決定、第5ステップで復帰後のフォローアップへ進む。復職は回復を前提に、段階を踏んで進めるものと分かる。",
+     "reference": "厚生労働省・労働者健康安全機構『改訂 心の健康問題により休業した労働者の職場復帰支援の手引き』https://www.mhlw.go.jp/content/000561013.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "うつ病の主な症状",
+     "note": "抑うつ気分か興味・喜びの低下を含め、不眠（または過眠）、疲れやすさ・気力の低下、食欲や体重の変化、無価値感や過剰な罪責感などが、ほぼ毎日2週間続くことが診断の目安とされる。この症例の自責の念、食欲低下、睡眠障害はこれに当てはまる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Depressive Disorders」https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders（本文を確認）"
+    },
+    {
+     "topic": "うつ病の初期の関わり方",
+     "note": "うつ病は性格の弱さではなく治療で良くなる病気だと説明し、本人の「活動を避けたい気持ち」も認めながら、散歩などの簡単な活動や人との交流を少しずつ増やしていく。作業療法でも、軽い活動から段階的に負荷を上げるのが基本。",
+     "reference": "MSDマニュアル プロフェッショナル版「Depressive Disorders」https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou16-20national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題16～20】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM016/",
+     "title": "60PM016｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/000561013.pdf",
+     "title": "改訂 心の健康問題により休業した労働者の職場復帰支援の手引き（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「事務職」「仕事熱心」と書かれているので、復職も大事な情報に見える。問われているのは「開始時に」集める情報であり、時期の見極めがポイント。",
+   "memory_tip": "開始時は「今の状態（眠れているか・どう過ごしているか・疲れ・病気の受け止め）」、復職は「回復してから」。時間の順番で整理する。"
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "評価学／抑うつ・不安の評価尺度",
+    "精神障害作業療法／うつ病"
+   ],
+   "stem": "60歳の女性。うつ病。半年前から家事はできず横になって過ごすことが増えた。最近、悲哀感や不安感が強くなり夫に付き添われ精神科を受診したところ、不安の軽減と活動性の向上を目的に外来作業療法が開始された。\nこの患者の評価に使用する非自記式の尺度で適切なのはどれか。",
+   "choices": [
+    "BDI-Ⅱ",
+    "HAM-D〈HRS-D〉",
+    "L-SAS",
+    "SDS",
+    "STAI"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のHAM-D〈HRS-D〉。評価者が面接して重症度をつける、うつ病の代表的な他者評価（非自記式）尺度。BDI-Ⅱ・SDS・STAIは本人が記入する自記式で、L-SASは社交不安の尺度なのでこの患者の評価には合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BDI-Ⅱ（ベック抑うつ質問票）は、21項目を本人が0〜3点で答える自記式の抑うつ尺度。非自記式ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "HAM-D（ハミルトンうつ病評価尺度）は、臨床家が面接して評価する他者評価尺度。17項目版がよく使われ、評価時間は約20分とされる。うつ病の重症度や回復の程度をみるのに使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "L-SAS（リーボヴィッツ社交不安尺度）は社交不安障害の重症度をみる尺度。もとは臨床家が実施する形式で作られ、自記式でも使えることが確かめられている。形式の問題よりも、対象が社交不安で、この患者（うつ病と全般的な不安）の評価に合わない点が×の理由。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SDS（ツァン〈Zung〉の自己評価式抑うつ尺度）は、20項目を本人が答える自記式の尺度。名前のとおり自己評価式。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "STAI（状態-特性不安検査）は、状態不安20項目・特性不安20項目の計40項目に本人が4段階で答える自記式の不安尺度。不安の評価には使えるが、非自記式ではない。"
+     }
+    ],
+    "key_points": [
+     "うつ病の他者評価（面接で評価者がつける）尺度の代表はHAM-D。",
+     "BDI-Ⅱ・SDS（うつ）とSTAI（不安）は自記式。",
+     "L-SASは社交不安障害の尺度。面接形式と自記式の両方がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "HAM-D（ハミルトンうつ病評価尺度）",
+     "note": "臨床家が面接で評価する他者評価尺度。1960年の初版は17項目で、29項目まで増やした版もある。17項目版では0〜7点がうつ病なし、点数が高いほど重症とされ、臨床試験では20点以上を組み入れ基準にすることが多い。",
+     "reference": "Wikipedia「Hamilton Rating Scale for Depression」https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression（本文を確認）"
+    },
+    {
+     "topic": "自記式の抑うつ・不安尺度（BDI-Ⅱ・SDS・STAI）",
+     "note": "BDI-Ⅱは13歳以上が対象の21項目の自記式質問票で、各項目0〜3点。SDSは20項目の自記式。STAIは状態不安と特性不安を各20項目で測る自記式。うつ病の認知行動療法の治療者用マニュアルでも、毎回の面接前にBDIなどの質問票を本人に記入してもらう流れが示されている。",
+     "reference": "Wikipedia「Beck Depression Inventory」https://en.wikipedia.org/wiki/Beck_Depression_Inventory ／ NovoPsych「Zung Self-Rating Depression Scale」https://novopsych.com/assessments/depression/zung-self-rating-depression-scale/ ／ Wikipedia「State-Trait Anxiety Inventory」https://en.wikipedia.org/wiki/State-Trait_Anxiety_Inventory ／ 厚生労働省『うつ病の認知療法・認知行動療法 治療者用マニュアル』https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf（いずれも本文を確認）"
+    },
+    {
+     "topic": "L-SAS（リーボヴィッツ社交不安尺度）",
+     "note": "1987年にLiebowitzが作った社交不安障害の尺度で、24の場面それぞれについて恐怖・不安と回避の程度を0〜3点でつける。もとは臨床家が実施する形式だが、自記式版も臨床家版とほぼ同じ性能をもつと報告されている。",
+     "reference": "Fresco DM, et al. Psychol Med. 2001;31(6):1025-35. https://doi.org/10.1017/s0033291701004056（PubMedの要約のみ確認）／ Wikipedia「Liebowitz Social Anxiety Scale」https://en.wikipedia.org/wiki/Liebowitz_Social_Anxiety_Scale（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou16-20national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題16～20】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM017/",
+     "title": "60PM017｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1017/s0033291701004056",
+     "title": "Fresco DM, et al. The Liebowitz Social Anxiety Scale: a comparison of the psychometric properties of self-report and clinician-administered formats. Psychol Med 2001",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression",
+     "title": "Hamilton Rating Scale for Depression - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beck_Depression_Inventory",
+     "title": "Beck Depression Inventory - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://novopsych.com/assessments/depression/zung-self-rating-depression-scale/",
+     "title": "Zung Self-Rating Depression Scale - NovoPsych",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/State-Trait_Anxiety_Inventory",
+     "title": "State-Trait Anxiety Inventory - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf",
+     "title": "うつ病の認知療法・認知行動療法 治療者用マニュアル（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「不安の軽減」が目的と書かれているので、不安の尺度（STAI）に目が行きやすい。問われているのは「非自記式」かどうか。L-SASは資料によって「自記式」とだけ書くものと「面接でも自記式でも使える」と書くものがある。形式で迷っても、社交不安の尺度なのでこの患者には合わない、と判断できる。",
+   "memory_tip": "名前で見分ける：SDSのSは Self-rating（自己評価）、HAM-DのDはDepressionで、面接して評価者がつける「Rating Scale」。BDI・STAIは質問紙（Inventory）で本人が記入。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "精神障害作業療法／認知症への対応",
+    "神経内科学／前頭側頭型認知症"
+   ],
+   "stem": "70歳の男性。前頭側頭型認知症。元来真面目な性格であった。ここ数年は平気で他人の物を盗るようになり、注意されても意に介さなくなった。また、些細なことで怒り出すため、対応に困った家族が主治医と相談し、デイケアに通所し、作業プログラムに参加することになった。\nこの患者への対応で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "抽象的な指示を与える。",
+    "作業に失敗したら叱責する。",
+    "作業台の席替えを頻繁に行う。",
+    "道具を見やすいところに置く。",
+    "作業を決まった手順で行わせる。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は4と5。前頭側頭型認知症では、脱抑制（盗む・怒りっぽい）や常同行動（同じことを繰り返す）がみられ、環境の変化に弱い。道具を見やすく置いて迷わず始められるようにし、決まった手順でルーチン化すると、混乱を減らして作業に取り組みやすくなる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "抽象的な指示は理解しにくく、混乱やいら立ちのもとになる。何を・どうするかを、短く具体的に示す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前頭側頭型認知症では、注意されても意に介さないなど病識や反省が乏しく、叱責しても行動は変わりにくい。かえって怒りを誘い、問題行動を強めるおそれがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知症の人は慣れた環境のほうが落ち着いて過ごせる。席を頻繁に変えると混乱を招くので、座る場所は固定する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "必要な道具を見やすい所に置くと、探さずに作業を始められ、作業に注意を向けやすい。衝動的な行動もあるので、危険な道具は避け、必要な数だけ置くなどの配慮も合わせる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "決まった手順で同じように繰り返す形にすると、見通しが立ち混乱しにくい。同じ行動を繰り返す傾向（常同行動）を、作業の習慣づけに生かす考え方。"
+     }
+    ],
+    "key_points": [
+     "前頭側頭型認知症（行動障害型）の特徴は、脱抑制・無関心・共感の低下・常同的/強迫的行動・食行動の変化・遂行機能の障害。",
+     "対応の基本は「環境を変えない・手順を決める（ルーチン化）・指示は具体的に・叱らない」。",
+     "常同行動は、決まった時間・決まった作業として生かせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "行動障害型前頭側頭型認知症の診断基準（2011年改訂）",
+     "note": "脱抑制、無関心・無気力、共感の低下、保続的・常同的/強迫的な行動、口唇傾向・食行動の変化、遂行機能障害が中心の神経心理所見、の6つのうち3つを満たすと「疑い（possible）」とされる。早い時期は、アルツハイマー型に比べて記憶が比較的保たれることが多い。",
+     "reference": "Rascovsky K, et al. Brain. 2011;134(Pt 9):2456-77. https://doi.org/10.1093/brain/awr179（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "前頭側頭型認知症の症状と支え方",
+     "note": "衝動的になり社会的な抑制が失われ、万引きなどの行動がみられることがある。毎日同じ場所へ歩いて行くなど行動が繰り返しになり、目の前の物を目的なく使う（使用行動）こともある。特別な治療はなく、慣れた、明るい環境づくりなどの支援が中心。",
+     "reference": "MSDマニュアル プロフェッショナル版「Frontotemporal Dementia (FTD)」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia（本文を確認）"
+    },
+    {
+     "topic": "認知症の人の環境調整",
+     "note": "軽度〜中等度の認知症の人は、慣れた環境でいちばん力を発揮しやすい。時計やカレンダー、毎日決まった日課が見当識を助け、新しい刺激は最小限にする。環境・日課・人が変わるときは、前もって簡単に正確に説明すると、抵抗や興奮を防ぎやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Dementia」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou16-20national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題16～20】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM018/",
+     "title": "60PM018｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia",
+     "title": "Frontotemporal Dementia (FTD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia",
+     "title": "Dementia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1093/brain/awr179",
+     "title": "Rascovsky K, et al. Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia. Brain 2011",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「物を盗る」「怒り出す」と書かれているので、注意や叱責で正したくなるが、病気による行動で叱っても改善しにくい。環境のほうを整えるのが正解の方向。",
+   "memory_tip": "前頭側頭型認知症への対応は「同じ場所・同じ手順・具体的に・叱らない」。症状（変化に弱い・繰り返しが得意）から逆算して考える。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "精神障害作業療法／希死念慮への対応",
+    "精神医学／うつ病と自殺予防"
+   ],
+   "stem": "33歳の女性。1年前から娘の不登校で心労が重なっていた。1か月前から不眠と意欲低下が出現した。2週前からは口数が減り、食事をほとんど口にせず、「私は母親失格です」と涙をこぼすようになった。夫に付き添われ精神科を受診し入院となり、作業療法が開始された。入院10日目、担当する作業療法士に「もう死なせて下さい。今日で終わりにしたいです」と訴えた。\n作業療法士の対応で適切なのはどれか。",
+   "choices": [
+    "「世の中にはもっと苦しい人もいます」",
+    "「死にたいなどと言わずにもっと頑張りましょう」",
+    "「薬が効いていないので、主治医に伝えておきます」",
+    "「なぜそのような気持ちになったのか、聞かせて下さい」",
+    "「まだ入院したばかりですから、辛くても我慢して下さい」"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。「死にたい」と打ち明けられたら、否定や励ましをせず、まずその気持ちと背景を落ち着いて聴くことが基本。自殺について尋ねたり話を聴いたりすることが危険を高めるわけではなく、むしろ苦しみに気づいていることが本人に伝わる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ほかの人と比べると、本人の苦しみを軽く扱うことになり、「わかってもらえない」と孤立感を強める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "気持ちを否定して励ますと、頑張れない自分をさらに責めることになりやすい。うつ病の人への励ましは負担になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "作業療法士が薬の効果を決めつけて、本人の気持ちに向き合わずに話を終わらせている。なお、希死念慮を聞いたら主治医・チームに伝えること自体は必要で、まず話を聴いたうえで情報を共有する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "否定も評価もせず、気持ちの背景を聴こうとする対応。受け止めてもらえる安心感が信頼関係につながり、危険の程度を知る手がかりにもなる。聴いた内容は主治医や治療チームと共有する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "我慢を求めると、苦しさを放っておかれたと感じさせ、絶望感を強めるおそれがある。"
+     }
+    ],
+    "key_points": [
+     "希死念慮を打ち明けられたら、話をそらさず・否定せず・励まさず、まず聴く。",
+     "自殺について尋ねても、その考えを植え付けることにはならない。",
+     "聴いた内容は一人で抱えず、主治医・治療チームと共有し、安全を確保する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自殺の危険がある人への臨床での対応",
+     "note": "うつ病の人には自殺の考えを尋ねるべきで、尋ねることで考えを植え付けるという心配には根拠がないとされる。思いやりのある、決めつけない態度で、関係をつくり本人の話を聴くことから評価が始まる。差し迫った危険があるときは、安全な環境が整うまで一人にしない。",
+     "reference": "MSDマニュアル プロフェッショナル版「Suicidal Behavior」https://www.msdmanuals.com/professional/psychiatric-disorders/suicidal-behavior-and-self-injury/suicidal-behavior（本文を確認）"
+    },
+    {
+     "topic": "ゲートキーパー（厚生労働省の自殺対策）",
+     "note": "自殺の危険を示すサインに気づき、適切に対応できる人のこと。悩んでいる人に気づき、声をかけ、話を聞いて、必要な支援につなげ、見守る、という流れが示されている。専門職に限らず、誰もがそれぞれの立場で担える役割とされる。",
+     "reference": "厚生労働省「ゲートキーパー」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/jisatsu/gatekeeper_index.html（本文を確認。更新終了のページ）"
+    },
+    {
+     "topic": "うつ病で入院が必要になる場合",
+     "note": "うつ病では、自分を傷つける考えや計画について、穏やかに、しかし率直に尋ねる。強い希死念慮があり、特に家族の支えが乏しいときは、入院の適応とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Depressive Disorders」https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou16-20national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題16～20】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM019/",
+     "title": "60PM019｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/suicidal-behavior-and-self-injury/suicidal-behavior",
+     "title": "Suicidal Behavior（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/jisatsu/gatekeeper_index.html",
+     "title": "ゲートキーパー｜自殺対策｜厚生労働省",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "3は「主治医に伝える」という正しそうな行動を含むので迷いやすい。×なのは、気持ちを聴かずに薬の問題として片づけている点。主治医への報告は、聴いたあとに行う。",
+   "memory_tip": "「比べない・励まさない・我慢させない・すり替えない、まず聴く」。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "精神医学／境界性パーソナリティ障害",
+    "精神科リハビリテーション／精神療法の種類"
+   ],
+   "stem": "31歳の女性。小学生の頃から虚無感を抱くことが多かった。高校では異性との交際が活発であった。相手に過度に依存的になったかと思うと些細なきっかけで罵倒する行動がみられた。別れを切り出されると自殺をほのめかしたり、リストカットで相手を引き留めようとしたりすることが多く、成人してからも続いた。今回も自傷行為のためパートナーと精神科外来を受診した。\nこの患者の治療法で適切でないのはどれか。",
+   "choices": [
+    "認知行動療法",
+    "力動的精神療法",
+    "弁証法的行動療法",
+    "TEACCHプログラム",
+    "メンタライゼーション療法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは4のTEACCHプログラム。慢性的な虚無感、理想化と罵倒を行き来する不安定な対人関係、見捨てられそうになると自殺をほのめかす・自傷する、という特徴から境界性パーソナリティ障害が考えられる。TEACCHは自閉スペクトラム症の人のための構造化による支援プログラムで、この患者の治療法には当たらない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適切な治療法なので、この問題の答えではない。認知行動療法は、感情の調整や対人スキルを扱い、境界性パーソナリティ障害にも用いられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "適切な治療法。無意識の葛藤や対人関係のくり返しのパターンに気づくことを目指す。治療者との関係を手がかりにする転移焦点化精神療法など、力動的な考えに基づく治療が境界性パーソナリティ障害で用いられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "適切な治療法。弁証法的行動療法（DBT）は、境界性パーソナリティ障害のために作られた認知行動療法の一つで、個人療法と集団でのスキル訓練（感情の調整など）を組み合わせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "これが適切でない（＝正答）。TEACCHは、自閉スペクトラム症の人と家族を対象に、環境やスケジュールを目で見て分かるように整える「構造化」を中心とした支援プログラム。境界性パーソナリティ障害の治療法ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "適切な治療法。メンタライゼーションに基づく治療は、自分と他人の心の状態（気持ちや意図）を理解する力を育て、感情の調整を助ける。境界性パーソナリティ障害の治療として用いられる。"
+     }
+    ],
+    "key_points": [
+     "境界性パーソナリティ障害の手がかり：見捨てられ不安、理想化とこき下ろし、慢性的な虚無感、自傷・自殺のほのめかし、衝動性。",
+     "治療の中心は精神療法：弁証法的行動療法、メンタライゼーションに基づく治療、転移焦点化精神療法、スキーマ療法など。",
+     "TEACCHは自閉スペクトラム症の支援（構造化）。疾患と治療法の組み合わせで覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "境界性パーソナリティ障害の特徴",
+     "note": "見捨てられることを避けるための必死の努力、相手を理想化したりこき下ろしたりする不安定な関係、慢性的な空虚感、激しい怒り、衝動性、自殺のほのめかしや自傷がみられる。強いストレス（多くは見捨てられ不安）で、一時的な解離や被害的な考えが出ることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Borderline Personality Disorder (BPD)」https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd（本文を確認）"
+    },
+    {
+     "topic": "境界性パーソナリティ障害の治療法",
+     "note": "治療の中心は精神療法。認知行動療法の系統に弁証法的行動療法やSTEPPS（20週の集団プログラム）があり、ほかにメンタライゼーションに基づく治療、転移焦点化精神療法、スキーマ療法、一般臨床医向けの枠組みであるGood Psychiatric Managementなどがある。薬は主に併存症に対して控えめに使う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Borderline Personality Disorder (BPD)」https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd（本文を確認）"
+    },
+    {
+     "topic": "TEACCH（自閉スペクトラム症への構造化された支援）",
+     "note": "TEACCHは、自閉スペクトラム症の子どもなどを対象に、環境や活動を本人に分かりやすく整える「構造化された指導」を中心とする支援の考え方で、世界中で用いられている。効果の研究では、生活技能や社会的スキルなどの改善が報告されている一方、領域によって結果にばらつきもある。",
+     "reference": "Li J, et al. Transl Pediatr. 2025;14(12):3263-3280. https://doi.org/10.21037/tp-2025-466 ／ Zhu Y, et al. Pak J Med Sci. 2025;41(9):2658-2666. https://doi.org/10.12669/pjms.41.9.12634（どちらもPubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou16-20national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題16～20】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM020/",
+     "title": "60PM020｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd",
+     "title": "Borderline Personality Disorder (BPD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf",
+     "title": "うつ病の認知療法・認知行動療法 治療者用マニュアル（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.21037/tp-2025-466",
+     "title": "Li J, et al. The effectiveness of TEACCH-based interventions in improving adaptive skills in children with autism spectrum disorders. Transl Pediatr 2025",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文に診断名が書かれていないので、症状から境界性パーソナリティ障害と読み取る必要がある。「適切でない」を選ぶ問題なので、知らない治療法を消去しないこと。",
+   "memory_tip": "「弁証法的行動療法・メンタライゼーション＝境界性パーソナリティ障害」「TEACCH＝自閉スペクトラム症」と、治療法と対象をセットで覚える。"
+  }
+ ]
+}

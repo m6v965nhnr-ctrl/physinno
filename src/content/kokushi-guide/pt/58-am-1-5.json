@@ -1,0 +1,538 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "評価学／MMT（股関節外転）",
+    "運動学／股関節屈筋"
+   ],
+   "stem": "Danielsらの徒手筋力テストで股関節外転の段階3の測定をする際、図のような代償がみられた。\n代償動作を生じさせている筋はどれか。2つ選べ。",
+   "choices": [
+    "大腰筋",
+    "中間広筋",
+    "腸骨筋",
+    "半腱様筋",
+    "半膜様筋"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "図では、側臥位で脚を上げるときに、脚が真上ではなく前のほう（股関節屈曲の方向）へずれている。これは股関節を曲げる筋で外転を助けている代償で、股関節屈筋の大腰筋と腸骨筋（あわせて腸腰筋）が原因になる。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "大腰筋は腸骨筋とともに腸腰筋をつくり、股関節を曲げる主な筋。外転のときに働くと、脚が前へ振れる（屈曲を伴う）代償になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中間広筋は大腿骨から起こり、膝関節だけをまたぐ単関節筋で、作用は膝の伸展。股関節の動きには関わらないので、この代償の原因にはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腸骨筋は骨盤の内側（腸骨窩）から起こり、大腰筋と合わさって小転子に付く股関節屈筋。大腰筋と同じく、屈曲を伴う代償を起こす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半腱様筋はハムストリングスの一つで、股関節では伸展に働く（膝では屈曲）。脚が前へ振れる屈曲方向の代償とは逆の作用。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "半膜様筋も半腱様筋と同じく、股関節の伸展と膝の屈曲に働く。屈曲方向の代償の原因にはならない。"
+     }
+    ],
+    "key_points": [
+     "股関節外転の主動作筋は中殿筋（小殿筋が補助）。MMTは側臥位で、下側の脚を曲げて安定させて行う。",
+     "外転中に脚が前へ振れる（股関節屈曲を伴う）＝股関節屈筋（腸腰筋＝大腰筋＋腸骨筋）による代償。",
+     "中間広筋は膝だけ、半腱様筋・半膜様筋は股関節伸展の筋なので、屈曲方向の代償には関係しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中殿筋の作用とトレンデレンブルグ徴候",
+     "note": "中殿筋は前部線維と後部線維がいっしょに働いて股関節を外転させ、立位や歩行で骨盤を水平に保つ。前部線維だけでは屈曲・内旋、後部線維だけでは伸展・外旋を助ける。支配神経は上殿神経。中殿筋が弱いと、片脚立ちで反対側の骨盤が下がるトレンデレンブルグ徴候がみられる。",
+     "reference": "Wikipedia「Gluteus medius muscle」https://en.wikipedia.org/wiki/Gluteus_medius_muscle"
+    },
+    {
+     "topic": "腸腰筋（大腰筋・腸骨筋）",
+     "note": "腸腰筋は大腰筋と腸骨筋をまとめた呼び名で、股関節屈曲の最も強い筋。大腰筋は第12胸椎〜第3腰椎の椎体などから、腸骨筋は腸骨窩から起こり、どちらも大腿骨の小転子に付く。支配神経は、大腰筋が腰神経叢の枝、腸骨筋が大腿神経。",
+     "reference": "Wikipedia「Iliopsoas」https://en.wikipedia.org/wiki/Iliopsoas"
+    },
+    {
+     "topic": "大腿筋膜張筋とハムストリングスの作用",
+     "note": "大腿筋膜張筋は股関節の屈曲・内旋・外転に働き、腸脛靭帯を緊張させる（上殿神経支配）。外転のMMTで屈曲と内旋を伴う代償がみられたら、この筋の関与も考える。半腱様筋・半膜様筋は股関節伸展と膝関節屈曲に働き、坐骨神経の脛骨神経部に支配される。",
+     "reference": "Wikipedia「Tensor fasciae latae muscle」https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle、Wikipedia「Hamstring」https://en.wikipedia.org/wiki/Hamstring"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku1-5national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A001",
+     "title": "第58回PT国試 午前第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iliopsoas",
+     "title": "Iliopsoas（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_medius_muscle",
+     "title": "Gluteus medius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
+     "title": "Tensor fasciae latae muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hamstring",
+     "title": "Hamstring（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "大腿筋膜張筋も股関節を曲げながら外転させる筋で、屈曲を伴う代償に関わるが、選択肢にはない。選択肢の中から「股関節を曲げる筋」を2つ選ぶ問題と割り切る。",
+   "memory_tip": "代償は「脚がずれた方向」を見て、その方向に動かす筋を当てる。前へずれたら股関節屈筋、骨盤が引き上がったら体幹の側屈筋、と方向と筋を対にして覚える。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "運動学／床反力",
+    "運動学／重心と姿勢"
+   ],
+   "stem": "立位姿勢から膝関節を屈曲し、体幹を前傾させて静止した姿勢を図に示す。\n床反力ベクトルの作用線の向きが正しいのはどれか。\nただし、矢印は力の向き、点線はその延長線を示す。",
+   "choices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "止まっている姿勢では、床反力の作用線が身体重心を通らないと、重力と床反力が回転させる力（偶力）になり、体が倒れてしまう。図で延長線が身体重心を通るのはcだけなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "延長線は身体重心より後ろを通る。このままだと体を後ろへ回す力が残り、静止できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ほぼ真上を向くが、延長線は身体重心より後ろを通る。重心を通らないので静止の条件を満たさない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "足の中ほどから少し前に傾いて上に向かい、延長線が身体重心を通る。重力と床反力が一直線上にそろい、回転が生じない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "つま先側から後ろへ傾いて上に向かい、延長線は身体重心より後ろを通る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "つま先付近から真上を向き、延長線は身体重心より前を通る。体を前後どちらかへ回す力が残る。"
+     }
+    ],
+    "key_points": [
+     "静止姿勢では、床反力の作用線は身体重心を通る（通らないと回転してしまう）。",
+     "作用線が関節の前を通るか後ろを通るかで、その関節にかかる外部モーメントの向きが決まる。",
+     "膝を曲げて体幹を前傾させても、「作用線は重心を通る」という原則は変わらない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "床反力と体重",
+     "note": "人が動かずに立っているとき、体は体重と同じ大きさの力で床を押し、床は同じ大きさで逆向きの力（床反力）を返す。このとき床反力は、床面に垂直な力（垂直抗力）と同じものとして扱える。歩行や動作中は、加速・減速に応じて床反力の大きさや向きが変わる。",
+     "reference": "Wikipedia「Ground reaction force」https://en.wikipedia.org/wiki/Ground_reaction_force"
+    },
+    {
+     "topic": "床反力作用線と関節モーメント",
+     "note": "床反力作用線が関節の前を通れば、その関節には前へ回す外部モーメントがかかり、筋はそれに逆らう内部モーメントを出す。膝を曲げた立位で作用線が膝の後ろを通れば、膝を曲げる外部モーメントがかかり、大腿四頭筋が働く必要がある。国試では、図の姿勢から作用線の位置を判断させる問題がくり返し出る。",
+     "reference": "第58回PT国試 午前第2問の解説（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-A002"
+    },
+    {
+     "topic": "重心と支持基底面",
+     "note": "静止して立つには、身体重心の真下の点が支持基底面（両足で囲まれた範囲）の中にある必要がある。体幹を前傾させると重心は前へ移るので、膝を曲げてお尻を後ろへ引くなど、全体で重心を足の上に保つ。",
+     "reference": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）https://asitahe.com/58rigaku1-5national-examanation-am/（重心の変化の説明。水平成分の説明は他の資料と食い違う）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku1-5national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A002",
+     "title": "第58回PT国試 午前第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ground_reaction_force",
+     "title": "Ground reaction force（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "hold",
+   "trap": "作用線の向き（傾き）に目を奪われやすいが、決め手は「延長線が重心を通るか」。なお、物理の原則では、完全に止まっている姿勢の床反力の合力は体重と同じ大きさで真上向きになる。図のcは少し傾いて描かれており、この点の説明は資料によって違う（このため、この問題は確認保留としている）。",
+   "memory_tip": "「止まっているなら、床反力は重心に向かってまっすぐ」。矢印の延長線を重心まで伸ばして、重心に当たるものを選ぶ。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "画像診断／頭部MRI（FLAIR）",
+    "神経内科学／脳血管障害"
+   ],
+   "stem": "82歳の女性。高血圧と糖尿病の治療を長期にわたり行っている。徐々に歩行障害がみられるようになり、転倒することが多くなった。頭部MRIのFLAIR像（別冊No. 1）を別に示す。\n画像所見で考えられるのはどれか。",
+   "choices": [
+    "視床出血",
+    "硬膜下血腫",
+    "くも膜下出血",
+    "正常圧水頭症",
+    "多発性脳梗塞"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "FLAIR像では、基底核・視床のあたりに小さな高信号が散らばり、側脳室のまわりから深部白質にも高信号が広がっている。高血圧と糖尿病で細い動脈が傷み、小さな梗塞（ラクナ梗塞）が多発した像と考えられ、徐々に進む歩行障害・転倒とも合う。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床出血は、視床に1つのまとまった血腫ができ、多くは急に片麻痺や感覚障害で発症する。小さな病変が両側に散らばる今回の像や、徐々に進む経過とは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "硬膜下血腫は、脳の表面と硬膜のあいだに三日月形にたまる血液で、脳を外から押す。脳の中（深部）に病変が散らばる今回の像とは違う。慢性硬膜下血腫は高齢者に多く、歩行障害で気づかれることもあるので、画像で見分ける。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "くも膜下出血は、脳の表面のすき間（脳溝・脳槽）に血液が広がる。多くは突然の激しい頭痛で発症し、今回の経過・画像とは合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正常圧水頭症も歩行障害で始まりやすいが、画像の特徴は、脳の萎縮に比べて目立つ脳室の拡大、シルビウス裂の開大、頭頂部（高位円蓋部）の脳溝の狭まり。今回の画像の中心は、白質と基底核の散らばった高信号である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "高血圧・糖尿病は細い穿通枝の障害を起こし、基底核・視床などに小さな梗塞が多発する。脳室周囲の白質の高信号もあわせて、小血管の病気による多発性脳梗塞と考えられる。"
+     }
+    ],
+    "key_points": [
+     "ラクナ梗塞は深部（基底核・視床・橋など）の小さな梗塞（1.5cm以下）で、高血圧・糖尿病が大きな危険因子。",
+     "多発すると、徐々に進む歩行障害（小刻み歩行など）や転倒、認知機能の低下が出てくる。",
+     "歩行障害の高齢者では、多発性脳梗塞と正常圧水頭症（脳室拡大・シルビウス裂開大・高位円蓋部の脳溝狭小化）、慢性硬膜下血腫（三日月形）を画像で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ラクナ梗塞",
+     "note": "脳の深い所へ入る細い穿通枝が詰まって起こる、1.5cm以下の小さな梗塞。多くは、高血圧や糖尿病による細い血管の変性（脂肪硝子変性）が原因。運動麻痺だけ・感覚障害だけなどの症状が典型で、失語など皮質の症状は出ない。小さいためCTでは写らず、MRIでしか見えないことがある。",
+     "reference": "MSD Manual Professional「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    },
+    {
+     "topic": "正常圧水頭症（NPH）",
+     "note": "三徴は、歩行障害・尿失禁・認知症。歩行は足が床から離れにくい「磁石歩行」が特徴とされる。画像では、脳の萎縮に比べて不釣り合いに大きい脳室、高位円蓋部の脳溝の狭まり、シルビウス裂の開大がみられる。髄液を抜く試験で症状がよくなれば、シャント手術の候補になる。",
+     "reference": "MSD Manual Professional「Normal-Pressure Hydrocephalus」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus"
+    },
+    {
+     "topic": "慢性硬膜下血腫",
+     "note": "高齢者に多く、軽い頭部外傷のあと数週間以上たってから、頭痛・もの忘れ・歩行障害などがゆっくり出てくる。CTでは頭蓋骨の内側に沿った三日月形の血腫として見える。抗凝固薬・抗血小板薬の内服や飲酒も危険因子。",
+     "reference": "Wikipedia「Subdural hematoma」https://en.wikipedia.org/wiki/Subdural_hematoma"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku1-5national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A003",
+     "title": "第58回PT国試 午前第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+     "title": "Normal-Pressure Hydrocephalus（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+     "title": "Subdural hematoma（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「高齢・歩行障害・転倒」だけで正常圧水頭症を選ばないこと。正常圧水頭症は脳室の拡大が主役で、今回のように白質や基底核に高信号が散らばる像ではない。",
+   "memory_tip": "FLAIRは水（脳脊髄液）を黒くして、病変を白く目立たせる撮り方。脳室は黒、病変は白、と分けて見る。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "小児理学療法／NICU",
+    "小児理学療法／ポジショニング"
+   ],
+   "stem": "NICUに入院中の低出生体重児。在胎週数30週。腹臥位での姿勢を図に示す。\nこの児に対するポジショニングとして適切な肢位はどれか。2つ選べ。",
+   "choices": [
+    "頭部伸展位",
+    "体幹伸展位",
+    "肩甲帯前方突出位",
+    "肩関節外転位",
+    "股関節内外転中間位"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "早産で生まれた低出生体重児は筋緊張が低く、図のように手足が伸びて外へ開いた姿勢になりやすい。ポジショニングでは、お腹の中にいたときのような軽い屈曲位と正中位に近づける。肩甲帯を前に出して手を体の中心へ寄せ、股関節は外に開きすぎない中間位に保つので、正答は3と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頭部を伸展させると、早産児がとりやすい反り返り（伸展優位）の姿勢を強めてしまう。頭頸部は軽い屈曲位・正中位に近づける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体幹の伸展も、伸展優位の姿勢を強める。体幹は軽い屈曲位に保つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "早産児は肩甲帯が後ろへ引け、上肢が外へ開きやすい。肩甲帯を前に出すと、手を口や体の中心に寄せやすくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩関節外転位は、上肢が外へ開いた姿勢をそのまま強める。肩は外転させず、上肢を体の近くに寄せた中間位がよい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "股関節が外転・外旋したままの姿勢（蛙様肢位）が続くと、拘縮や運動発達の妨げにつながる。股関節は内外転中間位に保つ。"
+     }
+    ],
+    "key_points": [
+     "早産児のポジショニングの基本は「軽い屈曲位・正中位」。手足や体を包み込むように支える。",
+     "肩甲帯は前方突出（前に出す）、肩・股関節は内外転中間位。",
+     "避けたいのは、頭頸部・体幹の伸展、肩・股関節の外転（蛙様肢位）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "早産児のポジショニングの国際的な推奨",
+     "note": "早産児は、頭と体幹を曲げすぎも反らしすぎもしない中間的な並びにし、手足は軽く曲げた姿勢で、動きを妨げずに支える。仰向けでは丸めたタオルなどで巣のように囲み、背中の反りすぎを防いで、手を体の中心へ動かしやすくする。腹臥位で胸の下に縦のロールを入れると、股関節の屈曲や肩甲骨の位置がよくなるとされる。腹臥位では呼吸と酸素飽和度の監視が必要。",
+     "reference": "IFCDC「Recommendations for best practice for positioning and touch」https://nicudesign.nd.edu/nicu-care-standards/ifcdc--recommendations-for-best-practice-for-positioning-and-touch/"
+    },
+    {
+     "topic": "早産の分類",
+     "note": "早産は在胎37週未満の出生。28週未満を超早産、28〜32週をごく早い早産などと分ける（日本語の呼び方は資料により違う）。この問題の在胎30週は早い時期の早産にあたり、筋緊張の低さや未熟さに合わせた配慮が必要になる。",
+     "reference": "Wikipedia「Preterm birth」https://en.wikipedia.org/wiki/Preterm_birth"
+    },
+    {
+     "topic": "股関節とおくるみ",
+     "note": "脚を伸ばして内転させた状態できつく包むと、発育性股関節形成不全の危険が高まるとされる。おくるみの中でも脚を軽く曲げて動かせる余地を残す。ポジショニングでは、外転しすぎも内転・伸展での固定も避ける、という両面で考える。",
+     "reference": "IFCDC「Recommendations for best practice for positioning and touch」https://nicudesign.nd.edu/nicu-care-standards/ifcdc--recommendations-for-best-practice-for-positioning-and-touch/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku1-5national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A004",
+     "title": "第58回PT国試 午前第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nicudesign.nd.edu/nicu-care-standards/ifcdc--recommendations-for-best-practice-for-positioning-and-touch/",
+     "title": "IFCDC Recommendations for best practice for positioning and touch（Notre Dame NICU Design）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Preterm_birth",
+     "title": "Preterm birth（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "股関節は「外転しすぎ」を避けるのが目的で、内転位で強く固定するのもよくない。海外の推奨では、おくるみで脚を内転・伸展に固定すると股関節の発育によくないとしている。選択肢は「中間位」を選ぶ。",
+   "memory_tip": "「お腹の中の姿勢に戻す」と考える。丸く（屈曲）、まん中へ（正中・肩甲帯前方）、開きすぎない（中間位）。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "義肢装具学／下腿義足ソケット",
+    "義肢装具学／切断"
+   ],
+   "stem": "66歳の男性。左下腿切断。30年前からの2型糖尿病で左下肢の閉塞性動脈硬化症のため切断し、下腿義足を製作した。\nこの下腿義足ソケットの種類はどれか。",
+   "choices": [
+    "KBM式",
+    "PTB式",
+    "TSB式",
+    "吸着式",
+    "在来式"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図では、断端にライナー（シリコーンなどの柔らかい内袋）をかぶせ、先端にピンが付いている。ソケットの底にはピンを受ける穴があり、断端全体で体重を受けるTSB式（全表面荷重式）である。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "KBM式は、膝蓋腱部で体重を受け、ソケットの内外側の翼で大腿骨の顆部（膝の両側の出っぱりの上）を包んで懸垂する。ライナーやピンは使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PTB式は、主に膝蓋腱部で体重を受け、膝の上に巻くカフベルトで懸垂する。断端全体で受けるTSB式とは考え方が違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "TSB式は、ライナーで断端全体を包み、全表面で体重を分散して受ける。ピン付きライナーをソケット底で固定するのが代表的な懸垂方法で、図の特徴と一致する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "吸着式は、ソケットの中を陰圧にして断端を吸い付けて懸垂する方式で、主に大腿義足で使われる。図のピンとソケット底の受け口は吸着式の特徴ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "在来式は、差し込み式のソケットに大腿コルセットと膝継手を付けた古い型で、大腿部でも体重を支える。図にはコルセットや膝継手がない。"
+     }
+    ],
+    "key_points": [
+     "ライナー＋先端のピン（ソケット底で固定）＝TSB式。",
+     "PTB式は膝蓋腱で荷重＋カフベルトで懸垂、KBM式は膝蓋腱で荷重＋大腿骨顆部を包んで懸垂。",
+     "在来式は大腿コルセット・膝継手付き、吸着式は陰圧で懸垂（主に大腿義足）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ライナーによる懸垂",
+     "note": "現在の義足では、断端に柔らかいライナーをかぶせ、それをソケットに固定する方法が多い。固定はピンロック（ピンをソケット底で留める）か、陰圧（吸着）による。ライナーは柔らかく、断端によく密着するのが利点。",
+     "reference": "Wikipedia「Prosthesis」（Transtibial_prosthesisから転送）https://en.wikipedia.org/wiki/Transtibial_prosthesis"
+    },
+    {
+     "topic": "閉塞性動脈硬化症とFontaine分類",
+     "note": "下肢の動脈が狭くなったり詰まったりする病気で、糖尿病は危険因子の一つ（危険が2〜4倍になるとされる）。Fontaine分類は、I度：無症状（冷感・しびれとする資料もある）、II度：間欠性跛行、III度：安静時痛、IV度：潰瘍・壊疽。III・IV度は下肢を失う危険が高い段階。",
+     "reference": "Wikipedia「Peripheral artery disease」https://en.wikipedia.org/wiki/Peripheral_artery_disease"
+    },
+    {
+     "topic": "下腿義足ソケットの比較",
+     "note": "PTB式は膝蓋腱で荷重しカフベルトで懸垂、KBM式は膝蓋腱で荷重し大腿骨顆部の上をつかんで懸垂（自己懸垂）、TSB式は全表面で荷重しライナーで懸垂。TSB式は密着性がよく活動性の高い人に向く一方、費用が高く汗への対応が課題とされる。",
+     "reference": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）https://asitahe.com/58rigaku1-5national-examanation-am/、第58回PT国試 午前第5問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-A005"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku1-5national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A005",
+     "title": "第58回PT国試 午前第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transtibial_prosthesis",
+     "title": "Prosthesis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Peripheral_artery_disease",
+     "title": "Peripheral artery disease（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉塞性動脈硬化症」「糖尿病」「66歳」から、断端の皮膚を守るための形式を推理しようとすると迷う。この問題は図（ライナーとピン）で決まる。",
+   "memory_tip": "ソケット名は「どこで体重を受けるか」と「どうやって懸垂するか」の2つの組み合わせで整理する。TSBは「全表面（Total Surface）で受けて、ライナーのピンで留める」。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q5-1.webp"
+   ]
+  }
+ ]
+}

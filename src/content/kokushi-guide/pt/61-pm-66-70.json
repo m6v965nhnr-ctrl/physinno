@@ -1,0 +1,501 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／排便のしくみ",
+    "生理学／消化管の反射"
+   ],
+   "stem": "排便の生理で正しいのはどれか。",
+   "choices": [
+    "排便中枢は腰髄にある。",
+    "外肛門括約筋は平滑筋である。",
+    "食事により胃大腸反射が生じる。",
+    "肛門直腸角は体幹を前屈すると鋭角になる。",
+    "便意は糞便による結腸壁の伸展刺激により生じる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "食事で胃が膨らむと、反射的に大腸の蠕動が強まり、便が直腸へ送られる。これが胃大腸反射で、正答は3。ほかの選択肢は、中枢の高さ（仙髄）、筋の種類（外肛門括約筋は横紋筋）、角度の変化（前屈で鈍角）、便意の出どころ（直腸壁）がそれぞれ違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "排便反射の中枢は腰髄ではなく仙髄（S2〜S4）にある。ここから骨盤内臓神経（副交感神経）と陰部神経が出て、直腸と肛門括約筋をコントロールする。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外肛門括約筋は横紋筋で、陰部神経に支配され、自分の意思でしめたりゆるめたりできる。平滑筋（不随意）なのは内肛門括約筋のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "食べ物で胃が伸ばされると、大腸の動き（蠕動・大蠕動）が数分のうちに強まる。食後、特に朝食後に便意が起きやすいのはこのため。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肛門直腸角は、恥骨直腸筋が直腸を前に引くことで保たれる角度。座位で体幹を前屈したり、しゃがんだりすると、角度は鋭角ではなく鈍角（まっすぐに近い形）になり、便が通りやすくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "便意は、便が直腸に入って直腸壁が伸ばされることで生じる。結腸壁の伸展ではない。"
+     }
+    ],
+    "key_points": [
+     "排便反射の中枢は仙髄（S2〜S4）。腰髄ではない。",
+     "内肛門括約筋は平滑筋（不随意）、外肛門括約筋は横紋筋（随意・陰部神経）。",
+     "胃大腸反射：食事で胃が伸ばされると大腸の蠕動が強まる。便意は直腸壁の伸展で起こる。",
+     "前屈やしゃがみ姿勢では肛門直腸角が鈍角になり、排便しやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内肛門括約筋と外肛門括約筋",
+     "note": "結腸から内肛門括約筋までは自分の意思では動かせない（平滑筋）が、外肛門括約筋は横紋筋で、意識してがまんできる。排便では、直腸の収縮と両方の括約筋の弛緩がそろう必要がある。脊髄損傷などで仙髄や陰部神経が傷むと、この協調がくずれ、排便障害の原因になる。",
+     "reference": "StatPearls「Physiology, Defecation」（PubMed掲載の要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30969554/"
+    },
+    {
+     "topic": "胃大腸反射",
+     "note": "食べ物で胃が伸ばされると、数分のうちに大腸の電気活動が高まり、蠕動が強くなる。仲立ちする物質として、ガストリン、コレシストキニン、セロトニンなどが挙げられている。食後に便意が起きやすいことから、排便のリズムづくり（決まった時間にトイレに座る）に利用される。",
+     "reference": "StatPearls「Physiology, Gastrocolic Reflex」（PubMed掲載の要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/31751078/"
+    },
+    {
+     "topic": "排便と自律神経",
+     "note": "副交感神経は消化管の分泌と運動を高め、腸の内容を送り出す方向に働く。副交感神経の節前線維のうち、骨盤の臓器に向かうものは仙髄から出る。交感神経は、消化のように今すぐ必要でない働きをおさえる方向に働く。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of the Autonomic Nervous System」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B066",
+     "title": "PTカコモン 第61回 午後 問66",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM066/",
+     "title": "コクシメイク 第61回 理学療法士 午後 問66",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題66〜70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30969554/",
+     "title": "StatPearls: Physiology, Defecation（要約のみ確認）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31751078/",
+     "title": "StatPearls: Physiology, Gastrocolic Reflex（要約のみ確認）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "MSD Manual Professional: Overview of the Autonomic Nervous System",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「結腸」と「直腸」、「腰髄」と「仙髄」のように、一語だけ入れ替えた選択肢が並ぶ。角度は「前屈で開く（鈍角）」と、向きを逆にしないこと。",
+   "memory_tip": "食事 → 胃が伸びる → 大腸が動く（胃大腸反射） → 便が直腸へ → 直腸壁が伸びて便意、と流れで並べると、どの選択肢がどこでずれているか分かりやすい。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／体温調節",
+    "生理学／汗腺"
+   ],
+   "stem": "体温で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "肝臓は熱産生を行う。",
+    "体温の受容器は腹腔にある。",
+    "体温調節の中枢は視床にある。",
+    "発汗は行動性体温調節反応の一つである。",
+    "運動による発汗はアポクリン腺の分泌物である。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "肝臓は代謝がさかんで、骨格筋とならぶ熱の産生源（1が正しい）。体の温度を感じる受容器は皮膚だけでなく、腹部の内臓など体の深いところにもある（2が正しい）。中枢は視床下部、発汗は自律性の反応、運動時の汗はエクリン腺なので、3〜5は誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "体の熱は、主に肝臓と骨格筋でつくられる。安静時は肝臓などの内臓の代謝による熱の割合が大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "温度の受容器は、皮膚（外側の温度）に加えて、視床下部・脊髄・腹部の内臓など深部にもあり、体の中心の温度を視床下部へ伝える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体温調節の中枢は視床ではなく視床下部（視索前野など）にある。視床は感覚の中継所。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "発汗は、意思と関係なく起こる自律性体温調節反応。行動性体温調節は、服を脱ぎ着する、日陰に移る、冷暖房を使うなど、意識して行う行動のこと。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体温を下げるための発汗（運動時の汗を含む）は、全身に分布するエクリン腺から出る。アポクリン腺は腋窩や外陰部などにあり、体温調節には主役ではない。"
+     }
+    ],
+    "key_points": [
+     "熱をつくる主な場所は肝臓と骨格筋。",
+     "体温の受容器は皮膚と深部（視床下部・脊髄・腹部内臓など）にある。",
+     "体温調節の中枢は視床下部（視床ではない）。",
+     "発汗は自律性の反応、汗はエクリン腺。行動性は服装の調整など意識的な行動。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床下部は体のサーモスタット",
+     "note": "視床下部の体温調節中枢は、体の中心の温度を一定の範囲に保つ。発熱は、この設定温度が高く引き上げられた状態で、体は皮膚の血管を細くして熱を逃がさないようにし、ふるえで熱を増やす。解熱剤などで設定温度が下がると、発汗と血管拡張で熱を逃がす。",
+     "reference": "MSDマニュアル プロフェッショナル版「Fever」https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever"
+    },
+    {
+     "topic": "熱の逃げ方と発汗",
+     "note": "熱は皮膚から、放射・伝導・対流・蒸発で失われる。気温が高いときは汗の蒸発が主な放熱の手段になり、暑さの中では皮膚の血流も大きく増える。くり返し暑さにさらされると（暑熱順化）、汗が増えて汗の中のナトリウムが減り、体を冷やす効率が上がる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Heat Illness」https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/overview-of-heat-illness"
+    },
+    {
+     "topic": "汗腺の神経支配",
+     "note": "汗腺を支配するのは交感神経だが、その節後線維が出す伝達物質はアセチルコリンで、ほかの多くの交感神経（ノルアドレナリン）と違う。手のひらや足の裏の汗腺は、アドレナリン作動性の刺激にもある程度反応する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of the Autonomic Nervous System」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B067",
+     "title": "PTカコモン 第61回 午後 問67",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM067/",
+     "title": "コクシメイク 第61回 理学療法士 午後 問67",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題66〜70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+     "title": "MSD Manual Professional: Fever",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/overview-of-heat-illness",
+     "title": "MSD Manual Professional: Overview of Heat Illness",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「視床」と「視床下部」、「エクリン腺」と「アポクリン腺」の入れ替えが定番。2つ選ぶ問題なので、「体温の受容器は皮膚だけ」と思い込むと2を落としやすい。",
+   "memory_tip": "体温調節は、感じる（皮膚と深部の受容器）→ 決める（視床下部）→ 動く（自律性：発汗・血管の拡張や収縮・ふるえ／行動性：服や冷暖房）の3段で整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／男性生殖器",
+    "生理学／自律神経"
+   ],
+   "stem": "男性生殖器で正しいのはどれか。",
+   "choices": [
+    "勃起中枢は腰髄にある。",
+    "射精は交感神経の作用による。",
+    "機能的な精子形成は50日かかる。",
+    "射精時は膀胱内括約筋が収縮する。",
+    "精子の射精後腟内での寿命は12時間である。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式には、正しい選択肢が2つ（2と4）あったため、2と4のどちらを選んでも正解として採点された。射精は交感神経の働きで起こり（2）、射精のときは膀胱の出口（内尿道括約筋）がしまって精液が膀胱へ逆流しない（4）ので、どちらも正しい内容である。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "勃起と射精の自律神経",
+     "note": "勃起は副交感神経（仙髄から出る骨盤内臓神経）の働き、射精は交感神経（下腹神経）の働きとして整理される。交感神経の節前ニューロンは胸髄から上部腰髄（T1〜L2・L3）にある。中枢の高さと神経の種類を、勃起と射精で対にして覚えるとよい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of the Autonomic Nervous System」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+    },
+    {
+     "topic": "精子ができるまでの日数と精子の寿命",
+     "note": "精子が精祖細胞からできるまでには約70日（資料により約74日）かかり、50日では足りない。射精後の精子は、女性の生殖路の中で2〜3日ほど受精能を保つとされ、12時間ではない。日数は資料により表現に幅がある。",
+     "reference": "PTカコモン 第61回午後問68 https://st-toolbox.com/pt-kakomon/q/61-B068、コクシメイク 61PM068 https://kokushimake.com/physical-therapist/q/61PM068/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B068",
+     "title": "PTカコモン 第61回 午後 問68",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM068/",
+     "title": "コクシメイク 第61回 理学療法士 午後 問68",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題66〜70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "MSD Manual Professional: Overview of the Autonomic Nervous System",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：2 または 4",
+   "trap": "勃起と射精で、働く神経と中枢の高さが逆になる。勃起は副交感神経・仙髄、射精は交感神経・腰髄（胸腰髄）。",
+   "memory_tip": "勃起（副交感・仙髄）と射精（交感・腰髄）を対にして覚える。射精のとき膀胱の出口がしまらないと、精液が膀胱に逆流する（逆行性射精）。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／呼吸商",
+    "運動生理学／エネルギー代謝"
+   ],
+   "stem": "呼吸商で正しいのはどれか。",
+   "choices": [
+    "換気障害の指標である。",
+    "長時間の運動で増加する。",
+    "蛋白質の呼吸商は脂質より大きい。",
+    "糖質の燃焼が多くなると低下する。",
+    "二酸化炭素排出量から酸素消費量を引いた値である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "呼吸商は「二酸化炭素の排出量÷酸素の消費量」で、燃えている栄養素によって値が決まる。糖質は1.0、蛋白質は約0.8、脂質は約0.7なので、蛋白質のほうが脂質より大きく、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸商は、体の中でどの栄養素が使われているかを見る代謝の指標。換気障害は、肺活量や1秒率などのスパイロメトリーや血液ガスで評価する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動が長く続くと、使うエネルギー源が糖質から脂質へ移っていくので、呼吸商は脂質の値（約0.7）に近づき、低下する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "蛋白質は約0.8、脂質は約0.7で、蛋白質のほうが大きい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "糖質の呼吸商は1.0で、3つの栄養素の中でいちばん大きい。糖質が多く燃えるほど、呼吸商は1.0に近づいて上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "呼吸商は引き算ではなく割り算（比）。二酸化炭素の排出量を酸素の消費量で割った値で、単位はない。"
+     }
+    ],
+    "key_points": [
+     "呼吸商＝二酸化炭素排出量÷酸素消費量（比なので単位なし）。",
+     "糖質1.0、蛋白質約0.8、脂質約0.7。混合食ではおよそ0.8。",
+     "糖質の利用が増えると上がり、脂質の利用が増えると下がる。長く続く運動では下がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸商の定義と値",
+     "note": "呼吸商（RQ）は、呼吸で出した二酸化炭素の量を、取り込んだ酸素の量で割った、単位のない数。糖質は二酸化炭素の排出と酸素の消費が同じ量なので1.0、脂質は0.7、蛋白質は0.8、ふつうの混合した食事ではおよそ0.8とされる。基礎代謝量を間接熱量測定で推定するときに使う。",
+     "reference": "StatPearls「Physiology, Respiratory Quotient」（PubMed掲載の要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30285389/"
+    },
+    {
+     "topic": "呼吸商と栄養管理",
+     "note": "どの栄養素を多くとるかで、体が出す二酸化炭素の量が変わる。そのため、呼吸器の病気がある人などでは、食事の組み合わせを調整して二酸化炭素の産生をおさえ、呼吸の負担を減らす考え方がある。実際の栄養の調整は医師・管理栄養士の判断による。",
+     "reference": "StatPearls「Physiology, Respiratory Quotient」（PubMed掲載の要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30285389/"
+    },
+    {
+     "topic": "換気障害の評価",
+     "note": "換気障害は、%肺活量や1秒率などのスパイロメトリーの値で、拘束性・閉塞性に分けて評価する。呼吸商は「何が燃えているか」を見る代謝の指標なので、換気障害の評価には使わない。名前に「呼吸」が付くので混同しやすい。",
+     "reference": "PTカコモン 第61回午後問69 https://st-toolbox.com/pt-kakomon/q/61-B069"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B069",
+     "title": "PTカコモン 第61回 午後 問69",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM069/",
+     "title": "コクシメイク 第61回 理学療法士 午後 問69",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題66〜70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30285389/",
+     "title": "StatPearls: Physiology, Respiratory Quotient（要約のみ確認）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「長時間の運動」は脂質が使われる方向なので、呼吸商は下がる。「差」と「比」の言いかえにも注意する。",
+   "memory_tip": "数字は大きい順に、糖質1.0 → 蛋白質0.8 → 脂質0.7。値が小さいほど、同じ量の二酸化炭素を出すのにより多くの酸素を使う、と考えるとよい。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩甲骨の運動",
+    "解剖学／前鋸筋・僧帽筋"
+   ],
+   "stem": "肩甲骨に対する前鋸筋と僧帽筋上部線維の作用で共通するのはどれか。",
+   "choices": [
+    "下制",
+    "挙上",
+    "内転",
+    "下方回旋",
+    "上方回旋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "前鋸筋は肩甲骨を外転させ、下角を外前方へ引いて上方回旋させる。僧帽筋上部線維は肩甲帯を挙上し、上方回旋にも働くとされる。両者に共通するのは上方回旋で、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下制は僧帽筋下部線維や小胸筋などの作用。僧帽筋上部線維は逆の挙上に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "挙上は僧帽筋上部線維・肩甲挙筋・菱形筋の作用だが、前鋸筋の主な作用ではないので、共通しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内転（後退）は僧帽筋中部線維や菱形筋の作用。前鋸筋は反対の外転（前方突出）に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下方回旋は菱形筋・肩甲挙筋・小胸筋などの作用。前鋸筋と僧帽筋上部線維は、その反対の上方回旋に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "前鋸筋（特に中部・下部）と僧帽筋は組になって肩甲骨を上方回旋させ、関節窩を上に向けて腕を高く上げられるようにする。"
+     }
+    ],
+    "key_points": [
+     "上方回旋：前鋸筋・僧帽筋（上部・下部線維）。下方回旋：菱形筋・肩甲挙筋・小胸筋。",
+     "前鋸筋は外転（前方突出）、僧帽筋上部線維は挙上。共通は上方回旋だけ。",
+     "前鋸筋は長胸神経支配。麻痺すると上方回旋が弱くなり、翼状肩甲が出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前鋸筋の形と作用",
+     "note": "前鋸筋は第1〜第8（または第9）肋骨の外側面から起こり、肩甲骨の上角・内側縁・下角に付く扇形の筋で、付く場所によって上部・中部・下部に分けられる。中部・下部は肩甲骨の上方回旋・後傾に働き、肩甲骨を胸郭に押しつけて安定させる。",
+     "reference": "StatPearls「Anatomy, Thorax, Serratus Anterior Muscles」（PubMed掲載の要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30285352/、Phadke V, et al. Rev Bras Fisioter 2009（全文確認）https://doi.org/10.1590/S1413-35552009005000012"
+    },
+    {
+     "topic": "僧帽筋上部線維の働き（資料により表現が違う）",
+     "note": "国試や多くの運動学の教科書では、僧帽筋上部線維は挙上と上方回旋に働く筋として扱われ、本問の公式正答もこの整理による。一方、生体力学の研究をまとめた総説では、上部線維はおもに鎖骨を挙上・後退させる筋で、肩甲骨を直接大きく上方回旋させるのは僧帽筋下部線維（前鋸筋を補助）だと説明されている。試験対策では教科書どおり「上部線維も上方回旋」と覚え、資料によって説明が違うことを知っておくとよい。",
+     "reference": "Phadke V, Camargo P, Ludewig P. Scapular and rotator cuff muscle activity during arm elevation. Rev Bras Fisioter 2009（全文確認）https://doi.org/10.1590/S1413-35552009005000012"
+    },
+    {
+     "topic": "肩の痛みと肩甲骨の筋のバランス",
+     "note": "肩峰下インピンジメントのある人では、前鋸筋（中部・下部）の活動が低く、僧帽筋上部線維の活動が高い傾向が、複数の研究で報告されている。小胸筋が短いと、腕を上げるときの肩甲骨の後傾が減る。リハビリでは、前鋸筋や僧帽筋下部線維を働かせる運動がよく検討される。",
+     "reference": "Phadke V, et al. Rev Bras Fisioter 2009（全文確認）https://doi.org/10.1590/S1413-35552009005000012"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B070",
+     "title": "PTカコモン 第61回 午後 問70",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM070/",
+     "title": "コクシメイク 第61回 理学療法士 午後 問70",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61ptot66-70national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題66〜70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1590/S1413-35552009005000012",
+     "title": "Phadke V, Camargo P, Ludewig P. Scapular and rotator cuff muscle activity during arm elevation（Rev Bras Fisioter 2009, PMC2857390）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30285352/",
+     "title": "StatPearls: Anatomy, Thorax, Serratus Anterior Muscles（要約のみ確認）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "僧帽筋上部線維の「挙上」だけに目が行くと2を選びやすい。前鋸筋は挙上の主動作筋ではない。",
+   "memory_tip": "腕を上げるとき、前鋸筋が下角を外前方へ、僧帽筋が肩峰側を上・内へ引き、2方向の力で肩甲骨が回る（フォースカップル）と、絵で考えるとよい。"
+  }
+ ]
+}

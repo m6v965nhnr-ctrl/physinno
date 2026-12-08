@@ -1,0 +1,555 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／大腿の横断面",
+    "解剖学／股関節内転筋群"
+   ],
+   "stem": "左大腿中央部の横断面を図に示す。\naの筋はどれか。",
+   "choices": [
+    "薄筋",
+    "縫工筋",
+    "大内転筋",
+    "短内転筋",
+    "長内転筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "aは、大腿の内側のいちばん外側（皮膚のすぐ下）にある、細くて平たい筋。内側の最表層を帯のように下る筋は薄筋なので、正答は1。前内側で血管の上をおおう縫工筋と、取り違えないことが決め手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "薄筋は恥骨下枝から起こり、大腿の内側の最表層を細長く下って、脛骨の内側（鵞足）に付く。断面では内側の縁に沿う細い筋として見え、図のaの位置と形に合う。閉鎖神経の支配。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "縫工筋は上前腸骨棘から、大腿の前面を内側へ斜めに横切る筋。大腿の中央では前内側にあり、大腿動静脈の表面をおおうので、図ではaより前方の筋になる。大腿神経の支配。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大内転筋は内転筋群で最も大きく、大腿骨の後内側を広く占める厚い筋。図では大腿骨の内側後方の大きな筋で、表層の細い筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "短内転筋は長内転筋と大内転筋のあいだの深い層にあり、大腿骨の上の方（粗線の上部）に付く。大腿の中央の高さでは、ほとんど見えなくなる。表層の筋ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長内転筋は内転筋群の前の方にあり、大腿動静脈の後ろ側に接する。内側の縁にある表層の筋ではない。"
+     }
+    ],
+    "key_points": [
+     "大腿中央の断面：前＝大腿四頭筋、後ろ＝ハムストリングス、内側＝内転筋群。",
+     "内側の最表層にある細い筋＝薄筋。前内側で大腿動静脈をおおう筋＝縫工筋。",
+     "鵞足をつくるのは、縫工筋・薄筋・半腱様筋の3つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足（がそく）",
+     "note": "縫工筋（大腿神経）・薄筋（閉鎖神経）・半腱様筋（坐骨神経の脛骨神経部）が、脛骨の内側上部にまとまって付く所。3つとも膝の屈曲と内旋に働く。支配神経が3つとも違うことも、国試でよく問われる。",
+     "reference": "Wikipedia日本語版「薄筋」https://ja.wikipedia.org/wiki/薄筋"
+    },
+    {
+     "topic": "内転筋管（ハンター管）",
+     "note": "大腿の中央3分の1で、大腿動静脈と伏在神経が通るトンネル。前を内側広筋、後ろを長内転筋・大内転筋が囲み、表面を縫工筋がおおう。断面図で縫工筋の下に血管が見えるのは、このため。",
+     "reference": "Wikipedia英語版「Adductor canal」https://en.wikipedia.org/wiki/Adductor_canal"
+    },
+    {
+     "topic": "股関節内転筋群の支配神経",
+     "note": "長内転筋・短内転筋・薄筋は閉鎖神経の支配。大内転筋は、前の部分が閉鎖神経、後ろの部分が坐骨神経（脛骨神経部）の二重支配。内転筋群でも支配神経が分かれる点が問われやすい。",
+     "reference": "第60回PT国試 午前51～55 解説（明日へブログ）https://asitahe.com/60ptot51-55national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-examanation-am/",
+     "title": "第60回（R7）PT/OT共通問題解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A051",
+     "title": "第60回PT国試 午前第51問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM051/",
+     "title": "60AM051｜第60回理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/薄筋",
+     "title": "薄筋（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adductor_canal",
+     "title": "Adductor canal（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "縫工筋も「内側を下る細長い筋」なので、薄筋と混ざりやすい。断面図では、血管（大腿動静脈）のすぐ表面にあるのが縫工筋、そこから後ろへ離れて内側の縁にあるのが薄筋、と血管の位置で見分ける。",
+   "memory_tip": "断面図は、まず大腿骨と血管の位置を決めてから筋を当てる。血管の上＝縫工筋、血管の後ろ＝長内転筋、その奥＝短内転筋・大内転筋、いちばん内側の縁＝薄筋、の順に並べて考える。",
+   "figures": [
+    "/kokushi-guide/pt/60/am-q51-1.webp"
+   ]
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／関節の構造",
+    "運動学／関節の安定性"
+   ],
+   "stem": "関節唇を有するのはどれか。2つ選べ。",
+   "choices": [
+    "肩関節",
+    "肘関節",
+    "股関節",
+    "膝関節",
+    "足関節"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "関節唇は、受け皿（関節窩）のふちにつく線維軟骨の輪で、浅い受け皿を深くして関節を安定させる。これを持つのは、肩関節（関節窩唇）と股関節（寛骨臼唇）なので、正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肩甲骨の関節窩は浅く、上腕骨頭の一部しか受け止められない。そのふちの関節唇が受け皿を深くして、骨頭を安定させる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘関節は、骨どうしの形（上腕骨と尺骨のかみ合い）と、側副靱帯・輪状靱帯で安定している。関節唇はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "寛骨臼のふちに関節唇（寛骨臼唇）があり、臼をさらに深くして大腿骨頭を包む。下の切れ目は寛骨臼横靱帯がつなぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝関節にある線維軟骨は、内側・外側の半月（半月板）で、関節唇とは呼ばない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節（距腿関節）は、距骨滑車が脛骨と腓骨のつくる「ほぞ穴」にはまる形で安定する。関節唇はない。"
+     }
+    ],
+    "key_points": [
+     "関節唇があるのは肩関節と股関節（どちらも球関節で、受け皿を深くする役目）。",
+     "膝関節にあるのは関節半月（半月板）で、関節唇ではない。",
+     "関節円板があるのは、顎関節・胸鎖関節・肩鎖関節・遠位橈尺関節など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩の関節唇の損傷（SLAP損傷）",
+     "note": "肩の関節唇は上の方で上腕二頭筋長頭腱とつながっている。投球など腕を上げる動作のくり返しや外傷で、この上方の関節唇が傷むものをSLAP損傷という。脱臼で前下方の関節唇がはがれるものはBankart損傷と呼ばれる。",
+     "reference": "Wikipedia英語版「Glenoid labrum」https://en.wikipedia.org/wiki/Glenoid_labrum（SLAP損傷の記載を確認。Bankart損傷は関連項目の名前のみ）"
+    },
+    {
+     "topic": "股関節唇の役割",
+     "note": "股関節唇は断面が三角形の線維軟骨の輪で、関節面を約1割広げ、骨頭を包んで安定させる。関節の中を密閉して関節液を行きわたらせる働きもある。前の部分が最も傷みやすい。",
+     "reference": "Wikipedia英語版「Acetabular labrum」https://en.wikipedia.org/wiki/Acetabular_labrum"
+    },
+    {
+     "topic": "関節半月と関節円板",
+     "note": "どちらも関節の間に入る線維軟骨。関節半月は関節の中を一部だけ仕切る三日月形（膝など）、関節円板は関節の中を完全に二つに分ける板（顎関節など）と区別される。国試では「どの関節に何があるか」の組み合わせで問われる。",
+     "reference": "Wikipedia英語版「Meniscus (anatomy)」https://en.wikipedia.org/wiki/Meniscus_(anatomy)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-examanation-am/",
+     "title": "第60回（R7）PT/OT共通問題解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A052",
+     "title": "第60回PT国試 午前第52問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM052/",
+     "title": "60AM052｜第60回理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glenoid_labrum",
+     "title": "Glenoid labrum（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Acetabular_labrum",
+     "title": "Acetabular labrum（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「線維軟骨のクッションがある関節」と広く考えると、膝（半月板）や顎関節（関節円板）も選びたくなる。関節唇・関節半月・関節円板は、名前と場所を分けて覚える。",
+   "memory_tip": "関節唇は「浅いお皿のふちを高くする輪」。お皿が浅い球関節（肩・股）にある、と形から考える。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／脳神経の線維成分"
+   ],
+   "stem": "運動神経線維のみの脳神経はどれか。",
+   "choices": [
+    "動眼神経",
+    "三叉神経",
+    "顔面神経",
+    "舌咽神経",
+    "副神経"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "副神経は、胸鎖乳突筋と僧帽筋を動かす運動線維だけでできている。ほかの4つは、感覚線維や副交感線維もふくむので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "動眼神経は外眼筋（上眼瞼挙筋も）を動かす運動線維に加え、瞳孔括約筋と毛様体筋へ行く副交感線維をふくむ。運動線維だけではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三叉神経は顔の皮膚感覚が主で、下顎神経に咀嚼筋を動かす運動線維もふくむ混合神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面神経は表情筋の運動のほか、舌の前3分の2の味覚、涙腺・顎下腺・舌下腺の分泌（副交感）をふくむ混合神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌咽神経は舌の後ろ3分の1の味覚と感覚、咽頭の感覚、茎突咽頭筋の運動、耳下腺の分泌（副交感）をふくむ混合神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "副神経（第XI脳神経）は、胸鎖乳突筋と僧帽筋を支配する運動性の神経。感覚線維や副交感線維をふくまない。"
+     }
+    ],
+    "key_points": [
+     "運動線維だけの脳神経：滑車神経（IV）・外転神経（VI）・副神経（XI）・舌下神経（XII）。",
+     "感覚だけの脳神経：嗅神経（I）・視神経（II）・内耳神経（VIII）。",
+     "副交感線維をふくむ脳神経：動眼（III）・顔面（VII）・舌咽（IX）・迷走（X）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副神経麻痺",
+     "note": "副神経が傷つくと、僧帽筋が弱って肩をすくめる力が落ち、肩甲骨が下がって外へずれ、腕を横に上げにくくなる。頸部のリンパ節の手術や外傷が原因になりやすい。検査は、抵抗に逆らって肩をすくめる、顔を横へ向けることで行う。",
+     "reference": "Wikipedia英語版「Accessory nerve」https://en.wikipedia.org/wiki/Accessory_nerve"
+    },
+    {
+     "topic": "12対の脳神経の線維成分",
+     "note": "脳神経は、感覚だけ・運動だけ・混合の3つに分けて覚えると整理しやすい。迷走神経は咽頭・喉頭の筋の運動、胸と腹の臓器の副交感、感覚、味覚までふくむ最も広い範囲の神経。",
+     "reference": "Wikipedia日本語版「脳神経」https://ja.wikipedia.org/wiki/脳神経"
+    },
+    {
+     "topic": "眼球を動かす3つの脳神経",
+     "note": "上斜筋は滑車神経、外側直筋は外転神経、それ以外の外眼筋（上直筋・下直筋・内側直筋・下斜筋）は動眼神経が支配する。動眼神経は、瞳孔を縮める筋やピントを合わせる毛様体筋への副交感線維もふくむ。",
+     "reference": "Wikipedia日本語版「脳神経」https://ja.wikipedia.org/wiki/脳神経"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-examanation-am/",
+     "title": "第60回（R7）PT/OT共通問題解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A053",
+     "title": "第60回PT国試 午前第53問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM053/",
+     "title": "60AM053｜第60回理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/脳神経",
+     "title": "脳神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accessory_nerve",
+     "title": "Accessory nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "動眼神経は「眼を動かす神経」なので運動だけに見えるが、副交感線維（瞳孔を縮める・ピントを合わせる）もふくむ。資料によっては動眼神経を「運動性」に分類しているが、その中身は体性運動と副交感（臓性運動）の両方で、「運動神経線維のみ」とは扱わない。",
+   "memory_tip": "数字で分ける。I・II・VIIIは感覚だけ、III・VII・IX・Xは副交感あり、IV・VI・XI・XIIは運動だけ、Vは感覚＋運動。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／末梢神経（尺骨神経）",
+    "解剖学／手の内在筋"
+   ],
+   "stem": "尺骨神経の支配を受けるのはどれか。",
+   "choices": [
+    "長母指屈筋",
+    "母指内転筋",
+    "第1虫様筋",
+    "短母指外転筋",
+    "短母指屈筋浅頭"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "母指内転筋は、母指球の筋の中で例外的に尺骨神経（深枝）に支配される。ほかの選択肢はすべて正中神経の支配なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長母指屈筋は前腕の深い層の屈筋で、正中神経の枝の前骨間神経が支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "母指内転筋は尺骨神経の深枝が支配する。尺骨神経が麻痺すると母指を内転できず、紙を挟むと母指のIP関節が曲がる（Froment徴候）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "虫様筋は、第1・第2が正中神経、第3・第4が尺骨神経の支配。第1虫様筋は正中神経。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "短母指外転筋は母指球の表層の筋で、正中神経（反回枝）の支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "短母指屈筋は、浅頭が正中神経、深頭が尺骨神経の支配（二重支配）。選択肢は浅頭なので正中神経で、誤り。"
+     }
+    ],
+    "key_points": [
+     "母指球の筋は基本的に正中神経。例外は母指内転筋（尺骨神経）と短母指屈筋の深頭（尺骨神経）。",
+     "虫様筋：第1・2＝正中神経、第3・4＝尺骨神経。骨間筋はすべて尺骨神経。",
+     "母指内転筋の弱さをみる検査がFroment徴候。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Froment（フローマン）徴候",
+     "note": "両手の母指と示指で紙を挟んで引っ張ると、尺骨神経麻痺の側では母指内転筋が働かず、代わりに長母指屈筋（正中神経）でつまもうとして母指のIP関節が曲がる。尺骨神経麻痺の代表的な検査。",
+     "reference": "Wikipedia英語版「Adductor pollicis muscle」https://en.wikipedia.org/wiki/Adductor_pollicis_muscle（検査の対象筋のみ確認。方法の記述は解説サイトによる）"
+    },
+    {
+     "topic": "虫様筋の支配と働き",
+     "note": "虫様筋は深指屈筋の腱から起こり、指背腱膜に付く。MP関節を曲げ、PIP・DIP関節を伸ばす。橈側の2つ（第1・2）が正中神経、尺側の2つ（第3・4）が尺骨神経の深枝の支配。",
+     "reference": "Wikipedia英語版「Lumbricals of the hand」https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+    },
+    {
+     "topic": "尺骨神経麻痺と鷲手",
+     "note": "尺骨神経が傷むと、小指球や骨間筋がやせ、指の中節・末節が曲がった形（鷲手）になり、指を開いたり閉じたりしにくくなる。手のひらと手の甲の尺側半分にしびれが出る。",
+     "reference": "Wikipedia日本語版「尺骨神経」https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-examanation-am/",
+     "title": "第60回（R7）PT/OT共通問題解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A054",
+     "title": "第60回PT国試 午前第54問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM054/",
+     "title": "60AM054｜第60回理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle",
+     "title": "Flexor pollicis brevis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
+     "title": "Adductor pollicis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand",
+     "title": "Lumbricals of the hand（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle",
+     "title": "Flexor pollicis longus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "短母指屈筋は「浅頭＝正中、深頭＝尺骨」と頭ごとに支配が違う。選択肢に「浅頭」「深頭」と書いてあるかを必ず見る。なお、深頭は大きさが人によって違い、ない人もいると記す資料もある。",
+   "memory_tip": "手の内在筋は「親指側は正中、小指側は尺骨」が基本。ただし母指内転筋は手のひらの奥（深い所）にあり、深く入りこむ尺骨神経の深枝が届く、と位置で考える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／消化器（食道）",
+    "解剖学／縦隔の位置関係"
+   ],
+   "stem": "食道で正しいのはどれか。",
+   "choices": [
+    "長さは約35 cmである。",
+    "甲状軟骨下縁から始まる。",
+    "生理的狭窄部は4か所ある。",
+    "左主気管支により圧迫される。",
+    "下部の60 %は横紋筋からなる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "食道は胸の中で気管の後ろを下り、気管分岐部の高さで、前を横切る大動脈弓と左主気管支に押されて狭くなる（第2の生理的狭窄）。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "成人の食道の長さは約25cm。35cmではない（資料により25〜30cmと幅をもたせて書くものもある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "食道は輪状軟骨の下縁、第6頸椎の高さで咽頭に続いて始まる。甲状軟骨ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "日本の解剖学の教科書では、生理的狭窄部は3か所（①咽頭とのつなぎ目、②大動脈弓・左主気管支と交わる所、③横隔膜を通る所＝食道裂孔）とする。英語の資料には、②を大動脈弓と左主気管支の2つに分けて4か所と数えるものもあるが、国試は3か所の数え方にそっている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "気管分岐部の高さで、左主気管支（と大動脈弓）が食道の前を横切り、食道を圧迫して第2の生理的狭窄をつくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食道の筋層は、上部3分の1が横紋筋、中部3分の1は横紋筋と平滑筋がまじり、下部3分の1は平滑筋。下部が横紋筋というのは逆。"
+     }
+    ],
+    "key_points": [
+     "食道：長さ約25cm、輪状軟骨下縁（第6頸椎）から始まり、第11胸椎の高さで胃につながる。",
+     "生理的狭窄は3か所：起始部、大動脈弓・左主気管支との交差部、横隔膜貫通部。",
+     "筋層は上が横紋筋、下が平滑筋、中部はまじる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "食道の生理的狭窄と臨床",
+     "note": "生理的狭窄は3か所で、入口（咽頭とのつなぎ目）と横隔膜の所は常に狭く、真ん中（大動脈弓・気管支の後ろ）は比較的ゆるく、幅に個人差があるとする資料がある。",
+     "reference": "Wikipedia日本語版「食道」https://ja.wikipedia.org/wiki/食道"
+    },
+    {
+     "topic": "食道の筋層と嚥下",
+     "note": "食道の筋層は上部3分の1が横紋筋、中部はまじり、下部3分の1が平滑筋。壁は内側から粘膜・粘膜下層・固有筋層・外膜の順で、胃や腸のような漿膜ではなく外膜でおおわれる。",
+     "reference": "Wikipedia英語版「Esophagus」https://en.wikipedia.org/wiki/Esophagus（筋層の3分の1ずつの構成を確認）、国立がん研究センターがん情報サービス「食道がんについて」https://ganjoho.jp/public/cancer/esophagus/about.html（壁の層構造＝外膜を確認）"
+    },
+    {
+     "topic": "食道の位置関係（縦隔）",
+     "note": "食道は頸部では喉頭・気管の後ろ、胸部では気管支と大動脈弓の後ろを下り、食道裂孔で横隔膜を通って腹部に入り、第11胸椎の高さで胃につながる。腹部にある部分は約1cmと短い。",
+     "reference": "Wikipedia日本語版「食道」https://ja.wikipedia.org/wiki/食道、Wikipedia英語版「Esophagus」https://en.wikipedia.org/wiki/Esophagus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot51-55national-examanation-am/",
+     "title": "第60回（R7）PT/OT共通問題解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A055",
+     "title": "第60回PT国試 午前第55問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM055/",
+     "title": "60AM055｜第60回理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/食道",
+     "title": "食道（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Esophagus",
+     "title": "Esophagus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/esophagus/about.html",
+     "title": "食道がんについて（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "生理的狭窄の数は、資料によって3か所とも4か所とも書かれる（大動脈弓と左主気管支を分けるかどうかの違い）。国試では3か所の数え方を基本にし、「左主気管支による圧迫」「大動脈弓による圧迫」という場所の言い方で問われることを押さえる。「甲状軟骨」と「輪状軟骨」の入れかえもよく出る。",
+   "memory_tip": "食道は「首（入口）・胸（大動脈弓と左気管支が前を横切る）・お腹の手前（横隔膜）」の3つの関所、と上から順に体の部位でたどる。"
+  }
+ ]
+}

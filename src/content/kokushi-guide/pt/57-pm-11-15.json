@@ -1,0 +1,524 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "内科学／心電図",
+    "薬理学／抗不整脈薬"
+   ],
+   "stem": "治療前後の心電図（別冊No. 1）を別に示す。治療の作用として正しいのはどれか。",
+   "choices": [
+    "不応期の短縮",
+    "心収縮力の増強",
+    "房室間の伝導の抑制",
+    "洞房結節の脱分極促通",
+    "心室筋の活動電位持続時間の延長"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "治療後は、QRSの始まりからT波の終わりまで（QT時間）がはっきり延びている。QT時間は心室筋が興奮して元に戻るまでの時間、つまり心室筋の活動電位持続時間を反映するので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "QT時間が延びているので、活動電位持続時間も不応期も「延長」の方向。短縮は向きが逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心電図は心臓の電気の動きの記録で、筋がどれだけ強く縮むか（収縮力）は読み取れない。この図から言えるのは、心拍数が下がったこととQT時間が延びたこと。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "房室伝導が抑えられると、P波の始まりからQRSの始まりまで（PR時間）が延びる。図ではPR時間は治療前後とも約0.11秒でほぼ変わらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "洞房結節の脱分極が促されれば心拍数は増える。図ではRR間隔が約0.6秒から約0.8秒に延び、心拍数は約100/分から約75/分に下がっているので逆。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "QT時間は約0.35秒から約0.5秒に延びている。QT時間は心室の脱分極から再分極の終わりまでを表すため、心室筋の活動電位持続時間が延びたと読める。"
+     }
+    ],
+    "key_points": [
+     "P波＝心房の興奮、PR時間＝房室伝導（正常0.10〜0.20秒）、QRS＝心室の興奮、QT時間＝心室の興奮の始まりから回復の終わりまで。",
+     "QT時間の延長＝心室筋の活動電位持続時間の延長＝不応期の延長。",
+     "心電図の目盛り（25mm/s）では、太い1マス＝0.2秒、細い1マス＝0.04秒。RR間隔から心拍数を出す（60÷RR秒）。",
+     "心電図から収縮力は読み取れない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心電図の各波形と時間の意味",
+     "note": "P波は心房の脱分極、QRS波は心室の脱分極、PR時間は心房の興奮が始まってから心室の興奮が始まるまで（正常0.10〜0.20秒）、QT時間は心室の脱分極の始まりから再分極の終わりまでを表す。どの時間が変わったかで、どこに作用したかを推理するのが国試の定番の解き方。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electrocardiography (ECG)」https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography-ecg"
+    },
+    {
+     "topic": "抗不整脈薬の分類（Vaughan Williams分類）と心電図",
+     "note": "III群（カリウムチャネル遮断薬）は活動電位持続時間と不応期を延ばし、心電図ではQT延長が主な変化となる。II群（β遮断薬）とIV群（非ジヒドロピリジン系カルシウム拮抗薬）は主に洞結節・房室結節に作用し、心拍数を下げ、PR時間を延ばす。ジギタリスは逆に心房・心室の不応期を短くする。",
+     "reference": "MSDマニュアル プロフェッショナル版「Drugs for Arrhythmias」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/drugs-for-arrhythmias"
+    },
+    {
+     "topic": "QT延長に気をつける理由",
+     "note": "QT時間が大きく延びると、トルサード・ド・ポワントのような危険な心室性不整脈が起こりやすくなるとされる。QT時間は心拍数で変わるため、臨床では心拍数で補正した値（QTc）でも見る。運動療法の前に、服薬内容と心電図の変化を確認する習慣をつけたい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Drugs for Arrhythmias」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/drugs-for-arrhythmias"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B011",
+     "title": "第57回PT国試 午後第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P011.html",
+     "title": "第57回理学療法士国家試験 午後問11 解説（ahq-study 理由がわかる国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography-ecg",
+     "title": "Electrocardiography (ECG)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/drugs-for-arrhythmias",
+     "title": "Drugs for Arrhythmias（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「心拍数が下がった」ことだけに目を向けると、房室伝導の抑制（3）を選びやすい。伝導の抑制はPR時間で見るので、まずPR・QRS・QTを1つずつ測って比べる。",
+   "memory_tip": "PRは「つなぎ目（房室）」、QTは「心室の仕事時間」。QTが延びたら、心室の活動電位も不応期も延びる、とひとまとめにする。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q11-1.webp"
+   ]
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "呼吸器／体位と換気・含気",
+    "画像／胸部CT"
+   ],
+   "stem": "左側臥位の胸部CT（別冊No. 2）を別に示す。肺が拡張し、最も含気が多いと考えられるのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "左側臥位では、上になる右肺が重力の影響を受けにくく、肺胞が大きく広がる。右肺の中で最も高い位置にある①が、最も含気が多いと考えられるので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "上側（非荷重側）の右肺の、いちばん高い位置。胸膜腔内圧の陰圧が最も強く、肺胞が最も大きく広がるため、含気が最も多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上側の右肺にあるが、①より低い位置にある。含気は多い側だが、①ほどではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "右肺の中でも低めの、肺門・縦隔に近い部分。①より重力の影響を受け、含気は①より少ない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下側（荷重側）の左肺。上にのる縦隔や心臓、腹部臓器の重みで圧迫され、肺胞は小さく、含気は上側より少ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下側の左肺の、いちばん低い位置（最も荷重がかかる所）。含気は最も少ない部類になる。"
+     }
+    ],
+    "key_points": [
+     "重力で、胸膜腔内圧は上ほど陰圧が強く、下ほど陰圧が弱い。",
+     "上側（非荷重側）の肺胞は大きく広がっていて含気が多い。下側（荷重側）の肺胞は小さく、含気は少ない。",
+     "左側臥位なら右肺が上。画像の「右」「左」の表示と寝台の位置で、どちらが上かを確認する。",
+     "「含気が多い」と「換気が多い」は別。自発呼吸では、下側のほうが肺胞が膨らみやすく換気量は多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺の部位による違い（含気・換気・血流）",
+     "note": "重力と肺自身の重さで、下側の胸膜腔内圧は陰圧が弱くなり、肺胞は小さくなる。小さい肺胞は膨らみやすい（コンプライアンスが高い）ため、換気は下側のほうが多い。血流も下側で多く、その差は換気より大きいので、換気血流比は上側で高く、下側で低くなる。",
+     "reference": "Wikipedia英語版「Ventilation/perfusion ratio」https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio"
+    },
+    {
+     "topic": "体位と胸部画像の見方",
+     "note": "側臥位のCTでは、寝台に接している側が下（荷重側）。荷重側の肺は圧迫されて含気が減り、画像では白っぽく（濃度が高く）見えやすい。体位排痰や体位変換の考え方（どちらの肺を上にすると何が起こるか）を理解する土台になる。",
+     "reference": "PTカコモン 第57回午後第12問 https://st-toolbox.com/pt-kakomon/q/57-B012（解説サイト）、Wikipedia英語版「Ventilation/perfusion ratio」https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio"
+    },
+    {
+     "topic": "含気と換気を取り違えない",
+     "note": "含気（肺にたまっている空気の量）は上側の肺で多い。一方、1回の呼吸で出入りする空気（換気）は、自発呼吸では下側の肺で多い。国試では、この2つを入れ替えた選択肢がひっかけになりやすい。",
+     "reference": "Wikipedia英語版「Ventilation/perfusion ratio」https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B012",
+     "title": "第57回PT国試 午後第12問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P012.html",
+     "title": "第57回理学療法士国家試験 午後問12 解説（ahq-study 理由がわかる国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio",
+     "title": "Ventilation/perfusion ratio（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「含気が多い＝換気が多い」と考えると、換気の多い下側の肺（④⑤）を選んでしまう。問われているのは、静止時にどれだけ肺胞が広がって空気を含んでいるか。また、肺気腫のような病気で黒く見える、という見方とも混ぜない（体位の問題として考える）。",
+   "memory_tip": "上は「ふくらんで空気が多い」、下は「縮んでいるぶん、よく動く（換気が多い）」。含気は上、換気と血流は下。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "運動器／人工股関節全置換術（THA）",
+    "理学療法／術後早期リハビリテーション"
+   ],
+   "stem": "65歳の女性。左変形性股関節症。3年前からの左股関節痛に対して後方侵入法で人工股関節置換術を受けた。術後のエックス線写真（別冊No. 3）を別に示す。手術後3週までの患側の理学療法で正しいのはどれか。",
+   "choices": [
+    "立ち上がり動作は股関節内旋位で行う。",
+    "術後翌日から等尺性筋力増強練習を開始する。",
+    "術後3日間はベッド上安静とする。",
+    "術後2週は股関節を45度以上屈曲しない。",
+    "術後3週は免荷とする。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "関節を動かさずに筋を縮める等尺性の筋力練習は、脱臼の心配が少なく、術後翌日から始められる。後方侵入法で避けるのは「深い屈曲・内転・内旋」で、安静や長い免荷は必要ないので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後方侵入法では、後ろの関節包や短外旋筋を切るため、屈曲・内転・内旋で後方に脱臼しやすい。立ち上がりは内旋を避け、中間位〜軽い外旋位で行う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大腿四頭筋のセッティングや殿筋を締める運動など、関節を動かさない等尺性収縮は脱臼の危険が小さい。筋力低下や深部静脈血栓症の予防のため、術後早期から行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長いベッド上安静は、筋力低下・深部静脈血栓症・肺炎などの原因になる。術後早期から離床し、立つ・歩く練習を始めるのが基本。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "45度で止めるのは厳しすぎて、座る・立つなどの日常動作ができない。避けるのは90度を超える深い屈曲（とくに内転・内旋を伴うもの）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "荷重量は術式や固定の状態で医師が決めるが、一般には術後早期から歩行器などを使って荷重を始める。3週間も一律に免荷にする理由はない。"
+     }
+    ],
+    "key_points": [
+     "後方侵入法：脱臼しやすいのは「屈曲（90度超）・内転・内旋」。足を組む、内股、低い椅子、しゃがむ、正座でのお辞儀は避ける。",
+     "前方系の侵入法では、逆に伸展・内転・外旋が脱臼しやすい方向になる。",
+     "術後早期から、足関節の底背屈運動（足首のポンプ運動）・大腿四頭筋や殿筋の等尺性運動・離床を始める。",
+     "荷重量は医師の指示による。一律の長期安静・長期免荷はしない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "THA後方侵入法の脱臼肢位と日常生活の注意",
+     "note": "病院の患者向け資料では、足を内側に入れること、股関節を90度以上曲げることが脱臼しやすい姿勢とされ、割り座・横座り・しゃがむ・正座でお辞儀・低い椅子・足を組むことを避けるよう指導している。寝返りでは、手術した脚が上になるときに脚の間にクッションを挟み、内側にねじれないようにする。",
+     "reference": "水戸赤十字病院「後方アプローチ法にて人工骨頭挿入術、人工股関節全置換術を受けた患者様へ 日常生活の注意点について」https://mito.jrc.or.jp/data/media/mito-jrc/uploads/2026/03/20260313/Posterior_Approach.pdf"
+    },
+    {
+     "topic": "THA後の早期運動の例",
+     "note": "米国整形外科学会の患者向けガイドでは、足首のポンプ運動を手術直後から、大腿四頭筋のセッティング（太ももに力を入れて膝を伸ばし5〜10秒保つ）や殿筋を締める運動を早期から行うと紹介している。立つ・歩く練習も早期に始め、荷重量は医師や理学療法士が決める。",
+     "reference": "OrthoInfo（米国整形外科学会）「Total Hip Replacement Exercise Guide」https://www.orthoinfo.org/en/recovery/total-hip-replacement-exercise-guide/"
+    },
+    {
+     "topic": "等尺性収縮の位置づけ",
+     "note": "等尺性収縮は、関節の角度を変えずに筋に力を入れる収縮。関節を動かせない・動かしたくない時期でも筋力を保ちやすく、術後早期やギプス固定中によく使われる。強くいきむと血圧が上がりやすいので、息を止めずに行う。",
+     "reference": "OrthoInfo（米国整形外科学会）「Total Hip Replacement Exercise Guide」https://www.orthoinfo.org/en/recovery/total-hip-replacement-exercise-guide/（等尺性運動の例として確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B013",
+     "title": "第57回PT国試 午後第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P013.html",
+     "title": "第57回理学療法士国家試験 午後問13 解説（ahq-study 理由がわかる国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://mito.jrc.or.jp/data/media/mito-jrc/uploads/2026/03/20260313/Posterior_Approach.pdf",
+     "title": "後方アプローチ法にて人工骨頭挿入術、人工股関節全置換術を受けた患者様へ（水戸赤十字病院）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/recovery/total-hip-replacement-exercise-guide/",
+     "title": "Total Hip Replacement Exercise Guide（OrthoInfo、米国整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱臼が怖いから、たくさん制限するほど正しい」と考えると、3（安静）・4（45度制限）・5（免荷）を選びやすい。制限が必要なのは脱臼しやすい方向だけで、それ以外はなるべく早く動かす。",
+   "memory_tip": "後方侵入は「後ろが弱い」→後ろに外れる動き（深く曲げて、内に入れて、内にひねる）を避ける、と切った場所から考える。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "神経内科学／多系統萎縮症",
+    "画像／頭部MRI"
+   ],
+   "stem": "60歳の男性。7年前から歩行時にふらつきを自覚し、6年前から話し方が単調で途切れ途切れとなり膀胱直腸障害と起立性低血圧を認めた。四肢の固縮や振戦が徐々に進行し、2年前から車椅子で移動するようになった。最近、声が小さくなり呼吸困難感を訴えるようになった。頭部MRIのFLAIR画像で水平断（別冊No. 4A）及び矢状断（別冊No. 4B）を別に示す。この疾患で合併する可能性が高いのはどれか。",
+   "choices": [
+    "失語",
+    "拮抗失行",
+    "声帯麻痺",
+    "下方注視麻痺",
+    "他人の手徴候"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ふらつき・途切れ途切れの話し方（小脳症状）、膀胱直腸障害と起立性低血圧（自律神経障害）、固縮・振戦（パーキンソニズム）がそろい、MRIで小脳と橋の萎縮がみられることから、多系統萎縮症と考える。多系統萎縮症では声帯の外転障害（声帯麻痺）が起こり、声の変化や呼吸困難の原因になるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "失語は優位半球の言語野の障害で起こる。この症例の話し方の障害は、小脳や錐体外路による構音障害（言葉をうまく発音できない障害）で、失語ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "拮抗失行は、一方の手の動作をもう一方の手が邪魔する症状で、脳梁の障害でみられる。多系統萎縮症の典型的な症状ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "多系統萎縮症では、声帯がうまく開かない（外転障害）ことによる呼吸障害が知られ、睡眠中のいびき様の喘鳴や無呼吸、突然死の原因にもなる。「声が小さい」「呼吸困難感」とも合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下方注視麻痺（とくに下を見る随意的な眼球運動の障害）は、進行性核上性麻痺の特徴。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "他人の手徴候（自分の意思と関係なく片手が動く）は、大脳皮質基底核変性症や、脳梁・前頭葉内側の障害でみられる。"
+     }
+    ],
+    "key_points": [
+     "多系統萎縮症＝小脳症状＋パーキンソニズム＋自律神経障害（起立性低血圧・排尿障害）。経過とともに3つが重なってくる。",
+     "MRI：小脳と橋（とくに底部）の萎縮、橋の十字状の高信号（十字サイン）。",
+     "合併に注意：声帯外転障害による喘鳴・睡眠時無呼吸、突然死。",
+     "見分け：進行性核上性麻痺＝下方注視麻痺・後方への転倒、大脳皮質基底核変性症＝左右差のある症状・失行・他人の手徴候。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多系統萎縮症の症状と画像",
+     "note": "病型にかかわらず、経過とともに小脳症状・パーキンソニズム・自律神経障害が重なる。MRIでは小脳と橋（とくに底部）の萎縮が比較的早期からみられ、橋の中部に十字状の高信号（十字サイン）を認めることがある。日本では脊髄小脳変性症の中に含めて説明されることも多い。",
+     "reference": "難病情報センター「多系統萎縮症（指定難病17）診断・治療指針（医療従事者向け）」https://www.nanbyou.or.jp/entry/223"
+    },
+    {
+     "topic": "多系統萎縮症の呼吸障害と突然死",
+     "note": "睡眠時の喘鳴や無呼吸などの呼吸障害は、早い時期から単独でみられることがある。原因として声帯の外転障害が知られ、呼吸中枢の障害による場合もある。気管切開をしても突然死がありうるとされ、呼吸の変化（声が小さい、いびき、息苦しさ）は早めに共有したい情報になる。",
+     "reference": "難病情報センター「多系統萎縮症（指定難病17）診断・治療指針（医療従事者向け）」https://www.nanbyou.or.jp/entry/223"
+    },
+    {
+     "topic": "似た疾患との見分け（進行性核上性麻痺・大脳皮質基底核変性症）",
+     "note": "進行性核上性麻痺は、随意的な垂直方向（とくに下方）の眼球運動が難しくなり、後ろに転びやすい。大脳皮質基底核変性症は、片側の腕が思うように使えない（失行）など左右差が強く、失語や半側空間無視を伴うこともある。他人の手徴候は、大脳皮質基底核変性症や脳梁・前頭葉内側の障害でみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Progressive Supranuclear Palsy (PSP)」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/progressive-supranuclear-palsy-psp、難病情報センター「大脳皮質基底核変性症」https://www.nanbyou.or.jp/entry/142、Wikipedia英語版「Alien hand syndrome」https://en.wikipedia.org/wiki/Alien_hand_syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B014",
+     "title": "第57回PT国試 午後第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P014.html",
+     "title": "第57回理学療法士国家試験 午後問14 解説（ahq-study 理由がわかる国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/223",
+     "title": "多系統萎縮症 診断・治療指針（医療従事者向け）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/progressive-supranuclear-palsy-psp",
+     "title": "Progressive Supranuclear Palsy (PSP)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/142",
+     "title": "大脳皮質基底核変性症 病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Alien_hand_syndrome",
+     "title": "Alien hand syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "パーキンソン症状（固縮・振戦）だけに注目すると、パーキンソン関連疾患の別の症状（下方注視麻痺＝進行性核上性麻痺、他人の手徴候＝大脳皮質基底核変性症）に引っぱられる。自律神経障害と小脳症状がそろっていることが決め手。",
+   "memory_tip": "多系統萎縮症は「小脳・パーキンソン・自律神経」の3系統。呼吸と声の症状が出たら、声帯の外転障害を思い出す。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "小児／二分脊椎",
+    "装具学／下肢装具"
+   ],
+   "stem": "6歳の女児。顕在性二分脊椎。機能残存レベルは第4腰髄である。歩行練習の実施方法で適切なのはどれか。",
+   "choices": [
+    "靴型装具を使用する。",
+    "短下肢装具と杖を併用する。",
+    "短下肢装具のみを使用する。",
+    "長下肢装具と杖を併用する。",
+    "骨盤帯付き長下肢装具と歩行器を併用する。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "厚生労働省は、この問題を「正解が複数ある」として、2（短下肢装具と杖）と3（短下肢装具のみ）のどちらを選んでも正解として採点した。第4腰髄まで機能が残っていれば大腿四頭筋で膝を支えられるため、足関節を短下肢装具で補えば歩け、杖が要るかどうかはバランスなど個人差によるため、と考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "二分脊椎の機能レベルと歩行・装具",
+     "note": "胸髄〜上位腰髄レベルでは大腿四頭筋が働かず、股関節から下を支える装具（骨盤帯付き長下肢装具・交互歩行装具など）が必要で、成人では車椅子移動が多い。下位腰髄（L3〜L5）では大腿四頭筋と内側ハムストリングスが残り、杖と短下肢装具で歩くのが一般的で、多くが成人後も屋外歩行を保つ。L4とL3の差は大きいとされる。仙髄レベルでは、装具なし、または足部の装具で歩ける。",
+     "reference": "Swaroop VT, Dias L. Orthopedic management of spina bifida. Part I: hip, knee, and rotational deformities. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/"
+    },
+    {
+     "topic": "Sharrard分類（日本の国試でよく使う整理）",
+     "note": "国試の解説では、機能残存レベルをSharrardの分類（Ⅰ群：胸髄、Ⅱ群：L1〜L2、Ⅲ群：L3〜L4、Ⅳ群：L5、Ⅴ群：S1〜S2、Ⅵ群：S3以下）で整理し、群ごとの装具・移動手段と結びつけて覚えることが多い。資料によってレベルの区切りや装具の例が少しずつ違うので、まず「膝を支えられるか」「足関節を支えられるか」という筋の働きで考えるとぶれにくい。",
+     "reference": "PTカコモン 第57回午後第15問 https://st-toolbox.com/pt-kakomon/q/57-B015、明日へブログ 第57回午後11〜15 https://asitahe.com/57rigaku11-15national-examanation-pm/（いずれも解説サイト。区切りは資料により違いあり）"
+    },
+    {
+     "topic": "L4レベルで働く筋",
+     "note": "L4まで残ると、大腿四頭筋（膝の伸展）や前脛骨筋（足首の背屈）が働く一方、下腿三頭筋（足首の底屈）や中殿筋・大殿筋は弱い。そのため膝は自分で支えられるが、立脚期の足関節の安定のために短下肢装具を使う、という組み立てになる。",
+     "reference": "Swaroop VT, Dias L. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題11〜15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B015",
+     "title": "第57回PT国試 午後第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P015.html",
+     "title": "第57回理学療法士国家試験 午後問15 解説（ahq-study 理由がわかる国試）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/",
+     "title": "Orthopedic management of spina bifida. Part I（Swaroop & Dias, J Child Orthop 2009）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：2 または 3",
+   "trap": "靴型装具（1）は足関節まわりの筋がほぼ働く仙髄レベル、長下肢装具（4）や骨盤帯付き長下肢装具（5）は膝や股関節を支えられない高いレベルで使う。第4腰髄レベルでは、膝の固定は要らない。",
+   "memory_tip": "「膝を支える大腿四頭筋（L3〜L4）が働くか」で、長下肢装具か短下肢装具かが分かれる、と考える。"
+  }
+ ]
+}

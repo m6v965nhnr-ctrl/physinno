@@ -1,0 +1,528 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／膜電位・活動電位",
+    "生理学／イオンチャネル"
+   ],
+   "stem": "細胞膜電位について誤っているのはどれか。",
+   "choices": [
+    "静止膜電位は負の値である。",
+    "活動電位は全か無の法則に従う。",
+    "活動電位の発火直後には不応期が存在する。",
+    "脱分極で極性が正の部分をオーバーシュートという。",
+    "カリウムイオンは脱分極のときに細胞外から細胞内に移動する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは5。脱分極は、ナトリウムイオン（Na+）が細胞の外から中へ流れ込むことで起こる。カリウムイオン（K+）は、主に再分極のときに中から外へ出ていく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しい（答えには選ばない）。静止時の細胞内は、外に比べてマイナスの電位になっている。値は細胞の種類で違うが、神経細胞では約-70mVがよく使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しい。刺激が閾値に届かなければ活動電位は起こらず、届けば決まった大きさで起こる。閾値より強く刺激しても、活動電位は大きくならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しい。発火の直後は、どんな刺激でも次の活動電位が起こらない絶対不応期があり、続いて強い刺激なら起こる相対不応期がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しい。脱分極で膜電位が0mVを超え、細胞内がプラスになった部分をオーバーシュートという。なお英語の資料には、再分極で静止電位を行き過ぎる部分（過分極）を overshoot と書くものもあるので、文脈で区別する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "これが誤った記述（正答）。脱分極のときに細胞外から細胞内へ入るのはNa+。K+は細胞内に多く、再分極のときに細胞内から細胞外へ出ていく。"
+     }
+    ],
+    "key_points": [
+     "静止膜電位はマイナス（細胞内が負）。",
+     "脱分極はNa+が入る。再分極はK+が出る。",
+     "活動電位は全か無の法則に従い、直後に不応期がある。",
+     "0mVを超えてプラスになった部分がオーバーシュート。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "活動電位の流れ",
+     "note": "刺激で膜電位が閾値（神経でおよそ-55mV）に達すると、電位依存性Na+チャネルが開いて一気に脱分極する。続いてNa+チャネルが不活性化し、少し遅れて開くK+チャネルからK+が出て再分極する。K+チャネルは閉じるのも少し遅いため、一時的に静止電位より低くなる（過分極）。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.4 The Action Potential https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+    },
+    {
+     "topic": "絶対不応期の理由と一方向への伝導",
+     "note": "絶対不応期は、Na+チャネルが不活性化していて開き直せないために起こる。このおかげで、軸索を進む興奮は、通ったばかりの場所へは逆戻りせず、終末の方向へ伝わる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 12.4 The Action Potential https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+    },
+    {
+     "topic": "刺激の強さはどう伝わるか",
+     "note": "活動電位1回の大きさは、刺激の強さで変わらない。筋の力の調節では、活動する運動単位の数と、活動電位が出る頻度が使われる。全か無の法則と混同しないようにする。",
+     "reference": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前61～65（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A061",
+     "title": "第52回PT国試 午前第61問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "title": "OpenStax Anatomy and Physiology 2e 12.4 The Action Potential",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0306-4522(01)00423-7",
+     "title": "Djouhri & Lawson. Differences in the size of the somatic action potential overshoot（Neuroscience 2001、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は、イオンの種類を入れ替えたひっかけ。「どのイオンが」「どちら向きに」「どの時期に」の3つを確かめる。「誤っているのはどれか」なので、正しい文を選ばないようにする。",
+   "memory_tip": "細胞の外にNa+が多く、中にK+が多い。チャネルが開くと多い側から少ない側へ動くので、Na+は入り、K+は出る。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／運動単位",
+    "運動学／神経支配比・筋力の調節"
+   ],
+   "stem": "運動単位について誤っているのはどれか。",
+   "choices": [
+    "1個の運動ニューロンとそれに支配される筋線維群を運動単位という。",
+    "1つの筋肉は多数の運動単位で構成される。",
+    "1個の運動ニューロンが何本の筋線維を支配しているかを神経支配比という。",
+    "上腕二頭筋より虫様筋の方が神経支配比は大きい。",
+    "最も強い筋収縮は筋のすべての運動単位が同期して活動するときに起こる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。神経支配比は、細かい動きをする筋ほど小さい。手の虫様筋より、大きな力を出す上腕二頭筋の方が神経支配比は大きい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しい（答えには選ばない）。1個の運動ニューロンと、それが支配する筋線維のまとまりを運動単位という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しい。1つの筋には多くの運動単位があり、動かす数を増減させて力を調節する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しい。1個の運動ニューロンが支配する筋線維の数を神経支配比という。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "これが誤った記述（正答）。大小が逆。指の細かい動きに関わる虫様筋は神経支配比が小さく、上腕二頭筋の方が大きい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "国試では正しい記述として扱う。すべての運動単位が同時に活動すると、その筋の最大の力が出る。ただし研究では、力を決める主な要素は活動する運動単位の数と発火頻度で、発火のタイミングをそろえること（同期）だけでは平均の力は増えなかったという報告もあり、資料により表現が違う。"
+     }
+    ],
+    "key_points": [
+     "運動単位＝1個の運動ニューロン＋支配される筋線維群。",
+     "神経支配比が小さい＝細かい調節（外眼筋、手の筋）。大きい＝大きな力（大腿や体幹の筋など）。",
+     "筋の力は、動員する運動単位の数と発火頻度で調節する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サイズの原理（動員の順序）",
+     "note": "弱い力のときは、興奮しやすい小さな運動単位から先に働く。力が必要になるにつれて、閾値の高い大きな運動単位が加わる。これを動員といい、小さいものから順に加わる決まりをサイズの原理と呼ぶ。",
+     "reference": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    },
+    {
+     "topic": "単収縮・加重・強縮",
+     "note": "1回の活動電位で起こる収縮が単収縮。収縮が終わる前に次の刺激が来ると張力が重なる（加重）。刺激の頻度がさらに高くなり、弛緩がみられなくなった連続した収縮を強縮という。",
+     "reference": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    },
+    {
+     "topic": "運動単位の同期",
+     "note": "コンピュータで筋収縮を模擬した研究では、同期の度合いを高めると筋電図の振幅は大きくなり、力のゆらぎも増えたが、平均の力は変わらなかった。筋電図が大きいことと、力が大きいことは同じとは限らない。模擬実験の結果である点に注意する。",
+     "reference": "Yao W, Fuglevand RJ, Enoka RM. J Neurophysiol 2000（PubMed、要約のみ確認） https://doi.org/10.1152/jn.2000.83.1.441"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前61～65（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A062",
+     "title": "第52回PT国試 午前第62問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+     "title": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1152/jn.2000.83.1.441",
+     "title": "Yao et al. Motor-unit synchronization increases EMG amplitude and decreases force steadiness of simulated contractions（J Neurophysiol 2000、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は、筋の名前の順番で大小を逆にしている。「神経支配比が大きい＝1本の神経が受け持つ筋線維が多い＝大まかな動き」と言い直して確かめる。",
+   "memory_tip": "細かい作業ほど、担当を細かく分ける。1人の受け持ち（筋線維）が少ないほど、力を少しずつ調節できる。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／伸張反射（腱反射）",
+    "解剖学／感覚受容器"
+   ],
+   "stem": "腱をたたいて骨格筋を急速に伸ばすと起こる筋単収縮に関与するのはどれか。",
+   "choices": [
+    "筋紡錘",
+    "Pacini小体",
+    "Ruffini終末",
+    "自由神経終末",
+    "Meissner小体"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の筋紡錘。腱をたたくと筋が急に引き伸ばされ、筋の中の筋紡錘が興奮する。その信号が脊髄に伝わり、同じ筋のα運動ニューロンを興奮させて収縮が起こる（伸張反射）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "筋紡錘は筋の中にあり、筋が伸ばされることを感じ取る受容器。伸張反射の入り口になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Pacini小体は、真皮の深い層や皮下組織にあり、深い圧や速い振動を感じる。腱反射の受容器ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ruffini終末は、真皮や関節包にあり、引き伸ばし（皮膚や関節包の伸張）を感じる。腱反射を起こす受容器ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自由神経終末は、特別な袋状の構造をもたない神経の末端で、主に痛みや温度を感じる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Meissner小体は、指先や唇などの皮膚の浅い層に多く、軽い触れや低い周波数の振動を感じる。"
+     }
+    ],
+    "key_points": [
+     "腱反射（伸張反射）の受容器は筋紡錘。",
+     "経路は、筋紡錘→Ia線維→脊髄→α運動ニューロン→同じ筋の収縮。",
+     "Pacini＝振動・深い圧、Meissner＝軽い触れ、Ruffini＝伸張、自由神経終末＝痛み・温度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "伸張反射と拮抗筋の抑制",
+     "note": "筋紡錘からの信号は、伸ばされた筋と協力筋の運動ニューロンを興奮させる。同時に、抑制性の介在ニューロンを介して拮抗筋の運動ニューロンを抑える（相反抑制）。",
+     "reference": "脳科学辞典「脊髄反射」 https://bsd.neuroinf.jp/wiki/%E4%BC%B8%E5%BC%B5%E5%8F%8D%E5%B0%84"
+    },
+    {
+     "topic": "筋紡錘とGolgi腱器官",
+     "note": "筋紡錘は骨格筋の線維と並ぶように配置され、筋の長さの変化に反応する。Golgi腱器官は腱の部分に直列に配置され、腱が引っ張られることに反応する。場所と、何を感じるかをセットで覚える。",
+     "reference": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "皮膚の機械受容器の場所",
+     "note": "Merkel盤は表皮と真皮の境目、Meissner小体は真皮の浅い乳頭層、Ruffini終末は真皮と関節包、Pacini小体は真皮の深部と皮下組織にある。浅いか深いかを知っておくと、感じる刺激と結びつけやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前61～65（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A063",
+     "title": "第52回PT国試 午前第63問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%BC%B8%E5%BC%B5%E5%8F%8D%E5%B0%84",
+     "title": "脳科学辞典「脊髄反射」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "OpenStax Anatomy and Physiology 2e 14.1 Sensory Perception",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腱をたたく」から腱の受容器（Golgi腱器官）を思い浮かべやすいが、反射を起こすのは筋の伸びを感じる筋紡錘。この問題の選択肢にGolgi腱器官はないが、ある問題では区別が必要。",
+   "memory_tip": "腱はたたく場所、感じるのは引き伸ばされた筋の中の筋紡錘、と分けて考える。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／呼吸の力学",
+    "運動学／呼吸筋"
+   ],
+   "stem": "健常者の安静時呼吸について正しいのはどれか。",
+   "choices": [
+    "呼吸数は25/分程度である。",
+    "呼気時の気道内圧は陽圧である。",
+    "呼気時の胸腔内圧は陽圧である。",
+    "呼気時に外肋間筋の収縮がみられる。",
+    "吸気時に胸鎖乳突筋の収縮がみられる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。安静時の呼気では、吸気筋がゆるんで肺が弾性で縮み、肺の中（気道内）の圧が大気圧より高くなって空気が出ていく。一方、胸腔内圧は安静時には呼気でも陰圧のままである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "25回/分は安静時としては多い。健常な成人はおおよそ12～20回/分（資料により12～18回など幅がある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "呼気では肺が縮み、肺胞や気道の圧が大気圧より高く（陽圧）なる。この圧の差で空気が外へ流れる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸腔内圧は、安静呼吸では吸気でも呼気でも陰圧。呼気では陰圧が弱くなるだけで、陽圧にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外肋間筋は吸気で働く筋。安静時の呼気は、主に肺と胸郭の弾性による受動的な動きで行われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胸鎖乳突筋は呼吸補助筋で、呼吸が苦しいときや強く吸うときに働く。安静時の吸気は、主に横隔膜と外肋間筋で行う。"
+     }
+    ],
+    "key_points": [
+     "安静吸気は横隔膜と外肋間筋の収縮。安静呼気は受動的。",
+     "気道内（肺胞内）圧は、吸気で陰圧、呼気で陽圧。",
+     "胸腔内圧は、安静呼吸ではずっと陰圧。",
+     "成人の安静時呼吸数はおおよそ12～20回/分。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸腔内圧が陰圧になる理由",
+     "note": "肺には縮もうとする力があり、胸郭には外へ広がろうとする力がある。胸膜腔はこの2つに引っ張り合われるため、圧が低くなる。この陰圧が、肺がしぼまないように支えている。",
+     "reference": "OpenStax Anatomy and Physiology 2e 22.3 The Process of Breathing https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    },
+    {
+     "topic": "努力呼吸で働く筋",
+     "note": "強く吸うときは、横隔膜と肋間筋に加えて、斜角筋などの首の筋が胸郭を引き上げる。強く吐くときは、腹斜筋などの腹筋群や内肋間筋が収縮する。胸鎖乳突筋の使用は、呼吸が苦しそうかを見る観察点の一つでもある。",
+     "reference": "OpenStax 22.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing 、MSD(Merck) Manual Professional Evaluation of the Patient With Pulmonary Issues https://www.merckmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-pulmonary-patient"
+    },
+    {
+     "topic": "首の筋の使われ方の研究",
+     "note": "筋電図の研究では、胸鎖乳突筋は健常者でも慢性閉塞性肺疾患（COPD）の人でも、安静呼吸中は活動していなかった。一方、斜角筋は安静呼吸でも活動が記録されている。首の筋をまとめて「安静時は使わない」と覚えないようにする。対象の少ない研究である。",
+     "reference": "Gandevia SC et al. Am J Respir Crit Care Med 1996（PubMed、要約のみ確認） https://doi.org/10.1164/ajrccm.153.2.8564108"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前61～65（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A064",
+     "title": "第52回PT国試 午前第64問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "OpenStax Anatomy and Physiology 2e 22.3 The Process of Breathing",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-pulmonary-patient",
+     "title": "Merck Manual Professional: Evaluation of the Patient With Pulmonary Issues",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1164/ajrccm.153.2.8564108",
+     "title": "Gandevia et al. Discharge frequencies of parasternal intercostal and scalene motor units（Am J Respir Crit Care Med 1996、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「気道内圧」と「胸腔内圧」を入れ替えて読まないこと。呼気で陽圧になるのは気道内圧で、胸腔内圧は陰圧のまま。",
+   "memory_tip": "空気は圧の高い方から低い方へ流れる。吐くときは肺の中が外より高く、吸うときは低い。胸腔内圧は、肺を広げておくために安静時は陰圧、と分けて整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／血液凝固・線溶",
+    "生理学／血液の成分"
+   ],
+   "stem": "血液凝固因子はどれか。",
+   "choices": [
+    "アルブミン",
+    "トロンビン",
+    "ヘモグロビン",
+    "プラスミノゲン",
+    "エリスロポエチン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のトロンビン。凝固第II因子のプロトロンビンが活性化してできる酵素で、フィブリノゲン（第I因子）をフィブリンに変えて血液を固める。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アルブミンは肝臓でつくられる、血漿で最も多いタンパク質。血漿の浸透圧の維持や物質の運搬を担い、凝固因子ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "トロンビンはプロトロンビン（第II因子）の活性型。フィブリノゲンをフィブリンに変える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ヘモグロビンは赤血球の中の鉄を含むタンパク質で、酸素を運ぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プラスミノゲンは固まった血を溶かす線溶系のもと。活性化されてプラスミンになり、フィブリンを分解する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "エリスロポエチンは主に腎臓から出るホルモンで、赤血球をつくる働きを促す。"
+     }
+    ],
+    "key_points": [
+     "プロトロンビン（II）→トロンビン→フィブリノゲン（I）をフィブリンに変える。",
+     "プラスミノゲン→プラスミン→フィブリンを分解する（線溶）。",
+     "エリスロポエチンは腎臓から出て赤血球を増やす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "凝固因子の番号",
+     "note": "凝固因子はローマ数字で呼ばれ、Iはフィブリノゲン、IIはプロトロンビン、IVはカルシウムイオン。XIIIまであるがVIは欠番である。多くは肝臓でつくられる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 18.5 Hemostasis https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    },
+    {
+     "topic": "ビタミンKと肝臓",
+     "note": "第II・VII・IX・X因子は、肝臓でつくるときにビタミンKが必要。そのため、肝臓の病気やビタミンKの不足では血が固まりにくくなることがある。",
+     "reference": "OpenStax Anatomy and Physiology 2e 18.5 Hemostasis https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    },
+    {
+     "topic": "エリスロポエチンと腎臓",
+     "note": "体の酸素が足りなくなると、腎臓の間質の細胞がエリスロポエチンを分泌し、骨髄で赤血球の産生が増える。慢性腎臓病ではこの分泌が減り、貧血の原因になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 18.2 Production of the Formed Elements https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements 、18.3 Erythrocytes https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku61-65national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前61～65（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A065",
+     "title": "第52回PT国試 午前第65問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+     "title": "OpenStax Anatomy and Physiology 2e 18.5 Hemostasis",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "title": "OpenStax Anatomy and Physiology 2e 18.1 An Overview of Blood",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "title": "OpenStax Anatomy and Physiology 2e 18.2 Production of the Formed Elements",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "title": "OpenStax Anatomy and Physiology 2e 18.3 Erythrocytes",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "プラスミノゲンは名前が凝固の仲間に見えるが、働きは逆の「溶かす側」。トロンビンは「活性型」の名前だが、第II因子として凝固系に含まれる。",
+   "memory_tip": "固める流れ（トロンビン、フィブリン）と、溶かす流れ（プラスミン）を2本の別の線として整理する。"
+  }
+ ]
+}

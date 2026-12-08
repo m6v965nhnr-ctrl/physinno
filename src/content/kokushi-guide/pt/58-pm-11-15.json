@@ -1,0 +1,509 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "日常生活活動／片麻痺のADL指導",
+    "運動療法／階段昇降・更衣・入浴の順序"
+   ],
+   "stem": "80歳の男性。脳梗塞による右片麻痺。Brunnstrom法ステージは上肢Ⅱ、下肢Ⅲ。下肢の随意運動は分離運動がわずかに認められる程度である。歩行はT字杖と短下肢装具を使用して自宅内移動が可能である。\nADL指導で最も適切なのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "図で影がついているのが麻痺側（右）。片麻痺のADLは「力の出る非麻痺側をうまく使う」「感覚や運動が弱い麻痺側を守る」が基本で、図1だけがその原則どおりの動作になっている。非麻痺側（左）を下にした側臥位から、左上肢で体を押し上げて起き上がっているので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "非麻痺側を下にして横向きになり、両下肢をベッドの外に下ろし、非麻痺側の上肢で体を押し上げて起き上がる方法。上肢がBrunnstromステージⅡで麻痺側の手は使えないため、この方法が合っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "図では装具をつけた麻痺側の下肢から段に上がっている。昇るときは、杖→非麻痺側→麻痺側の順にして、力の出る非麻痺側で体を持ち上げる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図では非麻痺側の下肢を先に下ろしているため、段の上に残った麻痺側だけで体重を支えることになり危ない。降りるときは、杖→麻痺側→非麻痺側の順にして、非麻痺側で体重を支えながら下ろす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "図では非麻痺側の脚から先にズボンを通している。着るときは動きにくい麻痺側から先に通し、脱ぐときは非麻痺側から先に脱ぐのが原則。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図では麻痺側の脚を手で持ち上げて、先に湯に入れている。浴槽には非麻痺側の脚から入り、感覚が保たれた側で湯の温度を確かめる（麻痺側は感覚が鈍いことがあり、やけどに気づきにくい）。"
+     }
+    ],
+    "key_points": [
+     "階段は「昇りは非麻痺側から、降りは麻痺側から」。杖は昇りでも降りでも先に出す（杖→足の順）。",
+     "更衣は「着るのは麻痺側から、脱ぐのは非麻痺側から」。",
+     "起き上がりは、非麻痺側を下にして、非麻痺側の上肢で押し上げる。",
+     "浴槽は非麻痺側の脚から入り、湯温を確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "片麻痺の階段昇降と杖の使い方",
+     "note": "昇段は非麻痺側（強い脚）から、降段は麻痺側（弱い脚）からが原則で、英語では good leads up, bad leads down と覚えられている。手すりは可能なら非麻痺側にあるものを使う。杖の高さは大転子の高さが目安で、肘が20〜30度ほど曲がる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Stroke Rehabilitation https://www.msdmanuals.com/professional/special-subjects/rehabilitation/stroke-rehabilitation（本文を確認）／同 Therapeutic and Assistive Devices https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices（本文を確認）"
+    },
+    {
+     "topic": "入浴動作と環境の工夫",
+     "note": "浴槽への出入りでは、バスボード（浴槽台）や手すりを使い、座った姿勢でまたぐと安定しやすい。入るときは非麻痺側の脚から入れて湯温を確かめる。脳卒中後のリハビリでは、浴槽用ベンチや浴槽・トイレの手すりなど、住まいの調整もあわせて行う。",
+     "reference": "MSDマニュアル プロフェッショナル版 Stroke Rehabilitation https://www.msdmanuals.com/professional/special-subjects/rehabilitation/stroke-rehabilitation（本文を確認。浴槽に入る脚の順序はこの資料には書かれておらず、解説サイト2つの記載による）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku11-15national-expmanation-pm/",
+     "title": "第58回理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B011",
+     "title": "第58回PT国試 午後第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/stroke-rehabilitation",
+     "title": "Stroke Rehabilitation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図の影（麻痺側）の位置をまず確認する。図2と図3は、どちらの脚が先に動いているかを左右取り違えやすい。図4・図5は動作自体は自然に見えるが、先に動かしている脚が逆になっている。",
+   "memory_tip": "「つらい動き（持ち上げる・支える）は非麻痺側にまかせる」と考える。昇るときは持ち上げる力が要るので非麻痺側が先、降りるときは段の上で支える力が要るので非麻痺側が後に残る。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q11-1.webp"
+   ]
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "義肢装具学／歩行補助具",
+    "運動療法／松葉杖の調整"
+   ],
+   "stem": "標準的な体格の成人における松葉杖の調整で正しいのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "松葉杖は、腋窩（わきの下）と横木（腋当て）の間を2〜3横指あけ、握りを持ったときに肘が軽く（およそ30度）曲がるように調整する。この両方を満たすのは「3横指・30度」なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1横指では腋当てが腋窩に近すぎ、体重が腋窩にかかって神経を圧迫するおそれがある。肘10度はほぼ伸びきった状態で、肘を伸ばして体を持ち上げる余裕がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1横指では腋窩に近すぎる。肘45度は握りが高すぎ、腕で体を押し上げにくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "2〜3横指の間隔で腋窩への圧迫を避け、肘を約30度曲げておくことで、握りを押して肘を伸ばしながら体重を支えられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "3横指の間隔は適切だが、肘45度は曲がりすぎ（握りが高すぎる）。肘は30度前後になるよう握りの高さを合わせる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肘30度は適切だが、5横指では間隔が広すぎ、腋当てを胸壁と上腕で挟んで固定できず、松葉杖が不安定になる。"
+     }
+    ],
+    "key_points": [
+     "腋窩と腋当ての間は2〜3横指（約5cm）。",
+     "握りの高さは、肘が軽く曲がる位置（資料により「15〜30度」「20〜30度」「約30度」と書き方が違うが、30度前後と覚えればよい）。",
+     "杖先は、足の外側約5cm・つま先の前約15cmに置いた姿勢で合わせる。",
+     "体重は腋窩ではなく握り（手）で支える。腋窩で支えると松葉杖麻痺の原因になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "松葉杖の合わせ方（数値のまとめ）",
+     "note": "腋当ては腋窩の2〜3横指（約5cm）下、握りは肘が15〜30度曲がる高さ、杖先は靴の外側約5cm・つま先の前方約15cmが目安とされる。解説サイトでは肘の角度を「20〜30度」「約30度」と書くものもあり、国試では30度前後を選べばよい。",
+     "reference": "MSDマニュアル プロフェッショナル版 Therapeutic and Assistive Devices https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices（本文を確認）"
+    },
+    {
+     "topic": "松葉杖麻痺（crutch palsy）",
+     "note": "合っていない腋窩松葉杖で腋窩に体重をかけ続けると、腋窩を通る神経が圧迫されて麻痺が起こることがあり、松葉杖麻痺と呼ばれる。代表的なのは橈骨神経で、橈骨神経は腕神経叢の後神経束から出る枝であり、腋窩動脈の後ろを通る。解説によって「腕神経叢の圧迫」「橈骨神経の圧迫」と書き方が違うが、同じことを別の言い方で表している。",
+     "reference": "Wikipedia英語版 Radial nerve dysfunction https://en.wikipedia.org/wiki/Radial_nerve_dysfunction（本文を確認）／Wikipedia英語版 Radial nerve https://en.wikipedia.org/wiki/Radial_nerve（本文を確認）"
+    },
+    {
+     "topic": "橈骨神経麻痺の症状",
+     "note": "橈骨神経麻痺では、手関節と手指の伸筋が弱くなり、下垂手（wristdrop）になる。上腕骨に神経が押しつけられて起こるもの（腕を椅子の背にかけたまま眠るなど、いわゆる土曜の夜の麻痺）が典型例。",
+     "reference": "MSDマニュアル プロフェッショナル版 Mononeuropathies https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/mononeuropathies（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku11-15national-expmanation-pm/",
+     "title": "第58回理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B012",
+     "title": "第58回PT国試 午後第12問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices",
+     "title": "Therapeutic and Assistive Devices（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_nerve",
+     "title": "Radial nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "「腋当てを腋窩にぴったりつける（1横指）」は一見安定しそうだが誤り。肘の角度も、伸ばしきり（10度）や深い屈曲（45度）は誤りで、30度前後が正しい。",
+   "memory_tip": "「腋は2〜3横指あける、肘は30度」。腋当ては腋に当てるのではなく、胸の横で挟むもの、と考えると間隔の意味が分かる。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "運動療法／METsとエネルギー消費量",
+    "内部障害／運動処方"
+   ],
+   "stem": "45歳の女性。身長155 cm、体重60 kg。3 METs程度の歩行速度で1時間歩いた場合の消費カロリー量に最も近いのはどれか。\nただし、ウォーキングで消費するカロリー(kcal)を1.05 × METs ×時間(H)×体重(kg)とする。",
+   "choices": [
+    "190 kcal",
+    "230 kcal",
+    "270 kcal",
+    "310 kcal",
+    "350 kcal"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "問題に示された式に、そのまま数を入れる。1.05 × 3（METs）× 1（時間）× 60（kg）= 189 kcal で、最も近いのは190 kcal。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "1.05 × 3 × 1 × 60 = 189 kcal。選択肢の中で最も近い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "計算値189 kcalより約40 kcal多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "計算値より約80 kcal多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "計算値より約120 kcal多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "計算値より約160 kcal多い。"
+     }
+    ],
+    "key_points": [
+     "消費カロリー(kcal) ≒ 1.05 × METs × 時間(h) × 体重(kg)。",
+     "身長・年齢は、この式では使わない（体重だけを使う）。",
+     "時間は「時間(h)」の単位で入れる。30分なら0.5。",
+     "METsは安静に座っているときを1として、その何倍のエネルギーを使うかを表す。普通の歩行は約3METs。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "METs（メッツ）とは",
+     "note": "METsは身体活動の強さの単位で、安静座位を1として何倍のエネルギーを使うかで表す。歩く・軽い筋トレ・掃除機かけなどが3メッツ程度、やや速歩が4メッツ程度とされる。国試では、日常の活動とMETsの対応もよく問われる。",
+     "reference": "e-ヘルスネット（厚生労働省）「メッツ / METs」https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html（本文を確認）"
+    },
+    {
+     "topic": "単位の換算に注意",
+     "note": "この式では時間を「時間(h)」で入れるため、分で与えられたら60で割ってから入れる。体重は kg のまま使う。数値を代入する問題は、問題文にある式の単位を最初に確認すると、ひっかけの数字（身長・年齢など）に迷わない。",
+     "reference": "第58回PT国試 午後第13問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B013（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku11-15national-expmanation-pm/",
+     "title": "第58回理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B013",
+     "title": "第58回PT国試 午後第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html",
+     "title": "e-ヘルスネット「メッツ / METs」（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "身長155cmや年齢45歳は計算に使わない「飾り」の数字。BMIなどを計算しようとしないこと。",
+   "memory_tip": "1.05はほぼ1なので、「METs × 時間 × 体重」で見当をつけ（3 × 1 × 60 = 180）、少しだけ上乗せした値を選ぶと速い。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "評価学／Hoehn & Yahr重症度分類"
+   ],
+   "stem": "68歳の男性。5年前にParkinson病と診断された。現在、両手に安静時振戦、両側上下肢に中等度の筋強剛を認める。「最近、歩いているときに足が出にくく、バランスを崩して転びそうになることが増えてきた」との訴えがある。日常生活は自立しているが、屋外歩行時には転倒への不安があるため外出を控えている。\nこの患者のHoehn & Yahrの重症度分類ステージはどれか。",
+   "choices": [
+    "Ⅰ",
+    "Ⅱ",
+    "Ⅲ",
+    "Ⅳ",
+    "Ⅴ"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "症状は両側（両手の振戦、両側上下肢の筋強剛）で、「バランスを崩して転びそうになる」ことから姿勢反射障害がある。一方で日常生活は自立している。両側性＋姿勢反射障害あり＋日常生活に介助不要は、Hoehn & Yahr ステージⅢにあたるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ステージⅠは症状が片側だけの段階。この患者は両側に症状がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ステージⅡは両側性だが、姿勢反射障害（バランスの障害）はない段階。この患者は転びそうになることが増えており、姿勢反射障害がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "両側性で姿勢反射障害があり、日常生活には介助が要らない段階。外出を控えているのは転倒への不安からで、日常生活は自立しているので、Ⅳには進んでいない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ステージⅣは高度の障害があり、歩行は介助なしにどうにか可能な段階で、日常生活に介助が必要になる。この患者は日常生活が自立している。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ステージⅤは、介助がなければベッドまたは車椅子の生活になる段階。この患者は歩いて生活している。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ：片側のみ。Ⅱ：両側、姿勢反射障害なし。",
+     "Ⅲ：姿勢反射障害が出る。日常生活は介助なしで送れる。",
+     "Ⅳ：高度の障害。歩行は介助なしでどうにか可能。Ⅴ：介助なしではベッドか車椅子。",
+     "見分けどころは、ⅡとⅢが「姿勢反射障害の有無」、ⅢとⅣが「日常生活の自立かどうか」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "生活機能障害度（Parkinson病）",
+     "note": "Hoehn & Yahr 分類と並んで使われる尺度。1度は日常生活・通院にほとんど介助を要しない、2度は部分的介助を要する、3度は全面的介助を要し独立では歩行・起立ができない。Hoehn & Yahr はⅠ〜Ⅴ（0〜5度）、生活機能障害度は1〜3度と、段階の数が違う。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」医療従事者向け https://www.nanbyou.or.jp/entry/314（本文を確認）"
+    },
+    {
+     "topic": "Parkinson病の姿勢反射障害とすくみ足",
+     "note": "姿勢反射障害（姿勢保持障害）は発症から数年たってから出てくることが多く、発症時からあるときは別の病気も疑われる。重心が動いたときに前や後ろへ倒れやすくなる。すくみ足は、歩き出しや方向転換で足が出にくくなる症状で、転倒の原因になる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Parkinson Disease https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease（本文を確認）／難病情報センター「パーキンソン病（指定難病6）」一般向け https://www.nanbyou.or.jp/entry/169（本文を確認）"
+    },
+    {
+     "topic": "Hoehn & Yahr 分類（原典の英語表現）",
+     "note": "原典の表現では、Stage 3は「両側性で、姿勢反射の障害を伴う軽度〜中等度の障害。身体的には自立」、Stage 4は「重度の障害だが、まだ介助なしで歩行や起立ができる」、Stage 5は「介助なしではベッドか車椅子」。日本語の定義と内容は同じ。",
+     "reference": "Wikipedia英語版 Hoehn and Yahr scale https://en.wikipedia.org/wiki/Hoehn_and_Yahr_scale（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku11-15national-expmanation-pm/",
+     "title": "第58回理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B014",
+     "title": "第58回PT国試 午後第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（指定難病6）医療従事者向け（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hoehn_and_Yahr_scale",
+     "title": "Hoehn and Yahr scale（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「外出を控えている」を介助が必要（Ⅳ）と読み違えやすい。外出を控えるのは転倒への不安のためで、日常生活は自立していると書かれている。また、Hoehn & Yahr 分類と「生活機能障害度（1〜3度）」は別の尺度なので混ぜないこと（解説によっては両者を混ぜた書き方があるが、公的な定義ではステージⅢは日常生活に介助不要）。",
+   "memory_tip": "「Ⅲで初めてバランスが崩れる、Ⅳで初めて生活に手助けが要る」と、段階ごとに新しく加わるものを1つずつ覚える。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "評価学／感覚検査（深部感覚）",
+    "神経内科学／脳卒中片麻痺の評価"
+   ],
+   "stem": "58歳の男性。脳卒中による左片麻痺。Brunnstrom法ステージ上肢Ⅳ、手指Ⅲ、下肢Ⅳ。\n麻痺側の位置覚検査を行う際の患者への指示で適切なのはどれか。",
+   "choices": [
+    "「掌を上に向けて、両腕を水平に保ってください」",
+    "「左腕を動かしますので、右腕でまねをしてください」",
+    "「左足の親指を動かします。何回動いたか答えてください」",
+    "「右膝を曲げますので、左脚を同じように曲げてください」",
+    "「左手の親指が手の甲の方へ動いたら“上”、掌の方へ動いたら“下” と答えてください」"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "位置覚の検査では、閉眼させて検査者が麻痺側の肢をある位置に動かし、その位置を反対側（非麻痺側）の肢でまねさせる（模倣）。運動機能の保たれた非麻痺側でまねさせるので、麻痺の影響を受けずに麻痺側の位置覚を調べられる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "両腕を手掌を上にして水平に保たせるのは、上肢のBarré徴候の検査。軽い運動麻痺があると麻痺側の腕が回内しながら下がってくる。運動麻痺の検査で、位置覚の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "麻痺側（左）の腕を検査者が動かし、その位置を非麻痺側（右）の腕でまねさせる模倣による位置覚検査。右上肢は運動が保たれているので、結果は左側の位置覚をそのまま反映する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "動いた回数を数えさせても、関節がどの位置にあるかは分からないため、位置覚の検査にならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "動かす側とまねする側が逆。非麻痺側（右）を動かすと、位置を感じ取るのは右側になり、調べたい左側の位置覚は分からない。さらに、まねする左下肢は運動麻痺（下肢Ⅳ）があり、正しく再現できなくても感覚障害と区別できない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "動かされた方向（上か下か）を答えさせるのは、日本の理学療法の教科書では運動覚の検査とされる。位置覚は「どこに止まっているか」を答える・まねさせるもので、方向を問う検査とは区別される。"
+     }
+    ],
+    "key_points": [
+     "位置覚：閉眼で、検査者が置いた肢の位置を反対側でまねさせる（模倣）。",
+     "運動覚：閉眼で、他動的に動かした方向（上・下など）を答えさせる。",
+     "片麻痺では、麻痺側を検査者が動かし、運動の保たれた非麻痺側でまねさせる。",
+     "両腕を手掌上向きで水平に保たせるのはBarré徴候（運動麻痺の検査）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "位置覚と運動覚（深部感覚）",
+     "note": "位置覚・運動覚は深部感覚に含まれ、関節包・靭帯・筋・腱などの受容器で関節の動きが感知されることで生じる。位置覚は、目に頼らずに体の各部の相対的な位置を判断する感覚で、閉眼させ一方の上肢をいろいろな位置に置き、もう一方の上肢でまねさせて調べる。運動覚は、体やその一部の動きによって生じる感覚。",
+     "reference": "コトバンク「位置覚」（ブリタニカ国際大百科事典 小項目事典）https://kotobank.jp/word/位置覚（本文を確認）／コトバンク「運動覚」（日本大百科全書）https://kotobank.jp/word/運動覚（本文を確認）／Wikipedia日本語版「深部感覚」https://ja.wikipedia.org/wiki/深部感覚（本文を確認）"
+    },
+    {
+     "topic": "英語圏の診察法での呼び方",
+     "note": "英語の神経診察の資料では、閉眼で指先・足指の末節を数度だけ上下に動かして方向を答えさせる検査を joint position sense の検査として説明し、分からなければ動きを大きくしてから、より近位の関節に進む。日本の教科書ではこの手技を運動覚として分けることが多く、呼び方が資料によって違う点を知っておくとよい。",
+     "reference": "MSDマニュアル プロフェッショナル版 How to Assess Sensation https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation（本文を確認）"
+    },
+    {
+     "topic": "Barré徴候（上肢）",
+     "note": "閉眼で両上肢を手掌を上にして前方水平に保たせると、軽い錐体路性の運動麻痺がある側の腕は、回内しながら下がってくる。わずかな麻痺を見つける運動の検査で、感覚検査ではない。",
+     "reference": "第58回理学療法士国家試験 午後11〜15 解説（明日へブログ）https://asitahe.com/58rigaku11-15national-expmanation-pm/（本文を確認）／第58回PT国試 午後第15問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B015（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku11-15national-expmanation-pm/",
+     "title": "第58回理学療法士国家試験 解説【午後問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B015",
+     "title": "第58回PT国試 午後第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kotobank.jp/word/位置覚",
+     "title": "位置覚（ブリタニカ国際大百科事典 小項目事典／コトバンク）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kotobank.jp/word/運動覚",
+     "title": "運動覚（日本大百科全書／コトバンク）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to Assess Sensation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は深部感覚の検査として正しい手順なので選びやすいが、調べているのは運動覚（動いた方向）。英語の資料では、指先を上下に動かして方向を答えさせる検査を joint position sense（関節位置覚）の検査として書くものもあり、資料により呼び方が違う。日本の国試では「方向を答える＝運動覚」「位置をまねる＝位置覚」と分けて覚える。選択肢4は左右が逆になっている点に注意。",
+   "memory_tip": "「位置覚は場所（まねる）、運動覚は方向（答える）」。まねするのは、いつも動ける側（非麻痺側）。"
+  }
+ ]
+}

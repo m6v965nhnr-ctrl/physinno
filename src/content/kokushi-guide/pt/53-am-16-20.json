@@ -1,0 +1,560 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "日常生活活動／生活環境整備",
+    "神経系／脳卒中片麻痺の起居・移乗"
+   ],
+   "stem": "脳卒中後の左片麻痺患者の生活環境を整えることとした。ベッドとポータブルトイレの位置で適切なのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "左片麻痺なので健側は右。枕の位置から向きを決めると、あお向けの患者の右側は図の左側になる。健側へ起き上がれて、立ってから小さい向き直りで座れる①が適切。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "健側（右）の足元側にあり、健側へ起き上がって端に腰かけ、健側の脚を軸に約90度向きを変えれば座れる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "健側にはあるが、便器がベッドに向かい合っている。座るには約180度向きを変える必要があり、腰かけて足を下ろす場所もせまくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "患側（左）にある。麻痺した側へ起き上がることになり、便器も向かい合わせで大きく向きを変える必要がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "置き方は①と同じ形だが、患側（左）にある。麻痺した側へ起き上がってベッドを降りる配置になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "患側（左）の頭側にある。麻痺した側へ起き上がることになり、腰かけた位置から見ても麻痺側にある。"
+     }
+    ],
+    "key_points": [
+     "まず枕で頭側を決める。あお向けの人を上から見ると、左右は図と逆になる（図の左＝患者の右）。",
+     "起き上がりは健側から。移乗先は健側のベッドサイドに置く。",
+     "立ってからの向き直りは小さいほうが安定する（180度より90度）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ポータブルトイレの置き方",
+     "note": "片麻痺では、寝ている人の健側のベッドサイド（足元側）に置くと説明される。健側の手で手すりをつかみやすくするため、ベッドに対して約30度の角度をつけるとする解説もある。角度の勧め方は資料で表現が違う。",
+     "reference": "看護roo!「ポータブルトイレを置く位置が重要なのはなぜ？」https://www.kango-roo.com/learning/5285/、介護の教材ページ https://lksys.co.jp/kaigo14/"
+    },
+    {
+     "topic": "起き上がりと移乗の流れ",
+     "note": "健側の肘で上体を支えて起き上がり、端座位になる。立ち上がったら健側の足を軸に体を回して便座に向ける。座った位置から紙や呼び出しに手が届くことも確認する。",
+     "reference": "介護の教材ページ「ベッドからポータブルトイレへの移動（片麻痺のある場合）」https://lksys.co.jp/kaigo14/"
+    },
+    {
+     "topic": "立ち上がるときの足の位置",
+     "note": "片麻痺者は立ち上がりで健側に体重が偏りやすい。麻痺側の足を後ろに引くと、この左右差が減ったという研究がある。生活で安全を優先する指導と、麻痺側に荷重させたい練習とでは、狙いが違う。",
+     "reference": "Lecours J et al. J Rehabil Med 2008（PubMed、要約のみ確認）https://doi.org/10.2340/16501977-0155"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigsku16-20national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題16〜20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A016",
+     "title": "第53回PT国試 午前第16問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kango-roo.com/learning/5285/",
+     "title": "ポータブルトイレを置く位置が重要なのはなぜ？（看護roo!）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://lksys.co.jp/kaigo14/",
+     "title": "ベッドからポータブルトイレへの移動（片麻痺のある場合）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.2340/16501977-0155",
+     "title": "Lecours J et al. J Rehabil Med 2008（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "図の左右をそのまま患者の左右にしないこと。また、端に腰かけて外を向くと、体の左右と頭側・足側の関係が変わる。④は腰かけた後だけ見ると便器が健側にくるが、麻痺側へ起き上がる配置なので選ばない。①は行きはやや麻痺側寄り、戻りはベッドが健側になるため、実際の場面では本人の動きに合わせて位置や角度を調整する。",
+   "memory_tip": "「枕で向き決め → 健側に起きる → 少ない回転で座る」の順に消去する。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "整形外科学／変形性股関節症",
+    "日常生活活動／関節保護の指導"
+   ],
+   "stem": "45歳の女性。右変形性股関節症。先天性股関節脱臼の既往がある。1年前から荷重時の右股関節痛があり、2か月前から安静時痛も出現した。起居動作時や歩行時の疼痛が強くなってきたため受診した。ADL指導として適切なのはどれか。",
+   "choices": [
+    "階段は右足から昇段する。",
+    "階段は左足から降段する。",
+    "できるだけ低い椅子に座る。",
+    "T字杖を使用する場合は左手に持つ。",
+    "左足よりも右足を手前に引いて椅子から立ち上がる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "痛むのは右股関節なので、右にかかる負担を減らす指導を選ぶ。T字杖は反対側の左手に持つと、右脚で支えるときの股関節の負担を減らせる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "昇りは健側の左足から出す。右足から昇ると、体を持ち上げる力を痛む右側で出すことになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "降りは患側の右足から下ろす。左足から降りると、体を下ろす間、右脚で体重を支えることになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "低い椅子は股関節が深く曲がり、立ち座りの負担も大きい。股関節が膝より少し高くなる、高めの椅子がよい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "右股関節の痛みに対して、杖は反対側の左手に持つ。右脚と一緒に杖をつき、体重の一部を杖に逃がす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手前（後ろ）に引いた足には体重が多くかかる。右を前に出し、左足を手前に引いて立つ。"
+     }
+    ],
+    "key_points": [
+     "杖は痛い側と反対の手。",
+     "階段は「昇りは健側から、降りは患側から」。",
+     "椅子は高めにする。立ち上がりは健側の足を後ろに引く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "変形性股関節症の原因と症状",
+     "note": "日本では女性に多く、原因の多くは発育性股関節形成不全の後遺症や股関節の形成不全とされる。はじめは立ち上がりや歩き始めの痛みで、進むと持続痛や夜間痛が出ることがある。負担を減らす使い方、体重管理、杖、運動が保存療法の柱になる。",
+     "reference": "日本整形外科学会「変形性股関節症」https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html"
+    },
+    {
+     "topic": "杖と階段の使い方",
+     "note": "杖はけがや痛みのある脚と反対の手に持つ。昇りは健側の脚から、降りは杖と患側の脚を先に下ろす。手すりがあれば使う。",
+     "reference": "AAOS OrthoInfo「How to Use Crutches, Canes, and Walkers」https://www.orthoinfo.org/en/recovery/how-to-use-crutches-canes-and-walkers/、Gateshead Health NHS「Hip Osteoarthritis」https://www.gatesheadhealth.nhs.uk/resources/hip-osteoarthritis/"
+    },
+    {
+     "topic": "足の置き方と荷重の分かれ方",
+     "note": "健常者が左右の足を前後にずらして立ち上がると、体幹は後ろに置いた足の側へ寄り、その側の荷重と膝の力が大きくなった。痛む脚の荷重を減らしたいときは、その脚を前に出す。",
+     "reference": "Lecours J et al. J Rehabil Med 2008（PubMed、要約のみ確認）https://doi.org/10.2340/16501977-0155"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigsku16-20national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題16〜20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A017",
+     "title": "第53回PT国試 午前第17問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.gatesheadhealth.nhs.uk/resources/hip-osteoarthritis/",
+     "title": "Hip Osteoarthritis（Gateshead Health NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/recovery/how-to-use-crutches-canes-and-walkers/",
+     "title": "How to Use Crutches, Canes, and Walkers（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html",
+     "title": "変形性股関節症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.2340/16501977-0155",
+     "title": "Lecours J et al. J Rehabil Med 2008（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "5は文の形が「左足よりも右足を手前に」なので、引くのが右足だと読み違えないこと。引いた側に荷重が増える。",
+   "memory_tip": "「痛い関節に、体重と深い曲げを集めない」で5つとも判断する。階段は、段をまたいで体を持ち上げる・下ろす仕事をするのが健側、と整理する。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "整形外科学／踵骨骨折",
+    "画像評価／足部の単純X線・CT"
+   ],
+   "stem": "55歳の男性。トラックの荷台（2m）から転落して受傷した。来院時の足関節エックス線単純写真（別冊No.3A）及び冠状断CTとCTの模式図（別冊No.3B）を別に示す。保存的に加療したとき、今後最も起こりやすい合併症はどれか。",
+   "choices": [
+    "凹足",
+    "踵足",
+    "内反尖足",
+    "変形性関節症",
+    "無腐性骨壊死"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "高所からの転落で踵骨が折れ、CTでは骨折線が距骨と向かい合う関節面（距骨下関節）に及んでいる。関節内骨折を保存的にみると関節面の段差が残りやすいため、起こりやすいのは変形性関節症。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "凹足は土踏まずが高くなる変形。踵骨がつぶれる骨折では踵の高さが減り、むしろ扁平足の方向に変形しやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "踵足は足関節が背屈した形の変形で、下腿三頭筋の麻痺などでみられる。この骨折の代表的な後遺症ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内反尖足は脳卒中後の痙縮や神経麻痺などでみられる変形。踵骨骨折で後足部が内反・外反に変形することはあるが、内反尖足が最も起こりやすいわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "関節面にずれが残ったまま荷重すると、距骨下関節の軟骨が傷み、痛みや動きの制限を伴う変形性関節症になりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "無腐性骨壊死は、骨折で血流が途切れやすい骨（距骨、大腿骨頭、手の舟状骨など）で問題になる。踵骨骨折の代表的な合併症ではない。"
+     }
+    ],
+    "key_points": [
+     "高所から足で着地 → まず踵骨骨折を考える。",
+     "関節面に及ぶ踵骨骨折の後遺症は、距骨下関節の変形性関節症。扁平足や踵の幅の広がりも起こる。",
+     "「壊死」は距骨、「関節症・扁平化」は踵骨、と分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "踵骨骨折の起こり方",
+     "note": "高い所からの転落や交通事故など、大きな力で起こりやすい。距骨がくさびのように踵骨へ打ち込まれ、踵がつぶれて幅が広く、短くなる。骨折はしばしば距骨下関節に及ぶ。",
+     "reference": "AAOS OrthoInfo「Calcaneus (Heel Bone) Fractures」https://www.orthoinfo.org/en/diseases--conditions/calcaneus-heel-bone-fractures"
+    },
+    {
+     "topic": "保存療法と手術の考え方",
+     "note": "ずれがない、または小さい骨折は保存療法が選ばれる。関節面の段差が2mm以上ある場合は整復を勧める意見が多いが、手術と保存の優劣には議論が残り、全身状態や皮膚の状態も合わせて決める。手術には傷の治りや感染の問題もある。",
+     "reference": "Rammelt S, Swords M. Indian J Orthop 2018（PubMed Central）https://doi.org/10.4103/ortho.IJOrtho_555_17"
+    },
+    {
+     "topic": "距骨骨折と無腐性壊死",
+     "note": "距骨の骨折は、骨への血流を妨げることがあり、重い骨折ほど無腐性壊死が起こりやすい。壊死した骨がつぶれると関節症につながる。壊死がなくても、軟骨の傷みで関節症になることがある。",
+     "reference": "AAOS OrthoInfo「Talus Fractures」https://www.orthoinfo.org/en/diseases--conditions/talus-fractures/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigsku16-20national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題16〜20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A018",
+     "title": "第53回PT国試 午前第18問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/calcaneus-heel-bone-fractures",
+     "title": "Calcaneus (Heel Bone) Fractures（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.4103/ortho.IJOrtho_555_17",
+     "title": "Rammelt S, Swords M. Calcaneal Fractures - Should We or Should We not Operate?（PubMed Central）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/talus-fractures/",
+     "title": "Talus Fractures（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "別冊の写真で足首の上の関節だけを見ないこと。折れているのは踵骨で、問題になる関節は距骨と踵骨の間（距骨下関節）。",
+   "memory_tip": "骨折の合併症は「関節面にかかるか」「血流が切れやすい骨か」の2点で考える。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q18-1.webp"
+   ]
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "小児科学／発育性股関節形成不全",
+    "画像評価／乳児股関節の計測"
+   ],
+   "stem": "股関節の図を示す。臼蓋角はどれか。",
+   "choices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "臼蓋角は、左右のY軟骨を結ぶ水平な線（Hilgenreiner線）と、臼蓋（寛骨臼の屋根）の内側端と外側端を結ぶ線がつくる角。図ではeにあたるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "aは大腿骨頭の中心と頚部を通る軸と、大腿骨の骨幹軸がつくる頚体角。大腿骨側の角度である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "bは骨頭中心を通る垂線と、骨頭中心から臼蓋の外側縁へ引いた線の角で、CE角にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "cは臼蓋の線と腸骨の外側縁に沿う線の角。水平線を基準にしていないので臼蓋角ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "dは大腿骨の近位に引いた線と骨幹軸の角。大腿骨側の角度で、臼蓋の傾きは表さない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Y軟骨を結ぶ水平線と、臼蓋の屋根に沿う線の角。臼蓋の傾きを表す。"
+     }
+    ],
+    "key_points": [
+     "臼蓋角＝Y軟骨線と臼蓋の線の角。",
+     "角が大きいほど屋根の傾きが急で、臼蓋形成不全を示す。",
+     "生後3〜4か月の正常股では30度以下が目安とされる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "乳児股関節X線の補助線",
+     "note": "Y軟骨線（Hilgenreiner線）と、臼蓋の外側端を通ってそれに直交する線（Ombrédanne線／Perkins線）を引く。正常では大腿骨頭の骨端核はY軟骨線より下、Perkins線より内側にある。骨端核が出ていない時期は、骨幹端の位置などで判断する。",
+     "reference": "日本小児股関節研究会WG「リーメンビューゲル治療マニュアル」平成23年度版 http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf"
+    },
+    {
+     "topic": "Shenton線とCalvé線",
+     "note": "Shenton線は大腿骨頚部の内側と恥骨の下縁がつくる弧、Calvé線は腸骨翼の外縁と頚部の外側がつくる弧。脱臼した股関節では、どちらもなめらかにつながらなくなる。",
+     "reference": "日本小児股関節研究会WG「リーメンビューゲル治療マニュアル」平成23年度版 http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf"
+    },
+    {
+     "topic": "X線と超音波の使い分け",
+     "note": "乳児早期は軟骨が多くX線に写りにくいため、超音波検査（Graf法など）が役立つ。超音波は放射線被ばくがない。X線は大腿骨頭の骨化が始まる生後4か月ごろ以降に有用とする資料がある。",
+     "reference": "MSDマニュアル プロフェッショナル版「発育性股関節形成不全」https://www.msdmanuals.com/ja-jp/professional/19-%E5%B0%8F%E5%85%90%E7%A7%91/%E5%85%88%E5%A4%A9%E6%80%A7%E7%AD%8B%E9%AA%A8%E6%A0%BC%E7%95%B0%E5%B8%B8/%E7%99%BA%E8%82%B2%E6%80%A7%E8%82%A1%E9%96%A2%E7%AF%80%E5%BD%A2%E6%88%90%E4%B8%8D%E5%85%A8-ddh、日本小児股関節研究会WG「リーメンビューゲル治療マニュアル」平成23年度版 http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigsku16-20national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題16〜20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A019",
+     "title": "第53回PT国試 午前第19問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt53-am20/",
+     "title": "第53回理学療法士国家試験解説 AM-20（なぜなに。装具）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf",
+     "title": "リーメンビューゲル（Rb）治療マニュアル（日本小児股関節研究会WG、平成23年度版）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-%E5%B0%8F%E5%85%90%E7%A7%91/%E5%85%88%E5%A4%A9%E6%80%A7%E7%AD%8B%E9%AA%A8%E6%A0%BC%E7%95%B0%E5%B8%B8/%E7%99%BA%E8%82%B2%E6%80%A7%E8%82%A1%E9%96%A2%E7%AF%80%E5%BD%A2%E6%88%90%E4%B8%8D%E5%85%A8-ddh",
+     "title": "発育性股関節形成不全（DDH）（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により19、20の問いに答えよ。生後4か月の乳児。健診で股関節の異常を指摘された。来院時に右股関節の開排制限を認めたため、股関節のエックス線単純検査を行った。",
+   "trap": "CE角（b）と混同しやすい。CE角は骨頭の中心を使う角、臼蓋角は水平線と屋根の線だけで決まる角。",
+   "memory_tip": "臼蓋角は「屋根の勾配」。地面（Y軟骨線）に対して屋根がどれだけ傾くかを見る。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q19-1.webp"
+   ]
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "小児科学／発育性股関節形成不全の治療",
+    "義肢装具学／リーメンビューゲル装具"
+   ],
+   "stem": "この患児の股関節のエックス線単純写真（別冊No.4）を別に示す。行うべき対応として適切なのはどれか。",
+   "choices": [
+    "経過観察",
+    "ギプス固定",
+    "観血的整復術",
+    "オーバーヘッド牽引",
+    "リーメンビューゲル装具"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "右の開排制限があり、X線では右の大腿骨の近位が左より外上方にずれ、脱臼を示す。生後4か月の脱臼でまず行うのはリーメンビューゲル装具なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脱臼の所見があるので、様子を見るだけにせず治療を始める。新生児期には抱き方などに注意して待つ方針もあるが、生後4か月は装具治療を始める時期にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ギプス固定は最初に選ぶ方法ではない。装具で治らない場合に、牽引などで整復を進めた後の固定として使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手術で整復する方法は、装具や牽引などの保存療法で整復できない場合や、年齢が進んだ場合に検討する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "オーバーヘッド牽引は、主に装具で整復できない場合に行う。開排制限が強い例や高い位置の脱臼では、装具の前に牽引する方針もある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "股関節を曲げた位置に保ちながら脚の動きを残し、脚の重みと自発運動で自然な整復を促す。乳児の脱臼の第一選択とされる。"
+     }
+    ],
+    "key_points": [
+     "乳児の脱臼の第一選択はリーメンビューゲル装具。開始は首がすわる生後3か月ごろから、上限は6〜7か月ごろとする意見が一般的。",
+     "装具で整復できない → 牽引・徒手整復・ギプス → それでも難しければ手術。",
+     "無理な整復や開きすぎは、大腿骨頭壊死につながるおそれがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "リーメンビューゲル装具の成績と注意",
+     "note": "日本のマニュアルでは、整復率は80〜90%程度、大腿骨頭壊死は5〜15%程度とされる。2週間つけても整復されないときは、いったん外す。装着期間は通常3〜4か月で、外した後も成長が終わるまで定期的にみる。",
+     "reference": "日本小児股関節研究会WG「リーメンビューゲル治療マニュアル」平成23年度版 http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf"
+    },
+    {
+     "topic": "健診で気づく所見と危険因子",
+     "note": "開排制限、大腿の皮膚のしわの左右差、脚の長さの差などが手がかりになる。女児、家族歴、骨盤位分娩、秋冬生まれは危険因子。開排制限があっても必ず脱臼しているとは限らないため、画像と合わせて判断する。",
+     "reference": "日本小児股関節研究会WG「リーメンビューゲル治療マニュアル」平成23年度版 http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf"
+    },
+    {
+     "topic": "日常の抱き方・おむつ",
+     "note": "脚がM字に開き、自由に動かせる状態を保つ。脚を伸ばしてそろえたり、衣類で包み込んだりしない。おむつ交換は足を持ち上げず、お尻の下に手を入れる。",
+     "reference": "大阪母子医療センター「発育性股関節形成不全」https://www.wch.opho.jp/data/media/opho_center/page/hospital/consultation/mamechishiki/geka_16.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigsku16-20national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説【午前問題16〜20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A020",
+     "title": "第53回PT国試 午前第20問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt53-am20/",
+     "title": "第53回理学療法士国家試験解説 AM-20（なぜなに。装具）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.jpoa.org/wp-content/uploads/2012/06/RBguideline.pdf",
+     "title": "リーメンビューゲル（Rb）治療マニュアル（日本小児股関節研究会WG、平成23年度版）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.wch.opho.jp/data/media/opho_center/page/hospital/consultation/mamechishiki/geka_16.pdf",
+     "title": "発育性股関節形成不全（大阪母子医療センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-%E5%B0%8F%E5%85%90%E7%A7%91/%E5%85%88%E5%A4%A9%E6%80%A7%E7%AD%8B%E9%AA%A8%E6%A0%BC%E7%95%B0%E5%B8%B8/%E7%99%BA%E8%82%B2%E6%80%A7%E8%82%A1%E9%96%A2%E7%AF%80%E5%BD%A2%E6%88%90%E4%B8%8D%E5%85%A8-ddh",
+     "title": "発育性股関節形成不全（DDH）（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により19、20の問いに答えよ。生後4か月の乳児。健診で股関節の異常を指摘された。来院時に右股関節の開排制限を認めたため、股関節のエックス線単純検査を行った。",
+   "trap": "写真の「右」「左」の表示を確認する。向かって左が患児の右。牽引や手術は有効な治療だが、「最初に行う対応」ではない。",
+   "memory_tip": "「軽い方法から順に」。装具 → 牽引・徒手整復＋ギプス → 手術。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q20-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／骨格筋の性質",
+    "運動学／筋線維タイプと疲労"
+   ],
+   "stem": "骨格筋で正しいのはどれか。",
+   "choices": [
+    "健常成人では体重の約10 %を占める。",
+    "赤筋線維はミトコンドリア量が少ない。",
+    "筋疲労の化学的原因は乳酸の蓄積である。",
+    "神経筋接合部での興奮の伝達は両方向性である。",
+    "低負荷の運動強度では白筋線維が活性化しやすい。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。強い運動で解糖系が進み、乳酸と水素イオンがたまって筋の中が酸性に傾くことを筋疲労の化学的な原因とする、従来からの説明に基づく正答。ほかの4つは、数字や向きがはっきり逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨格筋は体重のおよそ30〜40%を占める（男性の方が割合が高い）。資料により「約30%」「約40%」などと数字の書き方は違うが、10%はどの資料と比べても少なすぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "赤筋線維（タイプⅠ、遅筋）は、酸素を使ってエネルギーを作る線維なので、ミトコンドリアと毛細血管が多い。ミトコンドリアが少ないのは白筋線維（タイプⅡ、特にⅡx）の方。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "酸素の供給が追いつかない強い運動では、解糖系で乳酸と水素イオンが増え、筋の中のpHが下がって収縮のしくみが働きにくくなる、というのが教科書的な説明で、公式正答もこれ。ただし近年の研究では、乳酸そのものの影響は限られ、無機リン酸の蓄積やカルシウム放出の低下など、複数の要因が重なると考えられている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "神経筋接合部は化学シナプスで、伝達は運動神経の終末から筋の終板へ向かう一方向だけ。アセチルコリンは神経の側からしか放出されない。両方向に伝わるのは、1本の神経線維の上を興奮が伝わる「伝導」の性質。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "運動単位は小さいもの（遅筋＝赤筋線維を支配）から順に動員される（サイズの原理）。低い負荷では赤筋線維が主に働き、白筋線維は高い負荷や素早い力が必要なときに加わる。"
+     }
+    ],
+    "key_points": [
+     "骨格筋は体重のおよそ30〜40%。10%は少なすぎる。",
+     "赤筋（タイプⅠ）＝ミトコンドリア・毛細血管・ミオグロビンが多く、疲れにくい。白筋（タイプⅡ）＝瞬発力型で疲れやすい。",
+     "シナプス（神経筋接合部）の伝達は一方向。神経線維の上の伝導は両方向。",
+     "低い負荷では小さい運動単位（赤筋）から動員される（サイズの原理）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨格筋量の体重比（MRIでの実測）",
+     "note": "18〜88歳の468人を全身MRIで調べた研究では、骨格筋は体重の約38%（男性）・約31%（女性）で、男性の方が多かった。年齢とともに割合は下がり、特に下半身の筋が減る。教科書でよく見る「約40%」は、若い成人のおおよその値と考えるとよい。",
+     "reference": "Janssen I, et al. Skeletal muscle mass and distribution in 468 men and women aged 18-88 yr. J Appl Physiol 2000;89:81-88（PubMedで要約のみ確認）https://doi.org/10.1152/jappl.2000.89.1.81"
+    },
+    {
+     "topic": "筋疲労のしくみ（乳酸説の見直し）",
+     "note": "筋疲労では、活動電位・細胞内外のイオン・代謝産物など多くのものが変化する。従来の『乳酸と水素イオンの蓄積が収縮タンパクの働きを落とす』という説明は、哺乳類では重要度が限られるとされ、イオン変化、筋小胞体からのカルシウム放出の低下、活性酸素などが検討されている。国試では従来説で問われることが多いので、両方を知っておく。",
+     "reference": "Allen DG, Lamb GD, Westerblad H. Skeletal muscle fatigue: cellular mechanisms. Physiol Rev 2008;88:287-332（PubMedで要約のみ確認）https://doi.org/10.1152/physrev.00015.2007"
+    },
+    {
+     "topic": "サイズの原理（運動単位の動員順序）",
+     "note": "小さい細胞体の運動ニューロンが先に動員され、必要な力が大きくなるにつれて大きい運動ニューロンが加わる。小さい運動単位は遅く、力は小さいが疲れにくい筋線維を、大きい運動単位は速く力が大きいが疲れやすい筋線維を支配する。",
+     "reference": "Wikipedia『Henneman's size principle』https://en.wikipedia.org/wiki/Henneman%27s_size_principle ／ Wikipedia『Skeletal muscle』https://en.wikipedia.org/wiki/Skeletal_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2363",
+     "title": "第58回作業療法士国家試験 午後61｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-B061",
+     "title": "第58回 作業療法士国家試験 午後 第61問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1152/jappl.2000.89.1.81",
+     "title": "Janssen I, et al. Skeletal muscle mass and distribution in 468 men and women aged 18-88 yr. J Appl Physiol 2000",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00015.2007",
+     "title": "Allen DG, et al. Skeletal muscle fatigue: cellular mechanisms. Physiol Rev 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+     "title": "Skeletal muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Henneman%27s_size_principle",
+     "title": "Henneman's size principle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Chemical_synapse",
+     "title": "Chemical synapse - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「伝達」と「伝導」の取り違えに注意。神経線維の上を伝わる『伝導』は両方向に起こりうるが、シナプスを越える『伝達』は一方向。また、乳酸と疲労の関係は、国試では従来の説明（乳酸の蓄積）で出るが、研究の世界では見直されている、という点も知っておくと混乱しない。",
+   "memory_tip": "赤筋は『赤＝酸素を運ぶミオグロビンが多い＝酸素を使う工場（ミトコンドリア）も多い＝長く働ける』とつなげて覚える。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／内分泌",
+    "解剖学／下垂体"
+   ],
+   "stem": "下垂体前葉から分泌されるホルモンはどれか。",
+   "choices": [
+    "メラトニン",
+    "オキシトシン",
+    "バソプレシン",
+    "プロラクチン",
+    "アルドステロン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4のプロラクチン。下垂体前葉は、成長ホルモン・甲状腺刺激ホルモン（TSH）・副腎皮質刺激ホルモン（ACTH）・性腺刺激ホルモン（FSH・LH）・プロラクチンの6つを分泌する。オキシトシンとバソプレシンは後葉、メラトニンは松果体、アルドステロンは副腎皮質。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "メラトニンは松果体から、主に夜に分泌され、睡眠と体内時計（概日リズム）に関わる。下垂体のホルモンではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "オキシトシンは視床下部で作られ、下垂体後葉から放出される。分娩時の子宮収縮や、乳汁を押し出す（射乳）働きがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "バソプレシン（抗利尿ホルモン）も視床下部で作られ、下垂体後葉から放出される。腎臓で水の再吸収を増やし、尿を減らす。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "プロラクチンは下垂体前葉から分泌され、乳腺に働いて乳汁を作らせる。視床下部からのドパミンが、その分泌をおさえている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルドステロンは副腎皮質（球状層）から分泌される鉱質コルチコイドで、腎臓でナトリウムと水を体に戻し、カリウムを尿に出す。"
+     }
+    ],
+    "key_points": [
+     "前葉は6つ：成長ホルモン、TSH、ACTH、FSH、LH、プロラクチン。",
+     "後葉は2つ：オキシトシン、バソプレシン（どちらも視床下部で作られ、後葉は放出するだけ）。",
+     "メラトニン＝松果体、アルドステロン＝副腎皮質。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂体前葉と後葉の違い",
+     "note": "前葉は腺の組織で、自分でホルモンを作って分泌する。後葉は神経の組織で、視床下部の神経細胞が作ったオキシトシンとバソプレシンを、神経の終末から血液中へ放出する。前葉の分泌は、視床下部から出る放出ホルモン・抑制ホルモンで調節される。",
+     "reference": "Wikipedia『Anterior pituitary』https://en.wikipedia.org/wiki/Anterior_pituitary ／ Wikipedia『Posterior pituitary』https://en.wikipedia.org/wiki/Posterior_pituitary"
+    },
+    {
+     "topic": "アルドステロンと血圧",
+     "note": "アルドステロンは副腎皮質の球状層で作られる主な鉱質コルチコイド。腎臓の遠位尿細管と集合管に働き、ナトリウムと水を体に保ち、カリウムを排泄させて、血圧と血中の電解質を調節する。",
+     "reference": "Wikipedia『Aldosterone』https://en.wikipedia.org/wiki/Aldosterone"
+    },
+    {
+     "topic": "松果体とメラトニン",
+     "note": "松果体はセロトニンからメラトニンを作り、昼夜のリズムに合わせて睡眠のパターンを調節する。メラトニンは夜に多く分泌される。",
+     "reference": "Wikipedia『Pineal gland』https://en.wikipedia.org/wiki/Pineal_gland"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2364",
+     "title": "第58回作業療法士国家試験 午後62｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-B062",
+     "title": "第58回 作業療法士国家試験 午後 第62問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_pituitary",
+     "title": "Anterior pituitary - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_pituitary",
+     "title": "Posterior pituitary - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Pineal gland - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aldosterone",
+     "title": "Aldosterone - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「乳」に関わるホルモンが2つある。乳汁を『作る』のはプロラクチン（前葉）、乳汁を『押し出す』のはオキシトシン（後葉）。取り違えやすい。",
+   "memory_tip": "後葉は『作らずに出すだけ』の場所で、出すのはオキシトシンとバソプレシンの2つだけ。それ以外の下垂体ホルモンは前葉、と考えると整理しやすい。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／視覚",
+    "解剖学／眼球"
+   ],
+   "stem": "視覚で正しいのはどれか。",
+   "choices": [
+    "明順応には20分程度かかる。",
+    "視神経乳頭は視覚受容器を欠く。",
+    "ビタミンC欠乏で夜盲症となる。",
+    "近視では網膜の後方に焦点を結ぶ。",
+    "毛様体筋は遠くを見るときに収縮する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。視神経乳頭は、網膜の神経線維が束になって眼球の外へ出ていく所で、光を受ける視細胞（錐体・杆体）がない。そのため視野の中に見えない部分（盲点）ができる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "20〜30分ほどかかるのは暗順応（明るい所から暗い所へ入ったとき）。明順応はずっと速く、数十秒〜数分で終わる。明順応の時間は資料により「数秒」「約40秒」「約5分」などと書き方が違うが、20分よりはるかに短い点は共通している。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "視神経乳頭の上には杆体も錐体もないので、そこに当たった光は感じられない。これが生理的な盲点（マリオット盲点）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "夜盲症の原因として多いのはビタミンAの欠乏。ビタミンAは、杆体で光を受ける色素ロドプシンの材料になる。ビタミンCの欠乏で起こるのは壊血病。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "近視では、遠くからの光が網膜より前で焦点を結ぶ。網膜の後ろで焦点を結ぶのは遠視。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "毛様体筋は近くを見るときに収縮する。収縮すると毛様体小帯（チン小帯）がゆるみ、水晶体が自分の弾力で厚くなって、屈折の力が強くなる。遠くを見るときは毛様体筋がゆるみ、水晶体は薄くなる。"
+     }
+    ],
+    "key_points": [
+     "視神経乳頭＝視細胞がない＝盲点。",
+     "暗順応は遅い（20〜30分）、明順応は速い（数分以内）。",
+     "夜盲症＝ビタミンA欠乏（ロドプシンの材料）。",
+     "近くを見る＝毛様体筋が収縮→チン小帯がゆるむ→水晶体が厚くなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "暗順応のしくみ",
+     "note": "明るい所から暗い所に入ると、錐体は約10分で感度が最大になり、そのあと杆体の感度がさらに上がっていく。全体として20〜30分ほどで、目の感度は大きく上がる。杆体のロドプシンが作り直されるのに時間がかかるためである。",
+     "reference": "Wikipedia『Adaptation (eye)』https://en.wikipedia.org/wiki/Adaptation_(eye)"
+    },
+    {
+     "topic": "ビタミンA欠乏と夜盲",
+     "note": "ビタミンAは、網膜の視細胞の色素ロドプシンを作るのに必要。欠乏すると暗い所に目が慣れにくくなり、夜盲症になるのが早い時期の症状とされる。早く見つけて補えば回復しうる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Vitamin A Deficiency』https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency"
+    },
+    {
+     "topic": "調節（近くを見るときの目の働き）",
+     "note": "近くを見るときは、毛様体筋が収縮してチン小帯の張りがゆるみ、水晶体が丸くなって屈折の力が増す。遠くを見るときは、毛様体筋がゆるんでチン小帯が水晶体を引き、水晶体は薄くなる。",
+     "reference": "Wikipedia『Accommodation (vertebrate eye)』https://en.wikipedia.org/wiki/Accommodation_(vertebrate_eye)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2365",
+     "title": "第58回作業療法士国家試験 午後63｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-B063",
+     "title": "第58回 作業療法士国家試験 午後 第63問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Optic_disc",
+     "title": "Optic disc - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adaptation_(eye)",
+     "title": "Adaptation (eye) - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency",
+     "title": "Vitamin A Deficiency - MSD Manual Professional Edition",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Near-sightedness",
+     "title": "Near-sightedness - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accommodation_(vertebrate_eye)",
+     "title": "Accommodation (vertebrate eye) - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「毛様体筋が収縮すると水晶体が引っぱられて薄くなる」と考えると逆になる。毛様体筋が縮むと、輪が小さくなってチン小帯がゆるみ、水晶体はふくらむ。また、視神経乳頭（盲点）と黄斑・中心窩（錐体が最も多く、最もよく見える所）を取り違えないこと。",
+   "memory_tip": "順応は『暗い所に慣れるのに時間がかかる』という日常の経験で判断する。映画館に入ってすぐは見えないが、外に出たときのまぶしさはすぐおさまる。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "運動生理学／持久性トレーニングの効果",
+    "内部障害／心肺機能"
+   ],
+   "stem": "長期間の有酸素運動の効果として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "安静時血圧の上昇",
+    "安静時心拍数の上昇",
+    "最大心拍出量の増加",
+    "骨格筋の毛細血管網の発達",
+    "安静時の交感神経の緊張亢進"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4。長く有酸素運動を続けると、心臓が大きくなって1回に送り出す血液の量が増え、最大心拍出量が増える。筋の側でも毛細血管やミトコンドリアが増え、酸素を受け取る力が上がる。安静時の心拍数・血圧・交感神経の働きは、上がるのではなく下がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "有酸素運動は、血圧を下げる方向に働く（高血圧の改善のために勧められる）。安静時血圧は上昇ではなく低下する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1回拍出量が増えるため、同じ量の血液を少ない拍動で送れるようになり、安静時心拍数は下がる（持久系の選手に見られる徐脈）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "心室が大きくなり1回拍出量が増えるため、最大運動のときの心拍出量が増える。これが最大酸素摂取量が上がる大きな理由とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "持久性トレーニングで、筋線維のまわりの毛細血管が増える。筋に運ばれる酸素が増え、ミトコンドリアの増加とあわせて持久力が上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有酸素トレーニングには交感神経の活動をおさえる効果がある。安静時は副交感神経の働きが相対的に強まり、交感神経の緊張は下がる。"
+     }
+    ],
+    "key_points": [
+     "安静時に「下がる」もの：心拍数、血圧、交感神経の緊張。",
+     "「増える」もの：1回拍出量、最大心拍出量、最大酸素摂取量、筋の毛細血管、ミトコンドリア。",
+     "最大心拍数そのものは、トレーニングではほとんど変わらない。最大心拍出量が増えるのは1回拍出量が増えるから。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "最大酸素摂取量を決めるもの（中枢と末梢）",
+     "note": "最大酸素摂取量は、1回拍出量×心拍数（＝心拍出量）と、動脈と静脈の酸素の差（筋がどれだけ酸素を取り込むか）で決まる。持久系の選手で最大酸素摂取量が高いのは、主に大きくしなやかな心室による高い心拍出量のためとされる。",
+     "reference": "Levine BD. VO2max: what do we know, and what do we still need to know? J Physiol 2008;586:25-34（PubMedで要約のみ確認）https://doi.org/10.1113/jphysiol.2007.147629"
+    },
+    {
+     "topic": "筋の毛細血管とミトコンドリアの適応",
+     "note": "多くの研究をまとめた解析では、持久性トレーニングで筋線維あたりの毛細血管が約15%、ミトコンドリア量が約23%増えた。もともとの体力が低い人ほど増え方が大きく、年齢・性別・病気の有無にかかわらず適応する力は保たれていた。",
+     "reference": "Mølmen KS, et al. Effects of Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle. Sports Med 2025;55:115-144（PubMedで要約のみ確認）https://doi.org/10.1007/s40279-024-02120-2"
+    },
+    {
+     "topic": "ディトレーニング（運動をやめたとき）",
+     "note": "トレーニングを止めると、短い期間でも最大酸素摂取量や血液量が下がり、1回拍出量の低下で最大心拍出量が減る。筋の毛細血管密度や酸化酵素の働きも下がる。トレーニング効果は続けないと保てない。",
+     "reference": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part I. Sports Med 2000;30:79-87（PubMedで要約のみ確認）https://doi.org/10.2165/00007256-200030020-00002"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2366",
+     "title": "第58回作業療法士国家試験 午後64｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-B064",
+     "title": "第58回 作業療法士国家試験 午後 第64問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s40279-024-02120-2",
+     "title": "Mølmen KS, et al. Effects of Exercise Training on Mitochondrial and Capillary Growth in Human Skeletal Muscle. Sports Med 2025",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2165/00007256-200030020-00002",
+     "title": "Mujika I, Padilla S. Detraining Part I. Sports Med 2000",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1113/jphysiol.2007.147629",
+     "title": "Levine BD. VO2max: what do we know, and what do we still need to know? J Physiol 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aerobic_exercise",
+     "title": "Aerobic exercise - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Athletic_heart_syndrome",
+     "title": "Athletic heart syndrome - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最大」と「安静時」の取り違えに注意。安静時の心拍数は下がるが、最大運動時の心拍出量は増える。「心臓の働きが良くなる＝全部上がる」と考えると1・2を選んでしまう。",
+   "memory_tip": "鍛えた心臓は『1回でたくさん送れるので、ふだんはゆっくり・おだやか』。安静時の数字は下がり、限界のときに出せる量が増える、と整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／自律神経",
+    "内科学／心臓の刺激伝導系"
+   ],
+   "stem": "副交感神経の作用で抑制されるのはどれか。",
+   "choices": [
+    "膵液分泌",
+    "気管支筋収縮",
+    "房室伝導速度",
+    "直腸平滑筋収縮",
+    "グリコーゲン合成"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。副交感神経（迷走神経）は心臓に対してブレーキとして働き、心拍数を下げ、房室結節を通る伝導を遅くする。ほかの4つ（膵液分泌・気管支の収縮・直腸の収縮・グリコーゲン合成）は、副交感神経で促進される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "副交感神経は消化を進める方向に働き、膵液や胃液などの消化液の分泌を増やす。膵液分泌は促進される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "副交感神経はアセチルコリンを介して気管支の平滑筋を収縮させ、気道を狭くする。気管支を広げるのは交感神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "迷走神経の終末から出るアセチルコリンは、房室結節の伝導を遅らせる（伝導時間が延びる）。迷走神経の緊張が強いと房室ブロックが起こりうるのはこのため。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨盤神経（副交感神経）は、直腸の平滑筋を収縮させ、内肛門括約筋をゆるめて排便を進める。直腸平滑筋の収縮は促進される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副交感神経はエネルギーを蓄える方向に働き、肝臓でのグリコーゲン合成を進める。グリコーゲンを分解して血糖を上げるのは交感神経。"
+     }
+    ],
+    "key_points": [
+     "副交感神経は『休む・食べる・ためる』：消化液分泌↑、消化管運動↑、排便・排尿↑、グリコーゲン合成↑。",
+     "心臓には抑制：心拍数↓、房室伝導↓（伝導時間の延長）、収縮力↓。",
+     "気管支は副交感神経で収縮（狭くなる）、交感神経で拡張。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自律神経の二重支配の一覧",
+     "note": "多くの臓器は交感神経と副交感神経の両方から、反対向きの調節を受ける。心臓（心拍数・伝導・収縮力）は交感神経で上がり副交感神経で下がる。気管支は交感神経で拡張・副交感神経で収縮、消化管の運動と分泌は副交感神経で亢進・交感神経で抑制される。肝臓では交感神経がグリコーゲン分解（血糖上昇）、副交感神経がグリコーゲン合成。",
+     "reference": "Wikipedia日本語版『副交感神経系』https://ja.wikipedia.org/wiki/副交感神経系 ／ Wikipedia『Autonomic nervous system』https://en.wikipedia.org/wiki/Autonomic_nervous_system"
+    },
+    {
+     "topic": "排便と骨盤神経",
+     "note": "直腸には仙髄（S2〜S4）から出る副交感神経（骨盤神経）が分布し、直腸の平滑筋を収縮させ、内肛門括約筋をゆるめる。副交感神経は消化管の分泌と運動（排便を含む）を高める。",
+     "reference": "Wikipedia日本語版『副交感神経系』https://ja.wikipedia.org/wiki/副交感神経系 ／ MSDマニュアル プロフェッショナル版『Overview of the Autonomic Nervous System』https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+    },
+    {
+     "topic": "交感神経の作用（反対側から覚える）",
+     "note": "交感神経は、心拍数と心収縮力を上げ、気管支を広げ、肝臓のグリコーゲンを分解してブドウ糖を血液中に出す。すぐに生きのびるのに必要でない消化の働きはおさえる。副交感神経の作用は、これとほぼ反対と考えるとよい。",
+     "reference": "MSDマニュアル プロフェッショナル版『Overview of the Autonomic Nervous System』https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot61-65national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2367",
+     "title": "第58回作業療法士国家試験 午後65｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-B065",
+     "title": "第58回 作業療法士国家試験 午後 第65問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/副交感神経系",
+     "title": "副交感神経系 - Wikipedia日本語版",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+     "title": "Autonomic nervous system - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "Overview of the Autonomic Nervous System - MSD Manual Professional Edition",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「収縮」という言葉に引っぱられないこと。副交感神経で『抑制される』ものを聞いているが、気管支や直腸の平滑筋の『収縮』は副交感神経で促進される側。抑制されるのは心臓の働き（心拍数・伝導）だと押さえる。",
+   "memory_tip": "副交感神経はリラックスして食事をしているときの神経。そのとき、心臓はゆっくり、胃腸はよく動き、栄養はためこまれる、と場面で考える。"
+  }
+ ]
+}

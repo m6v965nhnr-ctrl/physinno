@@ -1,0 +1,560 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "臨床医学総論／感染対策",
+    "標準予防策（スタンダードプリコーション）"
+   ],
+   "stem": "標準予防策で正しいのはどれか。",
+   "choices": [
+    "患者間の感染防止が主目的である。",
+    "防護具として滅菌手袋が必須である。",
+    "患者の汗は感染性があるものとして扱う。",
+    "使用後の防護具はマスクを最初に除去する。",
+    "患者周囲の物品に触れた後に手指衛生を行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "標準予防策では、患者さん本人だけでなく、ベッド柵など患者さんのすぐ周りの物に触れた後も手指衛生を行う。手を介して病原体が次の人や物へ運ばれるのを防ぐためで、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "標準予防策は、患者さん同士の感染を防ぐだけのものではない。医療者を介した患者への伝播を防ぐことと、医療者自身を守ることの両方がねらいである。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ふだんのケアで血液・体液などに触れるおそれがあるときは、使い捨ての検査用（未滅菌）手袋を使う。滅菌手袋は手術などの無菌操作で使うもので、必須ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "標準予防策で「感染性があるものとして扱う」のは、血液、汗を除く体液・分泌物・排泄物、傷のある皮膚、粘膜。汗は除かれている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "防護具は、いちばん汚れている手袋から外すのが基本。マスク（またはN95などのレスピレーター）は顔に近く、最後に外す。すべて外した直後に手指衛生を行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "患者さんのすぐ周りの物（ベッド柵、テーブル、医療機器など）も病原体で汚れている可能性がある。触れた後に手指衛生を行うことは、手指衛生のタイミングのひとつとして定められている。"
+     }
+    ],
+    "key_points": [
+     "標準予防策は、感染の有無にかかわらず全ての患者に行う。",
+     "対象は、血液、汗を除く体液・分泌物・排泄物、傷のある皮膚、粘膜。汗は対象外。",
+     "防護具を外す順は、手袋が最初、マスクが最後。外した後に手指衛生。",
+     "患者に触れた後だけでなく、患者周囲の物に触れた後も手指衛生を行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感染経路別予防策",
+     "note": "標準予防策に加えて、病原体の広がり方に合わせて接触予防策・飛沫予防策・空気予防策を上乗せする。空気予防策ではN95などのレスピレーターを使い、病室を出てドアを閉めてから外す。理学療法の場面でも、ベッドサイド訓練の前後の手指衛生と、機器の清拭が基本になる。",
+     "reference": "CDC「Isolation Precautions: Summary of Recommendations」https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html、CDC「Sequence for Putting On/Removing PPE」https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf"
+    },
+    {
+     "topic": "防護具の着け方・外し方",
+     "note": "着けるときはガウン→マスク→ゴーグル・フェイスシールド→手袋の順。外す例としては、手袋→ゴーグル・フェイスシールド→ガウン→マスクの順が示されている（ガウンと手袋を一緒に外す方法も示されている）。どの方法でもマスクは最後で、外した直後に手指衛生を行う。",
+     "reference": "CDC「Sequence for Putting On Personal Protective Equipment / How to Safely Remove PPE」https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf"
+    },
+    {
+     "topic": "標準予防策の成り立ち",
+     "note": "標準予防策は、もともと医療者を血液媒介感染から守るために作られたユニバーサルプリコーションなどを発展させたもの。現在は、医療者が患者に病原体を運ばないようにして患者を守ることも重視されている。どの患者にも感染があるかもしれないと考えて行う点が特徴。",
+     "reference": "CDC「Isolation Precautions: Standard Precautions」https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A026",
+     "title": "第59回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM026/",
+     "title": "59AM026｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html",
+     "title": "Isolation Precautions: Standard Precautions（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html",
+     "title": "Isolation Precautions: Summary of Recommendations（CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/hai/pdfs/ppe/ppe-sequence.pdf",
+     "title": "Sequence for Putting On / How to Safely Remove PPE（CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「汗も体液だから感染性あり」と考えると3を選んでしまう。汗だけが除外されている点を正確に覚える。また、マスクを外す順番は「最初」ではなく「最後」。",
+   "memory_tip": "外すときは「汚れのひどい物から」「顔に近い物は最後」と考えると、手袋が最初、マスクが最後になる。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "運動学／足関節・足部の運動の名前"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準1995年）に基づく下肢の関節可動域の測定法の原則で正しいのはどれか。",
+   "choices": [
+    "足指では底側に角度計を当てる。",
+    "足部の外がえしは膝関節伸展位で行う。",
+    "足関節では足底への動きが伸展である。",
+    "足部の回内・外転・背屈の複合した動きは内がえしである。",
+    "外反・内反という用語は足部の変形を意味するので使用しない。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "1995年の基準では、「外反・内反」は足部の変形を表す言葉なので、関節の動きの名前としては使わないと定めている。動きは「外がえし・内がえし」と呼ぶので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手の指と足の指は、角度計を当てやすいように、原則として背側に当てる。底側ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足部の外がえし・内がえしは、膝関節を屈曲位にして測る。伸展位ではない（足関節の背屈・底屈も膝屈曲位で測る）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1995年の基準では、足関節の足底への動きは「屈曲（底屈）」、足背への動きが「伸展（背屈）」。足底への動きは伸展ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "回内・外転・背屈が組み合わさって足底が外を向く動きは「外がえし」。内がえしは回外・内転・底屈の組み合わせで、足底が内を向く動き。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "基準の中で、外反・内反は足部の変形を意味する用語なので、関節可動域測定の運動の名前としては使わないと明記されている。"
+     }
+    ],
+    "key_points": [
+     "指・趾の測定では、角度計は原則として背側に当てる。",
+     "足関節：屈曲（底屈）0〜45度、伸展（背屈）0〜20度。膝屈曲位で測る（1995年基準）。",
+     "外がえし＝回内＋外転＋背屈（0〜20度）、内がえし＝回外＋内転＋底屈（0〜30度）。膝屈曲位で測る（1995年基準）。",
+     "外反・内反は変形の言葉なので、運動の名前には使わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2022年改訂の関節可動域表示ならびに測定法（足関節・足部）",
+     "note": "2022年版では、足関節・足部の矢状面の動きを背屈（0〜20度）・底屈（0〜45度）と呼び、屈曲・伸展は使わない。外がえし（0〜20度）・内がえし（0〜30度）は前額面の動きとされ、底屈・内転・内がえしの複合が回外、背屈・外転・外がえしの複合が回内と定義された。外反・内反を運動の名前に使わない点は2022年版でも同じ。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」（2022年改訂）総論 https://www.jarm.or.jp/member/document/kadou/02.pdf、下肢測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "多関節筋の影響を除く肢位",
+     "note": "足関節の背屈を膝伸展位で測ると、二関節筋の腓腹筋が伸ばされて値が小さく出る。そのため基準では膝屈曲位で測る。多関節筋の影響を除いた肢位で測るのが総論の原則で、股関節屈曲を膝屈曲位で測るのも同じ考え方。",
+     "reference": "日本リハビリテーション医学会「関節可動域表示ならびに測定法（平成7年4月改訂）」リハビリテーション医学 32巻4号 1995 https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf"
+    },
+    {
+     "topic": "足趾の関節可動域（1995年基準）",
+     "note": "母趾はMTP屈曲35度・伸展60度、IP屈曲60度・伸展0度。足趾（第2〜5趾）はMTP屈曲35度・伸展40度、PIP屈曲35度、DIP屈曲50度。足趾では足底への動きが屈曲、足背への動きが伸展となる。",
+     "reference": "日本リハビリテーション医学会「関節可動域表示ならびに測定法（平成7年4月改訂）」https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A027",
+     "title": "第59回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM027/",
+     "title": "59AM027｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf",
+     "title": "関節可動域表示ならびに測定法（平成7年4月改訂）（リハビリテーション医学 32巻4号, 1995）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年改訂）総論",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年改訂）下肢測定表",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "2022年の改訂版では、足関節は「背屈・底屈」と呼び「屈曲・伸展は使わない」、足部の回内・回外と外がえし・内がえしの定義も整理し直されている。問題文が1995年基準を指定しているので、1995年の言い方（外がえし＝回内・外転・背屈の複合）で考える。資料の版によって言い方が違うことに注意。",
+   "memory_tip": "「がえし」は動き、「反」は形（変形）と分けて覚える。外がえしは足の裏が外を向く、内がえしは内を向く。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "臨床医学／認知症",
+    "中核症状と行動・心理症状（BPSD）"
+   ],
+   "stem": "認知症の周辺症状はどれか。",
+   "choices": [
+    "今日の日付が分からない。",
+    "携帯電話を使えなくなる。",
+    "夜になると家の中を歩き回る。",
+    "朝食で食べたものを思い出せない。",
+    "目の前にある物品の名称を言えない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "夜に家の中を歩き回るのは、徘徊と呼ばれる行動の症状で、行動・心理症状（BPSD、周辺症状）にあたる。ほかの4つは、記憶・見当識・言語・行為などの認知機能の障害そのもの（中核症状）なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "日付が分からないのは、時間の見当識障害。認知機能の障害そのものなので中核症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "使い慣れた道具が使えなくなるのは、手順を組み立てる力（実行機能・遂行機能）や行為（失行）の障害による。中核症状にあたる（どの障害として説明するかは資料により違う）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "夜間に歩き回るのは徘徊で、BPSDのうち行動面の症状。見当識障害や記憶障害を土台に、不安・環境・体調などが重なって出てくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "少し前の出来事（朝食の内容）を思い出せないのは、記憶障害。中核症状。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "目の前の物の名前が言えないのは、言語の障害（呼称の障害・失語）として説明されることが多く、物が何か分からない失認として説明する資料もある。どちらでも認知機能の障害で、中核症状。"
+     }
+    ],
+    "key_points": [
+     "中核症状＝認知機能の障害そのもの（記憶障害、見当識障害、理解・判断力の低下、実行機能障害、失語・失行・失認など）。",
+     "行動・心理症状（BPSD、周辺症状）＝中核症状を土台に、体調・環境・心理が影響して出る症状（徘徊、興奮・暴言、不安、うつ、幻覚、もの盗られ妄想など）。",
+     "BPSDは環境やかかわり方で変わりうるので、対応を工夫する余地が大きい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BPSDの分類",
+     "note": "日本神経学会のガイドラインでは、BPSDを焦燥性興奮・攻撃性・脱抑制などの行動面の症状と、不安・うつ・幻覚・妄想などの心理症状に分けている。徘徊は異常行動に含まれ、その背景に場所の見当識障害や自宅が分からない健忘があるので、一人ひとりに合わせた対応が必要とされる。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "中核症状の例",
+     "note": "国立精神・神経医療研究センターの解説では、中核症状の例として、もの忘れ（記憶障害）、日付や場所が分からない（見当識障害）、理解力・判断力の低下、家事や身の回りのことができなくなることを挙げている。行動・心理症状としては、不安、怒りっぽさ、幻視、もの盗られ妄想、外出して帰れなくなることなどを挙げている。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「認知症」https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI"
+    },
+    {
+     "topic": "レビー小体型認知症の幻視",
+     "note": "幻視は一般にはBPSD（心理症状）に分類されるが、レビー小体型認知症の幻視やレム睡眠行動異常は、BPSDというより中核症状（その病気の中心的な症状）と捉えるとガイドラインに書かれている。病型によって扱いが変わる例として知っておくとよい。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A028",
+     "title": "第59回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM028/",
+     "title": "59AM028｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第2章 症候，評価尺度，検査，診断（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI",
+     "title": "認知症｜こころの情報サイト（国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2と5は「何の障害か」の説明が資料によって違う（実行機能障害か失行か、失語か失認か）。細かい名前で迷わず、「認知機能そのものの障害か、それに伴う行動・心理の症状か」で分ければよい。",
+   "memory_tip": "「できない・分からない」は中核症状、「（周りから見て）困った行動や気持ちの変化」は周辺症状、と分けて考える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "リハビリテーション概論／ICF",
+    "国際分類（ICF・ICIDH・ICD）"
+   ],
+   "stem": "ICFで正しいのはどれか。",
+   "choices": [
+    "障害のある人を対象とした分類である。",
+    "ICIDHとは相互補完的な分類である。",
+    "健康状態は構成要素のひとつである。",
+    "社会モデルに依拠している。",
+    "倫理的ガイドラインがある。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ICFには、本人の尊重や、ラベル付け・差別をしないことなど、使うときの倫理的ガイドラインが付録（Annex 6）として付いている。ほかの選択肢は対象・ICIDHとの関係・構成要素・モデルのどれかが違うので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ICFは障害のある人だけでなく、全ての人の生活機能と健康を対象にした分類である（普遍性）。障害者を別のグループとしてラベル付けする道具にしないことも明記されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ICFは1980年のICIDH（国際障害分類）を改訂した後継の分類で、2001年にWHO総会で採択された。相互補完的とされるのはICD（疾病の分類）との関係。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ICFの構成要素は、心身機能・身体構造、活動・参加、環境因子・個人因子。健康状態（病気やけが）はモデル図には出てくるが、分類はICDで行い、ICFの構成要素ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ICFは社会モデルだけでなく、医学モデルと社会モデルを統合した「生物・心理・社会モデル」に基づいている。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ICFには「ICFの使用に関する倫理的ガイドライン」が付録として付いている。本人の価値と自律の尊重、本人の同意と参加、情報の守秘、権利を制限するために使わないことなど11項目からなる。"
+     }
+    ],
+    "key_points": [
+     "ICFは全ての人が対象（障害者だけではない）。",
+     "ICIDH→ICFへ改訂（2001年WHO採択）。ICDとICFは相互補完的。",
+     "構成要素は心身機能・身体構造、活動、参加、環境因子、個人因子。健康状態は構成要素ではない。",
+     "医学モデル＋社会モデルの統合（生物・心理・社会モデル）。倫理的ガイドラインが付録にある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICIDHとICFの違い",
+     "note": "ICIDHは、機能障害→能力障害→社会的不利という一方向の流れで、障害のマイナス面を中心に分類していた。ICFは、生活機能というプラス面も含めて中立的な言葉で書き、各要素が互いに影響し合う双方向のモデルにした。環境因子を加えたことも大きな変更点。",
+     "reference": "厚生労働省「『国際生活機能分類－国際障害分類改訂版－』（日本語版）の厚生労働省ホームページ掲載について」https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "WHO国際分類ファミリー",
+     "note": "ICD（疾病及び関連保健問題の国際統計分類）は診断・死因などの分類、ICFは病気に伴う生活機能と障害の分類。WHOは両者を一緒に使うことで、個人や集団の健康をより広く表せるとしている。",
+     "reference": "WHO「Towards a Common Language for Functioning, Disability and Health: ICF」（2002）https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf"
+    },
+    {
+     "topic": "ICFの倫理的ガイドラインの中身",
+     "note": "11項目は「尊重と守秘」「臨床での使用」「ICF情報の社会的使用」の3つに分かれる。臨床では、本人や代理人に目的を説明し、分類の適切さについて本人が意見を言える機会を設けることが求められる。ICFの情報を、確立した権利や給付を制限するために使ってはならないとも書かれている。",
+     "reference": "WHO「How to use the ICF: A practical manual（Exposure draft, 2013）」Box 4 https://cdn.who.int/media/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A029",
+     "title": "第59回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM029/",
+     "title": "59AM029｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "「国際生活機能分類－国際障害分類改訂版－」（日本語版）の掲載について（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf",
+     "title": "Towards a Common Language for Functioning, Disability and Health: ICF（WHO, 2002）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://cdn.who.int/media/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf",
+     "title": "How to use the ICF: A practical manual（WHO, Exposure draft 2013）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「相互補完的」という言葉は、ICIDHではなくICDとの関係で使われる。また、モデル図に「健康状態」が描かれているため構成要素と思い込みやすい。個人因子は構成要素だが、ICFの中に細かい分類項目はない点もあわせて押さえる。",
+   "memory_tip": "病気の名前はICD、その人の生活の様子はICF、と役割を分けて考えると、ICDとICFが補い合う関係だと分かる。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "義肢装具学／靴型装具・足底装具",
+    "臨床医学／関節リウマチの足部"
+   ],
+   "stem": "関節リウマチの槌指による中足骨頭部の疼痛に対する装具で最も適切なのはどれか。",
+   "choices": [
+    "踵補高",
+    "外側フレアヒール",
+    "内側フレアヒール",
+    "逆Thomasヒール",
+    "メタタルザルパッド"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "関節リウマチでは足趾の変形（槌趾など）とMTP関節の脱臼で中足骨頭が足底側に突き出し、そこに体重が集まって痛む。中足骨頭のすぐ手前を持ち上げて横アーチを支え、骨頭への圧を減らすメタタルザルパッドが最も適切で、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "踵補高は、脚長差の補正や尖足（背屈制限）に合わせるために使う。踵を高くすると体重が前足部に移り、中足骨頭部の圧はかえって増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外側フレアヒールは、踵の外側を張り出させて外側への倒れを防ぐもので、内反足（内反傾向）に使う。前足部の痛みへの対策ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内側フレアヒールは、踵の内側を張り出させて内側への倒れを防ぐもので、外反足（外反扁平足など）に使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "逆Thomasヒールは、ヒールの外側を前方に延ばして足の外側を支えるもので、内反足に使う（内反尖足と書く資料もある）。中足骨頭の圧を減らすものではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "メタタルザルパッドは中足骨頭のすぐ近位に当てて横アーチを支え、骨頭にかかる圧を分散させる。関節リウマチの前足部痛（中足骨頭部痛）に用いられ、圧が下がることが研究でも示されている。"
+     }
+    ],
+    "key_points": [
+     "関節リウマチの前足部：外反母趾、足趾の槌趾・鉤爪趾変形、MTP関節の背側脱臼→中足骨頭部の胼胝と痛み。",
+     "中足骨頭部痛には、骨頭の手前で支えるメタタルザルパッド（ほかにメタタルザルバー）。",
+     "外側フレア・逆Thomasヒールは内反に、内側フレア・Thomasヒールは外反（扁平）に使う。",
+     "踵を高くすると前足部の圧は増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの前足部変形",
+     "note": "関節リウマチでは外反母趾と、第2〜5趾のMTP関節の亜脱臼・背側脱臼がよく起こる。足趾が背側へずれると中足骨頭が足底側に押し出され、胼胝（たこ）と歩行時の痛みの原因になる。手術では中足骨を短くして骨頭を持ち上げ、骨頭の並びをなめらかな弧に整えることが重視される。",
+     "reference": "Yano K, et al. Joint-Preserving Surgery for Forefoot Deformities in Patients with Rheumatoid Arthritis: A Literature Review. Int J Environ Res Public Health 2021（PMC全文）https://doi.org/10.3390/ijerph18084093"
+    },
+    {
+     "topic": "メタタルザルパッドの効果",
+     "note": "関節リウマチの患者10人の研究では、中足部のパッドを入れた中敷きで、中央の中足骨頭の最大圧が靴だけの場合より12〜21%下がった。別の研究では、パッドを含む簡単な中敷きを3か月使うと前足部の痛みのスコアが下がった。どちらも小規模な研究で、要約のみ確認。",
+     "reference": "Jackson L, et al. J Am Podiatr Med Assoc 2004 https://doi.org/10.7547/0940239（要約のみ確認）、Bartolo D, et al. J Am Podiatr Med Assoc 2022 https://doi.org/10.7547/18-002（要約のみ確認）"
+    },
+    {
+     "topic": "ヒールの高さと前足部の圧",
+     "note": "女性35人の測定で、ヒールが高くなるほど前足部の最大圧が大きくなり、圧の中心が第1中足骨・母趾側へ移った。前足部に痛みがある人に踵を高くする補正が向かない理由になる。",
+     "reference": "Mandato MG, Nester E. The effects of increasing heel height on forefoot peak pressure. J Am Podiatr Med Assoc 1999 https://doi.org/10.7547/87507315-89-2-75（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku26-30national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A030",
+     "title": "第59回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM030/",
+     "title": "59AM030｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3390/ijerph18084093",
+     "title": "Joint-Preserving Surgery for Forefoot Deformities in Patients with Rheumatoid Arthritis: A Literature Review（Int J Environ Res Public Health 2021, PMC8068870）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7547/0940239",
+     "title": "Plantar pressures in rheumatoid arthritis using prefabricated metatarsal padding（J Am Podiatr Med Assoc 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7547/87507315-89-2-75",
+     "title": "The effects of increasing heel height on forefoot peak pressure（J Am Podiatr Med Assoc 1999）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "パッドは「中足骨頭の真下」ではなく「骨頭のすぐ手前（近位）」に当てる。また、Thomasヒール（内側を延長・外反扁平足用）と逆Thomasヒール（外側を延長・内反足用）の左右を取り違えやすい。",
+   "memory_tip": "崩れる側を支える、と考える。内側に倒れる足（外反）は内側フレア・Thomasヒール、外側に倒れる足（内反）は外側フレア・逆Thomasヒール。痛い所は直接押さず、その手前で持ち上げる。"
+  }
+ ]
+}

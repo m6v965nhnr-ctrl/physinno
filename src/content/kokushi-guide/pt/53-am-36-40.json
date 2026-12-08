@@ -1,0 +1,503 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "神経学／めまい・平衡機能障害",
+    "評価学／運動失調の鑑別"
+   ],
+   "stem": "平衡機能障害において、後索性や小脳性に比べ前庭性に最も関連する異常はどれか。",
+   "choices": [
+    "眼振",
+    "構音障害",
+    "深部感覚障害",
+    "耳鳴り",
+    "Romberg試験陽性"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4（耳鳴り）。前庭は内耳にあり、聞こえを担う蝸牛の隣にあるため、内耳の病気では耳鳴りや難聴を伴うことがある。後索や小脳の障害では、耳の症状はふつう出ない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼振は前庭の障害でよくみられるが、小脳の障害でもみられる。前庭性だけを見分ける手がかりとしては弱い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "構音障害（ろれつが回らない、発話が不自然になる）は、小脳性の失調でみられる代表的な症状。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "深部感覚（位置覚・運動覚・振動覚など）の障害は、脊髄後索性の失調の中心となる所見。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "耳鳴り・耳の詰まり感・難聴などの耳症状は、末梢（内耳）の障害を示すことが多い。メニエール病が代表例。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Romberg試験は、閉眼で立っていられなくなると陽性。主に下肢の位置覚の障害（後索性）を示し、まれに高度な両側の前庭機能喪失でも陽性になる。前庭性に最も結びつく所見とはいえない。"
+     }
+    ],
+    "key_points": [
+     "耳鳴り・難聴を伴うめまい・平衡障害は、内耳（末梢前庭）を考える。",
+     "後索性：深部感覚障害とRomberg陽性（閉眼で悪化）。",
+     "小脳性：構音障害・眼振・測定異常。開眼でもふらつき、Rombergは典型的には陰性。",
+     "眼振は前庭性でも小脳性でも出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "メニエール病",
+     "note": "回転性めまいの発作（20分〜12時間ほど）を繰り返し、片側の耳鳴り・低音域の難聴・耳の詰まり感を伴う。発作中は眼振がみられる。",
+     "reference": "MSD Manual Professional「Meniere Disease」 https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/inner-ear-disorders/meniere-disease"
+    },
+    {
+     "topic": "前庭神経炎",
+     "note": "強いめまい発作が起こるが、耳鳴りや難聴を伴わないことが特徴。眼振は水平方向で一方向性、速い動きは健側へ向かう。メニエール病との違いとして整理できる。",
+     "reference": "MSD Manual Professional「Vestibular Neuronitis」 https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/inner-ear-disorders/vestibular-neuronitis"
+    },
+    {
+     "topic": "末梢性と中枢性の眼振",
+     "note": "中枢性の眼振は注視で抑えられにくく、見る方向で眼振の向きが変わる場合は中枢性を強く疑う。小脳の病変では、眼振の速い成分が病変側へ向かうとされる。",
+     "reference": "MSD Manual Professional「Dizziness and Vertigo」 https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/approach-to-the-patient-with-ear-problems/dizziness-and-vertigo、「Cerebellar Disorders」 https://www.merckmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/cerebellar-disorders"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku36-40national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前36〜40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A036",
+     "title": "第53回PT国試 午前第36問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/approach-to-the-patient-with-ear-problems/dizziness-and-vertigo",
+     "title": "Dizziness and Vertigo（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/inner-ear-disorders/meniere-disease",
+     "title": "Meniere Disease（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/cerebellar-disorders",
+     "title": "Cerebellar Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to Assess Sensation（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.merckmanuals.com/professional/ear,-nose,-and-throat-disorders/inner-ear-disorders/vestibular-neuronitis",
+     "title": "Vestibular Neuronitis（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "眼振を見て前庭と即答しないこと。問題は「後索性や小脳性に比べて」なので、両者には出にくい耳の症状を選ぶ。ただし前庭の病気すべてに耳鳴りがあるわけではなく、前庭神経炎では耳鳴り・難聴がないのが特徴とされる。",
+   "memory_tip": "前庭は耳の中、だから耳の症状。深い感覚は後索、ろれつは小脳、と場所で整理する。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "老年学／フレイル",
+    "評価学／バランス・身体機能評価"
+   ],
+   "stem": "フレイルの高齢者の特徴について正しいのはどれか。",
+   "choices": [
+    "筋量が増加する。",
+    "FBSが低値になる。",
+    "TUG時間が短くなる。",
+    "長座位前屈距離が短くなる。",
+    "運動負荷時のBorg指数が低値となる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。FBS（Berg Balance Scale）は点数が高いほどバランス能力がよい検査で、身体機能が落ちたフレイルの高齢者では低くなる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "フレイルはサルコペニア（筋肉の減少と筋力低下）を伴いやすく、筋量は増えない。減る方向。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "FBSは14項目、各0〜4点で合計56点。点が低いほどバランス能力が低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "TUG（立ち上がって3m先を回り、座るまでの時間）は、機能が落ちると時間が長くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長座位前屈は柔軟性の検査で、フレイルの判定項目に入っていない。フレイルで低下したという研究もあれば、はっきりしない結果もあり、代表的な特徴とはいえない（資料により説明が違う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Borg指数は数字が大きいほど「きつい」。体力が落ちると同じ負荷でもきつく感じやすいので、低値ではなく高値の方向。"
+     }
+    ],
+    "key_points": [
+     "日本版CHS基準の5項目：体重減少、筋力低下（握力）、疲労感、歩行速度の低下、身体活動の低下。",
+     "3項目以上でフレイル、1〜2項目でプレフレイル。",
+     "点数の検査（FBS）は下がり、時間の検査（TUG）は延びる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "日本版CHS基準（2020年改定）",
+     "note": "体重減少は6か月で2kg以上の意図しない減少。握力は男性28kg未満・女性18kg未満。通常歩行速度は1.0m/秒未満。これに疲労感と身体活動の低下を加えた5項目で判定する。",
+     "reference": "国立長寿医療研究センター「2020年改定 日本版CHS基準」 https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/J-CHS2020.pdf"
+    },
+    {
+     "topic": "Berg Balance Scaleの点数",
+     "note": "合計0〜56点で、高いほどバランスがよい。45点未満で転倒の危険が高いとする報告がよく引用されるが、対象によって区切りの値は違う。",
+     "reference": "Shirley Ryan AbilityLab「Berg Balance Scale」 https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    },
+    {
+     "topic": "フレイルと体力テスト",
+     "note": "シンガポールの地域在住者517人の横断研究では、フレイルに近いほど歩行速度・6分間歩行距離が低く、TUGは長かった。座位の前屈は、判定法によって差が出たものと出なかったものがあった。1つの研究なので傾向として理解する。",
+     "reference": "Lim YJ ら J Nutr Health Aging 2020（PubMed収載、全文確認） https://doi.org/10.1007/s12603-020-1396-2"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku36-40national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前36〜40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A037",
+     "title": "第53回PT国試 午前第37問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/J-CHS2020.pdf",
+     "title": "2020年改定 日本版CHS基準（国立長寿医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/berg-balance-scale",
+     "title": "Berg Balance Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1007/s12603-020-1396-2",
+     "title": "Frailty Assessment in Community-Dwelling Older Adults（J Nutr Health Aging 2020）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短くなる」「低値」の向きに注意。TUGは時間なので短いほどよい。Borg指数は低いほど楽。長座位前屈は加齢と一緒に考えたくなるが、フレイルの判定には使わない。",
+   "memory_tip": "できる点数は下がる、かかる時間は延びる、感じるきつさは上がる。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "物理療法／寒冷療法",
+    "生理学／筋紡錘と伸張反射"
+   ],
+   "stem": "寒冷療法が痙縮を低下させる機序はどれか。",
+   "choices": [
+    "筋組織の代謝の増大",
+    "毛細血管透過性の増大",
+    "γ神経線維の伝導速度の低下",
+    "δ神経線維の伝導速度の低下",
+    "筋紡錘からの求心性放電の増大"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。冷やすと神経の伝わる速さが落ちる。筋紡錘の感度を調節するγ線維の働きが下がると、筋紡錘からの信号が減り、伸張反射が弱まって痙縮が下がる、と説明される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "冷却では組織の代謝は下がる。代謝を高めるのは温熱の作用。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "冷却では血管が収縮し、透過性は高まらない。透過性の抑制は急性期の腫れを抑える目的に関係する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "γ線維は筋紡錘の中の筋線維を縮めて感度を調節する。伝導が遅くなり働きが下がると、伸張反射が起こりにくくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Aδ線維の伝導も冷却で遅くなりうるが、痛みや冷たさを伝える感覚線維で、主に鎮痛に関わる。痙縮を下げる機序としては選ばない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "求心性放電が増えれば伸張反射は強まる。冷却で痙縮が下がる説明では、放電は減る方向。"
+     }
+    ],
+    "key_points": [
+     "冷却：代謝低下・血管収縮・神経伝導速度の低下。",
+     "痙縮の低下：γ線維の働き低下 → 筋紡錘の感度低下 → 求心性放電の減少 → 伸張反射の抑制。",
+     "Aδ線維は痛み・温度の線維（鎮痛の話）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "寒冷が痙縮に与える効果の研究",
+     "note": "脳損傷・脊髄損傷・脳卒中の25人の足関節の研究では、冷却中に痙縮が有意に下がった。一方で冷却後の結果ははっきりせず、悪化した人も2人いた。反応は人によって違う。",
+     "reference": "Price R ら Arch Phys Med Rehabil 1993（PubMed、要約のみ確認） https://pubmed.ncbi.nlm.nih.gov/8439259/"
+    },
+    {
+     "topic": "冷却の生理作用と、まだ一定しない点",
+     "note": "1983年の文献レビューでは、痛み・神経伝導速度・痙縮（当て始めの数秒を除く）の低下は一致していた。一方、筋紡錘や単シナプス反射の変化は研究により結果が分かれた。機序は単純化した説明だと理解しておく。",
+     "reference": "Kowal MA J Orthop Sports Phys Ther 1983（PubMed、要約のみ確認） https://doi.org/10.2519/jospt.1983.5.2.66"
+    },
+    {
+     "topic": "病気によって反応が違う可能性",
+     "note": "痙性対麻痺の人22人の研究では、下腿を冷やすと歩行速度が落ち、痙縮（伸張反射）は強まった。温めると痙縮は下がった。寒冷がいつも痙縮を下げるとは限らない。",
+     "reference": "Denton A ら Ann Phys Rehabil Med 2016（PubMed、要約のみ確認） https://doi.org/10.1016/j.rehab.2016.04.006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku36-40national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前36〜40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A038",
+     "title": "第53回PT国試 午前第38問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2519/jospt.1983.5.2.66",
+     "title": "Review of physiological effects of cryotherapy（J Orthop Sports Phys Ther 1983）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8439259/",
+     "title": "Influence of cryotherapy on spasticity at the human ankle（1993）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.rehab.2016.04.006",
+     "title": "Superficial warming and cooling of the leg（2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は「伝導速度の低下」自体は起こりうるので迷いやすい。問われているのは痙縮が下がる理由なので、伸張反射の回路に関わるγを選ぶ。冷却の直後は一時的に筋緊張が高まる場合もある。",
+   "memory_tip": "筋紡錘の感度つまみがγ。冷やしてつまみが下がると、反射も下がる。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "内部障害／心臓リハビリテーション",
+    "内科学／虚血性心疾患・禁忌"
+   ],
+   "stem": "虚血性心疾患に対する運動療法が禁忌となるのはどれか。2つ選べ。",
+   "choices": [
+    "安定狭心症",
+    "代償性心不全",
+    "活動性の心筋炎",
+    "Ⅰ度房室ブロック",
+    "コントロールされていない不整脈"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は3と5。活動性の心筋炎と、血行動態の異常を起こすコントロール不良の不整脈は、日本循環器学会のガイドラインで積極的な運動療法の絶対的禁忌に挙げられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "安定狭心症は運動療法の対象。禁忌になるのは不安定狭心症や、ごく軽い労作で虚血が出る状態。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "代償された（落ち着いている）心不全は運動療法の対象になる。禁忌は、直近3日以内に心不全の自覚症状が悪化した場合など。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "活動性の心筋炎は、心膜炎・心内膜炎とともに絶対的禁忌。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅰ度房室ブロックは伝導が遅れるだけで途切れないもので、禁忌に挙げられていない。相対的禁忌に挙がるのは高度房室ブロック。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "血行動態の異常を起こすコントロール不良の不整脈（心室細動、持続性心室頻拍）は絶対的禁忌。"
+     }
+    ],
+    "key_points": [
+     "絶対的禁忌の例：不安定狭心症、最近悪化した心不全、コントロール不良の不整脈、活動性の心筋炎・心膜炎。",
+     "「安定」「代償」「コントロール良好」は、基本的に運動療法を行える側。",
+     "高度房室ブロックは相対的禁忌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "積極的な運動療法の絶対的禁忌（JCS 2021）",
+     "note": "不安定狭心症、過去3日以内の心不全症状の悪化、コントロール不良の不整脈、手術適応の重症弁膜症、重症の左室流出路狭窄、急性の肺塞栓症・深部静脈血栓症、活動性の心筋炎・心膜炎・心内膜炎、急性全身性疾患や発熱などが挙げられている。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」表24 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "禁忌ではないもの",
+     "note": "高齢、左室駆出率の低下、血行動態が保たれ心拍数がコントロールされた不整脈（心房細動など）、ペースメーカや植込み型除細動器の装着は、それだけでは禁忌にならない。",
+     "reference": "同ガイドライン 表24 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "運動療法中の中止基準",
+     "note": "本人が中止を希望した場合、致死的不整脈の出現、強い胸痛や意識消失などは絶対的中止基準。相対的中止基準には、収縮期血圧80mmHg未満、心拍数40回/分以下、SpO2の90%未満への低下などがある。",
+     "reference": "同ガイドライン 表25 https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku36-40national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前36〜40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A039",
+     "title": "第53回PT国試 午前第39問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「心不全」「不整脈」という言葉だけで禁忌と決めない。代償されているか、コントロールできているかを読む。運動負荷試験の禁忌と運動療法の禁忌は、表が別で表現も少し違う。",
+   "memory_tip": "不安定・活動性・コントロール不良は止める。安定・代償は行う。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "精神医学／認知症",
+    "老年学／中核症状とBPSD"
+   ],
+   "stem": "認知症の周辺症状であるBPSD〈behavioral and psychological symptoms of dementia〉はどれか。",
+   "choices": [
+    "失行",
+    "失認",
+    "妄想",
+    "見当識障害",
+    "遂行機能障害"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3（妄想）。BPSD（認知症の行動・心理症状）は、認知機能の障害を土台に、体の状態・環境・心理的な要因が加わって現れる症状で、妄想はその代表。ほかの4つは認知機能そのものの障害（中核症状）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "失行は、運動の麻痺などでは説明できないのに、道具の使用や動作がうまくできない認知機能の障害（中核症状）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "失認は、感覚は保たれているのに対象が何か分からない認知の障害で、中核症状に分類される。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "妄想は、訂正のきかない誤った思い込み。記憶障害などを背景に心理的な要因が加わって生じるBPSD。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "見当識障害（時間・場所・人が分からなくなる）は中核症状。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遂行機能障害（段取りよく実行できない）は中核症状。"
+     }
+    ],
+    "key_points": [
+     "中核症状：記憶障害、見当識障害、失語・失行・失認、遂行機能障害など。",
+     "BPSD：妄想、幻覚、不安、抑うつ、興奮、攻撃性、アパシー、徘徊など。",
+     "BPSDは環境や関わり方の影響を受ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BPSDの4つのまとまり",
+     "note": "アルツハイマー型認知症のデータでは、活動亢進（焦燥・易刺激性など）、精神病様症状（幻覚・妄想など）、感情の症状（不安・うつ）、アパシーに整理されている。アパシーは意欲の低下で、悲しみや自責感を欠く点がうつと違う。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "妄想の出方と病型",
+     "note": "アルツハイマー型では、もの忘れを背景にした「物を盗られた」という妄想がよく知られる。レビー小体型では、誤認や幻視を背景にした嫉妬妄想や、いない同居人がいるという妄想がみられる。",
+     "reference": "同ガイドライン 第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    },
+    {
+     "topic": "失行の種類",
+     "note": "肢節運動失行は細かい動きの拙劣さ、観念運動性失行は身ぶりができないこと、観念性失行は使い慣れた道具をうまく使えないことを指す。",
+     "reference": "同ガイドライン 第2章 表1 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku36-40national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前36〜40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A040",
+     "title": "第53回PT国試 午前第40問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第2章（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「失」「障害」がつく認知機能の言葉は中核症状と見分ける。なお、レビー小体型認知症の幻視は、BPSDというより中核症状（中核的特徴）として扱われる。",
+   "memory_tip": "できなくなる力は中核症状、そこから起こる気持ちや行動がBPSD。"
+  }
+ ]
+}

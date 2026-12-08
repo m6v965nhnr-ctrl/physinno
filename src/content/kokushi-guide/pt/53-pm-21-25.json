@@ -1,0 +1,582 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "統計学／代表値とばらつき",
+    "研究法／外れ値"
+   ],
+   "stem": "入院患者100人の収縮期血圧を集計した標本Aの分布は、中央値や平均値の近くに測定値が集中していた。他の値より極端に小さい値が1つあり、再度確認したところ誤記入であることが分かったため、この値を除いて標本Bを作った。標本Aに比べ標本Bの方が大きい統計量はどれか。",
+   "choices": [
+    "分散",
+    "最大値",
+    "最頻値",
+    "平均値",
+    "標準偏差"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "除いたのは「ほかより極端に小さい値」1つだけ。小さい値が平均を下に引っ張っていたので、取り除くと平均値は大きくなる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "分散は、平均からのずれを2乗して平均した値。平均から大きく離れた値を除くと小さくなるので、大きいのは標本Aの方。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "除いたのは極端に小さい値なので、最大値は標本AもBも同じ。変わるのは最小値の方。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "最頻値は、一番多く出てくる値。値は中央付近に集まっていて、離れた1個を除いても一番多い値は変わらないと考えられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "平均値は合計を個数で割った値。平均より小さい値を除くと、残りの平均は元より大きくなる。極端に小さいほど、その影響が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "標準偏差は分散の正の平方根。分散が小さくなれば標準偏差も小さくなるので、大きいのは標本Aの方。"
+     }
+    ],
+    "key_points": [
+     "平均値は外れ値の影響を受けやすい。中央値と最頻値は受けにくい。",
+     "分散・標準偏差は「ばらつき」。離れた値を除くと小さくなる。",
+     "問いは「Bの方が大きい」もの。どちらが大きいかの向きを最後に確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代表値（平均値・中央値・最頻値）",
+     "note": "平均値は合計を個数で割った値で、3つの中では外れ値の影響を最も受ける。中央値は順に並べた真ん中の値、最頻値は一番多い値で、外れ値の影響を受けにくい。分布がかたよる値は、中央値も一緒に見ると様子がつかみやすい。",
+     "reference": "総務省統計局「なるほど統計学園」中心の位置を示す指標 https://www.stat.go.jp/naruhodo/5_tokucho/chushin.html"
+    },
+    {
+     "topic": "分散と標準偏差",
+     "note": "偏差（値と平均の差）を2乗して平均したものが分散、その正の平方根が標準偏差。分散は元のデータと単位が違うので、ばらつきを元の単位で表したいときは標準偏差を使う。収縮期血圧なら、標準偏差の単位はmmHgになる。",
+     "reference": "総務省統計局「なるほど統計学園」散らばりを示す指標 https://www.stat.go.jp/naruhodo/10_tokucho/chirabari.html"
+    },
+    {
+     "topic": "この問題で中央値はどうなるか",
+     "note": "100個から一番小さい値を除くと99個になり、中央値は元の小さい方から51番目の値になる。元の中央値は50番目と51番目の平均なので、新しい中央値は同じか、少し大きくなる。値が中央に集まっていれば、変化はあってもごくわずか。",
+     "reference": "中央値の定義は総務省統計局 https://www.stat.go.jp/naruhodo/5_tokucho/chushin.html（変化の向きは定義からの計算）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験・作業療法士国家試験の正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku21-25national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後21～25の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B021",
+     "title": "第53回PT国試 午後第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=921",
+     "title": "第53回理学療法士国家試験 午後21（pt-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.stat.go.jp/naruhodo/5_tokucho/chushin.html",
+     "title": "中心の位置を示す指標（総務省統計局 なるほど統計学園）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.stat.go.jp/naruhodo/10_tokucho/chirabari.html",
+     "title": "散らばりを示す指標（総務省統計局 なるほど統計学園）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "分散と標準偏差も「変化する」が、向きは小さくなる方。変わる統計量ではなく、大きくなる統計量を選ぶ。",
+   "memory_tip": "数直線の左はしに離れた点が1つあると考える。それを消すと、重心（平均）は右へ動き、広がり（分散・標準偏差）は縮む。右はし（最大値）と一番高い山（最頻値）はそのまま。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "公衆衛生学／予防医学",
+    "内科学／生活習慣病"
+   ],
+   "stem": "疾患の予防対策で正しいのはどれか。",
+   "choices": [
+    "健康診断は一次予防である。",
+    "ワクチン接種は一次予防である。",
+    "禁煙は二次予防である。",
+    "合併症の予防は二次予防である。",
+    "糖尿病の運動療法は三次予防である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "一次予防は病気にならないようにすること、二次予防は早く見つけて早く治すこと、三次予防は病気になった後の悪化や社会的な不利を防ぐこと。ワクチン接種は発病そのものを防ぐので一次予防で、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "健康診断は、病気やリスクを早く見つけるためのもので、二次予防にあたる。健診後の生活指導のように一次予防とつながる面もあるが、国試の分類では健診は二次予防。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ワクチン接種は、感染症にかかることを防ぐ。発病を防ぐ取り組みなので一次予防。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "禁煙は、病気の原因を減らして発病を防ぐ生活習慣の改善で、一次予防。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "合併症の予防は、すでにある病気の悪化を防ぐことなので、三次予防にあたる（糖尿病の網膜症・腎症・神経障害など）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "糖尿病の運動療法は治療の基本の一つで、早く見つけて治療を始める段階（二次予防）でも、治療を続けて合併症の進行を抑える段階（三次予防）でも行う。三次予防だけとは決められない。この選択肢の分け方は資料によって表現が違う。"
+     }
+    ],
+    "key_points": [
+     "一次＝発病を防ぐ（健康増進、禁煙、予防接種）。",
+     "二次＝早期発見・早期治療（健診、がん検診）。",
+     "三次＝病気になった後の悪化防止・リハビリテーション（合併症の進行予防）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次予防の中身",
+     "note": "健康日本21は、一次予防を3つに分けて説明している。生活習慣の改善による健康増進（運動・栄養・喫煙・飲酒の対策）、環境の危険因子を減らす健康保護（職場の安全など）、病気の発生を防ぐ疾病予防（感染症予防など）。ただし、この3つはきれいには分けにくいともしている。",
+     "reference": "厚生労働省「健康日本21」総論 https://www.mhlw.go.jp/www1/topics/kenko21_11/s0.html"
+    },
+    {
+     "topic": "二次予防の2つの見つけ方",
+     "note": "二次予防は、もともと「病気を持つ人を見つける」ことと「リスクの高い人を見つける」ことに分けられる。前者は効率と精度の管理が大切で、後者は見つけた人のリスクを下げるための追跡が大切。健診は受けて終わりではなく、事後の指導や受診につなげて意味が出る。",
+     "reference": "厚生労働省「健康日本21」総論 https://www.mhlw.go.jp/www1/topics/kenko21_11/s0.html"
+    },
+    {
+     "topic": "糖尿病の予防の段階",
+     "note": "健康日本21の糖尿病の章では、一次予防は体重の管理や身体活動を増やすなどの生活習慣の改善、二次予防は検診で見つけて早く治療を始めることとしている。合併症は治療の継続などの三次予防で進行を抑えられるとし、治療の基本に食事療法・運動療法・肥満の解消を挙げている。主な合併症は網膜症・腎症・神経障害。",
+     "reference": "厚生労働省「健康日本21」糖尿病 https://www.mhlw.go.jp/www1/topics/kenko21_11/b7.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験・作業療法士国家試験の正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku21-25national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後21～25の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B022",
+     "title": "第53回PT国試 午後第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=922",
+     "title": "第53回理学療法士国家試験 午後22（pt-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/www1/topics/kenko21_11/s0.html",
+     "title": "健康日本21 総論（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/www1/topics/kenko21_11/b7.html",
+     "title": "健康日本21 糖尿病（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "5の「糖尿病の運動療法」は三次予防にも使われるので迷いやすい。いつでも一次予防と言い切れるワクチン接種（2）の方が、はっきり正しい。",
+   "memory_tip": "病気の時間の流れで並べる。かかる前＝一次、かかったが早い時期に見つける＝二次、かかった後に悪くしない・暮らしを取り戻す＝三次。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "運動学／膝関節",
+    "解剖学／靱帯・半月板"
+   ],
+   "stem": "端座位で膝関節を完全伸展位から屈曲した際に生じるのはどれか。",
+   "choices": [
+    "前十字靱帯は弛緩する。",
+    "内側側副靱帯は緊張する。",
+    "屈曲初期に脛骨は外旋する。",
+    "内側半月板よりも外側半月板の方が大きく移動する。",
+    "屈曲初期にすべり運動が生じ、続いて転がり運動が加わる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "膝を曲げると半月板は後ろへ動き、動く量は内側より外側の方が大きい。内側半月板は内側側副靱帯とつながっていて動きにくいことが理由の一つ。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前十字靱帯は、屈曲で全体がゆるみきるわけではない。後外側の線維束はゆるむが、前内側の線維束は曲げても張りを保つ。伸展位でよく緊張する靱帯、という整理が基本。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内側側副靱帯は伸展位で緊張し、曲げるとゆるむ、とするのが基本。ただし詳しい研究では、浅層の前方の線維は屈曲で伸びる（資料により表現が違う）。靱帯全体が屈曲で緊張する、とは言えない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "伸展位から曲げ始めるとき、脛骨は大腿骨に対して内旋する。外旋するのは、伸ばし切る直前の終末強制回旋運動（スクリューホーム運動）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "外側半月板の方が、内側半月板より前後に大きく動く。内側半月板は内側側副靱帯と結合しているが、外側半月板は外側側副靱帯と結合していない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "順番が逆。曲げ始めは転がり運動が中心で、曲がるにつれてすべり運動の割合が増える。"
+     }
+    ],
+    "key_points": [
+     "半月板は屈曲で後方へ。移動量は外側＞内側。",
+     "曲げ始めは脛骨が内旋、伸ばし切るときは外旋。",
+     "曲げ始めは転がり、その後すべりが加わる。",
+     "側副靱帯は伸展位で緊張するのが基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ロックを外す膝窩筋",
+     "note": "膝が伸び切るとき、大腿骨が脛骨の上でわずかに内旋して膝が安定する（脛骨から見れば外旋）。曲げ始めには、膝窩筋が大腿骨を外旋させてこのロックを外す（脛骨が動くときは内旋）。どちらの骨を動かす側として見るかで、言い方が変わる点に注意する。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 9.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints、Moglo & Shirazi-Adl, J Biomech 2005（要約のみ確認）https://doi.org/10.1016/j.jbiomech.2004.05.033"
+    },
+    {
+     "topic": "半月板が動く量",
+     "note": "死体膝5例のMRI研究では、屈曲での後方移動は内側5.1mm、外側11.2mmだった。若いサッカー選手16人の生体MRI研究でも、前角・後角の移動は外側の方が大きかったが、体重をかけない条件では差が小さめだった。数値は研究条件で変わるので、「外側の方が大きい」を覚える。",
+     "reference": "Thompson WO et al. Am J Sports Med 1991（要約のみ確認）https://doi.org/10.1177/036354659101900302、Vedi V et al. J Bone Joint Surg Br 1999（要約のみ確認）https://doi.org/10.1302/0301-620x.81b1.8928"
+    },
+    {
+     "topic": "前十字靱帯の2つの線維束",
+     "note": "前十字靱帯は、脛骨の付着位置から前内側線維束と後外側線維束に分けられる。多くの研究では、屈曲しても前内側束の長さはほぼ保たれ、後外側束はゆるむ。前内側束は脛骨の前方引き出しを止める働きが大きく、後外側束は伸展位の近くで緊張して回旋の安定にも関わる。",
+     "reference": "Amis AA. Knee Surg Sports Traumatol Arthrosc 2012（要約のみ確認）https://doi.org/10.1007/s00167-011-1864-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験・作業療法士国家試験の正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku21-25national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後21～25の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B023",
+     "title": "第53回PT国試 午後第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=923",
+     "title": "第53回理学療法士国家試験 午後23（pt-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+     "title": "Anatomy and Physiology 2e 9.6 Anatomy of Selected Synovial Joints（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-011-1864-7",
+     "title": "Amis AA. The functions of the fibre bundles of the anterior cruciate ligament（2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-020-06050-0",
+     "title": "Willinger L et al. Length-change patterns of the medial collateral ligament（2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jbiomech.2004.05.033",
+     "title": "Moglo KE, Shirazi-Adl A. Cruciate coupling and screw-home mechanism（2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/ksa.12125",
+     "title": "Koster LA et al. Knee kinematics in total knee arthroplasty（2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/036354659101900302",
+     "title": "Thompson WO et al. Tibial meniscal dynamics（1991）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1302/0301-620x.81b1.8928",
+     "title": "Vedi V et al. Meniscal movement. An in-vivo study using dynamic MRI（1999）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "スクリューホーム運動は「伸展の最後に脛骨が外旋」。問いは屈曲の話なので、向きが逆の内旋になる。",
+   "memory_tip": "「伸ばして締める（外旋してロック）、曲げて外す（内旋してロック解除）」。半月板は、靱帯につながれた内側が動きにくいと考える。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "生理学／加齢変化",
+    "内科学／老年医学"
+   ],
+   "stem": "加齢に伴う生理的変化について正しいのはどれか。",
+   "choices": [
+    "肝重量の増加",
+    "自己抗体形成の低下",
+    "抗原抗体反応の低下",
+    "血漿アルブミン量の増加",
+    "クレアチニンクリアランスの増加"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "加齢では、外から来た抗原に対して抗体を作って反応する力が落ちる。反対に、自分の体に対する抗体（自己抗体）は増える。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肝臓は加齢で小さく、軽くなる傾向がある。肝臓を流れる血液の量も減る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自己抗体の産生は、加齢で増える。ただし、自己抗体が増えても、そのまま自己免疫疾患が増えるとは限らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "加齢で免疫の応答は低下し、抗原に対する抗体の反応も弱くなる。高齢者が感染症にかかりやすく、ワクチンの効果が出にくくなることと関係する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血漿アルブミンは増えない。加齢でわずかに下がる傾向がある。健康な高齢者での低下は小さいという報告もあり、はっきり低いときは栄養状態や病気も考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "クレアチニンクリアランスは、腎臓の濾過の働き（糸球体濾過量）の目安。加齢で平均すると低下する。"
+     }
+    ],
+    "key_points": [
+     "加齢で減る：肝臓の大きさと血流、免疫の応答、クレアチニンクリアランス。",
+     "加齢で増える：自己抗体。",
+     "アルブミンは増えない（少し下がる傾向）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "免疫の老化（immunosenescence）",
+     "note": "加齢に伴う免疫の変化は、免疫応答の低下、慢性的な弱い炎症の増加、自己抗体の産生の3つにまとめて説明されることがある。高齢者では自己抗体が増えるが、それがそのまま自己免疫疾患の増加につながるとは限らない。抗体が「ある」ことと、病気を「発症している」ことは分けて考える。",
+     "reference": "Watad A et al. Gerontology 2017（要約のみ確認）https://doi.org/10.1159/000478012"
+    },
+    {
+     "topic": "クレアチニンクリアランスの変化",
+     "note": "健康な人を長く追った研究（254人）では、クレアチニンクリアランスは平均で1年に0.75mL/分ずつ低下した。一方、約3分の1の人は低下がみられず、個人差が大きい。高齢だから必ず同じ速さで下がる、とは考えないようにする。",
+     "reference": "Lindeman RD et al. J Am Geriatr Soc 1985（要約のみ確認）https://doi.org/10.1111/j.1532-5415.1985.tb07117.x"
+    },
+    {
+     "topic": "アルブミンと加齢",
+     "note": "アルブミンは肝臓で作られるたんぱく質。健康な男性1066人の研究では、低下は10年で約0.054g/dLとわずかで、基準の範囲内だった。低アルブミン血症を「年のせい」とせず、栄養、炎症、肝臓や腎臓の病気などを確かめる。",
+     "reference": "Campion EW et al. J Gerontol 1988（要約のみ確認）https://doi.org/10.1093/geronj/43.1.m18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験・作業療法士国家試験の正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku21-25national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後21～25の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B024",
+     "title": "第53回PT国試 午後第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=924",
+     "title": "第53回理学療法士国家試験 午後24（pt-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.12998/wjcc.v7.i6.691",
+     "title": "Hu SJ et al. Effects of apoptosis on liver aging（2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1159/000478012",
+     "title": "Watad A et al. Autoimmunity in the Elderly（2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.rinim.2013.01.001",
+     "title": "Bachi ALL et al. Autoantibodies and specific antibodies in response to influenza vaccination（2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/geronj/43.1.m18",
+     "title": "Campion EW et al. The effect of age on serum albumin（1988）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1532-5415.1985.tb07117.x",
+     "title": "Lindeman RD et al. Longitudinal studies on the rate of decline in renal function with age（1985）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「加齢＝何でも低下」と考えると2を選びたくなるが、自己抗体は例外で増える。「抗体」でも、外敵への反応は低下、自分への抗体は増加。",
+   "memory_tip": "免疫は「敵には弱く、味方を間違えやすく」なると整理する。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "運動学／多関節筋"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）の運動方向と測定肢位の組合せで正しいのはどれか。",
+   "choices": [
+    "肩屈曲 ── 前腕回外位",
+    "股内旋 ── 膝関節伸展位",
+    "股外転 ── 股関節伸展位",
+    "膝屈曲 ── 股関節伸展位",
+    "足底屈 ── 膝関節伸展位"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "股関節の外転は、背臥位で股関節を曲げずに伸ばした位置（基本肢位）で、骨盤を固定して測る。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節の屈曲は、前腕を中間位にして測る。前腕を回外位にすると決められているのは、肘関節の屈曲・伸展。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節の内旋・外旋は、背臥位で股関節と膝関節を90度曲げて測る。膝を伸ばした位置ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "股関節の外転は、背臥位で骨盤を固定し、下肢が外旋しないようにして測る。下肢は伸ばしたままで、股関節は伸展位（0度）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝関節の屈曲は、股関節を曲げた位置で測る。股関節を伸ばしたままだと大腿直筋が引き伸ばされ、膝が曲がりにくくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節の底屈は、背屈と同じく、膝関節を曲げた位置で測る。"
+     }
+    ],
+    "key_points": [
+     "肩屈曲は前腕中間位。肘の屈伸は前腕回外位。",
+     "股の回旋は股・膝90度屈曲位。股の外転は背臥位で伸ばしたまま。",
+     "膝屈曲は股関節屈曲位。足関節の背屈・底屈は膝屈曲位。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多関節筋の影響を除くきまり",
+     "note": "多関節筋が関わる運動は、原則としてその影響を除いた肢位で測る。例えば股関節の屈曲は、膝を曲げてハムストリングをゆるめる。筋の短縮を調べる目的で、わざと多関節筋を緊張させて測ってもよく、その値は＜ ＞で囲み、肢位を書き添える。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法」総論（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "股関節の軸と参考可動域",
+     "note": "外転45度・内転20度は、両側の上前腸骨棘を結ぶ線への垂直線が基本軸、大腿中央線が移動軸。内転は、反対側の下肢を曲げて持ち上げ、その下を通して測る。回旋は外旋・内旋とも45度で、膝蓋骨から下ろした垂直線が基本軸、下腿中央線が移動軸。",
+     "reference": "同 下肢の測定表（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "膝と足関節の参考可動域",
+     "note": "膝は屈曲130度・伸展0度。足関節は背屈20度・底屈45度で、膝を曲げて測る。2022年の改訂で、足関節の矢状面の動きは「背屈・底屈」と呼び、「屈曲・伸展」は使わないことになった（この問題の出題当時は旧版）。",
+     "reference": "同 下肢の測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf、改訂の説明 https://www.jarm.or.jp/member/document/kadou/01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験・作業療法士国家試験の正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku21-25national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後21～25の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B025",
+     "title": "第53回PT国試 午後第25問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=925",
+     "title": "第53回理学療法士国家試験 午後25（pt-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法 上肢・下肢の測定表（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法 総論（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/01.pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「膝屈曲は股関節伸展位」「足の底屈は膝伸展位」は、もっともらしいが逆。二関節筋の影響を除く肢位を考える。",
+   "memory_tip": "二関節筋はゆるめて測る。膝を曲げるときは股を曲げて大腿直筋をゆるめ、足首を測るときは膝を曲げて腓腹筋をゆるめる。"
+  }
+ ]
+}

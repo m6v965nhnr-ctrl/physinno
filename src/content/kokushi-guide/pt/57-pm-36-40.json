@@ -1,0 +1,552 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "運動学／運動生理（持久力トレーニング）",
+    "内部障害／呼吸・循環の適応"
+   ],
+   "stem": "全身持久力トレーニングの効果で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "最大心拍出量は減少する。",
+    "末梢血管抵抗は増加する。",
+    "最大酸素摂取量は増加する。",
+    "同じ運動強度での換気量は減少する。",
+    "嫌気性代謝閾値が出現する運動強度が低下する。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "全身持久力トレーニングをすると、酸素を運ぶ力（最大心拍出量）と使う力（筋の毛細血管・ミトコンドリア）が上がり、最大酸素摂取量が増える。また同じ強さの運動なら乳酸やCO2が少なくて済むので換気量は減る。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一回拍出量が増えるため、最大心拍出量は増える。減るのではない。安静時の心拍数は下がるが、最大運動時に送り出せる血液の量は増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋の毛細血管が増え、抵抗血管も太くなり広がりやすくなるため、末梢血管抵抗は下がる。増えるのではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "最大酸素摂取量は増える。主な理由は最大心拍出量の増加（酸素を運ぶ力）で、筋の毛細血管やミトコンドリアが増える（酸素を取り込んで使う力）ことも加わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "筋が有酸素的にエネルギーを作れるようになり、同じ強さの運動での乳酸の発生と、それを中和して出るCO2が減る。そのため同じ運動強度での換気量は少なくて済む（心拍数も下がる）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "トレーニング後は、無酸素的な代謝に頼り始める点（嫌気性代謝閾値）が、より高い運動強度で出現する。出現する強度が下がるのではなく、上がる。"
+     }
+    ],
+    "key_points": [
+     "持久力トレーニングで「増える」もの：最大心拍出量、一回拍出量、最大酸素摂取量、嫌気性代謝閾値（AT）の出現する運動強度、筋の毛細血管・ミトコンドリア。",
+     "「減る」もの：末梢血管抵抗、安静時心拍数、同じ運動強度での心拍数・換気量・血中乳酸。",
+     "最大酸素摂取量の増加は、主に最大心拍出量の増加（酸素を運ぶ力）による。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "最大酸素摂取量を決めるもの（Fickの式）",
+     "note": "酸素摂取量＝心拍出量×動静脈酸素較差。持久力トレーニングでは、心臓の拡大や血液量の増加で一回拍出量が増え、最大心拍出量が上がることが主な理由とされる。筋側でも毛細血管が増え、酸素を取り込む力が高まる。",
+     "reference": "Bassett & Howley 2000（要約のみ確認）https://doi.org/10.1097/00005768-200001000-00012、Hellsten & Nyberg 2015（要約のみ確認）https://doi.org/10.1002/cphy.c140080"
+    },
+    {
+     "topic": "嫌気性代謝閾値（AT）と換気性閾値（VT）",
+     "note": "運動の強さを上げていくと、ある点から乳酸が急に増え、それを中和して出るCO2のために換気が急に増える。この点がAT（換気で見るとVT）。トレーニングで筋のミトコンドリア酵素が増えると、この点はより高い強度で現れ、同じ強度での乳酸・換気は減る。心臓リハビリの運動強度はATレベルを目安に決めることが多い。",
+     "reference": "Nakahara et al. 2015（要約のみ確認）https://doi.org/10.1249/MSS.0000000000000477、日本循環器学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "末梢の血管の適応",
+     "note": "持久力トレーニングでは、筋の中の毛細血管が増え、抵抗血管の径が太くなり壁も薄くなる。これにより血流に対する抵抗が小さくなり、筋へ酸素を届けやすくなる。",
+     "reference": "Hellsten & Nyberg 2015（要約のみ確認）https://doi.org/10.1002/cphy.c140080"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B036",
+     "title": "第57回PT国試 午後第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P036.html",
+     "title": "第57回理学療法士国家試験 午後36（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/00005768-200001000-00012",
+     "title": "Bassett DR, Howley ET. Limiting factors for maximum oxygen uptake and determinants of endurance performance. Med Sci Sports Exerc 2000（PubMed要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/cphy.c140080",
+     "title": "Hellsten Y, Nyberg M. Cardiovascular Adaptations to Exercise Training. Compr Physiol 2015（PubMed要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1249/MSS.0000000000000477",
+     "title": "Nakahara H, et al. Low-frequency severe-intensity interval training improves cardiorespiratory functions. Med Sci Sports Exerc 2015（PubMed要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「ATが低下」と書かれている。ATの値（その運動強度）は上がるので、「低下」は×。「同じ強度での換気量・心拍数が減る」と「最大の値が増える」を混同しない。",
+   "memory_tip": "「最大の値は上がる、同じ運動でのきつさ（心拍・換気・乳酸）は下がる、血管の抵抗は下がる」と、最大と最大下で分けて整理する。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "評価学／摂食嚥下の評価",
+    "内部障害／嚥下障害"
+   ],
+   "stem": "嚥下反射が惹起された瞬間の食物の流れを観察できる検査法はどれか。",
+   "choices": [
+    "食物テスト",
+    "嚥下造影検査",
+    "嚥下内視鏡検査",
+    "改訂水飲みテスト",
+    "反復唾液嚥下テスト"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "嚥下造影検査（VF）は、造影剤を含む検査食をX線透視で動画として映すので、嚥下反射が起きた瞬間の食塊の流れまで追える。嚥下内視鏡検査（VE）は、その瞬間に視野が白くなって見えない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "食物テスト（フードテスト）は、ティースプーン1杯ほどのプリンを飲み込ませ、むせ・呼吸・口の中の残留を外から観察するスクリーニング。食物の流れそのものは見えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "X線透視で、口から咽頭・食道までの検査食の動きを連続して記録できる。嚥下反射の瞬間の流れ、誤嚥、残留、姿勢や食形態を変えたときの違いも確認できる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鼻から入れた内視鏡で咽頭・喉頭を直接見る検査。嚥下反射の瞬間は咽頭が縮んでレンズがふさがれ、画面が白くなる（ホワイトアウト）ため、その瞬間は観察できない。嚥下の前後の残留などは見られる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "改訂水飲みテストは冷水3mLを飲ませ、嚥下の有無・むせ・呼吸の変化を5段階で評価するスクリーニング。流れは見えない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "反復唾液嚥下テスト（RSST）は、のど（喉頭隆起・舌骨）に指を当て、30秒間に空嚥下が何回できるかを数える。食物は使わず、流れは観察しない。3回未満で陽性（問題あり）。"
+     }
+    ],
+    "key_points": [
+     "嚥下の瞬間の食塊の流れが見えるのは嚥下造影検査（VF）。",
+     "嚥下内視鏡検査（VE）は、嚥下の瞬間はホワイトアウトで見えない。被曝がなく、実際の食事で評価できるのが利点。",
+     "RSST（30秒で3回未満が陽性）、改訂水飲みテスト（冷水3mL）、フードテスト（プリン約4g）は外から観察するスクリーニング。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嚥下造影検査（VF）の2つの目的",
+     "note": "VFには、形の異常・動きの異常・誤嚥・残留を明らかにする「診断のための検査」と、食物の形や姿勢、食べ方を変えて安全に飲み込める方法を探す「治療のための検査」がある。X線を使うため被曝がある。",
+     "reference": "日本摂食嚥下リハビリテーション学会「嚥下造影検査の手順 2026年度版」https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf"
+    },
+    {
+     "topic": "嚥下内視鏡検査（VE）で分かること",
+     "note": "VEでは、声帯や咽頭の動きの左右差、唾液や食物の貯留、反射の起こりやすさ、嚥下の前後の食塊の状態を評価する。嚥下中はホワイトアウトで見えないので、嚥下後に残ったものを観察することが特に大事とされる。持ち運べて、ベッドサイドで実際の食事を使って何度でも評価できる。",
+     "reference": "日本摂食嚥下リハビリテーション学会「嚥下内視鏡検査の手順 2021改訂」https://www.jsdr.or.jp/wp-content/uploads/file/doc/endoscope-revision2021.pdf"
+    },
+    {
+     "topic": "嚥下スクリーニングテストの基準",
+     "note": "RSSTは30秒間に3回未満で陽性。改訂水飲みテストとフードテストは1〜5点で評価し、4点以上なら最大でさらに2回くり返して最も悪い点を採る。どちらも「5点＝4点に加え30秒以内に2回の反復嚥下ができる」。",
+     "reference": "日本摂食嚥下リハビリテーション学会「摂食嚥下障害の評価 2019」https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B037",
+     "title": "第57回PT国試 午後第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P037.html",
+     "title": "第57回理学療法士国家試験 午後37（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf",
+     "title": "嚥下造影検査の手順 2026年度版（日本摂食嚥下リハビリテーション学会 医療検討委員会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/endoscope-revision2021.pdf",
+     "title": "嚥下内視鏡検査の手順 2021改訂（日本摂食嚥下リハビリテーション学会 医療検討委員会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf",
+     "title": "摂食嚥下障害の評価 2019（日本摂食嚥下リハビリテーション学会 医療検討委員会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内視鏡なら直接見えるから一番よく分かる」と考えると3を選びやすい。VEは嚥下の前後は見えるが、嚥下反射の瞬間だけは見えない。",
+   "memory_tip": "X線で透かして見るVFは「通り抜ける瞬間」も見える、カメラを中に置くVEは「通る瞬間にレンズがふさがる」と、見る仕組みから考える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "内部障害／呼吸機能検査",
+    "評価学／スパイロメトリー"
+   ],
+   "stem": "新型コロナウイルス（COVID-19）による肺炎後の患者に呼吸機能検査を行ったところ、努力性肺活量は5.00 Lで、1秒率は80 %であった。年齢、性別、体格をもとに計算した1秒量の予測値が3.46 Lであるとき、%一秒量（% FEV1）で正しいのはどれか。",
+   "choices": [
+    "76 %",
+    "86 %",
+    "96 %",
+    "106 %",
+    "116 %"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "まず実際の1秒量を出す。1秒量＝努力性肺活量×1秒率＝5.00L×0.80＝4.00L。%1秒量＝実測1秒量÷予測1秒量×100＝4.00÷3.46×100≒115.6%なので、正答は5（116%）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "計算結果（約116%）と合わない。%1秒量は実測1秒量4.00Lを予測値3.46Lで割って求める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "予測値を実測値で割る（3.46÷4.00≒86.5%）と、分子と分母を逆にした誤りでこの値になる。正しくは実測÷予測。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "計算結果（約116%）と合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "計算結果（約116%）と合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "4.00÷3.46×100≒115.6%で、約116%。実測値が予測値を上回るので100%を超える。"
+     }
+    ],
+    "key_points": [
+     "1秒率（FEV1%）＝1秒量÷努力性肺活量×100。70%未満で閉塞性換気障害。",
+     "%1秒量（対標準1秒量、%FEV1）＝実測1秒量÷予測1秒量×100。COPDの病期分類に使う。",
+     "1秒量を求めるには、努力性肺活量×1秒率。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "COPDの診断と病期分類",
+     "note": "気管支拡張薬を吸入した後の1秒率が70%未満であることが診断の必須条件。病期は%1秒量で分け、80%以上がI期（軽度）、50〜80%未満がII期、30〜50%未満がIII期、30%未満がIV期（きわめて高度）。",
+     "reference": "GOLD日本委員会「COPDはどんな病気？」https://www.gold-jac.jp/about_copd"
+    },
+    {
+     "topic": "換気障害の分類",
+     "note": "1秒率70%未満を閉塞性、%肺活量80%未満を拘束性、両方を満たすものを混合性換気障害とするのが国試での基本の整理。この問題の1秒率80%は閉塞性の基準にあてはまらない。",
+     "reference": "GOLD日本委員会「COPDはどんな病気？」https://www.gold-jac.jp/about_copd（1秒率の基準）。%肺活量80%未満の基準は解説サイト（PTカコモン）https://st-toolbox.com/pt-kakomon/q/57-B038 で確認"
+    },
+    {
+     "topic": "予測値（標準値）とは",
+     "note": "予測値は、性別・年齢・身長から計算した、同じ条件の健康な日本人の標準的な値。実測値をこれと比べた%表示にすることで、体格の違う人どうしでも比べられる。",
+     "reference": "GOLD日本委員会「COPDはどんな病気？」https://www.gold-jac.jp/about_copd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B038",
+     "title": "第57回PT国試 午後第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P038.html",
+     "title": "第57回理学療法士国家試験 午後38（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.gold-jac.jp/about_copd",
+     "title": "COPDはどんな病気？（COPDの検査と診断）（GOLD日本委員会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題に出てくる「80%」は1秒率で、%1秒量ではない。また、予測値÷実測値と逆に割ると86%（選択肢2）になる。",
+   "memory_tip": "「%」が頭につく値（%肺活量、%1秒量）は「実測÷予測（標準値）」、「率」がつく1秒率は「1秒量÷努力性肺活量」と、名前で割る相手を分ける。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "神経系理学療法／運動失調",
+    "運動療法学／協調性訓練"
+   ],
+   "stem": "視覚の代償を利用する運動療法はどれか。",
+   "choices": [
+    "PNF",
+    "緊縛帯法",
+    "重り負荷法",
+    "Frenkel体操",
+    "不安定板を用いた練習"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Frenkel体操は、手足の動きを目で見て確かめながら、決めた位置へゆっくり正確に動かす練習をくり返す方法で、失われた深部感覚を視覚で補う。ほかの選択肢は、感覚入力を増やしたり、バランス反応を引き出したりする方法。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PNF（固有受容性神経筋促通法）は、関節や筋の固有受容器を刺激して運動を促す方法。視覚で代償することが目的ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "緊縛帯法は、四肢（主に近位部）や体幹に弾性包帯などを巻いて感覚入力を増やし、失調の動揺を抑える方法。視覚は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "重り負荷法は、手首・足首や腰に重錘をつけて感覚入力を増やし、動きにブレーキをかけて動揺を抑える方法。視覚代償の方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "自分の手足の動きを目で確認しながら、簡単な動きから複雑な動きへ、安定した姿勢から不安定な姿勢へと段階的にくり返す。深部感覚の障害による運動失調（脊髄癆など）を視覚で補うのが原理。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "不安定板の練習は、揺れる支持面の上でバランス反応を引き出す練習で、足底や関節の固有感覚・前庭感覚を使う。視覚の代償が主な目的ではない。"
+     }
+    ],
+    "key_points": [
+     "Frenkel体操＝視覚による代償（視覚フィードバック）で協調運動を学び直す。適応は深部感覚障害による運動失調。",
+     "重錘負荷・弾性緊縛帯・PNFは、感覚入力を増やして運動を整える方法。",
+     "Frenkel体操は、ゆっくり・正確に・くり返し、簡単から複雑へ進める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚性運動失調と小脳性運動失調",
+     "note": "感覚性（脊髄後索・末梢神経の障害）は、目で見て補えるため閉眼で動揺が大きくなる（Romberg徴候陽性）。小脳性は目を開けても閉じても動揺が強い。視覚代償が効くのは主に感覚性の失調。",
+     "reference": "解説サイト（PTカコモン）https://st-toolbox.com/pt-kakomon/q/57-B039 で確認（教科書での確認は未実施）"
+    },
+    {
+     "topic": "小脳性運動失調のリハビリテーションの考え方",
+     "note": "歩行が自立している軽症の時期には、Frenkel体操、PNF、弾性緊縛帯、重錘負荷、筋力増強訓練を行うとされる。Frenkel体操は視覚のフィードバックと運動学習、PNF・弾性緊縛帯・重錘負荷は感覚入力の増強で運動を矯正する方法と整理される。運動失調性の歩行には重錘負荷が有効と述べられている。",
+     "reference": "安東範明「小脳性運動失調のリハビリテーション医療―体幹・下肢について―」Jpn J Rehabil Med 2019 https://www.jstage.jst.go.jp/article/jjrmc/56/2/56_56.101/_article/-char/ja"
+    },
+    {
+     "topic": "Frenkel体操の進め方",
+     "note": "臥位→座位→立位と、支持面の広い安定した姿勢から始め、動きは単純から複雑へ、速さはゆっくりから進める。動きに集中し、目で確かめながら正確さを高めることが基本。",
+     "reference": "解説サイト（明日へブログ）https://asitahe.com/57rigaku36-40national-examanation-pm/ と安東2019 https://www.jstage.jst.go.jp/article/jjrmc/56/2/56_56.101/_article/-char/ja で確認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B039",
+     "title": "第57回PT国試 午後第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P039.html",
+     "title": "第57回理学療法士国家試験 午後39（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrmc/56/2/56_56.101/_article/-char/ja",
+     "title": "安東範明「小脳性運動失調のリハビリテーション医療―体幹・下肢について―」Jpn J Rehabil Med 2019;56:101-104",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "重錘負荷や緊縛帯も運動失調に使う方法なので「失調の治療」という点では同じ仲間。問われているのは「視覚の代償」なので、目で見て確かめるFrenkel体操だけが当てはまる。",
+   "memory_tip": "深部感覚がない分を「目で補う」のがFrenkel、「感覚の入力を強める」のが重り・緊縛帯・PNF、と2つに分けて覚える。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "整形外科学／脱臼",
+    "運動器／関節の安定性"
+   ],
+   "stem": "関節と生じやすい脱臼の組合せで正しいのはどれか。",
+   "choices": [
+    "胸鎖関節後方脱臼",
+    "肩関節後方脱臼",
+    "肘関節後方脱臼",
+    "股関節前方脱臼",
+    "足関節前方脱臼"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "肘関節の脱臼は大部分が後方脱臼で、腕を伸ばしたまま手をついて転び、肘が過伸展されて起こることが多い。肩は前方、股関節は後方、胸鎖関節は前方が多い。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胸鎖関節の脱臼はまれで、前方脱臼のほうが多い。後方脱臼は少ないが、気管・食道・大血管を傷つけるおそれがあり危険。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩関節脱臼の95%以上は前方脱臼で、外転・外旋で起こる。後方脱臼は少なく、けいれん発作や感電などで起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肘関節の脱臼は大部分が後方脱臼。腕を伸ばして手をつき、肘が過伸展されると、肘頭が支点になって前腕の骨（尺骨・橈骨）が後ろへ外れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "股関節脱臼の大部分は後方脱臼で、前方脱臼はまれ。膝と股関節を曲げた姿勢で、膝に後ろ向きの強い力が加わる（車のダッシュボードに膝を打つ）と起こる。坐骨神経損傷に注意。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節は、骨折を伴わない純粋な脱臼自体がまれ。文献では後内側への脱臼が最も多く、前方脱臼は典型的な形ではない。"
+     }
+    ],
+    "key_points": [
+     "脱臼しやすい方向：肩＝前方、肘＝後方、股関節＝後方、胸鎖関節＝前方。",
+     "肘の後方脱臼は、手をついての転倒（肘の過伸展）で起こる。",
+     "股関節の後方脱臼はダッシュボード損傷で、坐骨神経損傷を合併しうる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節前方脱臼と反復性脱臼",
+     "note": "肩関節は関節窩が浅く、外転・外旋位で前方へ外れやすい。米国の救急受診の調査では、男性が約72%を占め、20歳代で最も多かった。後方脱臼は、けいれん発作・感電など、筋が一斉に強く収縮する場面で起こりやすい。",
+     "reference": "MSD Manual Professional「Shoulder Dislocations」https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/shoulder-dislocations、Zacchilli & Owens. J Bone Joint Surg Am 2010（要約のみ確認）https://doi.org/10.2106/JBJS.I.00450"
+    },
+    {
+     "topic": "外傷性股関節後方脱臼",
+     "note": "膝と股関節を曲げた状態で膝に後ろ向きの強い力が加わると、大腿骨頭が後方へ外れる。合併症に坐骨神経損傷と、遅れて起こる大腿骨頭の骨壊死がある。整復が遅れると骨壊死の危険が高まるため、できるだけ早く（目安は6時間以内）整復するとされる。",
+     "reference": "MSD Manual Professional「Hip Dislocations」https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/hip-dislocations"
+    },
+    {
+     "topic": "胸鎖関節後方脱臼の危険性",
+     "note": "胸鎖関節の脱臼はまれで、多くは前方脱臼。後方脱臼は少ないが、鎖骨の内側端が縦隔側へ入り、神経・血管・気管・食道を傷つけて命にかかわることがあるので、早い発見と対応が必要。診断にはCTが用いられる。",
+     "reference": "Morell & Thyagarajan 2016（要約のみ確認）https://doi.org/10.5312/wjo.v7.i4.244"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku36-40national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B040",
+     "title": "第57回PT国試 午後第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P040.html",
+     "title": "第57回理学療法士国家試験 午後40（理由で解く国試／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/shoulder-dislocations",
+     "title": "Shoulder Dislocations（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/elbow-dislocations",
+     "title": "Elbow Dislocations（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/hip-dislocations",
+     "title": "Hip Dislocations（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.5312/wjo.v7.i4.244",
+     "title": "Morell DJ, Thyagarajan DS. Sternoclavicular joint dislocation and its management: A review of the literature. World J Orthop 2016（PubMed要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.injury.2017.08.011",
+     "title": "Wight L, et al. Pure Ankle Dislocation: A systematic review of the literature and estimation of incidence. Injury 2017（PubMed要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩と股関節は向きが逆（肩は前方、股は後方）なので入れ替えたひっかけに注意。足関節は「何方向が多いか」より、純粋な脱臼がまれで、多くは骨折を伴うことを押さえる。",
+   "memory_tip": "上肢は「肩が前、肘が後ろ」、下肢の股関節は「ダッシュボードで後ろ」と、起こる場面とセットで思い出す。"
+  }
+ ]
+}

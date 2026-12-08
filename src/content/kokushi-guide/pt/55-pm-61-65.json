@@ -1,0 +1,549 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／細胞の構造と機能",
+    "生理学／細胞膜・能動輸送"
+   ],
+   "stem": "細胞について誤っているのはどれか。",
+   "choices": [
+    "細胞膜は二重膜である。",
+    "細胞膜は主にリン脂質から構成される。",
+    "ミトコンドリアではATP生成を行っている。",
+    "リボソームは蛋白質とDNAから構成される。",
+    "Na⁺-K⁺ポンプにより細胞内のNa⁺は低く保たれる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。リボソームを作っているのはタンパク質とRNA（リボソームRNA）で、DNAは含まれない。DNAは主に核にあり、リボソームはその情報を写したmRNAを読み取ってタンパク質を作る場所である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "【正しい記述なので、選ばない】細胞膜はリン脂質が2層に並んだ「脂質二重層」でできている。この問題では、この意味で正しい記述として扱われている（公式の正答は4）。なお、核膜のように膜が2枚重なる構造を二重膜と呼ぶ場合もあり、言葉の使い方に幅がある点に注意。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "【正しい記述なので、選ばない】細胞膜の主な成分はリン脂質で、そこにコレステロールや膜タンパク質が埋め込まれている。親水性の頭部が内外の水の側を向き、疎水性の尾部が膜の内側に集まる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "【正しい記述なので、選ばない】ミトコンドリアは、内膜にある酵素などで細胞呼吸を行い、糖などの栄養からATP（細胞が使えるエネルギー）を作る。筋細胞や神経細胞のようにエネルギーを多く使う細胞に多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "【誤りなので、これを選ぶ】リボソームはタンパク質合成の場で、構成成分はリボソームRNA（rRNA）とタンパク質。DNAは含まない。「DNA」を「RNA」に入れ替えたひっかけ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "【正しい記述なので、選ばない】Na⁺-K⁺ポンプはATPを使い、Na⁺を3個外へ、K⁺を2個内へ運ぶ。濃度の差に逆らう輸送（能動輸送）なので、細胞内のNa⁺は低く、K⁺は高く保たれる。"
+     }
+    ],
+    "key_points": [
+     "細胞膜はリン脂質の二重層が基本で、コレステロールや膜タンパク質が埋まっている。",
+     "リボソーム＝rRNA＋タンパク質（DNAではない）。タンパク質合成の場。",
+     "ミトコンドリア＝ATP産生（細胞呼吸）。",
+     "Na⁺-K⁺ポンプ：ATPで、Na⁺を3つ外へ、K⁺を2つ内へ。細胞内Na⁺は低く保たれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "細胞膜の構造とNa⁺-K⁺ポンプ",
+     "note": "細胞膜はリン脂質の二重層で、水に溶けやすい頭部が外側（細胞内外の水の側）、水になじまない尾部が内側を向く。ポンプ（能動輸送）は、ATPのエネルギーで濃度の差に逆らってイオンを運ぶ。Na⁺-K⁺ポンプは1回でNa⁺3個を出し、K⁺2個を入れる。特に神経細胞で多く働き、膜電位の土台をつくる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 3.1 The Cell Membrane https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane"
+    },
+    {
+     "topic": "ミトコンドリアとATP",
+     "note": "ミトコンドリアは細胞の「エネルギー変換器」と呼ばれ、酸素を使って糖などからATPを作る。運動時に大量のATPを使う骨格筋や、神経細胞にはミトコンドリアが多い。リハビリで扱う持久力（有酸素能力）の話にもつながる基礎知識。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 3.2 The Cytoplasm and Cellular Organelles https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    },
+    {
+     "topic": "リボソームの構成",
+     "note": "リボソームは、リボソームRNAとタンパク質からなる粒子で、大小2つのサブユニットが組み合わさってmRNAを読み取る。小胞体の表面に付くもの（粗面小胞体）と、細胞質に浮いているものがある。「DNAは核、リボソームはRNA＋タンパク質」と対にして覚える。（要約と記事の前半のみ確認）",
+     "reference": "Wikipedia “Ribosome” https://en.wikipedia.org/wiki/Ribosome（前半のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "title": "OpenStax Anatomy and Physiology 2e 3.1 The Cell Membrane",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e 3.2 The Cytoplasm and Cellular Organelles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ribosome",
+     "title": "Ribosome（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cell_membrane",
+     "title": "Cell membrane（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「二重膜」という言葉は、脂質二重層の意味と、核膜のように膜が2枚ある意味の両方で使われうる。この問題では細胞膜の「二重膜」は正しい記述として扱われているので、迷ってもここは×にしない。誤りは、構成成分の「DNA」の部分。",
+   "memory_tip": "リボソームは「RNAの粒」、DNAは「核の設計図」と役割で分けて整理する。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／神経筋接合部",
+    "生理学／神経伝達物質"
+   ],
+   "stem": "神経筋接合部における神経伝達物質はどれか。",
+   "choices": [
+    "ノルアドレナリン",
+    "アセチルコリン",
+    "アドレナリン",
+    "セロトニン",
+    "ドパミン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "神経筋接合部（運動神経の末端と骨格筋がつながる所）で放出される神経伝達物質はアセチルコリン。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ノルアドレナリンは、主に交感神経の節後線維（神経節のあとの線維）から放出される。運動神経が骨格筋に出す伝達物質ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "運動神経の終末からアセチルコリンが出て、筋の受容体に結合し、筋線維が興奮して収縮が始まる。アセチルコリンはその後、分解酵素（アセチルコリンエステラーゼ）で分解される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アドレナリンは、副腎髄質から血液中に出るホルモンとしての働きが主で、神経筋接合部の伝達物質ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "セロトニンは脳幹の縫線核などから広く出る伝達物質で、気分や睡眠などに関わる。神経筋接合部の伝達物質ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ドパミンは、中脳黒質から線条体へ向かう経路などで運動の調節に関わる伝達物質。骨格筋を直接動かす神経筋接合部の伝達物質ではない。"
+     }
+    ],
+    "key_points": [
+     "神経筋接合部の伝達物質＝アセチルコリン。",
+     "ノルアドレナリン＝交感神経の節後線維が中心。アドレナリン＝副腎髄質。",
+     "ドパミン＝黒質線条体系などで運動調節（不足でパーキンソン病）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経筋接合部での興奮の伝わり方",
+     "note": "運動神経の終末からアセチルコリンがシナプス間隙に出て、筋線維側の受容体に結合する。するとイオンチャネルが開き、筋の膜が脱分極する。アセチルコリンは分解酵素で速やかに分解されるので、チャネルが開きっぱなしにならない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.2 Skeletal Muscle https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle、Wikipedia “Neuromuscular junction” https://en.wikipedia.org/wiki/Neuromuscular_junction"
+    },
+    {
+     "topic": "自律神経の伝達物質",
+     "note": "交感神経・副交感神経の節前線維は、どちらもアセチルコリンを出す。副交感神経の節後線維もアセチルコリン。交感神経の節後線維は主にノルアドレナリンだが、汗腺や骨格筋の血管に行く線維はアセチルコリンを出す。副腎髄質はアドレナリンとノルアドレナリンを血中に出す。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 15.1 Divisions of the Autonomic Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system"
+    },
+    {
+     "topic": "ドパミンとパーキンソン病",
+     "note": "中脳黒質のドパミン神経が線条体へ投射する経路（黒質線条体路）は、運動を始める・調節するのに関わる。この神経が失われるとドパミンが減り、こわばりや動作開始の困難が出る（パーキンソン病）。ドパミンには報酬や意欲に関わる働きもある。（記事の前半のみ確認）",
+     "reference": "Wikipedia “Dopamine” https://en.wikipedia.org/wiki/Dopamine（前半のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+     "title": "OpenStax Anatomy and Physiology 2e 10.2 Skeletal Muscle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 15.1 Divisions of the Autonomic Nervous System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neuromuscular_junction",
+     "title": "Neuromuscular junction（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dopamine",
+     "title": "Dopamine（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Serotonin",
+     "title": "Serotonin（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「アドレナリン・ノルアドレナリン・ドパミン」はどれも似た物質（カテコールアミン）で、迷いやすい。骨格筋を動かす運動神経は「アセチルコリン」と、場所と物質をセットで覚える。",
+   "memory_tip": "「運動神経→骨格筋」は、まずアセチルコリン。カテコールアミンは交感神経・副腎・脳内の話、と分けて整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "神経系／大脳皮質の機能局在",
+    "神経系／Brodmannの領野"
+   ],
+   "stem": "Brodmannにより決定された皮質領野で一次運動野に相当するのはどれか。",
+   "choices": [
+    "1野",
+    "4野",
+    "17野",
+    "22野",
+    "44野"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "一次運動野は、中心溝の前にある中心前回で、Brodmannの4野に当たる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "1野は一次体性感覚野（中心後回）の一部。体性感覚野は3・1・2野をあわせて指すことが多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "4野は一次運動野（中心前回）。運動の指令を脊髄へ送る出力の中心である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "17野は一次視覚野で、後頭葉の内側面にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "22野は上側頭回に当たり、感覚性言語野（Wernicke野）の一部。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "44野は下前頭回の弁蓋部で、運動性言語野（Broca野）の一部。"
+     }
+    ],
+    "key_points": [
+     "4野＝一次運動野（中心前回）。",
+     "3・1・2野＝一次体性感覚野（中心後回）、17野＝一次視覚野。",
+     "44野（＋45野）＝Broca野、22野を含む部分＝Wernicke野。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次運動野と体部位再現",
+     "note": "一次運動野は中心前回にあり、脊髄の運動ニューロンへ指令を出す。体の各部分が決まった場所に対応して並び（運動の小人：ホムンクルス）、指や顔のように細かい運動をする部位が広い面積を占める。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 14.3 Motor Responses https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses、脳科学辞典「一次運動野」https://bsd.neuroinf.jp/wiki/一次運動野"
+    },
+    {
+     "topic": "一次体性感覚野と一次視覚野",
+     "note": "一次体性感覚野は頭頂葉の中心後回で、触覚・圧覚・痛み・固有感覚などの意識にのぼる知覚が処理される。Brodmannの3・1・2野に対応する。一次視覚野は後頭葉にあり、17野（V1）に当たる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.2 The Central Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system、14.2 Central Processing https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+     "topic": "言語野（Broca野・Wernicke野）",
+     "note": "Broca野（44野など）は下前頭回にあり、話すことに関わる。Wernicke野は上側頭回の後部あたりで、22野を含む。障害されると、前者では発話が障害され、後者では言葉の理解が障害される失語が知られる（失語症の分類として国試でも頻出）。",
+     "reference": "Wikipedia “Brodmann area” https://en.wikipedia.org/wiki/Brodmann_area（領野と名称の対応のみ確認）、脳科学辞典「ブロードマンの脳地図」https://bsd.neuroinf.jp/wiki/ブロードマンの脳地図"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/一次運動野",
+     "title": "一次運動野（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/ブロードマンの脳地図",
+     "title": "ブロードマンの脳地図（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brodmann_area",
+     "title": "Brodmann area（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e 13.2 The Central Nervous System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "title": "OpenStax Anatomy and Physiology 2e 14.3 Motor Responses",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動に関わる＝44野」と取り違えやすいが、44野はBroca野（運動性言語中枢）で、一次運動野ではない。「運動」の名前が付く言語野と、「運動野」そのものを区別する。",
+   "memory_tip": "中心溝の前（中心前回）が運動で4野、後ろ（中心後回）が感覚で3・1・2野、と位置とセットで整理する。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "神経系／筋紡錘と伸張反射",
+    "神経系／末梢神経線維の分類"
+   ],
+   "stem": "筋紡錘の感覚神経線維で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Ⅰa",
+    "Ⅰb",
+    "Ⅱ",
+    "α",
+    "γ"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "筋紡錘から中枢へ情報を送る感覚（求心性）線維は、Ia群線維とII群線維。正答は1と3。Ib群は腱器官（Golgi腱器官）、αとγは運動（遠心性）の線維である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Ia群線維は筋紡錘の中央部に巻きつく一次終末をつくり、筋の長さの変化量と変化の速さの両方に反応する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ib群線維は腱にあるGolgi腱器官からの感覚線維で、筋が出す張力を伝える。筋紡錘（長さを感じる）とは別のセンサー。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "II群線維は筋紡錘の二次終末をつくり、主に筋の長さの変化量に反応する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "α運動ニューロンは錘外筋線維（実際に力を出す筋線維）を支配する運動の線維で、感覚線維ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "γ運動ニューロンは筋紡錘の中の錘内筋線維を支配し、筋紡錘の感度を調節する。これも運動の線維で、感覚線維ではない。"
+     }
+    ],
+    "key_points": [
+     "筋紡錘の感覚線維＝Ia群（一次終末）とII群（二次終末）。",
+     "Ib群＝Golgi腱器官（張力のセンサー）。",
+     "α運動ニューロン＝錘外筋、γ運動ニューロン＝錘内筋（筋紡錘の感度調節）。どちらも運動線維。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Ia群とII群の反応の違い",
+     "note": "Ia群は筋の長さの変化量と変化の速さの両方に、II群は主に変化量（持続的な長さ）に反応する。Ia群の方が太く、伝導も速い。急に伸ばされたときの反応（動的反応）はIa群が担い、伸ばされたままの長さの情報はII群が主に担う、と整理できる。",
+     "reference": "脳科学辞典「筋紡錘」https://bsd.neuroinf.jp/wiki/筋紡錘、Wikipedia “Muscle spindle” https://en.wikipedia.org/wiki/Muscle_spindle（前半のみ確認）"
+    },
+    {
+     "topic": "γ運動ニューロンと筋紡錘の感度調節",
+     "note": "γ運動ニューロンは錘内筋線維を収縮させ、筋紡錘の中央部の感度を保つ。動的γは動的核袋線維を支配して一次終末の動的な感度を高め、静的γは静的核袋線維と核鎖線維を支配して持続的な発火を高める。筋が短縮しても、筋紡錘がたるまず情報を送れるようにする仕組み。",
+     "reference": "脳科学辞典「筋紡錘」https://bsd.neuroinf.jp/wiki/筋紡錘"
+    },
+    {
+     "topic": "Golgi腱器官と伸張反射",
+     "note": "筋紡錘は「長さ」、Golgi腱器官は「張力」を感じるセンサー。腱器官からの線維がIb群。筋が伸ばされると筋紡錘のIa群が興奮し、同じ筋を収縮させる（伸張反射、膝蓋腱反射が例）。そのとき拮抗筋の運動ニューロンは抑制される。",
+     "reference": "Wikipedia “Golgi tendon organ” https://en.wikipedia.org/wiki/Golgi_tendon_organ、OpenStax Anatomy and Physiology 2e, 14.3 Motor Responses https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/筋紡錘",
+     "title": "筋紡錘（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_spindle",
+     "title": "Muscle spindle（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Golgi_tendon_organ",
+     "title": "Golgi tendon organ（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "title": "OpenStax Anatomy and Physiology 2e 14.3 Motor Responses",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「α」「γ」は神経線維の名前として並んでいるが、これは運動神経の分類。感覚線維の名前（Ia・Ib・II…）と、運動ニューロンの名前（α・γ）を混ぜた選択肢なので、感覚か運動かをまず分ける。Ibも「筋紡錘」ではなく腱器官。",
+   "memory_tip": "筋紡錘（長さ）はIaとII、腱器官（張力）はIb。αは外（錘外筋）、γは内（錘内筋）と、「感覚」と「運動」に分けて覚える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／心周期",
+    "循環器／心臓の弁の動き"
+   ],
+   "stem": "心室収縮期に生じているのはどれか。2つ選べ。",
+   "choices": [
+    "三尖弁開放",
+    "僧帽弁閉鎖",
+    "大動脈弁閉鎖",
+    "肺動脈圧低下",
+    "肺動脈弁開放"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "心室の収縮期の始まりでは、心室の圧が上がって房室弁（僧帽弁・三尖弁）が閉じる（僧帽弁閉鎖）。圧がさらに高まって動脈の圧を超えると、半月弁（大動脈弁・肺動脈弁）が開いて血液が出ていく（肺動脈弁開放）。正答は2と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "三尖弁（右の房室弁）は、収縮期は閉じている。開くのは拡張期で、心室に血液が流れ込むとき。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "僧帽弁（左の房室弁）は、心室の圧が上がり始めると閉じ、収縮期の間は閉じたまま。三尖弁も同様に閉じる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大動脈弁は、駆出期（血液を送り出す時期）には開いている。閉じるのは、収縮が終わって心室の圧が下がる拡張期のはじめ。収縮期に起こる変化ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺動脈圧は、右心室が血液を送り出す収縮期に上がり、拡張期に下がる（目安は収縮期約25、拡張期約8 mmHg）。収縮期の変化としては「上昇」。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "右心室の圧が肺動脈の圧を超えると、肺動脈弁が開いて血液が肺へ送り出される（駆出期）。"
+     }
+    ],
+    "key_points": [
+     "収縮期：房室弁（僧帽弁・三尖弁）は閉じ、半月弁（大動脈弁・肺動脈弁）は駆出期に開く。",
+     "拡張期：半月弁が閉じ、房室弁が開いて心室に血液が流れ込む。",
+     "収縮期のはじめ（等容性収縮期）は、全部の弁が閉じて、容積は変わらず圧だけが上がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心室収縮期の流れ（等容性収縮期→駆出期）",
+     "note": "収縮期は約270ミリ秒で、2つの時期に分かれる。等容性収縮期は、房室弁が閉じ、半月弁はまだ閉じていて、心室の容積は変わらず圧だけが上がる。圧が動脈の圧を超えると半月弁が開いて駆出期になる。拡張末期に約130 mLある心室の血液のうち、約70〜80 mLが1回拍出量として出て、約50〜60 mLが残る。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.3 Cardiac Cycle https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle、Wikipedia “Wiggers diagram” https://en.wikipedia.org/wiki/Wiggers_diagram"
+    },
+    {
+     "topic": "左心室と右心室の圧の違い",
+     "note": "左心室は大動脈の高い圧に逆らって血液を出すので、右心室より高い圧を出す。肺動脈圧は低く、収縮期約25、拡張期約8 mmHg、平均約15 mmHgが目安。体循環と比べて肺循環は低圧系、と覚える。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.3 Cardiac Cycle https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle、Wikipedia “Pulmonary circulation” https://en.wikipedia.org/wiki/Pulmonary_circulation（前半のみ確認）"
+    },
+    {
+     "topic": "弁の開閉と「出来事」としての考え方",
+     "note": "心周期の問題では、状態（開いている／閉じている）と、出来事（開く／閉じる）を分けて読むと整理しやすい。大動脈弁は収縮期の駆出期には開いているが、閉じる出来事は拡張期のはじめに起こる。収縮期のはじめに起こるのは房室弁が閉じること、駆出期のはじめに起こるのは半月弁が開くこと。",
+     "reference": "Wikipedia “Cardiac cycle” https://en.wikipedia.org/wiki/Cardiac_cycle（前半のみ確認）、OpenStax 19.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku61-65national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+     "title": "OpenStax Anatomy and Physiology 2e 19.3 Cardiac Cycle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cardiac_cycle",
+     "title": "Cardiac cycle（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wiggers_diagram",
+     "title": "Wiggers diagram（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_circulation",
+     "title": "Pulmonary circulation（Wikipedia、前半のみ確認）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "等容性収縮期は大動脈弁も肺動脈弁もまだ閉じているので、「収縮期に大動脈弁が閉じている」と読めてしまう。ここでは、収縮期の主役である駆出期（半月弁が開く）と、「閉鎖する」出来事は拡張期のはじめに起こる、という整理で考える。また肺動脈圧は収縮期に高く、拡張期に低い。",
+   "memory_tip": "収縮期は「房室弁が閉じる→半月弁が開く」の順、拡張期はその逆（半月弁が閉じる→房室弁が開く）と、弁の組を2つに分けて覚える。"
+  }
+ ]
+}

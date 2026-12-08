@@ -1,0 +1,537 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-06",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "リハビリテーション医学／ICF（国際生活機能分類）",
+    "評価学／活動と参加の評価点"
+   ],
+   "stem": "ICFで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "各構成要素は相互に関連している。",
+    "障害を有した人のみが対象である。",
+    "ICFコアセットでは全コードを評価する。",
+    "ライフスタイルは環境因子の1つである。",
+    "活動と参加の第一評価点は実行状況を表す。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "ICFの構成要素は互いに影響し合う関係にあり（1）、活動と参加の第一評価点は「実行状況」＝現在の環境で実際にしていることを表す（5）。この2つが正しいので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "健康状態、心身機能・身体構造、活動、参加、環境因子、個人因子は、一方向の因果ではなく、お互いに影響し合うダイナミックな関係として描かれる。ひとつが変わると、ほかが変わることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ICFは障害のある人だけでなく、すべての人の健康や健康に関連する状態を記述する分類。肯定的な面（できること・参加できていること）も否定的な面（機能障害・活動制限・参加制約）も表せる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ICFコアセットは、全カテゴリーの中から、特定の健康状態や場面に関係が深いものを選び出した短い一覧（包括版と簡易版がある）。全コードを評価するものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ライフスタイルは、環境因子ではなく個人因子の例。環境因子は、物理的・社会的・人々の態度などの、その人の外側の環境（家族、サービス、制度など）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "活動と参加の評価では、第一評価点が実行状況（現在の環境で実際にしていること）、第二評価点が能力（標準的な環境での最大の遂行能力）を表す。"
+     }
+    ],
+    "key_points": [
+     "ICFの構成要素（健康状態・心身機能・身体構造・活動・参加・環境因子・個人因子）は、相互に影響し合う。",
+     "ICFは障害のある人だけでなく、すべての人が対象。",
+     "ライフスタイル・習慣・年齢・性別などは個人因子（環境因子は本人の外側）。",
+     "活動と参加：第一評価点＝実行状況、第二評価点＝能力。コアセットは全コードではなく、選び出した一覧。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICFの全体像と構成要素どうしの関係",
+     "note": "ICFは、健康状態を中心に、心身機能・身体構造、活動、参加（あわせて生活機能）と、背景因子（環境因子・個人因子）が影響し合うモデル。ある要素の変化が、ほかの要素を変えうるが、その関係は一方向でも固定でもない。個人因子は、年齢・性別・ライフスタイル・習慣・学歴・職業などを含むが、この版のICFでは分類（コード化）されていない。",
+     "reference": "厚生労働省「国際生活機能分類―国際障害分類改訂版―（日本語版）」https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "実行状況（performance）と能力（capacity）、評価点の段階",
+     "note": "実行状況は、現在の環境の中で実際にしていること。能力は、標準的な環境で発揮できる最大の力。この2つの差は、環境が促進因子として働いているか、阻害因子として働いているかのヒントになる。評価点（程度）は、0＝問題なし（0〜4%）、1＝軽度（5〜24%）、2＝中等度（25〜49%）、3＝重度（50〜95%）、4＝完全（96〜100%）、8＝詳細不明、9＝非該当。",
+     "reference": "厚生労働省「国際生活機能分類―国際障害分類改訂版―（日本語版）」https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "ICFコアセット",
+     "note": "ICFコアセットは、ICF全体の中から、特定の健康状態や場面で記述に役立つカテゴリーを選んだ「目的に合わせた短い一覧」。どのコアセットにも、包括版（詳しく記述できる）と簡易版（最低限の標準）がある。2015年の時点で34種類のコアセットが作られていた。国試では「全コードを使う」という誤りの選択肢がよく出る。",
+     "reference": "Selb M, et al. A guide on how to develop an ICF Core Set. Eur J Phys Rehabil Med 2015;51:105-17（PDF本文を確認）https://www.aftertrauma.org/downloads/a-guide-on-how-to-develop-an-international-classification-of-function-core-setselb-2015.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku21-25national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B021",
+     "title": "第56回PT国試 午後第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "国際生活機能分類―国際障害分類改訂版―（日本語版）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.aftertrauma.org/downloads/a-guide-on-how-to-develop-an-international-classification-of-function-core-setselb-2015.pdf",
+     "title": "A guide on how to develop an ICF Core Set（Selb M ら、Eur J Phys Rehabil Med 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ライフスタイル」は生活に関する言葉なので環境因子に見えるが、本人の特徴にあたるので個人因子。また、「第一評価点」を能力と取り違えやすい（能力は第二評価点）。",
+   "memory_tip": "「第一＝実際（実行状況）、第二＝できる（能力）」と、実際にしていることから先に評価する、と並べて覚える。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "評価学／統計（検定の選び方）",
+    "評価学／ノンパラメトリック検定"
+   ],
+   "stem": "対応がなく正規分布を示さない連続変数の3群間の差を検討するのに用いるのはどれか。",
+   "choices": [
+    "相関分析",
+    "分散分析",
+    "Paired-t検定",
+    "Kruskal-Wallis検定",
+    "Mann-WhitneyのU検定"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "条件は「対応がない」「3群」「連続変数」「正規分布でない」。この条件に合うノンパラメトリック検定は、Kruskal-Wallis検定。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "相関分析は、2つの変数がどのくらい一緒に変わるか（関連の強さ）をみる方法で、群の間の差を検討する方法ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "分散分析は、3群以上の平均値の差を調べられるが、正規分布などを前提とするパラメトリック検定。本問は正規分布を示さないので合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Paired-t検定は、「対応のある」2群（同じ人の前後など）の平均値の差をみる検定。本問は対応がなく、3群なので合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Kruskal-Wallis検定は、データを順位に置き換えて比べるため、正規分布を仮定しなくてよい。対応のない3群以上の差を調べられる。分散分析のノンパラメトリック版にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Mann-WhitneyのU検定は、ノンパラメトリックで対応のない点は合うが、比べられるのは2群まで。3群には使わない。"
+     }
+    ],
+    "key_points": [
+     "検定は「対応の有無」「群の数」「正規分布を仮定できるか」の3つで選ぶ。",
+     "対応なし・3群以上・非正規 → Kruskal-Wallis検定（分散分析のノンパラメトリック版）。",
+     "対応なし・2群・非正規 → Mann-WhitneyのU検定。",
+     "Kruskal-Wallis検定で有意でも、どの群の間に差があるかは分からない（多重比較が必要）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "検定の選び方（パラメトリックとノンパラメトリック）",
+     "note": "パラメトリック検定は、正規分布などの前提を置く。前提が満たせないとき（正規分布でない、サンプルが小さく確認できない）は、順位をもとにしたノンパラメトリック検定を使う。対応なし2群：t検定 ↔ Mann-WhitneyのU検定。対応なし3群以上：一元配置分散分析 ↔ Kruskal-Wallis検定。対応あり2群：対応のあるt検定 ↔ Wilcoxonの符号付順位検定。対応あり3群以上：反復測定分散分析 ↔ Friedman検定。",
+     "reference": "PTカコモン（st-toolbox）第56回午後22問の解説ページ（早見表を確認）https://st-toolbox.com/pt-kakomon/q/56-B022、Kruskal–Wallis test（Wikipedia英語版）https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_test"
+    },
+    {
+     "topic": "Kruskal-Wallis検定のあとにすること",
+     "note": "Kruskal-Wallis検定は「少なくとも1つの群の分布がほかと違う」ことしか示さず、どの組合せに差があるかは分からない。そこで、Dunn検定や、Bonferroni補正をつけた2群ずつのMann-Whitney検定などの多重比較を続けて行う。また、結果を「中央値の差」と読むには、群ごとの分布の形が同じと見なせる必要がある。",
+     "reference": "Kruskal–Wallis test（Wikipedia英語版）https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_test"
+    },
+    {
+     "topic": "ノンパラメトリック検定の使いどころ",
+     "note": "Kruskal-Wallis検定は、データが正規分布でないとき、群が小さくて正規性を確かめにくいときに、一元配置分散分析の代わりに使われる。外れ値が多い、分布が大きく偏っているデータでは、分散分析より検出力が高いこともある。一方、正規分布に近いデータでは、分散分析のほうが検出力が高い。",
+     "reference": "Kruskal–Wallis test（Wikipedia英語版）https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_test、UT Austin Statistics Online Support「Kruskal-Wallis」https://sites.utexas.edu/sos/guided/inferential/numeric/onecat/more-than-2/kruskal-wallis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku21-25national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B022",
+     "title": "第56回PT国試 午後第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_test",
+     "title": "Kruskal–Wallis test（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://sites.utexas.edu/sos/guided/inferential/numeric/onecat/more-than-2/kruskal-wallis",
+     "title": "Kruskal-Wallis（UT Austin Statistics Online Support）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Mann-Whitney」も「Kruskal-Wallis」もノンパラメトリックなので迷いやすい。決め手は群の数で、2群ならMann-Whitney、3群以上ならKruskal-Wallis。また「Paired」は対応あり、という意味。",
+   "memory_tip": "「3群以上の順位検定＝Kruskal-Wallis」「2群の順位検定＝Mann-Whitney」と、群の数で切り分ける。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "神経系／運動の神経機構（錐体路・小脳）",
+    "生理学／運動ニューロン"
+   ],
+   "stem": "随意運動について正しいのはどれか。",
+   "choices": [
+    "γ運動ニューロンは、随意的な筋収縮の命令を直接筋肉に伝える。",
+    "一次運動野では、巧緻な動きを必要とする手の領域が小さい。",
+    "Betzの巨大錐体細胞は、補足運動野のV層に存在する。",
+    "小脳は、運動をスムーズにする役割を担っている。",
+    "放線冠の障害で、錐体外路症状が出現する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "小脳は、大脳皮質や大脳基底核と連携して、運動を滑らかに協調させる役割を担う。ほかの選択肢は、運動ニューロン・運動野・錐体路の基本事項が入れ替わっている。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "随意収縮の力を出す筋線維（錘外筋線維）を支配するのはα運動ニューロン。γ運動ニューロンは筋紡錘の中の錘内筋線維だけを支配し、筋紡錘の感度を保つ・調節する役割で、収縮の命令を直接筋に伝えるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一次運動野の体部位再現（運動のホムンクルス）では、手や顔のように細かい運動をする部位ほど、広い領域を占める。手の領域は小さくない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Betzの巨大錐体細胞は、一次運動野（Brodmann 4野）のⅤ層にある。補足運動野ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "小脳は協調運動の中心で、皮質脊髄路（錐体路）や大脳基底核と相互に作用しながら、滑らかで無駄のない運動を可能にする。障害されると運動失調（測定障害など）が生じる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "放線冠は、大脳皮質から下行する運動線維（錐体路）が通る白質。障害されると、錐体路症状（対側の運動麻痺など）が出る。錐体外路症状（パーキンソン症状、不随意運動など）は、主に大脳基底核の障害で起こる。"
+     }
+    ],
+    "key_points": [
+     "α運動ニューロン＝錘外筋（収縮の力）、γ運動ニューロン＝錘内筋（筋紡錘の感度の調節）。",
+     "一次運動野（4野）のⅤ層にBetz細胞。細かい動きの部位（手・顔）ほど領域が大きい。",
+     "小脳＝運動の協調（障害で運動失調）。",
+     "放線冠・内包の障害＝錐体路症状（片麻痺）、大脳基底核の障害＝錐体外路症状。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Betz細胞と一次運動野の体部位再現",
+     "note": "Betz細胞は、一次運動野の第Ⅴ層（Ⅴb）にある巨大な錐体細胞で、一次運動野は「Betz細胞の存在」によって定義できる。ただし皮質脊髄路の線維すべてを出しているわけではなく、ごく一部。一次運動野には顆粒層（Ⅳ層）がない。体部位再現は、下肢が内側、顔が外側で、手や顔のように精密に動く部位が広い。",
+     "reference": "Nolan P, et al. Betz cells of the primary motor cortex. J Comp Neurol 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC10952528/（冒頭部分を確認）、Neuroscience Online「Chapter 3: Motor Cortex」https://nba.uth.tmc.edu/neuroscience/m/s3/chapter03.html"
+    },
+    {
+     "topic": "γ運動ニューロンと筋紡錘",
+     "note": "γ運動ニューロンは、筋紡錘内の錘内筋線維だけを支配する。収縮の力を出すのは、錘外筋線維を支配するα運動ニューロン。γ運動ニューロンは、筋紡錘を張った状態に保ち、筋の長さの変化に対する感度を調節して、α運動ニューロンの活動が続くのを助ける。",
+     "reference": "Gamma motor neuron（Wikipedia英語版）https://en.wikipedia.org/wiki/Gamma_motor_neuron"
+    },
+    {
+     "topic": "小脳・大脳基底核・錐体路の役割分担",
+     "note": "錐体路（皮質脊髄路）は、運動を実行する経路。小脳は協調運動の中核で、障害されると体幹・歩行・四肢の運動失調が出る。大脳基底核（尾状核・被殻・淡蒼球・視床下核・黒質）は、運動課題の学習や選択に関わり、障害されると運動減少（パーキンソン病）や運動過多（振戦、舞踏運動、ジストニアなど）が出る。運動異常症が「錐体外路疾患」とも呼ばれるのはこのため。",
+     "reference": "MSDマニュアル プロフェッショナル版「運動障害疾患および小脳疾患の概要」https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E9%81%8B%E5%8B%95%E9%9A%9C%E5%AE%B3%E7%96%BE%E6%82%A3%E3%81%8A%E3%82%88%E3%81%B3%E5%B0%8F%E8%84%B3%E7%96%BE%E6%82%A3/%E9%81%8B%E5%8B%95%E9%9A%9C%E5%AE%B3%E7%96%BE%E6%82%A3%E3%81%8A%E3%82%88%E3%81%B3%E5%B0%8F%E8%84%B3%E7%96%BE%E6%82%A3%E3%81%AE%E6%A6%82%E8%A6%81"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku21-25national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B023",
+     "title": "第56回PT国試 午後第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952528/",
+     "title": "Betz cells of the primary motor cortex（Nolan ら、J Comp Neurol 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter03.html",
+     "title": "Chapter 3: Motor Cortex（Neuroscience Online, UTHealth）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gamma_motor_neuron",
+     "title": "Gamma motor neuron（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E9%81%8B%E5%8B%95%E9%9A%9C%E5%AE%B3%E7%96%BE%E6%82%A3%E3%81%8A%E3%82%88%E3%81%B3%E5%B0%8F%E8%84%B3%E7%96%BE%E6%82%A3/%E9%81%8B%E5%8B%95%E9%9A%9C%E5%AE%B3%E7%96%BE%E6%82%A3%E3%81%8A%E3%82%88%E3%81%B3%E5%B0%8F%E8%84%B3%E7%96%BE%E6%82%A3%E3%81%AE%E6%A6%82%E8%A6%81",
+     "title": "運動障害疾患および小脳疾患の概要（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corona_radiata",
+     "title": "Corona radiata（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「γ（ガンマ）＝力を出す」と思い込まない。力を出すのはα、γは筋紡錘の感度。また、「錐体外路」という名前につられて、放線冠の障害＝錐体外路と考えてしまいやすいが、放線冠は錐体路が通る場所。",
+   "memory_tip": "α＝アクション（収縮）、γ＝感度（筋紡錘）。「錐体路は実行、小脳は協調、基底核は選択と学習」と役割で整理する。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "運動学／歩行周期（Rancho方式）",
+    "運動学／歩行の相の区切り"
+   ],
+   "stem": "正常な歩行周期とその説明の組合せで正しいのはどれか。",
+   "choices": [
+    "右立脚中期 ── 右踵接地から左爪先離地まで",
+    "右立脚終期 ── 左踵離地から右踵離地まで",
+    "右前遊脚期 ── 左踵接地から右爪先離地まで",
+    "右遊脚中期 ── 右爪先離地から右足部が左下腿部を通過するまで",
+    "右遊脚終期 ── 右足部が左下腿部を通過してから右下腿が垂直になるまで"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "右の前遊脚期は、左の踵が接地してから、右のつま先が床を離れるまで（反対側の初期接地〜自分の爪先離地）。選択肢3だけがこれに合う。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「右踵接地から左爪先離地まで」は、右の荷重応答期。右立脚中期は、左の爪先が離れた（左が遊脚に入った）ところから始まる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "右立脚終期は、右の踵が上がる（踵離地）ところから、左の踵が接地するまで。「左踵離地から右踵離地まで」という区切りは存在しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "右前遊脚期は、反対側（左）の初期接地から、右の爪先離地まで。左右の足が両方接地している両脚支持期の後半で、右下肢は体重を左に移しながら振り出しの準備をする。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「右爪先離地から右足部が左下腿を通過するまで（足が支持脚と並ぶまで）」は、右遊脚初期。右遊脚中期は、足が支持脚と並んでから、右下腿が垂直になるまで。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「右足部が左下腿を通過してから右下腿が垂直になるまで」は、右遊脚中期の区切り。右遊脚終期は、右下腿が垂直になってから、右踵が接地するまで。"
+     }
+    ],
+    "key_points": [
+     "荷重応答期＝初期接地〜反対側の爪先離地、立脚中期＝反対側の爪先離地〜踵離地、立脚終期＝踵離地〜反対側の初期接地。",
+     "前遊脚期＝反対側の初期接地〜自分の爪先離地（両脚支持期）。",
+     "遊脚初期＝爪先離地〜足が支持脚と並ぶまで、遊脚中期＝並んでから下腿垂直まで、遊脚終期＝下腿垂直〜初期接地。",
+     "荷重応答期と前遊脚期は、どちらも両脚支持期にあたる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期の相と、周期に占める割合（Perry方式）",
+     "note": "初期接地0〜2%、荷重応答期2〜12%、立脚中期12〜31%、立脚終期31〜50%、前遊脚期50〜62%、遊脚初期62〜75%、遊脚中期75〜87%、遊脚終期87〜100%。立脚期は周期の約6割、遊脚期は約4割。区切りの事象は、立脚中期が「反対側の爪先が上がる〜支持側の踵が上がる」、立脚終期が「踵が上がる〜反対側の踵が接地」、前遊脚期が「反対側の踵が接地〜爪先が離れる」。",
+     "reference": "AAPMR「Biomechanics of Normal Gait」（Perry & Burnfield 2010に基づく記述）https://now.aapmr.org/biomechanics-normal-gait/"
+    },
+    {
+     "topic": "両脚支持期",
+     "note": "歩行周期の中には、両足が床についている時期が2回ある。荷重応答期（接地した側が体重を受ける）と、前遊脚期（反対側に体重を預けて、これから足を離す）。この2つは左右の足から見ると同じ時間帯なので、「右の荷重応答期＝左の前遊脚期」と対にして考えられる。",
+     "reference": "University of Oklahoma HSC「Conventions for naming parts of the gait cycle」https://ouhsc.edu/bserdac/dthompso/web/gait/terms.htm"
+    },
+    {
+     "topic": "資料による相の区切りの違い",
+     "note": "遊脚初期の終わりを、「足が支持脚と並ぶとき」とする説明（Perry方式）と、「膝の最大屈曲（約60度）のとき」とする説明の両方がある。また、旧来の用語（足底接地、下腿垂直など）で各相を説明する資料もあり、同じ名前でも区切りの言い方が違う。国試の問題は、この問題のように、Rancho方式（反対側の爪先離地・踵接地、足が並ぶ、下腿垂直）で区切りを問う形が多い。どの方式で書かれているかを、まず確かめる。",
+     "reference": "AAPMR https://now.aapmr.org/biomechanics-normal-gait/、University of Oklahoma HSC https://ouhsc.edu/bserdac/dthompso/web/gait/terms.htm"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku21-25national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B024",
+     "title": "第56回PT国試 午後第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://now.aapmr.org/biomechanics-normal-gait/",
+     "title": "Biomechanics of Normal Gait（AAPMR PM&R Knowledge NOW）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ouhsc.edu/bserdac/dthompso/web/gait/terms.htm",
+     "title": "Conventions for naming parts of the gait cycle（University of Oklahoma HSC）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「立脚中期」「遊脚中期」などの名前だけで判断せず、始まりと終わりの事象（反対側の爪先離地・踵接地、足が並ぶ、下腿垂直）で区切りを確かめる。各選択肢は、別の相の区切りを、名前だけ差し替えて作ってある。",
+   "memory_tip": "「右の前遊脚期＝左の荷重応答期と同じ時間帯」と覚えると、前遊脚期の区切り（左踵接地〜右爪先離地）が思い出しやすい。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "神経内科学／CRPS（複合性局所疼痛症候群）",
+    "疼痛／CRPSの病型（type IとII）"
+   ],
+   "stem": "CRPS〈複合性局所疼痛症候群〉のtype Iに認められずtype IIに認められるのはどれか。",
+   "choices": [
+    "骨萎縮",
+    "痛覚過敏",
+    "発汗異常",
+    "皮膚温異常",
+    "末梢神経伝導検査異常"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "CRPSのtype IとIIを分けるのは、明らかな末梢神経損傷があるかどうか。type IIは神経損傷が明らかなので、神経伝導検査の異常はtype IIで認められる。痛みや自律神経・栄養の症状は両方に出る。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨萎縮は、CRPSでみられる栄養性（萎縮性）の変化のひとつで、type IIだけの所見ではない。骨萎縮を伴うtype Iの患者の報告もある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "痛覚過敏やアロディニアは、CRPSの中心的な症状で、判定指標にも含まれる。type IIだけの所見ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "発汗異常（亢進または低下）は、CRPSの判定指標にも含まれる自律神経症状。type IIだけの所見ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "皮膚温の異常（上昇または低下）は、血管運動の異常としてCRPSでみられる症状。type IIだけの所見ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "type IIは、末梢神経の損傷が明らかなもの（従来のカウザルギー）。神経損傷があれば、その神経の伝導検査で異常が出る。type Iは、明らかな神経損傷がないもの（従来の反射性交感神経性ジストロフィー）。"
+     }
+    ],
+    "key_points": [
+     "type I＝明らかな神経損傷なし（旧RSD）、type II＝明らかな神経損傷あり（旧カウザルギー）。",
+     "臨床症状（痛覚過敏、発汗・皮膚温の異常、浮腫、萎縮性変化など）は、症状だけでは2つの型を区別できない。",
+     "神経損傷を示す検査所見（神経伝導検査の異常）が、type IIを裏づける。",
+     "CRPSの判定は、症状や徴候のまとまりで行う（厚生労働省研究班の判定指標、IASPの診断基準）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CRPSの判定指標とIASP診断基準",
+     "note": "日本の判定指標（2008年厚生労働省研究班）では、自覚症状と他覚所見のそれぞれで、①皮膚・爪・毛の萎縮性変化、②関節可動域制限、③痛み（持続性・不釣合い、知覚過敏、アロディニア・痛覚過敏）、④発汗の亢進・低下、⑤浮腫のうち、臨床用は2項目以上、研究用は3項目以上を満たす。1994年のIASP診断基準は、傷害に不釣り合いな強い持続痛・アロディニア・痛覚過敏があり、浮腫・皮膚血流の変化・発汗異常のどれかがあって、他の原因がないこと。",
+     "reference": "日本ペインクリニック学会「ペインクリニック治療指針 第Ⅳ章C 複合性局所疼痛症候群（CRPS）」https://www.jspc.gr.jp/Contents/public/pdf/shi-guide06_14.pdf"
+    },
+    {
+     "topic": "type IとIIの区別の限界",
+     "note": "神経損傷が明らかでないものをtype I、明らかなものをtype IIとしてきたが、症状では2つを区別できないこと、神経損傷の有無を判断できるバイオマーカーがないことから、この分類に否定的な意見もある。一方、治療を選ぶうえで神経損傷の有無の判断は重要とされる。国際疼痛学会がtype分けをやめる方向を示した、とする説明もあり、資料により表現が違うので、国試では「神経損傷の有無で分ける」という従来の説明を押さえる。",
+     "reference": "日本ペインクリニック学会 治療指針 https://www.jspc.gr.jp/Contents/public/pdf/shi-guide06_14.pdf、MacRae FA, et al. Can J Pain 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC10791151/（要約部分を確認）"
+    },
+    {
+     "topic": "CRPSの症状（痛み・血管運動・栄養性変化）",
+     "note": "焼けつく・うずくような痛みが中心で、痛覚過敏やアロディニアを伴う。皮膚の発赤や蒼白、皮膚温の上昇・低下、発汗の増減、局所の浮腫がみられる。栄養性（萎縮性）の変化として、皮膚の萎縮、爪の変化、骨萎縮、脱毛、関節拘縮などがある。症状は片側性で、診断は臨床診断（Budapest基準）が基本。画像所見は非特異的。",
+     "reference": "MSDマニュアル プロフェッショナル版「複合性局所疼痛症候群（CRPS）」https://www.msdmanuals.com/ja-jp/プロフェッショナル/07-神経疾患/疼痛/複合性局所疼痛症候群-crps"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku21-25national-expmanation-pm/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-B025",
+     "title": "第56回PT国試 午後第25問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jspc.gr.jp/Contents/public/pdf/shi-guide06_14.pdf",
+     "title": "ペインクリニック治療指針 第Ⅳ章C 複合性局所疼痛症候群（CRPS）（日本ペインクリニック学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/プロフェッショナル/07-神経疾患/疼痛/複合性局所疼痛症候群-crps",
+     "title": "複合性局所疼痛症候群（CRPS）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10791151/",
+     "title": "A retrospective review of the management and outcomes of patients diagnosed with CRPS type II using electrodiagnostic findings（MacRae ら、Can J Pain 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "骨萎縮は「骨が実際に傷んでいる」ので、神経損傷のあるtype IIに多そうに見えるが、type Iでもみられる。痛み・自律神経・栄養性の症状は両方に共通、と整理して、「神経損傷＝検査の異常」だけを違いとして取り出す。",
+   "memory_tip": "「type IIは神経（Nerve）の損傷あり → 神経伝導検査に異常」と、違いは神経損傷の有無だけ、と覚える。"
+  }
+ ]
+}

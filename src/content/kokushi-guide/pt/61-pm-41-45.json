@@ -1,0 +1,561 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "評価学／脳神経の評価",
+    "神経学／顔面神経"
+   ],
+   "stem": "顔面神経の評価で正しいのはどれか。",
+   "choices": [
+    "眼瞼下垂の有無を見る。",
+    "挺舌させ、舌の偏移を見る。",
+    "咬筋の収縮を左右で比較する。",
+    "発声させ、口蓋垂の偏移を見る。",
+    "口唇を閉じさせ、力に抵抗できるかを見る。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "顔面神経は、表情筋（口輪筋・眼輪筋・前頭筋など）を動かす神経。口唇を閉じさせて、閉じる力に抵抗できるかを見るのは、口輪筋の筋力を見る検査なので、正答は5。ほかの選択肢は、別の脳神経の評価である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "まぶたを持ち上げる上眼瞼挙筋は動眼神経（第Ⅲ脳神経）の支配なので、眼瞼下垂は主に動眼神経の評価になる。顔面神経が受け持つのは、眼輪筋による「目を閉じる」ほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "舌を前に出させて偏りを見るのは、舌下神経（第Ⅻ脳神経）の評価。障害があると、舌は障害側へ偏る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "咬筋は咀嚼筋の一つで、三叉神経（第Ⅴ脳神経）の運動枝（下顎神経）が支配する。歯をかみしめさせて咬筋を触れて左右を比べるのは、三叉神経の運動の評価。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「アー」と発声させて軟口蓋の上がり方や口蓋垂の偏りを見るのは、迷走神経（第Ⅹ脳神経）の評価で、舌咽神経（第Ⅸ脳神経）とあわせて調べる。麻痺があると、口蓋垂は健側（麻痺のない側）へ引かれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "口唇を閉じる口輪筋は表情筋の一つで、顔面神経（第Ⅶ脳神経）の支配。口を閉じさせて、こじ開けようとする力に抵抗できるかを見るのは、顔面神経の運動の評価として正しい。"
+     }
+    ],
+    "key_points": [
+     "顔面神経（Ⅶ）＝表情筋。額のしわ寄せ（前頭筋）、目を強く閉じる（眼輪筋）、口をすぼめる・閉じる（口輪筋）などで調べる。",
+     "目を「開ける」は動眼神経（上眼瞼挙筋）、目を「閉じる」は顔面神経（眼輪筋）。",
+     "咬筋＝三叉神経、舌の偏り＝舌下神経（障害側へ）、口蓋垂の偏り＝迷走神経（健側へ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中枢性と末梢性の顔面神経麻痺",
+     "note": "額の筋（前頭筋）は左右両方の大脳から支配を受けるため、脳卒中など中枢性の障害では反対側の顔の下半分だけが弱くなり、額のしわ寄せや閉眼は保たれやすい。顔面神経そのものが障害される末梢性（ベル麻痺など）では、同じ側の額から口まで全体が弱くなる。額にしわを寄せられるかが、見分ける手がかりになる。",
+     "reference": "MSD Manual Professional “How to Assess the Cranial Nerves” https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves ／ Wikipedia “Facial nerve” https://en.wikipedia.org/wiki/Facial_nerve"
+    },
+    {
+     "topic": "顔面神経のほかの働き",
+     "note": "顔面神経は運動だけでなく、舌の前3分の2の味覚、涙腺・顎下腺・舌下腺の分泌、アブミ骨筋（大きな音を和らげる筋）も受け持つ。そのため、障害の部位によっては味覚の低下や音が響く感じ（聴覚過敏）が出ることがある。国試では、表情筋以外の働きも選択肢に出やすい。",
+     "reference": "Wikipedia “Facial nerve” https://en.wikipedia.org/wiki/Facial_nerve"
+    },
+    {
+     "topic": "脳神経の診かた（運動系のまとめ）",
+     "note": "三叉神経の運動は、歯をかみしめさせて咬筋を触れ、口を開けさせると、翼突筋が弱い側に下あごが偏る。舌咽・迷走神経は「アー」で軟口蓋が左右対称に上がるかを見て、麻痺側と反対に口蓋垂が引かれる。舌下神経は舌を出させ、萎縮・線維束性収縮と、障害側への偏りを見る。",
+     "reference": "MSD Manual Professional “How to Assess the Cranial Nerves” https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B041",
+     "title": "第61回PT国試 午後第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM041/",
+     "title": "61PM041｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How to Assess the Cranial Nerves（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Facial_nerve",
+     "title": "Facial nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「顔の筋」をまとめて顔面神経と考えると、咬筋（三叉神経）や眼瞼下垂（動眼神経）を選んでしまう。顔にあっても、かむ筋とまぶたを上げる筋は顔面神経ではない。",
+   "memory_tip": "顔面神経は「表情をつくる筋」だけ、と区切って考える。かむ（咬筋）は三叉、上げる（まぶた）は動眼、舌は舌下、のどちんこは迷走。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "内科学／糖尿病の合併症",
+    "神経学／多発ニューロパチー"
+   ],
+   "stem": "糖尿病性神経障害に特徴的な所見はどれか。",
+   "choices": [
+    "急激な発症",
+    "自律神経過反射",
+    "深部腱反射の亢進",
+    "下肢の靴下型感覚障害",
+    "近位筋優位の筋力低下"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "糖尿病性神経障害で最も多いのは、左右対称で、手足の先（特に足）から始まる多発神経障害。足先から靴下をはく範囲のように感覚が鈍くなる「靴下型」の感覚障害が典型なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "高血糖が長く続くことで、年単位でゆっくり進むのが典型。急に発症するものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自律神経過反射は、主に第6胸髄より上の脊髄損傷で、膀胱の充満などをきっかけに血圧が急に上がる病態。糖尿病の自律神経障害は、起立性低血圧・胃の動きの低下・排尿障害など、働きが「落ちる」ほうの症状が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "末梢神経の障害なので、深部腱反射は低下・消失する（アキレス腱反射から落ちやすい）。腱反射の亢進は、脳や脊髄など中枢神経の障害でみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長い神経ほど先に障害されるため、足先から左右対称に感覚が低下し、進むと手にも及ぶ（手袋靴下型）。しびれ・痛み、または痛みのない感覚低下として現れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多発神経障害の筋力低下は、足の内在筋の萎縮や下垂足のように遠位筋が中心。近位筋優位の筋力低下は、主に筋疾患（筋炎など）でみられる。糖尿病でも腰の神経根が障害される「糖尿病性筋萎縮症」では太ももの筋が弱るが、特徴的な所見とはいえない。"
+     }
+    ],
+    "key_points": [
+     "糖尿病性神経障害の典型：左右対称・遠位優位・感覚優位・ゆっくり進行。",
+     "感覚障害は足先からの靴下型（進むと手袋靴下型）。アキレス腱反射が低下しやすい。",
+     "自律神経障害は「低下」の症状（起立性低血圧など）。自律神経過反射は高位脊髄損傷の病態。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病性神経障害のいろいろな型",
+     "note": "最も多いのは左右対称の遠位性多発神経障害で、足と手の先から手袋靴下型に感覚が落ちる。ほかに、動眼神経などが1本だけ障害される単神経障害（複視・眼瞼下垂）、腰の神経根の障害で太ももの痛み・筋力低下・萎縮が出る糖尿病性筋萎縮症、自律神経障害がある。単神経障害は数か月で自然に回復することが多い。",
+     "reference": "MSD Manual Professional “Complications of Diabetes Mellitus” https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus"
+    },
+    {
+     "topic": "糖尿病の自律神経障害と運動療法",
+     "note": "起立性低血圧、運動に対する心拍の反応の低下（運動耐容能の低下）、安静時の頻脈、胃の動きの低下（吐き気）、排尿・排便の障害などが出る。理学療法では、起き上がり・立ち上がりのときの血圧低下に注意が要る。感覚が鈍い足は傷に気づきにくいので、足の観察も大切。",
+     "reference": "MSD Manual Professional “Complications of Diabetes Mellitus” https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus"
+    },
+    {
+     "topic": "自律神経過反射（脊髄損傷）",
+     "note": "主に第6胸髄より上の脊髄損傷でみられる（第10胸髄の報告もある）。きっかけで最も多いのは膀胱の充満や便のつまりで、褥瘡・きつい衣服なども原因になる。急な血圧上昇、頭痛、損傷部より上の発汗、徐脈などが出る緊急事態で、まず原因を取り除く。",
+     "reference": "Wikipedia “Autonomic dysreflexia” https://en.wikipedia.org/wiki/Autonomic_dysreflexia ／ SCIRE Project “Management of Acute AD Episodes” https://scireproject.com/evidence/autonomic-dysreflexia/managment-of-acute-ad-episodes/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B042",
+     "title": "第61回PT国試 午後第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM042/",
+     "title": "61PM042｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus",
+     "title": "Complications of Diabetes Mellitus（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_dysreflexia",
+     "title": "Autonomic dysreflexia（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://scireproject.com/evidence/autonomic-dysreflexia/managment-of-acute-ad-episodes/",
+     "title": "Management of Acute AD Episodes（SCIRE Project）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「自律神経」の言葉だけで2を選ばないこと。糖尿病でも自律神経障害は起こるが、それは働きが落ちる障害で、血圧が急に上がる自律神経過反射とは別物。",
+   "memory_tip": "末梢神経の障害は「下がる」方向（感覚低下・反射低下・遠位の筋力低下）。上がる（反射亢進・過反射）は中枢側の話、と分けて考える。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "理学療法治療学／リンパ浮腫",
+    "がんのリハビリテーション"
+   ],
+   "stem": "リンパ浮腫の複合的治療で最も適切なのはどれか。",
+   "choices": [
+    "体重管理を行う。",
+    "運動は圧迫を解除して行う。",
+    "皮膚は乾燥した状態を保つよう指導する。",
+    "疾患に関わらず用手的リンパドレナージは実施可能である。",
+    "多層包帯法による圧迫は患者本人が実施しないよう指導する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "リンパ浮腫の複合的治療は、圧迫療法・圧迫下の運動・スキンケア・用手的リンパドレナージに、体重管理などのセルフケア指導を組み合わせる。肥満はリンパ浮腫を起こしたり悪くしたりする一因なので、体重管理を行う1が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肥満はリンパ浮腫の発症・悪化の一因で、日本のガイドラインでもセルフケアで最も大切なものとして、感染（蜂窩織炎）の予防と並んで体重管理が挙げられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動は、弾性着衣や弾性包帯で圧迫した状態で行う。圧迫の下で筋肉が縮むと、筋ポンプの働きでリンパの流れが促される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "皮膚が乾燥するとひび割れから細菌が入り、蜂窩織炎などの感染を起こしやすい。感染はリンパ浮腫を悪くするので、皮膚は清潔にして保湿を続けるよう指導する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患肢の急性炎症（蜂窩織炎など）、重い心不全などでは、治療を行わない（禁忌）。急性の深部静脈血栓症の有無なども事前に確かめる。どの病気でも実施できるわけではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リンパ浮腫は完治が難しく、維持期も圧迫を続ける必要がある。そのため、弾性包帯や弾性着衣による圧迫のやり方を、患者本人や家族に指導して身につけてもらう（セルフケア）。"
+     }
+    ],
+    "key_points": [
+     "複合的治療＝圧迫（多層包帯法・弾性着衣）＋圧迫下の運動＋スキンケア（保清・保湿）＋用手的リンパドレナージ＋セルフケア指導。",
+     "セルフケアで特に大切なのは、感染（蜂窩織炎）予防と体重管理。",
+     "運動は圧迫したまま。皮膚は保湿。急性炎症や重い心不全では治療しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "リンパ浮腫とふつうの浮腫の違い",
+     "note": "リンパ浮腫は、リンパ管に回収されなかった、たんぱく質を多く含む体液が組織にたまる状態で、水だけがたまる浮腫とは病態が違う。日本で多いのは、乳がん・婦人科がん・前立腺がんなどの治療（リンパ節郭清・放射線など）の後に起こる続発性のもの。片側の浮腫では急性の深部静脈血栓症などとの鑑別が必要。",
+     "reference": "日本リンパ浮腫学会「リンパ浮腫診療ガイドライン」総論 https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    },
+    {
+     "topic": "圧迫療法の前の確認（ABPI）",
+     "note": "複合的治療は圧迫が中心なので、足の動脈の血流が悪くないかを、足関節上腕血圧比（ABPI）で確かめる。ガイドラインでは、ABPIが0.5未満ではどんな圧迫も禁忌、0.8未満では圧を弱めるなどの対応が要るとされる。重い心不全、重い末梢神経障害、患肢の急性炎症も治療の禁忌に挙げられている。",
+     "reference": "日本リンパ浮腫学会「リンパ浮腫診療ガイドライン」総論 https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    },
+    {
+     "topic": "用手的リンパドレナージとは",
+     "note": "皮膚の浅いところにある毛細リンパ管に、たまった体液を取り込ませて、リンパ節のほうへ流す手技。潤滑剤を使わず、手のひらを皮膚に密着させて伸ばすように行う。筋肉をもむマッサージや美容目的の「リンパマッサージ」とは目的も手技も違い、専門の教育を受けた医療者が医師の指示で行う。",
+     "reference": "日本リンパ浮腫学会「リンパ浮腫診療ガイドライン」総論 https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf ／ 国立がん研究センター中央病院 看護部「お知らせしたいリンパ浮腫の知識」https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B043",
+     "title": "第61回PT国試 午後第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM043/",
+     "title": "61PM043｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf",
+     "title": "リンパ浮腫診療ガイドライン 総論（日本リンパ浮腫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf",
+     "title": "お知らせしたいリンパ浮腫の知識（国立がん研究センター中央病院 看護部、2023年改訂）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「むくんだ皮膚は乾かしたほうがよい」「運動は締めつけを外して」は、一見よさそうに見える逆の内容。乾燥は感染のもと、圧迫下の運動が基本。",
+   "memory_tip": "リンパ浮腫のセルフケアは「締めて動く、潤す、太らない、ケガと感染に注意」と、ふだんの生活の行動として整理する。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "内科学／腎機能",
+    "臨床検査／eGFR"
+   ],
+   "stem": "腎機能の評価に最も適した検査項目はどれか。",
+   "choices": [
+    "HbA1c",
+    "白血球数",
+    "Dダイマー",
+    "LDLコレステロール",
+    "推算糸球体濾過量〈eGFR〉"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "腎機能は、糸球体がどれだけ血液をろ過できるか（糸球体濾過量、GFR）で表す。eGFRは血清クレアチニン・年齢・性別からGFRを推算した値で、慢性腎臓病（CKD）の診断や重症度分類にも使うので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HbA1cは、過去1〜2か月の平均的な血糖を反映する値で、血糖コントロールの指標。腎機能そのものは表さない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "白血球数は、感染や炎症で増えたり減ったりする指標。腎臓のろ過の力は表さない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Dダイマーは、血栓（フィブリン）が分解されてできる物質で、深部静脈血栓症や肺塞栓症などを疑うときに使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "LDLコレステロールは脂質の指標で、動脈硬化の危険因子の評価に使う。腎機能の指標ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "eGFRは腎臓のろ過能力を推算した値。日本腎臓学会のガイドでは、GFRが60 mL/分/1.73m²未満の状態が3か月以上続くことがCKDの定義の一つで、重症度もGFRの区分（G1〜G5）で表す。"
+     }
+    ],
+    "key_points": [
+     "腎機能の評価＝GFR（糸球体濾過量）。日常では血清クレアチニンから推算したeGFRを使う。",
+     "CKD：腎障害（たんぱく尿など）またはGFR 60未満が3か月以上続く。",
+     "GFR区分：G1 ≧90、G2 60〜89、G3a 45〜59、G3b 30〜44、G4 15〜29、G5 15未満（単位はmL/分/1.73m²）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CKDの定義と重症度分類（CGA分類）",
+     "note": "CKDは、①尿異常・画像・血液・病理で腎障害が明らか（特にたんぱく尿）、②GFR 60 mL/分/1.73m²未満、のどちらか、または両方が3か月以上続くもの。重症度は、原因（C）・GFR区分（G1〜G5）・たんぱく尿区分（A1〜A3）を組み合わせて評価する。CKDは末期腎不全だけでなく、心血管病の重要な危険因子でもある。",
+     "reference": "日本腎臓学会編「CKD診療ガイド2012」https://jsn.or.jp/guideline/pdf/CKDguide2012.pdf"
+    },
+    {
+     "topic": "eGFRの推算式と筋肉量の影響",
+     "note": "日本人向けの式は、血清クレアチニン（Cr）・年齢・性別から求める（女性は男性の式に0.739をかける）。クレアチニンは筋肉から出る物質なので、やせが強い人や下肢切断の人など筋肉量がとても少ない場合は、eGFRが実際より高く出やすく、シスタチンCによる推算式のほうが適切とされる。対象は18歳以上。",
+     "reference": "日本腎臓学会編「CKD診療ガイド2012」https://jsn.or.jp/guideline/pdf/CKDguide2012.pdf"
+    },
+    {
+     "topic": "Dダイマーと深部静脈血栓症の確認",
+     "note": "Dダイマーは血栓が溶けるときに出る物質。深部静脈血栓症の確率を見積もるWellsスコアと組み合わせて使い、リンパ浮腫の治療前のスクリーニングでも推奨されている。値が上がっていても血栓があると決まるわけではない点に注意。",
+     "reference": "日本リンパ浮腫学会「リンパ浮腫診療ガイドライン」総論 https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B044",
+     "title": "第61回PT国試 午後第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM044/",
+     "title": "61PM044｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsn.or.jp/guideline/pdf/CKDguide2012.pdf",
+     "title": "CKD診療ガイド2012（日本腎臓学会編）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf",
+     "title": "リンパ浮腫診療ガイドライン 総論（日本リンパ浮腫学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "どれも採血でわかる値なので迷いやすいが、それぞれ何の指標かを一言で言えれば解ける。G5の境目は「15未満」で、15ちょうどはG4。",
+   "memory_tip": "HbA1c＝血糖、白血球＝炎症、Dダイマー＝血栓、LDL＝脂質、eGFR＝腎臓、と検査名と臓器・病態を1対1で結ぶ。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "薬理学／自律神経系の薬",
+    "神経学／重症筋無力症"
+   ],
+   "stem": "薬物の作用で適切なのはどれか。",
+   "choices": [
+    "抗コリン薬は気管支収縮を促進する。",
+    "利尿薬は腎臓の水分再吸収を促進する。",
+    "β遮断薬は骨格筋の収縮力を増強する。",
+    "カルシウム拮抗薬は心拍出量を増加させる。",
+    "コリンエステラーゼ阻害薬は神経筋接合部のアセチルコリン濃度を高める。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "コリンエステラーゼは、アセチルコリンを分解する酵素。これを阻害すると、神経筋接合部のアセチルコリンが分解されにくくなり、濃度が高く・長く保たれるので、5が正答。重症筋無力症の症状を和らげる薬として使われる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アセチルコリン（副交感神経）は気管支を収縮させる。抗コリン薬はその働きを妨げるので、気管支は広がる（拡張）。COPDなどの吸入薬として使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "利尿薬は、尿細管でのナトリウムと水の再吸収を抑えて、尿量を増やす薬。再吸収を「促進」するのは逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "β遮断薬は主に心臓のβ1受容体を遮断し、心拍数と心臓の収縮力を下げて心臓の負担を減らす。骨格筋の収縮力を強める作用はない（骨格筋のβ2受容体を遮断すると、ふるえ（振戦）が減る）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "カルシウム拮抗薬の主な作用は、血管の平滑筋をゆるめて血圧を下げること。ベラパミルやジルチアゼムは心拍数・収縮力を下げる。心拍出量を増やすための薬ではない。なお、ニフェジピンなどのジヒドロピリジン系では、血圧低下の反射で脈が速くなることがあり、資料によって心臓への作用の書き方が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "コリンエステラーゼ阻害薬はアセチルコリンの分解を妨げ、神経筋接合部のアセチルコリン濃度を高めて、作用時間も長くする。そのため、アセチルコリン受容体が減る重症筋無力症で筋力が改善する。"
+     }
+    ],
+    "key_points": [
+     "コリンエステラーゼ阻害薬（ピリドスチグミンなど）→ アセチルコリン↑ → 重症筋無力症の対症療法。多すぎるとコリン作動性クリーゼ。",
+     "抗コリン薬は気管支拡張、利尿薬は再吸収を抑えて尿量を増やす。",
+     "β遮断薬は心拍数・心収縮力↓、カルシウム拮抗薬は血管拡張で血圧↓。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "重症筋無力症と抗コリンエステラーゼ薬",
+     "note": "重症筋無力症は、神経筋接合部のアセチルコリン受容体に対する自己抗体で、筋の伝達が障害される病気。ピリドスチグミンなどの抗コリンエステラーゼ薬は症状を和らげる中心的な薬だが、病気そのものは変えない。量が多すぎると、筋力低下・線維束性収縮・涙や唾液の増加・下痢などのコリン作動性クリーゼが起こりうる。",
+     "reference": "MSD Manual Professional “Myasthenia Gravis” https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis ／ Wikipedia “Acetylcholinesterase inhibitor” https://en.wikipedia.org/wiki/Acetylcholinesterase_inhibitor"
+    },
+    {
+     "topic": "β遮断薬と運動・呼吸",
+     "note": "β遮断薬は心拍数と収縮力を下げるので、運動しても心拍が上がりにくい。心拍数を運動強度の目安にするときは注意が要る。また、非選択的β遮断薬はβ2受容体も遮断して気管支を収縮させることがあり、喘息の人には使わないのが原則とされる。",
+     "reference": "Wikipedia “Beta blocker” https://en.wikipedia.org/wiki/Beta_blocker"
+    },
+    {
+     "topic": "利尿薬と低カリウム血症",
+     "note": "ループ利尿薬（フロセミドなど）はヘンレループの上行脚で、サイアザイド系は遠位尿細管で、ナトリウムの再吸収を抑えて尿を増やす。どちらも主な副作用に低カリウム血症があり、筋力低下や不整脈の原因になりうる。リハビリ中のだるさ・脱力の原因として知っておきたい。",
+     "reference": "Wikipedia “Diuretic” https://en.wikipedia.org/wiki/Diuretic"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B045",
+     "title": "第61回PT国試 午後第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM045/",
+     "title": "61PM045｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Acetylcholinesterase_inhibitor",
+     "title": "Acetylcholinesterase inhibitor（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+     "title": "Myasthenia Gravis（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anticholinergic",
+     "title": "Anticholinergic（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diuretic",
+     "title": "Diuretic（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beta_blocker",
+     "title": "Beta blocker（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcium_channel_blocker",
+     "title": "Calcium channel blocker（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1〜4は、どれも作用の向きを逆にした文。「促進」「増強」「増加」という言葉を見たら、本当にその向きかを一つずつ確かめる。",
+   "memory_tip": "薬の名前を「何をじゃまするか」で読む。抗コリン＝アセチルコリンをじゃま→気管支が開く。コリンエステラーゼ阻害＝分解をじゃま→アセチルコリンが増える。"
+  }
+ ]
+}

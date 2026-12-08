@@ -1,0 +1,543 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "作業療法治療学／多発性筋炎",
+    "福祉用具／BFO（上肢の重さを支える装具）"
+   ],
+   "stem": "57歳の女性。右利き。5年前から多発性筋炎でステロイド治療中。約1か月前から四肢の脱力と易疲労性が著しく、多発性筋炎の増悪と診断された。嚥下機能は保たれている。スプーンの把持は可能だが、食事の途中で口まで運べなくなり介助を要する。\nこの患者への対応で適切なのはどれか。",
+   "choices": [
+    "BFOの使用を検討する。",
+    "利き手交換訓練をする。",
+    "スプーンの柄の形状を検討する。",
+    "上肢の使用を控えるよう指導する。",
+    "高負荷で上肢の筋力増強訓練をする。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。この患者さんは、スプーンは握れるが、腕を口まで持ち上げ続ける力と持久力が足りない。BFOで前腕を支えて腕の重さを減らせば、残っている力で食事を続けやすくなる。増悪期なので、高い負荷をかける訓練や、逆に使うのを全部やめる指導は合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BFO（ボールベアリング式の前腕支持装具）は、前腕をのせて腕の重さを打ち消し、弱い肩まわりの筋でも手を口まで運べるようにする道具。困っているのが「口まで運ぶ」動作なので、課題に合っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "多発性筋炎の筋力低下は左右対称に出ることが多く、左手も同じくらい弱いと考えられる。利き手交換は、片方の上肢だけに回復の見込めない障害があるときに考える方法。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "柄を太くするなどの工夫は、握る力が弱い人向け。この患者さんはスプーンを握れており、問題は腕を持ち上げ続けることなので、優先度は低い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上肢を使わないようにすると、廃用による筋力低下や関節のこわばりが進み、自分で食べる機会も失う。増悪期は使いすぎを避けつつ、疲れない範囲で使い続けるのが基本。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "炎症で筋が傷んでいる増悪期に高い負荷をかけると、筋の障害を悪化させるおそれがある。活動は、病勢が落ち着くまでは控えめにし、落ち着いてから段階的に負荷を上げる。"
+     }
+    ],
+    "key_points": [
+     "多発性筋炎の筋力低下は、体幹や四肢の近位筋（肩・腰まわり）に出やすく、左右対称が多い。",
+     "増悪期は、高負荷の筋力訓練を避け、疲れない範囲で動作を続ける。",
+     "「握れるが口まで運べない」＝近位筋の問題なので、腕の重さを支えるBFO（またはアームサポート）を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性筋炎・皮膚筋炎の筋力低下の特徴",
+     "note": "体幹・四肢の近位筋・頸部の筋・のどの筋が弱くなり、ゆっくり進む。腕を頭の上に上げる、階段を上る、椅子から立つ、などが難しくなる。手足の先や顔の筋は保たれやすい。嚥下の筋が弱ると誤嚥のおそれがある。",
+     "reference": "難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」https://www.nanbyou.or.jp/entry/4080（本文を確認）／MSD Manual Professional「Autoimmune Myositis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/autoimmune-myositis（本文を確認）"
+    },
+    {
+     "topic": "ステロイド治療とステロイドミオパチー",
+     "note": "治療の第一選択はステロイドで、減量中に再燃しやすい。長くステロイドを使っていると、薬の副作用で筋力が落ちること（ステロイドミオパチー）があり、このときは筋の酵素（CK）が正常のことが多い。CKの上昇は筋炎の再燃を考える手がかりになる。",
+     "reference": "難病情報センター https://www.nanbyou.or.jp/entry/4080（本文を確認）／MSD Manual Professional「Autoimmune Myositis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/autoimmune-myositis（本文を確認）"
+    },
+    {
+     "topic": "BFO（バランス式前腕装具）の使いどころ",
+     "note": "前腕をのせる台を、ボールベアリングで水平方向に動くようにした装具で、腕の重さを打ち消す。肩や肘を持ち上げる力は弱いが、手先はある程度使える人の食事・整容などに使う。今回のように、近位筋が弱い病気で食事動作を続けるための選択肢になる。",
+     "reference": "コクシメイク 60PM011 https://kokushimake.com/occupational-therapist/q/60PM011/ ／ OTカコモン 60-B011 https://st-toolbox.com/ot-kakomon/q/60-B011（どちらも本文を確認。公的資料での装具の詳細は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou11-15national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B011",
+     "title": "第60回 作業療法士国家試験 午後 第11問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM011/",
+     "title": "作業療法士国家試験 第60回 60PM011 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/autoimmune-myositis",
+     "title": "Autoimmune Myositis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4080",
+     "title": "皮膚筋炎／多発性筋炎（指定難病50）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「スプーン」という言葉につられて3（柄の形状）を選びやすい。どの動作のどこで困っているか（握る／持ち上げる）を問題文から読み分ける。",
+   "memory_tip": "握れない→柄を太く（手の問題）、運べない→腕を支える（肩の問題）。困りごとの場所で道具を決める。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "作業療法治療学／ALS",
+    "福祉用具／コミュニケーション機器"
+   ],
+   "stem": "48歳の男性。ALS。発症後8年が経過し在宅生活を続けている。四肢や体幹に運動麻痺を生じて、手指筋力はMMT 0レベル、ADLは全介助。さらに錐体路障害の症状を認め、人工呼吸器を装着している。\nこの患者が導入するコミュニケーション機器で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "人工喉頭",
+    "透明文字盤",
+    "キーボードカバー",
+    "音声メモICレコーダー",
+    "眼球運動センサースイッチ"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と5。人工呼吸器をつけていて声が出せず、手指もMMT 0で動かせないので、声や手を使う道具は使えない。ALSでは目の動きが保たれやすいので、視線で文字を選ぶ透明文字盤と、目の動きで入力する眼球運動センサースイッチが合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "人工喉頭は、首に当てた器具の振動を、口や舌の動きで言葉にする道具。手で器具を持ち、口で言葉の形を作る必要があり、この患者さんには使えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "透明な板に文字を書き、介助者が板越しに患者さんの視線を読み取って文字を拾う。手も声も使わずに伝えられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "キーボードカバーは、指でキーを押せる人が、ほかのキーを押し間違えないようにする道具（ふるえや失調がある人など）。手指がMMT 0では使えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ICレコーダーは自分の声を録音する機器で、声とボタン操作が必要。その場で気持ちを伝える手段にもならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "目の動き（視線やまばたき）をセンサーでとらえて、スイッチの入力に変える。意思伝達装置につなげば、文章を作ったり読み上げたりできる。"
+     }
+    ],
+    "key_points": [
+     "ALSでは、目の動き・感覚・排尿排便の機能が比較的保たれやすい。",
+     "コミュニケーション手段は「残っている動き」で選ぶ。手も声もだめなら、目を使う（文字盤・視線入力・眼球運動スイッチ）。",
+     "人工喉頭・ICレコーダーは口や声、キーボードカバーは指が動くことが前提。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ALSで保たれやすい機能",
+     "note": "目や瞼の筋、排尿排便に関わる筋の症状は、発症早期には出にくい。感覚・視力・聴力・内臓の働きも、一般に保たれる。だから、進行してもしばらくは目の動きをコミュニケーションに使えることが多い。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」https://www.nanbyou.or.jp/entry/52（本文を確認）／MSD Manual Professional「Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds（本文を確認：随意的な眼球運動は通常保たれる）"
+    },
+    {
+     "topic": "ALSの呼吸の補助（NIVとTIV）",
+     "note": "マスクで呼吸を助けるNIVと、気管切開をして人工呼吸器を使うTIVがある。TIVになると、定期的な痰の吸引が必要になる。人工呼吸器をつけても在宅で暮らす人が多く、災害時の停電に備えた電源の準備が要る。",
+     "reference": "難病情報センター https://www.nanbyou.or.jp/entry/52（本文を確認）"
+    },
+    {
+     "topic": "意思伝達装置と入力スイッチ",
+     "note": "体や目の動きが一部でも残っていれば、その動きに合う入力スイッチを選んで、意思伝達装置（パソコンなど）を操作できる。透明文字盤は、使う人も読む人も練習が必要。病気の進み方に合わせて、早めに複数の手段を準備しておく。",
+     "reference": "難病情報センター https://www.nanbyou.or.jp/entry/52（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou11-15national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B012",
+     "title": "第60回 作業療法士国家試験 午後 第12問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM012/",
+     "title": "作業療法士国家試験 第60回 60PM012 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds",
+     "title": "Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「錐体路障害」という言葉が入っているが、道具選びの決め手は、手指MMT 0と人工呼吸器（声が出せない）の2点。キーボードカバーは「手の障害の道具」なので正しそうに見えるが、指が動くことが前提。",
+   "memory_tip": "道具を見たら「体のどこを使うか」を言う。人工喉頭＝口と手、ICレコーダー＝声と指、キーボードカバー＝指、文字盤・眼球運動スイッチ＝目。"
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "作業療法管理学／SOAP（記録）",
+    "評価学／FIM"
+   ],
+   "stem": "48歳の男性。右利き。脳梗塞で左片麻痺。この患者のSOAPによる作業療法記録（別冊No.6）を別に示す。\n記入箇所で適切でないのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは⑤。2週間後の短期目標は、評価の結果を解釈して決めるものなので、P（計画）ではなくA（評価・考察）に書くのが国試での扱い。Pには、その目標のために何をするか（立位バランス訓練、ズボンの着脱訓練など）を書く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "家族の希望（自分でトイレに行けるようになってほしい）は、本人や家族から聞いた主観的な情報なので、Sに書いてよい。適切な記入。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FIMの点数は、評価して得た客観的な結果なので、Oに書いてよい。適切な記入。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「左手の把持機能が向上し、ズボンの把持が安定している」は、検査や観察をもとにした作業療法士の解釈なので、Aに書いてよい。適切な記入。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「トイレ動作は自立レベルになる」という見通し（予後予測）は、作業療法士の判断なので、Aに書いてよい。適切な記入。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "短期目標は、評価にもとづく判断なのでAに書く。P欄に目標を書くと、「何を目指すか」と「何をするか」が混ざる。Pには、立位での動的バランス訓練・ズボン等の着脱訓練・洗体動作訓練のような、具体的な訓練内容を書く。これが適切でない記入（正答）。"
+     }
+    ],
+    "key_points": [
+     "S＝本人・家族の発言や訴え、O＝測定・検査・観察の結果、A＝解釈・予後予測・目標、P＝これから行う訓練などの計画。",
+     "国試では、短期目標・長期目標はAに書く扱い（第61回の公式正答でも「A 短期目標設定」が正しい組合せ）。",
+     "この問題は「適切でないもの」を選ぶ。①〜④は正しく振り分けられている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SOAPの4つの欄",
+     "note": "Sは本人や家族の言葉、Oは測ったり観察したりした事実、Aはそれをどう解釈したか、Pは今後の対応。血圧やBrunnstromステージのような数値・検査結果は、どれだけ重要でもO。SOAPは問題志向型の記録（POS）で使われる書き方。",
+     "reference": "Wikipedia英語版「SOAP note」https://en.wikipedia.org/wiki/SOAP_note（本文を確認。ただし治療目標をPに含める説明で、国試の扱いと違う）"
+    },
+    {
+     "topic": "目標を書く欄（国試での扱い）",
+     "note": "第61回OT午後12でも、SOAPの組合せで「A 短期目標設定」が公式の正答だった。2年続けて、目標はAという扱いで出題されている。臨床の記録様式は施設によって違うことがあるので、実際の職場では、その施設の決まりに従う。",
+     "reference": "厚生労働省『第61回作業療法士国家試験 正答値表』https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf（PDFを確認。B012の正答は3）"
+    },
+    {
+     "topic": "FIMの4点と5点",
+     "note": "FIMは1〜7点で、介助の量で点数が決まる。4点は手で触れる程度の最小介助（本人が75％以上を行う）、5点は監視・声かけ・準備のみ。この症例は、更衣（下半身）が最小介助、トイレ動作が監視レベル、ということになる。",
+     "reference": "旭川医科大学病院『FIM講習会 Q&A』https://www.asahikawa-med.ac.jp/hospital/rehab/wp-content/uploads/2022/08/c8304a799872425e60f0453878d43e20.pdf（PDF本文を確認：75％以上で4点、監視・準備のみで5点）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou11-15national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B013",
+     "title": "第60回 作業療法士国家試験 午後 第13問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM013/",
+     "title": "作業療法士国家試験 第60回 60PM013 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/SOAP_note",
+     "title": "SOAP note - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "目標は「これからのこと」なので、Pに入れたくなる。国試では、目標はAの扱い。なお、目標をどの欄に書くかは資料によって表現が違い、医師向けのSOAPの説明では治療目標をPに含めるものもある。この問題の公式正答は⑤で、目標をAとする立場で答える。",
+   "memory_tip": "Aは「考えたこと」（解釈・予測・目標）、Pは「やること」（訓練の内容・回数）。",
+   "figures": [
+    "/kokushi-guide/ot/60/pm-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "精神医学／統合失調症の症状",
+    "精神医学／精神症状の用語"
+   ],
+   "stem": "18歳の男子。2年前までは成績優秀で友人も多かった。1年前から口数が減り徐々に欠席が増え、半年前から不登校となった。「隣人が見張っている」と言いだし自室のカーテンを一日中閉めたままにしている。1か月前から自室に引きこもり、「自分の考えが人に伝わってしまう」、「誰もいないのに自分の悪口が聞こえてくる」などと言うようになった。2週前から入浴をしていない。\nこの患者の症状で誤っているのはどれか。",
+   "choices": [
+    "幻聴",
+    "行為心迫",
+    "思考伝播",
+    "被害妄想",
+    "無為自閉"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは2の行為心迫。行為心迫は、次々に何かをしたくて落ち着いていられない状態で、主に躁状態でみられる。この患者さんは自室に引きこもり入浴もしないなど、活動が減っていて、逆の状態にある。ほかの4つは、問題文の言葉にそれぞれ当てはまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「誰もいないのに自分の悪口が聞こえてくる」は、実際にはない声が聞こえる幻聴。この患者さんにみられる症状なので、正しい（誤りではない）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "行為心迫は、行動したい気持ちが次々わいて止まらない状態で、躁状態にみられる。この患者さんは引きこもって活動が落ちており、当てはまらない。これが誤り（正答）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「自分の考えが人に伝わってしまう」は、自分の考えが他人に筒抜けになると感じる思考伝播（考想伝播）で、自我障害の一つ。みられる症状なので正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「隣人が見張っている」と確信してカーテンを閉め切るのは、見張られている・狙われていると思い込む被害妄想（注察妄想を含む）。みられる症状なので正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "引きこもって人との交流を断ち、入浴もしないのは、意欲が落ちて外の世界から閉じこもる無為自閉（陰性症状）。みられる症状なので正しい。"
+     }
+    ],
+    "key_points": [
+     "この症例は、10代後半の発症、成績低下と引きこもり、幻聴・被害妄想・思考伝播から、統合失調症が考えられる。",
+     "陽性症状：幻聴（悪口など）、被害妄想、思考伝播などの自我障害。陰性症状：無為自閉、意欲低下、感情の平板化。",
+     "行為心迫・観念奔逸・多弁は、躁状態の症状。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の陽性症状と陰性症状",
+     "note": "陽性症状は、妄想（被害妄想、考えが読まれる・伝わる、など）と幻覚（特に、批判や悪口の声が聞こえる幻聴）。陰性症状は、意欲の低下、感情の平板化、会話の減少、楽しみの喪失、人づきあいからの引きこもり。",
+     "reference": "MSDマニュアル プロフェッショナル版「統合失調症」https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症（本文を確認）"
+    },
+    {
+     "topic": "統合失調症の発症年齢",
+     "note": "症状は、10代後半から成人早期に始まることが多い。発症の平均は、女性で20代前半〜半ば、男性はやや早く、男性の約4割は20歳前に初回のエピソードがある。小児期の発症はまれ。",
+     "reference": "MSDマニュアル プロフェッショナル版「統合失調症」https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症（本文を確認）"
+    },
+    {
+     "topic": "躁状態の症状（行為心迫が出る場面）",
+     "note": "躁病エピソードでは、睡眠欲求の減少、目的のある活動の増加や精神運動性の焦燥、多弁、観念奔逸（考えが次々に飛ぶ）、注意散漫などがみられる。行為心迫は、このうちの「活動が止まらない」状態を指す言葉として使われる。",
+     "reference": "MSD Manual Professional「Bipolar Disorders」https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders（本文を確認。「行為心迫」という日本語の用語そのものは載っていない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou11-15national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B014",
+     "title": "第60回 作業療法士国家試験 午後 第14問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM014/",
+     "title": "作業療法士国家試験 第60回 60PM014 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症",
+     "title": "統合失調症（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders",
+     "title": "Bipolar Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」なので、症例に当てはまらないものを選ぶ。用語の意味があいまいだと、「行為心迫」を「心がせかされる＝被害的な不安」のように読み違えやすい。",
+   "memory_tip": "問題文のセリフを1つずつ症状名に置き換える。悪口が聞こえる＝幻聴、考えが伝わる＝思考伝播、見張られている＝被害妄想、引きこもり・入浴しない＝無為自閉。残った1つが答え。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "精神障害作業療法／認知機能評価（BACS）",
+    "評価学／遂行機能"
+   ],
+   "stem": "30歳の女性。統合失調症。高校在学中に発症し休学をしながらも高校を卒業した。その後数回の入退院を経て、現在精神科デイケアを利用している。「作業の手順が分からない」、「説明がよく分からない」と訴えるため、認知機能検査を実施した。図版の一部を図に示す。\nこの検査で評価するのはどれか。",
+   "choices": [
+    "運動機能",
+    "遂行機能",
+    "言語流暢性",
+    "注意と処理速度",
+    "ワーキングメモリー"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の遂行機能。図は、高さの違う3本の棒に色の違う玉を置いた2つの配置（AとB）で、統合失調症の認知機能検査BACS（日本語版BACS-J）の「ロンドン塔課題」。Aの配置をBにするのに最少で何回動かせばよいかを答え、先を見通して手順を計画する力（遂行機能）をみる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BACSで運動機能をみるのは、トークン運動課題（60秒間にトークンを2枚ずつ箱に入れる）。ロンドン塔は頭の中で手順を考える課題。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ロンドン塔課題は、目標の配置にするための最少の手数を答える課題で、BACSでは遂行機能を評価する項目。「作業の手順が分からない」という訴えにも合う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "言語流暢性は、60秒間に動物の名前や、ある文字で始まる言葉をできるだけ多く言う課題でみる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "注意と処理速度は、記号と数字の対応表を見て、90秒間で記号に合う数字を書き込む課題（符号課題）でみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ワーキングメモリーは、聞いた数字の列を小さい順に並べかえて答える課題（数字順列）でみる。ロンドン塔でも配置を覚えておく必要はあるが、主にみるのは計画する力。"
+     }
+    ],
+    "key_points": [
+     "BACSは統合失調症の認知機能をみる検査で、6つの領域（言語性記憶、ワーキングメモリー、運動機能、言語流暢性、注意と処理速度、遂行機能）を評価する。",
+     "ロンドン塔＝遂行機能（計画）、符号＝注意と処理速度、数字順列＝ワーキングメモリー、トークン運動＝運動機能。",
+     "図の手がかり：高さの違う3本の棒と色玉 → ロンドン塔。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BACS（統合失調症認知機能簡易評価尺度）の構成",
+     "note": "6つの下位検査からなる。言語性記憶（15語の単語リストを5回聞いて思い出す）、ワーキングメモリー（数字を小さい順に並べる）、運動機能（60秒間にトークンを2枚ずつ箱に入れる）、言語流暢性（60秒間に動物名、ある文字で始まる言葉を言う）、注意と処理速度（90秒間の符号課題）、遂行機能（ロンドン塔：1問20秒以内に最少手数を答える）。",
+     "reference": "BACS-Jを用いた論文（PMC13448204）の方法の章 https://pmc.ncbi.nlm.nih.gov/articles/PMC13448204/（本文を確認）"
+    },
+    {
+     "topic": "ロンドン塔検査",
+     "note": "Shallice が考えた課題で、もとは3個の玉と高さの違う棒を使う。目標の配置を見て、自分の配置を同じにするよう玉を動かす。計画する力（遂行機能）をみる検査として使われ、ハノイの塔と関係の深い課題。",
+     "reference": "Wikipedia英語版「Tower of London test」https://en.wikipedia.org/wiki/Tower_of_London_test（本文を確認）"
+    },
+    {
+     "topic": "統合失調症の認知機能障害と生活のしづらさ",
+     "note": "統合失調症では、注意、処理速度、ワーキングメモリー、問題解決などが障害されやすい。認知機能障害の程度は、生活全体の障害の重さを大きく左右する。この症例の「手順が分からない」「説明が分からない」という訴えも、こうした障害の表れと考えられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「統合失調症」https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou11-15national-expmanation-pm/",
+     "title": "第60回（R7）作業療法士国家試験 解説【午後問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B015",
+     "title": "第60回 作業療法士国家試験 午後 第15問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM015/",
+     "title": "作業療法士国家試験 第60回 60PM015 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13448204/",
+     "title": "Verbal fluency and attention and processing speed associated with clinical recovery in patients with schizophrenia（BACS-Jを使った論文、PMC）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tower_of_London_test",
+     "title": "Tower of London test - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "似た課題に「ハノイの塔」（大きさの違う円盤を、小さい円盤の上に大きい円盤を置かないルールで移す）がある。解説によってはハノイの塔と書いているものもあるが、この図は高さの違う棒と色玉なのでロンドン塔。どちらも遂行機能（計画）をみる課題なので、答えは変わらない。",
+   "memory_tip": "BACSの6課題は「何をさせるか」で覚える。単語を覚える＝言語性記憶、数字を並べかえる＝ワーキングメモリー、トークンを入れる＝運動、単語を言う＝流暢性、記号に数字＝処理速度、玉を動かす＝遂行機能。",
+   "figures": [
+    "/kokushi-guide/ot/60/pm-q15-1.webp"
+   ]
+  }
+ ]
+}

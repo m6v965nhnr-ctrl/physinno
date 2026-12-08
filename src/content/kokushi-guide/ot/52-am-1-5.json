@@ -1,0 +1,512 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）"
+   ],
+   "stem": "Danielsらの徒手筋力テストの段階5及び4の検査で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）肩甲骨挙上",
+    "（図の2）肩関節外転",
+    "（図の3）肘関節伸展",
+    "（図の4）股関節屈曲",
+    "（図の5）股関節外旋"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、公式に採点対象から除外された。厚生労働省が示した理由は「選択肢に誤りがあり、正解が得られないため」。「2つ選べ」の問題だが、解説資料では、図が正しいといえるのは肩関節外転の1つだけとされている。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩関節外転の段階5・4の抵抗のかけ方",
+     "note": "座位で肩を90度まで外転し、検査者は肘のすぐ上（上腕の遠位）に手を当てて、下向きに抵抗をかける。抵抗は、調べる運動（外転）と反対の向きになる。",
+     "reference": "第52回午前1の解説（明日へブログ）https://asitahe.com/52sagyou1-5national-examanation-am/、（OTカコモン）https://st-toolbox.com/ot-kakomon/q/52-A001 ※Danielsらの原典は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2017/siken08_09/dl/ot_am01.pdf",
+     "title": "第52回作業療法士国家試験における採点除外等の取扱いをした問題について 午前第1問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A001",
+     "title": "第52回 作業療法士国家試験 午前 第1問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1001",
+     "title": "第52回作業療法士国家試験 午前1 - フィジスタ",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "excluded": "公式: 採点対象から除外（選択肢に誤りがあり、正解が得られないため）",
+   "memory_tip": "図の問題は「姿勢」「固定する手の位置」「抵抗をかける場所と向き」の順に確かめる。抵抗は、調べる運動と逆向きにかける。",
+   "figures": [
+    "/kokushi-guide/ot/52/am-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／深部腱反射",
+    "神経内科学／反射中枢"
+   ],
+   "stem": "深部腱反射の検査における打腱器の叩打部位で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と4。深部腱反射は、腱（または腱に当てた検者の指）を叩いて筋を急に伸ばして調べる。1は大胸筋の腱に当てた指、4は膝蓋腱を叩いている。2・3・5は、矢印が腱から離れた場所を指している。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胸筋反射は、上腕を軽く外転させ、大胸筋が上腕骨に付く近くの腱に検者の母指を当て、その指の上を叩く。図はこの形になっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "図は上腕の後ろの中ほどで、上腕三頭筋の筋腹を叩いている。正しくは、肘を曲げた状態で、肘頭のすぐ上の上腕三頭筋腱を叩く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図は肘に近い前腕を叩いていて、腕橈骨筋の筋腹にあたる。正しくは、手首に近い側の橈骨（橈骨の下端寄り）で、腕橈骨筋の腱を叩く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝蓋腱反射は、膝を軽く曲げて力を抜いてもらい、膝蓋骨のすぐ下の膝蓋腱を叩く。図の矢印はこの位置。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図はふくらはぎ（下腿三頭筋の筋腹）を叩いている。正しくは、踵のすぐ上のアキレス腱を叩く。"
+     }
+    ],
+    "key_points": [
+     "叩くのは筋腹ではなく腱。",
+     "腱を直接叩きにくいときは、検者の指を腱に当てて、指の上から叩く（胸筋反射など）。",
+     "腕橈骨筋反射は、肘の近くではなく、手首に近い側の橈骨を叩く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "主な深部腱反射と反射中枢",
+     "note": "目安は、上腕二頭筋と腕橈骨筋がC5・C6、上腕三頭筋がC7・C8、膝蓋腱がL3・L4、アキレス腱がS1・S2。上腕三頭筋をC6〜C8、膝蓋腱をL2〜L4とする資料もあり、幅の取り方は資料で少し違う。",
+     "reference": "UC San Diego『Practical Guide to Clinical Medicine』神経診察 https://sites.ucsd.edu/clinicalmedguide/the-neurological-examination/ ／ OTカコモン 第52回午前2 https://st-toolbox.com/ot-kakomon/q/52-A002"
+    },
+    {
+     "topic": "胸筋反射が強く出るときの意味",
+     "note": "胸筋反射は、反射が高まっているときに目立つことがある。頸髄症の15例の研究では、胸筋反射の亢進は、上位頸髄（C2/3、C3/4の高さ）の圧迫がある例にみられた。少数例の報告である点に注意する。",
+     "reference": "Watson JC ほか, J Neurosurg 1997（PubMed、要約のみ確認）https://doi.org/10.3171/jns.1997.86.1.0159"
+    },
+    {
+     "topic": "反射が出にくいとき",
+     "note": "筋の力が抜けていないと、神経に異常がなくても反射が出にくい。下肢の反射では、両手を組んで左右に引っ張ってもらいながら叩く方法（増強法）がある。反射弓（感覚神経・脊髄・運動神経）の障害では低下し、上位運動ニューロンの障害では亢進する。",
+     "reference": "UC San Diego の神経診察の資料 https://sites.ucsd.edu/clinicalmedguide/the-neurological-examination/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A002",
+     "title": "第52回 作業療法士国家試験 午前 第2問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1002",
+     "title": "第52回作業療法士国家試験 午前2 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sites.ucsd.edu/clinicalmedguide/the-neurological-examination/",
+     "title": "The Neurological Examination（UC San Diego Practical Guide to Clinical Medicine）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3171/jns.1997.86.1.0159",
+     "title": "Hyperactive pectoralis reflex as an indicator of upper cervical spinal cord compression（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "2・3・5は反射の名前が正しいので、つい選びたくなる。名前ではなく、矢印の先が腱かどうかを見る。",
+   "memory_tip": "図を見たら「矢印の先は腱か、筋のふくらみか」だけを順に確かめる。",
+   "figures": [
+    "/kokushi-guide/ot/52/am-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "作業療法治療学／脳卒中片麻痺のADL・IADL",
+    "評価学／Brunnstrom法ステージ"
+   ],
+   "stem": "65歳の女性。右利き。右被殻出血による左片麻痺。発症後4か月が経過した。Brunnstrom法ステージは左上肢Ⅳ、左手指Ⅳ、左下肢Ⅵ。\n両手で可能な動作はどれか。",
+   "choices": [
+    "網戸を取り外す。",
+    "掃除機をかける。",
+    "天井の蛍光灯を変える。",
+    "豆腐を手掌の上で切る。",
+    "エプロンの腰ひもを後ろで結ぶ。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。左上肢・手指がステージⅣなので、麻痺した左手は、握って支える・添えるといった補助の役割が中心になる。掃除機は右手が主に操作し、左手は添えるだけで行える。下肢はⅥで、立って移動する面の問題は小さい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "網戸は、両手で重さを支えて持ち上げ、傾けて外す。左手にも大きな力と細かな調整が要るので難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "右手（非麻痺側）で掃除機を操作し、左手はホースなどを握って添えればよい。細かな指の操作が要らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腕を頭の上に挙げたまま、両手で器具を扱う。腕を頭上まで挙げる動きはステージⅤ以降の項目で、指の操作も要る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左の手のひらを平らに保って豆腐を載せる必要がある。ステージⅣの指の伸びはわずかで、痙縮も残るため難しく、包丁を使うので危ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体の後ろに手を回すことはⅣでもできる場合があるが、見えない場所でひもを結ぶには、両手の指の細かな操作が要る。"
+     }
+    ],
+    "key_points": [
+     "上肢Ⅳは、共同運動から少し外れた動きができ始める段階。",
+     "手指Ⅳは、横つまみができ、指はわずかに伸ばせる段階。",
+     "麻痺手が「握る・支える・添える」だけで済む動作を選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Brunnstrom法ステージの流れ",
+     "note": "Ⅰは弛緩、Ⅱで痙縮と共同運動が現れ始め、Ⅲで共同運動が強くなる。Ⅳで痙縮と共同運動の影響が弱まり始め、Ⅴでさらに分離した動きが増え、Ⅵで正常に近づく。",
+     "reference": "Brunnstrom Approach（英語版Wikipedia）https://en.wikipedia.org/wiki/Brunnstrom_Approach"
+    },
+    {
+     "topic": "上肢・手指のⅣとⅤの違い（代表例）",
+     "note": "上肢は、手を腰の後ろへ回す・肘を伸ばして前へ水平に挙げるのがⅣ、横へ水平に挙げる・頭上まで挙げるのがⅤ。手指は、横つまみとわずかな伸展がⅣ、指の腹でのつまみ・筒握り・まとめて伸ばす動きがⅤ。",
+     "reference": "OTカコモン 第52回午前3 https://st-toolbox.com/ot-kakomon/q/52-A003 ／ 明日へブログ https://asitahe.com/52sagyou1-5national-examanation-am/ ※原典は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A003",
+     "title": "第52回 作業療法士国家試験 午前 第3問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1003",
+     "title": "第52回作業療法士国家試験 午前3 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brunnstrom_Approach",
+     "title": "Brunnstrom Approach（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "下肢がⅥと良いので、高い所の作業もできそうに見える。「両手で」と聞かれているので、上肢と手指のステージで判断する。",
+   "memory_tip": "「手を頭の上へ」「指を開き切る」「指先で結ぶ」が要る動作は、Ⅳでは難しいと考えて消していく。"
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "評価学／高次脳機能検査",
+    "神経内科学／前頭葉損傷（遂行機能障害）"
+   ],
+   "stem": "28歳の男性。右利き。交通事故による右前頭葉背外側部の頭部外傷のため入院した。作業療法が開始され、4か月が経過した。四肢に運動麻痺や感覚障害を認めず、歩行は自立している。日中はボーッとして過ごすことが多いが、促されると日課を行う。話しかければ日常会話は問題なく成立するが、自発話は乏しい。\nこの患者の高次脳機能評価として最も適切なのはどれか。",
+   "choices": [
+    "BADS",
+    "SLTA",
+    "SPTA",
+    "VPTA",
+    "CBS〈Catherine bergego scale〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。右前頭葉背外側部の損傷で、促されれば日課はできるのに、自分からは動き出さず、自発話も少ない。前頭葉の働きである遂行機能を調べるBADSが最も適切。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BADS（遂行機能障害症候群の行動評価）は、日常に近い課題と質問紙で、目標を立てて計画し実行する力を調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SLTAは標準失語症検査。日常会話は問題なく成立しており、利き手が右で損傷は右半球なので、失語を第一に疑う状況ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SPTAは標準高次動作性検査で、失行などを調べる。道具の使用や動作の手順が分からないという記述はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "VPTAは標準高次視知覚検査で、物や顔、空間の認知などを調べる。視覚の認知の問題は書かれていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "CBSは、半側空間無視が生活にどう影響しているかを観察で評価する尺度。左側の見落としなどの記述はない。"
+     }
+    ],
+    "key_points": [
+     "前頭葉背外側部の損傷では、遂行機能障害や発動性の低下を考える。",
+     "BADS＝遂行機能、SLTA＝失語、SPTA＝失行、VPTA＝視知覚（失認）、CBS＝半側空間無視。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "遂行機能障害の特徴",
+     "note": "目的に合った計画を立てて実行し、結果を見て直すことが難しくなる。ゴールを決められないために行動を始められず、意欲や発動性の低下のように見えることもある。段階的に指示されれば活動を続けられる点が、この症例の様子と重なる。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター『主要症状の解説』https://www.rehab.go.jp/brain_fukyu/rikai/shoujou/"
+    },
+    {
+     "topic": "遂行機能・意欲を調べるほかの検査",
+     "note": "遂行機能の検査には、BADSのほかにWCST（ウィスコンシンカード分類検査）がある。意欲の低下は、標準意欲評価法（CAS）で評価する。選択肢に並んでいなくても、組み合わせで問われやすい。",
+     "reference": "国立障害者リハビリテーションセンター https://www.rehab.go.jp/brain_fukyu/rikai/shoujou/ ／ 日本高次脳機能学会『検査法』https://www.higherbrain.or.jp/publication/test/"
+    },
+    {
+     "topic": "注意と半側空間無視の評価",
+     "note": "全般性の注意障害にはCAT（標準注意検査法）、半側空間無視にはBIT（行動性無視検査）や線分二等分検査などが使われる。半側空間無視は右半球、特に頭頂葉の損傷で左側にしばしばみられる。",
+     "reference": "国立障害者リハビリテーションセンター https://www.rehab.go.jp/brain_fukyu/rikai/shoujou/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A004",
+     "title": "第52回 作業療法士国家試験 午前 第4問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1004",
+     "title": "第52回作業療法士国家試験 午前4 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.rehab.go.jp/brain_fukyu/rikai/shoujou/",
+     "title": "主要症状の解説（高次脳機能障害情報・支援センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.higherbrain.or.jp/publication/test/",
+     "title": "検査法（日本高次脳機能学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「自発話が乏しい」から失語の検査（SLTA）を選びやすい。話しかければ会話が成り立つので、言葉の問題というより、自分から始める力の問題と読む。右半球の損傷だけで半側空間無視と決めない。",
+   "memory_tip": "アルファベットは中身とセットで。SLTAのAはAphasia（失語）、SPTAのAはApraxia（失行）、VPTAはVisual Perception（視知覚）。"
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "義肢装具学／上腕能動義手",
+    "作業療法治療学／切断"
+   ],
+   "stem": "30歳の男性。左上腕切断短断端。右利き。肘継手の屈曲および手先の開閉コントロールを行い、「釘打ちがしたい」との希望があり、上腕義手を作製することになった。\n選択する義手のパーツとして適切なのはどれか。",
+   "choices": [
+    "オープンショルダーソケット",
+    "リュックサックハーネス",
+    "単式コントロールケーブルシステム",
+    "能動肘ブロック継手",
+    "能動ハンド"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。上腕切断で、肘の屈曲と手先具の開閉を自分で操作するには、好きな角度でロックできる能動の肘ブロック継手が必要になる。肘を固定すれば、釘打ちのような作業で手先を使える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "オープンショルダー式は肩の上（肩峰）を覆わない形。短い断端ではソケットを肩峰の上まで延ばし、安定と懸垂（ぶら下げて支える力）を肩から補うのが基本的な考え方なので、力のいる作業をしたい今回は選びにくい。ただし、この型を考案した報告には短い断端への製作も想定した記載があり、資料により考え方に幅がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕能動義手のハーネスは8字ハーネスが基本。重い作業が多い人には、肩当て（ショルダーサドル）と胸のバンドで支える型もある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "単式は1本のケーブルで手先具の開閉を行う方式で、主に前腕義手に使う。上腕義手は、肘の屈曲と手先の開閉を行うケーブルと、肘ロックのケーブルの2本を使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "能動の肘ブロック継手は、ケーブルの操作で肘を曲げ、ロックして角度を保てる。ロック中は、ケーブルの力を手先具の開閉に使える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "能動ハンドは見た目に優れるが、つまむ力や指先の見やすさに限りがある。釘打ちのような手作業には能動フックが向く。"
+     }
+    ],
+    "key_points": [
+     "上腕能動義手は、複式コントロールケーブル＋肘ロックのケーブル。",
+     "操作の順は、肘を曲げる→肘をロック→手先具を開閉。",
+     "作業をしたいならフック、外観を重視するならハンド。",
+     "短断端では、ソケットの上縁を肩峰の上まで延ばして安定と懸垂を補う考え方が基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘継手の種類と切断の高さ",
+     "note": "肘の中に仕組みを収める型（ブロック継手）は、肘より約5cm以上近位の切断で使える。肘離断や顆部での切断では残った上腕が長いため、ソケットの外側に付けるヒンジ型（外側ロック式）を使う。",
+     "reference": "Atlas of Limb Prosthetics 6A（O&Pライブラリ）https://www.oandplibrary.org/alp/chap06-01.asp"
+    },
+    {
+     "topic": "上腕能動義手の操作",
+     "note": "腕を前に出す（肩の屈曲）などでケーブルを引くと肘が曲がる。肩を少し伸展・外転しながら下げる動きで、肘ロックのかけ外しをする。ロックした状態でもう一度引くと、手先具が動く。",
+     "reference": "Atlas of Limb Prosthetics 6B https://www.oandplibrary.org/alp/chap06-02.asp"
+    },
+    {
+     "topic": "作業用のフック（手先具）",
+     "note": "能動の手先具には、ハンドの形とフックの形がある。指の間が大きく開く作業用フックは、道具の柄、のみ、ナイフ、釘、大工道具などを持ちやすい形をしている。",
+     "reference": "Atlas of Limb Prosthetics 6A https://www.oandplibrary.org/alp/chap06-01.asp"
+    },
+    {
+     "topic": "断端の長さとソケットの上縁",
+     "note": "肘離断や標準的な長さの上腕切断では、肩を動かしやすいように、ソケットの上縁を肩峰より下で止める。短い断端では、断端に触れる面が少ないので、肩峰の上まで延ばして安定と懸垂を足す。",
+     "reference": "The Biomechanics of Control in Upper-Extremity Prostheses（O&P Virtual Library）https://www.oandplibrary.org/op/1981_01_007.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題1～5】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A005",
+     "title": "第52回 作業療法士国家試験 午前 第5問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1005",
+     "title": "第52回作業療法士国家試験 午前5 - フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap06-01.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 6A Body-Powered Components（O&P Virtual Library）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap06-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 6B Harnessing and Controls（O&P Virtual Library）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap09-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 9B Prosthetic Principles（O&P Virtual Library）",
+     "kind": "教科書"
+    },
+    {
+     "url": "http://www.oandplibrary.org/al/pdf/1969_02_046.pdf",
+     "title": "McLaurin CA ほか: Fabrication Procedures for the Open-Shoulder Above-Elbow Socket（Artificial Limbs 1969）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/ot52-am05/",
+     "title": "第52回作業療法士国家試験解説AM-05 義手の構成要素の選択",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/op/1981_01_007.asp",
+     "title": "The Biomechanics of Control in Upper-Extremity Prostheses（O&P Virtual Library）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「能動」と付くので能動ハンドを選びやすい。希望が釘打ちなら、手先具はハンドよりフック。",
+   "memory_tip": "上腕義手は「曲げる・止める・つかむ」の3つを順に考える。"
+  }
+ ]
+}

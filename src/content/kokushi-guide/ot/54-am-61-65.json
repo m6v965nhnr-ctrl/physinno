@@ -1,0 +1,537 @@
+{
+ "prof": "ot",
+ "exam": 54,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／遺伝情報の伝達（DNA・RNA）",
+    "生化学／ゲノム・コドン"
+   ],
+   "stem": "遺伝情報伝達で正しいのはどれか。",
+   "choices": [
+    "リボゾームRNAはATP産生に関与する。",
+    "DNAではアデニンはシトシンと結合している。",
+    "核の中のすべてのDNAの塩基配列をゲノムという。",
+    "DNAから転移RNA〈tRNA〉に塩基配列が転写される。",
+    "伝令RNA〈mRNA〉上では2個の塩基の組合せが1つの暗号の単位を形成する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。ゲノムとは、その生物が持つ遺伝情報（DNAの塩基配列）の全体のこと。ほかの4つは、DNAの塩基対、RNAの種類と役割、コドンの塩基数のどれかを取り違えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "リボソームRNA（rRNA）は、リボソームの主な構成成分で、タンパク質合成の場ではたらく。ATPをつくるのは主にミトコンドリアで、rRNAではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "DNAの塩基対は、アデニン（A）とチミン（T）、グアニン（G）とシトシン（C）。アデニンとシトシンは対にならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ゲノムは、遺伝情報の全体を指す言葉で、この選択肢の「核の中のすべてのDNAの塩基配列」は、公式にも正しい記述とされている。ただし厳密には、ヒトではミトコンドリアのDNAもゲノムに含めるので、資料により表現が違う。国試では、この選択肢が最も適切。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "タンパク質の設計図としてDNAの塩基配列が写し取られる先は、伝令RNA（mRNA）。転移RNA（tRNA）は、アミノ酸を運び、mRNAのコドンを読み取る役割をもつRNAで、遺伝情報の転写先とはいえない（tRNAの遺伝子自体もDNAから写されるが、この問いの「遺伝情報の伝達」の流れでは、DNA→mRNAが正しい）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "mRNA上でアミノ酸1つ（または終止の合図）を指定する暗号の単位（コドン）は、3個の塩基の組合せ。2個ではない。"
+     }
+    ],
+    "key_points": [
+     "ゲノム＝遺伝情報の全体。遺伝子1つ1つではなく、全体を指す。",
+     "DNAの塩基対は A−T、G−C（RNAではTがU（ウラシル）に替わる）。",
+     "コドンは3塩基。転写はDNA→mRNA、翻訳はmRNA→タンパク質（tRNAがアミノ酸を運び、rRNAを含むリボソームで合成）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "セントラルドグマ（転写と翻訳）",
+     "note": "遺伝情報は、DNAからmRNAへ写され（転写）、mRNAの3塩基ごと（コドン）をtRNAが読み取って、アミノ酸がつながりタンパク質ができる（翻訳）。翻訳の場がリボソームで、その主な成分がrRNA。",
+     "reference": "NHGRI Talking Glossary『Transcription』『Codon』 https://www.genome.gov/genetics-glossary/Transcription ／ https://www.genome.gov/genetics-glossary/Codon（どちらも本文を確認）"
+    },
+    {
+     "topic": "ミトコンドリアDNA",
+     "note": "ヒトの細胞には、核にある染色体のDNAのほかに、ミトコンドリアにも小さなDNAがある。ゲノムを「細胞が持つDNAの指示の全体」と定義する資料では、これも含めて説明される。ATPをつくるミトコンドリアの役割とあわせて覚える。",
+     "reference": "NHGRI Talking Glossary『Genome』 https://www.genome.gov/genetics-glossary/Genome（本文を確認）"
+    },
+    {
+     "topic": "塩基対とコドンの数",
+     "note": "DNAの塩基はA・T・G・Cの4種類。AとT、CとGが水素結合で対になる。コドンは3塩基で64通りあり、そのうち61個がアミノ酸を、3個が終止の合図を指定する。",
+     "reference": "NHGRI Talking Glossary『Base Pair』『Codon』 https://www.genome.gov/genetics-glossary/Base-Pair ／ https://www.genome.gov/genetics-glossary/Codon（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題61～65】 - 明日へブログ（PT側の同一問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-A061",
+     "title": "第54回作業療法士国家試験 午前61｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=661",
+     "title": "第54回作業療法士国家試験 午前61｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Genome",
+     "title": "Genome（NHGRI）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Codon",
+     "title": "Codon（NHGRI）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Base-Pair",
+     "title": "Base Pair（NHGRI）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Transcription",
+     "title": "Transcription（NHGRI）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ribosomal_RNA",
+     "title": "Ribosomal RNA（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "hold",
+   "trap": "選択肢3は「核の中のすべてのDNA」と書かれていて、ミトコンドリアDNAを含めない書き方になっている。厳密さを求めて迷いやすいが、ほかの選択肢が明らかな誤りなので、消去法で3を選ぶ。",
+   "memory_tip": "「A−T、G−C」「コドンは3つ組」「転写はmRNA、運び屋はtRNA、工場はrRNA」と、役割で整理する。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／骨格筋の収縮（興奮収縮連関）",
+    "生理学／ミオシンとATP"
+   ],
+   "stem": "骨格筋の筋収縮で正しいのはどれか。",
+   "choices": [
+    "筋小胞体にはNa+を貯蔵している。",
+    "活動電位は筋収縮に遅れて発生する。",
+    "Ca2+が筋小胞体に取り込まれると筋収縮が起こる。",
+    "ミオシン頭部の角度が戻るときにATPの加水分解が起こる。",
+    "神経筋接合部での興奮の伝達は神経と筋との間で双方向性である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。筋収縮は、運動神経の興奮→筋の活動電位→筋小胞体からCa2+放出→アクチンとミオシンの滑り、の順で進む。ミオシン頭部は、ATPが加水分解されると元の（力をためた）角度に戻り、次の収縮にそなえる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋小胞体が貯蔵しているのはCa2+で、Na+ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "順序が逆。筋細胞膜の活動電位が先に起こり、それがT管に伝わって、筋小胞体からCa2+が出て、そのあとに収縮が起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "向きが逆。収縮が起こるのは、Ca2+が筋小胞体から放出され、トロポニンに結合したとき。Ca2+が筋小胞体に取り込まれると、収縮は終わり、弛緩する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ミオシン頭部はATPが結合するとアクチンから外れ、そのATPが加水分解されると、頭部が元の角度（力をためた位置）に戻る。そのあとアクチンに結合し、リン酸が外れて首ふり運動（パワーストローク）が起こる。問題の文章は、この「加水分解で元の角度に戻る」過程を述べている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "神経筋接合部の伝達は、運動神経から筋への一方向。神経終末からアセチルコリンが放出され、筋の終板にある受容体に結合する。筋から神経には伝わらない。"
+     }
+    ],
+    "key_points": [
+     "興奮収縮連関：活動電位→T管→筋小胞体からCa2+放出→トロポニンに結合→収縮。",
+     "筋小胞体にためるのはCa2+。取り込み（ポンプ、ATPを使う）で弛緩する。",
+     "ミオシン頭部：ATP結合で外れる→加水分解で元の角度に戻る→アクチンに結合→リン酸放出で首ふり。",
+     "神経筋接合部は一方向（神経→筋）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "クロスブリッジ・サイクル（滑り説）",
+     "note": "ATPがミオシン頭部に結合してアクチンから外れる→ATPが加水分解されて頭部が元の角度（高エネルギー位置）に戻る→Ca2+でアクチン上の結合部位が出ているとミオシンが結合する→リン酸が外れて首ふり（パワーストローク）→ADPが外れて固着する。ATPがなくなると固着したままになり、死後硬直の原因になる。",
+     "reference": "OpenStax『Anatomy and Physiology 2e』10.3 Muscle Fiber Contraction and Relaxation https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation（本文を確認）／ Wikipedia『Cross-bridge cycle』 https://en.wikipedia.org/wiki/Cross-bridge_cycle（途中まで確認）"
+    },
+    {
+     "topic": "筋弛緩の仕組みと死後硬直",
+     "note": "運動神経からの信号が止まると、筋小胞体のCa2+チャネルが閉じ、ATPを使うポンプがCa2+を筋小胞体に戻す。トロポニンからCa2+が外れ、トロポミオシンが結合部位をふさいで、筋が弛緩する。死後はATPがなくなり、ミオシンがアクチンから外れないため、硬直する。",
+     "reference": "OpenStax 10.3（本文を確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    {
+     "topic": "神経筋接合部と関連する疾患",
+     "note": "神経筋接合部では、運動神経終末のアセチルコリンが筋の終板の受容体に結合して、筋の活動電位をつくる（神経→筋の一方向）。ここの障害が、重症筋無力症など。学習用の整理として、伝達物質はアセチルコリン、と覚えておく。",
+     "reference": "OpenStax 10.3（アセチルコリンの放出と活動電位の流れを確認）https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation。疾患の部分は一般知識で、資料では未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題61～65】 - 明日へブログ（PT側の同一問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-A062",
+     "title": "第54回作業療法士国家試験 午前62｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=662",
+     "title": "第54回作業療法士国家試験 午前62｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "OpenStax Anatomy and Physiology 2e 10.3 筋線維の収縮と弛緩",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cross-bridge_cycle",
+     "title": "Cross-bridge cycle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4の文は「元の角度に戻る『とき』に加水分解が起こる」と読めて、「ATPの加水分解でエネルギーが出て、頭が戻る」という因果の向きと少し違うように感じる。ただ、ほかの4つが明らかな誤りなので、4を選ぶ。選択肢3は、取り込みと放出の向きの入れ替えに注意。",
+   "memory_tip": "「Ca2+は出れば縮む、戻れば緩む」「ATPは、外す役と、頭を戻す役（加水分解）」と、2つの役割で覚える。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "解剖学・生理学／脊髄伝導路（感覚）",
+    "神経学／感覚の伝導路と交叉"
+   ],
+   "stem": "左上肢の感覚と伝導路が通る部位との組合せで正しいのはどれか。",
+   "choices": [
+    "圧覚―左脊髄前索",
+    "位置覚―右脊髄後索",
+    "温覚―右脊髄後索",
+    "振動覚―左脊髄側索",
+    "痛覚―右脊髄側索"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。痛覚と温覚は外側脊髄視床路を通り、脊髄の中で反対側に交叉して側索を上行する。だから、左上肢の痛覚は「右の脊髄側索」を通る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "粗大な触圧覚は前脊髄視床路で、脊髄の中で交叉して、反対側の前索を上行する。左上肢なら右の前索で、左ではない。（識別できる細かい圧覚は後索路で、左の後索になり、この場合も「左の前索」にはならない。）"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "位置覚（深部感覚）は後索‐内側毛帯路で、脊髄の中では交叉せず、同じ側の後索を上行する（延髄で交叉）。左上肢なら左の後索で、右ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "温覚は痛覚と同じ外側脊髄視床路で、側索を通る。後索ではない。左上肢なら右の側索。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "振動覚は位置覚と同じ後索‐内側毛帯路で、後索を通る。側索ではない。左上肢なら左の後索。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "痛覚の線維は、脊髄後角でニューロンを替えたあと、前白連合を通って反対側に渡り、側索の外側脊髄視床路を上行する。左上肢の痛覚は右の側索。"
+     }
+    ],
+    "key_points": [
+     "痛覚・温覚：外側脊髄視床路。脊髄で交叉し、反対側の側索を上行。",
+     "粗大な触圧覚：前脊髄視床路。脊髄で交叉し、反対側の前索を上行。",
+     "位置覚・振動覚・識別できる触覚：後索‐内側毛帯路。脊髄では交叉せず、同側の後索を上行し、延髄で交叉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄視床路（前・外側）",
+     "note": "外側脊髄視床路は痛覚・温覚、前脊髄視床路は粗大な触圧覚を運ぶ。どちらも、入った高さの1〜2髄節上で前白連合を通り、反対側へ交叉する。そのため、脊髄の半側が障害されると、障害側と反対の下肢で痛覚・温覚が低下する。",
+     "reference": "Wikipedia『Spinothalamic tract』 https://en.wikipedia.org/wiki/Spinothalamic_tract（本文を確認）／ OpenStax 14.2 Central Processing https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing（脊髄視床路の交叉を確認）"
+    },
+    {
+     "topic": "後索‐内側毛帯路",
+     "note": "精細な触覚・振動覚・位置覚（固有感覚）を運ぶ。後索（薄束と楔状束）を同側で上行し、延髄で交叉して内側毛帯となる。脊髄の半側が障害されると、障害側で位置覚・振動覚が低下する。",
+     "reference": "Wikipedia『Dorsal column–medial lemniscus pathway』 https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway（本文を確認）／ OpenStax 14.2（延髄で交叉することを確認）"
+    },
+    {
+     "topic": "ブラウン・セカール症候群（脊髄半側障害）",
+     "note": "脊髄の半側が障害されると、障害側の運動麻痺と位置覚・振動覚の低下、反対側の痛覚・温覚の低下が起こる。今回の伝導路の左右関係の応用問題として、国試でもよく問われる。",
+     "reference": "今回確認した資料に症候群としての記載はなく、上の伝導路の交叉の位置からの整理（疾患としての記載は未確認）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題61～65】 - 明日へブログ（PT側の同一問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-A063",
+     "title": "第54回作業療法士国家試験 午前63｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=663",
+     "title": "第54回作業療法士国家試験 午前63｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinothalamic_tract",
+     "title": "Spinothalamic tract（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Dorsal column–medial lemniscus pathway（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "title": "OpenStax Anatomy and Physiology 2e 14.2 中枢での処理",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「索の名前」と「左右」の2つを同時に見る問題。痛覚・温覚は交叉してから側索、位置覚・振動覚は交叉せずに後索、という2つの組合せのどちらか一方だけ合っている選択肢（例：3は索が×、2は左右が×）で引っかかる。",
+   "memory_tip": "「痛い・熱いは脇（側索）から、すぐ交叉」「位置・振動は背中（後索）を、交叉せずに延髄まで」。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／自律神経系（交感神経の作用）",
+    "生理学／眼の調節"
+   ],
+   "stem": "交感神経の機能で正しいのはどれか。",
+   "choices": [
+    "膵液分泌を促進する。",
+    "心収縮力を減少させる。",
+    "直腸平滑筋を収縮させる。",
+    "水晶体の厚さを減少させる。",
+    "肝臓でのグリコーゲン合成を促進する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。交感神経がはたらくと毛様体筋がゆるみ、毛様体小帯が水晶体を引っぱって、水晶体は薄くなる（遠くを見る状態）。ほかの選択肢は、交感神経と副交感神経のはたらきを取り違えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膵液の分泌を促すのは副交感神経。交感神経は、膵臓の血流を調節するはたらきが中心で、膵液の分泌を促さない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "交感神経は、心拍数だけでなく心収縮力も増やす。「減少させる」は逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "交感神経は消化管の運動を抑える方向にはたらき、直腸の平滑筋はゆるむ（内肛門括約筋は収縮する）。直腸を収縮させて排便を促すのは副交感神経（骨盤内臓神経）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "交感神経は毛様体筋をゆるめ、毛様体小帯がぴんと張って水晶体が引っぱられ、水晶体は薄くなる（遠方視）。近くを見るときは、副交感神経で毛様体筋が収縮し、小帯がゆるんで水晶体が厚くなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "交感神経（とアドレナリン）は、肝臓のグリコーゲンの分解を促して、血糖を上げる。グリコーゲンの合成を促すのではない（合成はインスリンが促す）。"
+     }
+    ],
+    "key_points": [
+     "交感神経＝闘争・逃走。心拍数・心収縮力↑、消化管運動・消化液の分泌↓、肝グリコーゲンの分解↑、瞳孔散大。",
+     "眼の調節：交感神経＝毛様体筋がゆるむ→水晶体が薄い（遠方視）／副交感神経＝毛様体筋が収縮→水晶体が厚い（近方視）。",
+     "排便は副交感神経（骨盤内臓神経）で促される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "眼の調節（水晶体の厚さ）",
+     "note": "近くを見るときは、毛様体筋が収縮して毛様体小帯がゆるみ、水晶体が自分の弾力で厚くなる。遠くを見るときは、毛様体筋がゆるみ、小帯が水晶体を引っぱって薄くなる。近見反応は、調節・輻輳・縮瞳の3つがそろう。",
+     "reference": "Wikipedia『Accommodation (eye)』 https://en.wikipedia.org/wiki/Accommodation_(eye)（本文を確認）／ Wikipedia『Autonomic nervous system』 https://en.wikipedia.org/wiki/Autonomic_nervous_system（本文の効果の表を確認）"
+    },
+    {
+     "topic": "交感神経と副交感神経のはたらき（器官別）",
+     "note": "交感神経は、心臓（心拍数・収縮力↑）、消化管（運動↓）、肝臓（グリコーゲン分解↑）、瞳孔（散大）、眼の毛様体筋（弛緩）。副交感神経は、消化管の運動・消化液の分泌↑、瞳孔の縮小、毛様体筋の収縮。",
+     "reference": "Wikipedia『Autonomic nervous system』（表を確認）https://en.wikipedia.org/wiki/Autonomic_nervous_system ／ Wikipedia『Sympathetic nervous system』 https://en.wikipedia.org/wiki/Sympathetic_nervous_system（心拍数・収縮力と消化管の抑制を確認。直腸・膵液・肝臓の記載は見当たらず）"
+    },
+    {
+     "topic": "血糖を上げるしくみ（グリコーゲン分解）",
+     "note": "肝臓のグリコーゲンは、グルカゴンやアドレナリン（闘争・逃走反応）で分解されてブドウ糖になり、血液に出る。インスリンは、分解を強く抑える。",
+     "reference": "Wikipedia『Glycogenolysis』 https://en.wikipedia.org/wiki/Glycogenolysis（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題61～65】 - 明日へブログ（PT側の同一問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-A064",
+     "title": "第54回作業療法士国家試験 午前64｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=664",
+     "title": "第54回作業療法士国家試験 午前64｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accommodation_(eye)",
+     "title": "Accommodation (eye)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+     "title": "Autonomic nervous system（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pancreatic_juice",
+     "title": "Pancreatic juice（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glycogenolysis",
+     "title": "Glycogenolysis（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "毛様体筋は「収縮すると水晶体が厚くなる」の関係。交感神経で「毛様体が収縮して薄くなる」と覚えると、逆になる。筋の収縮と水晶体の厚さは同じ向きで、交感神経では筋がゆるむ。",
+   "memory_tip": "交感神経は「遠くを見て逃げる」→毛様体筋がゆるんで水晶体が薄い。副交感神経は「近くを見て休む」→筋が収縮して水晶体が厚い。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／心筋の活動電位",
+    "生理学／心電図の基礎（再分極）"
+   ],
+   "stem": "心筋の再分極に最も影響するのはどれか。",
+   "choices": [
+    "Ca2+電流",
+    "K+電流",
+    "Na+電流",
+    "細胞外電流",
+    "ペースメーカー電流"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。心筋（心室筋など）の活動電位では、Na+の流入で急に脱分極し、Ca2+の流入で高い状態（プラトー）が続き、K+が細胞の外へ出ることで静止電位にもどる（再分極）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ca2+電流は、プラトー相で脱分極の状態を保ち、心筋の収縮にも関わる電流。再分極を起こす中心ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Ca2+チャネルが閉じ、K+チャネルが開いて、K+が細胞外へ流出すると、膜電位が静止電位に戻る。これが再分極なので、最も影響するのはK+電流。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Na+電流は、第0相の急速な脱分極を起こす電流。再分極ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心筋細胞の膜を流れて膜電位を変えるイオン電流ではなく、再分極を決める電流ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ペースメーカー電流は、洞房結節などの自動能をもつ細胞で、緩やかな自発的な脱分極（第4相）を起こす電流。再分極を担うものではない。"
+     }
+    ],
+    "key_points": [
+     "心室筋の活動電位：第0相＝Na+流入（脱分極）、第2相＝Ca2+流入（プラトー）、第3相＝K+流出（再分極）。",
+     "再分極＝K+が出ていく電流が主役。",
+     "ペースメーカー細胞（洞房結節など）は、ゆっくり脱分極する第4相が特徴で、自動能のもと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心室筋の活動電位の5つの相",
+     "note": "第0相：Na+流入による急な立ち上がり。第1相：K+の一過性の流出で少し戻る。第2相：Ca2+流入によるプラトー（約175ミリ秒）。第3相：K+流出で再分極。第4相：静止電位。骨格筋より活動電位が長く、これが不応期の長さにも関わる。",
+     "reference": "OpenStax 19.2 Cardiac Muscle and Electrical Activity https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity（本文を確認。第1相の表現は、OpenStaxの要約にはなく、OTカコモンの解説に基づく）"
+    },
+    {
+     "topic": "ペースメーカー細胞（洞房結節）の自動能",
+     "note": "洞房結節の細胞には安定した静止電位がなく、自然にゆっくり脱分極して（前電位）、閾値に達すると活動電位が起こる。この緩やかな脱分極をつくる電流（いわゆるファニー電流 If）が、「ペースメーカー電流」。",
+     "reference": "OpenStax 19.2（前電位の説明を確認。Ifという名称は、この資料には載っておらず、OTカコモンの解説による）https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+    },
+    {
+     "topic": "心電図（ECG）と再分極",
+     "note": "心電図のT波は、心室の再分極を反映する波として知られる。再分極が乱れると、QT時間が延びるなどの異常が現れる。",
+     "reference": "今回確認した資料に記載なし（一般知識。資料では未確認）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題61～65】 - 明日へブログ（PT側の同一問題）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-A065",
+     "title": "第54回作業療法士国家試験 午前65｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=665",
+     "title": "第54回作業療法士国家試験 午前65｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "title": "OpenStax Anatomy and Physiology 2e 19.2 心筋と電気活動",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Ca2+電流」はプラトー（持続）、「Na+電流」は立ち上がり、と心筋ならではの役割がある。再分極の主役が「出ていくK+」であることを、骨格筋やニューロンの活動電位と同じ型として覚えておく。",
+   "memory_tip": "脱分極は「Na+が入る」、プラトーは「Ca2+が入る」、再分極は「K+が出る」。入る・出るの向きで整理する。"
+  }
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "内科学／浮腫",
+    "内科学／甲状腺機能低下症"
+   ],
+   "stem": "非圧痕性浮腫を生じる疾患はどれか。",
+   "choices": [
+    "ネフローゼ症候群",
+    "甲状腺機能低下症",
+    "肝硬変",
+    "心不全",
+    "熱傷"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の甲状腺機能低下症。皮膚にムコ多糖（ヒアルロン酸など）がたまって水分を抱え込むため、指で押してもくぼみが残りにくい（粘液水腫）。ほかの4つは、主に水分が組織のすき間にしみ出て起こる浮腫で、押すとくぼみが残る型に分類される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "尿にたんぱくが大量に出て血液中のアルブミンが減り、血漿の膠質浸透圧が下がって起こる。全身性の圧痕性浮腫である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ムコ多糖などの物質が皮膚にたまる粘液水腫は、押しても水分が移動しにくく、非圧痕性浮腫となる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝臓でアルブミンを作る力が落ち、膠質浸透圧が下がって起こる。圧痕性浮腫や腹水がみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "静脈の圧が上がり、毛細血管の静水圧が高くなって水分がしみ出る。左右対称で下になる部位に出やすい圧痕性浮腫である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "炎症で毛細血管の透過性が高まり、水分やたんぱくがしみ出る浮腫。基質の沈着による非圧痕性浮腫の代表ではなく、国試では圧痕性として扱う。"
+     }
+    ],
+    "key_points": [
+     "非圧痕性浮腫の代表は、甲状腺機能低下症（粘液水腫）と、進行したリンパ浮腫。",
+     "圧痕性浮腫のしくみは、静水圧の上昇（心不全）、膠質浸透圧の低下（ネフローゼ症候群・肝硬変）、血管透過性の亢進（炎症・熱傷）。",
+     "リンパ浮腫は初期には圧痕が残り、進むと残らなくなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "浮腫が起こるしくみ",
+     "note": "毛細血管の静水圧の上昇、血漿の膠質浸透圧の低下、毛細血管の透過性の亢進、リンパの流れの障害、腎臓でのナトリウムと水の貯留が主なしくみ。心不全や静脈の閉塞は静水圧、ネフローゼ症候群や肝不全は膠質浸透圧にあたる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Edema https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "topic": "リンパ浮腫の病期と圧痕",
+     "note": "第1期は押すと跡が残り、朝には元に戻ることが多い。第2期は跡が残らなくなり、慢性の炎症で線維化が始まる。第3期は硬くなり、元に戻らない。",
+     "reference": "MSDマニュアル プロフェッショナル版 Lymphedema https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema"
+    },
+    {
+     "topic": "前脛骨粘液水腫",
+     "note": "バセドウ病（甲状腺機能亢進症の代表）でも、すねの前に押しても跡が残らない腫れや硬い局面が出ることがある。「粘液水腫」という言葉だけで甲状腺機能低下症と決めつけないようにする。",
+     "reference": "Ishizawa T, et al. J Dermatol 1998（PubMed、要約のみ確認） https://doi.org/10.1111/j.1346-8138.1998.tb02394.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku26-30national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B026",
+     "title": "第52回PT国試 午後第26問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P026.html",
+     "title": "第52回 午後 問26（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema",
+     "title": "Edema（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism",
+     "title": "Hypothyroidism（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema",
+     "title": "Lymphedema（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1530/EDM-23-0078",
+     "title": "Arai Y, et al. Supraglottic myxoedema successfully treated orally. 2024（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1346-8138.1998.tb02394.x",
+     "title": "Ishizawa T, et al. Pretibial myxedema with Graves' disease. J Dermatol 1998（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「浮腫を起こす病気」ならすべて当てはまる。問われているのは「押しても跡が残らない」浮腫である。",
+   "memory_tip": "「水がたまる」なら跡が残る、「物質がたまって硬くなる」なら跡が残りにくい、と分けて考える。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／基本軸と移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）において、基本軸または移動軸が橈骨であるのはどれか。2つ選べ。",
+   "choices": [
+    "肩外旋",
+    "肩屈曲",
+    "肘伸展",
+    "手背屈",
+    "前腕回内"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4。肘の屈曲・伸展は移動軸が橈骨、手関節の掌屈・背屈は基本軸が橈骨である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩の外旋は、基本軸が「肘を通る前額面への垂直線」、移動軸が尺骨。前腕の骨でも、橈骨ではなく尺骨を使う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩の屈曲は、基本軸が「肩峰を通る床への垂直線」、移動軸が上腕骨。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肘の屈曲・伸展は、基本軸が上腕骨、移動軸が橈骨。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "手関節の背屈（伸展）は、基本軸が橈骨、移動軸が第2中手骨。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前腕の回内は、基本軸が上腕骨、移動軸が「手指を伸展した手掌面」。橈骨は使わない。"
+     }
+    ],
+    "key_points": [
+     "橈骨が移動軸になるのは、肘の屈曲・伸展。",
+     "橈骨が基本軸になるのは、手関節の掌屈・背屈。",
+     "肩の外旋・内旋の移動軸は尺骨、前腕の回内・回外の移動軸は手掌面。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手関節の橈屈・尺屈",
+     "note": "同じ手関節でも、橈屈・尺屈は基本軸が「前腕の中央線」、移動軸が第3中手骨で、前腕を回内位にして測る。掌屈・背屈（基本軸は橈骨、移動軸は第2中手骨）と混同しやすい。",
+     "reference": "日本整形外科学会ほか「関節可動域表示ならびに測定法」上肢の測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "上肢の参考可動域",
+     "note": "肘は屈曲145度・伸展5度、前腕は回内・回外とも90度、手関節は掌屈90度・背屈70度、肩の外旋は60度・内旋は80度。肩の回旋は、上腕を体幹につけ肘を90度曲げた肢位で測る。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "2022年の改訂",
+     "note": "2022年4月の改訂の中心は足関節・足部・趾で、「内がえし・外がえし」と「回内・回外」の定義などが改められた。この問題で扱う肘・手関節の軸の考え方は、現行の表でも同じである。出題当時は1995年版が使われていた。",
+     "reference": "関節可動域表示ならびに測定法改訂について https://www.jarm.or.jp/member/document/kadou/01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku26-30national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B027",
+     "title": "第52回PT国試 午後第27問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P027.html",
+     "title": "第52回 午後 問27（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢測定表",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/01.pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "前腕回内は橈骨が動く運動なので橈骨を選びたくなるが、角度を測る移動軸は手掌面である。肩外旋は尺骨で、橈骨ではない。",
+   "memory_tip": "「肘は上腕骨から橈骨へ、手首は橈骨から第2中手骨へ」と、橈骨が受け渡しになる2つの関節をつなげて覚える。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "評価学／測定肢位"
+   ],
+   "stem": "Danielsらの徒手筋力テストで、検査する筋の段階と測定肢位の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "腸腰筋の段階3 ── 側臥位",
+    "中殿筋の段階1 ── 腹臥位",
+    "大腿四頭筋の段階3 ── 座位",
+    "前脛骨筋の段階4 ── 立位",
+    "下腿三頭筋の段階2 ── 背臥位"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は3と5。大腿四頭筋の段階3は、座位で下腿を垂らして行う。下腿三頭筋の段階2は臥位で調べ、標準は腹臥位だが、腹臥位がとれないときは背臥位で行う代わりの方法も示されている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "股関節屈曲（腸腰筋）の段階3〜5は座位で行う。側臥位は段階2の肢位である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節外転（中殿筋）の段階2・1・0は背臥位で行う。段階3〜5は側臥位。腹臥位は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "膝関節伸展（大腿四頭筋）の段階3〜5は、端座位で重力に逆らって膝を伸ばす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節の背屈と内がえし（前脛骨筋）は、座位や背臥位で行う（版や資料で示し方が違う）。立位では行わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下腿三頭筋は段階3以上を立位の踵上げで判定し、段階2は体重をかけない臥位で調べる。標準は腹臥位だが、腹臥位がとれない場合は背臥位でもよいとされ、本問ではこの組合せが正しい。"
+     }
+    ],
+    "key_points": [
+     "股関節屈曲：段階3以上は座位、段階2は側臥位、段階1・0は背臥位。",
+     "股関節外転：段階3以上は側臥位、段階2以下は背臥位。",
+     "膝伸展：段階3以上は座位、段階2は側臥位、段階1・0は背臥位。",
+     "足関節底屈：段階3以上は立位の踵上げ、段階2以下は臥位（標準は腹臥位、背臥位は代わりの肢位）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿三頭筋の段階3〜5",
+     "note": "第10版にもとづく資料では、膝を伸ばした片脚立ちで踵を上げ下げし、25回できれば段階5、2〜24回で段階4、1回だけなら段階3とする。回数の基準は版で変わることがある。",
+     "reference": "Structured Manual Muscle Testing of the Lower Limbs（2023） https://pmc.ncbi.nlm.nih.gov/articles/PMC10624435/"
+    },
+    {
+     "topic": "股関節外転の段階1の触診",
+     "note": "背臥位で下肢を下から支え、大転子のすぐ上で中殿筋の収縮を触れる。収縮は触れるが動きがなければ段階1、収縮も触れなければ段階0。",
+     "reference": "同上 https://pmc.ncbi.nlm.nih.gov/articles/PMC10624435/"
+    },
+    {
+     "topic": "立てない・腹臥位がとれないときの底屈の検査",
+     "note": "Danielsらの教科書を引用した大学の資料では、何らかの理由で腹臥位がとれないときは、背臥位の非荷重で検査する方法を代わりに使えるとしている。この場合は、判定した肢位も記録する。",
+     "reference": "University of Missouri, Clinical Evaluation の配布資料 https://geriatrictoolkit.missouri.edu/Muscle-grades-Clin-Eval2..doc"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku26-30national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B028",
+     "title": "第52回PT国試 午後第28問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P028.html",
+     "title": "第52回 午後 問28（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10624435/",
+     "title": "Structured Manual Muscle Testing of the Lower Limbs（Malays J Med Sci 2023、Daniels第10版を参照）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://geriatrictoolkit.missouri.edu/Muscle-grades-Clin-Eval2..doc",
+     "title": "Manual Muscle Testing grading（University of Missouri 理学療法学科の資料、Danielsらを引用）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "下腿三頭筋の段階2を「腹臥位だけ」と覚えていると、選択肢5を外しやすい。背臥位は代わりの肢位として認められる。教科書の版で示し方が違うことがある。",
+   "memory_tip": "まず「段階3は重力に逆らって動かせる向きか」を考える。股屈曲と膝伸展は座ると上向きの運動になり、股外転は横向きに寝ると上向きの運動になる。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／ADL評価（FIM）",
+    "リハビリテーション医学／FIMの採点"
+   ],
+   "stem": "FIMについて正しいのはどれか。2つ選べ。",
+   "choices": [
+    "運動項目の1つに排尿管理がある。",
+    "認知項目の1つに問題解決がある。",
+    "認知項目の完全自立は42点となる。",
+    "補装具を使用して動作が自立していれば完全自立とする。",
+    "すべての評価項目が全介助の場合、評価点は0点となる。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は1と2。FIMは運動13項目と認知5項目の計18項目を各1〜7点で採点し、排尿管理は運動項目、問題解決は認知項目に入る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "運動項目はセルフケア6、排泄コントロール2（排尿管理・排便管理）、移乗3、移動2の13項目である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "認知項目は理解、表出、社会的交流、問題解決、記憶の5項目である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知は5項目なので、すべて7点でも35点である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "装具や自助具を使って一人でできる場合は、修正自立の6点。完全自立の7点にはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "各項目の最低点は1点なので、18項目すべてが全介助でも合計は18点になる。"
+     }
+    ],
+    "key_points": [
+     "運動13項目（13〜91点）、認知5項目（5〜35点）、合計18〜126点。",
+     "7点は完全自立、6点は修正自立（用具の使用、時間がかかる、安全への配慮が必要）。",
+     "最低は各項目1点で、0点はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "6点と5点の分かれ目",
+     "note": "装具や自助具を使って一人で行えれば6点。監視、指示、準備が必要なら5点で、装具や自助具を着けてもらうのは「準備」にあたる。",
+     "reference": "島根県のFIM採点マニュアル https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    },
+    {
+     "topic": "排尿管理とトイレ動作の違い",
+     "note": "排尿管理は、適切なタイミングで排尿できるかを採点し、衣服の上げ下げや後始末は含めない。衣服の上げ下げと会陰部の清潔は、セルフケアのトイレ動作で採点する。",
+     "reference": "同上 https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    },
+    {
+     "topic": "移動（歩行・車椅子）の見方",
+     "note": "このマニュアルでは、まず50m移動できるかを確かめ、次に介助の量をみる。15m以上50m未満を自立して移動できる場合は5点とする。",
+     "reference": "同上 https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku26-30national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B029",
+     "title": "第52回PT国試 午後第29問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P029.html",
+     "title": "第52回 午後 問29（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIM（機能的自立度評価法）の採点マニュアル（島根県）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「全介助なら0点」と考えやすい。また、装具を使った自立を7点にしないこと。",
+   "memory_tip": "介助者がいらないのが7点と6点。そのうち道具・時間・安全の条件がつくと6点、と整理する。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "義肢装具学／長下肢装具",
+    "義肢装具学／適合判定（チェックアウト）"
+   ],
+   "stem": "骨盤帯付長下肢装具の適合判定で正しいのはどれか。",
+   "choices": [
+    "骨盤帯は側方では腸骨稜と上前腸骨棘の間に設置する。",
+    "下腿半月上縁は腓骨頭下端の直下である。",
+    "股継手軸は前額面で小転子より2cm上方を通る。",
+    "膝継手軸は矢状面で膝の前後径の1/2の点と後方1/3の点の中間点を通る。",
+    "足継手軸は前額面で内果中央を通る。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。膝継手軸は、横から見て膝の前後径の中央と後方1/3の点の中間、つまり中央より少し後ろを通す。ほかの選択肢は、目印となる場所がずれている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨盤帯の側方は、腸骨稜と大転子の間の高さに置く（上前腸骨棘と大転子の中間と表す資料もある）。腸骨稜と上前腸骨棘の間では高すぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下腿半月の上縁は、腓骨頭より2〜3cmほど下に置く。直下では総腓骨神経を圧迫するおそれがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股継手軸の目印は小転子ではなく大転子で、大転子のやや上方・前方に合わせる（距離の表し方は資料により違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝の屈伸の軸は前後径の中央よりやや後ろにあるため、この位置に継手軸を合わせると装具と脚のずれが小さくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足継手軸は内果の中央ではなく、内果の下端と外果の中央を結ぶ線に合わせる。"
+     }
+    ],
+    "key_points": [
+     "骨盤帯は腸骨稜と大転子の間、股継手は大転子のやや上前方。",
+     "膝継手軸（矢状面）は、前後径の1/2の点と後方1/3の点の中間。",
+     "下腿半月は腓骨頭より下げ、総腓骨神経を守る。",
+     "足継手軸は内果下端と外果中央を結ぶ線。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "総腓骨神経の圧迫",
+     "note": "総腓骨神経は腓骨頸を回り込むように走るため、外から圧迫されやすい。障害されると足関節の背屈が弱くなって下垂足となり、足背や下腿の前外側の感覚が鈍くなる。",
+     "reference": "Wikipedia英語版 Common fibular nerve https://en.wikipedia.org/wiki/Common_fibular_nerve"
+    },
+    {
+     "topic": "長下肢装具の膝継手の選び方",
+     "note": "脳卒中では膝折れを防ぐためにロックのある膝継手が主に使われる。膝の屈曲拘縮や円背がある場合はダイヤルロック、膝を伸ばす力が弱い場合は伸展補助つきの継手（SPEX）を選ぶことがある。",
+     "reference": "埼玉県理学療法士会 長下肢装具の各パーツの役割 https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/"
+    },
+    {
+     "topic": "足継手軸の向き",
+     "note": "足継手は内果の後下方の端と外果の突出部の中央に合わせ、軸は床と平行で、足部の長軸に直角になるように設定する。代表的な足継手にはシングルクレンザック、ダブルクレンザックなどがある。",
+     "reference": "同上 https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku26-30national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B030",
+     "title": "第52回PT国試 午後第30問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P030.html",
+     "title": "第52回 午後 問30（理由で解く 理学療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sougu.saitama-pt.or.jp/column/kafo-parts-roles/",
+     "title": "長下肢装具の各パーツの役割（埼玉県理学療法士会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/",
+     "title": "理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve",
+     "title": "Common fibular nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腓骨頭下端の直下」「内果中央」のように、正しい目印に近い言葉でずらしてくる。どの点を基準にするかまで確かめる。",
+   "memory_tip": "継手は実際の関節の運動軸に合わせ、半月は神経や骨の出っ張りを避ける、という2つの原則で見直す。"
+  }
+ ]
+}

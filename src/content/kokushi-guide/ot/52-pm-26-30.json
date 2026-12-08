@@ -1,0 +1,591 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "臨床医学／切断",
+    "作業療法治療学／義肢"
+   ],
+   "stem": "上肢切断はどれか。",
+   "choices": [
+    "Boyd切断",
+    "Syme切断",
+    "Pirogoff切断",
+    "Chopart切断",
+    "フォークォーター切断"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。フォークォーター切断は肩甲胸郭間切断のことで、肩甲骨と鎖骨（の一部）を含めて腕全体を切除する上肢の切断である。1～4は、どれも足の切断。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Boyd切断は下肢（足部）の切断。距骨を取り除き、残した踵骨を脛骨の下面に固定する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Syme切断は下肢の切断。足関節の高さで切り離し、かかとの皮膚や脂肪組織で断端を覆う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Pirogoff切断は下肢（足部）の切断。踵骨の後ろの部分を残し、脛骨と骨どうしを癒合させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Chopart切断は下肢（足部）の切断。横足根関節（ショパール関節）で切り離す。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "フォークォーター切断は肩甲胸郭間切断。肩関節離断よりもさらに体の中心に近い高さの上肢切断である。"
+     }
+    ],
+    "key_points": [
+     "フォークォーター切断＝肩甲胸郭間切断＝上肢切断の中で最も高い位置。",
+     "Syme・Boyd・Pirogoff・Chopart・Lisfrancは、足の切断。",
+     "人名のついた切断は、上肢か下肢か、どの高さかをセットで覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足部の切断の高さ",
+     "note": "Lisfranc切断は足根中足関節、Chopart切断は横足根関節での切り離し。PirogoffとBoydは踵骨を残して脛骨に固定し、Symeは足関節の高さで切る。中足部・後足部の切断は、下腿切断を避ける、または遅らせるための選択肢とされ、糖尿病の人の後足部切断では合併症が多いとされる。",
+     "reference": "OTカコモン https://st-toolbox.com/ot-kakomon/q/52-B026 ／ 明日へブログ https://asitahe.com/52sagyou26-30national-examanation-pm/ ／ Berli MC. Foot Ankle Clin 2022（PubMed、要約のみ確認）https://doi.org/10.1016/j.fcl.2022.05.004"
+    },
+    {
+     "topic": "フォークォーター切断が行われる場面",
+     "note": "肩や上肢にできた大きな腫瘍、多発する腫瘍、再発した腫瘍などで、腕を残す手術が難しいときに行われる。腕を残す手術が進んだことで、実施は少なくなっている。",
+     "reference": "Qadir Rら. J Shoulder Elbow Surg 2014（PubMed、要約のみ確認）https://doi.org/10.1016/j.jse.2013.09.007"
+    },
+    {
+     "topic": "腕を残す方法（Tikhoff-Linberg手術）",
+     "note": "肩甲帯の腫瘍に対して、肩のまわりをまとめて切除しつつ、腕は残す手術。上腕骨の近位を人工物で再建して腕の長さを保つ方法が報告されている。切断（腕を失う）との違いを区別して覚える。",
+     "reference": "Voggenreiter Gら. Arch Surg 1999（PubMed、要約のみ確認）https://doi.org/10.1001/archsurg.134.3.252"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou26-30national-examanation-pm/",
+     "title": "第52回 作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B026",
+     "title": "第52回OT国試 午後第26問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1126",
+     "title": "第52回作業療法士国家試験 午後26｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2013.09.007",
+     "title": "Interscapulothoracic (forequarter) amputation (J Shoulder Elbow Surg 2014, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.fcl.2022.05.004",
+     "title": "Mid- and Hindfoot Amputations in Diabetic Patients (Foot Ankle Clin 2022, PubMed)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "人名の切断が並ぶと、どれも似て見える。選択肢で人名でないのは「フォークォーター」だけだが、名前の形ではなく部位で判断する。",
+   "memory_tip": "足の切断を、先端側から「Lisfranc（足根中足関節）→Chopart（横足根関節）→Pirogoff・Boyd（踵骨を残す）→Syme（足関節）」と高さの順に並べて整理する。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "作業療法評価学／QOL評価",
+    "作業療法評価学／高齢者の評価"
+   ],
+   "stem": "評価法の説明で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "EuroQolは2つの項目で評価される。",
+    "PGCモラール・スケールは2件法である。",
+    "SF-36は健康関連QOLを測定する評価である。",
+    "役割チェックリストは20の役割の有無と価値を評価する。",
+    "老研式活動能力指標は手段的自立と知的能動性の2因子で構成されている。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は2と3。PGCモラール・スケールは「はい・いいえ」のような2択で答える尺度で、SF-36は健康関連QOLを測る尺度である。ほかの3つは、項目数・役割の数・因子の数が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "EuroQol（EQ-5D）は、移動の程度、身の回りの管理、ふだんの活動、痛み・不快感、不安・ふさぎ込みの5項目と、健康状態を自分で示す視覚的評価尺度（VAS）で構成される。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "PGCモラール・スケールは、高齢者の主観的幸福感（モラール）をみる尺度で、各項目に2択で答える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "SF-36は36項目の質問紙で、8つの健康の概念から健康関連QOLを測る。特定の病気に限らず使える包括的な尺度。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "役割チェックリストが扱う役割は20ではなく10。それぞれについて、過去・現在・将来の有無と、その役割の価値を評価する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "老研式活動能力指標は13項目で、手段的自立・知的能動性・社会的役割の3因子で構成される。社会的役割が抜けている。"
+     }
+    ],
+    "key_points": [
+     "EQ-5Dは「5項目＋VAS」。",
+     "役割チェックリストは「10の役割」の有無と価値。",
+     "老研式は「13項目・3因子（手段的自立・知的能動性・社会的役割）」。",
+     "PGCは2件法、SF-36は健康関連QOL。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "EQ-5Dの版",
+     "note": "3段階で答えるEQ-5D-3Lは、5つの次元それぞれを「問題なし・いくらか問題・極度の問題」で答え、別にVASで健康状態を示す。現在は5段階で答えるEQ-5D-5Lもある。段階の数は版で違うが、次元が5つである点は同じ。",
+     "reference": "EuroQol公式 EQ-5D-3L https://euroqol.org/information-and-support/euroqol-instruments/eq-5d-3l/"
+    },
+    {
+     "topic": "PGCモラール・スケール改訂版の3因子",
+     "note": "もとは22項目で、1975年の分析で17項目を使う3因子（心理的な動揺、自分の老化に対する態度、孤独感・不満足感）が示された。",
+     "reference": "Lawton MP. J Gerontol 1975（PubMed、要約のみ確認）https://doi.org/10.1093/geronj/30.1.85"
+    },
+    {
+     "topic": "SF-36の8つの健康概念",
+     "note": "身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康。自分で記入するほか、面接や電話でも実施できるように作られた。",
+     "reference": "Ware JE, Sherbourne CD. Med Care 1992（PubMed、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/1593914/"
+    },
+    {
+     "topic": "役割チェックリストの10の役割",
+     "note": "学生、勤労者、ボランティア、養育者、家庭維持者、友人、家族の一員、宗教への参加者、趣味人・愛好家、組織への参加者。人間作業モデルから生まれた評価で、改訂版もある。",
+     "reference": "Scott PJ. Disabil Rehabil 2014（PubMed、要約のみ確認。10の役割）https://doi.org/10.3109/09638288.2013.833302 ／ 役割の名称は OTカコモン https://st-toolbox.com/ot-kakomon/q/52-B027"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou26-30national-examanation-pm/",
+     "title": "第52回 作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B027",
+     "title": "第52回OT国試 午後第27問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1127",
+     "title": "第52回作業療法士国家試験 午後27｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://euroqol.org/information-and-support/euroqol-instruments/eq-5d-3l/",
+     "title": "EQ-5D-3L（EuroQol公式）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1080/03610738008258371",
+     "title": "The relationship of perceived latitude of choice to morale (Exp Aging Res 1980, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1593914/",
+     "title": "The MOS 36-item short-form health survey (SF-36) (Med Care 1992, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3109/09638288.2013.833302",
+     "title": "The Role Checklist Version 2 (Disabil Rehabil 2014, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/0167-4943(91)90053-s",
+     "title": "TMIG Index of Competence（老研式活動能力指標）(Arch Gerontol Geriatr 1991, PubMed)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "数字や因子の数を少しだけ変えた選択肢が並ぶ。老研式は、書かれた2つの因子は正しいが「社会的役割」がないので誤り。",
+   "memory_tip": "尺度ごとに「何を測るか・いくつあるか」を1行で整理する（EQ-5D＝5、役割＝10、老研式＝13項目3因子、SF-36＝36項目8概念）。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "地域作業療法学／地域包括ケアシステム",
+    "保健医療福祉／介護保険"
+   ],
+   "stem": "地域包括ケアシステムに関する説明で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "2020年を目途に整備を進めている。",
+    "地域差をなくし、画一的なシステムを構築することを目的としている。",
+    "障害者福祉センターはこのシステムの中核的機関として設置されている。",
+    "住まい・医療・介護・予防・生活支援の一体的な提供を目的としている。",
+    "NPO、ボランティア、民間企業等の多様な事業主体が参画するシステムである。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は4と5。地域包括ケアシステムは、住まい・医療・介護・予防・生活支援を一体的に提供する仕組みで、NPO・ボランティア・民間企業など多様な主体が担い手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "出題当時の目途は2020年ではなく2025年（団塊の世代が75歳以上になる年）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "画一的な仕組みではない。市町村が中心になり、地域の自主性や主体性に基づいて、地域の特性に応じて作り上げる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中核的な機関は、市町村が設置できる地域包括支援センター。身体障害者福祉センターは、身体障害者の相談や機能訓練などを行う別の施設。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "住み慣れた地域で暮らし続けられるように、住まい・医療・介護・予防・生活支援を一体的に提供することを目指す。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "生活支援や介護予防では、NPO、民間企業、ボランティアなど地域の多様な主体を活用する方針が示されている。"
+     }
+    ],
+    "key_points": [
+     "5つの要素は「住まい・医療・介護・予防・生活支援」。",
+     "当初の目途は2025年。",
+     "地域の特性に応じて作る（全国一律ではない）。",
+     "中核的な機関は地域包括支援センター。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "法律上の定義",
+     "note": "地域の実情に応じて、高齢者が可能な限り住み慣れた地域で、能力に応じて自立した日常生活を営めるように、医療、介護、介護予防、住まい、自立した日常生活の支援が包括的に確保される体制、と定められている。",
+     "reference": "地域における医療及び介護の総合的な確保の促進に関する法律 第2条（e-Gov法令検索）https://laws.e-gov.go.jp/law/401AC0000000064"
+    },
+    {
+     "topic": "地域包括支援センター",
+     "note": "総合相談、権利擁護、地域の支援体制づくり、介護予防に必要な援助などを行い、高齢者の保健医療の向上と福祉の増進を包括的に支援する。市町村が設置でき、委託を受けた者が届け出て設置することもできる。",
+     "reference": "介護保険法 第115条の46（e-Gov法令検索）https://laws.e-gov.go.jp/law/409AC0000000123 ／ 厚生労働省「地域包括ケアシステム」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/"
+    },
+    {
+     "topic": "自助・互助・共助・公助",
+     "note": "自助は自分でのケアや市場サービスの購入、互助はボランティアや住民組織などの支え合い、共助は介護保険などの社会保険、公助は税による福祉や生活保護など。地域によって、期待できる互助や民間サービスの量が違う。",
+     "reference": "厚生労働省「地域包括ケアシステムの5つの構成要素と自助・互助・共助・公助」https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou26-30national-examanation-pm/",
+     "title": "第52回 作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B028",
+     "title": "第52回OT国試 午後第28問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1128",
+     "title": "第52回作業療法士国家試験 午後28｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+     "title": "地域包括ケアシステム（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12300000-Roukenkyoku/0000088276.pdf",
+     "title": "介護予防・日常生活支援総合事業の資料（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/324AC1000000283",
+     "title": "身体障害者福祉法 第31条（e-Gov法令検索）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "2025年を2020年に変えるような数字の入れ替えに注意。厚生労働省は現在、2025年の先の2040年に向けてシステムを深めるとしているので、年を問う問題は出題された時期も意識する。",
+   "memory_tip": "「5つの要素・地域ごと・包括支援センター・みんなで担う」の4点で確認する。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "基礎作業療法学／作業分析",
+    "運動学／手の把握"
+   ],
+   "stem": "道具の把握形態において、編み棒と同じ手の構えをとる道具はどれか。",
+   "choices": [
+    "スプーン",
+    "千枚通し",
+    "つまようじ",
+    "筆",
+    "包丁"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の千枚通し。手の把握を指の形と物への当たり方で分ける分類（鎌倉らの分類）では、編み棒と千枚通しは、握力把握のうち人差し指を伸ばす「示指伸展型」の例とされる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "スプーンは、指で支えて扱う持ち方で、テーブルスプーンは中間把握（三面把握の亜型）の例に挙げられる。持ち方は人や場面でも変わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "千枚通しは、柄を手のひらと指で握り、人差し指を軸の方向に伸ばして添える持ち方で、編み棒と同じ型の例とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "つまようじは、手のひらを使わず指先でつまんで扱うので、握りの型である編み棒とは違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筆は、おもに指で軸を支えて穂先を細かく動かす持ち方で、握りの型である編み棒とは違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "包丁は、握力把握の標準型の例に挙げられる。同じ握力把握の仲間でも、型が違う。"
+     }
+    ],
+    "key_points": [
+     "鎌倉らの分類は、指の形と、物が手に当たる場所の両方で型を分ける。",
+     "大きく、握力把握・中間把握・精密把握と、母指を使わない型がある。",
+     "編み棒と千枚通しは「示指伸展型」の組で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鎌倉らの静的な把握の分類",
+     "note": "健康な成人7人が98種類の物を持つ様子を撮影し、指の形と接触する部分がどちらも似ているものを同じ型とした。握力把握5、中間把握4、精密把握4、その他1の14の型が示された。",
+     "reference": "Kamakura Nら. Am J Occup Ther 1980（PubMed、要約のみ確認）https://doi.org/10.5014/ajot.34.7.437"
+    },
+    {
+     "topic": "型と代表的な物",
+     "note": "握力把握は標準型（包丁・金槌）、鉤型（うちわ・かばん）、示指伸展型（編み棒・千枚通し）、伸展型（皿）、遠位型（はさみ・ホッチキス）。中間把握には側面把握（鍵）や三面把握（鉛筆、テーブルスプーン、箸）がある。",
+     "reference": "吉野・下村「手の把持把握と把持力調整能に関する定量化指標の検討」千葉県立保健医療大学紀要11(1) https://www.jstage.jst.go.jp/article/cpu/11/1/11_1_60/_pdf/-char/ja"
+    },
+    {
+     "topic": "同じ物でも持ち方は一つではない",
+     "note": "鎌倉らの1980年の研究では、98の物のうち7人全員が同じ型で持ったのは31で、残りの67は2つ以上の型で持たれた。作業分析では、道具の名前だけでなく、実際の持ち方を観察することが大切。",
+     "reference": "Kamakura Nら. Am J Occup Ther 1980（PubMed、要約のみ確認）https://doi.org/10.5014/ajot.34.7.437"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou26-30national-examanation-pm/",
+     "title": "第52回 作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B029",
+     "title": "第52回OT国試 午後第29問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1129",
+     "title": "第52回作業療法士国家試験 午後29｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.5014/ajot.34.7.437",
+     "title": "Patterns of static prehension in normal hands (Am J Occup Ther 1980, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E6%8A%8A%E6%8F%A1",
+     "title": "把握（ウィキペディア）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/cpu/11/1/11_1_60/_pdf/-char/ja",
+     "title": "手の把持把握と把持（ピンチ）力調整能に関する定量化指標の検討（千葉県立保健医療大学紀要、鎌倉の分類と物品）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "包丁も同じ握力把握の仲間だが、代表例では標準型で、型が違う。なお、この問題を指先のつまみ方（指腹つまみ）の違いで説明する資料もあり、資料により説明が違う。どちらでも選ぶのは千枚通し。",
+   "memory_tip": "編み棒と千枚通しは、どちらも「細い軸に人差し指を沿わせて握る」と形で思い浮かべる。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "作業療法評価学／小児の評価",
+    "臨床医学／脳性麻痺"
+   ],
+   "stem": "脳性麻痺児の粗大運動能力を評価する尺度はどれか。",
+   "choices": [
+    "PEDI",
+    "GMFM",
+    "K-ABC",
+    "WeeFIM",
+    "MACS〈Manual ability classification system for children with cerebral palsy〉"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のGMFM（粗大運動能力尺度）。脳性麻痺児の粗大運動の変化を測るために作られた尺度である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PEDIは、セルフケア・移動・社会的機能の3領域で、子どもの機能的な技能や介助の量をみる。粗大運動能力に絞った尺度ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "GMFMは、臥位と寝返り、座位、四つ這いと膝立ち、立位、歩行・走行・跳躍の5領域で、脳性麻痺児の粗大運動を評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "K-ABCは、認知処理と知識・技能の習得度をみる、子ども向けの知能の検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WeeFIMはFIMの小児版で、セルフケア・移動・認知の領域で日常生活の自立度（介助の量）をみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MACSは、脳性麻痺児が日常生活で物を手で扱う能力を5段階に分ける分類。粗大運動ではなく手の操作が対象。"
+     }
+    ],
+    "key_points": [
+     "GMFM＝粗大運動を点数で測る尺度。",
+     "GMFCS＝粗大運動の5段階の分類。",
+     "MACS＝手で物を扱う能力の5段階の分類。",
+     "PEDI・WeeFIM＝日常生活の能力や介助量。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFM-88とGMFM-66",
+     "note": "もとの版は88項目で5領域。66項目版は、脳性麻痺児の粗大運動をよく表す項目を統計的に選んだもので、変化の大きさを比べやすい。低年齢の子や重い運動障害、装具や歩行補助具を使った評価には88項目版が向くとされる。",
+     "reference": "CanChild「Gross Motor Function Measure」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    },
+    {
+     "topic": "GMFCS（粗大運動能力分類システム）",
+     "note": "脳性麻痺児の粗大運動機能を5段階に分ける分類。治療による細かな変化を点数で追うGMFMと、役割を分けて覚える。",
+     "reference": "Palisano Rら. Dev Med Child Neurol 1997（PubMed、要約のみ確認）https://doi.org/10.1111/j.1469-8749.1997.tb07414.x"
+    },
+    {
+     "topic": "MACS",
+     "note": "4～18歳の脳性麻痺児を対象に、両手を一緒に使った日常の物の扱いを5段階に分ける。最大の能力ではなく、ふだんの実行状況をみる。",
+     "reference": "Eliasson ACら. Dev Med Child Neurol 2006（PubMed、要約のみ確認）https://doi.org/10.1017/S0012162206001162"
+    },
+    {
+     "topic": "WeeFIM",
+     "note": "18項目を7段階で採点する。6か月～7歳の子の自立度の評価に使われ、発達に障害のある場合はより年長まで使えるとされる。",
+     "reference": "Wong Vら. Pediatrics 2002（PubMed、要約のみ確認）https://doi.org/10.1542/peds.109.2.e36"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou26-30national-examanation-pm/",
+     "title": "第52回 作業療法士国家試験 解説【午後問題26～30】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B030",
+     "title": "第52回OT国試 午後第30問 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1130",
+     "title": "第52回作業療法士国家試験 午後30｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm",
+     "title": "Gross Motor Function Measure (CanChild)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1191/0269215503cr634oa",
+     "title": "Reliability of the Dutch PEDI (Clin Rehabil 2003, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/088307388700200102",
+     "title": "Introduction to the K-ABC (J Child Neurol 1987, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1542/peds.109.2.e36",
+     "title": "WeeFIM for Chinese children (Pediatrics 2002, PubMed)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1017/S0012162206001162",
+     "title": "The Manual Ability Classification System (Dev Med Child Neurol 2006, PubMed)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "MACSは「脳性麻痺児の分類」なので選びたくなるが、対象は手の操作。名前の似たGMFMとGMFCSは、「測る尺度」と「段階に分ける分類」の違いがある。",
+   "memory_tip": "GMFMの最後のMはMeasure（測定）、GMFCSのCはClassification（分類）。MACSのMはManual（手の）。"
+  }
+ ]
+}

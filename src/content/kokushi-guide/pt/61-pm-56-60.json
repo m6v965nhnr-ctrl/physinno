@@ -1,0 +1,559 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／脳の血管支配",
+    "神経内科学／脳卒中の責任血管"
+   ],
+   "stem": "後大脳動脈から分枝する血管に栄養されているのはどれか。",
+   "choices": [
+    "視床",
+    "被殻",
+    "淡蒼球",
+    "尾状核",
+    "扁桃体"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "視床は、後大脳動脈の根もとから出る細い枝（視床穿通動脈・視床膝状体動脈）や後脈絡叢動脈に主に栄養されるので、正答は1。被殻・淡蒼球・尾状核は中大脳動脈や前大脳動脈の穿通枝、前脈絡叢動脈の領域で、扁桃体は主に前脈絡叢動脈（内頸動脈の枝）の領域である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "視床の大部分は、後大脳動脈から出る視床穿通動脈・視床膝状体動脈と、後脈絡叢動脈に栄養される。前方の一部は後交通動脈から出る枝（極動脈）が受け持つ。視床出血・視床梗塞の責任血管として重要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "被殻は、中大脳動脈の根もと（M1）から出るレンズ核線条体動脈に栄養される。高血圧性の被殻出血の責任血管もこの動脈である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "淡蒼球は、前脈絡叢動脈（内頸動脈の枝）とレンズ核線条体動脈に栄養される。後大脳動脈の領域ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尾状核は、前大脳動脈から出るHeubner反回動脈と、中大脳動脈のレンズ核線条体動脈が主に栄養する。尾状核の一部に後大脳動脈系の後脈絡叢動脈の枝が届くと書く資料もあるが、代表的な支配は前・中大脳動脈である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "扁桃体は主に前脈絡叢動脈（内頸動脈の枝）に栄養される。近くの側頭葉内側に後大脳動脈の側頭枝が分布するため、一部の関与に触れる資料もあるが、後大脳動脈の代表的な栄養域ではない。"
+     }
+    ],
+    "key_points": [
+     "視床＝後大脳動脈系（視床穿通動脈・視床膝状体動脈・後脈絡叢動脈）。前方の一部は後交通動脈の枝。",
+     "被殻＝中大脳動脈のレンズ核線条体動脈。尾状核頭＝Heubner反回動脈（前大脳動脈）＋レンズ核線条体動脈。",
+     "淡蒼球・扁桃体・内包後脚・外側膝状体などは、前脈絡叢動脈（内頸動脈の枝）の領域に入る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床の4つの血管領域",
+     "note": "視床は、前方を極動脈（結節視床動脈：後交通動脈から）、内側を傍正中動脈、外側を下外側動脈（視床膝状体動脈）、後方を後脈絡叢動脈が受け持つ、と4つに分けて説明されることが多い。領域ごとに症状が違い、下外側（視床膝状体動脈）の梗塞では感覚障害が目立ちやすい。国試では「視床は後大脳動脈系」という大きな対応が問われやすい。",
+     "reference": "Li S ほか「Clinical and Neuroimaging Findings in Thalamic Territory Infarctions: A Review」J Neuroimaging 2018（PubMedで要約のみ確認）https://doi.org/10.1111/jon.12503 ／ Wikipedia「Thalamus」https://en.wikipedia.org/wiki/Thalamus"
+    },
+    {
+     "topic": "前脈絡叢動脈の領域",
+     "note": "前脈絡叢動脈は内頸動脈から出る細い枝で、内包後脚、淡蒼球、扁桃体、海馬、視索・外側膝状体などに分布する。閉塞すると片麻痺・感覚障害・同名半盲がそろうことがある。淡蒼球や扁桃体が「中大脳動脈でも後大脳動脈でもない」ことを押さえる手がかりになる。",
+     "reference": "Wikipedia「Anterior choroidal artery」https://en.wikipedia.org/wiki/Anterior_choroidal_artery"
+    },
+    {
+     "topic": "後大脳動脈の皮質枝と症状",
+     "note": "後大脳動脈は、視床などへの穿通枝のほか、後頭葉内側（鳥距溝の周り）や側頭葉下面へ皮質枝を出す。そのため後大脳動脈領域の梗塞では、反対側の同名半盲などの視野障害が代表的な症状になる。",
+     "reference": "Wikipedia「Posterior cerebral artery」https://en.wikipedia.org/wiki/Posterior_cerebral_artery"
+    },
+    {
+     "topic": "レンズ核線条体動脈とHeubner反回動脈",
+     "note": "レンズ核線条体動脈は中大脳動脈の根もと（M1）から出て、被殻・淡蒼球外側部・内包などに分布する。Heubner反回動脈は前大脳動脈から出て、尾状核頭の前内側部や内包前脚に分布する。どちらも細い穿通枝で、高血圧による出血・ラクナ梗塞の舞台になる。",
+     "reference": "Wikipedia「Lenticulostriate arteries」https://en.wikipedia.org/wiki/Lenticulostriate_arteries ／「Recurrent artery of Heubner」https://en.wikipedia.org/wiki/Recurrent_artery_of_Heubner"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B056",
+     "title": "第61回PT国試 午後第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM056/",
+     "title": "61PM056｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_cerebral_artery",
+     "title": "Posterior cerebral artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_choroidal_artery",
+     "title": "Anterior choroidal artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamus",
+     "title": "Thalamus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lenticulostriate_arteries",
+     "title": "Lenticulostriate arteries（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Recurrent_artery_of_Heubner",
+     "title": "Recurrent artery of Heubner（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/jon.12503",
+     "title": "Clinical and Neuroimaging Findings in Thalamic Territory Infarctions: A Review（J Neuroimaging 2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "大脳基底核（被殻・淡蒼球・尾状核）と視床はどれも「脳の深いところ」なので、まとめて中大脳動脈と覚えてしまいがち。視床だけは後ろの血管（後大脳動脈系）と分けて覚える。扁桃体・尾状核に後大脳動脈系の枝が少し届くと書く資料もあるが、問われているのは代表的な支配である。",
+   "memory_tip": "高血圧性脳出血の二大好発部位で対にする。被殻出血は中大脳動脈（レンズ核線条体動脈）、視床出血は後大脳動脈系、と出血部位と血管をセットで整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／泌尿器（膀胱・尿道）",
+    "国試／複数正解の問題"
+   ],
+   "stem": "尿路で正しいのはどれか。",
+   "choices": [
+    "男性の尿道は前立腺を貫く。",
+    "内尿道口は膀胱尖部に開く。",
+    "内尿道括約筋は横紋筋である。",
+    "尿管口は膀胱底部に開口する。",
+    "膀胱の粘膜は線毛上皮である。"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の発表では、この問題は正しい選択肢が2つあったため、1と4のどちらを選んでも正解として採点された。1（男性の尿道は前立腺を貫く）も、4（尿管口は膀胱底部に開く）も、解剖学的に正しい記述だからである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "膀胱の部位と膀胱三角",
+     "note": "膀胱は、前上方の膀胱尖、後下方の膀胱底、その間の膀胱体、最下部の膀胱頸に分けられる。膀胱底の内面には、左右の尿管口と内尿道口を結ぶ膀胱三角があり、ここはしわが少なくなめらか。尿管口の手前には逆流を防ぐ粘膜のひだがある。",
+     "reference": "Wikipedia「Urinary bladder」https://en.wikipedia.org/wiki/Urinary_bladder"
+    },
+    {
+     "topic": "男性の尿道の区分",
+     "note": "男性の尿道は、前立腺の中を通る前立腺部、外尿道括約筋を通る短い隔膜部（膜様部）、陰茎の中を通る海綿体部に分けられる。前立腺部が前立腺に囲まれているため、前立腺肥大で尿が出にくくなる。",
+     "reference": "Wikipedia「Male urethra」https://en.wikipedia.org/wiki/Male_urethra"
+    },
+    {
+     "topic": "尿路の上皮",
+     "note": "腎盂・尿管・膀胱の粘膜は移行上皮（尿路上皮）で、膀胱がふくらむと細胞が平たく、しぼむと立方状に近くなる。尿の刺激から守る層を表面に持つ。線毛上皮は気道などにある上皮である。",
+     "reference": "Wikipedia「Urinary bladder」https://en.wikipedia.org/wiki/Urinary_bladder"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B057",
+     "title": "第61回PT国試 午後第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM057/",
+     "title": "61PM057｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urinary_bladder",
+     "title": "Urinary bladder（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Male_urethra",
+     "title": "Male urethra（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：1 または 4",
+   "trap": "内尿道括約筋は平滑筋（不随意）、外尿道括約筋は横紋筋（随意）。膀胱の粘膜は移行上皮（尿路上皮）で、線毛上皮ではない。内尿道口は膀胱の最も低い「膀胱頸」に開き、前上方の「膀胱尖」ではない。",
+   "memory_tip": "膀胱三角は「左右の尿管口＋内尿道口」の3点。膀胱底（後下方）にあると覚えれば、選択肢2と4を同時に整理できる。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／甲状腺・副甲状腺",
+    "生理学／カルシウム調節ホルモン"
+   ],
+   "stem": "甲状腺で正しいのはどれか。",
+   "choices": [
+    "重量は約100 gである。",
+    "カルシトニンを分泌する。",
+    "副甲状腺は2個からなる。",
+    "甲状軟骨の上方に位置する。",
+    "上甲状腺動脈は内頸動脈から分岐する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "甲状腺の濾胞のあいだにある傍濾胞細胞（C細胞）がカルシトニンを分泌するので、正答は2。重さ・副甲状腺の数・位置・動脈の起始は、どれも数字や上下・内外が入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "成人の甲状腺は約15〜20 g（約25 gとする資料もある）で、100 gは大きすぎる。資料により数値に幅があるが、どれでも100 gには遠い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "傍濾胞細胞（C細胞）がカルシトニンを分泌し、血中カルシウム濃度を下げる方向にはたらく。濾胞上皮細胞は甲状腺ホルモン（T4・T3）を分泌する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "副甲状腺はふつう左右上下に計4個あり、甲状腺の後面に付く。数には個人差がある。パラトルモン（PTH）を分泌して血中カルシウムを上げる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "甲状腺は甲状軟骨（のどぼとけ）のやや下方にあり、気管の上部を前から囲む。峡部はおよそ第2〜3気管軟骨の前に位置する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上甲状腺動脈は外頸動脈から分岐する。下甲状腺動脈は鎖骨下動脈の枝の甲状頸動脈から出る。「内」と「外」の入れ替えに注意する。"
+     }
+    ],
+    "key_points": [
+     "甲状腺：濾胞上皮細胞＝T4・T3、傍濾胞細胞（C細胞）＝カルシトニン（Caを下げる）。",
+     "副甲状腺：ふつう4個、PTH（Caを上げる）。",
+     "位置は甲状軟骨の下、気管の前。上甲状腺動脈＝外頸動脈、下甲状腺動脈＝甲状頸動脈（鎖骨下動脈）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "カルシウム調節の3つのホルモン",
+     "note": "血中カルシウムが下がると副甲状腺からPTHが出て、骨からカルシウムを出し、腎臓での再吸収を増やし、活性型ビタミンDを介して腸からの吸収を増やす。カルシトニンは反対に下げる方向にはたらく。活性型ビタミンDを含めた3つの役割分担は、国試でよく問われる。",
+     "reference": "Wikipedia「Parathyroid gland」https://en.wikipedia.org/wiki/Parathyroid_gland"
+    },
+    {
+     "topic": "甲状腺の形と位置",
+     "note": "甲状腺は左右の葉と、それをつなぐ峡部からなる。峡部はおよそ第2〜3気管軟骨の前、左右の葉は上端が甲状軟骨の高さまで、下端は第4〜6気管軟骨あたりまで伸びる。重さは資料により約15〜20 g、約25 gなどと幅がある。",
+     "reference": "Wikipedia「甲状腺」https://ja.wikipedia.org/wiki/甲状腺 ／「Thyroid」https://en.wikipedia.org/wiki/Thyroid"
+    },
+    {
+     "topic": "甲状腺の動脈",
+     "note": "上甲状腺動脈は外頸動脈から、舌骨大角のやや下の高さで分岐する。下甲状腺動脈は鎖骨下動脈の甲状頸動脈から出る。甲状腺は血流がとても豊富な臓器である。",
+     "reference": "Wikipedia「Superior thyroid artery」https://en.wikipedia.org/wiki/Superior_thyroid_artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B058",
+     "title": "第61回PT国試 午後第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM058/",
+     "title": "61PM058｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/甲状腺",
+     "title": "甲状腺（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thyroid",
+     "title": "Thyroid（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_gland",
+     "title": "Parathyroid gland（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_thyroid_artery",
+     "title": "Superior thyroid artery（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「甲状」軟骨という名前から、甲状腺が軟骨の上にあると思いがち。実際は軟骨の下。動脈も「内頸」と「外頸」の入れ替えに注意する。",
+   "memory_tip": "カルシウムは「PTHで上げて、カルシトニンで下げる」と対で覚える。甲状腺の動脈は「上＝外頸動脈、下＝鎖骨下動脈（甲状頸動脈）」と上下で出どころを分けて覚える。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／内耳（平衡聴覚器）",
+    "生理学／前庭感覚"
+   ],
+   "stem": "平衡聴覚器で正しいのはどれか。",
+   "choices": [
+    "蝸牛管には耳石が存在する。",
+    "半規管にはコルチ器が存在する。",
+    "半規管は蝸牛神経の支配を受ける。",
+    "半規管は頭部の回転運動を感知する。",
+    "蝸牛管は内リンパの流れが受容器の刺激となる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "半規管は、頭が回転したときの内リンパの流れで膨大部稜の有毛細胞が刺激され、回転（角加速度）を感じとるので、正答は4。ほかの選択肢は、耳石・コルチ器・神経・刺激の種類を、蝸牛と前庭・半規管のあいだで入れ替えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "耳石（平衡砂）は、前庭の卵形嚢・球形嚢にある平衡斑にのっている。直線加速度や重力（頭の傾き）を感じる。蝸牛管にはない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コルチ器（ラセン器）は蝸牛管の基底膜の上にある聴覚の受容器。半規管の受容器は膨大部の膨大部稜である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "半規管・卵形嚢・球形嚢は前庭神経の支配を受ける。蝸牛神経は聴覚を伝える。前庭神経と蝸牛神経が合わさって内耳神経（第8脳神経）になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "互いにほぼ直交する3本の半規管が、頭の回転（角加速度）を立体的に感じとる。回転すると内リンパが慣性で遅れて流れ、膨大部稜のクプラが傾いて有毛細胞が刺激される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "蝸牛では、音による振動で基底膜がゆれ、コルチ器の有毛細胞が刺激される。内リンパの「流れ」が受容器の刺激になるのは半規管である。"
+     }
+    ],
+    "key_points": [
+     "半規管＝回転（角加速度）／膨大部稜・クプラ／内リンパの流れ／前庭神経。",
+     "卵形嚢・球形嚢＝直線加速度・重力／平衡斑・耳石／前庭神経。",
+     "蝸牛管＝音／コルチ器（基底膜の振動）／蝸牛神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "耳石器（卵形嚢・球形嚢）",
+     "note": "卵形嚢はおもに水平方向、球形嚢はおもに垂直方向の直線加速度を感じとり、重力に対する頭の傾きも伝える。耳石（平衡砂）が平衡斑の上の膜にのっており、その重みのずれで有毛細胞が刺激される。耳石がはがれて半規管に入ると、良性発作性頭位めまい症の原因になる。",
+     "reference": "Wikipedia「Otolith」https://en.wikipedia.org/wiki/Otolith"
+    },
+    {
+     "topic": "半規管の向きと感じる回転",
+     "note": "外側（水平）半規管は首を左右にふる回転、前・後半規管はうなずく動きや首を肩へ傾ける動きを主に感じる。一定の速さで回り続けると、内リンパが追いついて10秒ほどで回転感が弱まる。",
+     "reference": "Wikipedia「Semicircular canals」https://en.wikipedia.org/wiki/Semicircular_canals"
+    },
+    {
+     "topic": "前庭神経の分布",
+     "note": "前庭神経は内耳神経の枝で、上部は卵形嚢と前・外側半規管の膨大部へ、下部は球形嚢へ、別の枝が後半規管の膨大部へ分布する。蝸牛神経とともに内耳道を通って脳幹に入る。",
+     "reference": "Wikipedia「Vestibular nerve」https://en.wikipedia.org/wiki/Vestibular_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B059",
+     "title": "第61回PT国試 午後第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM059/",
+     "title": "61PM059｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Semicircular_canals",
+     "title": "Semicircular canals（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Organ_of_Corti",
+     "title": "Organ of Corti（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Otolith",
+     "title": "Otolith（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vestibular_nerve",
+     "title": "Vestibular nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "受容器（コルチ器・膨大部稜・平衡斑）、刺激（振動・内リンパの流れ・耳石の重み）、神経（蝸牛神経・前庭神経）の3つを、器官のあいだで入れ替えるのが定番のひっかけ。",
+   "memory_tip": "器官ごとに「受容器・刺激・神経」の3点を表にして、縦にそろえて覚える。「回る＝半規管、傾く・まっすぐ動く＝耳石、聞く＝蝸牛」と動きで分ける。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／末梢神経の走行",
+    "触診／体表解剖"
+   ],
+   "stem": "末梢神経と体表からの触知部位の組合せで正しいのはどれか。",
+   "choices": [
+    "脛骨神経 ── 外果とアキレス腱の間",
+    "尺骨神経 ── 肘頭と上腕骨内側上顆の間",
+    "正中神経 ── 上腕近位部で烏口腕筋の外側",
+    "腕神経叢 ── 胸鎖乳突筋の胸骨頭と鎖骨頭の間",
+    "総腓骨神経 ── 膝窩部で半腱様筋腱の内側"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "尺骨神経は肘の内側で、肘頭と上腕骨内側上顆のあいだ（尺骨神経溝）を通り、皮膚のすぐ下で触れられるので、正答は2。ほかの選択肢は、内と外、内果と外果、筋の内側と外側が入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脛骨神経は内果の後ろを通り、内果とアキレス腱のあいだ（足根管の付近）で触れる。外果とアキレス腱のあいだではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "尺骨神経は上腕骨内側上顆の後ろ、肘頭とのあいだを通り、ここで触れられる。ぶつけると小指側にしびれが走る部位で、圧迫や牽引が続くと肘部管症候群の原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕近位部の正中神経は、上腕動脈と並んで烏口腕筋・上腕二頭筋の内側（内側二頭筋溝）を下る。烏口腕筋を貫くのは筋皮神経である。正中神経は、近位では上腕動脈の外側、上腕の中ほどで動脈の前を越えて遠位では内側へ移る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "胸鎖乳突筋の胸骨頭と鎖骨頭のあいだのくぼみ（小鎖骨上窩）の深くには内頸静脈があり、中心静脈カテーテルの目印にもなる。腕神経叢は前斜角筋と中斜角筋のあいだから出て、胸鎖乳突筋の後縁より外側の鎖骨上窩（後頸三角）へ向かう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "総腓骨神経は膝窩の外側を、大腿二頭筋（腱）の内側縁に沿って下り、腓骨頭の後ろから腓骨頸を回る。半腱様筋腱は膝窩の内側にある腱で、その内側ではない。"
+     }
+    ],
+    "key_points": [
+     "尺骨神経：肘頭と上腕骨内側上顆のあいだ（尺骨神経溝・肘部管）で触れる。",
+     "脛骨神経：内果とアキレス腱のあいだ（足根管）。",
+     "総腓骨神経：大腿二頭筋腱に沿って膝窩外側を下り、腓骨頭・腓骨頸で浅くなる。",
+     "腕神経叢：前・中斜角筋のあいだ→鎖骨上窩。正中神経：上腕動脈と一緒に上腕の内側を下る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘部管症候群",
+     "note": "尺骨神経は肘の内側で骨と皮膚にはさまれた浅い所を通るため、圧迫や肘を深く曲げた姿勢の持続、変形による牽引で障害されやすい。小指・環指の尺側のしびれや、手の内在筋の筋力低下が出る。触れられる場所でも、強く押してよいという意味ではない。",
+     "reference": "Wikipedia「Ulnar nerve」https://en.wikipedia.org/wiki/Ulnar_nerve"
+    },
+    {
+     "topic": "総腓骨神経麻痺",
+     "note": "総腓骨神経は膝窩の上角から大腿二頭筋の内側縁に沿って外側へ下り、腓骨頸を回り込んで浅腓骨神経と深腓骨神経に分かれる。腓骨頸のあたりは浅いので、ギプスや長時間の外側からの圧迫で麻痺しやすく、下垂足の原因になる。",
+     "reference": "Wikipedia「Common fibular nerve」https://en.wikipedia.org/wiki/Common_fibular_nerve"
+    },
+    {
+     "topic": "足根管と足根管症候群",
+     "note": "足根管は内果の下後方で、屈筋支帯におおわれたトンネル。脛骨神経・後脛骨動静脈・足の屈筋腱が通る。ここで脛骨神経が圧迫されると、足底のしびれや痛みが出る（足根管症候群）。",
+     "reference": "Wikipedia「Tarsal tunnel」https://en.wikipedia.org/wiki/Tarsal_tunnel"
+    },
+    {
+     "topic": "斜角筋隙と腕神経叢",
+     "note": "腕神経叢と鎖骨下動脈は前斜角筋と中斜角筋のあいだを通る。ここで圧迫されると胸郭出口症候群の一因になり、麻酔では斜角筋間ブロックの部位になる。",
+     "reference": "Wikipedia「Scalene muscles」https://en.wikipedia.org/wiki/Scalene_muscles"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B060",
+     "title": "第61回PT国試 午後第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM060/",
+     "title": "61PM060｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve",
+     "title": "Ulnar nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarsal_tunnel",
+     "title": "Tarsal tunnel（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve",
+     "title": "Common fibular nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_artery",
+     "title": "Brachial artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Coracobrachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+     "title": "Scalene muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+     "title": "Sternocleidomastoid muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "内⇔外、内果⇔外果、大腿二頭筋⇔半腱様筋のように、左右の入れ替えだけで誤りを作っている。神経の名前と部位の組み合わせを、内側・外側まで正確に言えるかが問われる。",
+   "memory_tip": "神経は「浅くて骨に押しつけられる所」で触れ、その場所が圧迫による麻痺の好発部位にもなる（肘の尺骨神経、腓骨頸の総腓骨神経、足根管の脛骨神経）。触知部位と麻痺の好発部位をセットで整理する。"
+  }
+ ]
+}

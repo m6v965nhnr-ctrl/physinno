@@ -1,0 +1,605 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／大脳基底核",
+    "神経系／脳の区分（間脳・中脳・小脳）"
+   ],
+   "stem": "大脳基底核に分類されるのはどれか。",
+   "choices": [
+    "視床",
+    "上丘",
+    "被殻",
+    "下垂体",
+    "歯状核"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "大脳基底核は、大脳半球の深部にある神経核の集まりで、中心になるのは尾状核・被殻・淡蒼球。選択肢の中でこれに当たるのは被殻だけなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床は間脳に属し、嗅覚を除く感覚情報を大脳皮質へ中継する場所。基底核とは深い関係があるが（基底核の出力先になる）、基底核そのものには含めない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上丘は中脳の背側（中脳蓋）にあり、視覚に関わる眼球・頭部の素早い向き直しに関与する。基底核の黒質網様部から抑制を受ける相手ではあるが、基底核の一部ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "被殻は基底核の主要な構成要素。尾状核と合わせて「線条体」、淡蒼球と合わせて「レンズ核」とよぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下垂体は視床下部の下に垂れ下がる内分泌器官（ホルモンを出す腺）で、脳の神経核ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "歯状核は小脳の深部にある小脳核の一つ（4対ある小脳核のうち最大・最外側）。小脳に属し、基底核ではない。"
+     }
+    ],
+    "key_points": [
+     "大脳基底核の中心は尾状核・被殻・淡蒼球。尾状核＋被殻＝線条体、被殻＋淡蒼球＝レンズ核。",
+     "機能の面では、視床下核と黒質（中脳にある）も基底核の仲間として扱う。",
+     "視床・視床下部は間脳、上丘は中脳、歯状核は小脳に属し、基底核ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "線条体とレンズ核の呼び方",
+     "note": "線条体は被殻と尾状核の総称で、大脳皮質や視床からの入力を受ける部分。レンズ核は被殻と淡蒼球をあわせた呼び方で、断面がレンズのような形に見えることに由来する古い名前。淡蒼球は内節と外節に分かれ、内節は視床への出力部になる。名前の組み合わせは国試でよく問われる。",
+     "reference": "大脳基底核（Wikipedia日本語版）https://ja.wikipedia.org/wiki/大脳基底核、Basal ganglia（Wikipedia）https://en.wikipedia.org/wiki/Basal_ganglia"
+    },
+    {
+     "topic": "機能面からみた大脳基底核の範囲",
+     "note": "解剖学では、線条体・淡蒼球・黒質・視床下核の4つを基底核の主な構成要素とする説明が多い。黒質は中脳にあるが、基底核の一部として扱われる（緻密部はドーパミンを出して線条体へ送り、網様部は出力部になる）。側坐核や前障などは、資料によって含めたり含めなかったりする。",
+     "reference": "大脳基底核（Wikipedia日本語版）https://ja.wikipedia.org/wiki/大脳基底核、Basal ganglia（Wikipedia）https://en.wikipedia.org/wiki/Basal_ganglia"
+    },
+    {
+     "topic": "小脳核（歯状核）と上丘の位置づけ",
+     "note": "小脳核は小脳白質の深部にある4対（歯状核・栓状核・球状核・室頂核）で、歯状核が最大。上丘は中脳背側の視蓋にあり、視覚刺激に反応して眼や頭の向きを変える動きの調整に関わる。「脳のどの部位に属するか」を整理しておくと、この種の問題は消去法で解ける。",
+     "reference": "Dentate nucleus（Wikipedia）https://en.wikipedia.org/wiki/Dentate_nucleus、Superior colliculus（Wikipedia）https://en.wikipedia.org/wiki/Superior_colliculus、Thalamus（Wikipedia）https://en.wikipedia.org/wiki/Thalamus、Pituitary gland（Wikipedia）https://en.wikipedia.org/wiki/Pituitary_gland"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B051",
+     "title": "第55回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/大脳基底核",
+     "title": "大脳基底核（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basal_ganglia",
+     "title": "Basal ganglia（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dentate_nucleus",
+     "title": "Dentate nucleus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_colliculus",
+     "title": "Superior colliculus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamus",
+     "title": "Thalamus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pituitary_gland",
+     "title": "Pituitary gland（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "視床は基底核のすぐそばにあり、運動の調節にも関わるので選びたくなる。しかし、視床は間脳で、基底核の出力を受けて大脳皮質へ送る側。「場所が近い」「働きが関連する」ことと「分類が同じ」ことを分けて考える。",
+   "memory_tip": "「どの大きなグループに属するか」で整理する：間脳＝視床・視床下部、中脳＝上丘・下丘など、小脳核＝歯状核など、基底核＝尾状核・被殻・淡蒼球（機能的には視床下核・黒質も）。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／発生学（胚葉の分化）",
+    "内分泌学／内分泌腺の発生由来"
+   ],
+   "stem": "外胚葉から発生するのはどれか。2つ選べ。",
+   "choices": [
+    "乳腺",
+    "卵巣",
+    "甲状腺",
+    "松果体",
+    "上皮小体"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "外胚葉由来は、乳腺（表皮からできる皮膚の付属器）と松果体（間脳の天井から出る神経外胚葉）。卵巣は中胚葉、甲状腺と上皮小体は内胚葉なので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "乳腺は、表皮が下へ入り込んでできる皮膚の付属器（汗腺の仲間）で、腺をつくる上皮は外胚葉由来。なお、乳腺の中の血管や結合組織は中胚葉由来だが、「乳腺」としては外胚葉と覚える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "卵巣などの生殖腺は、胎生早期の生殖堤（性腺のもと）から発生し、中胚葉由来（中間中胚葉の仲間として整理されることが多い）。腎臓も同じ中胚葉系で、泌尿器と生殖器は発生の起源が近い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "甲状腺は、咽頭の底（舌の付け根のあたり）の上皮がふくらんで、首の前へ下りてできる。咽頭の上皮は内胚葉なので、甲状腺は内胚葉由来。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "松果体は間脳の上部（第三脳室の天井）から発生する。神経管と同じ神経外胚葉由来なので外胚葉。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上皮小体（副甲状腺）は、第3・第4咽頭嚢の内胚葉からできる（下の一対は第3、上の一対は第4）。内胚葉由来。"
+     }
+    ],
+    "key_points": [
+     "外胚葉：表皮・毛・爪・皮膚腺（汗腺・乳腺）、神経系、松果体など。",
+     "中胚葉：骨・筋・循環器、腎臓・生殖腺（卵巣・精巣）など。",
+     "内胚葉：消化管・呼吸器の上皮、甲状腺、上皮小体など。",
+     "内分泌腺は由来がばらばら。松果体は外胚葉、甲状腺・上皮小体は内胚葉、卵巣は中胚葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "咽頭嚢から出る器官",
+     "note": "第3咽頭嚢からは下の上皮小体と胸腺、第4咽頭嚢からは上の上皮小体ができる。上皮小体は神経堤由来の間葉と組み合わさって形成される。甲状腺のC細胞（カルシトニンを出す）は、第4咽頭嚢にはじまる細胞（鰓後体）が下りてきて甲状腺に加わったもの。胸腺が下がるときに下の上皮小体が引かれるので、「位置の上下」と「由来の上下」は逆になる。",
+     "reference": "Parathyroid gland（Wikipedia）https://en.wikipedia.org/wiki/Parathyroid_gland、Thyroid（Wikipedia）https://en.wikipedia.org/wiki/Thyroid"
+    },
+    {
+     "topic": "下垂体は二重の由来",
+     "note": "下垂体の前葉は、口腔外胚葉がつくるラトケ嚢から、後葉は間脳の神経外胚葉が下へのびたものから発生する。どちらも外胚葉だが、由来が違う。『内分泌腺の胚葉』を問う問題では、松果体・下垂体は外胚葉、甲状腺・上皮小体は内胚葉、副腎皮質・生殖腺は中胚葉、という対比が基本。",
+     "reference": "Pituitary gland（Wikipedia）https://en.wikipedia.org/wiki/Pituitary_gland、Pineal gland（Wikipedia）https://en.wikipedia.org/wiki/Pineal_gland"
+    },
+    {
+     "topic": "胚葉と主な派生物",
+     "note": "外胚葉は表皮と神経系、中胚葉は体腔・循環系・骨格・筋・腎臓・生殖腺、内胚葉は消化管・肺・肝臓・膵臓・甲状腺などを生む。乳腺については、腺の細胞は外胚葉、血管や結合組織は中胚葉という説明がある。「どの臓器が、どの胚葉の何になるか」は、発生学の定番の出題。",
+     "reference": "Germ layer（Wikipedia）https://en.wikipedia.org/wiki/Germ_layer、中胚葉（Wikipedia日本語版）https://ja.wikipedia.org/wiki/中胚葉、胚葉（Wikipedia日本語版）https://ja.wikipedia.org/wiki/胚葉、Mammary gland（Wikipedia）https://en.wikipedia.org/wiki/Mammary_gland"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B052",
+     "title": "第55回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Germ_layer",
+     "title": "Germ layer（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/胚葉",
+     "title": "胚葉（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/中胚葉",
+     "title": "中胚葉（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Pineal gland（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mammary_gland",
+     "title": "Mammary gland（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_gland",
+     "title": "Parathyroid gland（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thyroid",
+     "title": "Thyroid（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pituitary_gland",
+     "title": "Pituitary gland（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "内分泌腺という共通点で「全部同じ胚葉」と考えてしまうこと。甲状腺と上皮小体は首の近くにあるが内胚葉、松果体は脳の一部で外胚葉。腺ごとに由来を分けて覚える必要がある。",
+   "memory_tip": "「皮膚・神経・感覚器＝外」「骨・筋・血管・腎臓・生殖腺＝中」「消化管・呼吸器・咽頭由来の腺＝内」の3つで大きく分け、あやしい腺（乳腺＝皮膚の付属器、甲状腺・上皮小体＝咽頭由来）だけ個別に覚える。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／足根骨",
+    "解剖学／足部の骨・関節"
+   ],
+   "stem": "中間楔状骨に接するのはどれか。",
+   "choices": [
+    "距骨",
+    "脛骨",
+    "舟状骨",
+    "踵骨",
+    "腓骨"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "中間楔状骨は、後ろ側（近位）で舟状骨、内側と外側でそれぞれ内側楔状骨・外側楔状骨、前（遠位）で第2中足骨と接する。選択肢の中で接するのは舟状骨なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "距骨は舟状骨の後ろに位置し、舟状骨と関節する。距骨と中間楔状骨の間には舟状骨がはさまるため、直接は接しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脛骨は下腿の骨で、距骨との間に距腿関節をつくる。足根骨ではなく、中間楔状骨とは接しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "舟状骨は、距骨と3つの楔状骨（内側・中間・外側）の間にある骨で、遠位面で3つの楔状骨と関節する。中間楔状骨は舟状骨と接する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "踵骨が関節するのは距骨（距骨下関節）と立方骨。楔状骨とは接しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腓骨は下腿の骨で、外果が距骨の外側と関節する。足根骨のうち接するのは距骨だけで、中間楔状骨とは接しない。"
+     }
+    ],
+    "key_points": [
+     "足根骨の並び：近位列＝距骨・踵骨、中間＝舟状骨、遠位列＝内側・中間・外側楔状骨と立方骨。",
+     "舟状骨は、後ろで距骨、前で3つの楔状骨、外側で立方骨と関節する。",
+     "中間楔状骨は、後ろ＝舟状骨、内側＝内側楔状骨、外側＝外側楔状骨、前＝第2中足骨と接する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中間楔状骨と中足骨の対応",
+     "note": "中間楔状骨は前方で第2中足骨と関節する。ほかの遠位足根骨との対応は、内側楔状骨＝第1中足骨、外側楔状骨＝第3中足骨、立方骨＝第4・5中足骨。足根骨と中足骨の組み合わせは国試で問われやすい（この対応は解説サイトの記載。中間楔状骨と第2中足骨の関節は百科資料でも確認）。",
+     "reference": "Intermediate cuneiform bone（Wikipedia）https://en.wikipedia.org/wiki/Intermediate_cuneiform_bone、PTカコモン 55-B053 https://st-toolbox.com/pt-kakomon/q/55-B053"
+    },
+    {
+     "topic": "舟状骨の関節",
+     "note": "足の舟状骨は、後ろで距骨、前で3つの楔状骨、外側で立方骨と関節する、足の内側縦アーチの要になる位置にある骨。足根骨は、このように「どの骨がどの骨と隣り合うか」を、列ごとにたどると整理しやすい。",
+     "reference": "Navicular bone（Wikipedia）https://en.wikipedia.org/wiki/Navicular_bone"
+    },
+    {
+     "topic": "踵骨の関節",
+     "note": "踵骨は、上面で距骨と距骨下関節をつくり、前方では立方骨と関節する。楔状骨や舟状骨とは直接つながらないので、『踵骨は距骨と立方骨』とセットで覚える。",
+     "reference": "Calcaneus（Wikipedia）https://en.wikipedia.org/wiki/Calcaneus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B053",
+     "title": "第55回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intermediate_cuneiform_bone",
+     "title": "Intermediate cuneiform bone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Navicular_bone",
+     "title": "Navicular bone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcaneus",
+     "title": "Calcaneus（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「足の骨だから、距骨や踵骨のような大きな骨が接しそう」と考えやすい。しかし楔状骨は足の前方の列にあり、後ろ側の相手は舟状骨だけ。脛骨・腓骨は下腿の骨で、足根骨ではない点にも注意。",
+   "memory_tip": "足の内側の列を、後ろから前へ「距骨→舟状骨→楔状骨→中足骨」と一列に思い浮かべる。中間楔状骨はその真ん中の楔状骨で、前に第2中足骨が続く。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／末梢神経（腕神経叢）",
+    "解剖学／上肢の筋の神経支配"
+   ],
+   "stem": "筋皮神経支配の筋はどれか。2つ選べ。",
+   "choices": [
+    "肘筋",
+    "棘下筋",
+    "三角筋",
+    "烏口腕筋",
+    "上腕二頭筋"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "筋皮神経（C5〜C7、腕神経叢の外側神経束から出る）は、上腕前面の屈筋群である烏口腕筋・上腕二頭筋・上腕筋を支配する。選択肢では烏口腕筋と上腕二頭筋が該当するので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘筋は橈骨神経が支配する（橈骨神経から肘筋への枝がある）。上腕三頭筋とともに肘の伸展に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘下筋は肩甲上神経の支配で、棘上筋とともに回旋筋腱板をつくり、肩関節の外旋に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "三角筋は腋窩神経（C5・C6）の支配で、肩関節の外転の主動作筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "烏口腕筋は筋皮神経の支配。筋皮神経はこの筋を貫いて上腕を下行する。肩関節の屈曲・内転に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上腕二頭筋は筋皮神経の支配。肘の屈曲と前腕の回外に働く。"
+     }
+    ],
+    "key_points": [
+     "筋皮神経の支配筋：烏口腕筋・上腕二頭筋・上腕筋（上腕前面の屈筋群）。",
+     "上腕後面の伸筋（上腕三頭筋・肘筋）は橈骨神経。",
+     "棘上筋・棘下筋は肩甲上神経、三角筋は腋窩神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋皮神経の走行と支配",
+     "note": "筋皮神経は腕神経叢の外側神経束から出て、C5〜C7の線維を含む。烏口腕筋を貫いたあと、上腕二頭筋と上腕筋の間を下行して両筋を支配し、最後は前腕の外側の皮膚感覚を受け持つ外側前腕皮神経になる。損傷すると肘の屈曲が弱くなり、前腕外側の感覚が低下する。まれに円回内筋に枝を出す人もいる。",
+     "reference": "Musculocutaneous nerve（Wikipedia）https://en.wikipedia.org/wiki/Musculocutaneous_nerve、PTカコモン 55-B054 https://st-toolbox.com/pt-kakomon/q/55-B054"
+    },
+    {
+     "topic": "上腕筋の二重支配",
+     "note": "上腕筋は筋皮神経が主な支配だが、70〜80%の人で橈骨神経からも枝を受ける二重支配とされる。境目は三角筋の停止部あたり。『屈筋＝筋皮神経』の原則に例外的な要素があることは、知っておくと選択肢の吟味で慌てずにすむ（国試は典型的な支配で問う）。",
+     "reference": "Brachialis muscle（Wikipedia）https://en.wikipedia.org/wiki/Brachialis_muscle"
+    },
+    {
+     "topic": "肩・上腕の筋と支配神経の整理",
+     "note": "棘上筋・棘下筋は肩甲上神経、三角筋は腋窩神経（C5・C6）、肘筋は橈骨神経（C7・C8）。『筋名→神経』をセットで覚え、損傷されたときの症状（外転できない、外旋が弱い、肘が曲げにくい、など）とつなげておくと、臨床問題にも使える。",
+     "reference": "Anconeus muscle（Wikipedia）https://en.wikipedia.org/wiki/Anconeus_muscle、Infraspinatus muscle（Wikipedia）https://en.wikipedia.org/wiki/Infraspinatus_muscle、Deltoid muscle（Wikipedia）https://en.wikipedia.org/wiki/Deltoid_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B054",
+     "title": "第55回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Musculocutaneous_nerve",
+     "title": "Musculocutaneous nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+     "title": "Brachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anconeus_muscle",
+     "title": "Anconeus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
+     "title": "Infraspinatus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deltoid_muscle",
+     "title": "Deltoid muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩〜上腕の筋は、筋と神経の組み合わせが多く、取り違えやすい。「前面＝屈筋＝筋皮神経、後面＝伸筋＝橈骨神経」という大きな分け方と、肩の筋（肩甲上神経・腋窩神経）を区別する。上腕筋は筋皮神経が主で、橈骨神経が二重に支配する人も多い。",
+   "memory_tip": "上腕の前面にある、肘を曲げる3つ（烏口腕筋・上腕二頭筋・上腕筋）は筋皮神経、後ろの伸ばす筋は橈骨神経、と前後で分ける。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／心臓の血管（冠状動脈）",
+    "循環器学／冠状動脈の支配領域"
+   ],
+   "stem": "冠状動脈で正しいのはどれか。",
+   "choices": [
+    "大動脈弁の心室側から出る。",
+    "左右の冠状動脈は吻合しない。",
+    "左冠状動脈は房室結節に血液を送る。",
+    "右冠状動脈は前下降枝と回旋枝に分かれる。",
+    "左冠状動脈は心室中隔前方2/3に血液を送る。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "左冠状動脈は前下行枝と回旋枝に分かれ、前下行枝が出す中隔枝が心室中隔の前方約2/3を養う（後方1/3は右冠状動脈の後下行枝）。よって正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "冠状動脈は、大動脈弁の「心室側」ではなく、弁のすぐ上（大動脈側）にある大動脈洞（バルサルバ洞）から起こる。左冠状動脈は左の洞、右冠状動脈は前の洞から出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左右の冠状動脈の枝の間には、細い吻合（前下行枝と後下行枝、回旋枝と右冠状動脈の枝、中隔内の枝など）がある。ただし、急に詰まったときに補えるほど太くなく、機能的終動脈とされる。「吻合しない」と言い切る点が誤り。（資料により、『吻合はあるが不十分』『ほぼ終動脈』と表現がやや違うが、どれも『吻合しない』とは言っていない。）"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "房室結節は、約80〜90%の人で右冠状動脈の枝から栄養を受ける。残りの人は左冠状動脈の回旋枝から。個人差はあるが、典型は右冠状動脈なので、「左冠状動脈が送る」は誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前下行枝と回旋枝に分かれるのは、右ではなく左冠状動脈。右冠状動脈の主な枝は右縁枝（右室へ）と後下行枝など。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左冠状動脈の前下行枝は、前室間溝を下りながら中隔枝を出し、心室中隔の前方2/3を養う。後方1/3は後下行枝（多くは右冠状動脈から）が担う。"
+     }
+    ],
+    "key_points": [
+     "冠状動脈は大動脈弁の直上（大動脈洞）から起こる。",
+     "左冠状動脈＝前下行枝（前壁・中隔の前2/3・心尖部）＋回旋枝（左室側壁・後壁）。",
+     "右冠状動脈＝右室・下壁・多くは房室結節（洞房結節も）。",
+     "心室中隔：前2/3は前下行枝、後ろ1/3は後下行枝。冠状動脈は機能的終動脈で、吻合はあるが細い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "左右の冠状動脈の養う領域",
+     "note": "左冠状動脈の前下行枝は、心室中隔・前壁・心尖部、回旋枝は左室側壁と後壁。右冠状動脈は右室と、心臓の後壁・下壁、洞房結節・房室結節。心筋梗塞では、閉塞した血管によって梗塞の場所が決まるので、『血管名＝壊れる壁』の対応は必須。",
+     "reference": "冠動脈（Wikipedia日本語版）https://ja.wikipedia.org/wiki/冠動脈、Coronary arteries（Wikipedia）https://en.wikipedia.org/wiki/Coronary_arteries"
+    },
+    {
+     "topic": "冠状動脈の優位性（右優位・左優位）",
+     "note": "後下行枝がどちらの冠状動脈から出るかで『優位』を決める。右冠状動脈から出る右優位が最も多く（約70%、共優位が約20%、左優位が約10%と説明される）、後下行枝は右冠状動脈由来が約2/3、左由来が約1/3とする記載もある。数字は資料により少し違う。このため、後方の中隔や房室結節の血流には個人差がある。",
+     "reference": "Coronary circulation（Wikipedia）https://en.wikipedia.org/wiki/Coronary_circulation、Coronary arteries（Wikipedia）https://en.wikipedia.org/wiki/Coronary_arteries"
+    },
+    {
+     "topic": "房室結節の血流と中隔の血流",
+     "note": "房室結節は約80〜90%で右冠状動脈、残りで左の回旋枝から血流を受ける。心室中隔は前方2/3が前下行枝、後方1/3が後下行枝（右冠状動脈由来）。右冠状動脈の閉塞で房室ブロックが起こりやすい理由は、この支配のためと説明される。",
+     "reference": "Atrioventricular node（Wikipedia）https://en.wikipedia.org/wiki/Atrioventricular_node、Interventricular septum（Wikipedia）https://en.wikipedia.org/wiki/Interventricular_septum、Left anterior descending artery（Wikipedia）https://en.wikipedia.org/wiki/Left_anterior_descending_artery、PTカコモン 55-B055 https://st-toolbox.com/pt-kakomon/q/55-B055"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku51-55national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B055",
+     "title": "第55回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/冠動脈",
+     "title": "冠動脈（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coronary_circulation",
+     "title": "Coronary circulation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coronary_arteries",
+     "title": "Coronary arteries（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Atrioventricular_node",
+     "title": "Atrioventricular node（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Left_anterior_descending_artery",
+     "title": "Left anterior descending artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Interventricular_septum",
+     "title": "Interventricular septum（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "右と左の取り違え（選択肢4）と、「吻合しない」「房室結節は左」のような言い切りの文に注意。「冠状動脈は終動脈」と覚えていても、実際には細い吻合はあり、選択肢2はその点で誤りになる。個人差（優位性）はあるが、国試は典型的な支配で問う。",
+   "memory_tip": "左は「前と横」（前下行枝・回旋枝）、右は「右室と下・結節」（右室、下壁、房室結節）と、左右でセットにして覚える。前下行枝の閉塞は前壁中隔、右冠状動脈の閉塞は下壁の障害と結びつけると、臨床問題にも使える。"
+  }
+ ]
+}

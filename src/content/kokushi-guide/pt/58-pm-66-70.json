@@ -1,0 +1,599 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／血液（血球の働き）",
+    "生理学／免疫"
+   ],
+   "stem": "血球とその働きの組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "顆粒球止血",
+    "血小板病原体の貪食",
+    "赤血球ヘモグロビンの輸送",
+    "単球栄養素の運搬",
+    "リンパ球抗体の産生"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "赤血球はヘモグロビンを中に持って酸素を運び、リンパ球（B細胞が形質細胞になる）は抗体を作る。この2つの組合せが正しいので、正答は3と5。止血は血小板、貪食は好中球や単球（マクロファージ）の仕事である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "顆粒球（好中球・好酸球・好塩基球）の主な仕事は、細菌の貪食や炎症・アレルギー反応などの生体防御。止血を担うのは血小板である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血小板は、傷ついた血管に粘着・凝集して血栓（血小板血栓）を作り、止血に働く。病原体の貪食は好中球や単球（マクロファージ）の仕事。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "赤血球は核を持たず、中にヘモグロビンを多く含む。ヘモグロビンが肺で酸素と結びつき、組織で酸素を離すことで、全身に酸素を運ぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "単球は血管の外に出てマクロファージ（や樹状細胞）になり、病原体の貪食や抗原提示を行う。栄養素の運搬は血漿（血液の液体成分）の役割。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "リンパ球のうちB細胞は、活性化すると形質細胞に分化して抗体（免疫グロブリン）を作る。T細胞は細胞性免疫を担う。"
+     }
+    ],
+    "key_points": [
+     "赤血球＝ヘモグロビンで酸素を運ぶ。血小板＝止血。",
+     "貪食するのは好中球と単球（マクロファージ）。",
+     "抗体を作るのはB細胞（形質細胞）。T細胞は細胞性免疫。",
+     "栄養素や老廃物を運ぶのは血漿。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "顆粒球の種類と働き",
+     "note": "顆粒球は好中球・好酸球・好塩基球に分かれる。好中球は白血球の中で最も多く、細菌を貪食する。好酸球は寄生虫への防御やアレルギーに、好塩基球はヒスタミンなどを出して炎症に関わる。",
+     "reference": "Wikipedia「Granulocyte」https://en.wikipedia.org/wiki/Granulocyte"
+    },
+    {
+     "topic": "単球とマクロファージ",
+     "note": "単球は血液中で最も大きい白血球で、白血球のおよそ2〜10%を占める。組織に出るとマクロファージや樹状細胞になり、貪食・抗原提示・サイトカインの放出を行う。",
+     "reference": "Wikipedia「Monocyte」https://en.wikipedia.org/wiki/Monocyte"
+    },
+    {
+     "topic": "血小板と止血",
+     "note": "血小板は、粘着→活性化→凝集の順で血管の傷をふさぎ、そのあと凝固系がフィブリンで補強する。基準値はおおよそ15万〜40万/μL。数値は施設によって少し違う。",
+     "reference": "Wikipedia「Platelet」https://en.wikipedia.org/wiki/Platelet"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題 66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B066",
+     "title": "第58回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2368",
+     "title": "第58回作業療法士国家試験 午後66（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Plasma_cell",
+     "title": "Plasma cell（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Monocyte",
+     "title": "Monocyte（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Platelet",
+     "title": "Platelet（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Granulocyte",
+     "title": "Granulocyte（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3は「ヘモグロビンの輸送」と書かれているが、本当に運んでいるのは酸素（ヘモグロビンはその運び手）。公式の正答では○として扱われている。血小板と顆粒球の役割を入れかえたひっかけにも注意。",
+   "memory_tip": "血球を「運ぶ（赤血球）」「止める（血小板）」「食べる（好中球・単球）」「作る＝抗体（リンパ球）」の4つの仕事に分けて整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／消化（胃の分泌）",
+    "生理学／自律神経"
+   ],
+   "stem": "胃の分泌で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "ヒスタミンは胃酸分泌を抑制する。",
+    "迷走神経刺激は胃酸分泌を促進する。",
+    "ガストリンは蛋白質の消化酵素である。",
+    "内因子はビタミンB12の吸収に関与する。",
+    "ペプシノーゲンは壁細胞から分泌される。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "迷走神経（副交感神経）の刺激はアセチルコリンを介して胃酸の分泌を増やし、壁細胞から出る内因子はビタミンB12の吸収に必要である。よって正答は2と4。ヒスタミンは胃酸を増やす側、ガストリンはホルモン、ペプシノーゲンは主細胞から出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ヒスタミンは壁細胞のH2受容体に働き、胃酸の分泌を促進する（抑制ではない）。胃潰瘍の治療にH2受容体拮抗薬が使われるのはこのため。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "迷走神経の末端から出るアセチルコリンが壁細胞を直接刺激し、さらにガストリンやヒスタミンの放出も増やして、胃酸分泌を促進する。食べ物を見たり味わったりしたときの頭相の分泌はこの経路による。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ガストリンは幽門前庭部のG細胞から出る消化管ホルモンで、胃酸の分泌を促す。蛋白質を分解する胃の消化酵素はペプシン。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "内因子は壁細胞から分泌され、ビタミンB12と結びついて回腸の末端で吸収されるのを助ける。胃の全摘や自己免疫性の萎縮性胃炎で内因子がなくなると、B12が欠乏し悪性貧血になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ペプシノーゲンは主細胞から分泌され、胃酸によってペプシンに変わる。壁細胞が出すのは塩酸と内因子。"
+     }
+    ],
+    "key_points": [
+     "胃酸を増やす3つ：アセチルコリン（迷走神経）・ガストリン・ヒスタミン（H2受容体）。",
+     "壁細胞＝塩酸と内因子、主細胞＝ペプシノーゲン、G細胞＝ガストリン。",
+     "内因子＋ビタミンB12は回腸末端で吸収。欠乏すると悪性貧血。",
+     "ガストリンはホルモン、ペプシンは酵素。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃酸分泌の3相",
+     "note": "胃酸の分泌は、食べ物を見る・味わうことで迷走神経が働く頭相（約30%）、胃が伸びたりアミノ酸が入ったりする胃相（約60%）、食べ物が十二指腸に入る腸相（約10%）に分けられる。割合は資料により多少違う。",
+     "reference": "Wikipedia「Gastric acid」https://en.wikipedia.org/wiki/Gastric_acid"
+    },
+    {
+     "topic": "内因子と悪性貧血",
+     "note": "ビタミンB12は内因子と結合して回腸の末端から吸収される。自己抗体で壁細胞や内因子が失われると巨赤芽球性の悪性貧血になる。治療は主にB12の筋肉注射。",
+     "reference": "Wikipedia「Intrinsic factor」https://en.wikipedia.org/wiki/Intrinsic_factor"
+    },
+    {
+     "topic": "ヒスタミンとH2受容体拮抗薬",
+     "note": "胃のヒスタミンはECL細胞から出て、壁細胞の受容体に働き胃酸を増やす。ガストリンやアセチルコリンはヒスタミンの放出も促すため、ヒスタミンは胃酸分泌を強める重要な経路とされる。",
+     "reference": "Wikipedia「Gastric acid」https://en.wikipedia.org/wiki/Gastric_acid"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題 66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B067",
+     "title": "第58回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2369",
+     "title": "第58回作業療法士国家試験 午後67（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gastric_acid",
+     "title": "Gastric acid（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intrinsic_factor",
+     "title": "Intrinsic factor（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ペプシノーゲンは壁細胞」は、細胞名を入れかえた典型的なひっかけ。ヒスタミンは「アレルギーの物質」の印象から抑制と思いやすいが、胃では分泌を強く促す。",
+   "memory_tip": "胃底腺の細胞は「壁細胞＝酸と内因子」「主細胞＝主役の酵素のもと（ペプシノーゲン）」と、細胞と分泌物をセットで覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／消化（大腸の運動）",
+    "生理学／排便反射"
+   ],
+   "stem": "排便機構で正しいのはどれか。",
+   "choices": [
+    "便意は内肛門括約筋の伸張で生じる。",
+    "大腸内容物の混和は大蠕動で行われる。",
+    "直腸の収縮はアセチルコリンで促進される。",
+    "骨盤神経のインパルスは外肛門括約筋を弛緩させる。",
+    "上行結腸における大腸内容物の性状は半固形状である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "直腸の収縮は、骨盤神経（副交感神経）の末端から出るアセチルコリンで促進されるので、正答は3。便意は直腸の壁が伸びて生じ、外肛門括約筋は陰部神経（体性神経）の支配である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "便が直腸に入り、直腸の壁が伸ばされることで便意が生じる。内肛門括約筋の伸張ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腸内容物を混ぜるのは、主に分節運動（膨起の収縮）。大蠕動は1日に1〜3回ほど起こる強い運動で、内容物を直腸の方へ一気に送る役割（食事のあとの胃大腸反射で起こりやすい）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨盤神経（副交感神経、S2〜S4）の末端から出るアセチルコリンが直腸の平滑筋を収縮させる。副交感神経は消化管の運動を高める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨盤神経が弛緩させるのは、平滑筋でできた内肛門括約筋。外肛門括約筋は骨格筋で、陰部神経（体性神経）に支配され、自分の意思で締めたりゆるめたりできる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上行結腸の内容物はまだ水分が多く、液状である。水分が吸収されるにつれて、下行結腸からS状結腸にかけて固くなっていく。"
+     }
+    ],
+    "key_points": [
+     "便意は直腸壁の伸張で生じる。",
+     "内肛門括約筋＝平滑筋・不随意（骨盤神経でゆるむ、交感神経で締まる）、外肛門括約筋＝骨格筋・随意（陰部神経）。",
+     "混ぜるのは分節運動、送るのは大蠕動。",
+     "上行結腸は液状、下行〜S状結腸で固形に近づく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内肛門括約筋の神経支配",
+     "note": "内肛門括約筋は直腸の輪状筋が厚くなった平滑筋で、ふだんは持続的に収縮して安静時の肛門圧の多くを担う。交感神経（L1〜L2）で収縮し、副交感神経（S2〜S4）で弛緩する。直腸が伸びると反射的にゆるむ（直腸肛門抑制反射）。",
+     "reference": "Wikipedia「Internal anal sphincter」https://en.wikipedia.org/wiki/Internal_anal_sphincter"
+    },
+    {
+     "topic": "外肛門括約筋と陰部神経",
+     "note": "外肛門括約筋は骨格筋で、陰部神経の枝（下直腸神経、S2〜S4）に支配される。便意があっても排便をがまんできるのは、この筋を意思で締められるため。",
+     "reference": "Wikipedia「External anal sphincter」https://en.wikipedia.org/wiki/External_anal_sphincter"
+    },
+    {
+     "topic": "分節運動と大蠕動",
+     "note": "分節運動は輪状筋のくびれが前後に内容物を行き来させて混ぜる運動で、小腸を中心に大腸でも起こる。大腸の大蠕動は1日1〜3回ほどで、食事が刺激（胃大腸反射）になって内容物を直腸へ送る。",
+     "reference": "Wikipedia「Segmentation contractions」https://en.wikipedia.org/wiki/Segmentation_contractions、「Peristalsis」https://en.wikipedia.org/wiki/Peristalsis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題 66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B068",
+     "title": "第58回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2370",
+     "title": "第58回作業療法士国家試験 午後68（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Large_intestine",
+     "title": "Large intestine（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_anal_sphincter",
+     "title": "Internal anal sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/External_anal_sphincter",
+     "title": "External anal sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Defecation",
+     "title": "Defecation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Segmentation_contractions",
+     "title": "Segmentation contractions（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Peristalsis",
+     "title": "Peristalsis（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨盤神経」と「陰部神経」、「内肛門括約筋」と「外肛門括約筋」の組合せを入れかえる問題が多い。上行結腸の内容物の言い方は、資料により「液状」「水様」「液状〜半流動」と少しずつ違うが、どれも半固形ではない。",
+   "memory_tip": "「内＝内臓（平滑筋・自律神経）」「外＝外から意思で動かせる（骨格筋・陰部神経）」と、内と外で整理する。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／下腿・足部の筋",
+    "運動学／大腿の筋（鵞足）"
+   ],
+   "stem": "筋と作用の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "足の長指伸筋足内がえし",
+    "後脛骨筋足外がえし",
+    "短腓骨筋足底屈",
+    "薄筋膝屈曲",
+    "縫工筋膝伸展"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "短腓骨筋は外果の後ろを通るので足関節の底屈に働き、薄筋は膝の内側後方を通って鵞足に付くので膝の屈曲に働く。よって正答は3と4。筋が関節の前を通るか後ろを通るか、内側か外側かで作用を判断する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長指伸筋は足関節の前外側を通り、第2〜5趾の伸展、足関節の背屈、外がえしに働く。内がえしではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "後脛骨筋は内果の後ろを通って舟状骨などの足底内側に付き、内がえしと底屈に働く。内側縦アーチを支える筋でもある。外がえしではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "短腓骨筋は外果の後ろを回って第5中足骨の底に付く。主な作用は外がえしだが、足関節の後方を通るため底屈にも働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "薄筋は恥骨から起こり、膝の内側後方を通って脛骨内側（鵞足）に付く。股関節の内転のほか、膝関節の屈曲を助ける。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "縫工筋も鵞足に付き、膝の後方を通るため膝関節の屈曲（と膝曲げ位での下腿内旋）に働く。股関節では屈曲・外転・外旋。膝を伸ばすのは大腿四頭筋。"
+     }
+    ],
+    "key_points": [
+     "外果の後ろを通る腓骨筋＝外がえし＋底屈。内果の後ろを通る後脛骨筋＝内がえし＋底屈。",
+     "長指伸筋＝足趾伸展・背屈・外がえし。",
+     "鵞足（縫工筋・薄筋・半腱様筋）は膝の屈曲と下腿内旋に働く。",
+     "膝の伸展は大腿四頭筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足を作る筋",
+     "note": "縫工筋（大腿神経）、薄筋（閉鎖神経）、半腱様筋（坐骨神経）の腱は、脛骨の上内側で鵞足を作る。支配神経がばらばらなのが特徴で、国試ではよく問われる。いずれも膝屈曲と下腿内旋に関わる。",
+     "reference": "Wikipedia「Gracilis muscle」https://en.wikipedia.org/wiki/Gracilis_muscle、「Sartorius muscle」https://en.wikipedia.org/wiki/Sartorius_muscle"
+    },
+    {
+     "topic": "後脛骨筋と内側縦アーチ",
+     "note": "後脛骨筋は脛骨神経支配で、内がえし・底屈に働き、内側縦アーチを支える。腱の機能不全や断裂では、外がえしに逆らう力がなくなり、成人の扁平足の原因になる。",
+     "reference": "Wikipedia「Tibialis posterior muscle」https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+    },
+    {
+     "topic": "腓骨筋と神経",
+     "note": "短腓骨筋は浅腓骨神経支配で、外果の後ろを長腓骨筋と並んで通り、第5中足骨粗面に付く。長指伸筋は深腓骨神経支配で前方を通る。腓骨神経の浅枝と深枝で、外がえし筋と背屈筋が分かれると整理できる。",
+     "reference": "Wikipedia「Fibularis brevis」https://en.wikipedia.org/wiki/Fibularis_brevis、Kenhub「Extensor digitorum longus muscle」https://www.kenhub.com/en/library/anatomy/extensor-digitorum-longus-muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題 66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B069",
+     "title": "第58回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2371",
+     "title": "第58回作業療法士国家試験 午後69（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/extensor-digitorum-longus-muscle",
+     "title": "Extensor digitorum longus muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_brevis",
+     "title": "Fibularis brevis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+     "title": "Gracilis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "短腓骨筋は「外がえしの筋」という印象が強く、底屈を×にしやすい。縫工筋は股関節では屈曲だが、膝では伸展ではなく屈曲である点にも注意。",
+   "memory_tip": "足首の筋は、関節の軸に対して「前を通れば背屈、後ろを通れば底屈」「内側なら内がえし、外側なら外がえし」と、通り道から作用を組み立てる。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩甲帯の筋",
+    "運動学／肩関節の運動"
+   ],
+   "stem": "肩甲骨外転・上方回旋を伴い肩関節屈曲位保持に作用するのはどれか。",
+   "choices": [
+    "棘下筋",
+    "広背筋",
+    "小円筋",
+    "前鋸筋",
+    "菱形筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "前鋸筋は肩甲骨を前に引き出し（外転）、下部の線維が下角を外上方へ回して上方回旋させるので、腕を前に上げた位置を保つのに働く。よって正答は4。ほかの筋は肩関節の回旋・伸展や、肩甲骨の内転・下方回旋に働く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は回旋筋腱板の1つで、主に肩関節の外旋に働き、上腕骨頭を関節窩に安定させる。肩甲骨を外転・上方回旋させる筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "広背筋は肩関節の伸展・内転・内旋に働く。肩甲骨に対しては下方回旋の方向に働き、問題の動きとは逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小円筋も回旋筋腱板の1つで、肩関節の外旋に働く（腋窩神経支配）。肩甲骨の外転・上方回旋には関わらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "前鋸筋は第1〜9肋骨から起こり、肩甲骨の内側縁に付く（長胸神経支配）。肩甲骨を外転させ、下部線維が上方回旋させることで、腕を上げた位置（肩関節屈曲位）を保つのを支える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "菱形筋は脊柱と肩甲骨の内側縁を結び、肩甲骨を内転・挙上・下方回旋させる。前鋸筋とは反対の働きをする拮抗筋。"
+     }
+    ],
+    "key_points": [
+     "肩甲骨の外転＋上方回旋＝前鋸筋（上方回旋は僧帽筋の上部・下部線維と協力）。",
+     "菱形筋は内転・挙上・下方回旋で、前鋸筋の拮抗筋。",
+     "棘下筋・小円筋は肩関節の外旋（回旋筋腱板）。",
+     "前鋸筋は長胸神経支配。まひすると翼状肩甲。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前鋸筋と翼状肩甲",
+     "note": "前鋸筋を支配する長胸神経（C5〜C7）が傷つくと、肩甲骨の内側縁が浮き上がる翼状肩甲になる。乳がんの腋窩リンパ節郭清などの手術で傷つきやすい神経として知られる。",
+     "reference": "Wikipedia「Serratus anterior muscle」https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+    },
+    {
+     "topic": "回旋筋腱板（ローテーターカフ）",
+     "note": "棘上筋（外転、肩甲上神経）、棘下筋（外旋、肩甲上神経）、小円筋（外旋、腋窩神経）、肩甲下筋（内旋、肩甲下神経）の4つ。どれも肩甲骨から上腕骨に付き、上腕骨の動きと骨頭の安定に働く。",
+     "reference": "Wikipedia「Rotator cuff」https://en.wikipedia.org/wiki/Rotator_cuff"
+    },
+    {
+     "topic": "菱形筋の作用と神経",
+     "note": "大菱形筋はT2〜T5の棘突起から肩甲骨内側縁に付き、肩甲背神経（C5）に支配される。肩甲骨を脊柱へ引き寄せ、関節窩を下に向ける（下方回旋）。前鋸筋と僧帽筋下部が拮抗筋。",
+     "reference": "Wikipedia「Rhomboid major muscle」https://en.wikipedia.org/wiki/Rhomboid_major_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題 66～70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B070",
+     "title": "第58回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2372",
+     "title": "第58回作業療法士国家試験 午後70（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+     "title": "Serratus anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rotator_cuff",
+     "title": "Rotator cuff（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+     "title": "Latissimus dorsi muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
+     "title": "Rhomboid major muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肩関節屈曲位保持」の言葉から、肩関節そのものを動かす筋（広背筋など）を考えてしまいやすいが、問われているのは肩甲骨を外転・上方回旋させる筋である。",
+   "memory_tip": "腕を前に伸ばしてパンチするとき肩甲骨を前に押し出す筋が前鋸筋、と動作で覚える。反対に肩甲骨を背骨へ寄せるのが菱形筋。"
+  }
+ ]
+}

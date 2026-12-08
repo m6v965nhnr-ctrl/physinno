@@ -1,0 +1,522 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "神経内科学／亜急性連合性脊髄変性症",
+    "評価学／重心動揺検査・Romberg徴候"
+   ],
+   "stem": "可能性が高い疾患はどれか。",
+   "choices": [
+    "皮膚筋炎",
+    "Shy-Drager症候群",
+    "筋萎縮性側索硬化症",
+    "ポストポリオ症候群",
+    "亜急性連合性脊髄変性症"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "ビタミンB12の低下に、脊髄の後索の症状（下肢遠位のしびれ、閉眼で重心動揺が大きく増える）と側索＝錐体路の症状（膝蓋腱反射亢進、Babinski反射陽性）がそろっている。これは亜急性連合性脊髄変性症の組み合わせなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "皮膚筋炎は、筋の炎症で近位筋（肩・腰まわり）優位の筋力低下と、Gottron徴候・ヘリオトロープ疹などの皮膚症状が出る病気。本例の遠位優位のしびれ、Babinski反射陽性、ビタミンB12低下は説明できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Shy-Drager症候群は多系統萎縮症のうち自律神経症状（起立性低血圧、排尿障害など）が目立つ型。ビタミンB12欠乏とは関係がなく、本例に自律神経症状の記載もない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋萎縮性側索硬化症は上位・下位の運動ニューロンが障害される病気で、感覚障害は原則として出ない。下肢のしびれや、閉眼で動揺が増える後索性の失調は合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ポストポリオ症候群は、ポリオにかかった人に数十年後に起こる筋力低下・疲れやすさで、下位運動ニューロンの病態。ポリオの既往の記載がなく、錐体路徴候や感覚障害も説明できない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ビタミンB12欠乏により、脊髄の後索と側索（錐体路）が障害される。食事をとれていない一人暮らしの高齢者、血清B12低下、深部感覚の低下（閉眼で動揺増大）、錐体路徴候がそろう。アキレス腱反射の低下は、末梢神経障害を合併していると考えると説明できる。"
+     }
+    ],
+    "key_points": [
+     "亜急性連合性脊髄変性症＝ビタミンB12欠乏で、脊髄の後索（深部感覚）と側索（錐体路）が両方障害される。",
+     "後索の障害→深部感覚が落ち、目を閉じるとふらつきが大きくなる（Romberg徴候陽性、閉眼で重心動揺が増大）。",
+     "錐体路→腱反射亢進・Babinski陽性。末梢神経障害も合併すると、アキレス腱反射は低下しうる（反射の上下ちぐはぐが手がかり）。",
+     "眼振がないことは、小脳性より後索性の失調を考える材料になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "亜急性連合性脊髄変性症の病変部位",
+     "note": "ビタミンB12欠乏による脊髄病変で、古典的には後索と外側皮質脊髄路（側索）が障害される。MRIではT2強調像で後索に高信号が出ることが多い。原因は吸収障害（悪性貧血、胃切除後など）、摂取不足のほか、亜酸化窒素の乱用も報告されている。早めにB12を補充すると回復が期待できるとする報告が多い。",
+     "reference": "Hanna G, et al. Case Rep Radiol 2026（要約のみ確認）https://doi.org/10.1155/crra/9512509、McArdle DJT, Gaillard F. J Clin Neurosci 2020（要約のみ確認）https://doi.org/10.1016/j.jocn.2019.11.003"
+    },
+    {
+     "topic": "回復の見通しと血清B12値",
+     "note": "系統的レビューでは、診断時の歩行能力が高いほど最終的な歩行の回復がよく、診断時に支えなしで歩けた人の約9割が完全回復した。一方、別のメタ分析では、亜急性連合性脊髄変性症の約3割は血清B12が正常または高値だったとしている。国試では「B12低下」が手がかりとして示されるが、実際の診断は値だけで決まらない。",
+     "reference": "Jhunjhnuwala D, et al. PM R 2022（要約のみ確認）https://doi.org/10.1002/pmrj.12600、Cao J, et al. Medicine 2020（要約のみ確認）https://doi.org/10.1097/MD.0000000000019700"
+    },
+    {
+     "topic": "重心動揺検査の読み方",
+     "note": "開眼と閉眼で重心の揺れの広がりを比べる。後索障害のように深部感覚が落ちていると、目を閉じたときに揺れが大きく広がる（Romberg徴候と同じ考え方）。小脳性の失調では、開眼でも揺れが大きく、閉眼での増え方は比較的小さい。本問の図では、閉眼で特に左右方向の揺れが広がっており、次の問7の「左右へのバランス障害」につながる。",
+     "reference": "第58回PT国試 午後第6問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B006、明日へブログ 第58回午後問題6～10 https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B006",
+     "title": "第58回PT国試 午後第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1155/crra/9512509",
+     "title": "Subacute Combined Degeneration Secondary to Nitrous Oxide Toxicity（Case Rep Radiol 2026, PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/pmrj.12600",
+     "title": "Prognostic indicators of subacute combined degeneration from B12 deficiency: A systematic review（PM R 2022, PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/MD.0000000000019700",
+     "title": "Is serum vitamin B12 decrease a necessity for the diagnosis of subacute combined degeneration?（Medicine 2020, PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "intro": "75歳の男性。一人暮らし。歩行時のふらつきを主訴に来院した。以前から食事が不規則で、5日前から食事を摂らなくなった。上肢に明らかな異常はないが、下肢筋力はMMT４レベルで、下肢遠位優位のしびれ感がある。膝蓋腱反射は亢進しているが、アキレス腱反射は低下し、Babinski反射は陽性だった。眼振は認めない。血清ビタミンB12の低下を認めた。重心動揺検査結果（別冊No. 3）を別に示す。",
+   "trap": "「膝蓋腱反射は亢進なのにアキレス腱反射は低下」という一見矛盾した所見で迷わせる。脊髄（錐体路）と末梢神経の両方がやられていると考えれば筋が通る。また「側索」の名前からALSを選ばないこと。ALSは感覚障害が出ないのが原則。",
+   "memory_tip": "「連合性」＝後索と側索の2か所が連合して障害される、と名前の意味で覚える。B12の不足（胃切除後、偏った食事など）を見たらまず思い出す。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "義肢装具学／靴の補正",
+    "評価学／重心動揺検査"
+   ],
+   "stem": "この患者の左右へのバランス障害に対する踵の補正で適切なのはどれか。",
+   "choices": [
+    "SACHヒール",
+    "Thomasヒール",
+    "外側フレアヒール",
+    "逆Thomasヒール",
+    "内側ウェッジヒール"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "左右へのふらつきを減らすには、踵の支持面（支持基底面）を横へ広げる補正が合う。踵の外側を張り出させる外側フレアヒールがそれにあたるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SACHヒールは、踵にやわらかい楔（クッション）を入れて、踵が着いたときの衝撃をやわらげる補正。左右の安定性を高めるものではない。足関節の動きが悪いときなどに使う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Thomasヒールは、踵の内側を前へ延ばして内側縦アーチを支える補正。扁平足・外反扁平足に使う。支持面を左右に広げるものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "フレアヒールは踵の端を外へ張り出させて、支持基底面を広げる。外側フレアは外側への倒れこみを防ぎ、左右方向の安定性を高める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "逆Thomasヒールは、踵の外側を前へ延ばして足の外側を支える補正。内反足（内反尖足）などに使う。目的は足部の形の支持で、支持面を横へ広げるものではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内側ウェッジヒールは踵の内側を高くして、足部の傾きを直す補正。外反扁平足（踵の外反）の矯正や、膝の外反（X脚）への対応として説明される。傾きの矯正であり、左右の支持面を広げるものではない。"
+     }
+    ],
+    "key_points": [
+     "フレア＝張り出して支持面を広げる（側方の安定性）。ウェッジ＝楔で傾きを直す。",
+     "Thomasヒール＝内側を前へ延長（扁平足・外反扁平足）。逆Thomasヒール＝外側を前へ延長（内反足）。",
+     "SACHヒール＝踵のクッションで衝撃吸収。",
+     "支持基底面が広いほど、その方向に倒れにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "靴の補正（ヒールの種類）",
+     "note": "Thomasヒールは内側を、逆Thomasヒールは外側を前方へ延長する。フレアヒールは踵の内側または外側を張り出させて支持面を広げ、外側フレアは外側への不安定さに使う。ウェッジ（楔）は内側・外側を高くして足の傾きを直す。資料により、内側ウェッジの適応を「外反扁平足」と書くもの、「外反膝（X脚）」と書くものがあり、どちらも傾きの矯正という点は同じ。",
+     "reference": "第58回PT国試 午後第7問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B007、明日へブログ 第58回午後問題6～10 https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    },
+    {
+     "topic": "支持基底面と安定性",
+     "note": "体の重心の投影点が支持基底面の中にあるあいだは倒れない。支持基底面を広げると、その方向への安定の余裕が増える。杖を使う、足を開いて立つ、靴の踵を横に張り出す、はどれも同じ考え方。",
+     "reference": "明日へブログ 第58回午後問題6～10（問7の考え方の説明）https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    },
+    {
+     "topic": "後索性失調のバランスの特徴",
+     "note": "深部感覚が落ちているため、視覚で補えない暗い場所や閉眼で不安定になる。重心動揺検査では閉眼で揺れが大きく広がる。生活では足元を明るくする、手すりや杖で支持面を増やすなどの工夫が役立つ。",
+     "reference": "第58回PT国試 午後第6問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B007",
+     "title": "第58回PT国試 午後第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "intro": "75歳の男性。一人暮らし。歩行時のふらつきを主訴に来院した。以前から食事が不規則で、5日前から食事を摂らなくなった。上肢に明らかな異常はないが、下肢筋力はMMT４レベルで、下肢遠位優位のしびれ感がある。膝蓋腱反射は亢進しているが、アキレス腱反射は低下し、Babinski反射は陽性だった。眼振は認めない。血清ビタミンB12の低下を認めた。重心動揺検査結果（別冊No. 3）を別に示す。",
+   "trap": "ThomasヒールとThomasの逆、内側と外側の取り違えをねらう。「延長（前へ伸ばす）」はアーチや足の側面の支持、「フレア（横へ張り出す）」は安定性、と役割で分けて考える。",
+   "memory_tip": "フレアはスカートのすそが広がるイメージ＝支持面が広がる。ウェッジは「くさび」＝傾きを直す。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "整形外科学／小児の上腕骨顆上骨折",
+    "運動療法／骨折後の理学療法"
+   ],
+   "stem": "6歳の女児。公園で転倒し、骨折の診断で同日緊急手術を受けた。術後のエックス線写真（別冊No. 4）を別に示す。\n術後の患側上肢の理学療法で正しいのはどれか。",
+   "choices": [
+    "術後1週で筋力増強運動を開始する。",
+    "肘関節の運動は自動より他動を優先する。",
+    "術後2週で肩関節の可動域練習を開始する。",
+    "仮骨形成してから肘関節の可動域練習を開始する。",
+    "術後翌日に急激な痛みがあっても手指運動を行う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "エックス線写真は、肘の少し上（上腕骨顆上部）の骨折を、交差する複数の鋼線で固定した像で、小児の上腕骨顆上骨折の経皮ピンニング後と考えられる。骨折部をまたぐ肘は、仮骨ができて骨がつき始めてから動かすのが安全なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "術後1週は、骨がまだついていない時期。抵抗をかける筋力増強運動は骨折部に負担がかかる。肘はしばらく固定し、筋力増強は骨癒合を確かめてから進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小児の肘のけが後に強い他動運動を加えると、出血や組織の損傷から異所性骨化（骨化性筋炎）や関節のこわばりを招くおそれがある。肘は自動運動を中心にし、無理な他動の矯正はしない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩は固定していない関節で、「術後2週から開始」と決める理由がない。固定していない関節は早くから動かしてよく、小児は日常の動きで自然に動かすことも多い。資料により「早期から動かす」「わざわざ練習を始める必要はない」と表現が違うが、どちらも「2週で開始」を正しいとはしていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "仮骨ができる前に骨折部をまたぐ肘を動かすと、ずれ（再転位）のおそれがある。仮骨ができて骨がつき始めてから可動域練習を始めるのが安全。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "顆上骨折の術後に急に強い痛みが出たときは、前腕の血流障害（コンパートメント症候群）からVolkmann拘縮へ進む危険なサインのことがある。運動は中止し、手指の色・腫れ・しびれ・指を伸ばしたときの痛みを確かめ、すぐ医師に伝える。"
+     }
+    ],
+    "key_points": [
+     "小児の肘の骨折で最も多いのが上腕骨顆上骨折。転んで肘を伸ばしたまま手をついて起こることが多い。",
+     "肘（骨折部をまたぐ関節）は骨癒合（仮骨形成）を確認してから、自動運動中心で動かす。強い他動運動は避ける。",
+     "術後の強い痛み・しびれ・蒼白・指を伸ばすときの痛みは、阻血（Volkmann拘縮）のサイン。運動中止・医師へ連絡。",
+     "合併症：Volkmann拘縮、神経麻痺（正中神経・橈骨神経など）、内反肘変形。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小児の上腕骨顆上骨折の治療",
+     "note": "肘のすぐ上の骨折で、小児の肘の骨折で最も多い。ずれの小さいものはギプスやシーネで、ずれの大きいものは閉鎖的整復と経皮ピンニング（皮膚の上から鋼線で固定）で治す。固定期間はおおむね3〜6週で、骨がつき始めたらピンとギプスを外し、その後に動きを取り戻す運動を行う。",
+     "reference": "OrthoInfo（米国整形外科学会）Elbow Fractures in Children https://www.orthoinfo.org/en/diseases--conditions/elbow-fractures-in-children/"
+    },
+    {
+     "topic": "Volkmann拘縮（阻血性拘縮）",
+     "note": "前腕の筋が腫れなどで血流不足になり、壊死・線維化して、手指・手関節が曲がったまま固まる状態。上腕骨顆上骨折の重い合併症として知られる。早期のサインは強い痛み、指を他動的に伸ばしたときの痛み、しびれ、蒼白など。手のしびれや色の変化があれば、すぐ医師にみてもらう必要がある。",
+     "reference": "OrthoInfo Elbow Fractures in Children（神経・血流障害のサイン）https://www.orthoinfo.org/en/diseases--conditions/elbow-fractures-in-children/、第58回PT国試 午後第8問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B008"
+    },
+    {
+     "topic": "小児の顆上骨折後の理学療法の必要性",
+     "note": "手術後の小児を対象としたランダム化比較試験では、週1回の理学療法を受けた群は12〜18週の時点で肘の動きがよかったが、1年後には差がなかった。著者らは、神経・血管の損傷がなければ術後の理学療法は不要と結論している。小児は自分で動かす中で回復しやすい、という国試の考え方とも合う。",
+     "reference": "Keppler P, et al. J Pediatr Orthop 2005（要約のみ確認）https://doi.org/10.1097/01.bpo.0000153879.05314.d8、Ducic S, et al. Acta Orthop Belg 2015（要約のみ確認）PMID 26435229"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B008",
+     "title": "第58回PT国試 午後第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/elbow-fractures-in-children/",
+     "title": "Elbow Fractures in Children（OrthoInfo、米国整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1097/01.bpo.0000153879.05314.d8",
+     "title": "The effectiveness of physiotherapy after operative treatment of supracondylar humeral fractures in children（J Pediatr Orthop 2005, PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「早く動かすほどよい」「痛くても続ける」は、小児の肘では逆効果・危険になりうる。特に選択肢5は、痛みを我慢させる話ではなく、阻血を見逃さない話として問われている。",
+   "memory_tip": "小児の顆上骨折は「強い他動はしない・痛みは危険信号・肘は骨がついてから」の3つで整理する。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "整形外科学／股関節脱臼",
+    "評価学／Allis徴候（Galeazzi徴候）"
+   ],
+   "stem": "図のような所見において考えられるのはどれか。",
+   "choices": [
+    "仙腸関節機能不全",
+    "右股関節脱臼",
+    "右膝蓋骨脱臼",
+    "右半月板損傷",
+    "右後十字靱帯損傷"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "背臥位で両膝を立て、足をそろえて置くと、右の膝が左より低い。これはAllis徴候（Galeazzi徴候）陽性で、右の大腿骨頭が後方へずれて大腿が短く見えるためと考えられる。よって正答は2の右股関節脱臼。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "仙腸関節の機能不全で膝の高さに左右差は出ない。仙腸関節はPatrickテストなど、痛みを誘発するテストで調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "股関節脱臼では大腿骨頭が臼蓋の後方（後上方）にずれ、患側の大腿が短く見えるため、膝立ち背臥位で患側の膝が低くなる。図では右膝が低いので右股関節脱臼が考えられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝蓋骨脱臼は膝のお皿が外側へ外れるけがで、大腿の長さは変わらない。膝蓋骨を外へ押して不安感をみるapprehension testで調べる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半月板損傷では膝の高さに左右差は出ない。膝を曲げ伸ばし・ひねって痛みやクリックをみるMcMurrayテストで調べる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "後十字靱帯損傷では脛骨が後ろへ落ち込むが、膝の高さを左右で比べる所見ではない。後方引き出しテストや、膝90度で横から見て脛骨粗面が落ちこむsag徴候で調べる。"
+     }
+    ],
+    "key_points": [
+     "Allis徴候（Galeazzi徴候）：膝立ち背臥位で両膝の高さを比べ、低いほうの股関節脱臼（または大腿骨の短縮）を疑う。",
+     "図は足元から見た図。患者の右は図の左側になる点に注意する。",
+     "両側の脱臼では左右差が出ないため、この徴候は使えない。",
+     "sag徴候（後十字靱帯損傷）は、横から見た脛骨の落ち込み。Allis徴候は膝の高さの左右差。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "発育性股関節形成不全（先天性股関節脱臼）の診察",
+     "note": "乳児の股関節の診察では、Galeazzi徴候（膝の高さの左右差）、Ortolani・Barlowの手技、開排制限などをみる。研修医を対象にした研究では、教える前にGaleazzi徴候陽性を見つけられたのは2%で、教えた後は88%に上がった。皮膚のしわの左右差だけでは当てにならず、開排制限やGaleazzi徴候などほかの所見とあわせて判断するとする報告がある。",
+     "reference": "Joshi NS, et al. Hosp Pediatr 2024（要約のみ確認）https://doi.org/10.1542/hpeds.2023-007504、Anderton MJ, et al. Bone Joint J 2018（要約のみ確認）https://doi.org/10.1302/0301-620X.100B5.BJJ-2017-0994.R2"
+    },
+    {
+     "topic": "膝の靱帯・半月板の主なテスト",
+     "note": "前十字靱帯はLachmanテスト・前方引き出しテスト、後十字靱帯は後方引き出しテスト・sag徴候、半月板はMcMurrayテスト、膝蓋骨の不安定性はapprehension test。テスト名と調べる組織の対応は国試の定番。",
+     "reference": "第58回PT国試 午後第9問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B009、明日へブログ 第58回午後問題6～10 https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    },
+    {
+     "topic": "Allis徴候の注意点",
+     "note": "両側の脱臼や、下肢の骨そのものが短い場合は、膝の高さの差が股関節脱臼を示すとは限らない。大腿骨の短縮でも膝は低くなるので、ほかの所見と合わせて判断する。",
+     "reference": "明日へブログ 第58回午後問題6～10（問9の説明）https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B009",
+     "title": "第58回PT国試 午後第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1542/hpeds.2023-007504",
+     "title": "Using an Innovative Model to Improve Performance of the Infant Hip Examination（Hosp Pediatr 2024, PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1302/0301-620X.100B5.BJJ-2017-0994.R2",
+     "title": "The positive predictive value of asymmetrical skin creases in the diagnosis of pathological DDH（Bone Joint J 2018, PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "正面図は足元側から見ているので、図の左に描かれた膝が患者の右膝。左右を取り違えないこと。また、膝を立てた背臥位という同じ肢位で見るsag徴候（後十字靱帯）とまぎらわしい。",
+   "memory_tip": "「膝の高さの差＝太ももの長さの差＝股関節」、「脛の落ち込み＝後十字靱帯」と、どこが短く・落ちて見えるかで考える。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "運動療法／Frenkel体操",
+    "神経内科学／脊髄後索性運動失調"
+   ],
+   "stem": "67歳の男性。両下肢に脊髄後索性運動失調がみられる。座位で図のように床に記された複数の足形に対し、目で確認しながら自身の足を移動するよう指示した。\nこの運動はどれか。",
+   "choices": [
+    "Böhler体操",
+    "Buerger-Allen体操",
+    "Frenkel体操",
+    "McKenzie体操",
+    "Williams体操"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "後索性の失調では深部感覚（足の位置や動きの感覚）が落ちるので、目で見て確かめながら、ゆっくり正確に足を動かす練習で補う。床の足形に合わせて足を運ぶのはFrenkel体操の代表的なやり方なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Böhler体操は、脊椎の圧迫骨折などで背筋を強める、体幹を反らす（伸展）体操。失調の練習ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Buerger-Allen体操は、下肢を挙げる・下ろす・水平にするをくり返し、末梢の血流をよくする体操。閉塞性動脈硬化症などの末梢循環障害に用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Frenkel体操は、後索性（脊髄性）の失調に対し、視覚で深部感覚を補いながら、決まった位置へゆっくり正確に手足を動かす協調性の練習。床に描いた足形やマークに足を合わせる方法は、その典型。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "McKenzie体操は、主に腰椎を反らす（伸展）動きをくり返す腰痛の運動療法。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Williams体操は、腰椎の前弯を減らす方向（屈曲）の腰痛体操。腹筋・大殿筋の強化と、背筋・ハムストリングスのストレッチを行う。"
+     }
+    ],
+    "key_points": [
+     "Frenkel体操＝後索性失調に、視覚で代償しながらゆっくり・正確に・くり返す協調性練習。臥位→座位→立位→歩行と段階的に進める。",
+     "後索性失調は閉眼で悪化する（Romberg徴候陽性）ので、目で見られることが練習の前提になる。",
+     "腰痛体操：Williams＝屈曲、McKenzie＝伸展。圧迫骨折にはBöhler（伸展）。末梢循環にはBuerger-Allen。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Frenkel体操の由来",
+     "note": "Heinrich Frenkel（1860〜1931）が、脊髄癆による失調を系統的な運動でなおす「代償的運動療法」としてまとめた。ドイツ・ミュンヘンの建物には、Frenkelが1900年に発表した歩行練習用の床の足跡パターンを写したモザイクが残っているという。本問の「床に記された足形」はまさにこの方法。",
+     "reference": "Danek A. Nervenarzt 2004（要約のみ確認）https://doi.org/10.1007/s00115-004-1717-4"
+    },
+    {
+     "topic": "失調症へのFrenkel体操の使われ方",
+     "note": "現在も後索性の失調だけでなく、小脳性失調などの協調性練習の一つとして使われ、症例報告がある（例：副腎脊髄ニューロパチーで1か月の在宅練習後にSARAが10点から5点に改善）。ただし症例報告であり、効果の大きさを一般化はできない。",
+     "reference": "Ishikawa T. Cureus 2025（要約のみ確認）https://doi.org/10.7759/cureus.80878"
+    },
+    {
+     "topic": "腰痛体操の違い",
+     "note": "Williams体操は腰を丸める方向（屈曲）で腰椎の前弯を減らし、腹筋・大殿筋を鍛え、背筋・ハムストリングスを伸ばす。McKenzie体操は腰を反らす方向（伸展）の反復が中心。どちらも腰痛体操だが向きが逆なので、国試では入れ替えでよく問われる。",
+     "reference": "第58回PT国試 午後第10問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/58-B010、明日へブログ 第58回午後問題6～10 https://asitahe.com/58rigaku6-10national-expmanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B010",
+     "title": "第58回PT国試 午後第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00115-004-1717-4",
+     "title": "On the vestiges of Heinrich Frenkel (1860-1931) — Pioneer of neurorehabilitation（Nervenarzt 2004, PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "体操名と対象のすり替え問題。「足を動かす」からBuerger-Allen体操（下肢の挙上・下垂）を選ばないこと。目で確認しながら位置を合わせる、という設定がFrenkel体操の決め手。",
+   "memory_tip": "Frenkel体操は、もともと脊髄癆（梅毒で後索が障害される病気）の失調のために作られた、と由来で覚えると「後索性失調＝Frenkel」がつながる。",
+   "figures": [
+    "/kokushi-guide/pt/58/pm-q10-1.webp"
+   ]
+  }
+ ]
+}

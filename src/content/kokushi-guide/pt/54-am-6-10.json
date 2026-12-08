@@ -1,0 +1,497 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "神経内科学／脳出血の部位と症状",
+    "神経内科学／小脳と運動失調"
+   ],
+   "stem": "56歳の男性。発症時に明らかな運動麻痺はないが、歩くとすぐによろけて物につかまっていないと立っていられなくなり、頭部CT検査で脳出血と診断された。頭部CT画像（別冊No.1 ①〜⑤）を別に示す。この患者の頭部CT画像として最も可能性が高いのはどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "麻痺がないのに、歩くとすぐによろけてつかまらないと立てないのは、体幹の失調（体のバランスを保てない状態）である。これは小脳の出血で典型的な症状で、後頭蓋窩の正中（小脳虫部）に出血がある①が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "①は後頭蓋窩の正中付近、小脳虫部の出血（橋のレベルの断面）。虫部は体幹のバランスを受け持つので、手足の麻痺がなくても、立位や歩行が強くふらつく。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は右の側頭葉の皮質下出血（中脳のレベル）。大脳半球の出血は、反対側の運動・感覚・高次脳機能の症状を伴いやすく、麻痺のない体幹失調が目立つ経過とは合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は左の視床出血。視床は感覚の中継点なので、運動麻痺より感覚障害が目立ちやすい。ふらつきだけが主症状という経過とは合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は右の被殻出血。内包後脚を通る錐体路が傷つくので、反対側（左）の片麻痺や中枢性の顔面麻痺が出やすい。「発症時に明らかな運動麻痺がない」とは合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は左の頭頂葉の皮質下出血。部位に応じた感覚障害や高次脳機能障害が中心で、左半球（多くの人で優位半球）ならGerstmann症候群、右半球（劣位半球）なら半側空間無視が代表的。麻痺のない強い体幹失調が主とは合わない。"
+     }
+    ],
+    "key_points": [
+     "運動麻痺がないのに立てない・よろける（体幹失調）→ 小脳（とくに虫部）を考える。",
+     "被殻出血は内包の障害で反対側の片麻痺、視床出血は感覚障害が目立つ、皮質下出血は部位ごとの症状（感覚障害・高次脳機能障害など）。",
+     "CTの画像は、下に書かれた「右・左」の表示を見て左右を判断する（画像の左側が患者の右）。出血は白く写る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳出血の部位別の症状",
+     "note": "被殻出血は内包後脚の錐体路が傷つくため、反対側の片麻痺と中枢性顔面麻痺が出やすい。視床出血は感覚の中継核が傷つくので、感覚障害が目立つ。皮質下出血は部位次第で、頭頂葉なら感覚障害・半側空間無視（劣位半球）・Gerstmann症候群（優位半球）、側頭葉なら感覚性失語（左側）などが問題になる。小脳出血は、手足の麻痺が目立たないのに、めまい・嘔吐・立位や歩行の不安定さが出るのが特徴とされる。",
+     "reference": "国試解説サイト2件（https://asitahe.com/54rigaku6-10national-examanation-am/ 、https://st-toolbox.com/pt-kakomon/q/54-A006）。取得した内容で確認（要約ツール経由）。"
+    },
+    {
+     "topic": "小脳の部位と運動失調・認知の症状",
+     "note": "小脳卒中18人の研究では、小脳の前葉（小葉III〜VI）の障害で失調のスコアが悪く、後葉の障害では運動症状がなくても言語・視空間・遂行機能の問題（小脳性認知情動症候群）が出た。病変の大きさより位置が重要だと述べられている。ただしこの論文は虫部だけを別に分析しておらず、「虫部＝体幹」という対応は国試解説の標準的な説明として覚える。小規模な研究なので、教科書の一般的な説明とあわせて理解する。",
+     "reference": "Stoodley CJ ほか「Location of lesion determines motor vs. cognitive consequences in patients with cerebellar stroke」NeuroImage: Clinical 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC5079414/ （本文の前半を確認）"
+    },
+    {
+     "topic": "頭部CTのスライスレベルの見分け方",
+     "note": "①は橋のレベルで後頭蓋窩（小脳）が見える断面、②は中脳のレベル、③は視床のレベル、④は被殻のレベル、⑤は大脳皮質に近い高さの断面。出血は白（高吸収）に写る。出血の場所と、その場所を通る神経の経路や機能を結びつけると、症状から画像を選ぶ問題に強くなる。",
+     "reference": "国試解説サイト（https://asitahe.com/54rigaku6-10national-examanation-am/ ）。取得した内容で確認（要約ツール経由）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku6-10national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 午前問題6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A006",
+     "title": "第54回PT国試 午前第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5079414/",
+     "title": "Location of lesion determines motor vs. cognitive consequences in patients with cerebellar stroke（NeuroImage: Clinical 2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脳出血＝片麻痺」と決めつけると、被殻（④）や視床（③）を選んでしまう。問題文は「明らかな運動麻痺がない」ことを明記しているので、麻痺がない失調は小脳と読み替える。左右は画像の下の表示を見て判断する。",
+   "memory_tip": "麻痺がなくてふらつく→小脳（失調）。麻痺や感覚障害が前面に出る→大脳・内包・視床。「麻痺の有無」でまず2つに分ける。",
+   "figures": [
+    "/kokushi-guide/pt/54/am-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "神経内科学／神経伝導検査",
+    "神経内科学／末梢神経障害（脱髄と軸索変性）"
+   ],
+   "stem": "正中神経を手首と肘部で電気刺激した運動神経伝導検査の波形を示す。この運動神経伝導検査から考えられる病態はどれか。ただし、手首と肘部の刺激部位間の距離は175mmである。（正常範囲：振幅3.5mV以上、運動神経伝導速度48m/s以上）",
+   "choices": [
+    "運動ニューロン変性",
+    "軸索変性",
+    "神経筋接合部異常",
+    "正常",
+    "脱髄"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "伝導速度は、刺激部位の距離÷潜時の差で求める。潜時の差は10.9−5.9＝5.0ms、距離は175mmなので、175÷5.0＝35m/s。正常（48m/s以上）より遅い。一方、振幅は手首刺激11.5mV、肘部刺激9.2mVで、どちらも3.5mV以上に保たれている。「速度が低下し、振幅は保たれる」は脱髄の所見なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動ニューロン（前角細胞）の変性では、残る軸索の数が減るので、進行すると振幅が下がる。末梢神経の伝導速度そのものは通常保たれる。本問は速度が低下しているので合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "軸索変性では振幅が低下し、伝導速度は正常〜軽度の低下にとどまる。本問は振幅が保たれ、速度だけが明らかに遅いので合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "神経筋接合部は神経の末端にあり、神経幹の伝導速度には影響しない。接合部の異常は、反復刺激試験（反復誘発筋電図）で評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "速度が35m/sで、正常範囲（48m/s以上）を下回る。振幅だけを見て正常と判断してはいけない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "髄鞘が傷つくと跳躍伝導が障害されて速度が低下するが、軸索は保たれているので振幅は正常範囲に残る。本問の所見（速度35m/sに低下、振幅は両刺激とも3.5mV以上）と一致する。"
+     }
+    ],
+    "key_points": [
+     "伝導速度（m/s）＝距離（mm）÷潜時の差（ms）。mm÷msがそのままm/sになる。",
+     "脱髄：伝導速度が低下し、振幅は保たれやすい。軸索変性：振幅が低下し、速度は正常〜軽度低下。",
+     "計算に使うのは、手首と肘の潜時そのものではなく、その「差」。",
+     "神経筋接合部の異常は、神経伝導検査ではなく反復刺激試験で調べる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動神経伝導検査の読み方",
+     "note": "遠位（手首）と近位（肘）の2か所を刺激し、筋から出る複合筋活動電位の潜時と振幅を比べる。伝導速度は、2点の潜時の差と距離から求めるので、遠位の潜時（接合部を含む手首〜筋の部分）は、速度の計算に入らない。手首の振幅が低ければ軸索の数の減少、2点間で速度が遅ければ髄鞘の障害、と整理する。",
+     "reference": "国試解説サイト2件（https://asitahe.com/54rigaku6-10national-examanation-am/ 、https://st-toolbox.com/pt-kakomon/q/54-A007）。取得した内容で確認（要約ツール経由）。"
+    },
+    {
+     "topic": "脱髄と伝導ブロック・時間的分散",
+     "note": "髄鞘の病変は、神経を伝わる活動電位の伝導を遅くし、波が広がる「時間的分散」が強いと、とくに近位刺激の複合筋活動電位の振幅や面積が下がる。伝導ブロックは、軸索が保たれていても活動電位が通らなくなる状態で、診断基準は文献により、振幅低下の閾値の取り方（20%超や50%など）が違う。本問の肘の振幅は手首の約8割で、問題の正常範囲（3.5mV以上）には収まっている。",
+     "reference": "Mesin L ほか「Motor Nerve Conduction Block Estimation in Demyelinating Neuropathies by Deconvolution」Bioengineering 2022 https://pmc.ncbi.nlm.nih.gov/articles/PMC8773146/ （序論部分を確認）"
+    },
+    {
+     "topic": "神経筋接合部の検査",
+     "note": "神経筋接合部の障害は、1回刺激の神経伝導検査では速度も振幅も変わりにくい。連続して刺激したときの振幅の変化を見る反復刺激試験（反復誘発筋電図）で評価する、という使い分けが国試で問われる。",
+     "reference": "国試解説サイト2件（https://asitahe.com/54rigaku6-10national-examanation-am/ 、https://st-toolbox.com/pt-kakomon/q/54-A007）。取得した内容で確認（要約ツール経由）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku6-10national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 午前問題6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A007",
+     "title": "第54回PT国試 午前第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773146/",
+     "title": "Motor Nerve Conduction Block Estimation in Demyelinating Neuropathies by Deconvolution（Bioengineering 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "振幅が保たれている（正常）ことだけを見て「正常」を選ぶ誤りに注意。速度を計算して、48m/sと比べるまでが問題。また、潜時の「差」ではなく、肘の潜時10.9msで175mmを割ると、16m/sと誤って出してしまう。",
+   "memory_tip": "「振幅＝軸索の数」「速度＝髄鞘の状態」と対応させて考える。振幅が保たれて速度が遅ければ髄鞘（脱髄）、振幅が下がれば軸索。",
+   "figures": [
+    "/kokushi-guide/pt/54/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "小児科学／脳性麻痺",
+    "小児科学／原始反射"
+   ],
+   "stem": "3歳の男児。脳性麻痺による右片麻痺。背臥位から図のように起き上がる。影響する反射はどれか。",
+   "choices": [
+    "Moro反射",
+    "Galant反射",
+    "緊張性迷路反射",
+    "交差性伸展反射",
+    "非対称性緊張性頸反射"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図では、顔を向けた側の腕が伸び、反対側の腕は胸の前で曲がっていて、左右で姿勢が違う。頸の回旋に伴って、顔を向けた側の上下肢が伸び、後頭側が曲がる反射は非対称性緊張性頸反射（ATNR）なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Moro反射は、頭の急な後屈や支えを急に外す刺激で、両腕が開いて（伸展・外転）から抱きつくように曲がる反応。左右対称で、図の非対称な姿勢とは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Galant反射は、背中の脊柱の横をこすると刺激した側へ体幹が側屈する反射。図で目立つのは、体幹の側屈ではなく上肢の左右差。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "緊張性迷路反射は、頭の空間での位置により全身の筋緊張が変わる反射で、背臥位で伸筋優位、腹臥位で屈筋優位。左右対称で、頸の回旋に応じた左右差は説明できない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "交叉性伸展反射は、一側の足底への刺激で、反対側の下肢が屈曲から伸展する下肢の反射。上肢の非対称な姿勢の説明にならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ATNRは、頸を一方へ回すと、顔を向けた側の上下肢が伸展し、後頭側が屈曲する。脳性麻痺では残りやすく、起き上がりなどの動作を非対称なパターンにする。"
+     }
+    ],
+    "key_points": [
+     "ATNR：頸の回旋で、顔側の上下肢が伸展、後頭側が屈曲（左右非対称）。",
+     "緊張性迷路反射：頭の空間での位置（背臥位で伸展優位、腹臥位で屈曲優位）。左右対称。",
+     "STNR（対称性緊張性頸反射）：頸の屈曲・伸展で、上肢と下肢の反応が反対になる。",
+     "脳性麻痺では原始反射が残りやすく、動作の非対称やぎこちなさにつながる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原始反射の整理（誘発刺激と反応）",
+     "note": "ATNRは頸の回旋、STNRは頸の屈曲・伸展、緊張性迷路反射は頭の空間位置、Moro反射は頭の急な後屈などが誘発刺激。刺激の種類と反応（左右非対称か対称か）をセットで覚えると、図の問題で見分けやすい。",
+     "reference": "国試解説サイト（https://st-toolbox.com/pt-kakomon/q/54-A008 ）。取得した内容で確認（要約ツール経由）。"
+    },
+    {
+     "topic": "原始反射の消失時期（資料により幅がある）",
+     "note": "ATNRは、生後1か月前後から現れ、4〜6か月ごろに消えるとする説明が多い。一方、健常な就学前児を調べた研究では、ATNRは「生後3〜9か月で完全に弱まる」と書かれている。Moro反射、Galant反射、緊張性迷路反射も、資料により消失の月齢の幅が違う。国試で数字を問われたときは、教科書の記載にそろえる。",
+     "reference": "Gieysztor EZ ほか「Persistence of primitive reflexes and associated motor problems in healthy preschool children」Arch Med Sci 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC5778413/ 、原始反射の一覧 https://ja.wikipedia.org/wiki/原始反射 （いずれも取得した内容で確認。後者は一般向けで、緊張性迷路反射の説明は解説サイトと食い違うため、その部分は使っていない）"
+    },
+    {
+     "topic": "脳性麻痺と原始反射の残存",
+     "note": "脳性麻痺では、本来消えるはずの原始反射が残り、姿勢や動作を非対称にすることがある。原始反射が残ると、立ち直り反応や随意運動の発達が妨げられる、という理解が基本。健常な就学前児でも残存することがあり、運動の問題と関連したという報告もある。",
+     "reference": "Gieysztor EZ ほか 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC5778413/ 、国試解説サイト（https://asitahe.com/54rigaku6-10national-examanation-am/ ）。取得した内容で確認（要約ツール経由）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku6-10national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 午前問題6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A008",
+     "title": "第54回PT国試 午前第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778413/",
+     "title": "Persistence of primitive reflexes and associated motor problems in healthy preschool children（Arch Med Sci 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/原始反射",
+     "title": "原始反射（Wikipedia 日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「緊張性迷路反射」と「非対称性緊張性頸反射」の混同に注意。迷路反射は頭の位置（背臥位・腹臥位）で左右対称、ATNRは頸の回旋で左右非対称。図は左右の腕の形が違うことがヒント。右片麻痺という情報は、反射を選ぶ決め手ではない。",
+   "memory_tip": "「非対称」＝左右で反応が違う。頭を向けた側が伸びて、反対側が曲がる、と図の形で覚える。",
+   "figures": [
+    "/kokushi-guide/pt/54/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "運動療法学／水中運動（浮力と免荷）",
+    "物理療法学／水治療法"
+   ],
+   "stem": "水中での立位姿勢を図に示す。体重の約50％が免荷されるのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。浮力は水面より下にある体の体積で決まるので、体のどの高さまで浸かっているかが深いほど免荷は大きい。水面が臍の高さの図4が、約50%の免荷にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "水面は首の高さ。第7頸椎の高さまで浸かると、足にかかるのは体重の約6〜10%（免荷は約90%以上）と報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "水面は乳頭の高さ。剣状突起の高さでも免荷は約63〜75%と報告されていて、それより深いので50%を大きく超える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図2と同じく、水面は乳頭の高さで免荷は50%を大きく超える。膝を曲げているかどうかより、水面が体のどこにあるかを見る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "水面は臍の高さ。臍より少し下の上前腸骨棘の高さで立つと体重の約半分が足にかかると報告されていて、臍の高さは「約50%免荷」の目安とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "水面は大腿の高さ。もっと深い鼠径部の高さでも体重の50〜75%は足にかかると報告されているので、免荷は50%に届かない。"
+     }
+    ],
+    "key_points": [
+     "浮力は、押しのけた水の重さに等しい。体の深くまで浸かるほど免荷が大きくなる。",
+     "よく使う目安は、頸部で約90%、剣状突起で約70%、臍で約50%の免荷。",
+     "数値は資料や人によって幅がある。臍の高さを「体重の50〜60%が足にかかる」と書く資料もある。",
+     "図の問題では、姿勢よりも「水面が体のどの高さにあるか」を見る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "水位ごとの荷重の実測値",
+     "note": "立位で足にかかる割合は、第7頸椎の高さで体重の5.9〜10%、剣状突起で25〜37%、上前腸骨棘で40〜56%という報告がある。100からこの値を引いたものが、おおよその免荷の割合になる。「荷重」と「免荷」を取り違えないようにする。",
+     "reference": "Adegoke BOA ほか BMC Musculoskelet Disord 2014（背景で Harrison と Bulstrode の値を引用）https://doi.org/10.1186/1471-2474-15-261（全文を確認。原著は未確認）"
+    },
+    {
+     "topic": "同じ水深でも姿勢で荷重が変わる",
+     "note": "健常成人193人が上前腸骨棘まで浸かった研究では、まっすぐ立つと体重の約52%が足にかかった。手で支えて前に傾いたり、頭を支えにして後ろにもたれたりすると約43%に減った。荷重量を調整するときは、水深と姿勢の両方を確認する。",
+     "reference": "Adegoke BOA ほか BMC Musculoskelet Disord 2014 https://pmc.ncbi.nlm.nih.gov/articles/PMC4236649/（全文を確認）"
+    },
+    {
+     "topic": "浮力と歩行時の床反力",
+     "note": "頭を水から出して行う運動では、体にはたらく浮力は押しのけた水の重さに等しい。水が浅くなるほど見かけの体重は大きくなり、歩行で足にかかる力も増える。荷重を段階的に増やしたいときは、水深を浅くしていく。",
+     "reference": "Haupenthal A ほか PLoS One 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6638929/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku6-10national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 午前問題6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A009",
+     "title": "第54回PT国試 午前第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4236649/",
+     "title": "Variation in percentage weight bearing with changes in standing posture during water immersion（BMC Musculoskelet Disord 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6638929/",
+     "title": "Prediction of ground reaction forces while walking in water（PLoS One 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "figures": [
+    "/kokushi-guide/pt/54/am-q9-1.webp"
+   ],
+   "trap": "しゃがんだ図（1・2）に気を取られない。図に描かれた水面が、首・胸・臍・大腿のどこにあるかで比べる。",
+   "memory_tip": "「首で約9割、剣状突起で約7割、臍で約5割の免荷」と、水面が下がる順に覚える。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "神経内科学／意識障害（JCS）",
+    "神経内科学／視床出血"
+   ],
+   "stem": "65歳の男性。視床出血による左片麻痺。救急搬送され保存的治療が行われた。発症後3日より脳卒中ケアユニットでの理学療法を開始。このとき覚醒しておらず、大きな声で呼びかけたが開眼しなかったため胸骨部に痛み刺激を加えたところ、刺激を加えている手を払いのけようとする動きがみられた。この患者のJCS〈Japan Coma Scale〉での意識障害の評価で正しいのはどれか。",
+   "choices": [
+    "Ⅱ-10",
+    "Ⅱ-20",
+    "Ⅱ-30",
+    "Ⅲ-100",
+    "Ⅲ-200"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "大声で呼びかけても開眼せず、痛み刺激を加えても開眼の記載がないので、刺激しても覚醒しない3桁に当たる。痛み刺激に対して刺激している手を払いのけようとする動きがあるのは、Ⅲ-100。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅱ-10は、普通の呼びかけで容易に開眼する状態。本例は大声でも開眼しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅱ-20は、大きな声や体の揺さぶりで開眼する状態。本例は大声でも開眼しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ⅱ-30は、痛み刺激を加えながら呼びかけを繰り返すと、かろうじて開眼する状態。本例は開眼がみられず、2桁の「刺激で覚醒する」に当たらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Ⅲ-100は、痛み刺激に対して払いのけるような動作をする段階。本例の「刺激している手を払いのけようとする」動きに一致する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅲ-200は、痛み刺激で少し手足を動かしたり顔をしかめたりする程度。払いのけるという目的のある動作ではないので、本例より重い状態。"
+     }
+    ],
+    "key_points": [
+     "JCSは、まず刺激なしで覚醒（1桁）・刺激で覚醒（2桁）・刺激しても覚醒しない（3桁）に分け、次に、各桁で反応の程度を3段階に分ける。",
+     "Ⅱ-30は、痛み刺激を加えながら呼びかけて、かろうじて開眼する。開眼しなければ3桁。",
+     "3桁：100＝痛み刺激を払いのける、200＝少し手足を動かす・顔をしかめる、300＝全く反応しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "JCS（Japan Coma Scale）の表",
+     "note": "1桁（刺激なしで覚醒）は1・2・3、2桁（刺激で覚醒し、やめると眠り込む）は10・20・30、3桁（刺激しても覚醒しない）は100・200・300。英文の論文の表でも、100は「刺激を避ける反応がある」、200は「わずかな動き（除脳・除皮質肢位を含む）」、300は「全く反応しない」と書かれている。付加記号として、不穏（R）、糞便失禁（I）、自発性喪失（A）をつけることがある。",
+     "reference": "Nakajima M ほか「Development and Validation of a Novel Method for Converting the Japan Coma Scale to Glasgow Coma Scale」J Epidemiol 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC10483104/ （Table 1を確認）、Japan Coma Scale（Wikipedia 日本語版）https://ja.wikipedia.org/wiki/Japan_Coma_Scale （付加記号の記述。一般向け）"
+    },
+    {
+     "topic": "JCSとGCSの違い",
+     "note": "JCSは、開眼を軸にした「3桁×3段階」の表（意識清明は0）。GCSは、開眼・言語・運動の3項目の合計点で、15点（清明）〜3点（最も重い）。外傷患者の研究では、JCS 0がGCS 15、JCS 300がGCS 3に当たると述べられている。両者は表し方が違うので、換算には注意が必要で、換算の方法そのものが研究されている。",
+     "reference": "Yumoto T ほか「Association of Japan Coma Scale score on hospital arrival with in-hospital mortality among trauma patients」BMC Emerg Med 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6836363/ （本文の記述を確認。表は補足資料で、本文では確認できていない）"
+    },
+    {
+     "topic": "視床出血と意識障害",
+     "note": "視床は感覚の中継点で、視床出血では感覚障害が目立つ。本問のように意識障害がある時期は、理学療法の開始前に、バイタルサインとともに意識レベルを確認し、変化を記録することが基本になる。意識レベルの表し方（JCS）は、チームで共通に使う指標として国試にも出る。",
+     "reference": "国試解説サイト（https://asitahe.com/54rigaku6-10national-examanation-am/ ）。取得した内容で確認（要約ツール経由）。視床出血の記述のみ確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku6-10national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 午前問題6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A010",
+     "title": "第54回PT国試 午前第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10483104/",
+     "title": "Development and Validation of a Novel Method for Converting the Japan Coma Scale to Glasgow Coma Scale（J Epidemiol 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6836363/",
+     "title": "Association of Japan Coma Scale score on hospital arrival with in-hospital mortality among trauma patients（BMC Emerg Med 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/Japan_Coma_Scale",
+     "title": "Japan Coma Scale（Wikipedia 日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2桁と3桁の境目は「痛み刺激で開眼するか」。本問は開眼がないので3桁。3桁の中では、「払いのける（100）」「少し動かす・顔をしかめる（200）」を取り違えないこと。数字が大きいほど反応が弱く、重症。",
+   "memory_tip": "桁は、開眼のしやすさ（1桁：自分で／2桁：刺激で／3桁：刺激でも開かない）、末尾は反応の大きさ（払いのける→少し動かす→全く反応しない）と、2段階で整理する。"
+  }
+ ]
+}

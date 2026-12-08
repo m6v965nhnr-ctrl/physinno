@@ -1,0 +1,484 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／発生（三胚葉）",
+    "解剖学／内分泌器"
+   ],
+   "stem": "外胚葉から発生するのはどれか。",
+   "choices": [
+    "筋",
+    "子宮",
+    "甲状腺",
+    "消化管",
+    "松果体"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "外胚葉からは、脳・脊髄などの神経系と、皮膚の表皮・感覚器ができる。松果体は間脳の天井部分（神経管）が膨らんでできるので外胚葉由来であり、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨格筋・心筋・平滑筋の大部分は中胚葉からできる。外胚葉ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "子宮は、左右の中腎傍管（ミュラー管）が正中で合わさってできる。中腎傍管は中胚葉由来なので、子宮も中胚葉由来。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "甲状腺は、原始咽頭の底（舌の付け根あたり）の上皮が下へ伸びてできる。咽頭の上皮は内胚葉なので、甲状腺は内胚葉由来。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "消化管の内腔を覆う上皮と、そこから出る腺は内胚葉由来。壁の筋層や結合組織は中胚葉由来で、外胚葉ではない（口の入口と肛門の近くだけは外胚葉が入り込む）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "松果体は間脳の屋根（神経外胚葉）から発生する。脳の一部なので外胚葉由来。メラトニンを分泌し、睡眠などの日内リズムに関わる。"
+     }
+    ],
+    "key_points": [
+     "外胚葉：神経系（脳・脊髄・末梢神経）、表皮・毛・爪、感覚器（水晶体など）。松果体・下垂体後葉も脳の一部なので外胚葉。",
+     "中胚葉：骨・軟骨・筋・心臓・血管・血液・腎臓・生殖器（子宮など）。",
+     "内胚葉：消化管と気道の上皮、肝臓・膵臓、甲状腺。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "三胚葉と主な派生物",
+     "note": "受精後3週ごろの原腸形成で、外胚葉・中胚葉・内胚葉の3層ができる。外胚葉の一部は神経管となり脳・脊髄に、神経堤は末梢神経系になる。中胚葉は筋・骨・泌尿生殖器・循環器に、内胚葉は消化管全体の上皮（口と直腸末端の一部を除く）や甲状腺の濾胞上皮になる。",
+     "reference": "Wikipedia「Germ layer」https://en.wikipedia.org/wiki/Germ_layer"
+    },
+    {
+     "topic": "松果体",
+     "note": "間脳の天井（第三脳室の後上方）にある小さな内分泌器で、神経外胚葉から発生する。メラトニンを分泌し、明暗の情報をもとに睡眠・覚醒などのリズムに関わる。成人では石灰化しやすく、画像で目印になることがある。",
+     "reference": "Wikipedia「Pineal gland」https://en.wikipedia.org/wiki/Pineal_gland"
+    },
+    {
+     "topic": "下垂体の前葉と後葉の由来の違い",
+     "note": "下垂体後葉は間脳の床から伸びた神経組織（神経外胚葉）、前葉は口の天井の外胚葉（ラトケ嚢）からできる。どちらも外胚葉だが、出どころが違うため、前葉は腺、後葉は神経の終末という性格の差になる。胚葉の問題では「脳の一部＝外胚葉」をまず当てはめる。",
+     "reference": "Wikipedia「Germ layer」https://en.wikipedia.org/wiki/Germ_layer（外胚葉の派生物として神経系・下垂体の記載を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題51～55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A051",
+     "title": "第59回PT国試 午前第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM051/",
+     "title": "59AM051｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Germ_layer",
+     "title": "Germ layer（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pineal_gland",
+     "title": "Pineal gland（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "甲状腺は「内分泌器だから松果体と同じ」と考えがちだが、咽頭の上皮から出るので内胚葉。消化管も「筋の壁は中胚葉」なので外胚葉ではない。",
+   "memory_tip": "「外側（皮膚）と、そこから落ち込んだ神経」が外胚葉、「中身を支えて動かす骨・筋・血・腎・生殖器」が中胚葉、「食べ物と空気の通り道の内張り」が内胚葉、と居場所で整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／骨格筋の構造",
+    "生理学／筋収縮"
+   ],
+   "stem": "ミオシンフィラメントが存在するのはどれか。2つ選べ。",
+   "choices": [
+    "A帯",
+    "H帯",
+    "I帯",
+    "Z帯",
+    "筋節"
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式には、A帯・H帯・筋節の3つがどれも正しいとされ、そのうち2つを選んだ解答（1・2、1・5、2・5）をすべて正解として採点した。「2つ選べ」に対して正しい選択肢が3つあったための扱いである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋節（サルコメア）の帯の名前",
+     "note": "Z帯（Z線）からZ帯までが1つの筋節。A帯は太いミオシンフィラメントの全長に当たる暗い帯で、その中央のH帯はミオシンだけでアクチンが重ならない部分。I帯はアクチンだけの明るい帯で、真ん中をZ帯が通る。",
+     "reference": "Wikipedia「Sarcomere」https://en.wikipedia.org/wiki/Sarcomere"
+    },
+    {
+     "topic": "収縮したときに短くなる帯",
+     "note": "滑り説では、フィラメント自体の長さは変わらず、アクチンがミオシンの間に滑り込む。そのためA帯の幅は変わらず、I帯とH帯が狭くなり、筋節全体が短くなる。国試では「収縮で短縮しない帯はどれか（A帯）」の形でもよく問われる。",
+     "reference": "Wikipedia「Sarcomere」https://en.wikipedia.org/wiki/Sarcomere"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題51～55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sarcomere",
+     "title": "Sarcomere（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "３通りの解答を正解として採点する。（理由：３つの選択肢が正解であるため、３通りの解答を正解として採点する。） 認められる解答：1・2 または 1・5 または 2・5"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／腕神経叢",
+    "解剖学／肩甲帯の筋"
+   ],
+   "stem": "肩甲背神経に支配される筋はどれか。",
+   "choices": [
+    "肩甲挙筋",
+    "鎖骨下筋",
+    "前鋸筋",
+    "僧帽筋",
+    "菱形筋"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式には、肩甲背神経が支配する筋が選択肢に2つ（肩甲挙筋と菱形筋）あったため、1と5のどちらを選んでも正解として採点した。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲背神経",
+     "note": "腕神経叢の根（主にC5の前枝）から出る枝で、大・小菱形筋と肩甲挙筋を支配する。肩甲挙筋は頸神経叢からの枝も受けるため、教科書によって支配神経の書き方に幅がある。",
+     "reference": "Wikipedia「Dorsal scapular nerve」https://en.wikipedia.org/wiki/Dorsal_scapular_nerve"
+    },
+    {
+     "topic": "肩甲帯の筋と支配神経（ほかの選択肢）",
+     "note": "前鋸筋は長胸神経、鎖骨下筋は鎖骨下筋神経、僧帽筋は副神経（と頸神経叢の枝）が支配する。肩甲骨を動かす筋は支配神経がばらばらなので、筋ごとに組で覚える。",
+     "reference": "Wikipedia「Accessory nerve」https://en.wikipedia.org/wiki/Accessory_nerve（僧帽筋の支配を確認。前鋸筋・鎖骨下筋は解説サイトの記載のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題51～55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_scapular_nerve",
+     "title": "Dorsal scapular nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：1 または 5"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "解剖学／顔面・咀嚼筋"
+   ],
+   "stem": "脳神経と支配筋の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "動眼神経 ― 眼輪筋",
+    "三叉神経 ― 咬筋",
+    "顔面神経 ― 広頸筋",
+    "舌咽神経 ― 舌筋",
+    "副神経 ― 側頭筋"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "咬筋は咀嚼筋なので三叉神経（下顎神経）、広頸筋は表情筋の仲間なので顔面神経（頸枝）が支配する。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼輪筋はまぶたを閉じる表情筋で、顔面神経が支配する。動眼神経が支配するのは、まぶたを上げる上眼瞼挙筋と、上直筋・下直筋・内側直筋・下斜筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "咬筋は咀嚼筋の1つで、三叉神経の第3枝（下顎神経）の枝である咬筋神経が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "広頸筋は首の前面の皮下にある薄い筋で、表情筋と同じく顔面神経（頸枝）が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌筋（内舌筋・外舌筋）は舌下神経が支配する（口蓋舌筋だけは迷走神経）。舌咽神経が動かす筋は茎突咽頭筋だけで、舌の後ろ1/3の味覚と感覚を担う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "側頭筋は咀嚼筋なので、下顎神経（深側頭神経）が支配する。副神経が支配するのは胸鎖乳突筋と僧帽筋。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋（咬筋・側頭筋・内側翼突筋・外側翼突筋）は三叉神経の下顎神経。",
+     "表情筋（眼輪筋・口輪筋など）と広頸筋は顔面神経。",
+     "舌筋は舌下神経、舌咽神経の運動枝は茎突咽頭筋のみ、副神経は胸鎖乳突筋と僧帽筋。",
+     "目を閉じるのは顔面神経（眼輪筋）、まぶたを上げるのは動眼神経（上眼瞼挙筋）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "目を閉じる筋と、まぶたを上げる筋",
+     "note": "目を閉じられる筋は眼輪筋だけで、顔面神経が支配する。反対にまぶたを上げる上眼瞼挙筋は動眼神経が支配する。そのため、顔面神経の障害では目を閉じにくくなり、動眼神経の障害ではまぶたが下がる。閉じられない（顔面神経）と開けられない（動眼神経）を区別する。",
+     "reference": "Wikipedia「Orbicularis oculi muscle」https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle、「Oculomotor nerve」https://en.wikipedia.org/wiki/Oculomotor_nerve"
+    },
+    {
+     "topic": "下顎神経が支配する筋",
+     "note": "三叉神経の第3枝である下顎神経は、咬筋・側頭筋・内側翼突筋・外側翼突筋の4つの咀嚼筋に加え、顎舌骨筋・顎二腹筋前腹・鼓膜張筋・口蓋帆張筋も支配する。顎二腹筋の後腹は顔面神経支配なので、前腹と後腹で支配が違う点が問われやすい。",
+     "reference": "Wikipedia「Mandibular nerve」https://en.wikipedia.org/wiki/Mandibular_nerve"
+    },
+    {
+     "topic": "舌の神経（運動・味覚・感覚）",
+     "note": "舌を動かすのは舌下神経（口蓋舌筋のみ迷走神経）。味覚は前2/3が顔面神経（鼓索神経）、後1/3が舌咽神経。舌下神経が片側で障害されると、舌を出したとき障害側へ偏る。",
+     "reference": "Wikipedia「Hypoglossal nerve」https://en.wikipedia.org/wiki/Hypoglossal_nerve、「Glossopharyngeal nerve」https://en.wikipedia.org/wiki/Glossopharyngeal_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題51～55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A054",
+     "title": "第59回PT国試 午前第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM054/",
+     "title": "59AM054｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Platysma_muscle",
+     "title": "Platysma muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
+     "title": "Orbicularis oculi muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oculomotor_nerve",
+     "title": "Oculomotor nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mandibular_nerve",
+     "title": "Mandibular nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glossopharyngeal_nerve",
+     "title": "Glossopharyngeal nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypoglossal_nerve",
+     "title": "Hypoglossal nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accessory_nerve",
+     "title": "Accessory nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼の筋だから動眼神経」と考えると1を選んでしまう。眼輪筋は眼球を動かす筋ではなく表情筋。また「舌」の字につられて舌咽神経を選ばないこと。",
+   "memory_tip": "噛む筋は三叉神経、表情を作る筋（首の広頸筋まで）は顔面神経、と「食べる」と「表情」で分けて考える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "神経科学／神経伝達物質",
+    "解剖学／大脳基底核"
+   ],
+   "stem": "ドーパミンが主に神経伝達物質となっている部位はどれか。",
+   "choices": [
+    "黒質",
+    "視床",
+    "小脳",
+    "脳梁",
+    "前頭葉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "中脳の黒質（緻密部）にはドーパミンを作る神経細胞が集まり、線条体へ線維を送っている（黒質線条体路）。この細胞が減るのがパーキンソン病で、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "黒質緻密部の神経細胞はドーパミン作動性で、線条体（尾状核・被殻）へドーパミンを送り、運動の調節に関わる。なお黒質網様部の細胞はGABA作動性で、黒質の中でも部分によって違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床は、嗅覚以外の感覚などを大脳皮質へ中継する場所。中継する神経細胞は興奮性で、グルタミン酸を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小脳皮質から出力するプルキンエ細胞は抑制性で、GABAを使う。小脳は運動の協調や平衡に関わるが、ドーパミンが主ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳梁は左右の大脳半球を結ぶ神経線維の束（白質）で、伝達物質を作る神経細胞の集まりではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前頭葉（前頭前野）には、中脳の腹側被蓋野からドーパミン線維が届く（中脳皮質路）。ただし前頭葉はドーパミンを受け取る側で、ドーパミン神経の細胞体がある場所ではない。"
+     }
+    ],
+    "key_points": [
+     "ドーパミン神経の細胞体があるのは中脳の黒質緻密部と腹側被蓋野（ほかに視床下部）。",
+     "黒質→線条体（黒質線条体路）のドーパミン低下がパーキンソン病の中心。",
+     "小脳プルキンエ細胞はGABA、視床の中継細胞はグルタミン酸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "主なドーパミン経路",
+     "note": "黒質線条体路（黒質緻密部→線条体：運動）、中脳辺縁系路（腹側被蓋野→側坐核など：報酬・意欲）、中脳皮質路（腹側被蓋野→前頭前野）、漏斗下垂体路（視床下部→下垂体：プロラクチンなどのホルモン分泌の調節）の4つが基本。どれも細胞体は中脳か視床下部にあり、大脳皮質や線条体は線維が届く側である。",
+     "reference": "Wikipedia「Dopaminergic pathways」https://en.wikipedia.org/wiki/Dopaminergic_pathways"
+    },
+    {
+     "topic": "パーキンソン病と黒質",
+     "note": "中脳の黒質のドーパミン神経細胞が減ることで起こる。黒質で作られたドーパミンは線条体へ送られ、線条体ではドーパミンとアセチルコリンがつり合っているため、ドーパミンが減ると相対的にアセチルコリンの働きが強まる。主な運動症状は、振戦・動作緩慢・筋強剛（筋固縮）・姿勢保持障害で、国試では「無動（寡動）」「姿勢反射障害」と表すことも多い（資料により表現が違う）。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "部位と主な神経伝達物質の組合せ",
+     "note": "黒質緻密部・腹側被蓋野はドーパミン、小脳プルキンエ細胞はGABA、視床の中継細胞はグルタミン酸。ほかに青斑核はノルアドレナリン、縫線核はセロトニン、マイネルト基底核はアセチルコリンが国試の定番の組合せ（この3つは解説サイトの記載のみ確認）。",
+     "reference": "Wikipedia「Purkinje cell」https://en.wikipedia.org/wiki/Purkinje_cell、「Thalamus」https://en.wikipedia.org/wiki/Thalamus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot51-55national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題51～55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A055",
+     "title": "第59回PT国試 午前第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM055/",
+     "title": "59AM055｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Substantia_nigra",
+     "title": "Substantia nigra（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dopaminergic_pathways",
+     "title": "Dopaminergic pathways（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamus",
+     "title": "Thalamus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Purkinje_cell",
+     "title": "Purkinje cell（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corpus_callosum",
+     "title": "Corpus callosum（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前頭葉もドーパミンと関係が深い（意欲・遂行機能）が、ドーパミンを作るのは中脳側。「届く場所」と「作る場所」を混同しない。",
+   "memory_tip": "パーキンソン病＝黒質のドーパミン細胞が減る病気、と病気から逆にたどると、部位と伝達物質の組がまとめて思い出せる。"
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／上肢の筋",
+    "解剖学／肘関節屈筋"
+   ],
+   "stem": "肘関節屈曲のみに作用するのはどれか。",
+   "choices": [
+    "肘筋",
+    "上腕筋",
+    "烏口腕筋",
+    "腕橈骨筋",
+    "上腕二頭筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "上腕筋は上腕骨の前面から尺骨（鉤状突起・尺骨粗面）に付く1関節筋で、橈骨に付かないため前腕の回内・回外には関わらず、肘関節の屈曲だけに働く。ほかの肘屈筋（上腕二頭筋・腕橈骨筋）は回内外や肩関節にも作用するので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘筋は上腕骨外側上顆の後面から肘頭の外側に付く小さな筋で、上腕三頭筋を助けて肘関節を伸展させる。屈筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕骨前面の遠位半分から起こり、尺骨の鉤状突起と尺骨粗面に付く。橈骨に付かないので回内・回外に関与せず、作用は肘関節の屈曲のみ。前腕がどの肢位でも肘を曲げる力を出せる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "烏口腕筋は烏口突起から上腕骨の内側中央に付き、肘関節をまたがない。作用は肩関節の屈曲と内転で、肘には働かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腕橈骨筋は肘関節の屈筋だが、回内位では回外方向へ、回外位では回内方向へ働き、前腕を中間位へ戻す方向の作用ももつ。中間位で肘屈曲の力が最も強く出る。屈曲のみではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕二頭筋は肘関節の屈曲に加え、前腕の強い回外筋でもある。さらに肩関節をまたぐので、肩関節の屈曲にも働く（長頭は外転、短頭は内転にも関わるとする資料もある）。"
+     }
+    ],
+    "key_points": [
+     "上腕筋：上腕骨前面→尺骨（鉤状突起・尺骨粗面）。肘屈曲のみ。筋皮神経（橈骨神経も加わることが多い）。",
+     "上腕二頭筋：肘屈曲＋前腕回外＋肩関節屈曲。2関節筋。",
+     "腕橈骨筋：肘屈曲＋前腕を中間位へ戻す。橈骨神経支配の屈筋。",
+     "肘筋は伸展、烏口腕筋は肘をまたがず肩関節に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘関節屈筋と前腕の肢位",
+     "note": "上腕二頭筋は回外位で、腕橈骨筋は中間位で、上腕筋は肢位に関係なく肘屈曲に働く。MMTで肘屈曲を調べるとき、前腕の肢位を変えると主に働く筋が変わる考え方につながる。",
+     "reference": "Wikipedia英語版 Brachialis muscle https://en.wikipedia.org/wiki/Brachialis_muscle、Brachioradialis https://en.wikipedia.org/wiki/Brachioradialis、Kenhub Biceps brachii muscle https://www.kenhub.com/en/library/anatomy/biceps-brachii-muscle"
+    },
+    {
+     "topic": "筋皮神経が支配する筋",
+     "note": "筋皮神経は烏口腕筋・上腕二頭筋・上腕筋を支配する。上腕筋は外側の一部が橈骨神経にも支配される人が多い。腕橈骨筋は前面に見えるが橈骨神経支配である点が、末梢神経損傷の問題で問われやすい。",
+     "reference": "Wikipedia英語版 Brachialis muscle https://en.wikipedia.org/wiki/Brachialis_muscle、Coracobrachialis muscle https://en.wikipedia.org/wiki/Coracobrachialis_muscle、Brachioradialis https://en.wikipedia.org/wiki/Brachioradialis"
+    },
+    {
+     "topic": "肘筋",
+     "note": "上腕骨外側上顆の後面から肘頭外側・尺骨後面上部に付く小さな筋。上腕三頭筋を助けて肘を伸ばし、回内外のときに肘を安定させる。橈骨神経支配。",
+     "reference": "Wikipedia英語版 Anconeus muscle https://en.wikipedia.org/wiki/Anconeus_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-expmanation-pm/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B071",
+     "title": "第58回PT国試 午後第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2373",
+     "title": "第58回OT国試 午後71（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+     "title": "Brachialis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachioradialis",
+     "title": "Brachioradialis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/biceps-brachii-muscle",
+     "title": "Biceps brachii muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anconeus_muscle",
+     "title": "Anconeus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Coracobrachialis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肘を曲げる筋」は3つ（上腕筋・上腕二頭筋・腕橈骨筋）あるが、「のみ」が付くと、橈骨に付かない上腕筋だけが残る。烏口腕筋は名前に「腕」が付くが肘はまたがない。",
+   "memory_tip": "停止が尺骨なら回内外に関われない、と付着部から考える。上腕筋は尺骨、上腕二頭筋と腕橈骨筋は橈骨に付く。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／呼吸運動",
+    "生理学／呼吸筋と胸腔内圧"
+   ],
+   "stem": "安静呼吸における吸気時で正しいのはどれか。",
+   "choices": [
+    "横隔膜は上昇する。",
+    "外肋間筋は弛緩する。",
+    "胸腔内は陽圧になる。",
+    "腹横筋が主に収縮する。",
+    "上部胸郭は前上方へ拡張する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "安静吸気では横隔膜と外肋間筋が収縮し、上部の肋骨は胸骨を前上方へ押し出すように動く（ポンプの柄の運動）ので、胸郭の前後径が広がる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "吸気時の横隔膜は収縮して下降し、胸腔の上下径を広げる。上昇するのは弛緩する呼気時。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外肋間筋は吸気時に収縮し、肋骨を引き上げて胸郭を広げる。弛緩するのは安静呼気時。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸腔内圧（胸膜腔内圧）は安静呼吸のあいだずっと大気圧より低い陰圧で、吸気時はその陰圧がさらに強まって肺がふくらむ。陽圧にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腹横筋などの腹筋群は、腹圧を高めて横隔膜を押し上げる呼気の補助筋で、努力呼気のときに働く。安静吸気で主に働くのは横隔膜（と外肋間筋）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "上位の肋骨は後ろから前へ下向きに傾いており、持ち上がると胸骨が前上方へ押し出される（ポンプハンドル運動）。これで胸郭の前後径が増える。"
+     }
+    ],
+    "key_points": [
+     "安静吸気：横隔膜が収縮して下降＋外肋間筋が収縮。安静呼気は肺と胸郭の弾性で戻る受動的な動き。",
+     "胸腔内圧は安静呼吸中ずっと陰圧で、吸気時に陰圧が強まる。",
+     "上位肋骨はポンプハンドル運動（前後径↑）、下位肋骨はバケツハンドル運動（横径↑）。",
+     "腹筋群・内肋間筋は努力呼気で働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ポンプハンドル運動とバケツハンドル運動",
+     "note": "上位肋骨は前上方へ動いて胸郭の前後径を、下位肋骨は外側へ開いて横径を広げる。下位肋骨の動きには横隔膜の収縮が関わる。呼吸介助で手を当てる場所と押す方向を考えるときの基本になる。",
+     "reference": "Wikipedia英語版 Rib cage https://en.wikipedia.org/wiki/Rib_cage"
+    },
+    {
+     "topic": "安静呼吸と努力呼吸の筋",
+     "note": "安静時の吸気は主に横隔膜で、外肋間筋がこれを助ける。胸鎖乳突筋などは換気量が増えたときに働く吸気補助筋。安静時の呼気はほぼ筋収縮を伴わず、肺の弾性で進む。腹筋群は努力呼気や肺の弾性が落ちた病態（肺気腫など）で働く。",
+     "reference": "Wikipedia英語版 Muscles of respiration https://en.wikipedia.org/wiki/Muscles_of_respiration、OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    },
+    {
+     "topic": "胸腔内圧",
+     "note": "胸腔内圧は呼吸周期を通じて肺胞内圧より低い陰圧に保たれ、これが肺をふくらんだ状態に保つ。安静時でも肺尖部のほうが肺底部より陰圧が強いという部位差がある。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 22.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing、Patwa A, Shah A. Indian J Anaesth 2015 https://pmc.ncbi.nlm.nih.gov/articles/PMC4613399/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-expmanation-pm/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B072",
+     "title": "第58回PT国試 午後第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2374",
+     "title": "第58回OT国試 午後72（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "Anatomy and Physiology 2e, 22.3 The Process of Breathing（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rib_cage",
+     "title": "Rib cage（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscles_of_respiration",
+     "title": "Muscles of respiration（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4613399/",
+     "title": "Patwa A, Shah A. Anatomy and physiology of respiratory system relevant to anaesthesia. Indian J Anaesth 2015",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「横隔膜」は名前から上下を取り違えやすい。収縮すると平らになって下がる、と動きで覚える。胸腔内圧は「吸気で陰圧になる」と書く資料もあるが、正確には「もともと陰圧で、吸気でさらに陰圧になる」。",
+   "memory_tip": "上の肋骨は井戸のポンプの柄のように前へ上がり、下の肋骨はバケツの取っ手のように横へ開く。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／姿勢",
+    "運動学／重心線（矢状面）"
+   ],
+   "stem": "基本的立位姿勢を矢状面から観察した場合、重心線が通るのはどこか。",
+   "choices": [
+    "後頭隆起",
+    "烏口突起",
+    "大転子前方",
+    "膝蓋骨前方",
+    "外果前方"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "基本的立位姿勢を横から見ると、重心線は乳様突起（耳垂の後ろあたり）、肩峰、大転子、膝関節中心のやや前（膝蓋骨の後ろ）、外果の前方を通る。選択肢のうち一致するのは外果前方だけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頭部で重心線が通るのは乳様突起（耳垂の少し後ろ）付近。後頭隆起は頭の後ろの出っ張りで、重心線より後方にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩で通るのは肩峰（肩関節）付近。烏口突起は肩の前面にあり、重心線より前にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股関節の部分では重心線は大転子を通る。股関節中心との関係でいえば、重心線は股関節中心のやや後ろを通る（実測で股関節中心は重心線の平均約1.4cm前方）。大転子の前方ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝では、重心線は膝関節中心のやや前（膝蓋骨の後面あたり）を通る。膝蓋骨のさらに前方までは出ない。この位置関係で膝には伸展方向の力がかかる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "足部では外果（足関節）の前方を通る。そのため足関節には背屈方向（前に倒れる方向）の力がかかり、下腿三頭筋（特にヒラメ筋）が持続的に働いて姿勢を保つ。"
+     }
+    ],
+    "key_points": [
+     "矢状面の重心線：乳様突起 → 肩峰 → 大転子 → 膝関節中心のやや前（膝蓋骨後面） → 外果の前方。",
+     "重心線と関節の位置関係：股関節のやや後ろ（伸展方向）、膝関節のやや前（伸展方向）、足関節の前（背屈方向）。",
+     "足関節を背屈させる力に対して、下腿三頭筋（ヒラメ筋）が持続的に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Kendallの理想的な立位アライメント",
+     "note": "側面から見た基準線は、耳垂、頸椎の椎体、肩関節、体幹の中央、大転子、膝関節中央のやや前、外果のやや前を通るとされる。姿勢評価で下げ振り（プラムライン）を使うときの基準になる。",
+     "reference": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf（Kendallの記述を紹介）"
+    },
+    {
+     "topic": "重心線と関節の実測位置",
+     "note": "健常者136名の全身X線と床反力計を使った研究では、股関節中心は重心線の平均1.4cm前方、膝関節は2.4cm後方、足関節は4.8cm後方にあった。つまり重心線は股関節のやや後ろ、膝と足関節の前を通る。股関節中心が重心線より後ろにある人は、どの年代にもいなかった。",
+     "reference": "Hasegawa K, et al. Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans. J Anat 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/"
+    },
+    {
+     "topic": "良い姿勢の力学的な条件",
+     "note": "力学的には、頭部・体幹・四肢の重心をまとめた重心線が支持基底面の中に落ち、その位置が中心に近いほど安定する。良い姿勢の判断は、力学・生理学・心理学など、どの立場から見るかで基準が変わる。Kendallも、体型や大きさには個人差があると述べている。",
+     "reference": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf（中村・Kendallの記述を紹介）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-expmanation-pm/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B073",
+     "title": "第58回PT国試 午後第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2375",
+     "title": "第58回OT国試 午後73（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sozo-air.repo.nii.ac.jp/record/260/files/07tujimura.pdf",
+     "title": "辻村尚子「姿勢についての文献考察」豊橋創造大学紀要 13号（2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/",
+     "title": "Hasegawa K, et al. Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans. J Anat 2017",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は「前方」を付けて少しずつずらしている。大転子は「大転子そのもの」、膝は「膝蓋骨の後ろ」、足部だけが「外果の前方」。外果の何cm前かは資料によって表現が違う（4〜5cmとする解説や、実測で足関節が重心線の約5cm後方とする研究がある）ので、数値より位置関係で覚える。",
+   "memory_tip": "上から「耳・肩・大転子・膝のすぐ前・くるぶしの前」。足部だけ前に出るので、ふくらはぎ（ヒラメ筋）が常に働いている、とつなげて覚える。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "運動学／転移と練習条件"
+   ],
+   "stem": "運動学習の効率で正しいのはどれか。",
+   "choices": [
+    "覚醒度は高いほどよい。",
+    "フィードバックは多いほどよい。",
+    "練習動作の難度は低いほどよい。",
+    "多様練習は学習初期に行うとよい。",
+    "練習動作は基準課題に似ているほどよい。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "練習の成果が目標の課題（基準課題）に生かされること＝転移は、練習と目標の課題の条件や動作が似ているほど大きくなる。覚醒・フィードバック・難度は「多いほど・低いほど」ではなく、学習者に合った適度な量がよいので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "覚醒と成績の関係は逆U字で、中くらいの覚醒がもっともよいとされる。高すぎると緊張や不安で注意が狭くなり、低すぎると集中や意欲が落ちる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外からのフィードバックを毎回与えすぎると、学習者がそれに頼ってしまい、自分で誤りに気づいて直す力が育ちにくい（ガイダンス仮説）。練習中の成績は上がっても、保持や転移の成績は下がることがある。習熟に合わせて頻度を減らす。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "易しすぎる課題からは得られる情報が少なく、学習が進みにくい。学習者の技能に対して適度に難しい課題がよいとされる（チャレンジポイントの考え方）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多様練習（条件を変えながら行う練習）は保持と応用（転移）に役立つが、練習中の成績は下がりやすく、課題が難しくなる。一般には、学習初期は条件をそろえて動作の基本をつかみ、基本ができてから多様練習を取り入れることが多い。最適な時期は学習者の技能と課題の難しさで変わり、「初期に行うとよい」とは言えない（時期の言い方は資料により表現が違う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "練習の条件（動作・環境・感覚情報）が、実際に行う課題の条件に近いほど学習が生かされやすい（特異性の考え方、転移）。"
+     }
+    ],
+    "key_points": [
+     "覚醒・フィードバック・難度は「適度」がよい。「〜ほどよい」と一方向に言い切る選択肢は疑う。",
+     "フィードバックは与えすぎると依存を生む（ガイダンス仮説）。習熟に合わせて減らす。",
+     "練習と目標課題が似ているほど転移が大きい。",
+     "多様練習は保持・転移に役立つが、練習中の成績は下がりやすく、学習者のレベルに合わせて使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "フィードバックの頻度とガイダンス仮説",
+     "note": "結果の知識（KR）の相対頻度を下げると、練習中の成績は少し落ちても学習（保持・転移）はよくなることがある。外からの情報に頼りすぎると、自分の感覚で誤りを見つける力が育ちにくいためと考えられている。熟練度や課題の難しさに応じて条件を調整する。",
+     "reference": "Wikipedia英語版 Motor learning https://en.wikipedia.org/wiki/Motor_learning"
+    },
+    {
+     "topic": "チャレンジポイント・フレームワーク",
+     "note": "同じ課題でも、学習者の技能によって難しさは違う。練習から得られる情報が最適になるよう、課題の難しさと学習者の技能を合わせるという考え方。文脈干渉（ランダム練習など）やKRの効果も、この2つの組み合わせで説明できるとしている。",
+     "reference": "Guadagnoli MA, Lee TD. Challenge point. J Mot Behav 2004 https://doi.org/10.3200/JMBR.36.2.212-224（PubMed要約のみ確認）"
+    },
+    {
+     "topic": "覚醒と成績（ヤーキーズ・ドッドソンの法則）",
+     "note": "覚醒が上がると成績は上がるが、ある点を超えると下がる逆U字の関係。複雑な課題ほど最適な覚醒は低めになる。ただし因果関係や曲線の形は課題によって大きく違い、単一の普遍的な曲線ではないという批判もある。",
+     "reference": "Wikipedia英語版 Yerkes–Dodson law https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-expmanation-pm/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B074",
+     "title": "第58回PT国試 午後第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2376",
+     "title": "第58回OT国試 午後74（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Motor_learning",
+     "title": "Motor learning（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3200/JMBR.36.2.212-224",
+     "title": "Guadagnoli MA, Lee TD. Challenge point: a framework for conceptualizing the effects of various practice conditions in motor learning. J Mot Behav 2004（PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+     "title": "Yerkes–Dodson law（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「多様練習は効果的」という知識だけで4を選びやすい。効果があるのは保持・応用の面で、学習初期の決まりごとではない。",
+   "memory_tip": "量や強さを問う選択肢は「ちょうどよい」が正解、似ているかどうかを問う選択肢は「似ているほどよい」が正解、と問われ方で整理する。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／病因",
+    "病理学／外因の分類"
+   ],
+   "stem": "病因のうち化学的要因はどれか。",
+   "choices": [
+    "熱",
+    "圧力",
+    "喫煙",
+    "紫外線",
+    "放射線"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "病気の原因（病因）のうち、体の外から働く外因は、物理的・化学的・生物学的・栄養的な要因などに分けられる。熱・圧力・紫外線・放射線は物理的要因で、たばこの煙に含まれる多くの化学物質が体に作用する喫煙が化学的要因なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "熱（温度）は物理的要因。熱傷や熱中症の原因になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "圧力（気圧や外からの圧迫）は物理的要因。褥瘡や減圧症などの原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "たばこの煙には7,000種類以上の化学物質が含まれ、少なくとも69種類は発がん性がある。これらの化学物質が組織に作用するので、化学的要因に分類される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "紫外線は電磁波で、物理的要因。日焼けや皮膚がんの原因になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "放射線は物理的要因。DNAを傷つけ、悪性腫瘍などの原因になる。"
+     }
+    ],
+    "key_points": [
+     "病因は内因（素因・遺伝など）と外因に分ける。",
+     "物理的外因：熱・寒冷・圧力・外力・電気・紫外線・放射線など。",
+     "化学的外因：喫煙（たばこの煙）・薬物・毒物・重金属など。",
+     "生物学的外因：細菌・ウイルス・寄生虫など。ほかに栄養的外因（欠乏・過剰）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "病因の分類（内因と外因）",
+     "note": "外因は体の外から作用する因子、内因は体の内部にあって病気のかかりやすさをつくる要素（老化や遺伝的素因など）。外因は物理学的（機械力・電流・電磁波・気圧・温度）、化学的（毒物・金属など）、生物学的（寄生虫・細菌・ウイルス）などに分けられる。",
+     "reference": "改訂新版 世界大百科事典「病因」（コトバンク）https://kotobank.jp/word/病因"
+    },
+    {
+     "topic": "たばこの煙に含まれる化学物質",
+     "note": "たばこの煙には7,000種類以上の化学物質が含まれ、少なくとも250種類が有害、少なくとも69種類が発がん性とされる。一酸化炭素やシアン化水素などの有害物質、ベンゼンやホルムアルデヒドなどの発がん物質を含む。",
+     "reference": "National Cancer Institute「Harms of Cigarette Smoking and Health Benefits of Quitting」https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/cessation-fact-sheet"
+    },
+    {
+     "topic": "発がんの外的要因",
+     "note": "がんの原因は外的要因と内的要因（遺伝的要因を含む）に分けて考えるのが一般的で、外的要因には化学物質、放射線、紫外線、ウイルス、細菌などがある。喫煙は代表的な外的な発がん危険因子として扱われる。",
+     "reference": "内科学 第10版「腫瘍」の項（コトバンク掲載分）https://kotobank.jp/word/病因"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot71-75national-expmanation-pm/",
+     "title": "第58回 理学療法士・作業療法士国家試験 共通 午後71〜75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B075",
+     "title": "第58回PT国試 午後第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2377",
+     "title": "第58回OT国試 午後75（フィジスタ ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kotobank.jp/word/病因",
+     "title": "病因（改訂新版 世界大百科事典・内科学 第10版ほか／コトバンク）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/cessation-fact-sheet",
+     "title": "Harms of Cigarette Smoking and Health Benefits of Quitting（National Cancer Institute）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "紫外線や放射線は「体に有害な物質」のように感じて化学的と迷いやすいが、エネルギーとして作用するので物理的要因。",
+   "memory_tip": "「エネルギーや力」が作用するものは物理的、「物質」が作用するものは化学的、「生き物」は生物学的、と分ける。"
+  }
+ ]
+}

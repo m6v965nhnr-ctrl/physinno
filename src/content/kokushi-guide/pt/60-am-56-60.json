@@ -1,0 +1,571 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "生理学／内分泌（下垂体）",
+    "解剖学／視床下部-下垂体系"
+   ],
+   "stem": "下垂体後葉から分泌されるホルモンはどれか。2つ選べ。",
+   "choices": [
+    "グレリン",
+    "エストロゲン",
+    "オキシトシン",
+    "バソプレシン",
+    "アルドステロン"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "下垂体後葉から出るホルモンは、オキシトシンとバソプレシン（抗利尿ホルモン）の2つだけ。どちらも視床下部の神経細胞でつくられ、軸索を通って後葉まで運ばれてから血液中に出される。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "グレリンは主に胃でつくられるホルモンで、食欲を高めたり、成長ホルモンの分泌をうながしたりする。下垂体のホルモンではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "エストロゲンは主に卵巣でつくられる女性ホルモン（妊娠中は胎盤からも出る）。下垂体前葉の卵胞刺激ホルモン・黄体形成ホルモンの刺激で分泌されるが、下垂体そのものから出るわけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "オキシトシンは後葉から出るホルモン。分娩のときの子宮の収縮や、授乳のときの射乳（乳汁を押し出す反射）を起こす。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "バソプレシン（抗利尿ホルモン、ADH）も後葉から出る。腎臓で水の再吸収を増やして尿量を減らす。濃度が高いと血管を収縮させるため「バソプレシン」とも呼ばれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルドステロンは副腎皮質のいちばん外側（球状層）から出るホルモンで、ナトリウムを体に保ち、カリウムを尿に出す。下垂体のホルモンではない。"
+     }
+    ],
+    "key_points": [
+     "後葉ホルモンはオキシトシンとバソプレシン（ADH）の2つ。",
+     "後葉ホルモンは後葉でつくられるのではなく、視床下部（視索上核・室傍核）でつくられ、軸索を通って後葉にたくわえられる。",
+     "前葉ホルモンは成長ホルモン・プロラクチン・甲状腺刺激ホルモン・副腎皮質刺激ホルモン・卵胞刺激ホルモン・黄体形成ホルモン。",
+     "アルドステロンは副腎皮質（球状層）、グレリンは胃、エストロゲンは卵巣。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床下部-下垂体後葉系",
+     "note": "オキシトシンとバソプレシンは視床下部の神経細胞でつくられ、下垂体茎（漏斗）の中の軸索を通って後葉の神経終末にたくわえられ、必要なときに血液中に出される。つくる核は視索上核と室傍核で、資料によってはオキシトシン＝室傍核、ADH＝視索上核と分けて書かれている。前葉は、視床下部から下垂体門脈で届く放出・抑制ホルモンで調節される点が後葉と違う。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    },
+    {
+     "topic": "バソプレシン（ADH）のはたらき",
+     "note": "血液の浸透圧が上がる（脱水など）と分泌が増え、腎臓の尿細管・集合管で水の再吸収を増やして尿量を減らす。分泌が足りないと尿が大量に出る（尿崩症）。大量では血管を収縮させ、血圧を上げる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+    },
+    {
+     "topic": "アルドステロンと副腎皮質の3層",
+     "note": "副腎皮質は外側から球状層・束状層・網状層。球状層はアルドステロン（鉱質コルチコイド）を出し、ナトリウムを体に保ってカリウムを排出させ、血液量と血圧を保つ。ホルモンと分泌部位の組み合わせは国試でよく問われる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "グレリン",
+     "note": "主に胃の内分泌細胞でつくられ、空腹感を強めて食欲を高める。下垂体に作用して成長ホルモンの分泌をうながす（名前の由来）。1999年に日本の研究グループが発見した。",
+     "reference": "Wikipedia「Ghrelin」https://en.wikipedia.org/wiki/Ghrelin"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A056",
+     "title": "第60回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM056/",
+     "title": "60AM056｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+     "title": "OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+     "title": "OpenStax Anatomy and Physiology 2e, 17.8 Gonadal and Placental Hormones",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ghrelin",
+     "title": "Ghrelin（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「後葉でつくられる」と覚えると、つくる場所を問う問題で間違える。つくるのは視床下部、出すのが後葉。エストロゲンは前葉ホルモン（性腺刺激ホルモン）の支配を受けるが、下垂体から出るホルモンではない。",
+   "memory_tip": "後葉は「神経でつながった視床下部の出口」と考える。出口から出るのは、出産・授乳のオキシトシンと、尿を減らすバソプレシンの2つだけ、と整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／視覚器（眼球）",
+    "生理学／視覚（視細胞）"
+   ],
+   "stem": "視覚器で正しいのはどれか。",
+   "choices": [
+    "杆体は色を感知する。",
+    "網膜の黄斑には錐体が多い。",
+    "角膜には神経は分布していない。",
+    "網膜の中心窩は視野に盲点を生じる。",
+    "硝子体は屈折率の変化により焦点距離を調整する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "網膜の黄斑、特にその中心の中心窩には、色と細かい形を見分ける錐体が密集している。ほかの選択肢は、色を感じる細胞・角膜の神経・盲点の場所・ピントを合わせる部位がそれぞれ違う。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "杆体は弱い光でもはたらき、明暗を感じるが、色は区別しない。色を感じるのは錐体。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "黄斑は網膜でいちばん感度のよい部分で、錐体が多い。その中心の中心窩は錐体がとくに密集し、視力がもっとも高い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "角膜には血管はないが、三叉神経（眼神経）の感覚神経が豊富に分布していて、とても敏感。綿で角膜にふれてまばたきを見る角膜反射は、この感覚を使う検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "盲点は、視神経が眼球から出ていく視神経乳頭（視神経円板）にできる。ここには視細胞がない。中心窩は逆に、視力がもっともよい部位。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ピント（焦点距離）の調節は、毛様体筋が水晶体の厚さを変えることで行う。硝子体は眼球の後ろの部屋を満たすゼリー状の物質で、眼球の形を保つ。"
+     }
+    ],
+    "key_points": [
+     "錐体＝色と細かい形（明るい所）、杆体＝明暗（暗い所）。",
+     "黄斑・中心窩には錐体が密集し、視力がもっとも高い。",
+     "盲点＝視神経乳頭（視細胞がない）。",
+     "ピント調節＝毛様体筋による水晶体の厚さの変化。角膜は血管がないが感覚神経は豊富（三叉神経）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "眼の構造と光の通り道",
+     "note": "光は角膜→前房（房水）→瞳孔→水晶体→硝子体→網膜の順に通る。角膜と水晶体が光を曲げて網膜に像を結ぶ。近くを見るときは毛様体筋が縮んで水晶体が厚くなり、遠くを見るときは薄くなる。",
+     "reference": "MSD Manual Consumer Version「Structure and Function of the Eyes」https://www.msdmanuals.com/home/eye-disorders/biology-of-the-eyes/structure-and-function-of-the-eyes"
+    },
+    {
+     "topic": "杆体と錐体",
+     "note": "杆体はとても光に敏感で、暗い所での見え方（暗所視）を担うが、色はわからない。錐体は明るい光が必要で、3種類あり、その組み合わせで色を感じる。中心窩では視細胞1つが神経節細胞1つにつながるため、細かい形が見分けられる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 14.1 Sensory Perception https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+     "topic": "角膜反射と三叉神経",
+     "note": "角膜の感覚は三叉神経（第1枝の眼神経）が伝える。脳神経の診察では、綿で角膜にふれてまばたきが起こるかを見る（入力は三叉神経、まばたきの運動は顔面神経）。コンタクトレンズ使用者では感覚が鈍いことがある。",
+     "reference": "MSD Manual Professional「How to Assess the Cranial Nerves」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A057",
+     "title": "第60回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM057/",
+     "title": "60AM057｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "title": "OpenStax Anatomy and Physiology 2e, 14.1 Sensory Perception",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/eye-disorders/biology-of-the-eyes/structure-and-function-of-the-eyes",
+     "title": "Structure and Function of the Eyes（MSD Manual Consumer Version）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cornea",
+     "title": "Cornea（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How to Assess the Cranial Nerves（MSD Manual Professional）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「中心窩」と「視神経乳頭」の入れかえに注意。中心は「いちばんよく見える場所」、乳頭は「見えない場所（盲点）」。角膜は「血管がない」のであって、「神経がない」のではない。",
+   "memory_tip": "錐体は「色の錐（すい）」、杆体は「暗がりの杆（かん）」のように、色＝錐体と分けて考える。角膜は「血管なし・神経あり」とセットで覚える。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／脈管（動脈の触診部位）",
+    "評価学／バイタルサイン（脈拍）"
+   ],
+   "stem": "動脈とその触診部位の組合せで誤っているのはどれか。",
+   "choices": [
+    "内頸動脈鎖骨内側1/3",
+    "上腕動脈上腕二頭筋腱内側",
+    "橈骨動脈橈側手根屈筋腱外側",
+    "大腿動脈上前腸骨棘と恥骨結節を結ぶ中点",
+    "足背動脈長母指伸筋腱外側"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "内頸動脈は首の深いところを通って頭の中に入るので、鎖骨のあたりで触れる動脈ではない。首で触れる頸動脈の拍動は、一般に総頸動脈（胸鎖乳突筋の前縁、甲状軟骨の上縁の高さ）として説明される。誤っている組合せは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "（誤りの組合せ。これが正答）内頸動脈は首では枝を出さず、深い所を通って頭蓋内へ入る。鎖骨の上のあたりで拍動を触れるのは鎖骨下動脈で、首で触れる頸動脈の拍動は総頸動脈（胸鎖乳突筋の前縁・甲状軟骨の高さ）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "（正しい組合せ。誤りを選ぶ問題なので選ばない）上腕動脈は肘の前面（肘窩）で、上腕二頭筋腱の内側に触れる。血圧測定で聴診器をあてる場所。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "（正しい組合せ。誤りを選ぶ問題なので選ばない）橈骨動脈は手首の手のひら側で、腕橈骨筋腱と橈側手根屈筋腱のあいだ、つまり橈側手根屈筋腱の外側（親指側）に触れる。脈拍測定でいちばんよく使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "（正しい組合せ。誤りを選ぶ問題なので選ばない）大腿動脈は脚の付け根（鼠径部）、上前腸骨棘と恥骨結節を結ぶ線（鼠径靱帯）の中点あたりの下で触れる。目印を「上前腸骨棘と恥骨結合の中間（mid-inguinal point）」と書く資料もあり、表現は資料により少し違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "（正しい組合せ。誤りを選ぶ問題なので選ばない）足背動脈は足の甲で、長母指伸筋腱の外側（長趾伸筋腱の内側）に触れる。"
+     }
+    ],
+    "key_points": [
+     "首で触れるのは総頸動脈（胸鎖乳突筋の前縁・甲状軟骨の高さ）。内頸動脈は首では触れる場所として扱わない。",
+     "上腕動脈＝上腕二頭筋腱の内側、橈骨動脈＝橈側手根屈筋腱の外側。",
+     "大腿動脈＝鼠径靱帯の中点付近の下、足背動脈＝長母指伸筋腱の外側。",
+     "膝窩動脈（膝の裏）、後脛骨動脈（内果の後ろ）もあわせて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脈拍を触れる主な部位",
+     "note": "主な触知部位は、橈骨動脈（手首、最もよく使う）、総頸動脈（首）、浅側頭動脈・顔面動脈（頭部）、上腕動脈、大腿動脈、膝窩動脈、後脛骨動脈、足背動脈。末梢の動脈を左右・上下で比べると、血流の低下に気づく手がかりになる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 20.2 Blood Flow, Blood Pressure, and Resistance https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+    },
+    {
+     "topic": "総頸動脈の分岐",
+     "note": "総頸動脈は第4頸椎・甲状軟骨上縁のあたりで内頸動脈と外頸動脈に分かれる。外頸動脈は首・顔に多くの枝を出すが、内頸動脈は首では枝を出さずに頭蓋内に入り、脳と眼に血液を送る。頸動脈の拍動は胸鎖乳突筋の前縁のすぐ深くで触れる。",
+     "reference": "Wikipedia「Common carotid artery」https://en.wikipedia.org/wiki/Common_carotid_artery"
+    },
+    {
+     "topic": "鎖骨下動脈",
+     "note": "鎖骨下動脈は前斜角筋の外側から第1肋骨の外縁までの部分（第3部）がいちばん浅く、鎖骨の上の三角形のくぼみ（鎖骨下三角）の中を通る。第1肋骨の外縁をこえると腋窩動脈、さらに上腕動脈へと名前が変わる。",
+     "reference": "Wikipedia「Subclavian artery」https://en.wikipedia.org/wiki/Subclavian_artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A058",
+     "title": "第60回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM058/",
+     "title": "60AM058｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+     "title": "OpenStax Anatomy and Physiology 2e, 20.2 Blood Flow, Blood Pressure, and Resistance",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_carotid_artery",
+     "title": "Common carotid artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subclavian_artery",
+     "title": "Subclavian artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_artery",
+     "title": "Brachial artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_artery",
+     "title": "Radial artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Femoral_artery",
+     "title": "Femoral artery（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery",
+     "title": "Dorsalis pedis artery（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。内頸動脈は脳へ行く大事な動脈なので、触れられそうに感じるが、深い所を通る。頸動脈の拍動を「内頸動脈」と書く解説もあるが、教科書では総頸動脈として扱うのが基本。",
+   "memory_tip": "腱との位置関係は「上腕動脈は二頭筋腱の内側」「橈骨動脈は橈側手根屈筋腱の外側」「足背動脈は長母指伸筋腱の外側」と、腱を目印にして整理する。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／脊髄（灰白質と白質）",
+    "神経学／運動ニューロン"
+   ],
+   "stem": "脊髄で運動神経の細胞体が主に存在する部位はどれか。",
+   "choices": [
+    "後角",
+    "後索",
+    "前角",
+    "前索",
+    "側索"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "脊髄の灰白質の前角には、骨格筋を動かすα運動ニューロン・γ運動ニューロンの細胞体が集まっている。その軸索は前根を通って筋へ向かう。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後角は灰白質で、感覚の情報を受けて中継する場所。運動神経の細胞体が集まる場所ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "後索は白質で、深部感覚（位置覚・振動覚）や識別性の触覚を脳へ伝える上行性の線維の通り道。細胞体はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前角には骨格筋を支配する運動ニューロン（α・γ）の細胞体がある。筋萎縮性側索硬化症（ALS）やポリオで障害される場所でもある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前索は白質で、前皮質脊髄路や前脊髄視床路などの線維が通る。細胞体はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "側索は白質で、外側皮質脊髄路（下行性）や外側脊髄視床路（上行性）など、上り・下りの両方の線維が通る。細胞体はない。"
+     }
+    ],
+    "key_points": [
+     "細胞体があるのは灰白質（前角・後角・側角）、線維の通り道は白質（前索・側索・後索）。",
+     "前角＝運動ニューロン（α・γ）、後角＝感覚の中継、側角＝自律神経（交感神経など）の節前ニューロン。",
+     "側角は胸髄・上部腰髄（と仙髄）にみられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄の横断面",
+     "note": "脊髄の中心部はH字（蝶の形）の灰白質で、まわりを白質が囲む（脳とは逆）。灰白質は後角・前角・側角、白質は後索・側索・前索に分かれる。前角の大きな多極性ニューロンの軸索は、足の指の筋まで届くほど長い。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.2 The Central Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+     "topic": "側角と自律神経",
+     "note": "側角には自律神経の運動ニューロン（節前ニューロン）の細胞体があり、胸髄・上部腰髄（交感神経）と仙髄（副交感神経）にみられる。頸髄の高さには側角がない点が問われやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+     "topic": "前角の障害（下位運動ニューロン障害）",
+     "note": "前角細胞が障害されると、その支配筋に筋力低下・筋萎縮・線維束性収縮・腱反射の低下が起こる（下位運動ニューロン障害）。ALSは上位と下位の両方の運動ニューロンが障害される病気で、前角細胞も変性する。",
+     "reference": "MSDマニュアル プロフェッショナル版「筋萎縮性側索硬化症（ALS）とその他の運動ニューロン疾患（MND）」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/末梢神経系疾患および運動単位疾患/筋萎縮性側索硬化症-als-とその他の運動ニューロン疾患-mnd"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A059",
+     "title": "第60回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM059/",
+     "title": "60AM059｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e, 13.2 The Central Nervous System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/末梢神経系疾患および運動単位疾患/筋萎縮性側索硬化症-als-とその他の運動ニューロン疾患-mnd",
+     "title": "筋萎縮性側索硬化症（ALS）とその他の運動ニューロン疾患（MND）（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前角」と「前索」は名前が似ているが、角は灰白質（細胞体）、索は白質（線維）。選択肢の「索」はすべて線維の通り道なので、細胞体の場所としては選ばない。",
+   "memory_tip": "「角に細胞、索は線維」。前は運動、後ろは感覚、と前後で役割を分けて考える（前根＝運動、後根＝感覚も同じ向き）。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／脳の血管（穿通枝）",
+    "神経学／脳血管障害"
+   ],
+   "stem": "被殻の支配動脈を分枝するのはどれか。",
+   "choices": [
+    "前大脳動脈",
+    "中大脳動脈",
+    "後大脳動脈",
+    "脳底動脈",
+    "椎骨動脈"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "被殻を主に養うのは、中大脳動脈の根元（M1部）から分かれる細い穿通枝のレンズ核線条体動脈。高血圧性脳出血がもっとも多く起こる被殻出血は、この血管の破綻による。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前大脳動脈は前頭葉・頭頂葉の内側面を養う。枝のHeubner反回動脈（内側線条体動脈）が尾状核頭や被殻の前方の一部を養うという記載はあるが、被殻の主な支配動脈ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "中大脳動脈から分かれるレンズ核線条体動脈が、被殻・淡蒼球の外側部・内包の一部・尾状核の一部を養う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "後大脳動脈は後頭葉と側頭葉の下面を養い、穿通枝で視床や中脳を養う。被殻は養わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳底動脈は橋への枝や小脳への動脈（前下小脳動脈・上小脳動脈）を出し、最後に左右の後大脳動脈に分かれる。被殻へ枝は出さない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椎骨動脈は延髄への枝や後下小脳動脈を出し、左右が合流して脳底動脈になる。被殻へ枝は出さない。"
+     }
+    ],
+    "key_points": [
+     "被殻＝中大脳動脈のレンズ核線条体動脈（穿通枝）。",
+     "視床＝主に後大脳動脈の穿通枝（視床穿通動脈など）。",
+     "高血圧性脳出血の好発部位でもっとも多いのは被殻。穿通枝の細い動脈が、高血圧で傷んで破れる。",
+     "穿通枝が詰まるとラクナ梗塞（小さな梗塞）になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "レンズ核線条体動脈",
+     "note": "中大脳動脈のM1部から分かれ、前有孔質から脳に入る細い穿通枝。被殻（後部）・尾状核頭・淡蒼球外側・内包（前脚・膝・後脚の一部）などを養う。高血圧による細い動脈の壁の変化（硝子様変性）で詰まるとラクナ梗塞となり、反対側の顔・体の麻痺や感覚障害が出ることがある。",
+     "reference": "Wikipedia「Lenticulostriate arteries」https://en.wikipedia.org/wiki/Lenticulostriate_arteries"
+    },
+    {
+     "topic": "高血圧性脳出血と被殻出血",
+     "note": "高血圧による脳出血がもっとも多く起こる部位は被殻。慢性の高血圧で穿通枝に微小動脈瘤ができ、それが破れて出血する。被殻出血は内包に広がると反対側の片麻痺を起こす。",
+     "reference": "MSDマニュアル プロフェッショナル版「脳内出血」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/脳内出血"
+    },
+    {
+     "topic": "大脳動脈の閉塞症状のちがい",
+     "note": "中大脳動脈の閉塞は多く、反対側の片麻痺（上肢・顔で強い）、感覚障害、同名半盲、優位半球なら失語、非優位半球なら半側無視などが出る。前大脳動脈の閉塞は下肢で強い片麻痺や尿失禁など、後大脳動脈の閉塞は同名半盲や記憶障害などが特徴。",
+     "reference": "MSDマニュアル プロフェッショナル版「虚血性脳卒中」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/虚血性脳卒中"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A060",
+     "title": "第60回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM060/",
+     "title": "60AM060｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lenticulostriate_arteries",
+     "title": "Lenticulostriate arteries（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/脳内出血",
+     "title": "脳内出血（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/虚血性脳卒中",
+     "title": "虚血性脳卒中（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前大脳動脈の枝（Heubner反回動脈）も被殻の前方の一部にかかるため迷いやすいが、「主な支配」は中大脳動脈。被殻と視床で支配動脈を取り違えないこと。",
+   "memory_tip": "大脳の深い所の「外側（被殻・淡蒼球外側）は中大脳動脈、後ろ寄りの視床は後大脳動脈」と、位置と動脈を対応させて整理する。"
+  }
+ ]
+}

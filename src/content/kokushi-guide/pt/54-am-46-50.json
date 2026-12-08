@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 46,
+ "to": 50,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 46,
+   "topic_tags": [
+    "神経系／脊髄損傷",
+    "運動療法／立位・歩行練習の目的"
+   ],
+   "stem": "脊髄損傷による対麻痺患者に対して立位・歩行練習を行う目的として誤っているのはどれか。",
+   "choices": [
+    "痙縮の減弱",
+    "褥瘡の予防",
+    "異常疼痛の抑制",
+    "骨粗鬆症の予防",
+    "消化管運動の促進"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "対麻痺の立位・歩行練習の目的は、痙縮をやわらげる、褥瘡を防ぐ、骨に荷重をかけて骨粗鬆症を防ぐ、腸の動きを促す、といった、体を起こして荷重することで期待できる効果である。異常疼痛（神経障害性疼痛）は、立位・歩行練習で抑えることを目的にするものではなく、別の方法（薬物療法などを組み合わせた対応）で扱う。誤っているのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "（目的として正しいので、誤りではない）立位をとると、下肢の筋が持続的に引き伸ばされ、荷重も加わる。この刺激で痙縮の軽減が期待できるため、目的として正しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "（目的として正しいので、誤りではない）座りっぱなし・寝たきりでは、仙骨部や坐骨部に圧が集中し続ける。立位になるとその部位の圧がぬけるので、褥瘡の予防につながる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "（誤っているものを選ぶ問題なので、これが正答）脊髄損傷後の異常疼痛は、損傷した中枢神経の変化で起こる神経障害性疼痛で、立位・歩行練習そのものの目的には含まれない。対応は、薬物療法や非薬物的な方法を組み合わせるのが基本とされる。なお、立位で楽になったという自己報告はあるが（調査研究）、目的として確立しているわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "（目的として正しいので、誤りではない）麻痺した下肢は体重がかからず、骨量が減りやすい。立位や歩行で骨に荷重刺激を与えることは、骨粗鬆症の予防につながる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "（目的として正しいので、誤りではない）抗重力位をとって体を動かすと、腸の動きが促されて便秘の予防に役立つ。消化管運動の促進は、立位・歩行練習の目的に入る。"
+     }
+    ],
+    "key_points": [
+     "対麻痺の立位・歩行練習の目的：痙縮の軽減、褥瘡の予防、骨粗鬆症の予防、消化管運動（排便）の促進、循環への慣れ、心理面の効果。",
+     "荷重と抗重力位で得られる効果（骨・皮膚・腸・筋の緊張）をまとめて考える。",
+     "神経障害性疼痛は、立位・歩行練習の目的ではなく、薬物療法などを組み合わせて対応する。",
+     "「誤っているのはどれか」の問題なので、当てはまらないものを選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄損傷後の骨量の減少と荷重",
+     "note": "脊髄損傷後は、数か月のうちに骨量が大きく減り、その後も何年も続く。対麻痺の男性（慢性期）を調べた研究では、麻痺した下肢の脛骨の骨密度が健常者より低かった。一方、立位用の装具（スタンディングフレームや長下肢装具）を使っていた人は、使っていない人より骨量が高かった。小規模な横断研究なので、あくまで荷重が役立つ可能性を示すものである。",
+     "reference": "Dionyssiotis Y et al. Hippokratia 2011（要約のみ確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC3093146/"
+    },
+    {
+     "topic": "長時間の立位に感じられている効果（調査）",
+     "note": "脊髄損傷のある成人126人（回答）の調査で、約30%が長時間の立位を行っていた（平均約40分、週3〜4回）。本人が感じた効果として、循環、皮膚の状態、反射活動（痙縮に関連）、排便・排尿、消化、睡眠、痛み、疲れなどが挙げられた。ただし自己報告のアンケートなので、効果が証明されたわけではなく、今後の臨床試験が必要とされている。",
+     "reference": "Eng JJ et al. Phys Ther 2001（要約のみ確認）https://doi.org/10.1093/ptj/81.8.1392"
+    },
+    {
+     "topic": "脊髄損傷後の神経障害性疼痛のあつかい",
+     "note": "脊髄損傷後の慢性の神経障害性疼痛は、仕組みが複雑で治療しにくい症状とされる。自己管理、非薬物的な方法、薬物療法を組み合わせて対応するのがよい、というのが臨床経験からのまとめである。運動療法を含む非薬物的な方法も使われるが、「立位・歩行練習の目的」とは分けて考える。",
+     "reference": "Widerström-Noga E. Drugs 2023（要約のみ確認）https://doi.org/10.1007/s40265-023-01903-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku46-50national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A046",
+     "title": "第54回PT国試 午前第46問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/81.8.1392",
+     "title": "Eng JJ et al. Use of prolonged standing for individuals with spinal cord injuries. Phys Ther 2001",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093146/",
+     "title": "Dionyssiotis Y et al. Factors influencing bone loss in paraplegia. Hippokratia 2011",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s40265-023-01903-7",
+     "title": "Widerström-Noga E. Neuropathic Pain and Spinal Cord Injury: Management, Phenotypes, and Biomarkers. Drugs 2023",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "痛みが減る人もいるため、「疼痛の抑制」も目的に入りそうに見える。しかし問われているのは、立位・歩行練習の目的として標準的なもの。痙縮・褥瘡・骨・腸のような、荷重と抗重力位で説明できる効果と、中枢神経の変化で起こる神経障害性疼痛とを分けて考える。",
+   "memory_tip": "立って荷重をかけると何が起こるか、を体の上から下まで順に考える（循環・腸・皮膚・骨・筋の緊張）。そこに入らない「神経の痛み」が外れ。"
+  },
+  {
+   "no": 47,
+   "topic_tags": [
+    "人間発達学／原始反射",
+    "小児疾患／脳性麻痺（アテトーゼ型）"
+   ],
+   "stem": "アテトーゼ型脳性麻痺に残存しやすい原始反射はどれか。",
+   "choices": [
+    "吸啜反射",
+    "手掌把握反射",
+    "陽性支持反射",
+    "交叉性伸展反射",
+    "対称性緊張性頸反射"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "アテトーゼ型（ジスキネジア型）の脳性麻痺では、筋緊張が変動し、頭の向きや位置で四肢の緊張が変わる緊張性反射が残りやすい。選択肢の中で緊張性反射にあたるのは対称性緊張性頸反射だけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "吸啜反射は、口に入ったものを吸う哺乳のための反射で、乳児期のうちに消える。アテトーゼ型に特徴的に残る反射ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手掌把握反射は、手のひらへの刺激で指が握り込まれる反射で、随意的な把握が育つにつれて消える。アテトーゼ型の残存反射ではなく、残るとすれば痙直型などの脳障害で目立つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "陽性支持反射は、足底が接地すると下肢が伸展して体重を支える反射。残ると尖足での支持につながり、痙直型で問題になりやすい。アテトーゼ型の代表ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "交叉性伸展反射は、一側下肢への刺激で反対側の下肢が伸展する脊髄レベルの反射。残存は痙直型でみられやすい反射で、アテトーゼ型の特徴ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "対称性緊張性頸反射（STNR）は、頸部が屈曲すると上肢が屈曲・下肢が伸展し、頸部が伸展すると上肢が伸展・下肢が屈曲する反射。頭の動きで四肢の緊張が変わるため、アテトーゼ型に残ると姿勢の保持や四つ這いの妨げになる。"
+     }
+    ],
+    "key_points": [
+     "アテトーゼ型は筋緊張が変動し、頭の位置で四肢の緊張が変わる緊張性反射（ATNR・STNR・TLR）が残りやすい。",
+     "痙直型では、陽性支持反射（尖足）や交叉性伸展反射、手掌把握反射などの残存が目立つ。",
+     "STNR：頸部屈曲で上肢屈曲・下肢伸展、頸部伸展で上肢伸展・下肢屈曲。",
+     "吸啜反射・手掌把握反射は、乳児期のうちに消えるのがふつう。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "緊張性反射（ATNR・STNR・TLR）の見分け方",
+     "note": "ATNRは顔を向けた側の上下肢が伸展し、後頭側が屈曲する。STNRは頸部の屈曲・伸展で、上肢と下肢が逆の反応を示す。TLRは背臥位で伸展優位、腹臥位で屈曲優位になる。どれも頭や体の位置で緊張が変わる反射で、アテトーゼ型では姿勢の保持を難しくする。",
+     "reference": "PTカコモン 第54回午前第47問の補足の表（本文を確認）https://st-toolbox.com/pt-kakomon/q/54-A047"
+    },
+    {
+     "topic": "脳性麻痺のタイプと残りやすい原始反射（研究）",
+     "note": "高リスクの乳児204人を追った研究では、手掌把握反射・交叉性伸展反射などは痙直型の脳性麻痺で、足底把握反射・ガラント反射・非対称性緊張性頸反射（ATNR）はアテトーゼ型で、消える時期が遅れた。原始反射が遅れて消えることは、脳性麻痺の早期発見の手がかりになる。（この研究は要約のみ確認。対称性緊張性頸反射は対象に入っていない。）",
+     "reference": "Zafeiriou DI et al. Pediatr Neurol 1995（要約のみ確認）https://doi.org/10.1016/0887-8994(95)00143-4"
+    },
+    {
+     "topic": "脳性麻痺のタイプ（臨床的な分け方）",
+     "note": "脳性麻痺は、運動の症状によって、痙直型（片麻痺・両麻痺・四肢麻痺）、錐体外路性（ジスキネジア型、アテトーゼ型を含む）、失調型などに分けられる。タイプによって、筋緊張・不随意運動・合併症が違うので、タイプごとに残る反射や姿勢の特徴をセットで整理する。",
+     "reference": "Patel DR et al. Curr Probl Pediatr Adolesc Health Care 2024（要約のみ確認）https://doi.org/10.1016/j.cppeds.2024.101673"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku46-50national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A047",
+     "title": "第54回PT国試 午前第47問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/0887-8994(95)00143-4",
+     "title": "Zafeiriou DI et al. Prospective follow-up of primitive reflex profiles in high-risk infants. Pediatr Neurol 1995",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pediatrneurol.2004.01.012",
+     "title": "Zafeiriou DI. Primitive reflexes and postural reactions in the neurodevelopmental examination. Pediatr Neurol 2004",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.cppeds.2024.101673",
+     "title": "Patel DR et al. Cerebral palsy in children: A clinical practice review. 2024",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「陽性支持反射」や「交叉性伸展反射」は脳性麻痺で問われやすいが、痙直型の特徴。アテトーゼ型は「頭の位置で緊張が変わる緊張性反射」と結びつける。",
+   "memory_tip": "アテトーゼ型は、緊張が変動する型。頭を動かすと四肢の緊張が変わる「緊張性」の反射（ATNR・STNR・TLR）をセットで覚える。痙直型は、足で踏ん張る反射（陽性支持など）と結びつける。"
+  },
+  {
+   "no": 48,
+   "topic_tags": [
+    "内科学／閉塞性動脈硬化症（ASO）",
+    "評価学／Fontaine分類・間欠性跛行"
+   ],
+   "stem": "閉塞性動脈硬化症で正しいのはどれか。",
+   "choices": [
+    "冷感はない。",
+    "安静時痛はない。",
+    "しびれ感はない。",
+    "間欠性跛行は体幹前傾で改善する。",
+    "好発部位は大腿動脈から膝窩動脈である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "閉塞性動脈硬化症（ASO）は、下肢の動脈硬化による狭窄・閉塞で慢性の虚血が起こる病気で、大腿動脈から膝窩動脈などに起こりやすい。冷感・しびれがあり、進むと安静時にも痛む。間欠性跛行は休めば治まる。正しいのは5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下肢の血流が落ちるため、冷感がある。冷感・しびれはFontaine分類のI度の症状として覚える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "虚血が進むと、休んでいても痛む安静時痛が出る（Fontaine分類III度）。特に夜間や臥位でつらくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "虚血によってしびれ感が出る。冷感とともにFontaine分類I度の症状として扱われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ASOの間欠性跛行は、歩くと脚が痛くなり、立ち止まって休むと治まる。座らなくても、体幹を前に倒さなくても治まる。体幹を前に倒す（座る）と楽になるのは、腰部脊柱管狭窄症による神経性の跛行の特徴。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "動脈硬化による狭窄・閉塞は、大腿動脈から膝窩動脈に起こりやすい。この部位の血流が落ちると、ふくらはぎの痛み（跛行）が出る。"
+     }
+    ],
+    "key_points": [
+     "ASOの症状は、冷感・しびれ → 間欠性跛行 → 安静時痛 → 潰瘍・壊疽の順に進む（Fontaine分類I〜IV度）。",
+     "ASOの間欠性跛行は、立ち止まって休むと治まる。体幹前屈・座位で改善するのは腰部脊柱管狭窄症。",
+     "好発部位は、腸骨動脈〜大腿動脈〜膝窩動脈。バージャー病は下腿など末梢の中小動脈。",
+     "脈は大腿動脈や足背動脈などで触れにくくなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fontaine分類と資料による書き方の違い",
+     "note": "日本の教科書や国試では、I度＝冷感・しびれ、II度＝間欠性跛行、III度＝安静時痛、IV度＝潰瘍・壊疽と覚える。一方、海外の資料では、I度を無症状、II度を間欠性跛行（IIaは200m以上、IIbは200m未満で痛む）、III度を安静時痛、IV度を潰瘍・壊疽とするものがある。資料により表現が違うので、問題文が「冷感・しびれ」をASOの症状として扱っているかを読んで判断する。なお本問は、公式の正答が5だけであり、選択肢1〜3（冷感・安静時痛・しびれがない）は誤りとされている。",
+     "reference": "Elfghi M et al. Cochrane Database Syst Rev 2024 PMC版（本文の該当部分を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC10865447/"
+    },
+    {
+     "topic": "間欠性跛行の見分け方（血管性と神経性）",
+     "note": "血管性の跛行は、歩くと脚の筋肉が痛み、1〜5分ほど休めば治まる。座る必要はなく、同じ距離を歩くとまた痛む。腰部脊柱管狭窄症（偽性跛行）では、治まるのに座ることが必要で、遠位の脈は保たれる。検査では、血管性は脈の減弱などをみる。",
+     "reference": "MSDマニュアル家庭版「末梢動脈疾患」https://www.msdmanuals.com/ja-jp/ホーム/心臓と血管の病気/末梢動脈疾患/末梢動脈疾患 、MSDマニュアル プロフェッショナル版（英語）https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/peripheral-arterial-disease"
+    },
+    {
+     "topic": "病変の部位と症状の出る場所",
+     "note": "病変が腸骨動脈にあると臀部・大腿・ふくらはぎに跛行が出て、男性では勃起障害を伴うこともある（Leriche症候群）。大腿動脈〜膝窩動脈の病変では、ふくらはぎの跛行が典型で、それより末梢の脈が弱くなる。重症の下肢虚血では、複数の部位に病変がある。慢性完全閉塞の小規模な報告では、浅大腿動脈が最も多い病変部位だった（27病変中20、74%）。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語、本文を確認）https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/peripheral-arterial-disease 、Khalid MR et al. Catheter Cardiovasc Interv 2010（要約のみ確認）https://doi.org/10.1002/ccd.22607"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku46-50national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A048",
+     "title": "第54回PT国試 午前第48問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/peripheral-arterial-disease",
+     "title": "MSD Manual Professional Version: Peripheral Arterial Disease",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/ホーム/心臓と血管の病気/末梢動脈疾患/末梢動脈疾患",
+     "title": "MSDマニュアル家庭版 末梢動脈疾患",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865447/",
+     "title": "Elfghi M et al. Mobile health technologies to improve walking distance in people with intermittent claudication. Cochrane Database Syst Rev 2024",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/ccd.22607",
+     "title": "Khalid MR et al. A novel catheter in patients with peripheral chronic total occlusions. Catheter Cardiovasc Interv 2010",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「間欠性跛行」と聞くと、体幹を前に倒すと楽になる（腰部脊柱管狭窄症）とつなげて覚えている人が多い。ASOの間欠性跛行は、立ち止まって休めば治まる。体幹前屈での改善は神経性跛行の特徴。",
+   "memory_tip": "血管の問題は「休めば（血流が戻れば）治まる」、神経の問題は「前かがみ・座位で（脊柱管が広がると）治まる」と、原因とセットで整理する。"
+  },
+  {
+   "no": 49,
+   "topic_tags": [
+    "リハビリテーション医学／廃用症候群",
+    "内科学／サルコペニア"
+   ],
+   "stem": "廃用症候群で正しいのはどれか。",
+   "choices": [
+    "加齢による影響は少ない。",
+    "二次性サルコペニアを認める。",
+    "筋萎縮は上肢に強くみられる。",
+    "進行しても摂食嚥下機能は保たれる。",
+    "高齢者では高アルブミン血症を認める。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "廃用症候群は、安静や不活動が続くことで全身の機能が下がる状態で、筋量が減る。加齢以外の原因（不活動）によるサルコペニアは二次性サルコペニアにあたるので、廃用症候群では二次性サルコペニアを認める。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "高齢者は、安静にしたときの筋量・筋力の低下が速く、回復も遅れやすい。加齢の影響は少なくなく、むしろ強く出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "サルコペニアは、加齢のみが原因の一次性と、不活動（活動）・病気・栄養などが関わる二次性に分けられる。廃用症候群は不活動による筋量・筋力の低下なので、二次性（活動に関連するもの）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋萎縮は、寝たきりなどで使われなくなる下肢の抗重力筋（大腿四頭筋や下腿三頭筋など）に強く出る。上肢に強いわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "廃用が進むと、嚥下に関わる筋や機能も落ちる。摂食嚥下機能は保たれず、誤嚥性肺炎のリスクが高まる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高齢者では、低栄養や炎症を背景に、アルブミンは低下する（低アルブミン血症）ことが多い。高アルブミン血症ではない。年齢そのものが低アルブミンの原因ではなく、栄養状態や炎症が関わる。"
+     }
+    ],
+    "key_points": [
+     "廃用症候群の筋萎縮は、下肢の抗重力筋に強く出る。",
+     "高齢者は低下が速く、回復が遅い。",
+     "サルコペニアは一次性（加齢）と二次性（活動・疾患・栄養）に分ける。廃用は活動に関連する二次性。",
+     "嚥下機能の低下や低アルブミン血症も、廃用・低栄養とともにみられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サルコペニアの分類（一次性・二次性）",
+     "note": "EWGSOP2では、原因が加齢以外にない場合を一次性（加齢性）、加齢以外の原因がある場合（あるいは加齢に加えて）を二次性とする。二次性には、活動に関連するもの（座りがちな生活や、病気による動けなさ）、疾患に関連するもの、栄養に関連するものがある。診断では、筋力の低下を重視し、握力の基準値は男性27kg未満、女性16kg未満とされる。",
+     "reference": "Cruz-Jentoft AJ et al. Age Ageing 2019（EWGSOP2、本文の該当部分を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/"
+    },
+    {
+     "topic": "安静・不活動による筋量の減少",
+     "note": "完全な不活動では、若い人でも高齢者でも、約7日で筋量が減ることが示されている。高齢者は低下が速く、回復が遅れたり、戻らなかったりする。35日間のベッド上安静をした若年男性の研究では、大腿の筋の厚さが13〜17%減った。高齢者でも、2週間の安静で下肢の筋パワーが落ち、運動での回復が不十分だった。",
+     "reference": "Šimunič B et al. J Appl Physiol 2019（要約のみ確認）https://doi.org/10.1152/japplphysiol.00880.2018 、Perkin O et al. Biogerontology 2016（要約のみ確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC4889637/ 、Rejc E et al. J Physiol 2018（要約のみ確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC5813607/"
+    },
+    {
+     "topic": "血清アルブミンと高齢者",
+     "note": "高齢者の血清アルブミンについてのレビューでは、年齢そのものは低アルブミン血症の原因ではないとされた。低アルブミンは、低栄養の指標になるが、炎症（IL-6やTNF-αの高値）の影響も大きい。低アルブミンの高齢者では筋量の大きな低下がみられ、死亡の予後因子でもある。入院中の高齢者では、サルコペニアに関連する状態（低栄養、動作の低下）が嚥下障害の発生に関わったという報告もある。",
+     "reference": "Cabrerizo S et al. Maturitas 2015（要約のみ確認）https://doi.org/10.1016/j.maturitas.2015.02.009 、Maeda K et al. Nutrients 2019（要約のみ確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC7019288/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku46-50national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A049",
+     "title": "第54回PT国試 午前第49問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/",
+     "title": "Cruz-Jentoft AJ et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing 2019（EWGSOP2）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889637/",
+     "title": "Perkin O et al. A reduced activity model: a relevant tool for the study of ageing muscle. Biogerontology 2016",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.00880.2018",
+     "title": "Šimunič B et al. Tensiomyography detects early hallmarks of bed-rest-induced atrophy. J Appl Physiol 2019",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.maturitas.2015.02.009",
+     "title": "Cabrerizo S et al. Serum albumin and health in older people: Review and meta analysis. Maturitas 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019288/",
+     "title": "Maeda K et al. Development and Predictors of Sarcopenic Dysphagia during Hospitalization of Older Adults. Nutrients 2019",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「サルコペニア＝加齢」と思い込むと、廃用症候群でサルコペニアを認める、という文を見落とす。加齢性（一次性）だけでなく、不活動で起こる二次性もサルコペニアに含まれる。",
+   "memory_tip": "サルコペニアは原因で二分する：加齢だけ＝一次性、加齢以外（活動・疾患・栄養）＝二次性。寝たきり・安静＝活動の低下＝二次性。"
+  },
+  {
+   "no": 50,
+   "topic_tags": [
+    "老年医学／フレイル",
+    "リハビリテーション医学／Friedの基準"
+   ],
+   "stem": "身体的フレイルの特徴で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "疲労感が増す。",
+    "BMIが増加する。",
+    "動作が緩慢になる。",
+    "寝たきり状態である。",
+    "Barthel Indexのスコアが高くなる。"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "身体的フレイルは、体重減少・疲労感・活動量の低下・歩行速度の低下・筋力（握力）低下で特徴づけられ、健常と要介護の中間にある状態である。「疲労感が増す」と「動作が緩慢になる」はこの特徴にあてはまる。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "疲労感（自己報告の疲れやすさ）は、Friedの基準の1項目。フレイルでは疲労感が増す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "フレイルでは意図しない体重減少がみられ、BMIは低下する方向に向かう。増加は特徴ではない。（BMIが非常に高い人でもフレイルが多いという研究はあるが、基準の項目は体重減少である。）"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "歩行速度の低下や筋力低下により、動作が緩慢になる。歩行速度の低下はFriedの基準の1項目。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "寝たきりは、要介護まで進んだ状態。フレイルは健常と要介護の中間段階で、適切な介入で戻りうる。障害（要介護）はフレイルの結果として起こりうるものとして区別される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Barthel Indexは、点数が高いほどADLが自立していることを示す。フレイルでは、進行するとADLが下がるので、スコアは低くなる方向に向かう。高くなるのは特徴ではない。"
+     }
+    ],
+    "key_points": [
+     "Friedの基準：体重減少、疲労感、活動量の低下、歩行速度の低下、握力（筋力）低下の5項目。",
+     "3項目以上でフレイル、1〜2項目でプレフレイル。",
+     "フレイルは、健常と要介護の中間にある、戻りうる段階。寝たきり・ADLの低下とは区別する。",
+     "2つ選ぶ問題。5項目のうち、問題文の言い方（疲労感、動作の緩慢さ）に結びつける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Friedのフレイルの定義（CHS基準）",
+     "note": "Friedらは、5,317人の高齢者（Cardiovascular Health Study）を使って、フレイルを「次の5つのうち3つ以上がある状態」と定義した：意図しない体重減少（1年で約10ポンド）、自己申告の消耗（疲労感）、筋力低下（握力）、歩行の遅さ、身体活動の低さ。1〜2項目はプレフレイルで、フレイルになるリスクが高い。フレイルは障害や併存疾患とは別のもので、障害はフレイルの結果とされた。",
+     "reference": "Fried LP et al. J Gerontol A Biol Sci Med Sci 2001（要約のみ確認）https://doi.org/10.1093/gerona/56.3.m146"
+    },
+    {
+     "topic": "日本版のCHS基準",
+     "note": "日本では、Friedの基準を日本人向けに改めた「改訂日本版CHS基準（改訂J-CHS基準）」が使われている。キーワードに、体重減少と握力が挙げられている。具体的な基準値は、今回は本文を確認できていないので、本解説では扱わない。",
+     "reference": "Satake S, Arai H. Geriatr Gerontol Int 2020（書誌情報のみ確認、本文は未確認）https://doi.org/10.1111/ggi.14005"
+    },
+    {
+     "topic": "BMIとフレイルの関係",
+     "note": "英国の高齢者3,055人の研究では、BMIとフレイルの関係はU字型で、BMIが低い人と非常に高い人でフレイルが多く、BMI 25〜29.9で最も少なかった。ただし、フレイルの定義（Friedの表現型）に入っているのは体重減少で、国試では「BMIは低下する」と覚えるのが基本。",
+     "reference": "Hubbard RE et al. J Gerontol A Biol Sci Med Sci 2010（要約のみ確認）https://doi.org/10.1093/gerona/glp186"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku46-50national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題46～50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A050",
+     "title": "第54回PT国試 午前第50問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/56.3.m146",
+     "title": "Fried LP et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci 2001",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/glp186",
+     "title": "Hubbard RE et al. Frailty, body mass index, and abdominal obesity in older people. J Gerontol A Biol Sci Med Sci 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/ggi.14005",
+     "title": "Satake S, Arai H. The revised Japanese version of the Cardiovascular Health Study criteria (revised J-CHS criteria). Geriatr Gerontol Int 2020",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「フレイル＝要介護・寝たきり」と考えると選択肢4を選びたくなる。フレイルは要介護の手前の、戻りうる段階。Barthel Indexは点数が高い＝自立なので、「高くなる」は逆。",
+   "memory_tip": "Friedの5項目を「やせる・疲れる・動かない・遅い・握力が弱い」と並べ、「疲労感」と「動作の緩慢さ（歩行速度）」に当てはめる。"
+  }
+ ]
+}

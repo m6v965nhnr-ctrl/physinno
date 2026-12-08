@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "神経内科学／てんかん",
+    "神経内科学／てんかんの分類・疫学"
+   ],
+   "stem": "てんかんで正しいのはどれか。",
+   "choices": [
+    "遺伝素因はない。",
+    "意識障害が必発する。",
+    "高齢発症は稀である。",
+    "病因は特発性と症候性に分けられる。",
+    "我が国の患者は約10万人と推定されている。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "てんかんは、原因が特定できない特発性と、脳の病変などが原因の症候性に分けて考える（1989年のILAE分類）。ほかの選択肢は、遺伝・意識・発症年齢・患者数のどれかが事実と合わない。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "遺伝素因が関わるてんかんはある。親がてんかんの場合、子の発症率は4〜6%で、一般の2〜3倍と報告されている。ただし、てんかん全体に決まった遺伝のしかたはない。「遺伝素因はない」と言い切る点が誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "意識が保たれる発作がある。1981年の分類の単純部分発作は意識減損がなく、複雑部分発作は意識障害を伴う。意識障害は「必発」ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "発症は乳幼児期から小児期に多いが、高齢期にも増える。高齢者では脳血管障害などを背景にした発症が目立ち、「稀」とはいえない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "1989年のILAE分類では、原因が特定できない（素因によるものを含む）特発性と、脳の病変が原因の症候性（と、その中間の潜因性）に分けられていた。国試はこの言い方で問うている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "日本の患者数は約100万人（有病率は0.5〜1%程度）と推定される。約10万人ではない。"
+     }
+    ],
+    "key_points": [
+     "1989年のILAE分類：病因は特発性・症候性・潜因性。2017年の分類では、病因を6つ（遺伝性・構造的・感染性・代謝性・免疫性・原因不明）に整理し直している。",
+     "発作中の意識は、保たれるもの（単純部分発作）と障害されるもの（複雑部分発作・全般発作）がある。意識障害は必発ではない。",
+     "日本の患者数は約100万人。発症は小児期と高齢期に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "てんかんの病因分類は「特発性・症候性」から「6つの病因」へ",
+     "note": "1989年の分類は、発作の出方（部分・全般）と原因（特発性・症候性・潜因性）の2×2で整理していた。日本神経学会のガイドラインは、新しい考え方として「素因性」「構造的/代謝性」「原因不明」を使うことを勧めている。2017年のILAE分類は、病因を遺伝性・構造的・感染性・代謝性・免疫性・原因不明の6つに分けた。資料により用語が違うので、旧分類・新分類の対応を知っておくとよい。",
+     "reference": "日本神経学会「てんかん診療ガイドライン2018」第1章 https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_01.pdf ／ Scheffer IE et al. Epilepsia 2017（要約のみ確認）https://doi.org/10.1111/epi.13709"
+    },
+    {
+     "topic": "発作の分類と意識（単純部分発作・複雑部分発作）",
+     "note": "1981年の分類では、部分発作のうち意識減損がないものを単純部分発作、意識障害があるものを複雑部分発作とした。2010年版以降は「部分」を「焦点」に置き換え、意識障害の有無で分ける。2017年の発作型分類では、「意識（awareness）」を焦点発作の分類の軸にし、単純部分発作・複雑部分発作という言葉は使わなくなった。",
+     "reference": "日本神経学会「てんかん診療ガイドライン2018」第1章 https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_01.pdf ／ Fisher RS et al. Epilepsia 2017（要約のみ確認）https://doi.org/10.1111/epi.13670"
+    },
+    {
+     "topic": "てんかんの疫学：患者数・遺伝・高齢者",
+     "note": "日本の患者は約100万人（約100人に1人）で、約80%が18歳以前に発症するとされる。一方で、高齢者では脳血管障害などが原因の発症が増えている。親にてんかんがある場合、子の発症率は4〜6%と、一般の2〜3倍といわれる。国際的な総説でも、てんかんは65歳以上で多い病気として扱われている。",
+     "reference": "日本てんかん協会「てんかんとは」 https://www.jea-net.jp/epilepsy/ ／ Sen A et al. Lancet 2020（要約のみ確認）https://doi.org/10.1016/S0140-6736(19)33064-8"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A096",
+     "title": "第55回PT国試 午前第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_01.pdf",
+     "title": "てんかん診療ガイドライン2018 第1章 てんかんの診断・分類，鑑別（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jea-net.jp/epilepsy/",
+     "title": "てんかんとは（日本てんかん協会）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/epi.13709",
+     "title": "ILAE classification of the epilepsies: Position paper of the ILAE Commission for Classification and Terminology（Scheffer et al., Epilepsia 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/epi.13670",
+     "title": "Operational classification of seizure types by the ILAE（Fisher et al., Epilepsia 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0140-6736(19)33064-8",
+     "title": "Epilepsy in older people（Sen et al., Lancet 2020）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「必発」「ない」「稀」と言い切る選択肢は、まず疑う。数字の問題では、患者数を約10万人にすり替える型が出る。病因の言い方が新しい分類（遺伝性・構造的など）に変わっても、国試では特発性・症候性の表現が使われうる。",
+   "memory_tip": "患者数は「約100人に1人」と覚える。日本の人口が約1億2千万人なので、約1%なら100万人あまり、とすぐに桁が確かめられる。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "精神医学／統合失調症の症状",
+    "精神医学／思考障害"
+   ],
+   "stem": "統合失調症に特徴的な思考の障害はどれか。",
+   "choices": [
+    "思考が緩徐でうまく進まない。",
+    "思考の進行が突然遮断され、会話が停止する。",
+    "まわりくどく、要領よく思考目標に到達できない。",
+    "観念の間に論理的な関連がなく、意識の混濁を伴う。",
+    "観念が次々に沸き起こるが、つながりは表面的で目標から外れていく。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "思考の流れが突然止まり、会話が途切れるのは思考途絶で、統合失調症に特徴的な思考障害のひとつ。ほかの選択肢は、うつ状態・躁状態・意識障害などで見られる別の思考障害。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「思考が遅く、うまく進まない」は思考制止。うつ状態でみられる。統合失調症に特徴的な症状ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "思考途絶。話の途中で考えの流れが突然切れて、会話が止まる。統合失調症にみられる思考の障害（形式の障害）として知られる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「まわりくどく、要領よく目標に到達できない」は迂遠。細部にこだわって話が回りくどくなるが、最後には目標に近づく点が特徴。てんかんや認知症などでみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「観念の間に論理的な関連がなく、意識の混濁を伴う」は思考錯乱（思考散乱）。せん妄などの意識障害でみられる。統合失調症の思考のまとまりのなさ（滅裂思考）は、意識が保たれたまま起こる点が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「観念が次々に沸き起こるが、つながりは表面的で目標から外れていく」は観念奔逸。躁状態の特徴。"
+     }
+    ],
+    "key_points": [
+     "思考の「進み方」の異常：遅い＝思考制止（うつ）、速すぎる＝観念奔逸（躁）、突然止まる＝思考途絶（統合失調症）。",
+     "まとまりの異常：回りくどい＝迂遠、筋が通らない＝滅裂思考（統合失調症、意識は清明）、意識混濁を伴うまとまりのなさ＝思考錯乱（せん妄など）。",
+     "選択肢の決め手は、意識の混濁の有無と、思考が「遅い・速い・止まる」のどれか。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の思考の障害",
+     "note": "統合失調症の症状は、妄想・幻覚・まとまりのない思考と発語・まとまりのない行動・陰性症状・認知機能の障害などに分けて整理される。まとまりのない思考は、話題が飛んだり、目標のない話し方になったりして、重いときは聞き取れないほど支離滅裂になる。思考途絶（思考の流れの規則的な中断）は統合失調症の徴候として古くから記載されているが、緊張病（カタトニア）など他の病態でも報告がある。",
+     "reference": "MSDマニュアル プロフェッショナル版 統合失調症 https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia（思考途絶そのものの記載はなし）／ Elmarasi O et al. J Nerv Ment Dis 2024（要約のみ確認）https://doi.org/10.1097/NMD.0000000000001727"
+    },
+    {
+     "topic": "躁状態の観念奔逸・うつ状態の思考のしづらさ",
+     "note": "躁状態では心の動きが速まり、患者は考えが次々に浮かぶ（思考がレースする）と感じ、診察者には観念奔逸として観察される。うつ病では、考えたり集中したりする力の低下や決断しにくさが診断基準に含まれ、精神運動の制止も見られる。国試の選択肢では、「速い」「遅い」の向きで、躁とうつを見分けさせることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版 双極性障害 https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders ／ 同 うつ病性障害 https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders"
+    },
+    {
+     "topic": "せん妄での思考のまとまりのなさ",
+     "note": "せん妄は、注意・認知・意識レベルが短時間（数時間〜数日）のうちに変動する障害である。思考がまとまらなくなり、発語も乱れる。「意識レベルの変化」または「思考のまとまりのなさ」が、せん妄を拾い上げる評価（CAM）の項目に入っている。統合失調症の滅裂思考との違いは、意識障害の有無と、急に始まって日内変動すること。",
+     "reference": "MSDマニュアル プロフェッショナル版 せん妄 https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A097",
+     "title": "第55回PT国試 午前第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1097/NMD.0000000000001727",
+     "title": "Thought Blocking as a Manifestation of Catatonia: A Case Report（Elmarasi et al., 2024）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders",
+     "title": "Bipolar Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders",
+     "title": "Depressive Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium",
+     "title": "Delirium（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は「論理的な関連がない」という点だけ見ると、統合失調症の滅裂思考に見える。「意識の混濁を伴う」の一言で思考錯乱（せん妄）の方になる。",
+   "memory_tip": "思考障害は「速さ（遅い・速い・止まる）」と「まとまり（回りくどい・筋がない・意識混濁あり）」の2軸で整理すると、症状名と疾患がつながる。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "精神医学／摂食障害",
+    "精神医学／神経性やせ症・神経性過食症"
+   ],
+   "stem": "摂食障害について正しいのはどれか。",
+   "choices": [
+    "摂食障害は女性のみに発症する。",
+    "神経性大食症は神経性無食欲症より有病率が高い。",
+    "神経性大食症では、自己誘発性嘔吐は認められない。",
+    "神経性大食症から神経性無食欲症に移行することはない。",
+    "神経性無食欲症では、過活動や運動強迫が認められない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "一般の人口で比べると、神経性大食症（過食症）の方が神経性無食欲症（やせ症）より有病率が高い、とされる。過食症は体重が正常範囲のことが多く、目立ちにくいが、人数は多い。ほかの選択肢は、性別・症状・移行・過活動のどれかが事実と合わない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "女性に多いが、男性にも発症する。生涯有病率の例では、女性1.5%に対し男性0.1%（やせ症）、女性0.5%に対し男性0.1%（過食症）。「女性のみ」は誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "地域の一般人口での1年間の有病率（若い女性）は、やせ症が約0.37%、過食症が約1%と推計されている。アメリカの調査でも、生涯有病率は女性で過食症1.5%、やせ症0.9%だった。ただし資料により、数字や比べ方が違う（周辺知識の項を参照）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自己誘発性嘔吐は、過食後の体重増加を防ぐ代償行動の代表で、過食症で最もよく見られる。手の甲の吐きだこ、唾液腺の腫れ、歯の侵食、低カリウムなどが目印になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "診断名は経過の中で移ることがある。やせ症から過食症への移行が多く、7年間の追跡では、やせ症の女性の約1/3が過食症に移行した。過食症からやせ症への移行は起こりにくいと報告されているが、「ない」と言い切れない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "やせ症では、やせているのに活発に動き回る過活動や、運動への強迫がよく見られる。「認められない」は誤り。"
+     }
+    ],
+    "key_points": [
+     "やせ症：著しい低体重、食事の制限、過活動。過食症：体重は正常範囲が多く、過食と代償行動（嘔吐・下剤など）。",
+     "女性に多いが、男性にもある。",
+     "やせ症と過食症は、経過中に移り変わることがある（やせ症→過食症が多い）。",
+     "一般人口での有病率は、過食症の方が高いとされる（国試の考え方）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経性やせ症と神経性過食症の特徴（DSM-5）",
+     "note": "DSM-5の摂食障害には、神経性やせ症、神経性過食症、過食性障害、回避・制限性食物摂取症の4つが含まれる。神経性やせ症では、やせているのに活発に動くことが多く、過食や嘔吐を伴う場合もある。神経性過食症では、過食後に吐くなどして体重増加を防ぐ。過食性障害は、定義上、嘔吐などの代償行動を伴わない。",
+     "reference": "国立精神・神経医療研究センター 摂食障害情報ポータルサイト「摂食障害について」 https://edcenter.ncnp.go.jp/edportal_general/about/about_what.html"
+    },
+    {
+     "topic": "摂食障害の有病率と、比べ方による違い",
+     "note": "地域の一般人口での1年間の有病率（10万人あたり、若い女性）は、やせ症370、過食症1000と推計される（2012年の総説）。アメリカの全国調査（2001〜2003年）では、生涯有病率は女性でやせ症0.9%、過食症1.5%、過食性障害3.5%。一方、双生児を対象にした研究ではやせ症の生涯有病率が1.2〜2.2%と高く出ており、MSDマニュアルも生涯有病率を女性でやせ症1.5%、過食症0.5%と書く。診断基準の広さや調べ方で順位が入れ替わるため、国試では「DSM-5での一般人口の有病率」と割り切る。",
+     "reference": "Smink FRE et al. Curr Psychiatry Rep 2012（全文確認）https://doi.org/10.1007/s11920-012-0282-y ／ Hudson JI et al. Biol Psychiatry 2007（要約のみ確認）https://doi.org/10.1016/j.biopsych.2006.03.040 ／ MSDマニュアル 神経性やせ症 https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/anorexia-nervosa、神経性過食症 https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/bulimia-nervosa"
+    },
+    {
+     "topic": "診断名の移行（クロスオーバー）",
+     "note": "摂食障害の診断名は、経過の中で変わることがある。7年追跡の研究では、やせ症の女性の半数以上が制限型と過食・排出型の間を行き来し、約1/3が過食症に移行した（その後やせ症に戻りやすい）。過食症の女性がやせ症に移行することは起こりにくかった。スウェーデンの大規模な登録研究（9,622人）では、診断の不安定さはよく見られる一方、基準を満たす診断名同士の移行は少ないと報告された。",
+     "reference": "Eddy KT et al. Am J Psychiatry 2008（要約のみ確認）https://doi.org/10.1176/appi.ajp.2007.07060951 ／ Schaumberg K et al. Psychol Med 2019（要約のみ確認）https://doi.org/10.1017/S0033291718001472"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A098",
+     "title": "第55回PT国試 午前第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://edcenter.ncnp.go.jp/edportal_general/about/about_what.html",
+     "title": "摂食障害について（国立精神・神経医療研究センター 摂食障害情報ポータルサイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1007/s11920-012-0282-y",
+     "title": "Epidemiology of eating disorders: incidence, prevalence and mortality rates（Smink et al., Curr Psychiatry Rep 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.biopsych.2006.03.040",
+     "title": "The prevalence and correlates of eating disorders in the National Comorbidity Survey Replication（Hudson et al., 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/anorexia-nervosa",
+     "title": "Anorexia Nervosa（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/eating-disorders/bulimia-nervosa",
+     "title": "Bulimia Nervosa（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1176/appi.ajp.2007.07060951",
+     "title": "Diagnostic crossover in anorexia nervosa and bulimia nervosa: implications for DSM-V（Eddy et al., Am J Psychiatry 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1017/S0033291718001472",
+     "title": "Patterns of diagnostic transition in eating disorders: a longitudinal population study in Sweden（Schaumberg et al., Psychol Med 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「のみ」「ない」「認められない」「ことはない」と断定する選択肢は誤りになりやすい。有病率の選択肢は、やせ症の方が重く見えるため、やせ症の方が多いと思い込みやすい。資料によっては、生涯有病率でやせ症の方が高く書かれていることもあるので、国試では「一般人口の有病率（DSM-5の考え方）」を基準にする。",
+   "memory_tip": "表で並べる：やせ症＝やせている・目立つ・人数は少なめ／過食症＝体重は普通・目立たない・人数は多め。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "精神医学／パーソナリティ障害",
+    "精神医学／境界性パーソナリティ障害"
+   ],
+   "stem": "見捨てられ不安を特徴とするのはどれか。",
+   "choices": [
+    "依存性パーソナリティ障害",
+    "演技性パーソナリティ障害",
+    "回避性パーソナリティ障害",
+    "境界性パーソナリティ障害",
+    "自己愛性パーソナリティ障害"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "見捨てられることへの強い不安と、それを避けようとする必死の行動は、境界性パーソナリティ障害（DSM-5）の診断基準の最初に挙がる中心的な特徴。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "依存性パーソナリティ障害の中心は、世話をされたい欲求からくる従属的でしがみつく行動と、決断を他人に任せる傾向。ひとりになることへの恐れはあるが、国試で見捨てられ不安の典型とされるのは境界性。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "演技性は、注目の的になろうとする行動と、大げさで浅い感情表現が特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "回避性は、批判や拒絶に敏感で、自信のなさから対人関係を避ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "境界性は、見捨てられ不安、対人関係・感情・自己像の不安定さ、衝動性、自傷などが特徴。人間関係が強いが不安定になりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "自己愛性は、誇大な自己像、賞賛を求める気持ち、共感の乏しさが特徴。"
+     }
+    ],
+    "key_points": [
+     "境界性：見捨てられ不安・不安定な対人関係・衝動性・自傷。",
+     "依存性：従属的・世話されたい。回避性：拒絶への過敏さ・対人回避。",
+     "演技性：注目を集めたい・感情が大げさ。自己愛性：誇大性・賞賛欲求・共感の乏しさ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "パーソナリティ障害の型と中心の特徴",
+     "note": "依存性は従順さと世話をされたい欲求、演技性は注目を求める行動と過度の感情表出、回避性は拒絶への敏感さからくる対人接触の回避、自己愛性は誇大性・賞賛の欲求・共感の欠如、境界性は内面の空虚感・不安定な対人関係・感情の調節困難、が中心である。DSMではクラスターB（演技性・自己愛性・境界性）とクラスターC（依存性・回避性）に分けられている。",
+     "reference": "MSDマニュアル プロフェッショナル版 パーソナリティ障害の概要 https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders"
+    },
+    {
+     "topic": "境界性パーソナリティ障害の特徴",
+     "note": "感情をうまく調節できず、衝動的な行動や自傷が増えやすく、自己像や人間関係にも影響が出る。人間関係は、強いが不安定になりやすく、「人に見捨てられるのではないか」と心配する。うつ病、PTSD、双極性障害、不安障害、物質使用障害、摂食障害などを併存することがある。",
+     "reference": "英国NHS「Personality disorders」 https://www.nhs.uk/mental-health/conditions/personality-disorder/ ／ 米国NIMH「Borderline Personality Disorder」 https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+    },
+    {
+     "topic": "依存性パーソナリティ障害（見分けるポイント）",
+     "note": "日常の決断にも多くの助言と保証を必要とし、人生の大事な領域を他人に任せる。相手の支えを失うのを恐れて意見の食い違いを避け、関係が終わるとすぐ次の関係を探す。ひとりでいると不安や無力感を覚える。診断は8つの基準のうち5つ以上を満たし、成人期早期までに始まるとされる。資料により、ここにも「見捨てられる恐れ」という言葉が使われるため、「何が中心か」で境界性と区別する。",
+     "reference": "MSDマニュアル 家庭版 依存性パーソナリティ障害 https://www.msdmanuals.com/home/mental-health-disorders/personality-disorders/dependent-personality-disorder"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A099",
+     "title": "第55回PT国試 午前第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders",
+     "title": "Overview of Personality Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nhs.uk/mental-health/conditions/personality-disorder/",
+     "title": "Personality disorders（NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder",
+     "title": "Borderline Personality Disorder（NIMH）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/mental-health-disorders/personality-disorders/dependent-personality-disorder",
+     "title": "Dependent Personality Disorder（MSDマニュアル 家庭版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "依存性パーソナリティ障害にも、ひとりにされる不安がある。しかし「見捨てられ不安を特徴とする」と問われたら、国試の答えは境界性。依存性の特徴は「従属・世話されたい・決断を委ねる」で区別する。",
+   "memory_tip": "キーワードを1つずつ対応させる：見捨てられ＝境界、世話してほしい＝依存、注目されたい＝演技、拒絶が怖い＝回避、すごいと思われたい＝自己愛。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "精神医学／睡眠障害",
+    "精神医学／概日リズム睡眠・覚醒障害"
+   ],
+   "stem": "概日リズムの障害による疾患はどれか。",
+   "choices": [
+    "睡眠時遊行症",
+    "ナルコレプシー",
+    "睡眠相後退症候群",
+    "むずむず脚症候群",
+    "レム睡眠行動障害"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "体内時計（概日リズム）の位相がずれて、眠る時間帯が望ましい時刻から大きく後ろにずれるのが睡眠相後退症候群で、概日リズム睡眠・覚醒障害に分類される。ほかの選択肢は、睡眠時随伴症・過眠症・睡眠関連運動障害。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "睡眠時遊行症（夢遊病）は、ノンレム睡眠中に起き上がって歩き回る睡眠時随伴症（パラソムニア）。夜の睡眠の前半に起こりやすく、4〜12歳に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ナルコレプシーは、日中の強い眠気と情動脱力発作を特徴とする中枢性過眠症で、オレキシンの欠乏が関わると考えられている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "睡眠相後退症候群（睡眠・覚醒相後退障害）は、眠る時刻と起きる時刻が、望ましい時刻より2時間以上遅れる概日リズム睡眠・覚醒障害。休みの日など、社会的な制約がないと、睡眠の質や長さはほぼ正常。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "むずむず脚症候群は、夕方から夜に下肢の不快感と動かしたい衝動が起こり、入眠を妨げる睡眠関連運動障害。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レム睡眠行動障害は、レム睡眠中に本来ある筋緊張の低下がなくなり、夢の内容に合わせて体が動く睡眠時随伴症。"
+     }
+    ],
+    "key_points": [
+     "概日リズム睡眠・覚醒障害：睡眠相後退症候群、睡眠相前進症候群、交代勤務障害、時差ぼけ（時間のずれが主役）。",
+     "睡眠障害の7大分類（ICSD-3）：不眠症、睡眠関連呼吸障害、中枢性過眠症、概日リズム睡眠・覚醒障害、睡眠関連運動障害、睡眠時随伴症、その他。",
+     "ナルコレプシー＝中枢性過眠症、睡眠時遊行症・レム睡眠行動障害＝睡眠時随伴症、むずむず脚症候群＝睡眠関連運動障害。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "概日リズム睡眠・覚醒障害の種類と治療の考え方",
+     "note": "概日リズム睡眠・覚醒障害は、体内時計の働きや調整の仕組みの変化、または体内時計と外の環境のずれで起こる。睡眠相後退症候群のほか、時差ぼけや交代勤務障害などの外から来るタイプがある。診断には睡眠日誌やアクチグラフィなどを用い、睡眠衛生教育、時間療法、光療法、メラトニンなどが使われる。",
+     "reference": "Sun SY, Chen GH. Curr Neuropharmacol 2022（全文確認）https://doi.org/10.2174/1570159X19666210907122933"
+    },
+    {
+     "topic": "睡眠障害国際分類（ICSD-3）の7つのカテゴリー",
+     "note": "ICSD-3は睡眠障害を、不眠症、睡眠関連呼吸障害、中枢性過眠症、概日リズム睡眠・覚醒障害、睡眠関連運動障害、睡眠時随伴症、その他の睡眠障害の7つに分ける。国試は、病名を見てどのカテゴリーかを問う型が多い。ナルコレプシーは中枢性過眠症、むずむず脚症候群は睡眠関連運動障害、睡眠時遊行症とレム睡眠行動障害は睡眠時随伴症に入る。",
+     "reference": "Sateia MJ. Chest 2014（要約のみ確認）https://doi.org/10.1378/chest.14-0970"
+    },
+    {
+     "topic": "睡眠時随伴症（ノンレムパラソムニアとレム睡眠行動障害）",
+     "note": "ノンレムパラソムニアは、夜驚症と睡眠時遊行症で、夜間睡眠の前半に起こりやすく、4〜12歳に多い。起こそうとしても覚めず、本人は覚えていない。レム睡眠行動障害は、レム睡眠中の動きが問題になる。どちらも、てんかん発作と見分けが必要な病気として、てんかんのガイドラインに挙がっている。",
+     "reference": "日本神経学会「てんかん診療ガイドライン2018」第1章 https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A100",
+     "title": "第55回PT国試 午前第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku96-100national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2174/1570159X19666210907122933",
+     "title": "Treatment of Circadian Rhythm Sleep-Wake Disorders（Sun & Chen, Curr Neuropharmacol 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1378/chest.14-0970",
+     "title": "International classification of sleep disorders-third edition: highlights and modifications（Sateia, Chest 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_01.pdf",
+     "title": "てんかん診療ガイドライン2018 第1章（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "どれも睡眠の病気なので、病名だけでは見分けにくい。決め手は「眠る時間帯がずれる病気かどうか」。ナルコレプシー（眠気）や睡眠時遊行症（睡眠中の行動）は、時間帯のずれではない。",
+   "memory_tip": "「概日＝1日のリズム＝時刻のずれ」と読み替える。時差ぼけ・交代勤務・睡眠相後退と同じ仲間、と考える。"
+  }
+ ]
+}

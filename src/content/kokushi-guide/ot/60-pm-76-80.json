@@ -1,0 +1,545 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "pm",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／細胞の適応（過形成・肥大）",
+    "病理学／腫瘍との違い"
+   ],
+   "stem": "過形成で正しいのはどれか。",
+   "choices": [
+    "細胞数は一定である。",
+    "急性刺激により生じる。",
+    "細胞の容積は増大する。",
+    "刺激がなくなれば停止する。",
+    "臓器のサイズは一定である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。過形成は、刺激に反応して細胞の「数」が増える変化で、刺激に依存しているので、刺激がなくなれば増殖は止まる。刺激と関係なく増え続ける腫瘍との一番の違いがここにある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "過形成の中心は、細胞分裂が増えて細胞の数が増えること。細胞の数は一定ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "過形成は、ホルモンの作用や慢性の炎症、組織の欠損を補うなど、続いて加わる刺激への反応として起こる。急な一回の刺激で起こる変化ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "細胞1つ1つの容積（大きさ）が増えるのは「肥大」。過形成は「数」が増える変化。ただし実際の臓器では、肥大と過形成が一緒に起こることもある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "過形成の細胞は、ふつうの増殖の調節を受けているので、増殖を起こしていた刺激がなくなると分裂も止まる。この点が腫瘍（刺激がなくても増え続ける）と違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "細胞の数が増えるので、臓器や組織は大きくなる。例：前立腺肥大症（良性前立腺過形成）、妊娠中の乳腺や子宮。"
+     }
+    ],
+    "key_points": [
+     "過形成＝細胞の「数」が増える。肥大＝細胞1つの「大きさ」が増える。",
+     "過形成は刺激に依存する。刺激がなくなれば止まる（腫瘍は止まらない）。",
+     "細胞が増えるので、臓器は大きくなる（例：前立腺肥大症、妊娠中の乳腺）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "細胞の適応：肥大・過形成・萎縮・化生",
+     "note": "細胞は、負荷やホルモンなどの刺激に合わせて形を変える（適応）。数が増えるのが過形成、大きくなるのが肥大、小さくなるのが萎縮、別の種類の細胞に置き換わるのが化生。心筋や骨格筋のように分裂しにくい細胞は、主に肥大で応じる。",
+     "reference": "Wikipedia「Hyperplasia」https://en.wikipedia.org/wiki/Hyperplasia ／ Wikipedia「過形成」https://ja.wikipedia.org/wiki/過形成（どちらも本文を確認。化生・萎縮の部分は一般的な整理で、このページでは未確認）"
+    },
+    {
+     "topic": "生理的な過形成と病的な過形成",
+     "note": "妊娠中の乳腺の発達や、肝臓の一部を失ったあとの再生は、体の求めに応じた生理的な過形成。エストロゲンが多すぎて起こる子宮内膜増殖症は病的な過形成で、刺激が除かれれば増殖は止まる。ただし病的な過形成は、がんが生じる土台になることがある。",
+     "reference": "Wikipedia「Hyperplasia」https://en.wikipedia.org/wiki/Hyperplasia（本文を確認）"
+    },
+    {
+     "topic": "過形成と腫瘍（新生物）の違い",
+     "note": "過形成の細胞は、形や並び方が正常の組織と同じで、細胞の異型・構造の異型がない。腫瘍は遺伝子に異常のある細胞が、体の調節を無視して増える。国試では「刺激がなくなっても増え続けるか」が見分けの要点。",
+     "reference": "Wikipedia「過形成」https://ja.wikipedia.org/wiki/過形成 ／ Wikipedia「Hyperplasia」https://en.wikipedia.org/wiki/Hyperplasia（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot76-80national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM076/",
+     "title": "60PM076｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B076",
+     "title": "過形成で正しいのはどれか。｜第60回OT国試 午後第76問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hyperplasia",
+     "title": "Hyperplasia - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/過形成",
+     "title": "過形成 - Wikipedia（日本語）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3の「細胞の容積が増大する」は肥大の説明。「数か、大きさか」を取り違えないこと。5は「臓器」の大きさを聞いている点にも注意。",
+   "memory_tip": "「過形成は数、肥大は大きさ」。そして「刺激が止まれば止まる＝適応、止まらない＝腫瘍」と整理する。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "臨床医学／リンパ浮腫",
+    "リハビリテーション医学／がんのリハビリ・スキンケア"
+   ],
+   "stem": "リンパ浮腫への対応で正しいのはどれか。",
+   "choices": [
+    "利尿薬で治療する。",
+    "水分摂取を制限する。",
+    "患肢の体毛を剃毛する。",
+    "患肢の皮膚を保湿する。",
+    "患肢を低い位置に保つ。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。リンパ浮腫の手足は、皮膚が乾いてひび割れると、そこから細菌が入って蜂窩織炎を起こしやすく、蜂窩織炎はむくみを悪化させる。そのため、保湿で皮膚を守るスキンケアが基本の対応になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "リンパ浮腫は、リンパの流れが悪くなって、たんぱく質の多い液が局所にたまる状態。利尿薬ではこの流れは改善しないため、ほかに必要な病気がない限り使われない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "水分を減らしても、リンパ液のたまりは改善しない。リンパ浮腫だけを理由に水分を制限することはない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "カミソリで剃ると、目に見えない小さな傷ができ、感染の入り口になる。毛の処理が必要なときは、皮膚を傷つけにくい電気シェーバーなどを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "皮膚を清潔にし、保湿して乾燥やひび割れを防ぐことは、感染（蜂窩織炎）を防ぐ基本のケア。スキンケアは、圧迫・用手的リンパドレナージ・運動と並ぶ治療の柱の1つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手足を下げたままにすると、重力でリンパ液がたまりやすい。休むときは、枕などで少し高くする（挙上）。"
+     }
+    ],
+    "key_points": [
+     "リンパ浮腫のケアの基本は、スキンケア（清潔・保湿・傷を作らない）で、蜂窩織炎を防ぐこと。",
+     "治療の柱は、圧迫療法・用手的リンパドレナージ・圧迫下の運動・スキンケアの組み合わせ（複合的治療）。",
+     "利尿薬・水分制限は効果がない。患肢は下げず、休むときは挙上する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "続発性リンパ浮腫の原因",
+     "note": "がんの手術でリンパ節を取り除く（リンパ節郭清）と、その先の腕や脚にリンパ浮腫が起こることがある。放射線治療や一部の抗がん剤、がんの進行によるリンパ管の圧迫も原因になる。日本では乳がん・婦人科がんなどの治療後に起こるものが多い。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html（本文を確認）"
+    },
+    {
+     "topic": "複合的治療（複合的理学療法）",
+     "note": "弾性着衣・包帯による圧迫、専門家が行う用手的リンパドレナージ、圧迫したうえでの運動、スキンケアを組み合わせる。圧迫で手足の体積が減ることが示されている。リンパ管静脈吻合術などの手術は、ほかの治療で効果が乏しいときに検討される。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html ／ MSDマニュアル プロフェッショナル版「Lymphedema」https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema（どちらも本文を確認）"
+    },
+    {
+     "topic": "蜂窩織炎と日常生活の注意",
+     "note": "蜂窩織炎は、皮膚の傷やひび割れから細菌が入って起こる感染で、赤み・熱感・痛み・発熱が出る。リンパ浮腫を起こしたり悪化させたりするため、虫刺され・やけど・日焼け・切り傷を避け、むくみや腕・脚の太さの変化に早く気づくことが大切。患肢では、きつい衣服や重い荷物を長く持つことも避ける。",
+     "reference": "国立がん研究センター がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html ／ Wikipedia「Lymphedema」https://en.wikipedia.org/wiki/Lymphedema（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot76-80national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM077/",
+     "title": "60PM077｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B077",
+     "title": "リンパ浮腫への対応で正しいのはどれか。｜第60回OT国試 午後第77問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "リンパ浮腫｜国立がん研究センター がん情報サービス",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema",
+     "title": "Lymphedema - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lymphedema",
+     "title": "Lymphedema - Wikipedia（英語）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「むくみ＝水分を減らす・利尿薬」と考えると1・2を選びやすい。リンパ浮腫は、たんぱく質の多いリンパ液が局所にたまる状態で、心不全などの全身性のむくみとは対応が違う。",
+   "memory_tip": "リンパ浮腫は「皮膚を守る・締めつけない・下げっぱなしにしない」。傷・乾燥・感染を避けるのが日常生活の軸。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "病理学／細胞死（アポトーシス・ネクローシス）"
+   ],
+   "stem": "アポトーシスで正しいのはどれか。",
+   "choices": [
+    "核が融解する。",
+    "細胞の大きさは膨化する。",
+    "細胞死は散在性に認められる。",
+    "受動的に生じる細胞死である。",
+    "細胞内容物は細胞外へ放出される。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。アポトーシスは、遺伝子に調節された能動的な細胞死で、組織の中で1つ1つの細胞が散らばるように起こる。1・2・4・5は、どれもネクローシス（壊死）の特徴。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アポトーシスでは、核のクロマチンが凝縮し、核が断片化する。核が溶けて消える（核融解）のは、ネクローシスの変化。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アポトーシスの細胞は縮んで丸くなる。細胞が膨らむ（膨化）のはネクローシス。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "アポトーシスは、組織の中の個々の細胞に散らばって起こる。ネクローシスは、虚血などで多くの細胞がまとまって死ぬ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受動的・偶発的に起こるのはネクローシス。アポトーシスは、細胞が自らプログラムに従って起こす能動的な細胞死（プログラム細胞死）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アポトーシスでは、細胞は膜に包まれた小さな断片（アポトーシス小体）になり、マクロファージなどに食べられるので、中身は外に漏れず炎症も起きにくい。中身が漏れて炎症を起こすのはネクローシス。"
+     }
+    ],
+    "key_points": [
+     "アポトーシス＝縮む・核が凝縮・断片化・アポトーシス小体・貪食・炎症なし・散在性・能動的。",
+     "ネクローシス＝膨らむ・核融解・膜が破れて中身が漏れる・炎症あり・まとまって起こる・受動的。",
+     "5つの選択肢のうち4つは、ネクローシスの特徴を並べたもの。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アポトーシスの形の変化",
+     "note": "細胞が縮んで丸くなり、クロマチンが核膜に沿って凝縮し（核濃縮）、DNAが断片化して核がばらばらになる（核崩壊）。最後はアポトーシス小体に分かれ、食細胞に取り込まれて、炎症を起こさずに片付けられる。",
+     "reference": "Wikipedia「Apoptosis」https://en.wikipedia.org/wiki/Apoptosis ／「アポトーシス」https://ja.wikipedia.org/wiki/アポトーシス（本文を確認）"
+    },
+    {
+     "topic": "ネクローシス（壊死）の形の変化",
+     "note": "細胞が膨らみ（オンコーシス）、核は凝縮したあと溶けたり（核融解）崩れたりする。細胞膜が破れて中身が外に出るため、周囲に炎症を起こす。もとは調節されない偶発的な細胞死とされてきたが、調節されたネクローシス（ネクロプトーシス）もあることが分かっている。",
+     "reference": "Wikipedia「Necrosis」https://en.wikipedia.org/wiki/Necrosis ／「壊死」https://ja.wikipedia.org/wiki/壊死（本文を確認）"
+    },
+    {
+     "topic": "アポトーシスが起こる場面",
+     "note": "アポトーシスは、体の発生の過程や、古くなった細胞・不要な細胞を取り除く場面で、生理的に起こる。体にとって役に立つことが多い細胞死で、ほとんどが害になるネクローシスと対照的。",
+     "reference": "Wikipedia「Necrosis」https://en.wikipedia.org/wiki/Necrosis（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot76-80national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM078/",
+     "title": "60PM078｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B078",
+     "title": "アポトーシスで正しいのはどれか。｜第60回OT国試 午後第78問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Apoptosis",
+     "title": "Apoptosis - Wikipedia（英語）／アポトーシス（日本語版も確認）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Necrosis",
+     "title": "Necrosis - Wikipedia（英語）／壊死（日本語版も確認）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の多くが「ネクローシスなら正しい」文になっている。対になる特徴（縮む⇔膨らむ、凝縮⇔融解、散在⇔集団、能動⇔受動、炎症なし⇔あり）を表で覚えておくと迷わない。",
+   "memory_tip": "アポトーシスは「静かに縮んで、片付けてもらう死」、ネクローシスは「膨らんで破れて、周りに迷惑をかける死」と対比で整理する。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "精神医学／精神療法の種類",
+    "作業療法／精神障害の治療理論"
+   ],
+   "stem": "無意識のなかに抑え込まれた欲動が精神症状として現れると想定し、その葛藤を明らかにすることによって症状の改善を目指すのはどれか。",
+   "choices": [
+    "支持的精神療法",
+    "精神分析療法",
+    "認知行動療法",
+    "森田療法",
+    "来談者中心療法"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。問題文の「無意識に抑え込まれた欲動が症状として出る」「その葛藤を明らかにする」は、フロイトが始めた精神分析療法の考え方そのもの。自由連想や解釈を使って、無意識の葛藤を意識化していく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "支持的精神療法は、話を聴き、励まし、保証や助言をして、本人の今の適応を支える方法。無意識の葛藤を掘り下げることは目的にしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "精神分析療法は、抑圧された欲動と、それをめぐる葛藤が症状として現れると考え、自由連想や解釈で無意識を意識化して改善を目指す。フロイトが創始した。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知行動療法は、考え方のくせ（認知）と行動に働きかけて、今の問題の改善を目指す。無意識の葛藤は扱わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "森田療法は、森田正馬が始めた日本の精神療法。不安や症状をあるがままに受け入れ、なすべき行動をとっていくことを目指す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "来談者中心療法は、ロジャーズが始めた方法。無条件の肯定的関心・共感的理解・自己一致という態度で、本人が自分で答えを見つける力を引き出す（非指示的）。"
+     }
+    ],
+    "key_points": [
+     "精神分析療法＝フロイト。無意識・抑圧・葛藤・自由連想・解釈がキーワード。",
+     "認知行動療法＝認知と行動、森田療法＝森田正馬・あるがまま、来談者中心療法＝ロジャーズ・受容と共感、と「人・キーワード」で結びつける。",
+     "支持的精神療法は、掘り下げずに今の適応を支える方法。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "精神分析療法の技法",
+     "note": "患者が頭に浮かんだことを、選ばずにそのまま話す自由連想法が中心。治療者は、話の内容や夢などから無意識の葛藤を読み取って伝える（解釈）。フロイトは、はじめ催眠を使っていたが、自由連想に切りかえた。",
+     "reference": "Wikipedia「Psychoanalysis」https://en.wikipedia.org/wiki/Psychoanalysis（本文を確認）"
+    },
+    {
+     "topic": "森田療法",
+     "note": "森田正馬（東京慈恵会医科大学）が始めた日本の精神療法。症状や不安を消そうとするのではなく、感情を自然なものとして受け入れ、感情にふり回されずに生活の中で行動できるかを回復の目安にする。段階を踏んで社会に戻っていく。",
+     "reference": "Wikipedia「Morita therapy」https://en.wikipedia.org/wiki/Morita_therapy（本文を確認）"
+    },
+    {
+     "topic": "来談者中心療法（クライエント中心療法）",
+     "note": "ロジャーズが1940〜50年代に作った方法で、もとは非指示的療法と呼ばれた。治療者は助言や指示をせず、無条件の肯定的関心・自己一致（純粋さ）・共感的理解という態度で、本人が自分で答えを見つけられる場をつくる。",
+     "reference": "Wikipedia「Person-centered therapy」https://en.wikipedia.org/wiki/Person-centered_therapy（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot76-80national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM079/",
+     "title": "60PM079｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B079",
+     "title": "無意識のなかに抑え込まれた欲動が精神症状として現れると想定し…｜第60回OT国試 午後第79問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Psychoanalysis",
+     "title": "Psychoanalysis - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Morita_therapy",
+     "title": "Morita therapy - Wikipedia（英語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Person-centered_therapy",
+     "title": "Person-centered therapy - Wikipedia（英語）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「葛藤を明らかにする」から、気持ちを受け止める来談者中心療法や支持的精神療法を選びたくなるが、「無意識」「抑え込まれた欲動」が決め手。無意識を扱うのは精神分析療法。",
+   "memory_tip": "「無意識・抑圧・自由連想」が出たらフロイトの精神分析。「あるがまま」は森田、「受容・共感・自己一致」はロジャーズ。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "評価学／記憶の検査（数唱）",
+    "神経心理学／記憶の分類"
+   ],
+   "stem": "数字の順唱によって評価できる記憶で最も適切なのはどれか。",
+   "choices": [
+    "遠隔記憶",
+    "近時記憶",
+    "作動記憶〈ワーキングメモリー〉",
+    "即時記憶",
+    "手続き記憶"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。数字の順唱は、聞いた数字をすぐにその順番で言い返す課題で、数秒単位の記憶（即時記憶）と注意の範囲をみる。間をあけて思い出す遅延再生ではないので近時記憶ではなく、情報を操作しないので作動記憶の評価としては順唱より逆唱が向く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "遠隔記憶は、数か月〜数年前のことの記憶。生活歴や昔の出来事を尋ねて評価する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "近時記憶は、数分〜数日程度保たれる記憶（期間の目安は資料により幅がある）。間に別のことをはさんでから思い出させる遅延再生で評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "作動記憶（ワーキングメモリー）は、情報を保ちながら、同時に並べかえや計算などの処理をする働き。順唱は主に「保つ」だけなので、逆唱のように操作を含む課題の方が向く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "即時記憶は、聞いた直後に再生する数秒間の記憶。数字の順唱は、その代表的な検査。健康な成人では、7±2桁ほど言えるとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手続き記憶は、自転車の乗り方など、練習で身につく「体で覚える」記憶。数唱では評価できない。"
+     }
+    ],
+    "key_points": [
+     "臨床の記憶の分類：即時記憶（数秒）→近時記憶（数分〜数日）→遠隔記憶（数か月〜数年）。",
+     "数字の順唱＝即時記憶。遅延再生＝近時記憶。生活歴＝遠隔記憶。",
+     "作動記憶は「保ちながら処理する」。逆唱・計算などで評価する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "短期記憶の容量（マジカルナンバー7±2）",
+     "note": "短期記憶にとどめておける量は、成人でおよそ7±2個のまとまり（チャンク）とされる。くり返し唱える（リハーサル）と長く保てるが、それが妨げられると数秒〜十数秒で忘れる。数字の順唱で言える桁数も、健康な成人で7±2桁ほどとされる。",
+     "reference": "Wikipedia「記憶」https://ja.wikipedia.org/wiki/記憶 ／ Wikipedia「Memory span」https://en.wikipedia.org/wiki/Memory_span ／「Digit span」https://en.wikipedia.org/wiki/Digit_span（どちらも本文を確認）"
+    },
+    {
+     "topic": "ワーキングメモリー（作動記憶）の構成",
+     "note": "ワーキングメモリーは、短期記憶を発展させた考え方で、情報を保つだけでなく処理も行う。中央制御系、音韻ループ、視空間スケッチパッドからなるとされる。逆唱は、順唱より難しい課題として位置づけられている。",
+     "reference": "Wikipedia「記憶」https://ja.wikipedia.org/wiki/記憶 ／ Wikipedia「Digit span」https://en.wikipedia.org/wiki/Digit_span（どちらも本文を確認）"
+    },
+    {
+     "topic": "認知症と記憶の障害",
+     "note": "アルツハイマー病では、早い段階から近時記憶（最近の出来事）が障害されやすく、遠隔記憶は比較的あとまで保たれやすい。即時・近時・遠隔に分ける臨床の分類は、こうした見分けに役立つ。手続き記憶は、陳述できない記憶（非陳述記憶）に分類される。",
+     "reference": "Wikipedia「記憶」https://ja.wikipedia.org/wiki/記憶（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60ptot76-80national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午後問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60PM080/",
+     "title": "60PM080｜第60回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-B080",
+     "title": "数字の順唱によって評価できる記憶で最も適切なのはどれか。｜第60回OT国試 午後第80問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/記憶",
+     "title": "記憶 - Wikipedia（日本語）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Memory_span",
+     "title": "Memory span / Digit span - Wikipedia（英語）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "資料によっては、即時記憶をワーキングメモリーとほぼ同じものとして説明したり、数唱課題をワーキングメモリーの検査として紹介したりする。この問題は「最も適切」を聞いているので、操作を含まない順唱＝即時記憶、と考える。",
+   "memory_tip": "「すぐ言い返す＝即時」「時間をおいて思い出す＝近時」「昔のこと＝遠隔」「体で覚える＝手続き」「頭の中で操作する＝作動」。"
+  }
+ ]
+}

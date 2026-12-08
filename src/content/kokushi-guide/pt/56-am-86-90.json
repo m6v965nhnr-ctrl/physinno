@@ -1,0 +1,592 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "整形外科学／人名のつく骨折",
+    "整形外科学／骨盤・脊椎・前腕の骨折"
+   ],
+   "stem": "骨折の名称と部位の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Cotton骨折 ── 大腿骨",
+    "Dupuytren骨折 ── 第1中手骨",
+    "Galeazzi骨折 ── 橈骨",
+    "Jefferson骨折 ── 環椎",
+    "Straddle骨折 ── 上腕"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "人名や形の名前がつく骨折は、「どの骨（どの関節）の骨折か」をセットで覚える問題。Galeazzi骨折は橈骨の骨幹部骨折、Jefferson骨折は環椎（第1頸椎）の破裂骨折なので、正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Cotton骨折は足関節の三果骨折（外果・内果・後果＝脛骨遠位の後ろの縁）を指す。大腿骨の骨折ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Dupuytren骨折は足関節の骨折で、腓骨の骨折に遠位脛腓靱帯（脛腓間の結合）の損傷を伴う型。第1中手骨基部の脱臼骨折はBennett骨折である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Galeazzi骨折は、橈骨骨幹部（遠位1/3あたり）の骨折に、遠位橈尺関節の脱臼を伴うもの。部位は橈骨で正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Jefferson骨折は、頭のてっぺんから下向きの力（浅いプールへの飛び込みなど）がかかり、環椎の前弓と後弓が割れる破裂骨折。部位は環椎で正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Straddle骨折は骨盤の骨折で、左右両側の恥骨枝・坐骨枝（前方の4本の枝）が折れるもの。上腕骨ではない。"
+     }
+    ],
+    "key_points": [
+     "Galeazzi骨折＝橈骨骨幹部骨折＋遠位橈尺関節脱臼。Monteggia骨折＝尺骨骨折＋橈骨頭脱臼。",
+     "Jefferson骨折＝環椎（C1）の破裂骨折。Hangman骨折＝軸椎（C2）の両側椎弓根骨折。",
+     "Cotton骨折・Dupuytren骨折は、どちらも足関節の骨折。",
+     "Straddle骨折＝両側の恥骨・坐骨枝の骨折（骨盤）。Bennett骨折＝第1中手骨基部の脱臼骨折。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GaleazziとMonteggiaの見分け方",
+     "note": "前腕の2本の骨のうち、片方が折れてもう片方の端が外れる組み合わせ。Galeazziは橈骨が折れて遠位（手首側）の橈尺関節が外れ、Monteggiaは尺骨が折れて近位（肘側）の橈骨頭が外れる。Galeazziは手をついて転んだときに起こりやすく、骨折部を引っぱる筋（腕橈骨筋・方形回内筋など）の力でずれやすいため、ギプスだけでは保ちにくいとされる。",
+     "reference": "Wikipedia「Galeazzi fracture」https://en.wikipedia.org/wiki/Galeazzi_fracture、Wikipedia「List of eponymous fractures」https://en.wikipedia.org/wiki/List_of_eponymous_fractures"
+    },
+    {
+     "topic": "Jefferson骨折（環椎骨折）と神経症状",
+     "note": "環椎は輪の形をしており、上からの圧迫で輪が外側へ広がるように割れるため、脊柱管はむしろ広がる。そのため神経症状を伴わないことが多く、上位頸部の痛みだけで見逃されやすい。一方で椎骨動脈の損傷や、横靱帯の損傷による環軸椎の不安定性を伴うことがあり、注意が必要とされる。「脊髄損傷を合併しやすい」と説明する資料もあるが、総説では神経脱落症状がないことが多いとされている。",
+     "reference": "Mead LB, et al. C1 fractures: a review of diagnoses, management options, and outcomes. Curr Rev Musculoskelet Med 2016（PubMedで要約のみ確認）https://doi.org/10.1007/s12178-016-9356-5、Wikipedia「Jefferson fracture」https://en.wikipedia.org/wiki/Jefferson_fracture"
+    },
+    {
+     "topic": "足関節の人名骨折（Cotton・Dupuytren・Pott）",
+     "note": "Cotton骨折は三果骨折の別名で、外果・内果に加えて脛骨遠位の後ろの縁（後果）も折れる。Dupuytren骨折はPott骨折と同じ受傷機序（外転・外旋）の骨折として扱われ、腓骨が脛腓靱帯結合より高い位置で折れ、脛腓間の靱帯が破綻する型として説明される。資料によって、内果骨折まで含めて説明するもの、腓骨骨折＋靱帯損傷とするものがあり、表現が違う。国試では「足関節の骨折」と分かれば十分。",
+     "reference": "Wikipedia「Trimalleolar fracture」https://en.wikipedia.org/wiki/Trimalleolar_fracture、Wikipedia「Pott's fracture」https://en.wikipedia.org/wiki/Pott%27s_fracture"
+    },
+    {
+     "topic": "Straddle骨折（骨盤輪の前方の骨折）",
+     "note": "両側の上・下恥骨枝の4本が折れる骨盤骨折で、高エネルギー外傷で起こる。骨盤の後ろ側（仙腸関節など）が保たれていれば力学的には比較的安定とされるが、後方も壊れると不安定になる。同じ骨盤骨折でも、同じ側の前後2か所で縦に折れてずれるものはMalgaigne骨折と呼ばれる。",
+     "reference": "Lodde MF, et al. J Clin Med 2021（PubMedで要約のみ確認）https://doi.org/10.3390/jcm10215049、Lee JS, et al. Sci Rep 2026（PubMedで要約のみ確認）https://doi.org/10.1038/s41598-026-57874-8、Wikipedia「List of eponymous fractures」https://en.wikipedia.org/wiki/List_of_eponymous_fractures"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 共通問題 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A086",
+     "title": "第56回 理学療法士国家試験 午前 第86問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A086.html",
+     "title": "第56回理学療法士国家試験 午前 問86 解説（理由がわかる国試解説）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_eponymous_fractures",
+     "title": "List of eponymous fractures（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trimalleolar_fracture",
+     "title": "Trimalleolar fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jefferson_fracture",
+     "title": "Jefferson fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3390/jcm10215049",
+     "title": "Lodde MF, et al. Is Anterior Plating Superior to the Bilateral Use of Retrograde Transpubic Screws for Treatment of Straddle Pelvic Ring Fractures?（J Clin Med 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Dupuytren」は手の拘縮（Dupuytren拘縮）と名前が同じなので、手の骨と結びつけやすい。骨折の名前としては足関節である。Galeazziの部位を「尺骨」と取り違える出題にも注意。",
+   "memory_tip": "前腕の2つは「折れた骨の名前」で覚える：Galeazzi＝橈骨が折れる、Monteggia＝尺骨が折れる。首の2つは「上から順」：Jefferson＝C1、Hangman＝C2。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "神経内科学／脳卒中後の疼痛",
+    "臨床医学／視床痛とCRPSの区別"
+   ],
+   "stem": "視床痛について正しいのはどれか。",
+   "choices": [
+    "CRPS〈複合性局所疼痛症候群〉typeIに分類される。",
+    "発症頻度は脳卒中患者の30％程度である。",
+    "脳卒中発症直後に生じる症例が多い。",
+    "鎮痛剤は無効であることが多い。",
+    "手部に腫脹を伴う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "視床痛は、視床の脳卒中のあとに病巣と反対側の半身に出る中枢性の痛み（脳卒中後中枢性疼痛の代表）で、ふつうの鎮痛薬が効きにくい。正答は4。頻度は数%程度と少なく、発症は脳卒中から少し遅れることが多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床痛は脳の病変による中枢性の痛みで、脳卒中後中枢性疼痛に分類される。CRPS（複合性局所疼痛症候群）は手足のけがなどをきっかけに起こる痛みで、typeⅠは明らかな神経損傷がないもの、typeⅡは神経損傷があるもの。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "30%は多すぎる。脳卒中後中枢性疼痛全体でも脳卒中患者の最大8%程度とされ、視床痛はその一部である（資料により1〜数%と書かれる）。肩の痛みなども含めた「脳卒中後の痛み全体」の頻度と混ぜないようにする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "発症直後よりも、数週〜数か月たってから痛みが出てくることが多い。脳卒中後中枢性疼痛の4〜6割は、発症から1か月以上たってから始まると報告されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "痛みの原因が中枢の感覚の通り道の異常にあるため、NSAIDsなどの一般的な鎮痛薬は効きにくい。治療には抗うつ薬（アミトリプチリンなど）や抗てんかん薬などが使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手の腫れを伴うのは、肩手症候群（CRPS typeⅠの一つ）の特徴。視床痛は腫れなどの見た目の変化を伴わず、反対側の半身の灼けるような痛み・しびれ・感覚過敏として現れる。"
+     }
+    ],
+    "key_points": [
+     "視床痛＝視床の脳卒中後に出る中枢性の痛み（Dejerine-Roussy症候群）。病巣と反対側の半身に出る。",
+     "一般的な鎮痛薬は効きにくい。抗うつ薬・抗てんかん薬などが使われる。",
+     "発症は脳卒中から数週〜数か月遅れることが多く、頻度は数%程度。",
+     "手の腫れ・皮膚の変化は肩手症候群（CRPS typeⅠ）の特徴で、視床痛ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳卒中後中枢性疼痛（CPSP）",
+     "note": "脳の血管の病気によって感覚の通り道（脊髄視床路など）が傷つき、感覚の低下とともに持続的な痛みや異常な感覚（触れただけで痛いアロディニアなど）が出る。脳卒中患者の最大8%程度、感覚障害のある脳卒中患者では約18%に生じると報告されている。うつ・不安・睡眠障害を伴いやすく、リハビリの妨げにもなるため、痛みの評価とあわせて気分や睡眠にも目を向ける。",
+     "reference": "Hansson P. Post-stroke pain case study: clinical characteristics, therapeutic options and long-term follow-up. Eur J Neurol 2004（PubMedで要約のみ確認）https://doi.org/10.1111/j.1471-0552.2004.00793.x"
+    },
+    {
+     "topic": "CRPS typeⅠ・typeⅡと肩手症候群",
+     "note": "CRPSは、けがや病気のあとに、元の傷に比べて強すぎる痛みが続き、腫れ・皮膚の色や温度の変化・発汗の異常などを伴う状態。typeⅠは明らかな神経損傷がないもの（以前の反射性交感神経性ジストロフィー）、typeⅡは神経損傷があるもの（カウザルギー）。片麻痺の人の麻痺側の肩の痛みと手の腫れ（肩手症候群）はtypeⅠに入れられることが多い。",
+     "reference": "Wikipedia「Thalamic pain syndrome」https://en.wikipedia.org/wiki/Thalamic_pain_syndrome（視床痛とCRPSが別のものであることの確認。CRPSの定義は国試解説サイト3件の記載が一致）"
+    },
+    {
+     "topic": "視床痛の治療",
+     "note": "総説では、アミトリプチリン（三環系抗うつ薬）とラモトリギン（抗てんかん薬）が第一選択とされ、薬で十分に良くならない場合は脳や脊髄の刺激療法などが検討される。ガバペンチン・プレガバリンなども使われるが、痛みが完全に消えることは少ない。理学療法では、痛みを悪化させない範囲での運動や生活動作の練習を並行して行う。",
+     "reference": "Mohanan AT, et al. Stroke-Induced Central Pain: Overview of the Mechanisms, Management, and Emerging Targets of Central Post-Stroke Pain. Pharmaceuticals 2023（PubMedで要約のみ確認）https://doi.org/10.3390/ph16081103、Wikipedia「Thalamic pain syndrome」https://en.wikipedia.org/wiki/Thalamic_pain_syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 共通問題 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A087",
+     "title": "第56回 理学療法士国家試験 午前 第87問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A087.html",
+     "title": "第56回理学療法士国家試験 午前 問87 解説（理由がわかる国試解説）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1471-0552.2004.00793.x",
+     "title": "Hansson P. Post-stroke pain case study（Eur J Neurol 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamic_pain_syndrome",
+     "title": "Thalamic pain syndrome / Dejerine–Roussy syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.3390/ph16081103",
+     "title": "Mohanan AT, et al. Stroke-Induced Central Pain（Pharmaceuticals 2023）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "脳卒中後の痛み全体（肩の痛みなどを含む）はよくみられるため、「30%」も正しそうに見える。視床痛に限ると数%程度。腫れの有無で、CRPS（肩手症候群）と区別する。",
+   "memory_tip": "視床痛は「中枢の痛み」：見た目の変化（腫れ）がない・普通の痛み止めが効かない・少し遅れて出る、の3点で整理する。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "神経内科学／脳梗塞の病型",
+    "内科学／心疾患と塞栓"
+   ],
+   "stem": "心原性脳塞栓症の原因として誤っているのはどれか。",
+   "choices": [
+    "卵円孔開存",
+    "拡張型心筋症",
+    "三尖弁狭窄症",
+    "慢性心房細動",
+    "感染性心内膜炎"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "心原性脳塞栓症は、心臓の中（主に左心系）でできた血栓が大動脈から脳へ流れて詰まるもの。三尖弁は右心系の弁なので、そこからの塞栓は肺へ流れ、脳には届かない。誤っているのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "実際に原因になるので、「誤り」としては選ばない。卵円孔開存があると、静脈でできた血栓が右心房から左心房へ抜けて脳に流れることがある（奇異性塞栓）。若い人の原因不明の脳梗塞の原因として重要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "実際に原因になるので、「誤り」としては選ばない。拡張型心筋症では左心室が広がって動きが弱くなり、血流がよどんで左心室の中に血栓ができやすい。この血栓が脳塞栓の原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "これが「誤っている」もの（正答）。三尖弁は右心房と右心室の間の弁。右心系の血栓は肺動脈へ流れて肺塞栓の原因にはなるが、右から左への抜け道がなければ脳には届かない。三尖弁狭窄症の原因はほぼリウマチ熱である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "実際に原因になるので、「誤り」としては選ばない。心房細動では心房がきちんと収縮せず、左心耳などで血流がよどんで血栓ができる。心原性脳塞栓症の最も多い原因。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "実際に原因になるので、「誤り」としては選ばない。感染性心内膜炎では、弁に付いた菌のかたまり（疣贅）がはがれて流れ、脳の血管に詰まることがある。"
+     }
+    ],
+    "key_points": [
+     "心原性脳塞栓症の原因は「左心系の血栓」か「右から左への抜け道（卵円孔開存など）」。",
+     "最多の原因は心房細動。ほかに心筋梗塞後、拡張型心筋症、人工弁、感染性心内膜炎、僧帽弁狭窄症など。",
+     "右心系の弁の病気（三尖弁・肺動脈弁）は、単独では脳塞栓の原因にならない。",
+     "心原性脳塞栓症は脳梗塞のおよそ4分の1を占め、突然発症し、梗塞が広くなりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "奇異性塞栓と卵円孔開存",
+     "note": "静脈でできた血栓は、ふつうは右心系から肺動脈へ流れて肺に詰まる（肺塞栓）。右心系と左心系の間に抜け道（卵円孔開存、心室中隔欠損、肺動静脈瘻など）があると、血栓が肺を通らずに大動脈側へ出て、脳梗塞などを起こす。これを奇異性塞栓と呼び、卵円孔開存が最も多い通り道とされる。",
+     "reference": "Wikipedia「Paradoxical embolism」https://en.wikipedia.org/wiki/Paradoxical_embolism、MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+    },
+    {
+     "topic": "心原性塞栓の原因になる心臓の病気",
+     "note": "心臓から脳への塞栓は脳梗塞の約4分の1を占め、主な原因は心房細動で、急性心筋梗塞、拡張型心筋症、人工弁も原因になる。リウマチ性の僧帽弁狭窄症、感染性心内膜炎の疣贅、心房粘液腫も挙げられる。左心室の機能が落ちると壁に血栓ができやすく、塞栓のリスクが上がる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ischemic Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke、Berge E, Dahl T. Heart disease and stroke. Tidsskr Nor Laegeforen 2007（PubMedで要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/17435813/、Moran JF. Neurologic complications of cardiomyopathies. Handb Clin Neurol 2014（PubMedで要約のみ確認）https://doi.org/10.1016/B978-0-7020-4086-3.00009-6"
+    },
+    {
+     "topic": "三尖弁狭窄症",
+     "note": "三尖弁が狭くなり、右心房から右心室へ血液が流れにくくなる病気。ほとんどがリウマチ熱によるもので、まれに全身性エリテマトーデスや右心房の腫瘍などで起こる。重くなると頸静脈の怒張、肝臓の腫れ、足のむくみなど、体の静脈側にうっ血した症状が出る。",
+     "reference": "MSDマニュアル プロフェッショナル版「Tricuspid Stenosis」https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/tricuspid-stenosis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 共通問題 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A088",
+     "title": "第56回 理学療法士国家試験 午前 第88問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A088.html",
+     "title": "第56回理学療法士国家試験 午前 問88 解説（理由がわかる国試解説）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+     "title": "Ischemic Stroke（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/tricuspid-stenosis",
+     "title": "Tricuspid Stenosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Paradoxical_embolism",
+     "title": "Paradoxical embolism（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/B978-0-7020-4086-3.00009-6",
+     "title": "Moran JF. Neurologic complications of cardiomyopathies and other myocardial disorders（Handb Clin Neurol 2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「弁膜症＝塞栓の原因」と覚えていると、三尖弁狭窄症も正しく見えてしまう。血栓が脳に行くには、左心系から大動脈に出る必要がある。卵円孔開存は「心臓の穴」なので一見無関係に見えるが、奇異性塞栓の原因になる。",
+   "memory_tip": "血の流れを一筆書きでたどる：静脈→右心房→右心室→肺。右心系の血栓は肺で止まる。脳に行くのは左心系（左心房・左心室・大動脈側の弁）から出た血栓か、右から左への抜け道を通ったものだけ。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "神経内科学／進行性核上性麻痺",
+    "神経内科学／パーキンソン症候群の区別"
+   ],
+   "stem": "進行性核上性麻痺について正しいのはどれか。",
+   "choices": [
+    "延髄が萎縮する。",
+    "L-Dopaが著効する。",
+    "頸部が前屈位となる。",
+    "垂直方向の眼球運動障害を呈する。",
+    "MIBG心筋シンチグラフィーで心/縦隔比が低下する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "進行性核上性麻痺（PSP）は、中脳を中心とした変性で、垂直方向（特に下向き）の眼球運動障害と、早期からの後方への転倒が特徴。正答は4。ほかの選択肢は、パーキンソン病の特徴と入れ替えたもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "萎縮が目立つのは延髄ではなく中脳（中脳被蓋）。MRIの正中矢状断で、中脳が細くなり橋が保たれる「ハチドリ徴候」がみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PSPではL-ドパなどパーキンソン病の薬は効きにくく、効いても一時的なことが多い。L-ドパがよく効くのはパーキンソン病。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PSPでは首が後ろへ反る（頸部後屈）傾向があり、体幹も反り気味になる。首が前に曲がる（首下がり・前屈）のはパーキンソン病や多系統萎縮症でみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "上下方向、特に下を向く方向の随意的な眼球運動が障害される。足もとが見えにくいので、階段を下りるときや段差で転びやすい。初期には目立たず、発症から数年たって現れることもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "MIBG心筋シンチグラフィーで心/縦隔比（H/M比）がはっきり低下するのは、パーキンソン病やレビー小体型認知症。PSPでは基本的に保たれる（軽い低下の報告はある）。"
+     }
+    ],
+    "key_points": [
+     "PSP＝垂直方向（特に下方視）の注視障害、早期からの後方への転倒、頸部後屈。",
+     "萎縮は中脳（ハチドリ徴候）。L-ドパは効きにくい。",
+     "MIBG心筋シンチの取り込み低下は、パーキンソン病・レビー小体型認知症の特徴。",
+     "パーキンソン病と逆の特徴（前屈↔後屈、L-ドパ著効↔無効、MIBG低下↔正常）で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "進行性核上性麻痺（指定難病）",
+     "note": "黒質・中脳・淡蒼球・視床下核・小脳歯状核などの神経細胞が減り、神経原線維変化（タウ）がたまる病気。最初に気づかれることが多いのは転びやすさで、半数以上が発症から1年以内に転倒を繰り返すとされる。危険を察知する力や、転ぶときに手で身を守る反応が弱いため、顔や頭のけがが多い。リハビリでは転倒予防と環境の調整が重要になる。",
+     "reference": "難病情報センター「進行性核上性麻痺（指定難病5）」https://www.nanbyou.or.jp/entry/4114"
+    },
+    {
+     "topic": "MIBG心筋シンチグラフィー",
+     "note": "心臓の交感神経の働きを見る検査で、心臓と縦隔の取り込みの比（H/M比）で評価する。パーキンソン病・レビー小体型認知症・レム睡眠行動障害では低下し、多系統萎縮症・進行性核上性麻痺・アルツハイマー病などでは正常に近い。メタ解析では、この2つのグループを高い精度で分けられたと報告されている。ただしPSPでも軽い低下がみられたという報告もある。",
+     "reference": "King AE, et al. Meta-analysis of 123I-MIBG cardiac scintigraphy for the diagnosis of Lewy body-related disorders. Mov Disord 2011（PubMedで要約のみ確認）https://doi.org/10.1002/mds.23659、Kamada T, et al. MIBG myocardial scintigraphy in progressive supranuclear palsy. J Neurol Sci 2019（PubMedで要約のみ確認）https://doi.org/10.1016/j.jns.2018.10.019"
+    },
+    {
+     "topic": "パーキンソン病との見分け方（姿勢保持障害の時期）",
+     "note": "パーキンソン病では、姿勢保持障害（倒れやすさ）は初期には出ず、数年後に現れるのがふつう。発症から2年以内に姿勢保持障害が出るときは、進行性核上性麻痺などのパーキンソン症候群を疑う。パーキンソン病ではL-ドパが最も強力な薬で、前かがみの姿勢になりやすい。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 共通問題 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A089",
+     "title": "第56回 理学療法士国家試験 午前 第89問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A089.html",
+     "title": "第56回理学療法士国家試験 午前 問89 解説（理由がわかる国試解説）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4114",
+     "title": "進行性核上性麻痺（指定難病5）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Progressive_supranuclear_palsy",
+     "title": "Progressive supranuclear palsy（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.23659",
+     "title": "King AE, et al. Meta-analysis of 123I-MIBG cardiac scintigraphy（Mov Disord 2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「核上性」という名前から延髄（球麻痺）を連想しやすいが、萎縮の中心は中脳。MIBGの心/縦隔比低下はパーキンソン病の所見で、PSPの所見として出されるとひっかかりやすい。",
+   "memory_tip": "PSPはパーキンソン病の「逆」：首は後ろへ、目は下が見えない、L-ドパは効かない、MIBGは保たれる。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／遺伝性神経筋疾患",
+    "臨床医学／遺伝形式"
+   ],
+   "stem": "疾患と遺伝形式の組合せで正しいのはどれか。",
+   "choices": [
+    "筋強直性ジストロフィー ── 常染色体優性遺伝",
+    "脊髄性進行性筋萎縮症 ── 伴性劣性遺伝",
+    "Becker型筋ジストロフィー ── 常染色体劣性遺伝",
+    "Duchenne型筋ジストロフィー ── 常染色体優性遺伝",
+    "Huntington病 ── 伴性劣性遺伝"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "筋強直性ジストロフィーはDMPK遺伝子のCTG反復の伸長による常染色体優性遺伝なので、正答は1。Duchenne型・Becker型はX連鎖（伴性）劣性、脊髄性筋萎縮症は常染色体劣性、Huntington病は常染色体優性。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "筋強直性ジストロフィー（1型）はDMPK遺伝子の反復配列（CTG）の伸長による常染色体優性遺伝。世代を経るほど発症が早く重くなる表現促進現象がみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊髄性筋萎縮症（SMA）は主にSMN1遺伝子の異常による常染色体劣性遺伝。伴性劣性遺伝をとる運動ニューロン病は、球脊髄性筋萎縮症（Kennedy病）である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Becker型筋ジストロフィーはX染色体上のジストロフィン（DMD）遺伝子の異常によるX連鎖（伴性）劣性遺伝。常染色体劣性ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Duchenne型筋ジストロフィーもDMD遺伝子の異常によるX連鎖（伴性）劣性遺伝で、ほとんどが男児に発症する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Huntington病はHTT遺伝子のCAG反復の伸長による常染色体優性遺伝。伴性劣性ではない。"
+     }
+    ],
+    "key_points": [
+     "常染色体優性：筋強直性ジストロフィー、Huntington病。",
+     "X連鎖（伴性）劣性：Duchenne型・Becker型筋ジストロフィー、球脊髄性筋萎縮症。",
+     "常染色体劣性：脊髄性筋萎縮症（SMA）、福山型先天性筋ジストロフィー。",
+     "反復配列（CTG・CAG）の伸長による病気は、表現促進現象とセットで問われやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Duchenne型とBecker型筋ジストロフィー",
+     "note": "どちらもDMD遺伝子（ジストロフィンという筋線維を守るたんぱく質の設計図）の異常によるX連鎖劣性遺伝で、ほとんど男性だけに発症する。女性は保因者となることが多く、ふつうは症状がないが、軽い筋力低下や心筋症のリスクがある。両方あわせて男児3,500〜5,000人に1人程度とされる。ジストロフィンがほとんど作られないのがDuchenne型、量や質が不十分なのがBecker型で、Becker型のほうが軽い。",
+     "reference": "MedlinePlus Genetics「Duchenne and Becker muscular dystrophy」https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/"
+    },
+    {
+     "topic": "Huntington病とCAG反復",
+     "note": "HTT遺伝子のCAGの繰り返しが、ふつうは10〜35回のところ、40回以上ではほぼ確実に発症する（36〜39回は発症することもしないこともある）。繰り返しは親から子へ伝わるときに長くなりやすく、長いほど発症が早い傾向がある（成人発症は40〜50回、若年発症は60回以上が多い）。舞踏運動・認知機能低下・精神症状が特徴。",
+     "reference": "MedlinePlus Genetics「Huntington disease」https://medlineplus.gov/genetics/condition/huntington-disease/"
+    },
+    {
+     "topic": "筋強直性ジストロフィーの型と表現促進",
+     "note": "1型はDMPK遺伝子、2型はCNBP遺伝子の反復配列の伸長による病気で、どちらも常染色体優性遺伝。世代を経るほど発症が早く重くなる表現促進現象は、1型でみられる。筋強直（握った手を開きにくい）、顔や首・手足の遠位の筋力低下、白内障、心臓の伝導障害などを伴う。",
+     "reference": "MedlinePlus Genetics「Myotonic dystrophy」https://medlineplus.gov/genetics/condition/myotonic-dystrophy/"
+    },
+    {
+     "topic": "脊髄性筋萎縮症（SMA）",
+     "note": "SMN1遺伝子の両方のコピーに異常があるときに発症する常染色体劣性遺伝で、両親はふつう症状のない保因者。脊髄の前角細胞が減って、体幹や手足の近位筋の筋力低下・筋萎縮が起こる。X連鎖の乳児型SMAという別の遺伝子による病気もあるが、まれ。",
+     "reference": "MedlinePlus Genetics「Spinal muscular atrophy」https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot86-90national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士国家試験 共通問題 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A090",
+     "title": "第56回 理学療法士国家試験 午前 第90問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A090.html",
+     "title": "第56回理学療法士国家試験 午前 問90 解説（理由がわかる国試解説）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/myotonic-dystrophy/",
+     "title": "Myotonic dystrophy（MedlinePlus Genetics, 米国国立医学図書館）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy/",
+     "title": "Spinal muscular atrophy（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/",
+     "title": "Duchenne and Becker muscular dystrophy（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/huntington-disease/",
+     "title": "Huntington disease（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「筋ジストロフィー」という名前でひとまとめにしやすいが、筋強直性ジストロフィーは常染色体優性で、Duchenne型・Becker型（X連鎖劣性）とは遺伝形式が違う。脊髄性筋萎縮症と球脊髄性筋萎縮症（伴性劣性）の取り違えにも注意。",
+   "memory_tip": "「反復配列の伸長（CTG・CAG）→優性・表現促進」「ジストロフィン（X染色体）→伴性劣性・男児」「SMA→劣性」と、原因の種類から遺伝形式を引き出す。"
+  }
+ ]
+}

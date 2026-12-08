@@ -1,0 +1,518 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／平滑筋",
+    "生理学／筋の種類と特徴"
+   ],
+   "stem": "平滑筋で正しいのはどれか。",
+   "choices": [
+    "随意的な運動が可能である。",
+    "代謝は解糖系に依存している。",
+    "骨格筋に比べて収縮速度が速い。",
+    "筋フィラメントが規則的に並んでいる。",
+    "骨格筋に比べて単位断面積あたりの収縮張力が小さい。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。平滑筋は、酸素が十分にあっても糖をブドウ糖→乳酸と分解する解糖系をよく使うのが特徴で、公式はこれを正答としている。1・3・4は骨格筋の特徴で、5は逆（平滑筋の単位断面積あたりの張力は骨格筋と同じくらいか、それ以上）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "平滑筋は不随意筋で、自律神経やホルモン、伸び縮みの刺激などで動く。自分の意思で動かせる（随意）のは骨格筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "平滑筋は、酸素がある状態でも乳酸をたくさん作る（好気的解糖）のが特徴で、公式の正答。ただし論文では、ATPを作る量そのものは酸化的リン酸化（ミトコンドリア）が主とされ、解糖系は主にイオンポンプ（Na-Kポンプ）を支えると説明されている。「解糖系だけで動く」という意味ではない点に注意。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "平滑筋の収縮はゆっくりで、そのかわり長い時間、少ないエネルギーで縮んだ状態を保てる（ラッチ状態）。速いのは骨格筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "平滑筋にはサルコメア（筋節）がなく、アクチンとミオシンは規則正しく並んでいない。そのため横紋が見えない。規則的に並ぶのは骨格筋と心筋（横紋筋）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "平滑筋の単位断面積あたりの張力は、骨格筋と同じくらいか、それ以上とされる。ゆっくり縮むが、力が弱いわけではない。"
+     }
+    ],
+    "key_points": [
+     "平滑筋＝不随意・横紋なし（サルコメアなし）・収縮はゆっくりで長く続く。",
+     "平滑筋は少ないエネルギーで張力を保てる（ラッチ状態）。張力は骨格筋と同等以上。",
+     "平滑筋は酸素があっても乳酸を多く作る（好気的解糖）。ただしATPを作る主役はミトコンドリア（酸化的代謝）とする資料もあり、表現は資料によって違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "3種類の筋（骨格筋・心筋・平滑筋）の違い",
+     "note": "骨格筋と心筋はサルコメアがあり横紋が見える横紋筋、平滑筋は横紋のない筋。骨格筋は随意、心筋と平滑筋は不随意で自律神経の調節を受ける。平滑筋は血管・消化管・気管支・膀胱などの壁にある。",
+     "reference": "Wikipedia「Smooth muscle」https://en.wikipedia.org/wiki/Smooth_muscle"
+    },
+    {
+     "topic": "平滑筋のエネルギー代謝（好気的解糖）",
+     "note": "血管平滑筋では、酸素が十分にあっても糖の分解の最終産物は主に乳酸になる（好気的解糖）。一方で、ATPを作る量では酸化的代謝が主で、張力を出すことと強く結びついているとされる。解糖系はNa-Kポンプなど膜のイオン輸送と結びついていると考えられている。",
+     "reference": "Paul RJ, Krisanda JM, Lynch RM. Vascular smooth muscle energetics. J Cardiovasc Pharmacol 1984（PubMed 6206340、要旨のみ確認）https://doi.org/10.1097/00005344-198406002-00006 ／ Lynch RM, Paul RJ. Energy metabolism and transduction in smooth muscle. Experientia 1985（PubMed 2990994、要旨のみ確認）https://doi.org/10.1007/BF01952116"
+    },
+    {
+     "topic": "ラッチ状態（平滑筋が長く縮み続けられるしくみ）",
+     "note": "平滑筋のミオシンの架け橋は、とてもゆっくり回転する状態（ラッチ）になり、少ないATPで張力を保てる。血管の緊張や、消化管・膀胱の壁の張りを長く保つのに役立つ。",
+     "reference": "Wikipedia「Smooth muscle」https://en.wikipedia.org/wiki/Smooth_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot61-65national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM061/",
+     "title": "作業療法士国家試験 第61回 午後61（61PM061）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1097/00005344-198406002-00006",
+     "title": "Paul RJ ほか. Vascular smooth muscle energetics. J Cardiovasc Pharmacol 1984（PubMed 6206340）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/BF01952116",
+     "title": "Lynch RM, Paul RJ. Energy metabolism and transduction in smooth muscle. Experientia 1985（PubMed 2990994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Smooth_muscle",
+     "title": "Smooth muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ゆっくり縮む＝力が弱い」と考えて5を選びやすい。速さと力は別のもの。また2の「依存」を「解糖系だけ」と読むと迷うので、平滑筋は酸素があっても乳酸を多く作る、という特徴で覚える。",
+   "memory_tip": "骨格筋と並べて「随意か・横紋があるか・速いか」を比べる表で整理する。平滑筋はどれも反対側（不随意・横紋なし・遅い）、ただし力（張力）だけは負けない。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／神経線維の分類",
+    "生理学／痛覚"
+   ],
+   "stem": "疼痛を伝達する神経線維はどれか。2つ選べ。",
+   "choices": [
+    "Aα",
+    "Aβ",
+    "Aδ",
+    "B",
+    "C"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（Aδ）と5（C）。痛みは、細い有髄線維のAδ線維（速く鋭い痛み）と、無髄のC線維（遅く鈍い痛み）で伝わる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Aα線維は最も太く速い有髄線維で、骨格筋を動かす運動線維や、筋紡錘・腱紡錘からの感覚（固有感覚）を伝える。痛みは伝えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Aβ線維は、皮膚の触覚・圧覚などを伝える。痛みの線維ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Aδ線維は細い有髄線維で、ケガをした瞬間の「チクッ」とした速く鋭い痛み（一次痛）や冷たさを伝える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "B線維は、自律神経の節前線維（有髄）。痛みを伝える線維ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "C線維は最も細い無髄線維で、伝導が遅く、あとからじわじわくる鈍い痛み（二次痛）や温かさを伝える。自律神経の節後線維もC線維。"
+     }
+    ],
+    "key_points": [
+     "痛みの線維は Aδ（有髄・速い・鋭い痛み）と C（無髄・遅い・鈍い痛み）。",
+     "Aα＝運動・固有感覚、Aβ＝触圧覚、B＝自律神経の節前線維、C＝痛み・温覚・自律神経の節後線維。",
+     "太いほど伝導が速い（Aα＞Aβ＞Aδ＞B＞C）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Erlanger-Gasserの神経線維分類",
+     "note": "Aα（太さ約13〜20µm、80〜120m/s）、Aβ（約33〜75m/s）、Aδ（3〜30m/s）、B（3〜15m/s）、C（無髄、0.5〜2m/s）の順に細く遅くなる。感覚線維はⅠa・Ⅰb・Ⅱ・Ⅲ・Ⅳ群の分類もあり、Ⅲ群がAδ、Ⅳ群がCに当たる。",
+     "reference": "Wikipedia「Nerve fiber」（Erlanger-Gasser分類の表）https://en.wikipedia.org/wiki/Nerve_fiber"
+    },
+    {
+     "topic": "一次痛と二次痛",
+     "note": "けがの直後に出る鋭く場所のはっきりした痛みは、伝導の速いAδ線維で伝わる。少し遅れて出る、鈍く広がる痛みは、伝導の遅いC線維で伝わる。",
+     "reference": "Wikipedia「Nerve fiber」（Erlanger-Gasser分類の表）https://en.wikipedia.org/wiki/Nerve_fiber"
+    },
+    {
+     "topic": "自律神経の線維の種類",
+     "note": "自律神経の節前線維はB線維（有髄）、節後線維はC線維（無髄）。交感神経幹の白交通枝（有髄）・灰白交通枝（無髄）の名前もこれと関係する。",
+     "reference": "Wikipedia「Nerve fiber」（Erlanger-Gasser分類の表）https://en.wikipedia.org/wiki/Nerve_fiber"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot61-65national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM062/",
+     "title": "作業療法士国家試験 第61回 午後62（61PM062）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nerve_fiber",
+     "title": "Nerve fiber - Wikipedia（Erlanger-Gasser分類）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "B線維を「Aより細いから痛み」と考えて選ばない。Bは自律神経の節前線維。C線維も自律神経の節後線維を含むが、痛みを伝える線維でもある。",
+   "memory_tip": "痛みは「速いチクッ＝Aδ」「遅いじんわり＝C」の2段階。ぶつけた直後の鋭い痛みと、少し遅れてくる鈍い痛みを思い浮かべる。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／自律神経",
+    "生理学／排便反射"
+   ],
+   "stem": "刺激と反応の組合せで正しいのはどれか。",
+   "choices": [
+    "交感神経　縮瞳",
+    "交感神経　気管支の収縮",
+    "交感神経　心拍数の減少",
+    "副交感神経　立毛筋の収縮",
+    "副交感神経　直腸平滑筋の収縮"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。副交感神経は消化管の動きを高め、直腸の平滑筋を縮めて排便を進める。1〜3は副交感神経の働きを交感神経に入れ替えたもの、4の立毛筋は交感神経だけが支配する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "交感神経は瞳孔散大筋を縮めて散瞳させる。縮瞳は副交感神経（瞳孔括約筋）の働き。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "交感神経は気管支を広げる（拡張）。気管支を縮めるのは副交感神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "交感神経は心拍数と心臓の収縮力を増やす。心拍数を減らすのは副交感神経（迷走神経）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立毛筋は交感神経だけが支配していて、寒さや恐怖で縮む（鳥肌）。副交感神経は関係しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "副交感神経（骨盤内臓神経）は直腸の平滑筋を縮め、内肛門括約筋をゆるめて排便を進める。交感神経は逆に消化管の動きを抑える。"
+     }
+    ],
+    "key_points": [
+     "交感神経＝「戦うか逃げるか」：散瞳・気管支拡張・心拍数増加・消化管の動きを抑える・立毛。",
+     "副交感神経＝「休んで消化」：縮瞳・気管支収縮・心拍数減少・消化管の動きを高める（排便を進める）。",
+     "立毛筋・汗腺・多くの血管は、交感神経だけが支配する（副交感神経がない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交感神経だけが支配する器官",
+     "note": "立毛筋は交感神経だけが支配している。汗腺や多くの血管も交感神経だけの支配で、二重支配の例外として問われやすい。",
+     "reference": "Wikipedia「Arrector pili muscle」https://en.wikipedia.org/wiki/Arrector_pili_muscle ／ Wikipedia「Autonomic nervous system」（交感・副交感の作用の表）https://en.wikipedia.org/wiki/Autonomic_nervous_system"
+    },
+    {
+     "topic": "排便反射と肛門括約筋",
+     "note": "直腸に便がたまって壁が伸びると便意が起こり、反射で直腸が縮み、内肛門括約筋（不随意）がゆるむ。外肛門括約筋は随意で、自分でしめたりゆるめたりできる。",
+     "reference": "Wikipedia「Defecation」https://en.wikipedia.org/wiki/Defecation ／ Wikipedia「Autonomic nervous system」（交感・副交感の作用の表）https://en.wikipedia.org/wiki/Autonomic_nervous_system"
+    },
+    {
+     "topic": "自律神経の主な作用（目・肺・心臓・消化管）",
+     "note": "副交感神経は縮瞳、気管支収縮、心拍数減少、消化管のぜん動と分泌の亢進。交感神経は散瞳、気管支拡張、心拍数と収縮力の増加、消化管の動きの抑制と括約筋の収縮。",
+     "reference": "Wikipedia「Autonomic nervous system」（交感・副交感の作用の表）https://en.wikipedia.org/wiki/Autonomic_nervous_system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot61-65national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM063/",
+     "title": "作業療法士国家試験 第61回 午後63（61PM063）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+     "title": "Autonomic nervous system - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Arrector_pili_muscle",
+     "title": "Arrector pili muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1〜3は「作用そのものは実在するが、神経が逆」というひっかけ。4は「立毛筋にも両方の神経がある」と思い込むと迷う。",
+   "memory_tip": "交感神経は、敵に出会ったときの体を想像する（目を見開く・息をたくさん吸う・心臓がドキドキ・食べ物の消化は後回し・毛が逆立つ）。その反対が副交感神経。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／呼吸",
+    "生理学／酸塩基平衡"
+   ],
+   "stem": "呼吸生理で正しいのはどれか。",
+   "choices": [
+    "シャント時の換気血流比は増加している。",
+    "肺伸展受容器の興奮は吸気促進に作用する。",
+    "肺胞の酸素の拡散能は二酸化炭素よりも高い。",
+    "pHが増加すると酸素解離曲線は右方へ移動する。",
+    "動脈血二酸化炭素分圧が増加するとpHは低下する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。動脈血の二酸化炭素分圧（PaCO2）が上がると、血液中の炭酸が増えて水素イオンが増え、pHは下がる（呼吸性アシドーシス）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "シャントは、血流はあるのに換気がない状態なので、換気血流比（V/Q）は低下し、完全なシャントでは0になる。換気血流比が大きくなるのは、換気はあるが血流がない死腔の側。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺が大きくふくらむと肺伸展受容器が興奮し、迷走神経を通じて吸気を止める（ヘーリング・ブロイエル反射）。吸気を促すのではなく、抑える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺胞での拡散のしやすさは、二酸化炭素のほうが酸素よりずっと高い。二酸化炭素は液体によく溶けるため。そのため、拡散障害ではまず低酸素血症が目立つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "pHが上がる（アルカリ性に傾く）と、ヘモグロビンが酸素を離しにくくなり、酸素解離曲線は左へ移動する。右へ移動するのは、pH低下・CO2増加・体温上昇・2,3-DPG増加のとき（ボーア効果など）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "CO2が増えると、水と反応して炭酸ができ、水素イオンと重炭酸イオンに分かれる。水素イオンが増えるのでpHが下がる。換気が足りないときの呼吸性アシドーシス。"
+     }
+    ],
+    "key_points": [
+     "シャント＝血流はあるが換気なし→V/Qは低下（0に近づく）。死腔＝換気はあるが血流なし→V/Qは増加。",
+     "ヘーリング・ブロイエル反射：肺がふくらむと吸気が止まる。",
+     "酸素解離曲線の右方移動：pH低下・CO2増加・体温上昇・2,3-DPG増加。pH上昇は左方移動。",
+     "PaCO2上昇→pH低下（呼吸性アシドーシス）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "換気血流比（V/Q）の異常：シャントと死腔",
+     "note": "肺全体の平均的なV/Qはほぼ1前後。血流があって換気がない所（シャント）はV/Qが0、換気があって血流がない所（死腔）はV/Qが無限大に近づく。どちらも低酸素血症の原因になる。",
+     "reference": "Wikipedia「Ventilation/perfusion ratio」https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio"
+    },
+    {
+     "topic": "ボーア効果と酸素解離曲線",
+     "note": "酸性度やCO2が増えるとヘモグロビンの酸素への結びつきが弱くなり、曲線は右へ移る。CO2が減ってpHが上がると、ヘモグロビンは酸素をより強くつかむ（左方移動）。",
+     "reference": "Wikipedia「Bohr effect」https://en.wikipedia.org/wiki/Bohr_effect"
+    },
+    {
+     "topic": "ヘーリング・ブロイエル反射",
+     "note": "気管支や細気管支の壁にある伸展受容器が、肺のふくらみすぎを感じとり、迷走神経を通じて延髄の吸気中枢を抑える。肺の過膨張を防ぎ、呼気への切り替えを助ける。",
+     "reference": "Wikipedia「Hering–Breuer reflex」https://en.wikipedia.org/wiki/Hering%E2%80%93Breuer_reflex"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot61-65national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM064/",
+     "title": "作業療法士国家試験 第61回 午後64（61PM064）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio",
+     "title": "Ventilation/perfusion ratio - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hering%E2%80%93Breuer_reflex",
+     "title": "Hering–Breuer reflex - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bohr_effect",
+     "title": "Bohr effect - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は「右へ移動する条件」の向きを逆にしたもの。「酸性・熱い・CO2が多い（運動中の筋肉）では酸素を離しやすい＝右」と考えれば、pH上昇は左になる。",
+   "memory_tip": "酸素解離曲線は「働いている筋肉（酸性・高温・CO2が多い）に酸素を配りやすくなる＝右へ」と、目的から考える。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "免疫学／Ⅰ型アレルギー",
+    "病理学／アナフィラキシー"
+   ],
+   "stem": "アナフィラキシーショックに関与するのはどれか。",
+   "choices": [
+    "B細胞",
+    "好中球",
+    "NK細胞",
+    "肥満細胞",
+    "マクロファージ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。アナフィラキシーは主にⅠ型（即時型）アレルギーで、肥満細胞（マスト細胞）の表面についたIgE抗体に原因物質が結びつくと、ヒスタミンなどが一気に放出されて起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "B細胞は形質細胞になってIgE抗体を作るので、準備の段階には関わる。しかし、ショックを起こす物質を直接放出する細胞ではなく、「関与する細胞」としては肥満細胞が答えになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "好中球は細菌を食べる細胞で、急性炎症や細菌感染で主に働く。免疫複合体によるⅢ型アレルギーにも関わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "NK細胞は、ウイルスに感染した細胞やがん細胞を直接こわす自然免疫の細胞。抗体がついた細胞をこわす働き（ADCC）でⅡ型アレルギーに関わるとされるが、アナフィラキシー（Ⅰ型）の中心の細胞ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "肥満細胞の表面には、IgEと結びつく受容体がある。同じアレルゲンが再び入ると、IgEを介して肥満細胞が脱顆粒し、ヒスタミンやロイコトリエンなどが出て、血圧低下・気道の狭まり・じんましんなどが起こる。血液中の好塩基球も同じように働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マクロファージは異物を食べ、抗原を提示する細胞で、遅れて起こるⅣ型（遅延型）アレルギーなどに関わる。"
+     }
+    ],
+    "key_points": [
+     "アナフィラキシー＝主にⅠ型（即時型）アレルギー。IgE＋肥満細胞（と好塩基球）。",
+     "初めての接触でIgEができて肥満細胞にくっつき（感作）、2回目の接触で脱顆粒→ヒスタミンなどが放出される。",
+     "IgEを介さず、肥満細胞から直接メディエーターが出るタイプもある（造影剤・モルヒネなど）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アナフィラキシーの発生のしくみ",
+     "note": "アレルゲンに対してIgE抗体が作られ、マスト細胞（肥満細胞）や好塩基球の高親和性IgE受容体に結びつく。再び同じアレルゲンにさらされると、これらの細胞からヒスタミンなどの化学伝達物質が放出される。一部の薬では、IgEを介さずにマスト細胞から直接放出される場合もある。",
+     "reference": "厚生労働省『重篤副作用疾患別対応マニュアル アナフィラキシー』（日本アレルギー学会のマニュアル作成委員会が作成）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1h01.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "アナフィラキシーへの初期対応（知識として）",
+     "note": "厚生労働省のマニュアルでは、治療の中心としてアドレナリンの筋肉内注射が挙げられ、抗ヒスタミン薬・副腎皮質ステロイド薬・気管支拡張薬も使われる。リハビリ中に症状が出たら、ただちに医師に知らせる。具体的な対応は施設の手順と医師の指示に従う。",
+     "reference": "厚生労働省『重篤副作用疾患別対応マニュアル アナフィラキシー』（日本アレルギー学会のマニュアル作成委員会が作成）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1h01.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "アレルギーの4つの型（Ⅰ〜Ⅳ型）",
+     "note": "Ⅰ型は即時型（IgE・肥満細胞、アナフィラキシー・花粉症・じんましん）、Ⅱ型は細胞傷害型（IgG・IgM、補体、NK細胞など）、Ⅲ型は免疫複合体型（好中球など）、Ⅳ型は遅延型（T細胞・マクロファージ、ツベルクリン反応・接触皮膚炎）。",
+     "reference": "Wikipedia「Hypersensitivity」https://en.wikipedia.org/wiki/Hypersensitivity"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot61-65national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題61～65】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM065/",
+     "title": "作業療法士国家試験 第61回 午後65（61PM065）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1h01.pdf",
+     "title": "重篤副作用疾患別対応マニュアル アナフィラキシー（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypersensitivity",
+     "title": "Hypersensitivity - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "B細胞はIgEを作るので「関与する」と迷いやすい。直接ヒスタミンを出してショックを起こすのは肥満細胞。",
+   "memory_tip": "アレルギーの型は「Ⅰ型＝IgEと肥満細胞」「Ⅲ型＝免疫複合体と好中球」「Ⅳ型＝T細胞とマクロファージ」のように、型と中心の細胞をセットで整理する。"
+  }
+ ]
+}

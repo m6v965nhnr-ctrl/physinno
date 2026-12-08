@@ -1,0 +1,554 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "整形外科学／絞扼性神経障害",
+    "神経学／正中神経・尺骨神経"
+   ],
+   "stem": "手根管症候群の典型的な所見として正しいのはどれか。",
+   "choices": [
+    "猿手",
+    "骨間筋の萎縮",
+    "前腕回内時の疼痛",
+    "Froment徴候陽性",
+    "環指尺側から小指の感覚障害"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "手根管症候群は、手首の手根管で正中神経が圧迫される病気。進むと正中神経が支配する母指球筋がやせ、母指の対立ができなくなって「猿手」になる。ほかの選択肢は尺骨神経の障害か、もっと上の部位での正中神経の障害の所見なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "正中神経麻痺で母指球筋（短母指外転筋・母指対立筋など）が萎縮し、母指が手のひらと同じ面に並んで対立できない形を猿手という。手根管症候群が進んだときの典型的な所見。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨間筋は尺骨神経の支配。骨間筋の萎縮（手の甲の骨の間がへこむ）は、肘部管症候群などの尺骨神経麻痺の所見。手根管症候群でやせるのは母指球筋。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手根管症候群の圧迫は手首で起こるので、前腕を回内しても症状は強まらない。前腕回内で痛みが出るのは、円回内筋の部分で正中神経が圧迫される円回内筋症候群など、より上の部位の障害を考える。手根管症候群の誘発テストは、手首を曲げるPhalenテストと、手首を叩くTinel徴候。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Froment徴候は、紙を母指と示指でつまんで引っぱると、弱った母指内転筋（尺骨神経支配）の代わりに長母指屈筋（正中神経支配）が働いて母指IP関節が曲がる現象。尺骨神経麻痺の所見。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "環指の尺側半分から小指の感覚は尺骨神経の領域。手根管症候群のしびれは、母指・示指・中指と環指の橈側半分の手のひら側に出る。"
+     }
+    ],
+    "key_points": [
+     "手根管症候群＝手首で正中神経が圧迫される。しびれは母指〜環指橈側半分の手のひら側。",
+     "進行すると母指球筋が萎縮し、対立ができない「猿手」になる。",
+     "誘発テストはPhalenテスト（手関節掌屈）とTinel徴候（手根管部の叩打）。",
+     "骨間筋萎縮・Froment徴候・環指尺側〜小指のしびれは、尺骨神経麻痺の所見。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根管症候群の症状と危険因子",
+     "note": "夜間や明け方にしびれで目が覚め、手を振ると楽になるのが典型。母指球の萎縮や母指の対立・外転の筋力低下は、進んでから出ることが多い。危険因子として、関節リウマチ、糖尿病、甲状腺機能低下症、先端巨大症、アミロイドーシス（透析関連を含む）、妊娠に伴うむくみなどが挙げられ、40〜59歳の女性に多い。多くは原因がはっきりしない（特発性）。",
+     "reference": "MSDマニュアル プロフェッショナル版「Carpal Tunnel Syndrome」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    },
+    {
+     "topic": "神経麻痺と手の変形",
+     "note": "正中神経麻痺は猿手（母指球の萎縮）、尺骨神経麻痺は鷲手（かぎ爪手：環指・小指のMP過伸展とIP屈曲）、橈骨神経麻痺は下垂手（手首と指の伸展ができない）。手の形と神経の組み合わせは、国試で繰り返し問われる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Carpal Tunnel Syndrome」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome（正中神経部分のみ。鷲手・下垂手は一般的な整形外科学の知識として記載）"
+    },
+    {
+     "topic": "手根管症候群の誘発テスト",
+     "note": "Tinel徴候は手首の掌側で正中神経を叩くとしびれが指先に響くもの。Phalenテストは手首を掌屈した姿勢を保つとしびれが出るもの。手首を中間位にして神経を直接押す圧迫テスト（30秒以内に症状が出れば陽性）もある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Carpal Tunnel Syndrome」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot91-95national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B091",
+     "title": "第58回PT国試 午後第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2393",
+     "title": "第58回国家試験 午後91（フィジスタ／ot-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome",
+     "title": "Carpal Tunnel Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「回内」の筋（円回内筋・方形回内筋）は正中神経支配なので、正中神経つながりで選びたくなる。しかし手根管は手首にあり、回内で痛むのは前腕レベルの圧迫（円回内筋症候群など）。圧迫される場所で考える。",
+   "memory_tip": "手のしびれ・筋萎縮の問題は、まず「正中神経（母指側）か、尺骨神経（小指側）か」で選択肢を2つに分け、次に「手首か、それより上か」で圧迫部位を決める。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／血管疾患",
+    "内科学／血管炎"
+   ],
+   "stem": "血管疾患と関連因子の組合せで誤っているのはどれか。",
+   "choices": [
+    "Buerger病喫煙",
+    "下腿静脈瘤妊娠",
+    "解離性大動脈瘤アテローム硬化",
+    "深部静脈血栓症長期臥床",
+    "結節性多発動脈炎糖尿病"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "結節性多発動脈炎は、中くらいの太さの動脈に壊死性の炎症が起こる血管炎で、関連が知られているのはB型・C型肝炎ウイルスなどで、糖尿病ではない。ほかの4つは、よく知られた関連因子との正しい組合せなので、誤っているのは5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい組合せなので、誤りを選ぶこの問題では選ばない。Buerger病（閉塞性血栓血管炎）は、手足の末梢の中小動脈が閉塞する病気で、患者のほとんどが喫煙者。禁煙が治療の中心で、喫煙を続けると悪化し切断に至ることもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい組合せなので、誤りを選ぶこの問題では選ばない。妊娠では骨盤や下肢の静脈の圧が上がり（女性ホルモンの影響も考えられている）、下肢の静脈瘤ができやすい。家族歴も関係する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい組合せなので、誤りを選ぶこの問題では選ばない。大動脈解離（解離性大動脈瘤）の最大の危険因子は高血圧で、脂質異常症・喫煙などの動脈硬化の因子も関わる。アテローム硬化は関連因子として正しい。ほかにMarfan症候群などの結合組織疾患も原因になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい組合せなので、誤りを選ぶこの問題では選ばない。長期臥床では下肢の筋ポンプが働かず、静脈の血流がよどむ（うっ滞）。うっ滞・血管内皮の障害・血液の固まりやすさ（Virchowの3徴）のうち、うっ滞にあたる代表的な因子。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤った組合せなので、これが答え。結節性多発動脈炎の多くは原因不明で、免疫の仕組みが関わると考えられている。関連因子として知られるのはB型・C型肝炎ウイルス（患者の約2割）などで、糖尿病は関連因子ではない。"
+     }
+    ],
+    "key_points": [
+     "Buerger病＝喫煙。禁煙が治療の基本。",
+     "深部静脈血栓症＝長期臥床などによる血流のうっ滞（Virchowの3徴：うっ滞・内皮障害・凝固亢進）。",
+     "大動脈解離＝高血圧が最大の危険因子。動脈硬化やMarfan症候群も関わる。",
+     "結節性多発動脈炎＝中型動脈の壊死性血管炎。B型肝炎ウイルスとの関連が有名で、糖尿病とは結びつかない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Buerger病（閉塞性血栓血管炎）",
+     "note": "30〜45歳の男性に多く、手足の末梢の小〜中型動脈が閉塞し、表在静脈の炎症を伴うこともある。アジアや中東に多い。治療の中心は禁煙で、ほかに寒冷や血管を収縮させる薬、けがを避ける。重い虚血では血行再建が必要になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Thromboangiitis Obliterans (Buerger Disease)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/thromboangiitis-obliterans"
+    },
+    {
+     "topic": "結節性多発動脈炎",
+     "note": "中型の筋性動脈を中心に壊死性の炎症が起こり、その先の組織が虚血になる全身性の血管炎。まれな病気で、中年に多い。約20%にB型またはC型肝炎があり、治療は副腎皮質ステロイドに免疫抑制薬を組み合わせる。高血圧の管理も大切。",
+     "reference": "MSDマニュアル プロフェッショナル版「Polyarteritis Nodosa (PAN)」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/polyarteritis-nodosa-pan"
+    },
+    {
+     "topic": "深部静脈血栓症（DVT）の危険因子",
+     "note": "臥床・麻痺・ギプス固定・長距離移動などの不動、手術（4週以内に3日以上動けなかったもの）、骨折などの外傷、がん、経口避妊薬などのホルモン療法、凝固の異常が挙げられる。リハビリの場面では、早期離床や下肢の運動が予防の考え方とつながる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot91-95national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B092",
+     "title": "第58回PT国試 午後第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2394",
+     "title": "第58回国家試験 午後92（フィジスタ／ot-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/polyarteritis-nodosa-pan",
+     "title": "Polyarteritis Nodosa (PAN)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/thromboangiitis-obliterans",
+     "title": "Thromboangiitis Obliterans (Buerger Disease)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/varicose-veins",
+     "title": "Varicose Veins（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt",
+     "title": "Deep Venous Thrombosis (DVT)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+     "title": "Aortic Dissection（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "糖尿病は動脈硬化や末梢動脈疾患の危険因子なので、「血管の病気なら糖尿病も関係しそう」と思いやすい。結節性多発動脈炎は動脈硬化ではなく、免疫による血管の炎症（血管炎）であることを押さえる。",
+   "memory_tip": "血管の病気は「動脈硬化型（生活習慣が因子）」「血管炎型（免疫・感染が因子）」「静脈型（うっ滞・圧が因子）」に分けると、関連因子を当てはめやすい。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／腎疾患",
+    "内科学／急性腎障害の分類"
+   ],
+   "stem": "腎疾患と原因の組合せで正しいのはどれか。",
+   "choices": [
+    "腎硬化症尿路結石",
+    "慢性腎不全糖尿病",
+    "急性腎盂腎炎動脈硬化",
+    "腎後性急性腎不全心不全",
+    "腎前性急性腎不全前立腺肥大"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "糖尿病が長く続くと腎臓の糸球体が傷み（糖尿病性腎症）、慢性腎不全の主な原因になるので、正答は2。ほかは、腎前性と腎後性の取り違えや、原因の取り違えになっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腎硬化症は、長く続く高血圧で腎臓の細い動脈が硬く狭くなり、腎臓が傷む病気。原因は高血圧で、尿路結石ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "糖尿病性腎症は慢性腎不全（慢性腎臓病）の主な原因で、米国のデータでは原因の第1位。高血糖が続くと糸球体が傷み、たんぱく尿から腎機能の低下へ進む。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "急性腎盂腎炎は細菌感染症。多くは膀胱炎などの下部尿路の感染が上へ広がって起こり、原因菌は大腸菌が多い。尿路結石や尿の流れの異常は危険因子になるが、動脈硬化は原因ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心不全では腎臓へ流れる血液が減るので、腎「前」性の原因。腎後性は、前立腺肥大・結石・腫瘍などで尿の通り道がふさがるもの。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前立腺肥大は膀胱の出口をふさいで尿が出なくなるので、腎「後」性の原因。腎前性は、脱水・出血・心不全などで腎臓への血流が減るもの。4と5は組合せが入れ替わっている。"
+     }
+    ],
+    "key_points": [
+     "腎前性＝腎臓に届く血液が減る（脱水・出血・心不全）。",
+     "腎性＝腎臓そのものが傷む（急性尿細管壊死・糸球体腎炎・腎毒性のある薬）。",
+     "腎後性＝尿の通り道がふさがる（前立腺肥大・結石・腫瘍）。",
+     "慢性腎不全の主な原因は糖尿病性腎症。腎硬化症の原因は高血圧。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "急性腎障害（AKI）の原因の3分類",
+     "note": "腎前性は下痢・出血・手術などによる体液の減少、心不全・心原性ショック、NSAIDsやACE阻害薬などの薬で起こり、血流が戻れば回復しやすい。腎性は急性尿細管壊死などで、腎後性は尿細管から尿道までのどこかの閉塞。男性で急に尿が出なくなる原因として、前立腺肥大が最も多いと考えられている。",
+     "reference": "MSDマニュアル プロフェッショナル版「Acute Kidney Injury (AKI)」https://www.msdmanuals.com/professional/genitourinary-disorders/acute-kidney-injury/acute-kidney-injury-aki"
+    },
+    {
+     "topic": "慢性腎臓病（CKD）",
+     "note": "腎機能の低下（eGFR 60 mL/分/1.73m²未満）などが3か月以上続く状態が目安。米国での原因は多い順に糖尿病性腎症、高血圧性腎硬化症、さまざまな糸球体疾患。高血圧と2型糖尿病を含むメタボリックシンドロームも大きな原因とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Chronic Kidney Disease」https://www.msdmanuals.com/professional/genitourinary-disorders/chronic-kidney-disease/chronic-kidney-disease"
+    },
+    {
+     "topic": "腎盂腎炎",
+     "note": "多くは膀胱炎などの下部尿路感染が上へ広がって起こり、市中で起こるものの約7〜8割が大腸菌による。危険因子は、膀胱尿管逆流、腎結石、尿道カテーテル、妊娠、神経因性膀胱、前立腺肥大、糖尿病、免疫低下など。",
+     "reference": "Wikipedia英語版「Pyelonephritis」https://en.wikipedia.org/wiki/Pyelonephritis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot91-95national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B093",
+     "title": "第58回PT国試 午後第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2395",
+     "title": "第58回国家試験 午後93（フィジスタ／ot-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/acute-kidney-injury/acute-kidney-injury-aki",
+     "title": "Acute Kidney Injury (AKI)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/chronic-kidney-disease/chronic-kidney-disease",
+     "title": "Chronic Kidney Disease（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pyelonephritis",
+     "title": "Pyelonephritis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypertensive_kidney_disease",
+     "title": "Hypertensive kidney disease（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は「心不全」と「前立腺肥大」を入れ替えただけの選択肢。腎臓の「前（血液が来る側）」か「後（尿が出ていく側）」かで考えれば迷わない。",
+   "memory_tip": "腎臓を真ん中に置き、「血液が入ってくる側の問題＝腎前性」「腎臓そのもの＝腎性」「尿が出ていく側の問題＝腎後性」と、流れの順に並べて整理する。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／気管支喘息",
+    "薬理学／呼吸器の薬"
+   ],
+   "stem": "気管支喘息の治療薬はどれか。",
+   "choices": [
+    "β遮断薬",
+    "アスピリン",
+    "ステロイド",
+    "フロセミド",
+    "マクロライド系抗菌薬"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "気管支喘息の本体は気道の慢性の炎症なので、炎症をおさえるステロイドが治療の中心になる。長期管理では吸入ステロイドが土台で、強い発作では飲み薬や点滴のステロイドも使う。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "β遮断薬は気管支のβ2受容体の働きを止めて気管支を縮める方向に働くため、喘息を悪くするおそれがある。喘息で使うのは逆のβ2刺激薬（気管支を広げる）。非選択的なβ遮断薬は喘息では避ける薬とされる（心臓に選択的なβ1遮断薬は影響が少ないとする資料もある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "アスピリンなどのNSAIDsは、一部の人で喘息発作の引き金になる（アスピリン喘息）。治療薬ではなく、注意が必要な薬。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ステロイドは気道の炎症をおさえ、気道の過敏さを減らす。吸入ステロイドは長期管理の土台で、発作が強いときは早めに飲み薬や点滴のステロイドを使うと入院や再発を減らせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "フロセミドはループ利尿薬で、心不全や腎臓病・肝硬変のむくみ、高血圧などに使う。喘息の治療薬ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "マクロライド系抗菌薬は細菌の増殖をおさえる薬で、肺炎・気管支炎などの感染症に使う。喘息の気道の炎症や気管支の収縮を治す基本の薬ではない。テオフィリンの代謝に影響する薬としても知られる。"
+     }
+    ],
+    "key_points": [
+     "喘息の長期管理の土台は吸入ステロイド。発作が強いときは全身のステロイドも使う。",
+     "気管支を広げるのはβ2刺激薬。β遮断薬は逆に気管支を縮めるおそれがある。",
+     "アスピリンなどのNSAIDsは喘息発作の引き金になりうる（アスピリン喘息）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "吸入ステロイドの副作用と対策",
+     "note": "吸入ステロイドの局所の副作用には、声がれや口の中のカンジダ症がある。スペーサーを使う、吸入のあとに口をすすぐと減らせる。全身の副作用は量が多いときに出やすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pharmacologic Treatment of Asthma」https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/drug-treatment-of-asthma"
+    },
+    {
+     "topic": "β2刺激薬の使い方",
+     "note": "短時間作用型β2刺激薬は急な気管支の収縮をやわらげ、運動前の予防にも使う。ただし短時間作用型だけで治療を続けることは、発作が増えるため強く勧められていない。長時間作用型は必ず吸入ステロイドと一緒に使う。主な副作用は頻脈とふるえ。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pharmacologic Treatment of Asthma」https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/drug-treatment-of-asthma"
+    },
+    {
+     "topic": "喘息発作の引き金",
+     "note": "アレルゲン、冷たく乾いた空気、感染、運動、刺激物の吸入、感情の動き、アスピリンなどのNSAIDs、胃食道逆流が挙げられる。NSAIDsで悪化するのは喘息の人全体の約9%、鼻ポリープのある人では最大30%とされる。運動療法では、運動誘発性の症状にも注意する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Asthma」https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot91-95national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B094",
+     "title": "第58回PT国試 午後第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2396",
+     "title": "第58回国家試験 午後94（フィジスタ／ot-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/drug-treatment-of-asthma",
+     "title": "Pharmacologic Treatment of Asthma（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma",
+     "title": "Asthma（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「β」という字につられて、喘息で使うβ2刺激薬とβ遮断薬を取り違えないこと。刺激薬は気管支を広げ、遮断薬は逆の働きになる。",
+   "memory_tip": "喘息は「炎症の病気」と考えると、炎症をおさえるステロイドが中心、という結論にすぐたどり着く。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "内科学／大動脈解離",
+    "内科学／循環器疾患の合併症"
+   ],
+   "stem": "大動脈解離の続発症で誤っているのはどれか。",
+   "choices": [
+    "腎不全",
+    "脳梗塞",
+    "脊髄障害",
+    "三尖弁閉鎖不全",
+    "心タンポナーデ"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "大動脈解離では、裂けた大動脈から出る枝の血流が途絶えたり（腎臓・脳・脊髄）、上行大動脈の解離が心臓のまわりに及んだりする。弁の合併症として起こるのは大動脈弁閉鎖不全で、大動脈とつながっていない三尖弁の閉鎖不全ではないので、誤っているのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "実際に起こる続発症なので、誤りを選ぶこの問題では選ばない。解離が腎動脈に及ぶと腎臓への血流が減り、腎機能が落ちる（腎不全・腎動脈閉塞による尿量の減少）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "実際に起こる続発症なので、誤りを選ぶこの問題では選ばない。解離が腕頭動脈や総頸動脈に及ぶと脳への血流が減り、脳梗塞（脳卒中）を起こす。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "実際に起こる続発症なので、誤りを選ぶこの問題では選ばない。肋間動脈・腰動脈（Adamkiewicz動脈を含む）の血流が途絶えると脊髄が虚血になり、対麻痺などの脊髄障害が起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大動脈解離の続発症ではないので、これが答え。三尖弁は右心房と右心室の間の弁で、大動脈とは直接つながっていない。大動脈解離で起こる弁の合併症は、大動脈の根もとが広がって起こる大動脈弁閉鎖不全で、心不全につながることもある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "実際に起こる続発症なので、誤りを選ぶこの問題では選ばない。上行大動脈の解離が心膜の中に破れると、心臓のまわりに血液がたまって心臓が広がれなくなる（心タンポナーデ）。命にかかわる合併症。"
+     }
+    ],
+    "key_points": [
+     "大動脈解離の合併症は「枝の血流が途絶える」（腎・脳・脊髄・腸・手足・心筋）と「心臓側の合併症」（大動脈弁閉鎖不全・心タンポナーデ）に分けて覚える。",
+     "弁の合併症は大動脈弁閉鎖不全。三尖弁は右心系の弁で関係しない。",
+     "最大の危険因子は高血圧。上行大動脈が関わるのがStanford A型、関わらないのがB型。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大動脈解離の分類",
+     "note": "Stanford分類では、上行大動脈に解離があるものがA型、下行大動脈だけのものがB型。DeBakey分類では、上行から弓部以遠まで広がるI型、上行に限るII型、下行から始まるIII型に分ける。A型は心タンポナーデや大動脈弁閉鎖不全など命にかかわる合併症が多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Aortic Dissection」https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    },
+    {
+     "topic": "大動脈解離の危険因子",
+     "note": "最大の危険因子は高血圧で、脂質異常症・喫煙などの動脈硬化の因子も関わる。Marfan症候群やEhlers-Danlos症候群などの結合組織疾患、二尖弁、大動脈の縮窄、高安動脈炎なども原因になる。一般には50〜65歳に多く、結合組織疾患があると20〜40歳でも起こる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Aortic Dissection」https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    },
+    {
+     "topic": "大動脈解離の手術後の合併症",
+     "note": "手術でも、脳卒中・対麻痺・急性腎不全などが起こりうる。術後のリハビリでは、こうした合併症の有無と、血圧の管理の指示を確認しながら進めることが大切になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Aortic Dissection」https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection（合併症の部分。リハビリの進め方は一般的な考え方として記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot91-95national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B095",
+     "title": "第58回PT国試 午後第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2397",
+     "title": "第58回国家試験 午後95（フィジスタ／ot-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+     "title": "Aortic Dissection（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉鎖不全」という言葉だけ見て正しいと思いやすい。どの弁なのか（大動脈弁か三尖弁か）を必ず確認する。",
+   "memory_tip": "大動脈の地図を思い浮かべ、根もと（大動脈弁・心膜）→弓部の枝（脳）→下行の枝（脊髄）→腹部の枝（腎・腸）と、上から順に合併症を当てはめる。右心系の三尖弁は地図に出てこない。"
+  }
+ ]
+}

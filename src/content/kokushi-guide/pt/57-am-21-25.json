@@ -1,0 +1,526 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "理学療法概論／インフォームドコンセント",
+    "医療倫理／説明と同意"
+   ],
+   "stem": "患者への治療に対するインフォームドコンセントとして適切なのはどれか。",
+   "choices": [
+    "専門用語で説明する。",
+    "説明用の文書を用意する。",
+    "治療のデメリットは伝えない。",
+    "心理状態に関わらず患者の決定が優先される。",
+    "患者は正当な理由があっても同意を撤回できない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "インフォームドコンセントは、患者が治療の内容をよく理解し、納得して自分で決めるための説明と同意である。専門用語を避けて分かりやすく説明し、説明用の文書を用意するのが適切で、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "専門用語で説明すると、患者が内容を理解しにくくなる。理解できないまま同意することになり、インフォームドコンセントにならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "説明用の文書があると、口頭の説明を後で読み返せて、聞き漏らしや誤解を減らせる。説明した内容を残すことは、同意の確認にも役立つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "治療の危険性や副作用、ほかの治療法などのデメリットも伝える必要がある。良い面だけを伝えると、十分な説明にならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心理状態にかかわらず決定を優先するのではない。強い不安や混乱があると理解・判断が難しくなることがあり、意思決定能力を確かめ、必要なら時間をおく。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "同意はいつでも撤回できる。撤回に正当な理由は要らず、撤回したことで不利益を受けてもいけない。"
+     }
+    ],
+    "key_points": [
+     "インフォームドコンセントは「十分な説明」「理解」「自発的な同意」の3つがそろって成立する。",
+     "説明する内容は、病状、治療の利益と危険性（副作用・合併症）、ほかの治療法、何もしない場合の見通し。",
+     "説明は専門用語を避け、図や文書も使って分かりやすく行う。文書は後で読み返せて、説明漏れも防げる。",
+     "同意は自発的に行い、いつでも撤回できる。撤回に正当な理由は要らない。",
+     "不安が強いときは理解や判断が難しくなる。意思決定能力を確認し、必要なら時間をおく。判断できない場合は代理人の同意を得る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "インフォームドコンセントの3つの要素",
+     "note": "説明・理解・自発的な同意がそろって初めて成立する。患者が自分で選ぶための説明であり、同意書を取ることだけが目的ではない。",
+     "reference": "千葉市立青葉病院「インフォームドコンセントガイドライン」https://hospital.city.chiba.jp/aoba/department/support/medical-safety/informed_consent_guideline"
+    },
+    {
+     "topic": "説明文書と同意書の役割",
+     "note": "口頭の説明だけでは、忘れたり誤解したりしやすい。説明文書を渡して理解を助け、同意書で同意したことを記録する。たとえば治験では、説明文書を使って説明し、患者は同意文書の控えと説明文書を受け取る。参加はいつでもやめられ、やめても不利益は受けない。",
+     "reference": "厚生労働省「３．インフォームド・コンセント」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/fukyu3.html"
+    },
+    {
+     "topic": "同意の撤回と判断能力",
+     "note": "同意はいつでも撤回でき、撤回に理由は要らない。意思決定能力がないと判断されるときは、家族など代理人の同意を得る。不安・混乱が強いときは、説明を急がず時間をおく。",
+     "reference": "千葉市立青葉病院「インフォームドコンセントガイドライン」https://hospital.city.chiba.jp/aoba/department/support/medical-safety/informed_consent_guideline"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku21-25national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題21〜25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A021",
+     "title": "第57回PT国試 午前第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://hospital.city.chiba.jp/aoba/department/support/medical-safety/informed_consent_guideline",
+     "title": "インフォームドコンセントガイドライン（千葉市立青葉病院）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/fukyu3.html",
+     "title": "３．インフォームド・コンセント（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「説明用の文書を用意する」は地味だが正解。専門用語で説明する、デメリットを伝えない、同意を撤回できない、はどれもインフォームドコンセントの考え方に反する。",
+   "memory_tip": "説明はやさしく・文書で残す・デメリットも伝える。同意はいつでも取り消せる。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "運動学／運動学習（Fitts & Posner）",
+    "理学療法／歩行練習の初期"
+   ],
+   "stem": "歩行導入初期における運動学習の方法として適切なのはどれか。2つ選べ。",
+   "choices": [
+    "ハンドリングを行う。",
+    "休憩を入れずに練習する。",
+    "踵接地の練習を繰り返し行う。",
+    "後ろ歩きや横歩きの練習を取り入れる。",
+    "フィードバックを与える頻度は少なくする。"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "歩行導入初期は運動学習の初期（認知相）にあたる。正しい動きの感覚がまだ分からないので、徒手で動きを導くハンドリングと、踵接地のような基本要素の反復が適切である。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ハンドリングは、理学療法士が手で動きを導いて正しい運動を体験させる方法。初期は自分で正しい動きが分からないので、誤ったパターンが身につく前に導くのは有効。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "休憩を入れずに練習すると疲労で動きが崩れ、誤った動きを繰り返しやすくなる。適宜休憩を入れる分散練習のほうが、初期の学習に向く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "踵接地は歩行の基本要素の一つ。基本要素を抜き出して繰り返すと課題がはっきりし、正しい動きを習得しやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "後ろ歩きや横歩きは難易度の高い応用課題。導入初期は前方歩行の基本を優先し、これらは基本ができるようになってから取り入れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "フィードバックは初期ほど多く与える。自分では誤りに気づきにくいので、外からの情報が必要。習熟に合わせて少しずつ減らす。"
+     }
+    ],
+    "key_points": [
+     "運動学習は「認知相→連合相→自動相」と進む。歩行導入初期は認知相で、頭で考えながら正しい動きを作る時期。",
+     "認知相では、難易度の低い課題を選び、徒手誘導（ハンドリング）で正しい運動を体験させる。誤ったパターンの反復を防ぐ。",
+     "基本要素（踵接地など）を抜き出して繰り返すと、課題がはっきりして習得しやすい。",
+     "フィードバックは初期ほど多く与え、習熟に合わせて減らす。",
+     "疲労すると動きが崩れるので、適宜休憩を入れる。後ろ歩き・横歩きなどの応用は、基本ができるようになってから。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fitts & Posnerの運動学習3段階",
+     "note": "認知相は「どう動くか」を理解する時期、連合相は試行錯誤で動きを洗練する時期、自動相は考えなくても動ける時期。歩行導入初期は認知相にあたる。",
+     "reference": "Taylor JA, Ivry RB. The role of strategies in motor learning. Ann N Y Acad Sci 2012 https://pmc.ncbi.nlm.nih.gov/articles/PMC4330992/"
+    },
+    {
+     "topic": "フィードバックの頻度と習熟段階",
+     "note": "初学者は自分で誤りに気づきにくいので、外からのフィードバックが必要。習熟に合わせてフィードバックの頻度を少しずつ減らす（フェーディング）と、学習が定着しやすいとされる。",
+     "reference": "Timmermans AA, et al. Technology-assisted training of arm-hand skills in stroke. J Neuroeng Rehabil 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2647548/"
+    },
+    {
+     "topic": "分散練習と疲労",
+     "note": "練習の合間にこまめに休憩を入れる分散練習は、学習に有利とされる。疲労で動きが崩れると、誤った運動を繰り返してしまう。",
+     "reference": "Timmermans AA, et al. Technology-assisted training of arm-hand skills in stroke. J Neuroeng Rehabil 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2647548/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku21-25national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題21〜25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A022",
+     "title": "第57回PT国試 午前第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330992/",
+     "title": "Taylor JA, Ivry RB. The role of strategies in motor learning. Ann N Y Acad Sci 2012",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2647548/",
+     "title": "Timmermans AA, et al. Technology-assisted training of arm-hand skills in stroke. J Neuroeng Rehabil 2009",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「繰り返す」が正解でも、繰り返す中身が大事。後ろ歩き・横歩きは応用で、初期には難しすぎる。フィードバックを少なくするのは逆で、初期ほど多くする。",
+   "memory_tip": "はじめは手を添えて、基本をこまめに休みながら繰り返す。応用と少ないフィードバックは後から。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "神経系／大脳基底核・黒質線条体路",
+    "神経系／皮質脊髄路・小脳"
+   ],
+   "stem": "運動に関する中枢神経について正しいのはどれか。",
+   "choices": [
+    "一次運動野においては他の部位と比較して手と顔面の運動領域が小さい。",
+    "中脳黒質に由来するドパミン作動性ニューロンは線条体に至る。",
+    "皮質脊髄路のうち約30 ％ の線維が延髄錐体で対側に交叉する。",
+    "Betzの巨大錐体細胞は運動野大脳皮質の第Ⅲ層に存在する。",
+    "Purkinje細胞の軸索は小脳への求心性線維となる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "中脳の黒質、とくに黒質緻密部のドパミン作動性ニューロンは線条体へ投射する（黒質線条体路）。この線維が障害されるとパーキンソン病になる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "一次運動野では、手や顔面のように細かく動かす部位ほど領域が大きい（ホムンクルス）。「小さい」は誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "黒質緻密部のドパミン作動性ニューロンは線条体（被殻・尾状核）へ投射する。黒質線条体路は運動の調整に働き、障害でパーキンソン病の症状が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "皮質脊髄路の線維は、約30%ではなく大部分（約8〜9割）が延髄錐体で対側へ交叉する。交叉せずに下行する線維もあるが少数。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Betzの巨大錐体細胞は一次運動野の第V層にある。「第Ⅲ層」は誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Purkinje細胞の軸索は小脳皮質から出る唯一の出力で、小脳核へ向かう遠心性線維。求心性ではない。"
+     }
+    ],
+    "key_points": [
+     "黒質緻密部→線条体（ドパミン作動性、黒質線条体路）。障害でパーキンソン病。",
+     "皮質脊髄路は延髄錐体で大部分（約8〜9割）が交叉する。",
+     "Betz細胞は一次運動野の第V層にある巨大錐体細胞。",
+     "小脳皮質の唯一の出力はPurkinje細胞の軸索で、小脳核へ向かう抑制性（GABA作動性）の遠心性線維。",
+     "一次運動野の手・顔面の領域は大きい（巧緻運動ほど広い）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮質脊髄路と錐体交叉",
+     "note": "主に一次運動野などの第V層の錐体細胞から始まり、放線冠・内包後脚・大脳脚・橋・延髄を通る。延髄錐体で大部分（約8〜9割）が対側へ交叉して外側皮質脊髄路となり、残りは交叉せずに前皮質脊髄路として下行する。",
+     "reference": "StatPearls. Neuroanatomy, Corticospinal Tract https://www.ncbi.nlm.nih.gov/books/NBK535423/"
+    },
+    {
+     "topic": "黒質線条体路とパーキンソン病",
+     "note": "黒質緻密部のドパミン作動性ニューロンが線条体へ投射する。この投射が減ると、淡蒼球内節から視床への抑制が強まり、運動が起こりにくくなる。無動・筋強剛・振戦などパーキンソン病の症状につながる。",
+     "reference": "StatPearls. Neuroanatomy, Substantia Nigra https://www.ncbi.nlm.nih.gov/books/NBK536995/"
+    },
+    {
+     "topic": "小脳皮質の出力（Purkinje細胞）",
+     "note": "Purkinje細胞は小脳皮質の唯一の出力ニューロン。軸索は小脳核（と前庭神経核）へ向かい、GABAを放出して抑制性に働く。苔状線維・登上線維は求心性。",
+     "reference": "StatPearls. Histology, Purkinje Cells https://www.ncbi.nlm.nih.gov/books/NBK545154/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku21-25national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題21〜25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A023",
+     "title": "第57回PT国試 午前第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK535423/",
+     "title": "StatPearls. Neuroanatomy, Corticospinal Tract",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/",
+     "title": "StatPearls. Neuroanatomy, Substantia Nigra",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK545154/",
+     "title": "StatPearls. Histology, Purkinje Cells",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「約30%が交叉」「Betz細胞は第Ⅲ層」「Purkinje細胞は求心性」の3つは、数字や向きを入れ替えた引っかけ。交叉は大部分、BetzはV層、Purkinjeは出力。",
+   "memory_tip": "黒質→線条体、錐体は8〜9割交叉、Betzは5層、プルキンエは出力。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "老年医学／加齢に伴う生理機能の変化",
+    "老年医学／体組成・免疫老化"
+   ],
+   "stem": "加齢により増加するのはどれか。2つ選べ。",
+   "choices": [
+    "血管抵抗",
+    "除脂肪体重",
+    "唾液分泌量",
+    "予備呼気量",
+    "炎症性サイトカイン"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "加齢で増えるのは血管抵抗と炎症性サイトカイン。動脈の弾性低下で末梢血管抵抗が上がり、慢性の軽い炎症（inflammaging）でIL-6やTNF-αが増える。正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "加齢で動脈壁は硬くなり、弾性が低下する。末梢血管抵抗が上がり、収縮期血圧が高くなりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "除脂肪体重（筋肉・骨など脂肪以外）は減る。筋量・骨量が減り、体脂肪の割合は相対的に増える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "唾液分泌量は減る。唾液腺の機能低下で口が乾きやすくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "予備呼気量は減る。肺の弾性低下と呼吸筋力の低下で肺活量・予備呼気量が減り、残気量は増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "炎症性サイトカイン（IL-6、TNF-αなど）は増える。加齢に伴う慢性の軽い炎症はサルコペニアや動脈硬化に関わる。"
+     }
+    ],
+    "key_points": [
+     "加齢で増える：末梢血管抵抗、炎症性サイトカイン、残気量、体脂肪の割合（60歳ごろまで）。",
+     "加齢で減る：除脂肪体重（筋量・骨量）、唾液分泌量、予備呼気量・肺活量、最大心拍数。",
+     "呼吸機能は「残気量は増え、肺活量と予備呼気量は減る」とセットで覚える。",
+     "炎症性サイトカインの増加は「inflammaging（炎症老化）」と呼ばれ、サルコペニアや動脈硬化など加齢に関わる病気の背景と考えられている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加齢に伴う体組成の変化",
+     "note": "加齢で除脂肪体重（筋肉・骨など脂肪以外の重さ）は減り、脂肪組織、とくに内臓脂肪は増える。筋肉量の減少（サルコペニア）や骨量の減少（骨粗鬆症）の背景になる。",
+     "reference": "高橋路子「加齢による体組成変化とその評価法」外科と代謝・栄養 2019;53(4) https://www.jstage.jst.go.jp/article/jssmn/53/4/53_131/_pdf"
+    },
+    {
+     "topic": "inflammaging（炎症老化）",
+     "note": "高齢者では、炎症性サイトカインなど血液中の炎症マーカーが増え、軽い炎症が続きやすい（inflammaging）。生活習慣病や動脈硬化など、加齢に関わる病気に共通する背景と考えられている。",
+     "reference": "真鍋一郎「慢性炎症と加齢関連疾患」日本老年医学会雑誌 2017;54:105-113 https://www.jstage.jst.go.jp/article/geriatrics/54/2/54_105/_pdf"
+    },
+    {
+     "topic": "加齢に伴う生理機能の変化",
+     "note": "末梢血管抵抗は増加（高血圧になりやすい）、残気量は増加、肺活量は低下、除脂肪体重・筋肉量は低下、最大心拍数は低下する。加齢変化は「増えるもの」と「減るもの」を対で整理すると覚えやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「加齢に伴う身体的変化」https://www.msdmanuals.com/ja-jp/professional/20-老年医学/高齢患者へのアプローチ/加齢に伴う身体的変化"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku21-25national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題21〜25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A024",
+     "title": "第57回PT国試 午前第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jssmn/53/4/53_131/_pdf",
+     "title": "高橋路子「加齢による体組成変化とその評価法」外科と代謝・栄養 2019",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/geriatrics/54/2/54_105/_pdf",
+     "title": "真鍋一郎「慢性炎症と加齢関連疾患」日本老年医学会雑誌 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/20-老年医学/高齢患者へのアプローチ/加齢に伴う身体的変化",
+     "title": "MSDマニュアル プロフェッショナル版「加齢に伴う身体的変化」",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "呼吸機能では「残気量」と「予備呼気量」を混同しやすい。増えるのは残気量で、予備呼気量は減る。",
+   "memory_tip": "増えるのは抵抗・炎症・残気量。減るのは筋肉・唾液・予備呼気量。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "循環器／末梢動脈疾患（PAD）",
+    "評価学／ABI（足関節上腕血圧比）"
+   ],
+   "stem": "閉塞性動脈硬化症の運動療法を行う場合、収集すべき医学情報として最も重要なのはどれか。",
+   "choices": [
+    "胸部CT",
+    "脊椎MRI",
+    "筋電図検査",
+    "足関節上腕血圧比",
+    "股関節を含む両下肢単純エックス線"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "閉塞性動脈硬化症は下肢の動脈が狭くなり、血流が不足する病気である。運動療法の前に、下肢の虚血の程度を非侵襲的に調べられる足関節上腕血圧比（ABI）を確認するのが最も重要。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胸部CTは肺や縦隔を見る検査。下肢の動脈の狭窄・閉塞は分からない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊椎MRIは脊柱管狭窄症など神経性の跛行との鑑別には役立つが、下肢の血流障害の程度は分からない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋電図検査は神経や筋肉の電気的活動を調べる。動脈の狭窄・閉塞は評価できない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ABIは足首の収縮期血圧を上腕の収縮期血圧で割った値。下肢動脈の狭窄・閉塞の程度が分かり、運動療法の適否や負荷量の判断に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "下肢単純X線は骨や関節を見る検査。血管の狭窄や血流は分からない。"
+     }
+    ],
+    "key_points": [
+     "閉塞性動脈硬化症（PAD）は下肢の動脈の狭窄・閉塞で、間欠性跛行が典型。",
+     "ABIは足首の収縮期血圧÷上腕の収縮期血圧。0.90以下で異常、0.91〜0.99は境界、1.00〜1.40が正常、1.40を超える高値は動脈の石灰化を疑う。",
+     "運動療法の前に虚血の程度を評価し、重症（安静時疼痛・潰瘍・壊死）では無理な歩行負荷をかけない。",
+     "神経性跛行（脊柱管狭窄症）との鑑別も大切。前屈や座位で軽快するのは神経性、立ち止まると軽快するのは血管性のことが多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ABIの測り方と判定区分",
+     "note": "足首の収縮期血圧÷上腕の収縮期血圧で求める。0.90以下は異常低値、0.91〜0.99は境界、1.00〜1.40は正常、1.40超は異常高値で、動脈の石灰化により血流が悪くても高く出ることがある。",
+     "reference": "日本循環器学会「末梢動脈疾患ガイドライン（2022年改訂版）」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "Fontaine分類（PADの重症度）",
+     "note": "I度は冷感・しびれ、II度は間欠性跛行、III度は安静時疼痛、IV度は潰瘍・壊死。II度までが運動療法の対象になりやすく、III・IV度は重症で血行再建などを検討する。",
+     "reference": "日本循環器学会「末梢動脈疾患ガイドライン（2022年改訂版）」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "神経性跛行との鑑別",
+     "note": "脊柱管狭窄症による神経性跛行は、前屈や座位で軽快し、自転車こぎでも症状が出にくい。血管性跛行は一定距離の歩行で痛みが出て、立ち止まると数分で軽快する。ABIと運動負荷試験が鑑別に役立つ。",
+     "reference": "日本循環器学会「末梢動脈疾患ガイドライン（2022年改訂版）」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku21-25national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題21〜25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A025",
+     "title": "第57回PT国試 午前第25問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+     "title": "日本循環器学会「末梢動脈疾患ガイドライン（2022年改訂版）」",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "ABIの数字を混同しやすい。0.90以下が異常で、1.40を超える値は「良すぎる」のではなく石灰化の疑い。",
+   "memory_tip": "足の血管はABI。足首÷上腕、0.90以下で異常、1.40超も要注意。"
+  }
+ ]
+}

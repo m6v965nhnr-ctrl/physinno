@@ -1,0 +1,572 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "日常生活活動学／ADLとIADL",
+    "評価学／Lawtonの尺度"
+   ],
+   "stem": "IADLに含まれるのはどれか。2つ選べ。",
+   "choices": [
+    "階段の昇降をする。",
+    "髪を洗う。",
+    "掃除をする。",
+    "電話をかける。",
+    "髭を剃る。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は3と4。IADL（手段的日常生活活動）は、地域で自立して暮らすための、道具や段取り・判断を使う活動で、掃除（家事）と電話の使用が含まれる。階段昇降・洗髪・髭剃りは、移動や身の回りの基本的なADLに分けられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "階段の昇降は移動の基本的なADL。Barthel Indexの10項目の1つでもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "髪を洗うのは自分の体を清潔にするセルフケアで、基本的ADL（入浴・清潔）の側に入る。LawtonのIADL8項目には含まれない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "掃除は家事にあたる。LawtonのIADL尺度の「家事」の項目に含まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "電話の使用は、LawtonのIADL尺度の項目の1つ。番号を調べる・かける・受けるといった力をみる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "髭剃りは整容で、基本的ADL。FIMでも整容の中に含まれる。"
+     }
+    ],
+    "key_points": [
+     "基本的ADLは、食事・更衣・整容・入浴・排泄・移乗・移動など、自分の体の身の回りの動作。",
+     "LawtonのIADLは8項目：電話、買い物、食事の準備、家事、洗濯、（徒歩以外の）移動手段、服薬、金銭管理。",
+     "「体そのものの世話」か「暮らしを回す活動」かで分けると判断しやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Lawtonの尺度（IADL）",
+     "note": "8つの領域それぞれで、どの程度自分でできるかをみる。合計は0点（依存）から8点（自立）。以前は男性で食事の準備・家事・洗濯を採点しない使い方もあったが、現在は男女とも全領域をみることが勧められている。",
+     "reference": "MSD Manual Professional「Lawton IADL Scale」https://www.msdmanuals.com/professional/multimedia/table/lawton-instrumental-activities-of-daily-living-scale、Hartford Institute for Geriatric Nursing https://hign.org/consultgeri/try-this-series/lawton-instrumental-activities-daily-living-iadl-scale"
+    },
+    {
+     "topic": "Barthel Index（基本的ADL）",
+     "note": "食事、入浴、整容、更衣、排便、排尿、トイレ動作、移乗、平地の移動、階段の10項目で、満点は100点。IADLの項目は含まない。",
+     "reference": "MDCalc「Barthel Index」https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl"
+    },
+    {
+     "topic": "FIMの整容と洗髪",
+     "note": "FIMの整容は、口腔ケア、整髪、手洗い、洗顔、髭剃りまたは化粧をみる。洗髪は整容に数えない。尺度ごとに動作の区分が違うので、何がどの項目に入るかは尺度ごとに確認する。",
+     "reference": "CMS「IRF-PAI Training Manual」https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku41-45national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B041",
+     "title": "第53回PT国試 午後第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/multimedia/table/lawton-instrumental-activities-of-daily-living-scale",
+     "title": "Lawton Instrumental Activities of Daily Living Scale（MSD Manual）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/geriatrics/approach-to-the-geriatric-patient/comprehensive-geriatric-assessment",
+     "title": "Comprehensive Geriatric Assessment（MSD Manual）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl",
+     "title": "Barthel Index（MDCalc）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/InpatientRehabFacPPS/Downloads/irfpaimanual040104pdf.pdf",
+     "title": "IRF-PAI Training Manual（CMS）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「階段の昇降」は難しい動作なのでIADLと思いやすいが、難しさではなく種類で分ける。移動の動作は基本的ADL。",
+   "memory_tip": "IADLは、電話・買い物・料理・掃除・洗濯・乗り物・薬・お金。「一人暮らしに必要な用事」とまとめて考える。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "義肢装具学／靴型装具・靴の補正",
+    "整形外科学／関節リウマチの足部変形"
+   ],
+   "stem": "関節リウマチの開張足を矯正する装具で最も適切なのはどれか。",
+   "choices": [
+    "外側ウェッジ",
+    "外側Tストラップ",
+    "踵補高",
+    "逆Thomasヒール",
+    "メタタルサルアーチサポート"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。開張足は前足部の横アーチが下がって幅が広がった状態なので、中足骨頭の少し手前を下から支えるメタタルサルアーチサポートを使う。ほかの選択肢は、足の内外反や踵の高さを調整するもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外側ウェッジは足底の外側を高くして荷重のかかり方を変えるもの。内側型の変形性膝関節症などで使い、前足部の横アーチは支えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外側Tストラップは、短下肢装具で足関節の内反を抑えるためのベルト。横アーチとは関係がない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "踵補高は踵を高くするもので、脚長差や尖足・足関節の可動域制限への対応に使う。横アーチは支えない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "逆Thomasヒールは踵の外側を前方へ延ばしたもので、足の内反傾向に使う。内側を延ばすThomasヒールは、回内（外反）した足を支える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "中足骨頭のすぐ後ろに丘状の支えを置き、横アーチを支えて中足骨頭の下の圧を減らす。関節リウマチで荷重時に痛む前足部にも使われる。"
+     }
+    ],
+    "key_points": [
+     "開張足は横アーチの低下、扁平足は主に内側縦アーチの低下。",
+     "横アーチを支えるのは、メタタルサルアーチサポート（中足骨パッド）。",
+     "パッドは中足骨頭の真下ではなく、その少し後ろ（近位）に置く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの足と靴",
+     "note": "中足趾節（MTP）関節はリウマチで侵されやすい関節の1つ。踵とアーチをしっかり支える靴が役立ち、痛むMTP関節の後ろに置く中足骨の支えは荷重時の痛みを減らす。変形が強いと型をとって作る靴が必要になることがある。",
+     "reference": "MSD Manual Professional「Rheumatoid Arthritis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    },
+    {
+     "topic": "中足骨パッドの形と圧",
+     "note": "関節リウマチで足に痛みのある10人の研究では、靴だけの場合に比べ、中央の中足骨部の最大足底圧がドーム型パッドで12%、バー型パッドで21%下がった。少人数で、圧をみた研究である点に注意する。",
+     "reference": "Jackson L et al. J Am Podiatr Med Assoc 2004（PubMed、要約のみ確認）https://doi.org/10.7547/0940239"
+    },
+    {
+     "topic": "靴の補正の用語",
+     "note": "メタタルサルバーは靴底の外側に付けて中足骨頭部の圧を減らし、MTP関節の背屈を減らす。Thomasヒールは踵の内側を前へ延ばして回内した足を支える。ウェッジは、高くした側から反対側へ荷重を移すために使う。",
+     "reference": "Pedorthic Association of Canada「Footwear Modification Guide」2024 https://pedorthic.ca/wp-content/uploads/2024/06/PAC-Footwear-Modification-Guide-May-2024.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku41-45national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B042",
+     "title": "第53回PT国試 午後第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt53-pm42/",
+     "title": "第53回理学療法士国家試験 午後42 解説（nazenani-sougu.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSD Manual）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pedorthic.ca/wp-content/uploads/2024/06/PAC-Footwear-Modification-Guide-May-2024.pdf",
+     "title": "Footwear Modification Guide（Pedorthic Association of Canada）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.7547/0940239",
+     "title": "Plantar pressures in rheumatoid arthritis using prefabricated metatarsal padding（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文は「矯正する」だが、中足骨の支えは横アーチを下から支えて圧や痛みを減らすもので、進んだ変形そのものが元に戻るという意味ではない。",
+   "memory_tip": "「横アーチには中足骨（メタタルサル）の支え」。ウェッジ・Tストラップ・Thomasヒールは内外反の調整と分けて整理する。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "義肢装具学／下腿義足・ライナー",
+    "理学療法／切断のリハビリテーション"
+   ],
+   "stem": "義足におけるシリコンライナー使用の利点はどれか。",
+   "choices": [
+    "ソケットトリムラインの上昇",
+    "ピストン運動減少",
+    "装着の簡便性",
+    "皮膚への刺激",
+    "発汗促進"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。シリコンライナーは断端に密着し、ピンや吸着などでソケットにつながるため、義足の懸垂がよくなり、ソケット内で断端が上下に動くピストン運動が減る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ソケットの縁（トリムライン）を高くすることは利点ではない。ライナーで懸垂できると、縁を高くして引っかけて支える必要は小さくなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "断端への密着と固定の仕組みで、遊脚期の抜けや立脚期の沈み込みといったピストン運動が減る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "裏返して空気が入らないように巻き上げる手順が必要で、簡便になるとはいえない。製品によっては着脱に余分な力がいる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "皮膚への刺激は利点ではない。皮膚の保護が期待される一方、かゆみなどの皮膚の問題も報告されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "シリコンは汗を逃がしにくく、蒸れや多汗は欠点として報告されている。発汗を促すことを目的にするものではない。"
+     }
+    ],
+    "key_points": [
+     "利点：懸垂性の向上、ピストン運動の減少、断端の皮膚の保護。",
+     "欠点：蒸れ・汗、かゆみなどの皮膚の問題、着脱や手入れの手間。",
+     "「密着する」という性質から、利点と欠点の両方を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "文献で分かっていること",
+     "note": "下腿義足のシリコンライナーの文献レビューでは、多くの研究が懸垂の改善を挙げ、歩行能力の改善も報告された。一方で多汗やかゆみといった皮膚の悪い影響もあり、客観的な指標での研究がさらに必要とされた。",
+     "reference": "Baars ECT, Geertzen JHB. Prosthet Orthot Int 2005（PubMed、要約のみ確認）https://doi.org/10.1080/17461550500069612"
+    },
+    {
+     "topic": "ライナーの種類と着脱",
+     "note": "下腿切断10人の比較では、シールイン型はロック（ピン）型より歩行中のピストン運動が小さかったが、満足度は着脱しやすいロック型のほうが高かった。ピストン運動の少なさと着脱のしやすさは、別々に考える必要がある。",
+     "reference": "Gholizadeh H et al. J Rehabil Res Dev 2012（PubMed、要約のみ確認）https://doi.org/10.1682/jrrd.2011.11.0221"
+    },
+    {
+     "topic": "ピストン運動とは",
+     "note": "歩行などで、ソケットの中で断端が上下にずれる動き。懸垂が不十分だと大きくなる。懸垂の方法やライナーの選び方で変わるため、適合の確認でみる点の1つになる。",
+     "reference": "Gholizadeh H et al. Clin Biomech 2012（PubMed、要約のみ確認）https://doi.org/10.1016/j.clinbiomech.2011.07.004"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku41-45national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B043",
+     "title": "第53回PT国試 午後第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nazenani-sougu.com/kokushi/pt53-pm43/",
+     "title": "第53回理学療法士国家試験 午後43 解説（nazenani-sougu.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1080/17461550500069612",
+     "title": "Literature review of the possible advantages of silicon liner socket use in trans-tibial prostheses（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1682/jrrd.2011.11.0221",
+     "title": "Transtibial prosthetic suspension: less pistoning versus easy donning and doffing（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.clinbiomech.2011.07.004",
+     "title": "Transtibial prosthetic socket pistoning: Seal-In X5 and Dermo Liner（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「皮膚の保護」は利点だが、「皮膚への刺激」は利点ではない。言葉の向きを読み違えないようにする。",
+   "memory_tip": "ぴったり密着する、だから抜けにくい（利点）、でも蒸れる（欠点）。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "神経内科学／脳卒中のリハビリテーション",
+    "理学療法／痙縮の治療"
+   ],
+   "stem": "脳血管障害の患者に対する治療で適切でないのはどれか。",
+   "choices": [
+    "片麻痺に対するCI療法",
+    "抑うつ状態に対する認知行動療法",
+    "弛緩性麻痺に対するボツリヌス毒素療法",
+    "歩行障害に対するトレッドミル歩行練習",
+    "半側空間無視に対するプリズム適応療法"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは3。ボツリヌス毒素は神経から筋への伝達を抑えて筋の緊張をゆるめる薬で、対象は痙縮（緊張が高まった状態）。緊張が低下している弛緩性麻痺に使う治療ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適切な治療。CI療法は非麻痺側の手を抑え、麻痺側の手を集中して使う練習で、軽度から中等度の上肢麻痺が主な対象。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "適切な治療。脳卒中後のうつに認知行動療法を行うことは、国内の脳卒中治療ガイドライン（改訂2025）で考慮してもよいとされる。治療には薬物療法などもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "適切でない。ボツリヌス毒素療法は脳卒中後の上下肢の痙縮を軽減する治療で、弛緩性麻痺に使うと筋の力がさらに弱くなる方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "適切な治療。トレッドミル歩行練習は、特に歩ける患者の歩行速度や持久性の改善を目的に行われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "適切な治療。プリズム眼鏡を使う訓練は半側空間無視に対して行われる。ただし日常生活への効果は、研究の質が十分でなく確かめきれていない。"
+     }
+    ],
+    "key_points": [
+     "ボツリヌス毒素療法は痙縮の治療。弛緩性麻痺は対象外。",
+     "CI療法は、麻痺側の上肢にある程度の動きが残っている人が対象。",
+     "うつには認知行動療法、半側空間無視にはプリズム適応、歩行にはトレッドミル。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ボツリヌス毒素の働き",
+     "note": "運動神経の終末に取り込まれ、アセチルコリンの放出を妨げて神経筋伝達を遮断する。国内の脳卒中治療ガイドラインでは、上下肢の痙縮の軽減や運動機能の改善を目的とした使用が推奨度Aで勧められている。効果を保つには訓練を続けて併用する。",
+     "reference": "BOTOX添付文書（米国）https://www.rxabbvie.com/pdf/botox_pi.pdf、日本脳卒中学会「脳卒中治療ガイドライン2021〔改訂2025〕」https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf"
+    },
+    {
+     "topic": "CI療法の対象と効果の大きさ",
+     "note": "研究の対象は、麻痺側上肢にある程度の随意性が残り、痛みや痙縮が強くない人が中心。系統的レビューでは上肢の運動機能の改善はみられたが、生活上の障害の軽減まではっきり示されたわけではない。",
+     "reference": "Corbetta D et al. Cochrane Database Syst Rev 2015（PubMed、要約のみ確認）https://doi.org/10.1002/14651858.CD004433.pub3"
+    },
+    {
+     "topic": "トレッドミル歩行練習の効果",
+     "note": "系統的レビューでは、歩行が自立する人の割合はほかの理学療法と差がなく、歩行速度と持久性が短期的にやや改善した。効果は開始時に歩ける人で得られやすい。",
+     "reference": "Mehrholz J et al. Cochrane Database Syst Rev 2017（PubMed、要約のみ確認）https://doi.org/10.1002/14651858.CD002840.pub4"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku41-45national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B044",
+     "title": "第53回PT国試 午後第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf",
+     "title": "脳卒中治療ガイドライン2021〔改訂2025〕（日本脳卒中学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.rxabbvie.com/pdf/botox_pi.pdf",
+     "title": "BOTOX Prescribing Information",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD004433.pub3",
+     "title": "Constraint-induced movement therapy for upper extremities in people with stroke（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD002840.pub4",
+     "title": "Treadmill training and body weight support for walking after stroke（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD003586.pub4",
+     "title": "Non-pharmacological interventions for spatial neglect（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jad.2018.04.011",
+     "title": "Cognitive behavioral therapy for post-stroke depression: a meta-analysis（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題。治療名は正しくても、対象となる状態（痙性か弛緩性か）が入れ替えられていないかを見る。",
+   "memory_tip": "ボツリヌスは「力を抜く」薬。もともと力が抜けている（弛緩）所には使わない、と考える。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "小児・神経筋疾患／Duchenne型筋ジストロフィー",
+    "義肢装具学／体幹装具・座位保持"
+   ],
+   "stem": "Duchenne型筋ジストロフィーのステージ5（厚生省筋萎縮症研究班の機能障害度分類による）に対する理学療法で優先度が高いのはどれか。",
+   "choices": [
+    "座位保持練習",
+    "体幹装具の使用",
+    "徒手での咳嗽介助",
+    "下肢の漸増抵抗運動",
+    "椅子からの立ち上がり練習"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。ステージ5は起立・歩行ができず四つ這いはできる段階で、座位中心の生活に移り脊柱の変形が進みやすくなるため、選択肢の中では体幹装具で座位姿勢を支えることを優先する。ただし体幹装具に変形の進行を長期的に防ぐ効果は示されていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ステージ5は座位を保てる段階（座位保持ができなくなるのはステージ8）。座位を保つ練習そのものの優先度は高くない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "歩行できなくなると体幹の変形が進みやすい。体幹装具や座位保持装置は、座位を保つために用いる。変形の進行を防ぐ長期的な効果は示されていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "徒手の咳介助は、咳の力が落ちたとき（目安は咳の最大流量CPFが270L/分以下）に身につける。ステージ5という情報だけでは優先にならず、呼吸機能の定期的な評価で判断する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋を傷めるおそれがあるため、抵抗運動や遠心性収縮を使う筋力訓練は勧められていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椅子から立てるのはステージ3まで。ステージ5では起立ができないので、立ち上がり練習は適さない。"
+     }
+    ],
+    "key_points": [
+     "厚生省の新分類：1〜2は階段昇降可能、3は椅子から起立可能、4は歩行可能、5は四つ這い、6はずり這い、7は座位保持可能、8は座位保持不可能。",
+     "歩行できなくなった後は、側弯などの体幹変形と座位姿勢に注意する。",
+     "抵抗運動・遠心性収縮の筋力訓練は避け、運動量は翌日まで痛みや疲れが残らない範囲を目安にする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "側弯への対応",
+     "note": "国内ガイドラインでは、側弯の発症を防ぐ有効な手段はないとされ、装具・リハビリテーション・手術などで対処する。矯正固定術は変形の矯正と進行防止ができるが、侵襲が大きく適応の時期も限られるため、早めの情報提供が勧められている。",
+     "reference": "日本神経学会ほか「デュシェンヌ型筋ジストロフィー診療ガイドライン2014」第8章 https://www.neurology-jp.org/guidelinem/pdf/dmd_08.pdf"
+    },
+    {
+     "topic": "呼吸のケアの目安",
+     "note": "肺活量や咳の最大流量（CPF）を定期的に測る。CPFが270L/分以下に下がったら、徒手または機械による咳介助を習得する。かぜのときは咳介助と人工呼吸を組み合わせて対応する。",
+     "reference": "刀根山病院掲載「デュシェンヌ型筋ジストロフィーの呼吸リハビリテーション」https://toneyama.hosp.go.jp/patient/forpatient/pdf/dmd-reha.pdf"
+    },
+    {
+     "topic": "装具と用具の使い分け",
+     "note": "短下肢装具は足関節の背屈制限の進行を防ぐ目的、長下肢装具は立位・歩行の練習に使う。車椅子や座位保持装置は移動と良い座位姿勢のために使う。座面が大きすぎる車椅子は体幹の変形を助長する。",
+     "reference": "同ガイドライン第4章 リハビリテーション https://www.neurology-jp.org/guidelinem/pdf/dmd_04.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku41-45national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B045",
+     "title": "第53回PT国試 午後第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_03.pdf",
+     "title": "DMD診療ガイドライン2014 第3章 検査・機能評価（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_04.pdf",
+     "title": "DMD診療ガイドライン2014 第4章 リハビリテーション",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_08.pdf",
+     "title": "DMD診療ガイドライン2014 第8章 整形外科的治療",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://toneyama.hosp.go.jp/patient/forpatient/pdf/dmd-reha.pdf",
+     "title": "デュシェンヌ型筋ジストロフィーの呼吸リハビリテーション（刀根山病院掲載の冊子）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "体幹装具を「側弯を防げる装具」と覚えるのは言いすぎ。解説の資料にも「進行を抑える」という書き方があるが、国内の診療ガイドラインは、長期的な進行防止の効果は示されていないとしている。",
+   "memory_tip": "まず「そのステージで何ができて何ができないか」を決め、次に「これから起こる問題」を考える。5は歩けない、座れる、これから体幹が曲がりやすい。"
+  }
+ ]
+}

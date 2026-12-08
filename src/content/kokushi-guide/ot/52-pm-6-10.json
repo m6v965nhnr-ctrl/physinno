@@ -1,0 +1,558 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "整形外科学／末梢神経障害",
+    "評価学／Froment徴候"
+   ],
+   "stem": "58歳の男性。両手の母指と示指で紙をつまみ、左右に引っ張ったときの写真（別冊No. 3）を別に示す。\n考えられる末梢神経障害はどれか。",
+   "choices": [
+    "右Guyon管症候群",
+    "右手根管症候群",
+    "右後骨間神経麻痺",
+    "左前骨間神経麻痺",
+    "左肘部管症候群"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の左肘部管症候群。両手の母指と示指で紙をつまんで引くと、左手（写真の向かって右）の母指の先の関節（IP関節）が曲がっている。これはFroment徴候で、尺骨神経の麻痺を示す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Guyon管症候群は手首での尺骨神経の障害だが、この写真で母指が曲がっているのは右手ではなく左手。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手根管症候群は正中神経の障害で、母指から環指の母指側のしびれや母指球のやせが中心。右手という点も合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "後骨間神経（橈骨神経の枝）の麻痺では、指の付け根の関節が伸ばせない下垂指になり、手首は反らせる。紙つまみの所見とは違い、左右も合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左右は合うが、前骨間神経麻痺では母指と示指の先の関節が曲げられなくなる（涙のしずくサイン）。写真の左母指は逆に曲がっている。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "肘部管症候群は肘の内側での尺骨神経の障害。母指を内転させる筋が弱くなり、正中神経が支配する長母指屈筋で代わりに押さえるため、母指のIP関節が曲がる。"
+     }
+    ],
+    "key_points": [
+     "Froment徴候は、紙を母指と示指でつまんで引き合い、母指のIP関節が曲がれば陽性。尺骨神経麻痺を示す。",
+     "IP関節が「曲がる」のは尺骨神経麻痺、「曲げられない」のは前骨間神経麻痺。",
+     "写真は検者側から撮られているので、向かって右が患者の左手。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尺骨神経麻痺とGuyon管",
+     "note": "尺骨神経が外傷以外で障害される主な場所は、肘の肘部管と手首のGuyon管。典型例では、母指球以外の手の中の筋がやせ、鉤爪変形（鷲手）が起こる。Guyon管での障害は、傷む枝によって症状がさまざま。",
+     "reference": "日本整形外科学会「尺骨神経麻痺」https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html"
+    },
+    {
+     "topic": "前骨間神経麻痺と後骨間神経麻痺",
+     "note": "どちらも皮膚の感覚は保たれる。前骨間神経は母指と示指の先の関節が曲がらず、後骨間神経は指の付け根の関節が伸びない。",
+     "reference": "日本整形外科学会「前骨間神経麻痺と後骨間神経麻痺」https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html ／「橈骨神経麻痺」https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html"
+    },
+    {
+     "topic": "手根管症候群の所見",
+     "note": "正中神経が手首で圧迫される。明け方に強いしびれ、手首を叩くと響くTinel様サイン、手首を曲げて保つと悪化するPhalenテスト、母指球のやせがみられる。",
+     "reference": "日本整形外科学会「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou6-10national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 午後6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1106",
+     "title": "第52回作業療法士国家試験 午後6（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B006",
+     "title": "第52回 午後6（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/ulnar_nerve_palsy.html",
+     "title": "尺骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/radial_nerve_palsy.html",
+     "title": "橈骨神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html",
+     "title": "前骨間神経麻痺と後骨間神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "写真の左右を取り違えやすい。腕がどちらから伸びているかを見て、患者の左右に直してから選ぶ。",
+   "memory_tip": "「母指が曲がって代わりをする＝内転する筋（尺骨神経）が弱い」と、理由から考える。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "小児・発達／二分脊椎",
+    "作業療法治療学／更衣動作"
+   ],
+   "stem": "8歳の男児。二分脊椎。股関節の屈曲が可能である。\n図のようにズボンをはくことができる最も上位レベルのSharrardの分類はどれか。",
+   "choices": [
+    "Ⅰ群",
+    "Ⅱ群",
+    "Ⅲ群",
+    "Ⅳ群",
+    "Ⅴ群"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のⅡ群。図は、長座位で足を通し、あおむけで脚を上げてズボンを引き上げる方法。股関節を曲げる力が残る群のうち、麻痺の高さがいちばん上なのがⅡ群。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅰ群は胸髄レベルの群で、股関節を曲げる筋（腸腰筋、L1以下で働く）が使えない。問題文の「股関節の屈曲が可能」に合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Ⅱ群はおおむねL1〜2のレベルで、股関節を曲げる筋と内側に寄せる筋が働く。条件を満たす最も上位の群。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ⅲ群はおおむねL3〜4で、Ⅱ群の筋に加えてさらに下の筋が働く。股関節は曲げられるが「最も上位」ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅳ群はおおむねL5で、Ⅲ群より下のレベル。「最も上位」ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅴ群は仙髄レベルで、さらに下。「最も上位」ではない。"
+     }
+    ],
+    "key_points": [
+     "Sharrardの分類は、番号が小さいほど麻痺の高さが上（重い）。",
+     "目安は、Ⅰ群が胸髄、Ⅱ群がL1〜2、Ⅲ群がL3〜4、Ⅳ群がL5、Ⅴ群が仙髄。",
+     "股関節の屈曲が使えるようになるのはⅡ群から。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "髄節ごとに働く筋の目安",
+     "note": "国際的な研究グループ（IMSG）の基準では、L1で股関節の屈筋、L2で内転筋、L3で膝を伸ばす大腿四頭筋が、筋力3の力をもつと整理される。下のレベルは、上のレベルの筋をすべて含む。",
+     "reference": "Relationships Among Classifications ... Spina Bifida（PMCで本文を確認）https://doi.org/10.1080/09638288.2020.1746845"
+    },
+    {
+     "topic": "実際の筋力との違い",
+     "note": "291例の調査では、下肢の筋力のパターンがSharrardの古典的な神経支配の説明と一致しない所があり、神経の高さより個々の筋の強さで分けることが提案された。",
+     "reference": "McDonald CMら Dev Med Child Neurol 1991（PubMed、要約のみ確認）https://doi.org/10.1111/j.1469-8749.1991.tb14912.x"
+    },
+    {
+     "topic": "分類と移動の予後",
+     "note": "Sharrardの分類は移動能力の予想によく使われる。ただし国内のある施設の調査では、理学療法や装具を続けて、分類の予想より高い移動能力を得た例が報告されている。分類だけで能力を決めず、動作そのものを評価する。",
+     "reference": "西川ら「二分脊椎症の活動予想について」（第46回全国理学療法学術大会の抄録）https://www.murakamiseikei.com/wp-content/uploads/2020/03/essay_20110501.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou6-10national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 午後6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1107",
+     "title": "第52回作業療法士国家試験 午後7（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B007",
+     "title": "第52回 午後7（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21602580/",
+     "title": "Szulc 2011 改変Sharrard分類の総説（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.1991.tb14912.x",
+     "title": "McDonald 1991（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.murakamiseikei.com/wp-content/uploads/2020/03/essay_20110501.pdf",
+     "title": "二分脊椎症の活動予想について〜Sharrardの分類と当院との比較〜（学会抄録、分類表）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/09638288.2020.1746845",
+     "title": "Relationships Among Classifications of Impairment and Measures of Ambulatory Function For Children With Spina Bifida（PMC）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q7-1.webp"
+   ],
+   "trap": "「できる群」ではなく「できる最も上位の群」を聞いている。下の群を選ばない。",
+   "memory_tip": "まず「必要な力は何か」を決め、それが出てくるいちばん番号の小さい群を選ぶ。"
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "作業療法治療学／頸髄損傷の起き上がり",
+    "評価学／関節可動域"
+   ],
+   "stem": "20代の男性。頸髄損傷完全麻痺（Zancolliの四肢麻痺上肢機能分類C6B2）。仰臥位から長座位へ垂直方向の起き上がり動作獲得のために練習を行っている。図に示す肢位で肩甲帯を左右に振り重心を移動することを繰り返す。\n正常以上の関節可動域拡大を目的とした関節運動はどれか。",
+   "choices": [
+    "頸部伸展",
+    "肩甲骨外転",
+    "肩関節水平伸展",
+    "肩関節内旋",
+    "肩関節外旋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の肩関節水平伸展。図は両肘を体の後ろについて上半身を支え、体重を左右に移す練習。肘を後ろへ運んでいくには、肩が後方へ大きく動く必要があり、選択肢でこれに当たるのは水平伸展。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸は起き上がりのきっかけに使うが、この練習で正常を超えて反らす必要はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘を後ろについて支える姿勢では、肩甲骨は外へ開く方向を正常以上に広げることが目的にならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肘を体の後ろにつき、片方ずつ後ろや内側へずらすために、肩の後方への可動域が正常より大きく必要になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内旋を正常以上に広げることは、この後方支持の練習の目的ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "外旋を正常以上に広げることは、この後方支持の練習の目的ではない。"
+     }
+    ],
+    "key_points": [
+     "C6の頸髄損傷は上腕三頭筋が十分に使えず、肘で支えて体重を移しながら起き上がる。",
+     "起き上がりには、肩を後ろへ引く可動域が一般の参考値より大きく必要。",
+     "参考可動域は、肩の伸展が0〜50度、水平伸展が0〜30度（水平伸展は肩を90度外転した位置で測る）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "起き上がりに役立つ肩の可動域",
+     "note": "国の重度障害者向けセンターの資料では、肩の伸展が80度程度あると起き上がりがしやすいとされる。一般の参考可動域（50度）より大きい値。",
+     "reference": "別府重度障害者センター「終了後の関節可動域訓練」https://www.rehab.go.jp/beppu/book/pdf/livinghome_no9.pdf ／ 日本リハビリテーション医学会ほか 関節可動域の参考値https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "長座位で支える肘と手首",
+     "note": "肘の伸展や手首の背屈が制限されると、座った姿勢で床に手をついて体を支えにくくなる。長座位には股関節の屈曲と膝の伸展も関わる。",
+     "reference": "別府重度障害者センターの同資料https://www.rehab.go.jp/beppu/book/pdf/livinghome_no9.pdf"
+    },
+    {
+     "topic": "慢性期の頸髄損傷者の可動域",
+     "note": "C5〜8の29人の調査では、肩の伸展は平均約72度と一般の値より大きく、体の後ろで腕を突っ張る座り方との関係が考えられている。横断研究で、因果関係は分からない。",
+     "reference": "Frye SKら J Spinal Cord Med 2020（PubMed Central）https://pmc.ncbi.nlm.nih.gov/articles/PMC7054980/ DOI https://doi.org/10.1080/10790268.2019.1622239"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou6-10national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 午後6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1108",
+     "title": "第52回作業療法士国家試験 午後8（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B008",
+     "title": "第52回 午後8（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.rehab.go.jp/beppu/book/pdf/livinghome_no9.pdf",
+     "title": "終了後の関節可動域訓練（国立障害者リハビリテーションセンター 別府重度障害者センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法 上肢（日本リハビリテーション医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7054980/",
+     "title": "Frye 2020 頸髄損傷者の他動可動域（PMC）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "公的な資料では「肩の伸展」の可動域として説明されることもある。本問の選択肢には伸展がなく、後方への動きとして水平伸展を選ぶ。",
+   "memory_tip": "「後ろに肘をつく練習＝肩の後ろ向きの動きを広げる」と、図の腕の位置から考える。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "小児・発達／脳性麻痺の摂食",
+    "作業療法治療学／オーラルコントロール"
+   ],
+   "stem": "図はアテトーゼ型脳性麻痺児の摂食訓練の様子である。\n実施している手技（オーラルコントロール）の目的として適切でないのはどれか。",
+   "choices": [
+    "頭部コントロールの援助",
+    "口周辺の過敏の脱感作",
+    "口唇閉鎖の援助",
+    "咀嚼運動の促通",
+    "舌突出の防止"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは4の咀嚼運動の促通。図のオーラルコントロールは、後ろから頭を支え、手で下顎と口のまわりを安定させる方法。かむ動きそのものを引き出すことは、この手技の目的としない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "目的として適切（なので答えではない）。腕で頭の後ろを支え、手で顎を支えることで、不随意に動きやすい頭を安定させる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "目的として適切（答えではない）。口のまわりにしっかり手を当てて触れることに慣れ、過敏を和らげる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "目的として適切（答えではない）。指で下顎と唇のまわりを支え、口を閉じて食べ物を取り込み、飲み込むのを助ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "目的として適切でないので、これが答え。この手技は顎を外から安定させて動きすぎを抑えるもので、かむ運動を引き出すことが目的ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "目的として適切（答えではない）。顎の位置を保つことで、舌が前に押し出されるのを抑える。"
+     }
+    ],
+    "key_points": [
+     "オーラルコントロールは、頭と下顎の安定、口唇閉鎖の援助、舌突出の防止が中心。",
+     "アテトーゼ型は不随意運動があるので、まず姿勢と頭を安定させる。",
+     "この問題の○は「答え（適切でないもの）」の印。×の4つは、手技の目的として正しい内容。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体幹の安定と口の機能",
+     "note": "脳性麻痺児40人の比較試験では、体幹の安定を高める練習を加えた群で、体幹の制御と一部の食べる機能がより改善し、両者に関連がみられた。",
+     "reference": "Acar Gら Dysphagia 2022（PubMed、要約のみ確認）https://doi.org/10.1007/s00455-021-10329-w"
+    },
+    {
+     "topic": "口の感覚運動刺激",
+     "note": "痙直型四肢麻痺児の比較試験では、口の感覚と運動への刺激を加えた群で口の運動機能がより改善した。型の違うアテトーゼ型にそのまま当てはめることはできない。",
+     "reference": "Abd-Elmonem AMら Eur J Phys Rehabil Med 2021（PubMed、要約のみ確認）https://doi.org/10.23736/S1973-9087.21.06802-7"
+    },
+    {
+     "topic": "脳性麻痺の摂食嚥下の問題",
+     "note": "吸う・かむ・飲み込むことが難しいと、栄養不足や、食べ物が肺に入る誤嚥につながることがある。食事の時間が長くなる負担も大きい。",
+     "reference": "Gantasala Sら Cochrane Database Syst Rev 2013（PubMed、要約のみ確認）https://doi.org/10.1002/14651858.CD003943.pub3"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou6-10national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 午後6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1109",
+     "title": "第52回作業療法士国家試験 午後9（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B009",
+     "title": "第52回 午後9（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00455-021-10329-w",
+     "title": "Acar 2022（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.23736/S1973-9087.21.06802-7",
+     "title": "Abd-Elmonem 2021（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD003943.pub3",
+     "title": "Gantasala 2013 Cochrane review（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないもの」を選ぶ問題。摂食訓練という言葉から、咀嚼の促通も正しそうに見える。",
+   "memory_tip": "手の位置は「支えて安定させる」ためのもの。動かして練習させる手技とは分けて考える。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "内科学／慢性呼吸器疾患",
+    "作業療法治療学／呼吸リハビリテーションのADL指導"
+   ],
+   "stem": "68歳の男性。慢性呼吸器疾患。「最近、入浴すると息切れがする」との訴えがある。\n入浴指導として正しいのはどれか。",
+   "choices": [
+    "片手で髪を洗う。",
+    "首まで湯につかる。",
+    "短いタオルで背中を洗う。",
+    "吸気に合わせて動作を行う。",
+    "長座位で膝を立てて足を洗う。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。両腕を肩より上げて洗髪すると息切れしやすいので、首を少し傾けて、片手で頭を半分ずつ洗う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "片手なら両腕を上げ続けずにすむ。息を吐きながら洗い、途中で休む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "首までつかると胸が圧迫されて苦しくなる。湯の高さはみぞおちあたりまでにするか、湯船にいすを置く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短いタオルは腕を肩より上げることになる。長めのタオルを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "動作は、息を吸うときではなく、口すぼめ呼吸でゆっくり吐くときに合わせる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "床に座って足を洗うと、お腹を圧迫する姿勢になりやすい。いすに座り、片足ずつ膝にのせて洗う。"
+     }
+    ],
+    "key_points": [
+     "息切れしやすい動作は、腕を肩より上げる、腕を繰り返し使う、お腹を圧迫する、息を止める、の4つ。",
+     "動作は呼吸に合わせ、吐きながら行い、こまめに休む。",
+     "入浴は、いすを使う、長いタオル、片手で洗髪、湯はみぞおちまで。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "息苦しくなりやすい4つの動作",
+     "note": "腕を肩より上げる（洗髪、洗濯物干し）、腕を繰り返し使う（体をこする、歯みがき）、お腹を圧迫する（靴下をはく、足を洗う）、息を止める（洗顔、排便）。",
+     "reference": "環境再生保全機構「息苦しくなりやすい動作」https://www.erca.go.jp/yobou/zensoku/copd/life/05.html"
+    },
+    {
+     "topic": "動作と呼吸の合わせ方",
+     "note": "動く前に呼吸を整え、口すぼめ呼吸でゆっくり吐きながら動く。苦しくなるまで続けず、一つ終わるごとに休む。",
+     "reference": "環境再生保全機構https://www.erca.go.jp/yobou/zensoku/copd/life/06.html"
+    },
+    {
+     "topic": "酸素療法中の入浴",
+     "note": "在宅酸素を使っている場合は、鼻カニュラをつけたまま、動くときと同じ流量で入浴する。流量などは主治医の指示に従う。",
+     "reference": "環境再生保全機構https://www.erca.go.jp/yobou/zensoku/copd/life/07.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou6-10national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 午後6〜10 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1110",
+     "title": "第52回作業療法士国家試験 午後10（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B010",
+     "title": "第52回 午後10（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/07.html",
+     "title": "COPD 日常動作の工夫・入浴（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/06.html",
+     "title": "息苦しくなりやすい動作の対処（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/05.html",
+     "title": "息苦しくなりやすい動作（環境再生保全機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短いタオルのほうが楽そう」「吸いながら力を入れる」と考えると誤る。",
+   "memory_tip": "4つの苦しい動作（腕を上げる・繰り返す・お腹を押す・息を止める）を避ける、と整理する。"
+  }
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "内科学／糖尿病性神経障害",
+    "神経学／末梢神経障害の分布"
+   ],
+   "stem": "糖尿病性神経障害に特徴的な所見はどれか。",
+   "choices": [
+    "急激な発症",
+    "自律神経過反射",
+    "深部腱反射の亢進",
+    "下肢の靴下型感覚障害",
+    "近位筋優位の筋力低下"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。糖尿病性神経障害で最も多いのは、左右対称に足先から始まる多発神経障害で、感覚障害は靴下型（手まで進むと手袋・靴下型）になる。末梢神経の病気なので、ゆっくり進み、腱反射は低下する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "典型的な多発神経障害は、長い時間をかけてゆっくり進む。比較的急に出ることがあるのは、単神経障害などの別の型で、糖尿病性神経障害に「特徴的」な経過ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自律神経過反射は、おもに第6胸髄（T6）より上の脊髄損傷で起こる合併症。膀胱の張りなどの刺激で血圧が急に上がる。糖尿病の自律神経障害は逆に「働きが落ちる」方向で、起立性低血圧、胃の動きの低下、排尿障害、勃起障害などが出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "末梢神経が障害されるので、深部腱反射は低下・消失する。まずアキレス腱反射の低下から気づかれることが多い。反射の亢進は、脳や脊髄（上位運動ニューロン）の障害でみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長い神経ほど末端から傷みやすいため、左右対称に足先から感覚が鈍くなり、上へ広がる。これが靴下型の感覚障害で、糖尿病性神経障害の代表的な所見。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "典型的な糖尿病性多発神経障害は、遠位（足先・手先）優位で、感覚の症状が先に出る。近位筋優位の筋力低下は、多発筋炎・皮膚筋炎などの筋の病気（ミオパチー）の特徴。"
+     }
+    ],
+    "key_points": [
+     "糖尿病性神経障害の代表は、左右対称・遠位優位・感覚優位の多発神経障害（靴下型→手袋・靴下型）。",
+     "末梢神経障害なので腱反射は低下（アキレス腱反射から）。亢進は中枢の障害。",
+     "糖尿病の自律神経障害は「低下」（起立性低血圧・胃不全まひ・排尿障害・勃起障害）。自律神経過反射は高位の脊髄損傷。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病性神経障害のいろいろな型",
+     "note": "最も多いのは左右対称の多発神経障害で、細い線維がやられると痛み・しびれ・温度感覚の低下、太い線維がやられると振動覚・位置覚の低下や腱反射の消失、足の内在筋の萎縮が出る。ほかに、自律神経障害、神経根障害（腰の神経根なら太ももの痛み・筋力低下＝糖尿病性筋萎縮症）、脳神経障害、単神経障害がある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Complications of Diabetes Mellitus」（Diabetic Neuropathy の項）https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus（本文を確認）"
+    },
+    {
+     "topic": "自律神経過反射（autonomic dysreflexia）",
+     "note": "高位の脊髄損傷で、損傷部より下からの刺激（膀胱の張り・便のたまり・褥瘡など）をきっかけに、血圧が急に上がる状態。頭痛、発汗、顔の紅潮、鼻づまりなどが出る。起こりやすい損傷高位は、資料によって「T6以上」「T5〜6以上」と書き方が少し違うが、おおむね第6胸髄より上と覚えればよい。",
+     "reference": "Wikipedia（英語）「Autonomic dysreflexia」https://en.wikipedia.org/wiki/Autonomic_dysreflexia（本文を確認）"
+    },
+    {
+     "topic": "近位筋優位の筋力低下＝筋の病気（多発筋炎・皮膚筋炎）",
+     "note": "多発筋炎・皮膚筋炎では、肩や腰まわりの筋（近位筋）が弱くなり、腕を肩より上に上げる、椅子から立ち上がる、枕から頭を上げる、などが難しくなる。末梢神経障害（遠位優位）との見分けに使う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Polymyositis and Dermatomyositis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/polymyositis-and-dermatomyositis（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot91-95national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A091",
+     "title": "第58回OT国試 午前第91問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2293",
+     "title": "第58回作業療法士国家試験 午前91｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus",
+     "title": "Complications of Diabetes Mellitus（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diabetic_neuropathy",
+     "title": "Diabetic neuropathy（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_dysreflexia",
+     "title": "Autonomic dysreflexia（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/polymyositis-and-dermatomyositis",
+     "title": "Polymyositis and Dermatomyositis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "糖尿病には「糖尿病性筋萎縮症（diabetic amyotrophy）」という、腰の神経根が障害されて太ももなど近位の筋が痩せて弱くなる型もある。ただしこれは一部の型で、問われているのは「特徴的な所見」。最も多い型（左右対称の遠位優位・感覚優位）を基準に選ぶ。",
+   "memory_tip": "「長い神経ほど先から傷む」と考える。いちばん長いのは足へ行く神経なので、足先から靴下型に始まり、反射もアキレス腱から落ちる。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／肝不全・肝硬変",
+    "臨床検査／アルブミン・血小板"
+   ],
+   "stem": "肝不全でみられるのはどれか。",
+   "choices": [
+    "脳炎",
+    "裂肛",
+    "腹水貯留",
+    "血小板増加",
+    "高アルブミン血症"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。肝臓はアルブミンを作る臓器なので、肝不全では低アルブミン血症になり、血液が水を引き止める力（膠質浸透圧）が下がる。さらに門脈の圧が上がることも重なって、おなかに水がたまる（腹水）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肝不全で起こる脳の症状は「肝性脳症」で、脳の炎症（脳炎）ではない。肝臓で処理されなかったアンモニアなどが脳に働き、意識障害や羽ばたき振戦が出る。脳炎の主な原因はウイルス感染など。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "裂肛は、硬い便や太い便、頻回の下痢などで肛門の皮膚が裂けるもので、肝不全の所見ではない。肝硬変の門脈圧亢進で起こりやすいのは、食道・胃の静脈瘤。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "アルブミン合成の低下による膠質浸透圧の低下と、門脈圧の上昇（さらに腎臓でのナトリウムの貯留）が重なって、腹水がたまる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血小板は「減少」する。門脈圧が上がると脾臓が腫れて（脾腫・脾機能亢進）、血小板が脾臓にため込まれたり壊されたりするため。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルブミンは肝臓で作られるので、肝不全では「低」アルブミン血症になる。"
+     }
+    ],
+    "key_points": [
+     "肝臓が作るもの（アルブミン・凝固因子）が減る → 低アルブミン血症（腹水・浮腫）、出血しやすくなる。",
+     "肝臓が処理するもの（アンモニア・ビリルビン）がたまる → 肝性脳症（羽ばたき振戦）、黄疸。",
+     "門脈圧亢進 → 脾腫で血小板減少、食道静脈瘤、腹水。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腹水ができるしくみ",
+     "note": "肝硬変の腹水は、①低アルブミン血症による膠質浸透圧の低下、②門脈圧の上昇による腸の血管からの水の漏れ、③腎臓がナトリウムを強くため込むこと、などが重なって起こる。しくみは完全には分かっていないとされている。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ascites」https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/ascites（本文を確認）"
+    },
+    {
+     "topic": "門脈圧亢進症：脾腫・血小板減少・静脈瘤",
+     "note": "門脈の圧が上がると脾静脈の圧も上がり、脾臓が腫れる（脾腫・脾機能亢進）。その結果、血小板減少や白血球減少が起こる。食道下部や胃の静脈がふくらんで静脈瘤になり、破れると大量出血を起こすことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Portal Hypertension」https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portal-hypertension（本文を確認）"
+    },
+    {
+     "topic": "肝性脳症と羽ばたき振戦",
+     "note": "肝不全で、血液中のアンモニアなどがたまって脳の働きが落ち、意識レベルが下がる状態。軽い集中力の低下から昏睡までの幅がある。腕を前に伸ばして手首を反らせると、手がバタバタと落ちる「羽ばたき振戦」が、中くらいの段階でみられる。",
+     "reference": "Wikipedia（英語）「Hepatic encephalopathy」https://en.wikipedia.org/wiki/Hepatic_encephalopathy（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot91-95national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A092",
+     "title": "第58回OT国試 午前第92問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2294",
+     "title": "第58回作業療法士国家試験 午前92｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/ascites",
+     "title": "Ascites（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portal-hypertension",
+     "title": "Portal Hypertension（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/liver-structure-and-function",
+     "title": "Liver Structure and Function（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hepatic_encephalopathy",
+     "title": "Hepatic encephalopathy（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/anorectal-disorders/anal-fissure",
+     "title": "Anal Fissure（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脳炎」は「肝性脳症」と、「血小板増加」「高アルブミン血症」は増減を逆にした形。肝不全では「作る力が落ちる＝減る」が基本と押さえておけば、4・5はすぐに消せる。",
+   "memory_tip": "肝臓の仕事を「作る（アルブミン・凝固因子）」「片づける（アンモニア・ビリルビン）」の2つに分け、肝不全では作る物が減り、片づける物がたまる、と整理する。門脈圧亢進の3つ（脾腫・静脈瘤・腹水）を足せば、ほとんどの症状が説明できる。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／ビタミン欠乏症",
+    "生化学／脂溶性・水溶性ビタミン"
+   ],
+   "stem": "ビタミンと欠乏時の症候との組合せで正しいのはどれか。",
+   "choices": [
+    "ビタミンA　舌炎",
+    "ビタミンB1　皮下出血",
+    "ビタミンC　末梢神経障害",
+    "ビタミンD　骨粗鬆症",
+    "ビタミンK　壊血病"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。ビタミンDは腸からのカルシウム吸収を助けるので、不足すると骨の石灰化が悪くなり、骨がもろくなる。ほかの選択肢は、症状と別のビタミンが入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ビタミンA欠乏の代表は、夜盲症（暗い所で見えにくい）と、目の乾燥（眼球乾燥症）、皮膚の乾燥。舌炎は、ビタミンB2などのビタミンB群の欠乏でみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ビタミンB1欠乏の代表は、脚気（末梢神経障害・心不全）と、Wernicke脳症・Korsakoff症候群。皮下出血はビタミンC欠乏（壊血病）でみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンC欠乏は壊血病で、歯ぐきの出血や皮下出血などの出血症状が出る。末梢神経障害はビタミンB1（やB12）の欠乏でみられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ビタミンDが足りないと、腸からのカルシウム・リンの吸収が減り、骨の石灰化が悪くなる。子どもではくる病、大人では骨軟化症になり、骨粗鬆症の原因の一つにもなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンKは肝臓で凝固因子（II・VII・IX・X）を作るのに必要なので、欠乏すると出血しやすくなる（新生児では新生児出血症）。壊血病はビタミンC欠乏。"
+     }
+    ],
+    "key_points": [
+     "A＝夜盲症、B1＝脚気・Wernicke脳症、C＝壊血病（出血）、D＝くる病・骨軟化症（骨粗鬆症の一因）、K＝出血傾向。",
+     "「出血」はCとKの両方。Cは血管の弱さ（壊血病）、Kは凝固因子の不足、と理由で区別する。",
+     "末梢神経障害はB1（脚気）とB12。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビタミンDのはたらきと欠乏",
+     "note": "ビタミンDの主な働きは、腸からのカルシウムとリンの吸収を増やすこと。不足すると血中カルシウムが下がり、副甲状腺ホルモンが増えて骨からカルシウムが引き出される。骨の石灰化が悪くなり、子どもではくる病、大人では骨軟化症になる。骨粗鬆症については「一因となりうる」という書き方。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin D Deficiency and Dependency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-d-deficiency-and-dependency（本文を確認）"
+    },
+    {
+     "topic": "ビタミンB1欠乏：脚気とWernicke脳症",
+     "note": "白米中心の食事やアルコール多飲で起こりやすい。乾性脚気は左右対称の靴下・手袋型の末梢神経障害、湿性脚気は心不全。Wernicke脳症は、意識・精神の変化、眼振、運動失調、眼球運動の障害が出て、Korsakoff症候群（記憶障害・作話）に進むことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Thiamin Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency（本文を確認）"
+    },
+    {
+     "topic": "出血するビタミン欠乏：CとK",
+     "note": "ビタミンC欠乏（壊血病）では、毛穴のまわりの出血、歯ぐきの腫れと出血、下肢の皮下出血などが出る。ビタミンK欠乏では、肝臓で作られる凝固因子（II・VII・IX・X）が減って出血しやすくなり、新生児では生後数日の出血（新生児出血症）や頭蓋内出血が問題になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Vitamin C Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-c-deficiency ／「Vitamin K Deficiency」https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot91-95national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A093",
+     "title": "第58回OT国試 午前第93問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2295",
+     "title": "第58回作業療法士国家試験 午前93｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-d-deficiency-and-dependency",
+     "title": "Vitamin D Deficiency and Dependency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+     "title": "Thiamin Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-a-deficiency",
+     "title": "Vitamin A Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/riboflavin-deficiency",
+     "title": "Riboflavin Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-c-deficiency",
+     "title": "Vitamin C Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency",
+     "title": "Vitamin K Deficiency（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "ビタミンD欠乏の「教科書的な」病名は、くる病（子ども）と骨軟化症（大人）。骨粗鬆症との関係は、資料によって「起こす」「危険因子・一因になる」と書き方が違う。この問題では、ほかの4つがはっきり間違いなので、4を選ぶ。また、5の「壊血病」と2の「皮下出血」はどちらもビタミンCの症状で、ほかのビタミンに付け替えられている。",
+   "memory_tip": "症状からビタミンへ逆に考える。出血→CかK、骨→D、目→A、神経・心臓→B1。選択肢の組み合わせを1つずつこの表に当てはめる。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／肺血栓塞栓症・深部静脈血栓症",
+    "リハビリテーション医学／術後合併症"
+   ],
+   "stem": "肺塞栓症で誤っているのはどれか。",
+   "choices": [
+    "脱水が誘因となる。",
+    "Ⅰ型呼吸不全を呈する。",
+    "Dダイマーが上昇する。",
+    "下肢よりも上肢の術後に多い。",
+    "深部静脈血栓症との合併が多い。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。肺塞栓症の血栓のもと（塞栓源）は、約90％が下肢や骨盤の静脈にできた血栓で、人工股関節・人工膝関節など下肢の整形外科手術のあとに多い。「上肢の術後に多い」は上下が逆。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述。脱水で血液が濃くなると固まりやすくなる。ガイドラインでも、脱水は「血液凝固能の亢進」の危険因子に挙げられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述。血流が途切れた肺の部分ができ、換気と血流のバランスが崩れて低酸素血症になる。呼吸が速くなるのでPaCO2は上がらず、むしろ下がる。低酸素で高二酸化炭素を伴わない、I型呼吸不全の形をとる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述。Dダイマーは、血栓（フィブリン）が分解されたときにできる物質で、血栓症で上昇する。感度は高いが特異度は低いので、主に「正常なら否定しやすい」という使い方をする。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "誤っている記述（これが正答）。深部静脈血栓は上肢にできることは少なく、大部分が下肢にできる。肺塞栓症の塞栓源の約90％は下肢・骨盤の静脈で、下肢の整形外科手術はリスクが高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述。下肢の深部静脈にできた血栓がはがれて肺動脈に詰まるのが肺塞栓症なので、両者は一続きの病気とみなされ、まとめて静脈血栓塞栓症（VTE）と呼ぶ。"
+     }
+    ],
+    "key_points": [
+     "肺塞栓症の塞栓源の約90％は、下肢・骨盤の深部静脈血栓。深部静脈血栓症＋肺塞栓症＝静脈血栓塞栓症（VTE）。",
+     "Virchowの3因子：血流の停滞（安静・長時間の座位）、血管内皮の障害（手術・外傷）、血液凝固能の亢進（脱水・がん・妊娠など）。",
+     "血液ガスは、低酸素血症＋低二酸化炭素血症（I型呼吸不全）。Dダイマーは感度が高く、除外に使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Virchowの3因子と、肺塞栓症の危険因子",
+     "note": "静脈血栓は、血流の停滞、血管内皮の障害、血液凝固能の亢進の3つで起こりやすくなる。日本のガイドラインでは、凝固能を高める因子として、がん、妊娠・産後、手術・外傷・骨折、経口避妊薬、脱水などが挙げられている。下肢の整形外科手術を受ける患者は、特にリスクが高い群とされる。",
+     "reference": "日本循環器学会ほか『肺血栓塞栓症および深部静脈血栓症の診断，治療，予防に関するガイドライン（2017年改訂版）』https://js-phlebology.jp/wp/wp-content/uploads/2019/03/JCS2017_ito_h.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "肺塞栓症の血液ガスと呼吸不全の型",
+     "note": "呼吸不全は、高二酸化炭素血症を伴わないI型（ガス交換の障害）と、伴うII型（換気の不足）に分けられる。肺塞栓症は換気血流比の不均衡で低酸素になり、過換気でPaCO2は下がるので、I型の形をとる。型を分けるPaCO2の境目の数値は、ここでは公的資料で確認していないので、教科書で確かめておくとよい。",
+     "reference": "日本循環器学会ほか『肺血栓塞栓症および深部静脈血栓症の診断，治療，予防に関するガイドライン（2017年改訂版）』https://js-phlebology.jp/wp/wp-content/uploads/2019/03/JCS2017_ito_h.pdf（低二酸化炭素血症を伴う低酸素血症・I型呼吸不全の記述をPDF本文で確認）"
+    },
+    {
+     "topic": "人工関節置換術後の静脈血栓塞栓症",
+     "note": "人工股関節・人工膝関節置換術や股関節の骨折手術は、静脈血栓塞栓症のリスクが高い手術とされる。そのため術後は、早く体を動かす（早期離床）、足首の運動、弾性ストッキングや間欠的空気圧迫法、抗凝固薬などで予防する。深部静脈血栓のうち上肢にできるのは4〜10％程度とされている。",
+     "reference": "Wikipedia（英語）「Deep vein thrombosis」https://en.wikipedia.org/wiki/Deep_vein_thrombosis（本文を確認）／日本循環器学会ほかのガイドライン（2017年改訂版）https://js-phlebology.jp/wp/wp-content/uploads/2019/03/JCS2017_ito_h.pdf（早期離床・弾性ストッキング・間欠的空気圧迫法の記載をPDF本文で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot91-95national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A094",
+     "title": "第58回OT国試 午前第94問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2296",
+     "title": "第58回作業療法士国家試験 午前94｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://js-phlebology.jp/wp/wp-content/uploads/2019/03/JCS2017_ito_h.pdf",
+     "title": "肺血栓塞栓症および深部静脈血栓症の診断，治療，予防に関するガイドライン（2017年改訂版）（日本循環器学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism-pe/pulmonary-embolism-pe",
+     "title": "Pulmonary Embolism (PE)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_vein_thrombosis",
+     "title": "Deep vein thrombosis（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。1・2・3・5はどれも正しい知識なので、つい「Ⅰ型かⅡ型か」で迷いやすいが、肺塞栓症では過換気になるためPaCO2は上がらない（I型）。4は「下肢」と「上肢」を入れ替えただけの文。",
+   "memory_tip": "血栓は「重力で血がたまりやすく、動かさないと流れが止まる」足にできる、と考える。だから足の手術・長い安静・長時間の移動が危ない。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "社会福祉・制度／介護保険制度",
+    "介護保険／要介護認定と審査請求"
+   ],
+   "stem": "介護保険制度で正しいのはどれか。",
+   "choices": [
+    "都道府県の窓口で申請する。",
+    "特定疾病に慢性腎不全がある。",
+    "第1号被保険者は75歳以上である。",
+    "介護認定審査会で要介護度を判定する。",
+    "審査結果に対する再審査請求はできない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。要介護認定は、コンピュータによる一次判定のあと、保険者である市町村に置かれた介護認定審査会（保健・医療・福祉の学識経験者で構成）が二次判定をして、要介護度を判定する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "要介護認定の申請先は、保険者である市町村（特別区を含む）。都道府県ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "特定疾病（16種類）に慢性腎不全は入っていない。腎臓に関係するのは「糖尿病性神経障害、糖尿病性腎症及び糖尿病性網膜症」の1項目。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第1号被保険者は65歳以上。40歳以上65歳未満の医療保険加入者が第2号被保険者。75歳以上は、後期高齢者医療制度の対象年齢。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "要介護状態にあたるか、どの程度かの判定は、市町村に置かれる介護認定審査会で行われる。一次判定（認定調査と主治医意見書をもとにしたコンピュータ判定）を原案に、二次判定をする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "要介護認定の結果に不服があれば、都道府県に置かれる介護保険審査会に不服を申し立てられる。介護保険法での名前は「再審査請求」ではなく「審査請求」だが、「不服を申し立てる手段がない」という意味の5は誤り。"
+     }
+    ],
+    "key_points": [
+     "保険者・申請先・介護認定審査会は「市町村」。不服申し立て先の介護保険審査会は「都道府県」。",
+     "第1号被保険者＝65歳以上、第2号被保険者＝40〜64歳の医療保険加入者（特定疾病が原因のときだけ給付）。",
+     "特定疾病は16種類。腎臓は「糖尿病性腎症」だけで、慢性腎不全は入らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "介護保険の特定疾病（16種類）",
+     "note": "第2号被保険者（40〜64歳）は、特定疾病が原因で介護が必要になったときだけ給付を受けられる。特定疾病は、末期がん、関節リウマチ、ALS、後縦靱帯骨化症、骨折を伴う骨粗鬆症、初老期の認知症、パーキンソン病関連疾患、脊髄小脳変性症、脊柱管狭窄症、早老症、多系統萎縮症、糖尿病の三大合併症、脳血管疾患、閉塞性動脈硬化症、COPD、両側の膝または股関節の著しい変形を伴う変形性関節症。",
+     "reference": "厚生労働省「特定疾病の選定基準の考え方」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html（本文を確認）"
+    },
+    {
+     "topic": "要介護認定の流れ（一次判定・二次判定）",
+     "note": "市町村に申請すると、認定調査員が心身の状況を調べ、主治医意見書と合わせてコンピュータで一次判定をする。一次判定は「要介護認定等基準時間」という介護の手間のものさしで、実際の介護時間とは違う。その結果を原案に、介護認定審査会が二次判定をする。",
+     "reference": "厚生労働省「要介護認定に係る制度の概要」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo1.html ／「要介護認定はどのように行われるか」https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo2.html（どちらも本文を確認）"
+    },
+    {
+     "topic": "介護保険法の条文：被保険者・申請・審査請求",
+     "note": "第9条で、65歳以上が第1号被保険者、40歳以上65歳未満の医療保険加入者が第2号被保険者と決められている。第27条で、要介護認定の申請は市町村にする。第183条で、要介護認定などの処分に不服がある人は介護保険審査会に審査請求ができ、第184条で、介護保険審査会は各都道府県に置く。",
+     "reference": "e-Gov法令検索 API「介護保険法（平成九年法律第百二十三号）」https://laws.e-gov.go.jp/api/1/lawdata/409AC0000000123（第9条・第27条・第183条・第184条の本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot91-95national-examanation-am/",
+     "title": "第58回（R5）理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A095",
+     "title": "第58回OT国試 午前第95問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2297",
+     "title": "第58回作業療法士国家試験 午前95｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/about.html",
+     "title": "第58回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/api/1/lawdata/409AC0000000123",
+     "title": "介護保険法（e-Gov法令検索 API）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+     "title": "特定疾病の選定基準の考え方（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo1.html",
+     "title": "要介護認定に係る制度の概要（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "似た名前が2つある。要介護度を判定するのは市町村の「介護認定審査会」、認定結果への不服を審査するのは都道府県の「介護保険審査会」。また選択肢5は、法律の言葉では「審査請求」で、「再審査請求」という段階は介護保険法にない。解説によって「再審査請求ができる」「審査請求ができる」と書き方が違うが、どちらも「不服は申し立てられる」という意味で、5が誤りであることは変わらない。",
+   "memory_tip": "「審査会」の名前で区別する。「認定」が付けば判定（市町村）、「保険」が付けば不服の審査（都道府県）。"
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 96,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "精神医学／予後因子"
+   ],
+   "stem": "統合失調症で正しいのはどれか。",
+   "choices": [
+    "急性発症は予後が悪い。",
+    "若年発症は予後が悪い。",
+    "女性は男性より予後が悪い。",
+    "男性の発症率は女性の約2倍である。",
+    "発症から治療開始までの期間と予後は無関係である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "統合失調症では、発症が若いほど予後が悪いとされる。社会生活の力や学業・職業の経験を積む前に病気が始まり、陰性症状も残りやすいためである。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "急に（数日〜数週で）発症するタイプは、むしろ予後が比較的よい因子とされる。予後が悪いのは、何年もかけて気づかれないまま進む緩やかな（潜行性の）発症である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "若年発症は代表的な予後不良因子。発症前の社会的な力（病前機能）が育ちきらないうちに発症し、陰性症状が目立ちやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "予後が悪いと報告されているのは男性のほう。女性は発症年齢がやや遅く、抗精神病薬への反応もよい傾向がある（ただし全ての研究で一致しているわけではない）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "男女で2倍もの差はなく、有病率はおおむね同程度とされる。男女で目立って違うのは発症年齢で、男性のほうが早い（男性は20歳代前半〜半ば、女性は20歳代半ば〜後半）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発症から治療開始までの期間（精神病未治療期間）が長いほど予後は悪く、短いほどよい。そのため早期発見・早期治療が重視されている。"
+     }
+    ],
+    "key_points": [
+     "予後不良因子：若年発症、緩やかな（潜行性の）発症、病前機能が低い、陰性症状が多い、未治療期間が長い、男性。",
+     "予後良好因子：遅い発症・急な発症、病前機能が良い、陰性症状が少ない、未治療期間が短い。",
+     "有病率は生涯で約0.7%（約100人に1人弱）で、男女差はほぼない。男性のほうが発症が早い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の予後因子",
+     "note": "よい予後と関係するのは、病前の機能が良い、遅い発症や急な発症、陰性症状が少ない、認知機能の障害が軽い、未治療期間が短い、など。悪い予後と関係するのは、若年発症、病前機能が低い、統合失調症の家族歴、陰性症状が多い、未治療期間が長い、など。国試では「急性発症＝予後良好」「若年発症＝予後不良」がよく問われる。",
+     "reference": "MSD Manual Professional Version「Schizophrenia」https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia（本文を確認）"
+    },
+    {
+     "topic": "統合失調症の疫学と男女差",
+     "note": "生涯有病率は世界で約0.7%で、男女でおおむね同程度とされる。男性は20歳代前半〜半ばに発症することが多く、最大40%は20歳前に初発する。女性は20歳代半ば〜後半が多く、30歳代にもう一つの山がある。日本の患者数は約80万人といわれる。",
+     "reference": "MSD Manual Professional Version「Schizophrenia」（上記URL、本文を確認）／国立精神・神経医療研究センター こころの情報サイト「統合失調症」https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ（本文を確認）"
+    },
+    {
+     "topic": "早期治療と回復",
+     "note": "症状が出てから最初の治療までの期間が短いほど、治療への反応が早く、よくなりやすいとされる。急性期の症状が治まると回復期を経て長期の安定にいたるのが一般的な経過で、自己判断で薬をやめると再発しやすい。リハビリの場面でも、服薬の継続と再発のサインに気づく支援が大切になる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「統合失調症」https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ（本文を確認）／MSD Manual Professional Version「Schizophrenia」（上記URL、本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot96-100national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A096",
+     "title": "第59回PT国試 午前第96問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM096/",
+     "title": "59AM096｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+     "title": "Schizophrenia（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ",
+     "title": "統合失調症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「急性発症」は重く聞こえるので予後不良と思いがちだが、逆で予後は比較的よい。また「男性の発症率が2倍」は誤りで、男女差が大きいのは発症年齢のほう。",
+   "memory_tip": "「早く・ゆっくり・気づかれずに始まり、治療が遅れる」ほど予後が悪い、とまとめて覚える。急な発症は周りが気づきやすく、治療につながりやすい、と理由とセットにすると覚えやすい。"
+  },
+  {
+   "no": 97,
+   "topic_tags": [
+    "精神医学／不安症",
+    "精神医学／全般不安症"
+   ],
+   "stem": "全般性不安障害で正しいのはどれか。",
+   "choices": [
+    "慢性化はまれである。",
+    "男性と比較して女性に多い。",
+    "自律神経系の過活動はみられない。",
+    "症状の消長に環境要因は影響しない。",
+    "他の精神疾患と併存することはない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "全般性不安障害（全般不安症）は、女性に男性の約2倍多い。いろいろなことへの過剰な心配が長く続き、慢性化しやすく、自律神経の症状や他の精神疾患の併存もよくみられる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "慢性化はまれではない。経過は良くなったり悪くなったりを繰り返しながら長く続くのが普通で、診断にも6か月以上続くことが求められる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "有病率は女性が男性の約2倍とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自律神経の過活動はよくみられる。動悸、発汗、ふらつき・めまい、ふるえ、みぞおちの不快感などがWHOの国際疾病分類（ICD-10）の説明にも挙げられている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "環境要因は症状の波に影響する。ストレスの多い時期に悪化しやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "併存は多く、患者の多くが1つ以上の精神疾患を併せ持つ。うつ病、パニック障害、社交不安症などの他の不安症、アルコール使用障害が代表的。"
+     }
+    ],
+    "key_points": [
+     "全般不安症：特定の対象に限らない過剰な心配が長く続く（診断には6か月以上）。",
+     "女性に約2倍多い。経過は慢性で、ストレスで悪化しやすい。",
+     "身体症状：筋緊張、疲れやすさ、睡眠障害、落ち着きのなさ、動悸・発汗などの自律神経症状。",
+     "うつ病・他の不安症・アルコール使用障害との併存が多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "全般不安症の診断の考え方",
+     "note": "仕事や健康など多くのことについての過剰な心配が、6か月以上の大半の日に続き、自分でコントロールしにくい状態。落ち着きのなさ、疲れやすさ、集中しにくさ、いらいら、筋緊張、睡眠障害のうち3つ以上を伴うことが目安とされる（DSM-5-TR）。WHOのICD-10は、ふるえ、筋緊張、発汗、動悸、めまいなどを主な症状として挙げている。",
+     "reference": "MSD Manual Professional Version「Generalized Anxiety Disorder」https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/generalized-anxiety-disorder（本文を確認）／WHO ICD-10 Version:2019 F41.1 https://icd.who.int/browse10/2019/en#/F41.1（本文を確認）"
+    },
+    {
+     "topic": "不安症の種類",
+     "note": "不安症には、特定の対象への恐怖（限局性恐怖症）、人前での強い不安（社交不安症）、突然の強い不安発作（パニック症）、そして対象を限らない全般性の不安（全般不安症）などがある。動悸、呼吸困難、ふるえ、発汗などの身体症状を伴うことがある。どの不安が中心かで区別する。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「不安症」https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX（本文を確認）"
+    },
+    {
+     "topic": "全般不安症の疫学と経過",
+     "note": "1年間に世界の人口の約2%、米国では3〜4%が当てはまるとされる。成人期に始まることが多いが、どの年齢でも起こりうる。多くの人で何年も続き、ストレスの多い時期に悪化する。",
+     "reference": "MSD Manual Professional Version「Generalized Anxiety Disorder」（上記URL、本文を確認）／MSD Manual Consumer Version「Generalized Anxiety Disorder」https://www.msdmanuals.com/home/mental-health-disorders/anxiety-and-stress-related-disorders/generalized-anxiety-disorder（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot96-100national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A097",
+     "title": "第59回PT国試 午前第97問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM097/",
+     "title": "59AM097｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/generalized-anxiety-disorder",
+     "title": "Generalized Anxiety Disorder（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/mental-health-disorders/anxiety-and-stress-related-disorders/generalized-anxiety-disorder",
+     "title": "Generalized Anxiety Disorder（MSD Manual Consumer Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://icd.who.int/browse10/2019/en#/F41.1",
+     "title": "ICD-10 Version:2019 F41.1 Generalized anxiety disorder（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX",
+     "title": "不安症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜はまれである」「〜はみられない」「〜ことはない」と言い切る選択肢が4つ並ぶ。精神疾患の問題では、こうした断定は誤りのことが多い。",
+   "memory_tip": "「全般」は、心配の対象が全般（何にでも）で、期間も長く、体にも出て、他の病気とも重なる、と全部が広がるイメージでまとめる。"
+  },
+  {
+   "no": 98,
+   "topic_tags": [
+    "神経内科学／てんかん",
+    "神経内科学／ミオクロニー発作"
+   ],
+   "stem": "ミオクロニー発作で正しいのはどれか。",
+   "choices": [
+    "意識消失を伴うことが多い。",
+    "高齢で発症することが多い。",
+    "数分間持続する。",
+    "光刺激で誘発される。",
+    "片側性である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ミオクロニー発作は、手足や体幹が一瞬ピクッとする発作で、代表的な若年ミオクロニーてんかんでは光の点滅などの光刺激で誘発されやすい（光過敏性）。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "発作が一瞬で終わるため、意識は保たれることが多い。意識がなくなるのは、全身のけいれん（強直間代発作）に移ったときなどである。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "代表的な若年ミオクロニーてんかんは思春期に始まることが多い（国際抗てんかん連盟の解説では8〜40歳、典型的には10〜24歳）。高齢発症が多いわけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1回のぴくつきはミリ秒単位のごく短い筋収縮で、数分も続かない。数回続けて起こることはある。数分続くのは強直間代発作（通常1〜2分）などである。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "若年ミオクロニーてんかんでは光過敏性がよくみられ、光の点滅で誘発されることがある。睡眠不足、飲酒、朝の目覚め直後も誘因として知られる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "多くは両側（左右対称）に、上肢に目立って起こる。片側に起こることもあるが、「片側性である」と言い切るのは誤り。"
+     }
+    ],
+    "key_points": [
+     "ミオクロニー発作：一瞬（ミリ秒単位）のピクッとした筋収縮。意識は保たれることが多い。",
+     "若年ミオクロニーてんかん：思春期発症、起床後に多い、睡眠不足・飲酒・光刺激で誘発されやすい。",
+     "欠神発作は数秒〜30秒の意識消失で過呼吸で誘発、強直間代発作は意識消失を伴い1〜2分、と比べて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "若年ミオクロニーてんかん",
+     "note": "ミオクロニー発作を中心に、強直間代発作を伴うこともある全般てんかんの代表。8〜40歳（典型的には10〜24歳）に始まり、光過敏性がよくみられる。朝目覚めたとき、特に睡眠不足や飲酒のあとに起こりやすい。生活リズムを整えることが発作の予防に役立つ。",
+     "reference": "ILAE epilepsydiagnosis.org「Juvenile myoclonic epilepsy」https://www.epilepsydiagnosis.org/syndrome/jme-overview.html（本文を確認）／MSD Manual Professional Version「Seizure Disorders」https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders（本文を確認）"
+    },
+    {
+     "topic": "全般発作の種類と見分け方",
+     "note": "欠神発作は10〜30秒の意識消失とまぶたのぴくつきで、5〜15歳に始まり、過呼吸で誘発される。脱力発作は筋緊張が急に抜けて倒れ、頭のけがの危険がある。強直間代発作はふつう1〜2分続く。ミオクロニー発作は一瞬のぴくつきで意識は保たれやすい。持続時間と意識の有無で区別する。",
+     "reference": "MSD Manual Professional Version「Seizure Disorders」（上記URL、本文を確認）"
+    },
+    {
+     "topic": "ミオクロニー発作の定義",
+     "note": "1回または一連の、ごく短い筋収縮（ぴくつき）を指し、1回はふつうミリ秒単位で終わる。意識がなくなり、規則的なけいれんが続く間代発作とは区別される。ミオクロニー発作は転倒（ドロップアタック）の原因にもなりうる。",
+     "reference": "ILAE epilepsydiagnosis.org「Myoclonic seizure」https://www.epilepsydiagnosis.org/seizure/myoclonic-overview.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot96-100national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A098",
+     "title": "第59回PT国試 午前第98問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM098/",
+     "title": "59AM098｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+     "title": "Seizure Disorders（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.epilepsydiagnosis.org/syndrome/jme-overview.html",
+     "title": "Juvenile myoclonic epilepsy（ILAE epilepsydiagnosis.org）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.epilepsydiagnosis.org/seizure/myoclonic-overview.html",
+     "title": "Myoclonic seizure（ILAE epilepsydiagnosis.org）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「光刺激」と「過呼吸」の取り違えに注意。過呼吸で誘発されるのは欠神発作の特徴。また「数分間持続」は強直間代発作の特徴を混ぜたもの。",
+   "memory_tip": "ミオクロニーは「思春期・朝の目覚め・寝不足や飲酒のあと・光の点滅」と、起こりやすい場面をひとまとめにして覚える。発作そのものは「一瞬・両側・意識あり」。"
+  },
+  {
+   "no": 99,
+   "topic_tags": [
+    "臨床心理学／睡眠",
+    "生理学／レム睡眠・ノンレム睡眠"
+   ],
+   "stem": "ノンレム睡眠で正しいのはどれか。",
+   "choices": [
+    "夢を見る。",
+    "陰茎が勃起する。",
+    "急速眼球運動がみられる。",
+    "心拍数が不規則に変化する。",
+    "成人の睡眠の大半を占める。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "成人の睡眠では、ノンレム睡眠が全体の約75〜80%を占め、大半を占める。選択肢1〜4は、いずれもレム睡眠の特徴である。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "夢の多くはレム睡眠中にみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "睡眠中の陰茎の勃起（夜間陰茎勃起）は、主にレム睡眠中に一晩に数回起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "眠っているのに眼球が素早く動く（急速眼球運動）のがレム睡眠の特徴で、名前の由来でもある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血圧・脈拍・呼吸が不規則に変動するのはレム睡眠。ノンレム睡眠では心拍数や体温は下がり、安定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "成人ではノンレム睡眠が全睡眠時間の約75〜80%、レム睡眠が約20〜25%。"
+     }
+    ],
+    "key_points": [
+     "レム睡眠：夢、急速眼球運動、全身の筋の脱力、血圧・脈拍・呼吸の変動、陰茎勃起。",
+     "ノンレム睡眠：成人の睡眠の約75〜80%。心拍・体温は下がり安定。深いノンレム睡眠（徐波睡眠）は脳を休ませる。",
+     "レム睡眠とノンレム睡眠は約90分の周期で一晩に何回か繰り返す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "睡眠の段階と周期",
+     "note": "ノンレム睡眠は浅いN1・N2から深いN3（徐波睡眠）に分けられ、N3は起こしにくい深い眠り。レム睡眠は90〜120分ごとに周期的に現れ、一晩に5〜6回の周期を繰り返す。脳波は低電圧の速い波で、姿勢を保つ筋は脱力する。",
+     "reference": "MSD Manual Professional Version「Approach to the Patient With a Sleep or Wakefulness Disorder」https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder（本文を確認）／厚生労働省 e-ヘルスネット「眠りのメカニズム」https://kennet.mhlw.go.jp/information/information/heart/k-01-002.html（本文を確認）"
+    },
+    {
+     "topic": "夜間陰茎勃起",
+     "note": "健康な男性は睡眠中に一晩に数回勃起があり、主にレム睡眠中に起こる。睡眠中の勃起が保たれているかどうかは、勃起障害が心因性か器質性かを見分ける手がかりになる。",
+     "reference": "MSD Manual Professional Version「Erectile Dysfunction」https://www.msdmanuals.com/professional/genitourinary-disorders/male-sexual-dysfunction/erectile-dysfunction（本文を確認）／Wikipedia「Nocturnal penile tumescence」https://en.wikipedia.org/wiki/Nocturnal_penile_tumescence（本文を確認）"
+    },
+    {
+     "topic": "ノンレム睡眠とレム睡眠の役割",
+     "note": "ノンレム睡眠では脳波の活動が下がり、深いノンレム睡眠は大脳を休ませる。レム睡眠では脳波は比較的活発だが、全身の筋は脱力して体を休める。両者は約90分の周期で入れ替わる。",
+     "reference": "厚生労働省 e-ヘルスネット「眠りのメカニズム」https://kennet.mhlw.go.jp/information/information/heart/k-01-002.html（本文を確認）／MSD Manual Professional Version「Approach to the Patient With a Sleep or Wakefulness Disorder」（上記URL、本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot96-100national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A099",
+     "title": "第59回PT国試 午前第99問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM099/",
+     "title": "59AM099｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder",
+     "title": "Approach to the Patient With a Sleep or Wakefulness Disorder（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/heart/k-01-002.html",
+     "title": "眠りのメカニズム（厚生労働省 e-ヘルスネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nocturnal_penile_tumescence",
+     "title": "Nocturnal penile tumescence（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/male-sexual-dysfunction/erectile-dysfunction",
+     "title": "Erectile Dysfunction（MSD Manual Professional Version）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1〜4はすべて「レム睡眠なら正しい」文。問題文が「ノンレム睡眠」を問うていることを読み落とさない。",
+   "memory_tip": "レム睡眠は「体は休んで脳は活発」なので、夢・目の動き・自律神経の揺れがまとまって起こる、と考える。残りの静かな睡眠がノンレム睡眠で、量としてはこちらが多い。"
+  },
+  {
+   "no": 100,
+   "topic_tags": [
+    "臨床心理学／睡眠衛生指導",
+    "精神医学／うつ病と不眠"
+   ],
+   "stem": "入眠困難を訴えるうつ病患者に対する睡眠衛生指導で最も適切なのはどれか。",
+   "choices": [
+    "「夕方1時間以上の昼寝をしましょう」",
+    "「できるだけ一定時刻に起床しましょう」",
+    "「就床直前にアルコール飲料を飲みましょう」",
+    "「眠くなくても一定の時刻に就床しましょう」",
+    "「入眠できなくても寝床から出ないようにしましょう」"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "寝つきの悪さには、寝る時刻よりも、毎朝同じ時刻に起きることで体内時計を整えるのが基本となる。起床後に光を浴びると、夜に自然な眠気が来やすくなる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "夕方の長い昼寝は、夜の眠気を減らして寝つきを悪くする。昼寝をするなら30分以内を目安に短くする。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "起床時刻を毎日（休日も）そろえると、体内時計が整い、夜に眠気が来る時刻も安定する。起床後に朝の光を浴びることも体内時計のリセットに役立つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "寝酒は、寝つきを一時的に助けても、眠りを浅くし、夜中に目が覚めやすくなるため、睡眠の質を悪くする。眠るためにお酒を飲むことは勧められない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "眠気がないのに無理に寝ようとすると、かえって脳の興奮が高まり寝つきが悪くなる。眠気が来てから寝床に入る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "寝つけないときは、いったん寝床を離れ、静かで暗めの場所でリラックスし、眠気が来てから戻る。寝床で眠れずに過ごすと「寝床＝眠れない場所」と結びつき、不眠が続きやすい。"
+     }
+    ],
+    "key_points": [
+     "睡眠衛生指導の基本は「起きる時刻をそろえる」。寝る時刻は眠気が来てから。",
+     "眠れないときは寝床を離れ、眠くなってから戻る（刺激制御）。",
+     "寝酒はしない。昼寝は短く（30分以内が目安）。",
+     "起床後に朝の光を浴びると体内時計が整う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "健康づくりのための睡眠ガイド2023（厚生労働省）",
+     "note": "就寝前に少なくとも1時間はリラックスし、眠気が来てから寝床に入る。寝つけないときは一度寝床を離れ、眠気が来てから戻る。起床後に朝日の強い光を浴びると体内時計がリセットされる。晩酌での深酒や寝酒は睡眠の質を悪くする可能性がある。",
+     "reference": "厚生労働省「健康づくりのための睡眠ガイド2023」PDF25・28・29・32ページ付近 https://www.mhlw.go.jp/content/001305530.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "高齢者の床上時間と昼寝",
+     "note": "高齢者では、寝床で過ごす時間（床上時間）が長すぎること自体が健康リスクになり、8時間以上にならないことが目安とされる。床上時間の目安は、実際に眠っている時間＋30分程度。30分以上の昼寝を習慣にしている人は、昼寝習慣がない人より将来の死亡リスクが高いとの報告もある。入院・施設での生活指導にも関わる内容。",
+     "reference": "厚生労働省「健康づくりのための睡眠ガイド2023」高齢者版 PDF21ページ付近 https://www.mhlw.go.jp/content/001305530.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "不眠への行動的な対応（睡眠衛生）",
+     "note": "起床時刻は休日も含め毎日そろえる。昼寝は毎日同じ時間に30分以内にとどめる。20分以内に眠れなければ寝床を出て、眠くなってから戻る。寝床は眠ること以外（読書・テレビなど）に使わない。アルコールは眠るために使わない。",
+     "reference": "MSD Manual Professional Version「Approach to the Patient With a Sleep or Wakefulness Disorder」https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder（本文を確認）／厚生労働省 e-ヘルスネット「快眠と生活習慣」https://kennet.mhlw.go.jp/information/information/heart/k-01-004.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot96-100national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題96～100】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A100",
+     "title": "第59回PT国試 午前第100問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM100/",
+     "title": "59AM100｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001305530.pdf",
+     "title": "健康づくりのための睡眠ガイド2023（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/approach-to-the-patient-with-a-sleep-or-wakefulness-disorder",
+     "title": "Approach to the Patient With a Sleep or Wakefulness Disorder（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/heart/k-01-004.html",
+     "title": "快眠と生活習慣（厚生労働省 e-ヘルスネット）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「一定の時刻に」という言葉は選択肢2と4の両方にある。そろえるのは「起床」で、「就床」は眠気が来てからにする、と区別する。",
+   "memory_tip": "体内時計のスタートボタンは「朝起きる時刻」と考える。スタートをそろえれば、ゴール（夜の眠気）も自然にそろう。"
+  }
+ ]
+}

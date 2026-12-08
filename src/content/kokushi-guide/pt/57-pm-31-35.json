@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "整形外科学／変形性膝関節症",
+    "臨床医学／X線所見"
+   ],
+   "stem": "変形性膝関節症で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "男性に好発する。",
+    "一次性の頻度が高い。",
+    "起立動作時の痛みが強い。",
+    "膝外反変形を生じやすい。",
+    "エックス線写真で骨硬化像がみられる。"
+   ],
+   "answer": [
+    2,
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "「2つ選べ」の問題でしたが、正しい内容の選択肢が3つ（2：一次性が多い、3：起立動作時の痛み、5：X線で骨硬化像）あったため、厚生労働省は「2・3」「2・5」「3・5」のどの組み合わせを選んでも正解として採点しました。公式の正答は2・3・5です。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "変形性膝関節症の症状の進み方",
+     "note": "初期は立ち上がりや歩き始めなど、動作の開始時だけ痛み、休むとおさまる。中期になると正座や階段の昇り降りがつらくなり、末期には安静時も痛み、変形が目立って膝が伸びきらなくなる。関節に水がたまることもある。",
+     "reference": "日本整形外科学会「変形性膝関節症」 https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    },
+    {
+     "topic": "一次性と二次性",
+     "note": "はっきりした原因のない一次性（加齢による軟骨のすり減り、肥満、遺伝的な素因などが背景）が大部分を占める。骨折や靱帯・半月板の損傷、化膿性関節炎のあとなど、先にある病気やけがが原因のものを二次性という。",
+     "reference": "日本整形外科学会「変形性膝関節症」 https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    },
+    {
+     "topic": "変形性関節症のX線所見",
+     "note": "関節裂隙の狭小化（軟骨がすり減ってすき間が狭くなる）、骨棘の形成、軟骨下骨の硬化（白く写る）、骨嚢胞が代表的な所見。膝は体重のかかった状態をみるため、立位で撮影することが多い。",
+     "reference": "第57回PT 午後31の解説（PTカコモン） https://st-toolbox.com/pt-kakomon/q/57-B031、第57回（R4）PT午後31〜35の解説（明日へブログ） https://asitahe.com/57rigaku31-35national-examanation-pm/（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku31-35national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B031",
+     "title": "第57回PT国試 午後第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P031.html",
+     "title": "第57回PT 午後31（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "excluded": "３通りの解答を正解として採点する。（理由：３つの選択肢が正解であるため、３通りの解答を正解として採点する。） 認められる解答：2・3 または 2・5 または 3・5",
+   "trap": "1の「男性に好発」は誤りで、中高年の女性に多い（男女比は1:4とする資料、1:2〜1:4とする資料があり、表現に幅がある）。4の「外反変形」も誤りで、日本人では内側の関節面が傷みやすく、内反変形（O脚）になりやすい。性別と変形の向きは、言いかえてひっかけにされやすい。",
+   "memory_tip": "「中高年の女性・一次性・O脚・動き始めが痛い・X線で骨が白く硬くなる」を1つのまとまりとして覚える。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "評価学／SIAS（脳卒中機能障害評価法）",
+    "神経障害理学療法学／脳卒中"
+   ],
+   "stem": "SIASに含まれるのはどれか。",
+   "choices": [
+    "意識レベル",
+    "痛覚",
+    "非麻痺側筋力",
+    "病的反射",
+    "麻痺側筋力"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "SIASは脳卒中の機能障害を9つの分類・22項目で評価する方法で、麻痺のない側（非麻痺側）の機能として、握力と大腿四頭筋筋力を含む。したがって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SIASに意識レベルの項目はない。意識レベルはJCSやGCSで評価する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SIASの感覚の項目は、上肢・下肢の触覚と位置覚の4項目で、痛覚は入っていない。別に「疼痛」の項目（肩の痛みなど、脳卒中に関係する痛みの有無）があるが、これは痛覚の検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "非麻痺側機能として、握力と大腿四頭筋筋力の2項目がある。非麻痺側も、寝ている期間が長いと弱り、動作の自立に関わるため評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Babinski反射などの病的反射は含まれない。反射に関しては、筋緊張の分類の中に上肢・下肢の腱反射の項目がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "麻痺側は「筋力」ではなく、どれだけ分離して動かせるかを課題（膝・口テスト、手指テスト、股関節屈曲テスト、膝関節伸展テスト、足パットテスト）で0〜5点で評価する。"
+     }
+    ],
+    "key_points": [
+     "SIASは9分類・22項目：麻痺側運動5、筋緊張4（腱反射・筋緊張）、感覚4（触覚・位置覚）、関節可動域2、疼痛1、体幹2（腹筋力・垂直性）、視空間認知1、言語1、非麻痺側機能2（握力・大腿四頭筋筋力）。",
+     "麻痺側運動は0〜5点、それ以外は0〜3点で、点が高いほど障害が軽い。",
+     "SIASに入っていないもの：意識レベル、痛覚、病的反射、麻痺側の筋力（MMT）。",
+     "検査はすべて座ったままでできる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SIASの項目と点数のつけ方",
+     "note": "麻痺側運動は上肢2項目（膝・口テスト、手指テスト）、下肢3項目（股関節屈曲、膝関節伸展、足パット）で各0〜5点。筋緊張・感覚・関節可動域・疼痛・体幹・視空間認知・言語・非麻痺側機能は各0〜3点。非麻痺側の握力は3kg・10kg・25kgを区切りに点をつけるため、2kgほどの小さな変化は点数に出にくいとされる。",
+     "reference": "Yagihashi K, et al. Pattern of item score change in Stroke Impairment Assessment Set in comprehensive inpatient rehabilitation wards. Fujita Med J 2020 https://doi.org/10.20407/fmj.2019-010（PMC全文を確認）"
+    },
+    {
+     "topic": "SIASの信頼性・妥当性",
+     "note": "1990年ころに日本で作られた評価法で、検者間の一致度は高い（非麻痺側の大腿四頭筋の項目は点数が偏るため一致度がやや低い）。運動項目はBrunnstromステージと、下肢の点数はFIMの移動の点数と、体幹の点数は腹筋のMMTと関連があると報告されている。退院時のADLの予測にも使われる。",
+     "reference": "Liu M, et al. Psychometric properties of the Stroke Impairment Assessment Set (SIAS). Neurorehabil Neural Repair 2002 https://doi.org/10.1177/0888439002239279（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "意識レベルの評価（JCSとGCS）",
+     "note": "意識レベルはSIASではなく、JCSやGCSで評価する。GCSは開眼（1〜4点）・言語（1〜5点）・運動（1〜6点）の合計3〜15点で、点が低いほど意識障害が重い。",
+     "reference": "Wikipedia英語版「Glasgow Coma Scale」 https://en.wikipedia.org/wiki/Glasgow_Coma_Scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku31-35national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B032",
+     "title": "第57回PT国試 午後第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P032.html",
+     "title": "第57回PT 午後32（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.20407/fmj.2019-010",
+     "title": "Pattern of item score change in Stroke Impairment Assessment Set in comprehensive inpatient rehabilitation wards（Fujita Med J 2020、PMC8766651）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/0888439002239279",
+     "title": "Psychometric properties of the Stroke Impairment Assessment Set (SIAS)（Neurorehabil Neural Repair 2002）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「疼痛」の項目があるので「痛覚」も入っていると思いやすいが、感覚の項目は触覚と位置覚だけ。また、麻痺側の評価は筋力ではなく運動の分離の程度である点、「非麻痺側」と「麻痺側」の取り違えに注意。",
+   "memory_tip": "SIASは「麻痺側は動きの質、非麻痺側は力（握力・大腿四頭筋）」と、左右で見るものが違うと整理する。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／神経学的検査",
+    "神経内科学／Parkinson病（固縮）"
+   ],
+   "stem": "Parkinson病の評価で適切なのはどれか。",
+   "choices": [
+    "Beevor徴候",
+    "Finkelstein test",
+    "MAS",
+    "SARA",
+    "Westphal現象"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Westphal現象は、筋を他動的に短くしたときに、ゆるむはずの筋がかえって収縮する現象（短縮反応）で、Parkinson病の固縮でみられる。ほかの選択肢は腹筋麻痺・腱鞘炎・痙縮・小脳性運動失調の評価なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Beevor徴候は、あお向けで頭を持ち上げたとき、へそが頭のほうへ動く所見。腹直筋の下部だけが弱いときに出て、下位胸髄の障害（T10前後。資料によりT9〜T10、T10〜T12と幅がある）や一部の筋疾患でみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Finkelstein testは、母指を握って手関節を尺屈させ、橈骨茎状突起のあたりに痛みが出るかをみる検査。de Quervain病（狭窄性腱鞘炎）の評価に使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MAS（Modified Ashworth Scale）は、他動的に動かしたときの抵抗から痙縮を段階づける尺度。脳卒中などの上位運動ニューロン障害で使う。Parkinson病の固縮の評価ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SARA（Scale for the Assessment and Rating of Ataxia）は、歩行・立位・指鼻試験などで運動失調の重さを点数にする尺度。脊髄小脳変性症など、小脳性の失調の評価に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "たとえば足関節を他動的に背屈させると、短くなった前脛骨筋が収縮して、手を離してもしばらく背屈位が残る。固縮に伴う所見で、Parkinson病の評価として適切。"
+     }
+    ],
+    "key_points": [
+     "Westphal現象＝筋を短縮させると逆に収縮する（短縮反応）。Parkinson病の固縮でみられる。",
+     "MAS＝痙縮、SARA＝小脳性運動失調、Finkelstein test＝de Quervain病、Beevor徴候＝下部腹直筋の筋力低下。",
+     "Parkinson病の重症度はHoehn & Yahr分類やUPDRS（MDS-UPDRS）で評価する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Parkinson病の固縮と短縮反応",
+     "note": "固縮は、関節を他動的に動かしたとき、角度や速さにあまり関係なく一様な抵抗がある状態（鉛管様・歯車様）。前脛骨筋で短縮反応がよく出ることが筋電図の研究で示されている。固縮には、短縮した筋の興奮と、伸ばされた筋の抑制の両方が関わるとする研究もある。一方、最近の研究では、固縮の強さと最もよく関連するのは長潜時の伸張反射で、短縮反応は健常者と差がなかったという結果もあり、しくみには議論がある。",
+     "reference": "Berardelli A, et al. J Neurol Neurosurg Psychiatry 1983 https://doi.org/10.1136/jnnp.46.1.45、Xia R, et al. Exp Brain Res 2011 https://doi.org/10.1007/s00221-011-2594-2、Asci F, et al. Brain 2023 https://doi.org/10.1093/brain/awad114（いずれもPubMedの要約のみ確認）"
+    },
+    {
+     "topic": "Beevor徴候",
+     "note": "腹直筋の上部が保たれ下部が弱いと、頭を上げたときに上部が強く引っぱり、へそが頭側へ動く。脊髄損傷のほか、ALSや顔面肩甲上腕型筋ジストロフィーなどでもみられることがある。障害レベルは資料によりT9〜T10、T10〜T12などと書き方に幅がある。",
+     "reference": "Wikipedia英語版「Beevor's sign」 https://en.wikipedia.org/wiki/Beevor%27s_sign"
+    },
+    {
+     "topic": "Finkelstein testとEichhoff test",
+     "note": "原法は、検者が患者の母指をつかんで手関節を尺屈させる。母指を握りこぶしの中に入れて尺屈させるのはEichhoff testで、こちらは偽陽性が多いとされる。日本の教科書や解説では、握り込む方法をFinkelstein testとして説明していることが多く、名称の使い方に違いがある。どちらもde Quervain病（短母指伸筋・長母指外転筋の腱鞘炎）の検査。",
+     "reference": "Wikipedia英語版「Finkelstein's test」 https://en.wikipedia.org/wiki/Finkelstein%27s_test"
+    },
+    {
+     "topic": "SARA（運動失調の評価）",
+     "note": "脊髄小脳失調症の患者で作られた尺度で、検者間信頼性（ICC 0.98）や再検査信頼性（ICC 0.90）が高いと報告されている。点数はBarthel Indexとも強く関連し（r=−0.80）、治療研究の主な評価項目として使われる。",
+     "reference": "Schmitz-Hübsch T, et al. Neurology 2006 https://doi.org/10.1212/01.wnl.0000219042.60538.92（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku31-35national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B033",
+     "title": "第57回PT国試 午後第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P033.html",
+     "title": "第57回PT 午後33（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1210925/",
+     "title": "The reflex on shortening (the Westphal phenomenon) in deforming muscular (torsion) dystrophy（1975、ロシア語論文の英文要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1136/jnnp.46.1.45",
+     "title": "Physiological mechanisms of rigidity in Parkinson's disease（J Neurol Neurosurg Psychiatry 1983）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Westphal%27s_sign",
+     "title": "Westphal's sign（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beevor%27s_sign",
+     "title": "Beevor's sign（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Finkelstein%27s_test",
+     "title": "Finkelstein's test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/67.2.206",
+     "title": "Interrater reliability of a modified Ashworth scale of muscle spasticity（Phys Ther 1987）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1212/01.wnl.0000219042.60538.92",
+     "title": "Scale for the assessment and rating of ataxia: development of a new clinical scale（Neurology 2006）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Westphal徴候（Westphal's sign）」という似た名前の別の所見があり、こちらは膝蓋腱反射の消失・減弱を指す。国試のPT領域で「Westphal現象」といえば、Parkinson病の固縮でみられる短縮反応のこと。また、MASは「筋緊張の評価」なのでParkinson病にも使えそうに見えるが、痙縮の尺度である。",
+   "memory_tip": "「縮めたのに縮む」がWestphal現象。固縮（Parkinson病）とセットで覚え、痙縮（MAS）・失調（SARA）と評価の対象を対応させる。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "臨床医学／熱傷（深度分類）",
+    "臨床医学／熱傷面積"
+   ],
+   "stem": "熱傷について正しいのはどれか。",
+   "choices": [
+    "Ⅰ度熱傷では水疱がみられる。",
+    "Ⅲ度熱傷では創底から上皮化が起こる。",
+    "深達性Ⅱ度熱傷では痛覚鈍麻がみられる。",
+    "浅達性Ⅱ度熱傷では水疱底は蒼白である。",
+    "熱傷面積はⅠ、Ⅱ、Ⅲ度すべての面積を合わせて計算する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "深達性Ⅱ度熱傷は真皮の深い層まで傷つき、感覚を受けとる神経の終末もこわれるため、痛みの感じ方が鈍くなる。ほかの選択肢は深度の特徴の取り違えや、面積の数え方の誤りなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅰ度熱傷は表皮だけの損傷で、赤くなって痛むが、水疱はできない。水疱ができるのはⅡ度熱傷。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅲ度熱傷は皮膚の全層がこわれ、新しい皮膚のもとになる毛包や汗腺も失われるため、創の底からは上皮化しない。上皮化は創のふちからだけで、小さいもの以外は植皮が必要になる。創の底に残った毛包などから上皮化するのはⅡ度熱傷。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "深達性Ⅱ度熱傷では、真皮の深い層まで傷つき知覚神経が障害されるため、浅達性Ⅱ度より痛みが弱く、痛覚が鈍くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "浅達性Ⅱ度熱傷は真皮の血流が保たれているので、水疱の底は赤く、強い痛みがある。水疱の底が白っぽい（蒼白）のは深達性Ⅱ度熱傷。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "熱傷面積はⅡ度とⅢ度の面積を合わせて計算し、Ⅰ度は含めない。成人は9の法則、小児は5の法則やLund-Browderの法則で見積もる。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ度：表皮のみ。発赤と痛み、水疱なし、数日で治り瘢痕を残さない。",
+     "浅達性Ⅱ度：水疱あり・水疱底は赤・強い痛み。深達性Ⅱ度：水疱底は白っぽい・痛覚鈍麻・瘢痕を残しやすい。",
+     "Ⅲ度：白〜褐色・乾燥・痛みなし。上皮化は創のふちからのみで、植皮が必要なことが多い。",
+     "熱傷面積はⅡ度＋Ⅲ度で数え、Ⅰ度は入れない（9の法則・5の法則・Lund-Browder・手掌法）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "熱傷深度ごとの治るまでの期間",
+     "note": "Ⅰ度は数日、浅達性Ⅱ度はおよそ1〜2週間、深達性Ⅱ度は2週間以上（3〜4週とする資料もある）、Ⅲ度は1か月以上かかる。期間の数字は資料により少しずつ違うので、「深いほど長く、深達性Ⅱ度から瘢痕が残りやすい」という順番で覚えるのが確実。",
+     "reference": "MSDマニュアル プロフェッショナル版「Burns」 https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns、Wikipedia日本語版「熱傷」 https://ja.wikipedia.org/wiki/熱傷"
+    },
+    {
+     "topic": "熱傷面積の見積もり方",
+     "note": "成人の9の法則では、頭部・左右の上肢がそれぞれ9%、体幹の前面・後面・左右の下肢がそれぞれ18%、陰部が1%。小児は頭が大きいので5の法則やLund-Browderの法則を使う。狭い範囲や散らばった熱傷は、本人の手のひら（指を含む）を約1%とする手掌法で見積もる。",
+     "reference": "日本熱傷学会「熱傷診療ガイドライン 改訂第2版」 http://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf、Wikipedia日本語版「熱傷」 https://ja.wikipedia.org/wiki/熱傷"
+    },
+    {
+     "topic": "熱傷の深さの見分け方",
+     "note": "臨床では、熟練した医師が見た目（色、水疱、押したときの赤みの戻り、痛み）で判断するのが最も広く行われている。より正確に判定する方法として、レーザー・ドップラー血流計測などの併用がガイドラインで推奨されている。受傷直後は深さがはっきりせず、数日で深くなることもある。",
+     "reference": "日本熱傷学会「熱傷診療ガイドライン 改訂第2版」 http://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku31-35national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B034",
+     "title": "第57回PT国試 午後第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P034.html",
+     "title": "第57回PT 午後34（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns",
+     "title": "Burns（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/熱傷",
+     "title": "熱傷（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "http://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf",
+     "title": "熱傷診療ガイドライン 改訂第2版（日本熱傷学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「浅い熱傷ほど痛い」が基本。深達性Ⅱ度で痛みが鈍くなり、Ⅲ度では痛みがなくなる。水疱の底の色（浅達性は赤、深達性は白）を逆にしたひっかけに注意。",
+   "memory_tip": "深くなるほど「赤→白」「痛い→鈍い→痛くない」「早く治る→瘢痕→植皮」と、3つの変化をそろえて覚える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "評価学／疼痛評価",
+    "評価学／臨床評価スケール"
+   ],
+   "stem": "疼痛検査に用いるのはどれか。2つ選べ。",
+   "choices": [
+    "face scale",
+    "GCS",
+    "mRS",
+    "MTS〈Modified Tardieu Scale〉",
+    "NRS"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "痛みは本人にしか分からない主観的な症状なので、本人が答える尺度で評価する。顔の表情の絵から選ぶface scaleと、0〜10の数字で答えるNRSが疼痛検査なので、正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "face scaleは、表情の絵の中から今の痛みに近いものを選んでもらう尺度。数字や言葉で表すのが難しい小児や高齢者にも使いやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "GCS（Glasgow Coma Scale）は、開眼・言語・運動の反応を点数にする意識レベルの評価。痛みの強さを測るものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "mRS（modified Rankin Scale）は、症状なし（0）から死亡（6）までの7段階で、脳卒中後などの障害の程度（生活の自立度）を評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "MTS（Modified Tardieu Scale）は、速さを変えて他動的に筋を伸ばし、引っかかる角度と筋の反応から痙縮を評価する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "NRS（Numerical Rating Scale）は、痛みなしを0、考えられる最悪の痛みを10として、今の痛みを0〜10の11段階の数字で答えてもらう。"
+     }
+    ],
+    "key_points": [
+     "疼痛の評価：NRS、VAS、VRS、face scale（いずれも本人が答える）。",
+     "GCS・JCS＝意識レベル、mRS＝障害の程度（0〜6）、MAS・MTS＝痙縮。",
+     "NRSは0〜10の11段階で、口頭で答えられるのが利点。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NRSとface scaleの使い分け",
+     "note": "NRSは0〜10の11段階で、0が痛みなし、1〜3が軽度、4〜6が中等度、7〜10が強い痛みとする目安がある。表情の絵を使う尺度にはいくつか種類があり、Wong-Baker FACESは6つの顔に0・2・4・6・8・10の点をつけ、3歳くらいから使える。国内の解説では0〜5の6段階として紹介されることもあり、点のつけ方は尺度によって違う。",
+     "reference": "Wikipedia英語版「Pain scale」 https://en.wikipedia.org/wiki/Pain_scale、Wikipedia英語版「Wong–Baker Faces Pain Rating Scale」 https://en.wikipedia.org/wiki/Wong%E2%80%93Baker_Faces_Pain_Rating_Scale"
+    },
+    {
+     "topic": "Modified Tardieu Scale（MTS）のしくみ",
+     "note": "できるだけ速く伸ばしたときに急に抵抗が出る角度をR1、ゆっくり伸ばしたときの最終角度をR2とする。R2−R1が大きければ痙縮の要素が大きく、小さければ拘縮の要素が大きいと考える。筋の反応の質はX scoreとして段階づける。伸ばす速さで反応が変わる、という痙縮の特徴をとらえやすい。",
+     "reference": "Shu X, et al. BMJ Open 2021 https://doi.org/10.1136/bmjopen-2021-050711（PMC全文を確認）"
+    },
+    {
+     "topic": "modified Rankin Scale（mRS）",
+     "note": "0：症状なし、1：症状はあるが普段の活動はできる、2：軽度の障害、3：中等度の障害（介助は要るが歩ける）、4：中等度から重度の障害（歩行や身の回りに介助が必要）、5：重度の障害（寝たきり・常に介護が必要）、6：死亡。脳卒中の臨床研究で転帰の指標としてよく使われる。",
+     "reference": "Wikipedia英語版「Modified Rankin Scale」 https://en.wikipedia.org/wiki/Modified_Rankin_Scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku31-35national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B035",
+     "title": "第57回PT国試 午後第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P035.html",
+     "title": "第57回PT 午後35（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pain_scale",
+     "title": "Pain scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wong%E2%80%93Baker_Faces_Pain_Rating_Scale",
+     "title": "Wong–Baker Faces Pain Rating Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glasgow_Coma_Scale",
+     "title": "Glasgow Coma Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Modified_Rankin_Scale",
+     "title": "Modified Rankin Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1136/bmjopen-2021-050711",
+     "title": "Validity and reliability of the Modified Tardieu Scale as a spasticity outcome measure of the upper limbs in adults with neurological conditions（BMJ Open 2021、PMC8712979）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "略語だけ並べて目的を問う問題。MTSはMMT（徒手筋力検査）やMAS（痙縮）と見た目が似ているので混同しやすい。Modified Tardieu Scaleは痙縮の評価であって、痛みの評価ではない。",
+   "memory_tip": "「痛みは本人に聞く」。数字で聞くのがNRS、線で示すのがVAS、言葉で選ぶのがVRS、顔で選ぶのがface scale、と聞き方の違いで整理する。"
+  }
+ ]
+}

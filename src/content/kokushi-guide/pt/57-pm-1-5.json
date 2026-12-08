@@ -1,0 +1,533 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "運動学／姿勢制御（足関節戦略）",
+    "運動学／外乱と筋活動"
+   ],
+   "stem": "プラットホームが後方へ動いたときの姿勢の変化と筋活動を図に示す。外乱に対して最も早く筋活動が観察された筋①に相当するのはどれか。",
+   "choices": [
+    "脊柱起立筋",
+    "前脛骨筋",
+    "ハムストリングス",
+    "腓腹筋",
+    "腹直筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "足元の台が後ろへ動くと、体は相対的に前へ倒れる。これを足関節を中心に立て直す「足関節戦略」では、体の後ろ側の筋が、足に近い腓腹筋から順に、ハムストリングス、脊柱起立筋へと働く。いちばん早く立ち上がる筋①は腓腹筋なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脊柱起立筋も体の後ろ側で働くが、筋活動は足元から上へ順に広がるため、いちばん遅い筋③に当たる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前脛骨筋は足関節を背屈させる前側の筋。体が前へ倒れるこの外乱では、体を引き戻す役にならず、ほとんど活動しない（筋④・⑤側）。台が前へ動いて体が後ろへ倒れるときに働く筋である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ハムストリングスは後ろ側の筋で働くが、腓腹筋の次に活動が始まる筋②に当たる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腓腹筋は足関節を底屈させ、前へ倒れかけた体を足元から後ろへ引き戻す。足関節戦略で最初に働く、最も遠位の後ろ側の筋なので筋①に当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腹直筋は体幹の前側の筋で、この外乱ではほとんど活動しない。体が後ろへ倒れるときに、前脛骨筋・大腿四頭筋とともに働く側の筋である。"
+     }
+    ],
+    "key_points": [
+     "台が後ろへ動く → 体は前へ倒れる → 体の後ろ側の筋（腓腹筋・ハムストリングス・脊柱起立筋）が働く。",
+     "足関節戦略では、筋活動が足関節 → 大腿 → 体幹の順に、遠位から近位へ広がる。",
+     "台が前へ動く（体が後ろへ倒れる）ときは、前脛骨筋 → 大腿四頭筋 → 腹直筋の順になる。",
+     "足の長さより狭い台の上などでは股関節戦略になり、体幹・大腿の筋が近位から遠位の順に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足関節戦略と股関節戦略",
+     "note": "立った人の台を前後に急に動かすと、まず足関節の筋が働き、同じ側（背側または腹側）の大腿、体幹の筋へと順に活動が広がる。足関節まわりで体を立て直すので足関節戦略と呼ぶ。足より短い台の上では、足関節の筋はあまり働かず、体幹・大腿の筋が近位から遠位の順に働く股関節戦略になる。外乱から筋活動が始まるまでは、おおむね73〜110ミリ秒と報告されている。",
+     "reference": "Horak FB, Nashner LM. Central programming of postural movements: adaptation to altered support-surface configurations. J Neurophysiol 1986（Europe PMC の抄録で確認、PMID 3734861）https://europepmc.org/article/MED/3734861"
+    },
+    {
+     "topic": "股関節戦略の筋活動",
+     "note": "足の長さより短い台の上に立って同じ外乱を受けると、足関節の筋はほとんど働かず、足関節戦略で使う筋とは反対側の体幹・大腿の筋が、近位から遠位の順に働く。足関節を回す力ではなく、股関節の動きと台を水平に押す力で重心を戻す。台の長さが中間のときは、二つの戦略が組み合わさった動きになる。",
+     "reference": "Horak FB, Nashner LM. J Neurophysiol 1986（Europe PMC の抄録で確認、PMID 3734861）https://europepmc.org/article/MED/3734861"
+    },
+    {
+     "topic": "慣性と外乱の向き",
+     "note": "止まっている体は、その場にとどまろうとする（慣性）。そのため足元の台だけが後ろへ動くと、上半身は取り残されて、足に対して前へ倒れる形になる。電車が急に動き出すと体が後ろへ倒れるのと同じ考え方である。",
+     "reference": "第57回PT 午後1の解説（明日へブログ）https://asitahe.com/57rigaku1-5national-examanation-pm/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08b_01.pdf",
+     "title": "第57回理学療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B001",
+     "title": "第57回PT国試 午後第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P001.html",
+     "title": "第57回PT 午後1（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/3734861",
+     "title": "Horak FB, Nashner LM. Central programming of postural movements (J Neurophysiol 1986)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「台の動く向き」と「体の倒れる向き」は逆になる。台が後ろへ動くのを見て、体が後ろへ倒れると考えると、前側の筋（前脛骨筋・腹直筋）を選んでしまう。",
+   "memory_tip": "外乱の向きを、まず「体がどちらへ倒れるか」に言い換える。倒れる向きと反対側（引き戻す側）の筋が、足元から順に働くと整理する。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "人間発達学／原始反射・姿勢反応",
+    "人間発達学／発達の順序"
+   ],
+   "stem": "図に示す姿勢が出現する時期として正しい順序はどれか。",
+   "choices": [
+    "A →B →C",
+    "A →C →B",
+    "B →C →A",
+    "C →A →B",
+    "C →B →A"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2（A→C→B）。Aは新生児期から見られる非対称性緊張性頸反射（ATNR）、Bは生後6〜7か月ごろから出る前方パラシュート反応で、Cの腹ばいで水平に抱えられた姿勢はその間に入る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BとCの順が逆。前方パラシュート反応（B）は生後6〜7か月ごろからで、3つの中で最も遅い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "原始反射のATNR（A）が最も早く、次に水平抱きで頭を持ち上げようとする姿勢（C）、最後に手をついて体を守る前方パラシュート反応（B）となる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "最も遅いBを最初に、最も早いAを最後に置いている。正しくはA→C→B。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "CをAより前に置いている。ATNRは生まれて間もない時期から見られる原始反射で、頭を持ち上げて保つ力はその後に育つので、Aが先。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "全体の順序が逆。原始反射（A）が先で、保護伸展反応（B）が後になる。"
+     }
+    ],
+    "key_points": [
+     "ATNR：顔を向けた側の手足が伸び、反対側が曲がる原始反射。生後早くから見られ、4〜6か月ごろに消える（時期の表現は資料により違う）。",
+     "C：胸やお腹を支えて水平に抱える姿勢（水平抱き・腹臥位懸垂）。解説書ではLandau反射とされることが多い。",
+     "前方パラシュート反応：体を頭から下へ傾けると、両腕を伸ばし手を開いて支える。生後6〜7か月ごろから出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "水平抱き（腹臥位懸垂）の月齢による変化",
+     "note": "健診では胸腹部を支えて水平に抱え、姿勢を見る。1か月ごろは少し頭を持ち上げようとするが、背中は軽く曲がっている。3〜4か月ごろはやや頭を挙げ、手足は軽く伸びる。体が逆U字に垂れるのは筋緊張が低いときの所見とされる。",
+     "reference": "国立成育医療研究センター『改訂版 乳幼児健康診査 身体診察マニュアル』（本文を確認）https://www.ncchd.go.jp/center/activity/kokoro_jigyo/shinsatsu_manual.pdf"
+    },
+    {
+     "topic": "Landau反射の時期は資料で違う",
+     "note": "腹ばいで支えて持ち上げると、頭が上がり、背すじや下肢が伸びる反応。出始めを生後3か月ごろとする資料と、6か月ごろからとする健診マニュアル（初版）がある。",
+     "reference": "Wikipedia「Landau reflex」https://en.wikipedia.org/wiki/Landau_reflex ／ 国立成育医療研究センター『乳幼児健康診査 身体診察マニュアル』（平成30年）https://www.ncchd.go.jp/center/activity/kokoro_jigyo/manual.pdf"
+    },
+    {
+     "topic": "パラシュート反応の見方",
+     "note": "座った姿勢から横へ倒すと手をつくのが側方、体を支えて頭から落とすようにすると両手を出すのが前方の反応。健診では、10か月で前方の反応がみられないものや左右差があるものは異常とされる。",
+     "reference": "国立成育医療研究センター『改訂版 乳幼児健康診査 身体診察マニュアル』（本文を確認）https://www.ncchd.go.jp/center/activity/kokoro_jigyo/shinsatsu_manual.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-pm/",
+     "title": "第57回PT 解説 午後1～5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P002.html",
+     "title": "第57回PT 午後2（理由得）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncchd.go.jp/center/activity/kokoro_jigyo/shinsatsu_manual.pdf",
+     "title": "改訂版 乳幼児健康診査 身体診察マニュアル（国立成育医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ncchd.go.jp/center/activity/kokoro_jigyo/manual.pdf",
+     "title": "乳幼児健康診査 身体診察マニュアル（国立成育医療研究センター、平成30年）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Asymmetrical_tonic_neck_reflex",
+     "title": "Asymmetrical tonic neck reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primitive_reflexes",
+     "title": "Primitive reflexes（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Landau_reflex",
+     "title": "Landau reflex（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/原始反射",
+     "title": "原始反射（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q2-1.webp"
+   ],
+   "trap": "Cの絵は手足が曲がっていて、体や脚がしっかり伸びたLandau反射の姿とは違って見える。名前にこだわらず、「Aは最も早い原始反射、Bは6か月ごろからの反応」の2点を押さえれば順序が決まる。",
+   "memory_tip": "体を守る力が育つ順に、原始反射（A）→ 水平抱きで頭を保つ（C）→ 手をついて身を守る（B）と並べる。"
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／関節可動域測定（上肢）",
+    "評価学／測定肢位"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "肩の水平屈曲は、肩関節を90°外転した位置から、腕を水平に前へ動かす運動を測る。基本軸は肩峰を通る矢状面への垂直線、移動軸は上腕骨で、図3はこの決まりどおりに描かれているので正答は3。ほかの図は、どれも前腕の向き（回内・回外・中間位）が決まりと違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩外旋は、上腕を体幹につけ肘を前方へ90°曲げ、前腕は中間位で測る（基本軸は肘を通る前額面への垂直線、移動軸は尺骨）。図は前腕が回内位で描かれている点が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩屈曲は前腕を中間位にし、体幹が動かないように固定して測る（基本軸は肩峰を通る床への垂直線、移動軸は上腕骨）。図は前腕が回外位で描かれている点が違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩関節90°外転位から前方へ水平に動かし、基本軸は肩峰を通る矢状面への垂直線、移動軸は上腕骨。参考可動域は0〜135°で、図は決まりに合っている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手関節の尺屈は前腕を回内位にして測る（基本軸は前腕の中央線、移動軸は第3中手骨）。図は手のひらが見えており、前腕回外位で測っている点が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肘屈曲は前腕を回外位にして測る（基本軸は上腕骨、移動軸は橈骨）。図は前腕が中間位で描かれている点が違う。"
+     }
+    ],
+    "key_points": [
+     "前腕は「肩屈曲・肩外旋/内旋・手関節掌屈/背屈＝中間位」「肘屈曲＝回外位」「手関節橈屈/尺屈＝回内位」。",
+     "肩水平屈曲/伸展：肩90°外転位、基本軸は肩峰を通る矢状面への垂直線、移動軸は上腕骨。参考可動域は水平屈曲135°、水平伸展30°。",
+     "肩外旋/内旋：上腕を体幹につけ肘90°屈曲、基本軸は肘を通る前額面への垂直線、移動軸は尺骨。",
+     "図の問題は、軸の名前だけでなく、前腕の向きまで確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節可動域測定（上肢）の参考可動域",
+     "note": "肩は屈曲180°、伸展50°、外転180°、外旋60°、内旋80°、水平屈曲135°、水平伸展30°。肘は屈曲145°、伸展5°。手関節は掌屈90°、背屈70°、橈屈25°、尺屈55°。数値の入れ替えは国試でよく出る。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会ほか「関節可動域表示ならびに測定法」（2022年4月改訂）上肢測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "基本肢位の例外",
+     "note": "基本肢位は解剖学的肢位を0°とするが、例外がある。肩の水平屈曲・伸展は肩関節90°外転位、肩の外旋・内旋は肩関節外転0°で肘90°屈曲位、前腕の回内・回外は手掌面が矢状面にある肢位を0°とする。",
+     "reference": "同・総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "肩外転時の前腕回外",
+     "note": "肩外転の測定では、体幹の側屈が起こらないようにし、90°以上になったら前腕を回外することを原則とする。前腕の向きの決まりは運動ごとに違うので、表で1つずつ確認しておく。",
+     "reference": "同・上肢測定表 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B003",
+     "title": "第57回PT国試 午後第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P003.html",
+     "title": "第57回PT 午後3（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢測定表",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（同・総論）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図の基本軸・移動軸の線はどれもそれらしく引かれているため、軸だけを見ると迷う。見分けるポイントは前腕の向き（手のひらや母指の向き）。",
+   "memory_tip": "手関節の橈屈・尺屈は、机に手のひらを伏せた形（回内位）で、手を左右に振る動きと覚える。肘屈曲は手のひらを上に向けた形（回外位）で、上腕二頭筋がよく働く向き。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "評価学／MMT（手指筋）",
+    "解剖学／手内在筋"
+   ],
+   "stem": "Danielsらの徒手筋力テストによる手指筋のテストで正しいのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "この問題は、1つを選ぶ形式でしたが、正しい手技の図が2つ（2：短母指屈筋、5：母指内転筋）あったため、厚生労働省が「2または5」のどちらを選んでも正解として採点した問題です。公式の正答は2・5です。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "浅指屈筋と深指屈筋の見分け方",
+     "note": "浅指屈筋は中節骨につき、主にPIP関節を曲げる（正中神経）。ほかの3本の指を伸ばしたまま押さえておくと深指屈筋が働きにくくなり、浅指屈筋だけを調べやすい。深指屈筋は末節骨につき、DIP関節を曲げるので、中節骨を固定して指先を曲げさせて調べる。",
+     "reference": "Wikipedia「Flexor digitorum superficialis muscle」 https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+    },
+    {
+     "topic": "虫様筋と骨間筋",
+     "note": "虫様筋は深指屈筋の腱から起こって指背腱膜につき、MP関節を曲げてIP関節を伸ばす。第1・2虫様筋は正中神経、第3・4虫様筋は尺骨神経深枝が支配するのが一般的。背側骨間筋は4つあり、中指の線から指を離す（外転）ほか、MP屈曲・IP伸展も助ける。掌側骨間筋はその反対に指を寄せる（内転）。",
+     "reference": "Wikipedia「Lumbricals of the hand」 https://en.wikipedia.org/wiki/Lumbricals_of_the_hand、「Dorsal interossei of the hand」 https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+    },
+    {
+     "topic": "母指内転筋とFroment徴候",
+     "note": "母指内転筋は尺骨神経支配。母指と示指で紙をはさんで引っ張るとき、母指内転筋が弱いと、正中神経支配の長母指屈筋で代わりに押さえるため、母指のIP関節が曲がる（Froment徴候陽性）。尺骨神経麻痺の評価として国試で出やすい。",
+     "reference": "Wikipedia「Froment's sign」 https://en.wikipedia.org/wiki/Froment%27s_sign"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-pm/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B004",
+     "title": "第57回PT国試 午後第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P004.html",
+     "title": "第57回PT 午後4（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：2 または 5",
+   "trap": "ほかの図の誤りも確認しておくと役に立つ。1は中節骨を押さえて指先（DIP関節）を曲げさせており、浅指屈筋ではなく深指屈筋のテストの形。3はMP関節を伸ばす向きの動きで、虫様筋（MP屈曲・IP伸展）の形ではない。4は指を中指の線へ寄せる内転で、背側骨間筋（外転）ではなく掌側骨間筋の作用である。",
+   "memory_tip": "浅指屈筋はPIP、深指屈筋はDIP（深いほうが指先まで届く）。骨間筋は中指の線を基準に、離すのが背側、寄せるのが掌側。",
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "小児理学療法／Down症候群",
+    "人間発達学／座位姿勢"
+   ],
+   "stem": "Down症候群の乳幼児期に特徴的な座位姿勢はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。Down症候群の乳幼児は筋緊張が低く関節がゆるいため、図2のように股関節を大きく開き、両手を床について体を支える座り方が特徴的とされる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "体幹を起こし、両手を床から離して物を口へ運べる安定した座位。低緊張を補うための特徴的な形ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "股関節を大きく外に開き、体を前に傾けて両手で床を支えている。低緊張と関節のゆるさがあるDown症候群の乳幼児に特徴的な座り方。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "両膝を内側に寄せた座り方で、股関節が大きく開くDown症候群の特徴とは逆の形。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足の裏を向かい合わせるようにして足に触れている姿勢で、健常な乳児にもみられる。図2ほど股関節が大きく開いた形ではなく、Down症候群に特徴的とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "お尻を床につけ、両下腿を外へ出す割り座（W座り）。痙性両麻痺などでみられるが、健常児などでもみられることがあり、Down症候群に特徴的な座位として問う形ではない。"
+     }
+    ],
+    "key_points": [
+     "Down症候群の運動面の特徴は、筋緊張の低下、靱帯・関節のゆるさ、運動発達の遅れ。",
+     "座位では股関節の外転・外旋が目立つ。股関節が過剰に開くのは筋緊張が低いときの所見。",
+     "割り座は痙性両麻痺で知られるが、それだけで病気とは決められず、他の所見と合わせて判断する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Down症候群の座り方と歩き方",
+     "note": "保護者104人への質問紙を使った研究では、Down症候群の子の独特な座り方が一貫して記録され、股関節の外旋・外転と、座位での股関節の動きすぎ、足を広げた歩き方との関係が検討された。",
+     "reference": "Lydic JS, Steele C. Phys Ther. 1979（要約のみ確認）https://doi.org/10.1093/ptj/59.12.1489"
+    },
+    {
+     "topic": "Down症候群の運動機能",
+     "note": "筋緊張の低下、靱帯のゆるさ、筋力の低下、姿勢制御の不十分さなどがみられ、座る・立つ・歩くといった動作の獲得が遅れる。子どもごとの差が大きいので、一人ずつの評価が必要とされる。",
+     "reference": "Jain PD, et al. Clin Exp Pediatr. 2022（要約のみ確認）https://doi.org/10.3345/cep.2021.00479"
+    },
+    {
+     "topic": "健診でみる座位の姿勢",
+     "note": "一般的な座位は、背中をまっすぐ伸ばし、股関節を半分ほど開き、膝を軽く曲げて下肢を前に投げ出す形。横座りや割り座は、片麻痺や痙性両麻痺のほか、発達の遅れがある子や健常児にもみられることがある。",
+     "reference": "国立成育医療研究センター『改訂版 乳幼児健康診査 身体診察マニュアル』（本文を確認）https://www.ncchd.go.jp/center/activity/kokoro_jigyo/shinsatsu_manual.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-08seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-pm/",
+     "title": "第57回PT 解説 午後1～5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P005.html",
+     "title": "第57回PT 午後5（理由得）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncchd.go.jp/center/activity/kokoro_jigyo/shinsatsu_manual.pdf",
+     "title": "改訂版 乳幼児健康診査 身体診察マニュアル（国立成育医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/59.12.1489",
+     "title": "Assessment of the quality of sitting and gait patterns in children with Down's syndrome（Phys Ther 1979、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3345/cep.2021.00479",
+     "title": "Gross motor dysfunction and balance impairments in children and adolescents with Down syndrome（Clin Exp Pediatr 2022、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "figures": [
+    "/kokushi-guide/pt/57/pm-q5-1.webp"
+   ],
+   "trap": "図2と図4はどちらも手が下にあるが、見分けるのは股関節の開き方。図2は大きく開いて支える面を広げている。",
+   "memory_tip": "低緊張の体は「大きく広げて、手で支える」と形で覚える。"
+  }
+ ]
+}

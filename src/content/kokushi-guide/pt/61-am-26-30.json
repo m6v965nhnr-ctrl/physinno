@@ -1,0 +1,552 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "運動学／運動学習",
+    "運動学／フィードバック（KR・KP）"
+   ],
+   "stem": "運動学習の組合せで正しいのはどれか。",
+   "choices": [
+    "正の転移ソフトボールの経験が野球の投球動作の技能向上を早める。",
+    "エラーレス学習トレッドミル歩行練習と同時に計算課題を行う。",
+    "同時フィードバックバッティング動作時に動画撮影して終了後に確認する。",
+    "パフォーマンスの知識部分荷重練習時に患側下肢の荷重量を伝える。",
+    "メンタル・プラクティス起居動作練習の時に試行錯誤を繰り返すと失敗数が減少する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "前に身につけた技能が、あとの技能の習得を助けるのが「正の転移」。ソフトボールの経験が野球の投球動作の上達を早めるという組合せは、まさにこれにあたる。ほかの4つは、用語と例がずれているので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "似た動作を経験していたために、新しい技能の習得が早まっている。前の学習があとの学習を促進するので、「正の転移」の例として正しい。逆に、前の学習があとの学習をさまたげる場合は「負の転移」という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "歩行と計算を同時に行うのは、二重課題（デュアルタスク）の練習。エラーレス学習は、誤りをほとんど起こさないように課題や手順を工夫して、正しい反応だけを積み重ねる方法で、例が合っていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "動作が終わってから動画を見るのは、動作中に情報を与える「同時フィードバック」ではなく、動作後に与える「最終（終了後）フィードバック」。同時フィードバックは、動作をしている最中に与える情報のこと。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患側下肢の荷重量という数値は、動作の結果についての情報なので「結果の知識（KR）」。パフォーマンスの知識（KP）は、関節の動かし方や動作のパターンなど、動きそのものについての情報をいう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "実際に動いて失敗をくり返しながら覚えていくのは、試行錯誤による学習。メンタル・プラクティスは、実際には体を動かさず、頭の中で動作をイメージして練習する方法なので、説明が違う。"
+     }
+    ],
+    "key_points": [
+     "転移：前の学習があとの学習を助ける＝正の転移、じゃまする＝負の転移。",
+     "フィードバックのタイミング：動作中＝同時、動作後＝最終（終了後）。",
+     "KR（結果の知識）＝成否・距離・荷重量などの結果の情報。KP（パフォーマンスの知識）＝関節運動や動作パターンなど動き方の情報。",
+     "メンタル・プラクティス＝体を動かさず、イメージで行う練習。エラーレス学習＝誤りを起こさせずに正反応を重ねる方法。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "運動技能の転移",
+     "note": "過去の学習経験があとの課題の学習に影響することを「転移」といい、促進する場合が正の転移、妨害する場合が負の転移。ある総説では、運動技能の転移は量としてはわずかで、起こる転移の大半は正の転移とされ、また運動学習は課題ごとの特異性が強いと述べられている。そのため、目標とする動作そのものを実際にくり返し練習することが基本になる。",
+     "reference": "橋本圭子「運動スキル学習における，転移，運動イメージ，意図」新潟工科大学研究紀要（2009）https://niit.repo.nii.ac.jp/record/194/files/14_155-168.pdf"
+    },
+    {
+     "topic": "フィードバックの種類（外在的・内在的、同時・最終、KR・KP）",
+     "note": "運動を学ぶときの感覚情報は、自分の運動から得られる内在的フィードバックと、他者や機器が与える外在的フィードバックに分けられる。外在的フィードバックは、与えるタイミングで同時と最終に、内容でKRとKPに分けて整理できる。頻繁に与えすぎるとそれに頼ってしまい、かえって学習の妨げになる場合があるとされるので、量や頻度を考える必要がある。理学療法士による講義資料の内容なので、国試ではまず用語の定義を押さえる。",
+     "reference": "小田弘毅（Reliable Therapist）「運動学習」セミナー資料 https://www.pt-ot-st.net/uploads/seminar/73249/433811a1095406040fc20230c9013101.pdf（資料のスライドを確認。公的な教科書ではない）"
+    },
+    {
+     "topic": "メンタル・プラクティスとエラーレス学習",
+     "note": "メンタル・プラクティスは、実際の運動出力を伴わなくても運動学習を高めうる練習法で、運動イメージに「実行しようとする意図」が伴うことが大切だと考察されている。一方、エラーレス学習は、誤りをほとんど起こさせないよう課題を段階的に組み、誤反応が定着するのを防ぐ考え方で、記憶障害のリハビリテーションなどでも使われる。どちらも、実際に失敗を重ねる試行錯誤型の練習とは性質が違う。",
+     "reference": "橋本圭子（2009）https://niit.repo.nii.ac.jp/record/194/files/14_155-168.pdf、Wikipedia “Errorless learning” https://en.wikipedia.org/wiki/Errorless_learning（概要の確認のみ）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku26-30national-examanation-am/",
+     "title": "第61回（R8）理学療法士国家試験 午前問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A026",
+     "title": "第61回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM026/",
+     "title": "61AM026｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://niit.repo.nii.ac.jp/record/194/files/14_155-168.pdf",
+     "title": "橋本圭子「運動スキル学習における，転移，運動イメージ，意図」（新潟工科大学研究紀要）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.pt-ot-st.net/uploads/seminar/73249/433811a1095406040fc20230c9013101.pdf",
+     "title": "運動学習（Reliable Therapist 小田弘毅）セミナー資料",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Errorless_learning",
+     "title": "Errorless learning（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「同時フィードバック」を、動画を撮って見直すことと思い込みやすい。動画を後で見るのは動作後のフィードバック。また、荷重量を伝えるのはKPと間違えやすいが、数値で示す結果の情報はKR。",
+   "memory_tip": "「いつ与える？」（同時か最終か）と「何を伝える？」（結果か動き方か）の2つに分けて考える。結果＝KR、動き方＝KP。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／SF-36（QOL評価）",
+    "評価学／評価尺度の分類"
+   ],
+   "stem": "SF-36で正しいのはどれか。",
+   "choices": [
+    "IADLの指標である。",
+    "下位尺度は5つである。",
+    "客観的な評価指標である。",
+    "健常高齢者は対象でない。",
+    "社会生活機能に関する質問が含まれる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "SF-36は、健康に関する生活の質（健康関連QOL）を、自分で答える質問票で測る包括的な尺度。8つの下位尺度のなかに「社会生活機能」が含まれるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "SF-36はIADL（手段的日常生活動作）の指標ではなく、健康関連QOLの尺度。IADLの評価には、Lawton（ロートン）の尺度などが別にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下位尺度は5つではなく8つ。身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "本人が回答する自己記入式の質問票なので、主観的な評価指標。客観的評価ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "特定の病気に限らない包括的な尺度で、一般住民の調査にも使うために作られた。健常な高齢者も対象になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "8つの下位尺度のひとつが「社会生活機能」で、健康上の理由で家族や友人との付き合いなどが妨げられたかをたずねる。"
+     }
+    ],
+    "key_points": [
+     "SF-36＝36項目、8下位尺度の健康関連QOL尺度（包括的尺度）。",
+     "自己記入式で主観的評価。IADLの指標ではない。",
+     "病気の有無を問わず使え、一般住民（健常者）も対象になる。",
+     "8つ：身体機能・日常役割機能（身体）・体の痛み・全体的健康感・活力・社会生活機能・日常役割機能（精神）・心の健康。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SF-36の成り立ち",
+     "note": "SF-36は、米国のMedical Outcomes Studyで健康状態を調べるために作られた36項目の短縮版。臨床や研究、医療政策の評価、一般住民の調査に使えるよう設計され、14歳以上の自己記入、または面接者による聞き取りで用いる。8つの健康概念（身体活動の制限、社会活動の制限、身体的理由による役割の制限、体の痛み、心の健康、精神的理由による役割の制限、活力、全体的健康感）を測る。",
+     "reference": "Ware JE, Sherbourne CD. Med Care 1992;30:473-83（PubMed抄録）https://pubmed.ncbi.nlm.nih.gov/1593914/"
+    },
+    {
+     "topic": "日本語版SF-36の妥当性",
+     "note": "日本の一般住民を代表する標本で、日本語版SF-36の妥当性が検討されている。身体機能・日常役割機能（身体）・活力・社会生活機能・心の健康の5尺度では、心理測定学的な検討と、慢性疾患やうつ尺度を用いた臨床的な検討の結果が一致した。一方、体の痛み・全体的健康感・日常役割機能（精神）は一致が弱く、解釈に注意が必要とされた（1998年の報告）。",
+     "reference": "Fukuhara S et al. J Clin Epidemiol 1998;51:1045-53（PubMed抄録）https://pubmed.ncbi.nlm.nih.gov/9817122/"
+    },
+    {
+     "topic": "QOL尺度とIADL尺度のちがい",
+     "note": "SF-36は健康関連QOLの尺度で、ADLやIADLの自立度を測るものではない。IADL（買い物、金銭管理、服薬管理など）の評価には、Lawtonの尺度のような専用の指標を使う。国試では、評価尺度が何を測るもので、誰が答えるもの（本人記入か観察か）かをセットで問われやすい。",
+     "reference": "PTカコモン第61回午前第27問の解説（Lawton尺度への言及を確認）https://st-toolbox.com/pt-kakomon/q/61-A027（Lawton尺度そのものの原典は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku26-30national-examanation-am/",
+     "title": "第61回（R8）理学療法士国家試験 午前問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A027",
+     "title": "第61回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM027/",
+     "title": "61AM027｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1593914/",
+     "title": "Ware JE, Sherbourne CD. The MOS 36-item short-form health survey (SF-36). I. Conceptual framework and item selection. Med Care 1992",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9817122/",
+     "title": "Fukuhara S et al. Psychometric and clinical tests of validity of the Japanese SF-36 Health Survey. J Clin Epidemiol 1998",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「下位尺度は5つ」のような数字のひっかけと、「客観的」「IADL」といった言葉のすり替えに注意。SF-36は『自分で答える』『QOL』『8つ』の3点で覚える。",
+   "memory_tip": "SF-36＝「36項目」「8尺度」「自己記入」「QOL」。数字を2つ（36と8）セットで覚える。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／統計（検定の選び方）",
+    "研究法／推測統計"
+   ],
+   "stem": "3群以上の連続変数の平均値の差を検定するのはどれか。",
+   "choices": [
+    "一元配置分散分析",
+    "カイ二乗〈χ 2乗〉検定",
+    "重回帰分析",
+    "Log-rank検定",
+    "Mann-WhitneyのU検定"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "連続変数の平均値を、3群以上で比べるときに使うのは一元配置分散分析。2群ならt検定、3群以上で正規分布を仮定できないときはKruskal-Wallis検定、と整理できる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ひとつの要因で分けた3群以上の平均値に差があるかを調べる方法。連続変数・平均値の比較・3群以上、という問題の条件にすべて合う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "カイ二乗検定は、カテゴリごとの人数（度数）や割合に差があるか、関連があるかを調べる検定。平均値ではなく、名義尺度のデータに使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "重回帰分析は、複数の説明変数から、ひとつの目的変数を説明・予測する方法。群の平均値の差を検定する方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Log-rank検定は、生存曲線（イベントが起こるまでの時間）を群のあいだで比べる検定。平均値の比較ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Mann-WhitneyのU検定は、順位を使って2群を比べるノンパラメトリック検定。3群以上には使わない（3群以上で順位を使うならKruskal-Wallis検定）。"
+     }
+    ],
+    "key_points": [
+     "連続変数・正規分布：2群＝t検定、3群以上＝分散分析。",
+     "連続変数・正規分布でない：2群＝Wilcoxonの順位和検定（Mann-WhitneyのU検定）、3群以上＝Kruskal-Wallis検定。",
+     "割合・度数（名義尺度）の群間比較＝カイ二乗検定。",
+     "生存時間の比較＝Log-rank検定。重回帰分析は『差の検定』ではなく『説明・予測』の方法。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "検定の選び方（群の数×分布）",
+     "note": "間隔尺度のデータの群間差を調べるときは、正規分布しているかと、群の数で選ぶ。正規分布なら2群はt検定、3群以上は分散分析。正規分布でないなら、2群はWilcoxonの順位和検定、3群以上はKruskal-Wallis検定。同じ対象を複数回測るときは、反復測定分散分析（正規）やFriedman検定（非正規）になる。",
+     "reference": "獨協医科大学 研究連携・支援センター「統計解析入門①」資料 https://www.dokkyomed.ac.jp/files/dmu/academy/open-education03.pdf"
+    },
+    {
+     "topic": "割合の比較とカイ二乗検定",
+     "note": "名義尺度（例：改善した／しなかった）の割合を群間で比べるときは、カイ二乗検定を使う。連続変数の平均値の比較とは、データの種類がまったく違う。国試では、『データの種類』と『群の数』を問題文から読みとって、検定名と結びつける形で出る。",
+     "reference": "獨協医科大学「統計解析入門①」資料 https://www.dokkyomed.ac.jp/files/dmu/academy/open-education03.pdf"
+    },
+    {
+     "topic": "Log-rank検定（生存時間の比較）",
+     "note": "Log-rank検定は、あるイベントが起こるまでの時間を、群のあいだで比べるノンパラメトリックな検定。平均値の検定ではない。打ち切り（観察の途中で追跡できなくなること）が予後と無関係であることなどが前提になる。リハビリの研究では、再入院や転倒までの期間などを比べるときに使われる。",
+     "reference": "Wikipedia “Logrank test” https://en.wikipedia.org/wiki/Logrank_test（概要の確認のみ）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku26-30national-examanation-am/",
+     "title": "第61回（R8）理学療法士国家試験 午前問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A028",
+     "title": "第61回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM028/",
+     "title": "61AM028｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.dokkyomed.ac.jp/files/dmu/academy/open-education03.pdf",
+     "title": "統計解析入門①（獨協医科大学 先端医科学統合研究施設 研究連携・支援センター）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Logrank_test",
+     "title": "Logrank test（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「平均値の差」という言葉だけで、t検定やMann-Whitney検定を選ばない。『3群以上』の一語で、2群の検定は外れる。順位を使うMann-Whitneyは、平均値ではなく順位を比べる。",
+   "memory_tip": "まず『群の数』（2群か3群以上か）、次に『データの種類と分布』（連続で正規か、順位か、度数か、時間か）の順に絞る。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "地域理学療法／住環境整備（スロープ）",
+    "地域理学療法／バリアフリー基準"
+   ],
+   "stem": "25 cmの高さの段差にスロープを設置する。\n車椅子の自走を想定した場合のスロープの長さで最も適切なのはどれか。",
+   "choices": [
+    "1.0 m",
+    "1.5 m",
+    "2.0 m",
+    "2.5 m",
+    "3.0 m"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "車椅子を自分でこいで上がるスロープは、勾配（高さ÷長さ）を1/12以下にするのが基準。25 cmの高さなら、必要な長さは25 cm×12=300 cm＝3.0 m以上。選択肢のなかで基準を満たすのは3.0 mだけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "25 cmを1.0 mで上がると勾配は1/4。基準の1/12よりはるかに急で、自走は難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "25 cmを1.5 mで上がると勾配は1/6。1/12より急で、基準を満たさない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "25 cmを2.0 mで上がると勾配は1/8。1/8という数字が使えるのは、傾斜の高さが16 cm以下の場合だけで、25 cmには当てはまらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "25 cmを2.5 mで上がると勾配は1/10。1/12より急なので、基準を満たさない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "25 cmを3.0 mで上がると勾配はちょうど1/12。車椅子使用者が自力で上がれる基準を満たす。"
+     }
+    ],
+    "key_points": [
+     "自走用スロープの勾配の基準は1/12以下。必要な長さ＝高さ×12。",
+     "高さが16 cm以下のときだけ、1/8まで認められる。",
+     "勾配が1/12を超える、または高さが16 cmを超える傾斜には、手すりを付ける。",
+     "屋外や誘導的な整備では、さらに緩い1/15以下とする資料もある。表現が資料で違うので、問題が示す条件を確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "傾斜路（スロープ）の勾配の基準",
+     "note": "バリアフリー法の施行令にもとづく建築物の基準では、傾斜路の勾配は車椅子使用者が自力で上がれるよう1/12を超えないこと。ただし、高さが16 cm以下なら1/8まで。これに対し、より望ましい水準を示す誘導基準では1/15を超えないものとされている。基準の種類で数字が変わるので、国試では問題文の条件（自走か介助か、基準か望ましい水準か）を見て選ぶ。",
+     "reference": "鳥取県「傾斜路」説明会用資料（令18条・誘導基準の対応を記載）https://www.pref.tottori.lg.jp/secure/1297716/0921manual-29-32.pdf、川崎市 建築物の傾斜路の整備基準資料 https://www.city.kawasaki.jp/500/cmsfiles/contents/0000104/104452/Fukushi_03-1_kenchiku_06.pdf"
+    },
+    {
+     "topic": "手すり・踊り場・側端の立ち上がり",
+     "note": "勾配が1/12を超える、または高さが16 cmを超える傾斜部分には手すりを設ける。傾斜路が長いときは、車椅子の休憩・方向転換のため、高さ75 cm（勾配1/12で長さ9 m）ごとに、長さ150 cm以上の水平な踊り場を設ける。側壁がない側端には、脱輪防止のため10 cm以上の立ち上がりを設ける。",
+     "reference": "鳥取県「傾斜路」説明会用資料 https://www.pref.tottori.lg.jp/secure/1297716/0921manual-29-32.pdf"
+    },
+    {
+     "topic": "傾斜路の幅",
+     "note": "階段に代わって設ける傾斜路は、車椅子と歩行者がすれ違えるよう有効幅120 cm以上。階段に併設するものは、車椅子が通れる90 cm以上。誘導基準では、それぞれ150 cm以上、120 cm以上とされている。自治体の条例で数字が違うこともあるので、資料の種類を意識して覚える。",
+     "reference": "鳥取県「傾斜路」説明会用資料 https://www.pref.tottori.lg.jp/secure/1297716/0921manual-29-32.pdf、川崎市の整備基準資料（条例では幅140 cmなど別の数字が載っている）https://www.city.kawasaki.jp/500/cmsfiles/contents/0000104/104452/Fukushi_03-1_kenchiku_06.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku26-30national-examanation-am/",
+     "title": "第61回（R8）理学療法士国家試験 午前問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A029",
+     "title": "第61回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM029/",
+     "title": "61AM029｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.pref.tottori.lg.jp/secure/1297716/0921manual-29-32.pdf",
+     "title": "傾斜路（階段に代わり、又はこれに併設する傾斜路）説明会用資料（鳥取県）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.city.kawasaki.jp/500/cmsfiles/contents/0000104/104452/Fukushi_03-1_kenchiku_06.pdf",
+     "title": "建築物の整備基準（傾斜路の項）（川崎市）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1/12と1/8（16 cm以下の場合のみ）を混同しない。また、望ましい水準の1/15を当てはめると約3.75 mとなり、選択肢にない。この問題は、基準の1/12で計算する形になっている。",
+   "memory_tip": "『高さ×12＝長さ』（1/12の場合）。25 cm×12＝300 cm＝3 mと、単位をそろえて計算する。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "評価学／整形外科テスト（膝）",
+    "運動器障害／半月板損傷"
+   ],
+   "stem": "半月板損傷の診断に有用なテストはどれか。2つ選べ。",
+   "choices": [
+    "Apleyテスト",
+    "Elyテスト",
+    "Lachmanテスト",
+    "McMurrayテスト",
+    "Patrickテスト"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "半月板損傷を調べるテストは、膝に圧迫と回旋を加えて、痛みやクリックを誘発するもの。ApleyテストとMcMurrayテストがこれにあたるので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腹臥位で膝を90度に曲げ、下腿を上から圧迫しながら回旋させて、痛みが出れば半月板損傷を疑う（圧迫テスト）。同じ名前のテストでも、牽引をかけて回旋し痛みが出る場合は、側副靱帯の損傷を疑う（牽引テスト）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Elyテストは、腹臥位で膝を曲げていき、お尻が持ち上がるかをみて、大腿直筋の短縮を調べるテスト。半月板の検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Lachmanテストは、膝を20〜30度曲げて脛骨を前に引き出し、前十字靱帯の損傷をみるテスト。靱帯の検査で、半月板ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "背臥位で膝を深く曲げ、下腿を回旋させながら膝を伸ばしていき、クリックや痛みが出れば半月板損傷を疑う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Patrickテストは、股関節を屈曲・外転・外旋させて、股関節（や仙腸関節）の病変をみるテスト。膝の半月板とは関係がない。"
+     }
+    ],
+    "key_points": [
+     "半月板：McMurrayテスト、Apley圧迫テスト（圧迫と回旋で痛み・クリック）。",
+     "前十字靱帯：Lachmanテスト（前方引き出し）。",
+     "大腿直筋の短縮：Elyテスト。股関節・仙腸関節：Patrickテスト。",
+     "『2つ選べ』なので、正答は必ず2つ。膝の検査を、半月板・靱帯・筋・股関節に分けて整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半月板テストの診断精度",
+     "note": "半月板損傷の徒手検査は、1つだけで確定できるほど精度が高くない。18研究のメタ分析では、McMurrayテストの感度70%・特異度71%、Apleyテストの感度60%・特異度70%と報告され、研究ごとのばらつきも大きかった。別の分析では、診断オッズ比がMcMurrayテストよりも関節裂隙の圧痛のほうが高かった。画像検査や問診と組み合わせて判断する、という考え方が大切。",
+     "reference": "Hegedus EJ et al. J Orthop Sports Phys Ther 2007（PubMed抄録）https://pubmed.ncbi.nlm.nih.gov/17939613/、Meserve BB et al. Clin Rehabil 2008 https://pubmed.ncbi.nlm.nih.gov/18212035/、Smith BE et al. Evid Based Med 2015 https://pubmed.ncbi.nlm.nih.gov/25724195/（いずれも抄録を確認）"
+    },
+    {
+     "topic": "Apleyテストの圧迫と牽引",
+     "note": "Apleyテストは、腹臥位で膝を90度曲げ、足部を持って回旋させるテスト。下腿を上から押しつけて（圧迫して）痛みが出れば半月板、足部を引き上げて（牽引して）痛みが出れば側副靱帯の損傷を疑う。圧迫か牽引かで、調べる組織が変わる点が国試のポイント。",
+     "reference": "PTカコモン第61回午前第30問 https://st-toolbox.com/pt-kakomon/q/61-A030、コクシメイク61AM030 https://kokushimake.com/physical-therapist/q/61AM030/（2サイトの解説の一致を確認。一次資料の手技書は未確認）"
+    },
+    {
+     "topic": "膝まわりの主な特殊テストの整理",
+     "note": "前十字靱帯：Lachmanテスト、前方引き出しテスト。半月板：McMurrayテスト、Apley圧迫テスト。大腿直筋の短縮：Elyテスト。股関節・仙腸関節の病変：Patrickテスト（FABERテスト）。名前だけ見て『膝の検査』と思い込まず、何をみる検査かを対にして覚える。",
+     "reference": "PTカコモン第61回午前第30問 https://st-toolbox.com/pt-kakomon/q/61-A030、コクシメイク61AM030 https://kokushimake.com/physical-therapist/q/61AM030/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku26-30national-examanation-am/",
+     "title": "第61回（R8）理学療法士国家試験 午前問題26〜30の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A030",
+     "title": "第61回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM030/",
+     "title": "61AM030｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17939613/",
+     "title": "Hegedus EJ et al. Physical examination tests for assessing a torn meniscus in the knee: a systematic review with meta-analysis. JOSPT 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18212035/",
+     "title": "Meserve BB et al. A meta-analysis examining clinical test utilities for assessing meniscal injury. Clin Rehabil 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25724195/",
+     "title": "Smith BE et al. Special tests for assessing meniscal tears within the knee: a systematic review and meta-analysis. Evid Based Med 2015",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "Lachmanテストも膝の検査なので選びたくなるが、前十字靱帯をみる検査。Apleyテストは『圧迫＝半月板、牽引＝靱帯』の2通りがあるが、この問題の『半月板損傷』では圧迫の側を指す。",
+   "memory_tip": "半月板は『はさまれ・ひねり』のテスト（圧迫して回旋＝Apley、屈曲から回旋して伸展＝McMurray）。靱帯は『引き出し』（Lachman）。"
+  }
+ ]
+}

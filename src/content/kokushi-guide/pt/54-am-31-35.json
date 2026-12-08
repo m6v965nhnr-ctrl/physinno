@@ -1,0 +1,527 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "整形外科学／前腕の骨折・脱臼",
+    "整形外科学／骨折の名称"
+   ],
+   "stem": "尺骨骨幹部骨折と橈骨小頭の脱臼を生じるのはどれか。",
+   "choices": [
+    "Barton骨折",
+    "Colles骨折",
+    "Galeazzi骨折",
+    "Monteggia骨折",
+    "Smith骨折"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "尺骨の骨幹部（とくに近位寄り）の骨折に、橈骨頭（橈骨小頭）の脱臼を伴う損傷をMonteggia骨折という。名前と中身の組み合わせの問題で、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Barton骨折は橈骨遠位端の関節面の縁が折れ、手根骨とともに背側または掌側へずれる関節内骨折。尺骨骨幹部の骨折や橈骨頭の脱臼とは関係がない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Colles骨折は橈骨遠位端骨折で、遠位の骨片が背側へずれる（転位する）もの。橈骨遠位端骨折の中で最も多いとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Galeazzi骨折は、橈骨骨幹部の骨折に遠位橈尺関節（手首側）の脱臼を伴うもの。折れる骨と外れる関節が、Monteggia骨折と逆の関係になっている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Monteggia骨折は、尺骨骨幹部の骨折と橈骨頭の脱臼の組み合わせ。尺骨と橈骨は両端の関節で輪のようにつながっているため、尺骨が折れてずれると、肘側にある橈骨頭が外れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Smith骨折は橈骨遠位端骨折で、遠位骨片が掌側へずれるもの。Colles骨折とは転位の向きが逆。"
+     }
+    ],
+    "key_points": [
+     "Monteggia骨折＝尺骨（近位寄りの）骨幹部骨折＋橈骨頭（肘側）の脱臼。",
+     "Galeazzi骨折＝橈骨骨幹部骨折＋遠位橈尺関節（手首側）の脱臼。Monteggiaと逆の組み合わせ。",
+     "Colles骨折（遠位骨片が背側へ）とSmith骨折（掌側へ）は、ともに橈骨遠位端骨折で、向きが逆。",
+     "Barton骨折は橈骨遠位端の関節内骨折。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Monteggia骨折の分類と見逃し",
+     "note": "Monteggia骨折は「近位1/3の尺骨骨幹部骨折と橈骨頭脱臼」と説明される（最近は肘頭の骨折まで含める報告もあり、資料により範囲の言い方が少し違う）。前腕外傷の2%未満とまれで、見逃しは最大28%と報告されている。Bado分類（I〜IV型）が広く使われたが、近位橈尺関節の損傷を考慮しない弱点が指摘されている。小児ではBado I型（橈骨頭が前方へ脱臼）が約70%を占める。",
+     "reference": "Zhang R et al. EFORT Open Rev 2022 “Neglected Monteggia fracture: a review”（全文を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC9069855/"
+    },
+    {
+     "topic": "見逃された（陳旧性）Monteggia骨折",
+     "note": "受傷から4週以上たって見つかったものを陳旧性とする報告が多い。痛みよりも、前腕の骨の出っ張りや肘の外反（外側に開く）変形、前腕の回旋・肘屈曲の制限で気づかれる。橈骨頭が戻らないと上腕橈骨関節に変形や変形性関節症が起こりうる。手術操作では後骨間神経や尺骨神経が傷つきやすいため、神経の観察が大切とされる。",
+     "reference": "Zhang R et al. EFORT Open Rev 2022（同上、全文を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC9069855/"
+    },
+    {
+     "topic": "橈骨遠位端骨折の型の整理（Colles・Smith・Barton）",
+     "note": "Colles骨折は遠位骨片が背側へ、Smith骨折は掌側へずれる。Colles骨折は橈骨遠位端骨折で最も多いとされる。Barton骨折は関節面の縁が折れる関節内骨折で、背側型・掌側型がある。名前と「どちらへずれるか」をセットで覚えると、国試の選択肢の判別がしやすい。",
+     "reference": "第54回 PT午前31の解説2件（明日へブログ https://asitahe.com/54rigaku31-35national-examanation-am/ 、PTカコモン https://st-toolbox.com/pt-kakomon/q/54-A031 ）を確認。公的資料・論文では未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku31-35national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A031",
+     "title": "第54回PT国試 午前第1問（第31問）（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9069855/",
+     "title": "Neglected Monteggia fracture: a review（Zhang R ほか、EFORT Open Rev 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "MonteggiaとGaleazziは、「どの骨が折れて、どの関節が外れるか」が互いに逆。Colles／Smithは橈骨遠位端骨折で、尺骨骨幹部の骨折は伴わない点も確認する。",
+   "memory_tip": "考え方の整理：Monteggia＝肘側（橈骨頭が外れる）、Galeazzi＝手首側（遠位橈尺関節が外れる）。前腕の2本の骨は両端で輪になっていて、片方が折れると反対の端の関節が外れる、と覚える。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "整形外科学／疲労骨折",
+    "整形外科学／腰椎分離症"
+   ],
+   "stem": "疲労骨折が最も多いのはどれか。",
+   "choices": [
+    "脛骨",
+    "骨盤",
+    "中足骨",
+    "腓骨",
+    "腰椎"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "疲労骨折は、1回では折れない程度の小さな力が同じ場所に繰り返し加わって起こる。腰椎分離症（椎弓の関節突起間部の疲労骨折）も含めて数えると、最も多い部位は腰椎。公式の正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脛骨はランニングや跳躍を続ける選手に多く、四肢の疲労骨折の代表的な部位。ただし、腰椎分離症を含めた頻度では腰椎に及ばない、と説明される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨盤（恥骨など）にも起こるが頻度は高くない。長距離走の選手や骨粗鬆症のある高齢者などでみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中足骨は、長い距離の歩行やランニングで起こる疲労骨折（行軍骨折）として知られる好発部位。ただし腰椎より多いとはされない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腓骨にも起こるが、脛骨より頻度は低く、下腿の遠位部に起こることが多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "腰椎分離症は、腰椎の関節突起間部に起こる疲労骨折で、第5腰椎に多い。体幹の伸展・回旋を繰り返すスポーツをする成長期の選手に起こりやすい。分離症を疲労骨折に数えると、腰椎が最も多い部位になる。"
+     }
+    ],
+    "key_points": [
+     "疲労骨折＝1回の大きな外傷ではなく、同じ部位への繰り返しの小さな力で起こる骨折。",
+     "腰椎分離症は関節突起間部の疲労骨折として起こり、腰椎が疲労骨折の最多部位とされる（公式の正答）。",
+     "四肢では脛骨・中足骨などが代表的な好発部位。",
+     "診断は、局所の痛みが続くとき疑い、X線で見えなければ数週後の再撮影やMRI・CT・骨シンチグラフィーを使う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腰椎分離症の頻度",
+     "note": "腰椎分離症は、椎弓の関節突起間部の欠損で、疲労骨折として起こると考えられている。日本の一般人口での頻度は5.9%とされ、男性のほうが多いという報告が多い。競技別では、ラグビー・柔道の選手で約20%、プロのサッカー・野球の選手で約30%と、一般人口の5倍以上の報告がある。",
+     "reference": "Sakai T et al. J Orthop Sci 2010 “Incidence and etiology of lumbar spondylolysis: review of the literature”（要約のみ確認）https://doi.org/10.1007/s00776-010-1454-4"
+    },
+    {
+     "topic": "疲労骨折の診断と好発部位（公的な説明）",
+     "note": "疲労骨折は、明らかな外傷がなく、骨のすぐ上に限られた慢性の痛みがあるときに疑う。最初のX線写真では見つからないことも多く、数週後に再撮影するか、MRI・CT・骨シンチグラフィーを行う。多くは局所の安静で治る。好発部位として肋骨・肘頭（尺骨）・恥骨・大腿骨・膝蓋骨・腓骨・踵骨・脛骨・舟状骨・内果・中足骨が図示されている。",
+     "reference": "日本整形外科スポーツ医学会 スポーツ損傷シリーズ「8.疲労骨折」https://jsoa.or.jp/content/images/2023/05/s08.pdf （日本整形外科学会の症状・病気ガイドからのリンク）"
+    },
+    {
+     "topic": "競技ごとに違う疲労骨折の部位",
+     "note": "スポーツクリニックの196人の報告では、疲労骨折の部位は競技ごとに違った。野球は肘頭（尺骨）、ボート競技は肋骨、バレエ・エアロビクス・テニス・バレーボールは脛骨骨幹部、バスケットボールは脛骨・内果・中足骨、陸上・サッカーは脛骨と恥骨が多かった。つまり、どの部位が最も多いかは、集計の対象（競技の種類、分離症を含めるか）で変わる。",
+     "reference": "Iwamoto J, Takeda T. J Orthop Sci 2003 “Stress fractures in athletes: review of 196 cases”（要約のみ確認）https://doi.org/10.1007/s10776-002-0632-5"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku31-35national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A032",
+     "title": "第54回PT国試 午前第2問（第32問）（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s08.pdf",
+     "title": "スポーツ損傷シリーズ 8.疲労骨折（日本整形外科スポーツ医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00776-010-1454-4",
+     "title": "Incidence and etiology of lumbar spondylolysis: review of the literature（Sakai T ほか、J Orthop Sci 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s10776-002-0632-5",
+     "title": "Stress fractures in athletes: review of 196 cases（Iwamoto J, Takeda T、J Orthop Sci 2003）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「疲労骨折といえば脛骨や中足骨（行軍骨折）」という印象が強いが、腰椎分離症を疲労骨折として数える点がこの問題の決め手。四肢の疲労骨折だけを比べる問題と混ざらないようにする。",
+   "memory_tip": "考え方の整理：「腰椎分離症＝腰椎の疲労骨折」と結びつけておく。分離症を数えるなら腰椎が最多、四肢だけなら脛骨・中足骨、と範囲を決めて考える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／整形外科的テスト（肩）",
+    "整形外科学／上腕二頭筋長頭腱炎"
+   ],
+   "stem": "上腕二頭筋腱炎で陽性所見を呈する検査はどれか。",
+   "choices": [
+    "Adsonテスト",
+    "Apleyテスト",
+    "Finkelsteinテスト",
+    "Kempテスト",
+    "Yergasonテスト"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "上腕二頭筋腱炎で陽性になる検査は、肘90°屈曲位で前腕の回外（外旋）に抵抗をかけ、結節間溝の痛みをみるYergasonテスト。正答は5。ほかの4つは別の部位・疾患の検査。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Adsonテストは、頭頸部の回旋・伸展と深呼吸で橈骨動脈の拍動の変化をみる、胸郭出口症候群（斜角筋部）の検査。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Apleyテストは名前の付く検査が複数ある。圧迫テストは半月板損傷、牽引テストは側副靭帯損傷、スクラッチテストは肩（腱板）の検査に使われ、いずれも上腕二頭筋腱炎の検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Finkelsteinテストは、母指を握り込んで手関節を尺屈させ、橈骨茎状突起部の痛みをみる。長母指外転筋・短母指伸筋の狭窄性腱鞘炎（de Quervain病）を疑う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Kempテストは、体幹を後側方へ伸展・回旋させ、腰や下肢の痛みをみる。腰椎の神経根や椎間関節などの障害（椎間板ヘルニア、脊柱管狭窄症など）を疑う検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Yergasonテストは、肘90°屈曲位で、前腕の回外（外旋）に抵抗を加える。上腕二頭筋は回外にも働くため長頭腱が緊張し、腱炎があると結節間溝で痛みが出る。"
+     }
+    ],
+    "key_points": [
+     "上腕二頭筋（長頭）腱炎の検査＝Yergasonテスト（肘90°屈曲位で回外に抵抗）、Speedテスト。",
+     "上腕二頭筋長頭腱は、上腕骨の大結節と小結節の間（結節間溝）を通る。ここに痛みが出る。",
+     "Adson＝胸郭出口症候群、Finkelstein＝de Quervain病、Kemp＝腰椎の神経根・椎間関節、Apley＝膝（半月板・側副靭帯）などの検査。",
+     "1つの検査だけで診断は決まらない（感度・特異度は限られる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Yergason・Speedテストの精度",
+     "note": "手術で確認した研究では、Yergasonテストの感度43%、特異度79%、Speedテストは感度32%、特異度75%で、どちらも特異度は中程度だが、1つで診断を左右するほどではなかった。別の研究でもYergasonは特異度が高い（0.83）一方、感度は低いとされた。肩の診察の系統的レビューでも、1つのテストだけで確定診断することは勧められないと結論している。国試では「腱炎＝Yergason」と覚え、臨床では複数の所見をあわせて判断する。",
+     "reference": "Holtby R, Razmjou H. Arthroscopy 2004 https://doi.org/10.1016/j.arthro.2004.01.008 ／ Cardoso A et al. J Shoulder Elbow Surg 2019 https://doi.org/10.1016/j.jse.2019.07.007 ／ Hegedus EJ et al. Br J Sports Med 2012 https://doi.org/10.1136/bjsports-2012-091066（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "上腕二頭筋長頭腱炎とは",
+     "note": "上腕二頭筋長頭腱が、結節間溝を通るところで炎症を起こした状態。肩を動かすと痛みが出て、SpeedテストやYergasonテストで結節間溝に痛みが誘発される。治療は保存的治療が基本で、ステロイドの局所注射を行うこともある。",
+     "reference": "第54回 PT午前33の解説（明日へブログ）https://asitahe.com/54rigaku31-35national-examanation-am/ を確認。公的資料では未確認。"
+    },
+    {
+     "topic": "名前が似た検査の整理（Apley・Kemp・Adson・Finkelstein）",
+     "note": "Apleyは圧迫・牽引（膝）とスクラッチ（肩）で意味が変わる。Kempは腰、Adsonは頸部と上肢の血管（胸郭出口）、Finkelsteinは手関節の母指側の腱鞘炎。人名のついた検査は「どこの検査か」を1つずつ結びつけて覚える。",
+     "reference": "第54回 PT午前33の解説2件（明日へブログ、PTカコモン https://st-toolbox.com/pt-kakomon/q/54-A033 ）を確認。資料によりApleyの説明の範囲が違う（一方は膝の検査のみ、他方は3種類を記載）。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku31-35national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A033",
+     "title": "第54回PT国試 午前第3問（第33問）（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.arthro.2004.01.008",
+     "title": "Accuracy of the Speed's and Yergason's tests in detecting biceps pathology and SLAP lesions（Holtby R, Razmjou H、Arthroscopy 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2019.07.007",
+     "title": "Diagnostic accuracy of clinical tests directed to the long head of biceps tendon（Cardoso A ほか、J Shoulder Elbow Surg 2019）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "Apleyテストは「膝の検査」という印象が強いが、スクラッチテストなど肩の検査もある。いずれにしても上腕二頭筋腱炎の検査ではない。",
+   "memory_tip": "考え方の整理：二頭筋は回外にも働く。だから、回外に抵抗をかけて長頭腱を緊張させるYergasonテストが腱炎の検査になる、と筋の働きから結びつける。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "評価学／脳卒中の評価法",
+    "神経系／脳卒中（NIHSS・SIAS・FMA・mRS・JSS）"
+   ],
+   "stem": "脳卒中片麻痺患者に用いられる評価法で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "FMA（Fugl-Meyer assessment）はADLの評価を含む。",
+    "JSS〈Japan Stroke Scale〉は関節可動域の評価を含む。",
+    "mRSは歩行速度の評価を含む。",
+    "NIHSSは意識状態の評価を含む。",
+    "SIASは非麻痺側機能の評価を含む。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "NIHSSは意識水準の評価から始まる重症度スケール、SIASは非麻痺側（大腿四頭筋力など）の機能も評価に含む。この2つが正しいので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "FMA（Fugl-Meyer assessment）は、運動（上肢・下肢）、バランス、感覚、関節可動域・関節痛からなる機能障害の評価法で、ADLの項目は含まない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "JSS（Japan Stroke Scale）は、意識・言語・無視・視野・眼球運動・瞳孔・顔面麻痺・感覚・運動などの神経症候を点数化する脳卒中の重症度スケール。関節可動域の項目はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "mRS（modified Rankin Scale）は、症状なし（0）から死亡（6）までの7段階で、全般的な障害の程度を判定する。歩行速度を測る項目はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "NIHSSは、意識水準（質問への応答・命令への従い方を含む）から始まり、注視、視野、顔面麻痺、上下肢の運動、失調、感覚、言語、構音、消去現象・無視を評価する。意識状態の評価を含む。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "SIAS（Stroke Impairment Assessment Set）は、麻痺側の運動・筋緊張・感覚・関節可動域・疼痛・体幹・高次脳機能などに加え、非麻痺側の機能（大腿四頭筋力など）も評価する。"
+     }
+    ],
+    "key_points": [
+     "NIHSS：脳卒中の神経学的重症度。意識水準の項目を含む（ベッドサイドで行える）。",
+     "SIAS：麻痺側だけでなく非麻痺側（大腿四頭筋力・握力）も含む、機能障害の総合評価。",
+     "FMA：運動・バランス・感覚・可動域・疼痛の機能障害評価。ADLは含まない。",
+     "mRS：全般的な障害を0〜6の7段階で判定。JSS：重症度スケールで関節可動域は含まない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fugl-Meyer assessmentの特徴",
+     "note": "脳卒中後の感覚運動の回復を測る、最初の量的な評価法。運動領域は100点満点（上肢66点・下肢34点）で、最も詳しく検証されている。検者間・検者内の信頼性は高いが、天井効果があること、上肢の配点が下肢より大きいことなどが限界とされる。",
+     "reference": "Gladstone DJ et al. Neurorehabil Neural Repair 2002 https://doi.org/10.1177/154596802401105171（要約のみ確認）。上肢66点・下肢34点の内訳は第54回 PT午前34の解説（明日へブログ）による。"
+    },
+    {
+     "topic": "SIASの特徴と研究",
+     "note": "SIASは1990年に作られた、脳卒中の機能障害を幅広く測る評価法。Rasch分析で1次元性が確認されており、変化の捉えやすさ（反応性）が、Motricity Index・Brunnstrom stage・NIHSSより高いと報告された。入院患者190人の研究では、SIASの合計点が退院時のFIM予測に役立った。ただし、非麻痺側の大腿四頭筋の項目は、点数が偏るため検者間の一致度が低めだった。",
+     "reference": "Liu M et al. Neurorehabil Neural Repair 2002 https://doi.org/10.1177/0888439002239279 ／ Tsuji T et al. Arch Phys Med Rehabil 2000 https://doi.org/10.1053/apmr.2000.6275（どちらも要約のみ確認）"
+    },
+    {
+     "topic": "NIHSSとmRSの使われ方",
+     "note": "mRSは、臨床家が判定する7段階の全般的障害の尺度で、急性期脳卒中の臨床試験で最もよく使われている。NIHSSは重症度の指標だが、意識水準・顔面麻痺・失調・構音障害の項目は検者間の一致度が低いと指摘され、これらを除いた簡略版（mNIHSS）が提案された。また、後からカルテで採点した場合も、意識水準の項目は一致度が低かった。",
+     "reference": "Saver JL et al. Stroke 2021 https://doi.org/10.1161/STROKEAHA.121.034480 ／ Lyden PD et al. Stroke 2001 https://doi.org/10.1161/01.str.32.6.1310 ／ Williams LS et al. Stroke 2000 https://doi.org/10.1161/01.str.31.4.858（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku31-35national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A034",
+     "title": "第54回PT国試 午前第4問（第34問）（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1177/0888439002239279",
+     "title": "Psychometric properties of the Stroke Impairment Assessment Set (SIAS)（Liu M ほか、Neurorehabil Neural Repair 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/154596802401105171",
+     "title": "The Fugl-Meyer assessment of motor recovery after stroke（Gladstone DJ ほか、Neurorehabil Neural Repair 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1161/STROKEAHA.121.034480",
+     "title": "Standardized Nomenclature for Modified Rankin Scale Global Disability Outcomes（Saver JL ほか、Stroke 2021）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1161/01.str.32.6.1310",
+     "title": "A modified NIH Stroke Scale for use in stroke clinical trials（Lyden PD ほか、Stroke 2001）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「評価法の名前と、含まれる項目」を入れ替えたひっかけ。mRSは日常生活全般の障害度で、歩行速度の検査ではない。FMAは機能障害の評価で、ADL評価（FIMやBarthel Indexなど）とは別物。",
+   "memory_tip": "考え方の整理：NIHSS＝意識から始まる重症度、SIAS＝健側も測る総合評価、FMA＝ADLなしの機能障害評価、mRS＝全般的な障害度、JSS＝重症度スケール。名前と測る範囲を1対1で結ぶ。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "神経系／Parkinson病（UPDRS）",
+    "評価学／疾患特異的な評価尺度"
+   ],
+   "stem": "Parkinson病に対する包括的な評価指標であるUPDRSの評価項目でないのはどれか。",
+   "choices": [
+    "感覚",
+    "姿勢",
+    "歩行",
+    "知的機能",
+    "ジスキネジア"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "UPDRSは、Ⅰ部（精神機能・行動・気分、知的機能を含む）、Ⅱ部（ADL、歩行を含む）、Ⅲ部（運動能力の検査、姿勢・歩行を含む）、Ⅳ部（治療の合併症、ジスキネジアを含む）からなる。独立した「感覚」の評価項目はないので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "運動能力の検査（Ⅲ部）に感覚検査は含まれない。Ⅱ部に「パーキンソン症候群に関連した感覚の訴え」を聞く項目が1つあるが、これは患者の自己申告で、「感覚」という評価項目ではないため、本問では「評価項目でない」とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "姿勢は、Ⅲ部（運動能力の検査）に含まれる。姿勢の安定性の項目もある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歩行は、Ⅱ部（ADL）とⅢ部（運動能力の検査）の両方に含まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "知的機能（知的機能障害）は、Ⅰ部（精神機能・行動・気分）に含まれる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ジスキネジアは、Ⅳ部（治療の合併症）に含まれ、持続時間や程度を評価する。"
+     }
+    ],
+    "key_points": [
+     "UPDRS＝Ⅰ部 精神機能・行動・気分／Ⅱ部 ADL／Ⅲ部 運動能力の検査／Ⅳ部 治療の合併症。",
+     "姿勢はⅢ部、歩行はⅡ・Ⅲ部、知的機能はⅠ部、ジスキネジアはⅣ部。",
+     "独立した「感覚」の評価項目はない（Ⅱ部に感覚の訴えを聞く項目があるのみ）。",
+     "各項目を0〜4の5段階で採点する順序尺度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "UPDRSとMDS-UPDRSの違い",
+     "note": "MDS-UPDRSは、旧UPDRSを改訂・拡張した尺度で、Ⅰ部が非運動症状の日常生活、Ⅱ部が運動症状の日常生活、Ⅲ部が運動検査、Ⅳ部が運動合併症の4部構成。患者・介護者が答える質問が20項目含まれる。877人の研究で旧UPDRSとよく相関した（rho=0.96）。この研究は旧UPDRSを55項目、MDS-UPDRSを65項目としており、旧UPDRSは解説サイトでは「全42項目」と書かれる。項目数の数え方が資料により違うとみられるが、理由は未確認。",
+     "reference": "Goetz CG et al. Mov Disord 2008 https://doi.org/10.1002/mds.22340（要約のみ確認）。旧UPDRSの各部の内容は第54回 PT午前35の解説2件（明日へブログ、PTカコモン）による。"
+    },
+    {
+     "topic": "UPDRSの部分的な利用",
+     "note": "UPDRSの一部は単独でも使われる。国際パーキンソン病・運動障害学会（MDS）のタスクフォースは、障害（日常生活）の尺度として、UPDRSⅡ部（ADL）とSchwab and England ADL scaleなどを「推奨」の評価に挙げている。また、旧UPDRSの項目4（意欲・自発性）は、アパシーのスクリーニングとして推奨水準だが、単一項目の限界があるため選別（スクリーニング）用に限るとされる。",
+     "reference": "Shulman LM et al. Mov Disord 2016 https://doi.org/10.1002/mds.26649 ／ Leentjens AFG et al. Mov Disord 2008 https://doi.org/10.1002/mds.22229（どちらも要約のみ確認）"
+    },
+    {
+     "topic": "UPDRSと他の評価の使い分け",
+     "note": "UPDRSは、症状や日常生活を細かく点数化する包括的な評価。ADLの自立度の尺度としては、Schwab and England ADL scaleなどが別に使われる。国試では「ジスキネジア＝治療（レボドパ）の合併症＝Ⅳ部」「姿勢・歩行＝運動検査＝Ⅲ部」と、項目と部の対応が問われやすい。",
+     "reference": "第54回 PT午前35の解説（明日へブログ https://asitahe.com/54rigaku31-35national-examanation-am/ ）を確認。Schwab and Englandについては、Shulman 2016の要約（上記）で推奨尺度に挙がっていることのみ確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku31-35national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A035",
+     "title": "第54回PT国試 午前第5問（第35問）（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.22340",
+     "title": "MDS-UPDRS: scale presentation and clinimetric testing results（Goetz CG ほか、Mov Disord 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.26649",
+     "title": "Disability Rating Scales in Parkinson's Disease: Critique and Recommendations（Shulman LM ほか、Mov Disord 2016）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「パーキンソン病なら感覚障害も評価しそう」と思いやすいが、UPDRSは運動症状・ADL・精神症状・合併症を評価する尺度。Ⅱ部に感覚の訴えを聞く項目はあるものの、独立した「感覚」の評価項目はない、という点が決め手（正答は消去法で選ぶ問題でもある）。",
+   "memory_tip": "考え方の整理：Ⅰ部＝こころ、Ⅱ部＝生活、Ⅲ部＝からだの動き（運動検査）、Ⅳ部＝薬の合併症。選択肢をどの部に入れるかで仕分けると、残った1つが答えになる。"
+  }
+ ]
+}

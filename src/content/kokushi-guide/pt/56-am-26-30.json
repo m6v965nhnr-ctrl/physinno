@@ -1,0 +1,563 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "老年学／加齢による生理機能の変化",
+    "呼吸器／肺気量分画"
+   ],
+   "stem": "加齢により増加するのはどれか。",
+   "choices": [
+    "脳血流量",
+    "肺残気量",
+    "基礎代謝量",
+    "消化液分泌量",
+    "メラトニンの夜間分泌量"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "年をとると肺の弾力（縮もうとする力）が弱まり、息を吐き切る前に細い気道が閉じてしまうため、吐き切れずに肺に残る空気（残気量）が増える。ほかの4つはどれも加齢で減るか、増えることはないので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脳血流量は加齢で減る。脳の萎縮や動脈硬化などが関係するとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肺の弾性の低下と呼気筋力の低下で、最大に吐いても肺に残る空気が増える。同時に肺活量や1秒量は減る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "基礎代謝量は加齢で下がる。基礎代謝を決める主な要素である除脂肪量（おもに骨格筋）が年とともに減るため。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "加齢で増えることはない。唾液は減りやすく、萎縮性胃炎などで胃酸の分泌が落ちる人も増える。ただし、健康な人では胃液や膵液の分泌そのものは加齢だけでは大きく変わらないとする資料もあり、資料により表現が違う。いずれにしても「増加」ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "松果体から出るメラトニンの夜間の分泌は加齢で減る。高齢者の眠りが浅く短くなる一因と考えられている。"
+     }
+    ],
+    "key_points": [
+     "加齢で増えるのは「残気量」「機能的残気量」。減るのは「肺活量」「1秒量・1秒率」。",
+     "脳血流量・基礎代謝量・メラトニン夜間分泌は、加齢で減る。",
+     "基礎代謝の低下は、主に除脂肪量（骨格筋）の減少による。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加齢による呼吸機能の変化",
+     "note": "加齢で肺の弾性収縮力が落ち、胸郭は硬くなり、呼吸筋力も低下する。その結果、肺活量と呼気の流量は減り、残気量は増える。機能的残気量も増えるとされる。安静時のガス交換は比較的よく保たれるが、予備力が小さくなるため、手術後などに呼吸器合併症が起こりやすくなる。",
+     "reference": "Sprung J et al. Age related alterations in respiratory function. Can J Anaesth 2006（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/17142659/ 、Oyarzún G M. Pulmonary function in aging. Rev Med Chil 2009（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/19621185/ 、MSD Manual Professional「Physical Changes With Aging」https://www.msdmanuals.com/professional/geriatrics/approach-to-the-geriatric-patient/physical-changes-with-aging"
+    },
+    {
+     "topic": "メラトニンと高齢者の睡眠",
+     "note": "メラトニンは松果体から主に夜に分泌され、睡眠と覚醒のリズムに関わるホルモン。高齢者では夜間の血中濃度が低いことが多く報告されている。ただし、メラトニンが低い高齢者でも睡眠に問題がない人もおり、補充の効果は研究によって差がある。",
+     "reference": "Zhdanova IV et al. Melatonin treatment for age-related insomnia. J Clin Endocrinol Metab 2001（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/11600532/ 、Dawson D et al. J Biol Rhythms 1998（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/9850013/"
+    },
+    {
+     "topic": "基礎代謝とサルコペニア",
+     "note": "活動量の少ない人では、エネルギー消費を決める主な要素は除脂肪量で、除脂肪量は20〜30歳代から70〜80歳代にかけて約15%減るとされる。これが高齢者の基礎代謝が低い一因で、筋肉量を保つことが代謝の低下を防ぐのに役立つと考えられている。加齢による骨格筋量の減少をサルコペニアと呼ぶ。",
+     "reference": "Evans WJ. What is sarcopenia? J Gerontol A 1995（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/7493218/ 、Evans WJ, Cyr-Campbell D. Nutrition, exercise, and healthy aging. J Am Diet Assoc 1997（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/9183325/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A026",
+     "title": "第56回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/geriatrics/approach-to-the-geriatric-patient/physical-changes-with-aging",
+     "title": "Physical Changes With Aging（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/older-people-s-health-issues/the-aging-body/changes-in-the-body-with-aging",
+     "title": "Changes in the Body With Aging（MSD Manual Consumer Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/digestive-disorders/biology-of-the-digestive-system/effects-of-aging-on-the-digestive-system",
+     "title": "Effects of Aging on the Digestive System（MSD Manual Consumer Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17142659/",
+     "title": "Sprung J et al. Age related alterations in respiratory function - anesthetic considerations. Can J Anaesth 2006（doi:10.1007/BF03021586）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11600532/",
+     "title": "Zhdanova IV et al. Melatonin treatment for age-related insomnia. J Clin Endocrinol Metab 2001（doi:10.1210/jcem.86.10.7901）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7493218/",
+     "title": "Evans WJ. What is sarcopenia? J Gerontol A Biol Sci Med Sci 1995（doi:10.1093/gerona/50a.special_issue.5）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肺の容量は年をとると全部減る」と覚えていると、残気量まで減ると思ってしまう。肺活量は減るが、吐き切れない分の残気量は増える、と分けて覚える。",
+   "memory_tip": "加齢では「出し切れない・使い切れない」ものが増え、「作る・送る」ものが減る、と整理すると、残気量（吐き切れない空気）だけが増える側に入る。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "臨床医学／脳卒中の予後予測",
+    "理学療法／目標設定"
+   ],
+   "stem": "発症後1か月の脳卒中片麻痺患者。2か月後に予定されている退院時の歩行能力の目標を設定するための情報として、優先度が最も低いと考えられるのはどれか。",
+   "choices": [
+    "画像所見",
+    "糖尿病の合併",
+    "発症前のADL",
+    "歩行能力の回復経過",
+    "Brunnstrom法ステージの回復経過"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "退院時の歩行の目標は、病巣の場所と大きさ（画像）、麻痺と歩行がここまでどう回復してきたか（回復経過）、発症前の生活の水準から見立てる。糖尿病の合併は運動時のリスク管理には大切だが、歩行の到達点を直接決める情報ではないため、優先度が最も低い。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "画像所見で病巣の部位と大きさ（たとえば運動の通り道である皮質脊髄路が保たれているか）が分かり、麻痺の重さと回復の見通しにつながる。優先度は高い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "糖尿病の合併は、低血糖や重い神経障害などがあれば運動時の注意点として重要になるが、歩行能力の到達点を見立てる中心の情報ではない。この中では優先度が最も低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "発症前のADLは、退院時に目指せる水準の上限の目安になる。もともと屋内で介助が必要だった人に、屋外の自立歩行を目標にするのは現実的でない。優先度は高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "発症から1か月までに歩行がどれだけの速さで良くなってきたかは、2か月後の到達点を予測する直接の手がかりになる。優先度は高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Brunnstrom法ステージ（麻痺の回復段階）の推移は運動機能の回復の様子を示し、歩行の予後予測に使われる。優先度は高い。"
+     }
+    ],
+    "key_points": [
+     "歩行の予後予測の柱は、麻痺の重さとその回復経過、病巣（画像）、発症前の生活水準。",
+     "ある一時点の状態より、回復の「経過（推移）」が予測に役立つ。",
+     "合併症は、目標の到達点よりも、リスク管理のための情報として扱う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳卒中後の歩行自立を予測する因子",
+     "note": "発症早期に歩けない脳卒中患者15研究（2,344人）をまとめた系統的レビューでは、若い年齢、皮質脊髄路が保たれていること、下肢筋力が良いこと、認知障害や無視がないこと、失禁がないこと、座位が良いこと、ADLが自立していることが、3か月後の歩行自立を予測した。6か月後については、年齢・排泄の自立・座位の良さが予測因子だった。",
+     "reference": "Preston E et al. Prediction of Independent Walking in People Who Are Nonambulatory Early After Stroke: A Systematic Review. Stroke 2021（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/34238016/"
+    },
+    {
+     "topic": "体幹と下肢の運動機能による歩行予測",
+     "note": "歩行回復の予測には、体幹のコントロールと下肢の運動機能（股関節伸展筋力など）がよい指標とされ、発症1週ごろに使える簡便な予測の手順（TWISTアルゴリズム）も報告されている。地域での歩行の予測には6分間歩行テストが役立つとされる。",
+     "reference": "Selves C et al. Gait rehabilitation after stroke: review of the evidence of predictors, clinical outcomes and timing for interventions. Acta Neurol Belg 2020（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/32166723/"
+    },
+    {
+     "topic": "合併症はリスク管理の情報",
+     "note": "糖尿病などの合併症は、歩行の到達点よりも、運動中の低血糖や足の感覚障害による傷などに気をつけるための情報として使う。重い末梢神経障害がある場合などは、歩行そのものにも影響しうるので、個別に確認する。",
+     "reference": "第56回PT国試 午前第27問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/56-A027 、第56回 午前問題26〜30解説（明日へブログ）https://asitahe.com/56rigaku26-30national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A027",
+     "title": "第56回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34238016/",
+     "title": "Preston E et al. Prediction of Independent Walking in People Who Are Nonambulatory Early After Stroke: A Systematic Review. Stroke 2021（doi:10.1161/STROKEAHA.120.032345）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32166723/",
+     "title": "Selves C et al. Gait rehabilitation after stroke. Acta Neurol Belg 2020（doi:10.1007/s13760-020-01320-7）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「優先度が最も低い」ものを選ぶ否定の問いかけ。糖尿病も大事な情報なので迷いやすいが、問われているのは「歩行能力の目標」を決めるための情報である点に注目する。",
+   "memory_tip": "目標設定は「どこが傷んだか（画像）」「どう良くなってきたか（経過）」「もともとどうだったか（発症前）」の3つで考え、合併症は「安全に進めるための情報」と分ける。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／形態測定（四肢長）",
+    "解剖学／体表の骨指標"
+   ],
+   "stem": "四肢長計測の起点または終点の指標となるのはどれか。2つ選べ。",
+   "choices": [
+    "肩峰の最前端部",
+    "上腕骨外側上顆の外側突出部",
+    "上前腸骨棘の最上端部",
+    "大転子の最上端部",
+    "腓骨頭の最上端部"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は2と4。上腕骨外側上顆は上腕長の終点・前腕長の起点、大転子の最上端は転子果長や大腿長の起点として使う。肩峰と上前腸骨棘は計測に使う骨だが、選択肢にある点の位置が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上肢長・上腕長の起点は肩峰の「外側端」で、最前端ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "上腕骨外側上顆は、上腕長（肩峰外側端〜上腕骨外側上顆）の終点で、前腕長（上腕骨外側上顆〜橈骨茎状突起）の起点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘果長（上前腸骨棘〜内果）の起点には上前腸骨棘を使うが、「最上端部」ではない。使う点の表し方は資料により違い、「最下端」とするものと「最も突出した点」とするものがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大転子の最上端（頂点）は、転子果長（大転子〜外果）や大腿長（大転子〜大腿骨外側上顆または膝関節外側裂隙）の起点。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腓骨頭は四肢長計測の目印に使わない。下腿長は膝関節外側裂隙（または大腿骨外側上顆）から外果までを測る。"
+     }
+    ],
+    "key_points": [
+     "上肢長：肩峰外側端〜橈骨茎状突起（または中指先端）。上腕長：肩峰外側端〜上腕骨外側上顆。前腕長：上腕骨外側上顆〜橈骨茎状突起。",
+     "棘果長：上前腸骨棘〜内果。転子果長：大転子〜外果。",
+     "大腿長：大転子〜大腿骨外側上顆（または膝関節外側裂隙）。下腿長：膝関節外側裂隙（または大腿骨外側上顆）〜外果。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "四肢長の起点と終点",
+     "note": "上肢は肩峰外側端・上腕骨外側上顆・橈骨茎状突起、下肢は上前腸骨棘・大転子・膝関節外側裂隙・内果・外果が主な目印になる。上肢長の起点に第7頸椎棘突起、終点に中指先端を使う測り方もある。",
+     "reference": "第56回 午前問題26〜30解説（明日へブログ）https://asitahe.com/56rigaku26-30national-examanation-am/"
+    },
+    {
+     "topic": "棘果長と転子果長の違い",
+     "note": "どちらも下肢の長さの指標だが、棘果長は骨盤の上前腸骨棘から内果まで、転子果長は大腿骨の大転子から外果までを測る。起点の骨が違うので、棘果長には股関節の部分が含まれる。",
+     "reference": "第56回 午前問題26〜30解説（明日へブログ）https://asitahe.com/56rigaku26-30national-examanation-am/"
+    },
+    {
+     "topic": "巻尺による下肢長計測の信頼性",
+     "note": "巻尺による下肢長計測は、検者間・検者内の信頼性が高い（ICC 0.7〜0.9）と報告されている。ただし、肥満の人や運動器の障害がある人では妥当性が下がり、正確に測るには全下肢のX線撮影などが使われる。",
+     "reference": "Farahmand B et al. Med J Islam Repub Iran 2019（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/31456970/ 、Sabharwal S, Kumar A. Clin Orthop Relat Res 2008（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/18836788/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A028",
+     "title": "第56回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31456970/",
+     "title": "Farahmand B et al. A systematic review on the validity and reliability of tape measurement method in leg length discrepancy. Med J Islam Repub Iran 2019（doi:10.34171/mjiri.33.46）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18836788/",
+     "title": "Sabharwal S, Kumar A. Methods for assessing leg length discrepancy. Clin Orthop Relat Res 2008（doi:10.1007/s11999-008-0524-9）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "上前腸骨棘は棘果長の目印なので○にしたくなる。この問題は骨の名前だけでなく「どの点か」まで問うている。",
+   "memory_tip": "目印の骨の名前に「どの側・どの端か」をセットで覚える（肩峰は外側端、大転子は最上端、上腕骨は外側上顆）。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "運動学／運動面と運動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で矢状面上の角度を測定するのはどれか。2つ選べ。",
+   "choices": [
+    "肩伸展",
+    "手尺屈",
+    "股外転",
+    "膝屈曲",
+    "胸腰部回旋"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "関節可動域測定法では、屈曲と伸展の多くは矢状面の運動と決められている。肩の伸展と膝の屈曲はどちらも矢状面上の角度を測るので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肩の伸展（後方挙上）は矢状面の運動。肩峰を通る床への垂直線を基本軸、上腕骨を移動軸として、体の横から測る（参考可動域0〜50°）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "橈屈・尺屈は「手関節の手掌面での運動」と定義されている。基本肢位では手掌は前を向くので、前額面の運動になる（参考可動域：尺屈0〜55°）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外転・内転は多くが前額面の運動。股関節の外転も前額面で測る。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝の屈曲は矢状面の運動。大腿骨を基本軸、腓骨（腓骨頭と外果を結ぶ線）を移動軸として測り、股関節を曲げた肢位で行う（参考可動域0〜130°）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胸腰部の回旋は、体の縦の軸を中心とした回旋運動で、水平面（横断面）上の角度を測る。座位で骨盤を固定し、両側の後上腸骨棘を結ぶ線を基本軸、両側の肩峰を結ぶ線を移動軸とする。"
+     }
+    ],
+    "key_points": [
+     "屈曲・伸展、背屈・底屈：主に矢状面。",
+     "外転・内転、側屈、橈屈・尺屈：主に前額面（足部・趾の外転・内転は横断面）。",
+     "回旋（肩・股の外旋内旋、頚部・胸腰部の回旋）、水平屈曲・伸展：水平面。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節運動の名前と基本面",
+     "note": "関節可動域表示ならびに測定法（2022年改訂）は、関節の運動を前額面・矢状面・横断面の3つの基本面で表す。肩関節や体幹では前方への動きが屈曲、手関節では手掌への動きが屈曲と決められている。足関節・足部の回外・回内は複合運動とされる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」総論（2022年改訂）https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "よく出る参考可動域",
+     "note": "肩の屈曲0〜180°・伸展0〜50°、手関節の橈屈0〜25°・尺屈0〜55°、膝の屈曲0〜130°、胸腰部の回旋0〜40°。基本軸と移動軸、測定肢位（膝屈曲は股関節屈曲位、胸腰部回旋は座位で骨盤固定）もあわせて問われやすい。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」測定表（2022年改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "基本肢位の例外",
+     "note": "基本肢位は解剖学的肢位とほぼ同じだが、肩の水平屈曲・伸展は肩90°外転位、肩の外旋・内旋は肩0°外転で肘90°屈曲位、前腕の回外・回内は手掌面が矢状面にある肢位、股関節の外旋・内旋は股・膝90°屈曲位を基本肢位とする。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」総論（2022年改訂）https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A029",
+     "title": "第56回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（日本リハビリテーション医学会・日本整形外科学会、2022年改訂）総論",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（同、2022年改訂）測定表",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "手関節は、掌屈・背屈（屈曲・伸展）が矢状面、橈屈・尺屈が前額面と、同じ関節で面が分かれる。尺屈は前腕を回内位にして測るため水平面と混同しやすいが、定義上は手掌面（基本肢位で前額面）の運動。",
+   "memory_tip": "横から見て角度が分かる動き＝矢状面、前から見て分かる動き＝前額面、上から見て分かる動き＝水平面、と「どこから見るか」で考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "神経学／脳神経の検査",
+    "解剖学／顔面神経"
+   ],
+   "stem": "第Ⅶ脳神経の検査はどれか。",
+   "choices": [
+    "眼球運動",
+    "眼輪筋筋力",
+    "咀嚼筋力",
+    "調節反射",
+    "軟口蓋反射"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "第Ⅶ脳神経は顔面神経で、顔の表情筋を動かす。眼輪筋は表情筋の一つで、目を閉じる力を見ることで顔面神経を調べられるので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼球運動は、動眼神経（Ⅲ）・滑車神経（Ⅳ：上斜筋）・外転神経（Ⅵ：外側直筋）が担う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "眼輪筋は顔面神経（Ⅶ）が支配する表情筋。顔面神経麻痺では、まばたきが弱くなり、重いと目が閉じきらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "咬筋・側頭筋・翼突筋などの咀嚼筋は、三叉神経（Ⅴ）の運動枝（下顎神経）が支配する。歯をかみしめたときの咬筋の張りや、口を開ける力で調べる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "調節反射（近くを見たときの縮瞳・水晶体の厚みの増加・輻輳）は、視神経（Ⅱ）から入り、動眼神経（Ⅲ）を通って起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "軟口蓋反射（口蓋の挙上）は、舌咽神経（Ⅸ）と迷走神経（Ⅹ）が関わる。"
+     }
+    ],
+    "key_points": [
+     "第Ⅶ脳神経＝顔面神経：表情筋（眼輪筋・口輪筋・前頭筋など）を動かす。",
+     "眼球運動はⅢ・Ⅳ・Ⅵ、咀嚼筋はⅤ、調節反射・対光反射の出口はⅢ、軟口蓋・咽頭はⅨ・Ⅹ。",
+     "顔面神経はほかに、涙や唾液の分泌、舌の前2/3の味覚、アブミ骨筋（音の大きさの調整）にも関わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "顔面神経麻痺（中枢性と末梢性）",
+     "note": "末梢性の顔面神経麻痺では、障害側の額のしわ寄せ・まばたき・口角を引く動きがすべて弱くなり、重いと目が閉じきらないため角膜の乾燥に注意が必要になる。中枢性（上位運動ニューロン）の障害では、額の動きが比較的保たれ、主に顔の下半分が弱くなる。膝神経節より中枢の障害では、味覚・唾液や涙の分泌の低下、聴覚過敏を伴うことがある。",
+     "reference": "MSD Manual Professional「Facial Nerve Palsy」https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    },
+    {
+     "topic": "脳神経の検査のしかた",
+     "note": "Ⅲ・Ⅳ・Ⅵは、目標を目で追わせて眼球運動と眼振を見る。Ⅴの運動は、かみしめたときの咬筋の触診と、抵抗に逆らって口を開けさせて調べる。Ⅸ・Ⅹは「アー」と声を出させて口蓋が左右対称に上がるかを見る。咽頭反射（絞扼反射）は健常な高齢者でも出ないことがあり、それだけで異常とは言えない。",
+     "reference": "MSD Manual Professional「How to Assess the Cranial Nerves」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    },
+    {
+     "topic": "瞳孔の反応（対光反射と近見反応）",
+     "note": "光を当てたときと近くを見たときに、瞳孔は速やかに左右同じように縮む。どちらも入り口は視神経（Ⅱ）、出口は動眼神経（Ⅲ）で、動眼神経は瞳孔の大きさの調整と水晶体のピント合わせにも関わる。",
+     "reference": "MSD Manual Professional「Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders」https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/overview-of-neuro-ophthalmologic-and-cranial-nerve-disorders"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku26-30national-examanation-am/",
+     "title": "第56回理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A030",
+     "title": "第56回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/overview-of-neuro-ophthalmologic-and-cranial-nerve-disorders",
+     "title": "Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How to Assess the Cranial Nerves（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy",
+     "title": "Facial Nerve Palsy（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「目」に関する選択肢が3つ（眼球運動・眼輪筋・調節反射）並ぶ。目を動かす・ピントを合わせるのは動眼神経など、まぶたを閉じるのは顔面神経、と分ける。咀嚼筋（三叉神経）と表情筋（顔面神経）の取り違えにも注意。",
+   "memory_tip": "「顔の表情を作る筋はⅦ、かむ筋はⅤ」と、顔の筋を2つに分けて覚える。まぶたを上げる筋（眼瞼挙筋）はⅢ、閉じる筋（眼輪筋）はⅦ。"
+  }
+ ]
+}

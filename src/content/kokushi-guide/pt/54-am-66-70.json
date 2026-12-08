@@ -1,0 +1,542 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／酸素解離曲線（ボーア効果）",
+    "呼吸／酸素運搬"
+   ],
+   "stem": "末梢組織への酸素供給を増やすのはどれか。",
+   "choices": [
+    "pHの低下",
+    "体温の低下",
+    "PCO2の低下",
+    "赤血球数減少",
+    "ヘモグロビン濃度減少"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "末梢組織で酸素を手放しやすくなるのは、酸素解離曲線が右方へ移動するときである。pHの低下（ボーア効果）は右方移動を起こすので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "pHが下がる（酸性に傾く）と、ヘモグロビンの酸素への親和性が下がり、同じ酸素分圧でも酸素を放しやすくなる。これがボーア効果で、活動中の筋のように酸性になった組織で酸素供給が増える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体温が下がると曲線は左方へ移動し、ヘモグロビンは酸素を抱え込みやすくなる。酸素供給を増やすのは、体温の上昇のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PCO2が下がると、血液はアルカリ側に傾いて曲線は左方へ移動し、酸素を放しにくくなる。酸素供給を増やすのは、PCO2の上昇のほう（CO2が増えるとH+も増えてpHが下がる）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "赤血球が減ると、酸素を運ぶ量そのものが減るので、組織へ届く酸素は増えない。曲線の位置とは別の問題である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヘモグロビン濃度が減ると、血液が運べる酸素の総量（酸素運搬能）が下がる。貧血では2,3-BPGが増えて酸素を放しやすくなる代償も起こるが、運搬量が減ることは変わらない。"
+     }
+    ],
+    "key_points": [
+     "酸素を放しやすい（曲線の右方移動）条件は、pH低下・PCO2上昇・体温上昇・2,3-BPG増加。",
+     "逆に、pH上昇・PCO2低下・体温低下・2,3-BPG減少は左方移動で、酸素を放しにくい。",
+     "赤血球数やヘモグロビン濃度の低下は、曲線の移動ではなく、運搬できる酸素の量が減る問題。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "酸素解離曲線を動かす因子",
+     "note": "右方移動（酸素を放しやすい）は、CO2の増加、酸性（pH低下）、2,3-BPGの増加、運動、体温上昇で起こる。英語圏では頭文字をとって「CADET, face Right!」と覚える。左方移動は、これらが逆になったとき。胎児ヘモグロビンは2,3-BPGと結合しにくく、親和性が高い（左方）。",
+     "reference": "Wikipedia「Oxygen–haemoglobin dissociation curve」https://en.wikipedia.org/wiki/Oxygen%E2%80%93haemoglobin_dissociation_curve（本文を確認。一般向け百科事典のため、教科書とあわせて確認すること）"
+    },
+    {
+     "topic": "運動中の筋で酸素が放出されるしくみ",
+     "note": "活動する組織ではCO2が増えてpHが下がり、温度も上がる。さらに局所の酸素分圧が下がるので、ヘモグロビンから多くの酸素が組織へ渡される。静脈血にも酸素が残っており、急に需要が増えたときの予備になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「22.5 Transport of Gases」https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases（本文を確認）"
+    },
+    {
+     "topic": "貧血と酸素運搬",
+     "note": "貧血ではヘモグロビンが減るので、曲線の位置にかかわらず血液の酸素運搬能が下がる。一方で2,3-BPGが増えて曲線が右方へ移動し、組織で酸素を放しやすくする代償が働く。「運搬量の低下」と「放出のしやすさ」は別のものとして整理する。",
+     "reference": "Wikipedia「Oxygen–haemoglobin dissociation curve」https://en.wikipedia.org/wiki/Oxygen%E2%80%93haemoglobin_dissociation_curve（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A066",
+     "title": "第54回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "title": "22.5 Transport of Gases（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93haemoglobin_dissociation_curve",
+     "title": "Oxygen–haemoglobin dissociation curve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢に「低下」が3つ並ぶので、全部同じ向きと思いがちだが、正しいのはpHの低下だけ。体温・PCO2は「上昇」で酸素を放しやすくなる。赤血球・Hbの減少は、曲線の話ではなく運搬量の話。",
+   "memory_tip": "運動中の筋を思い浮かべる。酸性になる・熱をもつ・CO2が増える、の3つがそろう場所に、酸素が優先して渡される。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／摂食嚥下",
+    "摂食嚥下／咽頭期"
+   ],
+   "stem": "摂食嚥下の咽頭期に生じる現象で正しいのはどれか。",
+   "choices": [
+    "吸気",
+    "咀嚼",
+    "喉頭蓋反転",
+    "鼻咽腔開放",
+    "輪状咽頭筋収縮"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "咽頭期は、食塊を口から食道へ送り込む反射的な時期で、喉頭が挙上して喉頭蓋が倒れ、気道の入口をふさぐ。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "咽頭期には一瞬、呼吸が止まる（嚥下性無呼吸）。このとき吸気が起こると食塊を気道へ吸い込む（誤嚥）ので、吸気ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "咀嚼は、食塊をつくる準備期（咀嚼期）の動き。咽頭期にはもう咀嚼しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "咽頭期には喉頭が引き上げられ、喉頭蓋が気道（喉頭口）をふさぐ向きに倒れる。食塊が気管に入るのを防ぐ動き。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "咽頭期には軟口蓋が挙上して鼻咽腔を閉鎖し、食塊が鼻腔へ逆流するのを防ぐ。「開放」ではなく「閉鎖」。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "輪状咽頭筋（上食道括約筋）は、普段は閉じているが、食塊が来るときには弛緩して食道入口を開く。「収縮」ではなく「弛緩」。"
+     }
+    ],
+    "key_points": [
+     "咽頭期の動き：軟口蓋挙上（鼻咽腔閉鎖）、喉頭挙上と喉頭蓋の反転（気道閉鎖）、嚥下性無呼吸、輪状咽頭筋の弛緩（食道入口が開く）。",
+     "咀嚼は準備期、舌で食塊を後ろへ送るのは口腔期、咽頭期は反射で起こる。",
+     "鼻咽腔は閉鎖、輪状咽頭筋は弛緩。選択肢の動詞（開放・収縮）が逆になっていないか確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嚥下の時期の分け方",
+     "note": "嚥下は、先行期（食べ物を認識する）、準備期（かんで食塊をつくる）、口腔期（舌で食塊を咽頭へ送る）、咽頭期（食塊を食道へ送る）、食道期（蠕動で胃へ送る）の5期で整理するのが日本で一般的。英語の資料では、口腔準備期・口腔期・咽頭期・食道期の4期で書かれることもあり、分け方は資料で少し違う。",
+     "reference": "Wikipedia「Swallowing」https://en.wikipedia.org/wiki/Swallowing（準備期・咽頭期の記載を確認）、5期の呼び方は国試解説サイト https://asitahe.com/54rigaku66-70national-examanation-am/ の記載"
+    },
+    {
+     "topic": "咽頭期は反射、延髄の嚥下中枢",
+     "note": "咽頭期は意識して止められない反射で、口やのどの受容器の刺激が延髄の嚥下中枢に伝わって起こる。軟口蓋と口蓋垂が上がって鼻腔への道をふさぎ、喉頭が引き上げられて喉頭蓋が気道を覆い、咽頭の筋が順に収縮して食塊を送る。最後に上食道括約筋が弛緩して食道へ入る。",
+     "reference": "OpenStax Anatomy and Physiology 2e「23.3 The Mouth, Pharynx, and Esophagus」https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus（本文を確認）"
+    },
+    {
+     "topic": "嚥下性無呼吸と上食道括約筋",
+     "note": "嚥下のたびに、ごく短い無呼吸が必ず起こる。呼吸と嚥下の切り替えがうまくいかないと誤嚥の原因になる。上食道括約筋（輪状咽頭筋を含む）は、安静時は閉じていて、食塊が進むときだけ開く。この開きが悪いと、食塊が咽頭に残りやすい。",
+     "reference": "Wikipedia「Swallowing」https://en.wikipedia.org/wiki/Swallowing（本文を確認）、OpenStax 23.3（上記）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A067",
+     "title": "第54回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+     "title": "23.3 The Mouth, Pharynx, and Esophagus（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Swallowing",
+     "title": "Swallowing（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「鼻咽腔開放」「輪状咽頭筋収縮」は、動詞だけ逆にした典型的な言い換え。正しくは鼻咽腔「閉鎖」、輪状咽頭筋「弛緩」。吸気と咀嚼は、別の時期や別の場面の動き。",
+   "memory_tip": "咽頭期は食塊が通り道を通過する時間。鼻への道（鼻咽腔）は閉じる、気道（喉頭蓋）は閉じる、食道入口（輪状咽頭筋）は開く、と「閉じる・閉じる・開く」の3点で整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／腎臓・尿の濃縮",
+    "内分泌／アルドステロンとホルモンの作用部位"
+   ],
+   "stem": "集合管における尿の濃縮に関わるホルモンはどれか。",
+   "choices": [
+    "グルカゴン",
+    "メラトニン",
+    "オキシトシン",
+    "パラトルモン",
+    "アルドステロン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "選択肢のうち、集合管（遠位尿細管から集合管）に作用して尿量を減らす方向にはたらくのはアルドステロン。Na+の再吸収に水が追随して、尿が濃くなる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "グルカゴンは膵ランゲルハンス島のα（A）細胞から出て、肝臓のグリコーゲン分解などで血糖を上げる。腎の尿濃縮には関わらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "メラトニンは松果体から分泌され、睡眠・覚醒など体内時計の調節に関わる。尿の濃縮とは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "オキシトシンは視床下部でつくられ、下垂体後葉から分泌されて、子宮収縮と射乳に働く。同じ下垂体後葉のバソプレシン（ADH）と取り違えやすいが、尿の濃縮には働かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "パラトルモン（副甲状腺ホルモン）は副甲状腺から出て、血中Ca濃度を上げる。腎ではCaの再吸収を促し、リンの排泄を増やす。尿の濃縮とは別の働き。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "アルドステロンは副腎皮質から分泌され、遠位尿細管・集合管の主細胞でNa+の再吸収とK+の排泄を促す。Na+に水が追随するので水も体にとどまり、尿量が減って尿が濃くなる。"
+     }
+    ],
+    "key_points": [
+     "アルドステロン：副腎皮質（鉱質コルチコイド）、遠位尿細管・集合管でNa+再吸収↑、K+排泄↑、水も保持される。",
+     "集合管で水の透過性を上げて尿を濃縮する主役は、ADH（バソプレシン、V2受容体→アクアポリン2）。この問題の選択肢にはADHがない。",
+     "オキシトシンとADHは、どちらも視床下部でつくられ下垂体後葉から出るが、働きは別（射乳・子宮収縮と、水の再吸収）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ADH（バソプレシン）と尿の濃縮",
+     "note": "ADHは視床下部でつくられ、下垂体後葉に蓄えられて、細胞外液が高張になると放出される。集合管の主細胞のV2受容体に結合すると、アクアポリン2という水チャネルが管腔側の膜に増える。水が浸透圧の差で髄質の間質へ移り、尿量は減って尿は濃くなる。この問題では選択肢にADHがないため、同じ集合管に作用するアルドステロンが答えになっている。",
+     "reference": "Wikipedia「Vasopressin」https://en.wikipedia.org/wiki/Vasopressin、OpenStax 25.8 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function（いずれも本文を確認）"
+    },
+    {
+     "topic": "アルドステロンとレニン-アンジオテンシン系",
+     "note": "アルドステロンの分泌は、アンジオテンシンIIや血中K+の上昇で促される。Na+と水が体にとどまると循環血液量が増え、血圧が上がる。K+は尿中へ出やすくなる。ACE阻害薬はアンジオテンシンIIの産生を減らすので、アルドステロンの分泌も減る。",
+     "reference": "Wikipedia「Aldosterone」https://en.wikipedia.org/wiki/Aldosterone（前半を確認。後半は未確認）、OpenStax 25.8（上記）"
+    },
+    {
+     "topic": "「濃縮」という言葉の資料ごとの違い",
+     "note": "尿の濃縮を、水の再吸収が増えて尿量が減ること、と広く考えれば、アルドステロンもNa+再吸収を通じて関わる。一方、集合管の水透過性を直接変えて濃縮するのは、ADHである。国試では、選択肢にADHがあれば迷わずADH、なければアルドステロンのように、問題ごとに選択肢と並べて判断する。",
+     "reference": "OpenStax 25.8（ADHは水の回収、アルドステロンはNa+再吸収と水の保持と区別して記載）https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A068",
+     "title": "第54回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+     "title": "25.8 Endocrine Regulation of Kidney Function（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aldosterone",
+     "title": "Aldosterone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vasopressin",
+     "title": "Vasopressin（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「尿の濃縮＝ADH」と覚えているため、選択肢にADHがなくて迷いやすい。下垂体後葉ホルモンつながりでオキシトシンに飛びつかないこと。腎の集合管に作用するのは、この中ではアルドステロンだけ。",
+   "memory_tip": "集合管のホルモンは、水を動かすADH、ナトリウムを動かすアルドステロン、と2本立てで整理する。ナトリウムが残れば、水もついてくる。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "運動生理学／METとRMR"
+   ],
+   "stem": "代謝で誤っているのはどれか。",
+   "choices": [
+    "呼吸商〈RQ〉は摂取する栄養素によって異なる。",
+    "特異動的作用〈SDA〉とは食物摂取後の体温上昇である。",
+    "基礎代謝量〈BM〉は同性、同年齢ならば体表面積に比例する。",
+    "エネルギー代謝率〈RMR〉は基礎代謝量を基準とした運動強度である。",
+    "代謝当量〈MET〉は安静臥位時の代謝量を基準とした運動強度である。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "問われているのは「誤っているもの」。METの基準は安静座位時の代謝量で、安静臥位ではないので、5が誤りの文であり、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸商（RQ）は、CO2排出量÷O2消費量。糖質は約1.0、脂質は約0.7、たんぱく質は約0.8で、栄養素によって違う。（正しい文なので、「誤っているもの」ではない。）"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "特異動的作用（SDA、食事誘発性熱産生）は、食物を消化・吸収・処理するために基礎代謝を超えてエネルギー消費（熱産生）が増えること。たんぱく質で大きく、脂質で小さい。（正しい文なので、「誤っているもの」ではない。）"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "国試では、同性・同年齢の基礎代謝量は体表面積にほぼ比例する、と覚える。体熱は体表から失われることが理由として説明される。（正しい文なので、「誤っているもの」ではない。）"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "エネルギー代謝率（RMR）は、（活動時の代謝量−安静時の代謝量）÷基礎代謝量。作業が基礎代謝の何倍にあたるかをみる。（正しい文なので、「誤っているもの」ではない。）"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "（この問題は「誤っているもの」を選ぶので、誤りの文である5が正答。）METの基準は、安静「座位」時の代謝量（酸素摂取量で約3.5 mL/kg/分、約1 kcal/kg/時）。「安静臥位」ではない。"
+     }
+    ],
+    "key_points": [
+     "MET＝活動時の代謝量÷安静座位時の代謝量。1MET＝安静座位（約3.5 mL/kg/分）。",
+     "RMR＝（活動時−安静時）÷基礎代謝量。基準は基礎代謝量で、METとは基準が違う。",
+     "RQ：糖質約1.0、脂質約0.7、たんぱく質約0.8。",
+     "SDA（食事誘発性熱産生）：たんぱく質が最も大きい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "METとRMRの違い",
+     "note": "METは「活動時の代謝量÷安静時の代謝量」で、1METは安静座位のエネルギー消費にあたる。約3.5 mL/kg/分、または約1 kcal/kg/時が、慣例的に使われる値。RMRは安静時でなく基礎代謝量を分母にするので、同じ運動でもMETとRMRの数値は同じにならない。なお、3.5 mL/kg/分は慣例の値で、個人の実測の安静時酸素消費量とはずれることがある。",
+     "reference": "Compendium of Physical Activities「Home」https://pacompendium.com/（METの定義を確認）、Wikipedia「Metabolic equivalent of task」https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task（本文を確認）。RMRの式は国試解説サイトの記載のみで、公的資料は未確認"
+    },
+    {
+     "topic": "呼吸商と栄養素、特異動的作用の大きさ",
+     "note": "RQが1.0に近いほど糖質を、0.7に近いほど脂質を多く使っていると考える。たんぱく質は約0.8だが、アミノ酸の代謝のされ方がさまざまなので、1つの値で決めにくい。SDAは摂取エネルギーの約10%と見積もられ、糖質で5〜15%、たんぱく質で20〜30%、脂質で0〜3%とされる。",
+     "reference": "Wikipedia「Respiratory quotient」https://en.wikipedia.org/wiki/Respiratory_quotient、「Thermic effect of food」https://en.wikipedia.org/wiki/Thermic_effect_of_food（いずれも本文を確認）"
+    },
+    {
+     "topic": "基礎代謝量の条件と変わる要因",
+     "note": "基礎代謝量は、心身が落ち着き、快適な温度で、食後しばらくたった状態（空腹）で測る。除脂肪体重が大きいほど高く、年齢とともに10年で1〜2%ほど下がり、発熱・外傷・ストレスで上がる。「体表面積に比例」は国試で覚える形だが、近年の資料では除脂肪体重との関係が強いと説明されることもあり、資料により言い方が違う。",
+     "reference": "Wikipedia「Basal metabolic rate」https://en.wikipedia.org/wiki/Basal_metabolic_rate（本文を確認）、OpenStax 24.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A069",
+     "title": "第54回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pacompendium.com/",
+     "title": "Compendium of Physical Activities",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Metabolic_equivalent_of_task",
+     "title": "Metabolic equivalent of task（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_quotient",
+     "title": "Respiratory quotient（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thermic_effect_of_food",
+     "title": "Thermic effect of food（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basal_metabolic_rate",
+     "title": "Basal metabolic rate（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+     "title": "24.6 Energy and Heat Balance（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」なので、正しい文を4つ選ぶ問題。METの基準を「安静臥位」とすり替える、基準の言い換えが誤りの定番。SDAは「体温上昇」と書かれているが、国試ではそのまま正しい文として扱われる（厳密には熱産生・エネルギー消費の増加）。",
+   "memory_tip": "基準をそろえて整理する：METは安静座位、RMRは基礎代謝量、BMは安静・空腹・快適温度で測る、と3つの分母を分ける。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩甲帯の筋",
+    "解剖学／前鋸筋"
+   ],
+   "stem": "肩甲骨を胸郭に押し付ける作用のある筋はどれか。",
+   "choices": [
+    "大胸筋",
+    "広背筋",
+    "前鋸筋",
+    "鎖骨下筋",
+    "肩甲挙筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "肩甲骨を胸郭に押し付けて保つ代表的な筋は前鋸筋。肋骨から肩甲骨の内側縁に付き、収縮すると肩甲骨が胸郭に密着する。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大胸筋は鎖骨・胸骨・肋軟骨から起こり、上腕骨に停止する。肩関節の内転・内旋（鎖骨部は屈曲も）に働き、肩甲骨を胸郭に押し付ける筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "広背筋は上腕骨に停止し、肩関節の伸展・内転・内旋に働く。肩甲骨を胸郭に押し付ける筋ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前鋸筋は上位の肋骨から起こり、肩甲骨の内側縁に停止する。肩甲骨を胸郭に押し付けて固定し、さらに肩甲骨の外転（前方突出）と上方回旋にも働く。長胸神経支配で、麻痺すると翼状肩甲になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "鎖骨下筋は第1肋骨から鎖骨の下面に付き、鎖骨を下へ引いて胸鎖関節を安定させる。肩甲骨ではなく鎖骨に作用する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肩甲挙筋は頸椎の横突起から肩甲骨の上角・内側縁の上部に付き、肩甲骨を挙上し、下方回旋にも働く。胸郭に押し付ける作用ではない。"
+     }
+    ],
+    "key_points": [
+     "前鋸筋：肋骨→肩甲骨内側縁、長胸神経支配。作用は、胸郭への固定・外転（前方突出）・上方回旋。",
+     "前鋸筋の麻痺（長胸神経の障害）で、翼状肩甲が起こる。",
+     "肩甲挙筋＝挙上と下方回旋、鎖骨下筋＝鎖骨を下へ、大胸筋・広背筋＝上腕骨に停止（肩甲骨に付かない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前鋸筋の起始・停止・神経支配と翼状肩甲",
+     "note": "前鋸筋は上位の肋骨（おおよそ第1〜9肋骨）から数枚の筋束で起こり、肩甲骨の内側縁に付く。上部・中部・下部に分かれ、菱形筋とともに肩甲骨を胸郭に引きつけて保つ。長胸神経（腕神経叢の枝）が支配し、この神経が傷つくと肩甲骨の内側縁が浮く翼状肩甲になる。腋窩のリンパ節郭清など、手術の際に傷つきやすい。",
+     "reference": "Wikipedia「Serratus anterior muscle」https://en.wikipedia.org/wiki/Serratus_anterior_muscle、OpenStax 11.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs（いずれも本文を確認。肋骨の本数は資料により1〜8、1〜9と表現が違う）"
+    },
+    {
+     "topic": "肩甲骨の運動と、それぞれにはたらく筋",
+     "note": "上方回旋は、前鋸筋が僧帽筋の上部・下部とともに支える（腕を上げる動作に必要）。下方回旋は、肩甲挙筋が菱形筋・小胸筋とともに行う。挙上は肩甲挙筋、鎖骨下筋は鎖骨を下へ引く。動きごとに、主にはたらく筋の組み合わせを整理しておくと、国試の選択肢を切りやすい。",
+     "reference": "Wikipedia「Serratus anterior muscle」https://en.wikipedia.org/wiki/Serratus_anterior_muscle、「Levator scapulae muscle」https://en.wikipedia.org/wiki/Levator_scapulae_muscle（いずれも本文を確認）"
+    },
+    {
+     "topic": "小胸筋と鎖骨下筋のはたらき",
+     "note": "小胸筋は第2〜4（または3〜5）肋骨から肩甲骨の烏口突起に付き、肩甲骨を下げて前方へ傾け、吸息も助ける。鎖骨下筋は第1肋骨から鎖骨の下面に付き、鎖骨を下げて安定させる。どちらも胸郭の前面から肩甲帯につく筋で、前鋸筋とは作用が違う。",
+     "reference": "OpenStax 11.5「Muscles of the Pectoral Girdle and Upper Limbs」https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku66-70national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A070",
+     "title": "第54回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "11.5 Muscles of the Pectoral Girdle and Upper Limbs（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+     "title": "Serratus anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
+     "title": "Levator scapulae muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胸郭」という言葉から、肋骨に付く大胸筋や鎖骨下筋を選びたくなるが、大胸筋は上腕骨、鎖骨下筋は鎖骨に作用する。肩甲骨を胸郭へ押し付けるのは、肩甲骨内側縁に付く前鋸筋（と菱形筋）。",
+   "memory_tip": "パンチを前に突き出すとき、肩甲骨が胸郭に沿って前へ滑り出す（前方突出）。その動きと、胸郭への固定を担う筋が前鋸筋、と動きから思い浮かべる。"
+  }
+ ]
+}

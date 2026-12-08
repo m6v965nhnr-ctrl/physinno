@@ -1,0 +1,504 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化と吸収",
+    "生理学／胃液分泌の調節"
+   ],
+   "stem": "胃液の分泌を促進するのはどれか。2つ選べ。",
+   "choices": [
+    "胃壁の伸展",
+    "胃内pHの低下",
+    "交感神経の緊張",
+    "ガストリンの分泌",
+    "十二指腸内への酸性内容物の流入"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は1と4。食物で胃壁が伸びることと、ガストリンが分泌されることは、どちらも胃液の分泌を促す。胃内の強い酸性化、交感神経の緊張、十二指腸への酸の流入は、分泌を抑える方向に働く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胃壁が伸びると伸展受容器が刺激され、副交感神経のアセチルコリンを介して胃液の分泌が増える。食物が胃に入ってからの「胃相」の代表的な刺激である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃内のpHが下がる（酸性が強くなる）と、胃酸の分泌は抑えられる。酸が出すぎないようにする負のフィードバックである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胃液の分泌を促すのは副交感神経（迷走神経）。交感神経の緊張は、胃の分泌と運動を抑える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ガストリンは胃のG細胞が分泌するホルモンで、壁細胞からの胃酸分泌を促す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "十二指腸に酸性の内容物が入ると、セクレチンが分泌され、胃酸の分泌は抑えられる。"
+     }
+    ],
+    "key_points": [
+     "促進：胃壁の伸展、ガストリン、副交感神経（迷走神経・アセチルコリン）、ヒスタミン。",
+     "抑制：胃内の強い酸性化（ソマトスタチン）、交感神経、十二指腸への酸の流入（セクレチン）。",
+     "分泌の調節は、脳相・胃相・腸相の3段階に分けて整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃腺の細胞と分泌物",
+     "note": "壁細胞は塩酸と内因子、主細胞はペプシノゲン、G細胞はガストリンを分泌する。ペプシノゲンは塩酸によって活性型のペプシンになる。内因子はビタミンB12の吸収に必要である。",
+     "reference": "OpenStax Anatomy and Physiology 2e 23.4 The Stomach https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+    },
+    {
+     "topic": "胃酸分泌を刺激する3つの物質",
+     "note": "おもな刺激物質は、ガストリン（ホルモン）、ヒスタミン（近くの細胞に働く）、アセチルコリン（神経伝達物質）の3つである。胃酸を抑える薬を理解するときの土台になる。",
+     "reference": "Schubert ML. Curr Opin Gastroenterol 2017（PubMed要約のみ確認） https://doi.org/10.1097/MOG.0000000000000392"
+    },
+    {
+     "topic": "十二指腸の酸とセクレチン",
+     "note": "健常者の研究では、十二指腸を酸性にしても、セクレチンを静脈投与しても、刺激された胃酸分泌が抑えられた。著者らは、十二指腸の酸による抑制ではセクレチンが主な仲立ちだと結論している。同じ研究で、脂肪による抑制は別の経路とされた。",
+     "reference": "Taylor SD et al. Gastroenterology 1994（PubMed要約のみ確認） https://doi.org/10.1016/0016-5085(94)90808-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A066",
+     "title": "第52回PT国試 午前第66問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前66〜70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "title": "OpenStax Anatomy and Physiology 2e 23.4 The Stomach",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1097/MOG.0000000000000392",
+     "title": "Schubert ML. Physiologic, pathophysiologic, and pharmacologic regulation of gastric acid secretion (2017)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/0016-5085(94)90808-7",
+     "title": "Taylor SD et al. Duodenal acidification and secretin inhibit human gastric acid secretion (1994)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「酸性」という言葉に注意。胃内pHの低下も、十二指腸への酸の流入も、胃液を増やす刺激ではなくブレーキである。また腸相は抑制だけではなく、資料によっては「消化途中の食物が十二指腸に入った初めには分泌を促す面もある」と説明されている。",
+   "memory_tip": "「これから消化する」合図（食物を見る・胃がふくらむ・ガストリン）はアクセル、「もう酸は足りている」合図（胃や十二指腸が酸性）はブレーキ、と考える。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／腎・泌尿器",
+    "生理学／尿の生成"
+   ],
+   "stem": "尿の生成について正しいのはどれか。",
+   "choices": [
+    "集合管では尿の希釈を行う。",
+    "血漿蛋白は糸球体を透過する。",
+    "血液の濾過は腎小体で行われる。",
+    "近位尿細管ではアンモニアの再吸収を行う。",
+    "抗利尿ホルモンは水の再吸収量を減少させる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。血液の濾過は、糸球体とボーマン嚢からなる腎小体で行われ、原尿がつくられる。その後、尿細管と集合管で再吸収と分泌を受けて尿になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "集合管は、抗利尿ホルモンの働きで水を再吸収し、尿を濃縮する場所。尿（尿細管液）が薄められるのは、水を通さずにNaClを再吸収するヘンレループの太い上行脚である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正常では、アルブミンなどの血漿蛋白は糸球体の濾過膜をほとんど通らない。尿に蛋白が多く出るのは、濾過膜に異常があるときなどである。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腎小体（糸球体＋ボーマン嚢）で血液が濾過され、水や小さな物質がボーマン嚢へ出て原尿になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "近位尿細管では、グルタミンからアンモニアがつくられ、尿細管の内側（管腔）へ分泌される。酸（H⁺）を尿に捨てる働きの一部である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抗利尿ホルモン（バソプレシン）は、集合管の水の通りやすさを高めて再吸収量を増やし、尿量を減らす。"
+     }
+    ],
+    "key_points": [
+     "濾過は腎小体（糸球体＋ボーマン嚢）。血球と大きな蛋白はほぼ通らない。",
+     "近位尿細管は水・Na⁺・ブドウ糖・アミノ酸などを大量に再吸収し、アンモニアを分泌する。",
+     "ヘンレループの太い上行脚は希釈、集合管は抗利尿ホルモンによる濃縮。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿細管の部位ごとの役割",
+     "note": "近位尿細管は水とNa⁺の約3分の2、ブドウ糖やアミノ酸のほぼすべてを再吸収する。ヘンレループの太い上行脚は水を通さずNa⁺とCl⁻を取り出すため、液は薄くなる。アルドステロンはNa⁺の再吸収とK⁺の分泌を増やす。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.6 Tubular Reabsorption https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+    },
+    {
+     "topic": "腎臓のアンモニアと酸塩基平衡",
+     "note": "腎臓が尿へ酸を捨てる量のうち、中心を担うのはアンモニアの排泄である。アンモニアは腎臓でつくられ、尿へ出すか血液へ戻すかが調節されている。",
+     "reference": "Weiner ID, Verlander JW. Physiol Rev 2017（PubMed要約のみ確認） https://doi.org/10.1152/physrev.00011.2016"
+    },
+    {
+     "topic": "蛋白尿とむくみ",
+     "note": "濾過膜に異常が起きて蛋白が原尿へ多くもれると、血液中のアルブミンが減る。血液の膠質浸透圧が下がるため、水が血管の外にたまりやすくなり、むくみ（浮腫）につながる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 25.5 Physiology of Urine Formation https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A067",
+     "title": "第52回PT国試 午前第67問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前66〜70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+     "title": "OpenStax Anatomy and Physiology 2e 25.6 Tubular Reabsorption",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+     "title": "OpenStax Anatomy and Physiology 2e 25.5 Physiology of Urine Formation",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00011.2016",
+     "title": "Weiner ID, Verlander JW. Ammonia Transporters and Their Role in Acid-Base Balance (2017)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「再吸収」と「分泌」、「希釈」と「濃縮」、「増加」と「減少」の入れ替えに注意。アンモニアは尿素とは別の物質である。アンモニアは近位尿細管だけで扱われるのではなく、集合管でも分泌される。",
+   "memory_tip": "抗利尿ホルモンは名前の通り「尿を減らす」。尿を減らすには、水を体に戻す（再吸収を増やす）。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／加齢変化",
+    "生理学／呼吸・循環"
+   ],
+   "stem": "老化に伴う生理機能の変化で正しいのはどれか。",
+   "choices": [
+    "血管抵抗は低下する。",
+    "残気量は減少する。",
+    "心拍出量は増加する。",
+    "肺活量は増加する。",
+    "予備呼気量は減少する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。加齢で肺の弾性と呼吸筋力が低下し、胸郭も硬くなると、息を吐ききりにくくなる。残気量が増え、肺活量と予備呼気量は減る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "加齢で血管は硬くなり、血管抵抗は一般に高くなる方向で、低下はしない。ただし血圧が正常な高齢者では増えないという報告もあり、資料により表現が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "残気量は増加する。肺の縮もうとする力と呼気筋力が弱くなり、肺に残る空気が多くなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心拍出量は加齢で増えない。安静時は保たれるか軽く低下し、運動時の最大値は低下しうる。資料により表現が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺活量は減少する。全肺気量があまり変わらないまま残気量が増えるためである。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "予備呼気量（安静に吐いた後、さらに吐ける量）は減少する。残気量が増え、吐き出せる余力が小さくなる。"
+     }
+    ],
+    "key_points": [
+     "増える：残気量、機能的残気量。",
+     "減る：肺活量、予備呼気量、1秒量。",
+     "全肺気量はあまり変わらない。",
+     "循環は、血管が硬くなり収縮期血圧が上がる。最大心拍数は下がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画の関係",
+     "note": "肺活量＝予備吸気量＋1回換気量＋予備呼気量。機能的残気量＝予備呼気量＋残気量。全肺気量＝肺活量＋残気量。この3つの式を使うと、1つの値の増減から、ほかの値との関係を整理できる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 22.3 The Process of Breathing https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing、Sharma G, Goodwin J. Clin Interv Aging 2006 https://doi.org/10.2147/ciia.2006.1.3.253"
+    },
+    {
+     "topic": "加齢と血圧",
+     "note": "血管の弾性が失われて硬くなると、収縮期血圧は上がり、拡張期血圧は下がる。このため高齢者では、上と下の差（脈圧）が大きくなりやすい。",
+     "reference": "健康長寿ネット「循環器系の老化」 https://www.tyojyu.or.jp/net/kenkou-tyoju/rouka/junkanki-rouka.html"
+    },
+    {
+     "topic": "加齢と運動時の循環",
+     "note": "高齢者では最大運動時の心拍数が低くなる。一回拍出量を増やして補う人もいれば、あまり増えない人もいて、個人差が大きい。生活習慣や隠れた心疾患などの影響も受ける。",
+     "reference": "Lakatta EG. Acta Med Scand Suppl 1986（PubMed要約のみ確認） https://doi.org/10.1111/j.0954-6820.1986.tb08930.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A068",
+     "title": "第52回PT国試 午前第68問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前66〜70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.2147/ciia.2006.1.3.253",
+     "title": "Sharma G, Goodwin J. Effect of aging on respiratory system physiology and immunology (2006)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.0954-6820.1986.tb08930.x",
+     "title": "Lakatta EG. Hemodynamic adaptations to stress with advancing age (1986)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/rouka/junkanki-rouka.html",
+     "title": "健康長寿ネット「循環器系の老化」",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "OpenStax Anatomy and Physiology 2e 22.3 The Process of Breathing",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「機能が落ちる＝すべての値が減る」と考えないこと。残気量と機能的残気量は増える。",
+   "memory_tip": "古い風船は縮みにくい。吐ききれずに残る量（残気量）が増え、その分、吐き出せる量が減る。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／姿勢",
+    "運動学／重心と支持基底面"
+   ],
+   "stem": "立位姿勢が安定しているのはどれか。",
+   "choices": [
+    "支持基底面が狭い。",
+    "重心の位置が高い。",
+    "床と足底の接触面の摩擦抵抗が小さい。",
+    "上半身と下半身の重心線が一致している。",
+    "重心線の位置が支持基底面の中心から離れている。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。上半身と下半身の重心線がそろっていると、体を回転させようとする力（モーメント）が小さくなり、立位が安定する。ほかの選択肢は、安定の条件が逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "支持基底面は広いほど安定する。狭いと、重心線が少し動くだけで外に出てしまう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重心は低いほど安定する。膝を曲げて腰を落とすと安定しやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "足底と床の摩擦抵抗は大きいほど滑りにくく、安定する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "上半身と下半身の重心が同じ鉛直線上にそろうと、余分なモーメントが生じにくく、少ない力で姿勢を保てる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重心線は支持基底面の中心に近いほど安定する。中心から離れると、外に出るまでの余裕が小さくなる。"
+     }
+    ],
+    "key_points": [
+     "安定の条件：支持基底面が広い、重心が低い、重心線が支持基底面の中心に近い、摩擦が大きい。",
+     "重心線が支持基底面から外れると、そのままでは姿勢を保てない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "支持基底面を使った工夫",
+     "note": "足を開いて立つと支持基底面が広がり、安定が増す。杖・松葉杖・歩行器も、支持基底面を広げることで安定を助ける。人は左右の揺れに比べ、足の長さに限りがある前後方向の揺れには、筋の働きを多く使って対応している。",
+     "reference": "OpenStax College Physics 2e 9.3 Stability https://openstax.org/books/college-physics-2e/pages/9-3-stability"
+    },
+    {
+     "topic": "立位の重心線が通る目印",
+     "note": "矢状面の理想的な立位では、重心線は耳垂のやや後方（乳様突起）、肩峰、大転子、膝関節の中心よりやや前（膝蓋骨の後面）、外果のやや前方を通るとされる。姿勢観察の基準として使う。",
+     "reference": "明日へブログ 第52回午前66〜70の解説 https://asitahe.com/52rigaku66-70national-examanation-am/"
+    },
+    {
+     "topic": "姿勢制御の2つの目的",
+     "note": "姿勢制御には、重力や支持面などに対して頭や体幹の向きを整える「姿勢定位」と、身体の重心を安定させる「姿勢の平衡」がある。体性感覚・前庭・視覚の情報を、課題や環境に応じて使い分ける。手足を動かす前には、予測的な姿勢調節も働く。",
+     "reference": "Horak FB. Age Ageing 2006（PubMed要約のみ確認） https://doi.org/10.1093/ageing/afl077"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A069",
+     "title": "第52回PT国試 午前第69問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前66〜70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/college-physics-2e/pages/9-3-stability",
+     "title": "OpenStax College Physics 2e 9.3 Stability",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1093/ageing/afl077",
+     "title": "Horak FB. Postural orientation and equilibrium (2006)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「安定しているのはどれか」に対して、不安定になる条件が4つ並んでいる。大小・高低を一つずつ確かめる。",
+   "memory_tip": "「広く・低く・真ん中に・滑らない」の4条件で考える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／上肢帯の筋",
+    "運動学／肩甲骨の運動"
+   ],
+   "stem": "肩甲骨の運動とそれに作用する筋の組合せで正しいのはどれか。",
+   "choices": [
+    "挙上 ── 小胸筋",
+    "下制 ── 鎖骨下筋",
+    "外転 ── 僧帽筋",
+    "内転 ── 菱形筋",
+    "下方回旋 ── 前鋸筋"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは、2（下制―鎖骨下筋）と4（内転―菱形筋）のどちらを選んでも正解とするもの。設問が不明確で、複数の選択肢が正解と考えられるためとされている。菱形筋は肩甲骨を内転し、鎖骨下筋は鎖骨を引き下げることで肩甲帯の下制に関わる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "上肢帯の筋と作用",
+     "note": "鎖骨下筋は第1肋骨と鎖骨を結び、鎖骨を下制して安定させる。小胸筋は肋骨と烏口突起を結び、肩甲骨を下制する。前鋸筋は肩甲骨を外転（前方へ引く）し、上方回旋にも働く。大・小菱形筋は内転と下方回旋に働く。",
+     "reference": "OpenStax Anatomy and Physiology 2e 11.5 Muscles of the Pectoral Girdle and Upper Limbs https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    },
+    {
+     "topic": "鎖骨と肩甲骨は一緒に動く",
+     "note": "鎖骨と肩甲骨は上肢帯をつくり、肩を動かすときにまとまって動く。胸鎖関節を支点に、上下や前後へ動くことができる。このため、鎖骨を引き下げる筋は、肩甲帯全体の下制にも関わる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 8.1 The Pectoral Girdle https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+    },
+    {
+     "topic": "肩甲骨の上方回旋と僧帽筋下部",
+     "note": "腕を上げるとき、肩甲骨は上方回旋していく。僧帽筋の下部は前鋸筋とともに、肩甲骨の上方回旋と後傾を増やす筋として、肩の運動療法で取り上げられる。僧帽筋は上部・中部・下部で線維の向きが違うので、分けて覚える。",
+     "reference": "Bdaiwi AH et al. J Athl Train 2015（PubMed要約のみ確認） https://doi.org/10.4085/1062-6050-50.4.03、Ludewig PM et al. J Orthop Sports Phys Ther 1996（要約のみ確認） https://doi.org/10.2519/jospt.1996.24.2.57"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A070",
+     "title": "第52回PT国試 午前第70問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku66-70national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説 午前66〜70（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "OpenStax Anatomy and Physiology 2e 11.5",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.4085/1062-6050-50.4.03",
+     "title": "Bdaiwi AH et al. Acromiohumeral distance during stimulation of the lower trapezius and serratus anterior (2015)",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[2], [4]]）。公式の扱い：複数の選択肢を正解として採点する。理由：設問が不明確で複数の選択肢が正解と考えられるため。",
+   "trap": "鎖骨下筋が直接つくのは鎖骨で、肩甲骨ではない。前鋸筋（外転・上方回旋）と菱形筋（内転・下方回旋）は、反対向きの組として整理する。",
+   "memory_tip": "筋の付着する骨と、線維が引く向きから作用を考える。菱形筋は背骨と肩甲骨の内側縁を結ぶので、肩甲骨を背骨へ寄せる。"
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "精神医学／認知症の種類と症状",
+    "精神障害作業療法／前頭側頭型認知症の常同行動"
+   ],
+   "stem": "朝6時に朝食をとり、8時に家を出て同じコースを歩き回り、10時にスーパーで同じ食材を購入して帰宅する行動を毎日繰り返す認知症患者で、最も考えられるのはどれか。",
+   "choices": [
+    "HIV認知症",
+    "血管性認知症",
+    "前頭側頭型認知症",
+    "Lewy小体型認知症",
+    "Alzheimer型認知症"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の前頭側頭型認知症。毎日同じ時刻に同じことをし（時刻表的生活）、決まったコースを歩き回り（周徊）、同じ物を買う、という「同じことのくり返し（常同行動）」が決め手。道に迷わず同じコースを回れるのは、初めのうちは記憶や空間の把握が比較的保たれるためと説明される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HIV感染に伴う認知障害は、皮質下（脳の深い部分）の障害が中心で、考えや動きが遅くなる、集中しにくい、意欲が落ちる、手先が不器用になる、などが目立つ。決まった時刻に決まった行動をくり返す姿は、この病気の典型ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血管性認知症は、脳梗塞などのたびに段階的に悪くなることが多く、まひや失語などの神経症状を伴いやすい。できることとできないことがまだらになるのも特徴。時刻表のような常同行動は特徴ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "前頭葉・側頭葉の萎縮で、同じ行動のくり返し（常同行動）、時刻表的生活、毎日決まったコースを歩く周徊、食べ物へのこだわり、脱抑制（社会のルールに構わない行動）などが出る。問題文の様子はこれにそのまま当てはまる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Lewy小体型認知症の中心となる特徴は、認知機能の波（日や時間で良い・悪いが変わる）、ありありとした幻視、パーキンソニズム、レム睡眠行動障害の4つ。常同行動は中心的な特徴ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Alzheimer型認知症は、最近のことを忘れる記憶障害が最初に出ることが多い。歩き回る場合も、道順や目的が分からなくなって迷うことが多く、決まった時刻に決まったコースを正確にくり返す姿とは合わない。"
+     }
+    ],
+    "key_points": [
+     "時刻表的生活・周徊（決まったコースを毎日歩く）・同じ物へのこだわり＝前頭側頭型認知症の常同行動。",
+     "前頭側頭型認知症は、脱抑制や人格・行動の変化が目立ち、記憶は初めのうち比較的保たれる。",
+     "Lewy小体型は「認知の波・幻視・パーキンソニズム・レム睡眠行動障害」、Alzheimer型は「記憶障害から始まる」、血管性は「段階的悪化と神経症状」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前頭側頭葉変性症（指定難病127）の行動の特徴",
+     "note": "前頭側頭葉変性症の行動障害型では、脱抑制、無関心、常同行動（同じ動作のくり返し、儀式的な行動）、食べ物の好みの変化などが出る。毎日決まったコースを散歩する常同的周遊（周徊）や、同じ時刻に同じ行為をくり返す時刻表的生活が例に挙がる。診断の目安として、記憶や視空間の力は比較的保たれ、遂行機能（段取りの力）の障害がみられる、とされている。",
+     "reference": "難病情報センター『前頭側頭葉変性症（指定難病127）』https://www.nanbyou.or.jp/entry/4841（本文を確認）"
+    },
+    {
+     "topic": "Lewy小体型認知症の4つの中心的特徴",
+     "note": "認知機能の変動、くり返す幻視、パーキンソニズム（筋のこわばり、動作の遅さ、歩行の不安定さ）、レム睡眠行動障害（夢の内容に合わせて体が動く）の4つ。このうち2つがあれば「ほぼ確実」、1つで「疑い」と判断する。パーキンソン病と比べ、ふるえは早い時期の特徴ではないとされる。",
+     "reference": "MSD Manual Professional Edition『Dementia with Lewy Bodies and Parkinson Disease Dementia』https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia-with-lewy-bodies-and-parkinson-disease-dementia（本文を確認）"
+    },
+    {
+     "topic": "血管性認知症とAlzheimer型認知症の違い",
+     "note": "多発梗塞による血管性認知症は、発作のたびに段階的に悪化しやすく、反射の亢進、歩行の異常、片まひ、失語などの神経症状を伴う。認知の低下はまだらで、記憶は比較的保たれ、自分の障害に気づいて落ち込みやすいこともある。Alzheimer型は、最近の記憶の障害（同じ質問をくり返す、物を置き忘れる）が最初に出ることが最も多い。",
+     "reference": "MSD Manual Professional Edition『Vascular Cognitive Impairment and Dementia』https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/vascular-dementia ／『Alzheimer Disease』https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou41-45national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験　解説【午前問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A041",
+     "title": "第60回OT国試 午前第41問【正答3・解説】 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM041/",
+     "title": "60AM041｜第60回 作業療法士国家試験 過去問・解説（2025年）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4841",
+     "title": "前頭側頭葉変性症（指定難病127）- 難病情報センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia",
+     "title": "Frontotemporal Dementia (FTD) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia-with-lewy-bodies-and-parkinson-disease-dementia",
+     "title": "Dementia with Lewy Bodies and Parkinson Disease Dementia - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/vascular-dementia",
+     "title": "Vascular Cognitive Impairment and Dementia - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/alzheimer-disease",
+     "title": "Alzheimer Disease - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/HIV-associated_neurocognitive_disorder",
+     "title": "HIV-associated neurocognitive disorder - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「同じコースを歩き回る」から、Alzheimer型の徘徊を選びたくなる。迷って歩き回るのか、決まった時刻に決まった道を正確に回るのか、を区別する。後者は前頭側頭型の常同的な周遊（周徊）。",
+   "memory_tip": "「毎日同じ時刻・同じ道・同じ物」とくり返しの言葉が3つ並んだら、前頭側頭型と考える。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "評価学／知能検査",
+    "発達障害作業療法／小児の評価"
+   ],
+   "stem": "小児の知能検査で用いられるのはどれか。",
+   "choices": [
+    "MMPI",
+    "MMSE",
+    "POMS",
+    "WAIS",
+    "WISC"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のWISC。Wechsler式の知能検査は年齢で3つに分かれ、幼児はWPPSI、子ども（学齢期）はWISC、16歳以上の大人はWAIS。残りは、人格（MMPI）、認知症のふるい分け（MMSE）、気分（POMS）の検査で、知能検査ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MMPI（ミネソタ多面人格目録）は、「はい・いいえ」で答える質問紙式の人格検査。知能ではなく、性格や精神的な傾向を多面的にみる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMSEは、主に高齢者の認知症を疑うときに使う、30点満点の短いスクリーニング検査。知能検査ではなく、小児の知能をみるためのものでもない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "POMSは、緊張・抑うつ・怒り・活気・疲労・混乱などの「いまの気分」を質問紙でみる検査。知能は測らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WAISはWechsler式の成人用の知能検査。現在の日本版WAIS-IVの対象は16歳0か月〜90歳11か月で、小児にはWISCを使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "WISCはWechsler式の児童用の知能検査。日本版WISC-Vの対象は5歳0か月〜16歳11か月で、全体のIQ（FSIQ）と、言語理解・視空間・流動性推理・ワーキングメモリー・処理速度の5つの主要指標を出す。"
+     }
+    ],
+    "key_points": [
+     "Wechsler式は年齢で3つ：WPPSI（幼児）→ WISC（子ども）→ WAIS（16歳以上）。",
+     "MMPI＝人格、MMSE＝認知症のスクリーニング、POMS＝気分。知能検査ではない。",
+     "日本版の対象年齢：WPPSI-IIIは2歳6か月〜7歳3か月、WISC-Vは5歳0か月〜16歳11か月、WAIS-IVは16歳0か月〜90歳11か月。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WISC-V（日本版）の構成",
+     "note": "対象は5歳0か月〜16歳11か月。全体の知能を表すFSIQのほか、言語理解、視空間、流動性推理、ワーキングメモリー、処理速度の5つの主要指標を出す。補助指標・関連指標もあり、得意・不得意の差（凸凹）をみるのに使われる。",
+     "reference": "日本文化科学社『WISC-V知能検査』https://www.nichibun.co.jp/kensa/detail/wisc5.html（本文を確認）"
+    },
+    {
+     "topic": "WAIS-IV・WPPSI-IIIの対象年齢",
+     "note": "日本版WAIS-IVは16歳0か月〜90歳11か月、日本版WPPSI-IIIは2歳6か月〜7歳3か月。WPPSI-IIIは、2歳6か月〜3歳11か月と4歳0か月〜7歳3か月の2つの年齢幅に分かれている。年齢がWISCと一部重なるので、実際の選択は目的に応じて行う。",
+     "reference": "日本文化科学社『WAIS-IV知能検査』https://www.nichibun.co.jp/kensa/detail/wais4.html ／『WPPSI-III知能検査』https://www.nichibun.co.jp/seek/kensa/wppsi3.html（どちらも本文を確認）"
+    },
+    {
+     "topic": "検査の目的で分けて覚える",
+     "note": "知能（WPPSI・WISC・WAIS、田中ビネーなど）、人格（MMPI、YG性格検査など）、認知症のスクリーニング（MMSE、HDS-R）、気分（POMS）と、何を測るかで整理すると、似た略語に迷わない。人格や気分の検査は質問紙に自分で答える形式が多い。",
+     "reference": "第60回OT国試の解説サイト3つ（sources欄）で選択肢ごとの目的を照合。個々の検査の公式資料は、WISC・WAIS・WPPSI以外は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou41-45national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験　解説【午前問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A042",
+     "title": "第60回OT国試 午前第42問【正答5・解説】 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM042/",
+     "title": "60AM042｜第60回 作業療法士国家試験 過去問・解説（2025年）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/kensa/detail/wisc5.html",
+     "title": "WISC-V知能検査 - 日本文化科学社",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/kensa/detail/wais4.html",
+     "title": "WAIS-IV知能検査 - 日本文化科学社",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/seek/kensa/wppsi3.html",
+     "title": "WPPSI-III知能検査 - 日本文化科学社",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "MMPIとMMSEは名前が似ていて混同しやすい。また、対象年齢の数字は版によって違い、古い版（WISC-III、WAIS-III）の数字を載せている資料もあるので、資料により表現が違う。国試では「子どもはWISC、大人はWAIS」の区別ができれば足りる。",
+   "memory_tip": "WISCの「C」はChildren（子ども）、WAISの「A」はAdult（大人）、WPPSIの「P」はPreschool（就学前）と、頭文字で対象を思い出す。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "発達障害作業療法／ADHDの行動特徴",
+    "精神医学／症状と疾患の対応"
+   ],
+   "stem": "注意欠如・多動症〈注意欠如・多動性障害〉児に認められる作業療法中の行動はどれか。",
+   "choices": [
+    "頻回に離席する。",
+    "発作を起こして倒れる。",
+    "誇大的な発言が認められる。",
+    "作業工程を何回も確認する。",
+    "相手の言葉をオウム返しする。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の「頻回に離席する」。ADHDの中心の症状は、不注意・多動性・衝動性の3つで、座っているべき場面で席を離れるのは多動性の代表的な行動。2〜5は、てんかん、躁状態、強迫症、自閉スペクトラム症などで見られる症状。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "「教室などで席を離れることが多い」は、ADHDの多動性・衝動性の徴候として挙げられている。作業の途中で立ち歩く行動は、作業療法の場面でも目につきやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "発作を起こして倒れるのは、てんかんなどで見られる症状で、ADHDの症状ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "誇大的な発言（自分を実際より大きく見せる、何でもできると思う）は、双極性障害などの躁状態で見られる症状。ADHDの衝動性は、しゃべりすぎる、順番を待てない、割り込む、といった形で出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "同じことを何回も確認するのは、強迫症の確認行為に近い。ADHDではむしろ、確認が足りずにうっかりミスをしたり、工程を飛ばしたりしやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "相手の言葉をそのままくり返すのは反響言語（オウム返し）で、子どもでは自閉スペクトラム症の言葉の特徴として知られる。大人の前頭側頭型認知症でも見られることがある。ADHDの中心の症状ではない。"
+     }
+    ],
+    "key_points": [
+     "ADHDの3つの柱は「不注意・多動性・衝動性」。離席・立ち歩き・そわそわは多動性。",
+     "症状と疾患の対応：反響言語→自閉スペクトラム症、確認のくり返し→強迫症、誇大的な発言→躁状態、発作→てんかん。",
+     "ADHDの診断には、症状が家庭と学校など2つ以上の場面で見られることが必要。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ADHDの症状と診断の条件",
+     "note": "多動性・衝動性の例は、席を離れる、手足をそわそわ動かす、走り回る、しゃべりすぎる、順番を待てない、割り込む。不注意の例は、うっかりミス、集中が続かない、物をなくす、気が散りやすい。症状が6か月以上続き、家庭と学校など2つ以上の場面で見られることが条件で、多くは4歳ごろまでに気づかれる。",
+     "reference": "MSDマニュアル家庭版『注意欠如多動症（ADHD）』https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd（本文を確認）"
+    },
+    {
+     "topic": "ADHDの治療（行動療法と薬）",
+     "note": "就学前の子どもでは、まず行動療法から始め、効果が足りないときや症状が重いときに薬を考える。学齢期では、行動療法と薬を組み合わせるのが初めの治療とされる。決まった日課やスケジュールに沿った生活など、環境を整えることも大切とされる。",
+     "reference": "MSDマニュアル家庭版『注意欠如多動症（ADHD）』https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd（本文を確認）"
+    },
+    {
+     "topic": "自閉スペクトラム症の言葉と行動の特徴",
+     "note": "話しかけられた言葉をそのままくり返す反響言語、決まり文句の多用、代名詞の入れかえが見られることがある。いつもの習慣の変化に強く抵抗する、同じものを何度も求めるなどの「こだわり」も特徴。ADHDと合併することもあるので、行動がどちらの特徴かを分けて観察する。",
+     "reference": "MSDマニュアル家庭版『自閉スペクトラム症』https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症（本文を確認）／国立精神・神経医療研究センター こころの情報サイト『発達障害（神経発達症）』https://kokoro.ncnp.go.jp/disease.php?@uid=MbkmLbVbTEhSpxyE（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou41-45national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験　解説【午前問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A043",
+     "title": "第60回OT国試 午前第43問【正答1・解説】 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM043/",
+     "title": "60AM043｜第60回 作業療法士国家試験 過去問・解説（2025年）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd",
+     "title": "注意欠如多動症（ADHD）- MSDマニュアル家庭版",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/自閉スペクトラム症",
+     "title": "自閉スペクトラム症 - MSDマニュアル家庭版",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia",
+     "title": "Frontotemporal Dementia (FTD) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd",
+     "title": "Obsessive-Compulsive Disorder (OCD) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders",
+     "title": "Bipolar Disorders - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=MbkmLbVbTEhSpxyE",
+     "title": "発達障害（神経発達症）- こころの情報サイト（国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の「何回も確認する」は、丁寧さとしてADHDの子に必要そうに見えるが、ADHDの特徴とは逆向き（確認不足のミスが多い）。5のオウム返しは発達障害つながりで迷いやすいが、自閉スペクトラム症の特徴。",
+   "memory_tip": "選択肢を「どの病気の症状か」に置きかえて考える。ADHDは「じっとしていられない・待てない・気が散る」。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "精神障害作業療法／アルコール依存症の治療",
+    "精神医学／心理社会的治療"
+   ],
+   "stem": "アルコール依存症の治療で適切でないのはどれか。",
+   "choices": [
+    "集団療法",
+    "動機づけ面接",
+    "認知行動療法",
+    "リアリティオリエンテーション",
+    "CRAFT〈Community Reinforcement and Family Training〉"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは4のリアリティオリエンテーション。これは時間・場所・人などの見当識の情報をくり返し示す、認知症向けの方法で、アルコール依存症の治療法ではない。集団療法、動機づけ面接、認知行動療法、家族向けのCRAFTは、どれも依存症の治療・支援で使われる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "同じ問題をもつ人どうしで体験を話し、聞き合う集団療法は、否認をやわらげ、断酒を続ける支えになる。似た立場の人の体験から学べるのが利点とされる。依存症の治療として適切なので、「適切でないもの」には当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "動機づけ面接は、「やめたい気持ち」と「やめたくない気持ち」の両方（両価性）を本人と一緒に整理し、変わろうとする気持ちを本人の中から引き出す面接法。依存症の治療で広く使われる。 依存症の治療として適切なので、「適切でないもの」には当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知行動療法は、飲酒の引き金になる状況や考え方のくせに気づき、対処の方法を練習して再飲酒を防ぐ方法。依存症治療で効果が示された心理療法として使われている。 依存症の治療として適切なので、「適切でないもの」には当たらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "リアリティオリエンテーションは、見当識障害のある認知症の人に、日付・場所・人の情報をくり返し示して現実の理解を助ける方法。アルコール依存症の治療には当たらないので、これが「適切でない」もので、この問いの答え。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "CRAFTは、治療を拒む本人ではなく家族に働きかけるプログラム。家族の関わり方を変えることで、本人が治療につながりやすくする。研究のまとめで、本人を治療に結びつける効果が従来の方法より高いと報告されている。 依存症の治療として適切なので、「適切でないもの」には当たらない。"
+     }
+    ],
+    "key_points": [
+     "リアリティオリエンテーション（RO）＝認知症の見当識障害への方法。依存症の治療ではない。",
+     "依存症の心理社会的治療：集団療法・自助グループ、動機づけ面接、認知行動療法、家族支援（CRAFT）。",
+     "CRAFTの対象は本人ではなく家族。家族の関わり方を変えて、本人を治療につなげる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "依存症の認知行動療法と集団療法",
+     "note": "依存の行動が続くのは、それが望む結果（よく眠れた、など）をもたらすと学習してしまうためと考える。引き金・考え方のくせ・行動の流れに気づき、自分で対処する練習をする。身につけるには時間がかかり、日々使い続けることが大切とされる。似た境遇の人と行う集団療法は、他の人の体験から学べる点が利点。",
+     "reference": "依存症対策全国センター（久里浜医療センター）『依存症のための心理療法』https://www.ncasa-japan.jp/you-do/treatment-method/psychotherapy（本文を確認）"
+    },
+    {
+     "topic": "CRAFT（家族への支援プログラム）",
+     "note": "治療を拒む依存症の人の家族に向けたプログラム。4つのランダム化比較試験をまとめた研究では、CRAFTは家族の自助グループ型の方法より約3倍、本人を治療に結びつけたと報告されている。家族自身の心身の状態も改善したとされる。",
+     "reference": "Roozen HG, et al. Addiction. 2010;105(10):1729-38. https://doi.org/10.1111/j.1360-0443.2010.03016.x（PubMedの抄録のみ確認）"
+    },
+    {
+     "topic": "リアリティオリエンテーション（認知症）",
+     "note": "時間・場所・人に関する情報を示して、周りの状況の理解を助けることを目的とした認知症への方法。系統的レビューでは、認知と行動に一定の効果がみられたとされる一方、機械的に行うと本人の気持ちへの配慮を欠くという批判もある。作業療法では、本人に合わせたやり方で使うことが大切。",
+     "reference": "Spector A, et al. Reality orientation for dementia. Cochrane Database Syst Rev. 2000;(2):CD001119. https://doi.org/10.1002/14651858.CD001119（PubMedの抄録のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou41-45national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験　解説【午前問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A044",
+     "title": "第60回OT国試 午前第44問【正答4・解説】 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM044/",
+     "title": "60AM044｜第60回 作業療法士国家試験 過去問・解説（2025年）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ncasa-japan.jp/you-do/treatment-method/psychotherapy",
+     "title": "依存症のための心理療法 - 依存症対策全国センター",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-use-disorders-and-rehabilitation",
+     "title": "Alcohol Use Disorder and Rehabilitation - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1360-0443.2010.03016.x",
+     "title": "Roozen HG, et al. Community reinforcement and family training: an effective option to engage treatment-resistant substance-abusing individuals in treatment. Addiction 2010",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD001119",
+     "title": "Spector A, et al. Reality orientation for dementia. Cochrane Database Syst Rev 2000",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「適切でないのはどれか」と否定の形で聞いている。4以外はすべて依存症で使う方法。CRAFTは英語の略で見慣れないと選びたくなるが、家族向けの依存症プログラム。",
+   "memory_tip": "リアリティ（現実）とオリエンテーション（見当識）＝「今日は何月何日、ここはどこ」を伝える認知症の方法、と言葉の意味から考える。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "精神障害作業療法／パーソナリティ障害への対応",
+    "精神医学／境界性パーソナリティ障害"
+   ],
+   "stem": "境界性パーソナリティ障害の患者に対する作業療法士の対応で適切なのはどれか。",
+   "choices": [
+    "作業による衝動の発散を行う。",
+    "作業療法の頻度は希望により変更する。",
+    "治療関係で生じる陽性転移を利用する。",
+    "人の入れ替わりが多い集団を利用する。",
+    "作業療法士への依存を通して関係を築く。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "適切なのは1の「作業による衝動の発散を行う」。境界性パーソナリティ障害では、感情の不安定さ、見捨てられ不安、衝動的な行動が目立つため、体を使う作業などで衝動を安全な形で外に出すことが役立つ。2〜5は、治療の枠組みを崩したり、依存や理想化を強めたりする対応で、適切でない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "粘土やたたく作業など、体を使う作業や表現する活動で、衝動や怒りを安全な形で外に出し、自分でコントロールできるよう支える。自傷などの行動に向かうのを減らす手立てになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "希望のたびに頻度を変えると、治療の枠組みが崩れ、要求がだんだん強くなりやすい。時間・頻度・場所などの枠組みは前もって決め、一定に保つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "治療者を理想化する気持ち（陽性転移）を利用すると、期待が外れたときに急に相手を低く見る（脱価値化）方に変わりやすく、関係が不安定になる。転移に巻き込まれず、一定の距離を保つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "メンバーの入れ替わりが多い集団は、見捨てられ不安を強め、対人関係の混乱を招きやすい。使うなら、メンバーが固定され、ルールのはっきりした場面のほうが向く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "特定の作業療法士への依存は、要求のエスカレートや治療者の巻き込みにつながる。依存を強めないよう、チームで一貫した対応をとり、本人の自立を支える。"
+     }
+    ],
+    "key_points": [
+     "境界性パーソナリティ障害の特徴：見捨てられ不安、理想化と脱価値化をくり返す不安定な対人関係、衝動性、自傷。",
+     "対応の軸：治療の枠組み（時間・頻度・場所・ルール）を一定に保つ、一定の距離を保つ、チームで一貫して対応する、衝動は作業で安全に発散する。",
+     "「希望に合わせて変える」「依存や転移を利用する」は避ける対応。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "境界性パーソナリティ障害の症状",
+     "note": "見捨てられることへの強い恐れと、それを避けるための必死の行動が特徴。新しい相手を理想化したあと、急に失望して怒る（理想化と脱価値化）。浪費、むちゃ食い、危険な運転などの衝動的な行動や、自傷・自殺のそぶりがよく見られ、自殺の危険は一般より高いとされる。",
+     "reference": "MSD Manual Professional Edition『Borderline Personality Disorder (BPD)』https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd（本文を確認）"
+    },
+    {
+     "topic": "境界性パーソナリティ障害の治療（精神療法が中心）",
+     "note": "治療の中心は精神療法で、薬は合併する症状に対して控えめに使う。弁証法的行動療法（DBT：感情の調整や対人スキルを、個人と集団の両方で練習する）、メンタライゼーションに基づく治療、一般の臨床家向けの「よい精神科的マネジメント」などがある。",
+     "reference": "MSD Manual Professional Edition『Borderline Personality Disorder (BPD)』https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd（本文を確認）"
+    },
+    {
+     "topic": "転移（陽性転移・陰性転移）",
+     "note": "転移とは、患者が過去の重要な人に向けた気持ちを、治療者に向けること。好意や理想化は陽性転移、敵意や反発は陰性転移と呼ばれる。境界性パーソナリティ障害では、陽性から陰性へ急に変わりやすいため、作業療法では転移を利用せず、一定の距離を保つことが大切とされる。",
+     "reference": "第60回OT国試の解説サイト3つ（sources欄）で照合。転移の定義を述べた公的資料は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/60sagyou41-45national-examanation-am/",
+     "title": "第60回（R7）作業療法士国家試験　解説【午前問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A045",
+     "title": "第60回OT国試 午前第45問【正答1・解説】 - OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM045/",
+     "title": "60AM045｜第60回 作業療法士国家試験 過去問・解説（2025年）｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/borderline-personality-disorder-bpd",
+     "title": "Borderline Personality Disorder (BPD) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "2や5は、患者の気持ちに寄り添うやさしい対応に見えるが、境界性パーソナリティ障害では枠組みの崩れや依存の強まりにつながる。「受け入れる＝何でも合わせる」ではない点に注意。",
+   "memory_tip": "「枠は一定、距離は一定、対応はチームで一定」、そのうえで衝動は作業に向ける、と整理する。"
+  }
+ ]
+}

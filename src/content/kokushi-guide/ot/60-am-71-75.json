@@ -1,0 +1,578 @@
+{
+ "prof": "ot",
+ "exam": 60,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学／頸部の筋",
+    "運動学／頭頸部の屈曲・伸展"
+   ],
+   "stem": "頭頸部の屈曲と伸展の両方に作用する筋はどれか。",
+   "choices": [
+    "前斜角筋",
+    "前頭直筋",
+    "頭板状筋",
+    "胸鎖乳突筋",
+    "脊柱起立筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の胸鎖乳突筋。左右が一緒に縮むと、首（頸椎）は前に曲がり（屈曲）、頭は後ろへ反る（伸展）向きに働く。1つの筋で屈曲と伸展の両方に関わるのは、選択肢の中で胸鎖乳突筋だけ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前斜角筋は、第1肋骨を引き上げる（息を吸うのを助ける）働きと、首を同じ側へ倒す働き（側屈）が中心。首を前に曲げるのを助けるとする説明はあるが、伸展には働かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前頭直筋は、頭と首の付け根（環椎後頭関節）の前を通る小さな筋で、頭を前に曲げる（屈曲）働きだけ。伸展には働かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "頭板状筋は首の後ろにある筋で、頭を後ろに反らす（伸展）主な筋。片側だけなら、同じ側への回旋・側屈にも働く。屈曲には働かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "左右が一緒に縮むと、首を前に曲げ、頭は後ろへ反らす向きに働く（あごを前に突き出す動き）。片側だけなら、頭を同じ側へ倒し、顔を反対側へ向ける。支配神経は副神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脊柱起立筋は背骨を後ろに反らす（伸展）筋で、首を前に曲げる働きはない。"
+     }
+    ],
+    "key_points": [
+     "胸鎖乳突筋：両側で「首は屈曲・頭は伸展」、片側で「同側へ側屈・反対側へ回旋」。",
+     "頭を後ろに反らす主な筋は頭板状筋（首の後ろ）、頭を前に曲げる小さな筋は前頭直筋（首の前）。",
+     "前斜角筋は第1肋骨を引き上げる呼吸補助筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸鎖乳突筋の働きと神経",
+     "note": "左右が一緒に縮むと首を曲げて頭を反らし、片側だけだと顔を反対側へ向け、頭を同じ側へ倒す。運動の神経は同じ側の副神経で、深部の感覚の情報は頸神経（C2・C3）が運ぶ。",
+     "reference": "Wikipedia「Sternocleidomastoid muscle」https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle（本文を確認）"
+    },
+    {
+     "topic": "頭を前に曲げる筋・後ろに反らす筋",
+     "note": "前頭直筋は頭と首の付け根を前に曲げる小さな筋（神経はC1・C2の前枝）。頭板状筋は頭を後ろに反らす主な筋で、回旋・側屈にも働く（神経はC3・C4の後枝）。前にあるか後ろにあるかで、働きの向きがほぼ決まる。",
+     "reference": "Wikipedia「Rectus capitis anterior muscle」https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle ／「Splenius capitis muscle」https://en.wikipedia.org/wiki/Splenius_capitis_muscle（どちらも本文を確認）"
+    },
+    {
+     "topic": "斜角筋と呼吸",
+     "note": "前斜角筋は第1肋骨を引き上げ、息を吸うのを助ける。首を同じ側へ倒す働きもある。首の伸展には働かないので、頭頸部の屈伸の問題では候補から外せる。",
+     "reference": "Wikipedia「Scalene muscles」https://en.wikipedia.org/wiki/Scalene_muscles（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A071",
+     "title": "OTカコモン 第60回 午前71",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM071/",
+     "title": "コクシメイク 第60回OT 午前71",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+     "title": "Sternocleidomastoid muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+     "title": "Scalene muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
+     "title": "Rectus capitis anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+     "title": "Splenius capitis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erector_spinae_muscles",
+     "title": "Erector spinae muscles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「屈曲と伸展の両方」と聞いて、片側だけ縮むと伸展、と覚えるのは誤り。伸展にも働くのは左右が一緒に縮んだときで、そのとき首（下の方）は前に曲がり、頭（上の方）は後ろへ反る。片側だけのときは、側屈と反対側への回旋。",
+   "memory_tip": "胸鎖乳突筋は「首は前、頭は後ろ」。あごを前に突き出す姿勢（首が前に出て、頭が反る）をイメージすると、両方の働きが一度に思い出せる。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／股関節の構造",
+    "解剖学／股関節の靱帯"
+   ],
+   "stem": "健常者の股関節で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "鞍関節である。",
+    "頸体角は120～130度である。",
+    "恥骨大腿靱帯は伸展運動で緊張する。",
+    "大腿骨の垂直軸に対する運動軸は約15度である。",
+    "大腿骨頭の前方は寛骨臼に完全に被覆されている。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と3。成人の頸体角（大腿骨の首の部分と骨幹のなす角）は120〜130度ほどで、恥骨大腿靱帯を含む股関節の3つの靱帯は、どれも伸展で緊張する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "股関節は、丸い骨頭がお椀形の寛骨臼にはまる臼状関節（球関節の一種）。鞍関節の代表は母指の手根中手（CM）関節。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "成人の頸体角はおよそ125〜130度（資料により126度・約130度などと書かれ、幅がある）。乳児ではもっと大きく、高齢者では小さくなる。これより大きいと外反股、小さいと内反股。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "恥骨大腿靱帯は関節包の前下方を補強する靱帯で、伸展と外転で緊張する。股関節の3つの靱帯（腸骨大腿・恥骨大腿・坐骨大腿）は、どれも伸展で張る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "股関節の運動軸（骨頭の中心と膝の中心を結ぶ線）は、大腿骨の骨幹とのずれが平均5〜7度ほどの、ほぼ縦向きの線で、15度もずれない。約15度という数字は、大腿骨頸部の前方へのねじれ（前捻角、平均12〜14度ほど）に近い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "寛骨臼が包むのは骨頭のおよそ半分で、前方は完全には覆われていない。足りない部分は、関節唇・関節包・靱帯（腸骨大腿靱帯・恥骨大腿靱帯）が補っている。"
+     }
+    ],
+    "key_points": [
+     "股関節は臼状関節（球関節の一種）。鞍関節は母指CM関節。",
+     "頸体角は成人で120〜130度前後。大きい＝外反股、小さい＝内反股。",
+     "股関節の3つの靱帯は、どれも伸展で緊張する（だから立った姿勢で股関節は安定する）。",
+     "骨頭の前方は寛骨臼で完全には覆われない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸体角と外反股・内反股",
+     "note": "大腿骨の首（頸部）と骨幹のなす角を頸体角という。乳児で約150度、成人で約125〜130度、高齢者で平均約120度と、年齢で小さくなる。正常より大きいと外反股、小さいと内反股と呼ぶ。",
+     "reference": "Wikipedia「Femur」https://en.wikipedia.org/wiki/Femur ／「Femoral neck」https://en.wikipedia.org/wiki/Femoral_neck（どちらも本文を確認）"
+    },
+    {
+     "topic": "大腿骨の解剖軸と機能軸（運動軸）",
+     "note": "大腿骨の骨幹を通る線を解剖軸、骨頭の中心と膝の中心を結ぶ線を機能軸（運動軸）という。この2つのなす角は、計測研究で平均5.4度、別の研究で6〜7度ほど。人工膝関節の手術計画では、この角（6度前後）を基準に使う。",
+     "reference": "Jamali AA ほか, J Orthop Surg Res 2017（https://doi.org/10.1186/s13018-017-0571-6）／ Neil MJ ほか, J Orthop 2016（https://doi.org/10.1016/j.jor.2016.06.013）※どちらもPubMedの要約のみ確認"
+    },
+    {
+     "topic": "股関節の靱帯と寛骨臼の被覆",
+     "note": "股関節には腸骨大腿靱帯・恥骨大腿靱帯・坐骨大腿靱帯があり、3つとも伸展で緊張する。恥骨大腿靱帯は、外転と伸展が行き過ぎるのを防ぐ。寛骨臼は骨頭のおよそ半分を包み、関節唇がその縁を広げている。",
+     "reference": "Wikipedia「Hip」https://en.wikipedia.org/wiki/Hip（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A072",
+     "title": "OTカコモン 第60回 午前72",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM072/",
+     "title": "コクシメイク 第60回OT 午前72",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hip",
+     "title": "Hip（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Femur",
+     "title": "Femur（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Femoral_neck",
+     "title": "Femoral neck（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1186/s13018-017-0571-6",
+     "title": "Jamali AA et al. Do small changes in rotation affect measurements of lower extremity limb alignment? J Orthop Surg Res 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jor.2016.06.013",
+     "title": "Neil MJ et al. Evaluation of lower limb axial alignment using digital radiography stitched films. J Orthop 2016",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4は、角度の数字の取り違えをねらっている。運動軸と骨幹のずれは数度、約15度に近いのは前捻角。なお、選択肢4の「垂直軸」「運動軸」がどの線を指すかは、解説資料によって読み方が違う（骨幹とのなす角で約7度とする資料、前捻角との取り違えとする資料）が、どの資料も「15度ではない」という点は同じ。",
+   "memory_tip": "股関節の靱帯は「伸ばすと全部張る」。立った姿勢（股関節が伸びた状態）で、靱帯がねじれて締まり、骨頭を寛骨臼に押しつけるイメージ。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／姿勢の安定性",
+    "運動学／立位の重心線"
+   ],
+   "stem": "立位姿勢が安定しているのはどれか。",
+   "choices": [
+    "支持基底面が狭い。",
+    "重心の位置が高い。",
+    "重心線は膝関節中心の前方を通る。",
+    "床と足底の接触面の摩擦抵抗が小さい。",
+    "重心線の位置が支持基底面の中心から離れている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。健常者が楽に立っているとき、重心線は膝関節の中心のわずか前を通る。これは、少ない筋活動で安定して立てる、正常な姿勢の並び方。ほかの4つは、どれも「不安定になる条件」。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "支持基底面（両足とその間の床の広さ）が狭いと、重心線が少し動いただけで外に出てしまい、不安定。広いほど安定する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重心が高いと、少し傾いただけで重心線が支持基底面の外に出やすく、不安定。重心が低いほど安定する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "健常者の立位では、重心線は膝関節の中心のわずか前を通る。膝には伸びる向きの力がかかり、膝は伸びた位置で保たれやすい。全体として、少ない筋活動で立っていられる並び方。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足の裏と床の摩擦が小さいと、足が滑りやすく不安定。摩擦が大きいほど安定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重心線が支持基底面の中心から離れて端に近いほど、少しの揺れで外に出てしまい、不安定。中心に近いほど安定する。"
+     }
+    ],
+    "key_points": [
+     "安定する条件：支持基底面が広い・重心が低い・重心線が支持基底面の中心に近い・摩擦が大きい。",
+     "バランスとは、重心線を支持基底面の中に保つこと。",
+     "立位の重心線は、膝関節のやや前、足関節のやや前を通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "立位の重心線（矢状面のアライメント）",
+     "note": "健常者136人を調べた研究では、重心線に対して、耳の穴の中心はほぼ真上（0.0cm）、股関節の軸は1.4cm前、膝関節は2.4cm後ろ、足関節は4.8cm後ろにあった。つまり重心線は股関節のやや後ろ、膝関節と足関節のやや前を通る。年齢とともに膝の屈曲などが増え、前かがみを補っていた。",
+     "reference": "Hasegawa K ほか「Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans」J Anat 2017（https://doi.org/10.1111/joa.12586、PMC本文 https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/ を確認）"
+    },
+    {
+     "topic": "バランスと支持基底面",
+     "note": "バランスとは、重心から下ろした線（重心線）を支持基底面の中に保つ能力。足をそろえたり一直線に並べたりして支持基底面を狭くすると、立っているのが難しくなる（ロンベルグ試験の変法など）。",
+     "reference": "Wikipedia「Balance (ability)」https://en.wikipedia.org/wiki/Balance_(ability)（本文を確認）"
+    },
+    {
+     "topic": "静かな立位で働く筋",
+     "note": "重心線が足関節の前を通るため、体は前に倒れようとする。ヒラメ筋が絶えず引っ張ることで、これを止めている。筋電図では、静かな立位でもふくらはぎ・股関節まわり・腰の筋にわずかな活動がみられる。",
+     "reference": "Wikipedia「Soleus muscle」https://en.wikipedia.org/wiki/Soleus_muscle ／「Standing」https://en.wikipedia.org/wiki/Standing（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A073",
+     "title": "OTカコモン 第60回 午前73",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM073/",
+     "title": "コクシメイク 第60回OT 午前73",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5382592/",
+     "title": "Hasegawa K et al. Standing sagittal alignment of the whole axial skeleton with reference to the gravity line in humans. J Anat 2017",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Balance_(ability)",
+     "title": "Balance (ability)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Soleus_muscle",
+     "title": "Soleus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Standing",
+     "title": "Standing（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3だけ、ほかと聞き方が違う（安定の「条件」ではなく、正常な姿勢の「並び方」）。重心線が膝の前を通ると「前に倒れそう」と感じてしまうが、これが健常者の正常な並び方。なお、膝の安定のしかたを「膝を伸ばす筋が働く」と説明する資料と、「伸びた位置で受け身に保たれ、筋活動は少ない」と説明する資料があり、表現が分かれる。静かな立位で常に働いているのは、主にふくらはぎの筋（ヒラメ筋）で、体が前に倒れるのを止めている。",
+   "memory_tip": "安定の4条件は「広く・低く・真ん中・滑らない」。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／歩行周期",
+    "運動学／重心移動と骨盤の動き"
+   ],
+   "stem": "正常歩行で正しいのはどれか。",
+   "choices": [
+    "立脚相の後半は抑制期である。",
+    "重心は立脚中期で最も側方へ移動する。",
+    "前額面において遊脚側の骨盤は上方傾斜する。",
+    "歩行速度が速くなると遊脚相の比率は低下する。",
+    "遊脚相で下肢が体幹の後方にある時期を減速期という。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。重心は、片脚で体を支える立脚中期に、立っている足の側へ最も寄る（上下方向でも最も高くなる）。ほかの選択肢は、前後・上下・増減が逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前後が逆。立脚相の前半（踵が着いてから足裏全体が着くまで）がブレーキをかける抑制期（制動期）で、後半は前に進む力を出す推進期。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "立脚中期は片脚だけで体を支える時期で、重心は立っている足の側へ最も移動する。上下方向では、このとき重心が最も高い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上下が逆。正常歩行では、遊脚側の骨盤はわずかに下がる（下方傾斜）。この下がりすぎを、立脚側の股関節外転筋（中殿筋など）が抑えている。弱いと大きく下がり、トレンデレンブルグ徴候になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "増減が逆。速く歩くほど立脚相（特に両脚支持期）の割合が減り、遊脚相の割合は増える。走ると両脚支持期はなくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "名前が逆。遊脚相の前半で、下肢が体幹より後ろにある時期は加速期。下肢が体幹より前に振り出されて、着地に向けて速度を落とす後半が減速期。"
+     }
+    ],
+    "key_points": [
+     "立脚相は「前半＝抑制期、後半＝推進期」、遊脚相は「前半＝加速期、後半＝減速期」。",
+     "重心は立脚中期に最も高く、立脚側へ最も寄る。最も低いのは踵が着くころ。",
+     "遊脚側の骨盤は下がる。それを止めるのは立脚側の中殿筋。",
+     "速く歩く→立脚相・両脚支持期の割合が減り、遊脚相の割合が増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期の割合",
+     "note": "成人の歩行では、1歩行周期のおよそ60%が立脚相、40%が遊脚相で、両足が床に着いている両脚支持期がある。健常者21人の研究では、歩く速さが0.1m/s上がるごとに、立脚相が短くなり、遊脚相の割合が0.3%増えた。",
+     "reference": "Wikipedia「Gait (human)」https://en.wikipedia.org/wiki/Gait_(human)（本文を確認）／ Hebenstreit F ほか, Hum Mov Sci 2015（https://doi.org/10.1016/j.humov.2015.07.009、PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "トレンデレンブルグ歩行",
+     "note": "片脚で立ったとき、立脚側の股関節外転筋（中殿筋・小殿筋）が骨盤を支えられないと、反対側（遊脚側）の骨盤が大きく下がる。これがトレンデレンブルグ徴候で、歩行で見られるものをトレンデレンブルグ歩行という。",
+     "reference": "Wikipedia「Trendelenburg gait」https://en.wikipedia.org/wiki/Trendelenburg_gait（本文を確認）"
+    },
+    {
+     "topic": "歩行中の重心の上下動",
+     "note": "重心は踵が着くころに最も低く、立脚中期に最も高くなる。骨盤の回旋や、足関節・膝の動きが、重心の上下動を小さくして、歩行の効率を上げている。",
+     "reference": "Wikipedia「Gait (human)」https://en.wikipedia.org/wiki/Gait_(human)（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A074",
+     "title": "OTカコモン 第60回 午前74",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM074/",
+     "title": "コクシメイク 第60回OT 午前74",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gait_(human)",
+     "title": "Gait (human)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trendelenburg_gait",
+     "title": "Trendelenburg gait（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.humov.2015.07.009",
+     "title": "Hebenstreit F et al. Effect of walking speed on gait sub phase durations. Hum Mov Sci 2015",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1・3・4・5は、どれも正しい内容の「前後」「上下」「増減」をひっくり返した文。用語を覚えるときは、必ず向きとセットで覚える。",
+   "memory_tip": "前半・後半の名前は、足の動きで考える。立脚の前半は着地の衝撃を受け止めるのでブレーキ（抑制）、後半は蹴り出すので推進。遊脚の前半は後ろから振り出すので加速、後半は着地に備えて減速。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／病因（外因）",
+    "公衆衛生／環境要因"
+   ],
+   "stem": "疾病発症の外因のうち、物理的要因はどれか。",
+   "choices": [
+    "鉛",
+    "喫煙",
+    "紫外線",
+    "肺炎球菌",
+    "アルコール"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の紫外線。病気の外因は、物理的・化学的・生物学的・栄養的な要因に分けられ、紫外線は電磁波のエネルギーとして体に作用するので物理的要因。鉛・喫煙・アルコールは化学的要因、肺炎球菌は生物学的要因。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鉛は重金属で、物質として体に作用するので化学的要因（中毒の原因）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "喫煙の害は、たばこの煙に含まれるニコチン・一酸化炭素・発がん物質などの化学物質によるので、化学的要因に分けられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "紫外線は、波長100〜400nmほどの電磁波（放射線の一種）。エネルギーとしてDNAなどを傷つけ、日焼け・皮膚がん・白内障などの原因になる。物理的要因の代表例。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺炎球菌は細菌なので、生物学的要因（病原微生物）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アルコールは化学物質として体に作用するので、化学的要因。"
+     }
+    ],
+    "key_points": [
+     "外因の4分類：物理的（紫外線など）、化学的（鉛・アルコール・たばこの煙の化学物質など）、生物学的（細菌・ウイルスなどの病原微生物）、栄養的。",
+     "「エネルギー」として作用すれば物理的、「物質」として作用すれば化学的、「生き物」なら生物学的。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "紫外線の健康への影響",
+     "note": "紫外線は可視光より波長の短い電磁波（100〜400nm）。DNAを傷つけ、浴びすぎると日焼けや一部の皮膚がんの原因になる。溶接の光のような強い紫外線は目を傷め、防護しないと白内障の原因にもなる。",
+     "reference": "Wikipedia「Ultraviolet」https://en.wikipedia.org/wiki/Ultraviolet（本文を確認）"
+    },
+    {
+     "topic": "病因の分け方（内因と外因）",
+     "note": "病気の原因は、体の側の素因などの内因と、外から加わる外因に分けられる。外因は物理的・化学的・生物学的・栄養的な要因に分類されることが多い。国試では、選択肢の「もの」がどの分類に入るかがよく問われる。",
+     "reference": "国試解説サイト（明日へブログ https://asitahe.com/60ptot71-75national-examanation-am/ ／コクシメイク https://kokushimake.com/occupational-therapist/q/60AM075/）の分類の説明を確認。教科書・公的資料での分類表は未確認。"
+    },
+    {
+     "topic": "病原体による病気（生物学的要因）",
+     "note": "細菌・ウイルス・原虫など、病気を起こす微生物が生物学的要因。肺炎球菌は細菌なので、この分類に入る。物質（化学的）やエネルギー（物理的）と区別して、「生き物かどうか」で判断する。",
+     "reference": "国試解説サイト（OTカコモン https://st-toolbox.com/ot-kakomon/q/60-A075 ／明日へブログ https://asitahe.com/60ptot71-75national-examanation-am/）の説明を確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-09seitou.pdf",
+     "title": "第60回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot71-75national-examanation-am/",
+     "title": "第60回（R7）理学療法士/作業療法士 共通問題解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/60-A075",
+     "title": "OTカコモン 第60回 午前75",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/60AM075/",
+     "title": "コクシメイク 第60回OT 午前75",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ultraviolet",
+     "title": "Ultraviolet（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "喫煙やアルコールは「生活習慣」として覚えていると迷う。この問題の分け方では、体に作用するものが化学物質なので、化学的要因。",
+   "memory_tip": "エネルギー＝物理、物質＝化学、生き物＝生物と、体に作用する「もの」の種類で分ける。"
+  }
+ ]
+}

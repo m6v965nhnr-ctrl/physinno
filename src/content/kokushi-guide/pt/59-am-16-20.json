@@ -1,0 +1,527 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺",
+    "義肢装具学／補装具の選択"
+   ],
+   "stem": "2歳3か月の女児。出生時に頭蓋内出血を合併し脳性麻痺と診断された。現在、四肢の筋緊張は低下し、姿勢や動きの中で両下肢の筋緊張が亢進する。両上肢にアテトーゼ様の動きがありADLは全介助である。両上肢で支持して座位が1分程度は可能である。発達歴は、頸定：10か月、寝返り：1歳2か月、ずり這い：1歳5か月。\n現時点で最も必要な補装具はどれか。",
+   "choices": [
+    "歩行器",
+    "靴型装具",
+    "電動車椅子",
+    "座位保持装置",
+    "普通型車椅子"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "この子は、両上肢で支えてやっと1分ほど座れる段階で、立位や歩行はまだ先である。いま一番の課題は「座る姿勢を安定させること」なので、体幹・骨盤を支える座位保持装置（4）が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歩行器は、立位をとり足を踏み出せる子の移動を助ける用具。座位も上肢の支えなしでは保てない段階では早すぎる。両上肢のアテトーゼ様の動きで、ハンドルを握って支えるのも難しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "靴型装具は、足部の変形の矯正・保護や、立位・歩行時の支持に使う。この子は立位・歩行の段階になく、足部の変形の記載もない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "電動車椅子は、安定して座ったうえで自分で操作して移動する用具。座位が不安定で、上肢に不随意運動がある現時点では、まず座る姿勢を整えることが先になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "体幹と骨盤を支えて座位を安定させると、頭を起こして周りを見たり、上肢を使ったり、食事や遊びに参加しやすくなる。支えがあれば短時間座れるこの段階に最も合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "普通型車椅子は、体幹を支える部品がなく、自走には安定した座位と上肢でこぐ力が要る。この子には、先に姿勢を支える装置が必要。"
+     }
+    ],
+    "key_points": [
+     "補装具は「いまの姿勢・運動の段階」に合わせて選ぶ。座位が不安定なら座位保持装置、座位は安定して移動が課題なら車椅子、立位・踏み出しができれば歩行器や下肢装具。",
+     "低緊張＋動くと筋緊張が高まる＋アテトーゼ様の動きは、アテトーゼ型（混合型）脳性麻痺を考える手がかり。",
+     "頸定10か月・寝返り1歳2か月・ずり這い1歳5か月と、運動発達は大きく遅れている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "粗大運動能力分類システム（GMFCS）",
+     "note": "脳性麻痺の子の粗大運動を、自分でできることの程度でレベルⅠ〜Ⅴに分ける分類。重いレベルほど、移動の中心は車椅子になり、座位や立位に補助具が必要になる。年齢帯ごとに説明が分かれているので、子どもの年齢に合った記述で判断する。",
+     "reference": "Wikipedia「Gross Motor Function Classification System」https://en.wikipedia.org/wiki/Gross_Motor_Function_Classification_System（年齢帯別の原文は未確認）"
+    },
+    {
+     "topic": "アテトーゼ型脳性麻痺の特徴",
+     "note": "安静時は筋緊張が低めでも、動こうとしたり姿勢を変えたりすると筋緊張が急に高まり、不随意運動が出る。頭部・体幹が安定しにくいため、座位では体幹や骨盤を外から支えると、上肢や口の動きが使いやすくなる。",
+     "reference": "第59回PT国試 午前第16問 解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A016"
+    },
+    {
+     "topic": "座位保持装置の役割",
+     "note": "体幹・骨盤・頭部を支えて座位を安定させる補装具。姿勢が安定すると、周りを見る、手を使う、食べる、遊ぶといった活動に参加しやすくなる。車椅子に座位保持の部品を組み合わせて使うこともある。",
+     "reference": "第59回PT国試 午前第16問 解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A016"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A016",
+     "title": "第59回PT国試 午前第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM016/",
+     "title": "59AM016｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gross_Motor_Function_Classification_System",
+     "title": "Gross Motor Function Classification System（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「2歳を過ぎたから移動手段を」と車椅子や歩行器に飛びつかない。問題文の「現時点で」「両上肢で支持して座位が1分程度」がいまの段階を示している。",
+   "memory_tip": "寝る→座る→立つ→歩くの順番で、いまどこにいるかを決め、その一つ上の段階を支える用具を選ぶ、と考える。"
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "運動器理学療法／足関節固定術",
+    "物理療法／禁忌（体内金属）"
+   ],
+   "stem": "76歳の男性。左足関節の痛みに対して手術療法が行われた。術後エックス線写真（別冊No. 4）を別に示す。\n術後の理学療法で正しいのはどれか。",
+   "choices": [
+    "術直後から荷重を開始する。",
+    "疼痛軽減のため電磁波療法を行う。",
+    "膝関節可動域練習を積極的に行う。",
+    "外固定が外れたら足指可動域練習を開始する。",
+    "内固定破損の可能性があるため骨癒合が得られるまで短下肢装具を使用する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "エックス線写真では、踵骨の底から距骨を通って脛骨まで1本の髄内釘が入り、横止めねじで固定されている。足関節（と距骨下関節）を固める固定術の後なので、手術の範囲外で動かしてよい膝関節の可動域練習を積極的に行う（3）が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨がまだ癒合していない術直後に荷重すると、固定部や骨に負担がかかる。荷重は、骨癒合の状況と医師の指示に従って段階的に増やす。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "極超短波・超短波などの電磁波（ジアテルミー）は、体内金属のある部位では金属の周りが過熱し、やけどの危険があるため禁忌。痛みには金属の影響を受けにくい方法を選ぶ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "膝関節は手術の範囲外で固定されていない。術後早期から動かして、拘縮や筋力低下などの廃用を防ぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足指は固定されておらず、外固定中でも動かせることが多い。外固定が外れるのを待たず、早期から動かしてむくみや拘縮を防ぐ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節はすでに髄内釘で固められており、装具で関節の動きを制御する必要はない。内固定が壊れる前提もなく、保護は外固定と荷重量の調整で行う。"
+     }
+    ],
+    "key_points": [
+     "踵から脛骨まで1本の釘が通っていれば、足関節・距骨下関節の固定術（後足部の髄内釘）を考える。",
+     "固定術の後は、手術の範囲外の関節（膝・股・足指）は早期から積極的に動かす。",
+     "体内金属がある部位に電磁波（極超短波・超短波）の温熱療法は禁忌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脛骨・距骨・踵骨の固定術（後足部髄内釘）",
+     "note": "踵骨の底側から距骨を通り脛骨の中まで髄内釘を入れ、横止めねじで固定する方法。足関節と距骨下関節が同時に固定される。術後は骨癒合を見ながら荷重を進め、固定されていない膝や足指は早期から動かす。",
+     "reference": "第59回PT国試 午前第17問 解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A017"
+    },
+    {
+     "topic": "ジアテルミー（電磁波による温熱）と体内金属",
+     "note": "マイクロ波（極超短波）は、金属インプラントの近くでは局所のやけどの危険があるため使えない。マイクロ波・短波とも、心臓ペースメーカーを入れた人には使えない。国試では「金属＋電磁波＝禁忌」の組み合わせがよく問われる。",
+     "reference": "Wikipedia「Diathermy」https://en.wikipedia.org/wiki/Diathermy"
+    },
+    {
+     "topic": "術後の廃用予防",
+     "note": "固定や安静で動かさない期間が続くと、固定していない関節まで拘縮や筋力低下が起きる。手術部位に負担をかけない範囲で、隣の関節や足指の運動を早期から行うのが基本。",
+     "reference": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）https://asitahe.com/59rigaku16-20national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A017",
+     "title": "第59回PT国試 午前第17問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM017/",
+     "title": "59AM017｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Diathermy",
+     "title": "Diathermy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「外固定が外れたら」「骨癒合が得られるまで」のように、もっともらしい慎重さを装った選択肢に注意。固定されていない関節は待たずに動かす。",
+   "memory_tip": "「固めた関節は守る、固めていない関節は動かす」で選択肢を振り分ける。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q17-1.webp"
+   ]
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "神経理学療法／脳卒中の姿勢障害",
+    "神経理学療法／Pusher現象"
+   ],
+   "stem": "74歳の女性。脳梗塞による左片麻痺。発症後3か月。平行棒内立位保持練習では重心が左側に偏り、平行棒に骨盤が寄りかかるような姿勢を呈する。\nこの症状を改善するための理学療法で正しいのはどれか。",
+   "choices": [
+    "骨盤を左から右方向へ押す。",
+    "右上肢で前方向へのリーチ運動を行わせる。",
+    "前方に鏡を置き立位姿勢の傾きを認識させる。",
+    "左下肢に膝装具を装着し立位保持練習を行う。",
+    "レイミステ現象を利用して左股関節内転筋を強化する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "重心が麻痺側（左）に偏り、骨盤を平行棒にあずけてしまうのは、自分の体の傾きを正しく感じ取れていないため。鏡で傾きを目で確かめ、本人がまっすぐに直せるようにする視覚フィードバック（3）が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外から骨盤を押して直しても、本人は傾きに気づけず、身につきにくい。Pusher現象がある場合は、押されると反対に押し返す反応を強めるおそれもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前方へのリーチは主に前後方向の重心移動の練習で、左右の偏りを直接は直さない。非麻痺側の上肢で押す動きを強めるおそれもある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "鏡で自分の傾きと垂直を見比べると、ずれた「まっすぐ」の感覚を目で補える。本人が自分で正中に戻す練習になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝装具は膝折れを防ぎ支持性を高めるが、傾きの認識や左右の偏りそのものは変わらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レイミステ現象は、非麻痺側の股関節の内転・外転に抵抗をかけると、麻痺側に同じ運動が起きる連合反応。内転筋を強めても、傾きの認識の問題は直らない。"
+     }
+    ],
+    "key_points": [
+     "立位で麻痺側へ傾き寄りかかる姿勢は、垂直の感じ方のずれが背景にあることが多い。",
+     "対応の基本は、鏡などの視覚的な手がかりで傾きに気づかせ、本人が自分で直す練習。",
+     "他動的に押して直すのは、押し返しを強めたり学習につながらなかったりするため避ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Pusher症候群（Pusher現象）",
+     "note": "脳卒中後、非麻痺側の上下肢で床や座面を押して、体を麻痺側へ傾け、まっすぐに直そうとする介助に抵抗する状態。本人は傾いた姿勢を「まっすぐ」と感じている。急性期の片麻痺患者の約1割に見られ、回復に時間がかかりやすいと報告されている。",
+     "reference": "Wikipedia「Pusher syndrome」https://en.wikipedia.org/wiki/Pusher_syndrome（Karnath & Broetz 2003 Phys Ther などを引用。原著は未確認）"
+    },
+    {
+     "topic": "Pusher症候群への理学療法の考え方",
+     "note": "まず垂直の感じ方がずれていることに気づかせ、鏡などの視覚的な手がかりで体の向きを確かめ、まっすぐに戻す動きを練習し、ほかの動作中もそれを保つ、という段階で進める方法が紹介されている。非麻痺側を壁につけて座り、そちらへもたれる練習もある。",
+     "reference": "Wikipedia「Pusher syndrome」https://en.wikipedia.org/wiki/Pusher_syndrome（要約のみ確認）"
+    },
+    {
+     "topic": "レイミステ現象（連合反応）",
+     "note": "非麻痺側の股関節の内転・外転に抵抗をかけると、麻痺側の股関節に同じ方向の運動が起きる。片麻痺で見られる連合反応の一つで、名称と運動の方向（内外転）を組み合わせて問われる。",
+     "reference": "第59回PT国試 午前第18問 解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A018"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A018",
+     "title": "第59回PT国試 午前第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM018/",
+     "title": "59AM018｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pusher_syndrome",
+     "title": "Pusher syndrome（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "問題文には「押し返す」とは書かれていないので、Pusher現象と断定しなくても解ける。どちらにしても、外から押すより、本人に気づかせる方法が正しい。",
+   "memory_tip": "「押して直す」より「見て直す」。自分で気づいて自分で戻す練習を選ぶ。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "内部障害／胸部エックス線",
+    "内部障害／間質性肺疾患"
+   ],
+   "stem": "73歳の女性。胸部単純エックス線写真（別冊No. 5）を別に示す。\n考えられる疾患または状態はどれか。",
+   "choices": [
+    "気胸",
+    "間質性肺疾患",
+    "気管切開術後",
+    "肺葉切除術後",
+    "慢性閉塞性肺疾患"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "両側の肺野に、細かい網目状・粒状の陰影が広がり、下の方（下肺野）で目立つ。肺の過膨張や、片側だけの変化、気管カニューレは見られない。これらから間質性肺疾患（2）が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気胸では、胸腔にたまった空気のため肺紋理のない透けた領域と、しぼんだ肺の縁の線が見える。この写真は両側に網状の陰影があり、所見が合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "両側の肺野、とくに下肺野に広がる網状影は、間質性肺疾患の典型的な見え方。進むと肺は小さく（容積が減る）なる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "気管切開後なら、頸部の気管に気管カニューレの影が写る。この写真にはカニューレの影がない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺葉切除後は、切除した側の容積が減り、縦隔や横隔膜が寄るなど左右差が出る。この写真の変化は両側に広がっている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "慢性閉塞性肺疾患では、肺の過膨張、肺野の透過性の亢進（黒っぽく見える）、横隔膜の平低化が目立つ。この写真の主な所見は網状影で、合わない。"
+     }
+    ],
+    "key_points": [
+     "間質性肺疾患：両側・下肺野優位の網状影（すりガラス影）、進むと肺容積が減る。",
+     "COPD：過膨張・透過性亢進・横隔膜の平低化（肺が大きく黒く見える）。",
+     "気胸：肺紋理のない領域と肺の縁の線（たいてい片側）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "間質性肺疾患の画像の特徴",
+     "note": "胸部エックス線では、線状・網状の陰影が見られる。下肺野に多いものとして特発性肺線維症、膠原病に伴う線維化、石綿肺などがあり、上肺野に多いものとして珪肺などがある。早期にはエックス線が正常に見えることもある。",
+     "reference": "Wikipedia「Interstitial lung disease」https://en.wikipedia.org/wiki/Interstitial_lung_disease"
+    },
+    {
+     "topic": "拘束性換気障害と閉塞性換気障害",
+     "note": "間質性肺疾患は肺が硬く縮むため、肺活量や全肺気量が減る拘束性換気障害になり、1秒率は保たれるか高くなる。COPDは息を吐き出しにくい閉塞性換気障害で、1秒率が下がる。画像と肺機能を結びつけて覚えると解きやすい。",
+     "reference": "Wikipedia「Interstitial lung disease」https://en.wikipedia.org/wiki/Interstitial_lung_disease"
+    },
+    {
+     "topic": "気胸のエックス線所見",
+     "note": "胸壁と肺の間に空気の帯ができ、その幅で大きさを見積もる。縦隔が反対側へ押されることや、仰臥位では深い肋骨横隔膜角（deep sulcus sign）だけが手がかりになることもある。大きなブラ（嚢胞）と見分けにくいことがある。",
+     "reference": "Wikipedia「Pneumothorax」https://en.wikipedia.org/wiki/Pneumothorax"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A019",
+     "title": "第59回PT国試 午前第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM019/",
+     "title": "59AM019｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Interstitial_lung_disease",
+     "title": "Interstitial lung disease（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pneumothorax",
+     "title": "Pneumothorax（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「白っぽい肺＝線維化（間質性）」「黒っぽく大きい肺＝COPD」と、肺の大きさと濃さで大まかに分ける。高齢だからCOPD、と年齢だけで選ばない。",
+   "memory_tip": "間質性は「縮んで白い網」、COPDは「ふくらんで黒い」と対にして覚える。",
+   "figures": [
+    "/kokushi-guide/pt/59/am-q19-1.webp"
+   ]
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "内部障害／がんのリハビリテーション",
+    "評価学／パフォーマンスステータス"
+   ],
+   "stem": "30歳の女性。検診で早期の乳癌と診断され、乳房温存手術を予定している。\n周術期理学療法を開始するにあたり、活動能力の評価方法で正しいのはどれか。",
+   "choices": [
+    "CFS〈cancer fatigue scale〉",
+    "FACT",
+    "KPS",
+    "PPI〈palliative prognostic index〉",
+    "TNM分類"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "がん患者の「活動能力（全身状態・日常の活動の程度）」を段階で表す代表的な指標がKPS（Karnofsky Performance Status）。ほかの選択肢は、疲労・QOL・予後予測・病期分類を見るもので、目的が違う。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CFS（Cancer Fatigue Scale）は、がん患者の倦怠感（疲れ）を本人が答えて評価する尺度。活動能力そのものを測るものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FACT（Functional Assessment of Cancer Therapy）は、がん患者のQOL（生活の質）を評価する質問票。活動能力の段階づけが目的ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "KPSは、普段の活動や仕事ができるか、身の回りのことに介助がどのくらい要るかで、100（正常）から0（死亡）まで10刻みで全身状態を表す。周術期の活動能力の評価に使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PPI（Palliative Prognostic Index）は、終末期がん患者の短い予後を予測する指標。早期乳癌の周術期評価の目的に合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "TNM分類は、腫瘍の大きさ・広がり（T）、リンパ節転移（N）、遠隔転移（M）でがんの病期を決める分類。患者の活動能力は表さない。"
+     }
+    ],
+    "key_points": [
+     "がん患者の活動能力（全身状態）の評価：KPS（100〜0、10刻み）とECOGのPS（0〜4）。",
+     "CFS＝倦怠感、FACT＝QOL、PPI＝終末期の予後予測、TNM＝病期分類。",
+     "数値の向きに注意：KPSは高いほど良く、ECOGのPSは低いほど良い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ECOGのPerformance Status（PS）",
+     "note": "0（発病前と同じく制限なく活動できる）から4（まったく動けず、身の回りのこともできない）までの5段階。2と3の境目は、日中の半分以上をベッド外で過ごすか、ベッドや椅子で過ごすか。KPSと同じ目的で使われ、国試では両方の向きの違いが問われやすい。",
+     "reference": "JCOG「ECOGのPerformance Status（PS）の日本語訳」https://jcog.jp/doctor/tool/ps/"
+    },
+    {
+     "topic": "KPSの段階",
+     "note": "100は症状がなく健康、70は身の回りのことはできるが普段の仕事はできない、50はかなりの介助と頻繁な医療が必要、40は特別な介護が必要な状態。1948年にKarnofskyらが、化学療法に耐えられるかを判断するために作った。",
+     "reference": "Wikipedia「Performance status」https://en.wikipedia.org/wiki/Performance_status"
+    },
+    {
+     "topic": "がんのリハビリテーションで使う評価の目的別整理",
+     "note": "活動能力（KPS・ECOG PS）、症状（倦怠感のCFSなど）、QOL（FACTなど）、予後予測（PPIなど）、がんの進み具合（TNM分類）と、目的ごとに道具が違う。問題文の「何を評価したいか」の言葉から選ぶ。",
+     "reference": "第59回PT国試 午前第20問 解説（PTカコモン）https://st-toolbox.com/pt-kakomon/q/59-A020"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-examanation-am/",
+     "title": "第59回理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A020",
+     "title": "第59回PT国試 午前第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM020/",
+     "title": "59AM020｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jcog.jp/doctor/tool/ps/",
+     "title": "ECOGのPerformance Status（PS）の日本語訳（JCOG）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Performance_status",
+     "title": "Performance status（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "FACTの「F」は「Functional（機能）」なので活動能力の評価に見えるが、中身はQOLの質問票。正答はKPSのみ。",
+   "memory_tip": "略語を「何を測るか」の一語に置き換える：KPS＝活動、CFS＝疲れ、FACT＝生活の質、PPI＝余命、TNM＝がんの広がり。"
+  }
+ ]
+}

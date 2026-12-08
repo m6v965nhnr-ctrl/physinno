@@ -1,0 +1,561 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "評価学／筋電図・神経伝導検査",
+    "神経内科学／末梢神経障害（脱髄と軸索変性）"
+   ],
+   "stem": "筋電図検査について正しいのはどれか。",
+   "choices": [
+    "針筋電図の神経原性変化では低振幅・短持続電位波形が出現する。",
+    "軸索変性がある場合、活動電位の振幅は低下しない。",
+    "脱髄病変では神経伝導速度が低下する。",
+    "感覚神経の伝導速度は測定できない。",
+    "筋疾患では神経伝導速度が低下する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。脱髄では髄鞘がこわれて跳躍伝導ができなくなるため、神経伝導速度が遅くなる。軸索変性では「振幅の低下」、脱髄では「速度の低下」と、障害の種類で出やすい変化が違う点が決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "低振幅・短持続の運動単位電位は、筋疾患（筋原性変化）の所見。神経原性変化では、残った神経が多くの筋線維を受け持つ（再支配）ため、高振幅・長持続の電位になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "軸索が変性すると、伝わる線維の数が減るので、活動電位の振幅は低下する。伝導速度は比較的保たれやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "髄鞘が脱落すると、ランヴィエ絞輪をとびとびに伝わる跳躍伝導ができず、神経伝導速度が低下する（潜時の延長や時間的分散も出る）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "感覚神経も、刺激して記録すれば伝導速度（感覚神経伝導速度）と振幅（SNAP）を測れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋疾患では神経そのものは保たれるので、神経伝導速度はふつう正常。変化するのは、筋の電位の振幅など筋側の所見。"
+     }
+    ],
+    "key_points": [
+     "脱髄＝伝導速度の低下（潜時延長）、軸索変性＝振幅の低下。",
+     "針筋電図：神経原性＝高振幅・長持続（多相性）、筋原性＝低振幅・短持続。",
+     "感覚神経の伝導速度も測定できる。筋疾患では神経伝導速度は正常。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経伝導検査の読み方",
+     "note": "大径の有髄線維が主に障害されると、伝導速度の低下が目立つ。軸索が障害されると、活動電位の振幅が低下し、速度は比較的保たれる。筋疾患では、伝導速度はふつう正常で、振幅が下がることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electromyography and Nerve Conduction Studies」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-and-nerve-conduction-studies"
+    },
+    {
+     "topic": "ALSの針筋電図所見",
+     "note": "ALSの診断基準では、進行性の脱神経所見（線維束自発電位・陽性鋭波・線維自発電位）と、慢性の脱神経所見（運動単位電位の減少・動員遅延、高振幅・長持続時間、多相性電位）が挙げられている。神経原性変化の典型として覚えやすい。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」診断基準 https://www.nanbyou.or.jp/entry/214"
+    },
+    {
+     "topic": "ALSと神経伝導速度",
+     "note": "ALSは運動ニューロンの病気で、神経伝導速度は病気の後期まで通常は正常とされる。針筋電図では線維自発電位や線維束電位、巨大な運動単位電位がみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-examanation-am/",
+     "title": "第57回 理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-91-95/",
+     "title": "第57回国家試験 午前 PT・OT共通問題91〜95 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A091",
+     "title": "第57回PT国試 午前第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-and-nerve-conduction-studies",
+     "title": "Electromyography and Nerve Conduction Studies（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/214",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1は、神経原性と筋原性の所見を入れ替えたひっかけ。「低い・短い」は筋原性と覚えておくと迷わない。",
+   "memory_tip": "神経原性は、生き残った神経が筋線維をたくさん抱える（運動単位が大きくなる）から電位も「大きく・長く」なる、と仕組みで覚える。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "臨床医学／消化器（食道癌）",
+    "臨床医学／がんの危険因子"
+   ],
+   "stem": "食道癌について正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "腺癌が90 ％ を占める。",
+    "リンパ行性転移は稀である。",
+    "飲酒・喫煙は発症に関与する。",
+    "中部食道よりも下部食道の発症率が高い。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。食道癌（とくに日本で多い扁平上皮癌）は、飲酒と喫煙が主な危険因子で、両方あるとさらに危険性が高まる。ほかの選択肢は、性差・組織型・転移・好発部位を逆にしたもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男性に多い。国のがん統計では、罹患数は男性が女性の約4倍（2023年）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "日本では扁平上皮癌が約9割を占め、腺癌は1割に満たない。腺癌が多いのは欧米。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "食道は壁の中にリンパ管が豊富で、リンパ節転移を起こしやすい。手術では頸部・胸部・腹部にわたる広いリンパ節郭清が行われ、再発もリンパ節転移が多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "喫煙と飲酒は主な危険因子。飲酒で生じるアセトアルデヒドには発がん性があり、分解する酵素の働きが弱い人は危険性が高い。熱い飲食物も危険性を高めるという報告がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "日本では約半数が食道の中央付近（胸部中部食道）に発生し、最も多い。下部（食道胃接合部付近）に多いのは欧米型の腺癌。"
+     }
+    ],
+    "key_points": [
+     "日本の食道癌：男性に多い、扁平上皮癌が約9割、胸部中部食道に最も多い。",
+     "危険因子は飲酒・喫煙（両方でさらに上昇）、熱い飲食物。",
+     "リンパ節転移を起こしやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "食道癌の組織型と発生部位",
+     "note": "日本では扁平上皮がんが90％弱、腺がんが7％程度。食道のどこにでもできるが、約半数が食道の中央付近から発生し、同時に複数できることもある。",
+     "reference": "国立がん研究センター がん情報サービス「食道がん 基礎知識」https://ganjoho.jp/public/cancer/esophagus/about.html"
+    },
+    {
+     "topic": "食道癌の性差（統計）",
+     "note": "2023年の罹患数は男性20,977例・女性4,912例、2024年の死亡数は男性8,572人・女性2,066人で、男性が女性の約4倍。男女比は年や指標によって数字が違い、「約6倍」と書く資料もあるが、どれも男性に多い点は同じ。",
+     "reference": "国立がん研究センター がん情報サービス「食道」がん統計 https://ganjoho.jp/reg_stat/statistics/stat/cancer/4_esophagus.html"
+    },
+    {
+     "topic": "食道癌の予防と危険因子",
+     "note": "禁煙と節酒が予防の基本で、大量飲酒をしている人は控えることで予防が期待できる。野菜・果物の摂取で発生しにくくなる報告もある。食道がんには指針で定められた検診はない。",
+     "reference": "国立がん研究センター がん情報サービス「食道がん 予防・検診」https://ganjoho.jp/public/cancer/esophagus/prevention_screening.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-examanation-am/",
+     "title": "第57回 理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-91-95/",
+     "title": "第57回国家試験 午前 PT・OT共通問題91〜95 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A092",
+     "title": "第57回PT国試 午前第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/esophagus/about.html",
+     "title": "食道がん 基礎知識（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/esophagus/prevention_screening.html",
+     "title": "食道がん 予防・検診（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/cancer/4_esophagus.html",
+     "title": "食道 がん統計（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/esophagus/treatment.html",
+     "title": "食道がん 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腺癌」「下部食道」は欧米で多いタイプの特徴。日本の国試では、日本の統計（扁平上皮癌・胸部中部）で答える。",
+   "memory_tip": "日本の食道癌は「お酒・たばこの中年以降の男性、真ん中に、扁平上皮」とひとまとめで覚える。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／感染性心内膜炎",
+    "内科学／塞栓症"
+   ],
+   "stem": "感染性心内膜炎が原因で生じやすいのはどれか。",
+   "choices": [
+    "脳塞栓症",
+    "心囊液貯留",
+    "下肢静脈血栓",
+    "僧帽弁狭窄症",
+    "循環血漿量減少性ショック"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。感染性心内膜炎では、弁などにできた細菌の塊（疣腫）がはがれて動脈を流れ、脳などの血管を詰まらせる（塞栓症）。中枢神経の合併症は約35％にみられるとされる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "左心系（僧帽弁・大動脈弁）の疣腫がはがれると、全身の動脈に飛び、脳・腎臓・脾臓などに塞栓を起こす。脳塞栓は代表的な合併症。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心囊液貯留は、心膜炎・心不全・がんの心膜転移などで起こるもので、感染性心内膜炎で起こりやすい合併症としては挙げられない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "疣腫は心臓から動脈側へ流れるので、下肢の静脈に血栓はつくらない。下肢静脈血栓は、長く寝ていることによる血流の停滞や、血液が固まりやすい状態などで起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "感染性心内膜炎は弁を壊して閉じにくくするので、起こりやすいのは逆流（閉鎖不全）。僧帽弁狭窄症の最も多い原因はリウマチ熱で、高齢者では弁輪の石灰化も原因になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "循環血漿量減少性ショックは、出血や脱水などで血管内の量が大きく減って起こる。感染性心内膜炎で問題になるのは、心原性ショックや敗血症性ショック。"
+     }
+    ],
+    "key_points": [
+     "感染性心内膜炎の合併症＝疣腫による塞栓症（脳・腎・脾など）、弁の破壊による逆流と心不全。",
+     "左心系の疣腫は全身の動脈へ、右心系の疣腫は肺へ飛ぶ。",
+     "弁は「狭くなる」のではなく「壊れて漏れる」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感染性心内膜炎の合併症",
+     "note": "全身の症状の多くは、弁の感染した物質が飛ぶ塞栓による。中枢神経の症状（一過性脳虚血発作・脳卒中など）は約35％にみられる。急な重い弁逆流により心不全が起こることがあり、院内死亡率は15〜20％とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Infective Endocarditis」https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    },
+    {
+     "topic": "僧帽弁狭窄症の原因と合併症",
+     "note": "最も多い原因はリウマチ熱で、高齢者では僧帽弁輪の石灰化が主な原因になる。左房が大きくなると心房細動が起きやすく、それが血栓塞栓症の危険因子になる。原因の割合の書き方は資料によって違う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Mitral Stenosis」https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis"
+    },
+    {
+     "topic": "ショックの分類",
+     "note": "ショックは、循環血液量減少性（出血・体液喪失）、血液分布異常性（敗血症など）、心原性、閉塞性に分けられる。原因ごとに仕組みが違うので、病気とショックの種類を結びつけて覚える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Shock」https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-examanation-am/",
+     "title": "第57回 理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-91-95/",
+     "title": "第57回国家試験 午前 PT・OT共通問題91〜95 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A093",
+     "title": "第57回PT国試 午前第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis",
+     "title": "Infective Endocarditis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis",
+     "title": "Mitral Stenosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock",
+     "title": "Shock（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血栓」という言葉から下肢静脈血栓を選ばないこと。疣腫は動脈側に流れる。また、弁膜症の選択肢でも、感染で起こるのは狭窄ではなく逆流。",
+   "memory_tip": "感染性心内膜炎は「弁のばい菌の塊が飛んで詰まる」と「弁が壊れて漏れる」の2つで考える。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／心房細動",
+    "内科学／不整脈の治療"
+   ],
+   "stem": "心房細動に対する治療として誤っているのはどれか。",
+   "choices": [
+    "β遮断薬",
+    "抗凝固薬",
+    "電気的除細動",
+    "アブレーション",
+    "ニトログリセリン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは5。ニトログリセリンは血管を広げる硝酸薬で、狭心症などに使う薬。心拍数や調律を整える作用も、血栓を防ぐ作用もないので、心房細動の治療にはならない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "β遮断薬は房室結節の伝導をおさえて心室の拍数を下げる（レートコントロール）。心房細動の治療として正しいので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心房細動では左心房（左心耳）に血栓ができやすく、脳塞栓の原因になる。抗凝固薬（ワルファリンやDOAC）で予防する。治療として正しいので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "R波に同期させた電気ショック（同期カルディオバージョン）で洞調律に戻す方法。リズムコントロールの一つで、治療として正しいので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "カテーテルで肺静脈を電気的に隔離する（焼灼する）方法で、再発予防が期待できる。治療として正しいので、「誤っているもの」には当たらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ニトログリセリンは狭心症発作などに使う硝酸薬で、心房細動の治療薬ではない。これが「誤っているもの」なので正答。"
+     }
+    ],
+    "key_points": [
+     "心房細動の治療の柱は3つ：レートコントロール（β遮断薬など）、リズムコントロール（電気的除細動・抗不整脈薬・アブレーション）、抗凝固療法（脳塞栓の予防）。",
+     "洞調律に戻っても、抗凝固療法の必要がなくなるとは限らない。",
+     "ニトログリセリンは狭心症の薬。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心房細動のレートコントロール",
+     "note": "安静時の心拍数を100/分未満に保つのが一般的な目安。β遮断薬、非ジヒドロピリジン系カルシウム拮抗薬、ジゴキシンなどを使う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrial Fibrillation」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation"
+    },
+    {
+     "topic": "同期カルディオバージョンとアブレーション",
+     "note": "同期した電気ショックで約90％が洞調律に戻るが、再発が多い。肺静脈を電気的に隔離するカテーテルアブレーションは再発を防ぐ方法として使われる。",
+     "reference": "同上 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation"
+    },
+    {
+     "topic": "心房細動の抗凝固療法",
+     "note": "長期の抗凝固はCHA₂DS₂-VAScスコアなどで判断する。DOACが一般に選ばれるが、機械弁や僧帽弁狭窄症がある場合はワルファリンを使う。洞調律に戻っても、長期の抗凝固が不要になるわけではない。",
+     "reference": "同上 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-examanation-am/",
+     "title": "第57回 理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-91-95/",
+     "title": "第57回国家試験 午前 PT・OT共通問題91〜95 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A094",
+     "title": "第57回PT国試 午前第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation",
+     "title": "Atrial Fibrillation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ問題。1〜4はどれも実際に使われる正しい治療なので、選ばない。電気的除細動は、心室細動のときの除細動と違い、心房細動ではR波に同期させて行う（資料により「電気的除細動」「カルディオバージョン」と呼び方が違う）。",
+   "memory_tip": "心房細動は「脈を落とす・リズムを戻す・血栓を防ぐ」。この3つのどれにも当てはまらない薬が答え。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "臨床医学／がんの疫学",
+    "臨床医学／緩和ケア"
+   ],
+   "stem": "がんについて正しいのはどれか。",
+   "choices": [
+    "環境は発生要因である。",
+    "緩和ケアは術後に開始する。",
+    "年齢調整死亡率は上昇している。",
+    "一つのがん抑制遺伝子により発症する。",
+    "我が国のがん死亡数は胃癌が最も多い。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。がんは、喫煙・飲酒・感染・化学物質・放射線などの外からの要因（環境）によって遺伝子に傷がつき、それが積み重なって発生する。年齢調整死亡率は1990年代半ばから減っており、死亡数の1位は肺癌。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "喫煙（受動喫煙を含む）、過度の飲酒、ウイルスや細菌の感染、化学物質、放射線などの環境要因が遺伝子の変異を起こし、発がんに関わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "緩和ケアは、がんと診断されたときから始まり、治療と並行して、つらさがあるときにいつでも受けられる。術後まで待つものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "年齢調整死亡率は1990年代半ばから減少している。増え続けているのは死亡数（実数）で、主な原因は人口の高齢化。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多くのがんは、がん遺伝子やがん抑制遺伝子など複数の遺伝子の変異が時間をかけて積み重なって起こる（多段階発がん）。一つの遺伝子だけで起こるわけではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "部位別のがん死亡数は、男女計で肺癌が最も多い（2024年：1位肺、2位大腸、3位膵臓、4位胃）。"
+     }
+    ],
+    "key_points": [
+     "がんは環境要因などで生じた遺伝子変異が積み重なって起こる（多段階発がん）。",
+     "緩和ケアは診断時から、治療と並行して行う。",
+     "年齢調整死亡率は減少、死亡数（実数）は高齢化で増加。死亡数1位は肺癌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多段階発がんと2種類の遺伝子",
+     "note": "細胞を増やす役割のがん遺伝子（EGFR、HER2、RASなど）と、増殖をおさえたり遺伝子を修復したりするがん抑制遺伝子（TP53、RB、BRCA1/2など）がある。変異は時間をかけて蓄積するため、高齢になるとがんになりやすい。基底膜を越えていない上皮内がんは、転移がほとんどない。",
+     "reference": "国立がん研究センター がん情報サービス「がんの基礎知識」https://ganjoho.jp/public/knowledge/basic/index.html"
+    },
+    {
+     "topic": "がんの統計（死亡と罹患の推移）",
+     "note": "年齢調整死亡率は男女計で1990年代半ばから減少。年齢調整罹患率は2010年代後半ごろまで増加し、その後は横ばい（男性は減少）。死亡数・罹患数（実数）は高齢化のため増え続けている。2024年の死亡数は男女計で肺・大腸・膵臓・胃・肝臓の順。",
+     "reference": "国立がん研究センター がん情報サービス「年次推移」https://ganjoho.jp/reg_stat/statistics/stat/annual.html、「最新がん統計」https://ganjoho.jp/reg_stat/statistics/stat/summary.html"
+    },
+    {
+     "topic": "緩和ケアを始める時期",
+     "note": "緩和ケアはがんと診断されたときから始まり、進行してから始めるものではない。診断時から痛みや息苦しさがあることもあり、治療と並行して受けられる。WHOも、病気の早い段階から考えるのが最も効果的としている。",
+     "reference": "国立がん研究センター がん情報サービス「緩和ケア」https://ganjoho.jp/public/dia_tre/treatment/relaxation/index.html、WHO Fact sheet「Palliative care」https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot91-95national-examanation-am/",
+     "title": "第57回 理学療法士/作業療法士 共通問題解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-91-95/",
+     "title": "第57回国家試験 午前 PT・OT共通問題91〜95 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A095",
+     "title": "第57回PT国試 午前第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/knowledge/basic/index.html",
+     "title": "がんの基礎知識（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/annual.html",
+     "title": "がん統計 年次推移（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/summary.html",
+     "title": "最新がん統計（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/dia_tre/treatment/relaxation/index.html",
+     "title": "緩和ケア（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care",
+     "title": "Palliative care（WHO Fact sheet）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「死亡数」と「年齢調整死亡率」の取り違えに注意。高齢化で死亡数は増えても、年齢の影響をならした年齢調整死亡率は下がっている。また、罹患数の順位と死亡数の順位は違う。",
+   "memory_tip": "「数は増える（高齢化）、率は下がる（年齢調整）」とセットで覚える。"
+  }
+ ]
+}

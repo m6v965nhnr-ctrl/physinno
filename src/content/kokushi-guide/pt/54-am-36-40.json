@@ -1,0 +1,516 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "小児／GMFM（脳性麻痺の評価）",
+    "評価学／評価尺度の種類（順序尺度・間隔尺度）"
+   ],
+   "stem": "GMFMで正しいのはどれか。",
+   "choices": [
+    "GMFM-88は間隔尺度として使用される。",
+    "各項目は0～4の5段階評価で判定する。",
+    "脳性麻痺のための標準化された発達評価である。",
+    "健常5歳児であれば達成可能な項目で構成される。",
+    "Item Mapの使用により認知機能の判定が可能である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "GMFMは、脳性麻痺児の粗大運動機能を、健常な子どもが5歳ごろまでに身につける運動の項目で評価する尺度である。上限を5歳レベルに置くことで、障害の幅が広い子どもの変化を追える。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GMFM-88の点数は順序尺度として扱う。点数の間隔が等しい間隔尺度として使えるのは、Rasch分析で作り直したGMFM-66のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "各項目は0～3の4段階で採点する（0：始めない、1：始めるが10%未満、2：10%以上100%未満、3：完全にできる）。5段階ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "GMFMは、決まった手順で観察する標準化された評価ではあるが、同じ年齢の子どもと比べて発達の遅れを判定する「発達評価」ではない。脳性麻痺児の粗大運動機能が、時間や介入でどれだけ変わったかを測る評価的な尺度である。（「標準化」という語そのものは誤りとは言い切れず、決め手は発達評価という位置づけの違い。）"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "88項目は、障害のない子どもが5歳ごろまでに獲得する粗大運動を基にしている。臥位・寝返り、座位、四つ這い・膝立ち、立位、歩行・走行・跳躍の5つの領域で構成される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "GMFMは粗大運動機能だけを測り、認知機能は評価しない。Item Mapは、GMFM-66の項目を難しさの順に並べて示すもので、次に目指す運動を考える助けにする。"
+     }
+    ],
+    "key_points": [
+     "GMFM：脳性麻痺児の粗大運動機能の「変化」をみる評価的な尺度。項目は健常児が5歳ごろまでにできる運動。",
+     "採点は各項目0～3の4段階。88項目（5領域）。",
+     "GMFM-88は順序尺度、GMFM-66（Rasch分析）は間隔尺度。",
+     "発達検査（年齢相当を判定する検査）とは別物。認知機能は測らない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFMの構成と採点",
+     "note": "GMFM-88は88項目で、A：臥位と寝返り、B：座位、C：四つ這いと膝立ち、D：立位、E：歩行・走行・跳躍の5領域。各項目を0～3の4段階で採点する。対象は脳性麻痺で、生後5か月から16歳の子どもとされる。ダウン症や後天性脳損傷でも妥当性・信頼性が報告されている。",
+     "reference": "Choi JY. Ann Rehabil Med 2024「Motor Function Measurement in Children: Gross Motor Function Measure (GMFM)」https://pmc.ncbi.nlm.nih.gov/articles/PMC11540451/、CanChild「GMFM」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    },
+    {
+     "topic": "GMFM-66とRasch分析",
+     "note": "GMFM-66は、88項目のうち66項目を使い、Rasch分析で項目を難易度の順に並べて、0～100の間隔尺度に換算した版。537人の脳性麻痺児の調査で、再検査信頼性が高く（級内相関係数0.99）、運動発達の理解と点数の解釈が改善すると報告された。難易度順に並ぶため、目標設定にも使える。",
+     "reference": "Russell DJ et al. Phys Ther 2000;80:873-885（PMID 10960935）、CanChild「GMFM」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    },
+    {
+     "topic": "GMFMがつくられた目的",
+     "note": "GMFMは、理学療法などの介入の効果を捉えるために作られた。原著では、脳性麻痺児111人、頭部外傷児25人、障害のない就学前児34人を4～6か月の間隔で2回評価し、保護者・療法士・盲検評価者の「変化」の判断と点数の変化が対応することを示した。機能の改善と悪化の両方を捉えられるという位置づけである。",
+     "reference": "Russell DJ et al. Dev Med Child Neurol 1989;31:341-352（PMID 2753238、要旨のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08a_01.pdf",
+     "title": "第54回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A036",
+     "title": "第54回PT国試 午前第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm",
+     "title": "GMFM（CanChild）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540451/",
+     "title": "Choi JY. Motor Function Measurement in Children: GMFM（Ann Rehabil Med 2024）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「標準化された」「評価」という言葉だけで○にしがち。GMFMは年齢相当を判定する発達検査ではなく、変化をみる評価的な尺度である。また、0～3の4段階を、GMFCS（脳性麻痺の粗大運動能力分類）の5段階と混ぜないようにする。",
+   "memory_tip": "「5歳まで・0～3点・88項目は順序、66は間隔」と3点セットでそろえる。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "内科学／心不全（NYHA心機能分類）",
+    "内科学／循環器の重症度分類"
+   ],
+   "stem": "NYHA分類で正しいのはどれか。",
+   "choices": [
+    "5段階分類である。",
+    "自覚症状により重症度を分類する。",
+    "Ⅰ度では心疾患を有し、日常生活で疲労、呼吸困難がある。",
+    "Ⅱ度では日常生活以下の労作で疲労、呼吸困難がある。",
+    "Ⅳ度では安静時に心不全症状はみられない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "NYHA分類は、検査値ではなく、どの程度の身体活動で症状（息切れ・疲れ・動悸など）が出るかという自覚症状で、心不全の重症度をⅠ～Ⅳ度の4段階に分ける。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Ⅰ～Ⅳ度の4段階。5段階ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "活動したときに症状が出るかどうか、出るならどの程度の活動からか、という患者の自覚症状で分ける。問診で判定できるのが特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ⅰ度は、心疾患があっても身体活動に制限がなく、通常の活動で症状が出ない。「日常生活で疲労・呼吸困難がある」のは、Ⅱ度の説明。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Ⅱ度は、通常の身体活動で症状が出る（軽度の制限）。「日常生活以下の労作（通常より軽い活動）で症状が出る」のは、Ⅲ度の説明。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Ⅳ度は、安静時にも症状があり、どんな活動でも不快感が増す。安静時に症状がないのは、Ⅰ～Ⅲ度。"
+     }
+    ],
+    "key_points": [
+     "NYHA分類はⅠ～Ⅳ度の4段階で、自覚症状（症状が出る活動の程度）で分ける。",
+     "Ⅰ度：通常の活動で症状なし。Ⅱ度：通常の活動で症状あり。Ⅲ度：通常より軽い活動で症状あり。",
+     "Ⅳ度：安静時にも症状あり。",
+     "Ⅱ度とⅢ度の区別は、医療者による判断のぶれが指摘されている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NYHA分類の定義（Ⅰ～Ⅳ度）",
+     "note": "Ⅰ度：身体活動の制限なし。通常の活動で過度の疲労・動悸・息切れ・狭心痛が出ない。Ⅱ度：軽度の制限。安静時は楽だが、通常の活動で症状が出る。Ⅲ度：高度の制限。安静時は楽だが、通常より軽い活動で症状が出る。Ⅳ度：どんな身体活動も不快感なしにはできず、安静時にも症状が出うる。",
+     "reference": "American Heart Association「Classes of Heart Failure」https://www.heart.org/en/health-topics/heart-failure/what-is-heart-failure/classes-of-heart-failure、Raphael C et al. Heart 2007 表1（PMC1861501）https://pmc.ncbi.nlm.nih.gov/articles/PMC1861501/"
+    },
+    {
+     "topic": "NYHA分類の限界",
+     "note": "NYHA分類は患者の申告と医療者の解釈に頼るため、評価者のあいだでぶれやすい。特にⅡ度とⅢ度の区別は、医療者によって解釈が異なり、再現性が低いと指摘されている。この論文は、患者が申告する歩行距離についても、限界を検討している。",
+     "reference": "Raphael C et al. Heart 2007;93:476-482「Limitations of the NYHA functional classification system and self-reported walking distances in chronic heart failure」（PMID 17005715、PMC1861501の本文で確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC1861501/"
+    },
+    {
+     "topic": "ACC/AHAのステージ分類との使い分け",
+     "note": "心不全には、NYHA分類のほかに、病気の進み方をA～Dのステージで分ける分類がある。AHAの説明では、NYHA分類は、ステージCまたはDの（症状のある）患者に対して使う。NYHAは症状の程度で、ステージは病気の進行で分けるので、物差しが違う。",
+     "reference": "American Heart Association「Classes of Heart Failure」https://www.heart.org/en/health-topics/heart-failure/what-is-heart-failure/classes-of-heart-failure"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08a_01.pdf",
+     "title": "第54回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A037",
+     "title": "第54回PT国試 午前第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.heart.org/en/health-topics/heart-failure/what-is-heart-failure/classes-of-heart-failure",
+     "title": "Classes of Heart Failure（American Heart Association）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1861501/",
+     "title": "Raphael C et al. Limitations of the NYHA functional classification system…（Heart 2007）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3と4は、度数をずらしてある。「通常の活動で症状＝Ⅱ度」「通常より軽い活動で症状＝Ⅲ度」と、基準の言葉に合わせて度数を当てはめる。解説では、Ⅱ度を階段や坂道などの例で説明することもあるが、定義そのものは「通常の身体活動」である。",
+   "memory_tip": "安静時に症状が出るのはⅣ度だけ。Ⅰ度は無症状、Ⅱ度は「ふつうの活動」、Ⅲ度は「ふつう以下の活動」と、活動の重さを下げながら並べる。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "救急／一次救命処置（BLS）",
+    "内科学／心停止・AED"
+   ],
+   "stem": "成人に対する一次救命処置で正しいのはどれか。",
+   "choices": [
+    "胸骨圧迫は1分間に100～120回のテンポで行う。",
+    "胸骨圧迫は胸骨が1cm程度沈む強さで圧迫する。",
+    "AEDによる電気ショック後には胸骨圧迫を行わない。",
+    "人工呼吸（口対口呼吸）の吹込みは続けて10回以上行う。",
+    "胸骨圧迫をしながらAEDによる電気ショックを与える。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "成人の胸骨圧迫は、1分間に100～120回のテンポで行う。深さは約5cm（6cmを超えない）、AEDのショック後はすぐに圧迫を再開する。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胸骨圧迫は、胸骨の下半分を、1分間に100～120回のテンポで行う。毎回、圧迫のあとに胸を元の位置まで戻す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1cmでは浅すぎる。胸が約5cm沈むように圧迫し、6cmを超えないようにする。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "電気ショックのあとは、ただちに胸骨圧迫を再開する。ショック直後に心臓が有効に動いているとは限らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "人工呼吸の吹き込みは1回約1秒で、胸の上がりが見える程度。胸骨圧迫30回に人工呼吸2回（30:2）が基本で、続けて10回以上は行わない。圧迫の中断が長くなってしまう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "AEDが心電図を解析するときも、ショックを与えるときも、傷病者に触れない。圧迫を続けたままショックすると、救助者も感電するおそれがある。"
+     }
+    ],
+    "key_points": [
+     "胸骨圧迫：胸骨の下半分、深さ約5cm（6cmを超えない）、テンポ100～120回/分、毎回、胸を完全に戻す。",
+     "胸骨圧迫と人工呼吸は30:2。人工呼吸の吹き込みは1回約1秒。",
+     "AEDの解析中・ショック時は傷病者に触れない。ショック後は、ただちに胸骨圧迫を再開する。",
+     "CPRとAEDは、救急隊に引き継ぐか、明らかに自己心拍が再開するまで続ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "質の高い胸骨圧迫",
+     "note": "胸骨圧迫は、約5cmの深さ（6cmを超えない）、100～120回/分のテンポで行い、毎回、胸を完全に元に戻す。圧迫の中断はできるだけ短くし、CPRの時間のうち実際に圧迫している時間の割合（胸骨圧迫比率）を、最低でも60%とする。過度に深い圧迫は、外傷を増やすため避ける。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020 第1章 一次救命処置（BLS）」https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf（本文を確認。試験当時の2015年版は未確認）"
+    },
+    {
+     "topic": "人工呼吸と30:2",
+     "note": "訓練を受けていて、技術と意思がある救助者は、胸骨圧迫と人工呼吸を30:2で行う。人工呼吸1回の吹き込みは約1秒で、胸の上がりを確認できる程度にとどめ、過大な換気は避ける。人工呼吸2回のための圧迫の中断は、10秒以内にする。口対口は、感染防護具なしでもよいとされるが、可能なら防護具を考える。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020 第1章 BLS」https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "AEDの使い方の流れ",
+     "note": "AEDが届いたら、すみやかに電源を入れ、右前胸部と左側胸部に電極パッドを貼る。未就学児には、未就学児用のモードやパッドを使い、成人に未就学児用を使ってはいけない。解析が始まったら傷病者に触れず、音声メッセージに従ってショックを行い、直後に胸骨圧迫を再開する。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020 第1章 BLS」（ボックス7、AED）https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08a_01.pdf",
+     "title": "第54回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A038",
+     "title": "第54回PT国試 午前第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（BLS）（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "数字の入れ替えがひっかけ。「100～120回」「約5cm」を正しく覚え、「1cm」「10回以上」など極端な数字は疑う。また、ショックの前後で圧迫を止めるのは「解析・ショックの間だけ」で、ショックのあとは止めない。",
+   "memory_tip": "「100～120回・約5cm・30:2」の3つの数字と、「AEDはショック中だけ離れて、すぐ再開」とそろえる。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "運動療法／筋力増強トレーニング",
+    "運動療法／トレーニングの原則（過負荷・特異性）"
+   ],
+   "stem": "筋力増強トレーニングの効果で正しいのはどれか。",
+   "choices": [
+    "自動介助運動では効果は得られない。",
+    "筋肥大が生じるまで効果は得られない。",
+    "最大抵抗を用いれば月1回の運動で効果が得られる。",
+    "等運動性運動ではトレーニングに用いた運動速度付近で大きな効果が得られる。",
+    "最大筋力に対して極めて弱い抵抗運動であっても回数を増やすことで効果が得られる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "等速性（等運動性）運動では、トレーニングで使った運動速度の近くで、筋力が大きく伸びる（速度特異性）。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋力が弱い筋では、介助を受けながらの自動運動でも、その筋にとって十分な負荷になりうる。介助があるから効果が出ない、とは言えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "筋力は、筋肥大が目立つ前から増える。トレーニングの初めの筋力増加は、運動単位をうまく動員するなどの神経系の適応によるところが大きい。筋肥大は、その後に加わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "月1回では間隔が空きすぎる。目安は、初心者で週2～3日、経験者でも週3～4日程度。最大抵抗でも、頻度が足りなければ効果は出にくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "神経の適応は、トレーニングした速度での筋の使い方に合わせて起こる。ゆっくりした速度で訓練すれば遅い速度、速い速度で訓練すれば速い速度で、筋力が大きく伸びる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「極めて弱い」負荷は、ふだんの活動を上回る負荷（過負荷）になっていない。回数を増やしても、増えるのは主に筋持久力で、筋力は増えにくい。"
+     }
+    ],
+    "key_points": [
+     "筋力増強には、ふだん以上の負荷（過負荷）が必要。",
+     "訓練の初期の筋力増加は、神経系の適応が主体。筋肥大は、その後に加わる。",
+     "運動の特異性：訓練した速度・動作に近いところで効果が大きい（等速性運動なら、訓練した角速度の近く）。",
+     "頻度の目安は週2～3日（初心者）。月1回では不十分。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経適応と筋肥大",
+     "note": "筋力は、筋の大きさだけでなく、神経系が筋をどれだけうまく活性化できるかにも左右される。筋力トレーニングによって、主働筋の動員や、関わる筋の協調が高まるという神経の適応が起こる。筋電図の研究では、最大筋力や発揮速度の向上は主働筋の活動増加と関連していた。（短期と長期で、神経と筋の適応が果たす割合は、論文で検討されているが、要旨からは時期は読み取れない。）",
+     "reference": "Sale DG. Med Sci Sports Exerc 1988;20(5 Suppl):S135-S145「Neural adaptation to resistance training」（要旨のみ確認）"
+    },
+    {
+     "topic": "速度特異性の研究",
+     "note": "健康な成人21人が、膝伸展の等速性トレーニングを低速・中速・高速の3群で8週間行った研究では、低速群は低速域で、高速群は速い速度でのみパワーが大きく伸び、訓練した速度に近い速度ほど改善が大きかった（Kanehisa 1983）。エリートサッカー選手22人の12週間の研究では、高負荷（8RM）群で等速性筋力が増え、向上は訓練した速度（30°/s）の求心性筋力で顕著だった（Aagaard 1996）。",
+     "reference": "Kanehisa H, Miyashita M. Eur J Appl Physiol 1983（要旨のみ確認）；Aagaard P et al. Acta Physiol Scand 1996;156:123-129（PMID 8868268、要旨のみ確認）"
+    },
+    {
+     "topic": "ACSMの漸進的なレジスタンストレーニングの目安",
+     "note": "健常成人では、頻度は初心者で週2～3日、中級者で週3～4日、上級者で週4～5日。初心者の負荷は8～12RMが基本で、目標回数を1～2回上回ったら2～10%増やす。筋力を高める運動の速度は、求心性・遠心性とも1～2秒程度の中等度。筋持久力は、1RMの40～60%で15回以上、休息90秒未満で高める、とされている。",
+     "reference": "ACSM. Med Sci Sports Exerc 2009;41:687-708「Progression models in resistance training for healthy adults」（PMID 19204579、要旨のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08a_01.pdf",
+     "title": "第54回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A039",
+     "title": "第54回PT国試 午前第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+     "title": "ACSM Position Stand: Progression models in resistance training for healthy adults（Med Sci Sports Exerc 2009）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8868268/",
+     "title": "Aagaard P et al. Specificity of training velocity and training load on gains in isokinetic knee joint strength（Acta Physiol Scand 1996）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/6686117/",
+     "title": "Kanehisa H, Miyashita M. Specificity of velocity in strength training（Eur J Appl Physiol 1983）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3057313/",
+     "title": "Sale DG. Neural adaptation to resistance training（Med Sci Sports Exerc 1988）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「効果は得られない」「月1回」「極めて弱い」「回数を増やせば」といった極端な言い方が×の合図。弱い筋では介助運動も効果があり、筋肥大より先に神経適応が起こる、と対にして覚える。",
+   "memory_tip": "「負荷は過負荷、効果は訓練した速度の近く（特異性）、初めは神経、あとから筋肥大」の3行でまとめる。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "物理療法／超音波療法",
+    "物理療法／超音波の物理特性（ビーム不均等率）"
+   ],
+   "stem": "超音波療法で正しいのはどれか。",
+   "choices": [
+    "強度は0.5～2.5 W/cm2が推奨される。",
+    "透過深度は周波数に反比例して浅くなる。",
+    "照射される超音波は小さな導子ほど拡散する。",
+    "ビーム不均等率が高い場合、導子をゆっくり動かす。",
+    "温熱効果を目的とする場合には照射時間率5％を選択する。"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が、選択肢1と3の2つを正解として採点した（公式の理由は「複数の正解があるため」）。1と3のどちらを選んでも正解になる。どちらも、超音波療法の教科書的な内容として妥当な記述である（強度の推奨範囲、小さな導子ほどビームが広がる）。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビーム不均等率（BNR）と、ホットスポット",
+     "note": "BNRは、超音波の音場のなかで、局所的に強い部分（ホットスポット）がどれだけあるかを表す指標。値が大きいほど、強く集中した部分があり、同じ場所に当て続けると熱傷などの危険が高まる。国際規格に関わる研究では、BNRは8を超えないべきだとされた。実際の機器では、同じ周波数でもBNRは機器ごとにばらつく（1MHzで約2.8～5.9）。",
+     "reference": "Hekkenberg RT et al. Ultrasound Med Biol 1994;20:83-98（PMID 8197630、要旨のみ確認）；Johns LD et al. Arch Phys Med Rehabil 2007;88:124-129（PMID 17207688、要旨のみ確認）"
+    },
+    {
+     "topic": "ホットスポットと熱傷の事例",
+     "note": "16人の志願者に、1MHz、1.5W/cm²の連続照射を行ったところ、3人の前脛部に水疱が生じた。原因として、プローブの校正不良による不均一な音場（ホットスポット）が疑われた。同じ設定でも、筋の加温速度は0.19～1.1℃/分と大きくばらついた。著者らは、機器間の加温や品質管理の差に注意が必要と結論づけた。",
+     "reference": "Frye JL et al. J Athl Train 2007;42:425-430（PMID 18060000、要旨のみ確認）"
+    },
+    {
+     "topic": "機器による強度の違い",
+     "note": "同じメーカー・同じ機種の超音波プローブ7台を測定した研究では、実際の実効強度に約50%のばらつきがあり、プローブ間の加温の差を説明しうるとされた。3.3MHzのビームは、1MHzよりも有意に幅が広かった。つまり、表示された強度（W/cm²）が同じでも、機器が違えば同じ効果とは限らない。",
+     "reference": "Johns LD, Straub SJ, Howard SM. Arch Phys Med Rehabil 2007;88:124-129（要旨のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08a_01.pdf",
+     "title": "第54回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A040",
+     "title": "第54回PT国試 午前第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku36-40national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8197630/",
+     "title": "Hekkenberg RT et al. Development of standard measurement methods for essential properties of ultrasound therapy equipment（Ultrasound Med Biol 1994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18060000/",
+     "title": "Frye JL et al. Blisters on the anterior shin in 3 research subjects after a 1-MHz, 1.5-W/cm2, continuous ultrasound treatment（J Athl Train 2007）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[1], [3]]）。公式の扱い：複数の選択肢を正解として採点する。理由：複数の正解があるため。",
+   "trap": "複数の選択肢が正解として扱われる回では、「自分が選んだ答えが公式の正答と違う」と見える場合がある。公式の正答の組を、必ず確認する。"
+  }
+ ]
+}

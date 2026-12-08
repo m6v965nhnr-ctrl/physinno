@@ -1,0 +1,474 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／検査の感度・特異度",
+    "臨床研究／尤度比"
+   ],
+   "stem": "疾患の症状と検査結果を図に示す。\n陽性尤度比で正しいのはどれか。",
+   "choices": [
+    "0.30",
+    "0.42",
+    "0.50",
+    "0.60",
+    "0.75"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "陽性尤度比は「感度 ÷（1 − 特異度）」で求める。表から感度は30/100＝0.30、特異度は60/100＝0.60なので、0.30 ÷ 0.40 ＝ 0.75。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "0.30は感度（症状ありの100人のうち検査陽性の30人の割合）。陽性尤度比は、感度をさらに（1 − 特異度）で割った値である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "どの指標ともぴったり一致しない値。近いのは陽性的中率（検査陽性70人のうち症状ありの30人＝約0.43）だが、陽性尤度比とは別の指標である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "0.50は、全200人のうち症状ありが100人という割合（有病率）にあたる。陽性尤度比の計算には使わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "0.60は特異度（症状なしの100人のうち検査陰性の60人の割合）。陽性尤度比は感度 ÷（1 − 0.60）で求める。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "感度0.30 ÷（1 − 特異度0.60）＝ 0.30 ÷ 0.40 ＝ 0.75。"
+     }
+    ],
+    "key_points": [
+     "感度＝症状ありのうち検査陽性の割合、特異度＝症状なしのうち検査陰性の割合（表は「列ごと」に割る）。",
+     "陽性尤度比＝感度 ÷（1 − 特異度）、陰性尤度比＝（1 − 感度）÷ 特異度。",
+     "陽性尤度比が1より大きいほど、陽性の結果が「症状あり」を支持する。1未満なら、陽性でもかえって可能性は下がる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感度・特異度・的中率の違い",
+     "note": "感度と特異度は検査そのものの性質で、有病率に左右されにくい。陽性的中率・陰性的中率は「検査結果が出た人のうち本当にそうだった割合」で、対象集団の有病率によって大きく変わる。この問題の表では、陽性的中率は30/70（約0.43）、陰性的中率は60/130（約0.46）になる。",
+     "reference": "MSD Manual Professional Edition「Understanding Medical Tests and Test Results」https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing"
+    },
+    {
+     "topic": "尤度比の読み方",
+     "note": "尤度比が1なら、検査をしても病気の見込みは変わらない。陽性尤度比が10を超える、または陰性尤度比が0.1を下回ると、診断を強く支持する・強く否定する目安とされる。この問題の陽性尤度比0.75は1未満で、陽性の結果が診断の助けにならない検査といえる。",
+     "reference": "MSD Manual Professional Edition「Understanding Medical Tests and Test Results」https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing"
+    },
+    {
+     "topic": "陰性尤度比",
+     "note": "陰性尤度比は（1 − 感度）÷ 特異度で、この表では0.70 ÷ 0.60 ≒ 1.17。陰性尤度比は小さいほど、陰性の結果で病気を否定しやすい。陽性・陰性の両方を計算させる問題もあるので、式をセットで覚える。",
+     "reference": "MSD Manual Professional Edition「Understanding Medical Tests and Test Results」https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B026",
+     "title": "第61回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM026/",
+     "title": "61PM026｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/testing",
+     "title": "Understanding Medical Tests and Test Results（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "表の数字を「行（検査陽性の70人）」で割ると陽性的中率になってしまう。感度・特異度は「症状あり／なし」の列で割る。選択肢には感度（0.30）・特異度（0.60）・有病率（0.50）がそのまま並んでいるので、途中の値で止めないこと。",
+   "memory_tip": "陽性尤度比は「本当に病気の人で陽性になる割合（感度）」が、「病気でない人で陽性になる割合（1 − 特異度）」の何倍か、と言葉で考えると式を思い出しやすい。",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q26-1.webp"
+   ]
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "高齢者理学療法／転倒予防",
+    "評価学／バランス評価（TUG）"
+   ],
+   "stem": "転倒予防を目的とした理学療法で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "転倒高リスク群ではTUG時間が短い。",
+    "認知機能の低下は、転倒リスクに関連する。",
+    "静的バランスから動的バランスを段階的に練習する。",
+    "バランス練習は、歩行速度を上げることを最優先する。",
+    "バランスに関与する感覚の評価には温痛覚が最も重要である。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "認知機能（とくに注意や遂行機能）の低下は転倒の危険因子であり、バランス練習は静的な課題から動的な課題へ段階的に難しくするのが基本。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TUGは、時間が長いほど移動能力が低く転倒リスクが高い。大小関係が逆。目安の値は資料によって違い、13.5秒以上とする解説もあれば、国際的な転倒予防ガイドラインでは15秒を超える場合としている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "認知機能の低下（軽度認知障害・認知症、遂行機能の低下を含む）は、転倒やけがのリスクを高める独立した危険因子とされる。歩きながら別のことをする二重課題で姿勢が乱れやすくなるのも一因である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "安全に姿勢を保つ静的な課題から、重心移動・立ち上がり・ステップ・歩行などの動的な課題へと、少しずつ負荷を上げていくのが基本。ガイドラインでも、バランスに挑戦する運動を段階的に強めることが勧められている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "速さを優先すると、姿勢の制御が追いつかず、かえって転倒の危険が高まる。まず安全に姿勢を保てることを優先し、速度や難しさは段階的に上げる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "バランスに関わる主な感覚は、視覚・前庭覚・体性感覚（関節の位置覚などの深部感覚や足底の触圧覚）。温痛覚はバランスの中心となる感覚ではない。"
+     }
+    ],
+    "key_points": [
+     "TUGは「長いほど転倒リスクが高い」。目安値は資料により13.5秒・15秒超などと違う。",
+     "認知機能の低下（認知症・軽度認知障害・遂行機能の低下）は転倒の危険因子。",
+     "バランス練習は静的→動的、単純→複雑（二重課題など）へと段階的に進める。",
+     "バランスの3つの感覚は、視覚・前庭覚・体性感覚。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "転倒予防の運動（国際ガイドライン）",
+     "note": "2022年の転倒予防の国際ガイドラインでは、地域で暮らす高齢者に、立ち上がりやステップなどのバランスに挑戦する運動・機能的な運動を、週3回以上、個別に合わせて負荷を上げながら、少なくとも12週間続けることを強く勧めている。運動をやめると効果が失われるため、続けることも重視されている。",
+     "reference": "Montero-Odasso M, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing 2022;51(9):afac205 https://academic.oup.com/ageing/article/51/9/afac205/6730755"
+    },
+    {
+     "topic": "転倒リスクの評価に使う歩行速度・TUG",
+     "note": "同じガイドラインは、転倒リスクの層別に歩行速度（0.8m/秒未満）を第一に勧め、代わりにTUG（15秒超）を使ってもよいとしている。TUGは主に機能の低い高齢者で転倒を予測する、とも書かれている。国試の解説では13.5秒という値もよく出てくるので、数値は資料ごとに違うと覚えておく。",
+     "reference": "Montero-Odasso M, et al. Age and Ageing 2022;51(9):afac205 https://academic.oup.com/ageing/article/51/9/afac205/6730755"
+    },
+    {
+     "topic": "認知機能・感覚と転倒",
+     "note": "認知症や軽度認知障害は転倒とけがのリスクをおよそ2倍にするとされ、診断がつかなくても遂行機能が低いとリスクが高い。視覚の低下・聴覚の低下も独立した危険因子で、前庭系は姿勢と歩行の制御に重要とされる。多因子の評価に、認知機能の確認を含めることが勧められている。",
+     "reference": "Montero-Odasso M, et al. Age and Ageing 2022;51(9):afac205 https://academic.oup.com/ageing/article/51/9/afac205/6730755"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B027",
+     "title": "第61回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM027/",
+     "title": "61PM027｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://academic.oup.com/ageing/article/51/9/afac205/6730755",
+     "title": "World guidelines for falls prevention and management for older adults: a global initiative（Age and Ageing 2022）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1は「短い」と「長い」を入れ替えたひっかけ。TUGは時間を測る検査なので、遅い（長い）ほど能力が低い。選択肢5は「感覚」という言葉につられないよう、バランスに関わるのは温痛覚ではなく深部感覚・触圧覚などだと押さえる。",
+   "memory_tip": "時間を測る検査（TUG・10m歩行時間など）は「長いほど悪い」、距離や回数を測る検査は「少ないほど悪い」と、測る単位で向きを判断する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "整形外科学／変形性膝関節症",
+    "運動器理学療法／大腿四頭筋"
+   ],
+   "stem": "変形性膝関節症で正しいのはどれか。",
+   "choices": [
+    "二次性が多い。",
+    "男性に好発する。",
+    "外反変形を生じやすい。",
+    "好発年齢は20歳代である。",
+    "大腿四頭筋の萎縮を認める。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "変形性膝関節症は、中高年の女性に多く、はっきりした原因のない一次性がほとんどで、内側の関節裂隙が狭くなって内反（O脚）変形を生じやすい。痛みで活動が減ると大腿四頭筋が萎縮して筋力が落ちるため、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "変形性膝関節症は、加齢などを背景とした明らかな原因のない一次性が大多数。二次性（形成不全などが原因）が多いのは、日本では変形性股関節症である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "女性に多い。日本整形外科学会の一般向け解説では、男女比はおよそ1対4とされている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内側の軟骨がすり減る内側型が多いため、外反（X脚）ではなく内反（O脚）変形を生じやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "加齢とともに増える病気で、中高年（おおむね50歳以降）に多い。20歳代は好発年齢ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "痛みで膝を使わなくなると、大腿四頭筋（とくに内側広筋）が萎縮し、筋力が落ちて膝の支えが弱くなる。そのため大腿四頭筋の筋力強化が運動療法の柱になる。"
+     }
+    ],
+    "key_points": [
+     "変形性膝関節症は「中高年・女性・一次性・内反（O脚）」。",
+     "二次性が多いのは変形性股関節症（日本では発育性股関節形成不全が背景のことが多い）。",
+     "大腿四頭筋の萎縮・筋力低下が起こり、その筋力強化が運動療法の中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "変形性膝関節症の症状の進み方",
+     "note": "初期は立ち上がりや歩き始めなど、動き出しのときだけ痛み、休むとおさまる。中期には正座や階段の昇り降りがつらくなり、末期には安静時にも痛み、膝が伸びきらず歩行が難しくなる。膝に水がたまる（関節水腫）こともある。",
+     "reference": "日本整形外科学会「症状・病気をしらべる：変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    },
+    {
+     "topic": "保存療法と手術療法",
+     "note": "保存療法には、痛み止めやヒアルロン酸の関節内注射、大腿四頭筋の筋力訓練や可動域訓練、温熱療法、足底板や膝装具がある。改善しない場合は、関節鏡手術、高位脛骨骨切り術（O脚を矯正する）、人工膝関節置換術などが検討される。",
+     "reference": "日本整形外科学会「症状・病気をしらべる：変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    },
+    {
+     "topic": "一次性と二次性の変形性関節症",
+     "note": "一次性は原因のはっきりしないもの、二次性は外傷・先天的な関節の異常・感染・代謝の病気・関節リウマチなど、原因が分かるもの。関節が動かしにくくなると周りの筋が弱り、関節を支えにくくなる。運動は可動域の維持と、筋・腱が負担を受け止める力の向上に役立つとされる。",
+     "reference": "MSD Manual Professional Edition「Osteoarthritis (OA)」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B028",
+     "title": "第61回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM028/",
+     "title": "61PM028｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会「症状・病気をしらべる」）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa",
+     "title": "Osteoarthritis (OA)（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "股関節と膝関節の変形性関節症の特徴を入れ替えるひっかけが多い。「二次性が多い」は股関節の特徴。外反（X脚）は関節リウマチなどで見られることがあるが、変形性膝関節症で多いのは内反。",
+   "memory_tip": "膝は「一次性・内側・O脚」、股は「二次性・形成不全」と、関節ごとに対にして整理する。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "運動生理学／エネルギー供給系",
+    "運動生理学／嫌気性代謝閾値（AT）"
+   ],
+   "stem": "運動時のエネルギー供給で正しいのはどれか。",
+   "choices": [
+    "クレアチンリン酸系では乳酸が蓄積する。",
+    "運動開始後最初に使われるのは解糖系である。",
+    "長時間の運動では無酸素性エネルギーに依存する。",
+    "有酸素性エネルギー供給は大量のATPを生産できる。",
+    "嫌気性代謝閾値〈AT〉とは血中乳酸濃度が低下する点である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "有酸素系は、糖や脂肪を酸素を使って最後まで分解するので、ブドウ糖1分子あたりのATPが無酸素系よりずっと多い。立ち上がりは遅いが長時間の運動を支える。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "クレアチンリン酸系は、クレアチンリン酸のリン酸をADPに渡してATPをすばやく作る仕組みで、乳酸はできない。乳酸ができるのは解糖系（酸素が足りないとき）である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動を始めた直後に最初に使われるのは、筋の中のATPとクレアチンリン酸（ATP-クレアチンリン酸系）。解糖系はその後に主役になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "無酸素系は短時間・高強度の運動を担い、長くは続かない。長時間の運動を支えるのは有酸素系である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "有酸素系はミトコンドリアで酸素を使って分解するため、ブドウ糖1分子あたりおよそ36のATPを作れる（解糖系だけでは正味2）。安静時や中等度の運動のATPの大部分をまかなう。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ATは、運動強度を上げていくとき、有酸素の代謝に無酸素の代謝が加わり始める点。この点を超えると血中乳酸が上がり始め、アシドーシスが進む。乳酸が「低下する」点ではない。"
+     }
+    ],
+    "key_points": [
+     "使われる順番：ATP-クレアチンリン酸系（数秒〜十数秒）→ 解糖系（〜1分前後）→ 有酸素系。",
+     "乳酸ができるのは解糖系。クレアチンリン酸系ではできない。",
+     "有酸素系は遅いがATPを大量に作れ、長時間の運動を支える。",
+     "ATは乳酸が上がり始める点（無酸素の代謝が加わり始める点）。運動処方の強度の目安になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "3つのエネルギー供給系の目安",
+     "note": "クレアチンリン酸は非常にすばやくATPを補うが、およそ15秒分しかもたない。解糖系は酸素なしでブドウ糖を分解し、1分子から正味2つのATPを作るが、続くのは1分程度で、酸素が足りないと乳酸ができる。有酸素系はおよそ36のATPを作り、安静時や中等度の運動のATPの約95％をまかなう。",
+     "reference": "OpenStax「Anatomy and Physiology 2e」10.3 Muscle Fiber Contraction and Relaxation https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    {
+     "topic": "嫌気性代謝閾値（AT）と運動処方",
+     "note": "ATは、有酸素の代謝に無酸素の代謝が加わる直前の酸素摂取量のこと。ATを超えるとアシドーシスが進み、カテコラミンの分泌が増えるため、ATより下の強度は安全性が高いとされる。心臓リハビリテーションでは、ランプ負荷の心肺運動負荷試験で求めたATの1分前の仕事率で有酸素運動を処方する方法がある。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会合同ガイドライン「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "ATの見つけ方（呼気ガスと乳酸）",
+     "note": "ATは、血中乳酸の上がり始め（乳酸閾値）で考える説明と、呼気ガスの変化で決める説明があり、資料によって表現が違う。呼気ガスでは、ATで二酸化炭素排出量と換気量の増え方が強まり、ガス交換比が上がり始める。ATは最高酸素摂取量のおよそ50〜55％にあたるとされる。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会合同ガイドライン「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B029",
+     "title": "第61回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM029/",
+     "title": "61PM029｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会／日本心臓リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「乳酸」が出てくる選択肢が2つある。乳酸をつくるのは解糖系で、ATは乳酸が「上がり始める」点。「低下」「クレアチンリン酸系」と組み合わせたら誤りと判断できる。",
+   "memory_tip": "速さとATPの量は反対の関係と整理する。速い順はクレアチンリン酸系→解糖系→有酸素系、ATPを作れる量の多い順はその逆。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "地域理学療法／介護予防",
+    "老年学／フレイル・基本チェックリスト"
+   ],
+   "stem": "フレイルの判定に用いる基本チェックリストで正しいのはどれか。",
+   "choices": [
+    "経済状況を含む。",
+    "指輪っかテストを含む。",
+    "反復唾液嚥下テストを含む。",
+    "対象者に対面せず評価できる。",
+    "二次予防事業対象者を選定する。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式には、正しい選択肢が2つあるため、4と5のどちらを選んでも正解として採点された。基本チェックリストは「はい・いいえ」で答える25項目の質問票なので対面しなくても実施でき（4）、もともと介護予防の二次予防事業の対象者を把握するために作られた（5）ため、どちらも正しい記述といえる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "基本チェックリストの構成",
+     "note": "25項目の質問で、暮らしぶり（手段的日常生活動作・社会参加）、運動器、栄養、口腔、閉じこもり、認知、うつの領域からなる。運動器は階段・立ち上がり・15分歩行・転倒歴・転倒不安の5項目。栄養はBMI 18.5未満と、6か月で2〜3kg以上の体重減少で見る。",
+     "reference": "厚生労働省 介護予防関連資料「表4 基本チェックリスト」https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-1f_0005.pdf"
+    },
+    {
+     "topic": "口腔・嚥下の項目",
+     "note": "基本チェックリストの口腔の項目は、「半年前に比べて固いものが食べにくくなったか」「お茶や汁物でむせることがあるか」「口の渇きが気になるか」の3つの質問。嚥下機能を実際に測る反復唾液嚥下テストは含まれない。",
+     "reference": "厚生労働省 介護予防関連資料「表4 基本チェックリスト」https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-1f_0005.pdf"
+    },
+    {
+     "topic": "基本チェックリストの使われ方の変化",
+     "note": "2006年ごろから、介護予防事業で支援が必要な高齢者（特定高齢者、のちの二次予防事業対象者）を見つけるために使われてきた。現在は介護予防・日常生活支援総合事業の対象者の判定に使われ、フレイルの判定にも利用される。時期によって呼び名が変わるので、問題文の用語に注意する。",
+     "reference": "厚生労働省 介護予防関連資料 https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-1f_0005.pdf（特定高齢者の把握に用いる記述を確認）、PTカコモン 第61回午後第30問 https://st-toolbox.com/pt-kakomon/q/61-B030（その後の使われ方の説明）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B030",
+     "title": "第61回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM030/",
+     "title": "61PM030｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-1f_0005.pdf",
+     "title": "厚生労働省 介護予防関連資料（表4 基本チェックリスト を含む）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：4 または 5",
+   "trap": "質問3「預貯金の出し入れをしていますか」は、お金の管理ができるかという生活機能（手段的日常生活動作）を聞く項目で、経済状況を聞いているわけではない。指輪っかテスト（サルコペニアの簡易判定）や反復唾液嚥下テスト（嚥下の検査）は、基本チェックリストとは別の評価。",
+   "memory_tip": "基本チェックリストは「25項目・はい／いいえ・測るのは身長と体重だけ」。実技の検査は入っていない、と覚えると他の評価と区別しやすい。"
+  }
+ ]
+}

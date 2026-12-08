@@ -1,0 +1,582 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "物理療法／極超短波（マイクロ波）",
+    "物理療法／逆2乗の法則・ランベルトの余弦則"
+   ],
+   "stem": "Aから照射される極超短波の強度はBの何%か。\nただし、cos 30°＝0.866とする。なお、小数点以下の数値が得られた場合には、小数点以下第2位を四捨五入すること。",
+   "choices": [
+    "10.8 %",
+    "21.7 %",
+    "43.3 %",
+    "86.6 %",
+    "173.2 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "照射の強さは、距離の2乗に反比例し（逆2乗の法則）、斜めに当たると角度のcosに比例して弱くなる（ランベルトの余弦則）。Aは距離が2倍で（1/2）²＝0.25、角度30°で0.866なので、0.25×0.866＝0.2165、四捨五入して21.7%。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "10.8%は、距離の補正を（1/2）³＝0.125のように3乗で計算した値（0.125×0.866）。強度は距離の2乗に反比例するので、3乗ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "距離が2倍なので（1/2）²＝1/4、照射角が垂線から30°なのでcos30°＝0.866。0.25×0.866＝0.2165で、小数点以下第2位を四捨五入して21.7%。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "43.3%は、距離の補正を2乗せずに1/2だけ掛けた値（0.5×0.866）。距離が2倍になると強度は1/2ではなく1/4になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "86.6%は、角度の補正（cos30°）だけを入れて、距離による弱まりを入れていない値。Aは距離が2Lと遠いので、さらに1/4になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "173.2%は、距離の比を逆に掛けた値（2×0.866）。遠くて斜めのAが、近くて垂直のBより強くなることはない。100%を超える選択肢は、まず除外できる。"
+     }
+    ],
+    "key_points": [
+     "逆2乗の法則：強度は距離の2乗に反比例する。距離2倍で1/4、3倍で1/9。",
+     "ランベルトの余弦則：照射面の垂線と照射方向のなす角をθとすると、強度はcosθに比例する。垂直（θ＝0°）で最大。",
+     "斜め・遠いの両方があるときは、2つの補正を掛け合わせる。",
+     "角度は「照射面の垂線から」測る。図の30°はAの照射方向とBの垂直線のなす角。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "逆2乗の法則",
+     "note": "点とみなせる発生源から出たエネルギーは球面状に広がり、球の表面積は半径の2乗に比例するため、単位面積あたりの量は距離の2乗に反比例する。光・赤外線・極超短波など、物理療法の放射を使う機器の照射距離を考えるときの基本になる。発生源が大きい場合や近すぎる場合は、きれいには成り立たない。",
+     "reference": "Wikipedia「逆2乗の法則」https://ja.wikipedia.org/wiki/逆2乗の法則"
+    },
+    {
+     "topic": "ランベルトの余弦則",
+     "note": "面に入ってくる放射の強さは、面の垂線と入射方向のなす角の余弦（cos）に比例する。垂直に当てると最大で、角度が大きくなるほど弱まり、90°（面と平行）で0になる。赤外線・極超短波を当てるとき、照射器を患部に対して垂直に向けるのはこのため。",
+     "reference": "Wikipedia「ランベルトの余弦則」https://ja.wikipedia.org/wiki/ランベルトの余弦則"
+    },
+    {
+     "topic": "極超短波の照射のしかた",
+     "note": "極超短波（マイクロ波）は、照射器（導子）から離して当てる放射型の温熱療法で、距離と角度で患部に届く強さが大きく変わる。そのため、同じ出力でも照射距離を一定にし、患部に垂直に向けて当てるのが基本となる。国試では、この問題のように2つの法則を組み合わせた計算問題として出ることがある。",
+     "reference": "PTカコモン（st-toolbox）第58回午前第6問の解説 https://st-toolbox.com/pt-kakomon/q/58-A006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A006",
+     "title": "第58回PT国試 午前第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/逆2乗の法則",
+     "title": "逆2乗の法則（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ランベルトの余弦則",
+     "title": "ランベルトの余弦則（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "距離の補正を2乗し忘れる（43.3%）、3乗してしまう（10.8%）、距離を入れ忘れる（86.6%）、比を逆にする（173.2%）と、それぞれ別の選択肢に当たるように作られている。計算のあとで「遠くて斜めなら、必ず100%よりかなり小さい」と大きさを確かめる。",
+   "memory_tip": "「距離は2乗で割る、角度はcosを掛ける」。2つの補正は独立なので、順番に掛ければよい。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "神経内科学／脳神経の診察",
+    "神経内科学／顔面神経麻痺"
+   ],
+   "stem": "両眼を強く閉眼するよう指示したところ、左側の兎眼が認められた。\n同じ脳神経の障害で生じる症状はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "強く目を閉じても閉じきらない兎眼は、眼輪筋の麻痺で、顔面神経（第Ⅶ脳神経）の障害を示す。同じ顔面神経が支配する表情筋の麻痺で、歯をむき出したときに左の口角が上がらない図3が正答。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "右を見たとき、右眼は外へ動くのに左眼が内側へ寄らない。左の内側直筋（動眼神経）や、脳幹の眼球運動の経路（内側縦束）の障害で起こる所見で、顔面神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左右で瞼裂の幅と瞳孔の大きさが違い、左の瞼裂が狭く瞳孔が小さく描かれている。瞼が下がる・瞳孔の左右差は、動眼神経や交感神経（Horner症候群）で説明される所見。顔面神経麻痺では逆に瞼裂が広がり、目が閉じにくくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "歯をむき出すと、左の口角が上がらず口が右へ引かれている。口角を引き上げる表情筋は顔面神経支配なので、兎眼と同じ左顔面神経の障害で起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「アー」と発声したとき、軟口蓋と咽頭後壁が健側（右）へ引かれるカーテン徴候。舌咽神経・迷走神経の障害で起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌をまっすぐ出そうとしても、舌が左へ偏っている。舌下神経の障害では、舌は障害側へ偏る。"
+     }
+    ],
+    "key_points": [
+     "兎眼（強く閉眼しても閉じきらない）＝眼輪筋の麻痺＝顔面神経（Ⅶ）。",
+     "顔面神経麻痺の側では、瞼裂が広がり、鼻唇溝が浅くなり、口角が上がらない。",
+     "閉眼は眼輪筋（顔面神経）、開眼は上眼瞼挙筋（動眼神経）と瞼板筋（交感神経）。",
+     "カーテン徴候は舌咽・迷走神経（健側へ引かれる）、挺舌の偏りは舌下神経（障害側へ偏る）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "末梢性と中枢性の顔面神経麻痺",
+     "note": "末梢性（ベル麻痺など）では、同じ側の顔の上半分と下半分がどちらも麻痺し、額のしわ寄せや閉眼もできなくなる。脳卒中などの中枢性では、主に顔の下半分が麻痺し、額のしわ寄せや強い閉眼は比較的保たれる。額が動くかどうかが、見分けるときの手がかりになる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Facial Nerve Palsy」https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    },
+    {
+     "topic": "脳神経の診察のしかた（Ⅲ・Ⅸ/Ⅹ・Ⅻ）",
+     "note": "動眼神経は、瞼の下垂、瞳孔の左右差と対光反射、眼球運動で調べる。舌咽・迷走神経は「アー」と発声させて軟口蓋が左右対称に上がるかを見て、麻痺があると口蓋垂は麻痺側から離れる方向（健側）へ引かれる。舌下神経は舌を出させ、萎縮・線維束性収縮・偏りを見て、舌は障害側へ偏る。",
+     "reference": "MSDマニュアル プロフェッショナル版「How to Assess the Cranial Nerves」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves"
+    },
+    {
+     "topic": "Horner症候群",
+     "note": "視床下部から目に至る交感神経の経路が途中で障害されて起こり、眼瞼下垂（軽度）・縮瞳・顔の発汗低下が同じ側に出る。脳幹の梗塞や脊髄空洞症などの中枢性と、肺尖部の腫瘍（Pancoast腫瘍）や頸部の病変などの末梢性がある。動眼神経麻痺の眼瞼下垂では、反対に瞳孔が開く（散瞳）ことと対比して覚える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Horner Syndrome」https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/horner-syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A007",
+     "title": "第58回PT国試 午前第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+     "title": "How to Assess the Cranial Nerves（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy",
+     "title": "Facial Nerve Palsy（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/horner-syndrome",
+     "title": "Horner Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "「目の症状だから、目の図（1・2）が同じ神経」と考えると外れる。兎眼は「閉じられない」症状で、閉眼の筋（眼輪筋）は顔面神経支配。瞼が「下がる」眼瞼下垂は、開眼の筋の障害で別の神経。図2の読み方（眼瞼下垂とみるか、瞳孔の左右差・対光反射の異常とみるか）は解説によって表現が違うが、顔面神経の所見ではない点は同じ。",
+   "memory_tip": "「閉じる」のは顔面神経、「開ける」のは動眼神経と交感神経。目の症状でも、閉じられないのか、開けられないのかで神経を分ける。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "運動器障害／鎖骨骨折",
+    "運動療法／骨折術後の早期理学療法"
+   ],
+   "stem": "53歳の女性。自転車走行中に転倒受傷し、鎖骨骨幹部骨折に対して観血的整復固定術が施行された。術後のエックス線写真（別冊No. 2）を別に示す。\n術後翌日の患側の理学療法で正しいのはどれか。",
+   "choices": [
+    "手指運動を行う。",
+    "患部に超音波療法を行う。",
+    "肩関節挙上の等張性運動を行う。",
+    "全身の安静のためベッド上で行う。",
+    "他動で肩関節の可動域練習を行う。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "鎖骨骨幹部骨折をプレートとスクリューで固定した翌日は、固定部に負担をかけずに、骨折から離れた部位を動かして腫れや拘縮を防ぐ時期。鎖骨にほとんど負担がかからない手指運動が正しく、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "手指の運動は鎖骨の固定部にほとんど力がかからず、術後翌日から行える。腕のむくみや手指・手関節のこわばりを防ぐ目的で、骨折部から遠い関節から動かすのが早期の基本。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "術後翌日の患部は、手術の創が新しく炎症が強い時期で、創の保護と腫れ・痛みの管理が中心になる。患部に温熱目的の超音波を当てることは選ばない（骨癒合を促す低出力パルス超音波は、目的の違う別の治療）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鎖骨には三角筋や僧帽筋が付いており、肩を挙上する運動は固定部に負担をかける。術後翌日に、重さや抵抗をかけて肩を挙上する等張性運動は早すぎる。筋力増強は骨癒合が進んでから段階的に行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "鎖骨の固定術のあとに全身の安静は必要なく、術後翌日から離床・歩行を進めてよい。ベッド上に限ると廃用を招く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "プレート固定後は、痛みのない範囲でのやさしい肩の運動を早めに始める方法もあるが、時期と範囲は固定の状態と医師の指示で決まる。術後翌日にまず行う、確実に正しい内容とは言えず、優先されるのは手指など骨折部から離れた部位の運動。"
+     }
+    ],
+    "key_points": [
+     "骨折の術後早期は、骨折部から離れた関節（手指・手関節・肘）の自動運動から始める。",
+     "鎖骨には三角筋・僧帽筋・大胸筋・胸鎖乳突筋などが付くため、肩の挙上や抵抗運動は固定部に負担をかける。",
+     "肩の可動域練習や筋力増強は、骨癒合と医師の指示に合わせて段階的に進める。",
+     "上肢の骨折だけなら、全身の安静は不要で、早期離床が原則。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鎖骨骨折の治療とリハビリテーションの流れ",
+     "note": "鎖骨骨折は、肩を打つ・手をついて倒れるなどで起こり、中央部（骨幹部）に多い。保存療法では、三角巾で楽にしながら、手・手関節・肘の運動を早くから始め、骨が癒合し始めて痛みが減ったら肩の運動を加え、強い運動は完全に癒合してから増やす。手術後も、やさしい運動から始めて、筋力増強は骨癒合にあわせて段階的に加える。医師の許可より前に重い物を持つと、骨片がずれたり金属が壊れたりすることがある。",
+     "reference": "AAOS OrthoInfo「Clavicle Fracture (Broken Collarbone)」https://www.orthoinfo.org/en/diseases--conditions/clavicle-fracture-broken-collarbone/"
+    },
+    {
+     "topic": "鎖骨に付く筋",
+     "note": "鎖骨の外側には三角筋と僧帽筋、内側には大胸筋と胸鎖乳突筋（鎖骨頭）、下面には鎖骨下筋が付く。骨幹部骨折では、胸鎖乳突筋が内側の骨片を上へ引くことがある。肩の挙上や抵抗運動がなぜ鎖骨に負担をかけるのかは、この付着から説明できる。",
+     "reference": "Wikipedia「Clavicle」https://en.wikipedia.org/wiki/Clavicle"
+    },
+    {
+     "topic": "超音波療法の禁忌・注意",
+     "note": "超音波療法の禁忌・注意の項目は教科書によって数や内容に幅があり、とくに妊娠・金属インプラント・浮腫・皮膚の状態などで一致度が低いと報告されている。そのため「金属があるから絶対禁忌」と単純に覚えるより、時期（急性炎症期か）、目的（温熱か、骨癒合の促進か）、部位で考えるのが安全。",
+     "reference": "Batavia M. Contraindications for superficial heat and therapeutic ultrasound: do sources agree? Arch Phys Med Rehabil 2004 https://doi.org/10.1016/j.apmr.2003.08.092（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A008",
+     "title": "第58回PT国試 午前第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/clavicle-fracture-broken-collarbone/",
+     "title": "Clavicle Fracture (Broken Collarbone)（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Clavicle",
+     "title": "Clavicle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2003.08.092",
+     "title": "Contraindications for superficial heat and therapeutic ultrasound: do sources agree?（Arch Phys Med Rehabil 2004、PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手術で固定したから肩もすぐ動かしてよい」「術後は全身安静」はどちらも極端。答えは、いちばん負担が少なく、どの施設の方法でも翌日から行える手指運動。肩の他動運動は、方法によっては早く始めることもあるため「絶対にしてはいけない」と覚えるのではなく、「翌日に優先するものではない」と理解する。",
+   "memory_tip": "術後早期は「遠くから、軽く、自分で」。骨折部から遠い関節を、負荷なしで、自動運動から動かす。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q8-1.webp"
+   ]
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "運動器障害／変形性膝関節症",
+    "運動療法／高位脛骨骨切り術の術後"
+   ],
+   "stem": "55歳の女性。趣味でジョギングを行っている。変形性膝関節症に対して手術療法が行われた。術後のエックス線写真（別冊No. 3）を別に示す。\n術後の理学療法で正しいのはどれか。",
+   "choices": [
+    "金属を抜いてからスポーツ復帰する。",
+    "骨癒合が得られるまで完全免荷とする。",
+    "術後から外側が高い楔状足底挿板を使用する。",
+    "術後早期から大腿四頭筋の筋力増強運動を行う。",
+    "術後2週の安静後に患側膝関節の可動域練習を開始する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "エックス線では、脛骨の近位内側にプレートが固定され、骨切りして開いたすき間に楔形の補填材が入っている。内側開大式の高位脛骨骨切り術（HTO）の術後で、術後早期から大腿四頭筋の筋力増強運動を行うのが正しく、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "プレートを抜くかどうかは、骨癒合を確認してから別に判断することで、スポーツ復帰の条件ではない。復帰は骨癒合、筋力、可動域などの回復を確かめながら段階的に進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "現在の固定力の強いプレートでは、骨癒合まで完全免荷にする必要はなく、術後早期から部分荷重を始めて段階的に全荷重へ進める。早期の全荷重も条件がそろえば安全とする報告がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外側が高い楔状足底挿板は、内側型の変形性膝関節症で膝の内側への負担を減らす保存療法。HTOで下肢のアライメント（O脚）をすでに矯正しているので、術後から使うものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝の手術後は大腿四頭筋の筋力が落ちやすく、膝の安定や歩行の回復に直結する。プレートで固定されているので、等尺性運動（大腿四頭筋セッティングなど）から術後早期に始められる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "2週間も安静にすると、膝の拘縮や筋萎縮を招く。HTOの術後は、早期から膝関節の可動域練習を始める。"
+     }
+    ],
+    "key_points": [
+     "術式の見分け方：脛骨近位の内側にプレート＋骨切り部の楔形の補填材＝内側開大式HTO。",
+     "HTOは、活動性の高い比較的若い人の内側型膝OAに選ばれやすい関節温存手術。",
+     "術後は早期から大腿四頭筋の等尺性運動と膝の可動域練習を始め、荷重は部分荷重から段階的に進める。",
+     "外側楔状足底挿板は保存療法の装具。手術でアライメントを直したあとには使わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高位脛骨骨切り術（HTO）の適応",
+     "note": "HTOは、O脚によって膝の内側に負担が集中した内側型の変形性膝関節症で、脛骨を切ってアライメントを矯正し、負担を外側へ移す手術。ISAKOSの考え方では、40〜60歳くらいの中等度に活動的な人、内側だけの痛み、外側や膝蓋大腿関節が保たれていることなどが理想的な条件とされる。内側開大式は、腓骨神経を傷つける危険が少なく、脚が短くならない利点がある。",
+     "reference": "Wikipedia「High tibial osteotomy」https://en.wikipedia.org/wiki/High_tibial_osteotomy"
+    },
+    {
+     "topic": "HTO術後の荷重と早期運動",
+     "note": "メタアナリシスでは、角度安定型のプレートで固定した場合、早期に全荷重を始めても、遅らせた場合と機能や合併症に差がなかった（矯正が小さい、外側ヒンジ骨折がない、非喫煙などの条件つき）。術直後から可動域練習と段階的な荷重を行った報告もある。ただし外側ヒンジ骨折があると、荷重を遅らせることがあり、術後の進め方は個別に決まる。",
+     "reference": "van Haeringen MH, et al. Knee Surg Sports Traumatol Arthrosc 2023 https://doi.org/10.1007/s00167-022-07229-3（要約のみ確認）、Nawas HT, et al. Ochsner J 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC5158151/（要約のみ確認）"
+    },
+    {
+     "topic": "HTO後のスポーツ・仕事への復帰",
+     "note": "システマティックレビューでは、HTO後に87.2%がスポーツに復帰し、78.6%が術前と同じかそれ以上のレベルに戻った。復帰した人の約9割は1年以内に復帰している。この問題の「ジョギングを続けたい55歳」は、関節を温存して活動を続けたい人という、HTOが選ばれる典型的な設定。",
+     "reference": "Ekhtiari S, et al. Return to Work and Sport Following High Tibial Osteotomy: A Systematic Review. J Bone Joint Surg Am 2016 https://doi.org/10.2106/JBJS.16.00036（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A009",
+     "title": "第58回PT国試 午前第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-022-07229-3",
+     "title": "Opening- and closing-wedge high tibial osteotomy are comparable and early full weight bearing is safe with angular stable plate fixation: a meta-analysis（KSSTA 2023、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5158151/",
+     "title": "Factors Affecting the Union of Opening Wedge High Tibial Osteotomy Using a Titanium Wedge Plate（Ochsner J 2016、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2106/JBJS.16.00036",
+     "title": "Return to Work and Sport Following High Tibial Osteotomy: A Systematic Review（JBJS Am 2016、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.knee.2024.09.013",
+     "title": "Quadriceps strength can improve twelve months after opening wedge high tibial osteotomy…（The Knee 2024、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/High_tibial_osteotomy",
+     "title": "High tibial osteotomy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨を切ったのだから、骨がつくまで免荷・安静」と考えると2や5を選んでしまう。固定力の強いプレートの登場で、HTOの術後は早期荷重・早期運動が基本になっている。また、足底挿板は膝OAの代表的な保存療法なので、つい正しく見えるが、手術で矯正したあとでは目的が重なる。",
+   "memory_tip": "膝の術後は、術式が何であっても「大腿四頭筋は早くから」。そこから外れる選択肢（長い安静・完全免荷）を疑う。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q9-1.webp"
+   ]
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "運動器障害／手指の変形",
+    "評価学／関節可動域の読み取り"
+   ],
+   "stem": "60歳の女性。図のような状態で右中指の使いづらさを訴え受診した。自動関節可動域角度は、DIP屈曲45°、伸展30°、PIP屈曲90°、伸展－45°、MP屈曲80°、伸展0 °であった。\nこの指の変形はどれか。",
+   "choices": [
+    "Z変形",
+    "鉤爪変形",
+    "ボタン穴変形",
+    "Krukenberg変形",
+    "スワンネック変形"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "PIPの伸展が－45°（伸ばしきれず曲がったまま）で、DIPは伸展30°（過伸展）。PIP屈曲＋DIP過伸展の組み合わせはボタン穴変形で、伸筋腱の中央索の損傷や緩みで起こる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Z変形は母指の変形で、MP関節屈曲とIP関節過伸展の組み合わせ（関節リウマチに多い）。この問題は中指なので当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鉤爪変形は、尺骨神経麻痺などで手内筋が働かなくなり、MP関節過伸展・PIPとDIP関節屈曲になる。この指はMPの過伸展がなく（伸展0°）、DIPは屈曲ではなく過伸展なので合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "伸筋腱の中央索が損傷・弛緩すると、PIPが伸ばせなくなり、側索が手のひら側へずれてPIPをさらに曲げ、DIPを過伸展させる。PIP伸展－45°とDIP伸展30°は、この形に一致する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Krukenbergは、前腕切断の断端で橈骨と尺骨を分け、はさむ動きができるようにする手術（Krukenberg法）の名前。指の変形の名前ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "スワンネック変形は、PIP過伸展・DIP屈曲で、ボタン穴変形とは逆の形。この指はPIPが曲がりDIPが過伸展しているので合わない。"
+     }
+    ],
+    "key_points": [
+     "ボタン穴変形：PIP屈曲＋DIP過伸展。原因は伸筋腱の中央索の損傷・弛緩。",
+     "スワンネック変形：PIP過伸展＋DIP屈曲（ボタン穴の逆）。",
+     "鉤爪変形：MP過伸展＋PIP・DIP屈曲（尺骨神経麻痺など、手内筋の麻痺）。",
+     "可動域の「伸展－45°」は伸ばしきれない（屈曲拘縮）、「伸展30°」は過伸展、と読み替える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ボタン穴変形のしくみ",
+     "note": "典型的には、伸筋腱の中央索が中節骨の付け根から外れ、基節骨の頭が左右の側索の間から背側へ突き出る（ボタンの穴にボタンが通ったような形）。原因には外傷（裂創・脱臼・骨折）、変形性関節症、関節リウマチなどがある。治療は、瘢痕や固定した変形ができる前の装具（スプリント）固定が最初で、手術で正常な動きを取り戻すのは難しいことが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Boutonnière Deformity」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/boutonni%C3%A8re-deformity"
+    },
+    {
+     "topic": "関節リウマチの手指変形",
+     "note": "関節リウマチでは、MP関節で伸筋腱が尺側へ滑って指が尺側に傾く尺側偏位、スワンネック変形、ボタン穴変形が典型的にみられる。スワンネック変形は、未治療の槌指、PIP掌側の靭帯の緩み、手内筋の痙縮などでも起こる。母指では、ボタン穴型の変形（Nalebuff分類のタイプ1、MP屈曲・IP過伸展）がもっとも多く、これが国試でいう母指のZ変形にあたる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Rheumatoid Arthritis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra、「Swan-Neck Deformity」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/swan-neck-deformity、Toyama S, et al. J Hand Surg Eur 2020 https://doi.org/10.1177/1753193419886719（要約のみ確認）"
+    },
+    {
+     "topic": "Krukenberg法（クルーケンベルグ法）",
+     "note": "前腕切断の断端で橈骨と尺骨を分け、円回内筋などの力ではさむ動き（つまみ）ができるようにする手術。1917年にKrukenbergが報告した。高価な筋電義手が使えない地域や、両側の上肢切断の人で、自立を助ける方法として報告されている。切断・義肢の分野で出てくる名前で、手指の変形名ではない。",
+     "reference": "Kumar JA, et al. The Krukenberg Procedure: A Scoping Review. J Hand Surg Asian Pac Vol 2025 https://doi.org/10.1142/S2424835525500663（要約のみ確認）、Wikipedia「Krukenberg procedure」https://en.wikipedia.org/wiki/Krukenberg_procedure"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A010",
+     "title": "第58回PT国試 午前第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku6-10national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/boutonni%C3%A8re-deformity",
+     "title": "Boutonnière Deformity（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/swan-neck-deformity",
+     "title": "Swan-Neck Deformity（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_claw",
+     "title": "Ulnar claw（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1142/S2424835525500663",
+     "title": "The Krukenberg Procedure: A Scoping Review（J Hand Surg Asian Pac Vol 2025、PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/1753193419886719",
+     "title": "A modified Terrono classification for Type 1 thumb deformity in rheumatoid arthritis（J Hand Surg Eur 2020、PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "数値の問題に見えて、実際はPIPとDIPの向きだけで決まる。PIPの「伸展－45°」をうっかり過伸展と読むと、スワンネック変形を選んでしまう。マイナスは「0°まで届かない」、プラスの伸展は「0°を越えて反る」と読む。",
+   "memory_tip": "ボタン穴とスワンネックは、PIPとDIPの向きが必ず反対。PIPが曲がっていればボタン穴、PIPが反っていればスワンネック、と真ん中の関節（PIP）から決める。",
+   "figures": [
+    "/kokushi-guide/pt/58/am-q10-1.webp"
+   ]
+  }
+ ]
+}

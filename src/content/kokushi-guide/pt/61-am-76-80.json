@@ -1,0 +1,530 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "病理学／病因（外因）",
+    "公衆衛生／物理的・化学的・生物学的要因"
+   ],
+   "stem": "病因のうち物理的要因はどれか。2つ選べ。",
+   "choices": [
+    "騒音",
+    "紫外線",
+    "フグ毒",
+    "ウイルス",
+    "一酸化炭素"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "病気の外からの原因（外因）は、物理的・化学的・生物学的な要因などに分けられる。物理的要因は、音・光・熱・圧・放射線・電気など「エネルギー」が体を傷つけるもの。音のエネルギーである騒音と、光（電磁波）のエネルギーである紫外線が当てはまるので、正答は1と2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "音のエネルギーによる障害で、物理的要因。大きな音に長くさらされると内耳の有毛細胞が傷つき、騒音性難聴の原因になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "紫外線は光（電磁波）のエネルギーで、物理的要因。日焼け、皮膚の老化、皮膚がん、白内障などの原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "フグ毒はテトロドトキシンという化学物質なので、化学的要因。神経や筋のナトリウムチャネルをふさいで、しびれや麻痺を起こす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ウイルスは病原微生物なので、生物学的要因。細菌・真菌・寄生虫なども同じ仲間に入る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "一酸化炭素はガス状の化学物質なので、化学的要因。ヘモグロビンと強く結びついて酸素を運べなくし、体を酸素不足にする。"
+     }
+    ],
+    "key_points": [
+     "外因は「物理的（エネルギー）」「化学的（物質）」「生物学的（生き物）」に分けて考える。",
+     "物理的要因の例：騒音、紫外線、放射線、熱（やけど・熱中症）、寒冷（凍傷）、気圧、電気、外力（けが）。",
+     "化学的要因の例：毒物（フグ毒など）、一酸化炭素などのガス、薬物、酸・アルカリ。",
+     "生物学的要因の例：ウイルス、細菌、真菌、寄生虫。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "騒音性難聴",
+     "note": "大きな音で内耳（蝸牛）の有毛細胞、とくに外有毛細胞が傷つく。ヒトでは有毛細胞は再生しないため、聴力低下は元に戻らない。聴力図では4000Hz付近の聴力がまず落ちる（へこみ）のが特徴で、職場の基準ではおよそ85dB（8時間平均）が対策の目安とされる。",
+     "reference": "Wikipedia「Noise-induced hearing loss」 https://en.wikipedia.org/wiki/Noise-induced_hearing_loss"
+    },
+    {
+     "topic": "紫外線の健康影響",
+     "note": "浴びすぎると日焼け、皮膚の老化、皮膚がん（悪性黒色腫など）の原因になり、目では白内障などにつながる。一方で、少しの紫外線はビタミンDを作るのに必要。WHOはUVインデックス3以上で日よけ対策をすすめている。",
+     "reference": "WHO Fact sheet「Ultraviolet radiation」 https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+    },
+    {
+     "topic": "フグ毒（テトロドトキシン）と一酸化炭素中毒",
+     "note": "テトロドトキシンは神経・骨格筋のナトリウムチャネルをふさぐ神経毒で、ふつうの加熱調理では分解しない。食後20分〜3時間ほどで口や指先のしびれから始まり、重いと呼吸麻痺に至る。一酸化炭素はヘモグロビンと酸素の約200〜240倍（資料により数字が違う）の強さで結びつき、組織が酸素不足になる。",
+     "reference": "厚生労働省「自然毒のリスクプロファイル：魚類：フグ毒」 https://www.mhlw.go.jp/topics/syokuchu/poison/animal_det_01.html／Wikipedia「Carbon monoxide poisoning」 https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A076",
+     "title": "第61回PT国試 午前第76問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM076/",
+     "title": "61AM076｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/syokuchu/poison/animal_det_01.html",
+     "title": "自然毒のリスクプロファイル：魚類：フグ毒（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+     "title": "Ultraviolet radiation（WHO Fact sheet）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Noise-induced_hearing_loss",
+     "title": "Noise-induced hearing loss（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning",
+     "title": "Carbon monoxide poisoning（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "一酸化炭素は「目に見えない気体」なので物理的と迷いやすいが、物質そのものが害をおよぼすので化学的要因。フグ毒も「食べ物」ではなく、中の化学物質が原因と考える。",
+   "memory_tip": "「エネルギーなら物理、物質なら化学、生き物なら生物」と、原因の正体で分ける。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "病理学／炎症の徴候",
+    "病理学／壊死・壊疽"
+   ],
+   "stem": "急性炎症初期にみられないのはどれか。",
+   "choices": [
+    "壊疽",
+    "腫脹",
+    "疼痛",
+    "熱感",
+    "発赤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "急性炎症の初期には、血管が広がり（発赤・熱感）、血管から液がしみ出し（腫脹）、痛みを起こす物質が出る（疼痛）。壊疽は、壊死した組織に腐敗や乾燥が加わった状態で、組織の障害がかなり進んでから起こるものなので、初期にはみられない。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "壊疽は、血流がとだえる・感染するなどで組織が死に（壊死）、そこに腐敗や乾燥が加わった状態。炎症の初期の徴候ではなく、障害が進んだ結果なので「みられない」に当たる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腫脹は初期からみられる。血管の透過性が高まり、血漿成分が組織にしみ出して（浮腫）腫れる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "疼痛は初期からみられる。ブラジキニンなどの発痛物質が神経の終末を刺激し、腫れによる圧迫も加わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "熱感は初期からみられる。血管が広がって血流が増え、局所が温かくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発赤は初期からみられる。血管の拡張による充血で赤くなる。"
+     }
+    ],
+    "key_points": [
+     "炎症の4徴候（ケルスス）：発赤・熱感・腫脹・疼痛。これに機能障害を加えて5徴候とする。",
+     "発赤・熱感＝血管拡張、腫脹＝血管透過性の亢進（滲出）、疼痛＝発痛物質と圧迫。",
+     "壊疽は壊死に腐敗・乾燥が加わった状態で、炎症の初期の徴候ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "炎症の5徴候としくみ",
+     "note": "ケルススが発赤・熱感・腫脹・疼痛の4つを記し、のちに機能障害が加えられた（誰が加えたかは資料により書き方が違う）。発赤と熱感は血管拡張による血流増加、腫脹は血管から血漿たんぱくと水がもれること、疼痛はブラジキニンやヒスタミンなどの化学物質による。",
+     "reference": "Wikipedia「Inflammation」 https://en.wikipedia.org/wiki/Inflammation"
+    },
+    {
+     "topic": "急性炎症のその後",
+     "note": "原因が取り除かれると、炎症を起こす物質は寿命が短いので多くはおさまる（消散）。うみがたまると膿瘍になり、長引けば慢性炎症になる。慢性炎症では線維化（瘢痕）や組織の破壊が起こりうる。",
+     "reference": "Wikipedia「Inflammation」 https://en.wikipedia.org/wiki/Inflammation"
+    },
+    {
+     "topic": "壊疽の種類",
+     "note": "壊疽は血流不足や感染による組織の死で、壊死の一つの型。乾性壊疽は感染のない虚血で、黒く乾いて縮む（末梢動脈疾患など）。湿性壊疽は細菌感染を伴って腫れ、においが強く、敗血症につながることがある。ガス壊疽はクロストリジウムなどで組織にガスがたまり、急に広がる。糖尿病や喫煙が関係する。",
+     "reference": "Wikipedia「Gangrene」 https://en.wikipedia.org/wiki/Gangrene"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A077",
+     "title": "第61回PT国試 午前第77問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM077/",
+     "title": "61AM077｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inflammation",
+     "title": "Inflammation（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gangrene",
+     "title": "Gangrene（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「みられないのはどれか」と否定形で聞かれている。4徴候を覚えていれば、それ以外の壊疽を選ぶだけ。機能障害が選択肢に出た場合は5徴候の1つなので「みられる」側に入る。",
+   "memory_tip": "4徴候は「赤い・熱い・腫れる・痛い」と、体で感じる順に並べて覚える。そこに「使えない（機能障害）」を足すと5徴候。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "臨床心理学／精神分析",
+    "臨床心理学／転移・逆転移"
+   ],
+   "stem": "転移で誤っているのはどれか。",
+   "choices": [
+    "転移は逆転移を誘発する。",
+    "転移は行動化の原因となる。",
+    "心理治療の目的は陽性転移の出現である。",
+    "転移の解釈は患者の葛藤を解消する手段となる。",
+    "患者が好意を治療者に向けるのは陽性転移である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "転移とは、患者が昔の大切な人（親など）に向けていた感情を、目の前の治療者に向けてしまうこと。転移は治療の「材料・手がかり」であり、それを解釈して患者が自分の葛藤に気づくことが目的である。陽性転移を出すこと自体を目的とする3が誤りで、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "内容は正しいので、答えではない。患者の転移に反応して、治療者の側にも患者への感情が生じる。これを逆転移という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内容は正しいので、答えではない。転移で生じた感情を言葉にせず、遅刻・治療の拒否・急な要求などの行動で表すことを行動化（アクティングアウト）という。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "内容が誤りなので、これが答え。転移は治療を進めるための手段・材料であって目的ではない。目的は、転移を解釈して背景にある葛藤に患者自身が気づき、解消していくこと。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内容は正しいので、答えではない。転移の解釈は精神分析の中心となる技法で、患者が自分の葛藤に気づく（洞察）手助けになる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内容は正しいので、答えではない。好意・信頼・愛情などの肯定的な感情を向けるのが陽性転移、敵意・反発などの否定的な感情を向けるのが陰性転移。"
+     }
+    ],
+    "key_points": [
+     "転移＝患者が過去の重要な人物への感情を治療者に向けること。逆転移＝治療者が患者に向ける感情。",
+     "陽性転移＝好意・信頼、陰性転移＝敵意・反発。",
+     "転移は治療の目的ではなく材料。解釈して葛藤への気づきにつなげる。",
+     "行動化＝感情を言葉でなく行動で表すこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "転移と逆転移",
+     "note": "転移は、過去の関係でいだいた感情や願いが、無意識のうちに今の相手（治療者）に向けられること。フロイトは、はじめ転移を治療の妨げと考えたが、分析すれば治療の大きな道具になるとした。逆転移は治療者側の感情で、それに気づくことで患者が何を引き出そうとしているかの手がかりにもなる。",
+     "reference": "Wikipedia「Transference」 https://en.wikipedia.org/wiki/Transference"
+    },
+    {
+     "topic": "リハビリ場面での転移",
+     "note": "長くかかわるリハビリでは、患者がセラピストに強い好意や依存、反対に不満や怒りを向けることがある。これは目の前のセラピスト個人への評価だけでなく、転移の場合もある。ただし怒りが実際の対応への正当な反応であることもあるので、すぐ転移と決めつけない。",
+     "reference": "Wikipedia「Transference」 https://en.wikipedia.org/wiki/Transference"
+    },
+    {
+     "topic": "防衛機制との区別",
+     "note": "転移は治療関係の中で起こる感情の向け替えで、防衛機制の「投影」「置き換え」と似ているが、国試では「治療者との関係で起こるもの」として転移が問われる。行動化も、感情を言葉にできないときの表れとして一緒に出題されやすい。",
+     "reference": "Wikipedia「Transference」 https://en.wikipedia.org/wiki/Transference（行動化の記述はこのページにはなく、解説サイト2件で確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A078",
+     "title": "第61回PT国試 午前第78問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM078/",
+     "title": "61AM078｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transference",
+     "title": "Transference（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。陽性転移は治療関係を築くのに役立つ面があるため「出せばよい」と思いやすいが、出すこと自体は目的ではない。",
+   "memory_tip": "転移は「治療の道具」、目的は「気づき（洞察）と葛藤の解消」と、道具と目的を分けて考える。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "心理学／記憶の分類",
+    "高次脳機能／陳述記憶と手続き記憶"
+   ],
+   "stem": "自動販売機で飲料を買う手順において、陳述記憶が必要なのはどれか。",
+   "choices": [
+    "財布を開ける。",
+    "小銭を投入する。",
+    "取出口のフタを開ける。",
+    "飲料を取り出す。",
+    "つり銭を確認する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "陳述記憶は、言葉で説明できる事実や出来事の記憶で、意識して思い出して使う。つり銭の確認は、商品の値段と入れた金額を思い出して、戻ったお金が合っているかを照らし合わせる作業なので陳述記憶が必要。ほかの4つは、くり返しで体が覚えた動作（手続き記憶）でできる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "財布を開けるのは、くり返しで身についた動作。意識して思い出さなくてもできる手続き記憶で行える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小銭を投入口に入れるのは、体で覚えた操作の手順で、手続き記憶で行える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "取出口のフタを開けるのは、運動として身についた動作で、手続き記憶で行える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手を伸ばして飲料をつかみ出すのは、自動化された動作で、手続き記憶で行える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "値段や入れた金額という「事実」を思い出し、計算して照らし合わせる必要がある。言葉で説明できる知識を意識して使うので、陳述記憶が必要。"
+     }
+    ],
+    "key_points": [
+     "陳述記憶（顕在記憶）＝言葉で説明できる記憶。エピソード記憶（出来事）と意味記憶（知識）に分かれる。",
+     "非陳述記憶（潜在記憶）の代表が手続き記憶＝体で覚えた動作・技能。",
+     "陳述記憶は海馬など内側側頭葉が中心。海馬が傷ついても手続き記憶は保たれることがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "記憶の分類",
+     "note": "長期記憶は、意識して思い出す陳述記憶（顕在記憶）と、意識せずに働く非陳述記憶（潜在記憶）に分かれる。陳述記憶にはエピソード記憶（いつ・どこで何があったか）と意味記憶（一般的な知識）がある。手続き記憶は自転車の乗り方のような技能の記憶で、非陳述記憶に入る。",
+     "reference": "Wikipedia「Explicit memory」 https://en.wikipedia.org/wiki/Explicit_memory"
+    },
+    {
+     "topic": "海馬と健忘（H.M.の例）",
+     "note": "陳述記憶の形成には海馬を中心とする内側側頭葉が重要。両側の内側側頭葉を切除されたH.M.は新しい陳述記憶を作れなくなったが、運動技能の学習はできた。陳述記憶と手続き記憶が脳の別のしくみで支えられていることを示す例。",
+     "reference": "Wikipedia「Explicit memory」 https://en.wikipedia.org/wiki/Explicit_memory"
+    },
+    {
+     "topic": "リハビリでの活かし方",
+     "note": "記憶障害のある人でも手続き記憶は残りやすいことがあるため、ADLの練習では同じ手順を何度もくり返して体で覚える方法が使われる。一方で、金額の確認や予定の管理のような陳述記憶が必要な場面は、メモや手順書などの外部の手がかりで補う考え方がある。",
+     "reference": "Wikipedia「Explicit memory」 https://en.wikipedia.org/wiki/Explicit_memory（陳述・手続き記憶の分離の部分。リハビリでの応用は一般的な考え方として記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A079",
+     "title": "第61回PT国試 午前第79問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM079/",
+     "title": "61AM079｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Explicit_memory",
+     "title": "Explicit memory（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの手順も「自動販売機の使い方を覚えている」と考えると全部が記憶に見える。動作そのもの（手続き）か、数字や事実を思い出して照らし合わせる作業（陳述）かで分ける。",
+   "memory_tip": "「口で説明できる＝陳述、体がやってくれる＝手続き」と考える。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "精神医学／評価尺度",
+    "評価学／自己評価と他者評価"
+   ],
+   "stem": "質問紙法はどれか。",
+   "choices": [
+    "BDI-Ⅱ",
+    "BPRS",
+    "HAM-D〈HRS-D〉",
+    "HDS-R",
+    "PANSS"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "質問紙法は、本人が質問紙を読んで自分で答える方法（自己記入式）。BDI-Ⅱは本人が21項目に自分で答える抑うつの自己評価尺度なので質問紙法に当たる。ほかの4つは、検査者が面接・観察・口頭の質問で評価する方法なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BDI-Ⅱ（ベック抑うつ質問票第2版）は、本人が自分で答える自己記入式の抑うつ尺度で、質問紙法に当たる。21項目を0〜3点で答え、合計0〜63点。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "BPRS（簡易精神症状評価尺度）は、検査者が面接をもとに精神症状を評価する他者評価の尺度。18項目を7段階で評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "HAM-D（ハミルトンうつ病評価尺度）は、臨床家が面接してうつの重症度を評価する他者評価の尺度。同じうつの尺度でも、自己記入式のBDI-Ⅱとは方法が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "HDS-R（改訂長谷川式簡易知能評価スケール）は、検査者が口頭で質問して答えてもらう認知機能検査で、質問紙法ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "PANSS（陽性・陰性症状評価尺度）は、訓練を受けた臨床家が半構造化面接で統合失調症の症状を評価する他者評価の尺度。"
+     }
+    ],
+    "key_points": [
+     "質問紙法＝本人が自分で記入する（自己評価）。BDI-Ⅱは自己記入式。",
+     "HAM-D・BPRS・PANSSは面接で検査者がつける他者評価。",
+     "HDS-RやMMSEは検査者が口頭で質問する認知機能検査。",
+     "うつの尺度は「BDI-Ⅱ＝自己評価」「HAM-D＝他者評価」の対で覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BDI-Ⅱ（ベック抑うつ質問票）",
+     "note": "1996年に原版（1961年）を改訂したもので、13歳以上が対象。21項目を0〜3点で自分で答え、合計0〜63点。目安は0〜13点が極軽度、14〜19点が軽度、20〜28点が中等度、29〜63点が重度とされる。HAM-Dとの相関も報告されている。",
+     "reference": "Wikipedia「Beck Depression Inventory」 https://en.wikipedia.org/wiki/Beck_Depression_Inventory"
+    },
+    {
+     "topic": "HAM-DとBPRS",
+     "note": "HAM-D（1960年、ハミルトン）は臨床家が評価するうつの重症度尺度で、原版は17項目。診断のための道具ではなく、重症度を測るためのもの。BPRS（1962年、Overall と Gorham）は18項目を1〜7の7段階で評価する、精神症状全般の他者評価尺度。",
+     "reference": "Wikipedia「Hamilton Rating Scale for Depression」 https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression／「Brief Psychiatric Rating Scale」 https://en.wikipedia.org/wiki/Brief_Psychiatric_Rating_Scale"
+    },
+    {
+     "topic": "PANSSとHDS-R",
+     "note": "PANSS（1987年）は約45分の半構造化面接で、陽性尺度7項目・陰性尺度7項目・総合精神病理尺度16項目の計30項目を1〜7点で評価する（合計30〜210点）。HDS-Rは検査者が口頭で行う認知症のスクリーニング検査で、20点以下で認知症の疑いとされる。",
+     "reference": "Wikipedia「Positive and Negative Syndrome Scale」 https://en.wikipedia.org/wiki/Positive_and_Negative_Syndrome_Scale／Wikipedia「長谷川式認知症スケール」 https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%B7%9D%E5%BC%8F%E8%AA%8D%E7%9F%A5%E7%97%87%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A080",
+     "title": "第61回PT国試 午前第80問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM080/",
+     "title": "61AM080｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beck_Depression_Inventory",
+     "title": "Beck Depression Inventory（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression",
+     "title": "Hamilton Rating Scale for Depression（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brief_Psychiatric_Rating_Scale",
+     "title": "Brief Psychiatric Rating Scale（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Positive_and_Negative_Syndrome_Scale",
+     "title": "Positive and Negative Syndrome Scale（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%B7%9D%E5%BC%8F%E8%AA%8D%E7%9F%A5%E7%97%87%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB",
+     "title": "長谷川式認知症スケール（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「質問する」検査は全部質問紙法に見えるが、HDS-Rのように検査者が口頭で質問する方法は質問紙法ではない。また、BDI-ⅡとHAM-Dはどちらも抑うつの尺度なので、対象ではなく「誰がつけるか」で分ける。",
+   "memory_tip": "名前に「Rating Scale（評価尺度）」が付くHAM-D（HRS-D）・BPRSは検査者がつける、と考えると見分けやすい。BDIの「I」はInventory（質問票）。"
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "整形外科学／手の変形性関節症",
+    "解剖学／手の関節"
+   ],
+   "stem": "Heberden結節の好発部位はどれか。",
+   "choices": [
+    "遠位指節間関節",
+    "遠位橈尺関節",
+    "近位指節間関節",
+    "近位橈尺関節",
+    "中手指節関節"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "Heberden（ヘバーデン）結節は、指先にいちばん近い遠位指節間（DIP）関節にできる変形性関節症の骨のこぶである。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "Heberden結節はDIP関節の変形性関節症。関節の背側にこぶが2つ並び、指が曲がることがある。中年以降の女性に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "遠位橈尺関節は手首のところで橈骨と尺骨がつくる関節で、指の関節ではない。Heberden結節の部位ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "近位指節間（PIP）関節にできる同じような結節は、Bouchard（ブシャール）結節と呼ぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "近位橈尺関節は肘にある橈骨と尺骨の関節で、前腕の回内・回外にはたらく。Heberden結節の部位ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "中手指節（MP）関節は指の付け根の関節。手の変形性関節症では比較的少なく、関節リウマチでよく侵される部位である。"
+     }
+    ],
+    "key_points": [
+     "Heberden結節＝DIP関節。",
+     "Bouchard結節＝PIP関節。",
+     "手の変形性関節症はDIP・PIP・母指CM関節に多く、関節リウマチはMP・PIP関節に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Heberden結節の特徴",
+     "note": "原因ははっきりしていない。腫れや痛みを伴うことがあり、第1関節の近くに水ぶくれのようなふくらみ（粘液嚢腫）ができることもある。関節リウマチとは別の病気である。",
+     "reference": "日本整形外科学会「ヘバーデン結節」https://www.joa.or.jp/public/sick/condition/heberden_nodes.html"
+    },
+    {
+     "topic": "手の変形性関節症で侵されやすい関節",
+     "note": "DIP関節、PIP関節、母指の手根中手（CM）関節が代表的。なかでも母指CM関節は痛みが出やすい。手首は比較的侵されにくい。",
+     "reference": "MSD Manual Professional, Osteoarthritis https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    },
+    {
+     "topic": "関節リウマチとの見分け",
+     "note": "関節リウマチはMP関節（とくに示指・中指）とPIP関節に多く、DIP関節は侵さないとされる。左右対称に腫れやすい点も特徴である。",
+     "reference": "MSD Manual Professional, Rheumatoid Arthritis https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra ／ 日本整形外科学会「関節リウマチ」https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku31-35national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題31~35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/heberden_nodes.html",
+     "title": "ヘバーデン結節（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa",
+     "title": "Osteoarthritis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rheumatoid_arthritis.html",
+     "title": "関節リウマチ（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "PIP関節（Bouchard結節）との取り違えに注意。関節リウマチはDIP関節を原則として侵さない点もあわせて区別する。",
+   "memory_tip": "指先側から付け根側へ、DIP（Heberden）、PIP（Bouchard）の順に並べて整理する。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "整形外科学／肩の徒手検査",
+    "評価学／整形外科的テスト"
+   ],
+   "stem": "腱板断裂損傷の徒手検査で陽性となる可能性が最も高いのはどれか。",
+   "choices": [
+    "anterior apprehension test",
+    "drop arm test",
+    "Morley test",
+    "Thompson test",
+    "Yargason test"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "drop arm test（腕落下テスト）は、外転した腕を支えられるか、ゆっくり下ろせるかをみる腱板断裂の検査である。ほかの4つは調べる病態が別なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "anterior apprehension testは、肩を外転・外旋させて前方へのはずれやすさ（前方不安定性）をみる検査。脱臼しそうな不安感が出れば陽性で、腱板断裂の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "検者が肩を90°ほど外転させて手を離し、保持できずに腕が落ちれば陽性。腱板（とくに棘上筋）の断裂を疑う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Morley testは、鎖骨の上のくぼみ（斜角筋の間）で腕神経叢を圧迫し、痛みやしびれが腕に広がるかをみる胸郭出口症候群の検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thompson testは、うつ伏せでふくらはぎをつかみ、足関節が底屈するかをみる。底屈しない、または弱ければアキレス腱断裂を疑う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Yargason（一般的なつづりはYergason）testは、肘を90°曲げ、前腕の回外に抵抗を加えて結節間溝の痛みをみる。上腕二頭筋長頭腱の障害の検査である。"
+     }
+    ],
+    "key_points": [
+     "drop arm test＝腱板断裂。",
+     "anterior apprehension test＝肩の前方不安定性、Yergason test＝上腕二頭筋長頭腱。",
+     "Morley test＝胸郭出口症候群、Thompson test＝アキレス腱断裂。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "drop arm testの限界",
+     "note": "陽性なら腱板断裂を疑う手がかりになるが、見落としが少なくない。複数の研究をまとめた解析では、特異度は高い一方で感度は低かった。1つの検査だけで決めず、ほかの所見や画像と組み合わせる。",
+     "reference": "Lädermann A, et al. KSSTA 2021（要約のみ確認）https://doi.org/10.1007/s00167-020-06136-9 ／ Hermans J, et al. JAMA 2013（要約のみ確認）https://doi.org/10.1001/jama.2013.276187"
+    },
+    {
+     "topic": "腱板断裂の症状と原因",
+     "note": "中年以降に多く、外傷がきっかけのものが約半数で、残りははっきりした原因がない。夜間痛や、挙げるときの力の入りにくさがみられる。腕は挙げられる人が多く、拘縮が少ない点が五十肩との違いである。",
+     "reference": "日本整形外科学会「肩腱板断裂」https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html"
+    },
+    {
+     "topic": "胸郭出口症候群の検査",
+     "note": "Morley testのほかに、Adson、Wright、Roos、Edenの各テストがある。Adson・Wright・Edenは橈骨動脈の脈の変化を、Roosは手指の屈伸を続けられるかをみる。",
+     "reference": "日本整形外科学会「胸郭出口症候群」https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku31-35national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題31~35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.2013.276187",
+     "title": "Does this patient with shoulder pain have rotator cuff disease?（JAMA 2013）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-020-06136-9",
+     "title": "Reliable diagnosis of posterosuperior rotator cuff tears（KSSTA 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/0095399703258690",
+     "title": "An evaluation of the apprehension, relocation, and surprise tests（Am J Sports Med 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2340/16501977-2563",
+     "title": "Accuracy of examination of the long head of the biceps tendon（J Rehabil Med 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2176/nmc.42.237",
+     "title": "Upper plexus thoracic outlet syndrome（Neurol Med Chir 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html",
+     "title": "胸郭出口症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/achilles-tendon-tears",
+     "title": "Achilles Tendon Tears（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html",
+     "title": "肩腱板断裂（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩の検査が3つ（apprehension・drop arm・Yergason）混ざっている。同じ肩でも、調べる組織（関節の安定性・腱板・二頭筋腱）が違う。drop armが陰性でも、腱板断裂は否定できない。",
+   "memory_tip": "drop arm＝腕が落ちる、と名前どおりに覚える。残りは検査名と部位を1対1で結ぶ。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／筋緊張検査（MAS）",
+    "神経系／痙縮"
+   ],
+   "stem": "肘関節屈曲位から伸展方向へ他動的に動かしたときに、可動域の全範囲にわたり抵抗感が感じられたが、運動は容易であった。MAS〈modified Ashworth scale〉における筋緊張のレベルはどれか。",
+   "choices": [
+    "0",
+    "1",
+    "1+",
+    "2",
+    "3"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "抵抗が可動域の全範囲にあるが、動かすのは容易、という所見はMASの2に当たる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "0は筋緊張の亢進がない状態。抵抗感があるので当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1は軽度の亢進で、ひっかかって消える感じ、または可動域の終わりにわずかな抵抗がある程度。全範囲の抵抗ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1+は、ひっかかりのあと、残りの可動域（全体の半分未満）にわずかな抵抗が続く状態。全範囲には及ばない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "2は、可動域のほとんどにわたって筋緊張がはっきり高いが、動かすのは容易な状態。設問の所見と合う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "3は筋緊張の亢進が強く、他動運動が困難な状態。「運動は容易」という所見と合わない。"
+     }
+    ],
+    "key_points": [
+     "抵抗の範囲：1は終末かひっかかりのみ、1+は半分未満、2はほぼ全域。",
+     "2と3の分かれ目は、動かすのが容易か困難か。",
+     "4は屈曲位か伸展位で固まって動かない状態。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MASの6段階",
+     "note": "段階は0、1、1+、2、3、4の6つ。1+があるのがmodified（修正版）の特徴である。2の原文は可動域の「大部分」での亢進という表現で、設問は「全範囲」と書いている。",
+     "reference": "Shirley Ryan AbilityLab, Rehabilitation Measures Database https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale"
+    },
+    {
+     "topic": "Tardieuスケール",
+     "note": "遅い速度と速い速度の両方で他動運動をして、抵抗をみる評価法。速度で抵抗が変わるという痙縮の定義には、Ashworth系より理屈のうえで合う。ただし、信頼性や妥当性の研究はまだ少ないとされた。",
+     "reference": "Haugh AB, et al. Disabil Rehabil 2006（要約のみ確認）https://doi.org/10.1080/09638280500404305"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku31-35national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題31~35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale",
+     "title": "Ashworth Scale / Modified Ashworth Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1080/09638280500404305",
+     "title": "A systematic review of the Tardieu Scale（Disabil Rehabil 2006）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「全範囲に抵抗」だけを見て3を選ばない。「運動は容易」なら2。",
+   "memory_tip": "まず抵抗の出る範囲（終末、半分未満、ほぼ全域）を見て、次に動かしやすさ（容易、困難、不能）を見る。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "内科学／動脈血ガス分析",
+    "呼吸器／異常呼吸"
+   ],
+   "stem": "動脈血ガス分析結果がpH7.32、PaCO2 33 Torr、PaO2 83 Torr、HCO3⁻ 17 mEq/Lである場合に予想される呼吸様式はどれか。",
+   "choices": [
+    "徐呼吸",
+    "頻呼吸",
+    "無呼吸",
+    "Kussmaul呼吸",
+    "Cheyne-Stokes呼吸"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "pHが低く、HCO3⁻も低いので代謝性アシドーシスで、PaCO2の低下は呼吸による代償である。このとき特徴的な深く大きい呼吸がKussmaul呼吸なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "徐呼吸は呼吸の回数が減ること。換気が落ちるとCO2がたまりやすく、PaCO2が下がっている今回の所見と合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頻呼吸は呼吸の回数が増えること。代謝性アシドーシスの代償で特徴的なのは回数よりも深さなので、Kussmaul呼吸のほうが適切。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "無呼吸では呼吸が止まってCO2がたまるため、PaCO2の低下と合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Kussmaul呼吸は深く大きい呼吸が規則的に続くもの。CO2を多く吐き出して、アシドーシスを打ち消す方向にはたらく。糖尿病性ケトアシドーシスや腎不全などでみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Cheyne-Stokes呼吸は、呼吸がだんだん大きくなってから小さくなり、無呼吸をはさんで繰り返す型。心不全や脳の障害などでみられ、代謝性アシドーシスの代償ではない。"
+     }
+    ],
+    "key_points": [
+     "pH 7.35未満は酸性側。HCO3⁻が低ければ代謝性アシドーシス。",
+     "代償としてPaCO2が下がる（深く大きい呼吸で吐き出す）。",
+     "代謝性アシドーシスの深大呼吸＝Kussmaul呼吸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代償が適切かを確かめる式",
+     "note": "代謝性アシドーシスで予想されるPaCO2は、1.5×HCO3⁻＋8（±2）が目安。今回は1.5×17＋8＝33.5で、実測の33とほぼ一致し、呼吸の代償として説明できる。大きく外れるときは、別の酸塩基異常の合併を考える。",
+     "reference": "MSD Manual Professional, Acid-Base Disorders https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders"
+    },
+    {
+     "topic": "代謝性アシドーシスの原因",
+     "note": "アニオンギャップが増えるものに、ケトアシドーシス、乳酸アシドーシス、腎不全、一部の中毒がある。アニオンギャップが正常のものには、下痢などで重炭酸が失われる場合や尿細管性アシドーシスがある。",
+     "reference": "MSD Manual Professional, Metabolic Acidosis https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis"
+    },
+    {
+     "topic": "Cheyne-Stokes呼吸が起こるしくみ",
+     "note": "心不全では、呼吸の調節がCO2の変化に敏感になりすぎ、肺から化学受容器まで血液が届く時間も延びるため、呼吸の行きすぎと戻りすぎが繰り返されると説明される。呼吸中枢の感受性の低下とする解説もあり、資料により表現が違う。",
+     "reference": "Orr JE, et al. Respirology 2017（要約のみ確認）https://doi.org/10.1111/resp.12927"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku31-35national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題31~35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+     "title": "Acid-Base Disorders（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/metabolic-acidosis",
+     "title": "Metabolic Acidosis（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1111/resp.12927",
+     "title": "Pathogenesis of central and complex sleep apnoea（Respirology 2017）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "PaCO2が低いことだけを見て呼吸性アルカローシスと決めない。pHは酸性側なので、主な異常はHCO3⁻の低下（代謝性）。また、今回のようなpHの軽い低下では、実際には目立つ症状が出ないこともある。",
+   "memory_tip": "pH、HCO3⁻、PaCO2の順に見る。pHと同じ向きの原因を主な異常とし、残りを代償と考える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "評価学／がんの全身状態（KPS）",
+    "評価学／ADL・バランスの尺度"
+   ],
+   "stem": "がん患者の身体機能評価尺度はどれか。",
+   "choices": [
+    "Barthel Index",
+    "FBS",
+    "FIM",
+    "KPS〈Karnofsky performance scale〉",
+    "mRS"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "KPS（Karnofsky performance scale）は、がん患者の全身状態と身体の活動能力を0〜100で表す尺度である。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Barthel Indexは、食事・移乗・歩行などの基本的ADLを0〜100点でみる尺度。がんに特化した尺度ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FBS（Functional Balance Scale、Berg Balance Scaleと同じもの）は、14項目でバランスをみる尺度。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "FIMは、運動13項目と認知5項目で、日常生活の介助量をみる尺度。がんに特化した尺度ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "KPSは100（症状がない）から0（死亡）まで10刻みで、活動の程度、介助や医療の必要度を表す。がんの全身状態の評価に広く使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "mRS（modified Rankin Scale）は、主に脳卒中後の生活の自立度（障害の程度）を大まかに段階づける尺度。"
+     }
+    ],
+    "key_points": [
+     "がんの全身状態の尺度＝KPSとECOG PS。",
+     "KPSは点が高いほど良い（100が最良）。ECOG PSは数字が小さいほど良い（0が最良）。",
+     "Barthel・FIMはADL、FBSはバランス、mRSは主に脳卒中の自立度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "KPSの目安となる点",
+     "note": "80は努力すれば普通の活動ができる、70は身の回りのことはできるが普通の活動や仕事はできない、50はかなりの介助と頻繁な医療が必要、という段階である。",
+     "reference": "ECOG-ACRIN, ECOG Performance Status https://ecog-acrin.org/resources/ecog-performance-status/"
+    },
+    {
+     "topic": "ECOG Performance Status",
+     "note": "0から4（5は死亡）で表す。0は発病前と同じ活動、1は激しい活動は制限、2は身の回りはできるが仕事は不可で日中の半分より多く起きている、3は日中の半分より多くを臥床か座位、4は常に臥床か座位。KPSとの対応は目安で、正確な換算ではない。",
+     "reference": "ECOG-ACRIN https://ecog-acrin.org/resources/ecog-performance-status/"
+    },
+    {
+     "topic": "ADL尺度の点の範囲",
+     "note": "Barthel Indexは10項目で0〜100点。FIMは18項目で18〜126点。FBSは14項目（各0〜4点）で0〜56点。",
+     "reference": "Shirley Ryan AbilityLab https://www.sralab.org/rehabilitation-measures/barthel-index ／ https://www.sralab.org/rehabilitation-measures/functional-independence-measure ／ https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku31-35national-examanation-pm/",
+     "title": "第53回理学療法士国家試験解説【午後問題31~35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ecog-acrin.org/resources/ecog-performance-status/",
+     "title": "ECOG Performance Status Scale（ECOG-ACRIN）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/barthel-index",
+     "title": "Barthel Index（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/functional-independence-measure",
+     "title": "Functional Independence Measure（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/berg-balance-scale",
+     "title": "Berg Balance Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/modified-rankin-handicap-scale",
+     "title": "Modified Rankin Handicap Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Barthel IndexやFIMもがん患者に使うことはあるが、問われているのはがんの身体機能（全身状態）の尺度。KPSとECOG PSは、良い方向の数字が逆。",
+   "memory_tip": "KPSは「百点満点」、ECOG PSは「0が元気」と向きを対にして覚える。"
+  }
+ ]
+}

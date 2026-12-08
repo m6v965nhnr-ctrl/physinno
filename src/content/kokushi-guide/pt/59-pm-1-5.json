@@ -1,0 +1,569 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／股関節の回旋"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準1995年）に従って図のように左股関節の可動域を測定する。\n正しいのはどれか。",
+   "choices": [
+    "基本軸は体幹との平行線である。",
+    "参考可動域は60度である。",
+    "固定部位は脊柱である。",
+    "移動軸は腓骨である。",
+    "背臥位で行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図は、股関節と膝関節を曲げた状態で、左の足部が正中をこえて内側へ動いている。足部が内側へ動くのは股関節の外旋の測定である。股関節の回旋は背臥位で、股関節と膝関節を90度曲げて測るので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "「体幹と平行な線」は、股関節の屈曲・伸展の基本軸。回旋の基本軸は「膝蓋骨より下ろした垂直線」である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節の外旋の参考可動域は45度（内旋も45度）。60度ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "回旋の測定で気をつけるのは骨盤の代償。測定法の注意点は「骨盤の代償を少なくする」で、脊柱を固定部位とする決まりではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "回旋の移動軸は下腿中央線（膝蓋骨の中心と、足関節の内果・外果の中央を結ぶ線）。腓骨（腓骨頭と外果を結ぶ線）は、膝関節の屈曲・伸展の移動軸である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "股関節の外旋・内旋は、背臥位で股関節と膝関節を90度屈曲位にして行う、と決められている。"
+     }
+    ],
+    "key_points": [
+     "股関節の外旋・内旋：参考可動域はどちらも45度。",
+     "基本軸は膝蓋骨より下ろした垂直線、移動軸は下腿中央線（膝蓋骨中心と内外果中央を結ぶ線）。",
+     "背臥位で股関節・膝関節90度屈曲位、骨盤の代償を少なくする。",
+     "股関節90度屈曲位では、足部が内側へ動くと外旋、外側へ動くと内旋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節の関節可動域（全方向）",
+     "note": "屈曲0-125度、伸展0-15度、外転0-45度、内転0-20度、外旋0-45度、内旋0-45度。屈曲・伸展の基本軸は体幹と平行な線、外転・内転は両側の上前腸骨棘を結ぶ線への垂直線、回旋は膝蓋骨より下ろした垂直線。移動軸は、屈曲・伸展が大腿骨、外転・内転が大腿中央線、回旋が下腿中央線。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法（2022年4月改訂）」下肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "股関節内転の測り方",
+     "note": "内転は背臥位で骨盤を固定し、下肢が外旋しないようにして測る。反対側の下肢がじゃまになるので、反対側の下肢を屈曲挙上して、その下を通して内転させる。図で脚を交差させる問題は、内転なのか回旋なのかを、膝が曲がっているかどうかで見分ける。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "膝関節の屈曲・伸展",
+     "note": "膝関節の屈曲は0-130度、伸展は0度。基本軸は大腿骨、移動軸は腓骨（腓骨頭と外果を結ぶ線）。屈曲は股関節を曲げた肢位で行う（大腿直筋などの二関節筋の影響を除くため）。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B001",
+     "title": "第59回PT国試 午後第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM001/",
+     "title": "59PM001｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）下肢測定",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "足部が内側へ動くので「内旋」と思いやすいが、股関節で見ると外旋。運動の名前を間違えると、参考可動域や軸の選択肢を読み違える。腓骨は膝関節屈曲の移動軸なので、関節を取り違えた選択肢になっている。",
+   "memory_tip": "股関節90度屈曲位の回旋は、下腿を針にして考える。足部が内へ動けば外旋、外へ動けば内旋と、足部の向きと名前が逆になる。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "運動学／肩関節の筋"
+   ],
+   "stem": "Danielsらの徒手筋力テストで肩関節屈曲の段階3を測定する際、図のような代償がみられた。\n代償運動を生じさせている筋はどれか。",
+   "choices": [
+    "僧帽筋",
+    "棘上筋",
+    "大胸筋",
+    "上腕二頭筋",
+    "上腕三頭筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "図では、腕を前に上げるときに上腕が外へ回され（肩関節外旋）、手のひらが上を向いている。肩を外旋すると上腕二頭筋（とくに長頭）が肩の屈曲に働きやすくなり、それで屈曲を助けようとする代償である。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽筋（上部線維）を使う代償は、肩甲骨を持ち上げる（肩をすくめる）動きとして現れる。図の外旋とは違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘上筋は主に肩関節の外転（三角筋を助ける）と上腕骨頭の安定に働く筋で、外旋して屈曲を助ける代償の説明にはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大胸筋を使う代償は、腕を内側へ寄せる（水平内転）や内旋の方向に出る。図のような外旋にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "上腕二頭筋は肩関節の屈曲を弱く助ける筋。肩を外旋させると二頭筋で屈曲しやすくなるため、外旋位で腕を上げる代償が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕三頭筋の長頭は肩関節では伸展（と内転）に働く。屈曲を助けることはできない。"
+     }
+    ],
+    "key_points": [
+     "肩関節屈曲のMMTでの代償：外旋して上げる→上腕二頭筋、肩をすくめる→僧帽筋上部、水平内転→大胸筋。",
+     "代償の問題は、図の「回旋・肩甲骨の動き・肘の動き」を先に読み取る。",
+     "上腕二頭筋は肩の屈曲を弱く助け、上腕三頭筋長頭は肩の伸展に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上腕二頭筋の肩での働き",
+     "note": "上腕二頭筋は肘の屈曲と前腕の回外の主な筋だが、肩関節もまたぐため、肩の屈曲を弱く助ける。長頭の腱は上腕骨頭を関節窩に保つ働きもある。外旋位では外転を助けることもあるとされる。",
+     "reference": "Wikipedia「Biceps」https://en.wikipedia.org/wiki/Biceps 、Kenhub「Biceps brachii muscle」https://www.kenhub.com/en/library/anatomy/biceps-brachii-muscle"
+    },
+    {
+     "topic": "棘上筋",
+     "note": "回旋筋腱板（ローテーターカフ）の1つ。三角筋と協力して肩を外転し、上腕骨頭を関節窩に引きつけて安定させる。外転の初めの部分で特に働き、その後は三角筋が主になるとされる。",
+     "reference": "Kenhub「Supraspinatus muscle」https://www.kenhub.com/en/library/anatomy/supraspinatus-muscle 、Wikipedia「Supraspinatus muscle」https://en.wikipedia.org/wiki/Supraspinatus_muscle"
+    },
+    {
+     "topic": "上腕三頭筋",
+     "note": "主な働きは肘の伸展。長頭は肩甲骨から起こるので肩関節もまたぎ、腕を後ろへ引く（伸展）と、体に寄せる（内転）に働く。肩の屈曲には働かない。",
+     "reference": "Kenhub「Triceps brachii muscle」https://www.kenhub.com/en/library/anatomy/triceps-brachii-muscle 、Wikipedia「Triceps」https://en.wikipedia.org/wiki/Triceps"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B002",
+     "title": "第59回PT国試 午後第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM002/",
+     "title": "59PM002｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/supraspinatus-muscle",
+     "title": "Supraspinatus muscle（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/triceps-brachii-muscle",
+     "title": "Triceps brachii muscle（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/biceps-brachii-muscle",
+     "title": "Biceps brachii muscle（Kenhub）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+     "title": "Supraspinatus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Triceps",
+     "title": "Triceps（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕二頭筋は「肘を曲げる筋」という印象が強く、肩の代償の筋として思いつきにくい。肘が伸びていても、肩を外旋させる形で二頭筋が使われる点に注意。",
+   "memory_tip": "代償は「その動きを作る筋」を答える。外旋して上げているなら、外旋位で働きやすくなる屈曲の補助筋（上腕二頭筋）を探す、と考える。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "整形外科／足根管症候群",
+    "評価学／足部・足関節の検査"
+   ],
+   "stem": "45歳の男性。足底のしびれと疼痛を感じたため病院を受診した。足底に放散する痛みを自覚し、母指外転筋の筋萎縮を認めた。\nこの患者の内果下方で陽性となる検査はどれか。",
+   "choices": [
+    "Silfverskiöld test",
+    "Single heel rising test",
+    "Thompson test",
+    "Tinel sign",
+    "Too many toes sign"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "足底のしびれ・放散痛と、母趾外転筋の萎縮は、内果の後下方にある足根管で脛骨神経（その枝の内側足底神経など）が圧迫される足根管症候群を示す。圧迫部位（内果下方）を叩くと足底へしびれが走るTinel signが陽性になるので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Silfverskiöld testは、膝を伸ばしたときと曲げたときの足関節背屈角度を比べ、背屈を制限しているのが腓腹筋かヒラメ筋かを見分ける検査。神経の圧迫を調べる検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Single heel rising test（片脚つま先立ち）は、後脛骨筋腱の機能不全をみる検査。できなければ後脛骨筋腱の障害を疑う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Thompson testは、腹臥位でふくらはぎを握っても足が底屈しなければアキレス腱断裂を疑う検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Tinel signは、神経が圧迫されている所を軽く叩くと、その神経の先の領域にしびれが走る所見。足根管症候群では内果の下方で陽性になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Too many toes signは、後ろから見ると外側に足趾が多く見える所見で、後脛骨筋腱機能不全による扁平足（前足部の外転）を示す。神経の検査ではない。"
+     }
+    ],
+    "key_points": [
+     "足根管＝内果の後下方。屈筋支帯の下を脛骨神経が通り、内側足底神経と外側足底神経に分かれる。",
+     "足根管症候群：足底のしびれ・痛み、内果下方でTinel sign陽性。",
+     "母趾外転筋は内側足底神経の支配（問題文では「母指外転筋」と書かれているが足の筋）。",
+     "後脛骨筋腱機能不全：Single heel rising test・Too many toes sign。アキレス腱断裂：Thompson test。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足根管症候群",
+     "note": "脛骨神経が内果の後下方の線維骨性のトンネル（屋根は屈筋支帯）を通り、内側・外側足底神経に分かれる所で圧迫される。痛み・灼熱感・しびれが内果の後ろや踵の内側から足底・足趾へ広がり、立つ・歩くと悪化する。内果下方を叩くとしびれが走ることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Tarsal Tunnel Syndrome」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/tarsal-tunnel-syndrome"
+    },
+    {
+     "topic": "Thompson test（Simmonds test）",
+     "note": "腹臥位で足をベッドの端から出し、ふくらはぎを握る。正常なら足が底屈するが、動かなければアキレス腱断裂を疑う。部分断裂と完全断裂の区別はこの検査だけではつかないとされる。",
+     "reference": "Wikipedia「Simmonds' test」https://en.wikipedia.org/wiki/Simmonds%27_test"
+    },
+    {
+     "topic": "後脛骨筋腱機能不全（PTTD）",
+     "note": "成人の扁平足（後天性扁平足）の最も多い原因とされる。進むと土踏まずがつぶれ、患側で踵を上げる（つま先立ち）ができなくなる。後ろから見て外側の足趾が多く見えるToo many toes signも、前足部が外へ向く変形を反映する所見として国試で問われる。",
+     "reference": "Wikipedia「Posterior tibial tendon dysfunction」https://en.wikipedia.org/wiki/Posterior_tibial_tendon_dysfunction（Too many toes signの名称は記載なし）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B003",
+     "title": "第59回PT国試 午後第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM003/",
+     "title": "59PM003｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/tarsal-tunnel-syndrome",
+     "title": "Tarsal Tunnel Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
+     "title": "Abductor hallucis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Simmonds%27_test",
+     "title": "Simmonds' test（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_tibial_tendon_dysfunction",
+     "title": "Posterior tibial tendon dysfunction（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2と5はどちらも内果付近を通る後脛骨筋腱の検査なので、「内果下方」という言葉だけで選ぶと迷う。しびれ・放散痛・筋萎縮という神経の症状が決め手。",
+   "memory_tip": "「しびれ＋叩く場所」が問われたらTinel sign。手の手根管（正中神経）と、足の足根管（脛骨神経）を対にして覚える。"
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "神経内科学／くも膜下出血",
+    "画像／頭部CTの読み方"
+   ],
+   "stem": "この患者で疑う疾患はどれか。",
+   "choices": [
+    "髄膜炎",
+    "脳腫瘍",
+    "脳膿瘍",
+    "くも膜下出血",
+    "急性硬膜下血腫"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "突然の意識障害、高い血圧、項部硬直に加え、発症時のCTで脳底部の脳槽（鞍上部の周り）と両側のシルビウス裂に沿って白い高吸収域（血液）が広がっている。くも膜下腔に血液がたまった所見なので、くも膜下出血を疑う。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "髄膜炎でも項部硬直は出るが、発熱や頭痛が数日かけて進むことが多い感染症で、CTで脳槽に血液の高吸収域は出ない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脳腫瘍は症状がゆっくり進むことが多く、CTでは脳の中の腫瘤として写る。突然の発症や脳槽に沿う高吸収域とは合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳膿瘍は頭痛・局所症状などが数日〜数週かけて出る感染症で、画像では周りがリング状に造影される腫瘤として写る。本症例の所見と合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "突然発症・項部硬直・CTで脳底槽〜シルビウス裂の高吸収域がそろう。くも膜下出血（多くは脳動脈瘤の破裂）の典型。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性硬膜下血腫は多くが頭部外傷で起こり、CTでは頭蓋骨の内側に沿った三日月形の高吸収域として写る。外傷の記載もなく、所見の場所が違う。"
+     }
+    ],
+    "key_points": [
+     "くも膜下出血：突然の激しい頭痛・意識障害・項部硬直、CTで脳底槽・シルビウス裂・脳溝の高吸収域。",
+     "原因の多くは脳動脈瘤の破裂（非外傷性の場合）。",
+     "高吸収域の場所で読み分ける：脳槽・脳溝＝くも膜下出血、頭蓋骨の内側に三日月形＝硬膜下血腫、脳の中＝脳出血。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "くも膜下出血の症状と原因",
+     "note": "数秒で頂点に達する激しい頭痛が特徴で、意識消失を伴うこともある。項部硬直などの髄膜刺激症状は、発症直後にはなく、数時間〜24時間以内に出てくることが多い。非外傷性では、先天的な嚢状動脈瘤の破裂が約85%を占めるとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Subarachnoid Hemorrhage (SAH)」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah"
+    },
+    {
+     "topic": "くも膜下出血の合併症と時期",
+     "note": "再出血は7日以内に多い。脳血管攣縮と脳梗塞の危険は発症後72時間〜10日ごろに高まる。水頭症は急性期にも、数週たってからも起こりうる（次の問5につながる）。リハビリの時期や負荷を考えるうえで、この時間の流れを押さえておく。",
+     "reference": "MSDマニュアル プロフェッショナル版「Subarachnoid Hemorrhage (SAH)」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah"
+    },
+    {
+     "topic": "CTの感度と髄膜炎との違い",
+     "note": "くも膜下出血は、発症6時間以内の単純CTで高い感度で見つかり、時間がたつと感度が下がる。髄膜炎は発熱・頭痛・意識の変化などが数日かけて進むことが多く、診断は髄液検査が中心で、CTは腰椎穿刺の前に危険を除くために使われる。",
+     "reference": "Wikipedia「Subarachnoid hemorrhage」https://en.wikipedia.org/wiki/Subarachnoid_hemorrhage 、MSDマニュアル プロフェッショナル版「Acute Bacterial Meningitis」https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/acute-bacterial-meningitis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B004",
+     "title": "第59回PT国試 午後第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM004/",
+     "title": "59PM004｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah",
+     "title": "Subarachnoid Hemorrhage (SAH)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+     "title": "Subdural hematoma（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess",
+     "title": "Brain Abscess（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/acute-bacterial-meningitis",
+     "title": "Acute Bacterial Meningitis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subarachnoid_hemorrhage",
+     "title": "Subarachnoid hemorrhage（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "51歳の女性。突然の意識障害で急性期病院に搬入された。意識レベルはJCSⅢ-200。血圧182/102 mmHg。心拍数72/分。項部硬直は陽性。発症時の頭部CT（別冊No. 1）を別に示す。",
+   "trap": "項部硬直だけで髄膜炎を選ばない。髄膜炎は発熱を伴い、CTに血液は写らない。また「三日月形」は硬膜下血腫の形で、くも膜下出血の形ではない（説明が混ざっている資料もあるので注意）。",
+   "memory_tip": "CTは「白い所がどこにあるか」を先に見る。脳の底の脳槽が白く縁取られていれば、くも膜下出血。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "神経内科学／正常圧水頭症",
+    "神経内科学／くも膜下出血の合併症"
+   ],
+   "stem": "その後、急性期病院で2週間の保存的治療を受け、回復期リハビリテーション病院に転院した。転院後、徐々に自発性低下、行動異常および頻回な転倒を認めた。転院してから約2週後の頭部CT（別冊No. 2）を別に示す。\n考えられる他の特徴的な症状はどれか。",
+   "choices": [
+    "下痢",
+    "発熱",
+    "血圧上昇",
+    "視野障害",
+    "排尿障害"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "転院後のCTでは両側の側脳室が大きく拡大しており、自発性低下・行動異常（認知の障害）と頻回な転倒（歩行障害）が出ている。くも膜下出血のあとに起こる続発性の正常圧水頭症と考えられ、三徴の残り1つである排尿障害（尿失禁など）が特徴的な症状。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下痢は正常圧水頭症の症状ではない。腸の病気や感染などで起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "発熱は感染症などのサインで、正常圧水頭症の特徴ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "くも膜下出血の発症直後には血圧が上がることがあるが、回復期にゆっくり進む正常圧水頭症の特徴的な症状ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "視野障害は正常圧水頭症の三徴に含まれない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "正常圧水頭症の三徴は、歩行障害・認知障害・排尿障害（尿失禁）。本症例はすでに歩行障害と認知の障害が出ているので、残りの排尿障害が考えられる。"
+     }
+    ],
+    "key_points": [
+     "正常圧水頭症の三徴：歩行障害・認知障害（自発性低下など）・排尿障害（尿失禁）。",
+     "くも膜下出血・髄膜炎・頭部外傷のあとに起こるものを続発性、原因がわからないものを特発性という。",
+     "CTでは脳室の拡大（脳の萎縮に比べて不釣り合いに大きい）。",
+     "髄液を抜くタップテストで改善があれば、シャント手術の効果が期待できる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "正常圧水頭症（NPH）",
+     "note": "くも膜顆粒で髄液がうまく吸収されないことで起こると考えられている。三徴は歩行障害・尿失禁・認知症で、歩行障害が先に目立ち、認知症は後になって出ることもある。歩行は足が床にくっつくような「磁石歩行」が特徴とされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Normal-Pressure Hydrocephalus (NPH)」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus"
+    },
+    {
+     "topic": "タップテストとシャント手術",
+     "note": "腰椎穿刺で髄液を30〜50mL抜き、歩行・排尿・認知が良くなるかをみる。良くなれば脳室腹腔シャントの効果が期待できる。症例集では、手術後に歩行・排尿・日常生活が改善しやすく、認知の改善は少なめとされる（ランダム化試験はない）。",
+     "reference": "MSDマニュアル プロフェッショナル版「Normal-Pressure Hydrocephalus (NPH)」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus"
+    },
+    {
+     "topic": "くも膜下出血後の水頭症",
+     "note": "くも膜下出血では、急性期の水頭症も多く、数週たってから出る遅い水頭症もある。遅い水頭症では、頭痛・反応の低下・運動障害などが数週続くことがある。回復期にリハビリが進まない・転倒が増えたときは、水頭症も念頭に置いて医師と情報を共有する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Subarachnoid Hemorrhage (SAH)」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B005",
+     "title": "第59回PT国試 午後第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM005/",
+     "title": "59PM005｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+     "title": "Normal-Pressure Hydrocephalus (NPH)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage-sah",
+     "title": "Subarachnoid Hemorrhage (SAH)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "intro": "51歳の女性。突然の意識障害で急性期病院に搬入された。意識レベルはJCSⅢ-200。血圧182/102 mmHg。心拍数72/分。項部硬直は陽性。発症時の頭部CT（別冊No. 1）を別に示す。",
+   "trap": "くも膜下出血のあとなので、再出血（血圧上昇）や脳血管攣縮を考えたくなるが、問われているのは「脳室が広がり、ゆっくり進む症状」。経過と画像から水頭症に結びつける。",
+   "memory_tip": "三徴は「歩く・考える・排尿」の3つ。くも膜下出血の数週後に脳室が広がり、このうち2つが出ていたら、残りの1つを探す。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q5-1.webp",
+    "/kokushi-guide/pt/59/pm-q5-2.webp"
+   ]
+  }
+ ]
+}

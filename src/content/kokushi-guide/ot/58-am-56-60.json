@@ -1,0 +1,638 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／呼吸器（気管支・肺区域）",
+    "解剖学／肺胞"
+   ],
+   "stem": "肺の構造で正しいのはどれか。",
+   "choices": [
+    "左肺には3本の葉気管支がある。",
+    "1本の葉気管支は6本の区域気管支に分かれる。",
+    "左肺には12本の区域気管支がある。",
+    "細気管支は軟骨を欠く。",
+    "左右の肺には約5,000万個の肺胞が存在する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。気管支の壁には軟骨があるが、枝分かれして直径1mmほどの細気管支になると、軟骨はなくなり、平滑筋と弾性線維が壁の中心になる。ほかの選択肢は、葉の数・区域の数・肺胞の数が、どれも違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左肺は上葉と下葉の2葉なので、葉気管支は2本。3本あるのは、上葉・中葉・下葉の3葉をもつ右肺。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1本の葉気管支から出る区域気管支の数は、葉ごとに違う。右肺では上葉3本・中葉2本・下葉5本で、「6本」に分かれる葉はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "区域気管支は、右肺で10本。左肺は、発生の途中でいくつかの区域が合わさるため、ふつう8本（数え方により8〜10本と書く資料もある）。12本にはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "軟骨は、気管ではC字形の輪、気管支では板や小さな島の形で残るが、細くなるにつれて減り、細気管支ではなくなる。そのぶん、周りの肺組織の弾性線維に引っぱられて、管が開いた形を保っている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肺胞は、左右合わせて約3億〜5億個とされる（資料により「約3億個」「約4.8億個」など表現が違う）。5,000万個は少なすぎる。"
+     }
+    ],
+    "key_points": [
+     "葉は、右3葉・左2葉。葉気管支も、右3本・左2本。",
+     "区域（区域気管支）は、右10・左8が基本（左は数え方で8〜10）。右中葉は2区域だけ。",
+     "軟骨は気管支まで。細気管支（直径1mm前後）からは軟骨がない。",
+     "肺胞は、左右で約3億〜5億個（億の単位）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺区域（気管支肺区域）の内訳",
+     "note": "右肺は上葉3（肺尖・後・前）、中葉2（外側・内側）、下葉5（上・内側肺底・前肺底・外側肺底・後肺底）の10区域。左肺は、肺尖と後区域が合わさった「肺尖後区」や、内側肺底と前肺底が合わさった区域があるため、ふつう8区域になる。体位ドレナージ（排痰）で、どの区域を上にするかを考えるときの土台になる。",
+     "reference": "Wikipedia英語版「Bronchopulmonary segment」https://en.wikipedia.org/wiki/Bronchopulmonary_segment ／ 「Bronchus」https://en.wikipedia.org/wiki/Bronchus（どちらも本文を確認）"
+    },
+    {
+     "topic": "細気管支のつくり",
+     "note": "細気管支は直径およそ1mm以下で、軟骨も、粘膜の下の腺もない。壁は線毛のある上皮と平滑筋の層でできており、周りの肺組織の弾性線維に支えられて開いている。平滑筋が中心なので、気管支ぜんそくなどで縮むと、空気の通り道が狭くなりやすい。",
+     "reference": "Wikipedia英語版「Bronchiole」https://en.wikipedia.org/wiki/Bronchiole（本文を確認）"
+    },
+    {
+     "topic": "肺胞の数と表面積",
+     "note": "肺胞は左右で約3億〜5億個（約4.8億個とする報告もある）。広げた表面積も、同じ資料の中でさえ50〜75m²、70〜145m²などと幅がある。数値は資料ごとに違うので、国試では「肺胞は億の単位」「表面積は数十m²以上」という大きさの感覚で押さえる。",
+     "reference": "Wikipedia英語版「Lung」https://en.wikipedia.org/wiki/Lung ／ 「Pulmonary alveolus」https://en.wikipedia.org/wiki/Pulmonary_alveolus（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot56-60national-examanation-am",
+     "title": "第58回（R5）共通問題 午前56〜60 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2258",
+     "title": "第58回作業療法士国家試験 午前56｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A056",
+     "title": "第58回OT国試 午前56（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchopulmonary_segment",
+     "title": "Bronchopulmonary segment（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchus",
+     "title": "Bronchus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchiole",
+     "title": "Bronchiole（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lung",
+     "title": "Lung（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_alveolus",
+     "title": "Pulmonary alveolus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右」と「左」を入れかえた選択肢が定番。左肺は心臓があるぶん小さく、葉も区域も右より少ない、と考えると取り違えにくい。軟骨が「どこまであるか」の境目は、資料により「区域気管支まで」「亜区域気管支まで」と書き方が違うが、「細気管支には軟骨がない」という点はどの資料でも同じ。",
+   "memory_tip": "数の大小で整理する。葉は右3・左2、区域は右10・左8。左は心臓の分だけ少ない。肺胞は「億」の単位。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "生理学／内分泌（ホルモンの分泌部位）",
+    "生理学／腎臓"
+   ],
+   "stem": "腎臓から分泌されるホルモンはどれか。2つ選べ。",
+   "choices": [
+    "レニン",
+    "メラトニン",
+    "カルシトニン",
+    "バソプレシン",
+    "エリスロポエチン"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。腎臓は尿をつくるだけでなく、血圧を上げるしくみの入り口になるレニンと、赤血球を増やすエリスロポエチンを分泌する。バソプレシンは腎臓に「働く」ホルモンで、腎臓が「出す」ホルモンではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "レニンは、腎臓の傍糸球体細胞から分泌される。血圧の低下などで分泌が増え、レニン-アンジオテンシン-アルドステロン系を動かして血圧を上げる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "メラトニンは、脳の松果体から、主に暗くなると分泌される。睡眠と覚醒のリズム（概日リズム）の調節に関わる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "カルシトニンは、甲状腺の傍濾胞細胞（C細胞）から分泌される。破骨細胞の働きをおさえて、血中のカルシウムを下げる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バソプレシン（抗利尿ホルモン）は、視床下部でつくられ、下垂体後葉から分泌される。腎臓の集合管に働いて水の再吸収を増やすが、腎臓が分泌するのではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "エリスロポエチンは、大人では主に腎臓（皮質の深い所の尿細管の周りの間質の細胞）でつくられる。酸素が足りないと分泌が増え、骨髄で赤血球をつくるのを促す。"
+     }
+    ],
+    "key_points": [
+     "腎臓が分泌するのは、レニン・エリスロポエチン。あわせて、ビタミンDを活性型（カルシトリオール）にする働きもある。",
+     "バソプレシンは「腎臓に作用する」ホルモン。分泌するのは下垂体後葉。",
+     "メラトニンは松果体、カルシトニンは甲状腺。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "レニン-アンジオテンシン-アルドステロン系",
+     "note": "血圧の低下、遠位尿細管に届くナトリウムの減少（緻密斑が感じる）、交感神経の刺激で、レニンの分泌が増える。レニンは肝臓でつくられたアンジオテンシノーゲンをアンジオテンシンⅠにし、主に肺のACEでアンジオテンシンⅡになる。アンジオテンシンⅡは血管を縮め、アルドステロンやバソプレシンの分泌を促し、体液量と血圧を上げる。",
+     "reference": "Wikipedia英語版「Renin」https://en.wikipedia.org/wiki/Renin（本文を確認）"
+    },
+    {
+     "topic": "エリスロポエチンと腎性貧血",
+     "note": "大人のエリスロポエチンは、約9割が腎臓でつくられ、残りは主に肝臓。酸素不足が分泌の一番の引き金になる。慢性腎臓病では、エリスロポエチンの代わりになる薬（赤血球をつくる刺激薬）が貧血の治療に使われる。",
+     "reference": "Wikipedia英語版「Erythropoietin」https://en.wikipedia.org/wiki/Erythropoietin（本文を確認）"
+    },
+    {
+     "topic": "下垂体後葉のホルモン（バソプレシン）",
+     "note": "バソプレシンは、視床下部の室傍核・視索上核の神経細胞でつくられ、軸索を通って下垂体後葉にためられ、体液が濃くなると分泌される。集合管で水の再吸収を増やして尿を濃く少なくし、濃度が高いと血管を縮めて血圧を上げる。",
+     "reference": "Wikipedia英語版「Vasopressin」https://en.wikipedia.org/wiki/Vasopressin（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot56-60national-examanation-am",
+     "title": "第58回（R5）共通問題 午前56〜60 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2259",
+     "title": "第58回作業療法士国家試験 午前57｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A057",
+     "title": "第58回OT国試 午前57（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "title": "Kidney（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Renin",
+     "title": "Renin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erythropoietin",
+     "title": "Erythropoietin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vasopressin",
+     "title": "Vasopressin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcitonin",
+     "title": "Calcitonin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Melatonin",
+     "title": "Melatonin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "バソプレシンは、腎臓（集合管）で働くので「腎臓のホルモン」と思いこみやすい。問われているのは「どこから分泌されるか」であって、「どこに作用するか」ではない。",
+   "memory_tip": "腎臓は「血圧（レニン）」と「血（エリスロポエチン）」と「骨（活性型ビタミンD）」の3つに関わる、と整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／眼球の構造",
+    "生理学／視覚（調節・瞳孔）"
+   ],
+   "stem": "眼球で誤っているのはどれか。",
+   "choices": [
+    "視細胞には錐体と桿体とがある。",
+    "視神経乳頭は黄斑より内側にある。",
+    "錐体は中心窩にある。",
+    "前眼房は眼房水で満たされている。",
+    "毛様体は瞳孔の大きさを調節する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは5。瞳孔の大きさを変えるのは虹彩（瞳孔括約筋と瞳孔散大筋）で、毛様体ではない。毛様体は、水晶体の厚さを変えるピント合わせ（遠近調節）と、眼房水をつくる働きをもつ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述。網膜の視細胞には、明るい所で色や細かい形を見る錐体と、暗い所で明暗を感じる桿体の2種類がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述。視神経乳頭は、黄斑（中心窩）より鼻側、つまり内側に3〜4mmほどの所にある。視細胞がないので、ここが盲点になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述。中心窩には錐体がぎっしり並び、その中心には桿体はほとんどない。そのため、視力が一番よい場所になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述。角膜と虹彩の間の前眼房は、眼房水で満たされている。眼房水は毛様体でつくられ、眼圧を保ち、眼球の形を保つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤り（これが正答）。瞳孔の大きさを調節するのは虹彩。瞳孔括約筋が縮むと瞳孔は小さく、瞳孔散大筋が縮むと大きくなる。毛様体は、毛様体筋で水晶体の厚さを変えて遠近調節をし、眼房水もつくる。"
+     }
+    ],
+    "key_points": [
+     "瞳孔の大きさ＝虹彩（括約筋で小さく、散大筋で大きく）。",
+     "ピント合わせ（遠近調節）＝毛様体（毛様体筋が水晶体の厚さを変える）。眼房水をつくるのも毛様体。",
+     "視神経乳頭は黄斑の鼻側（内側）にあり、盲点になる。中心窩は錐体だけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "瞳孔の筋と自律神経",
+     "note": "瞳孔括約筋は副交感神経が動かす。動眼神経に乗った線維が毛様体神経節で乗りかえ、短毛様体神経を通って括約筋に届き、瞳孔を小さくする。瞳孔散大筋は括約筋と反対の働きで、瞳孔を大きくする（交感神経が動かす、と一般に説明される）。",
+     "reference": "Wikipedia英語版「Iris sphincter muscle」https://en.wikipedia.org/wiki/Iris_sphincter_muscle（括約筋の神経支配を確認。散大筋の神経支配はこの資料には書かれていない）／「Iris (anatomy)」https://en.wikipedia.org/wiki/Iris_(anatomy)"
+    },
+    {
+     "topic": "眼房水の流れと眼圧",
+     "note": "眼房水は、毛様体の上皮から後眼房に出て、瞳孔を通って前眼房に流れる。前眼房と後眼房の両方を満たし、眼圧を保って眼球を丸く保つ。水晶体の後ろの硝子体とは別のもの。",
+     "reference": "Wikipedia英語版「Aqueous humour」https://en.wikipedia.org/wiki/Aqueous_humour（本文を確認）"
+    },
+    {
+     "topic": "視神経乳頭と盲点",
+     "note": "視神経乳頭は、網膜の神経線維が集まって眼球の外へ出ていく所で、中心窩から鼻側に3〜4mmの位置にある。ここには錐体も桿体もないので、視野の中で見えない点（盲点）になる。",
+     "reference": "Wikipedia英語版「Optic disc」https://en.wikipedia.org/wiki/Optic_disc ／ 「Fovea centralis」https://en.wikipedia.org/wiki/Fovea_centralis（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot56-60national-examanation-am",
+     "title": "第58回（R5）共通問題 午前56〜60 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2260",
+     "title": "第58回作業療法士国家試験 午前58｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A058",
+     "title": "第58回OT国試 午前58（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ciliary_body",
+     "title": "Ciliary body（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iris_(anatomy)",
+     "title": "Iris (anatomy)（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Optic_disc",
+     "title": "Optic disc（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fovea_centralis",
+     "title": "Fovea centralis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aqueous_humour",
+     "title": "Aqueous humour（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iris_sphincter_muscle",
+     "title": "Iris sphincter muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「調節」という言葉にひっかかりやすい。毛様体がするのは「遠近の調節」で、「瞳孔の大きさの調節」は虹彩。どちらも眼の中の筋の働きなので、何を調節するのかで分けて覚える。",
+   "memory_tip": "カメラにたとえて、虹彩＝しぼり（光の量）、毛様体と水晶体＝ピント（遠い・近い）、と整理する。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／筋の位置関係（浅層・深層）",
+    "運動学／触診"
+   ],
+   "stem": "皮下組織の直下に筋腹を触知できる筋はどれか。",
+   "choices": [
+    "棘上筋",
+    "深指屈筋",
+    "方形回内筋",
+    "中間広筋",
+    "後脛骨筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。深指屈筋は前腕の深い層の筋だが、尺骨の内側面（前腕の小指側）に沿う部分は、ほかの筋にほとんど覆われず、皮膚のすぐ下で筋のふくらみを触れる。ほかの4つは、どれも上に別の筋や腱が重なっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋は肩甲骨の棘上窩にあり、上を僧帽筋が覆っている。皮膚の直下では触れない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "深指屈筋は、尺骨の前面と内側面の上3/4から起こる。浅指屈筋の深い所にある筋だが、尺骨の内側に沿う部分は覆われないため、前腕の小指側で皮膚の下に筋腹を触れられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "方形回内筋は、前腕の手首に近い所の一番深い層にあり、上を屈筋群の腱などが通る。皮膚の直下では触れない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中間広筋は大腿四頭筋の一番深い所にあり、前を大腿直筋、横を内側広筋・外側広筋に囲まれている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "後脛骨筋は下腿の後ろの深い層（深後区画）にあり、上をヒラメ筋・腓腹筋が覆う。内くるぶしの後ろでは腱を触れるが、筋腹は触れない。"
+     }
+    ],
+    "key_points": [
+     "「深層の筋」でも、覆われていない部分があれば皮膚の下で触れられる。深指屈筋は、尺骨の内側に沿う所がそれにあたる。",
+     "棘上筋は僧帽筋の下、中間広筋は大腿直筋の下、後脛骨筋はヒラメ筋・腓腹筋の下、方形回内筋は屈筋腱の下。",
+     "後脛骨筋は、筋腹ではなく、内くるぶしの後ろで腱を触れる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深指屈筋の起始・停止・神経",
+     "note": "尺骨の前面と内側面の上3/4、骨間膜などから起こり、4本の腱で第2〜5指の末節骨の底につく。外側（示指・中指）の部分は正中神経の前骨間神経、内側（環指・小指）の部分は尺骨神経が支配する。DIP関節を曲げられる唯一の筋なので、末節を曲げる力を見ると、この筋の働きを確かめられる。",
+     "reference": "Wikipedia英語版「Flexor digitorum profundus muscle」https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle ／ 「Ulna」https://en.wikipedia.org/wiki/Ulna（どちらも本文を確認。皮膚の下で触れられることは、この2つには直接は書かれておらず、国試解説サイト3つの記載で確認）"
+    },
+    {
+     "topic": "前腕前面の深い層の筋",
+     "note": "前腕前面の深い層には、深指屈筋・長母指屈筋・方形回内筋がある。方形回内筋は尺骨の遠位の前面から橈骨の遠位の前面へ走る四角い筋で、前骨間神経（正中神経の枝）が支配する。",
+     "reference": "Wikipedia英語版「Pronator quadratus muscle」https://en.wikipedia.org/wiki/Pronator_quadratus_muscle（本文を確認）"
+    },
+    {
+     "topic": "大腿四頭筋と下腿後面の層",
+     "note": "中間広筋は大腿四頭筋の中で一番深く、大腿骨の前面・外側面の上2/3から起こる。後脛骨筋は下腿の深後区画の中心にある筋で、腱は内くるぶしの後ろを通り、主に舟状骨粗面につく。",
+     "reference": "Wikipedia英語版「Vastus intermedius muscle」https://en.wikipedia.org/wiki/Vastus_intermedius_muscle ／ 「Tibialis posterior muscle」https://en.wikipedia.org/wiki/Tibialis_posterior_muscle（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot56-60national-examanation-am",
+     "title": "第58回（R5）共通問題 午前56〜60 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2261",
+     "title": "第58回作業療法士国家試験 午前59｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A059",
+     "title": "第58回OT国試 午前59（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+     "title": "Flexor digitorum profundus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulna",
+     "title": "Ulna（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+     "title": "Vastus intermedius muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
+     "title": "Pronator quadratus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+     "title": "Supraspinatus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「深指屈筋＝深い層の筋だから触れない」と考えると外す。どの筋が上に重なっているか、覆われていない部分があるかで判断する。",
+   "memory_tip": "それぞれの筋について「上に何が乗っているか」を1つずつ言えるようにする。上に何も乗っていない場所があれば、皮膚の下で触れる。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／筋の起始・停止",
+    "解剖学／骨盤（腸骨稜）"
+   ],
+   "stem": "腸骨稜に付着する筋はどれか。",
+   "choices": [
+    "広背筋",
+    "小殿筋",
+    "僧帽筋",
+    "多裂筋",
+    "大腰筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。広背筋は、下位胸椎〜仙骨の棘突起、胸腰筋膜、腸骨稜、下位肋骨などの広い範囲から起こり、上腕骨の小結節稜につく。ほかの4つの筋は、腸骨稜には付かない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "広背筋の起始には腸骨稜（後部）が含まれる。ほかに棘突起・胸腰筋膜・下位肋骨・肩甲骨下角からも起こり、上腕骨の小結節稜（結節間溝の底）につく。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小殿筋は、腸骨翼の外面（前殿筋線と下殿筋線の間）から起こり、大転子の前の縁につく。腸骨稜ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "僧帽筋は、後頭骨（外後頭隆起・上項線）、項靱帯、第7頸椎〜第12胸椎の棘突起から起こり、鎖骨の外側1/3・肩峰・肩甲棘につく。骨盤には届かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "多裂筋は、仙骨の後面、上後腸骨棘の内側、腰椎の乳頭突起、胸椎の横突起などから起こり、2〜4個上の椎骨の棘突起につく。腸骨稜には付かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大腰筋は、第12胸椎〜第4腰椎の椎体と椎間円板、腰椎の肋骨突起（横突起）から起こり、大腿骨の小転子につく。腸骨稜ではない。"
+     }
+    ],
+    "key_points": [
+     "腸骨稜に付く主な筋：広背筋、外腹斜筋・内腹斜筋・腹横筋、腰方形筋、脊柱起立筋、大腿筋膜張筋など。",
+     "広背筋の停止は上腕骨の小結節稜。肩の伸展・内転・内旋に働く。",
+     "小殿筋は腸骨翼の外面→大転子、大腰筋は腰椎→小転子、多裂筋は仙骨・上後腸骨棘・乳頭突起など→棘突起。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腸骨稜に付く筋（外唇・中間線・内唇）",
+     "note": "腸骨稜の外唇には大腿筋膜張筋・外腹斜筋・広背筋、中間線には内腹斜筋、内唇には腹横筋・腰方形筋・脊柱起立筋（仙棘筋）・腸骨筋が付く。腸骨稜の一番高い所を結ぶ線（ヤコビー線）はおよそ第4腰椎の高さで、腰椎穿刺の目安に使われる。",
+     "reference": "Wikipedia英語版「Iliac crest」https://en.wikipedia.org/wiki/Iliac_crest（本文を確認）"
+    },
+    {
+     "topic": "広背筋の働きと神経",
+     "note": "広背筋は胸背神経（C6〜C8）が支配し、肩を伸展・内転・内旋する。腸骨稜に付くため、腕を固定した状態では骨盤を引き上げる働きもあり、車椅子でのプッシュアップや松葉杖歩行で大切な筋になる。",
+     "reference": "Wikipedia英語版「Latissimus dorsi muscle」https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle（起始・停止・神経・作用を確認。プッシュアップ・松葉杖での役割はこの資料には書かれておらず、一般的な説明）"
+    },
+    {
+     "topic": "多裂筋・大腰筋・小殿筋の付着",
+     "note": "多裂筋は仙骨後面・上後腸骨棘の内側・腰椎乳頭突起・胸椎横突起などから、2〜4個上の棘突起へ走る。大腰筋は第12胸椎〜第4腰椎の椎体・椎間円板と腰椎の横突起から起こり、腸骨筋と合わさって小転子につく（腰神経叢L1〜L3）。小殿筋は腸骨翼の外面から大転子の前縁につき、上殿神経が支配する。",
+     "reference": "Wikipedia英語版「Multifidus muscle」https://en.wikipedia.org/wiki/Multifidus_muscle ／ Kenhub「Multifidus muscle」https://www.kenhub.com/en/library/anatomy/multifidus-muscle ／ Wikipedia英語版「Psoas major muscle」https://en.wikipedia.org/wiki/Psoas_major_muscle ／ 「Gluteus minimus」https://en.wikipedia.org/wiki/Gluteus_minimus（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot56-60national-examanation-am",
+     "title": "第58回（R5）共通問題 午前56〜60 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2262",
+     "title": "第58回作業療法士国家試験 午前60｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A060",
+     "title": "第58回OT国試 午前60（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+     "title": "Latissimus dorsi muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Multifidus_muscle",
+     "title": "Multifidus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/multifidus-muscle",
+     "title": "Multifidus muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Psoas_major_muscle",
+     "title": "Psoas major muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gluteus_minimus",
+     "title": "Gluteus minimus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trapezius",
+     "title": "Trapezius（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iliac_crest",
+     "title": "Iliac crest（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "多裂筋は上後腸骨棘（腸骨の後ろの出っぱり）から起こるため、「腸骨稜にも付く」と混同しやすい。一部の資料の要約欄には腸骨稜と書かれたものもあるが、解剖の本文や解説サイトでは上後腸骨棘と仙骨後面とされ、公式の正答も1だけ。小殿筋も「腸骨」から起こるが、腸骨稜ではなく腸骨翼の外面。",
+   "memory_tip": "腸骨稜は「お腹と背中の筋が、骨盤のふちに引っかかる所」と考える。腹筋（外・内腹斜筋、腹横筋）、腰方形筋、背中の広背筋がここに付く。殿筋の小・中は腸骨翼の外面、と面と縁で分ける。"
+  }
+ ]
+}

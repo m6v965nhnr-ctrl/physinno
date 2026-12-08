@@ -1,0 +1,549 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "運動学／手関節",
+    "運動学／手のアーチ"
+   ],
+   "stem": "手の運動で正しいのはどれか。",
+   "choices": [
+    "橈骨手根関節の運動軸は2つである。",
+    "PIP関節の側副靱帯は伸展位で弛緩する。",
+    "手関節背屈には長母指外転筋が作用する。",
+    "手関節橈屈の可動域は前腕回外位より回内位で大きい。",
+    "対立運動における横アーチの変化には第2 CM関節が関与する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "橈骨手根関節は楕円（顆状）関節で、掌屈・背屈の軸と橈屈・尺屈の軸の2つをもつ2軸性の関節なので、正答は1。ほかの選択肢は、靱帯の緊張する肢位、筋の作用、CM関節の可動性の取り違えになっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "橈骨手根関節は楕円関節で、掌屈・背屈（横方向の軸）と橈屈・尺屈（背掌方向の軸）の2つの運動軸をもつ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "伸展位でゆるむのはMP関節の側副靱帯の特徴（MP関節は屈曲位で緊張する）。PIP関節の側副靱帯は伸展位でゆるむとはされない。屈曲位での緊張の扱いは資料により表現が違うが、「伸展位で弛緩」が誤りである点は一致している。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長母指外転筋の主な働きは母指の外転で、手関節では橈屈を助ける。手関節の背屈は長・短橈側手根伸筋、尺側手根伸筋、総指伸筋などが担う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "公式の正答では×。解説資料の多くは「橈屈の可動域は回内位より回外位で大きい」と説明する。ただし健常若年者の研究では、男性で回内位の方が橈屈が大きく、女性では差がなかったという報告もあり、根拠の確認が必要な選択肢である。なお日本の関節可動域測定法では、橈屈・尺屈は前腕回内位で測る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第2・第3CM関節はほとんど動かず、手の中央の固定軸になる。対立運動で横アーチ（中手骨頭の並び）が深くなるのは、母指CM関節と、よく動く第4・第5CM関節が、固定された第2・第3中手骨のまわりで動くためである。"
+     }
+    ],
+    "key_points": [
+     "橈骨手根関節＝楕円関節＝2軸（掌屈・背屈／橈屈・尺屈）。",
+     "MP関節の側副靱帯は伸展位で弛緩・屈曲位で緊張する。",
+     "CM関節：第2・第3はほぼ不動（固定軸）、第4・第5は動く、母指CMは鞍関節。",
+     "長母指外転筋は母指外転と手関節橈屈を助ける筋で、背屈の筋ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手関節の関節可動域測定",
+     "note": "参考可動域は掌屈0-90度、背屈0-70度、橈屈0-25度、尺屈0-55度。橈屈・尺屈は基本軸が前腕の中央線、移動軸が第3中手骨で、前腕を回内位にして測る。橈屈より尺屈のほうが大きいことも数値で押さえる。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」（2022年改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "前腕の肢位と手関節の可動域",
+     "note": "健常若年者30人の研究では、手関節の可動域は前腕の回内・回外の肢位で変わった。橈屈は男性で回外位より回内位の方が大きく（約16度に対し約24度）、女性では差がなかった。国試の解説とは逆向きの結果もあるので、肢位の影響は単純に覚えないほうがよい。",
+     "reference": "Fan S, et al. Variation of Grip Strength and Wrist Range of Motion with Forearm Rotation in Healthy Young Volunteers Aged 23 to 30. J Hand Microsurg 2019 https://doi.org/10.1055/s-0038-1676134（PubMedの要旨のみ確認）"
+    },
+    {
+     "topic": "CM関節と手のアーチ",
+     "note": "第2・第3CM関節は屈伸がわずか（約11度・約7度）で、ほかのCM関節の安定した軸になる。母指CM関節は鞍関節で、屈伸・内外転に加えて対立運動を行う。遠位横アーチは、第1・第4・第5中手骨頭が固定された第2・第3中手骨頭のまわりで動くことで深くなる。",
+     "reference": "Wikipedia「Carpometacarpal joint」https://en.wikipedia.org/wiki/Carpometacarpal_joint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A071",
+     "title": "第59回PT国試 午前第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM071/",
+     "title": "59AM071｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wrist",
+     "title": "Wrist（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carpometacarpal_joint",
+     "title": "Carpometacarpal joint（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Interphalangeal_joints_of_the_hand",
+     "title": "Interphalangeal joints of the hand（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（日本リハビリテーション医学会・日本整形外科学会、2022年改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1055/s-0038-1676134",
+     "title": "Variation of Grip Strength and Wrist Range of Motion with Forearm Rotation in Healthy Young Volunteers Aged 23 to 30（J Hand Microsurg 2019、PubMedの要旨のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "hold",
+   "trap": "選択肢2は、MP関節の性質（伸展位で弛緩）をPIP関節にすり替えている。選択肢5は「第2」だけを入れ替えたひっかけで、動くのは第4・第5CM関節。",
+   "memory_tip": "手の中央（第2・第3中手骨）は動かない柱、両端（母指と第4・第5）が動いて手のひらをくぼませる、と形でイメージする。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "運動学／足関節・足部",
+    "解剖学／足のアーチ"
+   ],
+   "stem": "足関節で正しいのはどれか。",
+   "choices": [
+    "距腿関節は2度の運動自由度をもつ。",
+    "後脛骨筋は外がえしの共同筋である。",
+    "ヒラメ筋は足部内がえしに作用する。",
+    "足根中足関節の主な運動は滑りである。",
+    "立方骨は内側縦アーチを構成する骨の一つである。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式には、正しい選択肢が2つ（3のヒラメ筋の内がえし作用と、4の足根中足関節の滑り運動）あったため、3と4のどちらを選んでも正解として採点した。「1つ選べ」の問題に正解が2つあったための扱いである。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "距腿関節と距骨下関節",
+     "note": "距腿関節は脛骨・腓骨と距骨でできる蝶番関節で、主な運動は背屈と底屈（自由度1）。内がえし・外がえしは主に距骨下関節などで起こる。足を底屈すると距腿関節にわずかな横の動きが出るため、底屈位は不安定になりやすい。",
+     "reference": "Wikipedia「Ankle」https://en.wikipedia.org/wiki/Ankle"
+    },
+    {
+     "topic": "足根中足関節（リスフラン関節）",
+     "note": "楔状骨・立方骨と中足骨の底でできる関節で、許される運動は骨同士のわずかな滑りに限られる。平面関節（滑走関節）の代表例として出題されやすい。",
+     "reference": "Wikipedia「Tarsometatarsal joints」https://en.wikipedia.org/wiki/Tarsometatarsal_joints"
+    },
+    {
+     "topic": "足のアーチを作る骨",
+     "note": "外側縦アーチは踵骨・立方骨・第4・第5中足骨。内側縦アーチは踵骨・距骨・舟状骨・楔状骨と内側の中足骨で、含める中足骨の範囲は資料により書き方が違う（第1のみ、または第1〜3）。横アーチは楔状骨・立方骨と中足骨の底でできる。",
+     "reference": "Wikipedia「Arches of the foot」https://en.wikipedia.org/wiki/Arches_of_the_foot"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A072",
+     "title": "第59回PT国試 午前第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM072/",
+     "title": "59AM072｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ankle",
+     "title": "Ankle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarsometatarsal_joints",
+     "title": "Tarsometatarsal joints（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+     "title": "Arches of the foot（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：3 または 4"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／体幹の筋",
+    "解剖学／腹壁の筋"
+   ],
+   "stem": "片側の筋収縮と体幹運動の組合せで正しいのはどれか。",
+   "choices": [
+    "外腹斜筋同側への側屈",
+    "脊柱起立筋対側への側屈",
+    "内腹斜筋対側への回旋",
+    "腹直筋対側への回旋",
+    "腰方形筋同側への回旋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "外腹斜筋は片側だけが縮むと、同じ側へ体幹を側屈させ、反対側へ回旋させる。組合せとして正しいのは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "外腹斜筋の片側収縮は、同側への側屈と対側への回旋を起こす。側屈の向きは同側で正しい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊柱起立筋は片側収縮で同側へ側屈させる。両側が働くと脊柱を伸展する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内腹斜筋は片側収縮で同側へ回旋させる（側屈も同側）。対側への回旋は外腹斜筋の働き。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腹直筋の主な働きは体幹（腰椎）の屈曲で、回旋の主動作筋ではない。体幹の回旋は主に内・外腹斜筋が担う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腰方形筋の片側収縮は同側への側屈（と骨盤の引き上げ）で、脊柱の回旋には働かない。両側が働くと腰椎を伸展する。"
+     }
+    ],
+    "key_points": [
+     "外腹斜筋：同側側屈＋対側回旋。",
+     "内腹斜筋：同側側屈＋同側回旋。",
+     "脊柱起立筋・腰方形筋：片側で同側側屈、両側で伸展。",
+     "右の外腹斜筋と左の内腹斜筋が組んで、体幹を左へ回旋させる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内・外腹斜筋の協調",
+     "note": "体幹をひねるとき、片側の外腹斜筋と反対側の内腹斜筋が同時に働く。例えば右の内腹斜筋と左の外腹斜筋が縮むと、左肩が右の腰に近づくように体幹が屈曲・回旋する。両側が同時に働くと体幹の屈曲や腹圧の上昇に役立つ。",
+     "reference": "Wikipedia「Abdominal internal oblique muscle」https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle、「Abdominal external oblique muscle」https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+    },
+    {
+     "topic": "腰方形筋",
+     "note": "片側の収縮で腰椎を同側へ側屈させ、骨盤を引き上げる（ヒップハイキング）。両側の収縮では腰椎を伸展し、肋骨を引き下げて呼吸も助ける。片脚立ちや歩行で骨盤の高さを保つ場面とつなげて覚える。",
+     "reference": "Wikipedia「Quadratus lumborum muscle」https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle"
+    },
+    {
+     "topic": "腹直筋",
+     "note": "腰椎を屈曲させる筋で、骨盤を固定すれば胸郭を骨盤へ、胸郭を固定すれば骨盤を胸郭へ近づける（骨盤後傾）。強い呼気や腹圧の上昇にも働く。",
+     "reference": "Wikipedia「Rectus abdominis muscle」https://en.wikipedia.org/wiki/Rectus_abdominis_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A073",
+     "title": "第59回PT国試 午前第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM073/",
+     "title": "59AM073｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle",
+     "title": "Abdominal external oblique muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle",
+     "title": "Abdominal internal oblique muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/erector-spinae-muscles",
+     "title": "Erector spinae muscles（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle",
+     "title": "Quadratus lumborum muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle",
+     "title": "Rectus abdominis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "側屈と回旋をまとめて「同側」と覚えると、外腹斜筋の回旋（対側）で間違える。選択肢は側屈・回旋の方向を入れ替えて作られている。",
+   "memory_tip": "側屈はどの筋も縮んだ側へ。回旋だけは外腹斜筋が反対側、と例外を1つだけ覚える。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／歩行",
+    "運動学／重心移動"
+   ],
+   "stem": "健常成人の歩行で重心が最も高くなる時期はどれか。",
+   "choices": [
+    "初期接地",
+    "荷重応答期",
+    "立脚中期",
+    "立脚終期",
+    "前遊脚期"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "歩行中の重心は、片脚で体を支え、支持脚が床に対してほぼ垂直になる立脚中期に最も高くなる。両脚で支える時期には最も低くなる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "初期接地は、前の脚が着いて両脚で支え始める時期で、重心は低い位置にある。最低点を踵接地のころとする資料もある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "荷重応答期は両脚支持期にあたり、重心が最も低くなる時期とされる。最も高いのではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "立脚中期は片脚支持で、支持脚が体の真下に来てほぼ垂直になるため、重心が最も高くなる。左右方向でも支持脚側へ最も寄る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立脚終期は、立脚中期の最高点を過ぎて重心が下がっていく時期。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前遊脚期は反対側の脚が接地した後の両脚支持期で、重心は低い位置にある。"
+     }
+    ],
+    "key_points": [
+     "重心が最も高い：立脚中期（片脚支持、支持脚がほぼ垂直）。",
+     "重心が最も低い：両脚支持期（初期接地の直後〜荷重応答期のころ）。",
+     "左右方向は、立脚中期に支持脚側へ最も寄る。",
+     "立脚中期の最高点では膝がわずかに曲がっており、上下の変化そのものは小さい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "倒立振子としての歩行",
+     "note": "立脚中の脚は、足部を支点にした逆さの振り子のように弧を描き、体の重心をその上で持ち上げて下ろす。このため重心は片脚支持の中ほどで最も高くなる。立脚中期の最高点では膝がわずかに曲がっており、上下の変化そのものは小さい。",
+     "reference": "Wikipedia「Gait (human)」https://en.wikipedia.org/wiki/Gait_(human)"
+    },
+    {
+     "topic": "立脚期の膝屈曲と重心の上下動",
+     "note": "「立脚期の膝屈曲が重心の上下動を小さくする」という古くからの説明に対し、健常男性3人の計測では、上下動の振れ幅はほとんど減らず、平均の高さを数mm下げてタイミングをずらす程度だった。小規模な研究だが、教科書の『歩行の決定因』をうのみにしない視点として役に立つ。",
+     "reference": "Gard SA, Childress DS. The influence of stance-phase knee flexion on the vertical displacement of the trunk during normal walking. Arch Phys Med Rehabil 1999 https://doi.org/10.1016/s0003-9993(99)90303-9（PubMedの要旨のみ確認）"
+    },
+    {
+     "topic": "立脚期と遊脚期の割合",
+     "note": "成熟した歩行では、1歩行周期のおよそ60%が立脚期、40%が遊脚期。立脚期の始めと終わりに両脚支持期があり、その間が片脚支持期になる。重心が支持基底面の中にあるのは両脚支持期だけである。",
+     "reference": "Wikipedia「Gait (human)」https://en.wikipedia.org/wiki/Gait_(human)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A074",
+     "title": "第59回PT国試 午前第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM074/",
+     "title": "59AM074｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gait_(human)",
+     "title": "Gait (human)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0003-9993(99)90303-9",
+     "title": "The influence of stance-phase knee flexion on the vertical displacement of the trunk during normal walking（Arch Phys Med Rehabil 1999、PubMedの要旨のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「荷重応答期は体重を受け止める時期だから重心が高い」と考えると誤る。荷重応答期は両脚支持で、重心はむしろ最も低い。最低点の時期は「踵接地」「荷重応答期」と資料により表現が違うが、どちらも両脚支持のころで、最高点が立脚中期である点は一致している。",
+   "memory_tip": "脚がまっすぐ立って一本で支えるとき（立脚中期）が一番高く、脚が前後に開いて二本で支えるとき（両脚支持）が一番低い、と脚の形で考える。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／病因",
+    "病理学／環境因子と疾患"
+   ],
+   "stem": "病因のうち化学的要因はどれか。",
+   "choices": [
+    "熱",
+    "圧力",
+    "紫外線",
+    "放射線",
+    "アスベスト"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "病気の外因は、物理的・化学的・生物学的要因に分けられる。熱・圧力・紫外線・放射線はどれも物理的要因で、物質として体に入り害をなすアスベスト（石綿）が化学的要因にあたる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "熱（温度）は物理的要因。熱傷や熱中症の原因になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "圧力（気圧や機械的な力）は物理的要因。褥瘡や減圧症などの原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "紫外線は電磁波の一種で物理的要因。日焼けや皮膚がんの原因になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "放射線も物理的要因。細胞やDNAを傷つけ、放射線障害やがんの原因になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "アスベストは天然の鉱物繊維で、化学物質として扱われ、化学的要因にあたる。吸い込むと石綿肺、肺がん、中皮腫などを起こす。"
+     }
+    ],
+    "key_points": [
+     "外因＝物理的（熱・圧力・電磁波・放射線・電流など）、化学的（毒物・金属・薬物・アスベストなど）、生物学的（細菌・ウイルス・寄生虫など）。",
+     "紫外線・放射線は「エネルギー」なので物理的、アスベストは「物質」なので化学的。",
+     "アスベストの代表的な病気：石綿肺、肺がん、中皮腫。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "病因の分類（内因と外因）",
+     "note": "病因は、体の外から働く外因と、病気へのかかりやすさを作る内因に分けられる。外因は物理的・化学的・生物学的要因に分けられ、内因には老化や栄養状態の低下などの後天的なものと、遺伝子で決まる体質などの先天的なものがある。多くの病気は内因と外因の組み合わせで起こる。",
+     "reference": "コトバンク『改訂新版 世界大百科事典』「病因」https://kotobank.jp/word/病因"
+    },
+    {
+     "topic": "アスベスト関連疾患",
+     "note": "アスベストは天然の鉱物繊維で、6種類すべてに発がん性がある。肺がん・喉頭がん・卵巣がん・中皮腫、石綿肺などを起こし、喫煙が重なると肺がんのリスクが大きく高まる。発症までの潜伏期間が長く、使用禁止後も建物の解体などでばく露が問題になる。",
+     "reference": "WHO「Asbestos: elimination of asbestos-related diseases」https://www.who.int/news-room/fact-sheets/detail/asbestos-elimination-of-asbestos-related-diseases"
+    },
+    {
+     "topic": "化学物質としてのアスベスト",
+     "note": "厚生労働省の職場のあんぜんサイトでは、アスベスト（石綿）は化学物質の安全データシート（SDS）の対象で、発がん性は最も強い区分1Aとされている。主なばく露経路は吸入で、作業現場の管理が重要である。",
+     "reference": "厚生労働省 職場のあんぜんサイト「安全データシート アスベスト」https://anzeninfo.mhlw.go.jp/anzen/gmsds/1332-21-4.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot71-75national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 午前問題71～75 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-A075",
+     "title": "第59回PT国試 午前第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59AM075/",
+     "title": "59AM075｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kotobank.jp/word/病因",
+     "title": "病因（改訂新版 世界大百科事典／コトバンク）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://anzeninfo.mhlw.go.jp/anzen/gmsds/1332-21-4.html",
+     "title": "安全データシート アスベスト（厚生労働省 職場のあんぜんサイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/news-room/fact-sheets/detail/asbestos-elimination-of-asbestos-related-diseases",
+     "title": "Asbestos: elimination of asbestos-related diseases（WHO）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "放射線や紫外線は「体に有害なもの」という印象から化学的と思いやすいが、電磁波などのエネルギーなので物理的要因。",
+   "memory_tip": "形のない「エネルギー」（熱・力・光・放射線）は物理的、体に入る「物質」は化学的、生き物は生物学的、と3つに仕分ける。"
+  }
+ ]
+}

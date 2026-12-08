@@ -1,0 +1,524 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／股関節",
+    "運動器／関節の構造と靱帯"
+   ],
+   "stem": "股関節で正しいのはどれか。",
+   "choices": [
+    "顆状関節である。",
+    "大腿骨頸部は関節包外にある。",
+    "寛骨臼は前外側を向いている。",
+    "寛骨臼は腸骨のみで構成される。",
+    "腸骨大腿靱帯が関節包後面から補強している。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。寛骨臼は外側を向くだけでなく、前方と下方にも傾いて開いている。ほかの選択肢は、関節の型、関節包の範囲、寛骨臼をつくる骨、靱帯の位置のどれかが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "股関節は球関節（その中でも受け皿が深い臼状関節）で、3つの軸で動く。顆状関節は主に2つの軸で動く関節で、中手指節関節などが例。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腿骨頸部は関節包の中にある部分が大きい。関節包は前面では転子間線に付くが、後面では頸部の途中に付くため、後面の外側寄りは関節包の外になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "寛骨臼は前外側（やや下方）を向いている。健常な股関節でも、寛骨臼は前方へ傾いている（前捻）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "寛骨臼は腸骨・坐骨・恥骨の3つの骨が集まってできる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腸骨大腿靱帯は関節包の前面を補強する。後面を補強するのは坐骨大腿靱帯。"
+     }
+    ],
+    "key_points": [
+     "股関節は球関節（臼状関節）。",
+     "寛骨臼は腸骨・坐骨・恥骨の3骨でつくられ、前外側下方に開く。",
+     "前面は腸骨大腿靱帯、前下面は恥骨大腿靱帯、後面は坐骨大腿靱帯が補強する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "股関節の靱帯",
+     "note": "腸骨大腿靱帯は下前腸骨棘から二股に分かれて転子間線に付き、股関節の伸びすぎを防ぐ。恥骨大腿靱帯は前下面、坐骨大腿靱帯は後面を補強する。大腿骨頭靱帯は関節包の中にある。",
+     "reference": "TeachMeAnatomy「The Hip Joint」https://teachmeanatomy.info/lower-limb/joints/hip-joint/"
+    },
+    {
+     "topic": "大腿骨頭の血流と頸部骨折",
+     "note": "大腿骨頭への血流の多くは内側大腿回旋動脈が担う。この血管が傷つくと、大腿骨頭の無腐性壊死が起こりうる。頸部が関節包内にあることとあわせて、整形外科の問題につながる。",
+     "reference": "TeachMeAnatomy「The Hip Joint」https://teachmeanatomy.info/lower-limb/joints/hip-joint/"
+    },
+    {
+     "topic": "寛骨臼の前捻",
+     "note": "寛骨臼が前を向く角度は寛骨臼前捻角と呼ばれ、画像で測る。あるMRI研究では、対照群の平均は約16度だった（要約のみ確認）。値は骨盤の傾きや測る高さで変わる。",
+     "reference": "Moulton KM et al. Skeletal Radiol 2015（PubMed、要約のみ確認）https://doi.org/10.1007/s00256-014-1991-6、Zilber S et al. Surg Radiol Anat 2004（要約のみ確認）https://doi.org/10.1007/s00276-004-0254-y"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B051",
+     "title": "第53回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/joints/hip-joint/",
+     "title": "The Hip Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00256-014-1991-6",
+     "title": "Acetabular anteversion is associated with gluteal tendinopathy at MRI（Skeletal Radiol 2015、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+     "title": "第53回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「頸部は関節包の中か外か」は、前面と後面で付く位置が違う。大まかには「関節包内」と覚えたうえで、後面の一部は外に出ることも押さえる。",
+   "memory_tip": "名前がそのまま手がかり。腸骨大腿靱帯は下前腸骨棘（体の前にある出っぱり）から始まるので前、坐骨大腿靱帯は坐骨（後ろ側の骨）から始まるので後ろ。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／脊柱の靱帯"
+   ],
+   "stem": "脊柱管の前壁に沿って走行する靱帯はどれか。",
+   "choices": [
+    "黄色靱帯",
+    "棘間靱帯",
+    "棘上靱帯",
+    "後縦靱帯",
+    "前縦靱帯"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の後縦靱帯。脊柱管の前の壁は椎体と椎間板の後ろ側の面で、そこを縦に走るのが後縦靱帯である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "黄色靱帯は上下の椎弓板の間を結ぶ。脊柱管の後ろ側の壁をつくる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘間靱帯は隣り合う棘突起の間を結ぶ。脊柱管より後ろにある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘上靱帯は棘突起の先端どうしを結ぶ。脊柱管から後ろに離れた位置にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "後縦靱帯は椎体の後面に沿って縦に走り、脊柱管の前壁に当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前縦靱帯は椎体の前面を縦に走る。脊柱管には面していない。"
+     }
+    ],
+    "key_points": [
+     "前から順に、前縦靱帯、椎体・椎間板、後縦靱帯、脊柱管、黄色靱帯、棘間靱帯、棘上靱帯。",
+     "後縦靱帯は脊柱管の前壁、黄色靱帯は後壁。",
+     "前縦靱帯は伸びすぎ（過伸展）、後縦靱帯は曲がりすぎ（過屈曲）を防ぐ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後縦靱帯骨化症（OPLL）",
+     "note": "後縦靱帯が骨になって脊柱管が狭くなり、脊髄や神経根が圧迫される病気で、指定難病の1つ。頸椎では首や指先の痛み・しびれから始まり、進むと手の細かい動きや歩行の障害が出ることがある。転倒などの軽いけがで急に悪くなることがあるので注意が必要。",
+     "reference": "難病情報センター「後縦靱帯骨化症」https://www.nanbyou.or.jp/entry/98"
+    },
+    {
+     "topic": "脊柱の靱帯の役割",
+     "note": "前縦靱帯と後縦靱帯は脊柱のほぼ全長を走り、椎体どうしの連結を補強する。前縦靱帯は厚く、後縦靱帯はそれより弱い。黄色靱帯は椎弓板の間、棘間靱帯と棘上靱帯は棘突起を結ぶ。",
+     "reference": "TeachMeAnatomy「The Vertebral Column」https://teachmeanatomy.info/back/bones/vertebral-column/"
+    },
+    {
+     "topic": "脊柱管と椎孔",
+     "note": "椎体と椎弓で囲まれた穴が椎孔で、椎孔が上下に連なったものが脊柱管である。中には脊髄が通る。尾骨には脊柱管がない。",
+     "reference": "TeachMeAnatomy「The Vertebral Column」https://teachmeanatomy.info/back/bones/vertebral-column/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B052",
+     "title": "第53回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/bones/vertebral-column/",
+     "title": "The Vertebral Column（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/98",
+     "title": "後縦靱帯骨化症（指定難病69）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+     "title": "第53回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前壁」という言葉につられて前縦靱帯を選ばない。前縦・後縦の「前・後」は椎体から見た位置で、脊柱管は椎体の後ろにある。",
+   "memory_tip": "脊柱の横断面を描き、椎体、脊柱管、棘突起の順に前から後ろへ並べて靱帯を置く。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／大脳皮質の機能局在",
+    "神経／言語中枢"
+   ],
+   "stem": "大脳の領野と部位の組合せで正しいのはどれか。",
+   "choices": [
+    "一次運動野 ── 前頭葉",
+    "一次体性感覚野 ── 側頭葉",
+    "聴覚野 ── 頭頂葉",
+    "Broca野 ── 側頭葉",
+    "Wernicke野 ── 後頭葉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。一次運動野は中心溝のすぐ前の中心前回にあり、前頭葉に属する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "一次運動野は前頭葉の中心前回（Brodmann 4野）にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一次体性感覚野は頭頂葉の中心後回にある。側頭葉ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "聴覚野は側頭葉（外側溝の中から上側頭回）にある。頭頂葉ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Broca野は前頭葉の下前頭回（多くの人では左半球）にある。側頭葉ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Wernicke野は側頭葉の上側頭回の後部（多くの人では左半球）にある。後頭葉ではない。後頭葉にあるのは視覚野。"
+     }
+    ],
+    "key_points": [
+     "中心溝の前が一次運動野（前頭葉）、後ろが一次体性感覚野（頭頂葉）。",
+     "聴覚野は側頭葉、視覚野は後頭葉。",
+     "Broca野は前頭葉、Wernicke野は側頭葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Broca野とWernicke野",
+     "note": "Broca野は左下前頭回付近で、損傷すると発話がうまくできなくなる型の失語と結びつけて学ぶ。Wernicke野は左上側頭回の後部付近で、流暢に話せても理解が難しい型の失語と結びつける。右利きの人では主な言語機能の多くが左半球で処理されるが、実際には角回や縁上回など多くの領域も関わる。",
+     "reference": "脳科学辞典「ブローカ野」https://bsd.neuroinf.jp/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB%E9%87%8E"
+    },
+    {
+     "topic": "一次体性感覚野",
+     "note": "頭頂葉の前端にあり、中心溝に沿って帯状に広がる。Brodmannの3a・3b・1・2野からなり、視床を経て届く体性感覚を処理して、頭頂連合野や運動野へ送る。",
+     "reference": "脳科学辞典「一次体性感覚野」https://bsd.neuroinf.jp/wiki/%E4%B8%80%E6%AC%A1%E4%BD%93%E6%80%A7%E6%84%9F%E8%A6%9A%E9%87%8E"
+    },
+    {
+     "topic": "一次運動野",
+     "note": "随意運動の指令を脳幹や脊髄へ出す主な場所。高次運動野、頭頂葉、視床などから入力を受ける。",
+     "reference": "脳科学辞典「一次運動野」https://bsd.neuroinf.jp/wiki/%E4%B8%80%E6%AC%A1%E9%81%8B%E5%8B%95%E9%87%8E"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B053",
+     "title": "第53回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%B8%80%E6%AC%A1%E9%81%8B%E5%8B%95%E9%87%8E",
+     "title": "一次運動野（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%B8%80%E6%AC%A1%E4%BD%93%E6%80%A7%E6%84%9F%E8%A6%9A%E9%87%8E",
+     "title": "一次体性感覚野（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB%E9%87%8E",
+     "title": "ブローカ野／言語中枢（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E8%81%B4%E8%A6%9A%E9%87%8E",
+     "title": "聴覚野（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+     "title": "第53回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "Broca野とWernicke野はどちらも言語に関わるが、葉が違う。入れ替えた選択肢に注意する。",
+   "memory_tip": "見る（後頭葉）、聞く（側頭葉）、触れて感じる（頭頂葉）、動かす（前頭葉）に分け、言語は「話す側が前、理解する側が後ろ」と整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脳幹（中脳）",
+    "神経／錐体路"
+   ],
+   "stem": "中脳について誤っているのはどれか。",
+   "choices": [
+    "黒質は被蓋と大脳脚との間に位置する。",
+    "皮質脊髄路は被蓋を通過する。",
+    "上小脳脚で小脳に連絡する。",
+    "大脳脚は腹側に位置する。",
+    "中脳蓋は背側に位置する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは2。皮質脊髄路は中脳の腹側にある大脳脚を下り、被蓋は通らない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。黒質は大脳脚と被蓋の境目にある。資料によっては、黒質を被蓋の腹側部に含めて説明する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "記述が誤り（これが正答）。皮質脊髄路が通るのは被蓋ではなく大脳脚で、その中央部を下る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。中脳と小脳は上小脳脚でつながる。小脳の歯状核から赤核や視床へ向かう線維が、ここを通る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。大脳脚は中脳の腹側（前方）にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、答えではない。中脳蓋は中脳水道より背側（後方）にあり、上丘と下丘がある。"
+     }
+    ],
+    "key_points": [
+     "中脳は背側から、中脳蓋、被蓋、黒質、大脳脚の順に並ぶ。",
+     "皮質脊髄路は大脳脚を通る。",
+     "小脳との連絡は、中脳が上小脳脚、橋が中小脳脚、延髄が下小脳脚。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "黒質とパーキンソン病",
+     "note": "黒質の緻密部にはドーパミンをつくる神経細胞があり、線条体へ線維を送る。この神経細胞が減ると、運動の障害を主な特徴とするパーキンソン病が起こる。網様部は大脳基底核の出力部で、視床などへ線維を送る。",
+     "reference": "脳科学辞典「中脳」https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E8%84%B3"
+    },
+    {
+     "topic": "中脳の主な構造",
+     "note": "中脳蓋の上丘は視覚の反射、下丘は聴覚に関わる。被蓋には赤核や内側毛帯などがある。動眼神経と滑車神経の核も中脳にあり、滑車神経は脳幹の背側から出る唯一の脳神経。",
+     "reference": "脳科学辞典「中脳」https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E8%84%B3"
+    },
+    {
+     "topic": "上小脳脚と歯状核赤核視床路",
+     "note": "歯状核から始まる小脳の主な出力路は、上小脳脚を通り、交叉して反対側の赤核と視床へ向かう。ヒトでは交叉しない線維もあると報告されている（要約のみ確認）。",
+     "reference": "Meola A et al. J Neurosurg 2016（PubMed、要約のみ確認）https://doi.org/10.3171/2015.4.JNS142741"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B054",
+     "title": "第53回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E8%84%B3",
+     "title": "中脳（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neuroanatomy/brainstem/midbrain/",
+     "title": "The Midbrain（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.3171/2015.4.JNS142741",
+     "title": "The nondecussating pathway of the dentatorubrothalamic tract in humans（J Neurosurg 2016、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+     "title": "第53回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ問題。また「大脳脚」は、被蓋まで含めた広い意味で使う資料もある（英語の cerebral peduncle と crus cerebri の違い）。この問題では、被蓋より腹側の線維の束を指している。",
+   "memory_tip": "背中側から「ふた（蓋）・おおい（被蓋）・黒質・脚」と並べ、運動の下り道（錐体路）は一番おなか側の脚を通る、と考える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／視覚伝導路"
+   ],
+   "stem": "視神経から視覚野に至る視覚伝導路の順で正しいのはどれか。",
+   "choices": [
+    "視索→ 視交叉 → 視放線→ 外側膝状体",
+    "視索→視放線→ 外側膝状体→視交叉",
+    "視交叉 → 視索 → 外側膝状体 → 視放線",
+    "視放線→視交叉→視索→ 外側膝状体",
+    "視交叉→ 外側膝状体→視索→視放線"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。視神経の次は視交叉、視索、外側膝状体、視放線の順で、最後に後頭葉の視覚野に着く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視索と視交叉の順、視放線と外側膝状体の順が逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視神経の次に来る視交叉が最後になっている。視放線は外側膝状体より後。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "視交叉、視索、外側膝状体、視放線の順で正しい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "視覚野に入る直前の視放線が、最初に置かれている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "視索は外側膝状体より前。視索の線維が外側膝状体で次の神経細胞に乗りかわる。"
+     }
+    ],
+    "key_points": [
+     "網膜、視神経、視交叉、視索、外側膝状体、視放線、視覚野（後頭葉）。",
+     "外側膝状体は視床にある視覚の中継点。",
+     "視交叉の前の障害は片眼、視交叉は両耳側半盲、視交叉より後ろは同名半盲が典型。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視野の障害と病変の場所",
+     "note": "片眼だけの障害は視交叉より前の病変を考える。両耳側半盲は視交叉、同名半盲は視交叉より後ろの病変が典型。4分の1だけ欠ける同名性の視野欠損は、視放線の病変で起こることが多い。",
+     "reference": "Swienton DJ, Thomas AG. Semin Ultrasound CT MR 2014（PubMed、要約のみ確認）https://doi.org/10.1053/j.sult.2014.06.007"
+    },
+    {
+     "topic": "外側膝状体",
+     "note": "視床の後ろ外側にあり、網膜からの視覚情報を大脳の視覚野などへ中継する。サルなど多くの霊長類では6層で、反対側の眼と同じ側の眼の入力が別々の層に入る。",
+     "reference": "脳科学辞典「外側膝状体」https://bsd.neuroinf.jp/wiki/%E5%A4%96%E5%81%B4%E8%86%9D%E7%8A%B6%E4%BD%93"
+    },
+    {
+     "topic": "外側膝状体を通らない視覚の線維",
+     "note": "視覚の反射に関わる線維の一部は、外側膝状体に終わらず上丘へ直接向かう。上丘は目や頭を目標へ向ける反射的な運動に関わる。聴覚の中継は内側膝状体で、視覚の外側膝状体と区別する。",
+     "reference": "脳科学辞典「中脳」https://bsd.neuroinf.jp/wiki/%E4%B8%AD%E8%84%B3、TeachMeAnatomy「The Midbrain」https://teachmeanatomy.info/neuroanatomy/brainstem/midbrain/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku51-55national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 解説【午後問題51~55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B055",
+     "title": "第53回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://bsd.neuroinf.jp/wiki/%E5%A4%96%E5%81%B4%E8%86%9D%E7%8A%B6%E4%BD%93",
+     "title": "外側膝状体（脳科学辞典）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1053/j.sult.2014.06.007",
+     "title": "The visual pathway--functional anatomy and pathology（Semin Ultrasound CT MR 2014、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+     "title": "第53回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "視索と視放線を取り違えない。外側膝状体の手前が視索、先が視放線。",
+   "memory_tip": "「交叉してから索、膝で乗りかえて放線」と、中継点の外側膝状体を真ん中に置いて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "神経内科学・精神医学／認知症の鑑別",
+    "臨床医学／Lewy小体型認知症"
+   ],
+   "stem": "67歳の女性。作業療法中に傾眠傾向が続いた日があるかと思えば、声かけにはきはきと受け答えをする日もある。部屋の間違いや道に迷うことも多い。あるとき突然「カーテンの陰に人がいる」と話し怯えだした。\nこの患者の原因疾患として最も可能性が高いのはどれか。",
+   "choices": [
+    "Alzheimer型認知症",
+    "Lewy小体型認知症",
+    "前頭側頭型認知症",
+    "正常圧水頭症",
+    "血管性認知症"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のLewy小体型認知症。日によって覚醒や受け答えが大きく違う（認知機能の変動）ことと、「カーテンの陰に人がいる」という具体的な幻視が決め手。部屋を間違える・道に迷う点は、視空間認知の障害として合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Alzheimer型認知症は、近時記憶の障害で始まり、ゆっくり進むことが多い。道に迷うことは起こるが、早い時期の幻視や大きな認知の変動は典型的ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "認知機能の変動と、繰り返す具体的な幻視は、Lewy小体型認知症の中核的特徴。この2つがそろっている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前頭側頭型認知症（行動障害型）は、脱抑制、常同行動、食行動の変化、自発性や共感の低下が目立つ。初期の記憶や視空間認知は比較的保たれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "特発性正常圧水頭症は、歩行障害・認知障害・排尿障害が主な症状。この問題には歩行や排尿の問題がなく、幻視も特徴ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血管性認知症は、脳卒中のたびに階段状に悪くなるのが典型で、情動失禁や歩行障害などを伴いやすい。この問題には脳卒中の経過や神経症状がない。ただし脳の小さな血管の病気では、ゆっくり進むこともある。"
+     }
+    ],
+    "key_points": [
+     "Lewy小体型認知症の中核的特徴は4つ。認知の変動、繰り返す具体的な幻視、レム期睡眠行動異常症、パーキンソニズム。",
+     "初期は、物忘れが目立たなくてもよい。注意・遂行機能・視空間認知の障害が目立ちやすい。",
+     "抗精神病薬への強い過敏性、繰り返す転倒、失神、自律神経症状も手がかりになる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Lewy小体型認知症の中核的特徴と診断の考え方",
+     "note": "2017年の臨床診断基準では、中核的特徴が2つ以上あれば probable（ほぼ確実）とされる。レム期睡眠行動異常症は、認知機能の低下より先に出ることもある。支持的特徴には、抗精神病薬への重い過敏性、繰り返す転倒、失神、起立性低血圧などがある。",
+     "reference": "日本神経学会『認知症疾患診療ガイドライン2017』第7章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_07.pdf"
+    },
+    {
+     "topic": "Alzheimer型認知症の経過",
+     "note": "潜行性に始まってゆっくり進み、近時記憶の障害で始まることが多い。進むと見当識、遂行機能、視空間の障害が加わる。病識の低下や、取り繕う応じ方もみられる。",
+     "reference": "同ガイドライン第6章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_06.pdf"
+    },
+    {
+     "topic": "特発性正常圧水頭症（iNPH）",
+     "note": "歩行障害・認知障害・排尿障害が主な症状で、脳室の拡大があり、髄液圧は正常範囲。髄液を抜いて症状の変化をみるタップテストなどで調べ、シャント術が治療になる。治療で改善しうる認知障害として大事。",
+     "reference": "同ガイドライン第16章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_16.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou16-20national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1016",
+     "title": "第52回作業療法士国家試験 午前16（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A016",
+     "title": "第52回 午前16（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_07.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第7章 Lewy小体型認知症（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_06.pdf",
+     "title": "同 第6章 Alzheimer型認知症",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_14.pdf",
+     "title": "同 第14章 血管性認知症",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_16.pdf",
+     "title": "同 第16章 内科的疾患等（特発性正常圧水頭症）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4841",
+     "title": "前頭側頭葉変性症（難病情報センター 指定難病127）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "道に迷う、部屋を間違える、という所だけで「Alzheimer型」を選ばない。日による変動と、人が見えるという訴えに注目する。パーキンソン症状が書かれていなくても、中核的特徴が2つあれば診断基準に合う。",
+   "memory_tip": "「変動・幻視・寝ぼけ行動（レム期睡眠行動異常）・パーキンソン」の4つをまとめて覚える。"
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "精神障害の作業療法／ストレングスモデル",
+    "基礎作業療法学／理論・モデル"
+   ],
+   "stem": "45歳の男性。統合失調症。20年間の入院の後、退院してグループホームに入居することになった。作業療法士は患者の強みとしての性格、才能、希望、環境について、日常生活、経済的事項、仕事などの項目に分けて本人と一緒に確認・文章化し、患者の言葉を用いて退院後の目標を立てた。\n本アセスメントの根拠となるモデルはどれか。",
+   "choices": [
+    "ICFモデル",
+    "人間作業モデル",
+    "ストレングスモデル",
+    "脆弱性-ストレスモデル",
+    "CMOP〈Canadian Model of Occupational Performance〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3のストレングスモデル。本人の強み（性格・才能・希望・環境）を生活の領域ごとに本人と一緒に書き出し、本人の言葉で目標を立てる、という手順がこのモデルのアセスメントと合う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ICFは、心身機能・身体構造、活動、参加と、環境因子・個人因子などから生活機能と障害を整理する分類の枠組み。強みを本人と書き出して目標を立てる手順を定めたモデルではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "人間作業モデルは、意志・習慣化・遂行能力と環境の関わりから、人の作業を理解するモデル。問題文の「強み」を軸にした評価の根拠ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ストレングスモデルは、欠点や病理より本人の強みと地域の資源に注目し、本人が支援の方向を決める。日常生活、経済、仕事などの領域ごとに強みを確認する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脆弱性-ストレスモデルは、病気になりやすい素因にストレスが重なって、発症や再発が起こるという説明のモデル。強みの評価の根拠ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "CMOPは、人・作業・環境の関わりから作業遂行をとらえる、クライエント中心の作業療法のモデル。本人と協力する点は似るが、強みを領域ごとに書き出す手順はストレングスモデルのもの。"
+     }
+    ],
+    "key_points": [
+     "「強み」「本人の希望と言葉」「領域ごとに書き出す」がそろえばストレングスモデル。",
+     "ストレングス・アセスメントの領域は、日常生活、経済（資産）、仕事・教育、支えとなる人間関係、健康、余暇、精神性・文化。",
+     "ストレングスには、本人の力だけでなく、地域の資源など環境の強みも含む。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ストレングスモデルの6つの原則",
+     "note": "欠点ではなく強みに注目する。本人は学び、成長し、変われる。地域は資源の宝庫とみる。支援の方向は本人が決める。支援者との関係が重要。支援の主な場は地域。",
+     "reference": "Tse S, et al. BMC Psychiatry 2021（PubMed Central本文の該当箇所を確認）https://doi.org/10.1186/s12888-021-03523-5"
+    },
+    {
+     "topic": "ストレングス・アセスメントとリカバリープラン",
+     "note": "アセスメントで本人と環境の強みを集め、それをもとに本人の目標を書き、小さく具体的な段階に分けた計画を一緒に作る。アセスメントは一度で終わりではなく、続けて更新する。",
+     "reference": "Tse S, et al. BMC Psychiatry 2021（PubMed Central本文の該当箇所を確認）https://doi.org/10.1186/s12888-021-03523-5"
+    },
+    {
+     "topic": "ICFの構成",
+     "note": "生活機能（心身機能・身体構造、活動、参加）と、背景因子（環境因子、個人因子）で整理する。健康状態も含めて互いに影響し合うと考える。共通の言葉で情報を共有するための枠組み。",
+     "reference": "厚生労働省『国際生活機能分類－国際障害分類改訂版－（日本語版）』https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou16-20national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1017",
+     "title": "第52回作業療法士国家試験 午前17（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A017",
+     "title": "第52回 午前17（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1186/s12888-021-03523-5",
+     "title": "Tse S, et al. Process research: strengths model of case management（BMC Psychiatry 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "国際生活機能分類（ICF）日本語版（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "CMOPも「クライエント中心」「協働」なので迷いやすい。問題文の「強み」という言葉と、日常生活・経済的事項・仕事という領域分けに注目する。",
+   "memory_tip": "CMOPは「作業遂行」、人間作業モデルは「意志・習慣化・遂行」、ストレングスは「強み」、と中心の言葉で区別する。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "精神障害の作業療法／うつ病の病期と対応"
+   ],
+   "stem": "57歳の女性。夫と寝たきりの母親との3人暮らし。編み物を趣味としていた。患者は手の抜けない真面目な性格で、介護が2年続いたころから「体が動かない。死んでしまいたい」と寝込むようになった。夫に連れられ精神科病院を受診し入院。1か月後に作業療法が導入となった。しかし、作業療法士に「母のことが気になるんです。ここにいる自分が情けない」と訴えた。\nこの患者への対応として適切なのはどれか。",
+   "choices": [
+    "主治医に早期の退院を提案する。",
+    "他の患者をお世話する役割を提供する。",
+    "趣味の編み物をしてみるよう提案する。",
+    "休むことも大切であることを説明する。",
+    "他の患者との会話による気晴らしを促す。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。希死念慮があって入院し、1か月の時点でも「母が気になる」「ここにいる自分が情けない」と自分を責めている。まだ休養が必要な時期なので、休むことは治療の一部だと伝えて、安心して休めるようにする。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "症状（自責感や焦り）が続いている段階で退院すると、負担の大きかった介護の生活に戻ることになる。重要な決定は、この時期は先に延ばすのが基本。希死念慮があった点にも注意が必要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "人の世話は、発症の背景にある介護の負担と同じ方向の役割。真面目な人は無理をしやすく、うまくできないと自分を責めるおそれがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "以前の趣味は、前のようにできないと自信を失いやすい。編み物は、回復の様子をみて、負担の少ない形で取り入れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "休養は急性期の治療の柱の1つ。「休んでよい」と説明することで、休むことへの罪悪感を和らげる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "急性期は、気晴らしの誘いが逆効果になりやすい。楽しめないうえに、断れずに付き合って疲れ、自分を責めることがある。"
+     }
+    ],
+    "key_points": [
+     "うつ病の急性期は、休養と安心の確保が優先。励ましや気晴らしの誘いは避ける。",
+     "重要な決定（仕事、家族関係、財産など）は先に延ばすように伝える。自殺の危険にも注意する。",
+     "作業を使うときは、負担が少なく、出来不出来が目立たないものから。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "うつ病の急性期の心理教育",
+     "note": "病気であって怠けではないので自分を責めなくてよいことを伝える。心の休息、薬物療法、睡眠の確保が大切であることを説明する。重要な事柄の判断は延ばし、自殺しない約束をする。",
+     "reference": "日本うつ病学会治療ガイドライン Ⅱ．うつ病（DSM-5）/大うつ病性障害（該当箇所を確認） https://img.c-linkage.co.jp/www.secretariat.ne.jp/jsmd/iinkai/katsudou/data/20240301.pdf"
+    },
+    {
+     "topic": "家族や周囲の接し方",
+     "note": "急性期は、励ましや気晴らしの誘いが逆効果になりやすいことを、家族や関係者に理解してもらう。応援に応えられないと感じて、自分を責めることがあるため。",
+     "reference": "同ガイドライン https://img.c-linkage.co.jp/www.secretariat.ne.jp/jsmd/iinkai/katsudou/data/20240301.pdf"
+    },
+    {
+     "topic": "休養は重さと病期で考える",
+     "note": "同じガイドラインでは、軽症のうつ病について、漫然と休養だけを指示することは望ましくないとし、本人の状態や背景をみて休養の利点と欠点を考えるとしている。休むことの扱いは、重さや回復の段階で変わる。",
+     "reference": "同ガイドライン https://img.c-linkage.co.jp/www.secretariat.ne.jp/jsmd/iinkai/katsudou/data/20240301.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou16-20national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1018",
+     "title": "第52回作業療法士国家試験 午前18（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A018",
+     "title": "第52回 午前18（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://img.c-linkage.co.jp/www.secretariat.ne.jp/jsmd/iinkai/katsudou/data/20240301.pdf",
+     "title": "日本うつ病学会治療ガイドライン Ⅱ．うつ病（2016、2024年一部修正）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=9D2BdBaF8nGgVLbL",
+     "title": "うつ病（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「趣味だから楽しめるはず」「役に立つ役割があれば元気が出るはず」と考えない。急性期には負担になる。ただし、どの時期・重さでも休むだけでよい、という意味ではない。",
+   "memory_tip": "急性期は「休む・励まさない・決めさせない」。回復に合わせて、少しずつ活動を広げる。"
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "発達障害の作業療法／注意欠如・多動症（ADHD）",
+    "臨床心理学／行動療法（正の強化）"
+   ],
+   "stem": "7歳の男児。幼児期から落ち着きがなく、他の子供から遊具を取り上げる、列に並べない、座って待てないことが多かった。小学校入学後も、周囲の生徒の文房具を勝手に使う、課題に集中せず席を離れるなどが頻繁にみられていた。自宅でも落ち着きがなく、母親が注意すると興奮する状況であった。この男児について作業療法士が担当教員から相談を受けることになった。\n担当教員への助言内容として適切なのはどれか。",
+   "choices": [
+    "注意・叱責は強く行う。",
+    "男児の席を教室の中心に設ける。",
+    "望ましい行動が生じたら直ちに褒める。",
+    "不得意なことは時間を要しても習得を目指す。",
+    "集団生活に必要なルールを本人に詳しく説明する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。不注意・多動・衝動的な行動が幼児期から、学校と家庭の両方で続いており、ADHDが考えられる。望ましい行動の直後に褒めて、その行動を増やす関わりが適切。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "強い叱責は、興奮を強めたり、自信をなくさせたりしやすい。この児は注意されると興奮しているので、短く穏やかに伝え、できた行動に注目する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "教室の中心は、周りの人の動きや音が入りやすく、気が散りやすい。刺激が少なく、先生が声をかけやすい席を考える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "望ましい行動のすぐ後に褒めると、何が良かったのかが本人に分かり、その行動が増えやすい（正の強化）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "苦手なことを長時間続けると、失敗の体験が重なりやすい。課題を短く区切り、方法や環境を工夫して取り組めるようにする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "衝動性のために守れないことが多く、詳しい説明を増やすだけでは行動は変わりにくい。長い説明は注意も続きにくい。ルールは短く具体的にし、見て分かる形で示す。"
+     }
+    ],
+    "key_points": [
+     "ADHDの関わりの基本は、環境の調整と、望ましい行動をすぐに褒めること。",
+     "指示やルールは、短く、具体的に。課題は小さく区切る。",
+     "叱る中心の対応は避ける。家庭と学校で一貫した対応をとる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ADHDの3つの症状",
+     "note": "不注意（集中が続かない、最後までやりきれない）、多動性（活動が過剰）、衝動性（よく考える前に行動する）。家庭、学校、友人関係など、複数の場面での様子を確認する。",
+     "reference": "米国CDC『Diagnosing ADHD』https://www.cdc.gov/adhd/diagnosis/index.html"
+    },
+    {
+     "topic": "学校でできる工夫",
+     "note": "良い行動にこまめに注目して返す。指示を分かりやすくして理解を確かめる。課題は短めにし、場面の切り替えの前に予告する。気が散るものを減らし、罰に頼らず見通しの持てる決まりをつくる。",
+     "reference": "米国CDC『ADHD in the Classroom』https://www.cdc.gov/adhd/treatment/classroom.html"
+    },
+    {
+     "topic": "親への行動療法の訓練（ペアレントトレーニング）",
+     "note": "CDCは、6歳未満の子には親への行動療法の訓練を最初の治療として勧めている。正の強化、生活の構造化、一貫した対応、短く明確な指示などを親が学ぶ。",
+     "reference": "米国CDCの行動療法の解説ページ https://www.cdc.gov/adhd/treatment/behavior-therapy.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou16-20national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1019",
+     "title": "第52回作業療法士国家試験 午前19（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A019",
+     "title": "第52回 午前19（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+     "title": "ADHD in the Classroom（米国CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/adhd/treatment/behavior-therapy.html",
+     "title": "Parent training in behavior management（米国CDC）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.cdc.gov/adhd/diagnosis/index.html",
+     "title": "Diagnosing ADHD（米国CDC）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ルールを詳しく説明する」はよさそうに見えるが、「詳しく」が合わない。ルール自体が不要なのではなく、短く分かりやすく示すことが大切。",
+   "memory_tip": "「すぐ褒める・短く伝える・刺激を減らす」の3つで考える。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "地域作業療法学／精神障害者の地域生活支援プログラム"
+   ],
+   "stem": "43歳の男性。統合失調症。幻聴と妄想が消失せず9年間の入院生活を送っていたが、入院患者の地域生活移行を進める方針の下、地域のアパートを借りて退院することになった。そこで、本人の地域生活を支えるため、作業療法士、看護師、精神保健福祉士、医師らがチームを組み、24時間365日体制で相談や訪問のサービスを開始した。\nこのサービスに該当するのはどれか。",
+   "choices": [
+    "Assertive Community Treatment〈ACT〉",
+    "Illness Management and Recovery〈IMR〉",
+    "Individual Placement and Support〈IPS〉",
+    "Intentional Peer Support〈IPS〉",
+    "Wellness Recovery Action Plan〈WRAP〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1のACT（包括型地域生活支援プログラム）。重い精神障害のある人を、多職種のチームが24時間365日の体制で訪問や相談により支える、という問題文がACTの特徴そのもの。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ACTは、重い精神障害のある人の地域生活を、多職種チームが訪問を中心に支える仕組み。24時間365日の対応が特徴。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "IMR（疾患管理とリカバリー）は、本人が病気とつき合う方法を学び、自分のリカバリーの目標を目指すための、構造化された心理社会的プログラム。多職種の訪問体制のことではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Individual Placement and Support は、就労支援のモデル。就職前の訓練を条件にせず、希望に沿った仕事探しと就職後の支援を行う。本問は就労支援の話ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Intentional Peer Support は、当事者同士が対等な関係で支え合うための考え方と実践。専門職チームの訪問サービスではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WRAP（元気回復行動プラン）は、本人が自分の調子を保つための道具と、不調時の対応を自分で計画するもの。支援チームの体制ではない。"
+     }
+    ],
+    "key_points": [
+     "「多職種チーム・訪問・24時間365日・重い精神障害」はACT。",
+     "IPSという略は2つある。Individual Placement and Support は就労支援、Intentional Peer Support はピアサポート。",
+     "IMRは病気の自己管理の学習、WRAPは自分でつくる元気の行動計画。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ACTの特徴",
+     "note": "精神保健福祉士、作業療法士、看護師、精神科医、心理職などの多職種チームが、生活・就労・医療の支援をまとめて提供する。スタッフ1人あたりの利用者は10人以下と少なく、対象となる人の基準がはっきりしている。",
+     "reference": "国立精神・神経医療研究センター 地域精神保健・法制度研究部『効果的な実践』https://www.ncnp.go.jp/nimh/chiiki/ebp/"
+    },
+    {
+     "topic": "援助付き雇用 Individual Placement and Support",
+     "note": "生活支援のチームと就労の専門スタッフが協力し、仕事探しから就職後まで続けて支える。就職前の訓練を必須とせず、本人の希望や強みに合う仕事を探す。",
+     "reference": "国立精神・神経医療研究センター 地域精神保健・法制度研究部『効果的な実践』https://www.ncnp.go.jp/nimh/chiiki/ebp/"
+    },
+    {
+     "topic": "WRAPの中身",
+     "note": "元気に役立つ道具箱をもとに、日常の管理、引き金への対応、注意サイン、調子が悪くなっているとき、クライシス（緊急時）、クライシス後、の6つのプランをつくる。当事者が始めた取り組み。",
+     "reference": "WRAP公式サイト『What is WRAP?』https://www.wellnessrecoveryactionplan.com/what-is-wrap/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou16-20national-examanation-am/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1020",
+     "title": "第52回作業療法士国家試験 午前20（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-A020",
+     "title": "第52回 午前20（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ncnp.go.jp/nimh/chiiki/ebp/",
+     "title": "効果的な実践（国立精神・神経医療研究センター 地域精神保健・法制度研究部）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21815473/",
+     "title": "Setoya Y. 日本のACTのフィデリティ測定（精神神経学雑誌 2011、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1176/appi.ps.201200274",
+     "title": "McGuire AB, et al. Illness management and recovery: a review of the literature（Psychiatr Serv 2014、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24511559/",
+     "title": "Mead S, et al. Intentional peer support（Vertex 2013、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.wellnessrecoveryactionplan.com/what-is-wrap/",
+     "title": "What is WRAP?（WRAP公式サイト）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢3と4は、どちらも略すとIPS。正式名称の Placement（就労の場）と Peer（仲間）で区別する。",
+   "memory_tip": "ACTは「チームが出向く」、IPSは「働く」、IMRは「学ぶ」、WRAPは「自分でつくる」。"
+  }
+ ]
+}

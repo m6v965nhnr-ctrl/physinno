@@ -1,0 +1,571 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／脳神経（迷走神経・反回神経）",
+    "解剖学／喉頭の神経支配"
+   ],
+   "stem": "反回神経で正しいのはどれか。",
+   "choices": [
+    "味覚を伝える。",
+    "交感神経線維を含む。",
+    "横隔神経から分枝する。",
+    "輪状甲状筋を支配する。",
+    "左側の走行は右側よりも長い。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。反回神経は迷走神経の枝で、左は大動脈弓の下を、右は右鎖骨下動脈の下をくぐって、首を上に戻り喉頭へ向かう。左は胸の中まで下りてから戻るので、右より走る道のりが長い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "味覚を伝えるのは、舌の前2/3が顔面神経（鼓索神経）、後ろ1/3が舌咽神経、喉頭蓋のあたりが迷走神経の別の線維。反回神経が伝える感覚は、声帯より下の喉頭の粘膜の一般的な感覚で、味覚ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "反回神経は迷走神経（脳神経）の枝で、含む自律神経の線維は副交感神経（気管や食道へ）。交感神経幹から出る神経ではないので、交感神経線維を含むとは整理しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "反回神経は迷走神経から分かれる。横隔神経は頸神経（主にC3〜C5、特にC4）から出て横隔膜を動かす神経で、反回神経とは別もの。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "輪状甲状筋を支配するのは、上喉頭神経の外枝。反回神経は、輪状甲状筋を除く喉頭の筋（声門を開く唯一の筋である後輪状披裂筋など）を支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左反回神経は大動脈弓をくぐって戻り、右反回神経は右鎖骨下動脈をくぐって戻る。大動脈弓のほうが下（胸の中）にあるので、左のほうが長い。"
+     }
+    ],
+    "key_points": [
+     "反回神経＝迷走神経の枝。左は大動脈弓、右は右鎖骨下動脈の下をくぐる。左のほうが長い。",
+     "喉頭の筋は、輪状甲状筋だけが上喉頭神経（外枝）、それ以外は全て反回神経。",
+     "反回神経がまひすると声帯が動きにくくなり、声がかすれる（嗄声）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "反回神経まひ（嗄声）",
+     "note": "反回神経が傷つくと、声がかすれる（嗄声）、声が出なくなる、などが起こる。原因には、甲状腺・副甲状腺や食道の手術、肺がんや首のリンパ節の腫瘍による圧迫、心臓や大血管の拡大による圧迫（オルトナー症候群）などがある。左は胸の中の大動脈弓まで下りるぶん、胸の中の病変の影響を受けやすい。",
+     "reference": "Wikipedia「Recurrent laryngeal nerve」https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve"
+    },
+    {
+     "topic": "上喉頭神経（内枝と外枝）",
+     "note": "上喉頭神経も迷走神経の枝。外枝は輪状甲状筋を動かし、声帯を引き伸ばして声を高くする。内枝は感覚の枝で、声帯より上の喉頭の粘膜の感覚を伝える（声帯より下は反回神経）。",
+     "reference": "Wikipedia「Superior laryngeal nerve」https://en.wikipedia.org/wiki/Superior_laryngeal_nerve"
+    },
+    {
+     "topic": "味覚を伝える脳神経",
+     "note": "舌の前2/3は顔面神経（鼓索神経）、後ろ1/3は舌咽神経、喉頭蓋のあたりは迷走神経が味覚を伝える。3つとも延髄の孤束核に入る。",
+     "reference": "Wikipedia「Taste」https://en.wikipedia.org/wiki/Taste"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-examanation-am/",
+     "title": "第59回（R6）PT・OT国家試験 共通問題 解説【午前問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM056/",
+     "title": "第59回作業療法士国家試験 午前56 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve",
+     "title": "Recurrent laryngeal nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_laryngeal_nerve",
+     "title": "Superior laryngeal nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Phrenic_nerve",
+     "title": "Phrenic nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Taste",
+     "title": "Taste - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は「喉頭の筋＝全部反回神経」と覚えていると引っかかる。輪状甲状筋だけは例外。2は、迷走神経の枝なので自律神経成分は副交感神経、と整理する（解剖書には、迷走神経の別の枝である上喉頭神経に交感神経からの線維が加わる、という記載もあるが、国試では反回神経＝迷走神経＝副交感神経でよい）。",
+   "memory_tip": "「左は心臓の近く（大動脈弓）まで下りるから長い」。輪状甲状筋は名前に「甲状」が付く外側の筋で、外枝（上喉頭神経）が担当、と組み合わせて覚える。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／大動脈弓の枝",
+    "解剖学／脳の動脈（ウィリス動脈輪）"
+   ],
+   "stem": "左右一対あるのはどれか。2つ選べ。",
+   "choices": [
+    "総頸動脈",
+    "椎骨動脈",
+    "脳底動脈",
+    "腕頭動脈",
+    "前交通動脈"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と2。総頸動脈と椎骨動脈は、左右に1本ずつある。脳底動脈と前交通動脈は真ん中に1本、腕頭動脈は右側にだけある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "総頸動脈は左右にある。右は腕頭動脈から、左は大動脈弓から直接出る。出どころは左右で違うが、左右一対であることに変わりはない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "椎骨動脈は左右の鎖骨下動脈から1本ずつ出て、頸椎の横突孔（ふつうC6から上）を上り、大後頭孔から頭の中に入る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳底動脈は、左右の椎骨動脈が橋の下端で合流してできる、正中の1本の動脈。上端で左右の後大脳動脈に分かれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腕頭動脈は右側にだけある1本の動脈で、右総頸動脈と右鎖骨下動脈に分かれる。左は総頸動脈と鎖骨下動脈が大動脈弓から直接出るので、左の腕頭動脈はない（腕頭静脈は左右にある）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前交通動脈は、左右の前大脳動脈をつなぐ短い1本の血管。左右をつなぐ「橋渡し」なので、一対ではない。"
+     }
+    ],
+    "key_points": [
+     "大動脈弓から出る3本：腕頭動脈（右のみ）→左総頸動脈→左鎖骨下動脈。",
+     "左右一対：総頸動脈・椎骨動脈・鎖骨下動脈など。1本だけ：脳底動脈・前交通動脈・腕頭動脈。",
+     "椎骨動脈2本が合流して脳底動脈1本になる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウィリス動脈輪（大脳動脈輪）",
+     "note": "前交通動脈・前大脳動脈・内頸動脈・後交通動脈・後大脳動脈で脳の底に輪を作る。ふだん前交通動脈の血流はわずかだが、どこかが細くなると反対側から血を回す、迂回路の働きをする。前交通動脈は、ウィリス動脈輪の動脈瘤が最も多くできる場所とされる。",
+     "reference": "Wikipedia「Anterior communicating artery」https://en.wikipedia.org/wiki/Anterior_communicating_artery"
+    },
+    {
+     "topic": "椎骨脳底動脈系",
+     "note": "椎骨動脈は鎖骨下動脈から出て、C6〜C1の横突孔を通り、大後頭孔から頭の中に入る。左右が合流した脳底動脈は、橋や小脳を養い、上端で左右の後大脳動脈になる。",
+     "reference": "Wikipedia「Vertebral artery」https://en.wikipedia.org/wiki/Vertebral_artery ／「Basilar artery」https://en.wikipedia.org/wiki/Basilar_artery"
+    },
+    {
+     "topic": "腕頭動脈と腕頭静脈の違い",
+     "note": "腕頭動脈は右だけにあり、左の腕頭動脈はない。一方、腕頭静脈は左右に2本ある。動脈と静脈で左右の数が違うことが、選択肢でよく使われる。",
+     "reference": "Wikipedia「Brachiocephalic artery」https://en.wikipedia.org/wiki/Brachiocephalic_artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-examanation-am/",
+     "title": "第59回（R6）PT・OT国家試験 共通問題 解説【午前問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM057/",
+     "title": "第59回作業療法士国家試験 午前57 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachiocephalic_artery",
+     "title": "Brachiocephalic artery - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vertebral_artery",
+     "title": "Vertebral artery - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basilar_artery",
+     "title": "Basilar artery - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_communicating_artery",
+     "title": "Anterior communicating artery - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の腕頭動脈は、腕頭「静脈」が左右にあるので、動脈も一対と思い込みやすい。動脈は右だけ。1の総頸動脈は、左右で出どころが違うことに気をとられて×にしないこと。",
+   "memory_tip": "「合流してできる（脳底動脈）・左右をつなぐ（前交通動脈）・右にしかない（腕頭動脈）」は1本。それ以外の名前の付いた左右の動脈は一対、と整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／呼吸器（気道・気管・気管支）",
+    "解剖学／喉頭の軟骨"
+   ],
+   "stem": "呼吸器で正しいのはどれか。",
+   "choices": [
+    "気管支は下気道に含まれる。",
+    "輪状軟骨は弾性軟骨である。",
+    "気管の長さは約20 cmである。",
+    "咽頭の下端はC8の位置にある。",
+    "気管の延長線に対する分岐角度は左気管支より右気管支の方が大きい。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。気管支は、気管・細気管支・肺胞と同じく下気道に入る。2〜5は、軟骨の種類・長さ・高さ・角度の左右が、それぞれ違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "上気道は鼻腔・副鼻腔・咽頭（と喉頭の上部）、下気道は気管・気管支・細気管支・肺。上と下の境目を声帯とするか、輪状軟骨とするか、気管の始まりとするかは資料で違うが、気管支はどの定義でも下気道。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "輪状軟骨は硝子軟骨（気管軟骨も硝子軟骨）。弾性軟骨の代表は、耳介や喉頭蓋。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "成人の気管の長さは約10〜12cm（約10〜11cmとする資料もある）。約25cmあるのは食道で、20cmは気管としては長すぎる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "咽頭の下端は第6頸椎（C6）の高さで、そこから食道に続く（輪状軟骨の高さ）。そもそも頸椎は7個なので、C8という椎骨はない（C8は頸神経の名前）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆。右の主気管支は、太く・短く・角度が小さい（より垂直に近い）。左の主気管支は、細く・長く・角度が大きい。このため、誤って吸い込んだ物は右に入りやすい。"
+     }
+    ],
+    "key_points": [
+     "下気道＝気管・気管支・細気管支・肺胞（境目の定義は資料で少し違う）。",
+     "輪状軟骨・気管軟骨は硝子軟骨、喉頭蓋・耳介は弾性軟骨。",
+     "気管は約10〜12cm、C6から始まりT4前後で左右に分かれる。咽頭の下端・食道の始まりはC6。",
+     "右主気管支は太く・短く・垂直に近い → 誤嚥した物は右へ入りやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "誤嚥性肺炎が右に多い理由",
+     "note": "右の主気管支は左より太く短く、気管からの角度が小さい（垂直に近い）ため、誤って吸い込んだ物は右に入りやすい。左の主気管支は細く長く、大きな角度で分かれる。",
+     "reference": "Wikipedia「Bronchus」https://en.wikipedia.org/wiki/Bronchus"
+    },
+    {
+     "topic": "気管の位置と構造",
+     "note": "気管は輪状軟骨の下（C6の高さ）から始まり、T4前後の気管分岐部で左右の主気管支に分かれる。16〜20個のC字形（後ろが開いた形）の硝子軟骨が支えている。",
+     "reference": "Wikipedia「Trachea」https://en.wikipedia.org/wiki/Trachea ／「Cricoid cartilage」https://en.wikipedia.org/wiki/Cricoid_cartilage"
+    },
+    {
+     "topic": "上気道と下気道の境目",
+     "note": "声帯を境に、上を上気道・下を下気道とする定義が多いが、輪状軟骨を境にする定義や、喉頭までを上気道とする説明もある。選択肢で問われるのは、はっきり上か下かが決まる部分（鼻腔・咽頭＝上、気管・気管支＝下）が中心。",
+     "reference": "Wikipedia「Respiratory tract」https://en.wikipedia.org/wiki/Respiratory_tract"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-examanation-am/",
+     "title": "第59回（R6）PT・OT国家試験 共通問題 解説【午前問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM058/",
+     "title": "第59回作業療法士国家試験 午前58 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_tract",
+     "title": "Respiratory tract - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trachea",
+     "title": "Trachea - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchus",
+     "title": "Bronchus - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cricoid_cartilage",
+     "title": "Cricoid cartilage - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Esophagus",
+     "title": "Esophagus - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+     "title": "Cervical vertebrae - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の「C8」は、頸神経にはC8があるが頸椎にはない、という引っかけ。5は左右を逆にした文。角度の数値は資料により幅がある（右およそ20〜25度、左およそ45〜50度とされることが多い）ので、数値より「右が小さい（垂直に近い）」という向きで覚える。",
+   "memory_tip": "「C6は境目の高さ」：輪状軟骨・咽頭の下端・食道の始まり・気管の始まりは、どれもC6前後。右気管支は「太く・短く・まっすぐ」で、異物は右へ。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学・生理学／眼球の構造",
+    "生理学／眼房水と調節"
+   ],
+   "stem": "視覚器で誤っているのはどれか。",
+   "choices": [
+    "虹彩と水晶体の間を前眼房という。",
+    "眼房水は毛様体上皮から産生される。",
+    "眼房水は強膜静脈洞へ吸収される。",
+    "毛様体筋が収縮すると毛様体小体は弛緩する。",
+    "毛様体小体が弛緩すると水晶体は厚くなる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは1。虹彩と水晶体の間は後眼房で、前眼房は角膜と虹彩の間。2〜5は、眼房水の作られ方・流れ出る先と、近くを見るときの調節の仕組みとして正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "誤った文なので、これが答え。前眼房は角膜の裏側と虹彩の間。虹彩と水晶体の間の狭い空間は後眼房。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい文。眼房水は毛様体の上皮で作られ、後眼房に出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい文。眼房水は後眼房→瞳孔→前眼房と流れ、隅角の線維柱帯から強膜静脈洞（シュレム管）に入り、静脈へ戻る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい文。毛様体筋が収縮すると、毛様体の輪が小さくなり、水晶体を引っぱっている毛様体小体（チン小帯）がゆるむ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい文。毛様体小体がゆるむと、水晶体は自分の弾力で丸く厚くなり、屈折力が強くなって近くにピントが合う。"
+     }
+    ],
+    "key_points": [
+     "前眼房＝角膜と虹彩の間、後眼房＝虹彩と水晶体の間。どちらも眼房水で満たされる。",
+     "眼房水：毛様体上皮で作られる→後眼房→瞳孔→前眼房→線維柱帯→シュレム管（強膜静脈洞）。",
+     "近くを見る：毛様体筋が収縮→チン小帯がゆるむ→水晶体が厚くなる。遠くを見るときはその逆。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "緑内障と眼房水の流れ",
+     "note": "眼房水は眼圧を保ち、血管のない角膜や水晶体に栄養を届ける。出口の大部分は線維柱帯からシュレム管へ向かう経路で、ここが詰まると眼房水が流れ出にくくなり、眼圧が上がる（緑内障の一因）。",
+     "reference": "Wikipedia「Aqueous humour」https://en.wikipedia.org/wiki/Aqueous_humour ／「Anterior chamber of eyeball」https://en.wikipedia.org/wiki/Anterior_chamber_of_eyeball"
+    },
+    {
+     "topic": "調節と近見反応（輻輳・縮瞳）",
+     "note": "近くを見るときは、調節（水晶体が厚くなる）・輻輳（両眼が内に寄る）・縮瞳がセットで起こり、近見反応（近見三徴）と呼ばれる。中枢はエディンガー・ウェストファル核に関係する。",
+     "reference": "Wikipedia「Accommodation (vertebrate eye)」https://en.wikipedia.org/wiki/Accommodation_(vertebrate_eye)"
+    },
+    {
+     "topic": "後眼房の位置",
+     "note": "後眼房は、虹彩の周辺部の裏と水晶体の前の狭い空間で、後ろは毛様体突起とチン小帯で区切られる。水晶体より後ろの硝子体の入った空間（硝子体腔）とは別もの。",
+     "reference": "Wikipedia「Posterior chamber of eyeball」https://en.wikipedia.org/wiki/Posterior_chamber_of_eyeball"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-examanation-am/",
+     "title": "第59回（R6）PT・OT国家試験 共通問題 解説【午前問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM059/",
+     "title": "第59回作業療法士国家試験 午前59 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_chamber_of_eyeball",
+     "title": "Anterior chamber of eyeball - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_chamber_of_eyeball",
+     "title": "Posterior chamber of eyeball - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aqueous_humour",
+     "title": "Aqueous humour - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accommodation_(vertebrate_eye)",
+     "title": "Accommodation (vertebrate eye) - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」の問題。4と5は「収縮なのにゆるむ」という直感に反する文なので、誤りと思いやすいが正しい。毛様体筋は水晶体を直接引っぱるのではなく、収縮すると輪が縮んでチン小帯がたるむ。",
+   "memory_tip": "前・後は「虹彩を境に、角膜側が前、水晶体側が後ろ」。調節は「近く＝筋が縮む→小帯ゆるむ→レンズ厚く」の一本道で覚える。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／前腕の筋（橈側の筋群）",
+    "解剖学／体表解剖"
+   ],
+   "stem": "右上肢を右外側より見た図（別冊No.6）を別に示す。\n腕橈骨筋のすぐ尺側で矢印部を走行する筋はどれか。",
+   "choices": [
+    "示指伸筋",
+    "小指伸筋",
+    "総指伸筋",
+    "長橈側手根伸筋",
+    "長母指伸筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。図は、右腕を外側から見た写真で、肘を曲げている。矢印は肘のすぐ下、前腕の外側のふくらみ（腕橈骨筋）のすぐ尺側（後ろ側）を指しており、ここを走るのは長橈側手根伸筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "示指伸筋は前腕の後ろ側の深い層の筋で、尺骨の下のほうと骨間膜から起こる。肘の近くの、腕橈骨筋のすぐ横の浅いところには出てこない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小指伸筋は外側上顆から起こる浅い層の筋だが、前腕の後ろ側の尺側寄り（総指伸筋のさらに尺側）を走る。腕橈骨筋のすぐ隣ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "総指伸筋は前腕の後ろ側の中央を走る。腕橈骨筋との間には、長・短橈側手根伸筋がはさまる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長橈側手根伸筋は、上腕骨の外側顆上稜（と外側上顆）から起こり、起始のあたりで腕橈骨筋のすぐ横に並ぶ。第2中手骨の底の背側に付き、手首を伸ばし、橈側へ曲げる（橈屈）。橈骨神経が支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長母指伸筋は前腕の後ろ側の深い層の筋で、尺骨の後面の中ほどと骨間膜から起こり、母指の末節骨に付く。浅いところで腕橈骨筋の隣には来ない。"
+     }
+    ],
+    "key_points": [
+     "前腕の外側の浅い筋は、橈側から腕橈骨筋→長橈側手根伸筋→短橈側手根伸筋の順に並ぶ（この3つをまとめてモバイルワッドと呼ぶ）。",
+     "長橈側手根伸筋：外側顆上稜から起こり、第2中手骨底に付く。手関節の背屈と橈屈。橈骨神経。",
+     "示指伸筋・長母指伸筋は深い層の筋なので、体表で腕橈骨筋のすぐ横には見えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "モバイルワッド（腕橈骨筋・長橈側手根伸筋・短橈側手根伸筋）",
+     "note": "前腕の外側にある、腕橈骨筋・長橈側手根伸筋・短橈側手根伸筋の3つの筋のまとまりをこう呼ぶ。長橈側手根伸筋の腱は、腕橈骨筋と短橈側手根伸筋の間を通るので、外側から見た並びは腕橈骨筋→長橈側手根伸筋→短橈側手根伸筋となる。",
+     "reference": "Wikipedia「Mobile wad」https://en.wikipedia.org/wiki/Mobile_wad ／「Extensor carpi radialis longus muscle」https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
+    },
+    {
+     "topic": "長橈側手根伸筋の付着と働き",
+     "note": "上腕骨の外側顆上稜・外側筋間中隔・外側上顆から起こり、第2中手骨の底の背側に付く。手関節の背屈と橈屈に働く。腱は腕橈骨筋と短橈側手根伸筋の間を通り、手背の第2区画を短橈側手根伸筋と一緒に通る。",
+     "reference": "Wikipedia「Extensor carpi radialis longus muscle」https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
+    },
+    {
+     "topic": "長母指伸筋（深い層の筋）",
+     "note": "長母指伸筋は尺骨の後面の中ほど（中1/3）と骨間膜から起こる深い層の筋で、母指の末節骨の底に付く。後骨間神経（橈骨神経の深枝の続き）が支配する。解剖学的嗅ぎタバコ窩をつくる筋の一つとしても出てくる。",
+     "reference": "Wikipedia「Extensor pollicis longus muscle」https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot56-60national-examanation-am/",
+     "title": "第59回（R6）PT・OT国家試験 共通問題 解説【午前問題56～60】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM060/",
+     "title": "第59回作業療法士国家試験 午前60 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+     "title": "Extensor carpi radialis longus muscle - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mobile_wad",
+     "title": "Mobile wad - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+     "title": "Extensor pollicis longus muscle - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "写真の問題で、何を見ているのか迷いやすい。肘を曲げた腕の外側で、一番前（橈側）に盛り上がるのが腕橈骨筋、そのすぐ後ろ（尺側）が長橈側手根伸筋。「指の伸筋」が選択肢に多いが、指の伸筋は前腕の後ろ側の中央より尺側にある。",
+   "memory_tip": "腕の外側を前（橈側）から順に「腕橈骨筋→長橈側→短橈側→総指伸筋→小指伸筋」。示指伸筋・長母指伸筋は深い層なので、写真の表面には出てこない。",
+   "figures": [
+    "/kokushi-guide/ot/59/am-q60-1.webp"
+   ]
+  }
+ ]
+}

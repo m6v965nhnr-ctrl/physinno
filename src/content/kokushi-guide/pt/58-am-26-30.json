@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "生理学／筋収縮（滑走説）",
+    "生理学／サルコメアの構造"
+   ],
+   "stem": "筋収縮で正しいのはどれか。",
+   "choices": [
+    "骨格筋の最大収縮時には筋細胞の長さが約10 %短くなる。",
+    "アクチンフィラメントはミオシンフィラメントより太い。",
+    "筋小胞体からのK＋放出により筋収縮が開始される。",
+    "ATPを分解する酵素はアクチンに存在する。",
+    "筋収縮時にH帯は短くなる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "筋が縮むときは、細いアクチンフィラメントが太いミオシンフィラメントの間へ滑り込み、サルコメアの中央にある「ミオシンだけの部分」（H帯）が狭くなる。フィラメント自体の長さは変わらないので、A帯は一定で、H帯とI帯が短くなる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "筋線維は、アクチンとミオシンが重なり合える限界まで縮むことができ、10%程度の短縮にとどまるものではない。I帯がほとんど消えるところまでサルコメアが短くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "逆。アクチンが「細いフィラメント」（直径約7nm）、ミオシンが「太いフィラメント」（直径約15nm）である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋小胞体から放出されて収縮の引き金になるのはカルシウムイオン（Ca²⁺）。Ca²⁺がトロポニンに結合するとトロポミオシンがずれ、ミオシン頭部がアクチンに結合できるようになる。K⁺は細胞内に多い陽イオンで、収縮の開始役ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ATPを分解する働き（ATPアーゼ活性）を持つのはミオシン頭部。ミオシン頭部がATPを分解したエネルギーで首振り運動をし、アクチンを引き寄せる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "H帯はA帯の中央で、アクチンが届いていない「ミオシンだけ」の部分。収縮でアクチンが中央へ滑り込むと、この部分が狭くなる。"
+     }
+    ],
+    "key_points": [
+     "収縮で短くなるのは、サルコメア・I帯・H帯。A帯（ミオシンの長さ）は変わらない。",
+     "細い＝アクチン、太い＝ミオシン。ATPアーゼはミオシン頭部にある。",
+     "収縮の引き金は筋小胞体からのCa²⁺放出 → トロポニンに結合 → トロポミオシンがずれる → クロスブリッジ形成。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "興奮収縮連関",
+     "note": "運動神経からの刺激で筋線維膜に活動電位が起こり、T管を通って内部に伝わると、筋小胞体からCa²⁺が放出される。Ca²⁺がトロポニンに結合するとトロポミオシンが動き、ミオシン頭部がアクチンと結合して力を出す。刺激が終わるとCa²⁺は筋小胞体へ取り込まれ、筋は弛緩する。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    {
+     "topic": "サルコメアの帯の名前",
+     "note": "A帯は太いフィラメント全長にあたる部分で、哺乳類の骨格筋では約1.85µm。I帯はZ線をはさむ細いフィラメントだけの部分、H帯はA帯中央のミオシンだけの部分、M線は太いフィラメントの中央をつなぐ線。収縮ではZ線どうしが近づく。",
+     "reference": "Wikipedia「Sarcomere」https://en.wikipedia.org/wiki/Sarcomere"
+    },
+    {
+     "topic": "太いフィラメントと細いフィラメント",
+     "note": "太いフィラメントは多数のミオシン分子が束になったもので、直径約15nm。細いフィラメントはアクチンを主体に、トロポミオシンとトロポニンが付いたもので、直径約7nm。トロポニンはCa²⁺のセンサー役をする。",
+     "reference": "Wikipedia「Myofilament」https://en.wikipedia.org/wiki/Myofilament"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A026",
+     "title": "第58回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+     "title": "OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sarcomere",
+     "title": "Sarcomere（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Myofilament",
+     "title": "Myofilament（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「H帯」と「A帯」の取り違えに注意。A帯はミオシンの長さそのものなので縮まない。「短くなる帯」を問われたら、I帯とH帯。",
+   "memory_tip": "フィラメントは縮まず「滑り込む」だけ、と考えると、重なっていない部分（I帯・H帯）だけが狭くなることが自然に分かる。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／脳神経の機能分類"
+   ],
+   "stem": "感覚神経のみの脳神経はどれか。2つ選べ。",
+   "choices": [
+    "第Ⅱ脳神経",
+    "第Ⅳ脳神経",
+    "第Ⅵ脳神経",
+    "第Ⅷ脳神経",
+    "第Ⅹ脳神経"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "感覚の線維だけでできている脳神経は、第Ⅰ（嗅神経）・第Ⅱ（視神経）・第Ⅷ（内耳神経）の3つ。選択肢の中では第Ⅱと第Ⅷが当てはまるので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "第Ⅱ脳神経は視神経。網膜からの視覚情報を脳へ送る感覚神経で、眼球を動かす筋は支配しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第Ⅳ脳神経は滑車神経。上斜筋を支配する運動神経である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第Ⅵ脳神経は外転神経。外側直筋を支配する運動神経である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "第Ⅷ脳神経は内耳神経（前庭蝸牛神経）。蝸牛神経が聴覚を、前庭神経が平衡覚を伝える感覚神経である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第Ⅹ脳神経は迷走神経。咽頭・喉頭の筋を動かす運動線維、感覚線維、内臓へ向かう副交感線維を含む混合神経である。"
+     }
+    ],
+    "key_points": [
+     "感覚のみ：Ⅰ嗅・Ⅱ視・Ⅷ内耳。",
+     "運動のみ（体性運動）：Ⅳ滑車・Ⅵ外転・Ⅺ副・Ⅻ舌下。Ⅲ動眼も運動に分類される（副交感線維も含む）。",
+     "混合：Ⅴ三叉・Ⅶ顔面・Ⅸ舌咽・Ⅹ迷走。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳神経12対の機能分類",
+     "note": "感覚のみはⅠ・Ⅱ・Ⅷの3対、運動のみはⅢ・Ⅳ・Ⅵ・Ⅺ・Ⅻの5対、混合はⅤ・Ⅶ・Ⅸ・Ⅹの4対、という分け方が一般的。ただし副交感線維の扱いで、Ⅲを運動のみに入れない教え方もある。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.4 The Peripheral Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+    },
+    {
+     "topic": "外眼筋の支配",
+     "note": "上斜筋は滑車神経（Ⅳ）、外側直筋は外転神経（Ⅵ）、それ以外の外眼筋（上直筋・下直筋・内側直筋・下斜筋）は動眼神経（Ⅲ）が支配する。眼球運動障害の問題で、どの神経の麻痺かを当てる形で出やすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.4 The Peripheral Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+    },
+    {
+     "topic": "迷走神経（Ⅹ）の守備範囲",
+     "note": "迷走神経は、咽頭・喉頭の筋（嚥下・発声）を動かし、胸腹部の内臓へ副交感線維を送り、内臓からの感覚も伝える混合神経。嚥下障害や嗄声の原因を考えるときに、舌咽神経（Ⅸ）とあわせて登場する。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 13.4 The Peripheral Nervous System https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A027",
+     "title": "第58回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "title": "OpenStax Anatomy and Physiology 2e, 13.4 The Peripheral Nervous System",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動のみ」の一覧に第Ⅲ脳神経を入れるかどうかは資料によって違う（動眼神経は眼筋を動かす運動線維に加え、瞳孔を縮める副交感線維を含むため）。一方「感覚のみ＝Ⅰ・Ⅱ・Ⅷ」はどの資料でも同じなので、こちらを確実に覚える。",
+   "memory_tip": "「嗅ぐ・見る・聞く（と平衡）」の3つの特殊感覚だけを担う神経が、感覚のみの脳神経、と機能で整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／基本軸と移動軸（下肢）"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で測定する運動方向と移動軸の組合せで正しいのはどれか。",
+   "choices": [
+    "股屈曲・伸展　大腿骨",
+    "股外転・内転　下腿中央線",
+    "膝屈曲・伸展　脛骨",
+    "足背屈・底屈　第1中足骨",
+    "足部外転・内転　第2・3中足骨の間の中央線"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "股関節の屈曲・伸展の移動軸は大腿骨（大転子と大腿骨外顆の中心を結ぶ線）で、正答は1。ほかの選択肢は、移動軸を隣の骨や別の運動の軸と入れ替えたひっかけである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "股関節屈曲・伸展は、基本軸が体幹と平行な線、移動軸が大腿骨（大転子と大腿骨外顆の中心を結ぶ線）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節外転・内転の移動軸は大腿中央線（上前腸骨棘から膝蓋骨中心を結ぶ線）。下腿中央線は股関節外旋・内旋の移動軸である。基本軸は両側の上前腸骨棘を結ぶ線への垂直線。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝関節屈曲・伸展の移動軸は腓骨（腓骨頭と外果を結ぶ線）で、脛骨ではない。基本軸は大腿骨。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節の背屈・底屈の移動軸は、2022年改訂版では足底面、1995年版では第5中足骨。どちらの版でも第1中足骨ではない（第1中足骨は母趾MTP関節の基本軸）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足部の外転・内転の軸は、2022年改訂版では第2中足骨長軸（基本軸・移動軸とも）、1995年版では第1・第2中足骨の間の中央線。「第2・3中足骨の間」はどちらの版にもない。"
+     }
+    ],
+    "key_points": [
+     "股屈曲・伸展：基本軸＝体幹と平行な線、移動軸＝大腿骨（大転子と大腿骨外顆の中心を結ぶ線）。",
+     "股外転・内転の移動軸は大腿中央線、股外旋・内旋の移動軸は下腿中央線。",
+     "膝屈曲・伸展：基本軸＝大腿骨、移動軸＝腓骨（腓骨頭と外果を結ぶ線）。",
+     "足部の軸は2022年改訂で変わった：背屈・底屈の移動軸は第5中足骨→足底面、外転・内転は第1・第2中足骨間の中央線→第2中足骨長軸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節可動域表示ならびに測定法（2022年改訂）の下肢",
+     "note": "股関節は屈曲0-125度・伸展0-15度・外転0-45度・内転0-20度・外旋/内旋0-45度、膝は屈曲0-130度。足関節・足部は背屈0-20度・底屈0-45度、内がえし0-30度・外がえし0-20度、外転0-10度・内転0-20度。背屈・底屈は基本軸が矢状面における腓骨長軸への垂直線、移動軸が足底面で、膝関節屈曲位で測る。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法（2022年4月改訂）」下肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "1995年版との違い（足関節・足部）",
+     "note": "1995年版では、足関節の背屈・底屈は基本軸が腓骨への垂直線・移動軸が第5中足骨、足部の外転・内転は第1・第2中足骨の間の中央線を基準にしていた。2022年改訂で、背屈・底屈の移動軸は足底面、外転・内転は第2中足骨長軸に変わり、外転・内転は膝関節屈曲位・足関節0度で測ることになった。",
+     "reference": "日本リハビリテーション医学会「関節可動域表示ならびに測定法（平成7年4月改訂）」リハビリテーション医学 32巻4号, 1995 https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf ／2022年改訂版 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "足部の運動の用語（2022年改訂）",
+     "note": "外がえし・内がえしは前額面の運動、外転・内転は（足部では）横断面の運動と定義された。底屈・内転・内がえしの複合運動を回外、背屈・外転・外がえしの複合運動を回内と呼ぶ。用語の定義も国試で問われるので、運動面とセットで覚える。",
+     "reference": "関節可動域表示ならびに測定法（2022年4月改訂）総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A028",
+     "title": "第58回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）下肢測定（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf",
+     "title": "関節可動域表示ならびに測定法（平成7年4月改訂）リハビリテーション医学 32巻4号 1995",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）総論",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "足関節・足部は、2022年4月の改訂で軸の決め方が変わっている。古い参考書（1995年版）と新しい基準とで答えが違って見える所なので、どちらの版の知識かを意識する。この問題はどちらの版で考えても1だけが正しい。",
+   "memory_tip": "移動軸は「その関節より先で動く骨」。股なら大腿骨、膝なら下腿の骨（ただし脛骨ではなく外側で触れやすい腓骨）と考える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "神経学／錐体路徴候",
+    "評価学／反射検査"
+   ],
+   "stem": "錐体路徴候はどれか。",
+   "choices": [
+    "膝蓋腱反射低下",
+    "深部感覚鈍麻",
+    "腹壁反射消失",
+    "筋緊張低下",
+    "ジストニア"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "錐体路（上位運動ニューロン）が障害されると、深部腱反射は亢進するのに、腹壁反射などの表在反射は減弱・消失する。この「深部は上がり、表在は消える」組み合わせが錐体路徴候の特徴で、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "錐体路障害では、深部腱反射（膝蓋腱反射など）は亢進する。低下するのは、前角細胞・神経根・末梢神経などの下位運動ニューロンの障害や、筋・深部感覚の障害のとき。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "深部感覚は後索－内側毛帯路などの感覚の通り道が運ぶ。運動の通り道である錐体路の障害の徴候ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腹壁反射は腹部の皮膚をこすると腹筋が縮む表在反射（脊髄T8〜T12付近）。錐体路障害では減弱・消失し、特に左右差があると中枢性の障害を疑う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "錐体路障害で典型的なのは筋緊張の亢進（痙縮）。筋緊張低下は、小脳障害や下位運動ニューロン障害でみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ジストニアは、筋が持続的・反復的に不随意に収縮してねじれた姿勢になる不随意運動で、大脳基底核などの錐体外路系の障害でみられる。"
+     }
+    ],
+    "key_points": [
+     "錐体路徴候：深部腱反射亢進、表在反射（腹壁反射など）の減弱・消失、病的反射（Babinski徴候など）出現、痙縮（筋緊張亢進）、クローヌス。",
+     "下位運動ニューロン障害：腱反射低下、筋緊張低下、筋萎縮。",
+     "不随意運動（ジストニア、舞踏運動など）は錐体外路症状。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上位運動ニューロン障害と下位運動ニューロン障害",
+     "note": "上位運動ニューロン（錐体路）障害では、腱反射亢進、痙縮、Babinski徴候が出る。下位運動ニューロン（前角細胞より末梢）障害では、腱反射低下、筋緊張低下、筋萎縮が出る。どちらの障害かを反射と筋緊張で見分ける問題は頻出。",
+     "reference": "MSD Manual Professional Version「How to Assess Reflexes」https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes ／Wikipedia「Upper motor neuron lesion」https://en.wikipedia.org/wiki/Upper_motor_neuron_lesion"
+    },
+    {
+     "topic": "腹壁反射",
+     "note": "臍の周りを4区画に分け、外側から臍に向かって皮膚をこすると、臍が刺激側へ動く。反射の中枢はおおむねT8〜T12。消失、特に左右差は、下位胸髄より上の中枢神経の障害（多発性硬化症など）を示すことがあるが、肥満・虚弱・腹壁のゆるみでも出にくい。",
+     "reference": "Wikipedia「Abdominal reflex」https://en.wikipedia.org/wiki/Abdominal_reflex"
+    },
+    {
+     "topic": "ジストニアと錐体外路症状",
+     "note": "ジストニアは持続的・反復的な不随意の筋収縮で、ねじれる動きや異常な姿勢が出る運動障害。大脳基底核の関与が中心とされ、小脳など複数の運動系の不調も関わるとされる。薬剤性のジストニアは錐体外路症状の一つとして扱われる。",
+     "reference": "Wikipedia「Dystonia」https://en.wikipedia.org/wiki/Dystonia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A029",
+     "title": "第58回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+     "title": "How to Assess Reflexes（MSD Manual Professional Version）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Upper_motor_neuron_lesion",
+     "title": "Upper motor neuron lesion（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/錐体路障害",
+     "title": "錐体路障害（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abdominal_reflex",
+     "title": "Abdominal reflex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dystonia",
+     "title": "Dystonia（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「反射」と聞いて全部「亢進」と覚えると、表在反射で間違える。腹壁反射は錐体路障害で「消える」側。なお、腹壁反射は肥満、出産後や腹部手術後の腹壁のゆるみ、虚弱などでも出にくいため、単独ではなく左右差や他の所見とあわせて判断する。",
+   "memory_tip": "錐体路障害では、深部腱反射は「抑えが外れて上がる」、表在反射は「錐体路の助けがなくなって消える」と、向きが逆になると整理する。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "運動学／足関節周囲筋の作用",
+    "整形外科／足関節内反捻挫"
+   ],
+   "stem": "足関節内反捻挫後に筋力増強運動を行う下肢の筋で、再発予防に最も有効なのはどれか。",
+   "choices": [
+    "下腿三頭筋",
+    "後脛骨筋",
+    "前脛骨筋",
+    "長指屈筋",
+    "長腓骨筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "内反捻挫は、足部が内がえし方向に強く倒れて外側の靱帯（主に前距腓靱帯）を傷める外傷。再発予防には、内がえしに逆らう外がえし筋を鍛えて足関節外側を支える力を高めるのが理にかなう。選択肢で外がえし作用を持つのは長腓骨筋だけなので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腿三頭筋（腓腹筋・ヒラメ筋）の主な作用は足関節の底屈。外がえし筋ではなく、内反を止める役にはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "後脛骨筋は内がえしと底屈に働く。内反を強める方向の筋で、長腓骨筋・短腓骨筋とは拮抗する関係。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前脛骨筋は背屈と内がえしに働く。外がえしには働かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長指屈筋は第2〜5趾を曲げ、足関節の底屈と内がえしを補助する。外がえしには働かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "長腓骨筋は外がえしと底屈に働き（浅腓骨神経支配）、片脚立ちなどで足部の上に下腿を安定させる。内がえしで倒れ込むのに対抗できるので、強化は再発予防に役立つ。"
+     }
+    ],
+    "key_points": [
+     "内反捻挫で最も傷みやすいのは前距腓靱帯、次に踵腓靱帯。",
+     "外がえし筋＝長腓骨筋・短腓骨筋（浅腓骨神経）。内がえし筋＝後脛骨筋・前脛骨筋・長指屈筋・長母指屈筋など。",
+     "再発予防は、外がえし筋の筋力強化に加えて、バランス（神経筋）トレーニングを組み合わせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足関節外側靱帯と内反捻挫",
+     "note": "内反捻挫は足関節捻挫の大部分（約7〜8割）を占め、損傷は前距腓靱帯が最も多く、次いで踵腓靱帯、後距腓靱帯の順。一度捻挫すると再発しやすく、再発は3分の1程度に及ぶとされ、1年後も痛みや不安定感が残る人がいる。",
+     "reference": "Wikipedia「Sprained ankle」https://en.wikipedia.org/wiki/Sprained_ankle"
+    },
+    {
+     "topic": "再発予防の運動",
+     "note": "足関節外側の安定性を高めるために外がえしの筋力強化が勧められ、さらにバランスボードや片脚立ちなどの神経筋トレーニングで再発率が下がると報告されている。筋力だけでなく、バランス・固有感覚の練習も組み合わせるのが一般的。",
+     "reference": "Wikipedia「Sprained ankle」https://en.wikipedia.org/wiki/Sprained_ankle（ガイドライン原文は未確認）"
+    },
+    {
+     "topic": "長腓骨筋の走行と作用",
+     "note": "長腓骨筋は腓骨外側から起こり、外果の後ろの溝を短腓骨筋と一緒に通り（上腓骨支帯で押さえられる）、腱は足底を斜めに横切る。作用は外がえしと底屈で、足の横アーチの保持にも関わる。支配は浅腓骨神経（L5・S1）。",
+     "reference": "Wikipedia「Fibularis longus」https://en.wikipedia.org/wiki/Fibularis_longus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-examanation-am/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A030",
+     "title": "第58回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sprained_ankle",
+     "title": "Sprained ankle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+     "title": "Fibularis longus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+     "title": "Flexor digitorum longus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「足関節を安定させる筋」と聞いて、大きい下腿三頭筋や後脛骨筋を選ばないこと。問われているのは「内反（内がえし）に逆らう方向の筋」。また短腓骨筋も同じく外がえし筋で、選択肢にあれば同じ理由で有効と考える。",
+   "memory_tip": "捻挫した方向の「反対の動き」を担う筋を鍛える、と考える。内がえしで捻ったなら外がえし筋（腓骨筋群）。"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "精神医学／PTSD",
+    "精神科作業療法／危機直後の支援（心理的応急処置）"
+   ],
+   "stem": "PTSDで誤っているのはどれか。",
+   "choices": [
+    "アンヘドニアがみられる。",
+    "アルコール乱用の要因となる。",
+    "小さな物音に敏感に反応する。",
+    "外傷体験の直後は詳しく体験を語らせる。",
+    "フラッシュバックによる心的外傷の再体験がみられる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。つらい出来事の直後に、本人に詳しく体験を語らせる対応（心理的デブリーフィング）は、効果がないことが示されていて、勧められていない。直後は、安全と安心を確保し、話したい人の話は聞くが、無理に話させないのが基本。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "記述は正しいので、選ばない。PTSDでは「認知と気分の陰性の変化」として、大事な活動への興味が薄れたり、喜びや満足を感じられなくなったりする。これがアンヘドニア（快感の消失）にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "記述は正しいので、選ばない。PTSDでは、つらい記憶や不眠をまぎらわすためにお酒や薬物を使う（自己治療）ことが多く、物質使用障害の合併が多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "記述は正しいので、選ばない。いつも神経が張りつめ、ささいなことで驚きやすい状態は「過覚醒（覚醒度と反応性の変化）」の症状で、過剰な驚き反応として小さな物音にも強く反応する。回避や感情のまひではなく、過覚醒に分類される点に注意。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "記述が誤りなので、これが正答。WHOの心理的応急処置（PFA）の手引きでは、出来事の直後に体験や感情を系統的に語らせる心理的デブリーフィングは推奨されず、体験を話すよう無理強いしないことが大切とされている。正しくは、まず安全・安心を確保し、本人のペースに合わせて寄り添う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "記述は正しいので、選ばない。外傷の場面が、いま起きているかのようによみがえるフラッシュバックや、くり返す悪夢は「侵入症状（再体験）」で、PTSDの中心的な症状。"
+     }
+    ],
+    "key_points": [
+     "PTSDの症状は4つのまとまり：侵入（フラッシュバック・悪夢）、回避、認知と気分の陰性の変化（アンヘドニア・感情のまひなど）、過覚醒（驚きやすい・不眠・集中困難）。",
+     "診断は、症状が1か月を超えて続くことが条件（DSM-5）。",
+     "直後の支援は「語らせる」ではなく「安全・安心の確保」。話したい人の話は聞くが、無理に話させない（心理的応急処置）。",
+     "アルコールなどの物質使用障害を合併しやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心理的応急処置（サイコロジカル・ファーストエイド：PFA）",
+     "note": "大きな出来事の直後に、専門家でなくても行える支援の考え方。話したい人の話は聞くが、体験や感情を無理に話させず、静かに寄り添う、食事や水など実際的な援助をする、といった内容が中心。WHOは、心理的デブリーフィングより、PFAを提供すべきとしている。",
+     "reference": "WHOほか『心理的応急処置（サイコロジカル・ファーストエイド：PFA）フィールド・ガイド』日本語版（厚生労働省掲載PDF、本文を確認）https://www.mhlw.go.jp/content/000805675.pdf"
+    },
+    {
+     "topic": "PTSDの症状と治療",
+     "note": "つらい記憶が突然よみがえる、いつも神経が張りつめて驚きやすい、思い出させる場面を避ける、感覚がまひする、などが主な症状。出来事のあと1か月くらいは、自然な回復を見守ることも勧められている。治療では、トラウマを扱う認知行動療法（持続エクスポージャー療法、認知処理療法）やEMDR、SSRIなどの抗うつ薬が使われる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「PTSD」https://kokoro.ncnp.go.jp/disease.php?@uid=iGkwv4PNzgWhQ9xI ／ MSDマニュアル プロフェッショナル版「Posttraumatic Stress Disorder (PTSD)」https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd（どちらも本文を確認）"
+    },
+    {
+     "topic": "PTSDと物質使用障害の合併",
+     "note": "PTSDの人の多くが、症状をまぎらわすためにアルコールや薬物を使う（自己治療）。物質使用障害を合併する割合は、最大で約6割とする資料がある（割合は資料により違う）。依存が加わると回復が難しくなるので、飲酒の状況も確認する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Posttraumatic Stress Disorder (PTSD)」https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou41-45national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後 正答・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B041",
+     "title": "OTカコモン 第59回 午後41",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/000805675.pdf",
+     "title": "心理的応急処置（サイコロジカル・ファーストエイド：PFA）フィールド・ガイド（WHO、日本語版）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=iGkwv4PNzgWhQ9xI",
+     "title": "PTSD（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/posttraumatic-stress-disorder-ptsd",
+     "title": "Posttraumatic Stress Disorder (PTSD)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」という否定の問い。1〜3・5はどれもPTSDで実際に見られる内容なので、対応（支援のしかた）について書かれた4だけが性質の違う選択肢になっている。「話すと楽になる」という一般的なイメージにつられないこと。",
+   "memory_tip": "PTSDの症状は「よみがえる・避ける・沈む・張りつめる」の4つで整理する。直後の対応は「聞き出さず、寄り添う」。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "発達障害／ADHD（注意欠如・多動症）",
+    "精神医学／症状の見分け（選択性緘黙・強迫症）"
+   ],
+   "stem": "小学校高学年の注意欠如・多動性障害で高頻度にみられる症状はどれか。",
+   "choices": [
+    "ケアレスミスが多い。",
+    "自分の氏名が書けない。",
+    "自ら同級生との接触を避ける。",
+    "家庭では普通に話すが学校では発語が乏しい。",
+    "忘れ物がないか気になり何度も確認してしまう。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。ADHDの中心は不注意・多動性・衝動性で、学年が上がると多動は目立たなくなる一方、不注意は残りやすい。細部に注意を払えず、うっかりした間違い（ケアレスミス）が多いのは、不注意の代表的な症状。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "不注意の代表的な症状。細かいところに注意を向け続けられず、課題で軽率な間違いが重なる。多動・衝動性は成長とともにいくらか落ち着くが、不注意は高学年以降も残りやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "字が書けないことは、ADHDの中心症状（不注意・多動性・衝動性）に含まれない。高学年で自分の氏名が書けない場合は、知的発達の遅れや、書字の学習障害（限局性学習症）などを考える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ADHDの子は人と関わりたい気持ちがあり、むしろ衝動的に関わりすぎてトラブルになりやすい。自分から人を避けるのはADHDの典型ではない。人前で評価される場面を強く不安に思って避けるのは社交不安症などで見られる（どの疾患を想定するかは資料により説明が違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "これは選択性緘黙（場面緘黙）の特徴。特定の人の前では話せるのに、学校など話すことが求められる場面では、まったく話せなくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "これは強迫症の確認行為の特徴。ADHDでは逆に、確認が足りず忘れ物やなくし物が多くなる。"
+     }
+    ],
+    "key_points": [
+     "ADHDの3つの中心症状：不注意・多動性・衝動性。",
+     "年齢が上がると、多動・衝動性は落ち着きやすく、不注意（ケアレスミス・忘れ物・なくし物）が残りやすい。",
+     "「忘れ物が多い」はADHD、「忘れ物がないか何度も確かめる」は強迫症。向きが逆。",
+     "家では話すが学校で話せない＝選択性緘黙。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ADHDの症状と年齢による変化",
+     "note": "子どもでは、一度に複数のことを頼まれると一部を忘れる、大事な物をなくす、などの不注意と、落ち着きのなさ・待てない・思いつくとすぐ行動する、などの多動・衝動性が見られる。学齢期の有病率は3〜7%程度で、男子に多いとされる。生活上の困りごとは大人になっても続くことが多い。",
+     "reference": "発達障害ナビポータル「ADHD」https://hattatsu.go.jp/supporter/healthcare_health/about-adhd-2/ ／ MSDマニュアル家庭版「注意欠如多動症（ADHD）」https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd（どちらも本文を確認）"
+    },
+    {
+     "topic": "ADHDに併存しやすい障害",
+     "note": "自閉スペクトラム症、限局性学習症、発達性協調運動症、トゥレット症などの発達障害を併せ持つことがある。ADHDの子の約2〜6割に、読み・計算・書き言葉の学習障害が見られるとする資料もある。困りごとから自己評価が下がり、うつや不安症などが二次的に起こることもある。",
+     "reference": "発達障害ナビポータル「ADHD」https://hattatsu.go.jp/supporter/healthcare_health/about-adhd-2/ ／ MSDマニュアル家庭版「注意欠如多動症（ADHD）」https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd（どちらも本文を確認）"
+    },
+    {
+     "topic": "選択性緘黙・社交不安症・強迫症（見分けたい症状）",
+     "note": "選択性緘黙は、特定の人の前では話せるのに、話す必要がある別の場面でまったく話せなくなる。社交不安症は、人前で注目・評価される状況に強い不安を感じて避ける。強迫症の確認行為は、戸締まりやガス栓などを過剰に何度も確かめる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「不安症」https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX ／ 同「強迫性障害」https://kokoro.ncnp.go.jp/disease.php?@uid=MiyHEH6ZUZDxDeYX（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou41-45national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後 正答・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B042",
+     "title": "OTカコモン 第59回 午後42",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://hattatsu.go.jp/supporter/healthcare_health/about-adhd-2/",
+     "title": "ADHD（発達障害ナビポータル）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/23-小児の健康上の問題/学習症と発達障害/注意欠如多動症-adhd",
+     "title": "注意欠如多動症（ADHD）（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=BLA9JV0KhiWPIMzX",
+     "title": "不安症（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=MiyHEH6ZUZDxDeYX",
+     "title": "強迫性障害（こころの情報サイト、国立精神・神経医療研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "5の「忘れ物」という言葉につられやすい。ADHDは「忘れる」側、強迫症は「何度も確かめる」側で、向きが正反対。",
+   "memory_tip": "高学年のADHDは「動き」より「うっかり」が目立つ、と整理する。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "精神医学／せん妄",
+    "精神科作業療法／せん妄への環境調整"
+   ],
+   "stem": "せん妄の対応で正しいのはどれか。",
+   "choices": [
+    "感覚を遮断する。",
+    "抗精神病薬は無効である。",
+    "積極的に身体拘束を行う。",
+    "興奮時は強い口調で注意する。",
+    "身体疾患の治療を並行して行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。せん妄は、感染・脱水・薬剤など体の病気や状態が引き金になって起こる意識の障害なので、原因となる身体疾患の治療が対応の土台になる。そのうえで、環境を整え、見当識を支える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "刺激が少ない環境は、見当識の混乱を強めてしまう。正しくは、明るく落ち着いた環境で、時計やカレンダー、家族の写真などの手がかりを置き、眼鏡や補聴器もきちんと使ってもらう。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "抗精神病薬は、強い興奮や幻覚があるときに使われ、少量のハロペリドールなどで症状が和らぐことがある。ただし、ルーチンで使うものではなく、原因の治療と環境調整が先。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "身体拘束は、興奮を強めてせん妄を悪化させる要因になる。正しくは、ほかの方法で安全を守れないときに限って最小限にし、できるだけ早くやめる。見守りの人を付けると、拘束の必要を減らせることがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "せん妄は意識の障害なので、強く叱っても理解されず、不安や興奮を強めるだけ。正しくは、穏やかな口調で短く分かりやすく声をかけ、くり返し安心させ、今の状況を伝える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "せん妄の治療の基本は、原因となる病気（感染症・脱水・電解質異常など）の治療と、悪化させる要因（原因になりうる薬など）を取り除くこと。原因に対処しないと、長引いたりくり返したりする。"
+     }
+    ],
+    "key_points": [
+     "せん妄は、体の病気や薬などが原因で急に起こる、意識の障害。多くは元に戻る（可逆的）。",
+     "対応の土台は、原因となる身体疾患の治療と、悪化要因（薬など）の除去。",
+     "環境：明るく静かに、時計・カレンダー、眼鏡・補聴器、家族の付き添いで見当識を支える。感覚遮断・身体拘束・叱責は悪化要因。",
+     "抗精神病薬は、強い興奮や幻覚のときに補助的に使う（無効ではない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "せん妄で使う薬・避ける薬",
+     "note": "強い興奮や幻覚には、少量のハロペリドールなどの抗精神病薬を必要時に使うことがあるが、ルーチンでの使用は勧められない。高齢者では錐体外路症状の少ない第二世代の抗精神病薬が選ばれることもある。ベンゾジアゼピン系の薬は、混乱や眠気を強めるので、アルコールなどの離脱によるせん妄以外では避ける。",
+     "reference": "MSDマニュアル プロフェッショナル版「Delirium」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium（本文の治療の項を確認）"
+    },
+    {
+     "topic": "せん妄の環境調整（非薬物的な対応）",
+     "note": "環境は安定して静かで明るくし、時計・カレンダー・家族の写真などで見当識の手がかりを置く。スタッフや家族が、くり返し安心させ、今の状況を伝える。点滴・尿道カテーテル・拘束を避け、薬を整理することも、興奮の悪化を防ぐ。",
+     "reference": "MSDマニュアル プロフェッショナル版「Delirium」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium（本文を確認）"
+    },
+    {
+     "topic": "多職種でのせん妄予防の取り組み",
+     "note": "入院中の高齢者に、見当識の支援、早期の離床、睡眠の工夫、眼鏡・補聴器の使用、脱水予防などを組み合わせて行うと、せん妄の発症を減らせたという研究がある。リハビリ職も、日中の活動や離床を通して関われる。",
+     "reference": "Inouye SK, et al. A multicomponent intervention to prevent delirium in hospitalized older patients. N Engl J Med 1999 https://doi.org/10.1056/NEJM199903043400901（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou41-45national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後 正答・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B043",
+     "title": "OTカコモン 第59回 午後43",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium",
+     "title": "Delirium（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "2は「抗精神病薬は第一選択ではない」という知識から、「無効」と言い切る文に引っかかりやすい。効果はあるが、ルーチンでは使わない、が正確。",
+   "memory_tip": "せん妄は「原因を治し、環境で支え、薬は補助」。悪化させるのは「遮断・拘束・叱責」。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "精神医学／アルコール依存症",
+    "精神科作業療法／家族支援・自助グループ"
+   ],
+   "stem": "アルコール依存症の治療で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "抗酒薬が治療の中心である。",
+    "診断には脳波検査が必須である。",
+    "家族の共依存に対して働きかける。",
+    "自助グループへの参加が有効である。",
+    "重症の身体合併症の治療は依存症の改善後に行う。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。アルコール依存症の治療の基本は、通院や自助グループ参加などの心理・社会的な治療で、薬はそれを補うもの。家族が飲酒を支えてしまう関係（共依存）への働きかけと、断酒会・AAなどの自助グループへの参加は、回復の大きな柱になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "抗酒薬（シアナミド、ジスルフィラム）は、飲むと不快な反応が出て断酒を助ける薬だが、飲みたい気持ち（飲酒欲求）を抑える作用はない。治療の基本は心理・社会的な治療で、薬はそれを補うもの。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "診断は、診断基準（DSM-5やICD）に沿った問診と臨床評価で行う。脳波は、離脱によるけいれんなどの合併症を調べるときに使うことはあるが、診断に必須ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "家族が尻ぬぐいや世話を続けることで、結果として飲酒が続いてしまう関係（共依存）が生じやすい。家族への教育や相談支援で関係を変えることが、本人の回復にもつながる。家族のための家族会・自助グループもある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "断酒会やAA（アルコホーリクス・アノニマス）などの自助グループでは、同じ問題をもつ仲間と体験を分かち合い、断酒を続ける支えになる。再発予防にも役立つとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肝硬変やウェルニッケ脳症、重い離脱症状などは命に関わるので、依存症がよくなるのを待たず、並行して（重い場合は優先して）治療する。"
+     }
+    ],
+    "key_points": [
+     "治療の基本は心理・社会的治療（通院、認知行動療法、自助グループ）。薬（抗酒薬・飲酒欲求を減らす薬）は補助。",
+     "抗酒薬は、飲むと不快な反応を起こすだけで、飲酒欲求は抑えない。",
+     "自助グループ：断酒会（家族も参加できる）、AA（匿名）。家族向けにはアラノンなどがある。",
+     "身体合併症の治療は、依存症の治療と並行して行う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アルコール依存症の薬",
+     "note": "抗酒薬（ノックビン＝ジスルフィラム、シアナマイド＝シアナミド）は、飲むと吐き気・顔の赤み・頭痛など不快な反応を起こすが、飲酒欲求は抑えない。心臓や肝臓が悪い人・妊婦は使えない。飲酒欲求を減らす薬（アカンプロサート、商品名レグテクト）は、心理社会的治療と併用して断酒の維持を助けるもので、飲むだけで断酒できるわけではない。",
+     "reference": "依存症対策全国センター「アルコール依存症のための薬物療法」https://www.ncasa-japan.jp/you-do/treatment-method/drug-treatment-for-alcoholism（本文を確認）"
+    },
+    {
+     "topic": "自助グループと家族支援",
+     "note": "自助グループは、同じ問題をもつ人や家族が自ら集まり、体験や気持ち、情報を分かち合う場。AAは1935年に米国で始まった匿名のグループ、断酒会は本人・家族・友人が参加できる。家族向けにはアラノンなどがあり、精神保健福祉センターの家族教室・個別相談も使える。",
+     "reference": "依存症対策全国センター「自助グループのご紹介」https://www.ncasa-japan.jp/you-do/other/self-help-groups ／ 同「ご家族への支援」https://www.ncasa-japan.jp/you-do/other/for-family（どちらも本文を確認）"
+    },
+    {
+     "topic": "依存症の心理療法（認知行動療法）",
+     "note": "依存症の治療で最もよく使われるのは心理療法で、中でも認知行動療法は効果の根拠がある。飲酒の引き金、考え方のくせ、行動の流れに気づき、意識して対処するスキルを練習する。同じ境遇の人とのグループ療法も行われる。",
+     "reference": "依存症対策全国センター「依存症のための心理療法」https://www.ncasa-japan.jp/you-do/treatment-method/psychotherapy（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou41-45national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後 正答・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B044",
+     "title": "OTカコモン 第59回 午後44",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ncasa-japan.jp/you-do/treatment-method/drug-treatment-for-alcoholism",
+     "title": "アルコール依存症のための薬物療法（依存症対策全国センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ncasa-japan.jp/you-do/other/for-family",
+     "title": "ご家族への支援（依存症対策全国センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ncasa-japan.jp/you-do/other/self-help-groups",
+     "title": "自助グループのご紹介（依存症対策全国センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-use-disorders-and-rehabilitation",
+     "title": "Alcohol Use Disorder and Rehabilitation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1は「薬で治す」というイメージにつられやすい。抗酒薬は補助で、中心ではない。5は「まず依存症を治してから」という順番の思い込みを突いている。",
+   "memory_tip": "アルコール依存症の治療は「本人（通院・自助グループ）＋家族（共依存への働きかけ）＋体（合併症を並行治療）」、薬は脇役、と整理する。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "精神科作業療法／認知機能リハビリテーション（NEAR）",
+    "評価学／精神障害の社会生活評価"
+   ],
+   "stem": "統合失調症の認知機能障害の改善に焦点を当てたプログラムで、パソコン上の教育用ソフトウェア課題を用いるのはどれか。",
+   "choices": [
+    "LASMI",
+    "NEAR",
+    "SCIT",
+    "SFS",
+    "WRAP"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のNEAR。NEARは、統合失調症の認知機能障害（注意・記憶など）の改善をねらう認知矯正療法で、本人の興味に合わせたパソコンの教育用ソフト課題と、学んだことを生活につなげるグループ（言語セッション）を組み合わせる。ほかの選択肢は、評価尺度（LASMI・SFS）、社会認知の訓練（SCIT）、本人がつくる回復計画（WRAP）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "LASMI（精神障害者社会生活評価尺度）は、日常生活・対人関係・作業（課題）の遂行などの社会生活能力を評価する尺度で、訓練プログラムではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "NEARは、パソコンの教育用ソフト課題に取り組む時間と、学んだ方略を日常生活につなげるグループを組み合わせた認知矯正療法。日本の研究では、週2回1時間のパソコンのセッションと、週1回のグループで行われた。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SCIT（社会認知ならびに対人関係のトレーニング）は、感情の読み取りや、他人の意図の推測など、社会認知の改善をめざすマニュアル化された集団プログラム。パソコンの教育用ソフトが中心ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SFS（Social Functioning Scale）は、統合失調症の人の社会機能を評価する尺度で、もともと家族介入の効果を測るために作られた。訓練プログラムではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WRAP（元気回復行動プラン）は、当事者が、元気でいるための道具箱、日々の計画、引き金や注意サイン、クライシスプランなどを自分でまとめる自己管理の計画。認知機能の訓練ではない。"
+     }
+    ],
+    "key_points": [
+     "パソコンの教育用ソフトで認知機能（注意・記憶など）を練習する＝NEAR。",
+     "社会認知（表情・意図の読み取り）の集団訓練＝SCIT。",
+     "LASMI・SFS＝評価尺度（訓練ではない）。",
+     "WRAP＝当事者が自分でつくるリカバリーのための行動計画。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NEAR（認知矯正療法）",
+     "note": "統合失調症の人の認知機能障害を改善しようとする、薬を使わない心理社会的なリハビリ手法。パソコン課題で学ぶだけでなく、グループで学んだことを日常に結びつける（ブリッジング）のが特徴。就労や復学など、本人の目標と治療をできるだけ結びつけることが重視される。",
+     "reference": "Ikezawa S, et al. The pilot study of a Neuropsychological Educational Approach to Cognitive Remediation for patients with schizophrenia in Japan. Psychiatry Res 2012 https://doi.org/10.1016/j.psychres.2011.07.020（PubMedの要約のみ確認） ／ 科研費 研究成果報告書「治療フィデリティと目標設定は認知矯正療法の効果に影響を与えるか」https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-25380930/253809302015hokoku（本文を確認）"
+    },
+    {
+     "topic": "SCIT（社会認知ならびに対人関係のトレーニング）",
+     "note": "統合失調症の人の社会認知の障害を和らげ、社会機能を改善することをめざす、マニュアルに基づく集団プログラム。日本での研究では、週1回、全20〜24回、患者4〜8人に対して臨床家2〜3人で行われた。",
+     "reference": "Kanie A, et al. The Feasibility and Efficacy of Social Cognition and Interaction Training for Outpatients With Schizophrenia in Japan. Front Psychiatry 2019 https://doi.org/10.3389/fpsyt.2019.00589（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "WRAP（元気回復行動プラン）",
+     "note": "精神的な困難を経験した人たち自身によって作られ、1997年に米国バーモント州で始まった。元気でいるための道具箱をもとに、日々の計画、ストレスのもと、注意サイン、調子がくずれてきたときの計画、クライシスプラン、クライシス後の計画をまとめる。希望・自分への責任・学び・権利擁護・サポートが鍵となる考え方。",
+     "reference": "Wellness Recovery Action Plan 公式サイト「What is WRAP?」https://www.wellnessrecoveryactionplan.com/what-is-wrap/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59sagyou41-45national-expmanation-pm/",
+     "title": "第59回（R6）作業療法士国家試験 解説【午後問題41～45】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushimake.com/occupational-therapist/r/59-pm/",
+     "title": "コクシメイク 第59回作業療法士国家試験 午後 正答・解説",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-B045",
+     "title": "OTカコモン 第59回 午後45",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.psychres.2011.07.020",
+     "title": "Ikezawa S, et al. The pilot study of NEAR for patients with schizophrenia in Japan. Psychiatry Res 2012",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fpsyt.2019.00589",
+     "title": "Kanie A, et al. Feasibility and Efficacy of SCIT for Outpatients With Schizophrenia in Japan. Front Psychiatry 2019",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1192/bjp.157.6.853",
+     "title": "Birchwood M, et al. The Social Functioning Scale. Br J Psychiatry 1990",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.wellnessrecoveryactionplan.com/what-is-wrap/",
+     "title": "What is WRAP?（Wellness Recovery Action Plan 公式サイト）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-25380930/253809302015hokoku",
+     "title": "治療フィデリティと目標設定は認知矯正療法の効果に影響を与えるか（科研費 研究成果報告書）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "どれもアルファベットの略語で、精神科リハビリでよく出る名前が並ぶ。「訓練か、評価か、本人の計画か」でまず分けると、評価尺度のLASMI・SFSと、計画のWRAPはすぐ外せる。残るNEARとSCITは「パソコン＝NEAR」「社会認知＝SCIT」で分ける。",
+   "memory_tip": "「パソコンとくればNEAR、社会認知とくればSCIT、評価はLASMI・SFS、計画はWRAP」。"
+  }
+ ]
+}

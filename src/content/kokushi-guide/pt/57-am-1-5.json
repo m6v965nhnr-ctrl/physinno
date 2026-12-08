@@ -1,0 +1,583 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "内科学／深部静脈血栓症",
+    "臨床医学／血液検査の読み方"
+   ],
+   "stem": "47歳の女性。抗リン脂質抗体症候群の既往がある。右変形性膝関節症に対して高位脛骨骨切り術を3日前に受けた。右大腿部から足部まで発赤を伴う腫脹を認め、Homans徴候陽性である。術後に実施した主な血液検査の結果を表に示す。術後の合併症として考えられるのはどれか。",
+   "choices": [
+    "蜂窩織炎",
+    "リンパ浮腫",
+    "化膿性関節炎",
+    "うっ血性心不全",
+    "深部静脈血栓症"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の深部静脈血栓症。下肢の手術直後で動きが少ないこと、血が固まりやすい病気（抗リン脂質抗体症候群）の既往、片脚全体の発赤を伴う腫れ、Homans徴候陽性、そしてDダイマーが基準値（1.0μg/mL以下）を大きく超える38μg/mLであることが決め手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "蜂窩織炎は皮膚と皮下組織の細菌感染で、発赤・腫れ・熱感が出て、白血球の増加をともなうことが多い。この症例では白血球数が基準値内で、Dダイマーの著しい上昇やHomans徴候陽性も説明できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "リンパ浮腫はリンパ液の流れが悪くなって、時間をかけてむくみが進むもの。術後3日目に急に出た、発赤を伴う片脚全体の腫れと、Dダイマーの高値には合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "化膿性関節炎は関節の細菌感染で、関節そのものの強い痛み・熱感・腫れが中心になり、白血球も増えやすい。この症例は腫れが大腿から足部まで脚全体に広がり、白血球数も基準値内である。CRPの軽い上昇は手術後の炎症として説明できる範囲とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心不全ではBNPが上がり、むくみは両脚に出ることが多い。この症例のBNPは17.5pg/mLで基準値（18.4pg/mL以下）の範囲内であり、腫れも片脚だけなので合わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "手術（血管へのダメージ）・術後の安静（血流のよどみ）・抗リン脂質抗体症候群（固まりやすさ）がそろっており、深部の静脈に血栓ができやすい条件にある。血栓で静脈の流れがせき止められると片脚が腫れ、血栓が分解されるとDダイマーが上がる。"
+     }
+    ],
+    "key_points": [
+     "下肢の手術後に片脚が急に腫れたら、まず深部静脈血栓症（DVT）を疑う。",
+     "Dダイマーは血栓が分解されたときに出る物質。陰性ならDVTを否定する助けになるが、陽性だけでは確定できない（確定は主に超音波検査）。",
+     "抗リン脂質抗体症候群は、動脈・静脈の血栓をくり返しやすい病気。",
+     "BNPが基準値内なら心不全の可能性は低い。白血球が基準値内なら細菌感染は考えにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部静脈血栓症（DVT）の症状と検査",
+     "note": "DVTは脚（ふくらはぎ・太もも）や骨盤の深い静脈に血栓ができる状態で、肺塞栓症のおもな原因になる。症状は痛み・圧痛・むくみ・発赤などで、どれも特異的ではない。診断はふつう超音波（ドプラ）検査で行い、Dダイマーは陰性なら除外に役立つが、陽性だけでは決められない。リハビリでは、急な片脚の腫れや息切れ・胸痛に気づいたら、すぐ医師に報告することが大切。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+     "topic": "Homans徴候",
+     "note": "膝を伸ばしたまま足関節を背屈させたとき、ふくらはぎや膝の裏に痛み・違和感が出れば陽性とする徴候。DVTを疑う手がかりとして国試ではよく出るが、感度・特異度とも高くなく、これだけでDVTとは決められない。",
+     "reference": "MSDマニュアル プロフェッショナル版「Deep Venous Thrombosis (DVT)」https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt、Wikipedia「Homans' sign」https://en.wikipedia.org/wiki/Homans_sign"
+    },
+    {
+     "topic": "BNPの基準値と心不全",
+     "note": "BNPは心室に負担（壁の引き伸ばし）がかかると増えるホルモンで、心不全の補助診断に使う。日本心不全学会の2023年改訂版ステートメントでは、基準値を18.4pg/mL以下とし、35pg/mL以上で前心不全・心不全の可能性あり、100pg/mL以上で心不全の可能性が高いとしている（2013年版は40pg/mLを区切りにしていた）。資料の年によって区切りの数字が違うので、国試では「基準値内か、明らかに高いか」で判断するとよい。",
+     "reference": "日本心不全学会「血中BNPやNT-proBNPを用いた心不全診療に関するステートメント2023年改訂版」https://www.jhfs.or.jp/statement-guideline/statement20231017.html、同2013年版 https://www.jhfs.or.jp/statement-guideline/statement20130403.html"
+    },
+    {
+     "topic": "抗リン脂質抗体症候群（APS）",
+     "note": "抗リン脂質抗体が持続して陽性で、動脈や静脈の血栓、習慣流産などをくり返す病気。血が固まりやすい状態（血栓性素因）の代表例で、DVTの危険因子になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Antiphospholipid Syndrome (APS)」https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/antiphospholipid-syndrome-aps"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A001",
+     "title": "第57回PT国試 午前第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-pt-01-05/",
+     "title": "第57回理学療法士国家試験AM専門問題・解説｜問01-05（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt",
+     "title": "Deep Venous Thrombosis (DVT)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jhfs.or.jp/statement-guideline/statement20130403.html",
+     "title": "血中BNPやNT-proBNP値を用いた心不全診療の留意点について（日本心不全学会、2013年）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jhfs.or.jp/statement-guideline/statement20231017.html",
+     "title": "血中BNPやNT-proBNPを用いた心不全診療に関するステートメント2023年改訂版（日本心不全学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/antiphospholipid-syndrome-aps",
+     "title": "Antiphospholipid Syndrome (APS)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/cellulitis",
+     "title": "Cellulitis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Homans_sign",
+     "title": "Homans' sign（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "CRPも基準値を超えているので「感染症」に飛びつきやすいが、白血球は基準値内で、CRPの軽い上昇は術後3日目の炎症として説明できる。基準値を大きく外れているのはDダイマー（基準の38倍）であることに注目する。",
+   "memory_tip": "血栓のできやすさは「流れのよどみ（安静）」「血管の傷（手術）」「固まりやすさ（体質・病気）」の3つで整理する（Virchowの3要素）。この症例は3つともそろっている。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "理学療法評価学／POMR・SOAP",
+    "神経理学療法／片麻痺"
+   ],
+   "stem": "74歳の女性。左片麻痺。Brunnstrom法ステージ上肢Ⅱ、下肢Ⅲ。患側の筋緊張は低く、随意的な筋収縮もわずかにみられる程度である。平行棒内立位は中等度介助が必要で、左下肢は膝伸展位を保持することが困難で、体重をかけると膝折れが生じる。診療録の問題指向型医療記録の記載でassessment（評価）はどれか。",
+   "choices": [
+    "左下肢の筋力が低下している。",
+    "左下肢の筋力増強練習を行う。",
+    "左下肢の筋緊張が低下している。",
+    "左下肢に長下肢装具を使用し立位練習を行う。",
+    "左下肢の筋緊張低下により体重支持力が低下している。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。SOAPのA（assessment）は、集めた情報（SとO）を解釈して、問題の原因やつながりを述べる部分。5は「筋緊張が低い」という所見と「体重を支えられない」という問題を原因と結果で結びつけた解釈なので、Aにあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "検査や観察でわかった事実を書いただけなので、O（客観的情報）にあたる。原因や意味づけの解釈は含まれていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "これから行う治療（筋力増強練習）なので、P（計画）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "観察・検査でわかった所見そのものなので、O（客観的情報）にあたる。問題とのつながりを解釈して初めてAになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "装具を使った立位練習という具体的な治療プログラムなので、P（計画）にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "低い筋緊張（所見）が原因で、体重支持力の低下（膝折れ）が起きている、と所見と問題を結びつけて解釈している。これがA（評価）の書き方である。"
+     }
+    ],
+    "key_points": [
+     "SOAP：S＝患者の訴え（主観的情報）、O＝検査・観察の結果（客観的情報）、A＝SとOをもとにした解釈・判断、P＝治療や検査の計画。",
+     "「〜が低下している」だけならO、「〜により〜が低下している」と原因と結果をつなげて解釈するとA。",
+     "「〜を行う」「〜を使用する」はP。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "問題指向型医療記録（POMR）",
+     "note": "POMRは、患者の問題ごとに情報を整理して記録する方式で、基礎データ、問題リスト、初期計画、経過記録などからなる。経過記録をS・O・A・Pの4つに分けて書くのがSOAP形式。チームの誰が読んでも、何が問題で、どう判断し、何をするのかがわかるようにするのが目的。",
+     "reference": "Wikipedia「SOAP note」https://en.wikipedia.org/wiki/SOAP_note"
+    },
+    {
+     "topic": "Brunnstrom法ステージ",
+     "note": "脳卒中片麻痺の回復段階を、上肢・手指・下肢ごとにⅠ〜Ⅵで表す。一般的な説明では、Ⅰは弛緩して動かない、Ⅱは共同運動の要素が出はじめる、Ⅲは共同運動の範囲で随意的に動かせる、Ⅳ以降で共同運動から離れた動き（分離運動）が増え、Ⅵでほぼ正常に近づく。ステージは「動きのパターン」の評価で、筋緊張の高さそのものではない点に注意する。",
+     "reference": "Wikipedia「Brunnstrom Approach」https://en.wikipedia.org/wiki/Brunnstrom_Approach（日本の教科書の定義とあわせて確認すること）"
+    },
+    {
+     "topic": "SOAPの見分け方（文の形で判断）",
+     "note": "S・O・A・Pの区別は、文の形でかなり判断できる。「〜と訴える」はS、「〜が低下している」「〜できない」など測定・観察の結果はO、「〜により〜」「〜のため〜」と原因と結果をつないだ解釈はA、「〜を行う」「〜を使用する」はP。国試では、事実（O）と解釈（A）の区別がよく問われる。",
+     "reference": "第57回PT国試 午前第2問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/57-A002、第57回理学療法士国家試験AM専門問題・解説｜問01-05（pop-step-mukuta）https://pop-step-mukuta.com/national_examination-57-am-pt-01-05/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A002",
+     "title": "第57回PT国試 午前第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-pt-01-05/",
+     "title": "第57回理学療法士国家試験AM専門問題・解説｜問01-05（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/SOAP_note",
+     "title": "SOAP note（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brunnstrom_Approach",
+     "title": "Brunnstrom Approach（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1と3も「低下している」という評価っぽい言い方だが、所見を述べただけなのでO。Aかどうかは「解釈・因果のつながり」があるかで見分ける。",
+   "memory_tip": "Sは「言ったこと」、Oは「測ったこと・見たこと」、Aは「それが何を意味するか」、Pは「これから何をするか」と考える。"
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "内科学／心電図",
+    "内科学／不整脈"
+   ],
+   "stem": "心電図（別冊No. 1）を別に示す。心房粗動はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は①。P波の代わりに、のこぎりの歯のような規則正しい波（F波：粗動波）が基線に続き、QRSは幅が狭く、RR間隔は規則的である。これが心房粗動の典型的な形。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "QRSとQRSの間に、のこぎり状のF波が複数並んでいる。心房は1分間に約300回の速さで規則正しく興奮し、その一部だけが心室へ伝わるので、RR間隔は一定でQRS幅は狭い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "RR間隔がばらばらで、はっきりしたP波も規則的なF波もない。心房細動の所見である。心房細動では心房内に血栓ができやすく、心原性脳塞栓症の原因になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "どのQRSの前にもP波があり、P・QRS・Tが一定の間隔でくり返されている。正常な洞調律である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "幅の狭い正常なQRSの間に、幅が広く形のくずれたQRSが続けて出ている。心室性期外収縮の連発（心室由来）で、心房粗動ではない。連発する心室性期外収縮は危険度が高く、リハビリ中なら中止して医師に報告すべき所見とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "QRS幅は狭いが、本来より早いタイミングで出る拍動が混じりRR間隔が不規則。のこぎり状のF波はない。上室性（心房性）期外収縮と考えられる。"
+     }
+    ],
+    "key_points": [
+     "心房粗動：のこぎり歯状のF波、RR間隔は規則的、QRS幅は狭い。",
+     "心房細動：P波がなく基線が細かく揺れる（f波）、RR間隔が完全に不規則。",
+     "心室性期外収縮：先行するP波がなく、幅の広い変形したQRSが早く出る。連発は危険なサイン。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心房粗動のしくみ",
+     "note": "典型的な心房粗動は、右心房の中を電気が大きく回り続ける（リエントリー）ことで起こり、心房は毎分250〜350回（典型的には約300回）興奮する。房室結節はこの全部を通せないので、2：1で伝わることが多く、そのとき心拍数は約150回/分になる。伝わる割合が変わると脈が不規則になることもある。心電図ではⅡ・Ⅲ・aVF誘導でのこぎり波が見えやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrial Flutter」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-flutter"
+    },
+    {
+     "topic": "心房細動と脳塞栓",
+     "note": "心房細動は、心房内で電気活動がばらばらになり、心房がまとまって収縮できなくなる不整脈。心室への伝わり方も不規則になり、脈は「完全に不規則」になる。心房内に血栓ができやすく、脳塞栓症の大きな危険因子である。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrial Fibrillation」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation"
+    },
+    {
+     "topic": "期外収縮の見分け方",
+     "note": "上室性（心房性）期外収縮は、早いタイミングで出るが、QRSの形はふつう正常で幅は狭い。心室性期外収縮は、心室から興奮が始まるため、先行するP波がなく、QRSの幅が広く形が変わる。心室性期外収縮の重症度はLown分類で表し、3連発以上は4b、R on Tは5とされ、運動を中止して報告する目安になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ventricular Premature Beats」https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-premature-beats-vpb、第57回（R4）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）https://asitahe.com/57rigaku1-5national-examanation-am/（Lown分類の記載）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A003",
+     "title": "第57回PT国試 午前第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-pt-01-05/",
+     "title": "第57回理学療法士国家試験AM専門問題・解説｜問01-05（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-flutter",
+     "title": "Atrial Flutter（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation",
+     "title": "Atrial Fibrillation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-premature-beats-vpb",
+     "title": "Ventricular Premature Beats（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "心房粗動と心房細動の取り違えに注意。「規則的なのこぎり波＋RR規則的」が粗動、「不規則な細かい揺れ＋RR不規則」が細動。②は一見落ち着いて見えるが、RR間隔が不規則なので細動と考える。",
+   "memory_tip": "粗動は「粗い（大きく規則的な）波」、細動は「細かい（不規則な）波」と、名前のとおりに波の形を思い浮かべる。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "理学療法評価学／関節可動域測定",
+    "理学療法評価学／基本軸と移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は1と4。胸腰部屈曲は基本軸が仙骨後面、移動軸が第1胸椎棘突起と第5腰椎棘突起を結ぶ線で、図と合う。手の屈曲（掌屈）は基本軸が橈骨、移動軸が第2中手骨で、前腕中間位の図と合う。2・3・5は基本軸か移動軸の取り方が基準と違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胸腰部屈曲は、基本軸＝仙骨後面、移動軸＝第1胸椎棘突起と第5腰椎棘突起を結ぶ線で、体幹の側面から測る。図はこの取り方と一致する。股関節の動きが入らないように注意する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頸部屈曲の基本軸は「肩峰を通る床への垂直線」、移動軸は「外耳孔と頭頂を結ぶ線」。図では基本軸が背中に沿った線で肩峰を通っておらず、移動軸も顔から後頭部へ向かう線になっていて、基準と合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲帯挙上の基本軸は「両側の肩峰を結ぶ線」（横の線）、移動軸は「肩峰と胸骨上縁を結ぶ線」で、背面から測る。図では基本軸が体の正中を縦に通る線になっている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "手の屈曲（掌屈）は、基本軸＝橈骨、移動軸＝第2中手骨、前腕は中間位で測る。参考可動域は0〜90度。図はこの取り方と一致する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "母指橈側外転の基本軸は「示指（橈骨の延長上）」、移動軸は「母指」で、運動は手掌面で行う。図では基本軸が示指ではなく中指に沿っている。"
+     }
+    ],
+    "key_points": [
+     "胸腰部屈曲：基本軸＝仙骨後面、移動軸＝第1胸椎棘突起と第5腰椎棘突起を結ぶ線（参考可動域0〜45度）。",
+     "頸部屈曲：基本軸＝肩峰を通る床への垂直線、移動軸＝外耳孔と頭頂を結ぶ線（0〜60度）。",
+     "肩甲帯挙上：基本軸＝両側の肩峰を結ぶ線、移動軸＝肩峰と胸骨上縁を結ぶ線、背面から測る（0〜20度）。",
+     "手の掌屈：基本軸＝橈骨、移動軸＝第2中手骨、前腕中間位（0〜90度）。母指橈側外転：基本軸＝示指（橈骨の延長上）、移動軸＝母指（0〜60度）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体幹（頸部・胸腰部）の関節可動域",
+     "note": "頸部は屈曲0〜60度・伸展0〜50度・回旋各0〜60度・側屈各0〜50度、胸腰部は屈曲0〜45度・伸展0〜30度・回旋各0〜40度・側屈各0〜50度。頸部の屈曲・伸展は頭部体幹の側面から、原則として腰かけ座位で測る。胸腰部の屈曲・伸展は立位・腰かけ座位・側臥位のいずれかで、股関節の運動が入らないように測る。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）上肢・手指・体幹測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "肩甲帯の関節可動域",
+     "note": "肩甲帯の屈曲・伸展（各0〜20度）は基本軸が両側の肩峰を結ぶ線、移動軸が頭頂と肩峰を結ぶ線。挙上（0〜20度）と引き下げ（下制、0〜10度）は、基本軸が両側の肩峰を結ぶ線、移動軸が肩峰と胸骨上縁を結ぶ線で、背面から測る。屈曲・伸展と挙上・下制で移動軸が違う点が問われやすい。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "母指の関節可動域",
+     "note": "母指の橈側外転（0〜60度）は手掌面での運動、掌側外転（0〜90度）は手掌面に直角な面での運動で、どちらも基本軸は示指（橈骨の延長上）、移動軸は母指。母指MCP屈曲0〜60度・伸展0〜10度、IP屈曲0〜80度・伸展0〜10度もあわせて確認しておく。",
+     "reference": "同上 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-am/",
+     "title": "第57回（R4）理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A004",
+     "title": "第57回PT国試 午前第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・手指・下肢・体幹測定（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "1の図は移動軸の線が頭のほうまで長く引かれていて「鼻と腰を結ぶ線」に見えるが、第1胸椎と第5腰椎の棘突起を結ぶ線を延ばしただけ。線の長さではなく、どこを通っているかで判断する。5は「示指」と「中指」の取り違え（手関節の橈屈・尺屈の移動軸は第3中手骨＝中指側なので混ざりやすい）。",
+   "memory_tip": "手関節では、掌屈・背屈は「第2中手骨」、橈屈・尺屈は「第3中手骨」。母指の外転は「示指」が基準。指の番号をセットで覚える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "理学療法評価学／徒手筋力テスト（MMT）",
+    "理学療法評価学／体幹筋の検査"
+   ],
+   "stem": "Danielsらの徒手筋力テストによる頸筋・体幹筋のテストで正しいのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の体幹伸展・段階3です。腹臥位で上肢を体の横に置き、検査者が足首の上あたりを押さえ、抵抗なしで上体を持ち上げる形が段階3に合います。ほかの図は、示された動き・段階と、頭や腕の使い方、抵抗の有無が合いません。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "図の矢印は、あごを上げて頭を後ろに倒す向きで、これは頭部伸展の動きです。頸部伸展の段階3は、あごを上げたり前を見たりせず、床を見たまま頸部を持ち上げます。検査者が顔の下に手を添えること自体は、頭を受け止めるための構えです。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体幹回旋の段階4は、両腕を胸の前で組んで行います。図は腕を組まずに伸ばしていて、段階3の腕の位置です。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "図は腕を胸の前で組んでいて、これは段階4の腕の位置です。体幹屈曲の段階3は、両腕を体より前（上）へ伸ばして行います。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腹臥位で上肢を体側に置き、下肢は足首の少し上で固定します。抵抗なしで、臍が台から離れるところまで体を反らせて可動域を動かしきれれば段階3です。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図では検査者が脚を尾側（足のほう）へ引いて抵抗を加えています。骨盤挙上の段階3は抵抗を加えず、骨盤を肋骨のほうへ可動域いっぱいに引き上げられるかをみます。"
+     }
+    ],
+    "key_points": [
+     "段階3は「抵抗なしで、重力に抗して可動域を動かしきれる」。抵抗を加えている図は段階3ではない。",
+     "体幹屈曲・回旋は腕の位置で負荷を変える。胸の前で組むのが段階4、前へ伸ばすのが段階3。",
+     "頭部伸展はあごを上げる動き、頸部伸展は床を見たまま首を持ち上げる動きで、別の検査。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頭部伸展と頸部伸展の見分け方",
+     "note": "どちらも腹臥位で頭を台の端から出して行います。頭部伸展はあごを上げて壁を見るように頭を倒し、頸部伸展はあごの角度を変えず床を見たまま首を持ち上げます。抵抗をかける場所も、頭部伸展は後頭部、頸部伸展は頭頂から後頭部にかけてと違います。",
+     "reference": "Daniels and Worthingham's Muscle Testing 頸部の章（Web掲載分）https://musculoskeletalkey.com/testing-the-muscles-of-the-neck/"
+    },
+    {
+     "topic": "体幹伸展の段階3の固定と指示",
+     "note": "段階3では腕を体の横に置き、検査者は足首の少し上で下肢を固定します。頭・腕・胸をできるだけ高く持ち上げるよう指示し、臍が台から離れるかをみます。",
+     "reference": "Daniels and Worthingham's Muscle Testing 体幹の章（Web掲載分。途中まで公開）https://musculoskeletalkey.com/testing-the-muscles-of-the-trunk-and-pelvic-floor/"
+    },
+    {
+     "topic": "骨盤挙上の段階3の持ち方",
+     "note": "背臥位か腹臥位で行います。検査者は足首の上と膝の下を支えて脚を台から少し浮かせ、摩擦を減らします。患者は片側の骨盤を肋骨に近づけるように引き上げます。",
+     "reference": "Daniels and Worthingham's Muscle Testing 体幹の章（Web掲載分。途中まで公開）https://musculoskeletalkey.com/testing-the-muscles-of-the-trunk-and-pelvic-floor/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://musculoskeletalkey.com/testing-the-muscles-of-the-neck/",
+     "title": "Daniels and Worthingham's Muscle Testing 頸部の章（Web掲載分）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://musculoskeletalkey.com/testing-the-muscles-of-the-trunk-and-pelvic-floor/",
+     "title": "Daniels and Worthingham's Muscle Testing 体幹の章（Web掲載分。途中まで公開）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A005",
+     "title": "第57回PT国試 午前第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku1-5national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-pt-01-05/",
+     "title": "第57回理学療法士国家試験AM専門問題・解説 問01-05（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A005.html",
+     "title": "第57回PT国試 午前5（理由徳）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?question_id=5",
+     "title": "第57回理学療法士国家試験 午前5（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "figures": [
+    "/kokushi-guide/pt/57/am-q5-1.webp"
+   ],
+   "trap": "体幹屈曲と体幹回旋は、段階3と4の腕の位置を入れ替えた形でひっかけになりやすい。図の腕の位置と、書かれた段階を照らし合わせる。",
+   "memory_tip": "腕を前に伸ばすより、胸の前で組むほうが体幹には重い。重いほうが段階4。"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "内科学／呼吸機能検査",
+    "評価学／換気障害の分類"
+   ],
+   "stem": "換気障害の分類を図に示す。\n閉塞性換気障害と拘束性換気障害の組合せで正しいのはどれか。",
+   "choices": [
+    "閉塞性換気障害A、拘束性換気障害D",
+    "閉塞性換気障害B、拘束性換気障害D",
+    "閉塞性換気障害C、拘束性換気障害B",
+    "閉塞性換気障害D、拘束性換気障害A",
+    "閉塞性換気障害D、拘束性換気障害B"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。閉塞性換気障害は「1秒率が低い（70％未満）」、拘束性換気障害は「％肺活量が低い（80％未満）」で分ける。図は横軸が％肺活量、縦軸が1秒率なので、閉塞性はD（右下）、拘束性はA（左上）になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Aは％肺活量が80％未満で1秒率は保たれているので拘束性、Dは1秒率だけが低いので閉塞性。組合せが逆になっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Bは％肺活量も1秒率も基準以上の「正常」の区画。Dは拘束性ではなく閉塞性。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Cは両方とも低い「混合性換気障害」、Bは「正常」の区画。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "閉塞性＝D（％肺活量80％以上・1秒率70％未満）、拘束性＝A（％肺活量80％未満・1秒率70％以上）で正しい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉塞性をDとするのは正しいが、Bは正常の区画で、拘束性はA。"
+     }
+    ],
+    "key_points": [
+     "閉塞性＝1秒率70％未満（息を吐き出しにくい）。",
+     "拘束性＝％肺活量80％未満（肺がふくらみにくい、吸える量が少ない）。",
+     "両方とも低ければ混合性、両方とも基準以上なら正常。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代表的な疾患と原因",
+     "note": "閉塞性の代表はCOPD、気管支喘息、気管支拡張症。拘束性の代表は肺線維症などの間質性肺疾患で、胸郭の変形（後側弯）、肥満、胸膜の病気、神経筋疾患による吸気筋の筋力低下でも起こる。肺そのものが正常でも拘束性になりうる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Airflow, Lung Volumes, and Flow-Volume Loop」https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow,-lung-volumes,-and-flow-volume-loop"
+    },
+    {
+     "topic": "1秒率と1秒量の違い",
+     "note": "1秒率は、一気に吐き出した量（努力肺活量）のうち、最初の1秒で吐けた量（1秒量）の割合。COPDでは、気管支拡張薬を使った後の1秒率70％未満が診断の目安になる。予測値と比べる％1秒量は、1秒率とは別の指標。",
+     "reference": "環境再生保全機構（COPDの検査の解説）https://www.erca.go.jp/yobou/zensoku/copd/about/04.html"
+    },
+    {
+     "topic": "拘束性の確定には全肺気量",
+     "note": "専門的には、拘束性は全肺気量（TLC）の低下で定義される。全肺気量には残気量が含まれるので、通常のスパイロメトリーだけでは測れない。％肺活量は拘束性を疑うための目安と考える。",
+     "reference": "MSDマニュアル プロフェッショナル版（同上）https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow,-lung-volumes,-and-flow-volume-loop。残気量を含むため測れないという説明は基本事項"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=901",
+     "title": "第53回作業療法士国家試験 午後1（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow,-lung-volumes,-and-flow-volume-loop",
+     "title": "Airflow, Lung Volumes, and Flow-Volume Loop（MSDマニュアル）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/about/04.html",
+     "title": "COPDかも…。どうしたらわかりますか？（環境再生保全機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "教科書や問題によって軸の取り方が逆の図もある。区画の記号や位置を丸暗記せず、毎回、縦軸と横軸が何かを確かめる。",
+   "memory_tip": "閉塞性は「1秒」で吐けない、拘束性は「量」が入らない、と指標の中身で整理する。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／関節可動域測定"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "（図の1）肩甲帯下制",
+    "（図の2）肩関節外転",
+    "（図の3）肩関節内旋",
+    "（図の4）膝関節屈曲",
+    "（図の5）足関節背屈"
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は1・3・5の3つで、このうちどの2つを選んでも正解の扱い。肩甲帯下制（1）、肩関節内旋（3）、足関節背屈（5）の図が、試験当時（1995年改訂）の測定法に合う。2022年の改訂で足関節の移動軸が変わったので、5は今の基準で解くときに注意する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "背面から測り、基本軸は両側の肩峰を結ぶ線、移動軸は肩峰と胸骨上縁を結ぶ線。図は後ろから見て肩が下がる角度を測っていて合っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩関節外転は、基本軸が肩峰を通る床への垂直線、移動軸が上腕骨で、90°以上では前腕を回外するのが原則。図は90°を超えているのに、手の向きを見ると前腕が回外になっていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩を90°外転し、肘を90°曲げ、前腕を中間位にする方法（その他の検査法）。基本軸は肘を通る前額面への垂直線、移動軸は尺骨で、図と合う。上腕を体幹につける方法だけが正しいわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝関節屈曲は、股関節を曲げた姿勢で測る。図は股関節が伸びたまま測っている。股関節が伸びていると、大腿直筋が引っ張られて膝が曲がりにくくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "試験当時の基準は、膝を曲げ、基本軸が腓骨への垂直線、移動軸が第5中足骨で、図と合う。2022年改訂では移動軸が「足底面」になったため、今の基準では×とする解説もある（資料により扱いが違う）。"
+     }
+    ],
+    "key_points": [
+     "肩甲帯の挙上・下制は背面から。基本軸は両肩峰を結ぶ線、移動軸は肩峰と胸骨上縁を結ぶ線。",
+     "肩外転は90°以上で前腕回外。膝屈曲は股関節屈曲位、足関節の背屈・底屈は膝屈曲位。",
+     "肩の内旋・外旋には、上腕を体幹につける方法と、肩90°外転で測る方法の2つがある。",
+     "足関節背屈の移動軸は、1995年版が第5中足骨、2022年改訂版が足底面。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2022年の改訂",
+     "note": "日本整形外科学会、日本リハビリテーション医学会、日本足の外科学会が改訂し、2022年4月から使われている。中心は足関節・足部で、内がえし・外がえしを前額面の運動、回外・回内を3平面の複合運動と定義し直した。足関節の背屈・底屈の移動軸は足底面になった。",
+     "reference": "関節可動域表示ならびに測定法改訂について（Jpn J Rehabil Med 2021）https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf／1995年版（リハビリテーション医学32巻4号）https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf"
+    },
+    {
+     "topic": "肩の参考可動域（内旋・外旋）",
+     "note": "上腕を体幹につけ肘を90°曲げる方法では、内旋80°、外旋60°。肩を90°外転する方法では、内旋70°、外旋90°。測る姿勢で参考値が変わるので、記録には姿勢も残す。",
+     "reference": "関節可動域表示ならびに測定法（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "多関節筋の影響",
+     "note": "複数の関節をまたぐ筋は、片方の関節の角度で、もう片方の動く範囲が変わる。膝屈曲では大腿直筋をゆるめるために股関節を曲げ、足関節背屈では腓腹筋をゆるめるために膝を曲げる。",
+     "reference": "1995年版の測定の原則（多関節筋の影響を除く）https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf。筋名の説明は解剖学の基本事項"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=902",
+     "title": "第53回作業療法士国家試験 午後2（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrm1964/32/4/32_4_207/_pdf",
+     "title": "関節可動域表示ならびに測定法（平成7年4月改訂）リハビリテーション医学32巻4号",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "3の図を「上腕を体幹につけていないから誤り」としないこと。軸だけでなく、測る姿勢（前腕の向き、股関節や膝の曲げ方）も確かめる。",
+   "memory_tip": "二関節筋がじゃまをしない姿勢で測る、と考える。膝を曲げるときは股関節を曲げ、足首を測るときは膝を曲げる。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "作業療法治療学／自助具",
+    "整形外科学／関節リウマチ"
+   ],
+   "stem": "関節リウマチ患者に選択する用具として適切でないのはどれか。",
+   "choices": [
+    "（図の1）長柄ブラシ",
+    "（図の2）台付き爪切り",
+    "（図の3）プラットフォーム杖",
+    "（図の4）グリップ包丁",
+    "（図の5）マウススティック"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "適切でないのは5のマウススティック。口にくわえて、首の動きで操作する道具で、主に手が使えない人（高位頸髄損傷など）が使う。関節リウマチでは頸椎や顎の関節にも病変が出ることがあり、負担をかける使い方は勧めにくい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "適切な用具なので答えではない。長い柄で手の届く範囲を補い、肩や肘の動きが制限されていても体や髪に届きやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "適切な用具なので答えではない。台に固定した爪切りを手のひらなどで押せるので、指でつまんで握る力が弱くても使える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "適切な用具なので答えではない。前腕で体重を支える杖で、手指・手首・肘の負担を減らせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "適切な用具なので答えではない。握りやすい形の柄で、手首をあまり曲げ伸ばしせず、握った力を刃に伝えやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "適切でない。手が使えない人がキーボードなどを操作する道具。くわえて首を動かすため、顎関節や頸椎に負担がかかり、手がある程度使える関節リウマチの人にはまず選ばない。"
+     }
+    ],
+    "key_points": [
+     "関節リウマチの自助具は、関節保護（小さい関節に負担を集めない）と、届かない・握れないを補うことが目的。",
+     "杖は、手首や手指に負担をかけにくいプラットフォーム杖を考える。",
+     "関節リウマチでは環軸関節亜脱臼など頸椎の病変に注意する。首に負担のかかる道具は避ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "関節リウマチの自助具と装具",
+     "note": "手の届く範囲を補うリーチャーや長柄のブラシ、握力低下を補うボトルオープナーや太い柄の道具が代表。装具は頸椎、手首、手指、足部などに使い、固定と関節の負担軽減が目的。購入や選定は医師やリハ専門職への相談が勧められている。",
+     "reference": "日本リウマチ学会「介護・福祉スタッフのための関節リウマチQ&A」（Q4と「10 自助具・福祉用具・装具」）https://www.ryumachi-jp.com/jcr_wp/media/2025/09/ncwguide_all.pdf"
+    },
+    {
+     "topic": "頸椎の病変（環軸関節亜脱臼）",
+     "note": "長く活動性が続くと頸椎が障害されることがあり、環軸関節の亜脱臼は脊髄を圧迫する危険がある。症状が出ないこともある。介助でも、首を急に曲げ伸ばししないよう注意する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Rheumatoid Arthritis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra／上記ガイド Q5 https://www.ryumachi-jp.com/jcr_wp/media/2025/09/ncwguide_all.pdf"
+    },
+    {
+     "topic": "手の変形",
+     "note": "尺側偏位は指が小指側へ寄る変形。スワンネック変形はPIP関節の過伸展とDIP関節の屈曲、ボタン穴変形はPIP関節の屈曲とDIP関節の過伸展。手首の滑膜炎で正中神経が圧迫され、手根管症候群が起こることもある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Rheumatoid Arthritis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=903",
+     "title": "第53回作業療法士国家試験 午後3（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.ryumachi-jp.com/jcr_wp/media/2025/09/ncwguide_all.pdf",
+     "title": "介護・福祉スタッフのための関節リウマチQ&A すぐわかる患者支援ガイド（日本リウマチ学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.rheuma-net.or.jp/rheuma/rheuma/rehabilitation/",
+     "title": "関節リウマチの治療 リハビリテーション（日本リウマチ財団 リウマチ情報センター）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra",
+     "title": "Rheumatoid Arthritis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://webaim.org/articles/motor/assistive",
+     "title": "Motor Disabilities: Assistive Technologies（WebAIM）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "「適切でないもの」を選ぶ問題。マウススティックは自助具としては正しい道具だが、対象の病気が合わない。",
+   "memory_tip": "道具ごとに「どの関節を休ませ、何を代わりにするか」を考える。マウススティックは首と顎を働かせる道具。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "臨床医学／嚥下造影検査",
+    "作業療法評価学／摂食嚥下"
+   ],
+   "stem": "嚥下造影検査の嚥下反射終了後の静止画像（別冊No.1）を別に示す。咳反射はない。認める所見はどれか。",
+   "choices": [
+    "誤嚥",
+    "声門閉鎖",
+    "頸椎前弯",
+    "口腔内残留",
+    "食道入口部開大"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "認める所見は1の誤嚥。嚥下反射が終わった後の側面像で、頸椎の前を下る気管の中に造影剤が残っている。咳反射がないので、むせのない誤嚥（不顕性誤嚥）にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "造影剤が声帯より下の気管に入っている。声門の下まで入ったものを誤嚥という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "造影剤が気管に入っているこの静止画から、声門閉鎖は読み取れない。声帯の動きは、正面像で発声してもらって評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "写っている頸椎はほぼまっすぐで、前に凸の強い弯曲（前弯）は目立たない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "口の中に造影剤の残りは見えない。歯の形をした濃い影は、歯の金属の詰め物・かぶせ物と読める。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食道入口部は普段は閉じていて、食塊が通るときに開く。嚥下反射が終わったこの画像では開いた状態は写っていない。開き方が十分かどうかは、通過中の画像で判断する。"
+     }
+    ],
+    "key_points": [
+     "誤嚥は声門より下（気管）に入ること。声門より上の喉頭にとどまるのは喉頭侵入。",
+     "側面像では、気管が前（のど側）、食道が後ろ（頸椎側）。",
+     "むせがない誤嚥（不顕性誤嚥）があるので、むせの有無だけでは判断できない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "喉頭侵入・誤嚥の重症度スケール（PAS）",
+     "note": "8段階で、1は喉頭に入らない、2〜5は喉頭侵入（声門より下には入らない）、6〜8は誤嚥。8は、声門の下に入っても出そうとする動きがない状態で、不顕性誤嚥にあたる。",
+     "reference": "日本摂食嚥下リハビリテーション学会「嚥下造影の手順2026年度版」注10-2 https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf"
+    },
+    {
+     "topic": "残留と滞留の違い",
+     "note": "残留（residue）は、飲み込んだ後に食塊がのどに残った状態。滞留・貯留（pooling）は、嚥下が起こらずにとどまった状態。代表的な残留の場所は喉頭蓋谷と梨状陥凹。",
+     "reference": "同上 https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf"
+    },
+    {
+     "topic": "嚥下造影の目的",
+     "note": "形や動きの異常、誤嚥、残留を調べる診断の面と、食物の形や姿勢、訓練法を調整して安全な摂食につなげる治療の面がある。撮影は側面から始め、正面も観察する。",
+     "reference": "同上 https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=904",
+     "title": "第53回作業療法士国家試験 午後4（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/VF30-2-p158-182.pdf",
+     "title": "嚥下造影の手順2026年度版（日本摂食嚥下リハビリテーション学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Swallowing",
+     "title": "Swallowing（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "口の中の真っ黒な影を造影剤の残りと読まない。形が歯に沿っている。また、咳がないことは誤嚥がないことを意味しない。",
+   "memory_tip": "側面像は「前が気管、後ろが食道」。前の管に造影剤があれば誤嚥を疑う。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "人間発達学／手の巧緻動作の発達"
+   ],
+   "stem": "鉛筆把持の写真（別冊No.2①〜③）を別に示す。発達順序で正しいのはどれか。",
+   "choices": [
+    "①→②→③",
+    "②→③→①",
+    "②→①→③",
+    "③→②→①",
+    "③→①→②"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2（②→③→①）。鉛筆の持ち方は、手全体で握る（②）、手のひらを下に向けて指で持つ（③）、親指・人差し指・中指の3本で持つ（①）の順に発達する。腕全体の動きから、指先の細かい動きへと移っていく。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①の3本指の持ち方が最初になっている。①は3枚の中でいちばん成熟した持ち方。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "②手掌回外握り（こぶしで握る）→③手指回内握り（前腕を回内して指で持つ）→①三指握り、の順で正しい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "①と③の順が逆。三指握りは手指回内握りより後。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "最初は③ではなく、こぶしで握る②。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "最初は②。③→①の部分だけは正しい順。"
+     }
+    ],
+    "key_points": [
+     "②手掌回外握り → ③手指回内握り → ①三指握り（静的 → 動的）。",
+     "動かす場所は、肩・腕全体 → 前腕・手首 → 手指へと移る（中枢から末梢へ）。",
+     "目安は、手掌回外握りが1歳〜1歳半、手指回内握りが2〜3歳、三指握りが3歳半以降。年齢は資料や子どもによって幅がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "静的三指握りと動的三指握り",
+     "note": "同じ3本指でも、静的三指握りは指があまり動かず手首や前腕で書き、動的三指握りは指の細かい曲げ伸ばしで線を操る。静的の後に動的が現れる。静止した写真だけでは区別しにくい。",
+     "reference": "Wikipedia「Fine motor skill」https://en.wikipedia.org/wiki/Fine_motor_skill／The OT Toolbox「Pencil Grasp Development」https://www.theottoolbox.com/pencil-grasp-development/"
+    },
+    {
+     "topic": "発達研究（3〜6歳）",
+     "note": "320人の子どもを調べた研究では、成熟した持ち方を使う割合は、いちばん年少の群で48％、年長の群で90％だった。年長児では動的三指握りと側方三指握りが多かった。",
+     "reference": "Schneck CM, Henderson A. Am J Occup Ther 1990（要約のみ確認）https://doi.org/10.5014/ajot.44.10.893"
+    },
+    {
+     "topic": "成熟した持ち方は1つではない",
+     "note": "小学4年生を調べた研究では、成熟した持ち方の種類による、書く速さや読みやすさの有意な差はなかった。動的三指握りでなければ書けないわけではない。",
+     "reference": "Schwellnus H ほか Am J Occup Ther 2012（要約のみ確認）https://doi.org/10.5014/ajot.2012.004515"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53sagyou1-5national-examanation-pm/",
+     "title": "第53回作業療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=905",
+     "title": "第53回作業療法士国家試験 午後5（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.theottoolbox.com/pencil-grasp-development/",
+     "title": "Pencil Grasp Development（The OT Toolbox）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fine_motor_skill",
+     "title": "Fine motor skill（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.5014/ajot.44.10.893",
+     "title": "Schneck & Henderson 1990 鉛筆・クレヨン把持の発達（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "物をつかむ発達（尺側握り→橈側握り→指先のつまみ）と、鉛筆の持ち方の発達は別の分類。乳児期の把握の用語を鉛筆の写真に当てはめる解説もあるが、鉛筆の握りは幼児期の分類で覚える。",
+   "memory_tip": "「こぶし → 下向きの指 → 3本指」。指先に近づくほど後の段階。",
+   "figures": [
+    "/kokushi-guide/ot/53/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

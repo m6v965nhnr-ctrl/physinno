@@ -1,0 +1,535 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／骨の構造",
+    "生理学／骨髄・骨代謝"
+   ],
+   "stem": "骨で正しいのはどれか。",
+   "choices": [
+    "短骨には髄腔がある。",
+    "黄色骨髄は造血機能を持つ。",
+    "海綿骨にはHavers管がある。",
+    "骨芽細胞は骨吸収に関与する。",
+    "皮質骨表面は骨膜で覆われている。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。骨の外側（関節面を除く）は、骨膜という薄い膜で包まれている。1〜4は、それぞれ「長骨」「赤色骨髄」「皮質骨（緻密骨）」「破骨細胞」と入れ替えると正しい文になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "髄腔（骨の中の空洞で骨髄が入る所）があるのは、長骨の骨幹。手根骨や足根骨のような短骨は、海綿骨を薄い緻密骨が包んだつくりで、はっきりした骨幹や髄腔はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "血液をつくる（造血する）のは赤色骨髄。黄色骨髄は、大部分が脂肪細胞に置き換わった骨髄で、ふだんは造血をしていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Havers管（ハバース管）は、皮質骨（緻密骨）の骨単位（オステオン）の中心を縦に走る血管の通り道。海綿骨は骨梁という細い柱が網目に並んだつくりで、基本単位は骨単位ではなく骨梁。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨を溶かして壊す（骨吸収）のは破骨細胞。骨芽細胞は、骨の材料（骨基質）をつくる骨形成の細胞。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "皮質骨の表面は骨膜で覆われている（関節面は軟骨で覆われるので骨膜はない）。骨膜には神経や血管が多く、骨の太さの成長や、骨折の治りにも関わる。"
+     }
+    ],
+    "key_points": [
+     "髄腔は長骨の骨幹にある。短骨（手根骨・足根骨）は海綿骨＋薄い緻密骨で、髄腔はない。",
+     "造血は赤色骨髄。黄色骨髄は脂肪が多く、年齢とともに赤色骨髄が黄色骨髄に置き換わっていく。",
+     "Havers管は皮質骨（緻密骨）。骨吸収は破骨細胞、骨形成は骨芽細胞。",
+     "骨の表面は骨膜（関節面は除く）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "赤色骨髄と黄色骨髄の年齢による変化",
+     "note": "新生児の骨髄はほぼすべて赤色骨髄で、年齢とともに脂肪の多い黄色骨髄に置き換わる。大人では、赤色骨髄は骨盤・胸骨・肋骨・椎骨など体の中心の骨に主に残る。強い低酸素が続くと、黄色骨髄が赤色骨髄に戻ることもある。",
+     "reference": "Wikipedia（英語）『Bone marrow』https://en.wikipedia.org/wiki/Bone_marrow（本文を確認）"
+    },
+    {
+     "topic": "皮質骨と海綿骨のつくり",
+     "note": "皮質骨（緻密骨）は、骨単位（オステオン、Havers系）が柱のように並んだ硬い外層で、大人の骨量のおよそ8割を占める。海綿骨は骨梁が網目状に並んだ多孔質の骨で、すき間に赤色骨髄を含むことが多い。",
+     "reference": "Wikipedia（英語）『Cancellous bone』https://en.wikipedia.org/wiki/Cancellous_bone ／『Osteon』https://en.wikipedia.org/wiki/Osteon（どちらも本文を確認）"
+    },
+    {
+     "topic": "骨のリモデリングと骨粗鬆症",
+     "note": "骨は、古い骨を壊す骨吸収と、新しい骨をつくる骨形成をくり返して入れ替わっている（リモデリング）。骨吸収は破骨細胞、骨形成は骨芽細胞が担い、このバランスがくずれて骨吸収が上回ると骨粗鬆症につながる。",
+     "reference": "日本整形外科学会『骨粗鬆症』https://www.joa.or.jp/public/sick/condition/osteoporosis.html（骨形成・骨吸収のくり返しを確認。細胞名は書かれていない）／Wikipedia（英語）『Osteoclast』https://en.wikipedia.org/wiki/Osteoclast（細胞の役割を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot51-55national-expmanation-pm/",
+     "title": "第58回（R5）共通問題 午後51～55 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2353",
+     "title": "第58回作業療法士国家試験 午後51｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/biology-of-the-musculoskeletal-system/bones",
+     "title": "Bones（MSDマニュアル家庭版・英語）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Short_bone",
+     "title": "Short bone（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_marrow",
+     "title": "Bone marrow（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cancellous_bone",
+     "title": "Cancellous bone（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Osteoclast",
+     "title": "Osteoclast（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も、言葉を1つ入れ替えただけの文になっている（長骨↔短骨、赤色↔黄色、皮質骨↔海綿骨、破骨↔骨芽）。「芽」は芽が出る＝つくる側、と字の意味で確認すると取り違えにくい。",
+   "memory_tip": "対の言葉で整理する。つくる＝骨芽細胞／こわす＝破骨細胞。血をつくる＝赤色骨髄／脂肪＝黄色骨髄。Havers管＝かたい外側（皮質骨）。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／末梢神経（正中神経・前骨間神経）",
+    "解剖学／前腕の筋の神経支配"
+   ],
+   "stem": "前骨間神経に支配される筋はどれか。",
+   "choices": [
+    "短母指伸筋",
+    "長母指屈筋",
+    "長母指伸筋",
+    "尺側手根屈筋",
+    "長母指外転筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の長母指屈筋。前骨間神経は正中神経の枝で、長母指屈筋・深指屈筋の示指と中指の部分・方形回内筋を支配する。母指の「伸ばす・開く」筋（1・3・5）は後骨間神経（橈骨神経の深枝）、尺側手根屈筋（4）は尺骨神経。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "短母指伸筋は、後骨間神経（橈骨神経の深枝の続き）が支配する。前腕の背側（伸筋側）の筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "長母指屈筋は、正中神経から分かれた前骨間神経が支配する。母指のIP関節を曲げる筋で、前骨間神経麻痺ではここが効かなくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長母指伸筋は、後骨間神経の支配。母指を伸ばす筋で、前骨間神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尺側手根屈筋は、尺骨神経の支配。前腕の屈筋だが、正中神経系ではない点に注意。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長母指外転筋は、後骨間神経の支配。短母指伸筋・長母指伸筋とともに、前腕背側の深い層にある母指の筋。"
+     }
+    ],
+    "key_points": [
+     "前骨間神経（正中神経の枝）＝長母指屈筋・深指屈筋（示指・中指）・方形回内筋。皮膚の感覚枝はない。",
+     "後骨間神経（橈骨神経の深枝）＝長母指外転筋・短母指伸筋・長母指伸筋・示指伸筋など、前腕背側の伸筋の多く。",
+     "尺側手根屈筋は尺骨神経（深指屈筋の環指・小指の部分も尺骨神経）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前骨間神経麻痺と後骨間神経麻痺",
+     "note": "前骨間神経麻痺では、母指と示指の第1関節（IP・DIP）が曲げられず、丸をつくると涙のしずくのような形になる（涙のしずくサイン）。後骨間神経麻痺では、指の付け根の関節が伸ばせない下垂指になる。どちらも運動枝の麻痺なので、皮膚の感覚は保たれるのが特徴。",
+     "reference": "日本整形外科学会『前骨間神経麻痺と後骨間神経麻痺』https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html（本文を確認）"
+    },
+    {
+     "topic": "前骨間神経が支配する筋",
+     "note": "前骨間神経は正中神経の枝で、長母指屈筋、方形回内筋、深指屈筋の橈側半分（主に示指・中指）を支配する。皮膚の感覚を担う枝はなく、手首の骨や関節への感覚枝がある。",
+     "reference": "Wikipedia（英語）『Anterior interosseous nerve』https://en.wikipedia.org/wiki/Anterior_interosseous_nerve（本文を確認）"
+    },
+    {
+     "topic": "後骨間神経が支配する筋",
+     "note": "後骨間神経は、回外筋を貫いたあとの橈骨神経深枝の続き。短橈側手根伸筋、総指伸筋、小指伸筋、尺側手根伸筋、回外筋、長母指外転筋、短母指伸筋、長母指伸筋、示指伸筋を支配する。腕橈骨筋と長橈側手根伸筋は、それより上で橈骨神経から枝を受ける。",
+     "reference": "Wikipedia（英語）『Posterior interosseous nerve』https://en.wikipedia.org/wiki/Posterior_interosseous_nerve（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot51-55national-expmanation-pm/",
+     "title": "第58回（R5）共通問題 午後51～55 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2354",
+     "title": "第58回作業療法士国家試験 午後52｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html",
+     "title": "前骨間神経麻痺と後骨間神経麻痺（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anterior_interosseous_nerve",
+     "title": "Anterior interosseous nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_interosseous_nerve",
+     "title": "Posterior interosseous nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「母指の筋」が4つ並んでいるので、母指というだけで正中神経と考えないこと。母指の筋でも、伸展・外転の長い筋は後骨間神経。前骨間と後骨間の名前も取り違えやすい。",
+   "memory_tip": "前（前骨間）＝手のひら側の深い屈筋と方形回内筋、後（後骨間）＝手の甲側の伸筋、と前後で分けて覚える。前骨間神経麻痺では、母指と示指で丸をつくると先が曲がらず、涙のしずくの形になる。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "神経学／眼球運動"
+   ],
+   "stem": "眼球運動に関わる脳神経として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "視神経",
+    "外転神経",
+    "滑車神経",
+    "顔面神経",
+    "三叉神経"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の外転神経と3の滑車神経。眼球を動かす外眼筋は、動眼神経（III）・滑車神経（IV）・外転神経（VI）の3つが支配する。視神経は視覚、顔面神経は表情筋、三叉神経は顔の感覚と咀嚼筋の神経。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視神経（II）は、目で見た情報を脳へ送る感覚（視覚）の神経。眼球を動かす筋は支配しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "外転神経（VI）は外側直筋を支配し、眼球を外側へ向ける。麻痺すると眼球が外へ向かず、内側に寄りやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "滑車神経（IV）は上斜筋を支配し、眼球を内下方へ向ける働きに関わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "顔面神経（VII）は、表情筋（まぶたを閉じる眼輪筋を含む）、涙腺・唾液腺、舌の前3分の2の味覚に関わる。まぶたは閉じるが、眼球そのものは動かさない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "三叉神経（V）は、顔の皮膚や目の表面などの感覚と、咀嚼筋の運動を担う。眼球運動には関わらない。"
+     }
+    ],
+    "key_points": [
+     "眼球運動の脳神経は3つ：動眼神経（III）・滑車神経（IV）・外転神経（VI）。",
+     "滑車神経＝上斜筋、外転神経＝外側直筋、残りの外眼筋（上直筋・下直筋・内側直筋・下斜筋）は動眼神経。",
+     "動眼神経は上眼瞼挙筋（まぶたを上げる）や瞳孔を縮める働きにも関わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外眼筋と支配神経",
+     "note": "外眼筋6つのうち、上斜筋は滑車神経、外側直筋は外転神経、上直筋・下直筋・内側直筋・下斜筋は動眼神経が支配する。滑車神経は眼球を内下方へ、外転神経は外側へ動かす。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）『Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders』https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/overview-of-neuro-ophthalmologic-and-cranial-nerve-disorders（本文を確認。動眼神経の筋ごとの内訳はこの資料には無く、2つの国試解説サイトで確認）"
+    },
+    {
+     "topic": "顔面神経のはたらき",
+     "note": "顔面神経は表情筋を動かすほか、近い枝が涙腺・唾液腺の分泌と、舌の前3分の2の味覚を担う。まぶたを閉じる眼輪筋も表情筋の1つ。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）『Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders』（上と同じURL、本文を確認）"
+    },
+    {
+     "topic": "三叉神経の3つの枝",
+     "note": "三叉神経は、眼神経・上顎神経・下顎神経の3枝に分かれる。眼神経は目の表面・涙腺・額などの感覚、上顎・下顎神経は歯・歯ぐき・口蓋・顔の皮膚の感覚を担い、下顎神経は咀嚼筋も動かす。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）『Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders』（上と同じURL、本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot51-55national-expmanation-pm/",
+     "title": "第58回（R5）共通問題 午後51～55 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2355",
+     "title": "第58回作業療法士国家試験 午後53｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/overview-of-neuro-ophthalmologic-and-cranial-nerve-disorders",
+     "title": "Overview of Neuro-Ophthalmologic and Cranial Nerve Disorders（MSDマニュアル プロフェッショナル版・英語）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "顔面神経は「まぶたを閉じる」（眼輪筋）ので目に関わるが、眼球を動かす神経ではない。三叉神経も目の表面の感覚（角膜反射の入り口）に関わるが、運動は咀嚼筋だけ。",
+   "memory_tip": "番号で整理する。眼球運動は III・IV・VI。そのうち IV は上斜筋、VI は外側直筋だけで、残りは全部 III。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脊髄",
+    "神経学／自律神経（交感神経）"
+   ],
+   "stem": "脊髄で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "膨大部は3つある。",
+    "前角は白質からなる。",
+    "後根は脊髄神経節をつくる。",
+    "交感神経は胸髄と腰髄とから出る。",
+    "脊髄円錐は第3、4腰椎のレベルにある。"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。感覚の神経細胞の細胞体は、後根の途中にある脊髄神経節（後根神経節）に集まる。交感神経の節前ニューロンは胸髄から上部腰髄（T1〜L2、資料によりL3まで）の側角にあり、そこから出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脊髄の膨大部は2つ（頸膨大と腰膨大）。頸膨大からは上肢へ行く腕神経叢、腰膨大からは下肢へ行く腰仙骨神経叢の神経が出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前角は灰白質。脊髄は中心のH字形の部分が灰白質（神経細胞の集まり）で、前角には骨格筋を動かす運動ニューロンの細胞体がある。まわりの白質は神経線維の通り道。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "後根には、感覚ニューロンの細胞体が集まった脊髄神経節（後根神経節）がある。前根には神経節はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "交感神経は胸髄と腰髄（T1〜L2またはL3）の側角から出る（胸腰系）。副交感神経は脳幹（III・VII・IX・X脳神経）と仙髄から出る（頭仙系）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大人の脊髄円錐（脊髄の下端）は、およそ第1〜2腰椎の高さ。それより下の脊柱管には、馬尾（神経根の束）が通る。"
+     }
+    ],
+    "key_points": [
+     "膨大部は2つ（頸膨大・腰膨大）。前角は灰白質で運動ニューロン、後角は感覚の中継。",
+     "後根＝感覚、脊髄神経節（後根神経節）を持つ。前根＝運動、神経節なし。",
+     "交感神経は胸腰系（T1〜L2/L3の側角）、副交感神経は頭仙系（脳神経III・VII・IX・Xと仙髄）。",
+     "脊髄円錐は大人で第1〜2腰椎の高さ。それより下は馬尾。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "交感神経と副交感神経の出口",
+     "note": "交感神経の節前ニューロンの細胞体は、T1からL2またはL3までの脊髄の側角（中間外側核）にある。副交感神経の節前線維は、脳幹から動眼・顔面・舌咽・迷走神経に乗って出るものと、仙髄から出るものがあり、副交感線維の約75%は迷走神経を通る。",
+     "reference": "MSDマニュアル プロフェッショナル版（英語）『Overview of the Autonomic Nervous System』https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system（本文を確認。この資料では仙髄はS2〜S3と記載）"
+    },
+    {
+     "topic": "脊髄の膨大部と脊髄円錐",
+     "note": "脊髄には、上肢の神経が出る頸膨大（およそC4〜T1の髄節）と、下肢の神経が出る腰膨大（およそL2〜S3の髄節）の2か所のふくらみがある。脊髄は第1〜2腰椎の高さで細くなって終わり、この先端を脊髄円錐という。膨大部の範囲は資料によって少し違う。",
+     "reference": "Wikipedia（英語）『Spinal cord』https://en.wikipedia.org/wiki/Spinal_cord ／『Conus medullaris』https://en.wikipedia.org/wiki/Conus_medullaris（どちらも本文を確認）"
+    },
+    {
+     "topic": "前根と後根のちがい",
+     "note": "前根は運動の線維が出ていく道で、その細胞体は前角にある。後根は感覚の線維が入ってくる道で、その細胞体は後根の途中の脊髄神経節（後根神経節）にある。前根と後根は合わさって脊髄神経になる。",
+     "reference": "Wikipedia（英語）『Spinal cord』https://en.wikipedia.org/wiki/Spinal_cord（前角の運動ニューロンと後根神経節の記述を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot51-55national-expmanation-pm/",
+     "title": "第58回（R5）共通問題 午後51～55 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2356",
+     "title": "第58回作業療法士国家試験 午後54｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/overview-of-the-autonomic-nervous-system",
+     "title": "Overview of the Autonomic Nervous System（MSDマニュアル プロフェッショナル版・英語）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spinal_cord",
+     "title": "Spinal cord（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Conus_medullaris",
+     "title": "Conus medullaris（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4の交感神経の出る高さは、資料により「T1〜L2」「T1〜L2またはL3」と下端の書き方が少し違う。どちらでも「胸髄と腰髄から出る」は正しい。選択肢5の「第3、4腰椎」は、脊髄円錐より下（馬尾がある高さ）。",
+   "memory_tip": "交感は「胸・腰」、副交感は「頭・仙」。後ろ（後根）は感覚で、神経節というふくらみを持つ。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／心臓の構造",
+    "生理学／刺激伝導系"
+   ],
+   "stem": "心臓の構造で正しいのはどれか。",
+   "choices": [
+    "僧帽弁は3尖である。",
+    "大動脈弁は2尖である。",
+    "洞房結節は左心房にある。",
+    "卵円窩は心房中隔にある。",
+    "三尖弁は右心室の流出口にある。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。卵円窩は、右心房と左心房を分ける心房中隔（右心房側）にあるくぼみで、胎児期の卵円孔が生まれたあとに閉じた跡。弁の数（僧帽弁だけが2尖）と、洞房結節が右心房にあることも合わせて押さえる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽弁（左心房と左心室の間）は2尖。4つの弁のうち2尖なのは僧帽弁だけ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大動脈弁（左心室と大動脈の間）は3尖。肺動脈弁も3尖。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "洞房結節は右心房の壁にあり、心臓の電気の信号が始まる場所（ペースメーカー）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "卵円窩は心房中隔にある。胎児期には卵円孔を通って右心房から左心房へ血液が流れ、生まれたあとに閉じて、くぼみ（卵円窩）として残る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "三尖弁は右心房と右心室の間（右心室の入り口）にある。右心室の出口（流出路）にあるのは肺動脈弁。"
+     }
+    ],
+    "key_points": [
+     "2尖は僧帽弁だけ。三尖弁・肺動脈弁・大動脈弁は3尖。",
+     "入口の弁（房室弁）＝三尖弁（右）・僧帽弁（左）、出口の弁＝肺動脈弁（右）・大動脈弁（左）。",
+     "洞房結節は右心房。卵円窩は心房中隔で、胎児期の卵円孔の跡。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の4つの弁と尖の数",
+     "note": "三尖弁は右心房と右心室の間、肺動脈弁は右心室と肺動脈の間、僧帽弁は左心房と左心室の間、大動脈弁は左心室と大動脈の間にある。僧帽弁だけが2尖で、ほかの3つは3尖。",
+     "reference": "MSDマニュアル家庭版（英語）『Biology of the Heart』https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/biology-of-the-heart-and-blood-vessels/biology-of-the-heart（本文を確認）"
+    },
+    {
+     "topic": "洞房結節と刺激伝導系",
+     "note": "心臓の電気の信号は、右心房の壁にある小さな組織のかたまり（洞房結節）から始まる。この信号が心房から心室へと伝わることで、心臓が規則正しく収縮する。",
+     "reference": "MSDマニュアル家庭版（英語）『Biology of the Heart』（上と同じURL、洞房結節の位置を確認）"
+    },
+    {
+     "topic": "卵円孔と卵円窩",
+     "note": "胎児期は肺で呼吸しないので、右心房の血液の一部は卵円孔を通って左心房へ流れる。生まれたあと卵円孔は閉じ、心房中隔の右心房側に卵円窩というくぼみが残る。",
+     "reference": "Wikipedia（英語）『Fossa ovalis (heart)』https://en.wikipedia.org/wiki/Fossa_ovalis_(heart)（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/58ptot51-55national-expmanation-pm/",
+     "title": "第58回（R5）共通問題 午後51～55 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2357",
+     "title": "第58回作業療法士国家試験 午後55｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/biology-of-the-heart-and-blood-vessels/biology-of-the-heart",
+     "title": "Biology of the Heart（MSDマニュアル家庭版・英語）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fossa_ovalis_(heart)",
+     "title": "Fossa ovalis (heart)（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「三尖弁」と「3尖」が同じ字なので、他の弁の尖の数を取り違えやすい。2尖は僧帽弁だけ、と例外を1つだけ覚える。選択肢5は三尖弁の位置（入口）を出口とすり替えている。",
+   "memory_tip": "血液の流れの順に弁を並べる：右心房→三尖弁→右心室→肺動脈弁→肺→左心房→僧帽弁→左心室→大動脈弁。尖の数は「僧帽弁だけ2」と例外1つで覚える。"
+  }
+ ]
+}

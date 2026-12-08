@@ -1,0 +1,586 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／排尿の神経支配",
+    "解剖学／自律神経"
+   ],
+   "stem": "排尿に関与する神経はどれか。2つ選べ。",
+   "choices": [
+    "陰部神経",
+    "下腹神経",
+    "上殿神経",
+    "閉鎖神経",
+    "迷走神経"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "排尿（ためる・出す）を調節するのは、交感神経の下腹神経、副交感神経の骨盤内臓神経（骨盤神経）、体性神経の陰部神経の3つ。選択肢にあるのは陰部神経と下腹神経なので、正答は1と2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "仙髄（S2〜S4）から出る体性神経で、骨格筋である外尿道括約筋を動かす。自分の意思で尿をがまんできるのはこの神経のはたらき。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "胸腰髄から出る交感神経の通り道。膀胱の排尿筋をゆるめ、内尿道括約筋を締めて、尿をためる方向にはたらく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "中殿筋・小殿筋・大腿筋膜張筋を支配する運動神経。膀胱や尿道には関係しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿の内転筋群などを支配し、大腿内側の皮膚感覚も受け持つ神経。排尿には関係しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胸腹部の内臓に副交感神経を送るが、届くのは横行結腸の途中まで。膀胱など骨盤内の臓器の副交感神経は、仙髄から出る骨盤内臓神経（骨盤神経）が受け持つ。"
+     }
+    ],
+    "key_points": [
+     "交感神経＝下腹神経（胸腰髄）：排尿筋をゆるめ、内尿道括約筋を締める → 蓄尿。",
+     "副交感神経＝骨盤内臓神経（骨盤神経、S2〜S4）：排尿筋を収縮させる → 排尿。",
+     "体性神経＝陰部神経（S2〜S4）：外尿道括約筋（骨格筋）を締める → 意思でがまんする。",
+     "ためる・出すの切り替えは、脳幹の橋にある排尿中枢がまとめている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排尿反射と橋排尿中枢",
+     "note": "膀胱に尿がたまる間は、伸びの情報で交感神経と陰部神経のはたらきが強まり、膀胱はゆるんだまま出口が閉じる。排尿が始まると、橋排尿中枢が仙髄の副交感神経を強く働かせて排尿筋を縮め、同時に外尿道括約筋の運動ニューロン（オヌフ核）を抑えて出口をゆるめる。",
+     "reference": "Wikipedia「Urination」 https://en.wikipedia.org/wiki/Urination"
+    },
+    {
+     "topic": "神経因性膀胱（障害部位と膀胱のタイプ）",
+     "note": "仙髄（S2〜S4）や末梢神経の障害では膀胱が縮まらない弛緩性膀胱に、それより上（T12より上など）の脊髄障害では勝手に縮む痙性膀胱になりやすい。脊髄損傷の患者の排尿管理を考えるときの基本になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Neurogenic Bladder」 https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/neurogenic-bladder"
+    },
+    {
+     "topic": "陰部神経の支配域",
+     "note": "陰部神経はS2〜S4の前枝からなり、外尿道括約筋・外肛門括約筋・会陰の筋（球海綿体筋など）を動かし、外陰部や肛門周囲の感覚も受け持つ。排尿だけでなく排便のがまんにも関わる。",
+     "reference": "Wikipedia「Pudendal nerve」 https://en.wikipedia.org/wiki/Pudendal_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-examanation-am/",
+     "title": "第58回（R5）午前問題66〜70 解答と解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A066",
+     "title": "第58回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2268",
+     "title": "第58回 午前66（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/neurogenic-bladder",
+     "title": "Neurogenic Bladder（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urinary_bladder",
+     "title": "Urinary bladder（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urination",
+     "title": "Urination（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypogastric_nerve",
+     "title": "Hypogastric nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pudendal_nerve",
+     "title": "Pudendal nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vagus_nerve",
+     "title": "Vagus nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「副交感神経＝迷走神経」と覚えていると、5を選びやすい。迷走神経は骨盤内の臓器までは届かず、膀胱の副交感神経は仙髄由来の骨盤内臓神経である。",
+   "memory_tip": "神経を「ためる側（交感・下腹神経）」「出す側（副交感・骨盤内臓神経）」「意思でがまんする側（体性・陰部神経）」の3つに分け、それぞれが動かす筋（内括約筋・排尿筋・外括約筋）と組にして覚える。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌",
+    "生理学／血糖調節"
+   ],
+   "stem": "血糖を上昇させる作用のあるホルモンはどれか。2つ選べ。",
+   "choices": [
+    "アドレナリン",
+    "アルドステロン",
+    "カルシトニン",
+    "グルカゴン",
+    "パラトルモン"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "血糖を上げるホルモンは、副腎髄質のアドレナリンと、膵臓α細胞のグルカゴン。どちらも肝臓のグリコーゲンをブドウ糖に分解させて血糖を上げるので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "副腎髄質から出るホルモン。短時間のストレスのとき、肝臓や骨格筋のグリコーゲンを分解させて血糖を上げる。心拍数や血圧も上げる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "副腎皮質（球状層）から出る鉱質コルチコイド。腎臓でNaをため込みKを出させ、体液量と血圧を上げる。血糖には直接関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "甲状腺の傍濾胞細胞（C細胞）から出るホルモン。骨を壊すはたらき（破骨細胞）を抑え、血中カルシウムを下げる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膵臓ランゲルハンス島のα細胞から、血糖が低いときに出る。肝臓でグリコーゲン分解と糖新生を進めて血糖を上げる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副甲状腺ホルモン。骨からカルシウムを出させ、腎臓での再吸収を増やして、血中カルシウムを上げる。血糖には作用しない。"
+     }
+    ],
+    "key_points": [
+     "血糖を下げるのはインスリン（膵臓β細胞）。",
+     "血糖を上げるのはグルカゴン（膵臓α細胞）、アドレナリン（副腎髄質）、コルチゾール（副腎皮質）など複数ある。",
+     "カルシトニン（下げる）とパラトルモン（上げる）は血中カルシウムの調節。アルドステロンはNa・Kと血圧の調節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "インスリンとグルカゴン",
+     "note": "インスリンはβ細胞から血糖が高いときに出て、骨格筋や脂肪細胞にブドウ糖を取り込ませ、肝臓でグリコーゲンとしてためる。グルカゴンはα細胞から血糖が低いときに出て、肝臓のグリコーゲン分解と糖新生を進める。運動療法で血糖が下がるしくみや、低血糖への注意を考えるときの土台になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.9 The Endocrine Pancreas」 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+    },
+    {
+     "topic": "副腎のホルモン（髄質と皮質）",
+     "note": "髄質のアドレナリンは短期のストレスで血糖を上げる。皮質は、球状層のアルドステロン（Na保持・K排泄、血圧を上げる）と、束状層のコルチゾール（長期のストレスで血糖を上げる）を出す。層と作用の組み合わせは国試で問われやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.6 The Adrenal Glands」 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "カルシウムの調節（パラトルモンとカルシトニン）",
+     "note": "血中カルシウムが低いと副甲状腺からパラトルモンが出て、骨吸収の促進、腎臓での再吸収、活性型ビタミンDの産生を通してカルシウムを上げる。高いと甲状腺からカルシトニンが出て、破骨細胞を抑えて下げる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「17.5 The Parathyroid Glands」 https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-examanation-am/",
+     "title": "第58回（R5）午前問題66〜70 解答と解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A067",
+     "title": "第58回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2269",
+     "title": "第58回 午前67（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+     "title": "OpenStax Anatomy and Physiology 2e 17.9 The Endocrine Pancreas",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "OpenStax Anatomy and Physiology 2e 17.6 The Adrenal Glands",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+     "title": "OpenStax Anatomy and Physiology 2e 17.5 The Parathyroid Glands",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "アルドステロンもコルチゾールも副腎皮質ホルモンだが、血糖を上げるのは糖質コルチコイドのコルチゾールのほう。アルドステロンは鉱質コルチコイドで、Na・Kの調節をする。",
+   "memory_tip": "「下げるのはインスリンひとつ、上げるのはたくさん」と整理する。選択肢は、ホルモンごとに「何を調節するか（血糖・Ca・Na/K）」でまず分けると迷いにくい。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "解剖学／女性生殖器",
+    "生理学／性周期と排卵"
+   ],
+   "stem": "女性生殖器で誤っているのはどれか。",
+   "choices": [
+    "原始卵胞は新生児にある。",
+    "成人の卵巣の重さは約6 gである。",
+    "原始卵胞の成熟は思春期に始まる。",
+    "卵細胞は始原生殖細胞に由来する。",
+    "黄体ホルモン上昇により排卵が誘発される。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "排卵を起こすのは、下垂体前葉から出る黄体形成ホルモン（LH）の急上昇（LHサージ）である。黄体ホルモン（プロゲステロン）は排卵のあとに黄体から出るホルモンなので、5が誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい文なので、誤りを選ぶこの問題では選ばない。原始卵胞は胎児期につくられ、新生児の卵巣にたくさんある。生まれたあとに新しくつくられることはなく、年齢とともに減っていく。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい文なので、誤りを選ぶこの問題では選ばない。成人の卵巣は長さ2〜3cmほどの楕円形の臓器で、国試の解説では重さ約6gとされ、正しい記述として扱われている。重さは年齢などで変わり、資料により数値に幅がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい文なので、誤りを選ぶこの問題では選ばない。思春期になると下垂体からの性腺刺激ホルモン（FSH・LH）が増え、原始卵胞の一部が毎周期育ちはじめ、排卵へ進む。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい文なので、誤りを選ぶこの問題では選ばない。胎生初期の始原生殖細胞が卵巣へ移動し、卵祖細胞→卵母細胞と分化して卵細胞になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "誤った文なので、これが答え。排卵を起こすのは黄体形成ホルモン（LH）のサージ。黄体ホルモン（プロゲステロン）は排卵後の黄体から出て、子宮内膜を妊娠に備えた状態に整える。"
+     }
+    ],
+    "key_points": [
+     "排卵の引き金＝LHサージ（下垂体前葉）。",
+     "黄体ホルモン（プロゲステロン）＝排卵後の黄体から出る。黄体形成ホルモン（LH）とは別物。",
+     "原始卵胞は出生時にすでにあり、新しくは増えない。成熟が始まるのは思春期。",
+     "卵細胞のもとは始原生殖細胞（→卵祖細胞→卵母細胞）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "卵子のもとになる細胞の数の変化",
+     "note": "卵母細胞（原始卵胞）は出生時に100万〜200万個ほどで、思春期には数十万個（30万〜40万個前後とする資料が多い）に減り、閉経のころにはほぼなくなる。数値は資料によって幅があるので、「出生時が最も多く、あとは減る一方」という流れで押さえる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「27.2 Anatomy and Physiology of the Ovarian Reproductive System」 https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system 、Wikipedia「Ovary」 https://en.wikipedia.org/wiki/Ovary"
+    },
+    {
+     "topic": "LHサージと黄体",
+     "note": "LHサージは、止まっていた卵母細胞の減数分裂を再開させ、卵巣の壁をこわす酵素を働かせて排卵を起こす。排卵後の卵胞は黄体になってプロゲステロンを出し、妊娠の成立と維持に欠かせない。プロゲステロンは視床下部・下垂体にもはたらき、次の卵胞が育たないようにする。",
+     "reference": "OpenStax Anatomy and Physiology 2e「27.2 Anatomy and Physiology of the Ovarian Reproductive System」 https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+    },
+    {
+     "topic": "卵巣の大きさ",
+     "note": "思春期以降の卵巣は、長さ約3cm・幅約1.5cm・厚さ約1cmほど（アーモンドくらい）。新生児の卵巣は左右あわせて約0.3gと小さい。成人の重さは資料によって示し方が違うため、国試では大きさのイメージとあわせて押さえる。",
+     "reference": "Wikipedia「Ovary」（Gray's Anatomy・Saladinを引用） https://en.wikipedia.org/wiki/Ovary"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-examanation-am/",
+     "title": "第58回（R5）午前問題66〜70 解答と解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A068",
+     "title": "第58回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2270",
+     "title": "第58回 午前68（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "title": "OpenStax Anatomy and Physiology 2e 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ovary",
+     "title": "Ovary（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/卵巣",
+     "title": "卵巣（日本語版Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「黄体ホルモン」と「黄体形成ホルモン」は名前が似ているが、出る場所も時期も違う。LHは下垂体前葉から排卵の前に、プロゲステロンは卵巣の黄体から排卵の後に出る。",
+   "memory_tip": "周期を順番に並べる：卵胞期にエストロゲンが上がる → LHサージ → 排卵 → 黄体期にプロゲステロンが上がる。「形成」は黄体をつくる側（LH）、黄体ホルモンはできた黄体が出すもの、と考える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／呼吸（肺気量分画）",
+    "内部障害／呼吸機能検査"
+   ],
+   "stem": "肺活量算出に最低限必要な肺気量分画はどれか。2つ選べ。",
+   "choices": [
+    "予備吸気量",
+    "予備呼気量",
+    "1回換気量",
+    "全肺気量",
+    "残気量"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "肺活量は「全肺気量－残気量」で求められる。2つの分画だけで計算できるのはこの組み合わせなので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "安静に吸ったあと、さらに吸い込める量。肺活量の一部だが、肺活量を出すには1回換気量・予備呼気量と3つそろえる必要があり、最低限の2つにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "安静に吐いたあと、さらに吐き出せる量。これも肺活量の一部で、ほかの2つの分画がそろわないと肺活量は出せない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "安静時の1回の呼吸で出入りする量（約500mL）。肺活量の一部だが、単独や1つの組み合わせでは肺活量にならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "いっぱいに吸ったときに肺にある空気の総量（肺活量＋残気量）。ここから残気量を引くと肺活量になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "いっぱいに吐いたあとも肺に残る空気の量。全肺気量からこれを引いた残りが肺活量になる。"
+     }
+    ],
+    "key_points": [
+     "肺活量＝予備吸気量＋1回換気量＋予備呼気量（3つ）＝全肺気量－残気量（2つ）。",
+     "全肺気量＝肺活量＋残気量。機能的残気量＝予備呼気量＋残気量。最大吸気量＝1回換気量＋予備吸気量。",
+     "残気量はスパイロメトリーだけでは測れない（ガス希釈法や体プレチスモグラフなどを使う）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量分画の目安の値",
+     "note": "成人の目安（男性／女性、L）は、1回換気量0.5／0.5、予備吸気量3.3／1.9、予備呼気量1.1／0.7、残気量1.2／1.1、肺活量4.8／3.1、全肺気量6.0／4.2。体格・年齢で大きく変わるので、あくまで大まかな目安として押さえる。",
+     "reference": "Wikipedia「Lung volumes」 https://en.wikipedia.org/wiki/Lung_volumes"
+    },
+    {
+     "topic": "スパイロメトリーで測れないもの",
+     "note": "スパイロメトリーで直接測れるのは1回換気量・予備吸気量・予備呼気量・最大吸気量・肺活量。残気量は肺を空にできないので測れず、残気量を含む機能的残気量と全肺気量も、ガス希釈法・窒素洗い出し法・体プレチスモグラフなど別の方法が必要になる。",
+     "reference": "Wikipedia「Lung volumes」 https://en.wikipedia.org/wiki/Lung_volumes"
+    },
+    {
+     "topic": "容量（volume）と容量の組み合わせ（capacity）",
+     "note": "1回換気量・予備吸気量・予備呼気量・残気量の4つが基本の「量」で、肺活量・全肺気量・最大吸気量・機能的残気量はそれらを足し合わせた「容量」。どの組み合わせかを式で書けるようにしておくと、計算問題にも対応できる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「22.3 The Process of Breathing」 https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-examanation-am/",
+     "title": "第58回（R5）午前問題66〜70 解答と解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A069",
+     "title": "第58回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2271",
+     "title": "第58回 午前69（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "OpenStax Anatomy and Physiology 2e 22.3 The Process of Breathing",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lung_volumes",
+     "title": "Lung volumes（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肺活量を構成する分画」を選ぶ問題と思い込むと、1〜3を選びたくなる。問われているのは「最低限必要な（＝2つで計算できる）」組み合わせで、それは全肺気量と残気量。",
+   "memory_tip": "図をイメージする：いちばん上（最大吸気位）から一番下（最大呼気位）までが肺活量、その下に必ず残る残気量。全部（全肺気量）から下の残り（残気量）を引けば肺活量、と考える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／足部アーチ",
+    "解剖学／下腿の筋"
+   ],
+   "stem": "足部内側縦アーチの維持に最も関与するのはどれか。",
+   "choices": [
+    "三角靱帯",
+    "長足底靱帯",
+    "後脛骨筋",
+    "足底筋",
+    "第三腓骨筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "後脛骨筋の腱は内果の後ろを通って舟状骨粗面を中心に足底へ広く付き、内側縦アーチを下から引き上げて支える。選択肢の中で内側縦アーチの維持に最も関わるのは後脛骨筋なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "内果から距骨・踵骨・舟状骨に張る足関節内側の靱帯で、足の過度な外がえしを防ぐ。底側踵舟靱帯（スプリング靱帯）を補強するが、内側縦アーチ維持の主役ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "踵骨の足底面から立方骨・中足骨底へ張る靱帯で、主に外側縦アーチを支える。内側縦アーチではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "足を内がえし・底屈させる筋で、腱が舟状骨粗面や楔状骨・中足骨底などに扇状に付き、内側縦アーチを引き上げる。腱の機能が落ちると、成人の扁平足（後天性扁平足）の原因になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿骨外側顆上線の下部から起こり、アキレス腱の内側に合流する下腿後面の小さな筋。弱い底屈・膝屈曲を助けるだけで、名前に反して足底の筋ではなく、アーチの支持にはほとんど関与しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腓骨前面の下部から第5中足骨底の背側に付き、弱い背屈と外がえしを助ける。アーチの維持には関与しない。"
+     }
+    ],
+    "key_points": [
+     "内側縦アーチ：静的支持は底側踵舟靱帯（スプリング靱帯）・足底腱膜、動的支持の代表は後脛骨筋。",
+     "外側縦アーチ：長足底靱帯・底側踵立方靱帯などが支える。",
+     "後脛骨筋は脛骨神経支配、内がえし＋底屈。腱の障害は後天性扁平足につながる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "足のアーチを支える構造",
+     "note": "内側縦アーチは足底腱膜、スプリング靱帯（底側踵舟靱帯）、後脛骨筋腱、長母趾屈筋・長趾屈筋などの腱、足底の小さな筋が支える。外側縦アーチは長足底靱帯と底側踵立方靱帯という2つの強い靱帯が主に支える。どのアーチをどの組織が支えるかの組み合わせが国試の定番。",
+     "reference": "Wikipedia「Arches of the foot」 https://en.wikipedia.org/wiki/Arches_of_the_foot"
+    },
+    {
+     "topic": "後脛骨筋腱機能不全と扁平足",
+     "note": "後脛骨筋の腱が傷んだり切れたりすると、内がえしの力が失われて外がえしが優位になり、成人の扁平足（外反扁平足）を起こしうる。走る人など活動量の多い人の腱炎でも、放置すると扁平足につながることがある。",
+     "reference": "Wikipedia「Tibialis posterior muscle」 https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+    },
+    {
+     "topic": "三角靱帯（内側側副靱帯）",
+     "note": "前脛距部・脛舟部・脛踵部・後脛距部の4つの線維からなる、内果から広がる三角形の靱帯。足の過度な外がえしに抵抗する。脛舟部の線維はスプリング靱帯の内側縁と混ざり合う。",
+     "reference": "Wikipedia「Deltoid ligament」 https://en.wikipedia.org/wiki/Deltoid_ligament"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58ptot66-70national-examanation-am/",
+     "title": "第58回（R5）午前問題66〜70 解答と解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-A070",
+     "title": "第58回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2272",
+     "title": "第58回 午前70（フィジスタ／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Arches_of_the_foot",
+     "title": "Arches of the foot（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deltoid_ligament",
+     "title": "Deltoid ligament（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Plantaris_muscle",
+     "title": "Plantaris muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_tertius",
+     "title": "Fibularis tertius（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「足底筋」は名前から足の裏の筋と思いやすいが、下腿後面の筋でアキレス腱に合流する。三角靱帯も内側にあるのでアーチと結びつけやすいが、役割は足関節内側の安定（外がえしの制限）。",
+   "memory_tip": "内側アーチは「舟状骨を下から支える・上から吊る」と考える。下から支えるのがスプリング靱帯、それを足底から吊り上げるのが舟状骨粗面に付く後脛骨筋。"
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "評価学／記憶検査",
+    "高次脳機能障害／記憶障害"
+   ],
+   "stem": "日常生活場面で必要とされる記憶の障害を検出するのに最も適した検査はどれか。",
+   "choices": [
+    "HDS-R",
+    "MMSE",
+    "RAVLT",
+    "RBMT",
+    "WMS-R"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4のRBMT（リバーミード行動記憶検査）。人の名前や顔を覚える、約束を思い出す、道順を覚える、用件を伝えるなど、毎日の生活で使う記憶をそのまま課題にしているので、生活場面での記憶の困りごとを見つけるのに最も向いている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HDS-R（改訂長谷川式簡易知能評価スケール）は、認知症のふるい分け（スクリーニング）に使う簡易な検査。記憶の項目もあるが、生活場面の記憶を調べるための検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMSEも、認知機能全体を手早く調べる認知症のスクリーニング検査。見当識・計算・言語など幅広く見るもので、日常生活の記憶に絞った検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "RAVLT（Rey聴覚性言語学習検査）は、読み上げた単語のリストを覚えて思い出す検査で、言葉の記憶（言語性記憶）と学習を調べる。課題は単語の暗記で、生活場面に近い課題ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "RBMTは、名前・持ち物・約束・絵・物語・顔写真・道順・用件・見当識など、生活の中で必要な記憶を模した課題でできている。日常の記憶の問題を見つけるための検査として作られ、その妥当性が確かめられている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WMS-R（ウェクスラー記憶検査改訂版）は、言語性記憶・視覚性記憶・注意集中・遅延再生などを細かく測る総合的な記憶検査。記憶を詳しく分析するのに向くが、生活場面そのものを課題にした検査ではない。"
+     }
+    ],
+    "key_points": [
+     "「日常生活の記憶」「生活場面に近い記憶検査」と言われたら、RBMT（リバーミード行動記憶検査）。",
+     "HDS-R・MMSEは認知症のスクリーニング、WMS-Rは総合的な記憶検査、RAVLTは単語リストを使う言語性記憶の検査。",
+     "RBMTは、約束や用件を覚えておく「展望記憶（先の予定の記憶）」の課題も含むのが特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "RBMTの特徴（生活に近い記憶検査）",
+     "note": "RBMTは、生活で起こる記憶の困りごとを見つけるための検査として作られた。もともとはふるい分け用の検査なので、軽い記憶低下は見つけにくいとされ、課題の量を増やした拡大版（ERBMT）も作られている。子ども用の版もある。",
+     "reference": "de Wall C, Wilson BA, Baddeley AD. The Extended Rivermead Behavioural Memory Test. Memory. 1994（PubMed抄録のみ確認）https://doi.org/10.1080/09658219408258942 ／ Wilson BA ほか. Adapting the RBMT for use with children. J Clin Exp Neuropsychol. 1993（PubMed抄録のみ確認）https://doi.org/10.1080/01688639308402572"
+    },
+    {
+     "topic": "記憶の分け方：言語性・視覚性、即時・遅延、展望記憶",
+     "note": "記憶の検査は、何を覚えるか（言葉か、図形や顔か）と、いつ思い出すか（すぐか、時間をおいてか）で分けて考えると整理しやすい。RAVLTは単語リストで言葉の記憶を、WMS-Rは言葉と図形の両方の記憶や遅延再生をまとめて見る。RBMTは、これらと違って、決めた時に決めたことをする「展望記憶」も課題に入っている。",
+     "reference": "問題解説サイト2件（明日へブログ https://asitahe.com/59ptot81-85national-expmanation-pm/ 、コクシメイク https://kokushimake.com/occupational-therapist/q/59PM081/ ）で、各検査の位置づけを確認。展望記憶の課題（約束・用件）はRBMTの課題構成として明日へブログで確認。"
+    },
+    {
+     "topic": "高次脳機能障害の評価の考え方",
+     "note": "記憶の問題といっても、原因が「忘れる」のか「注意がそれる」のかで対応が変わる。行動観察で何が問題かをはっきりさせてから検査を選び、ひとつの検査で決めず、複数の検査と家族・職場などからの情報を合わせて判断する、という考え方が示されている。",
+     "reference": "国立障害者リハビリテーションセンター 高次脳機能障害情報・支援センター『高次脳機能障害の評価』https://www.rehab.go.jp/brain_fukyu/how04/rehab/appraisal/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot81-85national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士 共通問題 午後81～85 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM081/",
+     "title": "第59回作業療法士国家試験 午後81 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1080/09658219408258942",
+     "title": "The Extended Rivermead Behavioural Memory Test（Memory, 1994）PubMed抄録",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "WMS-Rは「記憶の検査の代表」なので選びたくなるが、問われているのは「日常生活場面の記憶」。総合的に詳しく測る検査と、生活に近い課題で測る検査を区別する。",
+   "memory_tip": "RBMTの「B」はBehavioural（行動）。行動＝生活の中の記憶、と結びつけて覚える。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "老年学／フレイル",
+    "評価学／バランス評価"
+   ],
+   "stem": "フレイルの高齢者の特徴で正しいのはどれか。",
+   "choices": [
+    "筋量が増加する。",
+    "TUG時間が短くなる。",
+    "長座位前屈距離が短くなる。",
+    "運動負荷時のBorg指数が低値になる。",
+    "FBS〈Functional balance scale〉が低値になる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。フレイルは、年をとって心身の力が落ち、健康と要介護の間にある状態で、筋力・歩く速さ・活動量などが下がる。そのためバランス能力も落ち、FBS（Berg Balance Scaleと同じもの）の点数は低くなる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "フレイルでは筋量は減る（サルコペニアを伴いやすい）。判定の基準にも握力の低下や体重減少が入っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "TUG（椅子から立ち上がって歩き、戻って座るまでの時間）は、動きが遅くなるので長くなる。判定基準にも歩く速さの低下が入っている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長座位体前屈は体の柔らかさ（ハムストリングスなど）の指標。年齢とともに下がることはあるが、フレイルの判定基準や特徴として挙げられる項目ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Borg指数は、運動をどれくらいきついと感じるかを数字で答えるもので、きついほど数字が大きい。体力が落ちたフレイルの人は、同じ運動でもきつく感じるので、高い値になりやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "FBSは、立ち上がり・立位保持・方向転換・片脚立ちなどの動作でバランスを点数にする検査で、点数が低いほどバランスが悪い。フレイルではバランス能力も落ちるので低値になる。"
+     }
+    ],
+    "key_points": [
+     "フレイルの判定（Friedの基準）は、体重減少・疲れやすさ・歩く速さの低下・握力の低下・活動量の低下の5つ。3つ以上でフレイル、1〜2つでプレフレイル。",
+     "フレイルでは、筋量↓、TUG時間↑（遅くなる）、バランス点数（FBS）↓、Borg指数↑（きつく感じる）。",
+     "FBSは、Berg Balance Scale（BBS）と同じ検査を指す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "フレイルの定義とFriedの基準",
+     "note": "フレイルは、加齢で心身の活力が落ち、生活機能が障害されやすくなった状態で、適切な介入で戻れる可能性がある、健康と要介護の中間とされる。Friedの基準は、意図しない体重減少、疲れやすさ、歩く速さの低下、握力の低下、身体活動量の低下の5項目で、3項目以上でフレイル、1〜2項目でプレフレイル。体と心、社会とのつながりの面もある。",
+     "reference": "健康長寿ネット（長寿科学振興財団）『フレイルとは』https://www.tyojyu.or.jp/net/byouki/frailty/about.html ／ Fried LP ほか. Frailty in older adults: evidence for a phenotype. J Gerontol A. 2001（PubMed抄録のみ確認）https://doi.org/10.1093/gerona/56.3.m146"
+    },
+    {
+     "topic": "フレイルとその後の転倒・障害",
+     "note": "Friedらの研究では、フレイルの状態は、その後の転倒、移動能力やADLの悪化、入院、死亡を予測した。1〜2項目の中間の段階（プレフレイル）も、のちにフレイルになりやすい。早めに見つけて運動などで介入する意味がここにある。",
+     "reference": "Fried LP ほか. J Gerontol A. 2001（PubMed抄録のみ確認）https://doi.org/10.1093/gerona/56.3.m146"
+    },
+    {
+     "topic": "バランス評価（BBS）と運動介入",
+     "note": "Berg Balance Scaleは、高齢者のバランスを測る尺度として作られ、点数は転倒を繰り返す人の予測などに関係していた。フレイルの高齢者に、有酸素・筋力・バランスを組み合わせた運動を24週行った試験では、BBS・TUG・フレイルの点数が改善した。",
+     "reference": "Berg KO ほか. Measuring balance in the elderly: validation of an instrument. Can J Public Health. 1992（PubMed抄録のみ確認）https://pubmed.ncbi.nlm.nih.gov/1468055/ ／ Multicomponent Exercise Program Reduces Frailty... Int J Environ Res Public Health. 2020（PubMed抄録のみ確認）https://doi.org/10.3390/ijerph17113760"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot81-85national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士 共通問題 午後81～85 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM082/",
+     "title": "第59回作業療法士国家試験 午後82 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/about.html",
+     "title": "フレイルとは｜健康長寿ネット（長寿科学振興財団）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/56.3.m146",
+     "title": "Fried LP ほか. Frailty in older adults: evidence for a phenotype（2001）PubMed抄録",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「短くなる」「低値になる」という向きのひっかけ。TUGは時間なので、悪くなると長くなる。Borg指数は自覚的なきつさなので、悪くなると高くなる。数値が上がるのが悪いのか、下がるのが悪いのかを指標ごとに確かめる。",
+   "memory_tip": "時間（TUG）ときつさ（Borg）は「悪いと増える」、点数（FBS）と筋量は「悪いと減る」。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "リハビリテーション医学／廃用症候群",
+    "内科学／深部静脈血栓症"
+   ],
+   "stem": "不動による廃用症候群で生じやすい病態はどれか。",
+   "choices": [
+    "安静時心拍数の低下",
+    "間質性肺疾患",
+    "自律神経過反射",
+    "深部静脈血栓",
+    "低カルシウム血症"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の深部静脈血栓。体を動かさないと、ふくらはぎの筋肉のポンプが働かず、脚の静脈の血の流れがよどむので、血の塊（血栓）ができやすい。ほかの選択肢は、向きが逆（1・5）か、不動とは別の原因で起こるもの（2・3）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長く寝ていると、循環する血液の量や1回に送り出す血液の量が減り、それを補うように心拍数は上がる方向に変わる。安静時心拍数は低下ではなく増加しやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "間質性肺疾患は、肺の壁（間質）に炎症や線維化が起こる病気で、原因不明のもの、膠原病に伴うもの、過敏性肺炎などがある。不動で起こりやすい肺の問題は、無気肺や誤嚥性肺炎などで、間質性肺疾患ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "自律神経過反射は、第6胸髄（T6）より上の脊髄損傷で、膀胱の張りなどの刺激をきっかけに急な血圧上昇が起こる合併症。脊髄損傷に特有のもので、不動一般で起こる病態ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "血栓のできやすさは「血流のよどみ・血管の壁の傷・血の固まりやすさ」の3つで説明され（Virchowの3要因）、不動は血流のよどみの代表例。放置すると肺塞栓症につながることがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "体重をかけない状態が続くと、骨が壊される速さが作られる速さを上回り、骨からカルシウムが血中に出てくる。そのため起こりやすいのは高カルシウム血症で、低カルシウム血症ではない。"
+     }
+    ],
+    "key_points": [
+     "不動で起こりやすい：深部静脈血栓症（→肺塞栓症）、起立性低血圧、心拍数の増加、筋萎縮、関節拘縮、骨萎縮と高カルシウム血症（尿路結石）、褥瘡、無気肺・誤嚥性肺炎。",
+     "心拍数は「下がる」ではなく「上がる」、カルシウムは「低」ではなく「高」。向きのひっかけに注意。",
+     "自律神経過反射はT6より上の脊髄損傷に特有の合併症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部静脈血栓症の危険因子（Virchowの3要因）",
+     "note": "血栓は、血流のよどみ、血管内皮の傷、血液の固まりやすさで起こる。よどみの代表は、麻痺・ギプス固定・長時間の移動などで脚を動かさないこと。過去4週以内に3日を超えて動けなかった手術も危険因子に挙がる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Deep Venous Thrombosis (DVT)』https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+     "topic": "不動による高カルシウム血症",
+     "note": "長く寝たきりでいると、体重がかからないため骨の吸収が進み、カルシウムが血中に出て高カルシウム血症になることがある。不動から数日〜数週で現れ、体重をかけ始めると速やかに戻るとされる。複数の骨折がある若い人や骨Paget病の人で起こりやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版『Hypercalcemia』https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypercalcemia"
+    },
+    {
+     "topic": "安静臥床と心臓・循環の変化",
+     "note": "健康な人でも安静臥床で最大酸素摂取量が落ちる。主な理由は、循環血液量が減って心臓に戻る血液が減り、1回拍出量と心拍出量が下がること。迷走神経の働きが弱まり交感神経が強まって心拍数は上がる方向になる。",
+     "reference": "Convertino VA. Cardiovascular consequences of bed rest: effect on maximal oxygen uptake. Med Sci Sports Exerc. 1997（PubMed抄録のみ確認）https://doi.org/10.1097/00005768-199702000-00005"
+    },
+    {
+     "topic": "自律神経過反射（脊髄損傷の合併症）",
+     "note": "T6以上の脊髄損傷で、損傷部より下の刺激（膀胱・腸などの問題や処置）に反応して交感神経が過剰に働き、危険な血圧上昇が起こる。予防と早めの発見が大事で、まず原因になっている刺激を取り除く。",
+     "reference": "Autonomic dysreflexia: an important cardiovascular complication in spinal cord injury patients. Cardiol J. 2012（PubMed抄録のみ確認）https://doi.org/10.5603/cj.2012.0040"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot81-85national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士 共通問題 午後81～85 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM083/",
+     "title": "第59回作業療法士国家試験 午後83 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt",
+     "title": "Deep Venous Thrombosis (DVT) - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypercalcemia",
+     "title": "Hypercalcemia - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1097/00005768-199702000-00005",
+     "title": "Convertino VA. Cardiovascular consequences of bed rest（1997）PubMed抄録",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.5603/cj.2012.0040",
+     "title": "Autonomic dysreflexia: an important cardiovascular complication in spinal cord injury patients（2012）PubMed抄録",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1と5は、起こる変化の向きを逆にしたひっかけ。3の自律神経過反射は、脊髄損傷の患者が寝たきりになりやすいため不動と結びつけがちだが、原因は脊髄損傷そのものにある。",
+   "memory_tip": "寝たきりで「骨から溶け出すカルシウム」と「脚に溜まる血液」をイメージする。溶け出すから高カルシウム、溜まるから血栓。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "薬理学／抗てんかん薬",
+    "神経内科学／てんかん"
+   ],
+   "stem": "抗てんかん薬の副作用で最も頻度の低いのはどれか。",
+   "choices": [
+    "傾眠",
+    "複視",
+    "めまい",
+    "肝機能障害",
+    "末梢神経障害"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "最も頻度が低いのは5の末梢神経障害。抗てんかん薬は脳の神経の興奮を抑える薬なので、眠気・複視・めまいなど中枢神経が抑えられることによる副作用が多い。肝機能障害も多くの薬で挙がるが、末梢神経障害は主な薬ではフェニトインにほぼ限られる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "傾眠（眠気）は、神経系を抑える作用による副作用の代表で、ほとんどの抗てんかん薬で起こりうる。頻度は高い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "複視は、カルバマゼピン・フェニトイン・ラモトリギンなどで起こる、量に応じて出る神経系の副作用。よくみられる副作用で、頻度は低くない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "めまいも、神経系を抑える作用による量に応じた副作用として、多くの薬で挙がる。頻度は低くない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肝機能障害は、カルバマゼピン・バルプロ酸・フェニトイン・フェノバルビタールなど多くの薬で挙げられ、定期的な血液検査で注意される。末梢神経障害より頻度は高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "抗てんかん薬の副作用一覧で末梢神経障害が挙がるのは、主な薬の中ではフェニトインくらい。作用の中心が脳（中枢神経）なので、末梢神経の障害はまれ。"
+     }
+    ],
+    "key_points": [
+     "抗てんかん薬の副作用は、①体質による反応（皮疹、肝障害、血球減少など。飲み始め1〜2週から2〜3か月に多い）、②量に応じた神経の抑制（眠気・めまい・複視・眼振・ふらつきなど）、③長く飲むことによるもの（体重増加、歯肉増殖、骨粗鬆症など）に分けられる。",
+     "眠気・めまい・複視は多くの薬に共通する「よくある副作用」。",
+     "末梢神経障害は、フェニトインで挙がる比較的まれな副作用。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "抗てんかん薬の副作用の3つの分け方",
+     "note": "診療ガイドラインでは、体質による反応（アレルギーのしくみが関わる。皮疹が代表で、重いものにStevens-Johnson症候群など）、量に応じた神経系の抑制（めまい・眼振・複視・眠気・嘔気・小脳性運動失調など）、長期服用によるもの（体重増加・多毛や脱毛・尿路結石・小脳萎縮・歯肉増殖など）に分けている。肝障害は、この資料では体質による反応の中に挙げられている。",
+     "reference": "日本神経学会『てんかん診療ガイドライン2018』第7章 抗てんかん薬の副作用（PDF本文を確認）https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_07.pdf"
+    },
+    {
+     "topic": "フェニトインの副作用",
+     "note": "ガイドラインの表では、フェニトインの副作用に、複視・眼振・めまい・運動失調・眠気・末梢神経障害（量に応じたもの）と、小脳萎縮・多毛・歯肉増殖・骨粗鬆症（長期服用によるもの）、皮疹や肝障害など（体質によるもの）が挙がっている。歯肉増殖は国試でもよく問われる。",
+     "reference": "日本神経学会『てんかん診療ガイドライン2018』第7章 表1（PDF本文を確認）https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_07.pdf"
+    },
+    {
+     "topic": "骨粗鬆症と抗てんかん薬",
+     "note": "肝臓の酵素を増やす薬（フェニトイン・カルバマゼピン・フェノバルビタール・プリミドン）とバルプロ酸は、骨粗鬆症の危険因子とされている。長く飲んでいる人のリハビリでは、転倒による骨折にも気をつける。",
+     "reference": "日本神経学会『てんかん診療ガイドライン2018』第7章（PDF本文を確認）https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_07.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot81-85national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士 共通問題 午後81～85 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM084/",
+     "title": "第59回作業療法士国家試験 午後84 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/epgl/tenkan_2018_07.pdf",
+     "title": "てんかん診療ガイドライン2018 第7章 抗てんかん薬の副作用（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最も頻度の低い」ものを選ぶ問題。よくある副作用を選ばないように、問われている向きを確認する。肝機能障害は重い副作用なので「まれ」と思いやすいが、多くの薬の副作用に挙がっている。",
+   "memory_tip": "抗てんかん薬は「脳を静める薬」。だから副作用も脳（眠気・めまい・目のぶれ）に出やすく、手足の神経（末梢）には出にくい、と考える。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "神経内科学／Guillain-Barré症候群",
+    "臨床検査／髄液検査"
+   ],
+   "stem": "Guillain-Barré症候群の診断で有用なのはどれか。",
+   "choices": [
+    "CT",
+    "MRI",
+    "髄液検査",
+    "脳波検査",
+    "血液培養検査"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の髄液検査。Guillain-Barré症候群（GBS）では、髄液の蛋白は増えるのに細胞数は増えない「蛋白細胞解離」がみられ、診断を支える所見になる。CT・MRI・脳波は脳や脊髄を見る検査で、末梢神経の病気であるGBSの決め手にはならない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CTは主に脳の出血や腫瘍などを見る検査。末梢神経の病気であるGBSに特徴的な所見は得られない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MRIは脳や脊髄の病気を見るのに使う。GBSでは、脊髄の病気など他の病気を除外するために脊椎・脊髄のMRIを撮ることはあるが、GBSを診断する検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "髄液の蛋白が高く、細胞数は正常という蛋白細胞解離は、GBSの診断を支える代表的な所見。ただし発症1週以内では2〜3割で蛋白が正常のことがあり、初回が正常でもGBSは否定できない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳波検査は、てんかんなど脳の電気活動の異常を見る検査。末梢神経の病気であるGBSの診断には使わない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血液培養は、血液中の細菌を調べる検査で、敗血症などが疑われる時に行う。GBSの先行感染（カンピロバクターなど）の確認は、便培養や血清の検査で行うもので、血液培養はGBSの診断の決め手ではない。"
+     }
+    ],
+    "key_points": [
+     "GBSの髄液所見は「蛋白細胞解離」（蛋白↑・細胞数は正常）。",
+     "GBSの補助検査は、髄液検査・神経伝導検査（電気生理検査）・抗ガングリオシド抗体。典型例は経過と症状だけで診断できる。",
+     "髄液の蛋白は発症1週以内では正常のことがあり、1週以降に上がりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GBSの診断と補助検査",
+     "note": "診療ガイドラインでは、GBSの診断は基本的に経過と症状に基づき、典型例ではそれだけで診断できるとしている。髄液検査、神経伝導検査を中心とする電気生理検査、ガングリオシド抗体は、他の病気の除外や診断の確認に役立つ補助検査。神経伝導検査は発症早期から異常が出ることが多く、積極的に行うよう勧められている。",
+     "reference": "日本神経学会『ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013』Ⅰ-03 診断（PDF本文を確認）https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_04.pdf"
+    },
+    {
+     "topic": "蛋白細胞解離の見え方の時期",
+     "note": "発症後1週以内では約20〜30%で髄液蛋白が正常範囲にとどまり、初回検査で蛋白細胞解離がなくてもGBSを否定しない。初回が正常で、その後の再検で蛋白が上がれば、診断を強く支持する。多くのGBSで細胞数は正常で、細胞数が増えている時は他の病気も考える。",
+     "reference": "日本神経学会『ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013』CQ9-2・9-3（PDF本文を確認）https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_04.pdf"
+    },
+    {
+     "topic": "先行感染と血液の検査",
+     "note": "GBSは多くの場合、発症前4週以内に、かぜや下痢などの先行感染がある。カンピロバクター・EBウイルス・サイトメガロウイルス・マイコプラズマの4つは関連がはっきりしていて、血清で調べられる。下痢が先行した場合は便培養も行い、カンピロバクター感染は経過が悪くなりやすい因子の1つとされる。",
+     "reference": "日本神経学会『ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013』Ⅰ-01 総論・CQ10-1（PDF本文を確認）https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf ／ https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_04.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot81-85national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士 共通問題 午後81～85 解説 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59PM085/",
+     "title": "第59回作業療法士国家試験 午後85 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_04.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 Ⅰ-03 診断（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 Ⅰ-01 総論（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "画像検査（CT・MRI）は「診断に役立ちそう」に見えるが、GBSは末梢神経の病気なので、脳や脊髄を写しても決め手にならない。MRIは他の病気の除外に使うことがある、という位置づけ。",
+   "memory_tip": "GBSは「かぜや下痢のあと、足から上がってくる力の弱さ」＋「髄液は蛋白だけ高い（蛋白細胞解離）」をセットで覚える。"
+  }
+ ]
+}

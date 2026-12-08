@@ -1,0 +1,489 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "リハビリテーション総論／離床・運動の開始基準",
+    "内科学／大動脈解離"
+   ],
+   "stem": "大動脈瘤・大動脈解離診療ガイドライン2020年改訂版（日本循環器学会）に基づく、大動脈解離のリハビリテーション治療の開始基準において、患者のバイタルサインと管理状態の組合せで基準範囲内にあるのはどれか。",
+   "choices": [
+    "RASS －1",
+    "体温38.8 ℃",
+    "呼吸数38回/分",
+    "酸素飽和度〈SaO2〉85 %",
+    "吸入酸素濃度〈FiO2〉0.7"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。大動脈解離のリハビリテーションの開始基準（ガイドライン2020の表）では、覚醒状態は−2≦RASS≦1が範囲内で、RASS−1はこれに入る。ほかの4つは、発熱・呼吸の基準のどれかを外れる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "RASSは鎮静・覚醒の深さを−5〜+4で表す尺度で、プラスは興奮・不穏、マイナスは鎮静・傾眠、0が穏やかに覚醒した状態。−1は声をかけると目を開けて視線を合わせられる程度の軽い傾眠で、開始基準の範囲（−2〜+1）に入る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "開始基準は「38.5℃以上の発熱がない」こと。38.8℃はこれに当たるので、範囲外。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "開始基準は、呼吸回数が35回/分未満の状態が一定時間続くこと。38回/分は範囲外。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "開始基準は、SaO2が90％以上の状態が一定時間続くこと。85％は低酸素で範囲外。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "開始基準は、FiO2が0.6未満であること。0.7は高い濃度の酸素が必要な状態で、範囲外。"
+     }
+    ],
+    "key_points": [
+     "覚醒状態は−2≦RASS≦1で、30分以内に鎮静が必要な不穏がないこと。",
+     "呼吸は、呼吸回数35回/分未満とSaO2 90％以上が一定時間続き、FiO2が0.6未満であること。",
+     "循環は、血圧・心拍数がコントロールされ、新たな重症不整脈や心筋虚血を示す心電図変化がないこと。",
+     "発熱は、38.5℃以上がないこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大動脈解離のリハビリテーションの中止基準",
+     "note": "ガイドライン2020では、開始基準とは別の表で中止基準が示されている。例として、RASS≦−3、運動療法中の心拍数100/分以上や収縮期血圧140mmHg超、新たな重症不整脈の出現などがある。開始の基準と混ぜないようにする。",
+     "reference": "大動脈瘤・大動脈解離診療ガイドライン（2020年改訂版）表62・63（表の画像で確認。本体PDFは容量が大きく未読） https://asitahe.com/wp-content/uploads/2026/02/a0234447c67468594faaa6411fc0b0ac.png"
+    },
+    {
+     "topic": "早期離床・運動の開始基準（集中治療）",
+     "note": "ガイドライン2020の開始基準の表は、このコンセンサスをもとに作られている。コンセンサスでは、意識は−2≦RASS≦1、呼吸は呼吸回数35回/分未満・SaO2 90％以上（一定時間持続）、人工呼吸器ではFiO2 0.6未満・PEEP 10cmH2O未満などが示されている。数字には経験に基づく部分があり、さらに議論が必要と書かれている。",
+     "reference": "日本集中治療医学会「集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜 ダイジェスト版」表2 https://www.jsicm.org/pdf/soki_riha_1805.pdf"
+    },
+    {
+     "topic": "急性大動脈解離のリハビリテーション",
+     "note": "侵襲的治療を行わない（uncomplicated）Stanford B型では、発症24時間以内はベッド上安静とし、呼吸・循環が安定したらできるだけ早く離床を進める。この時期の循環管理は、安静時は心拍数60/分未満・収縮期血圧120mmHg以下、運動中は心拍数100/分未満・収縮期血圧140mmHg以下を目標とする。破裂・灌流障害・持続する痛み・コントロール不良の高血圧・大動脈径の急拡大がある場合はcomplicatedで、治療方針を見直す。",
+     "reference": "日本循環器学会ほか「心血管疾患におけるリハビリテーションに関するガイドライン（2021年改訂版）」8.3 急性大動脈解離（p.63-64）https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-examanation-am/",
+     "title": "第61回（R8）理学療法士国試 午前問41〜45の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A041",
+     "title": "第61回PT国試 午前第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM041/",
+     "title": "61AM041｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsicm.org/pdf/soki_riha_1805.pdf",
+     "title": "集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜 ダイジェスト版（日本集中治療医学会、2018）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "心血管疾患におけるリハビリテーションに関するガイドライン（2021年改訂版）日本循環器学会ほか",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://asitahe.com/wp-content/uploads/2026/02/a0234447c67468594faaa6411fc0b0ac.png",
+     "title": "大動脈瘤・大動脈解離診療ガイドライン2020年改訂版 表62・63の画像（解説サイトに掲載されたもの）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "RASSは、プラスが興奮、マイナスが鎮静で、数字が大きいほど深い鎮静というわけではない。−1は浅い鎮静で範囲内、−3以下は強い鎮静で開始しない。また「〜未満」「〜以上」の向きを取り違えやすい（呼吸数は未満、SaO2は以上）。",
+   "memory_tip": "呼吸は「呼吸数は35未満、SaO2は90以上、FiO2は0.6未満」の3点を、安定している側を向いた数字としてセットで押さえる。RASSは0を中心に、−2〜+1が範囲内。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（Daniels）"
+   ],
+   "stem": "Danielsらの徒手筋力テスト（原著第10版）において、段階2を座位で行う筋で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "棘下筋",
+    "三角筋後部",
+    "前鋸筋",
+    "大腰筋",
+    "縫工筋"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の扱い：「座位で段階2を行う筋を2つ選ぶ」問題だが、棘下筋・三角筋後部・前鋸筋の3つとも、段階2を座位で検査する筋に当たるため、正解が3つになってしまった。そこで、1と2、1と3、2と3のどの組合せを選んでも正解として採点する（厚生労働省の正答表）。大腰筋と縫工筋は、段階2を座位では行わない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-examanation-am/",
+     "title": "第61回（R8）理学療法士国試 午前問41〜45の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A042",
+     "title": "第61回PT国試 午前第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM042/",
+     "title": "61AM042｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "３通りの解答を正解として採点する。（理由：３つの選択肢が正解であるため、３通りの解答を正解として採点する。） 認められる解答：1・2 または 1・3 または 2・3"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "リハビリテーション総論／廃用症候群と予防",
+    "内科学／起立性低血圧"
+   ],
+   "stem": "術後廃用症候群と予防の組合せで正しいのはどれか。",
+   "choices": [
+    "筋萎縮ベッド上ポジショニング",
+    "骨萎縮弾性ストッキング",
+    "関節拘縮下肢外転枕",
+    "静脈血栓症ティルトテーブル〈斜面台〉立位",
+    "起立性低血圧ヘッドアップ〈ギャッチアップ〉座位"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "長く寝たままでいると、血圧を調節する働きが落ちて、起き上がったときに血圧が下がる（起立性低血圧）。これを防ぐには、頭の側を少しずつ上げて座位に慣らすヘッドアップ（ギャッチアップ）座位が合う。ほかの組合せは、予防の道具や方法が別の症状のためのものになっている。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ベッド上のポジショニングは、褥瘡や関節拘縮などを防ぐための体位の管理で、筋萎縮の予防の中心ではない。筋萎縮には、筋の収縮を伴う運動や早期離床が必要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "弾性ストッキングは、下肢の静脈の血流のうっ滞を減らして静脈血栓症を防ぐための用具。骨萎縮の予防には、荷重や運動が必要。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下肢外転枕は、人工股関節の術後などに、脚が内転して脱臼するのを防ぐために使う。関節拘縮の予防は、関節可動域運動と、良い肢位の保持が中心。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ティルトテーブル（斜面台）での立位は、起立性低血圧に慣らすために使う。静脈血栓症の予防には、弾性ストッキング、間欠的空気圧迫、足関節の運動、早期離床などを用いる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ヘッドアップ座位で、少しずつ体を起こして血圧調節に慣らす方法は、起立性低血圧の予防として正しい組合せ。"
+     }
+    ],
+    "key_points": [
+     "廃用症候群は「症状→予防」を対にして覚える：筋萎縮は筋収縮を伴う運動・早期離床、骨萎縮は荷重、関節拘縮は関節可動域運動、静脈血栓症は弾性ストッキングなど、起立性低血圧はヘッドアップ座位・斜面台。",
+     "ティルトテーブルは、血栓予防ではなく、起立性低血圧への慣らしの用具。",
+     "下肢外転枕は、拘縮予防ではなく、人工股関節術後の脱臼予防の用具。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "不動による筋の変化と、早期に始める理由",
+     "note": "動かない状態が続くと、筋の変性や筋量の減少は、発症・手術・急性増悪から48時間以内に始まり、2〜3週間で最大になるとされている。このため、早期とは48時間以内を目安に始め、その後2〜3週間は運動を強めるべきと解釈されている。",
+     "reference": "日本集中治療医学会「集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜 ダイジェスト版」https://www.jsicm.org/pdf/soki_riha_1805.pdf"
+    },
+    {
+     "topic": "起立性低血圧の定義と予防",
+     "note": "立ち上がって3分以内に、収縮期血圧が20mmHg以上、または拡張期血圧が10mmHg以上下がる場合をいう。長い安静臥床は、血管の緊張が落ちる原因の一つ。ベッドで長く過ごす人には、毎日座ること、ベッド上で運動すること、ゆっくり起き上がることが勧められている。ほかの資料には「収縮期血圧が90mmHg未満になる」ことも条件に加えるものがあり、資料により定義の書き方が少し違う。",
+     "reference": "MSD Manual Professional Edition「Orthostatic Hypotension」https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+    },
+    {
+     "topic": "段階的な運動プログラムの流れ",
+     "note": "早期のリハビリテーションの運動は、ベッド上での他動運動・自動介助運動・自動運動から始め、頭を上げたヘッドアップ座位、端座位や立位での重力負荷とバランス練習、起立、歩行の再教育へと進める。日本でよく使う「離床」は、ベッドから離れて車椅子などに移ることを指すので、ベッド上の運動やヘッドアップ、端座位とは分けて考える。",
+     "reference": "同上（日本集中治療医学会ダイジェスト版）https://www.jsicm.org/pdf/soki_riha_1805.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-examanation-am/",
+     "title": "第61回（R8）理学療法士国試 午前問41〜45の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A043",
+     "title": "第61回PT国試 午前第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM043/",
+     "title": "61AM043｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsicm.org/pdf/soki_riha_1805.pdf",
+     "title": "集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜 ダイジェスト版（日本集中治療医学会、2018）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension",
+     "title": "Orthostatic Hypotension（MSD Manual Professional Edition）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "弾性ストッキング・外転枕・斜面台などの用具を、本来の目的とは別の症状に結びつけるひっかけ。特に「ティルトテーブル＝静脈血栓症」と、「外転枕＝拘縮予防」は、見た目が自然でも誤り。",
+   "memory_tip": "用具の目的を一言で整理する：弾性ストッキング＝足の静脈のうっ滞、外転枕＝脱臼しやすい肢位の防止、斜面台・ヘッドアップ＝血圧の慣らし。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "呼吸器系／COPDの肺機能",
+    "評価学／肺気量分画"
+   ],
+   "stem": "COPD患者で増加するのはどれか。2つ選べ。",
+   "choices": [
+    "1秒量",
+    "機能的残気量",
+    "全肺気量",
+    "ピークフロー",
+    "予備吸気量"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "COPDは息を吐き切れない（閉塞性換気障害）病気で、肺に空気が残り、肺が膨らみすぎる。そのため、機能的残気量と全肺気量は増え、1秒量・ピークフローは減り、予備吸気量も減る。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気道が狭くなって速く吐けないため、1秒量は減る（1秒率も下がる）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "息を吐き切れずに空気が残る（エアトラッピング）ため、安静に息を吐いたあとの肺気量位である機能的残気量は増える。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肺の弾性が失われて肺が過膨張になるため、全肺気量は増える（典型的には増加。軽症では目立たないこともある）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ピークフロー（最大呼気流量）は、気道の閉塞により低下する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "機能的残気量が上がって、吸い始める位置が高くなる分、そこから吸える余地が減る。予備吸気量は減少する。"
+     }
+    ],
+    "key_points": [
+     "COPDは「吐けない」病気：吐く速さの指標（1秒量・1秒率・ピークフロー）が下がる。",
+     "空気が残る・膨らみすぎるので、残気量・機能的残気量・全肺気量が増える。",
+     "吸い始める位置が高くなるため、予備吸気量・最大吸気量（吸える余地）は減る。",
+     "診断の基準は、気管支拡張薬のあとの1秒率（FEV1/FVC）が0.7未満。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "COPDの診断基準と気流閉塞",
+     "note": "気管支拡張薬を使った後のスパイロメトリーで、1秒量/努力性肺活量（FEV1/FVC）が0.70未満であることが、気流閉塞の目安で、COPDの診断を確認する検査になる。気管支拡張薬への反応は乏しいのが典型で、12％かつ200mL未満の改善が一つの目安とされる。重症度は、気管支拡張薬後の1秒量の値で分類する。",
+     "reference": "GOLD 2024 Pocket Guide https://goldcopd.org/wp-content/uploads/2024/02/POCKET-GUIDE-GOLD-2024-ver-1.2-11Jan2024_WMV.pdf、MSD Manual Professional Edition「Chronic Obstructive Pulmonary Disease (COPD)」https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    },
+    {
+     "topic": "過膨張の肺機能所見と、拘束性との区別",
+     "note": "COPDの典型的な値として、全肺気量は予測値の120％超、残気量は120〜140％超に増える。機能的残気量も増える。この増え方は、全肺気量が減る拘束性換気障害と区別する手がかりになる。胸部X線では、過膨張が横隔膜の平坦化として見える。気管支拡張薬は、安静時や運動中の動的な過膨張を減らす働きがある。",
+     "reference": "MSD Manual Professional Edition「Chronic Obstructive Pulmonary Disease (COPD)」（上のURL）、GOLD 2024 Pocket Guide（同上）"
+    },
+    {
+     "topic": "ピークフローの位置づけ",
+     "note": "ピークフロー（最大呼気流量）は、気流閉塞を反映して下がるが、これだけを診断の検査として使うのは勧められていない。感度は高いが、特異度が弱く、ほかの病気でも下がるため。診断にはスパイロメトリーを用いる。",
+     "reference": "GOLD 2024 Pocket Guide https://goldcopd.org/wp-content/uploads/2024/02/POCKET-GUIDE-GOLD-2024-ver-1.2-11Jan2024_WMV.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-examanation-am/",
+     "title": "第61回（R8）理学療法士国試 午前問41〜45の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A044",
+     "title": "第61回PT国試 午前第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM044/",
+     "title": "61AM044｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd",
+     "title": "Chronic Obstructive Pulmonary Disease (COPD)（MSD Manual Professional Edition）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://goldcopd.org/wp-content/uploads/2024/02/POCKET-GUIDE-GOLD-2024-ver-1.2-11Jan2024_WMV.pdf",
+     "title": "GOLD 2024 Pocket Guide（Global Initiative for Chronic Obstructive Lung Disease）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "閉塞性換気障害だから「肺気量は全部減る」と思い込むひっかけ。吐く速さの指標は減るが、空気が残る分、残気量・機能的残気量・全肺気量は増える。また、予備吸気量は「増えた肺気量の分だけ、吸える余地が減る」と考える。",
+   "memory_tip": "「吐けない病気」と考える。出す側の指標（1秒量・ピークフロー）は減り、残る側（残気量・機能的残気量）と総量（全肺気量）は増え、吸える余地（予備吸気量）は減る。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "呼吸器系／体位と換気・血流",
+    "理学療法／呼吸理学療法（腹臥位）"
+   ],
+   "stem": "呼吸に対する腹臥位の効果で正しいのはどれか。",
+   "choices": [
+    "上部胸式呼吸を促進する。",
+    "左舌区からの排痰を促す。",
+    "座位に比べて肺活量が増加する。",
+    "立位に比べて換気は肺尖部に多く分布する。",
+    "背臥位に比べて肺の腹側に血流が多く分布する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "腹臥位では腹側が下になる。血流は重力の影響で下側の肺（依存部）に多くなりやすいため、背臥位に比べて、肺の腹側への血流が多くなる。そのほかの選択肢は、胸式呼吸、排痰、肺活量、換気の分布のどれも、腹臥位の効果として合わない。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腹臥位では胸郭の前面がベッドで押さえられ、前胸壁や上部胸郭の動きが制限される。上部胸式呼吸を促す体位とはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "左舌区は左肺上葉の前方にあるため、腹臥位では痰が出にくい。左舌区の排痰は、右側臥位を基本に、やや背側に傾けた体位を用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "臥位では腹部の臓器が横隔膜を押し上げ、腹臥位では胸郭の動きも制限される。肺活量は座位より大きくならず、小さくなりやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立位では重力により、換気は肺尖部より肺底部に多い。腹臥位で換気が肺尖部に多くなるわけではなく、上下の差が背腹方向の差に置き換わると考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "背臥位では血流は背側（下側）に多いが、腹臥位では腹側が下側になるため、背臥位に比べて腹側の血流が多くなる。"
+     }
+    ],
+    "key_points": [
+     "血流は重力の影響で、下側（依存部）に多く分布しやすい：背臥位なら背側、腹臥位なら腹側。",
+     "腹臥位は、胸郭前面の動きが制限され、肺活量は小さくなりやすい。上部胸式呼吸や、前方の区域の排痰には向かない。",
+     "左舌区（S4・S5）は前方にある。排痰は右側臥位を基本にやや背側へ傾ける。",
+     "ARDSでは、酸素化を改善する目的で腹臥位を行うことがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "左舌区の位置と排痰体位",
+     "note": "左舌区（S4・S5）は左肺上葉の前方にある。排痰では、排痰したい区域を上にして気管支が下向きになるように体位をとる。左舌区は、右側臥位から体を背側へ約4分の1傾けた体位を用いるとされる。腹臥位は背側が上にならない（腹側が下になる）ので、前方にある舌区の排痰には向かない。",
+     "reference": "解説サイトの記述に基づく整理（国試解説サイト2つ、本文を確認）。教科書での確認は未実施。https://st-toolbox.com/pt-kakomon/q/61-A045 、https://asitahe.com/61rigaku41-45national-examanation-am/"
+    },
+    {
+     "topic": "ARDSと腹臥位療法",
+     "note": "ARDS診療ガイドライン2021は、中等症および重症の成人ARDSに、長時間（12時間以上を考慮）の腹臥位を条件付きで推奨している（推奨の強さは弱く、エビデンスの確実性は非常に低い）。害として、気管チューブのトラブルや、圧迫による皮膚障害・褥瘡が増えることが挙げられている。実施には、腹臥位にある程度習熟した医療機関が必要とされる。",
+     "reference": "日本集中治療医学会・日本呼吸器学会・日本呼吸療法医学会「ARDS診療ガイドライン2021」CQ35 https://www.jsicm.org/publication/pdf/220728JSICM_ihardsg.pdf"
+    },
+    {
+     "topic": "立位の肺の換気・血流のかたより",
+     "note": "立位の肺では、換気も血流も肺尖部から肺底部に向かって増える。血流のほうが増え方が大きいため、換気血流比は肺尖部で高く、肺底部で低い。この差の主な原因は重力と説明される。この問題では、立位の換気は肺底部に多いことと、血流が下側に多くなりやすいことを区別して使う。",
+     "reference": "Wikipedia「Ventilation/perfusion ratio」https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio（一般向けの百科事典。補助的に確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku41-45national-examanation-am/",
+     "title": "第61回（R8）理学療法士国試 午前問41〜45の解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A045",
+     "title": "第61回PT国試 午前第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM045/",
+     "title": "61AM045｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsicm.org/publication/pdf/220728JSICM_ihardsg.pdf",
+     "title": "ARDS診療ガイドライン2021（日本集中治療医学会誌 2022;29:295-332、委員会報告版）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio",
+     "title": "Ventilation/perfusion ratio（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腹臥位は背側の肺が広がる体位」という印象から、胸式呼吸の促進、排痰、肺活量の増加など、よい効果をすべて腹臥位に結びつけてしまうひっかけ。腹臥位はARDSの酸素化の改善では有用でも、肺活量を増やす体位ではなく、前方の区域の排痰にも向かない。",
+   "memory_tip": "血流は重力で下側へ。背臥位なら背側、腹臥位なら腹側と、体位ごとに下側がどこかを先に決めてから選択肢を当てはめる。"
+  }
+ ]
+}

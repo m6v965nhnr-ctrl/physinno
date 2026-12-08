@@ -1,0 +1,574 @@
+{
+ "prof": "ot",
+ "exam": 54,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／頸椎の形態",
+    "解剖学／椎骨動脈と横突孔"
+   ],
+   "stem": "頸椎で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "環椎に椎体はない。",
+    "軸椎に上関節面はない。",
+    "第4頸椎に鈎状突起はない。",
+    "第5頸椎の横突孔は椎骨動脈が貫通しない。",
+    "第7頸椎の棘突起先端は二分しない。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。環椎（第1頸椎）は椎体を持たず、輪っかの形をしている。第7頸椎（隆椎）の棘突起は長くて、先端が二つに分かれない。2・3・4は、軸椎に上関節面があること、鈎状突起が第3〜7頸椎にあること、椎骨動脈が第5頸椎の横突孔も通ることから、どれも誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "環椎は椎体と棘突起を欠き、前弓と後弓でできた輪っか状の骨。椎体にあたる部分は、軸椎の歯突起になっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "軸椎には上関節面がある（丸みを帯びた面で、外上方を向く）。環椎の下関節面と関節をつくる。なお、「上関節突起はなく、上関節面だけがある」と書く資料もあり、言い方は資料で違う。「上関節面はない」とは言えない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "鈎状突起（椎体の上面の外側縁がせり上がった部分）は、第3〜7頸椎にある。第4頸椎にもあるので誤り。上の椎骨の下面とつくる関節が鈎椎関節（ルシュカ関節）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椎骨動脈は、ふつう第6頸椎の横突孔から入り、第5・第4…と上の横突孔を通って頭蓋へ向かう。第5頸椎の横突孔も貫通するので誤り。第7頸椎の横突孔は小さく、静脈が通るだけのことが多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "第3〜6頸椎の棘突起は短く、先端が二分する。第7頸椎の棘突起は長く、二分せずに先端が結節になり、項靱帯が付く。皮膚の上から触れるので隆椎と呼ぶ。"
+     }
+    ],
+    "key_points": [
+     "環椎は椎体がない（棘突起もない）。軸椎は歯突起をもち、上関節面はある。",
+     "鈎状突起は第3〜7頸椎（第1・第2頸椎にはない）。鈎椎関節はルシュカ関節ともいう。",
+     "椎骨動脈は第6頸椎の横突孔から入る（第7頸椎は通らないことが多い）。",
+     "第3〜6頸椎の棘突起は二分、第7頸椎（隆椎）は二分せず長い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環椎と軸椎（上位頸椎）の特徴",
+     "note": "環椎（C1）は椎体と棘突起を欠き、輪の形をしている。軸椎（C2）は椎体から上に出る歯突起が、環椎の前弓と関節する。軸椎の上関節面は丸みを帯び、わずかに凸で、上外側を向く。",
+     "reference": "Wikipedia（英語版）『Cervical vertebrae』『Axis (vertebra)』のページ本文の該当部分を確認 https://en.wikipedia.org/wiki/Cervical_vertebrae ／ https://en.wikipedia.org/wiki/Axis_(vertebra) ／ OpenStax Anatomy and Physiology 2e『7.3 The Vertebral Column』https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column（頸椎の該当部分を確認）"
+    },
+    {
+     "topic": "鈎状突起と鈎椎関節（ルシュカ関節）",
+     "note": "鈎状突起は、第3〜7頸椎の椎体上面の外側縁から上に突き出す。第1・第2頸椎にはない。下の椎体の鈎状突起が、上の椎体の下面と接してつくる関節が鈎椎関節。後方は椎間孔や椎骨動脈、神経根に近く、変形が起こると神経根を圧迫することがある。",
+     "reference": "Yilmazlar S, et al. Clin Anat 2003;16:404-10（乾燥標本C3-C7の計測。要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/12903062/ ／ Wikipedia（英語版）『Uncinate processes of vertebrae』のページ本文を確認 https://en.wikipedia.org/wiki/Uncinate_processes_of_vertebrae"
+    },
+    {
+     "topic": "椎骨動脈の走行と、横突孔に入る高さのばらつき",
+     "note": "椎骨動脈は、ふつう第6頸椎から第2頸椎の横突孔を通り、環椎の横突孔を抜けて頭蓋に入る。CTを使った日本人919人の研究では、第6頸椎から入るのが95.6％で、第5頸椎が3.1％、第7頸椎が0.8％、第4頸椎が0.5％だった。つまり、入る高さには個人差がある。",
+     "reference": "Wakao N, et al. Spine 2014;39:228-32（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/24253787/ ／ Wikipedia（英語版）『Vertebral artery』のページ本文を確認 https://en.wikipedia.org/wiki/Vertebral_artery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題51～55】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=651",
+     "title": "第54回作業療法士国家試験 午前51｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+     "title": "第54回理学療法士・作業療法士国家試験の合格発表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+     "title": "Cervical vertebrae（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Axis_(vertebra)",
+     "title": "Axis (vertebra)（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12903062/",
+     "title": "Clinical importance of ligamentous and osseous structures in the cervical uncovertebral foraminal region（Clin Anat 2003）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24253787/",
+     "title": "Variance of cervical vertebral artery measured by CT angiography and its influence on C7 pedicle anatomy（Spine 2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "軸椎の「上関節面」と「上関節突起」は別の言葉。軸椎は上関節突起の形ではなく、椎体と椎弓根の上に広がる面（上関節面）で環椎を受ける。選択肢2は「ない」と書いてあるので、ひっかからない。椎骨動脈は「第6〜第1頸椎」を通るので、第5頸椎を除外しないこと。",
+   "memory_tip": "椎骨動脈は「C6から入って、C1まで登る」。棘突起の二分は「C3〜C6は二分、C7（隆椎）は二分しない」。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／脳神経と支配筋",
+    "解剖学／咀嚼筋・表情筋"
+   ],
+   "stem": "脳神経と支配筋の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "滑車神経―眼輪筋",
+    "三叉神経―咬筋",
+    "顔面神経―広頸筋",
+    "舌咽神経―舌筋",
+    "副神経―側頭筋"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と3。咬筋は三叉神経（下顎神経）の支配、広頸筋は顔面神経（頸枝）の支配。1の眼輪筋は顔面神経、4の舌筋は舌下神経、5の側頭筋は三叉神経（下顎神経）の支配なので誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "滑車神経が支配するのは上斜筋だけ。眼輪筋（まぶたを閉じる筋）は表情筋なので、顔面神経の支配。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "咬筋は咀嚼筋の一つで、三叉神経の枝（下顎神経）が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "広頸筋は頸の皮下にある薄い筋で、表情筋の仲間。顔面神経の頸枝が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌の筋（内舌筋・外舌筋）は、舌下神経が支配する。舌咽神経は、舌の後ろ3分の1の味覚や感覚が主な働きで、舌筋は支配しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副神経が支配するのは、胸鎖乳突筋と僧帽筋。側頭筋は咀嚼筋なので、三叉神経（下顎神経）の支配。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋（咬筋・側頭筋・内側翼突筋・外側翼突筋）は、全て三叉神経の下顎神経が支配する。",
+     "表情筋（眼輪筋・口輪筋・広頸筋など）は、顔面神経が支配する。",
+     "舌の筋は舌下神経、胸鎖乳突筋と僧帽筋は副神経、上斜筋は滑車神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "咀嚼筋と下顎神経",
+     "note": "咀嚼筋は、咬筋・側頭筋・内側翼突筋・外側翼突筋の4つ。どれも三叉神経の下顎神経の枝だけが支配する。神経の枝の出方で、外側翼突筋を内側のグループ、ほかを外側のグループに分ける考え方がある。",
+     "reference": "Akita K, et al. Anat Rec 2019;302:609-619（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/30312011/"
+    },
+    {
+     "topic": "広頸筋と顔面神経",
+     "note": "広頸筋は、ほとんどの報告で、顔面神経の頸枝、または頸枝と下顎縁枝によって支配される。眼輪筋は表情筋で、顔面神経の側頭枝・頬骨枝が支配する。",
+     "reference": "Hwang K, et al. J Craniofac Surg 2017;28:539-42（広頸筋の系統的レビュー。要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/28027174/ ／ Wikipedia（英語版）『Orbicularis oculi muscle』のページを確認 https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle"
+    },
+    {
+     "topic": "舌下神経・副神経・滑車神経が支配する筋",
+     "note": "舌下神経は、オトガイ舌筋・舌骨舌筋・茎突舌筋と内舌筋を支配する。口蓋舌筋だけは迷走神経の支配で、例外。副神経は胸鎖乳突筋と僧帽筋を支配する。滑車神経は眼の上斜筋だけを支配し、眼球を下げ、外へ向ける動きをする。",
+     "reference": "Wikipedia（英語版）『Hypoglossal nerve』『Accessory nerve』『Trochlear nerve』のページ本文を確認 https://en.wikipedia.org/wiki/Hypoglossal_nerve ／ https://en.wikipedia.org/wiki/Accessory_nerve ／ https://en.wikipedia.org/wiki/Trochlear_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題51～55】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=652",
+     "title": "第54回作業療法士国家試験 午前52｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30312011/",
+     "title": "Masticatory Muscles and Branches of Mandibular Nerve（Anat Rec 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28027174/",
+     "title": "Anatomy of the Platysma Muscle（J Craniofac Surg 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypoglossal_nerve",
+     "title": "Hypoglossal nerve（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trochlear_nerve",
+     "title": "Trochlear nerve（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Accessory_nerve",
+     "title": "Accessory nerve（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「側頭」という名前から、顔面神経の側頭枝を思い出して迷いやすい。側頭筋は咀嚼筋で、顔面神経ではなく三叉神経の下顎神経が支配する。「噛む筋は三叉神経、表情をつくる筋は顔面神経」と分ける。",
+   "memory_tip": "噛む筋は三叉神経、表情の筋は顔面神経。舌は舌下神経、首と肩は副神経、上斜筋は滑車神経。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳幹・小脳の線維連絡",
+    "解剖学／大脳の区分"
+   ],
+   "stem": "脳の解剖で誤っているのはどれか。",
+   "choices": [
+    "黒質は中脳にある。",
+    "海馬は側頭葉にある。",
+    "中小脳脚は中脳と小脳を連絡する。",
+    "脳梁は左右の大脳半球を連絡する。",
+    "中心溝は前頭葉と頭頂葉の間にある。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは3。中小脳脚は、橋と小脳をつなぐ（橋小脳線維が通る）。中脳と小脳をつなぐのは上小脳脚。1・2・4・5は正しい記述。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "（正しい記述なので、誤りを選ぶこの問題では×）黒質は中脳にある核で、中脳の腹側（大脳脚の背側）に位置する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "（正しい記述なので、誤りを選ぶこの問題では×）海馬は側頭葉の内側にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "この問題は「誤っているもの」を選ぶので、これが正答（○）。中小脳脚は、橋から小脳へ入る線維でできている。中脳と小脳を結ぶのは上小脳脚なので、この記述は誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "（正しい記述なので、誤りを選ぶこの問題では×）脳梁は、左右の大脳半球をつなぐ太い神経線維の束。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "（正しい記述なので、誤りを選ぶこの問題では×）中心溝は、前頭葉と頭頂葉を分ける目印の溝。"
+     }
+    ],
+    "key_points": [
+     "小脳脚は3つ。上小脳脚は中脳、中小脳脚は橋、下小脳脚は延髄と、小脳を結ぶ。",
+     "中小脳脚は、橋核から出る橋小脳線維が通る、小脳への入力の太い通路。",
+     "中心溝は前頭葉と頭頂葉の境、脳梁は左右の大脳半球をつなぐ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小脳脚と、入る線維・出る線維",
+     "note": "上小脳脚は、主に小脳から出る線維（出力）が通る。中小脳脚と下小脳脚は、主に小脳へ入る線維（入力）が通る。中小脳脚には、橋核から反対側の小脳半球へ向かう橋小脳線維が集まっている。",
+     "reference": "Wikipedia（英語版）『Middle cerebellar peduncle』のページ本文を確認 https://en.wikipedia.org/wiki/Middle_cerebellar_peduncle ／ 上小脳脚の働きは、国試解説ページ（選択肢3の解説）の記述に基づく https://asitahe.com/54rigaku51-55national-examanation-am/"
+    },
+    {
+     "topic": "橋の梗塞と中小脳脚のワーラー変性",
+     "note": "橋の腹側に梗塞が起きた後の慢性期に、中小脳脚にT2強調像で高信号が出ることがある。中小脳脚が、橋底部から小脳皮質へ向かう求心性の線維を運ぶので、そこが二次的に変性した結果で、新しい梗塞と見間違えないよう注意が必要、と報告されている。",
+     "reference": "Uchino A, et al. Radiat Med 2004;22:37-41（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/15053174/"
+    },
+    {
+     "topic": "脳の区分の目印（中心溝・脳梁・海馬）",
+     "note": "中心溝は、前頭葉と頭頂葉を分ける目印の溝。脳梁は左右の大脳半球を結ぶ線維の束、海馬は側頭葉の内側にある構造。",
+     "reference": "Wikipedia（英語版）『Central sulcus』のページ本文を確認 https://en.wikipedia.org/wiki/Central_sulcus ／ 海馬・脳梁の位置は国試解説ページの解説に基づく https://ot-study.com/kokushi/question_detail/?kai=54&question_id=653"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題51～55】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=653",
+     "title": "第54回作業療法士国家試験 午前53｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Middle_cerebellar_peduncle",
+     "title": "Middle cerebellar peduncle（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15053174/",
+     "title": "Wallerian degeneration of the middle cerebellar peduncle after pontine infarction: MR imaging（Radiat Med 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Central_sulcus",
+     "title": "Central sulcus（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「中」小脳脚を「中」脳と結びつけてしまう間違いを誘う問題。名前の「中」は真ん中の意味で、つながる先は橋。中脳につながるのは上小脳脚。",
+   "memory_tip": "小脳脚は上から順に、上＝中脳、中＝橋、下＝延髄と、脳幹の高さの順に並べる。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／胸部の断面（心臓と食道の位置関係）"
+   ],
+   "stem": "第7胸椎の高さの水平断で最も腹側にあるのはどれか。",
+   "choices": [
+    "食道",
+    "右心室",
+    "右心房",
+    "左心室",
+    "左心房"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の右心室。胸部の水平断では、心臓は縦隔にあり、前から後ろへ、右心室、右心房と左心室、左心房、食道、脊柱の順に並ぶ。右心室は胸骨のすぐ後ろにあり、最も腹側にある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "食道は心臓の後ろ（背側）にあり、脊柱のすぐ前を通る。この中では、最も背側に近い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "右心室は、心臓の前面（胸骨側）の大部分をつくる。第7胸椎の高さの水平断では、5つの中で最も腹側。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "右心房は、右心室の背側・右側にある。右心室より後ろ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左心室は、心臓の前面ではごく一部をつくるだけで、右心室よりも後ろ・左側に位置する。左心室の後ろに左心房がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "左心房は、心臓の後ろ（背側）にあり、すぐ背側に食道がある。右心室より後ろ。"
+     }
+    ],
+    "key_points": [
+     "心臓は縦隔にあり、胸椎のT5〜T8の高さにある。",
+     "水平断で最も前（腹側）は右心室、最も後ろ（背側）は左心房。",
+     "食道は左心房の後ろを通り、さらにその後ろが脊柱。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の位置と、前面をつくる室",
+     "note": "心臓は縦隔にあり、胸椎のT5〜T8の高さに位置する。前面（胸骨・肋軟骨に面する面）は、主に右心室がつくり、左心室はその一部をつくる。左心室は、横隔膜に面する面の大部分と、心尖もつくる。",
+     "reference": "Wikipedia（英語版）『Heart』『Ventricle (heart)』のページ本文を確認 https://en.wikipedia.org/wiki/Heart ／ https://en.wikipedia.org/wiki/Ventricle_(heart)"
+    },
+    {
+     "topic": "食道と左心房・気管分岐部の位置関係",
+     "note": "食道は、気管分岐部より下で、右肺動脈・左主気管支・左心房の後ろを通り、横隔膜を貫く。このため、食道と左心房はすぐ近くで接している。",
+     "reference": "Wikipedia（英語版）『Esophagus』のページ本文（構造の部分）を確認 https://en.wikipedia.org/wiki/Esophagus"
+    },
+    {
+     "topic": "心臓と食道の位置関係（心房と食道）",
+     "note": "左心房は心臓の後ろ側にあり、そのすぐ後ろを食道が通る。水平断で前から後ろへ見ると、胸骨→右心室→心房・左心室→食道→脊柱の順になる。この並びを頭に入れると、「最も腹側」「最も背側」を問う問題に対応しやすい。",
+     "reference": "Wikipedia（英語版）『Esophagus』のページの前半部分を確認 https://en.wikipedia.org/wiki/Esophagus ／ 並びの全体像は、この問題の国試解説ページの記述に基づく https://ot-study.com/kokushi/question_detail/?kai=54&question_id=654"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題51～55】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=654",
+     "title": "第54回作業療法士国家試験 午前54｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ventricle_(heart)",
+     "title": "Ventricle (heart)（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Esophagus",
+     "title": "Esophagus（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "title": "Heart（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右」と聞くと右心房を思い浮かべやすい。水平断では、右心房より右心室のほうが前にある。左右の位置でなく、前後の位置で並べる。",
+   "memory_tip": "前から順に「右心室→（右心房・左心室）→左心房→食道→脊柱」。左心房は食道の前、と覚える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／消化管の構造",
+    "解剖学／食道・胃・小腸・肛門"
+   ],
+   "stem": "消化器の解剖で正しいのはどれか。",
+   "choices": [
+    "胃の筋層は2層の平滑筋からなる。",
+    "空腸は回腸より長い。",
+    "食道は3か所の狭窄部をもつ。",
+    "十二指腸は腸間膜を有する。",
+    "内肛門括約筋は横紋筋からなる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。食道には、咽頭との境、気管支（大動脈弓と左主気管支）が交わる所、横隔膜を貫く所の、3か所の生理的狭窄部がある。1・2・4・5は、胃の筋層の層数、空腸と回腸の長さ、十二指腸の間膜、内肛門括約筋の筋の種類が、どれも違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃の筋層は、内斜走筋・中輪走筋・外縦走筋の3層からなる。消化管のほかの部分の2層（輪走筋と縦走筋）より、斜走筋の分だけ多い。「2層」は誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小腸のうち、口側のおよそ5分の2が空腸、残りの5分の3が回腸とされる。空腸は回腸より短い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "食道の生理的狭窄部は、咽頭との境（食道入口部）、気管支と交わる所（気管分岐部の付近）、横隔膜を貫く所の3か所。資料によっては、大動脈弓と左主気管支を分けて4か所と数えるものもあるが、この問題の標準的な数え方は3か所。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "十二指腸は、ほとんどが後腹膜に固定されていて、空腸や回腸のような腸間膜（可動する間膜）はない。腸間膜があるのは、空腸と回腸。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内肛門括約筋は平滑筋で、意識では動かせない（不随意）。横紋筋でできていて意識で動かせるのは、外肛門括約筋。"
+     }
+    ],
+    "key_points": [
+     "食道の生理的狭窄部は3か所（入口部、気管支と交わる所、横隔膜を貫く所）。",
+     "胃の筋層は3層（内斜・中輪・外縦）、そのほかの消化管は2層（内輪・外縦）。",
+     "空腸は口側の約2/5、回腸は約3/5。腸間膜があるのは空腸と回腸で、十二指腸にはない。",
+     "内肛門括約筋は平滑筋（不随意）、外肛門括約筋は横紋筋（随意）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "食道の狭窄部と筋層",
+     "note": "食道の壁は、内側から粘膜、粘膜下層、固有筋層、外膜の順。筋層は、上の約3分の1が横紋筋、下の約3分の1が平滑筋、真ん中が両方の混ざった部分。狭窄部は、日本語の解説では3か所とするのが一般的で、英語の資料には4か所とするものもある（数え方の違い）。",
+     "reference": "Wikipedia（日本語版）『食道』のページ本文を確認 https://ja.wikipedia.org/wiki/食道 ／ Wikipedia（英語版）『Esophagus』のページの前半部分を確認 https://en.wikipedia.org/wiki/Esophagus ／ 国立がん研究センター がん情報サービス『食道がんについて』（食道壁の層の記述を確認。狭窄部の数の記述はなかった）https://ganjoho.jp/public/cancer/esophagus/about.html"
+    },
+    {
+     "topic": "胃の筋層と、小腸の長さ・割合",
+     "note": "胃の筋層は、内斜・中輪・外縦の3層。内側の斜走筋は食べ物を攪拌し、外側の縦走筋は半分消化した食べ物を幽門へ送る。小腸は、成人でおよそ6〜7mあり、そのうち約5分の2が空腸、約5分の3が回腸とされるが、空腸と回腸の境ははっきりしない。",
+     "reference": "Wikipedia（英語版）『Stomach』『Jejunum』のページ本文（前半部分）を確認 https://en.wikipedia.org/wiki/Stomach ／ https://en.wikipedia.org/wiki/Jejunum ／ Wikipedia（日本語版）『空腸』のページを確認 https://ja.wikipedia.org/wiki/空腸"
+    },
+    {
+     "topic": "十二指腸の腹膜との関係",
+     "note": "十二指腸は、大部分が後腹膜に固定されている。第1部（球部）は腹膜に包まれて少し動きやすく、胎児期にあった間膜（十二指腸間膜）の名残とされる。このため、資料により「第1部だけ腹膜内」などの細かな表現の差はあるが、国試では「間膜がない後腹膜性の臓器」として答える。",
+     "reference": "Wikipedia（英語版）『Duodenum』のページ本文（前半部分）を確認 https://en.wikipedia.org/wiki/Duodenum ／ Wikipedia（日本語版）『十二指腸』のページを確認 https://ja.wikipedia.org/wiki/十二指腸"
+    },
+    {
+     "topic": "内肛門括約筋と外肛門括約筋",
+     "note": "内肛門括約筋は、肛門管の約2.5〜4cmを取り巻く平滑筋の輪で、働きは完全に不随意。外肛門括約筋は随意的に収縮させる筋で、陰部神経が運動と感覚を支配する。",
+     "reference": "Wikipedia（英語版）『Internal anal sphincter』のページ本文を確認 https://en.wikipedia.org/wiki/Internal_anal_sphincter ／ 外肛門括約筋が横紋筋であることは、国試解説ページの記述に基づく https://asitahe.com/54rigaku51-55national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題51～55】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=655",
+     "title": "第54回作業療法士国家試験 午前55｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/食道",
+     "title": "食道（Wikipedia 日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stomach",
+     "title": "Stomach（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/空腸",
+     "title": "空腸（Wikipedia 日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Duodenum",
+     "title": "Duodenum（Wikipedia 英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_anal_sphincter",
+     "title": "Internal anal sphincter（Wikipedia 英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "食道の狭窄部は、資料により「3か所」と「4か所（大動脈弓と左主気管支を別に数える）」の両方がある。国試では「3か所」が標準なので、4と書かれた選択肢があれば注意する。十二指腸の球部は腹膜に包まれて動きやすいが、国試では「十二指腸は後腹膜性で、腸間膜がない」と整理する。",
+   "memory_tip": "「胃は筋が3層、ほかは2層」。「空腸2：回腸3」で回腸のほうが長い。「内は平滑・不随意、外は横紋・随意」。"
+  }
+ ]
+}

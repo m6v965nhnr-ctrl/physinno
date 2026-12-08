@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "物理療法学／水中運動療法",
+    "運動療法学／水の物理的特性"
+   ],
+   "stem": "水の物理的特性で水中運動療法における生理的な作用に影響しないのはどれか。",
+   "choices": [
+    "水圧",
+    "浮力",
+    "抵抗",
+    "屈折",
+    "熱伝導率"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の屈折。屈折は光が水と空気の境目で進む向きを変える現象で、体の見え方は変わるが、体に力や熱を加えない。水圧・浮力・抵抗・熱伝導率は、どれも循環・呼吸・荷重・筋への負荷・体温などに働く。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "影響するので正答ではない。水圧（静水圧）は深いほど大きい。体の表面を押すので、静脈血が心臓へ戻りやすくなり、むくみの軽減に働く。胸も押されるため、呼吸への負荷にもなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "影響するので正答ではない。浮力は体を上向きに支え、下肢や関節にかかる荷重を減らす。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "影響するので正答ではない。水は空気より粘性が高く、動かすと抵抗を受ける。速く動かすほど抵抗が増えるため、運動の負荷になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "正答（影響しない）。屈折は光の性質。水中の手足が実際と違う位置や形に見えることはあるが、水が体に及ぼす力や熱の作用ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "影響するので正答ではない。水は空気よりずっと熱を伝えやすい。水温によって体が温まる・冷えるのが速く、体温調節や循環の反応に影響する。"
+     }
+    ],
+    "key_points": [
+     "水中運動で体に働くのは、水圧・浮力・抵抗（粘性）・熱（熱伝導率・水温）。",
+     "屈折は「見え方」の話で、体への作用ではない。",
+     "問題文は「影響しないもの」を選ぶ形。影響する4つを先に消す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "静水圧とむくみ",
+     "note": "水に浸かった体には、深さに応じた圧がかかる。立って入ると足元ほど圧が高く、むくみの軽減に利用される。一方で胸や腹も押されるので、呼吸や心臓に病気がある人では水の深さに注意が必要になる。",
+     "reference": "Soultanakis HN. Clin Obstet Gynecol 2016（要約のみ確認）https://doi.org/10.1097/GRF.0000000000000209"
+    },
+    {
+     "topic": "水の熱の伝えやすさと体温",
+     "note": "水中では体の熱の伝わり方が空気中より大幅に大きくなる（資料により約23倍、約25倍などと数値は少し違う）。水中では汗の蒸発で熱を逃がせないため、水温が高いと熱がこもりやすく、低いと体が冷えやすい。",
+     "reference": "Soultanakis HN. Clin Obstet Gynecol 2016（要約のみ確認）https://doi.org/10.1097/GRF.0000000000000209"
+    },
+    {
+     "topic": "水中運動とバランス練習",
+     "note": "浮力・粘性・静水圧がある水の中は、神経の病気のリハビリテーションにも使われる。系統的レビューでは、片麻痺や多発性硬化症でバランスの改善が報告されたが、研究の数は少なく、パーキンソン病では結論が出ていない。",
+     "reference": "Methajarunon P et al. Hong Kong Physiother J 2016（要約のみ確認）https://doi.org/10.1016/j.hkpj.2016.03.002"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku36-40national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後36～40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B036",
+     "title": "第52回PT国試 午後第36問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P036.html",
+     "title": "第52回PT国試 午後第36問 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q136/",
+     "title": "第52回PT国試 午後第36問（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/GRF.0000000000000209",
+     "title": "Aquatic Exercise and Thermoregulation in Pregnancy（Clin Obstet Gynecol 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.hkpj.2016.03.002",
+     "title": "Systematic review of aquatic exercise for balance（Hong Kong Physiother J 2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「影響しない」を読み落として、水圧や浮力を選ばないようにする。",
+   "memory_tip": "体を「押す（水圧）・浮かす（浮力）・じゃまする（抵抗）・温め冷やす（熱）」の4つは体に作用する。「曲げて見せる（屈折）」は光だけ。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "運動生理学／持久力トレーニング",
+    "運動療法学／循環の適応"
+   ],
+   "stem": "持久力トレーニングの効果として正しいのはどれか。",
+   "choices": [
+    "呼吸数の増加",
+    "1回拍出量の減少",
+    "安静時心拍数の減少",
+    "末梢血管抵抗の増加",
+    "最大酸素摂取量の減少"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の安静時心拍数の減少。持久力トレーニングを続けると1回拍出量が増え、安静時は少ない拍動で必要な血液量を送れるようになる。ほかの選択肢は、変化の向きが逆。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸数は増えない。安静時や同じ強さの運動では、必要な換気が少なくてすむ方向に変わる。なお、全力の運動で出せる換気量は大きくなるので、「いつの呼吸か」を区別する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "1回拍出量は減るのではなく増える。心臓の内腔が大きくなり、収縮の力が高まり、血液量も増えるためである。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "安静時心拍数は下がる。1回拍出量の増加に加え、副交感神経（迷走神経）の働きの高まりや、洞結節そのものの変化が関わるとされる（仕組みの説明は資料により重みが違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "末梢血管抵抗は増えるのではなく下がる。血管が広がりやすくなり、筋の毛細血管も増える。安静時血圧が下がることにもつながる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "最大酸素摂取量は減るのではなく増える。最大の心拍出量が増え、筋が酸素を取り込む力も高まる。"
+     }
+    ],
+    "key_points": [
+     "持久力トレーニング：安静時心拍数は低下、1回拍出量・最大酸素摂取量は増加、末梢血管抵抗は低下。",
+     "心拍出量＝1回拍出量×心拍数。1回拍出量が増えれば、安静時は心拍数が少なくてすむ。",
+     "安静時の心拍出量は鍛えた人でも大きくは変わらず、大きく増えるのは最大運動時の心拍出量。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "安静時心拍数はどのくらい下がるか",
+     "note": "健常者の研究をまとめたメタ分析では、持久力トレーニングで安静時心拍数が有意に下がり、平均の低下は数拍/分程度だった。もともと心拍数が高い人ほど下がり幅が大きかった。研究の質にばらつきがある点には注意する。",
+     "reference": "Reimers AK et al. J Clin Med 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC6306777/"
+    },
+    {
+     "topic": "安静時と最大運動時の心拍出量",
+     "note": "安静時の心拍出量はおよそ5L/分でそろっている。最大運動時は、鍛えていない健康な人で約20L/分、トップレベルの持久系選手で約40L/分と大きな差が出る。この差が最大酸素摂取量の違いの大きな理由になる。",
+     "reference": "Lavie CJ et al. Circ Res 2015 https://pmc.ncbi.nlm.nih.gov/articles/PMC4493772/"
+    },
+    {
+     "topic": "血圧への効果",
+     "note": "無作為化比較試験72件のメタ分析では、持久力トレーニングで安静時血圧が平均3.0/2.4mmHg下がり、体血管抵抗は7.1%低下した。血圧の低下は、高血圧の群でより大きかった。",
+     "reference": "Cornelissen VA, Fagard RH. Hypertension 2005（要約のみ確認）https://doi.org/10.1161/01.HYP.0000184225.05629.51"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku36-40national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後36～40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B037",
+     "title": "第52回PT国試 午後第37問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P037.html",
+     "title": "第52回PT国試 午後第37問 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q137/",
+     "title": "第52回PT国試 午後第37問（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493772/",
+     "title": "Exercise and the Cardiovascular System（Circ Res 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306777/",
+     "title": "Effects of Exercise on the Resting Heart Rate: meta-analysis（J Clin Med 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/sports-and-the-heart/athlete-s-heart",
+     "title": "Athlete's Heart（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/cphy.c140080",
+     "title": "Cardiovascular Adaptations to Exercise Training（Compr Physiol 2015）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1161/01.HYP.0000184225.05629.51",
+     "title": "Effects of endurance training on blood pressure（Hypertension 2005）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2803415/",
+     "title": "Casaburi R et al. anaerobic threshold as a discriminant in training（Eur Respir J Suppl 1989）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/japplphysiol.00258.2004",
+     "title": "Left ventricular adaptations following short-term endurance training（J Appl Physiol 2005）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「トレーニングで何でも増える」と考えないこと。安静時心拍数と末梢血管抵抗は下がる。また「心拍出量が増える」は主に運動時（とくに最大運動時）の話で、安静時とは分けて覚える。",
+   "memory_tip": "「1回でたくさん送れる心臓は、安静時はゆっくりでよい」と流れで覚える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "理学療法治療学／腰痛",
+    "物理療法学／推奨グレード"
+   ],
+   "stem": "慢性非特異的腰痛の理学療法介入方法について、理学療法診療ガイドラインで強く推奨されているのはどれか。",
+   "choices": [
+    "超音波",
+    "TENS",
+    "腰椎牽引",
+    "寒冷療法",
+    "認知行動療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の認知行動療法。出題当時の理学療法診療ガイドライン第1版（2011）の「背部痛」で、認知行動療法は推奨グレードA。超音波・TENS・腰椎牽引・寒冷療法は、腰痛に対してはいずれもグレードD。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "治療的超音波は、腰痛では推奨グレードD。慢性腰痛で痛みを改善する効果は示されていないとされた。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "TENSは、腰痛では推奨グレードD。慢性腰痛で一時的な鎮痛の報告はあるが、身体機能や長期の痛みの改善は示されていないとされた。頸部痛ではグレードAなので、部位を取り違えない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腰椎牽引は、腰痛では推奨グレードD。牽引単独でも、ほかの理学療法への追加でも、効果の差は示されていないとされた。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "寒冷療法は、腰痛では推奨グレードD。効果についての報告は一致していない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "認知行動療法は推奨グレードA（エビデンスレベル2）。痛みのとらえ方や行動に働きかける方法で、慢性腰痛でも一般的な治療より痛みの強さ・活動性・不安が改善した報告などが挙げられている。"
+     }
+    ],
+    "key_points": [
+     "第1版（2011）で認知行動療法は推奨グレードA。",
+     "超音波・TENS・牽引・寒冷療法は、腰痛ではグレードD。",
+     "物理療法がすべて低いわけではない。同じ第1版で、温熱療法は腰痛にグレードA（根拠は主に急性・亜急性）。",
+     "推奨グレードは版や学会で変わる。この問題は出題当時の第1版が前提。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "推奨グレードの読み方（第1版）",
+     "note": "介入の推奨グレードは、A＝行うように勧められる強い科学的根拠がある、B＝科学的根拠がある、C1・C2＝根拠がない（勧める側・勧めない側）、D＝無効性や害を示す科学的根拠がある、の区分。その後、第2版などが出ているので、実務では新しい版を確認する。",
+     "reference": "日本理学療法士協会「理学療法診療ガイドライン第1版（2011）背部痛」https://www.jspt.or.jp/upload/jspt/obj/files/guideline/07_back_pain.pdf、版の一覧 https://www.jspt.or.jp/guideline/1st/"
+    },
+    {
+     "topic": "同じ第1版の中のほかの介入",
+     "note": "狭い意味の運動療法はグレードB、集学的リハビリテーション（多職種で行うもの）はグレードA。慢性腰痛への運動療法は、痛みや機能の改善にわずかながら有効とされた。",
+     "reference": "日本理学療法士協会「理学療法診療ガイドライン第1版（2011）背部痛」https://www.jspt.or.jp/upload/jspt/obj/files/guideline/07_back_pain.pdf"
+    },
+    {
+     "topic": "腰痛の分類と心理社会的な要因",
+     "note": "腰痛は、重い病気が疑われるもの、神経根の痛み、非特異的腰痛に分けて考える。心理社会的な危険因子はイエローフラッグと呼ばれ、痛みが長引くことに関わる。恐怖から動くのを避ける（恐怖回避）、抑うつ、不安などが挙げられる。",
+     "reference": "日本理学療法士協会「理学療法診療ガイドライン第1版（2011）背部痛」https://www.jspt.or.jp/upload/jspt/obj/files/guideline/07_back_pain.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.jspt.or.jp/upload/jspt/obj/files/guideline/07_back_pain.pdf",
+     "title": "理学療法診療ガイドライン第1版（2011）背部痛（日本理学療法士協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku36-40national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後36～40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B038",
+     "title": "第52回PT国試 午後第38問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P038.html",
+     "title": "第52回PT国試 午後第38問 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q138/",
+     "title": "第52回PT国試 午後第38問（カコモンノート）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "TENSは頸部痛ではグレードA、腰痛ではD。「TENSは推奨が高い」とだけ覚えていると引っかかる。",
+   "memory_tip": "慢性の痛みは「体だけでなく、考え方と行動にも働きかける」と整理する。受け身の機器を当てる選択肢を先に消す。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "呼吸理学療法／COPDのADL指導",
+    "内科学／呼吸器疾患"
+   ],
+   "stem": "慢性閉塞性肺疾患のADL動作で最も息切れが生じやすいのはどれか。",
+   "choices": [
+    "食事",
+    "排尿",
+    "歯磨き",
+    "洗髪",
+    "ズボンの着脱"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の洗髪。腕を肩より上に上げ続けると胸の動きが制限され、さらに腕を繰り返し動かすので、息切れが強くなりやすい。ほかの動作も息切れの原因にはなるが、選択肢の中では洗髪の負担が最も大きいと考える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "食事は、飲み込むときに息を止めるので息苦しくなることはある。ただし腕は肩より下で使い、洗髪ほどの負担ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "排尿は強くいきむことが少なく、負担は小さい。息を止めていきむ排便のほうが息切れしやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歯磨きは腕を繰り返し動かすので息苦しくなりうる。ただし片腕で、頭より上に腕を保つ洗髪より負担は小さい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "洗髪は「腕を上げる動作」の代表。呼吸を助ける首や肩まわりの筋が腕を支える仕事にも使われ、繰り返しの動きで呼吸のリズムも乱れやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ズボンの着脱は前かがみで腹部が圧迫され、横隔膜が動きにくくなるので息苦しくなりうる。ただし選択肢の中の「最も」は洗髪。"
+     }
+    ],
+    "key_points": [
+     "COPDで息切れしやすいのは、腕を上げる・腕を繰り返し使う・お腹を圧迫する・息を止める、の4つ。",
+     "洗髪は「腕を上げる」と「繰り返す」が重なる。",
+     "指導は、口すぼめ呼吸で息を吐きながらゆっくり動き、途中で休む。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "息切れしやすい4つの動作の例",
+     "note": "腕を上げる：洗濯物干し、かぶりの服の着脱、洗髪。繰り返す：掃除機、歯みがき、体を洗う。お腹を圧迫する：草むしり、靴下やズボンをはく。息を止める：洗顔、排便、重い物を持ち上げる、食事。",
+     "reference": "環境再生保全機構「息苦しくなりやすい動作」https://www.erca.go.jp/yobou/zensoku/copd/life/05.html"
+    },
+    {
+     "topic": "動作の工夫",
+     "note": "動作の前に呼吸を整え、口すぼめ呼吸をしながら、息を吐くときにゆっくり動く。動作に呼吸を合わせるのではなく、呼吸に動作を合わせる。一度にいくつもの動作をせず、休みを入れる。",
+     "reference": "環境再生保全機構「息苦しくなりやすい動作の対処」https://www.erca.go.jp/yobou/zensoku/copd/life/06.html"
+    },
+    {
+     "topic": "息苦しい動作を避けすぎない",
+     "note": "苦しい動作をただ避けるのではなく、どの動作でどのくらい苦しくなり、呼吸を整えると回復するかを知っておくことも大切とされている。活動量が落ちると、体力の低下につながる。",
+     "reference": "環境再生保全機構「息苦しくなりやすい動作の対処」https://www.erca.go.jp/yobou/zensoku/copd/life/06.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku36-40national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後36～40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B039",
+     "title": "第52回PT国試 午後第39問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P039.html",
+     "title": "第52回PT国試 午後第39問 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q139/",
+     "title": "第52回PT国試 午後第39問（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/05.html",
+     "title": "息苦しくなりやすい動作（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/06.html",
+     "title": "息苦しくなりやすい動作の対処（環境再生保全機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "歯磨きやズボンの着脱も、息切れしやすい動作の例に入る。「該当するか」ではなく「最も」を選ぶ。",
+   "memory_tip": "「上げる・くり返す・かがむ・止める」の4つを覚え、重なる数と腕の高さで比べる。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "整形外科学／大腿骨近位部骨折",
+    "運動療法学／術後理学療法"
+   ],
+   "stem": "転位のない大腿転子部骨折に対する観血的整復固定術後の理学療法として優先度の低いのはどれか。",
+   "choices": [
+    "早期からの歩行練習",
+    "脱臼予防肢位の指導",
+    "早期からのROM練習",
+    "大腿四頭筋の等尺性運動",
+    "足関節の自動的底背屈運動"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の脱臼予防肢位の指導。観血的整復固定術は、骨折した骨を金属で固定して自分の骨頭を残す手術で、人工の骨頭に入れ替えないため、術後の脱臼は通常問題にならない。早く起きて動くことと血栓の予防が優先される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "優先度が高いので正答ではない。早期の離床・歩行は、血栓・肺炎・褥瘡や体力低下を防ぐために重要。かけてよい荷重の量は、固定の状態をみた医師の指示に従う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "正答（優先度が低い）。脱臼予防肢位の指導が必要なのは、主に人工股関節全置換術や人工骨頭置換術の後。骨接合術の後は優先度が低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "優先度が高いので正答ではない。早期からの関節可動域練習は、股関節や膝の拘縮を防ぐために行う。痛みや創の状態に合わせて進める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "優先度が高いので正答ではない。大腿四頭筋の等尺性運動は、関節を大きく動かさずに筋力の低下を防げるので、術後早期から行いやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "優先度が高いので正答ではない。足首の底背屈は、ふくらはぎの筋が静脈血を押し戻すポンプになり、深部静脈血栓症の予防に役立つ。"
+     }
+    ],
+    "key_points": [
+     "転子部骨折は、骨接合術（スライディングヒップスクリューや髄内釘）で治療するのが一般的。",
+     "骨頭を残す骨接合では脱臼予防肢位の指導は優先されない。人工関節・人工骨頭では必要。",
+     "術後早期は、離床・歩行、関節可動域、筋力、血栓予防。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿骨頸部骨折との違い",
+     "note": "頸部骨折がずれると、骨頭へ血液を送る通り道が傷みやすく、骨がつきにくい・骨頭壊死が起こるおそれがある。このため高齢者のずれた頸部骨折では、人工骨頭置換術がよく選ばれる。転子部骨折は頸部より下の、大転子と小転子の間の骨折で、スクリューや髄内釘で固定する。",
+     "reference": "AAOS OrthoInfo「Hip Fractures」https://www.orthoinfo.org/en/diseases--conditions/hip-fractures/"
+    },
+    {
+     "topic": "人工股関節の後の脱臼予防",
+     "note": "脱臼の危険は、組織が治るまでの術後数か月が最も高い。座る・かがむ・寝る姿勢の注意が指示されるが、内容は手術の進入路で異なる。後方進入では、一般に深い屈曲・内転・内旋の組み合わせを避ける。",
+     "reference": "AAOS OrthoInfo「Total Hip Replacement」https://www.orthoinfo.org/en/treatment/total-hip-replacement/（進入路ごとに注意が違うことを確認。後方進入の具体的な肢位は解説サイトの説明による）"
+    },
+    {
+     "topic": "深部静脈血栓症の予防",
+     "note": "股関節の手術後は血栓ができやすい。予防には、早期の歩行、足首を動かす運動、下肢を圧迫する装具や弾性ストッキング、抗凝固薬などが使われる。",
+     "reference": "AAOS OrthoInfo「Hip Fractures」https://www.orthoinfo.org/en/diseases--conditions/hip-fractures/、AAOS OrthoInfo「Total Hip Replacement」https://www.orthoinfo.org/en/treatment/total-hip-replacement/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku36-40national-examanation-pm/",
+     "title": "第52回理学療法士国家試験 解説 午後36～40（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-B040",
+     "title": "第52回PT国試 午後第40問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P52P040.html",
+     "title": "第52回PT国試 午後第40問 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/52/q140/",
+     "title": "第52回PT国試 午後第40問（カコモンノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/diseases--conditions/hip-fractures/",
+     "title": "Hip Fractures（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.orthoinfo.org/en/treatment/total-hip-replacement/",
+     "title": "Total Hip Replacement（AAOS OrthoInfo）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「股関節の手術＝脱臼に注意」と反射的に考えないこと。まず、骨を固定した手術か、人工物に入れ替えた手術かを見分ける。",
+   "memory_tip": "「骨をつなぐ手術は脱臼指導より早く動く。入れ替える手術は脱臼に注意」と対で覚える。"
+  }
+ ]
+}

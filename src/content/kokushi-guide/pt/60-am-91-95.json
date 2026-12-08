@@ -1,0 +1,548 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "薬理／抗Parkinson病薬"
+   ],
+   "stem": "Parkinson病の治療薬はどれか。",
+   "choices": [
+    "β遮断薬",
+    "L-ドーパ",
+    "インスリン",
+    "カルシウム拮抗薬",
+    "ペニシリン系抗菌薬"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Parkinson病は、中脳の黒質にあるドパミン神経細胞が減り、脳内のドパミンが足りなくなる病気である。ドパミンそのものは脳に入れないため、前駆物質のL-ドーパを飲んで脳内でドパミンに変えて補う。したがって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "β遮断薬は心臓のβ受容体をふさいで心拍数や血圧を下げる薬で、高血圧・狭心症・不整脈などに使う。ドパミン不足を補う作用はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "L-ドーパ（レボドパ）はドパミンの前駆物質で、脳内に入ってからドパミンに変わり、不足を補う。Parkinson病の薬の中で最も効果が強い中心的な薬とされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "インスリンは膵臓のβ細胞から出る血糖を下げるホルモンで、糖尿病の治療に使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "カルシウム拮抗薬は血管の平滑筋をゆるめて血管を広げる薬で、高血圧や狭心症に使う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ペニシリン系抗菌薬は細菌感染症の治療薬で、神経変性疾患であるParkinson病の治療には使わない。"
+     }
+    ],
+    "key_points": [
+     "Parkinson病の原因は、中脳黒質のドパミン神経細胞の減少（脳内のドパミン不足）。",
+     "ドパミンは脳に入らないので、前駆物質のL-ドーパで補う。分解を防ぐ薬（脱炭酸酵素阻害薬）との合剤が一般的。",
+     "長く飲むと、効き目が切れる「ウェアリングオフ」や、勝手に体が動く「ジスキネジア」が起こりうる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "L-ドーパの飲み方と長期の副作用",
+     "note": "L-ドーパは消化管や血液中の酵素で分解されやすいため、分解を防ぐ阻害薬との合剤がよく使われる。長期に飲むと、次の服薬前に効果が切れるウェアリングオフや、不随意運動のジスキネジアが出ることがある。リハビリでは、薬が効いている時間帯（オン）と切れている時間帯（オフ）で動きが大きく変わる点に注意する。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "ドパミンアゴニスト",
+     "note": "ドパミン受容体を直接刺激する薬で、作用時間が長く、L-ドーパより運動合併症（ウェアリングオフ・ジスキネジア）が起こりにくいとされる。一方で効果が出るまで時間がかかり、吐き気や幻覚・妄想、突発的な眠気に注意が要る。若い患者など運動合併症が起きやすい場合は、アゴニストから始めることもある。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    },
+    {
+     "topic": "Parkinson病の病態（α-シヌクレイン）",
+     "note": "ドパミン神経細胞の中にα-シヌクレインというたんぱく質が固まってたまり、細胞が減ると考えられている。ドパミンが減ると、動きが少なく遅くなり、ふるえも出やすくなる。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/169"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot91-95national-examanation-am/",
+     "title": "第60回 理学療法士・作業療法士国家試験 午前91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A091",
+     "title": "第60回PT国試 午前第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM091/",
+     "title": "60AM091｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "β遮断薬・カルシウム拮抗薬はどちらも循環器の薬。「神経の病気には神経伝達物質を補う薬」と考えると、迷わずL-ドーパを選べる。",
+   "memory_tip": "足りないもの（ドパミン）を、脳に入れる形（L-ドーパ）で補う、と原因と薬をセットで考える。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "神経内科学／Guillain-Barré症候群",
+    "神経内科学／末梢神経障害"
+   ],
+   "stem": "Guillain-Barré 症候群の初期症状で特徴的なのはどれか。",
+   "choices": [
+    "体重減少",
+    "激しい関節痛",
+    "突然の視覚喪失",
+    "皮膚の色素沈着",
+    "遠位中心の筋力低下"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Guillain-Barré症候群（GBS）は、かぜや下痢などの感染のあとに起こる急性の末梢神経障害で、中心の症状は左右ほぼ対称の弛緩性の筋力低下である。手足の先のしびれが先に出ることが多く、進むと遠位筋の筋力低下がより重くなる。ほかの選択肢はGBSと関係がないので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GBSは数日〜数週で急に進む病気で、初期に体重減少が目立つことはない。体重減少は悪性腫瘍や甲状腺機能亢進症など、別の病気で問題になる症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "GBSでは腰や背中、筋の痛みを伴うことは多いが、関節に炎症が起こるわけではなく、「激しい関節痛」は特徴ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "GBSで視神経が障害されることは、ごくまれな報告にとどまる。突然の視覚喪失は視神経炎などで考える症状。眼の症状として知っておくべきなのは、亜型のFisher症候群の外眼筋麻痺（眼球運動障害）である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "皮膚の色素沈着はGBSの症状ではない。色素沈着はAddison病（副腎皮質機能低下症）などでみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "GBSの中心は、左右ほぼ対称に進む弛緩性の筋力低下で、手足の先のしびれが先に出ることが多い。日本のガイドラインでは、近位から始まる例もあるが、進むと2週間ほどで遠位筋の筋力低下のほうが重くなると説明されている。選択肢の中ではこれが最もGBSらしい。"
+     }
+    ],
+    "key_points": [
+     "GBS：感染（上気道炎・下痢など）の1〜4週後に発症する、急性の末梢神経障害。",
+     "左右ほぼ対称の弛緩性の筋力低下が中心。下肢から上へ広がる（上行性）ことが多い。感覚障害は運動障害より軽い。",
+     "腱反射は低下・消失。髄液は蛋白が高く細胞数は正常（蛋白細胞解離）。",
+     "重い例では呼吸筋麻痺・自律神経障害に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "髄液の蛋白細胞解離",
+     "note": "GBSでは髄液の蛋白が上がるのに、細胞（白血球）数は正常という所見（蛋白細胞解離）がみられる。ただし、発症から1週間ほどは出ないことがあり、約10%の患者では最後まで出ない。発症直後の検査が正常でもGBSを否定できない。",
+     "reference": "MSDマニュアル プロフェッショナル版「Guillain-Barré Syndrome (GBS)」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs"
+    },
+    {
+     "topic": "呼吸筋麻痺と自律神経障害",
+     "note": "重い例では呼吸筋まで麻痺し、人工呼吸が必要になる。日本の全国調査では人工呼吸管理を要したのは13.3%、海外の資料では約20%と書かれている。血圧の変動や不整脈などの自律神経障害が起こることもあり、急性期のリハビリでは呼吸と循環の観察が欠かせない。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」臨床的事項 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_03.pdf、MSDマニュアル プロフェッショナル版 GBS（上記URL）"
+    },
+    {
+     "topic": "Fisher症候群",
+     "note": "GBSの亜型で、外眼筋麻痺（眼球運動障害）・運動失調・腱反射消失の3つがそろうのが特徴。眼の症状は「見え方が失われる」のではなく「眼が動かない（複視）」である点を区別する。",
+     "reference": "MSDマニュアル プロフェッショナル版 GBS（上記URL）、日本神経学会 GBS・FSガイドライン2013 https://www.neurology-jp.org/guidelinem/gbs.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot91-95national-examanation-am/",
+     "title": "第60回 理学療法士・作業療法士国家試験 午前91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A092",
+     "title": "第60回PT国試 午前第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM092/",
+     "title": "60AM092｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_03.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 臨床的事項（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs",
+     "title": "Guillain-Barré Syndrome (GBS)（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「遠位中心」は「遠位だけ」という意味ではない。日本のガイドラインでは、筋力低下が近位から始まる例も多いと書かれており、資料により表現が違う。国試では「下肢遠位から始まる左右対称・上行性の弛緩性麻痺」という典型像で問われることが多い。",
+   "memory_tip": "感染のあと、足先のしびれから、両側そろって、下から上へ力が抜ける、という流れで覚える。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "老年医学／低栄養",
+    "整形外科学／変形性膝関節症"
+   ],
+   "stem": "高齢者にみられる病態のうち、低栄養と関連が少ないのはどれか。",
+   "choices": [
+    "褥瘡",
+    "貧血",
+    "サルコペニア",
+    "変形性膝関節症",
+    "大腿骨頸部骨折"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "低栄養は、皮膚（褥瘡）・血液（貧血）・筋（サルコペニア）・骨（骨折）に影響する。変形性膝関節症の主な危険因子は加齢・女性・肥満・膝への力学的な負担で、栄養不足よりむしろ体重の多さが問題になる。したがって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "褥瘡は低栄養と関連が深い。低栄養では皮下の脂肪や筋が減って骨が出っぱりやすく、傷も治りにくい。褥瘡の患者には低栄養が多く、治りが遅れる危険因子とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "貧血は、鉄・ビタミンB12・葉酸・たんぱく質などの不足で起こりうるため、低栄養と関連がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "サルコペニア（加齢による筋量・筋力の低下）は、たんぱく質やエネルギーの不足で進みやすい。予防には運動とたんぱく質の摂取が大切とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "変形性膝関節症は、関節軟骨の老化・すり減りが主な原因で、加齢・女性・肥満・外傷などが関わる。予防には肥満なら減量が勧められ、低栄養との関連は少ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "低栄養では骨量や筋力が落ちて転びやすく、骨ももろくなるため、大腿骨頸部骨折の危険が高まる。"
+     }
+    ],
+    "key_points": [
+     "低栄養は、皮膚（褥瘡）・血液（貧血）・筋（サルコペニア）・骨（骨折）に影響する。",
+     "変形性膝関節症の危険因子は、加齢・女性・肥満・外傷。栄養不足ではなく過体重が問題。",
+     "「関連が少ないもの」を選ぶ問題なので、選ぶのは×の性質をもつ1つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "サルコペニアの診断（AWGS2019）",
+     "note": "筋力は握力で、身体機能は歩行速度・5回椅子立ち上がりテスト・SPPBのどれかで判定する。筋量はBIAかDXAで四肢の筋量を測り、身長の2乗で割った骨格筋指数（SMI）で評価する。筋量の低下が必須で、筋力か身体機能の低下があればサルコペニア、両方なら重症サルコペニアとする。",
+     "reference": "長寿科学振興財団 健康長寿ネット「サルコペニアの診断」https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html"
+    },
+    {
+     "topic": "褥瘡と栄養管理",
+     "note": "褥瘡の患者には低栄養が多く、治りが遅れる危険因子になる。血清アルブミンなどの血液検査だけでは栄養状態を判断しきれないため、体重なども合わせて評価する。治りをよくするため、たんぱく質を1日に体重1kgあたり1.25〜1.5g程度とることが望ましいとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Pressure Injuries」https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+    },
+    {
+     "topic": "変形性膝関節症",
+     "note": "関節軟骨の老化が主な原因で、肥満や遺伝的な素因も関わる。男女比は1:4で女性に多く、高齢になるほど多い。治療では大腿四頭筋の筋力強化や関節可動域の練習などの運動療法を行い、予防として肥満なら減量が勧められる。",
+     "reference": "日本整形外科学会「変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot91-95national-examanation-am/",
+     "title": "第60回 理学療法士・作業療法士国家試験 午前91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A093",
+     "title": "第60回PT国試 午前第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM093/",
+     "title": "60AM093｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html",
+     "title": "変形性膝関節症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+     "title": "Pressure Injuries（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-genin.html",
+     "title": "サルコペニアの原因（長寿科学振興財団 健康長寿ネット）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html",
+     "title": "サルコペニアの診断（長寿科学振興財団 健康長寿ネット）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "設問は「関連が少ない」もの。高齢者に多い病気がすべて並んでいるので、「高齢者に多いか」ではなく「栄養不足で起こるか、体重の多さで起こるか」で分ける。",
+   "memory_tip": "膝の変形は「重さ（肥満）」の病気、ほかの4つは「足りなさ（低栄養）」の病気、と分けて考える。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "救急医学／熱傷",
+    "外科学／熱傷の初期治療"
+   ],
+   "stem": "成人の熱傷で正しいのはどれか。",
+   "choices": [
+    "化学損傷には洗浄は避ける。",
+    "重症熱傷では蛋白質の異化は低下する。",
+    "受傷後早期には創傷被覆材は使用しない。",
+    "Ⅱ度20 %の熱傷には初期輸液が行われる。",
+    "広範囲熱傷の壊死組織に対して早期手術は行わない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "広い範囲の熱傷では、血管から水分が漏れて循環血液量が減り、ショック（熱傷ショック）になりうるため、早くから輸液を行う。日本のガイドラインでは成人で15%以上、海外の基準では20%以上が目安で、Ⅱ度20%はどちらでも初期輸液の対象になる。したがって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "化学損傷では、化学物質が残っている限り組織が壊れ続けるため、できるだけ早く大量の水で洗い流すのが基本（ガイドラインで強く推奨）。粉末の薬品は、濡らす前に払い落とす。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重症熱傷では代謝が通常の1.5〜2倍に高まり、たんぱく質の異化（分解）は低下ではなく亢進する。特に筋たんぱくの分解が激しく、栄養管理が重要になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "受傷後早期から、傷を乾燥や感染から守るため、外用薬や創傷被覆材を使う。ガイドラインでも、受傷後1週間以内のⅡ度熱傷に銀を含む創傷被覆材の使用が推奨されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "初期輸液の目安は、日本のガイドラインでは成人で熱傷面積15%以上（小児10%以上）、海外の基準では成人で20%超とされる。Ⅱ度20%はどの基準でも対象に入る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "広範囲熱傷の壊死組織は感染源になり、敗血症や臓器不全の原因になるため、受傷後早期に壊死組織を切り取る早期手術（植皮を含む）が推奨される。"
+     }
+    ],
+    "key_points": [
+     "成人の初期輸液の目安：熱傷面積15%以上（日本のガイドライン）〜20%超（海外基準）。小児は10%以上。",
+     "化学損傷はすぐに大量の水で洗浄する。",
+     "重症熱傷は代謝亢進・たんぱく異化の亢進。高エネルギー・高たんぱくの栄養管理が必要。",
+     "広範囲熱傷の壊死組織は早期に切除して植皮する（早期手術）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Parkland（Baxter）法による輸液量",
+     "note": "最初の24時間の輸液量の目安は、4mL×体重（kg）×熱傷面積（%）で、乳酸リンゲル液を使う。半分を受傷後8時間で、残りを次の16時間で入れる。時間は来院からでなく受傷から数える。式は出発点にすぎず、尿量などを見ながら調整する。",
+     "reference": "MSDマニュアル プロフェッショナル版（日本語）「熱傷」https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱傷/熱傷"
+    },
+    {
+     "topic": "化学損傷の洗浄",
+     "note": "化学物質は、取り除かれるか反応しきるまで組織を傷つけ続けるため、受傷後できるだけ早く洗浄することがガイドラインで強く推奨されている。酸・アルカリなどは大量の水で少なくとも20分間洗い流す。粉末の薬品は、水をかける前に払い落とす。",
+     "reference": "日本熱傷学会「熱傷診療ガイドライン（改訂第3版）」2021 http://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf、MSDマニュアル「熱傷」（上記URL）"
+    },
+    {
+     "topic": "早期手術（早期切除・植皮）",
+     "note": "日本のガイドラインは、広範囲熱傷（30%以上）では受傷後早期（1週間以内）に壊死組織を切除する早期手術を推奨している。血流のない熱傷創は感染源になり、敗血症や臓器不全の原因になるためである。海外の資料では、理想的には3日以内の切除とされる。",
+     "reference": "日本熱傷学会「熱傷診療ガイドライン（改訂第3版）」CQ5-1 http://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf、MSDマニュアル「熱傷」（上記URL）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot91-95national-examanation-am/",
+     "title": "第60回 理学療法士・作業療法士国家試験 午前91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A094",
+     "title": "第60回PT国試 午前第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM094/",
+     "title": "60AM094｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "http://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf",
+     "title": "熱傷診療ガイドライン〔改訂第3版〕（日本熱傷学会、2021）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱傷/熱傷",
+     "title": "熱傷（MSDマニュアル プロフェッショナル版・日本語）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "輸液を始める面積の基準は、資料により15%・20%と表現が違う（10〜20%で始めるという調査もある）。ただし「Ⅱ度20%」はどの基準でも対象。ほかの選択肢は「避ける」「低下」「使用しない」「行わない」と、正しい内容を逆にした形になっている。",
+   "memory_tip": "熱傷の初期は「洗う・補う（輸液）・守る（被覆）・取る（早期切除）」で、どれも「早く行う」側が正しい、と整理する。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "運動学／歩行分析",
+    "老年医学／高齢者の歩行"
+   ],
+   "stem": "高齢者の歩行の特徴で正しいのはどれか。",
+   "choices": [
+    "歩隔の減少",
+    "歩幅の減少",
+    "歩行率の増加",
+    "遊脚期の延長",
+    "両脚支持期の短縮"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "高齢者は、転ばないように安定を優先した歩き方になり、一歩が小さく（歩幅の減少）、足を左右に広げ（歩隔の拡大）、両足が地面についている時間が長くなる（両脚支持期の延長）。歩行速度が落ちる主な理由は歩幅の減少である。したがって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歩隔（左右の足の間の幅）は、支える面を広げて安定させるため、減少ではなく広くなる。文献のまとめでは、若年者より約41%広いと報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "筋力やバランス能力、関節の動きの低下により一歩が小さくなる。歩幅の減少は高齢者の歩行で最も一貫してみられる変化で、歩行速度低下の主な原因である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歩行率（1分間の歩数、ケイデンス）は、増加しない。若年者とほぼ同じという研究と、低下するという研究があり、資料により表現が違うが、どちらでも「増加」ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "片足で立つ遊脚期は不安定なので、その割合は短くなる。両脚支持期が長くなると、歩行周期の中の遊脚期の割合は必然的に減り、立脚期の割合が増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "両足が地面についている両脚支持期（二重支持期）は、安定のために長くなる。短縮ではなく延長。"
+     }
+    ],
+    "key_points": [
+     "高齢者の歩行：歩幅↓、歩行速度↓、歩隔↑、両脚支持期↑、遊脚期（の割合）↓。",
+     "歩行率（ケイデンス）は「ほぼ変わらない〜やや低下」。増加はしない。",
+     "どの変化も「転ばないように安定を優先する」方向、と理解すれば暗記しなくても解ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "健康な高齢者の歩行の研究（Winterら）",
+     "note": "活動的で健康な高齢者15人を若年成人と比べた研究で、歩行率は同じだが歩幅は短く、両脚支持期が長く、蹴り出しの力が小さく、足裏全体で着地する傾向があった。著者は、これらの多くを、より安全で安定した歩き方への適応と考えている。",
+     "reference": "Winter DA, et al. Biomechanical walking pattern changes in the fit and healthy elderly. Phys Ther 1990;70(6):340-7. https://doi.org/10.1093/ptj/70.6.340（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "年齢による時間・距離因子の変化（系統的レビュー）",
+     "note": "18〜98歳の健康な成人2112人分のデータをまとめた系統的レビューでは、高齢になると、好みの歩行速度・歩行率・歩幅・重複歩距離が小さくなり、慎重な歩き方になると結論している。歩行率については、上の研究（同じ）と結果が分かれる点に注意。",
+     "reference": "Herssens N, et al. Do spatiotemporal parameters and gait variability differ across the lifespan of healthy adults? A systematic review. Gait Posture 2018;64:181-190. https://doi.org/10.1016/j.gaitpost.2018.06.012（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "歩隔の拡大と両脚支持期の延長",
+     "note": "健康な高齢者の歩行を調べた42論文のレビューでは、高齢者は若年者より歩隔が約41%広く、歩行率は毎分103〜112歩と報告されている。歩幅の短縮・速度の低下・歩隔の拡大・両脚支持期の延長は、安定性を高め、転倒を避けるための代償と考えられている。",
+     "reference": "Aboutorabi A, et al. The effect of aging on gait parameters in able-bodied older subjects: a literature review. Aging Clin Exp Res 2016;28(3):393-405. https://doi.org/10.1007/s40520-015-0420-6（PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot91-95national-examanation-am/",
+     "title": "第60回 理学療法士・作業療法士国家試験 午前91～95 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A095",
+     "title": "第60回PT国試 午前第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM095/",
+     "title": "60AM095｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/70.6.340",
+     "title": "Biomechanical walking pattern changes in the fit and healthy elderly（Phys Ther 1990, PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.gaitpost.2018.06.012",
+     "title": "Do spatiotemporal parameters and gait variability differ across the lifespan of healthy adults? A systematic review（Gait Posture 2018, PubMed要約）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s40520-015-0420-6",
+     "title": "The effect of aging on gait parameters in able-bodied older subjects: a literature review（Aging Clin Exp Res 2016, PubMed要約）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "歩行率については、「保たれる」とする資料と「低下する」とする資料がある。どちらが出ても「増加」は×。また「両脚支持期」と「遊脚期」は逆向きに変わる（片方が延長すれば、もう片方は短縮）ので、組み合わせで確認する。",
+   "memory_tip": "高齢者の歩行は「小さく・広く・ゆっくり・両足べったり」と、安定を求める方向でそろえて考える。"
+  }
+ ]
+}

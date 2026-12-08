@@ -1,0 +1,567 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／骨格筋の収縮",
+    "生理学／単収縮と強縮"
+   ],
+   "stem": "骨格筋の収縮について誤っているのはどれか。",
+   "choices": [
+    "筋小胞体はCa²⁺を貯蔵している。",
+    "活動電位は筋収縮に先行して発生する。",
+    "神経筋接合部にはニコチン受容体が分布する。",
+    "支配神経に単一の刺激を加えると強縮が起こる。",
+    "単収縮が連続して起こると階段現象がみられる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "神経に1回だけ刺激を加えたときに起こるのは、1回きりの短い収縮（単収縮）である。強縮は、刺激をくり返し速く加えて単収縮が重なり合ったときに起こる。誤っているのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。筋小胞体（とくに終末槽）はCa²⁺をためている。興奮が来るとCa²⁺を放出し、それがトロポニンに結合して、アクチンとミオシンが結合できるようになる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。まず筋細胞膜に活動電位が起こり、T管を通って筋小胞体からCa²⁺が放出され、そのあとで収縮が起こる（興奮収縮連関）。電気的な興奮が機械的な収縮より先である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。運動神経の終末から出たアセチルコリンは、終板にあるニコチン性アセチルコリン受容体に結合して終板電位を起こす。この受容体に対する自己抗体ができる病気が重症筋無力症。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "誤った記述なので、これが答え。単一の刺激で起こるのは単収縮。強縮は、前の収縮が終わらないうちに次の刺激が来ることをくり返し（高い頻度の反復刺激）、収縮が加算・融合して起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので、答えではない。休んでいた筋に、強縮にならない程度の頻度で刺激を続けると、単収縮の大きさが段々と増えていく。これを階段現象（トレッペ）という。筋の中のCa²⁺が増えていくことが原因と説明される。"
+     }
+    ],
+    "key_points": [
+     "単一刺激＝単収縮、高頻度の反復刺激＝加重→強縮（不完全強縮→完全強縮）。",
+     "活動電位 → T管 → 筋小胞体からCa²⁺放出 → トロポニンに結合 → 収縮（興奮収縮連関）。",
+     "神経筋接合部の受容体はニコチン性アセチルコリン受容体。",
+     "階段現象：強縮にならない頻度で刺激を続けると、単収縮の張力が段々増える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "加重と強縮",
+     "note": "前の単収縮が終わる前に次の刺激が来ると、2回目の収縮が強くなる（加重）。頻度を上げると、ゆるむ時間が少し残る不完全強縮になり、さらに上げると、ゆるむ時間がなくなる完全強縮になる。強縮の張力は単収縮より大きい。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.4 Nervous System Control of Muscle Tension https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    },
+    {
+     "topic": "興奮収縮連関とT管・三つ組",
+     "note": "T管（横行小管）は筋細胞膜が内側へ入り込んだ管で、活動電位を筋線維の奥まで伝える。T管と両側の終末槽をあわせて三つ組（トライアッド）という。T管のジヒドロピリジン受容体が筋小胞体のリアノジン受容体を開き、Ca²⁺が放出される。",
+     "reference": "Wikipedia「Skeletal muscle」 https://en.wikipedia.org/wiki/Skeletal_muscle"
+    },
+    {
+     "topic": "重症筋無力症",
+     "note": "神経筋接合部のアセチルコリン受容体（多くの場合）や、MuSKに対する自己抗体による自己免疫疾患。神経から筋への伝達がうまくいかず、筋を使い続けると力が落ちやすい。",
+     "reference": "Wikipedia「Neuromuscular junction」 https://en.wikipedia.org/wiki/Neuromuscular_junction"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot61-65national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-61-65/",
+     "title": "第57回 理学療法士・作業療法士国家試験 午前共通 問61～65 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A061",
+     "title": "第57回PT国試 午前第61問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A061.html",
+     "title": "第57回 理学療法士国家試験 午前61（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+     "title": "OpenStax Anatomy and Physiology 2e 10.4 Nervous System Control of Muscle Tension",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neuromuscular_junction",
+     "title": "Neuromuscular junction（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+     "title": "Skeletal muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているのはどれか」を問う問題。4以外はすべて正しい内容なので、逆を選ばないよう注意。階段現象（張力が段々増える）と強縮（収縮が融合して続く）を混同しやすい。",
+   "memory_tip": "刺激1回なら収縮1回（単収縮）。収縮が重なって途切れなくなったものが強縮、と回数で整理する。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "生理学／シナプス伝達",
+    "生理学／イオンと神経伝達物質"
+   ],
+   "stem": "シナプス前膜の脱分極に続いて軸索終末に流入するのはどれか。",
+   "choices": [
+    "カルシウムイオン",
+    "ガンマアミノ酪酸",
+    "グルタミン酸",
+    "ナトリウムイオン",
+    "リン酸イオン"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "活動電位が軸索終末に届いてシナプス前膜が脱分極すると、電位依存性Ca²⁺チャネルが開き、細胞外に多いCa²⁺が終末の中へ流れ込む。これが引き金となってシナプス小胞が膜と融合し、神経伝達物質が放出される。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "脱分極で電位依存性Ca²⁺チャネルが開き、Ca²⁺が終末に流入する。Ca²⁺が小胞の膜融合（開口分泌）を起こし、伝達物質が放出される。Ca²⁺は細胞外のほうが濃いので、流れは「流入」である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ガンマアミノ酪酸（GABA）は抑制性の神経伝達物質。Ca²⁺流入のあとに終末から放出されるもので、流れ込むものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "グルタミン酸は興奮性の神経伝達物質。GABAと同じく、終末から放出される側である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Na⁺の流入は、活動電位（脱分極）そのものをつくる。問題の「脱分極に続いて」起こり、伝達物質の放出を直接引き起こすのはCa²⁺である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リン酸イオンは、この段階で終末に流れ込むイオンではない。"
+     }
+    ],
+    "key_points": [
+     "シナプス前終末の脱分極 → 電位依存性Ca²⁺チャネルが開く → Ca²⁺流入 → 小胞の開口分泌 → 伝達物質放出。",
+     "Na⁺流入は活動電位をつくる段階、Ca²⁺流入は伝達物質を出す段階。",
+     "グルタミン酸は興奮性、GABAは抑制性のアミノ酸系伝達物質（どちらも放出される側）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アミノ酸系の神経伝達物質",
+     "note": "グルタミン酸は中枢神経の代表的な興奮性伝達物質、GABAは代表的な抑制性伝達物質。どちらもシナプス小胞にためられ、Ca²⁺流入をきっかけに放出される。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 12.5 Communication Between Neurons https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+     "topic": "神経筋接合部での伝達",
+     "note": "運動神経の終末でも、活動電位が届くとCa²⁺チャネルが開いてCa²⁺が流入し、アセチルコリンが放出される。アセチルコリンは終板のニコチン性受容体に結合する。",
+     "reference": "Wikipedia「Neuromuscular junction」 https://en.wikipedia.org/wiki/Neuromuscular_junction"
+    },
+    {
+     "topic": "Ca²⁺の出どころの違い",
+     "note": "神経終末で伝達物質放出を起こすCa²⁺は細胞外から流入する。一方、骨格筋の収縮を起こすCa²⁺は、主に筋小胞体から細胞質へ放出される。どちらもCa²⁺だが、どこから来るかが違う。",
+     "reference": "OpenStax 12.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons 、OpenStax 10.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot61-65national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-61-65/",
+     "title": "第57回 理学療法士・作業療法士国家試験 午前共通 問61～65 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A062",
+     "title": "第57回PT国試 午前第62問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A062.html",
+     "title": "第57回 理学療法士国家試験 午前62（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+     "title": "OpenStax Anatomy and Physiology 2e 12.5 Communication Between Neurons",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neuromuscular_junction",
+     "title": "Neuromuscular junction（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱分極」という言葉からNa⁺を選びやすい。Na⁺は脱分極を起こす側で、脱分極の「あと」に終末へ入るのはCa²⁺。また、Ca²⁺は細胞外に多いので、向きは流出ではなく流入（筋の収縮の話と混ざって「流出」と書かれた解説もあるので注意）。",
+   "memory_tip": "伝達物質を「出す」スイッチはCa²⁺。神経終末でも骨格筋の収縮でも引き金はCa²⁺だが、神経終末では細胞外から入り、筋では筋小胞体から出る、と出どころを分けて整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／筋線維のタイプ",
+    "運動学／遅筋と速筋"
+   ],
+   "stem": "Type Ⅱと比べてType Ⅰの筋線維の特徴で正しいのはどれか。",
+   "choices": [
+    "易疲労性がある。",
+    "解糖系酵素活性が低い。",
+    "収縮速度が速い。",
+    "ミオグロビンが少ない。",
+    "ミトコンドリアが少ない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "TypeⅠ（遅筋・赤筋）は、ミトコンドリアでの有酸素的なエネルギー産生が中心で、無酸素的な解糖系の酵素の働きはTypeⅡより低い。正答は2。ほかの選択肢は、すべてTypeⅡ（とくにⅡx/ⅡB）の特徴である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TypeⅠは疲れにくい（耐疲労性が高い）。疲れやすいのはTypeⅡ、とくに解糖系に頼る速筋（ⅡxまたはⅡB）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "TypeⅠは酸化系（有酸素系）の代謝が中心で、解糖系の能力・酵素活性はTypeⅡより低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "TypeⅠは収縮速度が遅い（遅筋）。速いのはTypeⅡ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "TypeⅠはミオグロビンが多く、そのため赤く見える（赤筋）。ミオグロビンが少なく白っぽいのはTypeⅡ（とくにⅡx）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "TypeⅠはミトコンドリアが多い。ミトコンドリアが少ないのは速筋解糖型（Ⅱx）。"
+     }
+    ],
+    "key_points": [
+     "TypeⅠ＝遅筋・赤筋・酸化型：遅い、疲れにくい、ミトコンドリア・ミオグロビンが多い、解糖系は低い。",
+     "TypeⅡ＝速筋：速い、大きな力、解糖系が高い。とくにⅡx（ⅡB）は疲れやすく白っぽい。",
+     "TypeⅡaは中間型（速いが酸化能も高く、比較的疲れにくい）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋線維の3分類",
+     "note": "遅筋酸化型（SO、TypeⅠ）、速筋酸化型（FO／FOG、TypeⅡa）、速筋解糖型（FG、TypeⅡx）に分けられる。SOは疲れにくく赤い、FGは速いが疲れやすく白い、Ⅱaはその中間。資料によりⅡxをⅡBと書くことがあり、FOをFOGと書くこともある。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers 、Wikipedia「Skeletal muscle」 https://en.wikipedia.org/wiki/Skeletal_muscle"
+    },
+    {
+     "topic": "ミオグロビン",
+     "note": "筋の中で酸素をたくわえるタンパク質。多い線維ほど赤く見え、有酸素的に長く働ける。TypeⅠとⅡaに多く、Ⅱxに少ない。",
+     "reference": "Wikipedia「Skeletal muscle」 https://en.wikipedia.org/wiki/Skeletal_muscle"
+    },
+    {
+     "topic": "赤筋と白筋の見分け",
+     "note": "赤く見えるのはミオグロビンが多いため。白っぽい速筋解糖型の線維は、グリコーゲンをためて無酸素の解糖でATPをつくり、短時間に大きな力を出すが、すぐ疲れる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot61-65national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-61-65/",
+     "title": "第57回 理学療法士・作業療法士国家試験 午前共通 問61～65 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A063",
+     "title": "第57回PT国試 午前第63問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A063.html",
+     "title": "第57回 理学療法士国家試験 午前63（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+     "title": "OpenStax Anatomy and Physiology 2e 10.5 Types of Muscle Fibers",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+     "title": "Skeletal muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「TypeⅡと比べてTypeⅠは」という向きに注意。TypeⅡの特徴を並べた選択肢が4つあるので、どちらの説明かを一つずつ確かめる。",
+   "memory_tip": "TypeⅠは「長距離型」：酸素を使って長く働くので、酸素に関わるもの（ミトコンドリア・ミオグロビン）が多く、酸素なしの解糖系は控えめ、と考えると全部つながる。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／心音",
+    "内科学／心電図"
+   ],
+   "stem": "心音または心電図波形と心周期における現象との組合せで正しいのはどれか。",
+   "choices": [
+    "心音のⅠ音 ― 僧帽弁の閉鎖",
+    "心音のⅡ音 ― 大動脈弁の開放",
+    "心電図のP波 ― His束の伝導",
+    "心電図のQRS波 ― 洞房結節の伝導",
+    "心電図のT波 ― 心室筋の脱分極"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "心音のⅠ音は、心室が収縮し始めて房室弁（僧帽弁・三尖弁）が閉じるときの音である。Ⅱ音は半月弁が「閉じる」音、P波は心房の脱分極、QRS波は心室の脱分極、T波は心室の再分極なので、正しい組合せは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "心室の収縮が始まり、心室の圧が心房の圧を上回ると房室弁（僧帽弁と三尖弁）が閉じる。このときの音がⅠ音。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Ⅱ音は、心室の収縮が終わって拡張が始まるときに、大動脈弁と肺動脈弁（半月弁）が「閉じる」音。弁が開くときは通常は音がしない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "P波は心房の脱分極（心房の興奮）を表す。His束の伝導は独立した波としては見えず、PQ（PR）間隔の中に含まれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "QRS波は心室の脱分極を表す。洞房結節の興奮は体表の心電図では波として見えず、そこから始まった興奮が心房に広がったものがP波になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "T波は心室の再分極（興奮からの回復）を表す。心室筋の脱分極はQRS波。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ音＝房室弁（僧帽弁・三尖弁）の閉鎖、Ⅱ音＝半月弁（大動脈弁・肺動脈弁）の閉鎖。心音は弁が「閉じる」音。",
+     "P波＝心房の脱分極、QRS波＝心室の脱分極、T波＝心室の再分極。",
+     "洞房結節やHis束の興奮そのものは波として見えない（房室結節・His束の伝導はPQ間隔に含まれる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "刺激伝導系の順番",
+     "note": "洞房結節 → 心房 → 房室結節（ここで約100ミリ秒遅れる）→ His束（房室束）→ 左右の脚 → プルキンエ線維 → 心室筋、の順に興奮が伝わる。房室結節での遅れのあいだに心房が収縮し、心室に血液を送り込める。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.2 Cardiac Muscle and Electrical Activity https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+    },
+    {
+     "topic": "PR（PQ）間隔",
+     "note": "心房の脱分極の始まり（P波の始まり）からQRS波の始まりまで。房室結節・His束を通る時間を含むので、この部分の伝導が遅れると間隔が延びる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+    },
+    {
+     "topic": "心周期と心音",
+     "note": "Ⅰ音は心室収縮期の始まり（房室弁が閉じる）、Ⅱ音は心室拡張期の始まり（半月弁が閉じる）の目印になる。Ⅰ音からⅡ音までがおおよそ収縮期、Ⅱ音から次のⅠ音までが拡張期。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 19.3 Cardiac Cycle https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot61-65national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-61-65/",
+     "title": "第57回 理学療法士・作業療法士国家試験 午前共通 問61～65 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A064",
+     "title": "第57回PT国試 午前第64問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A064.html",
+     "title": "第57回 理学療法士国家試験 午前64（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+     "title": "OpenStax Anatomy and Physiology 2e 19.3 Cardiac Cycle",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "title": "OpenStax Anatomy and Physiology 2e 19.2 Cardiac Muscle and Electrical Activity",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「開放」「脱分極」など、一語だけ入れかえた選択肢が並ぶ。弁は閉じるときに音がする、T波は「再」分極、と言葉の一部まで確かめる。",
+   "memory_tip": "心電図は「心房が興奮（P）→心室が興奮（QRS）→心室が戻る（T）」の順。心音は「収縮の始まりに房室弁が閉じる（Ⅰ）→拡張の始まりに半月弁が閉じる（Ⅱ）」と、心周期の流れに沿って並べる。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "生理学／血液と免疫",
+    "免疫学／B細胞と抗体"
+   ],
+   "stem": "抗体を産生するのはどれか。",
+   "choices": [
+    "赤血球",
+    "好中球",
+    "好酸球",
+    "リンパ球",
+    "血小板"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "抗体（免疫グロブリン）をつくるのは、リンパ球のうちB細胞である。B細胞は抗原を認識し、ヘルパーT細胞の助けを受けて形質細胞に分化し、抗体を分泌する（体液性免疫）。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "赤血球は核がなく、ヘモグロビンで酸素（と一部の二酸化炭素）を運ぶ。抗体はつくらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "好中球は細菌などを貪食して殺す細胞で、感染の場所に素早く集まる白血球。抗体はつくらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "好酸球は寄生虫への防御やアレルギー反応に関わる。抗体はつくらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "B細胞（リンパ球）が活性化して形質細胞になり、抗体を分泌する。抗体による防御を体液性免疫という。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "血小板は巨核球の細胞質のかけらで、核をもたない。止血に働き、抗体はつくらない。"
+     }
+    ],
+    "key_points": [
+     "抗体をつくるのは、B細胞が分化した形質細胞（リンパ球の仲間）。",
+     "体液性免疫＝B細胞と抗体、細胞性免疫＝T細胞が中心。",
+     "好中球＝貪食（細菌）、好酸球＝寄生虫・アレルギー、血小板＝止血、赤血球＝酸素運搬。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "抗体（免疫グロブリン）の5つのクラス",
+     "note": "IgMは最初の免疫反応で早く出る大きな抗体、IgGは血中の主な抗体で胎盤を通る、IgAは粘膜や母乳に多い、IgEはアレルギー（肥満細胞に結合）に関わる、IgDは主にB細胞表面の受容体として働く。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 21.4 The Adaptive Immune Response: B-lymphocytes and Antibodies https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    {
+     "topic": "記憶B細胞と二次応答",
+     "note": "活性化したB細胞の一部は記憶B細胞として残り、同じ抗原が再び入ってきたときに、より速く強い反応（二次応答）を起こす。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 21.4 https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    {
+     "topic": "白血球の種類と働き",
+     "note": "好中球は細菌に対して素早く集まり貪食する。好酸球は寄生虫に毒性のある物質や、ヒスタミンの作用を打ち消す物質をもつ。リンパ球（B細胞・T細胞など）が特異的な免疫を担う。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 18.4 Leukocytes and Platelets https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot61-65national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題61～65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pop-step-mukuta.com/national_examination-57-am-ptot-61-65/",
+     "title": "第57回 理学療法士・作業療法士国家試験 午前共通 問61～65 解説（pop-step-mukuta）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A065",
+     "title": "第57回PT国試 午前第65問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A065.html",
+     "title": "第57回 理学療法士国家試験 午前65（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+     "title": "OpenStax Anatomy and Physiology 2e 21.4 The Adaptive Immune Response: B-lymphocytes and Antibodies",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+     "title": "OpenStax Anatomy and Physiology 2e 18.4 Leukocytes and Platelets",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "好中球も「免疫の細胞」なので迷いやすいが、主な仕事は貪食で、抗体はつくらない。抗体をつくる細胞は「形質細胞」と書かれることもあるが、もとはB細胞（リンパ球）である。",
+   "memory_tip": "血液の成分ごとに、主な仕事を1つずつ対にして覚える（赤血球＝酸素、好中球＝貪食、好酸球＝寄生虫・アレルギー、リンパ球＝特異的免疫、血小板＝止血）。"
+  }
+ ]
+}

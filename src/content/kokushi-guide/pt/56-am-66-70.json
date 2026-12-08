@@ -1,0 +1,466 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化（膵液）",
+    "生理学／消化管ホルモン"
+   ],
+   "stem": "膵液について正しいのはどれか。",
+   "choices": [
+    "酸性を示す。",
+    "脂肪分解酵素は含まれない。",
+    "膵液の主成分はインスリンである。",
+    "膵液分泌量は1日約300mLである。",
+    "セクレチンは膵液の分泌を促進させる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "胃の酸っぱい内容物が十二指腸に入ると、十二指腸からセクレチンが血液中に出て、膵臓に重炭酸（アルカリ）の多い膵液を出させる。正答は5。膵液は弱アルカリ性で、三大栄養素すべての消化酵素を含むことが決め手になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膵液は重炭酸イオン（炭酸水素ナトリウム）を多く含む弱アルカリ性（pHおよそ7〜8台）。十二指腸に入った胃酸を中和する役目がある。酸性なのは胃液。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "膵液には脂肪を分解するリパーゼが含まれる。ほかにデンプンを分解するアミラーゼ、タンパク質を分解する酵素（トリプシノーゲンなど、はじめは不活性の形で出る）も含む。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "インスリンはランゲルハンス島（β細胞）から血液中に出るホルモン（内分泌）。膵液は導管から十二指腸へ出る外分泌で、主な中身は水・重炭酸イオンと消化酵素。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膵液は1日に1L前後かそれ以上出る。資料により「約0.8〜1L」「約1〜1.5L」「1L以上」と幅があるが、どの資料でも300mLよりずっと多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "セクレチンは、酸性の内容物が十二指腸に来ると十二指腸粘膜から分泌され、膵管の細胞に働いて重炭酸の多い膵液を増やす。これで胃酸が中和される。"
+     }
+    ],
+    "key_points": [
+     "膵液は弱アルカリ性。酸性の胃液を十二指腸で中和する。",
+     "膵液には糖・脂肪・タンパク質の消化酵素（アミラーゼ・リパーゼ・トリプシノーゲンなど）がそろっている。",
+     "セクレチン＝重炭酸の多い膵液を増やす。コレシストキニン（CCK）＝酵素の多い膵液を増やし、胆嚢を収縮させる。",
+     "膵臓の外分泌（膵液）と内分泌（インスリン・グルカゴン）を混同しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "膵臓の外分泌と内分泌",
+     "note": "膵臓は、消化酵素を含む膵液を導管から十二指腸に出す外分泌腺であり、同時にランゲルハンス島からインスリン・グルカゴン・ソマトスタチンなどを血液中に出す内分泌腺でもある。外分泌部（腺房）のあいだに、内分泌の細胞の集まり（膵島）が散らばっている。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    },
+    {
+     "topic": "セクレチンとコレシストキニン（CCK）",
+     "note": "どちらも十二指腸から血液中に出る消化管ホルモン。セクレチンは酸性の内容物が刺激になり、膵管の細胞から重炭酸の多い膵液を出させる。CCKはタンパク質や脂肪の分解産物が刺激になり、腺房から酵素の多い膵液を出させ、胆嚢を収縮させる。CCKはセクレチンの働きも強める。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    },
+    {
+     "topic": "タンパク質分解酵素が不活性の形で出るわけ",
+     "note": "アミラーゼ・リパーゼなどは活性のある形で出るが、トリプシンなどタンパク質分解酵素は不活性の前駆体（トリプシノーゲンなど）として出て、十二指腸で活性化される。膵臓そのものが消化されないためのしくみ。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6 https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A066",
+     "title": "第56回PT国試 午前第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「膵臓＝インスリン」の印象が強いので3を選びやすい。インスリンは血液中に出るホルモンで、十二指腸に出る膵液の成分ではない。分泌量の数値は資料で幅があるので、細かい数字より「1日1L前後で、300mLよりずっと多い」と押さえる。",
+   "memory_tip": "刺激と反応を1組で覚える。「酸が来たらセクレチン→アルカリで中和」「脂肪・タンパク質が来たらCCK→酵素と胆汁」。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／排尿のしくみ",
+    "解剖学／骨盤内の神経"
+   ],
+   "stem": "蓄尿時に作用する体性運動神経はどれか。",
+   "choices": [
+    "陰部神経",
+    "下殿神経",
+    "下腹神経",
+    "骨盤神経",
+    "閉鎖神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "蓄尿（尿をためる）ときに、外尿道括約筋（骨格筋）を収縮させて尿もれを防ぐのは陰部神経。選択肢の中で、排尿・蓄尿にかかわり、しかも体性運動神経なのは陰部神経だけなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "陰部神経は仙髄（S2〜S4）から出る体性神経で、外尿道括約筋を支配する。蓄尿時はこの括約筋を収縮させ、自分の意思で尿をこらえることができる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下殿神経は大殿筋を支配する体性運動神経で、股関節の伸展に働く。排尿や蓄尿には関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下腹神経は交感神経（自律神経）。蓄尿時に膀胱の排尿筋をゆるめ、内尿道括約筋を締めて蓄尿に働くが、体性運動神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨盤神経は副交感神経（自律神経）。排尿時に排尿筋を収縮させる神経で、働くのは主に排尿時。体性運動神経でもない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "閉鎖神経は股関節の内転筋群を支配する体性運動神経。排尿や蓄尿には関係しない。"
+     }
+    ],
+    "key_points": [
+     "蓄尿：交感神経（下腹神経）で排尿筋がゆるみ内尿道括約筋が締まる＋体性神経（陰部神経）で外尿道括約筋が締まる。",
+     "排尿：副交感神経（骨盤神経）で排尿筋が収縮し、括約筋がゆるむ。",
+     "外尿道括約筋は骨格筋なので随意的に動かせる。支配は陰部神経（S2〜S4）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "排尿反射と蓄尿のしくみ",
+     "note": "膀胱に尿がたまって壁が伸びると、その情報が仙髄の骨盤神経を通って伝わる。蓄尿の間は、交感神経（下腹神経）の働きで排尿筋の収縮が抑えられ、外尿道括約筋は収縮したまま保たれる。排尿のときは副交感神経の働きで排尿筋が収縮し、内尿道括約筋と外尿道括約筋がゆるむ。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 25.2 Gross Anatomy of Urine Transport https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+    },
+    {
+     "topic": "内尿道括約筋と外尿道括約筋",
+     "note": "内尿道括約筋は平滑筋で、自律神経に支配され意思では動かせない。外尿道括約筋は骨格筋で、陰部神経の支配により意思で締めたりゆるめたりできる。国試では「平滑筋か骨格筋か」「どの神経か」の組み合わせがよく問われる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 25.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+    },
+    {
+     "topic": "仙髄（S2〜S4）と排尿",
+     "note": "陰部神経も骨盤神経も仙髄のS2〜S4から出る。このため、仙髄の高さの障害では膀胱・括約筋の働きがともに障害されやすい。脊髄損傷の評価や排尿障害の理解の土台になる。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 25.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A067",
+     "title": "第56回PT国試 午前第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+     "title": "OpenStax Anatomy and Physiology 2e, 25.2 Gross Anatomy of Urine Transport",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "下腹神経も「蓄尿時に働く」神経なので迷いやすい。問われているのは「体性運動神経」。下腹神経は交感神経、骨盤神経は副交感神経で、どちらも自律神経。",
+   "memory_tip": "3本の神経を「交感＝ためる（下腹神経）」「副交感＝出す（骨盤神経）」「体性＝自分でこらえる（陰部神経）」の3つに分けて整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／内分泌（副腎皮質）",
+    "生理学／ホルモンの日内変動"
+   ],
+   "stem": "副腎皮質ホルモンについて正しいのはどれか。",
+   "choices": [
+    "血糖値に影響しない。",
+    "ストレス時に変動しない。",
+    "早朝に分泌が最大となる。",
+    "ペプチドホルモンである。",
+    "アドレナリンから生合成される。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "副腎皮質ホルモンの代表であるコルチゾールは、早朝（起きる前後）に分泌が最も多く、夜遅くに最も少ない日内リズムをもつ。正答は3。コレステロールからできるステロイドホルモンで、血糖を上げ、ストレスで増えることもあわせて押さえる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "コルチゾール（糖質コルチコイド）は肝臓での糖新生を促し、血糖値を上げる。血糖値に影響する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ストレスがかかると、視床下部（CRH）→下垂体前葉（ACTH）→副腎皮質の順に刺激され、コルチゾールが増える。ストレス時に大きく変動する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "コルチゾールはACTHの日内リズムに合わせて、早朝（起床前後）に最も高く、夜遅くに最も低くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副腎皮質ホルモンはステロイドホルモン。ペプチドホルモンの例はインスリンや成長ホルモン。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副腎皮質ホルモンはコレステロールから作られる。アドレナリンは副腎髄質から出るカテコールアミンで、アミノ酸のチロシンから作られる。"
+     }
+    ],
+    "key_points": [
+     "副腎皮質ホルモン（コルチゾール・アルドステロン・副腎アンドロゲン）はコレステロールからできるステロイドホルモン。",
+     "コルチゾールは早朝に最大、夜遅くに最小。",
+     "コルチゾールは糖新生で血糖を上げ、ストレスで増える（視床下部CRH→下垂体ACTH→副腎皮質）。",
+     "副腎髄質はアドレナリン・ノルアドレナリン（チロシン由来のカテコールアミン）。皮質と髄質を区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床下部－下垂体－副腎系（HPA系）",
+     "note": "長く続くストレスでは、視床下部が下垂体前葉にACTHを出させ、ACTHが副腎皮質にコルチゾールを作らせる。コルチゾールはグリコーゲンや中性脂肪、筋のタンパク質を分解してエネルギー源を用意する。一方、急なストレスには副腎髄質のアドレナリン・ノルアドレナリンが交感神経を通じてすばやく働く。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+     "topic": "コルチゾールの日内変動",
+     "note": "コルチゾールは起床の直前〜起床時に高く、夜遅くに最も低い。採血の時刻によって値が変わるので、検査値を読むときには時刻もあわせて見る必要がある。長く続くストレスでは、血中のコルチゾールが高い状態が続くことがある。",
+     "reference": "Wikipedia「Cortisol」（英語版、前半部分を確認）https://en.wikipedia.org/wiki/Cortisol"
+    },
+    {
+     "topic": "ホルモンの化学的な分類",
+     "note": "ステロイドホルモン（副腎皮質ホルモン・性ホルモンなど、コレステロールから作られる）、ペプチド・タンパク質ホルモン（インスリン・成長ホルモンなど）、アミン型ホルモン（アドレナリン・甲状腺ホルモンなど、アミノ酸から作られる）に分けて整理すると、選択肢4・5のような問いに対応しやすい。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 17.6（副腎皮質はステロイド、副腎髄質はチロシン由来のカテコールアミン）https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A068",
+     "title": "第56回PT国試 午前第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+     "title": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cortisol",
+     "title": "Cortisol（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「副腎」という言葉からアドレナリンを連想して5を選びやすい。アドレナリンは副腎「髄質」のホルモンで、皮質のホルモンとは原料も種類も違う。",
+   "memory_tip": "皮質＝コレステロール→ステロイド、髄質＝チロシン→カテコールアミン、と原料で分けて覚える。コルチゾールは「朝に高くて一日を動かす」と考えると日内リズムを思い出しやすい。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "運動学／運動強度の指標（RMR・METs）"
+   ],
+   "stem": "エネルギー代謝率の計算式で正しいのはどれか。",
+   "choices": [
+    "内的仕事量 ÷ 全仕事量",
+    "労作代謝量 ÷ 基礎代謝量",
+    "基礎代謝量 ÷ 基準体表面積",
+    "労作代謝量 ÷ 安静時代謝量",
+    "基礎代謝実測値 ÷ 基礎代謝基準値"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "エネルギー代謝率（RMR）は、仕事（労作）で増えた分の代謝量が、基礎代謝量の何倍にあたるかを表す指標。式は「労作代謝量 ÷ 基礎代謝量」で、正答は2。労作代謝量は「作業中の代謝量 − 安静時の代謝量」のこと。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "エネルギー代謝率は代謝量どうしの比。「内的仕事量 ÷ 全仕事量」は仕事量どうしの比で、エネルギー代謝率の式ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "作業中の代謝量から安静時の代謝量を引いた労作代謝量（作業で増えた分）を、基礎代謝量で割る。基礎代謝で割ることで体格の違いをならし、作業の強さを比べられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「基礎代謝量 ÷ 体表面積」は、体表面積あたりの基礎代謝量を求める考え方で、作業の強さを表すエネルギー代謝率ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "エネルギー代謝率の分母は基礎代謝量で、安静時代謝量ではない。似た指標のメッツ（METs）は、作業中の代謝量（増えた分ではなく全体）を安静時の代謝量で割ったもので、この式とも違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「基礎代謝の実測値 ÷ 基準値」は、その人の基礎代謝が標準と比べて高いか低いかを見る考え方（基礎代謝率）で、作業の強さを表す指標ではない。"
+     }
+    ],
+    "key_points": [
+     "エネルギー代謝率（RMR）＝労作代謝量 ÷ 基礎代謝量。",
+     "労作代謝量＝作業中の代謝量 − 安静時の代謝量（作業で増えた分）。",
+     "メッツ（METs）＝作業中の代謝量 ÷ 安静時の代謝量。安静座位を1メッツとする。",
+     "RMRとMETsは「分子が増えた分か全体か」「分母が基礎代謝か安静時代謝か」で区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "メッツ（METs）の定義と使い方",
+     "note": "メッツは身体活動の強さを表す単位で、安静座位を1メッツとして、その何倍のエネルギーを使うかで表す。歩行はおよそ3メッツ。身体活動によるエネルギー消費量(kcal)は「メッツ×時間(h)×体重(kg)」でおおよそ見積もれる（例：3メッツの歩行を30分、体重50kgなら約75kcal）。",
+     "reference": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」https://www.mhlw.go.jp/content/001194020.pdf"
+    },
+    {
+     "topic": "基礎代謝と基礎代謝基準値",
+     "note": "基礎代謝は、目が覚めた安静の状態で生命を保つのに最低限必要なエネルギー。基礎代謝基準値は体重1kgあたりの1日の基礎代謝量（kcal/kg/日）で、性・年齢別に示される（例：18〜29歳男性で24.0kcal/kg/日）。基準値×体重で、その人の基礎代謝量の目安が出る。",
+     "reference": "Wikipedia「基礎代謝」（日本語版）https://ja.wikipedia.org/wiki/基礎代謝"
+    },
+    {
+     "topic": "運動強度の目安としての使い分け",
+     "note": "RMRは基礎代謝を基準にした日本の労働・栄養の分野で使われてきた指標で、現在の健康づくりの指針ではメッツが主に使われている。国試では、両者の式の違い（分子・分母）を入れ替えたひっかけが出やすい。",
+     "reference": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」（メッツの定義を確認。RMRの記載はない）https://www.mhlw.go.jp/content/001194020.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08a_01.pdf",
+     "title": "第56回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A069",
+     "title": "第56回PT国試 午前第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001194020.pdf",
+     "title": "健康づくりのための身体活動・運動ガイド2023（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/基礎代謝",
+     "title": "基礎代謝（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4はメッツの式と似ているが、分子が「労作代謝量（増えた分）」なのでメッツでもない。RMRの分母は基礎代謝量、メッツの分母は安静時代謝量、と分母で見分ける。",
+   "memory_tip": "RMRは「増えた分 ÷ 基礎」、メッツは「全部 ÷ 安静」。分子と分母をセットで覚える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学／咀嚼筋",
+    "解剖学／表情筋"
+   ],
+   "stem": "筋の作用で正しいのはどれか。",
+   "choices": [
+    "内側翼突筋は両側が同時に作用すると下顎骨を前に突き出す。",
+    "咬筋は片側だけが作用すると下顎骨を同側に移動させる。",
+    "オトガイ横筋は下唇を突き出し小さなくぼみを作る。",
+    "大頰骨筋は口角を引き上げる。",
+    "皺眉筋は眉毛を挙上する。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省により採点対象から除外された（理由は「選択肢において正解を得ることが困難なため」）。たとえば大頬骨筋が口角を引き上げるのは正しいが、内側翼突筋も教科書では下顎を前に出す働きがあるとされ、正しいとみなせる選択肢が1つに絞れない。解説サイトどうしでも各選択肢の判定が分かれている。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "咀嚼筋の働き",
+     "note": "咬筋と側頭筋は下顎を引き上げて口を閉じる（側頭筋は下顎を後ろへ引く働きもある）。内側翼突筋は下顎を引き上げ、前に出し、左右に動かす。外側翼突筋は口を開ける方向に働き、下顎を前に出し、左右に動かす。翼突筋は「前に出す」働きが内側・外側の両方にある点に注意。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 11.3 Axial Muscles of the Head, Neck, and Back https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+    },
+    {
+     "topic": "表情筋の働き（口と眉まわり）",
+     "note": "大頬骨筋は口角を上外側へ引き上げる（笑顔）。皺眉筋は眉を下げて寄せ、眉間にしわを作る。眉を上げるのは前頭筋（後頭前頭筋の前頭部）。下唇とオトガイの皮膚を突き出すのはオトガイ筋で、オトガイ横筋ではない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 11.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+     "title": "第56回理学療法士・作業療法士国家試験の問題および正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56ptot66-70national-examanation-am/",
+     "title": "第56回（R3）理学療法士・作業療法士 共通問題66〜70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A070",
+     "title": "第56回PT国試 午前第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+     "title": "OpenStax Anatomy and Physiology 2e, 11.3 Axial Muscles of the Head, Neck, and Back",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢において正解を得ることが困難なため。"
+  }
+ ]
+}

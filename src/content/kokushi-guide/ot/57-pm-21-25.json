@@ -1,0 +1,518 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "社会福祉／障害者総合支援法",
+    "制度／障害支援区分と給付の種類"
+   ],
+   "stem": "障害者の日常生活及び社会生活を総合的に支援するための法律〈障害者総合支援法〉に規定されるサービス利用方法について正しいのはどれか。",
+   "choices": [
+    "障害支援区分は6区分ある。",
+    "地域包括支援センターに申請する。",
+    "介護給付の申請に医師の意見書は必要ない。",
+    "家族はサービス利用計画書を作成できない。",
+    "障害区分の認定有無に関係なく訓練等給付に申請できる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。訓練等給付（自立訓練・就労移行支援など）は、原則として障害支援区分の認定がなくても申請・利用できる。区分の認定（医師意見書を使う）が必要になるのは、主に介護給付のほう。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "支援の度合いを表す区分は区分1〜6だが、判定の結果は「非該当」を含めた7段階になる。国試では「非該当を含め7段階」と覚える。なお、資料によっては「区分1〜6の6段階」と書くものもあり、表現に違いがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "申請先は市町村の窓口。地域包括支援センターは、市町村が設置する高齢者のための相談機関で、介護保険の側の仕組み。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "介護給付を使うには障害支援区分の認定が必要で、その審査判定では、訪問調査の結果とあわせて医師意見書（主治医の意見書）が使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "サービス等利用計画案は、原則として指定特定相談支援事業者が作る。ただし、身近に事業者がない場合などは、それ以外の人（本人や家族など）が作った計画案（セルフプラン）を出すこともできる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "訓練等給付は、介護給付と違い、原則として障害支援区分の認定を受けなくても申請できる。ただし、共同生活援助（グループホーム）の申請のうち一定の場合は、区分の認定が必要とされる。"
+     }
+    ],
+    "key_points": [
+     "申請先は市町村。地域包括支援センター（高齢者・介護保険）と取り違えない。",
+     "障害支援区分は「非該当＋区分1〜6」の7段階で判定される（区分6が最も支援の度合いが高い）。",
+     "介護給付は区分認定が必要（医師意見書を使う）。訓練等給付は原則として区分認定が不要。",
+     "サービス等利用計画案は、原則は相談支援事業者が作るが、セルフプランも認められている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "障害支援区分の段階と、実際の判定結果の分布",
+     "note": "障害支援区分は、障害の特性や心身の状態に応じて必要とされる標準的な支援の度合いを示すもので、非該当・区分1〜区分6の段階で判定される。令和6年10月〜令和7年9月の二次判定では、非該当は35件（0.0%）とごくわずかで、区分6が約24%と最も多かった。",
+     "reference": "厚生労働省『障害者総合支援法における「障害支援区分」の概要』https://www.mhlw.go.jp/content/001736044.pdf ／『障害支援区分の審査判定実績（令和6年10月〜令和7年9月）』https://www.mhlw.go.jp/content/001736045.pdf（どちらもPDF本文を確認）"
+    },
+    {
+     "topic": "認定の流れ（一次判定・二次判定）と80の調査項目",
+     "note": "認定調査員が訪問して80項目（移動や動作、身の回りの世話、意思疎通、行動障害、特別な医療）を調べ、コンピュータで一次判定をする。そのあと市町村審査会が、調査の結果・特記事項・医師意見書をあわせて二次判定をし、市町村が認定する。",
+     "reference": "厚生労働省『障害者総合支援法における「障害支援区分」の概要』https://www.mhlw.go.jp/content/001736044.pdf ／ 全国社会福祉協議会『障害福祉サービスの利用について（2024年4月版）』https://www.shakyo.or.jp/download/shougai_pamph/date.pdf（どちらもPDF本文を確認）"
+    },
+    {
+     "topic": "介護給付と訓練等給付のサービス",
+     "note": "介護給付には、居宅介護（ホームヘルプ）、重度訪問介護、同行援護、行動援護、短期入所、療養介護、生活介護、施設入所支援などがある。訓練等給付には、自立訓練（機能訓練・生活訓練）、就労移行支援、就労継続支援（A型・B型）、共同生活援助などがある。同行援護は介護給付だが、区分認定ではなく専用のアセスメント調査票の基準で判断される。",
+     "reference": "厚生労働省『障害福祉サービスについて』https://www.mhlw.go.jp/bunya/shougaihoken/service/taikei.html（本文を確認。一部文字化けあり）／ 全国社会福祉協議会『障害福祉サービスの利用について（2024年4月版）』https://www.shakyo.or.jp/download/shougai_pamph/date.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou21-25national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題21〜25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P021.html",
+     "title": "第57回作業療法士国家試験 午後21（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=121",
+     "title": "第57回作業療法士国家試験 午後21｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001736044.pdf",
+     "title": "障害者総合支援法における「障害支援区分」の概要（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.shakyo.or.jp/download/shougai_pamph/date.pdf",
+     "title": "障害福祉サービスの利用について 2024年4月版（全国社会福祉協議会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+     "title": "地域包括ケアシステム（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+     "title": "第57回理学療法士・作業療法士国家試験の問題および正答について（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1の「6区分」は、区分1〜6という呼び方だけを見ると正しく見える。判定の結果には「非該当」があるので7段階、というのが国試での扱い。2は介護保険（高齢者）の窓口とのすり替え。",
+   "memory_tip": "「介護給付は区分（と医師意見書）が要る、訓練等給付は区分が要らない」と、給付の種類で分けて整理する。窓口は、障害も介護保険も「市町村」。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "解剖学／上肢の皮神経",
+    "評価学／感覚検査（末梢神経の支配領域）"
+   ],
+   "stem": "図に示す神経支配領域と末梢神経の組合せで正しいのはどれか。",
+   "choices": [
+    "①　腋窩神経",
+    "②　肋間上腕皮神経",
+    "③　尺骨神経",
+    "④　橈骨神経",
+    "⑤　正中神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。図の①は肩の外側（三角筋の上）で、腋窩神経の皮枝（上外側上腕皮神経）の領域。②は橈骨神経の枝、③は内側前腕皮神経、④は外側前腕皮神経（筋皮神経の続き）、⑤は橈骨神経浅枝の領域。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "①は肩の外側・三角筋をおおう皮膚。腋窩神経の後枝の続きである上外側上腕皮神経が支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は上腕の外側の下の方で、橈骨神経の枝（下外側上腕皮神経・後上腕皮神経）の領域。肋間上腕皮神経（第2肋間神経の外側皮枝）は、腋窩と上腕の内側〜後ろ側の上の方を支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は前腕の内側（尺側）で、内側前腕皮神経（内側神経束、C8〜T1）の領域。尺骨神経の皮膚の支配は、手の尺側と小指側。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は前腕の外側（橈側）で、筋皮神経の続きである外側前腕皮神経の領域。橈骨神経は、前腕では主に後ろ側（後前腕皮神経）を支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は母指の付け根・母指と示指の間の手背側で、橈骨神経浅枝の領域。正中神経は、手のひら側の母指〜環指の橈側半分を支配する。"
+     }
+    ],
+    "key_points": [
+     "肩の外側（三角筋の上）＝腋窩神経（上外側上腕皮神経）。",
+     "前腕の外側＝筋皮神経（外側前腕皮神経）、前腕の内側＝内側前腕皮神経。",
+     "母指と示指の間の手背＝橈骨神経浅枝。手のひら側の母指〜環指橈側半分＝正中神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腋窩神経の皮枝（上外側上腕皮神経）",
+     "note": "上外側上腕皮神経は、腋窩神経の後枝の続きで、三角筋の後ろ下側の皮膚と、上腕三頭筋長頭をおおう皮膚を支配する。腋窩神経の障害を疑うときは、肩の外側の感覚を確かめる。",
+     "reference": "Wikipedia『Superior lateral cutaneous nerve of arm』https://en.wikipedia.org/wiki/Superior_lateral_cutaneous_nerve_of_arm（本文を確認）"
+    },
+    {
+     "topic": "橈骨神経の皮枝",
+     "note": "橈骨神経の皮枝には、後上腕皮神経（上腕の後ろ）、下外側上腕皮神経（上腕の外側の下）、後前腕皮神経（前腕の後ろ）、浅枝（手背の母指側、母指と示指の間の皮膚を含む）がある。",
+     "reference": "Wikipedia『Radial nerve』https://en.wikipedia.org/wiki/Radial_nerve ／『Inferior lateral cutaneous nerve of arm』https://en.wikipedia.org/wiki/Inferior_lateral_cutaneous_nerve_of_arm ／『Superficial branch of radial nerve』https://en.wikipedia.org/wiki/Superficial_branch_of_radial_nerve（いずれも本文を確認）"
+    },
+    {
+     "topic": "前腕の皮神経と肋間上腕皮神経",
+     "note": "外側前腕皮神経は筋皮神経の続きで、前腕の外側の皮膚を支配する。内側前腕皮神経は腕神経叢の内側神経束（C8〜T1）から出て、前腕の内側の皮膚を支配する。肋間上腕皮神経は第2肋間神経の外側皮枝で、腋窩と上腕の内側の一部を支配する（範囲は人により違う）。",
+     "reference": "Wikipedia『Lateral cutaneous nerve of forearm』https://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_forearm ／『Medial cutaneous nerve of forearm』https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_forearm ／『Intercostobrachial nerve』https://en.wikipedia.org/wiki/Intercostobrachial_nerve（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou21-25national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題21〜25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P022.html",
+     "title": "第57回作業療法士国家試験 午後22（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=122",
+     "title": "第57回作業療法士国家試験 午後22｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_lateral_cutaneous_nerve_of_arm",
+     "title": "Superior lateral cutaneous nerve of arm（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Intercostobrachial_nerve",
+     "title": "Intercostobrachial nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_forearm",
+     "title": "Medial cutaneous nerve of forearm（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_forearm",
+     "title": "Lateral cutaneous nerve of forearm（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_nerve",
+     "title": "Radial nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前腕の内側だから「尺骨神経」、外側だから「橈骨神経」と、骨の名前で選ぶとまちがえる。前腕の皮膚は、内側前腕皮神経と外側前腕皮神経（筋皮神経）が受け持つ。",
+   "memory_tip": "上腕は「肩の外側＝腋窩、外側の下＝橈骨、内側＝肋間上腕皮神経・内側上腕皮神経」。前腕は「内側前腕皮・外側前腕皮（筋皮）」。手は「手のひら＝正中・尺骨、手背の母指側＝橈骨」と、部位ごとに分けて整理する。",
+   "figures": [
+    "/kokushi-guide/ot/57/pm-q22-1.webp"
+   ]
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "臨床医学／痛みの分類",
+    "疼痛／侵害受容性疼痛・神経障害性疼痛"
+   ],
+   "stem": "痛みの種類について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "侵害受容性疼痛は器質的疾患に多い。",
+    "心因性疼痛は多くの要因が複雑に関与する。",
+    "神経障害性疼痛は非ステロイド性抗炎症薬が効果的である。",
+    "侵害受容性疼痛は痛み感覚の神経経路が障害され支配領域に痛みを感じる。",
+    "神経障害性疼痛は末梢の受容器が熱や機械的刺激で活性化し痛みを感じる。"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と2。侵害受容性疼痛は、けがや炎症などの組織の損傷で受容器が刺激されて起こるので、器質的な病気に多い。心因性（心理社会的な要因が大きい）痛みは、心理・社会・行動など多くの要因が複雑にからむ。4と5は、侵害受容性疼痛と神経障害性疼痛の説明が入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "侵害受容性疼痛は、皮膚・骨・筋肉・内臓などの組織が傷ついたり炎症を起こしたりして、侵害受容器が刺激されて起こる。そのため、組織に変化がある器質的な病気に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "心因性とされる痛みは、器質的な損傷だけでは説明しにくく、不安・抑うつなどの心理的な要因や、社会的な状況、これまでの経験などが複雑にからみ合う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "非ステロイド性抗炎症薬（NSAIDs）は、炎症にかかわる物質を抑える薬で、主に侵害受容性疼痛に使う。神経障害性疼痛には効きにくく、抗てんかん薬（ガバペンチン・プレガバリン）や三環系抗うつ薬などの鎮痛補助薬が中心になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "痛みを伝える神経の経路そのものが傷つき、その神経の支配領域に痛みやしびれを感じるのは、神経障害性疼痛の説明。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "末梢の受容器が熱や機械的な刺激で活性化して痛みを感じるのは、侵害受容性疼痛の説明。神経障害性疼痛は、体性感覚の神経系の病変や病気で起こる。"
+     }
+    ],
+    "key_points": [
+     "侵害受容性疼痛＝組織の損傷・炎症で受容器が刺激される痛み（体性痛・内臓痛）。NSAIDsなどの鎮痛薬が効きやすい。",
+     "神経障害性疼痛＝神経そのものの損傷・病気による痛み。支配領域のしびれ、電気が走るような痛み。鎮痛補助薬を使う。",
+     "心理・社会的な要因は、どの痛みの感じ方にも影響する。心因性の痛みでは、それらが複雑にからむ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "痛みの病態による分類（体性痛・内臓痛・神経障害性疼痛）",
+     "note": "侵害受容性疼痛は、体性痛（皮膚・骨・関節・筋肉など。うずく・鋭い痛みで場所がはっきりしている）と、内臓痛（管腔臓器の内圧上昇や被膜の伸展。場所があいまい）に分けられる。神経障害性疼痛は、神経の圧迫や断裂で起こり、支配領域のしびれを伴う痛みや電気が走るような痛みが特徴。実際には、これらが混ざっていることが多い。",
+     "reference": "日本緩和医療学会『がん疼痛の薬物療法に関するガイドライン（2020年版）』Ⅱ章1「がん疼痛の分類・機序・症候群」https://www.jspm.ne.jp/files/guideline/pain_2020/02_01.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "神経障害性疼痛の薬",
+     "note": "神経障害性疼痛は、末梢または中枢の神経系の損傷・機能障害で起こる。治療は、ふつうの鎮痛薬よりも鎮痛補助薬が中心で、三環系抗うつ薬や、ガバペンチン・プレガバリンなどの抗てんかん薬が第一選択とされる。オピオイドも、侵害受容性疼痛ほどは効かないとされる。",
+     "reference": "MSDマニュアル プロフェッショナル版『Neuropathic Pain』https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain（本文を確認）"
+    },
+    {
+     "topic": "痛みと心理社会的要因（生物心理社会モデル）",
+     "note": "痛みの感じ方は、心理状態・注意・過去の経験・社会的な状況によって大きく変わる。最近の分類では、侵害受容性・神経障害性に加えて、「侵害可塑性（nociplastic）」という区分も使われ、「心因性」という言葉はあまり使われなくなっている。国試では「心因性疼痛」という表現で出ることがあるので、両方の言い方を知っておく。",
+     "reference": "MSDマニュアル プロフェッショナル版『Overview of Pain』https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou21-25national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題21〜25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P023.html",
+     "title": "第57回作業療法士国家試験 午後23（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=123",
+     "title": "第57回作業療法士国家試験 午後23｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jspm.ne.jp/files/guideline/pain_2020/02_01.pdf",
+     "title": "がん疼痛の薬物療法に関するガイドライン（2020年版）Ⅱ章1 がん疼痛の分類・機序・症候群（日本緩和医療学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain",
+     "title": "Neuropathic Pain（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain",
+     "title": "Overview of Pain（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、文の中身は正しい説明だが、主語（疼痛の種類）が入れ替えられている。「受容器が刺激される＝侵害受容性」「神経の経路が傷つく＝神経障害性」と、主語と中身の組み合わせを確かめる。",
+   "memory_tip": "名前どおりに考える。「侵害を受容する（受容器が刺激される）」のが侵害受容性、「神経が障害される」のが神経障害性。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "評価学／Barthel Index",
+    "ADL／移乗"
+   ],
+   "stem": "Barthel Indexの評価項目で車椅子とベッド間の移乗に含まれないのはどれか。",
+   "choices": [
+    "ベッドに移動する。",
+    "ブレーキをかける。",
+    "フットサポートを上げる。",
+    "靴を脱ぐ。",
+    "臥位になる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "含まれないのは4。Barthel Indexの移乗（15点）の「自立」は、車椅子で安全にベッドに近づき、ブレーキをかけ、フットレストを上げてベッドに移り、臥位になり、再び起きて車椅子を適切な位置に置いて腰掛ける、という一連の動作。靴を脱ぐ動作は入っておらず、靴の着脱は「更衣（着替え）」の項目に含まれる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ベッドに移る動作は、移乗の中心の動作として含まれる。含まれるので、答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ブレーキをかけることは、移乗の自立の条件に含まれる。含まれるので、答えにはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "フットサポート（フットレスト）を上げることは、移乗の自立の条件に含まれる。含まれるので、答えにはならない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "靴を脱ぐ動作は、移乗の項目には書かれていない。靴の着脱は、更衣（着替え）の項目の「自立」の中に含まれる。移乗に含まれないので、これが答え。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ベッドに移ったあと臥位になること、さらに起き上がって車椅子に戻ることまでが、移乗の自立に含まれる。含まれるので、答えにはならない。"
+     }
+    ],
+    "key_points": [
+     "Barthel Indexは10項目・100点満点。移乗は15点・10点・5点・0点。",
+     "移乗の自立＝近づく→ブレーキ→フットレストを上げる→ベッドへ移る→臥位→起きる→車椅子の位置を整えて腰掛ける、まで全部。",
+     "靴・ファスナー・装具の着脱は「更衣」の項目。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Barthel Indexの10項目と配点",
+     "note": "食事10、移乗15、整容5、トイレ動作10、入浴5、歩行15、階段昇降10、着替え10、排便コントロール10、排尿コントロール10で、合計100点。整容と入浴は5点か0点の2段階、移乗と歩行は15点満点の4段階。",
+     "reference": "厚生労働省 別添資料『ADL：Barthel Index』https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）"
+    },
+    {
+     "topic": "移乗の採点の目安",
+     "note": "15点は一連の動作がすべて自立、10点は一部に介助または監視が必要、5点は座ることはできるが移ることは全介助、0点は全介助。座っていられるかどうかが、5点と0点の分かれ目になる。",
+     "reference": "厚生労働省 別添資料『ADL：Barthel Index』https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）／ MDCalc『Barthel Index for Activities of Daily Living (ADL)』https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl（本文を確認）"
+    },
+    {
+     "topic": "歩行と車椅子の扱い",
+     "note": "歩行の15点は、45m以上を平地で歩ける（補装具は可、車椅子・歩行器は不可）。歩けなくても、車椅子をうまく操作して45m以上移動できれば5点になる。",
+     "reference": "厚生労働省 別添資料『ADL：Barthel Index』https://www.mhlw.go.jp/content/12300000/001239045.docx（文書本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/57sagyou21-25national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題21〜25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P024.html",
+     "title": "第57回作業療法士国家試験 午後24（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=124",
+     "title": "第57回作業療法士国家試験 午後24｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/12300000/001239045.docx",
+     "title": "別添資料 ADL：Barthel Index（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl",
+     "title": "Barthel Index for Activities of Daily Living (ADL)（MDCalc）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "この問題は「含まれないもの」を選ぶ。靴は移乗の前後にしそうな動作なので迷うが、項目としては更衣に入る。1〜3・5は、どれも移乗の自立の定義にそのまま書かれている動作。",
+   "memory_tip": "移乗は「ベッドで横になって、また車椅子に戻るまで」の往復。靴は着替えの仲間、と項目ごとに分けて覚える。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "評価学／作業療法の評価法",
+    "評価学／観察評価と自己評価"
+   ],
+   "stem": "観察に基づく評価法はどれか。",
+   "choices": [
+    "AIMS",
+    "AMPS",
+    "COPM",
+    "MMSE",
+    "OSAⅡ（Occupational Self AssessmentⅡ）"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは、正解が複数ある問題として、1（AIMS）と2（AMPS）のどちらを選んでも正解として採点する、というもの（厚生労働省の別紙の理由は「複数の正解があるため」）。AMPSは課題の遂行を観察して採点する評価法。AIMSは同じ略称の評価法が複数あり、資料によって、観察で行う別の評価法として説明されている。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "AMPS（運動とプロセス技能の評価）",
+     "note": "対象者に日常生活の課題を実際に行ってもらい、それを観察して、運動技能16項目とプロセス技能20項目を、努力・効率・安全・自立の面から採点する。所要時間はおよそ30〜40分。使うには、決められた講習を受ける必要がある。",
+     "reference": "Shirley Ryan AbilityLab『Assessment of Motor and Process Skills』https://www.sralab.org/rehabilitation-measures/assessment-motor-and-process-skills（本文を確認）"
+    },
+    {
+     "topic": "COPM（カナダ作業遂行測定）",
+     "note": "半構造化面接で、本人がしたい・する必要がある作業のうち、うまくできないものを挙げてもらう。それぞれの重要度を10段階で本人がつけ、重要なものを最大5つ選び、遂行度と満足度を本人が10段階で自己評価する。介入のあとに再評価して、点数の変化を見る。",
+     "reference": "COPM公式サイト『Learn』https://www.thecopm.ca/learn/（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/OT_PM25.pdf",
+     "title": "第57回作業療法士国家試験における採点除外等の取扱いをした問題について 午後第25問（厚生労働省 別紙）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57sagyou21-25national-expmanation-pm/",
+     "title": "第57回（R4）作業療法士国家試験 解説【午後問題21〜25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P025.html",
+     "title": "第57回作業療法士国家試験 午後25（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=57&question_id=125",
+     "title": "第57回作業療法士国家試験 午後25（改）｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/assessment-motor-and-process-skills",
+     "title": "Assessment of Motor and Process Skills（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.thecopm.ca/learn/",
+     "title": "COPM Learn（COPM公式サイト）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（1 / 2）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」",
+   "trap": "COPM・OSAⅡは本人が自分を評価する（面接・質問紙）方法、MMSEは質問に答えてもらう検査で、観察評価ではない。略称だけで判断せず、「誰が・どうやって」採点するかで分ける。",
+   "memory_tip": "AMPSは「やってもらって見る」、COPMとOSAⅡは「本人に聞く・本人がつける」、MMSEは「質問して答えてもらう」。"
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／手の腱",
+    "解剖学／解剖学的嗅ぎタバコ入れ"
+   ],
+   "stem": "母指を橈側外転させた右手を図に示す。\n矢印の腱はどれか。2つ選べ。",
+   "choices": [
+    "短母指外転筋",
+    "短母指伸筋",
+    "長橈側手根伸筋",
+    "長母指外転筋",
+    "長母指伸筋"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "母指を橈側へ開くと、手首の母指側に「解剖学的嗅ぎタバコ入れ（スナッフボックス）」というくぼみができる。図の2本の矢印は、そのくぼみの橈側（母指側）の縁に並んで浮き出る腱で、短母指伸筋と長母指外転筋の腱である。正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "短母指外転筋は母指球をつくる手の内在筋（正中神経支配）。舟状骨・屈筋支帯から起こり、母指の基節骨底に付く。手首の背側で腱として浮き出る筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "短母指伸筋の腱は、長母指外転筋の腱と並んでスナッフボックスの橈側の縁をつくる。母指の基節骨底に付き、MP関節を伸ばす（橈骨神経の深枝＝後骨間神経支配）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "長橈側手根伸筋は第2中手骨底の背側に付き、手関節の背屈と橈屈を行う。母指は動かさないので、母指を開いたときにスナッフボックスの縁として浮き出る腱ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長母指外転筋の腱は、短母指伸筋の腱とともにスナッフボックスの橈側の縁をつくり、2本は手背の同じ区画（第1区画）を通る。第1中手骨底の橈側に付き、母指を外転させる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "長母指伸筋の腱は、スナッフボックスの反対側（尺側の縁）をつくる。母指の末節骨底に付き、IP関節を伸ばす。図の矢印は橈側の縁を指しているので当たらない。"
+     }
+    ],
+    "key_points": [
+     "スナッフボックスの橈側の縁＝長母指外転筋＋短母指伸筋、尺側の縁＝長母指伸筋。",
+     "底には舟状骨（と大菱形骨）があり、橈骨動脈が通る。ここの圧痛は舟状骨骨折を疑う手がかり。",
+     "長母指外転筋と短母指伸筋は手背の第1区画を一緒に通る（ドケルバン病の場所）。",
+     "停止：長母指外転筋＝第1中手骨底、短母指伸筋＝基節骨底、長母指伸筋＝末節骨底。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "解剖学的嗅ぎタバコ入れ（スナッフボックス）",
+     "note": "母指を伸ばす・開くと見える、手首母指側の三角形のくぼみ。橈側の縁は長母指外転筋と短母指伸筋の腱、尺側の縁は長母指伸筋の腱、近位は橈骨茎状突起。底は舟状骨と大菱形骨で、橈骨動脈・橈骨神経浅枝・橈側皮静脈が関係する。",
+     "reference": "TeachMeAnatomy「The Anatomical Snuffbox」https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    },
+    {
+     "topic": "舟状骨骨折",
+     "note": "手をついて転んだときに起こりやすい手根骨の骨折で、スナッフボックスの痛み・圧痛が手がかりになる。舟状骨は血液が遠位から入るため、腰部の骨折では近位の骨片が骨壊死を起こすことがあり、見逃すと後に変形性関節症につながりうる。",
+     "reference": "TeachMeAnatomy「The Anatomical Snuffbox」https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    },
+    {
+     "topic": "ドケルバン病（狭窄性腱鞘炎）",
+     "note": "手首の母指側にある手背第1区画の腱鞘炎で、通る腱は短母指伸筋と長母指外転筋。妊娠・出産期や更年期の女性、手をよく使う人に多い。母指を握って手首を小指側に曲げる（フィンケルシュタインテストの変法）と痛みが強まる。",
+     "reference": "日本整形外科学会「ドケルバン病（狭窄性腱鞘炎）」https://www.joa.or.jp/public/sick/condition/de_quervain_disease.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot56-60national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通 午後問題56～60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B056",
+     "title": "第60回PT国試 午後第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM056/",
+     "title": "60PM056｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/",
+     "title": "The Anatomical Snuffbox（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle",
+     "title": "Abductor pollicis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
+     "title": "Extensor pollicis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+     "title": "Extensor pollicis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
+     "title": "Abductor pollicis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+     "title": "Extensor carpi radialis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/de_quervain_disease.html",
+     "title": "ドケルバン病（狭窄性腱鞘炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「外転」という言葉から短母指外転筋を選びやすいが、手首で腱として浮き出るのは前腕から来る長い筋（外在筋）の腱。また長母指伸筋もスナッフボックスの縁なので、どちらの縁かを区別する。橈側の縁は、資料によって「外側の縁」「掌側（前方）の縁」とも書かれ、言い方が違っても同じ2本の腱を指す。",
+   "memory_tip": "母指の付く場所を根元から並べると、長母指外転筋（中手骨）→短母指伸筋（基節骨）→長母指伸筋（末節骨）。根元側の2本が橈側の縁、いちばん先まで行く長母指伸筋が尺側の縁、と整理する。",
+   "figures": [
+    "/kokushi-guide/pt/60/pm-q56-1.webp"
+   ]
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／筋の停止",
+    "解剖学／回旋筋腱板"
+   ],
+   "stem": "筋とその停止部の組合せで正しいのはどれか。",
+   "choices": [
+    "肩甲挙筋肩甲骨の肩甲切痕",
+    "小円筋上腕骨の大結節",
+    "上腕筋橈骨粗面",
+    "半膜様筋腓骨頭",
+    "前脛骨筋第2中足骨底"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "小円筋は肩甲骨の外側縁から起こり、上腕骨の大結節（その下部）に付く回旋筋腱板の筋なので、正答は2。ほかの4つは、近くにある別の筋の付着部と入れ替えたひっかけ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩甲挙筋はC1〜C4の横突起から起こり、肩甲骨の上角から内側縁上部に付く。肩甲切痕は肩甲上神経が通る切れ込みで、筋の停止部ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "小円筋は肩甲骨外側縁から起こり、上腕骨大結節の下部に付く。肩関節の外旋を行い、腋窩神経（C5〜C6）支配。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕筋は尺骨粗面と尺骨の鉤状突起に付き、肘関節を屈曲する。橈骨粗面に付くのは上腕二頭筋。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半膜様筋は坐骨結節から起こり、脛骨内側顆（後面）に付く。腓骨頭に付くのは大腿二頭筋（長頭・短頭が合わさって付く）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前脛骨筋は内側楔状骨と第1中足骨底に付き、足の背屈と内がえしを行う。第2中足骨底ではない。"
+     }
+    ],
+    "key_points": [
+     "大結節には棘上筋・棘下筋・小円筋が上から順に付き、肩甲下筋は小結節に付く。",
+     "上腕二頭筋＝橈骨粗面、上腕筋＝尺骨粗面（鉤状突起）。",
+     "ハムストリングスで腓骨頭に付くのは大腿二頭筋だけ。半膜様筋・半腱様筋は脛骨の内側。",
+     "前脛骨筋＝内側楔状骨と第1中足骨底。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小円筋と回旋筋腱板",
+     "note": "小円筋は肩甲骨外側縁から起こり、大結節の下の面と関節包の後面に付く。肩関節を外旋し、上腕骨頭を関節窩に保つ回旋筋腱板の一部として働く。支配神経は腋窩神経（C5〜C6）の後枝で、同じ腋窩神経支配の三角筋とあわせて覚える。",
+     "reference": "Wikipedia「Teres minor muscle」https://en.wikipedia.org/wiki/Teres_minor_muscle"
+    },
+    {
+     "topic": "肩甲切痕と肩甲上神経",
+     "note": "肩甲切痕は上肩甲横靱帯（肩甲上靱帯）が橋渡しして孔になり、その下を肩甲上神経が通る。肩甲上動脈は通常、靱帯の上を通る。筋の付着部ではなく「神経と血管の通り道」として覚える。",
+     "reference": "Wikipedia「Suprascapular notch」https://en.wikipedia.org/wiki/Suprascapular_notch"
+    },
+    {
+     "topic": "ハムストリングスの付着部",
+     "note": "3つとも坐骨結節から起こる（大腿二頭筋短頭は大腿骨粗線から）。停止は、半膜様筋＝脛骨内側顆、半腱様筋＝脛骨内側面、大腿二頭筋＝腓骨頭。膝の内側に付く2本と外側に付く1本、と分けると覚えやすい。",
+     "reference": "TeachMeAnatomy「The Hamstrings」https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot56-60national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通 午後問題56～60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B057",
+     "title": "第60回PT国試 午後第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM057/",
+     "title": "60PM057｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Teres_minor_muscle",
+     "title": "Teres minor muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
+     "title": "Levator scapulae muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/muscles/superficial/",
+     "title": "The Superficial Back Muscles（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Suprascapular_notch",
+     "title": "Suprascapular notch（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+     "title": "Brachialis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/",
+     "title": "The Hamstrings（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕筋と上腕二頭筋、大腿二頭筋と半膜様筋のように、隣り合う筋の停止部を入れ替えた選択肢が並ぶ。肩甲切痕は「神経の通り道」であって筋の付く場所ではない。",
+   "memory_tip": "回旋筋腱板は、大結節に付く外旋・外転の筋（棘上筋・棘下筋・小円筋）と、小結節に付く内旋の筋（肩甲下筋）に分けて覚えると、付く場所と働きが一度に整理できる。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／皮質脊髄路",
+    "神経学／内包"
+   ],
+   "stem": "皮質脊髄路に含まれるのはどれか。",
+   "choices": [
+    "海馬",
+    "視床",
+    "大脳脚",
+    "中心後回",
+    "内包前脚"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "皮質脊髄路は、中心前回（一次運動野）から放線冠→内包後脚→中脳の大脳脚→橋→延髄の錐体を通って脊髄へ下る。選択肢の中で通り道に当たるのは大脳脚だけなので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "海馬は側頭葉の内側にあり、記憶に関わる大脳辺縁系の構造。運動の下行路は通らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床は嗅覚以外の感覚を大脳皮質へ中継する場所。皮質脊髄路は視床そのものではなく、視床の外側にある内包を通る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "皮質脊髄路は中脳の腹側にある大脳脚を下行し、橋を経て延髄の錐体に至る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "中心後回は一次体性感覚野で、上行する感覚路の終わる場所。皮質脊髄路が主に起こるのは中心前回（一次運動野）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "皮質脊髄路が通るのは内包の後脚（その前半部）。前脚には前頭橋路や視床と前頭葉を結ぶ線維が通る。"
+     }
+    ],
+    "key_points": [
+     "経路：中心前回→放線冠→内包後脚→大脳脚→橋→延髄錐体→錐体交叉→脊髄側索（外側皮質脊髄路）。",
+     "内包：後脚＝皮質脊髄路、膝＝皮質延髄路、前脚＝前頭橋路など。",
+     "前後の取り違え（中心前回／中心後回、内包前脚／後脚）が定番のひっかけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外側皮質脊髄路と前皮質脊髄路",
+     "note": "延髄と脊髄の境の錐体交叉で大部分の線維が反対側へ渡り、側索を下る外側皮質脊髄路となって主に四肢の筋を動かす。交叉しなかった線維は前皮質脊髄路として同じ側を下り、目的の髄節で反対側へ渡って主に体幹の筋に関わる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.3 Motor Responses」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    },
+    {
+     "topic": "内包の構造と血管",
+     "note": "内包は前脚・膝・後脚に分かれ、後脚の前半を皮質脊髄路、後ろ寄りを視床から中心後回へ向かう感覚線維が通る。上部はレンズ核線条体動脈（中大脳動脈の枝）、後脚の下部は前脈絡叢動脈（内頸動脈の枝）などが養う。",
+     "reference": "Wikipedia「Internal capsule」https://en.wikipedia.org/wiki/Internal_capsule"
+    },
+    {
+     "topic": "視床と中心後回（体性感覚の経路）",
+     "note": "嗅覚を除く感覚の多くは視床で中継されてから大脳皮質に届く。体性感覚は視床から中心後回（一次体性感覚野）へ送られ、ここで意識にのぼる。運動の出発点は中心前回、感覚の到着点は中心後回と、役割を分けて覚える。",
+     "reference": "OpenStax Anatomy and Physiology 2e「14.2 Central Processing」https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot56-60national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通 午後問題56～60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B058",
+     "title": "第60回PT国試 午後第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM058/",
+     "title": "60PM058｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "title": "Anatomy and Physiology 2e, 14.3 Motor Responses（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_capsule",
+     "title": "Internal capsule（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neuroanatomy/pathways/descending-tracts-motor/",
+     "title": "Descending Tracts（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "title": "Anatomy and Physiology 2e, 14.2 Central Processing（OpenStax）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「中心後回」「内包前脚」は、正しい「中心前回」「内包後脚」と1文字違い。運動は前（中心前回）、通り道は後（内包後脚）と逆になる点に注意。",
+   "memory_tip": "上から順に「皮質→放線冠→内包後脚→大脳脚→橋→錐体→交叉→側索」と一本の道として通して言えるようにしておくと、どこが含まれるかを聞かれても迷わない。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／頸部の動脈",
+    "解剖学／内頸動脈と外頸動脈"
+   ],
+   "stem": "内頸動脈の分枝はどれか。",
+   "choices": [
+    "顎動脈",
+    "眼動脈",
+    "舌動脈",
+    "顔面動脈",
+    "椎骨動脈"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "内頸動脈は頸部では枝を出さず、頭蓋内に入ってから眼動脈・後交通動脈・前脈絡叢動脈を出し、前大脳動脈と中大脳動脈に分かれる。選択肢のうち内頸動脈の枝は眼動脈だけなので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "顎動脈は外頸動脈の終枝の一つ（もう一つは浅側頭動脈）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "眼動脈は内頸動脈が頭蓋内に入って最初に出す主な枝で、眼球や眼窩を養う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舌動脈は外頸動脈の枝。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "顔面動脈は外頸動脈の枝。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "椎骨動脈は鎖骨下動脈の枝で、頸動脈からは出ない。左右が合わさって脳底動脈になる。"
+     }
+    ],
+    "key_points": [
+     "内頸動脈は頸部で枝を出さない。主な枝は眼動脈・後交通動脈・前脈絡叢動脈・前大脳動脈・中大脳動脈。",
+     "顔や口の動脈（舌・顔面・顎・浅側頭など）は外頸動脈の枝。",
+     "椎骨動脈は鎖骨下動脈から出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外頸動脈の枝",
+     "note": "外頸動脈は顔・頸・頭皮・口などを養い、主な枝に舌動脈・顔面動脈・後頭動脈・顎動脈・浅側頭動脈がある。顎動脈と浅側頭動脈が終枝。",
+     "reference": "OpenStax Anatomy and Physiology 2e「20.5 Circulatory Pathways」https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+    },
+    {
+     "topic": "内頸動脈の枝と脳の血管",
+     "note": "内頸動脈は頸部（頸部分節）では枝を出さず、眼動脈、後交通動脈、前脈絡叢動脈を出したあと、前大脳動脈と中大脳動脈に分かれる。前大脳動脈は主に前頭葉、中大脳動脈は側頭葉と頭頂葉を養う。",
+     "reference": "Wikipedia「Internal carotid artery」https://en.wikipedia.org/wiki/Internal_carotid_artery、OpenStax「20.5 Circulatory Pathways」https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+    },
+    {
+     "topic": "椎骨動脈と脳底動脈",
+     "note": "椎骨動脈は鎖骨下動脈から出て、頸椎の横突孔を上って頭蓋内に入り、左右が合わさって脳底動脈になる。脳底動脈から後大脳動脈が出て、内頸動脈と椎骨動脈の枝が脳の底で輪（大脳動脈輪）をつくる。",
+     "reference": "OpenStax Anatomy and Physiology 2e「20.5 Circulatory Pathways」https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot56-60national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通 午後問題56～60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B059",
+     "title": "第60回PT国試 午後第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM059/",
+     "title": "60PM059｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+     "title": "Anatomy and Physiology 2e, 20.5 Circulatory Pathways（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_carotid_artery",
+     "title": "Internal carotid artery（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「顔の近くの動脈だから頸動脈の枝」と考えると、外頸動脈の枝（舌動脈・顔面動脈・顎動脈）を選んでしまう。内頸動脈は脳と眼、外頸動脈は顔と頸、と行き先で分ける。",
+   "memory_tip": "内頸動脈は「中身（脳と眼）」へ、外頸動脈は「外側（顔・口・頭皮）」へ、と行き先で整理する。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／門脈系",
+    "解剖学／静脈系"
+   ],
+   "stem": "門脈に流入する血管はどれか。",
+   "choices": [
+    "肝静脈",
+    "奇静脈",
+    "腎静脈",
+    "脾静脈",
+    "総腸骨静脈"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "門脈は、脾静脈と上腸間膜静脈が膵臓の後ろで合流してでき、消化管と脾臓の血液を肝臓へ運ぶ。選択肢で門脈に流れ込むのは脾静脈だけなので、正答は4。ほかはすべて大静脈系に注ぐ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肝静脈は肝臓を通り終えた血液を下大静脈へ運ぶ。門脈とは流れの向きが逆（門脈は肝臓へ入る、肝静脈は肝臓から出る）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "奇静脈は胸壁などの血液を集めて上大静脈に注ぐ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腎静脈は腎臓の血液を下大静脈へ直接注ぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "脾静脈は脾臓・膵臓・胃の一部の血液を集め（下腸間膜静脈も受けることが多い）、上腸間膜静脈と合わさって門脈をつくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "総腸骨静脈は骨盤・下肢の血液を集め、左右が合わさって下大静脈になる。"
+     }
+    ],
+    "key_points": [
+     "門脈＝脾静脈＋上腸間膜静脈（下腸間膜静脈、胃の静脈、胆嚢静脈なども流れ込む）。",
+     "門脈は消化管・脾臓から肝臓へ「入る」血管、肝静脈は肝臓から下大静脈へ「出る」血管。",
+     "腎静脈・総腸骨静脈は下大静脈へ、奇静脈は上大静脈へ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肝門脈系の成り立ち",
+     "note": "門脈はおよそ第2腰椎の高さで上腸間膜静脈と脾静脈が合わさってでき、下腸間膜静脈、胃の静脈、胆嚢からの静脈も受ける。上腸間膜静脈は小腸・大腸の約3分の2・胃の血液を、下腸間膜静脈は下行結腸・S状結腸・直腸の血液を集める。",
+     "reference": "OpenStax Anatomy and Physiology 2e「20.5 Circulatory Pathways」https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+    },
+    {
+     "topic": "肝臓の二重の血液供給",
+     "note": "肝臓には門脈と固有肝動脈の両方から血液が入り、門脈が肝血流のかなりの部分を担う（約75%とする記載があるが、資料により数値に幅がある）。通り終えた血液は肝静脈から下大静脈へ出る。",
+     "reference": "Wikipedia「Hepatic portal vein」https://en.wikipedia.org/wiki/Hepatic_portal_vein"
+    },
+    {
+     "topic": "門脈圧亢進症と側副路",
+     "note": "門脈系と大静脈系の間には吻合（門脈—大静脈吻合）があり、肝硬変などで門脈の圧が上がると、これらが拡張して静脈瘤になり、破れることがある。食道静脈瘤や腹壁の静脈が放射状に浮き出る所見（メドゥーサの頭）が代表的な徴候。",
+     "reference": "Wikipedia「Hepatic portal vein」https://en.wikipedia.org/wiki/Hepatic_portal_vein"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60ptot56-60national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士・作業療法士国家試験 共通 午後問題56～60 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B060",
+     "title": "第60回PT国試 午後第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM060/",
+     "title": "60PM060｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+     "title": "Anatomy and Physiology 2e, 20.5 Circulatory Pathways（OpenStax）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hepatic_portal_vein",
+     "title": "Hepatic portal vein（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肝」の字がつく肝静脈を選びやすいが、肝静脈は肝臓からの出口で下大静脈に注ぐ。門脈に入るのは、消化管と脾臓から来る静脈だけ。",
+   "memory_tip": "門脈は「消化管で吸収したものをまず肝臓へ届ける道」と考える。消化管・脾臓・膵臓から来る静脈は門脈へ、それ以外（腎臓・下肢・胸壁）は大静脈へ、と分ける。"
+  }
+ ]
+}

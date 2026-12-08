@@ -1,0 +1,518 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "評価学／FIM",
+    "ADL評価"
+   ],
+   "stem": "FIMについて正しいのはどれか。2つ選べ。",
+   "choices": [
+    "見当識を評価する。",
+    "社会的交流を評価する。",
+    "見守りが必要な場合は4点と判定する。",
+    "更衣は上半身と下半身を分けて評価する。",
+    "杖を使用して歩行が自立すれば完全自立と判定する。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "FIMは運動13項目と認知5項目の計18項目を、それぞれ1〜7点でつける評価である。認知項目に「社会的交流」があり、セルフケアの更衣は上半身と下半身を別の項目として採点するので、正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "FIMの認知項目は、理解・表出・社会的交流・問題解決・記憶の5つで、見当識の項目はない。見当識はFIMを広げたFAMなどで扱われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "社会的交流は認知5項目の1つ。ほかの人や集団と、ふだんの生活でどのように付き合えているかを、実際の行動で採点する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "見守り・声かけ・準備だけが必要な場合は5点（監視・準備）。4点は手で触れる程度の介助で、本人が75%以上を行う「最小介助」である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "更衣は「更衣・上半身」と「更衣・下半身」の2項目に分かれていて、それぞれ1〜7点で採点する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "杖などの補助具を使って一人でできる場合は、6点の「修正自立」。7点の「完全自立」は、補助具なしで、安全に、常識的な時間内でできる場合である。"
+     }
+    ],
+    "key_points": [
+     "FIMは18項目（運動13・認知5）×1〜7点、合計18〜126点。",
+     "認知5項目は、理解・表出・社会的交流・問題解決・記憶。見当識・注意は入っていない。",
+     "7点＝完全自立、6点＝修正自立（補助具・時間がかかる・安全への配慮）、5点＝監視・準備、4点＝最小介助（75%以上自分で）。",
+     "更衣は上半身・下半身に分けて採点する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIMの採点の段階",
+     "note": "7点＝完全自立（補助具なし・安全・適切な時間内）、6点＝修正自立（補助具・時間延長・安全への配慮が必要）、5点＝監視・準備。4点以下は介助ありで、本人が行う割合で分け、4点は75%以上、3点は50%以上、2点は25%以上、1点は25%未満。国試では5点と4点の境目（人の手が体に触れるかどうか）がよく問われる。",
+     "reference": "PTカコモン 第57回午前86 https://st-toolbox.com/pt-kakomon/q/57-A086"
+    },
+    {
+     "topic": "FIMの運動13項目",
+     "note": "運動13項目は、セルフケア（食事・整容・清拭・更衣上半身・更衣下半身・トイレ動作）、排泄（排尿・排便）、移乗、移動（歩行・車椅子、階段）の各項目からなる。更衣が上下に分かれていることが、選択肢4の根拠になる。",
+     "reference": "明日へブログ 第57回午前86〜90解説 https://asitahe.com/57ptot86-90national-examanation-am/ 、PTカコモン 第57回午前86 https://st-toolbox.com/pt-kakomon/q/57-A086（項目名の一部は要約のみ確認）"
+    },
+    {
+     "topic": "FIMとFAM",
+     "note": "FAMはFIMを広げた評価で、FIMにない見当識などの項目を含む。「見当識はFIMではなくFAMで評価する」と区別しておくと、選択肢1のひっかけに対応できる。",
+     "reference": "理由がわかる国家試験 P57A086 https://ahq-study.com/riyutoku/study/rigaku/P57A086.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot86-90national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題86〜90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A086",
+     "title": "第57回PT国試 午前第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A086.html",
+     "title": "第57回理学療法士国家試験 午前86（理由がわかる国家試験）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "「見守り」を介助ありの4点と考えやすいが、体に触れない見守り・準備は5点。杖は「補助具」なので、歩行が自立していても7点にはならない。",
+   "memory_tip": "6点以上は「人の手がいらない」、5点は「人がそばにいるだけ」、4点以下は「人の手が入る」と、介助者の関わり方で段階を分けて考える。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "整形外科学／アキレス腱断裂",
+    "スポーツ外傷"
+   ],
+   "stem": "アキレス腱断裂について正しいのはどれか。",
+   "choices": [
+    "つま先立ちは可能である。",
+    "受傷好発年齢は10歳代である。",
+    "高齢者では日常活動での受傷が多い。",
+    "術直後から患側の足関節可動域訓練を行う。",
+    "ステロイド注射はアキレス腱断裂を予防する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "アキレス腱断裂は腱の変性を土台に起こり、若い人はスポーツ中に、高齢者はスポーツ以外の日常活動中に受傷することが多い。したがって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腿三頭筋の力が踵に伝わらないため、患側でのつま先立ち（特に片脚）はできない。ほかの底屈筋で少し底屈できるため、見落とされることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "好発は30〜40歳代で、ジャンプ・ダッシュ・踏み込みなどのスポーツ中の受傷が多い。10歳代は多くない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "加齢で腱の変性が進んだ高齢者では、歩行や段差の昇り降りなど、ふだんの動作の負担でも切れることがある。若年層はスポーツ、高齢層は日常活動で受傷しやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "縫合した直後の腱は引っ張りに弱く、背屈すると再断裂や腱の延長につながる。術後はまず底屈位（尖足位）でギプスや装具で固定・保護し、その後、段階的に動かしていく。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ステロイド薬は腱の変性を進め、断裂の危険を高める側の因子である。予防にはならない。"
+     }
+    ],
+    "key_points": [
+     "好発は30〜40歳代のスポーツ中。高齢者は日常活動中の受傷が多い。",
+     "所見：断裂部の陥凹、Thompsonテスト陽性（ふくらはぎを握っても足関節が底屈しない）、患側の片脚つま先立ち不能。",
+     "腱の変性が土台。ステロイド使用や高コレステロールは腱を変性させやすい。",
+     "治療は保存療法（ギプス・装具）と手術療法（縫合）。どちらも初期は底屈位で保護し、段階的に背屈と荷重を進める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Thompsonテスト",
+     "note": "うつ伏せで膝を直角に曲げ、ふくらはぎを握る。正常なら足関節が底屈するが、アキレス腱が断裂していると底屈が起こらない（陽性）。受傷時は「後ろから蹴られた」「ボールが当たった」と感じることが多い。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」（2022年作成）https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    },
+    {
+     "topic": "保存療法と手術療法",
+     "note": "保存療法は再断裂しやすいとされてきたが、ギプス固定期間を短くし早めに適切に荷重することで、再断裂率は手術療法と同程度になってきたとされる。手術療法はふくらはぎの筋力回復が早く、職場復帰も早い傾向がある。手術でもスポーツ復帰には少なくとも5〜6か月程度が必要とされる。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf（同資料はアキレス腱断裂診療ガイドライン2019を引用）"
+    },
+    {
+     "topic": "アキレス腱の構造",
+     "note": "アキレス腱は、浅い所にある腓腹筋と深い所にあるヒラメ筋の腱が合わさったもの（下腿三頭筋の腱）。腓腹筋は膝と足関節をまたぐ二関節筋なので、膝を伸ばしたまま急に強く縮むジャンプや蹴り出しで切れやすい。",
+     "reference": "日本整形外科スポーツ医学会「スポーツ損傷シリーズ 9．アキレス腱断裂」https://jsoa.or.jp/content/images/2023/05/s09-1.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot86-90national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題86〜90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A087",
+     "title": "第57回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A087.html",
+     "title": "第57回理学療法士国家試験 午前87（理由がわかる国家試験）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://jsoa.or.jp/content/images/2023/05/s09-1.pdf",
+     "title": "スポーツ損傷シリーズ 9．アキレス腱断裂（日本整形外科スポーツ医学会、2022年作成）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「術直後から」可動域訓練という言い方に注意。最近は固定期間を短くして早めに動かす方法が広がっているが、縫った直後から背屈方向に動かすわけではない。早期運動の開始時期は資料や施設のプロトコルで表現が違う。",
+   "memory_tip": "若い人は「スポーツで」、高齢者は「ふだんの動作で」。土台にあるのは腱の変性、と原因から考えると選択肢3・5が整理できる。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "整形外科学／骨形成不全症",
+    "小児の骨系統疾患"
+   ],
+   "stem": "骨形成不全症で正しいのはどれか。",
+   "choices": [
+    "遺伝性疾患ではない。",
+    "聴覚障害を合併する。",
+    "四肢・体幹の変形は少ない。",
+    "骨折の頻度は小児期より思春期で高い。",
+    "出生1,000人あたり1～2人の割合である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "骨形成不全症はⅠ型コラーゲンの遺伝子異常による先天性の病気で、骨が折れやすいことに加え、青色強膜・難聴・歯の形成不全などを伴う。難聴（聴覚障害）の合併が正しいので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "多くはⅠ型コラーゲンの遺伝子（COL1A1・COL1A2）の変異で起こる遺伝性疾患。常染色体顕性（優性）遺伝が多いが、潜性（劣性）遺伝の型もある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "難聴は代表的な合併症で、易骨折性・青色強膜とあわせて三徴とされる。軽症の型でも成人期に難聴が出ることが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨折をくり返すことで、長管骨の弯曲や脊柱側弯などの変形が起こりやすい。低身長（成長障害）も伴いやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨折は乳幼児期〜小児期に多く、思春期以降は減っていく傾向がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発症頻度は約2万人に1人とされるまれな病気。出生1,000人に1〜2人ほど多くはない。"
+     }
+    ],
+    "key_points": [
+     "原因はⅠ型コラーゲンの異常（COL1A1・COL1A2）。遺伝性で、常染色体顕性遺伝が多い。",
+     "三徴：易骨折性・青色強膜・難聴。ほかに歯の形成不全、低身長、関節や皮膚の過伸展。",
+     "骨折は小児期に多く、思春期以降に減る。くり返す骨折で弯曲変形・側弯が起こる。",
+     "頻度は約2万人に1人（まれな病気）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Sillence分類",
+     "note": "骨形成不全症の臨床分類で、もとはⅠ〜Ⅳ型だったが、遺伝子異常の発見により型が増えている。生まれてすぐ亡くなる重い型から、ほとんど症状のない型まで幅が広い。Ⅲ型は進行性に変形が強くなる型として知られる。",
+     "reference": "小児慢性特定疾病情報センター「骨形成不全症 概要」https://www.shouman.jp/disease/details/15_02_005/ 、MedlinePlus Genetics \"Osteogenesis imperfecta\" https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/"
+    },
+    {
+     "topic": "骨形成不全症の治療",
+     "note": "内科的には、骨折を減らす目的でビスホスホネート製剤（パミドロネート）の周期的な点滴が行われ、骨密度の増加や骨の痛みの改善も報告されている。外科的には、骨折の整復、変形への骨切り術、長管骨の骨折・変形予防のための髄内釘挿入などがある。",
+     "reference": "小児慢性特定疾病情報センター「骨形成不全症 概要」https://www.shouman.jp/disease/details/15_02_005/"
+    },
+    {
+     "topic": "青色強膜",
+     "note": "白目（強膜）のコラーゲンが薄いため、下の脈絡膜が透けて青〜灰色に見える。軽症の型でよくみられ、骨形成不全症を疑う手がかりになる。",
+     "reference": "MedlinePlus Genetics \"Osteogenesis imperfecta\" https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot86-90national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題86〜90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A088",
+     "title": "第57回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A088.html",
+     "title": "第57回理学療法士国家試験 午前88（理由がわかる国家試験）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.shouman.jp/disease/details/15_02_005/",
+     "title": "骨形成不全症 概要（小児慢性特定疾病情報センター、日本小児内分泌学会文責）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/osteogenesis-imperfecta/",
+     "title": "Osteogenesis imperfecta（MedlinePlus Genetics、米国国立医学図書館）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "頻度の数字は資料により表現が違う（国内の小児慢性特定疾病の資料は「約2万人に1人」、海外の資料は「1万〜2万人に1人」）。いずれにしても「1,000人に1〜2人」よりずっと少ない、と桁で判断する。",
+   "memory_tip": "コラーゲンは骨だけでなく、強膜・耳小骨・歯・皮膚にもある。「コラーゲンが弱い→骨・白目・耳・歯に出る」と原因からつなげて覚える。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／骨粗鬆症",
+    "内科学／骨代謝"
+   ],
+   "stem": "原発性骨粗鬆症について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "男性に多い。",
+    "海綿骨の減少を伴う。",
+    "喫煙は危険因子である。",
+    "低カルシウム血症を伴う。",
+    "骨折好発部位は尺骨である。"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "原発性骨粗鬆症では、代謝の速い海綿骨（骨梁）から先に骨量が減り、喫煙は骨量を減らす危険因子とされる。したがって正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "閉経後のエストロゲン低下で骨吸収が速まるため、女性に多い。男性にも起こるが、閉経後女性が中心である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "海綿骨は表面積が広く骨代謝（骨の入れかわり）が速いので、皮質骨より早く減る。海綿骨の多い椎体に圧迫骨折が起こりやすいのはこのためである。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "喫煙は骨量を減らし、骨折の危険を高める危険因子として挙げられている。過度の飲酒・低体重・ステロイド使用・骨折の既往なども危険因子である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "原発性骨粗鬆症では、血清カルシウム・リンは基準範囲内なのがふつう。値に異常があれば、骨軟化症や副甲状腺の病気など、ほかの原因（続発性）を考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "好発部位は、椎体・大腿骨近位部・橈骨遠位端・上腕骨近位部。前腕で多いのは尺骨ではなく橈骨遠位端である。"
+     }
+    ],
+    "key_points": [
+     "原発性骨粗鬆症は閉経後の女性に多い（エストロゲン低下で骨吸収が増える）。",
+     "海綿骨から先に減る → 椎体圧迫骨折が最も多い。",
+     "好発骨折部位：椎体・大腿骨近位部・橈骨遠位端・上腕骨近位部。",
+     "血清Ca・Pは正常。危険因子：喫煙・過度の飲酒・低体重・ステロイド・骨折既往など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "海綿骨と皮質骨",
+     "note": "海綿骨（骨梁骨）は穴が多く表面積が広いため骨の入れかわりが速く、骨吸収が骨形成を上回ると皮質骨より早く減る。最大骨量は男女とも30歳前後で、閉経後の女性では約10年間、年2%ほどの速さで骨量が減るとされる。",
+     "reference": "MSD Manual Professional Edition \"Osteoporosis\" https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "脆弱性骨折",
+     "note": "立った高さ以下からの転倒など、軽い外力で起こる骨折を脆弱性骨折という。骨粗鬆症で最も多いのは胸椎・腰椎の椎体骨折で、ほかに大腿骨頸部・転子部、橈骨遠位端、頻度は下がるが上腕骨近位部や骨盤にも起こる。",
+     "reference": "MSD Manual Professional Edition \"Osteoporosis\" https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    },
+    {
+     "topic": "原発性と続発性の区別",
+     "note": "はっきりした原因の病気がないものを原発性という。若い人や骨量の低下が強い人では、血清カルシウム・リン・マグネシウムなどを調べて、続発性（内分泌の病気、薬剤、喫煙など）を探す。喫煙は危険因子であると同時に、続発性骨粗鬆症の原因としても挙げられている。",
+     "reference": "MSD Manual Professional Edition \"Osteoporosis\" https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot86-90national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題86〜90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A089",
+     "title": "第57回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A089.html",
+     "title": "第57回理学療法士国家試験 午前89（理由がわかる国家試験）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨がもろい＝血液中のカルシウムも低い」と考えがちだが、原発性骨粗鬆症では血清Caは正常。前腕の骨折は「尺骨」ではなく「橈骨」遠位端（Colles骨折）。",
+   "memory_tip": "骨折しやすい4か所は、体の中心から「背骨（椎体）・股（大腿骨近位部）・肩（上腕骨近位部）・手首（橈骨遠位端）」と、転んだときにつく所・体重がかかる所で覚える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "神経内科学／脳卒中の病巣と症状",
+    "神経解剖／錐体路"
+   ],
+   "stem": "脳梗塞の発生部位と出現する症状の組合せで正しいのはどれか。",
+   "choices": [
+    "Broca領域 ― 遂行機能障害",
+    "右小脳半球 ― 左上下肢の運動失調",
+    "右内包後脚 ― 左上下肢の運動麻痺",
+    "左前頭葉 ― 左半側空間無視",
+    "左放線冠 ― 感覚性失語"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "錐体路（皮質脊髄路）は内包後脚を通り、延髄の下部で反対側へ交叉するので、右内包後脚の梗塞では左上下肢に運動麻痺が出る。組合せが正しいのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Broca領域（左下前頭回）の障害では、話すことが難しくなる運動性（非流暢性）失語が出る。遂行機能障害は主に前頭前野（背外側部）の障害で起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小脳半球の障害は、病巣と同じ側に症状が出る。右小脳半球なら右上下肢の運動失調になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "内包後脚には錐体路が通る。錐体路は延髄で交叉するため、右側の病変では反対側である左上下肢の運動麻痺が出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左半側空間無視は、主に右半球（右頭頂葉など）の障害で起こる。左前頭葉の障害で左側の無視が出ることは少ない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "感覚性（Wernicke）失語は、左上側頭回後部のWernicke領域の障害で起こる。放線冠は皮質と内包を結ぶ白質の通り道で、障害されると主に反対側の運動麻痺が出る。"
+     }
+    ],
+    "key_points": [
+     "錐体路は内包後脚を通り、延髄で交叉 → 大脳・内包の病変は反対側の麻痺。",
+     "小脳半球の病変は同側の運動失調。",
+     "左半側空間無視は右頭頂葉（劣位半球）の病変。",
+     "Broca領域＝運動性失語、Wernicke領域＝感覚性失語。遂行機能障害は前頭前野。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ラクナ梗塞",
+     "note": "細い穿通枝がつまる小さな梗塞で、大脳皮質の症状（失語・無視など）を伴わない。純粋運動性片麻痺、純粋感覚性脳卒中、失調性片麻痺、構音障害・手不器用症候群などの型がある。内包や放線冠の病変では、このような皮質症状のない片麻痺が出やすい。",
+     "reference": "MSD Manual Professional Edition \"Overview of Stroke\" https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    },
+    {
+     "topic": "血管ごとの脳梗塞の症状",
+     "note": "前大脳動脈では反対側の下肢優位の麻痺、尿失禁、意欲低下など。中大脳動脈では反対側の顔面・上肢優位の麻痺と感覚障害、優位半球なら失語、劣位半球なら無視や失行。後大脳動脈では反対側の同名半盲など。椎骨脳底動脈系では運動失調や脳神経症状が出る。",
+     "reference": "MSD Manual Professional Edition \"Overview of Stroke\" https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    },
+    {
+     "topic": "失語の型と病巣",
+     "note": "運動性（Broca）失語は話し方がたどたどしく、理解は比較的保たれる。感覚性（Wernicke）失語は話し方はなめらかだが、言いまちがいが多く理解が悪い。どちらも多くは左半球（優位半球）の病変で起こる。",
+     "reference": "PTカコモン 第57回午前90 https://st-toolbox.com/pt-kakomon/q/57-A090 、理由がわかる国家試験 P57A090 https://ahq-study.com/riyutoku/study/rigaku/P57A090.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot86-90national-examanation-am/",
+     "title": "第57回（R4）理学療法士・作業療法士国家試験 解説【午前問題86〜90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A090",
+     "title": "第57回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57A090.html",
+     "title": "第57回理学療法士国家試験 午前90（理由がわかる国家試験）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke",
+     "title": "Overview of Stroke（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右の病変→左の症状」を機械的に当てはめると選択肢2を選んでしまう。小脳は同側に症状が出る例外として覚える。",
+   "memory_tip": "大脳から出る運動の道（錐体路）は途中で交差するので反対側、小脳は交差を2回くり返す形になるので同じ側、と道筋で考える。"
+  }
+ ]
+}

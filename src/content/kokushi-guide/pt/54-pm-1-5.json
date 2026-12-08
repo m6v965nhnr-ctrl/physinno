@@ -1,0 +1,536 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "運動学／中殿筋・片脚立位"
+   ],
+   "stem": "可動域制限のない患者に図のような肢位をとらせたところ5秒間保持できた。Danielsらの徒手筋力テストにおける段階3以上と推測できる筋はどれか。",
+   "choices": [
+    "左三角筋中部線維",
+    "右上腕二頭筋",
+    "左中殿筋",
+    "右腸腰筋",
+    "右前脛骨筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は左脚で立ち、右脚を床から浮かせた片脚立位で、骨盤は水平のまま5秒保てている。立っている側の左中殿筋が体重を支え続けているので、重力に抗して全可動域を動かせる段階3以上と推測できる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外転位に腕を挙げているのは右腕で、左手は腰に当てているだけ。左の三角筋中部線維が重力に抗して腕を支えている姿勢ではないので、段階3以上とは言えない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "右腕は肘を伸ばしたまま横に挙げている。肘を曲げる動き（上腕二頭筋の働き）を重力に抗して行っている姿勢ではなく、段階3以上と推測する根拠にならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "片脚立位では、浮かせた側の骨盤が重力で下がろうとする。立脚側の中殿筋がそれに抗して骨盤を水平に保つ。5秒保持できたので、左中殿筋は体重分の負荷に抗して働けている。段階3に満たなければ、骨盤が下がる、あるいは体幹を立脚側へ傾けるといった変化（Trendelenburg徴候）が出ると考えられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "右脚は股関節をわずかに曲げ、膝を曲げて足を浮かせている。腸腰筋は働いているが、股関節屈曲の全可動域を重力に抗して動かしたことは示していない。段階3は座位などで全可動域を動かせるかで判定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "浮かせた右足は、足関節を背屈位に保って重力に抗している姿勢ではない。前脛骨筋が全可動域の背屈を重力に抗して行えるかは、この図からは判断できない。"
+     }
+    ],
+    "key_points": [
+     "Danielsの段階3（Fair）は、抵抗を加えなければ重力に抗して全可動域を動かせる状態。",
+     "図の問題は、「どの関節が、どの向きの重力に抗して保たれているか」を関節ごとに見る。",
+     "片脚立位で骨盤を水平に保てれば、立脚側の股関節外転筋（中殿筋）は体重を支えられる強さがあると推測できる。",
+     "正面像は画像の右が患者の左。挙げている腕と立脚側の左右を取り違えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Trendelenburg徴候と中殿筋",
+     "note": "中殿筋・小殿筋は股関節外転筋で、片脚立位のとき骨盤を水平に保つ。弱いと、立脚側の外転筋が骨盤を支えきれず、遊脚側の骨盤が下がる。患者は体幹を立脚側へ傾けて代償することがあり、その場合は骨盤の下がりが目立たなくなる。原因として上殿神経の障害などが挙げられる。",
+     "reference": "Wikipedia “Trendelenburg's sign” https://en.wikipedia.org/wiki/Trendelenburg%27s_sign（本文確認）"
+    },
+    {
+     "topic": "徒手筋力テスト（MMT）の段階",
+     "note": "MMTは0〜5で筋力を評価する。段階3は重力に抗して全可動域、段階4は検者の中等度の抵抗に抗して全可動域を保てる状態。段階4・5は抵抗を加える位置と向きが決まっている（問題2参照）。文献レビューではMMTに一定の信頼性・妥当性があるとされる一方、さらなる検証が必要とも述べられており、結果は他の評価とあわせて解釈する。",
+     "reference": "Cuthbert & Goodheart, Chiropr Osteopat 2007（抄録を確認）https://doi.org/10.1186/1746-1340-15-4、PTカコモン第54回午後第1問 https://st-toolbox.com/pt-kakomon/q/54-B001"
+    },
+    {
+     "topic": "片脚立位で働く筋（股関節外転筋）",
+     "note": "片脚立位では体重の重心が支持脚の股関節の内側に位置するため、外側から骨盤を引き上げる外転筋の働きが要る。重心が立脚側に寄る体幹の傾き（代償）が出ると、外転筋の負担は小さくなる。評価のときは骨盤の高さと体幹の傾きを一緒に見る。",
+     "reference": "Wikipedia “Trendelenburg's sign” https://en.wikipedia.org/wiki/Trendelenburg%27s_sign（本文確認）、明日へブログ解説 https://asitahe.com/54rigaku1-5national-examanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku1-5national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B001",
+     "title": "第54回PT国試 午後第1問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trendelenburg%27s_sign",
+     "title": "Trendelenburg's sign（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1186/1746-1340-15-4",
+     "title": "On the reliability and validity of manual muscle testing: a literature review（Cuthbert & Goodheart, Chiropr Osteopat 2007／PubMed 17341308）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「5秒保持できた＝図に出ている筋全部が段階3以上」と考えない。左右の取り違えと、体重を支えている筋（立脚側）かどうかを見る。挙げている腕は右、立っている脚は左。",
+   "memory_tip": "片脚立位で骨盤が水平＝立っている側の中殿筋が働いている、と立脚側と結びつけて考える。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）段階4の抵抗位置"
+   ],
+   "stem": "Danielsらの徒手筋力テストにおける段階4の検査法で正しいのはどれか。",
+   "choices": [
+    "肩関節屈曲",
+    "肩関節伸展",
+    "肘関節屈曲",
+    "股関節屈曲",
+    "膝関節屈曲"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "段階4・5の検査は、重力に抗する肢位で、決められた位置に運動と逆向きの抵抗を加える。股関節屈曲は、座位で大腿の遠位部に下向き（伸展方向）の抵抗を加える方法で、図4がこれに合う。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節屈曲の抵抗位置は、肘のすぐ近位の上腕遠位部。図は肘より先の前腕にかけているので、てこが長くなり、正しい検査にならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩関節伸展は、腹臥位で肘を伸ばし、上腕の遠位部（肘のすぐ近位）の後面に屈曲方向の抵抗を加える。図は肘を曲げて前腕を立てた肢位で、抵抗の位置も標準とずれており、不適切。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肘関節屈曲の抵抗位置は、前腕遠位部の掌側（屈側）。図は手のあたりを握って斜めに抵抗しており、位置も向きも標準に合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "股関節屈曲は端座位で行い、膝のすぐ近位の大腿遠位部に下向きの抵抗を加える。肢位・抵抗の位置・向きがそろっている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "膝関節屈曲は、腹臥位で膝を曲げた位置から、足関節のすぐ近位の下腿後面に伸展方向の抵抗を加える。図は足関節〜踵のあたりを握っており、標準の位置と違う。"
+     }
+    ],
+    "key_points": [
+     "段階4＝検者の中等度の抵抗に抗して、全可動域を保てる。段階5は強い抵抗に抗する。",
+     "抵抗は運動と逆向きに、決められた位置（多くは運動する骨の遠位端）にかける。",
+     "肩屈曲・肩伸展は上腕遠位、肘屈曲は前腕遠位の掌側、股屈曲は大腿遠位、膝屈曲は下腿遠位の後面。",
+     "抵抗の位置が遠すぎると、てこが長くなって筋力を過小または過大に見積もる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "段階3と段階4の違い",
+     "note": "段階3は抵抗なしで、重力に抗して全可動域を動かせる状態。段階4はこれに検者の中等度の抵抗を加えても保てる状態。つまり段階3の検査肢位は、段階4・5の検査肢位と基本的に同じで、抵抗の有無・強さだけが違う。",
+     "reference": "PTカコモン第54回午後第2問 https://st-toolbox.com/pt-kakomon/q/54-B002、明日へブログ解説 https://asitahe.com/54rigaku1-5national-examanation-pm/（本文確認）"
+    },
+    {
+     "topic": "抵抗を加える位置とてこの長さ",
+     "note": "抵抗をかける位置が運動する骨の遠位に近いほど、てこの腕が長くなり、小さな力でも筋に大きな負荷がかかる。標準の位置を守ることで、検者や回をまたいで結果を比べやすくなる。",
+     "reference": "PTカコモン第54回午後第2問 https://st-toolbox.com/pt-kakomon/q/54-B002（本文確認）"
+    },
+    {
+     "topic": "MMTの信頼性と限界",
+     "note": "MMTは道具がいらず、臨床で広く使われる。100以上の研究を整理した文献レビューでは、神経筋骨格系の評価として一定の信頼性・妥当性があるとされた。一方で、さらに厳密な研究による検証が必要という結論でもあり、MMTだけで判断せず他の評価とあわせて解釈する。",
+     "reference": "Cuthbert & Goodheart, Chiropr Osteopat 2007（抄録を確認）https://doi.org/10.1186/1746-1340-15-4"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku1-5national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B002",
+     "title": "第54回PT国試 午後第2問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1186/1746-1340-15-4",
+     "title": "On the reliability and validity of manual muscle testing: a literature review（Cuthbert & Goodheart, Chiropr Osteopat 2007／PubMed 17341308）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の図は、「肢位」と「抵抗の位置・向き」の両方が合っていて初めて正しい。抵抗の位置が1か所ずれているだけの図が混ざる。",
+   "memory_tip": "抵抗は「動かす骨の遠位端、運動と逆向き」と整理し、肩と肘は上腕・前腕の遠位、股と膝は大腿・下腿の遠位と当てはめる。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "評価学／整形外科テスト（膝）",
+    "整形外科学／半月板（McMurrayテスト）"
+   ],
+   "stem": "この検査はどれか。",
+   "choices": [
+    "外反ストレステスト",
+    "前方引き出しテスト",
+    "内反ストレステスト",
+    "McMurrayテスト",
+    "Lachmanテスト"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "図は、膝を最大屈曲位にし、下腿を内旋または外旋させながら膝を伸ばして、痛みやクリックを調べる手順で、McMurrayテストである。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外反ストレステストは、膝に外反の力を加えて内側側副靱帯の不安定性を見る検査。背臥位で膝を軽く曲げた位置と伸展位の両方で行う。回旋しながら伸ばす図の手技とは違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前方引き出しテストは、背臥位で膝を90°曲げ、脛骨の近位部を前方へ引いて前十字靱帯を見る検査。最大屈曲位から回旋しながら伸ばす手技ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内反ストレステストは、膝に内反の力を加えて外側側副靱帯の不安定性を見る検査。図は内反の力を加えていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝を深く曲げた位置から下腿を回旋させつつ伸ばし、半月板が挟まれて起こる疼痛やクリックを調べる。図のA→B→Cの手順そのもの。一般には、外旋しながら伸ばして症状が出れば内側半月、内旋なら外側半月を疑う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Lachmanテストは、膝を20〜30°曲げた位置で脛骨を前方へ引き出し、前十字靱帯を見る検査。最大屈曲位から始める図とは違う。"
+     }
+    ],
+    "key_points": [
+     "McMurrayテスト：膝を最大屈曲→下腿を回旋→伸展、痛み・クリックで半月板損傷を疑う。",
+     "外旋で症状＝内側半月、内旋で症状＝外側半月を疑う（後方部分）。",
+     "前方引き出し（膝90°屈曲）とLachman（20〜30°屈曲）は前十字靱帯の検査。",
+     "外反ストレス＝内側側副靱帯、内反ストレス＝外側側副靱帯。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "McMurrayテストの手技と判定",
+     "note": "検者は片手で膝の関節裂隙に触れ、もう片手で足を持つ。膝を完全に曲げてから下腿を回旋しつつ伸ばし、触れた手に「コツン」というクリックや痛みを感じれば陽性。内旋は外側半月の後方部分、外旋は内側半月の後方部分を見る、と説明される。",
+     "reference": "Wikipedia “McMurray test” https://en.wikipedia.org/wiki/McMurray_test（本文確認）、明日へブログ解説 https://asitahe.com/54rigaku1-5national-examanation-pm/"
+    },
+    {
+     "topic": "McMurrayテストの診断精度",
+     "note": "手術で確認した研究では、内側半月板損傷に対するMcMurrayテストの感度54%、特異度79%。MRIと比べた別の研究でも、診断の正確さは54%程度で、単独では不十分と報告された。そのため臨床では、問診・関節裂隙の圧痛・画像検査などと組み合わせて判断する。",
+     "reference": "Gupta et al., Ethiop J Health Sci 2016（抄録を確認）https://doi.org/10.4314/ejhs.v26i6.10、Blyth et al., Health Technol Assess 2015（抄録を確認）https://doi.org/10.3310/hta19620"
+    },
+    {
+     "topic": "膝の靱帯テストと検査肢位",
+     "note": "前方引き出し（膝90°屈曲）、Lachman（20〜30°屈曲）は前十字靱帯、後方引き出しは後十字靱帯。側副靱帯のストレステストは、膝を軽く曲げた位置と伸展位の両方で行う。検査名と屈曲角度・見る靱帯をセットで覚えると、図の問題にも対応しやすい。",
+     "reference": "PTカコモン第54回午後第3問 https://st-toolbox.com/pt-kakomon/q/54-B003（本文確認）、明日へブログ解説 https://asitahe.com/54rigaku1-5national-examanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku1-5national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B003",
+     "title": "第54回PT国試 午後第3問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/McMurray_test",
+     "title": "McMurray test（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.4314/ejhs.v26i6.10",
+     "title": "McMurray's Test and Joint Line Tenderness for Medial Meniscus Tear: Are They Accurate?（Ethiop J Health Sci 2016／PubMed 28450773）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3310/hta19620",
+     "title": "Diagnostic accuracy of the Thessaly test ... (Apley's, McMurray's and joint line tenderness) for meniscal tears（Health Technol Assess 2015／PubMed 26243431）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により3、4の問いに答えよ。20歳の男性。運動時に膝関節痛を訴える。実施した検査を図に示す。A 膝を最大屈曲位として B 内旋または外旋しながら伸展し C 疼痛やクリックの有無を調べる",
+   "trap": "図には内旋・外旋の矢印があるため、ストレステストや引き出しテストと混同しやすい。「最大屈曲位から回旋して伸ばす」が決め手。",
+   "memory_tip": "「曲げて、ひねって、伸ばす」と手順で覚える。ひねる＝半月板を挟む、と対応づける。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "整形外科学／半月板損傷",
+    "評価学／McMurrayテスト"
+   ],
+   "stem": "この検査で陽性となった。疑うべき病態はどれか。",
+   "choices": [
+    "外側側副靱帯損傷",
+    "後十字靱帯損傷",
+    "前十字靱帯損傷",
+    "内側側副靱帯損傷",
+    "半月板損傷"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図の検査はMcMurrayテストで、膝を深く曲げて回旋しながら伸ばしたとき、半月板が関節面に挟まれて痛みやクリックが出れば陽性。疑う病態は半月板損傷。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外側側副靱帯損傷は、内反ストレステストで不安定性が出たときに疑う。McMurrayテストは靱帯の緩みを見る検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "後十字靱帯損傷は、後方引き出しテストや、膝90°屈曲位で脛骨が後方へ落ち込むsagサインで疑う。回旋しながら伸ばす手技では評価できない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前十字靱帯損傷は、Lachmanテストや前方引き出しテストで疑う。McMurrayテストは脛骨の前方への動きを見ていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内側側副靱帯損傷は、外反ストレステストで疑う。図は外反の力を加えていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "半月板は大腿骨と脛骨の間にあり、深く曲げて回旋を加えると、損傷部が関節面に挟まれて痛みやクリックが出る。McMurrayテストの陽性は半月板損傷を疑う所見。"
+     }
+    ],
+    "key_points": [
+     "McMurrayテスト陽性（痛み・クリック）→半月板損傷を疑う。",
+     "前十字靱帯：前方引き出し・Lachman。後十字靱帯：後方引き出し・sagサイン。",
+     "側副靱帯：外反ストレス＝内側、内反ストレス＝外側。",
+     "McMurrayテストの診断精度は高くなく、単独では確定できない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半月板の役割と損傷",
+     "note": "半月板は大腿骨と脛骨の間にあり、膝を深く曲げて回旋を加えると、損傷した部分が関節面に挟まれやすい。そのとき痛みやクリックが出るのがMcMurrayテストの陽性所見である。半月板損傷は、膝の痛みの原因として運動時の痛みを訴える若い人でも疑う病態の一つ。",
+     "reference": "PTカコモン第54回午後第4問 https://st-toolbox.com/pt-kakomon/q/54-B004（本文確認）"
+    },
+    {
+     "topic": "McMurrayテストの診断精度",
+     "note": "内側半月板損傷に対するMcMurrayテストの感度54%、特異度79%と報告されている。別の研究でも、診断の正確さは54%程度。陽性・陰性だけで半月板損傷を断定したり除外したりせず、問診・圧痛・画像などとあわせて判断する。",
+     "reference": "Gupta et al., Ethiop J Health Sci 2016（抄録を確認）https://doi.org/10.4314/ejhs.v26i6.10、Blyth et al., Health Technol Assess 2015（抄録を確認）https://doi.org/10.3310/hta19620"
+    },
+    {
+     "topic": "膝の徒手検査と疑う損傷の対応",
+     "note": "検査名と、疑う構造をセットで覚える。前十字靱帯は前方引き出し・Lachman、後十字靱帯は後方引き出し・sagサイン、内側側副靱帯は外反ストレス、外側側副靱帯は内反ストレス、半月板はMcMurray。国試では、図で検査を同定し、疑う病態を答える2問セットで出る。",
+     "reference": "PTカコモン第54回午後第4問 https://st-toolbox.com/pt-kakomon/q/54-B004、明日へブログ解説 https://asitahe.com/54rigaku1-5national-examanation-pm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku1-5national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B004",
+     "title": "第54回PT国試 午後第4問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.4314/ejhs.v26i6.10",
+     "title": "McMurray's Test and Joint Line Tenderness for Medial Meniscus Tear: Are They Accurate?（Ethiop J Health Sci 2016／PubMed 28450773）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3310/hta19620",
+     "title": "Diagnostic accuracy of the Thessaly test ... for meniscal tears（Health Technol Assess 2015／PubMed 26243431）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により3、4の問いに答えよ。20歳の男性。運動時に膝関節痛を訴える。実施した検査を図に示す。A 膝を最大屈曲位として B 内旋または外旋しながら伸展し C 疼痛やクリックの有無を調べる",
+   "trap": "問3で検査を取り違えると連鎖して間違える。靱帯の名前が並ぶ選択肢の中に、半月板損傷は1つだけ。",
+   "memory_tip": "「ひねって挟む検査＝半月板」「引き出す・ストレスをかける検査＝靱帯」と大きく二分して考える。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "評価学／肩関節のテスト（lift-offテスト）",
+    "運動学／腱板筋（肩甲下筋）"
+   ],
+   "stem": "20歳の男性。肩関節の疼痛を訴えている。図に示した状態から手背を腰部から離すように指示したところ、離すことができなかった。筋力低下が疑われるのはどれか。",
+   "choices": [
+    "棘下筋",
+    "棘上筋",
+    "肩甲下筋",
+    "小円筋",
+    "上腕二頭筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は手背を腰に当てた、肩を伸展・内旋した肢位。ここから手背を腰から離すには、さらに肩を内旋する力が必要で、これはlift-offテスト。離せないときは、腱板で唯一の内旋筋である肩甲下筋の筋力低下を疑う。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は肩関節の外旋筋。手背を腰から離す内旋の動きには働かない。弱いと外旋が弱くなり、外旋ラグ徴候などで見る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘上筋は主に肩関節の外転（特に初期）に働く。弱さはEmpty Canテストやdrop armサイン（外転位から腕をゆっくり下ろせない）で見る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肩甲下筋は肩関節の内旋筋。手背を腰に当てた位置は肩が内旋した位置で、そこから手を離すにはさらに内旋させる必要がある。離せなければ肩甲下筋の筋力低下（または腱の断裂）を疑う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小円筋は棘下筋とともに肩関節の外旋筋。内旋動作を見るlift-offテストの対象ではない。弱さは外旋の抵抗テストやHornblower徴候で見る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕二頭筋の主な作用は肘関節の屈曲と前腕の回外で、肩の内旋筋ではない。長頭腱の障害はSpeedテストやYergasonテストで見る。"
+     }
+    ],
+    "key_points": [
+     "lift-offテスト：手背を腰に当てた位置から、手を後ろへ離す。肩甲下筋（内旋筋）の評価。",
+     "腱板（SITS）のうち、内旋は肩甲下筋だけ。棘下筋・小円筋は外旋、棘上筋は外転。",
+     "棘上筋：drop arm・Empty Can、棘下筋・小円筋：外旋ラグ・Hornblower、二頭筋：Speed・Yergason。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "lift-offテストの成り立ち",
+     "note": "Gerberらが1991年に、肩甲下筋腱の単独断裂16例の臨床像とともに報告した。受傷は、内転位の腕に無理に伸展または外旋が加わって起こり、前方の肩の痛み、内旋筋力の低下、外旋の増加がみられた。手を背中から離せない所見が、臨床的に意味のある断裂の診断や除外に有用とされた。",
+     "reference": "Gerber & Krushell, J Bone Joint Surg Br 1991（抄録を確認）https://doi.org/10.1302/0301-620X.73B3.1670434"
+    },
+    {
+     "topic": "肩甲下筋の解剖と作用",
+     "note": "肩甲下筋は肩甲骨の前面（肩甲下窩）から起こり、上腕骨の小結節に付く。上腕骨を内旋し、内転にも働き、肩関節の安定にも関わる。上・下肩甲下神経（C5〜6）が支配する。lift-offテストが代表的な検査で、belly-pressテストやbear-hugテストなども用いられる。",
+     "reference": "Wikipedia “Subscapularis muscle” https://en.wikipedia.org/wiki/Subscapularis_muscle（本文確認）"
+    },
+    {
+     "topic": "腱板断裂の徒手検査の限界",
+     "note": "腱板病変の徒手検査を調べたシステマティックレビューでは、多くの検査が単独では正確に診断できないとされた。そのうえで、lift-offテスト、belly-pressテスト、Napoleonテストなどの陽性は、腱板断裂の疑いを高める可能性があると述べられている。徒手検査は、問診や画像とあわせて用いる。",
+     "reference": "Hughes et al., Aust J Physiother 2008（抄録を確認）https://doi.org/10.1016/s0004-9514(08)70022-9"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku1-5national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午後問題1～5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B005",
+     "title": "第54回PT国試 午後第5問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1302/0301-620X.73B3.1670434",
+     "title": "Isolated rupture of the tendon of the subscapularis muscle. Clinical features in 16 cases（Gerber & Krushell, J Bone Joint Surg Br 1991／PubMed 1670434）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Subscapularis_muscle",
+     "title": "Subscapularis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0004-9514(08)70022-9",
+     "title": "Most clinical tests cannot accurately diagnose rotator cuff pathology: a systematic review（Hughes et al., Aust J Physiother 2008／PubMed 18721119）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手を後ろへ離す」という動きから、肩の伸展筋（三角筋後部など）を思い浮かべやすいが、手背が腰に当たった肢位では内旋が決め手。腱板筋を作用ごとに整理しておく。",
+   "memory_tip": "腱板は、内旋＝肩甲下筋、外旋＝棘下筋・小円筋、外転＝棘上筋、と作用で分ける。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

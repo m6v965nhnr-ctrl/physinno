@@ -1,0 +1,562 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "運動学／歩行分析",
+    "運動学／床反力"
+   ],
+   "stem": "正常歩行時の床反力で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "垂直分力は2峰性の波形を示す。",
+    "垂直分力の最小値は体重と等しくなる。",
+    "左右分力は立脚中期には外向きに働く。",
+    "前後分力は荷重反応期には前向きに働く。",
+    "前後分力のピーク値は速度が遅くなると小さくなる。"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正常歩行の垂直分力は、立脚の前半と後半に体重を超える山が2つあるM字型（2峰性）になる。前後分力のピーク（ブレーキと推進）は、ゆっくり歩くほど小さくなる。正答は1と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "垂直分力は、荷重応答期ごろと立脚終期ごろに体重を上回る2つの山があり、その間の立脚中期に谷ができる。この形をM字型（2峰性）と呼ぶ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "立脚中期の谷では、体の重心が最も高い位置から下がり始めるため、床を押す力が抜けて垂直分力は体重より小さくなる。最小値は体重と同じではなく、体重を下回る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "片脚で支えている間、床反力の左右分力は、体を正中（内側）へ押し戻す向き、つまり内向きに働く。外向きになるのは踵接地の直後のごく短い時間だけである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "荷重応答期は前に進む体にブレーキをかける時期で、前後分力は後ろ向き（制動）に働く。前向き（推進）の力が出るのは立脚の後半（立脚終期〜前遊脚期）である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ゆっくり歩くと、1歩ごとの減速と加速が小さくなるため、制動と推進のピーク値はどちらも小さくなる。健常成人を遅い・ふつう・速いの3速度で比べた研究でも、体重で割ったピーク値は速度が遅いほど低かった。"
+     }
+    ],
+    "key_points": [
+     "垂直分力＝M字型（2峰性）。2つの山は体重より大きく、立脚中期の谷は体重より小さい。",
+     "前後分力＝前半は後ろ向き（制動）、後半は前向き（推進）。",
+     "左右分力＝立脚期の大部分で内向き（正中方向）。",
+     "歩行速度が遅いほど、垂直分力の山と谷の差も、前後分力のピークも小さくなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "床反力の3分力のまとめ",
+     "note": "床反力は、垂直・前後・左右の3つの成分に分けて見る。垂直分力はM字型、前後分力は前半が制動・後半が推進、左右分力は主に内向き。国試では、各分力の向きと、どの相で山や谷になるかがよく問われる。",
+     "reference": "解説サイト3つ（明日へブログ・PTカコモン・コクシメイク）で一致を確認。https://st-toolbox.com/pt-kakomon/q/61-B021"
+    },
+    {
+     "topic": "歩行速度と前後分力（ピーク値と力積）",
+     "note": "健常者203人の歩行データでは、体重で割った前後分力のピーク値は、歩く速度が遅いほど小さかった。一方、力を時間で積み重ねた量（力積）で見ると、遅い歩行では立脚期が長くなる分が打ち消し合い、速度による差は出なかった。「ピーク値」と「力積」で結論が変わることがあるので、言葉を区別して読む。",
+     "reference": "Deffeyes JE, Peters DM. Time-integrated propulsive and braking impulses do not depend on walking speed. Gait Posture 2021;88:258-263. https://pmc.ncbi.nlm.nih.gov/articles/PMC8316424/"
+    },
+    {
+     "topic": "歩行周期の相（ランチョ・ロス・アミーゴ方式）",
+     "note": "立脚期は、初期接地→荷重応答期→立脚中期→立脚終期→前遊脚期の順に分ける。荷重応答期は体重を受け止めて衝撃を吸収する時期、立脚終期は踵が上がって前へ進む力を出す時期。床反力の山・谷は、この相の名前とセットで覚えると混乱しにくい。",
+     "reference": "解説サイト（PTカコモン）の相の記載を確認。https://st-toolbox.com/pt-kakomon/q/61-B021"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku21-25national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B021",
+     "title": "第61回PT国試 午後第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM021/",
+     "title": "61PM021｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8316424/",
+     "title": "Time-integrated propulsive and braking impulses do not depend on walking speed（Gait & Posture 2021）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最小値＝体重」は、静かに立っているときの床反力（体重と等しい）と混同させるひっかけ。歩行中は重心が上下に動くので、谷は体重より小さくなる。また、荷重応答期を「前に進み始める時期」と考えると、前後分力の向きを逆に覚えやすい。",
+   "memory_tip": "「着くときはブレーキ（後ろ向き）、離れるときはアクセル（前向き）」と、前後分力を車の運転にたとえて整理する。垂直分力は、重心が下がって受け止める時と、蹴り出す時の2回だけ体重を超える。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "理学療法治療学／歩行補助具",
+    "義肢装具学／松葉杖の調整"
+   ],
+   "stem": "松葉杖の一般的な設定で正しいのはどれか。",
+   "choices": [
+    "肘関節を伸展位で握る。",
+    "握りの高さは大転子とする。",
+    "脇当てと腋窩を隙間なく設定する。",
+    "杖は身長から50 cm引いた長さとする。",
+    "杖先は立位でつま先の前方5 cmに置く。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "松葉杖の握りは、大転子の高さに合わせるのが一般的な設定である。こうすると肘が軽く曲がり、手で体重を支えやすい。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘を伸ばしきった位置で握ると、握りを押し下げて体重を支える余地がなくなる。握ったときに肘が軽く曲がる（約30度。資料により15〜30度）ように合わせる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "握りを大転子の高さにすると、肘が軽く曲がった状態で握りを押せるので、上肢で体重を支えやすい。体重は脇ではなく手で支えるのが基本である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脇当てを腋窩にぴったり付けると、腋窩を通る神経（とくに橈骨神経）が圧迫され、いわゆる松葉杖麻痺の原因になる。脇当ては腋窩から2〜3横指（約5cm）下にあける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "50cm引くと杖が短すぎて、前かがみの姿勢になる。全長の目安は「身長−約40cm（41cmとする資料もある）」または「身長×0.77」である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "つま先の前方5cmでは体に近すぎて、支える面（支持基底面）が狭い。杖先はつま先の前方約15cm、さらに外側にも離して置く。"
+     }
+    ],
+    "key_points": [
+     "握り＝大転子の高さ、肘は軽く屈曲（約30度）。",
+     "脇当て＝腋窩から2〜3横指（約5cm）下。体重は手で支える。",
+     "全長の目安＝身長−約40cm、または身長×0.77。",
+     "杖先＝つま先の前方約15cm・外側に離して置く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "松葉杖の長さの決め方",
+     "note": "米国の研究では、身長の77%、または身長−16インチ（40.6cm）が、熟練した理学療法士の合わせた長さをよく予測した。日本の教科書や解説で「身長−40cm」「身長−41cm」と書き方が違うのは、この40.6cmを丸めた違いと考えられる。メーカーの目盛りどおりの長さは、半数以上の人で調整が必要だったという報告もあり、最後は本人に合わせて確認する。",
+     "reference": "Bauer DM ほか. A comparative analysis of several crutch-length-estimation techniques. Phys Ther 1991;71(4):294-300（PubMedで要約のみ確認）https://doi.org/10.1093/ptj/71.4.294 ／ Taweel N ほか. Orthop Nurs 2023;42(5):291-294（要約のみ確認）https://doi.org/10.1097/NOR.0000000000000969"
+    },
+    {
+     "topic": "松葉杖麻痺（腋窩での神経圧迫）",
+     "note": "腋窩に体重をかけて松葉杖を使うと、腋窩を通る神経が圧迫されて、手や指が伸ばせなくなる（下垂手）などのまひが起こることがある。報告では橈骨神経が主に障害される例が多い。予防の基本は、脇当てを腋窩から離し、体重を握りで支えること。",
+     "reference": "Poddar SB ほか. Bilateral predominant radial nerve crutch palsy. Clin Orthop Relat Res 1993;(297):245-6（PubMedで要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/8242940/ ／ MSDマニュアル プロフェッショナル版 Mononeuropathies https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/mononeuropathies"
+    },
+    {
+     "topic": "杖先の位置は資料で少し違う",
+     "note": "日本の国試向けの説明では「つま先の前方15cm・外側15cm」が多い。一方、海外の医学書では「前方約15cm・靴の外側約5cm」としている。前方約15cmは共通で、5cmが誤りという点は変わらない。",
+     "reference": "MSDマニュアル プロフェッショナル版 Therapeutic and Assistive Devices（Fitting Underarm Crutches）https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku21-25national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B022",
+     "title": "第61回PT国試 午後第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM022/",
+     "title": "61PM022｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices",
+     "title": "Therapeutic and Assistive Devices（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/71.4.294",
+     "title": "A comparative analysis of several crutch-length-estimation techniques（Phys Ther 1991）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8242940/",
+     "title": "Bilateral predominant radial nerve crutch palsy. A case report（Clin Orthop Relat Res 1993）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「隙間なく」「伸展位」は、しっかり支えられそうに見えて誤り。腋窩で体重を受けると神経を圧迫する。また「50cm」「5cm」は、正しい値（約40cm、約15cm）に近い数字を混ぜたひっかけ。",
+   "memory_tip": "上から順に「脇は指2〜3本あける・握りは大転子・杖先は前に15cm」と、体の上から下へ並べて覚える。全長は「身長から40cmくらい引く」。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "臨床医学／ロコモティブシンドローム",
+    "老年学／サルコペニア・フレイル"
+   ],
+   "stem": "ロコモーティブシンドローム〈ロコモ〉で正しいのはどれか。",
+   "choices": [
+    "社会的な脆弱性を含む。",
+    "サルコペニアは一因となる。",
+    "ロコモ度には5段階がある。",
+    "診断には筋力測定が必須である。",
+    "ロコモーショントレーニング〈ロコトレ〉として閉眼でスクワットを行う。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ロコモは、骨・関節・筋肉・神経などの運動器の障害で、立つ・歩くといった移動機能が低下した状態。筋肉量と筋力が落ちるサルコペニアは、その原因の1つになる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "社会的な面（閉じこもり・孤立など）まで含むのはフレイルの考え方。フレイルは身体・精神心理・社会の3つの面をもつが、ロコモは運動器の障害による移動機能の低下に限った概念である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ロコモの構成要素には、骨（骨粗鬆症）、関節や椎間板（変形性関節症・変形性脊椎症）とならんで、筋肉と神経が含まれる。筋肉量・筋力が落ちるサルコペニアは、ロコモの一因となる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ロコモ度は、ロコモ度1・2・3の3段階。ロコモ度3は2020年に追加され、身体的フレイルに相当する段階とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "判定は、立ち上がりテスト、2ステップテスト、ロコモ25（質問票）の3つのロコモ度テストで行い、どれか1つでも当てはまればロコモとする。筋力計などによる筋力測定は必須ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ロコトレは、開眼での片脚立ちとスクワットの2つが基本。目を閉じると転倒の危険が高くなるので、閉眼では行わない。必要なら机などにつかまって行う。"
+     }
+    ],
+    "key_points": [
+     "ロコモ＝運動器の障害による移動機能の低下（日本整形外科学会が2007年に提唱）。",
+     "ロコモ度テストは3つ（立ち上がり・2ステップ・ロコモ25）、ロコモ度は3段階。",
+     "ロコトレは2つ（開眼片脚立ち・スクワット）。",
+     "社会的な面まで含むのはフレイル。サルコペニアは筋肉に限った概念で、ロコモの一因。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ロコモ度テストの判定基準",
+     "note": "立ち上がりテストは、40cmの台から片脚で立てなければロコモ度1、20cmの台から両脚で立てなければロコモ度2、40cmの台から両脚で立てなければロコモ度3。2ステップ値はロコモ度1が1.3未満、ロコモ度2が1.1未満、ロコモ25はロコモ度1が7点以上、ロコモ度2が16点以上。複数当てはまるときは、最も進んだ段階を結果とする。",
+     "reference": "ロコモ チャレンジ！推進協議会（日本整形外科学会）ロコモ度判定 https://locomo-joa.jp/check/judge/ 、立ち上がりテスト https://locomo-joa.jp/check/test/stand-up ／ Ikemoto T, Arai YC. Locomotive syndrome: clinical perspectives. Clin Interv Aging 2018;13:819-827 https://pmc.ncbi.nlm.nih.gov/articles/PMC5933401/"
+    },
+    {
+     "topic": "ロコトレ（ロコモーショントレーニング）",
+     "note": "片脚立ちは左右1分ずつを1日3セット、スクワットは5〜6回を1日3セットが目安。転倒を防ぐため、つかまれるものがある場所で行い、スクワットは膝の曲がりが90度を大きく超えないようにする。ヒールレイズやフロントランジは、ロコトレに追加する運動として紹介されている。",
+     "reference": "ロコモ チャレンジ！推進協議会 ロコトレ https://locomo-joa.jp/check/locotre/"
+    },
+    {
+     "topic": "フレイルとロコモの関係",
+     "note": "フレイルは、高齢期に生理的な予備力が落ちて要介護の手前にある状態で、身体的・精神心理的・社会的の3つの面がある。ロコモはフレイルより若い時期から始まり、運動器が原因の身体的フレイルと深く関係する。ロコモ度3が身体的フレイルに相当するとされる。",
+     "reference": "ロコモ チャレンジ！推進協議会 ロコモとは https://locomo-joa.jp/locomo/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku21-25national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B023",
+     "title": "第61回PT国試 午後第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM023/",
+     "title": "61PM023｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://locomo-joa.jp/check/judge/",
+     "title": "ロコモ度判定（ロコモ チャレンジ！推進協議会／日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://locomo-joa.jp/locomo/",
+     "title": "ロコモとは（ロコモ チャレンジ！推進協議会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://locomo-joa.jp/check/locotre/",
+     "title": "ロコトレ（ロコモ チャレンジ！推進協議会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5933401/",
+     "title": "Locomotive syndrome: clinical perspectives（Clin Interv Aging 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/locomotive-syndrome/shindan.html",
+     "title": "ロコモティブシンドロームの診断（健康長寿ネット）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "ロコモ・フレイル・サルコペニアの範囲の違いを入れ替えるひっかけ。また、古い資料ではロコモ度が2段階（1・2）のまま書かれていることがある。現在は2020年にロコモ度3が加わり3段階。",
+   "memory_tip": "範囲の広さで並べる。サルコペニア（筋肉だけ）＜ロコモ（運動器全体）＜フレイル（体・心・社会）。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "評価学／感覚検査",
+    "神経学／深部感覚"
+   ],
+   "stem": "深部感覚検査で使用する器具はどれか。",
+   "choices": [
+    "音叉",
+    "試験管",
+    "ノギス",
+    "つまようじ",
+    "モノフィラメント"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "深部感覚は、位置覚・運動覚・振動覚。このうち振動覚は、音叉（ふつう128Hz）を骨の出っぱりに当てて調べる。器具を使う深部感覚の検査は音叉なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "振動させた音叉を、内果や指の関節などの骨の出っぱりに当て、振動を感じるか、いつ止まったと感じるかを調べる。振動覚は深部感覚に含まれ、脊髄の後索を通って伝わる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "温水と冷水を入れた試験管は、温度覚の検査に使う。温度覚は表在感覚で、脊髄視床路を通る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ノギスは、2点を同時に当てて区別できる最小の距離を測る、二点識別覚の検査に使う。二点識別覚は複合感覚（皮質性感覚）に分類される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "つまようじなど先のとがったものは、痛覚の検査に使う。痛覚は表在感覚である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "モノフィラメント（Semmes-Weinstein）は、一定の力で曲がるナイロンの糸を皮膚に当てて、触圧覚を調べる。表在感覚の検査で、糖尿病の足の感覚低下の確認にもよく使われる。"
+     }
+    ],
+    "key_points": [
+     "深部感覚＝位置覚・運動覚・振動覚。振動覚だけ音叉を使う。",
+     "位置覚・運動覚は、器具を使わず、目を閉じて関節を他動的に動かして答えてもらう。",
+     "表在感覚：痛覚（つまようじ・ピン）、温度覚（試験管）、触覚（筆・綿）、触圧覚（モノフィラメント）。",
+     "複合感覚：二点識別覚（ノギス）、立体認知など。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚の伝導路",
+     "note": "振動覚と位置覚は、脊髄の後索から内側毛帯を通って伝わる。痛覚と温度覚は脊髄視床路を通る。そのため、後索が障害されると振動覚・位置覚が低下し、目を閉じるとふらつく（Romberg徴候）ことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版 How to Assess Sensation https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation"
+    },
+    {
+     "topic": "振動覚・位置覚の検査のしかた",
+     "note": "振動覚は128Hzの音叉を軽くたたいて関節の上に当て、振動が止まったと感じた時点を答えてもらい、検者が感じる時点と比べる。位置覚は、目を閉じてもらい、指先やつま先の末節を数度だけ上か下に動かして、向きを答えてもらう。わからなければ動きを大きくしていく。",
+     "reference": "MSDマニュアル プロフェッショナル版 How to Assess Sensation https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation"
+    },
+    {
+     "topic": "モノフィラメントと糖尿病の足",
+     "note": "10gのモノフィラメントを足の決められた部位に、曲がるまで押し当てる検査は、同じ強さの圧刺激を再現しやすい。この刺激を感じられない人は、足潰瘍のリスクが高いとされる。128Hzの音叉による振動覚の検査とあわせて、糖尿病のフットチェックに使われる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Complications of Diabetes Mellitus https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku21-25national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B024",
+     "title": "第61回PT国試 午後第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM024/",
+     "title": "61PM024｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-sensation",
+     "title": "How to Assess Sensation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus",
+     "title": "Complications of Diabetes Mellitus（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "音叉は「耳の検査の道具」という印象があるが、感覚検査では振動覚（深部感覚）に使う。また、ノギスは「数値を測る＝深い検査」と思わせるが、二点識別覚は複合感覚。",
+   "memory_tip": "「深部は骨で感じる」と考える。音叉を骨に当てる振動覚が深部感覚、皮膚に当てる道具（ようじ・試験管・フィラメント）は表在感覚。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "神経内科学／Guillain-Barré症候群",
+    "臨床医学／末梢神経障害"
+   ],
+   "stem": "Guillain-Barré 症候群で適切なのはどれか。",
+   "choices": [
+    "深部腱反射は亢進する。",
+    "小児期に多い疾患である。",
+    "神経伝導速度は保たれる。",
+    "感覚障害は四肢中枢部に強くみられる。",
+    "呼吸器の感染症を契機に発症することが多い。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "Guillain-Barré症候群（GBS）は、約7割で発症前4週間以内に感染症があり、その約6割はかぜなどの上気道感染である。呼吸器の感染を契機に発症することが多いので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GBSは末梢神経（下位運動ニューロン）の障害なので、深部腱反射は低下〜消失する（約98%）。亢進は上位運動ニューロン障害の特徴である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "子どもにも起こるが、小児に多い病気ではない。全年齢でみられ、男性にやや多く、高齢になるほど発症率が上がる。日本の調査では平均年齢は約39歳。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "日本で最も多い脱髄型（約6割）では、神経伝導速度が低下し、遠位潜時の延長や伝導ブロックがみられる。軸索型では主に活動電位の振幅が小さくなる。「保たれる」は一般的な説明として誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "しびれなどの感覚障害は、手のひらや足の裏など四肢の遠位部から出ることが多い。感覚障害は運動まひより軽いことが多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "約7割で発症前4週間以内に先行感染があり、そのうち約6割が上気道感染、約2割が下痢などの消化器感染（Campylobacter jejuniなど）である。感染の1〜4週後に発症することが多い。"
+     }
+    ],
+    "key_points": [
+     "先行感染：約7割。上気道感染が最多（約6割）、次いで消化器感染（約2割、Campylobacter）。",
+     "左右対称の弛緩性まひ。腱反射は低下〜消失。感覚障害は軽く、遠位にしびれ。",
+     "髄液は蛋白細胞解離。重症例では呼吸筋まひで人工呼吸が必要になる。",
+     "神経伝導検査：脱髄型は伝導速度低下、軸索型は振幅低下。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GBSの疫学（日本）",
+     "note": "日本の統計では、人口10万人あたり年1.15人、男女比は3：2、平均年齢は39.1歳。全年齢層に起こり、高齢者では10歳上がるごとに約20%増えるという海外の報告がある。電気生理学的な病型は、脱髄型57.6%、軸索型18.5%、混合型21.3%だった。",
+     "reference": "日本神経学会「ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013」総論 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf"
+    },
+    {
+     "topic": "呼吸筋まひと人工呼吸",
+     "note": "GBSは呼吸筋まひまで進むことがあり、日本の全国調査では13.3%が人工呼吸管理を必要とした。海外の医学書では約20%とされ、肺活量（努力性肺活量）を6〜8時間ごとに測り、15mL/kgを下回れば挿管を考えるとしている。急性期のリハビリでは呼吸状態の確認が大切になる。",
+     "reference": "日本神経学会 GBS診療ガイドライン2013 臨床的事項 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_03.pdf ／ MSDマニュアル プロフェッショナル版 Guillain-Barré Syndrome https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barré-syndrome-gbs"
+    },
+    {
+     "topic": "先行感染と病型の関係",
+     "note": "Campylobacter jejuni感染のあとには、運動神経が中心に障害される軸索型（AMAN）が多く、感覚障害を欠くことが多い。Fisher症候群（眼筋まひ・運動失調・腱反射消失）では、先行感染の約9割が上気道感染とされる。",
+     "reference": "日本神経学会 GBS診療ガイドライン2013 臨床的事項 https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku21-25national-expmanation-pm/",
+     "title": "第61回理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B025",
+     "title": "第61回PT国試 午後第25問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM025/",
+     "title": "61PM025｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_02.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 Ⅰ-01 総論（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/gbs/sinkei_gbs_2013_03.pdf",
+     "title": "ギラン・バレー症候群、フィッシャー症候群診療ガイドライン2013 Ⅰ-02 臨床的事項（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barré-syndrome-gbs",
+     "title": "Guillain-Barré Syndrome（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Campylobacter腸炎が有名なので「消化器感染が多い」と思いがちだが、数では上気道（呼吸器）感染のほうが多い。また、Campylobacter感染後の軸索型GBSでは、経過中に腱反射が亢進することがあると診療ガイドラインに書かれている。ただし一般的な特徴は「低下〜消失」で、国試の選択肢1は×でよい。",
+   "memory_tip": "「かぜのあとに、足から上ってくる、反射のない、だらんとしたまひ」と、発症の流れで覚える。"
+  }
+ ]
+}

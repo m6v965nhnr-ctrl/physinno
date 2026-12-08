@@ -1,0 +1,515 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "内部障害理学療法／呼吸理学療法",
+    "内科学／COPD"
+   ],
+   "stem": "口すぼめ呼吸の指導で正しいのはどれか。",
+   "choices": [
+    "吸気を延長させる。",
+    "呼吸数を増加させる。",
+    "COPD患者に適用する。",
+    "機能的残気量を増加させる。",
+    "頰を膨らませるように指導する"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "口すぼめ呼吸は、息を吐くときに唇を軽くすぼめて出口を細くし、気道の中の圧を保つことで、吐くときにつぶれやすい細い気道（末梢気道）の虚脱を防ぐ方法である。主な対象はCOPDで、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長くするのは吸気ではなく呼気。鼻から吸い、口をすぼめて吸気より長い時間（目安は吸気の2〜3倍程度）をかけてゆっくり吐く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "呼気が長くなるので、呼吸はゆっくり深くなり、呼吸数は減る（1回換気量は増える方向）。増加させるのは向きが逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "COPDでは呼気時に末梢気道がつぶれて空気を吐き出しにくい。口すぼめ呼吸で気道内圧を保つと呼出しやすくなり、呼吸困難の軽減に役立つので、COPD患者に指導する代表的な呼吸法である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "狙いは、空気をしっかり吐き出して肺に空気が残る状態（エアトラッピング・過膨張）を減らす方向であり、機能的残気量を増やすことではない。実際の呼気終末の肺の量の変化は人によって差があり、研究でも一定しない（資料により「減らす」「大きくは変えず増加を防ぐ」と表現が違う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頰は膨らませず、唇を軽くすぼめて（口笛を吹くような口の形で）ゆっくり吐くよう指導する。"
+     }
+    ],
+    "key_points": [
+     "口すぼめ呼吸は「呼気」の工夫。鼻から吸って、口をすぼめて長く吐く。",
+     "効果の向き：呼気延長・呼吸数減少・1回換気量増加・エアトラッピング軽減。",
+     "主な対象はCOPD（呼気時に末梢気道がつぶれやすい閉塞性換気障害）。",
+     "頰は膨らませない。唇を軽くすぼめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "COPDの肺機能の特徴",
+     "note": "COPDでは息を吐き出しにくいため、1秒量・1秒率が下がり、肺に空気が残って残気量・残気率が増える（過膨張）。ガス交換も悪くなり、進むとPaO2が下がり、PaCO2が上がることがある。国試では、どの値が「増える」か「減る」かの向きがよく問われる。",
+     "reference": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）https://asitahe.com/60rigaku36-40national-examanation-am/"
+    },
+    {
+     "topic": "口すぼめ呼吸と運動時の呼吸困難",
+     "note": "COPD患者8人の研究では、口すぼめ呼吸で安静時も運動時も、ゆっくり深い呼吸パターンになった。一方、運動時の息切れへの効果は人によってばらつき、呼気終末の肺の量の変化と関係していた。誰にでも同じように効くわけではない点も押さえておく。",
+     "reference": "Spahija J, et al. Effects of imposed pursed-lips breathing on respiratory mechanics and dyspnea at rest and during exercise in COPD. Chest 2005;128:640-50. https://doi.org/10.1378/chest.128.2.640（PubMed 要約のみ確認）"
+    },
+    {
+     "topic": "横隔膜呼吸（腹式呼吸）との組み合わせ",
+     "note": "COPD患者17人の研究では、横隔膜呼吸、および横隔膜呼吸と口すぼめ呼吸の組み合わせで、1回換気量が増え呼吸数が減った。ただし胸と腹の動きのずれ（非同期）は増え、息切れは変わらなかった。横隔膜呼吸は重症例で負担になることもあり、患者ごとに合うかを確かめて使う。",
+     "reference": "Mendes LPS, et al. Effects of Diaphragmatic Breathing With and Without Pursed-Lips Breathing in Subjects With COPD. Respir Care 2019;64:136-144. https://doi.org/10.4187/respcare.06319（PubMed 要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku36-40national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A036",
+     "title": "第60回PT国試 午前第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM036/",
+     "title": "60AM036｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1378/chest.128.2.640",
+     "title": "Spahija J, et al. Chest 2005（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.4187/respcare.06319",
+     "title": "Mendes LPS, et al. Respir Care 2019（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「吸気を延長」「呼吸数を増加」「機能的残気量を増加」は、どれも効果の向きを逆にした言い方。どの選択肢も、もっともらしい専門用語に向きだけ逆を混ぜている。",
+   "memory_tip": "口すぼめ呼吸は「すぼめて、ゆっくり、長く吐く」。吐く・減る（呼吸数・空気の残り）の方向にそろえて考える。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "内部障害理学療法／ICU・急性期",
+    "評価学／筋力評価"
+   ],
+   "stem": "MRC sum scoreで評価できるのはどれか。",
+   "choices": [
+    "ICU-AW",
+    "意識障害",
+    "嚥下障害",
+    "入院関連能力低下［HAD〈Hospitalization Associated Disability〉］",
+    "抑うつ"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "MRC sum scoreは、左右の上下肢の6つの筋群（計12筋群）を徒手筋力テストの考え方で0〜5点で採点し、合計0〜60点で全身の筋力を表す指標。48点未満がICU獲得性筋力低下（ICU-AW）の診断の目安に使われるので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ICU-AWは、重い病気の治療中に生じる左右対称の四肢の筋力低下。MRC sum scoreで筋力を数値にして評価し、48点未満を目安とする。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MRC sum scoreは筋力の指標で、意識の評価には使わない。意識障害はGCSやJCSで評価する。むしろ、意識が保たれて指示に従えることが、MRC sum scoreを測る前提になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "嚥下障害は、反復唾液嚥下テスト、改訂水飲みテスト、嚥下造影検査、嚥下内視鏡検査などで評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "入院関連能力低下（HAD）は、入院をきっかけに入院前よりADLが下がる状態のこと。入院前と比べたADL（Barthel IndexやFIMなど）で判断し、筋力の合計点では評価しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抑うつは、GDS（老年期うつ病評価尺度）やBDIなどのうつの尺度で評価する。"
+     }
+    ],
+    "key_points": [
+     "MRC sum score：肩外転・肘屈曲・手関節伸展・股屈曲・膝伸展・足関節背屈を左右で、各0〜5点、合計0〜60点。",
+     "48点未満がICU-AWの目安。",
+     "測るには、意識が保たれ指示に従えることが必要。",
+     "評価法と対象を対応させる：意識＝GCS/JCS、ADL＝BI/FIM、抑うつ＝GDSなど。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ICU獲得性筋力低下（ICU-AW）",
+     "note": "重い病気の経過中や後に起こる強い筋力低下をICU-AWと呼ぶ。米国胸部学会の診療ガイドラインでは、重症敗血症、人工呼吸器からの離脱困難、長い人工呼吸管理がICU-AWと関係するとしている。リハビリの効果を確かめる研究が今後必要とも述べている。",
+     "reference": "Fan E, et al. An official American Thoracic Society Clinical Practice guideline: the diagnosis of intensive care unit-acquired weakness in adults. Am J Respir Crit Care Med 2014;190:1437-46. https://doi.org/10.1164/rccm.201411-2011ST（PubMed 要約のみ確認）"
+    },
+    {
+     "topic": "入院関連能力低下（HAD）",
+     "note": "高齢者では、急な病気で入院すると、病気自体は治ってもADLが下がることがあり、これをHADと呼ぶ。70歳を超える入院患者の約3分の1に起こるとされる。予防のために、入院中もADL・移動能力・認知機能を確かめることが勧められている。",
+     "reference": "Covinsky KE, et al. Hospitalization-associated disability. JAMA 2011;306:1782-93. https://doi.org/10.1001/jama.2011.1556（PubMed 要約のみ確認）"
+    },
+    {
+     "topic": "MRC sum scoreで測る12筋群",
+     "note": "上肢は肩外転・肘屈曲・手関節伸展、下肢は股屈曲・膝伸展・足関節背屈で、それぞれ左右を測る。各筋群を徒手筋力テストと同じ0〜5点で採点するため、合計は0〜60点になる。筋群の組み合わせそのものが問われることもあるので、上肢3・下肢3をセットで覚える。",
+     "reference": "第60回PT国試 午前第37問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/60-A037、コクシメイク https://kokushimake.com/physical-therapist/q/60AM037/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku36-40national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A037",
+     "title": "第60回PT国試 午前第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM037/",
+     "title": "60AM037｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1164/rccm.201411-2011ST",
+     "title": "ATS Clinical Practice Guideline: diagnosis of ICU-acquired weakness in adults（2014, PubMed）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.2011.1556",
+     "title": "Covinsky KE, et al. Hospitalization-associated disability. JAMA 2011（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "HAD（入院関連能力低下）とICU-AWは、どちらも「入院・重症治療で弱る」話なので混ざりやすい。MRC sum scoreは「筋力」の点数、HADは「ADL」の低下、と測るものの違いで分ける。",
+   "memory_tip": "MRC sum scoreは「6筋群×左右×5点＝60点満点」。満点の8割（48点）を切ったらICU-AWを疑う、と計算で覚える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "評価学／情報収集",
+    "理学療法概論／評価の流れ"
+   ],
+   "stem": "理学療法評価における社会的情報に該当しないのはどれか。",
+   "choices": [
+    "趣味",
+    "職業",
+    "体重",
+    "配偶者の有無",
+    "家屋内の段差の有無"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "社会的情報は、家族、住まい、仕事、趣味、経済状況など、その人の生活の背景にあたる情報。体重は体を測った数値で、身体計測（医学的・身体的な情報）にあたるので、該当しないのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "趣味は生活の背景にあたる情報で、余暇の過ごし方や生活の目標を考える材料になる。社会的情報に含まれる（教科書によっては「社会歴」として分けることもある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "職業は社会的な役割や、復職を目標にするかどうかに関わる、社会的情報である（「社会歴」として扱う資料もある）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "体重は本人の体を測った数値（形態測定・身体計測）で、医学的情報や身体的情報として扱う。生活背景の情報ではないので、社会的情報に該当しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "配偶者の有無は家族構成の情報。介護してくれる人がいるか、退院後の支援体制や退院先を考えるのに使う社会的情報である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "家屋内の段差は住環境の情報。自宅で必要な動作練習や、手すり・住宅改修を考えるのに使う社会的情報である。"
+     }
+    ],
+    "key_points": [
+     "社会的情報＝生活背景：家族構成（配偶者・介護者）、住環境（段差・手すり）、職業、趣味、経済状況など。",
+     "体重・身長・血液検査などの体の情報は、医学的（身体的）情報。",
+     "分類の名前（一般情報・社会歴・社会的情報など）は教科書によって少しずつ違う。迷ったら「体の情報か、生活の情報か」で分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "評価で集める情報の分類",
+     "note": "理学療法の評価では、年齢・性別などの一般情報、診断名・既往歴・検査値などの医学的情報、家族・住環境・職業などの社会的情報を集める。どこに何を入れるかは教科書で少し違い、職業や趣味を「社会歴」として別に挙げるものもある。目的は、目標設定と退院後の生活を考えるための材料をそろえること。",
+     "reference": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）https://asitahe.com/60rigaku36-40national-examanation-am/、PTカコモン https://st-toolbox.com/pt-kakomon/q/60-A038"
+    },
+    {
+     "topic": "住環境の情報と家屋訪問",
+     "note": "自宅の段差、トイレ・浴室の構造、手すりの有無などは、自宅で自立して暮らせるかに直接関わる。入院中に家屋を訪問して確かめ、動作練習の内容や住宅改修の提案につなげる。",
+     "reference": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）https://asitahe.com/60rigaku36-40national-examanation-am/"
+    },
+    {
+     "topic": "家族構成と介護力",
+     "note": "配偶者や同居家族の有無は、介護してくれる人がいるか（介護力）を考える基本の情報。退院先（自宅か施設か）や、家族への介助方法の指導が必要かの判断に使う。",
+     "reference": "コクシメイク 60AM038 https://kokushimake.com/physical-therapist/q/60AM038/、PTカコモン https://st-toolbox.com/pt-kakomon/q/60-A038"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku36-40national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A038",
+     "title": "第60回PT国試 午前第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM038/",
+     "title": "60AM038｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "体重を「一般情報」として扱う教科書もあり、名前に引っぱられると迷う。問われているのは「生活背景かどうか」なので、体を測った数値は社会的情報ではない、とだけ考えればよい。",
+   "memory_tip": "「人とのつながり・家・仕事・楽しみ」は社会的情報、「体を測ると出る数字」は医学的情報、と2つに分ける。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "内科学／血液検査",
+    "内部障害理学療法／リスク管理"
+   ],
+   "stem": "血液検査項目と疾患の組合せで正しいのはどれか。",
+   "choices": [
+    "CK-MB末梢動脈疾患［PAD〈peripheral artery disease〉］",
+    "Dダイマー深部静脈血栓症〈DVT〉",
+    "eGFR慢性閉塞性肺疾患〈COPD〉",
+    "NT-proBNP間質性肺疾患〈ILD〉",
+    "SP-D慢性心不全〈CHF〉"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Dダイマーは、血栓（フィブリン）が分解されてできる物質で、体の中に血栓があると上がる。深部静脈血栓症（DVT）や肺血栓塞栓症の手がかりになるので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CK-MBは心筋が傷ついたときに上がる値で、急性心筋梗塞などの指標。末梢動脈疾患（PAD）はABI（足関節上腕血圧比）などで評価する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Dダイマーはフィブリンの分解産物で、血栓ができて溶かされると上がる。DVTや肺血栓塞栓症で上昇し、低ければこれらを否定する手がかりになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "eGFR（推算糸球体濾過量）は腎臓の働きの指標で、慢性腎臓病（CKD）の重症度分類に使う。COPDの指標ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "NT-proBNPは心室に負担がかかると上がる、心不全の指標。間質性肺疾患の指標ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SP-D（肺サーファクタント蛋白D）はKL-6とともに間質性肺疾患のマーカー。慢性心不全の指標ではない。選択肢4と5は、心不全と間質性肺疾患の対応を入れ替えたひっかけ。"
+     }
+    ],
+    "key_points": [
+     "Dダイマー：血栓（DVT・肺血栓塞栓症）。",
+     "BNP・NT-proBNP：心不全。CK-MB・トロポニン：心筋梗塞。",
+     "KL-6・SP-D：間質性肺疾患。eGFR・クレアチニン：腎機能。",
+     "PADは血液検査よりABIで評価。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DVTとDダイマー",
+     "note": "DVTは、長い安静や手術の後などに下肢の深い静脈に血栓ができる病気で、痛み・圧痛・熱感が出ることがある。血栓が肺に飛ぶと肺血栓塞栓症になる。Dダイマーは両方で上がり、低ければ血栓を否定する手がかりになる。離床を始めるときのリスク管理で確かめる値の一つ。",
+     "reference": "第60回PT国試 午前第39問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/60-A039、明日へブログ https://asitahe.com/60rigaku36-40national-examanation-am/"
+    },
+    {
+     "topic": "心臓のマーカー（CK-MB・トロポニン・BNP）",
+     "note": "CK-MBやトロポニンは心筋が壊れたときに血液に出てくるため、急性心筋梗塞の診断に使う。BNP・NT-proBNPは心室に負担がかかると上がるため、心不全の重さの目安に使う。「壊れた（梗塞）」か「負担がかかっている（心不全）」かで分けると整理しやすい。",
+     "reference": "第60回PT国試 午前第39問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/60-A039、コクシメイク https://kokushimake.com/physical-therapist/q/60AM039/"
+    },
+    {
+     "topic": "eGFRとCKDの重症度",
+     "note": "eGFR（推算糸球体濾過量）は、腎臓のろ過能力を推定した値。慢性腎臓病はeGFRによってG1からG5までの5段階に分けられ、数値が低いほど重い。呼吸器の病気（COPD）の指標ではない点を押さえる。",
+     "reference": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）https://asitahe.com/60rigaku36-40national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku36-40national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A039",
+     "title": "第60回PT国試 午前第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM039/",
+     "title": "60AM039｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢4（NT-proBNP－間質性肺疾患）と5（SP-D－慢性心不全）は、正しい組合せ（NT-proBNP－心不全、SP-D－間質性肺疾患）を入れ替えたもの。名前だけ見て「どちらも聞いたことがある」で選ばないこと。",
+   "memory_tip": "名前に意味を読む：BNPの「N」はナトリウム利尿ペプチド（心臓から出る）、SP-Dの「SP」は肺のサーファクタント（肺から出る）、Dダイマーはフィブリンの「分解」産物（血栓）。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "運動療法／筋力増強運動",
+    "運動学／筋収縮様式"
+   ],
+   "stem": "筋力増強運動で正しいのはどれか。",
+   "choices": [
+    "高齢者では高負荷低頻度で実施するのがよい。",
+    "運動の効果には対象者の運動経験は影響しない。",
+    "等張性収縮には求心性収縮と遠心性収縮がある。",
+    "筋力維持には最大筋力の40～50 %以上の負荷が必要である。",
+    "等速性収縮の角速度高速域での運動は筋出力効果が増大する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "等張性収縮は、関節が動きながら一定の負荷に対して筋が力を出す収縮で、筋が短くなる求心性収縮と、引き伸ばされながら力を出す遠心性収縮に分かれる。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "高齢者でも筋トレは有効だが、「高負荷・低頻度がよい」と決まっているわけではない。個人の状態に合わせて負荷を決め、少しずつ上げていく（漸進性過負荷）のが基本で、頻度は週2〜3日が推奨されている。資料により「低負荷から始める」「低負荷・高頻度」など表現が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動経験は効果に影響する（個別性の原則）。たとえば運動に慣れていない人は、はじめの時期に神経の働きの改善（神経系の適応）で筋力が伸びやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "等張性収縮には、筋の起始と停止が近づく求心性収縮（例：おもりを持ち上げる）と、筋が引き伸ばされながら力を出す遠心性収縮（例：おもりをゆっくり下ろす）がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋力を維持するだけなら、最大筋力の20〜30%程度の負荷でよいとされる（Hettingerらの研究に基づく定番の知識）。40〜50%は維持に必要な量より多く、増強の目安として扱われる値である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋には力と速度の関係があり、求心性収縮では速く動かすほど出せるトルクは小さくなる。等速性運動でも、角速度が高速域になると筋出力は低下する。"
+     }
+    ],
+    "key_points": [
+     "等張性収縮＝求心性（短くなる）＋遠心性（伸ばされる）。等尺性は長さが変わらない、等速性は角速度一定（専用機器が必要）。",
+     "筋力維持は最大筋力の20〜30%程度、増強にはそれ以上の負荷が必要。",
+     "速く動かすほど出せる力は小さい（力-速度関係）。",
+     "筋トレは個別性・漸進性過負荷の原則に沿って行い、成人・高齢者とも週2〜3日が推奨。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋収縮の様式",
+     "note": "等尺性収縮は筋の長さが変わらず、関節が動かない。等張性収縮は関節が動き、筋が短くなる求心性と、伸ばされながら力を出す遠心性がある。遠心性収縮はより大きな力を出せる。等速性収縮は角速度を一定に保つ収縮で、専用の機器を使う。",
+     "reference": "第60回PT国試 午前第40問（PTカコモン）https://st-toolbox.com/pt-kakomon/q/60-A040"
+    },
+    {
+     "topic": "トレーニングの原則（過負荷・漸進性・個別性・特異性）",
+     "note": "日常生活以上の負荷をかけ（過負荷）、少しずつ負荷を上げ（漸進性）、個人の特性や能力に合わせる（個別性）ことが基本。さらに、練習したのと同じ収縮様式・速度で筋力が最も伸びやすい（特異性）。国試では原則の名前と内容の対応が問われる。",
+     "reference": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」INFORMATION 1 筋力トレーニングについて https://www.mhlw.go.jp/content/001195869.pdf、明日へブログ https://asitahe.com/60rigaku36-40national-examanation-am/"
+    },
+    {
+     "topic": "高齢者の筋力トレーニングの推奨",
+     "note": "国のガイドでは、成人・高齢者とも筋トレを週2〜3日行うことを勧め、休息日をとることも重要としている。例としてマシンでは最大挙上重量の60〜80%で8〜12回が示されているが、個人に合わせて無理をせず、息をこらえない（血圧の急な上昇を防ぐ）よう注意する。高齢者は筋力が落ちやすいので、維持・向上に取り組むことが勧められている。",
+     "reference": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」INFORMATION 1 筋力トレーニングについて https://www.mhlw.go.jp/content/001195869.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku36-40national-examanation-am/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-A040",
+     "title": "第60回PT国試 午前第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60AM040/",
+     "title": "60AM040｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001195869.pdf",
+     "title": "健康づくりのための身体活動・運動ガイド2023 INFORMATION 1 筋力トレーニングについて（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「等速性運動＝特別な機器でよく効きそう」という印象を使ったひっかけ。速度を上げると出力は落ちる。選択肢4は維持と増強の数字の入れ替えに注意。",
+   "memory_tip": "「維持は2〜3割、増強はそれより上」と、維持と増強をセットで覚える。収縮様式は「長さが変わらない＝等尺」「負荷が一定で動く＝等張（縮む・伸ばされる）」「速さが一定＝等速」。"
+  }
+ ]
+}

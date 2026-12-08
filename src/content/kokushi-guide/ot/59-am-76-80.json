@@ -1,0 +1,547 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 76,
+   "topic_tags": [
+    "内科学／ショックの分類",
+    "救急医学／血液分布異常性ショック"
+   ],
+   "stem": "末梢血管抵抗が低下するショックをきたす病態はどれか。2つ選べ。",
+   "choices": [
+    "アナフィラキシー",
+    "消化管出血",
+    "心筋梗塞",
+    "心タンポナーデ",
+    "敗血症"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1（アナフィラキシー）と5（敗血症）。どちらも血管が広がって末梢血管抵抗が下がる「血液分布異常性ショック」に入る。2〜4は、体が血管を縮めて血圧を保とうとするため、末梢血管抵抗はむしろ上がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "アレルギー反応でヒスタミンなどが出て、血管が広がり、さらに血管から水分が漏れる。血管の抵抗が下がる血液分布異常性ショックの代表。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "出血で血液の量そのものが減る「循環血液量減少性ショック」。交感神経が働いて末梢の血管が縮むので、末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心臓のポンプ力が落ちる「心原性ショック」。心拍出量の低下を補うために血管が縮み、末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心臓のまわりに血液などがたまって心臓が広がれない「閉塞性ショック」。心臓に戻る血液が減り、血管が縮んで末梢血管抵抗は上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "感染に対する強い炎症反応で、一酸化窒素などにより血管が広がる。敗血症性ショックは血液分布異常性ショックの代表で、皮膚が温かいことも多い。"
+     }
+    ],
+    "key_points": [
+     "ショックは4つ：循環血液量減少性（出血など）、心原性（心筋梗塞など）、閉塞性（心タンポナーデ・緊張性気胸・肺塞栓）、血液分布異常性（敗血症・アナフィラキシー・神経原性）。",
+     "末梢血管抵抗が下がるのは、血管が広がる「血液分布異常性」だけ。ほかの3つは、代償で血管が縮み、抵抗は上がる。",
+     "血液分布異常性では、手足が温かいことがある（ウォームショック）。ほかのショックは手足が冷たく、青白くなりやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ショックの4分類と代表的な原因",
+     "note": "循環血液量減少性は出血・熱傷・嘔吐や下痢による脱水、心原性は心筋梗塞・不整脈・急な弁の障害、閉塞性は心タンポナーデ・緊張性気胸・肺塞栓症、血液分布異常性は敗血症・アナフィラキシー・脊髄損傷（神経原性）・薬物や毒物。原因で分けると、治療の方向（輸液、心臓の補助、閉塞の解除、血管収縮薬など）も分かりやすくなる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Shock」https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock ／ MSDマニュアル 家庭版「Shock」https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/low-blood-pressure/shock"
+    },
+    {
+     "topic": "代償としての血管収縮（交感神経の働き）",
+     "note": "血圧が下がると交感神経が働き、末梢の血管を縮めて、心臓や脳に血液を回そうとする。そのため出血や心原性のショックでは、手足が冷たく、爪を押したあとの色の戻り（毛細血管再充満）が遅くなる。血液分布異常性では、血管が広がるので皮膚が温かく、色の戻りが正常に見えることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Shock」https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock"
+    },
+    {
+     "topic": "神経原性ショック（脊髄損傷）",
+     "note": "頸髄や上位胸髄の損傷で交感神経の働きが途切れると、血管が広がって血圧が下がる。これも血液分布異常性ショックの一つ。リハビリの場面では、脊髄損傷の急性期に起こりうるショックとして知っておく。",
+     "reference": "MSDマニュアル 家庭版「Shock」https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/low-blood-pressure/shock ／ Wikipedia「Shock (circulatory)」https://en.wikipedia.org/wiki/Shock_(circulatory)（分類と原因を確認。血管抵抗の増減の記載はない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot76-80national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM076/",
+     "title": "第59回作業療法士国家試験 午前76 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock",
+     "title": "Shock - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/low-blood-pressure/shock",
+     "title": "Shock - MSD Manual Consumer Version",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ショック＝血圧が下がる＝血管抵抗も下がる」と思い込むと、全部選びたくなる。血圧が下がる原因が「血管が広がる」のか、「血液が足りない・心臓が送れない・心臓が詰まる」のかで分けて考える。",
+   "memory_tip": "血管が広がるショックは、感染（敗血症）・アレルギー（アナフィラキシー）・神経（脊髄損傷による神経原性）の3つ、とまとめる。それ以外は「体が血管を締めてがんばっている」状態と考える。"
+  },
+  {
+   "no": 77,
+   "topic_tags": [
+    "泌尿器／尿失禁の分類",
+    "臨床医学総論／排尿障害"
+   ],
+   "stem": "咳をしたときに生じる尿失禁はどれか。",
+   "choices": [
+    "溢流性",
+    "機能性",
+    "切迫性",
+    "反射性",
+    "腹圧性"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5（腹圧性）。咳・くしゃみ・笑う・重い物を持つなどで、おなかの圧が急に上がったときに漏れるのが腹圧性尿失禁。骨盤底筋や尿道を閉める力が弱まることが主な原因で、女性に多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "溢流性は、尿をうまく出せず膀胱にたまりすぎた尿が、少しずつあふれ出るもの。前立腺肥大などの出口の詰まりや、膀胱の収縮力の低下で起こり、咳がきっかけではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "機能性は、排尿の仕組みは保たれているのに、認知症や歩行障害などのためにトイレに間に合わない、トイレが分からないことで起こる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "切迫性は、急に強い尿意が来て、我慢できずに漏れるもの。過活動膀胱や脳卒中などが関係する。きっかけは尿意で、咳ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反射性は、脊髄の障害などで尿意を感じないまま、膀胱がたまると反射的に縮んで漏れるもの。咳との関係はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "咳・くしゃみ・笑い・重い物を持ち上げるなどで腹圧が急に上がったときに漏れる。出産・加齢・肥満などによる骨盤底筋のゆるみが原因になり、骨盤底筋の訓練が治療の一つ。"
+     }
+    ],
+    "key_points": [
+     "きっかけで覚える：咳・くしゃみ＝腹圧性、急な強い尿意＝切迫性、たまりすぎてあふれる＝溢流性、トイレに間に合わない（動けない・分からない）＝機能性、尿意なく反射で漏れる（脊髄障害）＝反射性。",
+     "腹圧性は女性に多く、骨盤底筋のゆるみが主な原因。男性では前立腺の手術後に起こることがある。",
+     "溢流性は「出せない」問題（残尿が多い）で、ほかの失禁と仕組みが逆。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨盤底筋と腹圧性尿失禁",
+     "note": "骨盤底筋は、膀胱や子宮を下から支え、尿道を締める働きを助ける。出産や加齢、肥満でゆるむと、腹圧がかかったときに尿道を閉じきれず漏れる。治療には骨盤底筋の訓練が含まれ、診察では咳をしてもらって漏れを確かめる検査（咳ストレステスト）も使われる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults ／ Wikipedia「尿失禁」https://ja.wikipedia.org/wiki/尿失禁（出典不足の注記あり）"
+    },
+    {
+     "topic": "機能性尿失禁とリハビリ",
+     "note": "排尿の仕組みは正常でも、片麻痺や歩行障害、認知症、ベッドから動けない状況などでトイレに間に合わないと失禁になる。トイレまでの移動、衣服の上げ下ろし、時間を決めた誘導など、動作や環境を整えることで減らせる部分があり、リハビリ職が関わりやすい失禁の型。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults ／ Wikipedia「尿失禁」https://ja.wikipedia.org/wiki/尿失禁"
+    },
+    {
+     "topic": "脊髄損傷と排尿障害（反射性・溢流性）",
+     "note": "脊髄の障害では、膀胱が勝手に縮む（反射性に漏れる）ことも、逆に縮みにくくなって尿がたまりあふれる（溢流性）こともある。排尿筋が縮むときに尿道括約筋がゆるまず逆に締まる「排尿筋括約筋協調不全」も起こりうる。なお、英語の資料では、排尿筋の過活動による失禁全般を reflex incontinence と呼ぶこともあり、言葉の使い方は資料により違う。",
+     "reference": "MSDマニュアル プロフェッショナル版「Urinary Incontinence in Adults」https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults ／ Wikipedia「尿失禁」https://ja.wikipedia.org/wiki/尿失禁"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot76-80national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM077/",
+     "title": "第59回作業療法士国家試験 午前77 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/urinary-incontinence-in-adults",
+     "title": "Urinary Incontinence in Adults - MSD Manual Professional Edition",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/尿失禁",
+     "title": "尿失禁 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「反射性」の「反射」を、咳で反射的に漏れると読み違えないこと。反射性は脊髄の障害で起こる、尿意のない失禁。",
+   "memory_tip": "名前がそのまま原因を表す：腹圧性はおなかの圧、切迫性は尿意の切迫、溢流性はあふれる、機能性は体や認知の機能。"
+  },
+  {
+   "no": 78,
+   "topic_tags": [
+    "精神医学／心理検査",
+    "評価学／投影法"
+   ],
+   "stem": "左右対称のインクのシミでできた図版を順番に提示する検査はどれか。",
+   "choices": [
+    "バウムテスト",
+    "MMPI",
+    "P-Fスタディ",
+    "Rorschachテスト",
+    "WPPSI"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4（Rorschachテスト）。左右対称のインクのしみでできた10枚の図版を順に見せ、何に見えるかの答え方から人格や思考の特徴をとらえる投影法の検査。ほかの選択肢は、インクのしみを使わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "バウムテストは、実のなる木を1本描いてもらい、その絵から心理状態を推し量る描画の投影法。図版は見せない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MMPI（ミネソタ多面人格目録）は、多数の質問に「あてはまる・あてはまらない」で答える質問紙法の人格検査。図版は使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "P-Fスタディは、欲求不満が起こる場面の漫画風の絵の吹き出しに、登場人物のせりふを書き込む投影法。絵は使うが、インクのしみではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ロールシャッハが考えた検査で、インクを落として二つ折りにして作った、ほぼ左右対称の図版10枚（色付き5枚・白黒5枚）を使う。何がどこにどう見えたかを手がかりに解釈する投影法。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WPPSIは、ウェクスラー式の幼児向け知能検査（おおむね2歳半〜7歳台）。人格検査でも投影法でもない。"
+     }
+    ],
+    "key_points": [
+     "ロールシャッハテスト＝左右対称のインクのしみ図版10枚の投影法。",
+     "投影法（ロールシャッハ・P-Fスタディ・バウムテストなど）と、質問紙法（MMPIなど）を区別する。",
+     "ウェクスラー式知能検査は年齢で使い分け：WPPSI（幼児）、WISC（児童）、WAIS（成人）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ロールシャッハテストのしくみ",
+     "note": "スイスの精神科医ロールシャッハが1921年に考案。インクのしみをどの部分で、どんな特徴（形・色など）から、何に見たかを記録して解釈する。結果の解釈には経験のある専門職が当たるべきとされる。",
+     "reference": "Wikipedia「ロールシャッハ・テスト」https://ja.wikipedia.org/wiki/ロールシャッハ・テスト ／ Wikipedia「Projective test」https://en.wikipedia.org/wiki/Projective_test"
+    },
+    {
+     "topic": "投影法と質問紙法の違い",
+     "note": "投影法は、あいまいな刺激（しみ・絵・書きかけの文など）への自由な反応から心の内面を探る方法で、答えを意図的に操作しにくい反面、解釈に熟練が要る。質問紙法（MMPIなど）は、決まった質問に答える方式で、実施や採点がしやすい。MMPIには、答え方のゆがみを見る妥当性尺度がある。",
+     "reference": "Wikipedia「Projective test」https://en.wikipedia.org/wiki/Projective_test ／ Wikipedia「ミネソタ多面人格目録」https://ja.wikipedia.org/wiki/MMPI"
+    },
+    {
+     "topic": "WPPSI（幼児向け知能検査）",
+     "note": "ウェクスラーが1967年に作った幼児・就学前後の子ども向けの知能検査で、対象はおおむね2歳6か月〜7歳7か月（現行の第4版）。同じウェクスラー式のWISC（児童）・WAIS（成人）と年齢で使い分ける。",
+     "reference": "Wikipedia「Wechsler Preschool and Primary Scale of Intelligence」https://en.wikipedia.org/wiki/Wechsler_Preschool_and_Primary_Scale_of_Intelligence"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot76-80national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM078/",
+     "title": "第59回作業療法士国家試験 午前78 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ロールシャッハ・テスト",
+     "title": "ロールシャッハ・テスト - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Projective_test",
+     "title": "Projective test - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/MMPI",
+     "title": "ミネソタ多面人格目録 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/バウムテスト",
+     "title": "バウムテスト - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wechsler_Preschool_and_Primary_Scale_of_Intelligence",
+     "title": "Wechsler Preschool and Primary Scale of Intelligence - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "P-Fスタディも「絵を見せる」検査なので迷いやすい。P-Fは欲求不満場面の絵に吹き出しを書く検査で、インクのしみは使わない。",
+   "memory_tip": "インクのしみ＝ロールシャッハ、木の絵＝バウム、吹き出し＝P-F、質問紙＝MMPI、幼児の知能＝WPPSI、と「何を使う検査か」で一対一に結びつける。"
+  },
+  {
+   "no": 79,
+   "topic_tags": [
+    "精神医学／精神療法",
+    "臨床心理／転移と逆転移"
+   ],
+   "stem": "陽性転移はどれか。",
+   "choices": [
+    "医療者が患者に過剰な親近感を抱く。",
+    "医療者が患者に怒りの感情を示す。",
+    "患者が医療者に好意を寄せる。",
+    "患者が医療者を強く軽蔑する。",
+    "患者が医療者を嫌悪する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。転移は、患者が昔の大切な人（親など）に向けていた感情を、目の前の治療者に向けること。好意・信頼・尊敬など肯定的な感情なら陽性転移で、患者が医療者に好意を寄せる3があてはまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "感情の向きが医療者から患者なので、転移ではなく逆転移。肯定的な感情なので、陽性の逆転移にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "これも医療者から患者への感情なので逆転移。怒りは否定的な感情なので、陰性の逆転移にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "患者から治療者へ向かう、好意という肯定的な感情なので陽性転移。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "患者から治療者への感情なので転移だが、軽蔑は否定的な感情なので陰性転移。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "嫌悪も患者から治療者への否定的な感情なので陰性転移。"
+     }
+    ],
+    "key_points": [
+     "向きで分ける：患者→治療者が「転移」、治療者→患者が「逆転移」。",
+     "中身で分ける：好意・信頼・尊敬など肯定的なら「陽性」、敵意・嫌悪・軽蔑など否定的なら「陰性」。",
+     "治療者は、自分の逆転移に気づいておくことが大切とされる（患者の気持ちを理解する手がかりにもなる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "転移とは",
+     "note": "精神分析の言葉で、幼いころの重要な人物（親など）に向けていた感情を、無意識のうちに治療者へ向けかえること。恋愛感情、怒り、不信、理想化など、さまざまな形をとる。治療関係の中で起こる自然な現象で、扱い方しだいで治療の手がかりにもなる。",
+     "reference": "Wikipedia「感情転移」https://ja.wikipedia.org/wiki/感情転移 ／ Wikipedia「Transference」https://en.wikipedia.org/wiki/Transference"
+    },
+    {
+     "topic": "逆転移と治療者の自己理解",
+     "note": "逆転移は、治療者が患者に向ける（多くは無意識の）感情。特定の患者に強い親しみやいら立ちを感じたら、自分の逆転移かもしれないと振り返ることが勧められる。リハビリ職でも、患者との距離感を保つうえで知っておきたい考え方。",
+     "reference": "Wikipedia「感情転移」https://ja.wikipedia.org/wiki/感情転移 ／ Wikipedia「Transference」https://en.wikipedia.org/wiki/Transference"
+    },
+    {
+     "topic": "「好意＝陽性転移」と決めつけない",
+     "note": "患者が治療者を好ましく思うことの全てが転移とは限らず、現実の関係への自然な反応のこともある。否定的な反応も同様で、全部を陰性転移とみなすのは適切でないという指摘がある。国試では定義どおりに判定すればよいが、臨床では慎重に見る。",
+     "reference": "Wikipedia「Transference」https://en.wikipedia.org/wiki/Transference"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot76-80national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM079/",
+     "title": "第59回作業療法士国家試験 午前79 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/感情転移",
+     "title": "感情転移 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transference",
+     "title": "Transference - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "1は「親近感」という肯定的な感情なので陽性に見えるが、向きが医療者→患者なので逆転移。陽性・陰性より先に、まず「誰から誰へ」を確認する。",
+   "memory_tip": "2段階で判定する：①誰から誰へ（患者→治療者なら転移、逆なら逆転移）、②良い感情か悪い感情か（良いなら陽性、悪いなら陰性）。"
+  },
+  {
+   "no": 80,
+   "topic_tags": [
+    "精神医学／行動療法・認知行動療法",
+    "臨床心理／観察学習"
+   ],
+   "stem": "他者の模範行動を観察して、自らの行動変容をきたすようにする治療法はどれか。",
+   "choices": [
+    "系統的脱感作法",
+    "行動活性化技法",
+    "マインドフルネス",
+    "モデリング法",
+    "問題解決技法"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4（モデリング法）。手本となる人の行動を見て、まねることで新しい行動を身につける方法で、バンデューラの観察学習（社会的学習理論）がもとになっている。ほかの技法は、観察とまねを中心にしていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "系統的脱感作法は、ウォルピが考えた不安症の治療。リラックスした状態で、不安の弱い場面から強い場面へ段階的に慣れていく（不安階層表を使う）。手本の観察ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "行動活性化技法は、主にうつ病に対して、気分が良くなりそうな活動を計画して実際に増やしていく方法。活動記録表などを使い、避けている行動のくり返しから抜け出すことをめざす。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "マインドフルネスは、今この瞬間の体の感覚や考えに、評価を加えずに意図して注意を向ける練習。他者の行動をまねる方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "他者（モデル）の行動を観察し、それをまねることで行動を変える方法。実際に自分で経験しなくても、見るだけで学習が起こる（観察学習）ことを利用する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "問題解決技法は、困っている問題をはっきりさせ、解決策をいくつも出し、長所・短所を比べて選び、計画を立てて実行し、結果を振り返る、という手順で進める認知行動療法の技法。"
+     }
+    ],
+    "key_points": [
+     "モデリング＝他者の行動を見てまねる（観察学習、バンデューラ）。",
+     "系統的脱感作＝リラクセーション＋不安階層表で段階的に慣れる（ウォルピ）。",
+     "行動活性化＝うつ病で活動を計画的に増やす。問題解決技法＝問題の明確化→解決策の案出→選択→実行→評価。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "観察学習（バンデューラの社会的学習理論）",
+     "note": "人は、自分で直接ほめられたり叱られたりしなくても、他者の行動を見るだけで学習できる。ボボ人形実験では、大人が人形を乱暴に扱うのを見た子どもが、後で同じように攻撃的にふるまった。観察学習には、注意・保持（覚えておく）・実行・動機づけの4つの過程があるとされる。",
+     "reference": "Wikipedia「Observational learning」https://en.wikipedia.org/wiki/Observational_learning ／ Wikipedia「観察学習」https://ja.wikipedia.org/wiki/観察学習"
+    },
+    {
+     "topic": "系統的脱感作法",
+     "note": "1950年代にウォルピが考案した、恐怖症や不安への行動療法。「不安とリラックスは同時に起こらない」という考え（逆制止）にもとづき、不安な場面を弱いものから順に並べた不安階層表をつくり、リラックスを保ちながら弱い場面から順に慣れていく。",
+     "reference": "Wikipedia「Systematic desensitization」https://en.wikipedia.org/wiki/Systematic_desensitization"
+    },
+    {
+     "topic": "うつ病の認知行動療法でよく使われる技法",
+     "note": "厚生労働省の研究班によるうつ病の認知行動療法マニュアルでは、行動的技法として活動記録表・スケジュール、段階づけ、リラクセーション、社会技能訓練などを、認知的技法として認知再構成、問題解決技法などを挙げている。問題解決は、問題の明確化から結果の評価までの7つの段階で示されている。",
+     "reference": "厚生労働省こころの健康科学研究事業『うつ病の認知療法・認知行動療法 治療者用マニュアル』https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf（PDF本文を確認） ／ Wikipedia「Behavioral activation」https://en.wikipedia.org/wiki/Behavioral_activation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot76-80national-examanation-am/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午前問題76～80】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM080/",
+     "title": "第59回作業療法士国家試験 午前80 - コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Observational_learning",
+     "title": "Observational learning - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/観察学習",
+     "title": "観察学習（モデリング）- Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Systematic_desensitization",
+     "title": "Systematic desensitization - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Behavioral_activation",
+     "title": "Behavioral activation - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mindfulness",
+     "title": "Mindfulness - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/shougaihoken/kokoro/dl/01.pdf",
+     "title": "うつ病の認知療法・認知行動療法 治療者用マニュアル（厚生労働省こころの健康科学研究事業）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「行動変容」という言葉から、行動活性化技法を選びたくなる。決め手は「他者の模範行動を観察して」の部分で、これは観察学習＝モデリング。",
+   "memory_tip": "モデル（手本）を見てまねるから「モデリング」。名前と中身をそのまま結びつける。"
+  }
+ ]
+}

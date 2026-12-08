@@ -1,0 +1,529 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "pm",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／障害受容",
+    "リハビリテーション概論／心理的支援"
+   ],
+   "stem": "障害受容に至る5つの過程において3番目に現れるのはどれか。",
+   "choices": [
+    "解決への努力期",
+    "ショック期",
+    "混乱期",
+    "受容期",
+    "否認期"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "上田敏による障害受容の段階は「ショック期→否認期→混乱期→解決への努力期→受容期」の順。3番目は混乱期なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "解決への努力期は4番目。混乱期を抜けて、自分で努力する必要に気づき、前向きに取り組み始める時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ショック期は1番目。受傷・発症の直後で、現実感がうすく、感情がまひしたような状態になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "混乱期は3番目。否認を続けられなくなって現実に直面し、怒り・うらみ・悲しみ・抑うつ、自分や周りを責める気持ちが強く出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "受容期は5番目（最後）。価値観が変わり、障害を自分の一部として受け入れ、新しい役割や生きがいを見つける時期。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "否認期は2番目。障害が残ることを認めず、「いずれ完全に治る」と考えようとする時期。"
+     }
+    ],
+    "key_points": [
+     "上田敏の5段階：ショック期 → 否認期 → 混乱期 → 解決への努力期 → 受容期。",
+     "混乱期は怒り・抑うつ・自責が強く、訓練拒否や医療者への攻撃として出ることもある。",
+     "段階は一方向に進むとは限らず、行き来することがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "障害受容の5段階（上田敏）",
+     "note": "受傷直後のショック期、障害を認めない否認期、現実に直面して感情が揺れる混乱期、前向きに努力を始める解決への努力期、価値観の転換が進む受容期の順。国試では「何番目か」「どの時期の特徴か」が問われやすい。順番は「受け止められない（ショック・否認）→揺れる（混乱）→動き出す（努力）→受け入れる（受容）」と流れで押さえる。",
+     "reference": "PTカコモン（st-toolbox）57-B081 https://st-toolbox.com/pt-kakomon/q/57-B081 、理由得（ahq-study）P57P081 https://ahq-study.com/riyutoku/study/rigaku/P57P081.html"
+    },
+    {
+     "topic": "混乱期のかかわり方",
+     "note": "混乱期は、怒りが訓練の拒否やスタッフへの攻撃として表れることがある。受容を急がせず、気持ちの表出を受け止めながら、できることを少しずつ積み重ねる支援が大切とされる。感情の強さだけで「やる気がない」と判断しないことが、国試の場面問題でも問われる考え方。",
+     "reference": "PTカコモン（st-toolbox）57-B081 https://st-toolbox.com/pt-kakomon/q/57-B081"
+    },
+    {
+     "topic": "段階は行き来する",
+     "note": "段階理論は、多くの人に見られる流れを整理したモデルで、全員が順番どおりに一方向へ進むわけではない。いったん前の段階に戻ったり、行き来したりすることもある。「段階は必ず順に進む」という言い切りの選択肢には注意する。",
+     "reference": "理由得（ahq-study）P57P081 https://ahq-study.com/riyutoku/study/rigaku/P57P081.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-expmanation-pm/",
+     "title": "第57回（R4）共通問題 午後81～85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B081",
+     "title": "第57回PT国試 午後第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P081.html",
+     "title": "第57回PT国試 午後問81（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "否認期と混乱期の順番を入れ替えて覚えていると間違える。「認めない（否認）」が先で、認めざるをえなくなって「揺れる（混乱）」が後。",
+   "memory_tip": "「驚く→認めない→揺れる→動く→受け入れる」と、気持ちの流れで並べて覚える。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "理学療法管理学／リスク管理",
+    "救急対応／一次救命処置（BLS）"
+   ],
+   "stem": "リハビリテーション室で訓練中に意識を失った患者への対応としてまず行うのはどれか。",
+   "choices": [
+    "主治医に報告する。",
+    "ベッドに移動させる。",
+    "心臓マッサージを行う。",
+    "バイタルサインを確認する。",
+    "自動体外式除細動器〈AED〉を準備する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "意識を失った原因は、失神・低血糖・心停止などさまざまで、どれかによって次の行動が変わる。まず反応・呼吸・脈などのバイタルサインを確かめて状態をつかむのが先なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "主治医への報告は必要だが、最初ではない。状態を確かめ、応援を呼んだうえで、確認した内容を添えて報告する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "状態が分からないまま動かすと、心停止の見落としや、転倒時の頭・頸部のけがの悪化につながるおそれがある。まずその場で評価・対応する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸骨圧迫（心臓マッサージ）は、反応がなく普段どおりの呼吸がない（心停止と判断した、または判断に迷う）ときに始める。確認の前に行うものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "反応、呼吸、脈拍などを確認して、心停止かどうか・どれくらい急ぐかを判断する。これが以後の対応の出発点になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "AEDは、反応がないと分かった時点で応援とともに手配を頼むもので、まず行う行動ではない。心停止が疑われたら装着して使う。"
+     }
+    ],
+    "key_points": [
+     "「まず行う」は、状態の確認（反応・呼吸・脈）。処置や報告はその後。",
+     "一次救命処置の流れ：安全確認 → 反応の確認 → 応援・119番・AEDの依頼 → 呼吸の確認（10秒以内）→ 胸骨圧迫と人工呼吸（30：2）→ AED。",
+     "普段どおりの呼吸がない、または判断に迷うときは、心停止として胸骨圧迫を始める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次救命処置（BLS）の手順",
+     "note": "反応がなければ、大声で応援を呼び、119番通報とAEDの手配を頼む。次に胸と腹部の動きで呼吸を確認し、10秒以内に判断する。普段どおりの呼吸がない、または判断に迷えば、胸骨圧迫を始め、人工呼吸ができるなら30：2で組み合わせ、AEDが届いたらすぐ電源を入れて使う。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020」第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "死戦期呼吸",
+     "note": "心停止の直後に見られる、しゃくりあげるような不規則な呼吸は、普段どおりの呼吸ではない。「呼吸があるから大丈夫」と判断しないことが、ガイドラインでも強調されている。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020」第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf（要約のみ確認）"
+    },
+    {
+     "topic": "訓練中の意識消失の原因",
+     "note": "リハビリ中の意識消失には、起立性低血圧などによる失神、低血糖、不整脈・心停止などがある。原因によって、寝かせて足を上げる、糖分をとる、胸骨圧迫とAEDなど、対応がまったく違うため、まず状態を確かめることが大切になる。",
+     "reference": "PTカコモン（st-toolbox）57-B082 https://st-toolbox.com/pt-kakomon/q/57-B082"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-expmanation-pm/",
+     "title": "第57回（R4）共通問題 午後81～85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B082",
+     "title": "第57回PT国試 午後第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P082.html",
+     "title": "第57回PT国試 午後問82（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「心臓マッサージ」「AED」は命に直結するので、つい最初に選びたくなる。しかし心停止かどうかを確かめる前には行わない。「まず」と問われたら、評価（確認）の選択肢を探す。",
+   "memory_tip": "「見る（確認）→ 呼ぶ（応援・AED）→ 押す（胸骨圧迫）」の順。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "脊髄損傷／合併症",
+    "自律神経／自律神経過反射"
+   ],
+   "stem": "脊髄損傷の自律神経過反射でみられるのはどれか。2つ選べ。",
+   "choices": [
+    "発汗",
+    "頻脈",
+    "高血圧",
+    "低血糖",
+    "四肢の疼痛"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": {
+    "conclusion": "自律神経過反射は、主に第6胸髄より上の損傷で、損傷部より下への刺激（膀胱充満など）により交感神経が過剰に働き、発作的な高血圧が起こる。損傷部より上では発汗・顔面紅潮・頭痛が出る。正答は1と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "血圧の急上昇に対して、損傷部より上（顔・頸部など）で血管が広がり、発汗や紅潮が起こる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "典型的なのは徐脈。血圧の急上昇を圧受容器が感じ取り、迷走神経を介して心拍数が下がる。なお、頻脈が出ることもあると書く資料もあるが、国試で問われる代表的な所見は徐脈。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "損傷部より下の広い範囲で交感神経が過剰に興奮し、血管が収縮して発作的に高血圧になる。放置すると脳出血などの危険がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血糖の変化は、この病態の症状ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "麻痺域の感覚は失われているので、四肢の痛みとしては感じにくい。自覚症状として多いのは頭痛（拍動性の頭痛）。"
+     }
+    ],
+    "key_points": [
+     "主に第6胸髄（T6）より上の損傷で起こる。",
+     "高血圧＋徐脈＋損傷部より上の発汗・紅潮・頭痛・鼻づまり。",
+     "誘因で最も多いのは膀胱充満。ほかに便秘・褥瘡・きつい衣服など。",
+     "対応は、座らせて頭を上げ、きつい衣服をゆるめ、導尿などで誘因を取り除く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自律神経過反射の起こり方",
+     "note": "損傷部より下への刺激が、脊髄の反射として交感神経を強く働かせ、血管が収縮して血圧が上がる。脳からの抑えの信号は損傷部より下に届かないため、血圧は上がり続けやすい。損傷部より下の皮膚は青白く冷たく鳥肌が立ち、上では発汗・紅潮が見られる。",
+     "reference": "Wikipedia \"Autonomic dysreflexia\" https://en.wikipedia.org/wiki/Autonomic_dysreflexia 、PTカコモン（st-toolbox）57-B083 https://st-toolbox.com/pt-kakomon/q/57-B083"
+    },
+    {
+     "topic": "心拍数の変化（資料による違い）",
+     "note": "国試の解説では「代償性の徐脈」とまとめられることが多い。一方で、英語の総説的な資料には、徐脈または頻脈、不整脈が起こりうると書かれているものもある。選択肢で「頻脈」「徐脈」が並んだら、代表的な所見として徐脈を選ぶ。",
+     "reference": "Wikipedia \"Autonomic dysreflexia\" https://en.wikipedia.org/wiki/Autonomic_dysreflexia"
+    },
+    {
+     "topic": "誘因と初期対応",
+     "note": "最も多い誘因は膀胱の充満で、尿路感染、便秘・便塞栓、褥瘡などの皮膚の傷、骨折なども誘因になる。まず座位にして頭を上げ、きつい衣服をゆるめ、血圧を頻回に測りながら、導尿や便の確認で原因を取り除く。それでも血圧が高ければ薬物治療を考える。",
+     "reference": "Wikipedia \"Autonomic dysreflexia\" https://en.wikipedia.org/wiki/Autonomic_dysreflexia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-expmanation-pm/",
+     "title": "第57回（R4）共通問題 午後81～85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B083",
+     "title": "第57回PT国試 午後第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P083.html",
+     "title": "第57回PT国試 午後問83（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Autonomic_dysreflexia",
+     "title": "Autonomic dysreflexia（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「頻脈」と「徐脈」の入れ替えが定番のひっかけ。また、痛みは四肢ではなく頭痛として出る。",
+   "memory_tip": "血圧が上がる → 体がブレーキ（迷走神経）をかける → 脈は遅くなる、と因果で考える。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "内科学／膠原病・筋疾患",
+    "臨床検査／CK・筋電図"
+   ],
+   "stem": "多発性筋炎にみられる所見はどれか。",
+   "choices": [
+    "蝶形紅斑",
+    "深部腱反射亢進",
+    "手袋靴下型感覚障害",
+    "筋電図での高振幅電位波形",
+    "血清クレアチンキナーゼ上昇"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "多発性筋炎は、骨格筋に炎症が起こり筋線維がこわれる病気で、筋の中にある酵素クレアチンキナーゼ（CK）が血液中に出て上昇する。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "蝶形紅斑は全身性エリテマトーデス（SLE）の皮膚所見。皮膚症状をともなう皮膚筋炎では、まぶたのヘリオトロープ疹や、指の関節の背側のゴットロン徴候が特徴。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腱反射の亢進は上位運動ニューロン障害のサイン。筋そのものの病気である多発性筋炎では、腱反射は正常か、筋力低下・萎縮が進むと低下する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手袋靴下型の感覚障害は、糖尿病性ニューロパチーなどの多発ニューロパチーの型。多発性筋炎は筋の病気なので、感覚障害は起こらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "高振幅（長持続）の運動単位電位は、神経が再支配して運動単位が大きくなった神経原性変化の所見（ALSなど）。筋原性の多発性筋炎では、低振幅・短持続・多相性の電位になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "炎症で筋線維がこわれると、CKが血液中に出て上昇する。CKは筋酵素の中で最も特異的とされ、診断や病気の勢いの目安に使われる。"
+     }
+    ],
+    "key_points": [
+     "多発性筋炎：体幹に近い筋（近位筋）の左右対称の筋力低下、血清CK上昇。",
+     "筋電図：筋原性は低振幅・短持続・多相性、神経原性は高振幅・長持続。",
+     "感覚障害なし、腱反射は保たれるか低下。",
+     "皮膚筋炎の皮膚所見はヘリオトロープ疹・ゴットロン徴候。蝶形紅斑はSLE。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多発性筋炎・皮膚筋炎の症状",
+     "note": "肩や太ももなど近位の筋が左右対称に弱くなり、腕を上げる、階段を上る、いすから立つ、寝た状態で頭を上げる動作が難しくなる。のどの筋が弱ると飲み込みにくさや誤嚥が起こる。手足の先や顔の筋はふつう保たれる（封入体筋炎は例外で遠位筋、特に手を侵す）。",
+     "reference": "難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」https://www.nanbyou.or.jp/entry/4079 、MSDマニュアル プロフェッショナル版 Idiopathic Inflammatory Myopathies https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/autoimmune-myositis"
+    },
+    {
+     "topic": "合併症：間質性肺炎・悪性腫瘍",
+     "note": "免疫の異常で肺に炎症が起こる間質性肺炎を合併しやすく、乾いたせきや動いたときの息切れで気づかれる。急に進むこともあり、特に筋症状が軽く皮膚症状が強い皮膚筋炎で注意される。皮膚筋炎ではがんの合併も多いとされ、治療開始時からのがん検診がすすめられている。",
+     "reference": "難病情報センター「皮膚筋炎／多発性筋炎（指定難病50）」https://www.nanbyou.or.jp/entry/4079"
+    },
+    {
+     "topic": "筋電図：筋原性と神経原性の見分け方",
+     "note": "筋原性疾患では、運動単位ごとに一部の筋線維がこわれるため、電位の振幅が小さくなるが、干渉波は保たれる。神経原性疾患では、生き残った神経が周りの筋線維を再支配して運動単位が大きくなり、大きな電位（巨大電位）が出て、動員される運動単位は減る。安静時の線維自発電位・線維束電位は脱神経のサイン。",
+     "reference": "MSDマニュアル プロフェッショナル版 Electromyography and Nerve Conduction Studies https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-and-nerve-conduction-studies"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-expmanation-pm/",
+     "title": "第57回（R4）共通問題 午後81～85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B084",
+     "title": "第57回PT国試 午後第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P084.html",
+     "title": "第57回PT国試 午後問84（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-and-nerve-conduction-studies",
+     "title": "Electromyography and Nerve Conduction Studies（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/autoimmune-myositis",
+     "title": "Idiopathic Inflammatory Myopathies（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4079",
+     "title": "皮膚筋炎／多発性筋炎（指定難病50）（難病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "筋電図の「高振幅」は筋の病気ではなく神経の病気（神経原性）。筋の病気は「小さく短い」電位。CKは筋の病気でも筋ジストロフィーなどでも上がるので、CK上昇だけで病名を決めるわけではない。",
+   "memory_tip": "筋がこわれる → 中身（CK）が血液にもれる。筋原性は電位も「小さく・短く・ギザギザ（多相性）」。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "小児発達／発達検査",
+    "評価学／知能検査"
+   ],
+   "stem": "発達評価はどれか。",
+   "choices": [
+    "DDST Ⅱ",
+    "K-ABC Ⅱ",
+    "WAIS-Ⅲ",
+    "WISC-Ⅲ",
+    "WPPISI-Ⅲ〈Wechsler Preschool and Primary Scale of Intelligence-Ⅲ〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "DDST Ⅱ（デンバー発達判定法、Denver II）は、乳幼児の発達を4つの領域で調べるスクリーニング検査で、発達評価にあたる。ほかの4つは知能・認知の検査なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "おおむね6歳までの子どもを対象に、個人－社会、微細運動－適応、言語、粗大運動の4領域で、発達の遅れの疑いをふるい分ける検査。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "K-ABC Ⅱは、子どもの認知処理の力と、語彙・読み書き・算数などの習得度を分けて測る個別式の検査。発達の段階をみる発達検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "WAISは成人（16歳以上）向けのウェクスラー式知能検査。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WISCは児童（学齢期）向けのウェクスラー式知能検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "幼児向けのウェクスラー式知能検査（WPPSI-Ⅲは2歳6か月〜7歳3か月）。正しい略称はWPPSIで、問題文の「WPPISI」は表記のゆれ（誤記）と考えられる。"
+     }
+    ],
+    "key_points": [
+     "発達検査（スクリーニング）：DDST Ⅱ（デンバー）。ほかに遠城寺式、新版K式など。",
+     "ウェクスラー式知能検査は頭文字で対象を区別：P（Preschool）＝幼児、C（Children）＝児童、A（Adult）＝成人。",
+     "K-ABC Ⅱは認知処理と習得度をみる検査で、発達検査ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "DDST（デンバー式発達スクリーニング検査）",
+     "note": "6歳までの子どもを対象に、個人－社会、微細運動－適応、言語、粗大運動の4領域で発達を調べる。目的は診断ではなくスクリーニングで、遅れが疑われる子をさらに詳しい評価につなげるために使う。改訂版のDenver IIは1992年に出された。",
+     "reference": "Wikipedia \"Denver Developmental Screening Test\" https://en.wikipedia.org/wiki/Denver_Developmental_Screening_Test"
+    },
+    {
+     "topic": "ウェクスラー式知能検査の対象年齢",
+     "note": "WPPSI-Ⅲは2歳6か月〜7歳3か月（WPPSI-Ⅳは上限が7歳7か月に）、WISCは児童、WAIS-Ⅳは16〜90歳が対象。いずれも知能（IQ）を測る検査で、発達検査とは目的が違う。WISCの対象年齢は版や国によって下限の書き方が違う資料があるため、細かい数字より「幼児・児童・成人」の区別で押さえる。",
+     "reference": "Wikipedia \"Wechsler Preschool and Primary Scale of Intelligence\" https://en.wikipedia.org/wiki/Wechsler_Preschool_and_Primary_Scale_of_Intelligence 、\"Wechsler Adult Intelligence Scale\" https://en.wikipedia.org/wiki/Wechsler_Adult_Intelligence_Scale 、\"Wechsler Intelligence Scale for Children\" https://en.wikipedia.org/wiki/Wechsler_Intelligence_Scale_for_Children"
+    },
+    {
+     "topic": "K-ABC Ⅱ",
+     "note": "子ども・青年を対象に、認知処理（継次処理・同時処理・計画・学習など）の力を測る個別式検査。日本版では、これに加えて語彙・読み書き・算数などの習得度も測り、認知の力と学力の差から、学習のつまずきの理解や支援に生かす。",
+     "reference": "Wikipedia \"Kaufman Assessment Battery for Children\" https://en.wikipedia.org/wiki/Kaufman_Assessment_Battery_for_Children 、PTカコモン（st-toolbox）57-B085 https://st-toolbox.com/pt-kakomon/q/57-B085"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57ptot81-85national-expmanation-pm/",
+     "title": "第57回（R4）共通問題 午後81～85 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-B085",
+     "title": "第57回PT国試 午後第85問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P57P085.html",
+     "title": "第57回PT国試 午後問85（理由得／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Denver_Developmental_Screening_Test",
+     "title": "Denver Developmental Screening Test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wechsler_Preschool_and_Primary_Scale_of_Intelligence",
+     "title": "Wechsler Preschool and Primary Scale of Intelligence（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kaufman_Assessment_Battery_for_Children",
+     "title": "Kaufman Assessment Battery for Children（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "K-ABC Ⅱは「子ども向け」なので発達検査と混同しやすいが、認知処理と習得度を測る検査。選択肢5の「WPPISI」という見慣れない表記にも惑わされない（WPPSIのこと）。",
+   "memory_tip": "ウェクスラー式は「P・C・A＝幼児・児童・成人」。発達のふるい分けはデンバー。"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／発生（胚葉）",
+    "解剖学／神経系の発生"
+   ],
+   "stem": "外胚葉から発生するのはどれか。",
+   "choices": [
+    "脳",
+    "心臓",
+    "膀胱",
+    "卵巣",
+    "骨格筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1の脳。脳と脊髄は、外胚葉の一部が神経板となり、丸まって神経管になることでできる。心臓・卵巣・骨格筋は中胚葉、膀胱の上皮は主に内胚葉に由来する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "脳は外胚葉由来。神経管の頭側がふくらんで脳になり、尾側が脊髄になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心臓は中胚葉由来。血管などの循環器系も中胚葉からできる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膀胱の大部分は尿生殖洞からでき、上皮は内胚葉由来。壁の筋は中胚葉由来で、三角部は中腎管（中胚葉由来の管）が取り込まれてできると説明される。いずれにしても外胚葉ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "卵巣は、中間中胚葉などからできる生殖堤（生殖隆起）から発生する。生殖細胞のもとは別の場所から移動してくる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨格筋は中胚葉由来。骨や軟骨などの運動器も、主に中胚葉からできる。"
+     }
+    ],
+    "key_points": [
+     "外胚葉：神経系（脳・脊髄）、皮膚の表皮、感覚器の一部（角膜・水晶体など）。",
+     "中胚葉：骨格・筋、心臓・血管、腎臓、生殖腺。",
+     "内胚葉：消化管・呼吸器の内面の上皮、肝臓・膵臓、膀胱・尿道の上皮。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "神経管と脳胞",
+     "note": "神経管は発生第4週の終わりごろまでに閉じる。頭側にはまず前脳胞・中脳胞・菱脳胞の3つのふくらみができる。前脳胞は終脳と間脳に、菱脳胞は後脳（橋・小脳）と髄脳（延髄）に分かれる。",
+     "reference": "TeachMeAnatomy「Development of the Central Nervous System」https://teachmeanatomy.info/the-basics/embryology/central-nervous-system/"
+    },
+    {
+     "topic": "神経堤（神経冠）",
+     "note": "神経ひだが閉じるときに分かれ出る細胞の集まりで、外胚葉に由来する。末梢神経のニューロンや腸の神経、グリア、色素細胞（メラノサイト）、顔の軟骨・骨の一部などになる。",
+     "reference": "TeachMeAnatomy「Development of the Central Nervous System」https://teachmeanatomy.info/the-basics/embryology/central-nervous-system/"
+    },
+    {
+     "topic": "腎臓と膀胱の発生の違い",
+     "note": "腎臓は中間中胚葉からできる。膀胱は総排泄腔が仕切られてできる尿生殖洞の上部から発生する。同じ泌尿器でも由来が違うので、分けて覚える。",
+     "reference": "TeachMeAnatomy「Development of the Urinary System」https://teachmeanatomy.info/the-basics/embryology/urinary-system/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A051",
+     "title": "第52回PT国試 午前第51問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/the-basics/embryology/gastrulation/",
+     "title": "Gastrulation（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/the-basics/embryology/urinary-system/",
+     "title": "Development of the Urinary System（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/the-basics/embryology/reproductive-system/",
+     "title": "Development of the Reproductive System（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "膀胱を「泌尿生殖器だから中胚葉」とまとめないようにする。腎臓や生殖腺は中胚葉だが、膀胱の上皮は内胚葉。",
+   "memory_tip": "外胚葉は「体の外側（表皮）と、そこから落ち込んでできる神経」、内胚葉は「管の内張り」、中胚葉は「その間を埋める支持・運動・循環」と整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／体表解剖・触診",
+    "解剖学／骨の指標"
+   ],
+   "stem": "体表から触知できるのはどれか。2つ選べ。",
+   "choices": [
+    "歯突起",
+    "結節間溝",
+    "胸骨角",
+    "顆間隆起",
+    "舟状骨粗面"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は3の胸骨角と5の舟状骨粗面。どちらも皮膚のすぐ下にある骨の出っ張りで、指で直接確かめられる。歯突起や顆間隆起は体の深いところや関節の中にある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歯突起は第2頸椎（軸椎）から上に伸びる突起で、第1頸椎（環椎）の前弓の後ろに入り込んでいる。深いところにあり、体表からは触れない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "結節間溝は上腕骨の大結節と小結節の間の溝で、三角筋に覆われ、上腕二頭筋長頭腱が通る。臨床では触診を試みる部位で、資料により表現が違うが、超音波で確かめた小規模な研究では正しく当てられた割合が低かった。国試では、直接はっきり触れる指標の3・5が正解になる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胸骨角は胸骨柄と胸骨体の結合部で、横に走る高まりとして触れる。第2肋軟骨の高さにあり、肋骨を数える目印になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "顆間隆起は脛骨の上面で内側顆と外側顆の間にある。膝関節の中にあるため、体表からは触れない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "舟状骨粗面は足の内側、内果の前下方にある出っ張りで、直接触れる。後脛骨筋の主な停止部。"
+     }
+    ],
+    "key_points": [
+     "胸骨角は第2肋骨を探す起点。",
+     "舟状骨粗面は足の内側で触れる指標で、後脛骨筋がつく。",
+     "関節の中にある構造（顆間隆起）や、深部の構造（歯突起）は触れないと考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "結節間溝の触診の難しさ",
+     "note": "症状のない25人を対象に、3人の検者が上腕二頭筋長頭腱を触って位置を示し、超音波で確かめた予備研究では、正しく溝の上だったのは75回中4回（5.3%）だった。外れた場合はすべて実際より内側だった。触診だけに頼りすぎないことが大切。",
+     "reference": "Gazzillo GP et al. PM R 2011（PubMed掲載、要約のみ確認）https://doi.org/10.1016/j.pmrj.2011.02.022"
+    },
+    {
+     "topic": "胸骨角と肋骨の数え方",
+     "note": "胸骨角の外側には第2肋軟骨がつく。胸骨角から第2肋骨を見つけて、下へ順に数える。心電図の電極位置を決めるときにも役立つ。",
+     "reference": "TeachMeAnatomy「The Sternum」https://teachmeanatomy.info/thorax/bones/sternum/"
+    },
+    {
+     "topic": "顆間隆起の役割",
+     "note": "顆間隆起は内側と外側の顆間結節という2つの高まりをもつ。周辺は膝の靭帯や半月板がつく場所になっている。触れる指標ではなく、画像や解剖の知識として押さえる。",
+     "reference": "TeachMeAnatomy「The Tibia」https://teachmeanatomy.info/lower-limb/bones/tibia/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A052",
+     "title": "第52回PT国試 午前第52問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pmrj.2011.02.022",
+     "title": "Accuracy of palpating the long head of the biceps tendon: an ultrasonographic study（PM R 2011、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+     "title": "The Sternum（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neck/bones/cervical-spine/",
+     "title": "The Cervical Spine（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/bones/tibia/",
+     "title": "The Tibia（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "結節間溝は「触診する」と習うこともあるので迷いやすい。2つ選ぶ問題では、皮下で確実に触れる胸骨角と舟状骨粗面を優先する。",
+   "memory_tip": "「皮膚のすぐ下の骨の出っ張りは触れる、関節の中と首の奥は触れない」と場所で判断する。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／肩関節の筋",
+    "運動学／回旋筋腱板"
+   ],
+   "stem": "回旋筋腱板を構成する筋はどれか。2つ選べ。",
+   "choices": [
+    "棘上筋",
+    "肩甲挙筋",
+    "広背筋",
+    "小円筋",
+    "前鋸筋"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "回旋筋腱板は、棘上筋・棘下筋・小円筋・肩甲下筋の4つ。選択肢のうち当てはまるのは1の棘上筋と4の小円筋。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "棘上筋は肩甲骨の棘上窩から上腕骨の大結節につく腱板の筋で、肩の外転に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩甲挙筋は頸椎の横突起から肩甲骨の上部内側につき、肩甲骨を挙上する。上腕骨にはつかない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "広背筋は胸椎・腰部の筋膜・腸骨などから上腕骨の結節間溝のあたりにつく大きな筋で、肩の伸展・内転・内旋に働く。腱板には含まれない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "小円筋は肩甲骨の外側縁付近から大結節につく腱板の筋で、肩の外旋に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前鋸筋は肋骨から肩甲骨の内側縁につき、肩甲骨を前に出す・上方回旋する。上腕骨にはつかない。"
+     }
+    ],
+    "key_points": [
+     "腱板は棘上筋・棘下筋・小円筋・肩甲下筋の4つ。",
+     "停止は、棘上筋・棘下筋・小円筋が大結節、肩甲下筋だけが小結節。",
+     "4筋は上腕骨頭を関節窩に引きつけて、肩関節を安定させる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腱板4筋の神経と作用",
+     "note": "棘上筋は肩甲上神経で外転、棘下筋は肩甲上神経で外旋、小円筋は腋窩神経で外旋、肩甲下筋は肩甲下神経で内旋。同じ外旋筋でも神経が違う点が問われやすい。",
+     "reference": "TeachMeAnatomy「Intrinsic Muscles of the Shoulder」https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/"
+    },
+    {
+     "topic": "棘上筋腱の障害",
+     "note": "腱板の腱の炎症は、肩を繰り返し使うことで起こりやすい。なかでも棘上筋が最も障害されやすく、外転のときに腱が烏口肩峰アーチとこすれることが一因とされる。",
+     "reference": "TeachMeAnatomy「Intrinsic Muscles of the Shoulder」https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/"
+    },
+    {
+     "topic": "肩甲背神経と胸背神経",
+     "note": "肩甲挙筋と菱形筋は肩甲背神経、広背筋は胸背神経が支配する。腱板の神経とまぎれやすいので、背中の浅い筋とセットで整理する。",
+     "reference": "TeachMeAnatomy「Superficial Back Muscles」https://teachmeanatomy.info/back/muscles/superficial/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A053",
+     "title": "第52回PT国試 午前第53問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/",
+     "title": "Intrinsic Muscles of the Shoulder（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/muscles/superficial/",
+     "title": "Superficial Back Muscles（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "大円筋は小円筋と名前が似ているが、腱板には含まれない。",
+   "memory_tip": "腱板は「肩甲骨から起こって、上腕骨の大結節・小結節につく4筋」。上腕骨につかない筋は、まず外せる。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／前腕の筋の停止",
+    "解剖学／手の骨"
+   ],
+   "stem": "第2中手骨底に付着する筋はどれか。",
+   "choices": [
+    "円回内筋",
+    "尺側手根屈筋",
+    "浅指屈筋",
+    "長掌筋",
+    "橈側手根屈筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5の橈側手根屈筋。上腕骨の内側上顆から起こり、第2中手骨底の掌側につく（一部は第3中手骨底にもつく）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "円回内筋の停止は橈骨の外側面の中央部。手までは届かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "尺側手根屈筋は小指側を走り、豆状骨につき、靭帯を介して有鉤骨と第5中手骨底に達する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "浅指屈筋の停止は第2〜5指の中節骨。中手骨にはつかない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長掌筋は手掌腱膜（と屈筋支帯）につく。中手骨にはつかない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "橈側手根屈筋は第2中手骨底（一部は第3）につき、手関節の掌屈と橈屈に働く。"
+     }
+    ],
+    "key_points": [
+     "橈側手根屈筋は第2中手骨底の掌側、長橈側手根伸筋は第2中手骨底の背側。",
+     "短橈側手根伸筋は主に第3中手骨底。",
+     "尺側の手根屈筋・手根伸筋は第5中手骨底の側につく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手根伸筋の停止",
+     "note": "長橈側手根伸筋は第2中手骨底の背側、短橈側手根伸筋は第3中手骨底の背側、尺側手根伸筋は第5中手骨底につく。いずれも橈骨神経の支配を受ける。橈側の2筋は、まとめて第2・3中手骨底と書く資料もある。",
+     "reference": "TeachMeAnatomy「Posterior Forearm」https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/、Wikipedia（長・短橈側手根伸筋）https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle"
+    },
+    {
+     "topic": "前腕屈筋の神経支配",
+     "note": "円回内筋・橈側手根屈筋・長掌筋・浅指屈筋は正中神経、尺側手根屈筋は尺骨神経が支配する。この問題の5つの筋では、尺側手根屈筋だけが尺骨神経。",
+     "reference": "TeachMeAnatomy「Anterior Forearm」https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    },
+    {
+     "topic": "長掌筋の個人差",
+     "note": "長掌筋は欠けている人がいる筋で、上の資料では約15%とされる。割合は集団や調べ方で変わりうる。",
+     "reference": "TeachMeAnatomy「Anterior Forearm」https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A054",
+     "title": "第52回PT国試 午前第54問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles in the Anterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/",
+     "title": "Muscles in the Posterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+     "title": "Extensor carpi radialis longus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle",
+     "title": "Extensor carpi radialis brevis muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "資料によっては橈側手根屈筋の停止を「第2・第3中手骨底」と書く。第2中手骨底が主な停止と覚えれば対応できる。",
+   "memory_tip": "「橈側は第2、尺側は第5」と、指の並びで考える。親指側の手根筋は人差し指の中手骨へ、小指側は小指の中手骨へ向かう。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／体幹・背部の筋の起始",
+    "解剖学／脊柱"
+   ],
+   "stem": "胸椎に付着する筋はどれか。",
+   "choices": [
+    "外腹斜筋",
+    "肩甲挙筋",
+    "前鋸筋",
+    "僧帽筋",
+    "内腹斜筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4の僧帽筋。後頭骨・項靭帯と、第7頸椎から第12胸椎までの棘突起から起こる。ほかの4つは、肋骨・頸椎・骨盤まわりなどにつき、胸椎を主な付着部にしない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外腹斜筋は第5〜12肋骨の外面から起こり、腸骨稜や恥骨、腹の正中の腱膜などにつく。胸椎にはつかない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩甲挙筋は第1〜4頸椎の横突起から起こり、肩甲骨の上角・内側縁の上部につく。胸椎ではなく頸椎。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前鋸筋は上位の肋骨（第1〜8、資料により9まで）の外側面から起こり、肩甲骨の内側縁の前面につく。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "僧帽筋は第7頸椎〜第12胸椎の棘突起などから起こり、鎖骨の外側部・肩峰・肩甲棘につく。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内腹斜筋は胸腰筋膜・腸骨稜・鼠径靭帯から起こり、下位の肋骨（第10〜12）や腹の正中の腱膜などにつく。胸椎に直接つく筋には数えない。"
+     }
+    ],
+    "key_points": [
+     "僧帽筋の起始：後頭骨、項靭帯、C7〜T12の棘突起。停止：鎖骨・肩峰・肩甲棘。",
+     "胸椎の棘突起から起こる背部の浅い筋は、僧帽筋・広背筋・大菱形筋（小菱形筋はC7・T1）。",
+     "肩甲挙筋は頸椎、前鋸筋と外腹斜筋は肋骨から起こる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "僧帽筋の線維ごとの働き",
+     "note": "上部線維は肩甲骨を挙上し、腕を挙げるときの回旋にも働く。中部線維は内転（後ろに引く）、下部線維は下制する。運動神経は副神経で、第3・4頸神経から固有感覚の線維を受ける。",
+     "reference": "TeachMeAnatomy「Superficial Back Muscles」https://teachmeanatomy.info/back/muscles/superficial/"
+    },
+    {
+     "topic": "菱形筋と広背筋の起始",
+     "note": "小菱形筋は第7頸椎・第1胸椎、大菱形筋は第2〜5胸椎の棘突起から起こる。広背筋は下位胸椎の棘突起、胸腰筋膜、腸骨稜、下位肋骨から起こる（胸椎の範囲はT6からとする資料とT7からとする資料がある）。",
+     "reference": "TeachMeAnatomy「Superficial Back Muscles」https://teachmeanatomy.info/back/muscles/superficial/、OpenStax Anatomy and Physiology 2e 11.5 https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    },
+    {
+     "topic": "外腹斜筋と内腹斜筋",
+     "note": "外腹斜筋は肋骨から起こって骨盤側へ向かい、内腹斜筋は胸腰筋膜・腸骨稜・鼠径靭帯から起こって肋骨側へ向かう。この問題では、どちらも胸椎を付着部にしないことを押さえる。",
+     "reference": "TeachMeAnatomy「The Anterolateral Abdominal Wall」https://teachmeanatomy.info/abdomen/muscles/abdominal-wall/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku51-55national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説【午前問題51～55】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A055",
+     "title": "第52回PT国試 午前第55問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/back/muscles/superficial/",
+     "title": "Superficial Back Muscles（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/muscles/abdominal-wall/",
+     "title": "The Anterolateral Abdominal Wall（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/",
+     "title": "Muscles of the Pectoral Region（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "Anatomy and Physiology 2e 11.5（OpenStax）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩甲骨につく筋だから背骨から来る、と考えると肩甲挙筋や前鋸筋で迷う。肩甲挙筋は頸椎、前鋸筋は肋骨が起点。",
+   "memory_tip": "背中の表面の筋（僧帽筋・広背筋・菱形筋）は背骨の棘突起から、脇腹やおなかの筋は肋骨や骨盤まわりから、と場所で整理する。"
+  }
+ ]
+}

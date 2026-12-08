@@ -1,0 +1,580 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "臨床心理学／心理検査",
+    "臨床心理学／投影法"
+   ],
+   "stem": "ある患者の心理検査の一部を示す。この検査法はどれか。",
+   "choices": [
+    "HTP〈House-tree-person test〉",
+    "SCT",
+    "MMPI",
+    "P-Fスタディ",
+    "ASQ〈Autism Screening Questionnaire〉"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図は、書きかけの文（「子供の頃、私は」など）の続きを本人が書き足した用紙である。これは刺激文の続きを自由に書かせる文章完成法（SCT）の形式なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HTPは「家・木・人」を紙に描かせる描画法の投影法。図のように文章を書き足す検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "SCTは、書きかけの文を提示して続きを自由に書かせ、自己像・家族や対人関係への態度などを読み取る投影法。図の用紙の形式とそのまま一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MMPI（ミネソタ多面人格目録）は、多数の質問に「はい／いいえ」で答える質問紙法。自由記述の用紙ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "P-Fスタディは、欲求不満場面の絵を見て、吹き出しにセリフを書かせる検査。用紙には絵があり、書きかけの文ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ASQ（Autism Screening Questionnaire）は、自閉症のスクリーニング用の質問紙で、周囲の人が項目に答える形式。文を完成させる検査ではない。"
+     }
+    ],
+    "key_points": [
+     "書きかけの文の続きを書く＝文章完成法（SCT）。",
+     "絵を描く＝HTP・バウムテスト、吹き出しにセリフを書く＝P-Fスタディ、はい／いいえで答える＝MMPI。",
+     "検査は、用紙の形式（何を見せ、どう答えさせるか）で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "投影法と質問紙法の違い",
+     "note": "投影法は、あいまいな刺激（絵・インクのしみ・書きかけの文など）に対する反応から、性格や自己像、態度を読み取る方法。SCTは「半構造化された投影法」と説明されるが、反応が意識的なものか無意識的なものかには議論があり、厳密に投影法といえるかどうかも論じられている。質問紙法（MMPIなど）は、同じ質問に全員が答えるので、点数で比べやすい。",
+     "reference": "Wikipedia “Sentence completion test” https://en.wikipedia.org/wiki/Sentence_completion_test 、Wikipedia「文章完成法」https://ja.wikipedia.org/wiki/文章完成法（いずれも百科事典のため、一般的な説明として確認）"
+    },
+    {
+     "topic": "HTP（House-Tree-Person test）",
+     "note": "1946年にBuckが作った描画法の投影法。「家・木・人」を含む絵を描いてもらい、描いたものについて質問をして、性格や自己の見方、態度を評価する。描画法には、木だけを描くバウムテストなどもある。",
+     "reference": "Wikipedia “House–Tree–Person test” https://en.wikipedia.org/wiki/House-Tree-Person_test"
+    },
+    {
+     "topic": "MMPI（ミネソタ多面人格目録）",
+     "note": "自分についての文章に、当てはまるか（はい）、当てはまらないか（いいえ）を答えさせる自己記入式の質問紙。成人版のMMPI-2は567項目で、1〜2時間ほどかかる。回答を点数化して、精神症状や性格傾向を調べる。",
+     "reference": "Wikipedia “Minnesota Multiphasic Personality Inventory” https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A081",
+     "title": "第54回PT国試 午前第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-am/",
+     "title": "第54回 理学療法士国家試験 解説【午前問題81〜85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sentence_completion_test",
+     "title": "Sentence completion test（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/文章完成法",
+     "title": "文章完成法（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/House-Tree-Person_test",
+     "title": "House–Tree–Person test（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory",
+     "title": "Minnesota Multiphasic Personality Inventory（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「文字を書く検査」という点で、P-Fスタディ（吹き出しに書く）と迷いやすい。P-Fは絵がセットになっており、SCTは文の書き出しだけが並ぶ点で区別する。",
+   "memory_tip": "「用紙に何が印刷されているか」で整理する。文の書き出し＝SCT、場面の絵＝P-F、家・木・人の指示＝HTP、質問の一覧＝MMPI。",
+   "figures": [
+    "/kokushi-guide/pt/54/am-q81-1.webp"
+   ]
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "神経学／脊髄損傷",
+    "評価学／ASIA（ISNCSCI）のkey muscle"
+   ],
+   "stem": "ASIAの評価法における脊髄の髄節とそのkey muscleの組合せで正しいのはどれか。",
+   "choices": [
+    "C6 ── 上腕二頭筋",
+    "C8 ── 上腕三頭筋",
+    "T1 ── 小指外転筋",
+    "L1 ── 大腿四頭筋",
+    "L5 ── 前脛骨筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "ASIAのkey muscleは、C5〜T1（上肢）とL2〜S1（下肢）に1つずつ決められている。T1に対応するのは小指外転筋なので、正答は3。他の選択肢は、正しい筋から髄節が1つずれた組合せである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕二頭筋（肘屈曲）はC5のkey muscle。C6は手関節伸筋（長・短橈側手根伸筋）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上腕三頭筋（肘伸展）はC7のkey muscle。C8は中指など長い指の屈筋（深指屈筋）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "T1のkey muscleは小指外転筋（小指を広げる運動で評価）。上肢で最も下の髄節である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿四頭筋（膝伸展）はL3のkey muscle。L1にはkey muscleが設けられておらず、下肢の最上位はL2（腸腰筋＝股関節屈曲）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前脛骨筋（足関節背屈）はL4のkey muscle。L5は長母趾伸筋（足趾の伸展）。"
+     }
+    ],
+    "key_points": [
+     "上肢：C5肘屈筋（上腕二頭筋）、C6手関節伸筋、C7肘伸筋（上腕三頭筋）、C8長指屈筋（深指屈筋）、T1小指外転筋。",
+     "下肢：L2股関節屈筋（腸腰筋）、L3膝伸筋（大腿四頭筋）、L4足関節背屈筋（前脛骨筋）、L5長母趾伸筋、S1足関節底屈筋（腓腹筋・ヒラメ筋）。",
+     "T2〜L1にはkey muscleがない（L1は出てこない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ASIA（ISNCSCI）運動検査の進め方",
+     "note": "key muscleの筋力を、左右それぞれ0〜5の6段階（MMT）で評価する。上肢と下肢で10筋ずつ、左右で計20筋を調べ、その合計点（運動スコア）などから脊髄損傷の重症度（AIS）を判定する。筋力3の評価は重力に逆らって全可動域を動かせるかどうかで見るため、ガイドでも肢位と指示が細かく決められている。",
+     "reference": "ASIA “International Standards for the Classification of Spinal Cord Injury: Motor Exam Guide” https://asia-spinalinjury.org/wp-content/uploads/2016/02/Motor_Exam_Guide.pdf"
+    },
+    {
+     "topic": "AIS（ASIA機能障害尺度）の分類",
+     "note": "AISは、神経学的な損傷の程度をA〜Eで表す。Dは、損傷レベルより下のkey muscleの半数以上がMMT3以上であること、Cは、半数以上がMMT3未満であることが条件とされている。この問題のkey muscleの知識は、レベルの判定やAISの判定の土台になる。",
+     "reference": "Wikipedia「脊髄損傷」https://ja.wikipedia.org/wiki/脊髄損傷（一般的な説明として確認。key muscleの一覧は載っていない）"
+    },
+    {
+     "topic": "ミオトーム（髄節支配筋）の考え方",
+     "note": "ミオトームは、ひとつの脊髄神経（髄節）が支配する筋のまとまり。実際には、1つの筋が複数の髄節の支配を受ける（例：膝伸展はL3〜L4、足関節背屈はL4〜S1）ので、ASIAは評価しやすい代表筋を1髄節に1つ選んでkey muscleとしている。資料によって、示す髄節の幅が違うことがある。",
+     "reference": "Kenhub “Myotomes” https://www.kenhub.com/en/library/anatomy/myotomes 、Wikipedia “Myotome” https://en.wikipedia.org/wiki/Myotome（いずれも一般的な説明）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A082",
+     "title": "第54回PT国試 午前第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-am/",
+     "title": "第54回 理学療法士国家試験 解説【午前問題81〜85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2016/02/Motor_Exam_Guide.pdf",
+     "title": "International Standards for the Classification of Spinal Cord Injury: Motor Exam Guide（ASIA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/脊髄損傷",
+     "title": "脊髄損傷（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/myotomes",
+     "title": "Myotomes（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「筋の名前」は合っていて、髄節だけが1つずれている誤答が並ぶ。上腕二頭筋C5と上腕三頭筋C7、大腿四頭筋L3と前脛骨筋L4を、取り違えないようにする。L1は存在しない点も、ひっかけになる。",
+   "memory_tip": "上肢はC5から順に「肘を曲げる→手首を反らす→肘を伸ばす→指を曲げる→小指を広げる」、下肢はL2から順に「股を曲げる→膝を伸ばす→足首を反らす→足趾を反らす→足首を下げる」と、動作の順番で覚える。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "神経学／絞扼性神経障害",
+    "解剖学／末梢神経の支配"
+   ],
+   "stem": "絞扼性神経障害における障害部位と症候の組合せで正しいのはどれか。",
+   "choices": [
+    "手根管 ── 下垂手",
+    "足根管 ── 足背の異常感覚",
+    "梨状筋 ── 下腿内側の異常感覚",
+    "肘部管 ── 涙滴徴候",
+    "腓骨頭—下垂足"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "腓骨頭の部位で圧迫されやすいのは総腓骨神経で、足関節・足趾の背屈筋が麻痺して下垂足になる。障害部位・神経・症候が正しく結びつくのは5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "手根管で圧迫されるのは正中神経。母指〜環指の母指側のしびれや母指球の萎縮が出る。下垂手は橈骨神経の麻痺で、手関節の背屈ができなくなる所見。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足根管（内果の後ろ）で圧迫されるのは脛骨神経で、症状は足底や踵に出る。足背の感覚は浅腓骨神経などの領域。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "梨状筋の部位で圧迫されるのは坐骨神経で、殿部から下肢後面の痛みやしびれが出る。下腿内側の感覚は、大腿神経の枝である伏在神経の領域。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肘部管で圧迫されるのは尺骨神経で、小指と環指の一部のしびれ、手内筋の萎縮などが出る。涙滴徴候は、正中神経の枝である前骨間神経の麻痺で見られる所見。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "総腓骨神経は腓骨頭の後ろを回り、皮膚と骨の間にあって動きにくいため、圧迫を受けやすい。障害されると足関節と足趾を反らせなくなり、足先が垂れる下垂足となる。"
+     }
+    ],
+    "key_points": [
+     "手根管＝正中神経、肘部管＝尺骨神経、腓骨頭＝総腓骨神経、足根管＝脛骨神経、梨状筋＝坐骨神経。",
+     "下垂手は橈骨神経、下垂足は総腓骨神経、涙滴徴候は前骨間神経（正中神経の枝）。",
+     "足根管の症状は足底側、足背の感覚は浅腓骨神経、下腿内側は伏在神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腓骨神経麻痺（総腓骨神経麻痺）",
+     "note": "最も多い原因は、腓骨頭への外からの圧迫（ギプス固定中、下肢を牽引された状態、長時間の下肢の圧迫など）。下腿の外側から足背にかけての感覚障害と、足関節・足趾の背屈ができなくなる下垂足が主な症状。歩くときは足先が下がるため、足を高く上げる歩き方になりやすい。",
+     "reference": "日本整形外科学会 症状・病気をしらべる「腓骨神経麻痺」https://www.joa.or.jp/public/sick/condition/peroneal_nerve_palsy.html"
+    },
+    {
+     "topic": "前骨間神経麻痺と涙滴徴候",
+     "note": "前骨間神経は、肘の辺りで正中神経から枝分かれし、母指と示指の深い層の筋を支配する。麻痺すると母指と示指の先の関節が曲げられなくなり、母指と示指で丸を作らせると、先の関節が反って涙のしずくのような形になる（涙滴徴候）。皮膚の感覚障害は出ない。",
+     "reference": "日本整形外科学会 症状・病気をしらべる「前骨間神経麻痺」https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html"
+    },
+    {
+     "topic": "手根管症候群・肘部管症候群",
+     "note": "手根管症候群は、手首の手根管で正中神経が圧迫され、母指〜環指の母指側にしびれが出て、夜間に強くなる。母指球の筋力低下や萎縮、OKサインができない所見も出る。肘部管症候群は、肘の内側で尺骨神経が圧迫され、小指と環指の一部にしびれが出て、進むと手の筋肉がやせる。",
+     "reference": "日本整形外科学会 症状・病気をしらべる「手根管症候群」https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html 、「肘部管症候群」https://www.joa.or.jp/public/sick/condition/cubital_tunnel_syndrome.html"
+    },
+    {
+     "topic": "足根管症候群・梨状筋症候群・橈骨神経麻痺",
+     "note": "足根管症候群は、内果の後ろの足根管で脛骨神経が圧迫され、足底や踵に症状が出る。梨状筋症候群は、梨状筋で坐骨神経が圧迫されると考えられ、殿部から下肢にかけての痛みやしびれが出て、座ると強くなりやすい。橈骨神経麻痺は手関節の背屈ができなくなる下垂手（wrist drop）が特徴で、腋窩での圧迫や上腕骨骨折などが原因になる。",
+     "reference": "Wikipedia “Tarsal tunnel syndrome” https://en.wikipedia.org/wiki/Tarsal_tunnel_syndrome 、“Piriformis syndrome” https://en.wikipedia.org/wiki/Piriformis_syndrome 、“Radial neuropathy” https://en.wikipedia.org/wiki/Radial_neuropathy（一般的な説明として確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A083",
+     "title": "第54回PT国試 午前第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-am/",
+     "title": "第54回 理学療法士国家試験 解説【午前問題81〜85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/peroneal_nerve_palsy.html",
+     "title": "腓骨神経麻痺（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/anterior_interosseous_nerve_palsy.html",
+     "title": "前骨間神経麻痺（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html",
+     "title": "手根管症候群（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/cubital_tunnel_syndrome.html",
+     "title": "肘部管症候群（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarsal_tunnel_syndrome",
+     "title": "Tarsal tunnel syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Piriformis_syndrome",
+     "title": "Piriformis syndrome（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saphenous_nerve",
+     "title": "Saphenous nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_neuropathy",
+     "title": "Radial neuropathy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「神経の名前」ではなく「部位と症候の組合せ」を問うため、部位が正しくても症候が別の神経のものになっている。特に、下垂手（橈骨神経）と下垂足（総腓骨神経）、涙滴徴候（前骨間神経）の取り違えに注意。",
+   "memory_tip": "「どの神経がどこを通るか」を先に決め、次に「その神経の支配域の症状か」を確かめる。症候から神経を逆にたどると、取り違えに気づきやすい。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "高次脳機能障害／失行",
+    "評価学／高次脳機能の検査"
+   ],
+   "stem": "失行の検査でないのはどれか。",
+   "choices": [
+    "お茶を入れてもらう。",
+    "金槌で釘を打ってもらう。",
+    "日常物品の名前を答えてもらう。",
+    "「おいでおいで」の動作をしてもらう。",
+    "歯ブラシを持ったつもりで歯を磨くまねをしてもらう。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "失行は、麻痺や感覚障害などがないのに、意図した動作や道具の使用がうまくできなくなる状態である。失行の検査は動作・行為をさせる課題なので、物品の名前を答えさせる課題（呼称）は失行の検査ではなく、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "お茶を入れるのは、急須・湯呑みなど複数の物品を順序よく使う系列動作で、失行（特に観念失行）の検査として使われる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "金槌で釘を打つのは、実際の物品を使う動作で、失行の検査として使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "物品を見て名前を言う課題は、言語の働き（失語・呼称障害）や物品の認知（失認）を調べる検査で、動作をみる失行の検査ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「おいでおいで」のような慣習的な身ぶりを、口頭の指示や模倣で行わせるのは、観念運動失行の検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "歯ブラシを持ったつもりで歯を磨くまねをさせるのは、物品を使わないパントマイムで、観念運動失行の検査。"
+     }
+    ],
+    "key_points": [
+     "失行の検査は、動作（行為）をさせる課題：物品の使用、パントマイム、身ぶり、模倣、系列動作。",
+     "観念失行は、複数の物品を使う一連の動作や物品使用の障害。観念運動失行は、身ぶりやパントマイムなど、意図した動作の障害。",
+     "物品の名前を言わせるのは、失語・失認をみる課題。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "観念運動失行と観念失行の違い",
+     "note": "観念運動失行は、敬礼やかなづちを使うまねなど、簡単な動作が、言語命令・模倣・物品使用のいずれでもうまくいかない状態。一方、自動的な動作はできることが多い。観念失行は、個々の動作はできるが、複雑な一連の動作で、順序や対象を誤る状態。物品の名前や用途は説明できても、実際には使えないことが特徴とされる。分類は資料により細かい違いがあり、道具の使用を観念運動失行に含める記述もある。",
+     "reference": "Wikipedia「失行」https://ja.wikipedia.org/wiki/失行 、Wikipedia “Apraxia” https://en.wikipedia.org/wiki/Apraxia（いずれも一般的な説明として確認）"
+    },
+    {
+     "topic": "失行の主な検査の種類",
+     "note": "口頭命令、模倣、物品の使用（鍵や金槌を実際に使う）、パントマイム（物品を使わずに使うまね）、系列動作（マッチでロウソクに火をつける、急須で茶を注ぐなど）が挙げられている。標準的な検査として、WAB失語症検査の行為の下位検査や、標準高次動作性検査がある。",
+     "reference": "Wikipedia「失行」https://ja.wikipedia.org/wiki/失行"
+    },
+    {
+     "topic": "失行と、似た障害の見分け方",
+     "note": "失語は言葉の理解や表出の障害、失認は感覚が保たれているのに対象が何かわからない障害。失行は、麻痺や感覚障害だけでは説明できない動作の障害。症状を正しく分けるために、検査は「何を答えさせ、何をさせるか」を意識して選ぶ。実生活の動作の評価も組み合わせることが勧められている。",
+     "reference": "Wikipedia “Apraxia” https://en.wikipedia.org/wiki/Apraxia（実生活での評価も重要、との記述を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A084",
+     "title": "第54回PT国試 午前第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-am/",
+     "title": "第54回 理学療法士国家試験 解説【午前問題81〜85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/失行",
+     "title": "失行（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Apraxia",
+     "title": "Apraxia（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「道具が出てくる課題だから失行の検査」と考えると、呼称課題でも迷う。呼称は「道具を使えるか」ではなく「名前を言えるか」をみており、動作ではない。",
+   "memory_tip": "「やってみせる（動作）」なら失行の検査、「言う・答える（言語）」なら失語の検査、と、まず答え方の形で2つに分ける。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "小児科学／染色体異常",
+    "遺伝学／性染色体異常"
+   ],
+   "stem": "性染色体異常で発症するのはどれか。2つ選べ。",
+   "choices": [
+    "Down症候群",
+    "Marfan症候群",
+    "Turner症候群",
+    "Williams症候群",
+    "Kleinfelter症候群"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "性染色体（X・Y）の異常で起こるのは、X染色体が1本しかない女性のTurner症候群と、X染色体が余分にある男性のKlinefelter症候群。正答は3と5。Down症候群・Williams症候群は常染色体の異常、Marfan症候群は遺伝子の変異による疾患である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Down症候群は、21番染色体が3本になる21トリソミーが大半。常染色体の異常で、性染色体の異常ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Marfan症候群は、FBN1遺伝子の変異による結合組織の病気で、常染色体優性遺伝。染色体の数の異常ではなく、性染色体とも関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Turner症候群は、X染色体が1本しかない（45,X）女性が典型。ほかに、X染色体の一部欠失やモザイクもある。低身長、卵巣機能の低下による二次性徴の遅れなどが特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Williams症候群は、7番染色体の一部が欠失して起こる。常染色体の異常。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Klinefelter症候群は、男性にX染色体が1本余分にある（47,XXYが代表）。精巣が小さく、テストステロンの分泌が低下する。背が高いことが多い。"
+     }
+    ],
+    "key_points": [
+     "性染色体異常：Turner症候群（45,X、女性）とKlinefelter症候群（47,XXY、男性）。",
+     "Down症候群は21トリソミー、Williams症候群は7番染色体の一部欠失（どちらも常染色体の異常）。",
+     "Marfan症候群は、FBN1遺伝子の変異で起こる常染色体優性遺伝の結合組織疾患。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Turner症候群",
+     "note": "X染色体が1本しかない（モノソミーX）のは約半数で、残りはX染色体の一部の欠失や、細胞によって染色体の数が違うモザイクである。低身長（SHOX遺伝子の片側の欠失が関わると考えられている）、卵巣機能の低下による二次性徴の遅れや妊娠のしにくさがあり、心臓の病気（大動脈縮窄など）を合併することもある。知能は多くが正常範囲。",
+     "reference": "MedlinePlus Genetics “Turner syndrome” https://medlineplus.gov/genetics/condition/turner-syndrome/"
+    },
+    {
+     "topic": "Klinefelter症候群",
+     "note": "47,XXYが典型で、約10%は、一部の細胞だけに余分なX染色体があるモザイク。遺伝するのではなく、卵子や精子ができるときの細胞分裂の誤りで起こる。精巣が小さく、テストステロンが少ないため、思春期の遅れや筋量の低下、不妊が起こりやすい。体格は背が高めのことが多く、学習面や発達面の支援が必要になることもある。",
+     "reference": "MedlinePlus Genetics “Klinefelter syndrome” https://medlineplus.gov/genetics/condition/klinefelter-syndrome/"
+    },
+    {
+     "topic": "常染色体の異常：Down症候群・Williams症候群・Marfan症候群",
+     "note": "Down症候群は、21番染色体が3本になる21トリソミーが大半（転座やモザイクもある）。Williams症候群は、7番染色体の一部の欠失で、約25〜27個の遺伝子が失われ、ELN遺伝子の欠失が結合組織の異常や大動脈弁上狭窄と関係する。Marfan症候群はFBN1遺伝子の変異で、常染色体優性遺伝。患者の少なくとも25%は新しい変異によるものである。",
+     "reference": "MedlinePlus Genetics “Down syndrome” https://medlineplus.gov/genetics/condition/down-syndrome/ 、“Williams syndrome” https://medlineplus.gov/genetics/condition/williams-syndrome/ 、“Marfan syndrome” https://medlineplus.gov/genetics/condition/marfan-syndrome/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A085",
+     "title": "第54回PT国試 午前第85問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku81-85national-examanation-am/",
+     "title": "第54回 理学療法士国家試験 解説【午前問題81〜85】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/turner-syndrome/",
+     "title": "Turner syndrome（MedlinePlus Genetics、米国国立医学図書館）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/klinefelter-syndrome/",
+     "title": "Klinefelter syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/down-syndrome/",
+     "title": "Down syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/williams-syndrome/",
+     "title": "Williams syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/marfan-syndrome/",
+     "title": "Marfan syndrome（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "症候群の名前だけで「染色体異常」とひとまとめにしがち。Marfan症候群は染色体の数や構造の異常ではなく、1つの遺伝子の変異である。「2つ選べ」なので、数が合うかも確認する。",
+   "memory_tip": "「Xが足りない（Turner）」と「Xが多い（Klinefelter）」の2つだけが、性染色体の数の異常、と整理する。ほかの名前は、番号（21、7）か遺伝子（FBN1）で覚える。"
+  }
+ ]
+}

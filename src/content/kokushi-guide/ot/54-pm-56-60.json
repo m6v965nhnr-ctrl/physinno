@@ -1,0 +1,536 @@
+{
+ "prof": "ot",
+ "exam": 54,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／心臓の構造",
+    "解剖学／冠状動脈・心臓弁"
+   ],
+   "stem": "心臓で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "心臓壁は2層からなる。",
+    "右房室弁は三尖弁である。",
+    "心室中隔は左室側に凸である。",
+    "心尖は左第8肋間に位置する。",
+    "冠状動脈は大動脈から分岐する。"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と5。右心房と右心室の間の弁（右房室弁）は3枚の弁尖をもつ三尖弁で、冠状動脈は大動脈の根もと（バルサルバ洞付近）から出る。心臓壁は3層、心室中隔は右室側に出っ張る、心尖は左第5肋間あたり、なので1・3・4は誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心臓壁は、内側から心内膜・心筋層・心外膜の3層からなる。2層ではない。外側の層は「心外膜（心膜の臓側板）」と呼ばれることがあり、資料によって呼び方が少し違うが、3層という点は同じ。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "右心房と右心室の間にある右房室弁は、3枚の弁尖をもつ三尖弁。左房室弁は、2枚の弁尖をもつ僧帽弁（二尖弁）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心室中隔は、左心室側から右心室側へ向かって出っ張るように弓なりに曲がっている。つまり右室側に凸で、左室側に凸ではない。左心室のほうが壁が厚く、内圧も高いと覚えておくとつながる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心尖（心臓の下の先端）は、左の第5肋間にあたる位置とされる（正中線から左へ約7〜9cm）。第8肋間では低すぎる。資料によっては「第4肋骨と第5肋骨の間あたり」と書かれるなど、表現に幅がある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "左右の冠状動脈は、大動脈の根もと（大動脈弁のすぐ上、バルサルバ洞）から分かれて出る。心臓自身に血液を届ける血管で、大動脈から枝分かれする。"
+     }
+    ],
+    "key_points": [
+     "右房室弁＝三尖弁、左房室弁＝僧帽弁（二尖弁）。「右は3、左は2」。",
+     "冠状動脈は大動脈の根もと（バルサルバ洞）から出る。右冠動脈と左冠動脈の2本に分かれる。",
+     "心臓壁は3層（心内膜・心筋層・心外膜）。心室中隔は右室側に凸。心尖は左第5肋間あたり。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の弁（房室弁・半月弁）",
+     "note": "心房と心室の間にある弁を房室弁といい、右は三尖弁、左は僧帽弁（二尖弁）。心室から出る血管の根もとには、大動脈弁と肺動脈弁（どちらも半月弁）がある。弁は血液を一方向に流すためのもので、弁の形や数は国試でそのまま問われやすい。",
+     "reference": "Wikipedia日本語版『心臓』（本文の一部を確認）https://ja.wikipedia.org/wiki/心臓 ／ Wikipedia英語版『Heart』（本文の一部を確認）https://en.wikipedia.org/wiki/Heart ※百科事典で、教科書ではない。"
+    },
+    {
+     "topic": "冠状動脈（右冠動脈・左冠動脈）",
+     "note": "冠状動脈は、大動脈の根もと（大動脈弁のすぐ上）から出て、心筋に酸素と栄養を届ける。右冠動脈と左冠動脈の2本に分かれる。大動脈弁の上のふくらみをバルサルバ洞といい、そこから出る。詰まると心筋梗塞などにつながる、という点も合わせて覚えておく。",
+     "reference": "Wikipedia日本語版『心臓』（本文の一部を確認）https://ja.wikipedia.org/wiki/心臓 ／ Wikipedia英語版『Heart』（本文の一部を確認）https://en.wikipedia.org/wiki/Heart"
+    },
+    {
+     "topic": "心室中隔と心尖",
+     "note": "心室中隔は、左右の心室を分ける壁。下の大きな部分は厚い筋でできた筋性部で、上の小さな部分は薄い膜性部。全体として右室側に出っ張るように曲がっている。心尖は心臓の下の先端で、心尖拍動を触れる位置の目安として左第5肋間が使われる。なお、心尖の位置の書き方は資料で少し違う（第5肋間、第4・5肋骨の間など）。",
+     "reference": "Wikipedia英語版『Interventricular septum』（本文を確認）https://en.wikipedia.org/wiki/Interventricular_septum ／ Wikipedia英語版『Apex of the heart』（本文の一部を確認）https://en.wikipedia.org/wiki/Apex_of_the_heart ／ Wikipedia日本語版『心臓』（本文の一部を確認）https://ja.wikipedia.org/wiki/心臓"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=756",
+     "title": "第54回作業療法士国家試験 午後56｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B056",
+     "title": "第54回 作業療法士国家試験 午後 第56問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/心臓",
+     "title": "心臓 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "title": "Heart - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Interventricular_septum",
+     "title": "Interventricular septum - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「2層／3層」「左室側／右室側」「第5／第8肋間」のように、数字や向きをすり替えた選択肢が並ぶ。1・3・4は、数や向きを正しく言えるかを問われている。2つ選ぶ問題なので、1つ見つけて安心せず、残りも確認すること。",
+   "memory_tip": "弁は「右＝トライ（3）、左＝2（僧帽弁）」。心室中隔は、圧の高い左室から押されるので右室側にふくらむ、と考え方を整理する。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／消化器（口腔）",
+    "解剖学／舌・口蓋"
+   ],
+   "stem": "口腔で正しいのはどれか。",
+   "choices": [
+    "口蓋の後方を硬口蓋という。",
+    "口峡は口腔と喉頭の境である。",
+    "口腔粘膜は重層扁平上皮からなる。",
+    "舌根に舌乳頭がある。",
+    "舌背に舌小帯がある。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。口腔は食べ物がこすれる場所なので、粘膜は丈夫な重層扁平上皮でおおわれている。1は前後が逆、2は「喉頭」ではなく「咽頭」、4は舌根ではなく舌体の側、5は舌背ではなく舌の下面、が正しい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "口蓋の前方（骨が土台）が硬口蓋で、後方（筋でできている）が軟口蓋。「後方が硬口蓋」は前後が逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "口峡は、口腔と咽頭（中咽頭）のあいだの狭い通り道。喉頭との境ではない。上は軟口蓋、両側は口蓋舌弓・口蓋咽頭弓、下は舌で囲まれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "口腔粘膜の表面は重層扁平上皮。場所によって角化するもの（硬口蓋、舌背、歯肉など）と角化しないものがあるが、どちらも重層扁平上皮。食道も同じ上皮で、胃や腸の単層円柱上皮とは区別する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌乳頭は、舌の前方（舌体）の背面にあり、分界溝より前にある。舌根（後ろ側）にあるのは、リンパ組織の舌扁桃。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌小帯は、舌の下面の中央と口腔底をつなぐ粘膜のひだ。舌背（上面）にはない。"
+     }
+    ],
+    "key_points": [
+     "口腔粘膜は重層扁平上皮（食道と同じ）。胃・腸の単層円柱上皮と区別する。",
+     "口蓋は前が硬口蓋（骨）、後ろが軟口蓋（筋）。口峡は口腔と咽頭の境。",
+     "舌乳頭は舌体の背面。舌根には舌扁桃。舌小帯は舌の下面。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "口腔粘膜の3つのタイプ（咀嚼粘膜・被覆粘膜・特殊粘膜）",
+     "note": "口腔粘膜は、強い力がかかる場所（硬口蓋、歯肉、舌背）の咀嚼粘膜（角化重層扁平上皮）、頬・唇・口腔底・舌の下面・軟口蓋などの被覆粘膜（非角化重層扁平上皮）、舌乳頭がある舌背の特殊粘膜（味覚を担う）に分けられる。「どこでも重層扁平上皮、角化するかしないかが場所で違う」と整理する。",
+     "reference": "Wikipedia英語版『Oral mucosa』（本文を確認）https://en.wikipedia.org/wiki/Oral_mucosa ※百科事典で、教科書ではない。"
+    },
+    {
+     "topic": "舌乳頭の種類と舌扁桃",
+     "note": "舌乳頭には、糸状乳頭、茸状乳頭、有郭乳頭、葉状乳頭がある。有郭乳頭は分界溝の直前に並ぶ大きな乳頭で、味蕾が多い。舌根（後ろ側）にあるのは、舌乳頭ではなく舌扁桃。有郭乳頭の数は、資料により「8〜12個」「12〜16個」と書かれていて幅があるため、数字は暗記しすぎない。",
+     "reference": "Wikipedia日本語版『舌』（本文を確認）https://ja.wikipedia.org/wiki/舌 ／ Wikipedia英語版『Lingual papillae』（本文を確認）https://en.wikipedia.org/wiki/Lingual_papillae"
+    },
+    {
+     "topic": "口峡・舌小帯・口蓋",
+     "note": "口峡は口腔と咽頭をつなぐ入口で、口蓋舌弓と口蓋咽頭弓（前口蓋弓・後口蓋弓）のあいだには口蓋扁桃がある。舌小帯は、舌の下面の中央から口腔底へのびるひだで、その両側に舌下小丘（唾液の出口）がある。軟口蓋は、硬口蓋の後ろから口蓋垂までの範囲。",
+     "reference": "Wikipedia英語版『Isthmus of the fauces』（本文を確認）https://en.wikipedia.org/wiki/Isthmus_of_the_fauces ／ Wikipedia英語版『Frenulum of tongue』（本文を確認）https://en.wikipedia.org/wiki/Frenulum_of_tongue ／ Wikipedia日本語版『口蓋』（本文を確認）https://ja.wikipedia.org/wiki/口蓋"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=757",
+     "title": "第54回作業療法士国家試験 午後57｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B057",
+     "title": "第54回 作業療法士国家試験 午後 第57問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oral_mucosa",
+     "title": "Oral mucosa - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Isthmus_of_the_fauces",
+     "title": "Isthmus of the fauces - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/口蓋",
+     "title": "口蓋 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lingual_papillae",
+     "title": "Lingual papillae - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frenulum_of_tongue",
+     "title": "Frenulum of tongue - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1（硬口蓋と軟口蓋の前後）、2（咽頭と喉頭）、4（舌体と舌根）、5（舌背と舌の下面）は、どれも1か所だけ入れ替えた形。部位の名前を、位置とセットで言えるかが問われている。",
+   "memory_tip": "口蓋は「硬いほうが前、柔らかいほうが後ろ」。舌は「乳頭は上と前、小帯は下」。口峡は口の出口＝咽頭への入口、と考え方を整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／消化器（膵臓）",
+    "解剖学／内分泌（ランゲルハンス島）"
+   ],
+   "stem": "膵臓で正しいのはどれか。",
+   "choices": [
+    "膵頭は脾臓に接する。",
+    "膵尾は十二指腸に接する。",
+    "膵管は十二指腸に開口する。",
+    "膵体は横行結腸前面を横走する。",
+    "Langerhans〈ランゲルハンス〉島は膵頭に多く存在する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。膵臓でつくられた膵液を運ぶ主膵管は、総胆管と合流して、十二指腸のファーター乳頭（大十二指腸乳頭）に開く。膵頭は十二指腸、膵尾は脾臓に接する（1・2は入れ替わり）。膵体は胃の後方にあり、ランゲルハンス島は膵頭より膵尾に多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膵頭は、十二指腸のC字形のカーブにはまり込んでいて、接するのは十二指腸。脾臓に接するのは膵尾。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "選択肢1と逆の入れ替え。膵尾は左上方へのびて脾臓（脾門）のそばに届く。十二指腸に接するのは膵頭。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "主膵管は、十二指腸に入る前に総胆管と合流し、十二指腸の下行部にあるファーター乳頭（大十二指腸乳頭）に開口する。副膵管は小十二指腸乳頭に開く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膵臓は胃の後ろ（後腹膜）にある臓器で、膵体は胃の後方を横に走る。横行結腸の前面を横切るような位置関係ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ランゲルハンス島（内分泌部）は膵臓全体に散らばっているが、密度は膵頭・膵体より膵尾のほうが高い（研究では尾部が頭部の2倍以上）。「膵頭に多い」は誤り。"
+     }
+    ],
+    "key_points": [
+     "膵頭＝十二指腸のC字カーブの中、膵体＝胃の後ろ、膵尾＝脾臓のそば。",
+     "主膵管は総胆管と合流して、十二指腸のファーター乳頭（大十二指腸乳頭）に開口する。",
+     "ランゲルハンス島（インスリンを出すβ細胞など）は、膵尾に多い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "膵臓の位置と区分（頭・体・尾）",
+     "note": "膵臓は、胃の後ろにある長さ約15〜20cmの細長い臓器。右端（膵頭）は十二指腸のC字形のカーブにはまり込み、左端（膵尾）は脾臓の近くまで届く。くさび形で、右側が太く、左側が細い。腹の奥にあるので、早期の異常に気づきにくい臓器でもある。",
+     "reference": "国立がん研究センター がん情報サービス『膵臓がん 基礎知識』（ページ本文を確認）https://ganjoho.jp/public/cancer/pancreas/index.html ／ Wikipedia日本語版『膵臓』（本文を確認）https://ja.wikipedia.org/wiki/膵臓 ／ Wikipedia英語版『Pancreas』（本文の一部を確認）https://en.wikipedia.org/wiki/Pancreas"
+    },
+    {
+     "topic": "主膵管・副膵管とファーター乳頭",
+     "note": "膵液は、膵管から十二指腸へ流れる。主膵管は総胆管と合流して、十二指腸の下行部にある大十二指腸乳頭（ファーター乳頭）に開き、胆汁と膵液が同じ場所から出る。オッディ括約筋が分泌を調節する。副膵管は、少し上の小十二指腸乳頭に開く。名称は「ファーター乳頭」と「大十二指腸乳頭」の両方で出題されうる。",
+     "reference": "Wikipedia日本語版『膵臓』（本文を確認）https://ja.wikipedia.org/wiki/膵臓 ／ Wikipedia英語版『Pancreas』（本文の一部を確認）https://en.wikipedia.org/wiki/Pancreas"
+    },
+    {
+     "topic": "ランゲルハンス島（膵島）とホルモン",
+     "note": "ランゲルハンス島は、膵臓の中に島のように散らばる内分泌細胞の集まりで、ヒトで100万個以上ある。α細胞はグルカゴン、β細胞はインスリン、δ細胞はソマトスタチン、PP細胞は膵ポリペプチドを出す。ヒトの研究では、島の密度は膵頭と膵体で同じくらい、膵尾では2倍以上高かった。",
+     "reference": "Wikipedia日本語版『ランゲルハンス島』（本文を確認）https://ja.wikipedia.org/wiki/ランゲルハンス島 ／ Wang X, et al. PLoS One 2013;8(6):e67454（本文を確認）https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067454"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=758",
+     "title": "第54回作業療法士国家試験 午後58｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B058",
+     "title": "第54回 作業療法士国家試験 午後 第58問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/pancreas/index.html",
+     "title": "膵臓がん 基礎知識（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/膵臓",
+     "title": "膵臓 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pancreas",
+     "title": "Pancreas - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067454",
+     "title": "Wang X, et al. Regional differences in islet distribution in the human pancreas（PLoS One 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "1と2は、「頭」と「尾」で接する臓器を入れ替えた対の選択肢。どちらかが誤りだと気づいたら、もう一方も確認する。ランゲルハンス島は「頭に多い」と思い込みやすいが、尾に多い。",
+   "memory_tip": "膵臓は、右（十二指腸）が頭、左（脾臓）が尾。「頭は十二指腸、尾は脾臓」。島は尾に多い。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／頸部の筋",
+    "解剖学／斜角筋・体表解剖"
+   ],
+   "stem": "左頸部側面の様子（別冊No. 4）を別に示す。\n中斜角筋はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は③。中斜角筋は頸椎の横突起から第1肋骨へ下る筋で、胸鎖乳突筋の後ろと僧帽筋の前にはさまれた「後頸三角」の底の一部になります。写真では、胸鎖乳突筋の後ろに浮き出た③がこれにあたります。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "首の前寄りに大きく浮き出て胸骨へ向かう帯で、胸鎖乳突筋（胸骨側）です。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸鎖乳突筋の鎖骨側の部分にあたる位置です。前斜角筋とする説明もありますが、前斜角筋は胸鎖乳突筋の奥にある筋で、どちらにしても中斜角筋ではありません。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "胸鎖乳突筋より後ろの後頸三角の中にある膨らみで、中斜角筋です。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "③より後ろ上の膨らみで、肩甲挙筋にあたります。肩甲挙筋も後頸三角の底をつくりますが、中斜角筋より上に位置します。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "首の後ろから肩へ向かう僧帽筋（上部）です。僧帽筋の前の縁は、後頸三角の後ろの境界になります。"
+     }
+    ],
+    "key_points": [
+     "後頸三角は、胸鎖乳突筋の後ろの縁、僧帽筋の前の縁、鎖骨で囲まれる。",
+     "後頸三角の底には、上のほうから頭半棘筋、頭板状筋、肩甲挙筋、後斜角筋、中斜角筋が並ぶ。",
+     "前斜角筋と中斜角筋は第1肋骨に、後斜角筋は第2肋骨に付く。",
+     "腕神経叢と鎖骨下動脈は、前斜角筋と中斜角筋のあいだを通る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前斜角筋と中斜角筋の付着と位置",
+     "note": "前斜角筋は胸鎖乳突筋の奥にあり、頸椎の横突起の前結節から第1肋骨に付きます。中斜角筋は横突起の後結節から起こり、第1肋骨の鎖骨下動脈溝より後ろに付きます。",
+     "reference": "Wikipedia英語版『Scalene muscles』https://en.wikipedia.org/wiki/Scalene_muscles（要約のみ確認）"
+    },
+    {
+     "topic": "斜角筋隙と胸郭出口症候群",
+     "note": "前斜角筋と中斜角筋のあいだのすき間を斜角筋隙といい、腕神経叢と鎖骨下動脈が通ります。ここで神経や血管が圧迫されると斜角筋症候群と呼ばれ、胸郭出口症候群の一つに含まれます。",
+     "reference": "日本整形外科学会『胸郭出口症候群』https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html（ページ本文を確認）"
+    },
+    {
+     "topic": "後頸三角の境界と底",
+     "note": "後頸三角は、胸鎖乳突筋の後縁、僧帽筋の前縁、鎖骨の中央3分の1で囲まれる領域です。底は頭半棘筋、頭板状筋、肩甲挙筋、後斜角筋、中斜角筋でつくられます。",
+     "reference": "Wikipedia英語版『Posterior triangle of the neck』https://en.wikipedia.org/wiki/Posterior_triangle_of_the_neck（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題56～60】明日へブログ（同じ設問を確認）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=759",
+     "title": "第54回作業療法士国家試験 午後59｜フィジスタ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+     "title": "Scalene muscles - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_triangle_of_the_neck",
+     "title": "Posterior triangle of the neck - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html",
+     "title": "胸郭出口症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "figures": [
+    "/kokushi-guide/ot/54/pm-q59-1.webp"
+   ],
+   "trap": "写真問題は、まず胸鎖乳突筋（耳の後ろから胸骨・鎖骨へ向かう帯）を見つけ、その後ろと僧帽筋の前を順に確認します。胸鎖乳突筋の一部を斜角筋と取り違えないようにします。",
+   "memory_tip": "首の側面は「前に胸鎖乳突筋、後ろに僧帽筋、そのあいだ（後頸三角）に中斜角筋や肩甲挙筋」と整理する。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "生理学／循環の調節（圧受容器反射）",
+    "解剖学／頸動脈洞"
+   ],
+   "stem": "頸動脈洞反射で正しいのはどれか。",
+   "choices": [
+    "血圧が上昇する。",
+    "心拍数が増加する。",
+    "求心路は舌下神経を介する。",
+    "遠心路は迷走神経を介する。",
+    "血中酸素濃度の上昇によって生じる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。頸動脈洞反射は、血圧の上昇を頸動脈洞の圧受容器が感じ、舌咽神経から延髄へ伝えて、迷走神経（副交感神経）で心臓の拍動をゆっくりにする反射。結果として心拍数が下がり、血圧も下がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "この反射は、上がった血圧をもとに戻す方向に働く。反射の結果、血圧は低下する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "迷走神経（副交感神経）の働きが強まり、交感神経の働きが弱まるので、心拍数は減る（徐脈になる）。増えるのではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "求心路（頸動脈洞から延髄へ向かう道）は舌咽神経（頸動脈洞枝、ヘリング神経）。舌下神経は舌を動かす運動神経で、この反射には関わらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "遠心路（延髄から心臓へ向かう道）は迷走神経（副交感神経）で、洞結節などに働いて心拍数を減らす。あわせて、交感神経の働きが弱まる経路も働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "頸動脈洞は、血管のふくらみ（血圧）を感じる圧受容器で、きっかけは血圧の上昇。血中の酸素を感じるのは、別の頸動脈小体（化学受容器）。"
+     }
+    ],
+    "key_points": [
+     "頸動脈洞＝圧受容器。血圧上昇で興奮し、求心路は舌咽神経。",
+     "遠心路は迷走神経（心拍数を下げる）と、交感神経の抑制。結果は、心拍数低下と血圧低下。",
+     "酸素の変化を感じるのは頸動脈小体（化学受容器）。頸動脈洞とは別物。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "圧受容器反射のしくみ",
+     "note": "血圧が上がると、頸動脈洞と大動脈弓の圧受容器が血管の伸びを感じ、信号を延髄の孤束核へ送る。すると交感神経の活動が下がり、副交感神経（迷走神経）の活動が上がる。心拍数と血管抵抗が下がり、血圧が正常範囲へ戻る。血圧が下がったときは逆の反応が起きる。",
+     "reference": "Wikipedia日本語版『圧受容器反射』（本文を確認）https://ja.wikipedia.org/wiki/圧受容器反射 ／ Wikipedia日本語版『頸動脈洞』（本文を確認）https://ja.wikipedia.org/wiki/頸動脈洞"
+    },
+    {
+     "topic": "頸動脈洞と大動脈弓の求心路の違い",
+     "note": "頸動脈洞は、総頸動脈が内頸動脈と外頸動脈に分かれるところにあり、求心路は舌咽神経（IX）の枝（ヘリングの洞神経）。大動脈弓の圧受容器の求心路は迷走神経（X）。どちらも延髄の孤束核に入る。",
+     "reference": "Wikipedia日本語版『頸動脈洞』（本文を確認）https://ja.wikipedia.org/wiki/頸動脈洞 ／ Wikipedia日本語版『圧受容器反射』（本文を確認）https://ja.wikipedia.org/wiki/圧受容器反射"
+    },
+    {
+     "topic": "頸動脈小体（化学受容器）と頸動脈洞過敏",
+     "note": "頸動脈小体は、頸動脈の分岐部にある米粒大の末梢化学受容器で、血中の酸素分圧・二酸化炭素分圧・pHを感じ、主に酸素の低下に敏感。情報は舌咽神経を通って延髄へ向かう。一方、頸動脈洞が強く刺激されやすい人（頸動脈洞過敏）では、首の圧迫で徐脈や血圧低下が起き、ふらつきの原因になりうる。",
+     "reference": "Wikipedia日本語版『頸動脈小体』（本文を確認）https://ja.wikipedia.org/wiki/頸動脈小体 ／ Wikipedia英語版『Carotid sinus』（本文を確認）https://en.wikipedia.org/wiki/Carotid_sinus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=760",
+     "title": "第54回作業療法士国家試験 午後60｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B060",
+     "title": "第54回 作業療法士国家試験 午後 第60問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/圧受容器反射",
+     "title": "圧受容器反射 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/頸動脈洞",
+     "title": "頸動脈洞 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/頸動脈小体",
+     "title": "頸動脈小体 - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Carotid_sinus",
+     "title": "Carotid sinus - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「頸動脈」と名前が付く部位が2つあるので混同しやすい。頸動脈洞は圧（血圧）、頸動脈小体は化学（酸素・二酸化炭素）。また、頸動脈洞の求心路は舌咽神経だが、大動脈弓の求心路は迷走神経という違いも出やすい。",
+   "memory_tip": "「洞は圧、小体は化学」。頸動脈洞の求心路＝舌咽（IX）、大動脈弓の求心路＝迷走（X）、遠心路は迷走。"
+  }
+ ]
+}

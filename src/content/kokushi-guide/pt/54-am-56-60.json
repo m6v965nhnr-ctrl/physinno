@@ -1,0 +1,466 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／呼吸器",
+    "解剖学／気管・気管支"
+   ],
+   "stem": "呼吸器で正しいのはどれか。",
+   "choices": [
+    "鼻前庭は粘膜で覆われている。",
+    "気管は第4胸椎の高さから始まる。",
+    "上気道は鼻腔から咽頭までをいう。",
+    "右主気管支は左主気管支よりも細い。",
+    "気管支の分岐角は右より左が大きい。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は公式に採点から除外された（理由は「選択肢に不適切があるため」）ので、正答はない。選択肢の中に、教科書によって正誤が分かれるものがあり、正答を一つに決められなかったと読み取れる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "上気道と下気道の分け方",
+     "note": "上気道・下気道の境目は資料によって違う。声門より上、声帯より上、輪状軟骨より上など、複数の基準があり、喉頭は両方に含まれることがある。鼻腔と咽頭は上気道に入れる点は共通。この問題で「鼻腔から咽頭まで」が不適切とされた背景に、こうした定義の幅があると考えられる（公式は個別の理由までは示していない）。",
+     "reference": "Wikipedia日本語版「気道」https://ja.wikipedia.org/wiki/気道（要約のみ確認）"
+    },
+    {
+     "topic": "右主気管支と左主気管支の違い",
+     "note": "右主気管支は左より太く、短く、垂直に近い。そのため誤嚥した異物は右に入りやすい。左は細く長く、気管からの分岐角度が大きい。気管が左右に分かれる気管分岐部は第4〜5胸椎の高さにある。気管の始まりは第6頸椎の高さとされ、「第4胸椎から始まる」は分岐部の高さとの混同になる。",
+     "reference": "Wikipedia日本語版「気管支」https://ja.wikipedia.org/wiki/気管支（要約のみ確認）。第6頸椎・角度の数値（右約25度、左約45度）は解説サイト2件の記載（教科書で要確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A056",
+     "title": "第54回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/気道",
+     "title": "気道（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/気管支",
+     "title": "気管支（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢に不適切があるため。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／泌尿器（腎臓・ネフロン）",
+    "解剖学／腎臓の血管"
+   ],
+   "stem": "腎臓で誤っているのはどれか。",
+   "choices": [
+    "遠位尿細管は集合管につながる。",
+    "尿細管は腎小体の尿管極に始まる。",
+    "Henle係蹄は小葉間静脈につながる。",
+    "Bowman囊は糸球体を包んでいる。",
+    "輸入細動脈は糸球体につながる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは3。Henle係蹄は尿の通り道（尿細管）の一部で、血管である小葉間静脈にはつながらない。尿の通り道と血液の通り道を入れ替えた選択肢である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述。尿細管は近位尿細管→Henle係蹄→遠位尿細管と続き、遠位尿細管は集合管に合流する。誤りを選ぶ問題なので選ばない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述。腎小体には、血管が出入りする血管極と、尿細管が始まる尿管極がある。尿細管は尿管極から始まる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "誤った記述なので、これが正答。Henle係蹄は尿細管の一部で、前は近位尿細管、後ろは遠位尿細管につながる。小葉間静脈は腎臓の静脈で、尿細管周囲の毛細血管から集まった血液が流れ込む。尿細管と静脈は直接つながらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述。Bowman嚢は糸球体を包み、糸球体とあわせて腎小体をつくる。糸球体でこし出された原尿は、Bowman嚢に受け止められて尿細管へ進む。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述。輸入細動脈が血液を糸球体に運び込み、ろ過のあとの血液は輸出細動脈から出ていく。"
+     }
+    ],
+    "key_points": [
+     "尿の流れ：Bowman嚢→近位尿細管→Henle係蹄→遠位尿細管→集合管。",
+     "血液の流れ：輸入細動脈→糸球体→輸出細動脈→尿細管周囲の毛細血管→小葉間静脈→弓状静脈→葉間静脈→腎静脈。",
+     "尿細管は血管とは別の管。「尿の通り道」と「血管」を入れ替えた選択肢に注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ネフロンの構造",
+     "note": "ネフロンは、腎小体（糸球体とBowman嚢）と、そこから出る1本の尿細管でできている。糸球体では血球や大きなタンパク質を残して血漿成分がこし出され、尿細管で水や栄養が再吸収される。集合管は複数の遠位尿細管を集めて髄質を通り、腎盂に開く。",
+     "reference": "Wikipedia日本語版「ネフロン」https://ja.wikipedia.org/wiki/ネフロン（要約のみ確認）"
+    },
+    {
+     "topic": "腎臓の血管の流れ",
+     "note": "腎動脈から葉間動脈、弓状動脈、小葉間動脈、輸入細動脈、糸球体、輸出細動脈、尿細管周囲の毛細血管、尿細管周囲の静脈、小葉間静脈、弓状静脈、葉間静脈、腎静脈、下大静脈の順に血液が流れる。糸球体のあとに再び毛細血管が現れるのが、腎臓の血管の特徴。",
+     "reference": "Wikipedia日本語版「腎臓」https://ja.wikipedia.org/wiki/腎臓（要約のみ確認）"
+    },
+    {
+     "topic": "腎性貧血とエリスロポエチン",
+     "note": "エリスロポエチンは主に腎臓の尿細管間質細胞でつくられ、骨髄の赤血球のもとになる細胞に働いて赤血球の産生を促す。慢性腎不全で腎臓が傷むと分泌が減り、腎性貧血になる。問59の「ホルモンをつくる場所」の知識とつながる。",
+     "reference": "Wikipedia日本語版「エリスロポエチン」https://ja.wikipedia.org/wiki/エリスロポエチン（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A057",
+     "title": "第54回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/腎臓",
+     "title": "腎臓（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ネフロン",
+     "title": "ネフロン（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Henle係蹄という名前から「血管のループ」と思いこむと、静脈につながると読んでしまう。係蹄は尿細管がUターンする部分で、血管ではない。",
+   "memory_tip": "尿の道（Bowman嚢→近位→Henle→遠位→集合管）と血の道（輸入→糸球体→輸出→周囲の毛細血管→静脈）を、別々の2本の線として頭に描く。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／女性生殖器",
+    "解剖学／卵巣・卵管"
+   ],
+   "stem": "女性生殖器で誤っているのはどれか。",
+   "choices": [
+    "卵管は卵子を取り込む。",
+    "受精は卵管膨大部で起こる。",
+    "受精卵は子宮内膜に着床する。",
+    "排卵直後の卵胞は黄体となる。",
+    "卵細胞は卵巣から腹腔内に放出される。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は公式に採点から除外された（理由は「選択肢が不明確で、正解が得られないため」）ので、正答はない。「誤っているもの」を選ぶ問題なのに、通常の理解ではどの選択肢も正しい記述に読め、誤りを一つに決められなかったと読み取れる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "排卵後の卵胞と黄体",
+     "note": "排卵のあとの卵胞は、顆粒膜細胞や莢膜細胞が変化して黄体になり、プロゲステロンやエストロゲンを分泌して子宮内膜を維持する。妊娠しなければ黄体は退縮して白体という瘢痕になり、ヒトでは約12日後とされる。解説サイトの一つは、黄体になる前に出血を伴う赤体の段階があると補足しており、「直後に黄体」という表現が選択肢4の不明確さにつながった可能性がある（公式は理由を詳しく示していない）。",
+     "reference": "Wikipedia日本語版「黄体」https://ja.wikipedia.org/wiki/黄体（要約のみ確認）。赤体の補足は解説サイトの記載"
+    },
+    {
+     "topic": "卵管と受精・着床の流れ",
+     "note": "卵子は卵巣から腹腔内に排出され、卵管の先の漏斗部（卵管采）で受け止められる。卵管膨大部は受精が起こる場所とされ、受精卵は卵管峡部を通って子宮へ運ばれ、子宮内膜に着床する。排卵→取り込み→受精→着床の順に、場所を対応させて覚える。",
+     "reference": "Wikipedia日本語版「卵管」https://ja.wikipedia.org/wiki/卵管（要約のみ確認。卵管漏斗・膨大部・峡部の記述を確認。着床と腹腔内への排出の記述はこのページにはない）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A058",
+     "title": "第54回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/黄体",
+     "title": "黄体（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/卵管",
+     "title": "卵管（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢が不明確で、正解が得られないため。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "生理学／内分泌",
+    "解剖学／ホルモンの産生部位"
+   ],
+   "stem": "ホルモンの産生で正しいのはどれか。",
+   "choices": [
+    "エリスロポエチンは骨髄で産生される。",
+    "グルカゴンはLangerhans〈ランゲルハンス〉B細胞で産生される。",
+    "ソマトスタチンは黄体で産生される。",
+    "トリヨードサイロニンは上皮小体で産生される。",
+    "バソプレシンは視床下部で産生される。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。バソプレシンは視床下部の神経細胞でつくられ、軸索を通って下垂体後葉へ運ばれ、そこから血液中に出る。1〜4は、産生する場所が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "エリスロポエチンは主に腎臓（尿細管間質細胞）でつくられる。骨髄はこのホルモンに反応して赤血球をつくる場所で、産生する場所ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "グルカゴンをつくるのはLangerhans島のA（α）細胞。B（β）細胞がつくるのはインスリン。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ソマトスタチンは視床下部、Langerhans島のD（δ）細胞、消化管などでつくられる。黄体でつくられるのはプロゲステロンなど。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "トリヨードサイロニン（T3）は甲状腺でつくられる。上皮小体（副甲状腺）がつくるのはパラトルモン。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "バソプレシン（抗利尿ホルモン）は視床下部の視索上核・室傍核の神経細胞でつくられる。つくる場所は視床下部、出る場所は下垂体後葉という違いがあるが、この選択肢は「産生」を聞いているので正しい。"
+     }
+    ],
+    "key_points": [
+     "視床下部でつくられて下垂体後葉から出るのは、バソプレシンとオキシトシン。",
+     "Langerhans島：A（α）細胞＝グルカゴン、B（β）細胞＝インスリン、D（δ）細胞＝ソマトスタチン。",
+     "T3・T4は甲状腺、パラトルモンは上皮小体、エリスロポエチンは腎臓。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視床下部ー下垂体後葉系（バソプレシン）",
+     "note": "バソプレシンは、視床下部の神経細胞の中で前駆体として合成され、軸索輸送で下垂体後葉の神経終末へ運ばれる。輸送の途中で切断されて活性型になり、神経終末から血管内に分泌される。抗利尿作用があり、水の再吸収を促す。",
+     "reference": "Wikipedia日本語版「バソプレシン」https://ja.wikipedia.org/wiki/バソプレシン（要約のみ確認）。抗利尿作用は解説サイトの記載"
+    },
+    {
+     "topic": "Langerhans島の細胞とホルモン",
+     "note": "α細胞はグルカゴン（血糖を上げる）、β細胞はインスリン（血糖を下げる）、δ細胞はソマトスタチンを分泌する。それぞれの細胞が腫瘍になったものは、グルカゴノーマ、インスリノーマ、ソマトスタチノーマと呼ばれる。ヒトでは細胞の並びがげっ歯類ほどはっきりしない。",
+     "reference": "Wikipedia日本語版「ランゲルハンス島」https://ja.wikipedia.org/wiki/ランゲルハンス島（要約のみ確認）。血糖への作用は一般的な知識で、ここでは資料未確認"
+    },
+    {
+     "topic": "甲状腺ホルモン（T3・T4）とエリスロポエチン",
+     "note": "T3とT4は甲状腺の濾胞上皮細胞で合成され、ヨードが3個ついたものがT3、4個ついたものがT4。作用はT3のほうが強いが、血中を多く流れているのはT4。エリスロポエチンは主に腎臓でつくられ、低酸素で分泌が増え、骨髄の赤芽球系の前駆細胞に働く。",
+     "reference": "Wikipedia日本語版「甲状腺ホルモン」https://ja.wikipedia.org/wiki/甲状腺ホルモン、「エリスロポエチン」https://ja.wikipedia.org/wiki/エリスロポエチン（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A059",
+     "title": "第54回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/バソプレシン",
+     "title": "バソプレシン（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ランゲルハンス島",
+     "title": "ランゲルハンス島（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/エリスロポエチン",
+     "title": "エリスロポエチン（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/甲状腺ホルモン",
+     "title": "甲状腺ホルモン（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ソマトスタチン",
+     "title": "ソマトスタチン（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "バソプレシンは「下垂体後葉ホルモン」と呼ばれるため、「下垂体でつくられる」と考えがち。つくるのは視床下部で、後葉は貯めて血液に出す場所。",
+   "memory_tip": "ホルモンは「どこでつくる」と「どこから出す」を分けて整理する。後葉ホルモンは、つくる＝視床下部、出す＝後葉。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "解剖学／末梢神経",
+    "解剖学／体表からの触知（触診）"
+   ],
+   "stem": "末梢神経と体表からの触知部位との組合せで正しいのはどれか。",
+   "choices": [
+    "腕神経叢 ── 胸鎖乳突筋の胸骨頭と鎖骨頭の間",
+    "正中神経 ── 上腕近位部で烏口腕筋の外側",
+    "尺骨神経 ── 肘頭と上腕骨内側上顆の間",
+    "脛骨神経 ── 外果とアキレス腱の間",
+    "総腓骨神経 ── 膝窩部で半腱様筋腱の内側"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。尺骨神経は、肘の内側で、上腕骨内側上顆と肘頭の間（尺骨神経溝）を通り、皮膚のすぐ下にあるので体表から触れる。ほかの4つは、位置の言い方がどこか違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腕神経叢は、前斜角筋と中斜角筋の間から出て鎖骨の上のくぼみ（後頸三角）に現れる。触れるのは胸鎖乳突筋の後ろ（外側）で、胸骨頭と鎖骨頭の間ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正中神経は上腕近位部で上腕動脈と並んで走り、烏口腕筋の内側にある。外側ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "尺骨神経は肘で上腕骨内側上顆の後ろ、肘頭との間を通る。ここは神経が骨と皮膚にはさまれる浅い位置で、ぶつけると指先にしびれが走る（いわゆる「ファニーボーン」）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脛骨神経は内果の後ろを回って足根管に入る。体表から触れる位置は、内果とアキレス腱の間。外果ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "総腓骨神経は、膝窩の外側で、大腿二頭筋腱の内側縁に沿って下り、腓骨頸を回る。半腱様筋腱は膝窩の内側にある筋の腱で、目印が違う。"
+     }
+    ],
+    "key_points": [
+     "尺骨神経：肘頭と上腕骨内側上顆の間（尺骨神経溝）で触れる。",
+     "脛骨神経：内果の後ろ（内果とアキレス腱の間）。外果の後ろは別の神経（腓腹神経）。",
+     "総腓骨神経：大腿二頭筋腱の内側縁→腓骨頭・腓骨頸の後ろをまわる。",
+     "腕神経叢：鎖骨の上のくぼみ（後頸三角）で触れる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尺骨神経の圧迫と障害",
+     "note": "尺骨神経は肘の内側で骨のすぐ後ろにあり、肘部管などの狭い所で圧迫や引っぱりによる障害を受けやすい。肘をぶつけたときに小指側へ走るしびれは、この神経が骨と皮膚の間にあることによる。",
+     "reference": "Wikipedia日本語版「尺骨神経」https://ja.wikipedia.org/wiki/尺骨神経、英語版 https://en.wikipedia.org/wiki/Ulnar_nerve（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "総腓骨神経麻痺",
+     "note": "総腓骨神経は膝窩の上方で大腿二頭筋の内側縁に沿って外側へ進み、腓骨頭・腓骨頸を回って浅腓骨神経と深腓骨神経に分かれる。圧迫やギプス固定などで麻痺すると、足関節が背屈できず、下垂足や鶏歩になる。下腿外側から足背の感覚も障害される。",
+     "reference": "Wikipedia日本語版「総腓骨神経」https://ja.wikipedia.org/wiki/総腓骨神経、TeachMeAnatomy https://teachmeanatomy.info/lower-limb/nerves/common-fibular-nerve/（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "脛骨神経と足根管",
+     "note": "脛骨神経は膝窩の頂点で坐骨神経から分かれて下り、内果の後ろ下方を通って足根管に入る。足根管は屈筋支帯でおおわれ、中で内側足底神経と外側足底神経に分かれる。内果の後ろで触れる神経の位置を、足根管と結びつけて覚える。",
+     "reference": "TeachMeAnatomy https://teachmeanatomy.info/lower-limb/nerves/tibial-nerve/、Wikipedia英語版 https://en.wikipedia.org/wiki/Tibial_nerve（いずれも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku56-60national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題56～60】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A060",
+     "title": "第54回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve",
+     "title": "Ulnar nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/nerves/common-fibular-nerve/",
+     "title": "Common Fibular Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/nerves/tibial-nerve/",
+     "title": "Tibial Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_plexus",
+     "title": "Brachial plexus（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Median_nerve",
+     "title": "Median nerve（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は「内果」と「外果」の取り違え、5は「大腿二頭筋腱」と「半腱様筋腱」の取り違えを狙った選択肢。方向（内・外）と、目印になる筋・骨を1つずつ確かめる。",
+   "memory_tip": "浅い所を通る神経は、ぶつけたりおさえたりで障害されやすい。「触れる場所＝圧迫されやすい場所」とセットで覚える（尺骨神経の肘、総腓骨神経の腓骨頭）。"
+  }
+ ]
+}

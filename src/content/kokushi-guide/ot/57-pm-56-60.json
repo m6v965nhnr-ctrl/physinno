@@ -1,0 +1,580 @@
+{
+ "prof": "ot",
+ "exam": 57,
+ "session": "pm",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／大動脈弓の枝",
+    "解剖学／上肢・頭頸部の動脈"
+   ],
+   "stem": "一側のみにある動脈はどれか。",
+   "choices": [
+    "腋窩動脈",
+    "鎖骨下動脈",
+    "総頸動脈",
+    "内頸動脈",
+    "腕頭動脈"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の腕頭動脈。大動脈弓からは、腕頭動脈・左総頸動脈・左鎖骨下動脈の3本が出る。右側だけは、まず腕頭動脈が1本出て、そこから右総頸動脈と右鎖骨下動脈に分かれるので、腕頭動脈は右にしかない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腋窩動脈は鎖骨下動脈の続きで、第1肋骨の外側縁をこえたところから名前が変わる。左右の腕にそれぞれある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鎖骨下動脈は左右にある。出どころが違うだけで、右は腕頭動脈から、左は大動脈弓から直接出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "総頸動脈も左右にある。右は腕頭動脈から、左は大動脈弓から直接出る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内頸動脈は、総頸動脈が首の途中で内頸動脈と外頸動脈に分かれてできる。左右にあり、脳へ血液を送る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "腕頭動脈は大動脈弓の最初の枝で、右総頸動脈と右鎖骨下動脈に分かれる。左側には腕頭動脈にあたる血管がなく、2本が大動脈弓から別々に出る。"
+     }
+    ],
+    "key_points": [
+     "大動脈弓の枝は、心臓に近い順に「腕頭動脈 → 左総頸動脈 → 左鎖骨下動脈」の3本。",
+     "腕頭動脈は右側だけ。右総頸動脈と右鎖骨下動脈に分かれる。",
+     "鎖骨下動脈 → 腋窩動脈 → 上腕動脈と、場所で名前が変わる（第1肋骨の外側縁で腋窩動脈へ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大動脈弓の3本の枝",
+     "note": "大動脈弓からは、腕頭動脈・左総頸動脈・左鎖骨下動脈が順に出る。右の上肢と頭頸部への血液は腕頭動脈を経由し、左は大動脈弓から直接出る。枝の出方には個人差（変異）があることも知られている。",
+     "reference": "Wikipedia英語版「Brachiocephalic artery」https://en.wikipedia.org/wiki/Brachiocephalic_artery（本文を確認）"
+    },
+    {
+     "topic": "上肢の動脈の名前の変わり目",
+     "note": "鎖骨下動脈は第1肋骨の外側縁をこえると腋窩動脈になり、さらに腕へ進んで上腕動脈になる。同じ1本の血管が、通る場所で名前を変えていく。",
+     "reference": "OTカコモン 第57回午後56 https://st-toolbox.com/ot-kakomon/q/57-B056（本文を確認）"
+    },
+    {
+     "topic": "総頸動脈と内頸・外頸動脈",
+     "note": "総頸動脈は首の途中で、脳へ向かう内頸動脈と、顔や首へ向かう外頸動脈に分かれる。脳への血流は、内頸動脈と椎骨動脈（鎖骨下動脈の枝）の2系統で、ウィリス動脈輪でつながる。",
+     "reference": "OTカコモン 第57回午後56 https://st-toolbox.com/ot-kakomon/q/57-B056 ／ 理由がわかる国試対策 https://ahq-study.com/riyutoku/study/sagyo/O57P056.html（本文を確認。ウィリス動脈輪の部分は一般的な解剖学の知識）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B056",
+     "title": "第57回 作業療法士国家試験 午後56｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P056.html",
+     "title": "第57回OT午後56 解説（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/about.html",
+     "title": "第57回PT・OT国家試験の合格発表（採点除外等の取扱い）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachiocephalic_artery",
+     "title": "Brachiocephalic artery（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "総頸動脈・鎖骨下動脈は「左右で出方が違う」ので、片側だけと勘違いしやすい。出方が違っても、血管そのものは左右両方にある。",
+   "memory_tip": "「右は1本出てから2本に分かれる、左は最初から2本」。分かれる前の1本＝腕頭動脈なので、右にしかない。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／腎臓の構造と位置",
+    "生理学／腎臓のホルモン（エリスロポエチン）"
+   ],
+   "stem": "腎臓について正しいのはどれか。",
+   "choices": [
+    "腎錐体は皮質にある。",
+    "一側の重さは約300 gである。",
+    "エリスロポエチンを分泌する。",
+    "左腎は右腎より約1.5 cm下位にある。",
+    "安静時の腎血流は心臓から拍出される血液の約5%である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。腎臓は、血液の酸素が足りないと感じるとエリスロポエチンを出し、骨髄で赤血球を作らせる。ほかは、場所（腎錐体は髄質）、重さ（片側は300gより軽い）、左右の高さ（右が低い）、血流の量（約20〜25%）が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腎錐体は内側の髄質にある円すい形の部分で、先端（腎乳頭）から尿が腎杯へ出る。皮質は外側の層で、錐体の間に入り込む部分は腎柱という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "片側の腎臓はおよそ120〜170g前後（資料により幅があり、男性のほうがやや重い）。300gは、片側としては重すぎる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腎臓（皮質の尿細管のまわりの間質の細胞）は、酸素が足りないとエリスロポエチンを分泌し、骨髄での赤血球づくりを促す。成人では大部分が腎臓で作られるため、腎臓の働きが落ちると腎性貧血になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "左右が逆。右の腎臓の上には肝臓があるため、右腎のほうが左腎より少し低い位置にある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腎臓は重さのわりに血流がとても多く、安静時には心拍出量の約20〜25%が流れる。5%は少なすぎる。"
+     }
+    ],
+    "key_points": [
+     "腎臓が出すホルモン：エリスロポエチン（赤血球）、レニン（血圧）、活性型ビタミンD（カルシウム）。",
+     "右腎は肝臓に押されて、左腎より低い。",
+     "腎錐体は髄質。腎血流は心拍出量の約20〜25%。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腎性貧血",
+     "note": "腎臓の働きが落ちると、エリスロポエチンが足りなくなり、赤血球が減る（腎性貧血）。治療には、エリスロポエチンと同じ働きをする薬（赤血球造血刺激因子製剤）が使われる。慢性腎臓病の人のリハビリでは、貧血による疲れやすさにも気を配る。",
+     "reference": "Wikipedia英語版「Erythropoietin」https://en.wikipedia.org/wiki/Erythropoietin（本文を確認）"
+    },
+    {
+     "topic": "腎臓の内部構造（皮質・髄質・腎錐体）",
+     "note": "腎臓は外側の皮質と内側の髄質に分かれる。髄質は円すい形の腎錐体がいくつも並んだもので、錐体の先端（腎乳頭）から尿が小腎杯へ出る。錐体と錐体の間には、皮質が入り込んだ腎柱がある。",
+     "reference": "OpenStax『Anatomy and Physiology 2e』25.3 Gross Anatomy of the Kidney https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney ／ TeachMeAnatomy「The Kidneys」https://teachmeanatomy.info/abdomen/viscera/kidney/（どちらも本文を確認）"
+    },
+    {
+     "topic": "腎臓の位置と血流",
+     "note": "腎臓は腹膜の後ろ（後腹膜）で、だいたい第12胸椎〜第3腰椎の高さにあり、右が少し低い。腎動脈は腹大動脈から直接出る。腎臓には安静時に心拍出量の約20〜25%が流れる。",
+     "reference": "Wikipedia英語版「Kidney」https://en.wikipedia.org/wiki/Kidney ／ OpenStax 25.3 https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B057",
+     "title": "第57回 作業療法士国家試験 午後57｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P057.html",
+     "title": "第57回OT午後57 解説（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/about.html",
+     "title": "第57回PT・OT国家試験の合格発表（採点除外等の取扱い）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+     "title": "OpenStax Anatomy and Physiology 2e, 25.3 Gross Anatomy of the Kidney",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kidney",
+     "title": "Kidney（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erythropoietin",
+     "title": "Erythropoietin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/viscera/kidney/",
+     "title": "The Kidneys（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4は数字（1.5cm）に目が行きがちだが、間違いは「左右が逆」なこと。2の300gは、両方の腎臓を合わせた重さに近い数字なので、片側と取り違えないこと。",
+   "memory_tip": "「右は肝臓の下だから低い」。腎臓のホルモンは「赤血球（エリスロポエチン）・血圧（レニン）・骨（ビタミンD）」の3つで整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／胸膜・縦隔",
+    "解剖学／気管支と肺の血管"
+   ],
+   "stem": "胸部の解剖について正しいのはどれか。",
+   "choices": [
+    "縦隔後面は心臓である。",
+    "肺栄養血管は肺動脈である。",
+    "区域気管支は左右5本ずつある。",
+    "胸骨柄と第3肋骨は関節を形成する。",
+    "臓側胸膜と壁側胸膜は連続している。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。胸膜は1枚続きの膜で、肺の表面をおおう臓側胸膜が肺門で折り返して、胸の壁の内側をおおう壁側胸膜につながる。その間のすき間が胸膜腔。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "縦隔は、前は胸骨、後ろは脊柱（胸椎）で区切られる。心臓は縦隔の真ん中あたり（中縦隔）にあり、後ろの部分（後縦隔）には食道・胸大動脈・胸管などが通る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺動脈は、ガス交換のために静脈血を肺へ運ぶ「機能血管」。肺の組織そのものを養う「栄養血管」は、胸大動脈などから出る気管支動脈。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "区域気管支は右10本、左は8本ほど（9本とする資料もある）で、左右で数が違う。「左右5本」ではない（5は肺葉の合計：右3・左2）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "胸骨柄には、鎖骨と第1肋骨（肋軟骨）がつき、第2肋軟骨は胸骨柄と胸骨体のつなぎ目（胸骨角）につく。第3肋骨（肋軟骨）がつくのは胸骨体。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "臓側胸膜と壁側胸膜は、肺門のところで折り返して続いている。間の胸膜腔は閉じたすき間で、少量の胸水があり、呼吸のときに肺がなめらかに動けるようにしている。"
+     }
+    ],
+    "key_points": [
+     "胸膜は「肺の表面（臓側）→ 肺門で折り返し → 胸壁の内側（壁側）」と1枚で続く。",
+     "肺の機能血管は肺動脈・肺静脈、栄養血管は気管支動脈。",
+     "肺葉は右3・左2、区域気管支は右10・左8前後。",
+     "胸骨角＝第2肋軟骨がつく高さ。第3〜第7肋軟骨は胸骨体につく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "縦隔の区分",
+     "note": "縦隔は胸骨と脊柱の間、左右の胸膜にはさまれた部分。胸骨角の高さで上縦隔と下縦隔に分け、下縦隔は心膜を境に前・中・後に分ける。心臓は中縦隔、食道・胸大動脈・奇静脈・胸管は後縦隔にある。",
+     "reference": "Wikipedia英語版「Mediastinum」https://en.wikipedia.org/wiki/Mediastinum（本文を確認）"
+    },
+    {
+     "topic": "肺区域と体位排痰",
+     "note": "右肺は10区域（上葉3・中葉2・下葉5）、左肺はいくつかの区域が合わさって8〜9区域ほどとされる。区域ごとに気管支の向きが違うため、痰を出しやすくする体位排痰法では、どの区域かで体の向きを変える。",
+     "reference": "Wikipedia英語版「Bronchopulmonary segment」https://en.wikipedia.org/wiki/Bronchopulmonary_segment（本文を確認。体位排痰の部分は一般的な呼吸リハの知識）"
+    },
+    {
+     "topic": "胸骨と肋骨のつながり",
+     "note": "胸骨は上から胸骨柄・胸骨体・剣状突起。胸骨柄には鎖骨と第1肋軟骨、胸骨角に第2肋軟骨、胸骨体に第3〜6肋軟骨、胸骨体と剣状突起の境に第7肋軟骨がつく。胸骨角は体の表面から触れやすく、肋骨を数える目印になる。",
+     "reference": "Wikipedia英語版「Sternum」https://en.wikipedia.org/wiki/Sternum（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B058",
+     "title": "第57回 作業療法士国家試験 午後58｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P058.html",
+     "title": "第57回OT午後58 解説（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/about.html",
+     "title": "第57回PT・OT国家試験の合格発表（採点除外等の取扱い）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_pleurae",
+     "title": "Pulmonary pleurae（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mediastinum",
+     "title": "Mediastinum（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchial_artery",
+     "title": "Bronchial artery（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bronchopulmonary_segment",
+     "title": "Bronchopulmonary segment（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sternum",
+     "title": "Sternum（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3の「5本」は肺葉の合計数（右3＋左2）と取り違えやすい。区域の数は左右で違う。また、左の区域の数は、教科書によって8・9などと数え方が違うので、数字そのものより「左右で違う・右10」を押さえる。",
+   "memory_tip": "血管は「働く血管（機能）＝肺動脈、養う血管（栄養）＝気管支動脈」と2つに分けて覚える。胸骨角は「第2肋骨を数え始める目印」。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／足部の骨（舟状骨）",
+    "運動学／下腿の筋の停止"
+   ],
+   "stem": "右足部の内側面を図に示す。矢印の骨に付着する筋はどれか。",
+   "choices": [
+    "後脛骨筋",
+    "第三腓骨筋",
+    "短腓骨筋",
+    "短母指伸筋",
+    "虫様筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の後脛骨筋。図は右足を内側から見たもので、矢印は距骨の頭のすぐ前、内側楔状骨のすぐ後ろにある舟状骨（下内側のでっぱり＝舟状骨粗面）を指している。舟状骨粗面は後脛骨筋の主な停止部。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "後脛骨筋は下腿の深いところから内くるぶしの後ろを回って足底へ入り、主に舟状骨粗面に付く。ほかに楔状骨・立方骨・第2〜4中足骨底にも広く付く。足の内返しと底屈に働き、内側縦アーチを支える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第三腓骨筋は足背の外側へ向かい、第5中足骨底の背側に付く。足の外側の骨で、舟状骨には付かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短腓骨筋は外くるぶしの後ろを回って、第5中足骨粗面（足の外側）に付く。舟状骨には付かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "短母指（趾）伸筋は足背の筋で、踵骨から起こり、母趾の基節骨に付く。舟状骨には付かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "虫様筋は足底の小さな筋で、骨からではなく長趾屈筋の腱から起こり、第2〜5趾の基節骨と趾背腱膜に付く。"
+     }
+    ],
+    "key_points": [
+     "舟状骨は、距骨の前・楔状骨の後ろ、足の内側にある。下内側のでっぱりが舟状骨粗面。",
+     "舟状骨粗面＝後脛骨筋（内返し・底屈、内側縦アーチを支える）。",
+     "第5中足骨粗面＝短腓骨筋、第5中足骨底の背側＝第三腓骨筋（どちらも足の外側）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後脛骨筋と扁平足",
+     "note": "後脛骨筋は脛骨神経に支配され、足の内返しと底屈に働き、内側縦アーチを支える。この筋や腱がうまく働かなくなったり切れたりすると、成人の扁平足や、かかとが外に倒れる変形（外反）が起こりうる。",
+     "reference": "Wikipedia英語版「Tibialis posterior muscle」https://en.wikipedia.org/wiki/Tibialis_posterior_muscle（本文を確認）"
+    },
+    {
+     "topic": "舟状骨と外脛骨（副舟状骨）",
+     "note": "舟状骨は足の内側で、距骨・3つの楔状骨・立方骨とつながる、アーチのかなめの骨。舟状骨の内側に余分な骨（外脛骨・副舟状骨）がある人がいて、資料では約2〜14%とされる。後脛骨筋の付く場所なので、痛みの原因になることがある。",
+     "reference": "Wikipedia英語版「Navicular bone」https://en.wikipedia.org/wiki/Navicular_bone（本文を確認。痛みの部分は一般的な整形外科の知識）"
+    },
+    {
+     "topic": "足の内側・外側に付く筋のまとめ",
+     "note": "内側楔状骨と第1中足骨底には前脛骨筋と長腓骨筋（足底を横切って内側へ）が付く。第5中足骨粗面には短腓骨筋、第5中足骨底の背側には第三腓骨筋が付く。長腓骨筋だけは外側から足底を通って内側に付く点が出題されやすい。",
+     "reference": "OTカコモン 第57回午後59 https://st-toolbox.com/ot-kakomon/q/57-B059（本文を確認）／ Wikipedia英語版「Fibularis brevis」https://en.wikipedia.org/wiki/Fibularis_brevis ・「Fibularis tertius」https://en.wikipedia.org/wiki/Fibularis_tertius（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B059",
+     "title": "第57回 作業療法士国家試験 午後59｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P059.html",
+     "title": "第57回OT午後59 解説（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/about.html",
+     "title": "第57回PT・OT国家試験の合格発表（採点除外等の取扱い）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Navicular_bone",
+     "title": "Navicular bone（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_tertius",
+     "title": "Fibularis tertius（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibularis_brevis",
+     "title": "Fibularis brevis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_hallucis_brevis_muscle",
+     "title": "Extensor hallucis brevis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot",
+     "title": "Lumbricals of the foot（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "図が内側から見た図なので、外側に付く筋（腓骨筋の仲間）は最初から外せる。足の向き（左がつま先、右がかかと）を確かめてから、矢印の骨が距骨と楔状骨の間にあることを読む。",
+   "memory_tip": "「内側の筋は内側の骨、外側の筋は外側の骨」。内返しの後脛骨筋は内側の舟状骨、外返しの腓骨筋は外側の第5中足骨と整理する。",
+   "figures": [
+    "/kokushi-guide/ot/57/pm-q59-1.webp"
+   ]
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "生理学／細胞小器官",
+    "生化学／ATP産生（酸化的リン酸化）"
+   ],
+   "stem": "細胞小器官のうちATPを合成するのはどれか。",
+   "choices": [
+    "小胞体",
+    "中心小体",
+    "ゴルジ装置",
+    "リソゾーム",
+    "ミトコンドリア"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のミトコンドリア。ミトコンドリアは酸素を使って栄養を最後まで分解し、クエン酸回路と電子伝達系を経て、細胞が使うATPの大部分を作る。ほかの小器官は、合成・加工・分解・細胞分裂が役目。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小胞体はATPを作らない。粗面小胞体（リボソームが付く）はタンパク質の合成、滑面小胞体は脂質の合成やカルシウムの貯蔵（筋では筋小胞体）を担う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中心小体は、細胞分裂のときに染色体を分ける紡錘体づくりや、線毛・鞭毛の土台に関わる。エネルギーは作らない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ゴルジ装置は、小胞体で作られたタンパク質を加工・仕分けし、包んで送り出す（分泌）。リソソームもここで作られる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リソソーム（リソゾーム）は消化酵素を持ち、細胞内のいらなくなったものや取り込んだ細菌を分解する。ATPは作らない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "ミトコンドリアは内膜のひだ（クリステ）に電子伝達系とATP合成酵素があり、酸素を使ってATPを大量に作る（酸化的リン酸化）。エネルギーをよく使う筋や神経の細胞に多い。"
+     }
+    ],
+    "key_points": [
+     "ATPの大部分を作るのはミトコンドリア（クエン酸回路＋電子伝達系、酸素が必要）。",
+     "解糖系は細胞質基質で行われ、ATPは少しだけ作られる。",
+     "小胞体＝合成・Ca貯蔵、ゴルジ装置＝加工・分泌、リソソーム＝分解、中心小体＝細胞分裂。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ATPができる3つの段階",
+     "note": "ブドウ糖はまず細胞質基質の解糖系で分解され、少しATPができる。その後ミトコンドリアのクエン酸回路と電子伝達系で、酸素を使って大量のATPが作られる。酸素が足りないと解糖系にたより、乳酸がたまりやすくなる。",
+     "reference": "OTカコモン 第57回午後60 https://st-toolbox.com/ot-kakomon/q/57-B060（本文を確認）／ OpenStax『Anatomy and Physiology 2e』3.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles（本文を確認）"
+    },
+    {
+     "topic": "ミトコンドリアが多い細胞",
+     "note": "エネルギーをたくさん使う細胞ほどミトコンドリアが多い。筋細胞や神経細胞、肝臓・腎臓・脳の細胞などが例に挙げられている。持久的なトレーニングで、筋のミトコンドリアが増えることも知られている。",
+     "reference": "NHGRI（米国国立ヒトゲノム研究所）用語集「Mitochondria」https://www.genome.gov/genetics-glossary/Mitochondria ／ OpenStax 3.2（どちらも本文を確認。トレーニングの部分は一般的な運動生理学の知識）"
+    },
+    {
+     "topic": "小胞体とゴルジ装置の流れ",
+     "note": "粗面小胞体で作られたタンパク質は、ゴルジ装置へ運ばれて加工・仕分けされ、小胞に包まれて細胞の外へ出される。滑面小胞体は脂質やステロイドホルモンを作り、カルシウムをためる。",
+     "reference": "OpenStax『Anatomy and Physiology 2e』3.2 The Cytoplasm and Cellular Organelles https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/57-B060",
+     "title": "第57回 作業療法士国家試験 午後60｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O57P060.html",
+     "title": "第57回OT午後60 解説（理由がわかる国試対策）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-09seitou.pdf",
+     "title": "第57回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/about.html",
+     "title": "第57回PT・OT国家試験の合格発表（採点除外等の取扱い）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "OpenStax Anatomy and Physiology 2e, 3.2 The Cytoplasm and Cellular Organelles",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+     "title": "Mitochondria（NHGRI Talking Glossary）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "解糖系でもATPはできるが、それは細胞質基質で、選択肢の小器官ではない。「筋収縮とカルシウム」から小胞体（筋小胞体）を選ばないこと。筋小胞体はカルシウムの出し入れの場で、ATPは作らない。",
+   "memory_tip": "細胞を工場にたとえると、ミトコンドリア＝発電所、小胞体＝製造ライン、ゴルジ装置＝出荷場、リソソーム＝ごみ処理場、中心小体＝分裂の道具。"
+  }
+ ]
+}

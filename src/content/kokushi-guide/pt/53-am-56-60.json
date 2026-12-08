@@ -1,0 +1,543 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 56,
+   "topic_tags": [
+    "解剖学／上肢の筋",
+    "解剖学／末梢神経の支配"
+   ],
+   "stem": "筋と支配神経の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "円回内筋 ── 尺骨神経",
+    "深指屈筋 ── 橈骨神経",
+    "長掌筋 ── 正中神経",
+    "長母指伸筋 ── 後骨間神経",
+    "腕橈骨筋 ── 前骨間神経"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（長掌筋―正中神経）と4（長母指伸筋―後骨間神経）。前腕の前面（屈筋側）は主に正中神経と尺骨神経、後面（伸筋側）は橈骨神経とその枝の後骨間神経、と分けると決められる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "円回内筋は正中神経の支配。尺骨神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "深指屈筋は二重支配で、橈側半（示指・中指側）は正中神経の枝の前骨間神経、尺側半（環指・小指側）は尺骨神経。橈骨神経は関わらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "長掌筋は前腕屈筋の浅層にあり、正中神経が支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "長母指伸筋は前腕後面の深層の筋で、橈骨神経の深枝の続きである後骨間神経が支配する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腕橈骨筋は橈骨神経の支配（後骨間神経に分かれる前の本幹からの枝）。前骨間神経は正中神経の枝で、前面の深層の筋を支配する。"
+     }
+    ],
+    "key_points": [
+     "前腕屈筋は正中神経が中心。尺骨神経は尺側手根屈筋と深指屈筋の尺側半。",
+     "前骨間神経（正中神経の枝）：長母指屈筋、深指屈筋の橈側半、方形回内筋。",
+     "後骨間神経（橈骨神経の枝）：長母指外転筋、短母指伸筋、長母指伸筋、示指伸筋など。",
+     "腕橈骨筋は肘を曲げる働きがあるが、神経は橈骨神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橈骨神経の損傷部位と下垂手",
+     "note": "上腕骨の橈骨神経溝のあたりで傷つくと下垂手になる。前腕で深枝（後骨間神経）だけが傷つくと、長橈側手根伸筋が保たれるため手首はある程度反らせ、下垂手にはならず指の伸展などが障害される。深枝の損傷は感覚障害を伴わない点も区別の手がかりになる。",
+     "reference": "TeachMeAnatomy “The Radial Nerve” https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/"
+    },
+    {
+     "topic": "正中神経の高位損傷",
+     "note": "肘の付近で正中神経が傷つくと、こぶしを握ろうとしても主に環指・小指しか十分に曲がらない手の形になる（祝祷肢位）。長母指屈筋の麻痺で、母指の指節間関節も曲げられなくなる。前骨間神経が支配する3つの筋は、すべて深層の筋である。",
+     "reference": "TeachMeAnatomy “The Median Nerve” https://teachmeanatomy.info/upper-limb/nerves/median-nerve/"
+    },
+    {
+     "topic": "深指屈筋と浅指屈筋の違い",
+     "note": "浅指屈筋は正中神経だけの支配で、深指屈筋は正中神経と尺骨神経の二重支配。指の遠位指節間関節を曲げられる筋は深指屈筋だけなので、この関節の屈曲を見れば深指屈筋の働きを確かめられる。",
+     "reference": "TeachMeAnatomy “Anterior Forearm” https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A056",
+     "title": "第53回PT国試 午前第56問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前56〜60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles in the Anterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/",
+     "title": "Muscles in the Posterior Compartment of the Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/radial-nerve/",
+     "title": "The Radial Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/nerves/median-nerve/",
+     "title": "The Median Nerve（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「前骨間神経」と「後骨間神経」は名前が似ているが、親の神経が違う（前は正中神経、後は橈骨神経）。腕橈骨筋は肘の屈曲に働くため屈筋側の神経と考えがちだが、橈骨神経である。",
+   "memory_tip": "筋が前腕の前面か後面かを先に決め、次に親の神経を当てはめる。前面で尺骨神経が入るのは「尺側手根屈筋と深指屈筋の半分」だけ、と例外側を覚える。"
+  },
+  {
+   "no": 57,
+   "topic_tags": [
+    "解剖学／リンパ系",
+    "解剖学／脈管系"
+   ],
+   "stem": "リンパ系について正しいのはどれか。2つ選べ。",
+   "choices": [
+    "脾臓はリンパ液を濾過する。",
+    "胸管は右鎖骨下静脈に流入する。",
+    "腸管由来のリンパ液を乳糜という。",
+    "リンパ管には弁機構が存在しない。",
+    "右下肢のリンパ液は胸管に流入する。"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と5。腸で吸収した脂肪を含むリンパは乳糜と呼ばれる。胸管は両下肢を含む体の大部分のリンパを集めるので、右下肢のリンパも胸管に入る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脾臓が濾過するのは血液で、古くなった赤血球や微生物などを処理する。リンパ液を濾過するのはリンパ節。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸管は左側の静脈角（左内頸静脈と左鎖骨下静脈の合流部）に注ぐ。資料により「左鎖骨下静脈」とも書かれる。右側に注ぐのは右リンパ本幹。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "小腸のリンパ管（乳び管）に脂肪が取り込まれ、白く濁ったリンパになる。これが乳糜。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "リンパ管には静脈と同じように弁があり、逆流を防いで一方向に流す。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下肢のリンパは左右とも乳糜槽を経て胸管に入る。右リンパ本幹が集めるのは右上半身（右の頭頸部・胸部・上肢）だけ。"
+     }
+    ],
+    "key_points": [
+     "右リンパ本幹は右上半身だけ。それ以外は胸管で、左の静脈角に注ぐ。",
+     "リンパを濾過するのはリンパ節、血液を濾過するのは脾臓。",
+     "リンパ管には弁がある。流れは筋の収縮や呼吸運動などが助ける。",
+     "腸由来の脂肪を含む白いリンパ＝乳糜。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "リンパが流れるしくみ",
+     "note": "リンパ系には心臓のようなポンプがない。骨格筋の収縮、呼吸運動、管の壁の平滑筋の働きで運ばれ、弁が逆流を防ぐ。この考え方は、浮腫に対して運動や圧迫を使う理由の理解につながる。",
+     "reference": "SEER Training Modules “Components of the Lymphatic System” https://training.seer.cancer.gov/anatomy/lymphatic/components/"
+    },
+    {
+     "topic": "リンパ管の役割",
+     "note": "組織の間にしみ出た余分な液を回収して血液に戻し、むくみを防ぎ、血液量を保つのに役立つ。毛細リンパ管は先が閉じた形で組織の間から始まり、集まって最後に2本の本幹になる。",
+     "reference": "SEER Training Modules https://training.seer.cancer.gov/anatomy/lymphatic/components/"
+    },
+    {
+     "topic": "脾臓とリンパ節の違い",
+     "note": "リンパ節はリンパ管の途中にあり、流れ込むリンパから病原体などを取り除く。脾臓は血液の流れの中にある器官で、血液を濾過し、免疫反応の場にもなる。",
+     "reference": "OpenStax Anatomy and Physiology 2e 21.1 https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A057",
+     "title": "第53回PT国試 午前第57問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前56〜60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+     "title": "Anatomy of the Lymphatic and Immune Systems（OpenStax A&P 2e 21.1）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/",
+     "title": "Components of the Lymphatic System（米国NCI SEER Training）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右下肢だから右リンパ本幹」と考えると誤る。右・左で分かれるのは上半身で、下半身は左右とも胸管。",
+   "memory_tip": "全身を4分割して考え、右上の4分の1だけが右リンパ本幹、残り4分の3は胸管、と整理する。"
+  },
+  {
+   "no": 58,
+   "topic_tags": [
+    "解剖学／呼吸器",
+    "解剖学／気管支・胸膜"
+   ],
+   "stem": "呼吸器の解剖について正しいのはどれか。",
+   "choices": [
+    "細気管支には軟骨がある。",
+    "胸膜腔は吸気時に拡大する。",
+    "肺の栄養血管は肺動脈である。",
+    "肺尖は鎖骨と同じ高さに位置する。",
+    "右主気管支は左主気管支よりも短い。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。右主気管支は左より短く、太く、垂直に近い向きで走る。そのため誤嚥した物は右に入りやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "細気管支には軟骨がない。壁の平滑筋で内径が変わる。軟骨があるのは気管と気管支。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "吸気で大きくなるのは胸郭の内側の空間と肺。胸膜腔は2枚の胸膜の間の、少量の液があるだけの薄いすき間で、肺と胸壁は離れずに一緒に動き、内圧がより陰圧になる。資料により胸膜腔の容積が増えるとする表現もあるが、この問題では誤りの扱い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺の組織を養う栄養血管は気管支動脈。肺動脈はガス交換のために静脈血を肺へ運ぶ機能血管。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肺尖は鎖骨より上まで伸び、頸の付け根に達する。鎖骨と同じ高さではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "右主気管支は左主気管支に比べて短く、太く、より垂直に下る。"
+     }
+    ],
+    "key_points": [
+     "右主気管支は「短い・太い・垂直に近い」。",
+     "栄養血管は気管支動脈、機能血管は肺動脈。",
+     "細気管支には軟骨がない。",
+     "肺尖は鎖骨より上に出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸膜腔と気胸",
+     "note": "胸膜腔の液は2枚の胸膜を滑らせると同時に、肺を胸壁に付いた状態に保つ。ここに空気が入ると肺と胸壁を引き合わせる力が失われ、肺がしぼむ（気胸）。胸膜液はごく少量で、リンパ管による回収などで量が調節されている。",
+     "reference": "TeachMeAnatomy “The Pleurae” https://teachmeanatomy.info/thorax/organs/pleurae/ ／ Miserocchi G. Eur Respir J 1997（PubMed、要約のみ確認）https://doi.org/10.1183/09031936.97.10010219"
+    },
+    {
+     "topic": "肺の2系統の血管",
+     "note": "肺動脈は酸素の少ない血液を肺胞へ運び、酸素を受け取らせる。気管支動脈は大動脈側から出て、気管支、肺の根元、臓側胸膜などに栄養を送る。心臓から出る血管の名前と、中を流れる血液の性質は別に覚える。",
+     "reference": "TeachMeAnatomy “The Lungs” https://teachmeanatomy.info/thorax/organs/lungs/"
+    },
+    {
+     "topic": "細気管支の特徴",
+     "note": "細気管支には軟骨も杯細胞もない。代わりにクラブ細胞があり、分泌物で呼気時に細い気道の壁がくっつくのを防ぐ。軟骨の支えがないので、平滑筋の収縮で内径が変わりやすい。",
+     "reference": "TeachMeAnatomy “The Tracheobronchial Tree” https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A058",
+     "title": "第53回PT国試 午前第58問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前56〜60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/",
+     "title": "The Tracheobronchial Tree（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/lungs/",
+     "title": "The Lungs（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/thorax/organs/pleurae/",
+     "title": "The Pleurae（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+     "title": "The Process of Breathing（OpenStax A&P 2e 22.3）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "title": "Organs and Structures of the Respiratory System（OpenStax A&P 2e 22.1）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_pleurae",
+     "title": "Pulmonary pleurae（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1183/09031936.97.10010219",
+     "title": "Miserocchi G. Physiology and pathophysiology of pleural fluid turnover. Eur Respir J 1997（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00026.2003",
+     "title": "Lai-Fook SJ. Pleural mechanics and fluid exchange. Physiol Rev 2004（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肺に血液を送るのは肺動脈」だけで3を選ばない。問われているのは肺の組織を養う血管である。",
+   "memory_tip": "右の気管支は気管からほぼまっすぐ下へ続く短くて太い道、と形で覚えると、誤嚥が右に多いこととつながる。"
+  },
+  {
+   "no": 59,
+   "topic_tags": [
+    "解剖学／手根骨",
+    "評価学／触診"
+   ],
+   "stem": "解剖学的“嗅ぎタバコ入れ”で触診できるのはどれか。",
+   "choices": [
+    "月状骨",
+    "三角骨",
+    "舟状骨",
+    "小菱形骨",
+    "有頭骨"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "解剖学的嗅ぎタバコ入れの底にあるのは舟状骨と大菱形骨。選択肢の中で触れられるのは舟状骨なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "月状骨は近位手根列で舟状骨の尺側隣にあり、嗅ぎタバコ入れの底ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三角骨は近位手根列の尺側寄りにあり、橈側のくぼみからは離れている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "舟状骨は嗅ぎタバコ入れの底をつくる骨で、くぼみで触診できる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小菱形骨は遠位手根列で大菱形骨の尺側にある。底をつくるのは大菱形骨で、小菱形骨ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "有頭骨は遠位手根列の中央寄りにあり、嗅ぎタバコ入れには含まれない。"
+     }
+    ],
+    "key_points": [
+     "底は舟状骨と大菱形骨。",
+     "橈側の縁は長母指外転筋腱と短母指伸筋腱、尺側の縁は長母指伸筋腱。",
+     "橈骨動脈が通る。",
+     "ここの圧痛は舟状骨骨折を疑う所見。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "舟状骨骨折",
+     "note": "舟状骨は手根骨で最も折れやすく、手を伸ばして転んだときに起こりやすい。血液は遠位側から入るため、中央部で折れると近位側の血流が途絶え、無腐性壊死の危険がある。見逃すと後で手関節の変形性関節症につながることがある。",
+     "reference": "TeachMeAnatomy “Bones of the Hand” https://teachmeanatomy.info/upper-limb/bones/bones-of-the-hand-carpals-metacarpals-and-phalanges/"
+    },
+    {
+     "topic": "手根骨の並び",
+     "note": "近位列は橈側から舟状骨・月状骨・三角骨・豆状骨、遠位列は大菱形骨・小菱形骨・有頭骨・有鈎骨。橈骨と手関節をつくるのは主に舟状骨と月状骨である。",
+     "reference": "TeachMeAnatomy “Bones of the Hand” https://teachmeanatomy.info/upper-limb/bones/bones-of-the-hand-carpals-metacarpals-and-phalanges/"
+    },
+    {
+     "topic": "くぼみを通るもの",
+     "note": "橈骨動脈のほか、橈骨神経の浅枝と橈側皮静脈が通る。近位の縁は橈骨の茎状突起。橈骨動脈の拍動を触れられることがある。",
+     "reference": "TeachMeAnatomy “Anatomical Snuffbox” https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A059",
+     "title": "第53回PT国試 午前第59問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前56〜60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/areas/anatomical-snuffbox/",
+     "title": "The Anatomical Snuffbox（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/bones/bones-of-the-hand-carpals-metacarpals-and-phalanges/",
+     "title": "Bones of the Hand（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「大菱形骨」と「小菱形骨」を取り違えない。嗅ぎタバコ入れに関係するのは母指側の大菱形骨。",
+   "memory_tip": "母指を反らせて自分の手にくぼみを出し、縁の腱と底の骨の位置を触って確かめる。"
+  },
+  {
+   "no": 60,
+   "topic_tags": [
+    "生理学／細胞",
+    "生理学／細胞内小器官"
+   ],
+   "stem": "細胞内小器官の働きで正しいのはどれか。",
+   "choices": [
+    "滑面小胞体はATPを合成する。",
+    "Golgi装置は蛋白質を修飾する。",
+    "ミトコンドリアはグリコーゲンを分解する。",
+    "ライソソームは蛋白質を合成する。",
+    "リボソームは細胞内の物質を分解する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。Golgi装置は、粗面小胞体から届いた蛋白質に糖鎖を付けるなどの修飾をし、仕分けて送り出す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ATPを主に合成するのはミトコンドリア。滑面小胞体は脂質やステロイドの合成、Ca²⁺の貯蔵、解毒などを担う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "Golgi装置は蛋白質の修飾・仕分け・梱包を行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "グリコーゲンの分解は主に細胞質で行われる（一部はライソソームでも分解される）。ミトコンドリアはクエン酸回路と酸化的リン酸化でATPをつくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ライソソームは分解酵素をもち、不要な物質や古い小器官を分解する。蛋白質を合成するのはリボソーム。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "リボソームはmRNAの情報をもとに蛋白質を合成する場。細胞内の物質の分解はライソソームの役割。"
+     }
+    ],
+    "key_points": [
+     "リボソーム＝蛋白質の合成。",
+     "Golgi装置＝修飾と仕分け。",
+     "ミトコンドリア＝ATP産生。",
+     "ライソソーム＝分解。滑面小胞体＝脂質合成・Ca²⁺貯蔵・解毒。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ライソソームでのグリコーゲン分解とPompe病",
+     "note": "細胞質のグリコーゲンの一部は、オートファジーによってライソソームへ運ばれ、酸性α-グルコシダーゼで分解される。この酵素が欠けるとPompe病となり、特に骨格筋と心筋が強く影響を受ける。",
+     "reference": "Do H, et al. Biomolecules 2024（PubMed、要約のみ確認）https://doi.org/10.3390/biom14050573"
+    },
+    {
+     "topic": "筋小胞体",
+     "note": "筋細胞の滑面小胞体は筋小胞体と呼ばれ、Ca²⁺を蓄える。筋の収縮はCa²⁺の放出と回収で調節されるため、生理学の筋収縮の問題とつながる。滑面小胞体にはリボソームが付いていない。",
+     "reference": "OpenStax A&P 2e 3.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+    },
+    {
+     "topic": "ATP産生の場所",
+     "note": "解糖は細胞質で進み、できたピルビン酸がミトコンドリアに入る。クエン酸回路はマトリックス、電子伝達系と酸化的リン酸化は内膜で行われ、酸素が最後に電子を受け取る。",
+     "reference": "OpenStax A&P 2e 24.2 https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A060",
+     "title": "第53回PT国試 午前第60問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku56-60national-examanation-am/",
+     "title": "第53回理学療法士国家試験 解説 午前56〜60（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "title": "The Cytoplasm and Cellular Organelles（OpenStax A&P 2e 3.2）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "title": "Carbohydrate Metabolism（OpenStax A&P 2e 24.2）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1111/1440-1681.12370",
+     "title": "Chandramouli C, et al. Myocardial glycogen dynamics. Clin Exp Pharmacol Physiol 2015（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/biom14050573",
+     "title": "Do H, et al. Failure of Autophagy in Pompe Disease. Biomolecules 2024（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、ライソソーム（分解）とリボソーム（合成）の働きを入れ替えた選択肢。名前が似ているので注意する。",
+   "memory_tip": "蛋白質の流れを「リボソームでつくる → 粗面小胞体 → Golgi装置で仕上げて発送」と一本の道でつなぎ、壊すのはライソソーム、と分ける。"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "生理学／呼吸機能",
+    "評価学／スパイロメトリー"
+   ],
+   "stem": "スパイログラムを図に示す。予備呼気量はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4（④）。予備呼気量は、安静に息を吐いた位置（安静呼気位）から、さらに力いっぱい吐ける量である。図では安静呼気位の線から最大呼気位の線までの④にあたる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は最大吸気位から最大呼気位までの幅で、肺活量である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は安静呼気位から最大吸気位までの幅で、最大吸気量（1回換気量＋予備吸気量）である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は安静呼気位から一番下の線までの幅で、機能的残気量（予備呼気量＋残気量）である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "④は安静呼気位から最大呼気位までの幅で、安静呼気のあとにさらに吐き出せる量、つまり予備呼気量である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "⑤は最大呼気位から一番下の線までの幅で、残気量（力いっぱい吐いても肺に残る量）である。"
+     }
+    ],
+    "key_points": [
+     "図の基準線は4本を覚える：最大吸気位、安静吸気位、安静呼気位、最大呼気位。一番下はその先の残気の底。",
+     "肺活量＝予備吸気量＋1回換気量＋予備呼気量。",
+     "機能的残気量＝予備呼気量＋残気量。",
+     "残気量を含む量（残気量・機能的残気量・全肺気量）は、通常のスパイロメトリーだけでは測れない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺気量と肺容量の足し算",
+     "note": "2つ以上の「量」を足したものが「容量」である。機能的残気量＝残気量＋予備呼気量、最大吸気量＝1回換気量＋予備吸気量、肺活量＝1回換気量＋予備吸気量＋予備呼気量。全部を足したものが全肺気量で、最大に吸ったときに肺にある気体の量にあたる。",
+     "reference": "MSDマニュアル プロフェッショナル版 Airflow, Lung Volumes, and Flow-Volume Loop https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow,-lung-volumes,-and-flow-volume-loop"
+    },
+    {
+     "topic": "スパイロメトリーで測れない量",
+     "note": "残気量・機能的残気量・全肺気量を知るには、別の方法が必要である。まず機能的残気量を体プレチスモグラフ法やガス希釈法などで測り、そこから残気量と全肺気量を計算する。拘束性障害の診断や、閉塞性疾患の肺の過膨張の評価に使う。",
+     "reference": "Flesch JD, Dine CJ. Lung volumes: measurement, clinical use, and coding. Chest 2012（PubMed、要約のみ確認）https://doi.org/10.1378/chest.11-2964"
+    },
+    {
+     "topic": "肥満と予備呼気量",
+     "note": "肥満では胸壁や腹部の脂肪による力学的な影響で、予備呼気量と、それに伴い機能的残気量が小さくなる。肥満の程度が強いと、機能的残気量が残気量に近づくことがある。一方、スパイロメトリーの値への影響は一般に小さいとされる。",
+     "reference": "Brazzale DJ ら. Respirology 2015（PubMed、要約のみ確認）https://doi.org/10.1111/resp.12563"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前問題1〜5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A001",
+     "title": "第52回PT国試 午前第1問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow,-lung-volumes,-and-flow-volume-loop",
+     "title": "Airflow, Lung Volumes, and Flow-Volume Loop（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1378/chest.11-2964",
+     "title": "Lung volumes: measurement, clinical use, and coding（Chest 2012、PubMed、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "③と④を取り違えやすい。どちらも安静呼気位から下に伸びるが、④は最大呼気位で止まり（予備呼気量）、③は残気量まで含む（機能的残気量）。",
+   "memory_tip": "「予備」は安静呼吸の外側にある余力。息を吐く側の余力が予備呼気量、吸う側の余力が予備吸気量、と上下で整理する。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）"
+   ],
+   "stem": "Danielsらの徒手筋力テストについて正しいのはどれか。",
+   "choices": [
+    "検査は段階5から実施する。",
+    "徒手抵抗は検査する関節の近位部に加える。",
+    "繰り返し実施することで筋持久力を評価する。",
+    "段階2は重力の影響を最小限にした肢位で実施する。",
+    "抑止（ブレーク）テストでは徐々に徒手抵抗を強くする。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は4。段階2は「重力の影響を最小限にした肢位なら、可動域を動かせる」段階なので、その肢位で検査する。ただし選択肢5の抵抗のかけ方は、資料によって表現に幅がある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "段階5からは始めない。ふつうは段階3（抗重力位で動かせるか）を基準に確かめ、できれば抵抗を加えて4・5を、できなければ重力を減らした肢位で2以下を調べる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "徒手抵抗は、検査する関節より遠位に加えるのが基本である。近位部ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MMTは発揮できる筋力を段階づける検査で、繰り返して筋持久力を測る検査ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "段階2は、重力に逆らっては動かせないが、重力の影響を除くと動かせる状態。そのため水平面で動く肢位などで検査する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "公式には誤り扱い。抑止テストは、決めた位置で保持させ、検査者がその保持を崩そうとする方法である。ただし抵抗を急にではなく次第に強めるという説明をする資料もあり、「徐々に」という言葉だけで誤りと判断するのは難しい。"
+     }
+    ],
+    "key_points": [
+     "段階3が分かれ目：抗重力位で動かせるかを確かめる。",
+     "段階2は重力の影響を最小限にした肢位で検査する。",
+     "抵抗は、検査する関節より遠位に加える。",
+     "抑止テストは「保持させて、崩せるか」をみる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋力の6段階（0〜5）",
+     "note": "0は収縮がない、1は収縮はあるが関節運動がないかごくわずか、2は重力に逆らわなければ動く、3は重力に逆らって動くが抵抗には耐えられない、4はある程度の抵抗に耐える、5は正常な筋力。4と5の間には幅広い筋力が含まれるので、細かな変化はとらえにくい。",
+     "reference": "MSDマニュアル プロフェッショナル版 How to Assess Muscle Strength https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-muscle-strength"
+    },
+    {
+     "topic": "抑止テスト（break test）と抵抗のかけ方",
+     "note": "抑止テストは、次第に強くなる圧に対して筋がどこまで耐えられるかをみる、と説明する総説がある。検査者の力の立ち上げ方に結果が左右されるため、検査者間のばらつきが課題とされる。力のかけ方をそろえることが大切である。",
+     "reference": "Conable KM, Rosner AL. J Chiropr Med 2011（PubMed、要約のみ確認）https://doi.org/10.1016/j.jcm.2011.04.001"
+    },
+    {
+     "topic": "徒手検査の客観性と測定機器",
+     "note": "徒手による評価は検査者の主観が入りやすい。力の経時変化を機器で記録した研究では、経験者と初心者で力のかけ方に差があり、経験者でも再現性が低い場合があった。数値で追いたいときはハンドヘルドダイナモメーターなどを併用する。",
+     "reference": "Bittmann FN ら. Diagnostics 2020（PubMed、要約のみ確認）https://doi.org/10.3390/diagnostics10120996"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前問題1〜5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A002",
+     "title": "第52回PT国試 午前第2問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jcm.2011.04.001",
+     "title": "A narrative review of manual muscle testing（J Chiropr Med 2011、PubMed、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-muscle-strength",
+     "title": "How to Assess Muscle Strength（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "hold",
+   "trap": "選択肢5は、正しい説明にも読める。1つ選ぶ問題なので、定義そのものである4を選ぶ。5の抵抗のかけ方は、手元の教科書の記述も確認しておくとよい。",
+   "memory_tip": "段階は「重力」と「抵抗」の2つで整理する。抵抗に耐える＝4・5、重力に勝てる＝3、重力がなければ動く＝2、収縮だけ＝1、収縮なし＝0。"
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "生理学／酸塩基平衡",
+    "内科学／動脈血ガス分析"
+   ],
+   "stem": "動脈血ガス分析の結果を表に示す。正しいのはどれか。",
+   "choices": [
+    "呼吸性アシドーシス",
+    "代謝性アルカローシス",
+    "共用基準範囲",
+    "代謝性アシドーシス",
+    "呼吸性アルカローシス"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5（呼吸性アルカローシス）。pH 7.473はアルカリ側で、PaCO2 33.4mmHgが低い。HCO3- 22.8mEq/Lはほぼ基準範囲なので、原因は呼吸（CO2の出しすぎ）と判断する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸性アシドーシスは、PaCO2が上がってpHが下がる状態。今回はどちらも逆である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "代謝性アルカローシスは、HCO3-が増えてpHが上がる状態。今回のHCO3-は増えていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「基準範囲内」とはいえない。pHは高く、PaCO2は低く、PaO2 60.2mmHgも低い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "代謝性アシドーシスは、HCO3-が減ってpHが下がる状態。今回のpHはアルカリ側である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "pH上昇とPaCO2低下がそろっている。換気が増えてCO2が出すぎた状態である。"
+     }
+    ],
+    "key_points": [
+     "目安の基準値：pH 7.35〜7.45、PaCO2 35〜45mmHg、HCO3- 22〜26mEq/L（資料により幅が少し違う）。",
+     "手順1：pHでアシデミアかアルカレミアかを決める。",
+     "手順2：pHの変化を説明できるのがPaCO2なら呼吸性、HCO3-なら代謝性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代償の目安（急性と慢性）",
+     "note": "呼吸性アルカローシスでは、PaCO2が10mmHg下がるごとに、HCO3-は急性で1〜2mEq/L、慢性で4〜5mEq/L下がるのが目安。慢性の代償は、腎臓の調節により2〜3日かけて進む。今回はHCO3-の低下がわずかなので、急性の変化に合う値である。",
+     "reference": "MSDマニュアル プロフェッショナル版 Acid-Base Disorders https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders"
+    },
+    {
+     "topic": "過換気の原因と症状",
+     "note": "過換気は、低酸素（高地など）、代謝性アシドーシス、発熱などへの反応として起こるほか、痛み、不安、脳卒中などでも起こる。急性ではめまい感、口の周りや手足のしびれ、けいれん、失神がみられることがある。肺塞栓症でも起こるため、不安のせいと決めつけない。",
+     "reference": "MSDマニュアル プロフェッショナル版 Respiratory Alkalosis https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis"
+    },
+    {
+     "topic": "呼吸不全の定義とI型・II型",
+     "note": "PaO2が60mmHg以下になる病態を呼吸不全という。PaCO2が正常か低いものがI型、増えているものがII型で、II型は換気が足りていない状態と考える。今回のPaO2 60.2mmHgは、この境目のすぐ上にあたる。",
+     "reference": "日本呼吸器学会「H-01 急性呼吸不全・ARDS」https://www.jrs.or.jp/citizen/disease/h/h-01.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前問題1〜5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A003",
+     "title": "第52回PT国試 午前第3問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+     "title": "Acid-Base Disorders（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis",
+     "title": "Respiratory Alkalosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/h/h-01.html",
+     "title": "H-01 急性呼吸不全・ARDS（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "PaO2の低さは、酸塩基平衡の型の判定には使わない。型はpH・PaCO2・HCO3-で決め、PaO2は「なぜ過換気になっているか」を考える手がかりにする。",
+   "memory_tip": "CO2は酸のもと。吐きすぎてCO2が減れば、血液はアルカリ側に傾く（呼吸性アルカローシス）。ためれば酸性側に傾く（呼吸性アシドーシス）。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "評価学／関節可動域測定"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "肩甲带举上",
+    "肩伸展",
+    "前腕回外",
+    "手尺屈",
+    "母指橈側外転"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は2と5。肩伸展は「肩峰を通る床への垂直線」と「上腕骨」、母指橈側外転は「示指（橈骨の延長上）」と「母指」を軸にする。この2つの図だけが、決められた軸と合っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩甲帯挙上の基本軸は「両側の肩峰を結ぶ線」、移動軸は「肩峰と胸骨上縁を結ぶ線」。図は体の中央の縦の線を基本軸にしているので誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "基本軸は肩峰を通る床への垂直線、移動軸は上腕骨で、図と合っている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前腕回外の基本軸は「上腕骨」、移動軸は「手指を伸展した手掌面」。図は水平な線を基本軸にしているので誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手尺屈の基本軸は「前腕の中央線」、移動軸は「第3中手骨」。図の基本軸は前腕の中央ではなく母指側に寄り、示指の方向を通っているので誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "基本軸は示指（橈骨の延長上）、移動軸は母指で、手掌面上で母指を開く図は合っている。"
+     }
+    ],
+    "key_points": [
+     "肩甲帯の挙上・下制：基本軸は両側の肩峰を結ぶ線。",
+     "前腕の回内・回外：基本軸は上腕骨。肘を90度屈曲して肩の回旋を防ぐ。",
+     "手の橈屈・尺屈：前腕の中央線と第3中手骨。前腕は回内位。",
+     "母指の外転・内転：基本軸は示指（橈骨の延長上）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "手関節の軸は運動で変わる",
+     "note": "掌屈・背屈は、基本軸が橈骨、移動軸が第2中手骨で、前腕は中間位。橈屈・尺屈は、基本軸が前腕の中央線、移動軸が第3中手骨で、前腕は回内位。参考可動域は掌屈90度、背屈70度、橈屈25度、尺屈55度（2022年改訂版の表で確認）。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "母指の橈側外転と掌側外転",
+     "note": "橈側外転は手掌面の中で母指を開く運動で、参考可動域は0〜60度。掌側外転は手掌面に直角な面で母指を持ち上げる運動で、0〜90度。基本軸と移動軸はどちらも示指（橈骨の延長上）と母指で、違うのは運動する面である。",
+     "reference": "同「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "肩甲帯・肩・前腕の参考可動域",
+     "note": "肩甲帯は屈曲20度、伸展20度、挙上20度、下制10度。肩の伸展は50度、屈曲と外転は180度。前腕の回内・回外はそれぞれ90度。肩の屈曲・伸展は前腕中間位で、体幹や脊柱が動かないようにする。",
+     "reference": "同「関節可動域表示ならびに測定法」（2022年4月改訂）https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前問題1〜5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A004",
+     "title": "第52回PT国試 午前第4問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法 上肢・手指（日本リハビリテーション医学会・日本整形外科学会、2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "図の問題では、運動の向き（矢印）が正しくても、軸の位置が違えば誤り。まず実線（基本軸）がどこを通っているかを確かめる。",
+   "memory_tip": "基本軸は「動かさない側」の目印、移動軸は「動く側」の骨や面。前腕を回すときは上腕、手首を横に曲げるときは前腕が動かない側になる。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "評価学／徒手筋力テストと歩行",
+    "運動学／歩行分析"
+   ],
+   "stem": "Danielsらの徒手筋力テストの結果を表に示す。表以外の筋に異常はみられない。関節可動域はすべて正常範囲である。通常速度で直線歩行したときに予想されるのはどれか。",
+   "choices": [
+    "左の踵足歩行",
+    "右の尖足歩行",
+    "左遊脚中期の分回し",
+    "右のTrendelenburg徴候",
+    "右遊脚後期の膝過伸展傾向"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。目立つ低下は右のハムストリングス（3）と右の下腿三頭筋（2）。ハムストリングスは遊脚後期に前へ振り出される下腿にブレーキをかけるので、弱いと右膝が伸びすぎる傾向が予想される。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "踵足歩行は下腿三頭筋の弱化で起こりやすい。左は4で保たれており、弱いのは右（2）なので左右が逆である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "尖足歩行は背屈筋の弱化や底屈の拘縮・痙縮などで起こる。右の前脛骨筋は5で可動域も正常なので、起こる理由がない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "分回しは、つま先が床に引っかかるのを避ける代償である。左の前脛骨筋は4で足を背屈でき、表以外の股・膝の筋も正常なので、予想しにくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Trendelenburg徴候は、立脚側の中殿筋が弱いと反対側の骨盤が下がる現象。右の中殿筋は5で正常である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "遊脚後期は膝が速く伸びる時期で、ハムストリングスが伸ばされながら働いて勢いを抑える。右は3なので抑えきれず、膝が伸びすぎる傾向が出る。"
+     }
+    ],
+    "key_points": [
+     "ハムストリングスは遊脚後期に下腿の振り出しを減速させる。",
+     "下腿三頭筋の弱化は、立脚後半に下腿の前傾を抑えられず、踵足歩行や蹴り出しの低下につながる。",
+     "背屈筋の弱化は、遊脚期のつま先の引っかかりと、その代償につながる。",
+     "表の左右を取り違えないこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "遊脚後期のハムストリングス",
+     "note": "遊脚後期のハムストリングスは、前に振り出される下腿を減速させる。ただし、正常歩行をコンピューターで再現した研究では、膝の角度変化そのものへの寄与は大きくなく、股関節の筋や反対側の脚の影響も大きいとされた。国試では「下腿の減速役」と押さえたうえで、膝の動きは複数の要因で決まると理解する。",
+     "reference": "Arnold AS ら. J Biomech 2007（PubMed、要約のみ確認）https://doi.org/10.1016/j.jbiomech.2007.05.006"
+    },
+    {
+     "topic": "下腿三頭筋が弱いときの歩行",
+     "note": "下腿三頭筋の弱化（痙縮のないもの）では、膝を曲げたまま歩く傾向と蹴り出しの低下により、歩行のエネルギー消費が増えやすい。装具（短下肢装具）で改善を図ることがあり、硬さは人によって合う値が違うと報告されている。",
+     "reference": "Waterval NFJ ら. IEEE Trans Neural Syst Rehabil Eng 2020（PubMed、要約のみ確認）https://doi.org/10.1109/TNSRE.2020.3018786"
+    },
+    {
+     "topic": "片側の底屈筋の弱化と反対側の脚",
+     "note": "片側の底屈筋が弱い人では、蹴り出しの床反力が減り、反対側の脚が接地するときの衝撃が健常者より大きかったという報告がある。弱い側だけでなく、反対側の膝の痛みなどにも目を向ける理由になる。少人数の研究である。",
+     "reference": "Waterval NFJ ら. Gait Posture 2022（PubMed、要約のみ確認）https://doi.org/10.1016/j.gaitpost.2021.11.023"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku1-5national-examanation-am/",
+     "title": "第52回理学療法士国家試験 解説 午前問題1〜5（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A005",
+     "title": "第52回PT国試 午前第5問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jbiomech.2007.05.006",
+     "title": "Muscular coordination of knee motion during the terminal-swing phase of normal gait（J Biomech 2007、PubMed、要約のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1109/TNSRE.2020.3018786",
+     "title": "Stiffness-Optimized Ankle-Foot Orthoses（IEEE TNSRE 2020、PubMed、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "下腿三頭筋が2なので踵足歩行を選びたくなるが、選択肢1は「左」。弱いのは右である。症状の名前と左右の両方を確認する。",
+   "memory_tip": "表を見たら、まず左右で一番低い筋に印をつけ、その筋が歩行のどの時期に働くかを当てはめる。",
+   "figures": [
+    "/kokushi-guide/pt/52/am-q5-1.webp"
+   ]
+  }
+ ]
+}

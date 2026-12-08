@@ -1,0 +1,597 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "pm",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "神経内科学／筋萎縮性側索硬化症（ALS）",
+    "検査／筋電図・神経伝導検査"
+   ],
+   "stem": "筋萎縮性側索硬化症における典型的な筋電図検査所見で正しいのはどれか。",
+   "choices": [
+    "運動神経伝導検査における遠位潜時延長",
+    "感覚神経伝導検査における伝導ブロック",
+    "針筋電図検査における線維束攣縮の電位出現",
+    "反復刺激試験における漸減現象〈Waning〉",
+    "反復刺激試験における漸増現象〈Waxing〉"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。ALSは運動ニューロン（特に下位運動ニューロン）が壊れていく病気なので、針筋電図で、安静時に線維束自発電位（線維束攣縮の電位）や線維自発電位・陽性鋭波といった「脱神経」の所見が出るのが典型。神経伝導検査では感覚神経は正常で、脱髄を示す所見（潜時の大きな延長・伝導ブロック）は出ないのが特徴。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "遠位潜時の明らかな延長は、髄鞘が傷む脱髄性ニューロパチーや手根管症候群などの絞扼性ニューロパチーでみられる所見。ALSでは軸索（運動単位）が減るため複合筋活動電位の振幅が下がるが、遠位潜時は基本的に保たれる（診断基準では正常の150％以下）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ALSでは感覚神経伝導検査（伝導速度・振幅）は正常で、そもそも感覚神経に異常が出ないのが特徴。伝導ブロックは、多巣性運動ニューロパチー・慢性炎症性脱髄性多発根ニューロパチー（CIDP）・ギラン・バレー症候群など、脱髄性の病気でみられる所見で、主に運動神経伝導検査で評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "針筋電図で、安静時に線維束自発電位・線維自発電位・陽性鋭波（活動性の脱神経）が出て、随意収縮では高振幅・長持続の運動単位電位（慢性の脱神経と再支配）がみられるのが、ALSの下位運動ニューロン障害を示す典型所見。線維束自発電位は、診断基準でも脱神経の所見として採用されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "低頻度の反復刺激で振幅がだんだん小さくなる漸減現象（Waning）は、重症筋無力症の代表的な所見。ALSでも漸減がみられることはあるが、典型所見・診断の決め手とはされていない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "高頻度刺激や短い運動の後に振幅が大きく増える漸増現象（Waxing）は、Lambert-Eaton筋無力症候群（肺小細胞癌に合併しやすい）の代表的な所見。ALSの典型所見ではない。"
+     }
+    ],
+    "key_points": [
+     "ALSの筋電図：針筋電図で脱神経（線維束自発電位・線維自発電位・陽性鋭波）＋慢性神経原性変化（高振幅・長持続の運動単位電位）。",
+     "ALSの神経伝導検査：運動神経は振幅低下のみ。感覚神経は正常。伝導ブロック・著しい潜時延長は出ない（出たら脱髄性の病気を考える）。",
+     "反復刺激試験：漸減＝重症筋無力症、漸増＝Lambert-Eaton筋無力症候群。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ALSの電気生理学的診断基準（updated Awaji基準・Gold Coast基準）",
+     "note": "下位運動ニューロン障害の証明には、針筋電図で活動性の脱神経所見と慢性の脱神経所見の両方が必要とされる。神経伝導検査は、感覚神経が正常で、運動神経に伝導ブロックや病的な時間的分散がないことを確かめ、多巣性運動ニューロパチーやCIDPなど脱髄性の病気を除くために使う。",
+     "reference": "日本神経学会『筋萎縮性側索硬化症（ALS）診療ガイドライン2023』表2・Q&A（針筋電図・神経伝導検査の項）https://neurology-jp.org/guidelinem/pdf/als_2023.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "ALSで障害されにくい機能（いわゆる陰性徴候）",
+     "note": "ALSは進行しても、体の感覚・視力・聴力・内臓機能は保たれるのが普通とされ、眼を動かす筋や排尿・排便に関わる筋の症状は早期には出にくい。筋のぴくつき（線維束性収縮）や筋けいれんは症状としても現れる。人工呼吸器を使わない場合、発症から死亡までおおよそ2〜5年とされるが、個人差が大きい。",
+     "reference": "難病情報センター「筋萎縮性側索硬化症（ALS）（指定難病2）」https://www.nanbyou.or.jp/entry/52（本文を確認）"
+    },
+    {
+     "topic": "反復刺激試験と神経筋接合部の病気",
+     "note": "重症筋無力症では、2〜3Hzの低頻度刺激で複合筋活動電位が10％以上下がる漸減がみられる（約6割）。ただしこの所見は特異的ではなく、運動ニューロン疾患でも起こりうる。Lambert-Eaton筋無力症候群は、神経終末のカルシウムチャネルに対する抗体でアセチルコリンの放出が減る病気で、短い運動や高頻度刺激の後に振幅が大きく増える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Myasthenia Gravis」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis（本文を確認）／Wikipedia「Lambert–Eaton myasthenic syndrome」https://en.wikipedia.org/wiki/Lambert%E2%80%93Eaton_myasthenic_syndrome（本文を確認）／Sun XS ほか、Chin Med J 2018 https://doi.org/10.4103/0366-6999.240798（ALSでの漸減。PubMedの要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot91-95national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM091/",
+     "title": "59PM091｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B091",
+     "title": "第59回PT国試 午後第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://neurology-jp.org/guidelinem/pdf/als_2023.pdf",
+     "title": "筋萎縮性側索硬化症（ALS）診療ガイドライン2023（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+     "title": "Myasthenia Gravis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.4103/0366-6999.240798",
+     "title": "Repetitive Nerve Stimulation in Amyotrophic Lateral Sclerosis（Chin Med J 2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の漸減現象は、ALSでも一部で出ることが知られているため、「ALSで絶対に起こらない」と覚えるのは不正確。設問は「典型的な所見」を問うているので、ALSらしさを最も示す針筋電図の線維束自発電位を選ぶ。",
+   "memory_tip": "どこが壊れる病気かで考える。ALS＝運動ニューロン（細胞体）→針筋電図で脱神経、感覚は正常。脱髄（髄鞘）→潜時延長・伝導ブロック。神経筋接合部→反復刺激（重症筋無力症は減る、Lambert-Eatonは増える）。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／先天性心疾患",
+    "小児科学／左右短絡"
+   ],
+   "stem": "先天性心疾患の中で頻度が高いのはどれか。",
+   "choices": [
+    "三尖弁狭窄症",
+    "動脈管開存症",
+    "肺動脈狭窄症",
+    "心室中隔欠損症",
+    "心房中隔欠損症"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。心室中隔欠損症（VSD）は、選択肢の中で（そして大動脈二尖弁のような軽い弁の形の違いを除けば）先天性心疾患で最も多い病型。心房中隔欠損症・動脈管開存症・肺動脈狭窄症も珍しくはないが、VSDより少なく、先天性の三尖弁狭窄症はまれ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "三尖弁狭窄症は、ほぼ全例がリウマチ熱による後天性のもので、先天性の奇形が原因になるのはまれ。先天性心疾患の中で頻度が高いものには入らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "動脈管開存症は先天性心疾患の5〜10％ほどで、比較的よくみられるが、VSDより少ない。早産児では特に多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肺動脈（弁）狭窄症は先天性心疾患の8〜12％ほどとされ、よくある病型の一つだが、VSDほど多くない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "VSDは左心室から右心室へ血液が流れる左右短絡の病気で、先天性心疾患で最も多い病型の一つ（資料により「最多」「大動脈二尖弁に次ぐ2番目」と書き方が違う）。小さい欠損は自然に閉じることが多く、大きい欠損は生後数週から心不全症状を起こしうる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "心房中隔欠損症は先天性心疾患の6〜10％ほど。症状が軽く、成人になってから見つかることもあるが、全体の頻度はVSDより低い。"
+     }
+    ],
+    "key_points": [
+     "先天性心疾患で最も多い病型はVSD（左→右短絡、非チアノーゼ性）。",
+     "左右短絡の代表：VSD・ASD・PDA。チアノーゼ性で最も多いのはファロー四徴症。",
+     "先天性心疾患は出生のおよそ1％にみられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心室中隔欠損症（VSD）の経過",
+     "note": "小さい欠損（5mm未満、特に筋性部）は生後数年で自然に閉じることが多い。大きい欠損では、肺の血管の抵抗が下がる生後4〜6週ころから、呼吸が苦しい・体重が増えない・ミルクの後に疲れるなどの心不全症状が出る。放置すると肺高血圧が進み、短絡が逆向きになるアイゼンメンジャー症候群に至ることがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「心室中隔欠損症（VSD）」https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/心室中隔欠損症-vsd（本文を確認）"
+    },
+    {
+     "topic": "先天性心疾患の分類",
+     "note": "非チアノーゼ性で左右短絡のもの（VSD・ASD・PDA・房室中隔欠損症）、非チアノーゼ性で通り道が狭いもの（肺動脈弁狭窄・大動脈弁狭窄・大動脈縮窄など）、チアノーゼ性のもの（ファロー四徴症・大血管転位症など）に分けられる。チアノーゼ性で最も多いのはファロー四徴症。",
+     "reference": "MSDマニュアル プロフェッショナル版「先天性心血管異常の概要」https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/先天性心血管異常の概要（本文を確認）"
+    },
+    {
+     "topic": "動脈管開存症（PDA）と早産児",
+     "note": "動脈管は胎児期に肺動脈と大動脈をつなぐ血管で、生後に閉じるはずが開いたまま残るのがPDA。女児に多く、早産児では非常に多い（出生体重が小さいほど多い）。典型的には胸骨左縁上部で連続性の雑音が聞こえる。",
+     "reference": "MSDマニュアル プロフェッショナル版「動脈管開存症（PDA）」https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/動脈管開存症-pda（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot91-95national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM092/",
+     "title": "59PM092｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B092",
+     "title": "第59回PT国試 午後第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/心室中隔欠損症-vsd",
+     "title": "心室中隔欠損症（VSD）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/先天性心血管異常の概要",
+     "title": "先天性心血管異常の概要（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/心房中隔欠損症-asd",
+     "title": "心房中隔欠損症（ASD）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/先天性心血管異常/動脈管開存症-pda",
+     "title": "動脈管開存症（PDA）（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/tricuspid-stenosis",
+     "title": "Tricuspid Stenosis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "VSDの割合の数字は資料によって大きく違う（約20％とする資料も、約6割とする資料もある。調査の対象や、大動脈二尖弁を数えるかどうかで変わる）。国試では「VSDが最も多い」という順位を押さえておけば足りる。",
+   "memory_tip": "「心室の穴が一番多い」。大きく分けて、左右短絡（VSD・ASD・PDA）→非チアノーゼ、右左短絡（ファロー四徴症など）→チアノーゼ、と整理すると、ほかの問題にも使える。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／感染症",
+    "公衆衛生／感染経路"
+   ],
+   "stem": "感染症で正しいのはどれか。",
+   "choices": [
+    "疥癬はネズミによって媒介される。",
+    "帯状疱疹は麻疹と同じウイルスが原因で発症する。",
+    "ボツリヌス菌による食中毒は感染型である。",
+    "ポリオは血液を介して感染する。",
+    "レジオネラ症は空調設備が感染源となる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。レジオネラ属菌は、空調の冷却塔・循環式の浴槽・シャワーなど、建物の水まわりで増え、その水のしぶき（エアロゾル）を吸い込んで感染する。ほかは、病原体（1・2）や感染のしかた（3・4）を取り違えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "疥癬の原因はヒゼンダニというヒトに寄生するダニで、ネズミが媒介するものではない。主に人と人との肌の接触でうつり、寝具などを介することもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "帯状疱疹は、水痘（水ぼうそう）を起こす水痘・帯状疱疹ウイルスが、神経節に潜んだあと再び活動して起こる。麻疹（はしか）のウイルスとは別のウイルス。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ボツリヌス菌による食中毒は、食品の中で菌がすでに作った毒素を食べて起こる「毒素型」。体の中で菌が増えて起こる「感染型」（サルモネラ、腸炎ビブリオ、カンピロバクターなど）とは違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ポリオウイルスは便に出て、主に口から入る経口（糞口）感染でうつる。血液を介する感染ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "レジオネラ症は、空調用の冷却塔・循環式浴槽・シャワー・ジャグジーなどの水で増えた菌を、エアロゾルとして吸い込んで感染する。人から人へはうつらないとされる。病型には肺炎型（レジオネラ肺炎）と、肺炎にならない発熱型（ポンティアック熱）がある。"
+     }
+    ],
+    "key_points": [
+     "レジオネラ＝水まわり（冷却塔・循環式浴槽など）のエアロゾルを吸い込む。人から人へはうつらない。",
+     "ボツリヌス食中毒は毒素型（食品中の毒素を食べる）。",
+     "帯状疱疹＝水痘・帯状疱疹ウイルスの再活性化。ポリオ＝経口（糞口）感染。疥癬＝ヒゼンダニ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ボツリヌス症の型と症状",
+     "note": "食品の中で作られた毒素を食べる食中毒型のほか、腸の中で菌が毒素を作る乳児ボツリヌス症（最も多い型）や創傷ボツリヌス症がある。症状は口の渇き・物が二重に見える・まぶたが下がる・飲み込みにくいなど脳神経の症状から始まり、体の上から下へ左右対称に麻痺が広がる。感覚は保たれ、意識もはっきりしていることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Botulism」https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism（本文を確認）"
+    },
+    {
+     "topic": "ポリオとポストポリオ症候群",
+     "note": "ポリオ感染の多くは症状が出ず、麻痺を起こすのは感染者の1％未満とされる。麻痺性ポリオから何年も何十年もたってから、筋の疲れやすさ・持久力の低下・筋力低下・筋萎縮などが出ることがあり、ポストポリオ症候群と呼ばれる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Poliomyelitis」https://www.msdmanuals.com/professional/infectious-diseases/enteroviruses/poliomyelitis（本文を確認）／厚生労働省「ポリオとポリオ予防接種の基礎知識」https://www.mhlw.go.jp/bunya/kenkou/polio/qa.html（本文を確認）"
+    },
+    {
+     "topic": "角化型疥癬（ノルウェー疥癬）",
+     "note": "免疫が弱っている人などでダニが非常に多く増えた重い型で、手足や頭皮に、厚いかさぶた状の皮疹ができる。ダニの数が多いため、通常の疥癬よりうつりやすく、施設での集団発生の原因になる。寝具や衣類は高温で洗うか、袋に密閉して処理する。",
+     "reference": "MSDマニュアル プロフェッショナル版「Scabies」https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/scabies（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot91-95national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM093/",
+     "title": "59PM093｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B093",
+     "title": "第59回PT国試 午後第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-bacilli/legionella-infections",
+     "title": "Legionella Infections（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000124204.html",
+     "title": "レジオネラ対策のページ（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
+     "title": "Botulism（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/enteroviruses/poliomyelitis",
+     "title": "Poliomyelitis（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/kenkou/polio/qa.html",
+     "title": "ポリオとポリオ予防接種の基礎知識（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster",
+     "title": "Herpes Zoster（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/scabies",
+     "title": "Scabies（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "2は「麻疹」と「水痘」の取り違え、3は「毒素型」と「感染型」の入れ替え、と、どれも一語だけ変えたひっかけ。病原体の名前と、どこから体に入るかをセットで確認する。",
+   "memory_tip": "感染源と入り口で整理する。レジオネラ＝水しぶきを吸う（気道）、ポリオ・ボツリヌス＝口から（ボツリヌスは毒素そのもの）、疥癬＝皮膚の接触、帯状疱疹＝体の中に潜んでいたウイルスが再び活動。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "整形外科学／転移性骨腫瘍",
+    "がんのリハビリテーション／病的骨折"
+   ],
+   "stem": "転移性骨腫瘍で正しいのはどれか。",
+   "choices": [
+    "頭蓋骨に好発する。",
+    "前立腺癌では溶骨性転移が多い。",
+    "高率に低カルシウム血症をきたす。",
+    "痛みには温熱療法が第一選択となる。",
+    "造骨性の骨転移では病的骨折は少ない。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。骨転移には、骨を溶かす溶骨性と、骨を作る造骨性があり、骨が壊されて弱くなる溶骨性のほうが病的骨折を起こしやすい。造骨性（前立腺癌に多い）は比べると骨折が少ない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨転移が最も多いのは脊椎で、骨盤・肋骨・大腿骨や上腕骨の近位部など、体幹に近い骨に多い。頭蓋骨に起こることもあり、好発部位の一つに挙げる資料もあるが、「頭蓋骨に好発する」が代表的な答えにはならない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "前立腺癌の骨転移は造骨性が多いのが特徴。溶骨性が多いのは、肺癌・腎癌・甲状腺癌など。乳癌は両方がみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨転移で問題になるのは高カルシウム血症。骨が壊されてカルシウムが血液に出ることなどで起こり、だるさ・のどの渇き・便秘・意識の変化などの原因になる。低カルシウム血症を高い割合で起こすわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨転移の痛みの治療の中心は、鎮痛薬（必要に応じて医療用麻薬）と放射線治療で、骨の破壊を抑える薬も使う。腫瘍のある部位を温める温熱療法は、腫瘍への影響を考えて避けるのが一般的で、第一選択にはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "造骨性の転移では骨が硬くなる方向に変化するため、骨が溶けて弱くなる溶骨性の転移に比べると病的骨折は少ない。ただし造骨性でも骨の質は正常ではなく、骨折が起こらないわけではない。"
+     }
+    ],
+    "key_points": [
+     "骨転移の好発部位は脊椎（ほかに骨盤・肋骨・大腿骨や上腕骨の近位部）。",
+     "前立腺癌＝造骨性が多い。肺癌・腎癌・甲状腺癌＝溶骨性が多い。乳癌＝両方。",
+     "溶骨性は病的骨折・高カルシウム血症を起こしやすい。造骨性は骨折が比較的少ない。",
+     "痛みの治療の中心は鎮痛薬と放射線治療。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨転移の原発巣",
+     "note": "骨転移を起こしやすいのは、乳癌・肺癌・前立腺癌・腎癌・甲状腺癌など。骨転移の原因として最も多いのは乳癌。前腕や下腿の中央より先（手足の先）への転移はまれで、起こる場合は肺癌や腎癌が多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Metastatic Bone Tumors」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/tumors-of-bones-and-joints/metastatic-bone-tumors（本文を確認）"
+    },
+    {
+     "topic": "骨転移の痛みの治療と骨関連事象",
+     "note": "痛みには、WHOの段階的な考え方に沿って鎮痛薬を使い、外部からの放射線治療で多くの人が痛みの軽減を得る（効果は一時的なこともある）。ビスホスホネートやデノスマブは、骨の破壊を抑えて病的骨折などの骨関連事象を減らす。溶骨性の病変は高カルシウム血症にもつながる。",
+     "reference": "Wikipedia「Bone metastasis」https://en.wikipedia.org/wiki/Bone_metastasis（本文を確認）／MSDマニュアル「Metastatic Bone Tumors」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/tumors-of-bones-and-joints/metastatic-bone-tumors（本文を確認）"
+    },
+    {
+     "topic": "がんの痛みとセルフケア",
+     "note": "がんの痛みの治療は、鎮痛薬を決まった時間に規則正しく使うのが基本で、弱い痛みには解熱鎮痛薬、中等度以上には医療用麻薬を使う。痛みの原因によっては放射線治療や神経ブロックも行う。温めたり冷やしたりする工夫は、痛みを和らげる補助的なセルフケアとして挙げられており、治療の中心ではない。",
+     "reference": "国立がん研究センター がん情報サービス「痛み」https://ganjoho.jp/public/support/condition/pain/index.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot91-95national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM094/",
+     "title": "59PM094｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B094",
+     "title": "第59回PT国試 午後第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/tumors-of-bones-and-joints/metastatic-bone-tumors",
+     "title": "Metastatic Bone Tumors（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_metastasis",
+     "title": "Bone metastasis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/hed.24655",
+     "title": "Systematic review of site distribution of bone metastases in differentiated thyroid cancer（Head Neck 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/pain/index.html",
+     "title": "痛み（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "2と5は「溶骨性」と「造骨性」を入れ替えて迷わせる形。前立腺癌＝造骨性を先に決めると、5の「造骨性では病的骨折が少ない」が正しいと判断しやすい。",
+   "memory_tip": "「溶ける骨は折れやすい、作られる骨は折れにくい」。前立腺癌は骨を作るタイプ（造骨性）、と一つだけ覚えておくと、ほかの選択肢も整理できる。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "救急医学／熱傷",
+    "病態生理／侵襲と代謝"
+   ],
+   "stem": "広範囲熱傷の病態と急性期治療で誤っているのはどれか。",
+   "choices": [
+    "高血糖になる。",
+    "全身浮腫を生じる。",
+    "輸液量を制限する。",
+    "基礎代謝量は増加する。",
+    "高蛋白の栄養療法にする。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは3。広範囲熱傷の急性期は、血管から水分が大量に漏れ出して循環血液量が減り、熱傷ショックになりやすいため、Parkland（Baxter）の式などで計算した量の輸液を積極的に行う。輸液量は尿量を見ながら調整するが、「制限する」のは誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。重い熱傷では強い侵襲に対してストレスホルモンが増え、糖を作る働きが高まり、インスリンも効きにくくなるため高血糖になる。ガイドラインでも、血糖のコントロールに苦労することが多いとされている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。熱傷では全身で血管の透過性が高まり、血液の水分やタンパク質が血管の外に漏れ出すため、やけどの部分だけでなく全身に浮腫が生じる。その結果、血管の中の血液は減る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "誤った記述で、これが答え。急性期は血管の外へ体液が大量に移動して循環血液量が減るため、乳酸リンゲル液などで大量の輸液を行う（例：Parkland式＝4mL×体重kg×熱傷面積％を24時間で、半分を最初の8時間に）。ただし多すぎる輸液（fluid creep）は浮腫やコンパートメント症候群などを招くため、尿量を目安に量を調整する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。重症熱傷では、通常の1.5〜2.0倍に及ぶ高い代謝亢進の状態が続くとされ、基礎代謝量（安静時のエネルギー消費）は増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい記述なので選ばない。代謝亢進とともにタンパク質の分解（異化）が強まり、特に筋タンパクが大きく失われる。創からもタンパク質が失われ、傷の修復にも必要なため、高エネルギー・高タンパクの栄養療法を行い、できるだけ早く経腸栄養を始める。"
+     }
+    ],
+    "key_points": [
+     "広範囲熱傷の急性期：血管透過性亢進→全身浮腫・循環血液量減少→熱傷ショック。だから大量輸液（制限しない）。",
+     "輸液の目安はParkland（Baxter）式（乳酸リンゲル4mL/kg/％、半量を最初の8時間）。量は尿量で調整し、過剰も避ける。",
+     "代謝は1.5〜2.0倍に亢進：高血糖・タンパク異化亢進→高エネルギー・高タンパク栄養。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "初期輸液の対象と量の調整",
+     "note": "国内のガイドラインでは、熱傷面積が成人でおおむね15％以上、小児で10％以上の場合に輸液による蘇生を行ってきたと整理されている。輸液の速さは時間尿量を目安に調整し、成人では0.5mL/kg/時程度、小児（30kg未満）では1.0mL/kg/時程度が目標とされる。式で出した量は出発点で、多すぎる輸液による合併症（fluid creep）にも注意する。",
+     "reference": "日本熱傷学会『熱傷診療ガイドライン〔改訂第3版〕』（2021）初期輸液の項 https://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf（PDF本文を確認）／MSDマニュアル プロフェッショナル版「熱傷」https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱傷/熱傷（本文を確認）"
+    },
+    {
+     "topic": "熱傷の栄養管理",
+     "note": "重症熱傷では、間接熱量計で安静時エネルギー消費量を測って投与量を決めることが最も望ましいとされる。受傷後早期（24時間以内）からの経腸栄養が強く勧められ、経腸栄養だけで足りない場合に静脈栄養を補う。血糖は低血糖を避けるため、厳しすぎない範囲（130〜150mg/dL程度）でコントロールする考え方が示されている。",
+     "reference": "日本熱傷学会『熱傷診療ガイドライン〔改訂第3版〕』CQ7 栄養 https://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "熱傷で起こる全身の変化",
+     "note": "皮膚のバリアが壊れることで、細菌の侵入・体液の喪失・体温調節の障害が起こる。全身では、体液の喪失と血管外への移動による浮腫から循環血液量が減り、ショックになることがある。毛細血管からタンパク質が漏れて低アルブミン血症になり、深い熱傷や電撃傷では横紋筋融解から急性腎障害を起こすことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「熱傷」https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱傷/熱傷（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/59ptot91-95national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午後問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM095/",
+     "title": "59PM095｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B095",
+     "title": "第59回PT国試 午後第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jsbi-burn.org/members/guideline/pdf/guideline3.pdf",
+     "title": "熱傷診療ガイドライン〔改訂第3版〕（日本熱傷学会、2021年）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱傷/熱傷",
+     "title": "熱傷（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「浮腫があるなら水を減らす」と考えると3を正しいと思ってしまう。熱傷の浮腫は、血管から水が漏れて血管の中が足りなくなった結果なので、急性期は輸液で補うのが基本。心不全の浮腫と取り違えないこと。",
+   "memory_tip": "「漏れるから入れる」。熱傷急性期は、体の外（創）と血管の外（間質）に水分が逃げるので、輸液で血管の中を満たす。燃えている（代謝が上がっている）ので、エネルギーとタンパク質もたくさん必要。"
+  }
+ ]
+}

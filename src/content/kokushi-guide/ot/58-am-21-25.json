@@ -1,0 +1,583 @@
+{
+ "prof": "ot",
+ "exam": 58,
+ "session": "am",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "研究法／研究デザイン",
+    "EBM／メタアナリシス"
+   ],
+   "stem": "過去に行われた信頼性の高い複数の研究結果を定量的に検討する研究方法はどれか。",
+   "choices": [
+    "群間比較試験",
+    "メタアナリシス",
+    "群内前後比較試験",
+    "クロスオーバー試験",
+    "ケースコントロール研究"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のメタアナリシス。すでに発表された複数の研究の結果を集め、統計の計算で1つにまとめて効果の大きさを示す方法だから。ほかの4つは、どれも自分で対象者を集めて行う「1つの研究」のやり方。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "群間比較試験は、介入する群と対照の群など、別々のグループの結果を比べる1つの研究。過去の複数の研究をまとめる方法ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "メタアナリシスは、同じテーマの複数の研究の結果を統計的に統合し、全体としての効果の大きさを数字で示す方法。対象者の数が実質的に増えるので、1つの研究より精度の高い推定ができる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "群内前後比較試験は、同じグループの介入前と介入後を比べる1つの研究。対照群がないため、自然に良くなった分との区別がつきにくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "クロスオーバー試験は、同じ対象者が時期を変えて複数の治療を順番に受け、比べる1つの研究。少ない人数で行えるが、前の治療の効果が残る（持ち越し効果）ことに注意が要る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ケースコントロール研究（症例対照研究）は、病気のある人とない人を集め、過去にどんな要因にさらされていたかを比べる観察研究。後ろ向きに調べるので偏りが入りやすい。"
+     }
+    ],
+    "key_points": [
+     "「過去の複数の研究」「定量的に統合」と出たらメタアナリシス。",
+     "メタアナリシスは、系統的レビュー（決まった手順で研究を網羅的に集める）の中で行われることが多い。",
+     "群間比較・前後比較・クロスオーバー・症例対照は、どれも1つの研究の組み立て方（研究デザイン）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "メタアナリシスの限界（出版バイアスと異質性）",
+     "note": "効果がなかった研究は発表されにくいため、集めた研究だけで計算すると効果を大きく見積もることがある（出版バイアス）。また、対象者や介入の方法が研究ごとに違うと、結果のばらつき（異質性）が大きくなる。もとの研究の質が低ければ、まとめても質は上がらない。",
+     "reference": "Meta-analysis（Wikipedia英語版）https://en.wikipedia.org/wiki/Meta-analysis（冒頭〜中盤を確認）"
+    },
+    {
+     "topic": "クロスオーバー試験の長所と短所",
+     "note": "1人が全部の治療を受けるので、自分自身が対照になり、少ない人数で比べられる。一方で、前の治療の効果が次に残る持ち越し効果や、順番の影響がある。間に休薬期間（ウォッシュアウト）を置いて減らす。急に変化する病気や、治してしまう治療には向かない。",
+     "reference": "Crossover study（Wikipedia英語版）https://en.wikipedia.org/wiki/Crossover_study"
+    },
+    {
+     "topic": "ケースコントロール研究とオッズ比",
+     "note": "病気のある群（症例）とない群（対照）で、過去の要因の有無を比べ、オッズ比で関連の強さを示す。まれな病気を調べるのに向くが、後ろ向きのため偏りや交絡が入りやすく、根拠の強さの階層では低めに置かれる。対照は、症例と同じ集団から選ぶのが原則。",
+     "reference": "Case–control study（Wikipedia英語版）https://en.wikipedia.org/wiki/Case%E2%80%93control_study"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58sagyou21-25national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2223",
+     "title": "第58回作業療法士国家試験 午前21（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A021",
+     "title": "第58回OT国試 午前第21問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Meta-analysis",
+     "title": "Meta-analysis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Crossover_study",
+     "title": "Crossover study（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Case%E2%80%93control_study",
+     "title": "Case–control study（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "クロスオーバー試験は「複数の治療を比べる」ので、「複数の研究」と混同しやすい。比べているのは治療で、研究そのものは1つ。",
+   "memory_tip": "「メタ」は「研究の上に立つ研究」と考えると整理しやすい。自分でデータを取らず、他の研究の結果をデータとして扱う。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "内部障害／リンパ浮腫",
+    "生活指導／セルフケア"
+   ],
+   "stem": "上肢にリンパ浮腫（病期分類Ⅱ期）がある患者に対する生活指導として最も適切なのはどれか。",
+   "choices": [
+    "日光浴をする。",
+    "患肢の挙上を避ける。",
+    "患肢で血圧を測定する。",
+    "高い温度で入浴をする。",
+    "正常なリンパ節へ向けてマッサージを行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。リンパ浮腫では、たまったリンパ液を、働いているリンパ節の方向へやさしく流す（用手的リンパドレナージ）。1〜4は、皮膚を傷めたり、患肢に負担をかけたりして、むくみを悪くするおそれがある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "日焼けは皮膚の炎症ややけどになり、むくみの悪化や感染（蜂窩織炎）のきっかけになる。日焼け止めや衣類で患肢を守るよう指導する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "挙上はむしろ勧められる。休むときに枕などで患肢を少し高くすると、重力でリンパ液が戻りやすくなる。なお、Ⅱ期は挙上だけではむくみがほとんど引かない段階なので、挙上だけに頼らず、ほかのケアと組み合わせる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血圧計のカフで患肢を締め付けることは、できるだけ避け、健側の腕で測るよう指導される。健康な腕への測定が発症の原因になる根拠はないとする資料もあるが、すでにむくみのある腕では別、とされている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "熱いお湯や長いサウナは、血管が広がって組織へ水分が漏れやすくなり、むくみが増えやすい。ぬるめのお湯にする。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "用手的リンパドレナージは、皮膚の浅い所のリンパ管に働きかけ、たまったリンパ液を、郭清していない（働いている）リンパ節の方向へ流す方法。筋肉をもむ一般のマッサージとは別のもので、専門の教育を受けた医療者が医師の指示のもとで行い、患者はセルフケアとして教わる。"
+     }
+    ],
+    "key_points": [
+     "リンパ浮腫の治療の柱は、用手的リンパドレナージ・圧迫療法・圧迫下の運動・スキンケア（複合的治療）。",
+     "ドレナージは「働いているリンパ節の方向へ」流す。",
+     "生活指導は、患肢を傷つけない・締め付けない・熱くしすぎない・休むときは少し挙げる。",
+     "ISL分類Ⅱ期：挙上だけではむくみがほとんど引かず、押すと跡（圧痕）がはっきり残る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "国際リンパ学会（ISL）の病期分類",
+     "note": "0期は、リンパの流れは悪いがむくみが目に見えない段階。Ⅰ期は、手足を挙げるとむくみが軽くなる段階。Ⅱ期は、挙げるだけではほとんど改善せず圧痕がはっきりする段階で、Ⅱ期後期になると線維化して圧痕が出なくなる。Ⅲ期は、皮膚が厚く硬くなる象皮病の段階。",
+     "reference": "日本リンパ浮腫学会『リンパ浮腫診療ガイドライン』総論 表3（PDF本文を確認）https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf"
+    },
+    {
+     "topic": "患肢での血圧測定・採血・注射",
+     "note": "予防接種・採血・血圧測定がリンパ浮腫の発症の原因にはならないとするレビューがある一方、すでに浮腫が出ている腕ではその限りでない、とガイドラインは書いている。英国NHSは、できるだけ患肢での注射と血圧測定を避けるよう勧めている。国立がん研究センター中央病院の患者向け資料も、採血や注射は手術していない側の腕が望ましいとしている。",
+     "reference": "日本リンパ浮腫学会『リンパ浮腫診療ガイドライン』総論（PDF本文を確認）https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf ／ NHS Lymphoedema - Prevention https://www.nhs.uk/conditions/lymphoedema/prevention/ ／ 国立がん研究センター中央病院『お知らせしたいリンパ浮腫の知識』https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf"
+    },
+    {
+     "topic": "スキンケアと蜂窩織炎",
+     "note": "むくんだ皮膚は乾燥して傷つきやすく、細菌が入ると蜂窩織炎になり、むくみがさらに悪くなる。保湿を続け、日焼け・虫刺され・切り傷・やけどを避ける。皮膚が赤く熱をもったり、急に腫れたりしたら早めに受診するよう指導する。",
+     "reference": "NHS Lymphoedema - Prevention https://www.nhs.uk/conditions/lymphoedema/prevention/ ／ がん情報サービス「リンパ浮腫」https://ganjoho.jp/public/support/condition/lymphedema/index.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58sagyou21-25national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2224",
+     "title": "第58回作業療法士国家試験 午前22（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A022",
+     "title": "第58回OT国試 午前第22問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.js-lymphedema.org/wp-content/uploads/2019/06/3a25f8d622c6a3212fc90a98d61f466e.pdf",
+     "title": "リンパ浮腫診療ガイドライン 総論（日本リンパ浮腫学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ganjoho.jp/public/support/condition/lymphedema/index.html",
+     "title": "リンパ浮腫（がん情報サービス／国立がん研究センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nhs.uk/conditions/lymphoedema/treatment/",
+     "title": "Lymphoedema - Treatment（NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nhs.uk/conditions/lymphoedema/prevention/",
+     "title": "Lymphoedema - Prevention（NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pod.ncc.go.jp/jp/ncch/clinic/breast_surgery/080/lymph_tishiki.pdf",
+     "title": "お知らせしたいリンパ浮腫の知識（国立がん研究センター中央病院 看護部）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "2の「挙上を避ける」は、Ⅱ期が「挙上だけでは改善しない」段階であることと混ざると迷いやすい。改善しにくくても、挙上自体は勧められるケアの一つ。",
+   "memory_tip": "患肢には「傷つけない・締めない・温めすぎない」、リンパ液は「流れる所（働くリンパ節）へ」。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "神経内科学／運動失調",
+    "評価学／神経学的徴候"
+   ],
+   "stem": "脊髄性運動失調で陽性となるのはどれか。",
+   "choices": [
+    "Babinski徴候",
+    "Hoover徴候",
+    "Kernig徴候",
+    "Myerson徴候",
+    "Romberg徴候"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のRomberg徴候。脊髄性（感覚性）運動失調は、脊髄後索が傷んで、手足の位置の感覚（深部感覚）が分からなくなるために起こる。目を開けていれば視覚で補えるが、目を閉じると補えなくなり、ふらつきが大きく増える。これがRomberg徴候の陽性。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Babinski徴候は、足の裏の外側をこすると母趾が反り返る反射で、錐体路（上位運動ニューロン）の障害を示す。深部感覚の障害を調べる検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Hoover徴候は、下肢の麻痺が器質的なものか、心因性（機能性）のものかを見分ける検査。麻痺側の足を挙げようとするとき、反対側のかかとが下へ押す力が出ないと、機能性の麻痺が疑われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Kernig徴候は、股関節と膝を曲げてから膝を伸ばそうとすると、痛みと抵抗で伸ばせない徴候。髄膜炎やくも膜下出血などの髄膜刺激徴候。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Myerson徴候は、眉間を繰り返し軽くたたいても、まばたきが止まらない（慣れが起きない）状態。Parkinson病でよくみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "両足をそろえて立ち、目を開けた状態から閉じると、ふらつきが大きく増えたり倒れそうになったりすれば陽性。後索障害による深部感覚の障害を、視覚で補えなくなるため。"
+     }
+    ],
+    "key_points": [
+     "脊髄性運動失調＝後索障害＝深部感覚の障害 → Romberg徴候陽性。",
+     "小脳性運動失調は、目を開けていてもふらつくため、Romberg徴候は陽性とはしない。",
+     "Babinski＝錐体路、Kernig＝髄膜刺激、Myerson＝Parkinson病、Hoover＝機能性麻痺の鑑別。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Romberg試験のやり方と判定",
+     "note": "足をそろえて立ち、手を体の横に置き、目を開けた状態から閉じて約1分観察する。検者は倒れても支えられる位置に立つ。英語の資料では「倒れること」を陽性とし、軽い揺れは正常な姿勢の立て直しとする書き方があり、日本の国試解説では「閉眼で動揺が著しく増える」と書くことが多い（資料により表現が違う）。",
+     "reference": "Romberg's test（Wikipedia英語版）https://en.wikipedia.org/wiki/Romberg%27s_test"
+    },
+    {
+     "topic": "感覚性運動失調の原因",
+     "note": "後索や末梢の感覚神経が傷む病気で起こる。例として、ビタミンB12欠乏（亜急性連合性脊髄変性症）、脊髄癆（神経梅毒）、感覚性ニューロパチー、Friedreich運動失調症が挙げられる。",
+     "reference": "Romberg's test（Wikipedia英語版）https://en.wikipedia.org/wiki/Romberg%27s_test"
+    },
+    {
+     "topic": "眉間反射（Myerson徴候）",
+     "note": "眉間を繰り返したたくと、正常では最初の数回だけまばたきし、その後は慣れて止まる。まばたきが続けば陽性で、前頭葉の抑制が外れた所見（前頭葉解放徴候）とされ、Parkinson病でよくみられる。",
+     "reference": "Glabellar reflex（Wikipedia英語版）https://en.wikipedia.org/wiki/Glabellar_reflex"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58sagyou21-25national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2225",
+     "title": "第58回作業療法士国家試験 午前23（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A023",
+     "title": "第58回OT国試 午前第23問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Romberg%27s_test",
+     "title": "Romberg's test（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hoover%27s_sign_(leg_paresis)",
+     "title": "Hoover's sign (leg paresis)（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kernig%27s_sign",
+     "title": "Kernig's sign（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glabellar_reflex",
+     "title": "Glabellar reflex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Babinski_sign",
+     "title": "Babinski sign（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「運動失調」と聞いて小脳を思い浮かべると迷う。Romberg徴候は小脳の検査ではなく、深部感覚（後索）の検査。小脳性では目を開けていてもふらつく。",
+   "memory_tip": "「目を閉じると崩れる」のは、目で補っていた感覚（深部感覚）が失われているから、と考える。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "リハビリテーション医学／廃用症候群",
+    "内部障害／心肺機能"
+   ],
+   "stem": "廃用症候群で増加するのはどれか。",
+   "choices": [
+    "安静時心拍数",
+    "換気血流比",
+    "心臓予備力",
+    "疼痛の閾値",
+    "予備呼気量"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の安静時心拍数。長く寝たままでいると、血液の量（特に血漿）が減り、心臓が1回で送り出す量が減る。その分を補うために、安静にしていても心拍数が増える。ほかの4つは、どれも低下（または悪化）する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "安静臥床が続くと循環血液量が減り、1回拍出量が下がる。心拍出量を保つため心拍数が増え、安静時頻脈になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "増加はしない。寝たままだと、体の下側の肺で換気が減り（無気肺など）、血流はそのまま残るため、換気血流比の低い部分が増え、換気と血流のつり合いが崩れる。資料により「低下」とも「不均等になる」とも書かれるが、同じ変化を指しており、「増加」ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心臓予備力（安静時から最大運動時まで上乗せできる心臓の余力）は低下する。安静時の心拍数がすでに上がっているため、上乗せできる幅が小さくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "疼痛の閾値は低下する。閾値が下がると、弱い刺激でも痛みを感じやすくなる。手足を固定した研究でも、痛みの閾値が下がる（痛覚過敏になる）ことが報告されている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "予備呼気量（普通に息を吐いたあと、さらに吐き出せる量）は減少する。呼吸筋が弱り、胸郭が動きにくくなるため。"
+     }
+    ],
+    "key_points": [
+     "廃用症候群で「増える」のは、安静時心拍数（ほかに尿中カルシウムの排泄など）。",
+     "心臓：1回拍出量↓・心臓予備力↓・最大酸素摂取量↓・起立性低血圧。",
+     "呼吸：換気↓・肺活量や予備呼気量↓・換気血流比の不均等（無気肺・肺炎のもと）。",
+     "感覚：疼痛閾値↓（痛みを感じやすくなる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "安静臥床による循環器の変化",
+     "note": "長い安静臥床の循環器の合併症として、心拍数の増加、心臓予備力の低下、起立性低血圧、静脈血栓塞栓症が挙げられている。予防のほうが治療よりずっと簡単とされる。",
+     "reference": "Dittmer DK, Teasell R. Complications of immobilization and bed rest. Part 1. Can Fam Physician 1993（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/8324411/"
+    },
+    {
+     "topic": "安静臥床による呼吸器などの変化",
+     "note": "呼吸器では換気の低下、無気肺、肺炎が挙げられている。そのほか、基礎代謝の低下、尿量や尿中ナトリウム・カルシウムの排泄増加、尿路結石や尿路感染、耐糖能の低下、便秘、褥瘡、バランスや協調性の低下が起こりうる。",
+     "reference": "Teasell R, Dittmer DK. Complications of immobilization and bed rest. Part 2. Can Fam Physician 1993（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/8324412/"
+    },
+    {
+     "topic": "換気血流比（V/Q）",
+     "note": "肺の各部分で、空気の入る量（換気）と血液の流れる量（血流）の比。血流はあるのに換気がない部分では比が0に近づき（シャント）、比の低い部分が増えると血液中の酸素が下がる。立っているときでも、肺の下のほうは上のほうより比が低い。",
+     "reference": "Ventilation/perfusion ratio（Wikipedia英語版）https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58sagyou21-25national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2226",
+     "title": "第58回作業療法士国家試験 午前24（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A024",
+     "title": "第58回OT国試 午前第24問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8324411/",
+     "title": "Complications of immobilization and bed rest. Part 1（Can Fam Physician 1993）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8324412/",
+     "title": "Complications of immobilization and bed rest. Part 2（Can Fam Physician 1993）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/ALN.0b013e31817f4c9d",
+     "title": "Experimental forearm immobilization in humans induces cold and mechanical hyperalgesia（Anesthesiology 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ventilation/perfusion_ratio",
+     "title": "Ventilation/perfusion ratio（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4の「疼痛の閾値」は、「痛みが増える」と考えて「増加」を選びやすい。痛みを感じやすくなるのは、閾値が「下がる」ため。数値の上がり下がりと、症状の強さの向きを分けて考える。",
+   "memory_tip": "安静で「心拍数だけは上がる」。血液が減って1回に送る量が減るので、回数で補う、と流れで覚える。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "運動学／歩行周期",
+    "運動学／歩行時の筋活動"
+   ],
+   "stem": "歩行周期の立脚期において常に筋活動がみられるのはどれか。",
+   "choices": [
+    "大殿筋",
+    "前脛骨筋",
+    "股内転筋群",
+    "大腿四頭筋",
+    "ハムストリングス"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は2の前脛骨筋。前脛骨筋は、かかとが着いた直後に足が床へパタンと落ちないよう底屈をゆっくり止め、その後も足関節を安定させるために働く、と国試の解説では説明される。ほかの4つは、立脚期の一部（主に前半）だけで働く。ただし、立脚中期以降の前脛骨筋の活動は小さいとする資料もあり、扱いが分かれる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大殿筋は、遊脚の終わりから立脚の前半（荷重応答期ころ）に働き、着地の衝撃を受けて股関節と体幹が前に倒れないよう支える。立脚期の後半までは続かない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前脛骨筋は、初期接地から荷重応答期に、伸ばされながら（遠心性に）底屈を止める。国試の解説では、その後も立脚期を通して足関節を安定させるために活動が続くと説明される。遊脚期にはつま先を持ち上げる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股内転筋群は、立脚の初め（接地のころ）と、立脚の終わりから遊脚の初めなど、時期を分けて働く。立脚期ずっとではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿四頭筋は、遊脚の終わりから荷重応答期に、膝が曲がりすぎないよう支える（膝折れ防止・衝撃吸収）。立脚中期以降はほとんど働かない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ハムストリングスは、遊脚の後半に振り出した下腿を減速させ、初期接地のころまで働く。主に遊脚期の後半の筋。"
+     }
+    ],
+    "key_points": [
+     "立脚の前半：大殿筋・大腿四頭筋・前脛骨筋（接地直後の衝撃吸収）。",
+     "遊脚の後半：ハムストリングス（振り出しの減速）。",
+     "前脛骨筋は、接地直後（底屈のブレーキ）と遊脚期（つま先を上げる）が主な活動。この問題では「立脚期に常に活動」が公式の答え。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期の分け方（ランチョ・ロス・アミーゴ方式）",
+     "note": "立脚期は、初期接地・荷重応答期・立脚中期・立脚終期・前遊脚期、遊脚期は、遊脚初期・遊脚中期・遊脚終期に分ける。筋の活動時期は、この区切りで覚えると整理しやすい。",
+     "reference": "Gait cycle（Kenhub）https://www.kenhub.com/en/library/anatomy/gait-cycle（相の名前は踵接地・足底接地など旧来の呼び方で記載）"
+    },
+    {
+     "topic": "前脛骨筋の働き",
+     "note": "接地のとき、足関節を安定させるために遠心性に収縮し、遊脚期には求心性に収縮して足を床から持ち上げる。働かないと、接地時に足裏が床に打ちつけられ（フットスラップ）、遊脚期につま先が引っかかる（下垂足）。",
+     "reference": "Tibialis anterior muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
+    },
+    {
+     "topic": "立脚中期〜終期に働く筋",
+     "note": "立脚の後半（踵が離れてからつま先が離れるまで）は、腓腹筋・ヒラメ筋（下腿三頭筋）が強く働いて踵を持ち上げ、体を前へ押し出す。立脚中期には、中殿筋・小殿筋などの外転筋が骨盤を水平に保つ。",
+     "reference": "Gait cycle（Kenhub）https://www.kenhub.com/en/library/anatomy/gait-cycle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp230524-09seitou.pdf",
+     "title": "第58回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58sagyou21-25national-examanation-am/",
+     "title": "第58回（R5）作業療法士国家試験 解説【午前問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=58&question_id=2227",
+     "title": "第58回作業療法士国家試験 午前25（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/58-A025",
+     "title": "第58回OT国試 午前第25問（OTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/gait-cycle",
+     "title": "Gait cycle（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "hold",
+   "trap": "前脛骨筋は「遊脚期の筋」という印象が強いので外しやすい。一方、別の問題（立脚相で活動のピークが遅い筋など）では、前脛骨筋は「立脚初期にピーク」として扱われる。問われ方で答え方が変わる点に注意。",
+   "memory_tip": "前脛骨筋は「着地のブレーキ」と「振り出しのつま先上げ」の2役。この問題では、その間の立脚期もつながっている、と公式は扱っている。"
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "解剖学／脳神経の働き",
+    "解剖学／咀嚼筋・表情筋・軟口蓋の神経支配"
+   ],
+   "stem": "脳神経とその働きの組合せで正しいのはどれか。",
+   "choices": [
+    "顔面神経 ── 軟口蓋の挙上",
+    "三叉神経 ── 下顎の運動",
+    "舌咽神経 ── 舌の運動",
+    "舌下神経 ── 唾液分泌",
+    "迷走神経 ── 口唇閉鎖"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。咀嚼筋（咬筋・側頭筋・内側翼突筋・外側翼突筋など）は三叉神経の下顎神経（V3）が支配していて、下顎を動かす働きは三叉神経が担う。ほかの4つは、神経と働きの組み合わせが入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "軟口蓋を持ち上げる口蓋帆挙筋は、迷走神経（咽頭神経叢を経由）の支配。顔面神経は主に表情筋、アブミ骨筋、顎下腺・舌下腺の分泌、舌の前3分の2の味覚を担う。資料によっては舌咽神経の関与もあげているが、顔面神経ではない点は共通している。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "咀嚼筋の運動線維は、三叉神経の運動根から下顎神経に合流して出ていく。眼神経と上顎神経には運動線維がなく、運動の枝は下顎神経だけが持つ。よって下顎の運動は三叉神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "舌の運動は舌下神経（XII）の働き。舌咽神経（IX）は、舌の後ろ3分の1の感覚と味覚、耳下腺の分泌（副交感）、茎突咽頭筋の運動を担う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌下神経は舌筋を動かす運動神経で、唾液分泌には関わらない。唾液腺の副交感線維は、顎下腺・舌下腺が顔面神経、耳下腺が舌咽神経。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "口唇を閉じる口輪筋は表情筋で、顔面神経の支配。顔面神経の末梢性麻痺では口をすぼめにくくなる。迷走神経は咽頭・軟口蓋・喉頭の筋や内臓の副交感を担う神経で、口唇閉鎖には関わらない。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋（下顎の運動）は三叉神経の下顎神経（V3）。",
+     "表情筋（口唇閉鎖・口輪筋）は顔面神経。",
+     "舌の運動は舌下神経。軟口蓋の挙上（口蓋帆挙筋）は迷走神経。",
+     "唾液腺の副交感：顎下腺・舌下腺は顔面神経、耳下腺は舌咽神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "三叉神経の運動の枝（下顎神経）",
+     "note": "眼神経と上顎神経は感覚だけで、体性の運動線維は下顎神経にだけ含まれる。咬筋、側頭筋、内側翼突筋、外側翼突筋のほか、顎舌骨筋、顎二腹筋の前腹、口蓋帆張筋（口蓋帆張筋神経）も下顎神経の支配。咀嚼筋の麻痺では、口を開けたときに下顎が麻痺側へずれる、などの所見が出る。",
+     "reference": "Wikipedia「三叉神経」https://ja.wikipedia.org/wiki/三叉神経 （要約のみ確認）"
+    },
+    {
+     "topic": "唾液腺の副交感神経支配",
+     "note": "顔面神経の副交感線維は鼓索神経などを通って顎下神経節に入り、顎下腺と舌下腺の分泌を促す。耳下腺は舌咽神経の副交感線維（耳神経節を経由）が支配する。「唾液分泌はどの脳神経か」は、腺ごとに分けて覚える。",
+     "reference": "Kenhub「Facial nerve」https://www.kenhub.com/en/library/anatomy/facial-nerve 、Wikipedia「舌咽神経」https://ja.wikipedia.org/wiki/舌咽神経 、Wikipedia「顔面神経」https://ja.wikipedia.org/wiki/顔面神経 （要約のみ確認）"
+    },
+    {
+     "topic": "軟口蓋と咽頭の筋の神経支配",
+     "note": "口蓋帆挙筋（軟口蓋を挙げ、嚥下時に鼻咽腔を閉じる）は迷走神経が咽頭神経叢を通して支配する。迷走神経の運動枝は、軟口蓋、咽頭、咽頭筋のほとんどを支配する（疑核に細胞体がある）。舌咽神経が運動で支配するのは茎突咽頭筋などで、咽頭反射（絞扼反射）に関わる。",
+     "reference": "Wikipedia「口蓋帆挙筋」https://ja.wikipedia.org/wiki/口蓋帆挙筋 、Wikipedia「迷走神経」https://ja.wikipedia.org/wiki/迷走神経 （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B066",
+     "title": "第55回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/三叉神経",
+     "title": "三叉神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/口蓋帆挙筋",
+     "title": "口蓋帆挙筋（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/迷走神経",
+     "title": "迷走神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/舌咽神経",
+     "title": "舌咽神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/舌下神経",
+     "title": "舌下神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/顔面神経",
+     "title": "顔面神経（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/facial-nerve",
+     "title": "Facial nerve（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「軟口蓋」と聞いて顔面神経を選びやすい。軟口蓋の筋でも、口蓋帆挙筋は迷走神経、口蓋帆張筋は三叉神経（下顎神経）と、筋ごとに神経が違う。「唾液分泌」を舌下神経と結びつけるのも、名前が舌に近いための誤り。",
+   "memory_tip": "「どの筋を動かすか」から神経をたどる。噛む筋→三叉神経、表情の筋→顔面神経、舌の筋→舌下神経、咽頭・軟口蓋の筋→迷走神経（と舌咽神経）。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／排尿の神経支配",
+    "解剖学／自律神経（下腹神経・骨盤神経・陰部神経）"
+   ],
+   "stem": "排尿に関与する神経で正しいのはどれか。",
+   "choices": [
+    "脳における排尿中枢は延髄にある。",
+    "外尿道括約筋は下腹神経支配である。",
+    "内尿道括約筋は陰部神経支配である。",
+    "交感神経路の興奮は膀胱を弛緩させる。",
+    "副交感神経路は第11胸髄～第2腰髄レベルから生じる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。交感神経（下腹神経）は、膀胱の排尿筋をゆるめ、内尿道括約筋を締めて、尿をためる方向に働く。排尿中枢は橋にあり、副交感（骨盤神経）は仙髄、外尿道括約筋は体性神経（陰部神経）が支配する、という整理で他の選択肢が誤りと分かる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脳の排尿中枢（橋排尿中枢）は延髄ではなく橋にある。蓄尿から排尿への切り替えを調整している。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外尿道括約筋は骨格筋で、体性神経の陰部神経（S2〜S4、Onuf核）が支配し、意識して締めたりゆるめたりできる。下腹神経は交感神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内尿道括約筋は平滑筋で、自律神経が支配する。ためている間は交感神経（下腹神経）の働きで収縮したままになる。陰部神経が支配するのは外尿道括約筋。排尿のときの内尿道括約筋のゆるみに、副交感の関わりを書く資料もあるが、陰部神経が支配するとする資料はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "蓄尿期は交感神経が働き、排尿筋がゆるんで膀胱がふくらみ、内尿道括約筋は収縮して尿がもれない。これは「交感神経は蓄尿」という基本どおりの記述。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "副交感神経（骨盤神経）は仙髄S2〜S4から出る。第11胸髄〜第2腰髄（T11〜L2。資料によりT10〜L2と書くものもある）から出るのは交感神経（下腹神経）。"
+     }
+    ],
+    "key_points": [
+     "蓄尿：交感神経（下腹神経、T11〜L2付近）→排尿筋ゆるむ・内尿道括約筋収縮。体性（陰部神経）→外尿道括約筋収縮。",
+     "排尿：副交感神経（骨盤神経、S2〜S4）→排尿筋収縮。",
+     "脳の排尿中枢は橋。外尿道括約筋は随意（骨格筋）、内尿道括約筋は不随意（平滑筋）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "橋排尿中枢（Barrington核）",
+     "note": "橋の吻側（上のほう）にある神経細胞の集まり。膀胱がふくらむと感覚入力で活動を始め、脊髄の副交感神経細胞に興奮性の信号を送って排尿筋を収縮させ、同時にOnuf核を抑えて外尿道括約筋をゆるめる。蓄尿中は活動が止まっている。",
+     "reference": "Wikipedia「Pontine micturition center」https://en.wikipedia.org/wiki/Pontine_micturition_center （要約のみ確認）"
+    },
+    {
+     "topic": "内尿道括約筋と外尿道括約筋のちがい",
+     "note": "内尿道括約筋は平滑筋で、交感神経（下腹神経）の働きで普段から収縮している。射精のときも収縮して、精液が膀胱へ逆流するのを防ぐ。外尿道括約筋は骨格筋で、陰部神経（S2〜S4）が支配し、排尿の始まりは外括約筋を意識してゆるめることから起こる。",
+     "reference": "Wikipedia「Internal urethral sphincter」https://en.wikipedia.org/wiki/Internal_urethral_sphincter 、Wikipedia「External sphincter muscle of male urethra」https://en.wikipedia.org/wiki/External_sphincter_muscle_of_male_urethra （要約のみ確認）"
+    },
+    {
+     "topic": "骨盤内臓神経（骨盤神経）",
+     "note": "仙髄S2・S3・S4の前枝から出て、骨盤内臓に副交感神経を送る。膀胱の排出を調節する。排尿筋を収縮させる副交感の「骨盤神経」と、交感の「下腹神経」、体性の「陰部神経」を3本セットで区別できるようにしておく。",
+     "reference": "Wikipedia「Pelvic splanchnic nerves」https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B067",
+     "title": "第55回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Micturition",
+     "title": "Micturition（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/排尿",
+     "title": "排尿（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pontine_micturition_center",
+     "title": "Pontine micturition center（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_urethral_sphincter",
+     "title": "Internal urethral sphincter（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/External_sphincter_muscle_of_male_urethra",
+     "title": "External sphincter muscle of male urethra（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pelvic_splanchnic_nerves",
+     "title": "Pelvic splanchnic nerves（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "副交感の出る高さ（仙髄S2〜S4）と、交感の出る高さ（T11〜L2）を入れ替えて書いた選択肢（5）に注意。また、括約筋は内と外で神経の種類が違う（内＝自律、外＝体性）ので、「括約筋だから陰部神経」とまとめて覚えない。",
+   "memory_tip": "「交感はためる、副交感は出す」。体性の陰部神経は、意識して締める外括約筋を担当、と3本の神経の担当を分けて整理する。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／男性生殖器（勃起・射精の神経支配）",
+    "解剖学／骨盤内の自律神経"
+   ],
+   "stem": "男性生殖器系で正しいのはどれか。",
+   "choices": [
+    "勃起中枢は腰髄にある。",
+    "陰茎海綿体神経は動脈収縮作用をもつ。",
+    "射精は副交感神経の作用を介して起きる。",
+    "性的刺激による勃起には辺縁系が関与する。",
+    "射精後の精子は女性の腟内で1週間程度生存する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。ふれる刺激がなくても、見たり想像したりする性的刺激で起こる心因性の勃起は、脳（大脳辺縁系を含む）からの指令で起こる。勃起は副交感神経、射精は交感神経が中心、という分担を押さえれば、ほかの選択肢が誤りと分かる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "陰茎にふれて起こる反射性の勃起の中枢は、腰髄ではなく仙髄（S2〜S4）で、骨盤神経（副交感）が働く。心因性の勃起には、胸腰髄（T11〜L2）の経路も関わると書く資料があるが、「勃起中枢」としては仙髄が基本。腰髄とするこの選択肢は誤り。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "陰茎海綿体神経は副交感の節後線維で、一酸化窒素などを介して海綿体の動脈と平滑筋をゆるめて血流を増やし、勃起を起こす。動脈を収縮させるのではない（収縮させて勃起を終わらせる側は交感神経）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "射精は交感神経が中心。精管や精嚢、前立腺が収縮して精液が尿道へ送り出され（放出）、そのあと脊髄反射（S2〜S4）で骨盤底筋などが収縮して体外へ出る（排出）。排出は陰部神経（体性）による。副交感神経が中心なのは勃起。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "心因性の勃起は、思考や視覚刺激などで起こり、大脳辺縁系を含む脳の経路を通る。大脳皮質が、ふれる刺激なしで勃起を引き起こすこともある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腟の中は酸性で、精子が長くは生きられない。子宮・卵管など女性の生殖器の中でも、受精能を保つのは数日ほどで、資料により2〜3日から最長5日程度と幅があるが、1週間は長すぎる。"
+     }
+    ],
+    "key_points": [
+     "勃起＝副交感神経（S2〜S4、骨盤神経→陰茎海綿体神経、NOで動脈拡張）。",
+     "射精＝交感神経（放出）＋陰部神経（排出）。副交感ではない。",
+     "反射性の勃起（接触刺激）は仙髄が中枢。心因性の勃起は大脳辺縁系など脳からの指令で、胸腰髄の経路も関わる。",
+     "射精後の精子は、女性の体内で数日（資料により2〜5日程度）。1週間はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "反射性勃起と心因性勃起",
+     "note": "反射性の勃起は陰茎への接触刺激による脊髄反射で、仙髄（S2〜S4）が受け持つ。心因性の勃起は、想像や視覚などの刺激で起こり、胸腰髄（T11〜L2）が関わる。脊髄損傷では、T11より上の完全損傷だと心因性勃起が起こりにくく、S1より下の損傷では反射性勃起が障害される、という説明がある。",
+     "reference": "Wikipedia「Sexual function after spinal cord injury」https://en.wikipedia.org/wiki/Sexual_function_after_spinal_cord_injury 、Wikipedia「Erectile dysfunction」https://en.wikipedia.org/wiki/Erectile_dysfunction （要約のみ確認）"
+    },
+    {
+     "topic": "陰茎の神経支配",
+     "note": "陰茎の感覚は陰部神経の終枝（陰茎背神経）。勃起を起こす副交感線維はS2〜S4（資料によってはS1〜S4）の仙髄から出て骨盤神経叢に入り、陰茎海綿体神経になって海綿体の平滑筋をゆるめる。交感線維は胸腰髄（T11〜L1付近）から出て射精に関わる。前立腺の手術で陰茎海綿体神経が傷つくと勃起障害が起こりうる。",
+     "reference": "Kenhub「Penis」https://www.kenhub.com/en/library/anatomy/penis 、Wikipedia「Cavernous nerves of penis」https://en.wikipedia.org/wiki/Cavernous_nerves_of_penis （要約のみ確認）"
+    },
+    {
+     "topic": "射精の2つの段階（放出と排出）",
+     "note": "放出は交感神経の反射で、精巣上体・精管・精嚢・前立腺が収縮して精液が後部尿道へ集まる。このとき内尿道括約筋が収縮して膀胱への逆流を防ぐ。排出はS2〜S4の脊髄反射で、陰部神経を通って骨盤底筋や球海綿体筋がリズミカルに収縮し、精液が体外へ押し出される。",
+     "reference": "Wikipedia「Ejaculation」https://en.wikipedia.org/wiki/Ejaculation 、Wikipedia「射精」https://ja.wikipedia.org/wiki/射精 （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B068",
+     "title": "第55回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erection",
+     "title": "Erection（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erectile_dysfunction",
+     "title": "Erectile dysfunction（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sexual_function_after_spinal_cord_injury",
+     "title": "Sexual function after spinal cord injury（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cavernous_nerves_of_penis",
+     "title": "Cavernous nerves of penis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/penis",
+     "title": "Penis（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ejaculation",
+     "title": "Ejaculation（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/射精",
+     "title": "射精（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sperm",
+     "title": "Sperm（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/精子",
+     "title": "精子（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「勃起は副交感、射精は交感」の対応を入れ替えた選択肢（3）が典型的なひっかけ。「勃起中枢＝仙髄」を知っていても、心因性の勃起には胸腰髄が関わるという記述を見て迷いやすいので、選択肢全体で正答を決めること。",
+   "memory_tip": "「たつのは副交感（骨盤神経、仙髄）、出すのは交感（下腹神経）」の対応で整理する。精子の生存は「数日」の目安でよく、「週」の単位にはならない。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝（解糖系）",
+    "生化学／クエン酸回路"
+   ],
+   "stem": "嫌気的代謝の過程で生成される物質はどれか。",
+   "choices": [
+    "アミノ酸",
+    "クエン酸",
+    "フマル酸",
+    "ピルビン酸",
+    "イソクエン酸"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。酸素を使わない解糖系の産物はピルビン酸で、酸素が足りないと、ピルビン酸はさらに乳酸に変わる。クエン酸・イソクエン酸・フマル酸は、ミトコンドリアで進む好気的なクエン酸回路の中間体。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アミノ酸はたんぱく質の構成単位。グルコースを解糖系で分解してできる代表的な物質ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "クエン酸は、アセチルCoAとオキサロ酢酸からつくられる、クエン酸回路の最初の物質。ミトコンドリアで進む好気的代謝の物質。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "フマル酸は、コハク酸が酸化されてできるクエン酸回路の中間体で、好気的代謝の物質。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "解糖系は細胞質基質で、酸素なしでもグルコース1分子からピルビン酸2分子をつくる。酸素が十分ならピルビン酸はアセチルCoAになってクエン酸回路に入り、酸素が足りない条件では乳酸に変わってNAD⁺を再生し、解糖系を続けられるようにする。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "イソクエン酸は、クエン酸がcis-アコニット酸を経てできる中間体で、クエン酸回路の物質（好気的代謝）。"
+     }
+    ],
+    "key_points": [
+     "嫌気的代謝（解糖系）：細胞質基質、酸素不要、グルコース→ピルビン酸（→乳酸）。",
+     "好気的代謝：ミトコンドリアのクエン酸回路と電子伝達系。クエン酸・イソクエン酸・フマル酸などはこちら。",
+     "酸素が足りないとき、ピルビン酸は乳酸になりNAD⁺を再生する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "解糖系の流れと乳酸",
+     "note": "解糖系はすべての生物で細胞質基質で起こり、グルコース1分子からピルビン酸2分子ができる。酸素がないとき、ピルビン酸を乳酸（酵母ではエタノール）に変えることで、解糖系に必要なNAD⁺を再生する。ATPの産生量は好気呼吸よりずっと少ない。",
+     "reference": "Wikipedia「解糖系」https://ja.wikipedia.org/wiki/解糖系 、Wikipedia「Glycolysis」https://en.wikipedia.org/wiki/Glycolysis （要約のみ確認）"
+    },
+    {
+     "topic": "クエン酸回路（TCA回路）",
+     "note": "好気的代謝の中心の反応回路で、真核生物ではミトコンドリアのマトリックスや内膜にある。アセチルCoA1分子から、NADH3分子、QH2 1分子、GTP（またはATP）1分子、CO2 2分子ができる。回路の中間体は1回転ごとに再生される。",
+     "reference": "Wikipedia「クエン酸回路」https://ja.wikipedia.org/wiki/クエン酸回路 （要約のみ確認）"
+    },
+    {
+     "topic": "発酵と呼吸のちがい",
+     "note": "発酵は電子伝達系による電気化学勾配を使わず、基質レベルのリン酸化だけでATPをつくる。呼吸は電子伝達系を使い、好気呼吸では最終の電子の受け取り手が酸素になる。筋で乳酸ができる反応は、発酵（乳酸発酵）にあたる。",
+     "reference": "Wikipedia「Anaerobic metabolism」https://en.wikipedia.org/wiki/Anaerobic_metabolism （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B069",
+     "title": "第55回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/解糖系",
+     "title": "解糖系（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/クエン酸回路",
+     "title": "クエン酸回路（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glycolysis",
+     "title": "Glycolysis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Anaerobic_metabolism",
+     "title": "Anaerobic metabolism（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "クエン酸回路の反応式そのものには酸素が出てこないため、「酸素を使わない」と勘違いしやすい。ただし回路で生じたNADHは酸素を使う電子伝達系で処理されるので、全体として好気的代謝に入れて整理する。",
+   "memory_tip": "「酸素なしでも進む場所＝細胞質の解糖系、酸素が要る場所＝ミトコンドリアの回路と電子伝達系」と、場所と酸素の要否をセットで覚える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／前腕の回内・回外にかかわる筋",
+    "解剖学／上肢の筋"
+   ],
+   "stem": "前腕回内の作用をもつのはどれか。2つ選べ。",
+   "choices": [
+    "上腕筋",
+    "腕橈骨筋",
+    "上腕二頭筋",
+    "上腕三頭筋",
+    "橈側手根屈筋"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は2と5。腕橈骨筋は、回外位から中間位に向かう方向に前腕を回内させ、橈側手根屈筋は斜めに前腕を横切るため、わずかに回内を助ける。回内の主役である円回内筋と方形回内筋は、選択肢に入っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕筋は尺骨に付き、肘関節の屈曲だけを行う。前腕の回内・回外には関わらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "腕橈骨筋は肘関節の屈曲筋だが、前腕が回外位にあるときは回内方向に、回内位にあるときは回外方向に働き、中間位に近づける。回外位からの動きとしては回内の作用をもつ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕二頭筋は橈骨粗面に付き、肘の屈曲とともに前腕を回外させる力が強い。回内の逆の働き。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕三頭筋は肘関節の伸展（長頭は肩関節の伸展も）を行う筋で、前腕の回旋には関わらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "橈側手根屈筋は上腕骨内側上顆から起こり、第2・第3中手骨底に付く。手関節の掌屈と橈屈が主な働きだが、前腕を斜めに横切るため、回内にも少し関わる。"
+     }
+    ],
+    "key_points": [
+     "回内の主動作筋：円回内筋、方形回内筋。",
+     "補助的に回内に働く筋：橈側手根屈筋（わずか）、腕橈骨筋（回外位から中間位へ）。",
+     "回外：回外筋、上腕二頭筋。",
+     "腕橈骨筋は橈骨神経（C5〜C6）支配の肘屈曲筋で、前腕が中間位のときに肘屈曲の力が強い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腕橈骨筋のふしぎな働き",
+     "note": "橈骨神経支配（C5〜C6）で、上腕骨外側から橈骨茎状突起に付く。前腕が回内位なら回外方向に、回外位なら回内方向に働き、中間位へ導く。肘の屈曲では前腕が中間位のときがいちばん強い。解説書により、「中間位から半回内位」など表現が少し違うことがある。",
+     "reference": "Kenhub「Brachioradialis muscle」https://www.kenhub.com/en/library/anatomy/brachioradialis-muscle 、Wikipedia「Brachioradialis」https://en.wikipedia.org/wiki/Brachioradialis 、Wikipedia「腕橈骨筋」https://ja.wikipedia.org/wiki/腕橈骨筋 （要約のみ確認）"
+    },
+    {
+     "topic": "橈側手根屈筋",
+     "note": "正中神経（C6〜C7）支配で、手関節の掌屈と橈屈が主な働き。前腕の回内に関わるとする資料がある（斜めに前腕を横切るため）が、わずかな作用。英語版の記事には、手関節の働きだけが書かれているものもある。",
+     "reference": "Wikipedia「橈側手根屈筋」https://ja.wikipedia.org/wiki/橈側手根屈筋 、Kenhub「Flexor carpi radialis muscle」https://www.kenhub.com/en/library/anatomy/flexor-carpi-radialis-muscle 、Wikipedia「Flexor carpi radialis muscle」https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle （要約のみ確認）"
+    },
+    {
+     "topic": "円回内筋と方形回内筋",
+     "note": "円回内筋は前腕の回内の主役で、方形回内筋がその動きを助ける。前腕の前面の筋のなかで、回内にもっとも深く関わる2つなので、回外筋・上腕二頭筋（回外）とセットで覚える。",
+     "reference": "Wikipedia「Pronator teres muscle」https://en.wikipedia.org/wiki/Pronator_teres_muscle （要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku66-70national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B070",
+     "title": "第55回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/brachioradialis-muscle",
+     "title": "Brachioradialis muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachioradialis",
+     "title": "Brachioradialis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/腕橈骨筋",
+     "title": "腕橈骨筋（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/橈側手根屈筋",
+     "title": "橈側手根屈筋（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/flexor-carpi-radialis-muscle",
+     "title": "Flexor carpi radialis muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle",
+     "title": "Flexor carpi radialis muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle",
+     "title": "Pronator teres muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "腕橈骨筋は「回内位では回外、回外位では回内」と、前腕の位置によって逆に働くため、「回内の筋ではない」と判断しやすい。「2つ選べ」で、円回内筋が選択肢にないことも、慌てる原因になる。上腕二頭筋は回外の代表で、回内ではない。",
+   "memory_tip": "回内は「円」と「方形」が主役、そこに前腕を斜めに横切る橈側手根屈筋が少し手伝う、と考える。腕橈骨筋は「中間位へ戻す筋」と覚えておく。"
+  }
+ ]
+}

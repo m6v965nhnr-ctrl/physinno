@@ -1,0 +1,557 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "地域理学療法学／CBR（地域に根ざしたリハビリテーション）",
+    "リハビリテーション概論／障害者の社会参加"
+   ],
+   "stem": "CBRマトリクスに含まれる項目はどれか。2つ選べ。",
+   "choices": [
+    "教育",
+    "人生の質",
+    "バリアフリー",
+    "エンパワメント",
+    "ユニバーサルデザイン"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "CBRマトリクスは、WHOなどが2010年に出したCBRガイドラインの枠組みで、「保健・教育・生計・社会・エンパワメント」の5つの柱（コンポーネント）からできている。選択肢の中でこの柱の名前にあたるのは「教育」と「エンパワメント」なので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "教育は5つの柱の1つ。中には、保育と幼児教育、小学校教育、中等・高等教育、ノンフォーマル教育、生涯学習の5つの要素が入っている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "生活の質（QOL）を高めることはCBRのめざす所ではあるが、マトリクスの柱や要素の名前ではない。目的と枠組みの項目を混ぜないこと。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "バリアフリーは、生活の中の物理的・制度的な障壁を取り除くという一般的な考え方で、マトリクスの柱・要素にはない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "エンパワメントは5つの柱の1つ。中には、アドボカシーとコミュニケーション、コミュニティを動かすこと、政治への参加、自助グループ、障害当事者団体の5つの要素が入っている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ユニバーサルデザインは、年齢や障害の有無にかかわらず使いやすい設計をめざす考え方で、マトリクスの項目ではない。"
+     }
+    ],
+    "key_points": [
+     "CBRマトリクスの5つの柱：保健・教育・生計・社会・エンパワメント。",
+     "それぞれの柱に5つずつ要素があり、全部で25の要素になる（例：保健の中に「リハビリテーション」「支援機器」）。",
+     "QOL・バリアフリー・ユニバーサルデザインは大事な考え方だが、マトリクスの項目ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CBRガイドライン（2010年）",
+     "note": "WHO・ユネスコ・ILO・国際障害開発コンソーシアム（IDDC）が共同で出したガイドライン。CBRを、障害のある人が地域の開発に参加するための地域開発の戦略として位置づけ、基本的なニーズを満たし、生活の質を高め、本人と家族のエンパワメントを支えることを目的にしている。日本語訳も公開されている。",
+     "reference": "WHO “Community-based rehabilitation: CBR guidelines” https://www.who.int/publications/i/item/9789241548052 、日本障害者リハビリテーション協会 CBRガイドライン日本語訳 https://www.dinf.ne.jp/doc/japanese/intl/un/CBR_guide/index.html"
+    },
+    {
+     "topic": "CBRマトリクスの各柱の中身",
+     "note": "生計には、スキル開発、所得創出（自営を含む）、賃金雇用、金融サービス、社会保護が入る。社会には、パーソナルアシスタンス、交友関係・結婚・家族、文化・芸術、レクリエーション・余暇・スポーツ、司法が入る。ガイドラインには、このほか精神保健・HIV/エイズ・ハンセン病・人道上の危機についての補足の巻があるが、これは柱ではない。",
+     "reference": "日本障害者リハビリテーション協会 CBRガイドライン日本語訳（目次） https://www.dinf.ne.jp/doc/japanese/intl/un/CBR_guide/index.html"
+    },
+    {
+     "topic": "ICFとCBRの関係",
+     "note": "ICFは、障害を心身機能と環境・社会との相互作用でとらえる枠組みで、環境因子を重視する。CBRが医療だけでなく教育・仕事・社会参加・当事者の力まで広くあつかうのは、この考え方と同じ向き。地域理学療法の問題では、両方の用語がいっしょに出やすい。",
+     "reference": "厚生労働省「国際生活機能分類－国際障害分類改訂版－」（日本語版）の厚生労働省ホームページ掲載について https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku21-25national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B021",
+     "title": "第60回PT国試 午後第21問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM021/",
+     "title": "60PM021｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.dinf.ne.jp/doc/japanese/intl/un/CBR_guide/index.html",
+     "title": "CBRガイドライン日本語訳（日本障害者リハビリテーション協会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.who.int/publications/i/item/9789241548052",
+     "title": "Community-based rehabilitation: CBR guidelines（WHO, 2010）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「リハビリテーション」や「支援機器」は柱の名前ではなく、保健の柱の中の要素。柱（5つ）と要素（25）の階層を取り違えないようにする。柱の「社会」は、資料によって「社会参加」と書かれることもある。",
+   "memory_tip": "人が地域で暮らすのに要るものを順に考える。体（保健）→学ぶ（教育）→稼ぐ（生計）→つながる（社会）→自分で決めて声を上げる（エンパワメント）。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "社会保障制度／介護保険・ケアマネジメント",
+    "理学療法管理学／居宅サービス計画書"
+   ],
+   "stem": "要介護者を対象としたケアプラン第1表に記載される項目はどれか。",
+   "choices": [
+    "総合的な援助の方針",
+    "生活全般の解決すべき課題〈ニーズ〉",
+    "週間サービスの内容",
+    "サービス担当者会議の要点",
+    "支援経過"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "居宅サービス計画書（ケアプラン）は第1表〜第7表に分かれていて、第1表は利用者の基本情報と、ケア全体の方向を示す欄の表。「総合的な援助の方針」は第1表に書く項目なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "第1表「居宅サービス計画書（1）」の欄の1つ。課題分析で出てきたニーズに対して、ケアチームがどんな方針で支援するかを書く。緊急時の連絡先や対応も書いておくのが望ましいとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "生活全般の解決すべき課題（ニーズ）は第2表「居宅サービス計画書（2）」に書く。第2表には、ニーズごとの長期目標・短期目標、サービス内容、頻度・期間も並ぶ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1週間のサービスの予定は第3表「週間サービス計画表」に書く。週単位以外のサービスや主な日常生活上の活動もこの表に書く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "サービス担当者会議の要点は第4表に書く。会議の出席者、検討した項目、結論などを記録する表。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "支援経過は第5表「居宅介護支援経過」に書く。介護支援専門員が、ケアマネジメントを進める中でつかんだ情報や判断を時系列で記録する表。"
+     }
+    ],
+    "key_points": [
+     "第1表＝全体の方針（利用者・家族の意向を踏まえた課題分析の結果、認定審査会の意見、総合的な援助の方針など）。",
+     "第2表＝ニーズと目標（長期・短期）とサービス内容。第3表＝週間サービス計画表。",
+     "第4表＝サービス担当者会議の要点。第5表＝居宅介護支援経過。第6・7表＝サービス利用票と別表。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "第1表の主な欄",
+     "note": "利用者名・認定日・要介護状態区分などの基本情報のほか、「利用者及び家族の生活に対する意向を踏まえた課題分析の結果」「介護認定審査会の意見及びサービスの種類の指定」「総合的な援助の方針」「生活援助中心型の算定理由」の欄がある。意向の欄は、以前は「利用者及び家族の生活に対する意向」という名前で、資料によって古い名前のまま書かれていることがある。",
+     "reference": "厚生労働省 介護保険最新情報Vol.1286「介護サービス計画書の様式及び課題分析標準項目の提示について」の一部改正について https://www.mhlw.go.jp/content/001271371.pdf"
+    },
+    {
+     "topic": "課題分析標準項目（23項目）",
+     "note": "ケアプランを作る前のアセスメント（課題分析）で、最低限そろえる項目として国が示しているもの。基本情報に関する項目と、健康状態・ADL・IADL・認知機能・排泄・口腔・食事摂取・社会との関わり・家族等の状況・居住環境などの課題分析に関する項目で、全部で23項目ある。",
+     "reference": "厚生労働省 介護保険最新情報Vol.1286（別紙4 課題分析標準項目） https://www.mhlw.go.jp/content/001271371.pdf"
+    },
+    {
+     "topic": "ケアマネジメントの流れ",
+     "note": "課題分析（アセスメント）→ケアプランの原案作成→サービス担当者会議→利用者の同意→サービス提供→モニタリング、という順で回す。理学療法士はサービス担当者会議に出て、生活機能の見通しや目標について意見を述べる立場になりうる。",
+     "reference": "厚生労働省 介護保険最新情報Vol.1286（居宅サービス計画書記載要領） https://www.mhlw.go.jp/content/001271371.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku21-25national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B022",
+     "title": "第60回PT国試 午後第22問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM022/",
+     "title": "60PM022｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/001271371.pdf",
+     "title": "介護保険最新情報Vol.1286「介護サービス計画書の様式及び課題分析標準項目の提示について」の一部改正について（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「生活全般の解決すべき課題（ニーズ）」は、第1表の「総合的な援助の方針」の説明文の中にも出てくる言葉なので、第1表の項目と思いやすい。欄そのものは第2表の先頭にある。",
+   "memory_tip": "表の番号を、大きい話から細かい話へ、と並べて覚える。1は全体の方針、2は課題と目標、3は1週間の予定、4は会議、5は経過の記録。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "リハビリテーション概論／WHO国際分類ファミリー",
+    "リハビリテーション概論／ICF・ICD"
+   ],
+   "stem": "国際疾病分類はどれか。",
+   "choices": [
+    "ICD",
+    "ICF",
+    "ICF-CY",
+    "ICHI",
+    "ICIDH"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "国際疾病分類はICD（疾病及び関連保健問題の国際統計分類）で、WHOが作り、死因や病気の統計を国や時代をこえて比べるために使う。ほかの選択肢は生活機能・障害・医療行為の分類なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ICDは病気・けが・死因を分類する国際統計分類。日本では統計法にもとづく「疾病、傷害及び死因の統計分類」として使われていて、現在はICD-10（2013年版）にもとづいている。ICD-11も公表されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ICFは国際生活機能分類。病気そのものではなく、心身機能・身体構造、活動、参加と、環境因子・個人因子という背景因子から生活機能と障害を分類する。2001年のWHO総会で採択された。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ICF-CYはICFの児童・青年版で、子どもの生活機能を分類するためのもの。疾病分類ではない。なお、WHOは現在ICF-CYをICFに統合しており、ICF-CYは使わないよう案内している。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ICHIは保健医療介入の国際分類。診断・治療・リハビリテーション・公衆衛生などで行われる行為（介入）を、対象・行為・手段の3つの軸で分類する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ICIDHは1980年にWHOが出した国際障害分類で、ICFの前の版にあたる。機能障害・能力障害・社会的不利というマイナス面を中心に分類していた。"
+     }
+    ],
+    "key_points": [
+     "ICD＝病気・死因の分類、ICF＝生活機能と障害の分類、ICHI＝医療行為（介入）の分類。",
+     "ICIDH（1980年）を改訂したのがICF（2001年採択）。",
+     "ICF-CYは子ども版だったが、今はICFに統合されている。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "WHO国際分類ファミリー",
+     "note": "ICD・ICF・ICHIは同じ土台の上に作られていて、細かく記録するための拡張コードを共有している。病気（ICD）と生活機能（ICF）を組み合わせて使うことが勧められている。",
+     "reference": "WHO ICFのページ https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health 、WHO ICHIのページ https://www.who.int/standards/classifications/international-classification-of-health-interventions"
+    },
+    {
+     "topic": "ICFの構成要素",
+     "note": "生活機能は心身機能・身体構造、活動、参加の3つ。背景因子は環境因子と個人因子の2つ。個人因子（年齢・性別・生活歴など）は、影響は考えるが分類コードはない。問題の程度は評価点（0〜4など）で表す。",
+     "reference": "厚生労働省「国際生活機能分類－国際障害分類改訂版－」（日本語版）の厚生労働省ホームページ掲載について https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html"
+    },
+    {
+     "topic": "日本でのICDの使われ方",
+     "note": "人口動態統計の死因統計や、医療機関の診療記録の管理にICD-10（2013年版）が使われている。ICD-11はWHOで公表ずみだが、日本での適用は準備中とされている。",
+     "reference": "厚生労働省「疾病、傷害及び死因の統計分類」 https://www.mhlw.go.jp/toukei/sippei/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku21-25national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B023",
+     "title": "第60回PT国試 午後第23問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM023/",
+     "title": "60PM023｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/toukei/sippei/",
+     "title": "疾病、傷害及び死因の統計分類（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/houdou/2002/08/h0805-1.html",
+     "title": "「国際生活機能分類－国際障害分類改訂版－」（日本語版）の厚生労働省ホームページ掲載について",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+     "title": "International Classification of Functioning, Disability and Health (ICF)（WHO）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.who.int/standards/classifications/international-classification-of-health-interventions",
+     "title": "International Classification of Health Interventions (ICHI)（WHO）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「International Classification of …」で始まる略語が並ぶので、最後のアルファベットで見分ける。D＝Diseases（疾病）、F＝Functioning（生活機能）、HI＝Health Interventions（保健医療介入）、IDH＝Impairments, Disabilities and Handicaps（障害）。",
+   "memory_tip": "略語の最後の文字が中身を表す、と考える。病気はD、生活機能はF、介入はI。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "理学療法管理学／診療報酬",
+    "社会保障制度／介護報酬"
+   ],
+   "stem": "診療報酬は通常何年ごとに改定されるか。",
+   "choices": [
+    "2年ごと",
+    "3年ごと",
+    "4年ごと",
+    "5年ごと",
+    "6年ごと"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "診療報酬は原則2年ごとに改定される（平成22年度から令和8年度まで、偶数年度に改定が続いている）。3年ごとの介護報酬と重なる年が6年に1度の同時改定になる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "診療報酬は2年ごとに改定される。厚生労働大臣が中央社会保険医療協議会（中医協）に諮問し、中医協の答申を受けて決まる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "3年ごとに改定されるのは介護報酬（と障害福祉サービス等報酬）。診療報酬の周期ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "4年ごとという改定の周期はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "5年ごとという改定の周期はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "6年は、2年ごとの診療報酬と3年ごとの介護報酬・障害福祉サービス等報酬の改定が同じ年に重なる「同時改定」の間隔。令和6年度がその年だった。診療報酬そのものの周期ではない。"
+     }
+    ],
+    "key_points": [
+     "診療報酬＝2年ごと、介護報酬・障害福祉サービス等報酬＝3年ごと。",
+     "両方が重なる同時改定は6年に1度（令和6年度がトリプル改定）。",
+     "診療報酬は、厚生労働大臣の諮問→中医協の答申、という流れで決まる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "令和6年度の同時改定",
+     "note": "令和6年度は、診療報酬・介護報酬・障害福祉サービス等報酬の3つが同時に改定される6年に一度の年で、厚生労働省の基本方針でも重要な節目とされた。医療と介護の連携を進める内容が多くふくまれている。",
+     "reference": "厚生労働省「令和6年度診療報酬改定の基本方針」 https://www.mhlw.go.jp/content/12404000/001200476.pdf"
+    },
+    {
+     "topic": "診療報酬改定の決まり方",
+     "note": "社会保障審議会の医療保険部会・医療部会が改定の基本方針を示し、厚生労働大臣が中医協に諮問し、中医協が個別の点数を議論して答申する。令和6年度改定では、令和6年1月に諮問、2月に答申という流れだった。",
+     "reference": "厚生労働省「令和6年度診療報酬改定について」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00045.html"
+    },
+    {
+     "topic": "改定の歴史（一覧で見る周期）",
+     "note": "厚生労働省の診療報酬改定のページには、平成22・24・26・28・30年度、令和2・4年度の改定が並び、令和6・8年度へと続いている。介護報酬は平成24・27・30年度、令和3・6年度と3年ごとに改定されている（臨時の改定の年度も別にある）。",
+     "reference": "厚生労働省「診療報酬改定について」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106602.html 、厚生労働省「介護報酬」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/housyu/index.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku21-25national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B024",
+     "title": "第60回PT国試 午後第24問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM024/",
+     "title": "60PM024｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/12404000/001200476.pdf",
+     "title": "令和6年度診療報酬改定の基本方針（社会保障審議会医療保険部会・医療部会）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106602.html",
+     "title": "診療報酬改定について（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00045.html",
+     "title": "令和6年度診療報酬改定について（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/housyu/index.html",
+     "title": "介護報酬（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「6年ごと」は同時改定の間隔として実際に出てくる数字なので、つい選びやすい。「3年ごと」は介護報酬の周期。どの報酬の話かを確かめる。また、消費税率の引上げなどで、通常の周期とは別に臨時の改定が行われた年度（令和元年度など）もある。",
+   "memory_tip": "診療は2、介護は3、両方の最小公倍数で6年に1度の同時改定、と数でつなげて覚える。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "小児理学療法学／二分脊椎（Sharrard分類）",
+    "義肢装具学／下肢装具の選択"
+   ],
+   "stem": "短下肢装具で自立歩行が可能な二分脊椎児。\n該当する機能残存レベルの上限はどれか。",
+   "choices": [
+    "L 2",
+    "L 3",
+    "L 4",
+    "L 5",
+    "S 1"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "二分脊椎では、どの髄節まで筋が働くかで歩き方と装具が決まる。L4レベルになると、大腿四頭筋に加えて膝の内側ハムストリングや前脛骨筋が働き、膝を自分で支えられるので、短下肢装具（多くは杖も使う）で歩けるようになる。短下肢装具で自立歩行できる最も高いレベルはL4なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "L2までだと、主に股関節の屈筋・内転筋しか働かず、大腿四頭筋はほとんど働かない。膝を支えられないので、長下肢装具や骨盤帯付きの装具が必要で、移動は車いすが中心になりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "L3では大腿四頭筋は働くが、内側ハムストリングや前脛骨筋は十分に働かない。L3以上の子どもは実用的な歩行に至らないことが多いと報告されている。装具は長下肢装具とする資料と、短下肢装具＋松葉杖とする資料があるが、短下肢装具で自立歩行できるレベルではない点は同じ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "L4では大腿四頭筋・内側ハムストリング・前脛骨筋が働き、膝の安定と足の背屈が得られる。足首から下の弱さは短下肢装具でおぎない、杖を併用して地域内を歩ける子どもが多い。短下肢装具で歩ける最も高いレベルなので「上限」にあたる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L5でも短下肢装具で歩けるが、L4より低いレベルなので上限ではない。下腿三頭筋が弱いため踵足変形になりやすく、短下肢装具を使うことが多い（装具なしで歩けるとする資料もある）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "S1ではさらに股関節の外転筋なども働き、杖なしで歩けることが多い（下腿三頭筋の弱さに短下肢装具や足部の装具を使う場合もある）。L4より低いレベルなので上限ではない。"
+     }
+    ],
+    "key_points": [
+     "二分脊椎の歩行は、残っている髄節（機能レベル）で決まる。L2以上＝骨盤帯付き長下肢装具など、L3＝長下肢装具レベル、L4＝短下肢装具の上限、L5以下＝短下肢装具〜装具不要。",
+     "L3とL4の分かれ目は、膝の内側ハムストリングと前脛骨筋が働くかどうか。",
+     "問題文の「上限」は、短下肢装具で歩けるレベルのうち最も高い（頭側の）髄節のこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二分脊椎の機能レベル別の分類（Sharrard分類など）",
+     "note": "二分脊椎は、胸髄・高位腰髄（L1〜L2）、低位腰髄（L3〜L5）、仙髄のグループに分けて考えることが多い。海外の整形外科の総説では、低位腰髄群は大腿四頭筋と内側ハムストリングが残り、杖と短下肢装具で歩き、L4とL3では内側ハムストリングの差で歩行能力に大きな違いがあるとされる。国家試験では、各レベルで働く筋と装具の対応がよく問われる。",
+     "reference": "Swaroop VT, Dias L. Orthopedic management of spina bifida. Part I. J Child Orthop 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/ （DOI: https://doi.org/10.1007/s11832-009-0214-5）"
+    },
+    {
+     "topic": "前脛骨筋",
+     "note": "深腓骨神経に支配され、髄節はL4〜L5。足関節の背屈と内がえしを行う。二分脊椎では、前脛骨筋が働くのに下腿三頭筋が働かないと、背屈側に引かれて踵足変形が起こりやすい。",
+     "reference": "Kenhub “Tibialis anterior muscle” https://www.kenhub.com/en/library/anatomy/tibialis-anterior-muscle"
+    },
+    {
+     "topic": "脊髄髄膜瘤に合併しやすいもの",
+     "note": "脊髄髄膜瘤の子どもでは、水頭症やキアリ奇形が約9割にみられ、側弯症・股関節脱臼・下肢の変形・膀胱直腸障害なども多い。下肢の運動と感覚の障害の重さは、病変のある髄節の高さで決まる。理学療法では、歩行だけでなく、シャント機能の変化や脊髄係留症候群による悪化のサインにも気を配る。",
+     "reference": "小児慢性特定疾病情報センター「脊髄髄膜瘤」 https://www.shouman.jp/disease/details/11_01_002/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku21-25national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題21～25】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B025",
+     "title": "第60回PT国試 午後第25問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM025/",
+     "title": "60PM025｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2782071/",
+     "title": "Orthopedic management of spina bifida. Part I: hip, knee, and rotational deformities（Swaroop & Dias, J Child Orthop 2009）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/tibialis-anterior-muscle",
+     "title": "Tibialis anterior muscle（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.shouman.jp/disease/details/11_01_002/",
+     "title": "脊髄髄膜瘤（小児慢性特定疾病情報センター）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "L5やS1でも短下肢装具で歩けるので「L5も正しいのでは」と迷いやすいが、問われているのは「上限」。下の髄節ほど働く筋が多いので、歩ける範囲の中でいちばん上を選ぶ。L3は大腿四頭筋が働くので選びたくなるが、足首と膝の内側の筋がまだ足りない。",
+   "memory_tip": "膝を伸ばす大腿四頭筋がL3、足を持ち上げる前脛骨筋がL4、と筋で覚え、膝から下だけの装具（短下肢装具）で済むのは足首の筋が働き出すL4から、と考える。"
+  }
+ ]
+}

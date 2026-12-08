@@ -1,0 +1,567 @@
+{
+ "prof": "ot",
+ "exam": 54,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "解剖学・評価学／皮膚分節（デルマトーム）と末梢神経の感覚支配",
+    "神経学／尺骨神経（小指の感覚）"
+   ],
+   "stem": "小指の感覚をつかさどる神経根と末梢神経の組合せはどれか。",
+   "choices": [
+    "第6頸髄神経根―橈骨神経",
+    "第7頸髄神経根―正中神経",
+    "第7頸髄神経根―尺骨神経",
+    "第8頸髄神経根―正中神経",
+    "第8頸髄神経根―尺骨神経"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。小指の感覚は、神経根でいえば第8頸髄神経根（C8）、末梢神経でいえば尺骨神経が受け持つ。神経根と末梢神経の両方が合う組合せは5だけで、ほかは片方、または両方が違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "C6は母指（親指）側の皮膚分節で、小指ではない。橈骨神経は手の甲の母指側（母指〜環指の橈側）に分布し、小指の感覚は受け持たない。神経根も末梢神経も合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "C7は中指の皮膚分節。正中神経は手のひら側の母指・示指・中指と環指の母指側半分の感覚を受け持ち、小指は含まない。神経根も末梢神経も合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尺骨神経の部分は正しい。しかし小指の神経根はC7ではなくC8なので、組合せとしては誤り。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "C8の部分は正しい。しかし小指の感覚を受け持つのは正中神経ではなく尺骨神経なので、組合せとしては誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "小指の皮膚分節はC8で、末梢神経は尺骨神経（小指と環指の小指側半分を支配）。神経根と末梢神経の両方が合っている。"
+     }
+    ],
+    "key_points": [
+     "手の指の皮膚分節の目安は、母指＝C6、中指＝C7、小指＝C8。",
+     "尺骨神経は小指と、環指の小指側半分の感覚を受け持つ。正中神経と橈骨神経は小指を受け持たない。",
+     "神経根（皮膚分節）の話と、末梢神経の話は別。組合せ問題では、それぞれ別々に確認する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮膚分節（デルマトーム）と指の対応",
+     "note": "皮膚分節は、脊髄神経の根（神経根）ごとの皮膚の担当区域。手の指では、母指がC6、中指がC7、小指がC8の高さに当たるとされる。末梢神経の担当区域（神経支配）とは区切り方が違うので、別のものとして覚える。",
+     "reference": "Wikipedia（英語）『Dermatome (anatomy)』https://en.wikipedia.org/wiki/Dermatome_(anatomy)（本文を確認。一般向けの百科事典で、教科書は未確認）"
+    },
+    {
+     "topic": "尺骨神経の起こりと感覚の領域",
+     "note": "尺骨神経は、C8とT1の神経根から起こる（C7の線維が加わることもある）。感覚は、小指と環指の小指側半分（手のひら側）、手の甲の小指側に分布する。尺骨神経の障害では、この範囲にしびれや感覚の鈍さが出る。",
+     "reference": "Wikipedia（英語）『Ulnar nerve』https://en.wikipedia.org/wiki/Ulnar_nerve（本文を確認。教科書は未確認）"
+    },
+    {
+     "topic": "正中神経・橈骨神経の分布と、神経根の書き方の違い",
+     "note": "正中神経は手のひら側の母指・示指・中指と環指の母指側半分、橈骨神経は手の甲の母指側（爪の部分は正中神経）が担当で、どちらも小指は含まない。神経根の範囲は資料により書き方が違い、橈骨神経はC5〜T1とする資料と、C6〜C8とする解説がある。正中神経もC6〜T1とする資料、C5〜T1とする解説がある。この問題は小指の担当が尺骨神経であることで解けるので、細かい範囲は問われにくい。",
+     "reference": "Wikipedia（英語）『Median nerve』https://en.wikipedia.org/wiki/Median_nerve、『Radial nerve』https://en.wikipedia.org/wiki/Radial_nerve（どちらも本文を確認。教科書は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54sagyou26-30national-examanation-pm/",
+     "title": "第54回（H31）作業療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=726",
+     "title": "第54回作業療法士国家試験 午後26｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B026",
+     "title": "第54回 作業療法士国家試験 午後 第26問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dermatome_(anatomy)",
+     "title": "Dermatome (anatomy) - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve",
+     "title": "Ulnar nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Median_nerve",
+     "title": "Median nerve - Wikipedia",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Radial_nerve",
+     "title": "Radial nerve - Wikipedia",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "3は末梢神経だけ、4は神経根だけが合っている。片方が合うと正解に見えるので、必ず「神経根」と「末梢神経」を別々に確かめる。",
+   "memory_tip": "指を母指から小指へ並べると、C6→C7→C8と順に進む。小指側は尺骨神経、母指側は正中神経（手の甲の母指側は橈骨神経）と、位置で整理する。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／ADL評価（FIM）",
+    "評価学／ADL評価（Barthel Index）"
+   ],
+   "stem": "移動評価において「歩行は困難であるが、介護者の見守りの下、車椅子で50 mの移動が可能である」場合のFIMとBarthel Indexの評価点との組合せで正しいのはどれか。",
+   "choices": [
+    "FIM 6点―Barthel Index 10点",
+    "FIM 5点―Barthel Index 10点",
+    "FIM 5点―Barthel Index 5点",
+    "FIM 4点―Barthel Index 5点",
+    "FIM 4点―Barthel Index 0点"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。「歩行は困難だが、見守りがあれば車椅子で50m移動できる」は、FIMでは身体に触れない見守りだけの「監視・準備」で5点。Barthel Indexでは、「歩行不能で、車椅子を45m以上操作できる」に当たり5点になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "FIMの6点は、介助者は要らないが、補助具や時間が必要な「修正自立」の段階。見守りが必要なので5点になる。Barthelの10点は「介助や監視があれば45m歩ける」という歩行の段階で、歩行が困難なこの人には当てはまらない。両方違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FIM 5点は合っている。しかしBarthelの10点は、歩行できる人の段階。歩行が困難で車椅子を使う場合は、5点の段階で採点する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "FIMは、見守りが必要で、体に触れる介助はないので5点。Barthelは、歩行不能で車椅子を45m以上操作できる場合の5点。どちらも合う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Barthel 5点は合っている。しかしFIMの4点は、手を添える程度の介助が要る「最小介助」。見守りだけなら5点で、4点ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "FIMは5点が正しい（4点ではない）。Barthelの0点は、車椅子も45m操作できない全介助の段階で、この人は車椅子で移動できるので低すぎる。"
+     }
+    ],
+    "key_points": [
+     "FIMは7段階。見守り・準備だけ（身体に触れない）が5点、手を添える程度の介助が4点、補助具や時間が必要だが介助者なしが6点。",
+     "FIMの移動（歩行・車椅子）は、50mできるかを基準にして、次に介助の量を考える。",
+     "Barthelの歩行は15・10・5・0点。5点は「歩行不能の場合に、車椅子を45m以上操作できる」。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Barthel Indexの歩行と移乗の配点",
+     "note": "Barthel Indexは食事、移乗、整容、トイレ動作、入浴、歩行、階段昇降、更衣、排便、排尿の10項目で、100点満点（5点きざみ）。歩行は、自立して45m以上歩ける（補装具はよいが、車椅子・歩行器は不可）が15点、介助や監視があれば45m歩けるが10点、歩行不能で車椅子を45m以上操作できるが5点、全介助が0点。",
+     "reference": "厚生労働省 別添資料『ADL：Barthel Index』https://www.mhlw.go.jp/content/12300000/001239045.docx、FIM・バーセルインデックス判定表（WAM NET掲載資料）https://www.wam.go.jp/shofukuGift-img/seminarFile/2024/0522201803151/fdecisiontable.pdf（どちらも本文を確認）"
+    },
+    {
+     "topic": "FIMの7段階と、移動（歩行・車椅子）の見方",
+     "note": "7点は完全自立、6点は修正自立（時間がかかる・補助具が必要・安全性への配慮）、5点は監視・準備（見守り、指示、促し、準備）、4点は最小介助（75%以上を自分で行う）、3点は中等度介助（50%以上75%未満）、2点は最大介助（25%以上50%未満）、1点は全介助（25%未満）。移動は50mを基準に、まず50mできるか、次に介助の量を考える。4点の目安は「手を添える程度」。座って車椅子を使うか、立って歩くかは、実際の移動手段で評価する。",
+     "reference": "島根県益田保健所『FIMによる評価マニュアル』https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc（ファイル本文を確認）、WAM NET掲載の判定表（同上のPDF）"
+    },
+    {
+     "topic": "FIMとBarthel Indexの違い",
+     "note": "FIMは運動13項目と認知5項目の計18項目、各項目を7段階で評価し、合計は18〜126点。Barthelは10項目で100点満点と、ADLの基本部分に絞った尺度。FIMでは、訓練室でできることではなく、実際に「している」状況を記録するのが原則。Barthelの採点は、資料によって段階数の書き方が違う（3段階とする資料、項目により2〜4段階とする資料がある）。",
+     "reference": "WAM NET掲載の判定表 https://www.wam.go.jp/shofukuGift-img/seminarFile/2024/0522201803151/fdecisiontable.pdf、島根県益田保健所のマニュアル（上のURL）、厚生労働省 別添資料『ADL：Barthel Index』（上のURL）。すべて本文を確認"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54sagyou26-30national-examanation-pm/",
+     "title": "第54回（H31）作業療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=727",
+     "title": "第54回作業療法士国家試験 午後27｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B027",
+     "title": "第54回 作業療法士国家試験 午後 第27問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/12300000/001239045.docx",
+     "title": "ADL：Barthel Index（厚生労働省 別添資料）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.wam.go.jp/shofukuGift-img/seminarFile/2024/0522201803151/fdecisiontable.pdf",
+     "title": "FIM・バーセルインデックス判定表（WAM NET掲載資料）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/masuda_hoken/tiikiriha/ryouyouno-to.data/no2fimmamyuaru.doc",
+     "title": "FIMによる評価マニュアル（島根県益田保健所）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "Barthelは、歩行の段階（15・10）と車椅子の段階（5）が同じ「歩行」の項目に入っている。「見守り」という言葉につられて、歩行の10点（介助や監視つき歩行）を選ばないこと。FIMの「見守り＝5点」を4点と取り違えないこと。",
+   "memory_tip": "FIM：見守りだけなら5、手を添えるなら4。Barthel：歩けなければ、車椅子45m以上で5点。2つの尺度を別々に点数にしてから、組合せを探す。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／小児の評価（PEDI）",
+    "小児・発達／ADL評価法の比較"
+   ],
+   "stem": "PEDIで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "18項目で構成される。",
+    "7段階の尺度で評価する。",
+    "義務教育終了年齢まで適応される。",
+    "基準値標準スコアと尺度化スコアが算出される。",
+    "セルフケア、移動、社会的機能の領域に分類される。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4と5。PEDIは、子どもの日常生活の能力を、セルフケア・移動・社会的機能の3領域で評価する。点数から、同じ年齢の子どもと比べる基準値標準スコアと、年齢で調整しない尺度化スコアの2種類が出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PEDIは、機能的スキル197項目と、介護者の援助20項目（調整も同じ20項目）で構成される。18項目なのは、FIM（運動13＋認知5）や、子ども用のWeeFIMの項目数。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PEDIの機能的スキルは「できる／できない」の2段階。介護者の援助は0〜5の6段階、調整は4区分。7段階で評価するのはFIM。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PEDIの対象は、生後6か月〜7歳6か月ごろの子ども（資料によっては0〜8歳）。義務教育終了年齢（15歳）までではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "素点から、同年齢の子どもと比べた位置を示す「基準値標準スコア（標準得点）」と、年齢で補正せず、どの年齢の子どもにも使える「尺度化スコア（換算得点）」が算出される。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "PEDIは、セルフケア、移動、社会的機能の3領域で、日常生活の能力を評価する。"
+     }
+    ],
+    "key_points": [
+     "PEDIは3領域（セルフケア・移動・社会的機能）×3つの尺度（機能的スキル・介護者の援助・調整）で評価する。",
+     "得点は2種類。基準値標準スコアは同年齢との比較、尺度化スコアは年齢に関係なく能力の高さを示す。",
+     "対象は6か月〜7歳6か月ごろ。18項目・7段階は、PEDIではなくFIM・WeeFIMの特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PEDIの3部構成と項目数",
+     "note": "Part Iは機能的スキル197項目（セルフケア73、移動59、社会的機能65）で、各項目を0か1で採点する。Part IIは介護者の援助20項目（セルフケア8、移動7、社会的機能5）で、0〜5の段階で採点する。Part IIIは調整で、同じ20項目について、調整なし・子ども向け・リハビリ用具・大規模な調整の4区分で評価する。",
+     "reference": "Shirley Ryan AbilityLab『Pediatric Evaluation of Disability Inventory』https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory（ページ本文を確認）"
+    },
+    {
+     "topic": "PEDIの2種類の得点",
+     "note": "標準得点（normative standard score）は、年齢に応じた基準と比べる得点で、平均は50。30〜70の範囲に、基準にした集団のおよそ95%が入る。換算得点（scaled score）は、年齢で補正されていないので、あらゆる年齢の子どもに使え、能力の変化を追うのに向く。",
+     "reference": "Shirley Ryan AbilityLab（同上）https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory（ページ本文を確認）"
+    },
+    {
+     "topic": "PEDIの対象年齢の書き方と、日本語版について",
+     "note": "PEDIの対象年齢は、日本の資料では6か月〜7歳6か月と書かれることが多く、上の英語の資料では0〜8歳と書かれている。どちらでも義務教育終了年齢までではない。日本語の一覧表（観察評価、ADL評価、3領域）では、日本語版は発売されているが標準化されていない、と注記されている。",
+     "reference": "医学書院『標準作業療法学』の評価一覧表 https://www.igaku-shoin.co.jp/prd/05775/0702a.pdf（PDF本文を確認）／Shirley Ryan AbilityLab（上のURL）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54sagyou26-30national-examanation-pm/",
+     "title": "第54回（H31）作業療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=728",
+     "title": "第54回作業療法士国家試験 午後28｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B028",
+     "title": "第54回 作業療法士国家試験 午後 第28問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/pediatric-evaluation-disability-inventory",
+     "title": "Pediatric Evaluation of Disability Inventory（Shirley Ryan AbilityLab）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.igaku-shoin.co.jp/prd/05775/0702a.pdf",
+     "title": "標準作業療法学の評価一覧表（医学書院）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「18項目」「7段階」は、FIMやWeeFIMの特徴をPEDIに当てはめた誤り。PEDIは、項目数が多く（197項目）、尺度が3種類ある点で区別する。",
+   "memory_tip": "PEDIは「3領域・3つの尺度・2つの得点」。FIMは「18項目・7段階」。この組を分けて覚える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "作業療法評価学／作業遂行の評価（AMPS・COPM）",
+    "基礎作業療法学／人間作業モデルに基づく評価"
+   ],
+   "stem": "作業遂行要因の評価法の説明で正しいのはどれか。",
+   "choices": [
+    "意志質問紙は満足度を評価する。",
+    "AMPSは運動技能と処理技能を評価する。",
+    "興味チェックリストは作業の到達度を評価する。",
+    "役割チェックリストは役割の認識と数を評価する。",
+    "COPMは作業の遂行度、重要度、認識度を評価する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。AMPSは、本人が選んだADL・IADLの課題を実際に行う場面を観察し、運動技能とプロセス（処理）技能を採点する。1・3・4・5は、各評価法が何を測るかが入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "意志質問紙（VQ）は、人間作業モデルでいう「意志」、つまり活動への動機づけを、行動の観察（14項目を4段階）で評価する。満足度を測るものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "AMPSは、ADL・IADLの課題の遂行を観察し、運動技能（16項目）とプロセス技能（20項目）を評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "興味チェックリストは、さまざまな活動に対する興味の有無や程度を調べる自己記入式の評価。作業がどこまでできたか（到達度）を測るものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "役割チェックリストは、学生・勤労者・友人など10の役割について、過去・現在・将来に担っている（担いたい）という役割の知覚と、その役割の価値を調べる。評価するのは役割の知覚と価値で、「数」ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "COPMが評価するのは、重要度・遂行度・満足度の3つ（各10点）。「認識度」という項目はない。"
+     }
+    ],
+    "key_points": [
+     "AMPSは観察で、運動技能（16項目）とプロセス技能（20項目）を評価する。",
+     "COPMは面接で、重要度・遂行度・満足度を、それぞれ10点で本人が自己評価する。",
+     "意志質問紙は意志（動機づけ）、役割チェックリストは役割の知覚と価値、興味チェックリストは興味を調べる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "人間作業モデル（MOHO）に基づく評価の分類",
+     "note": "MOHOに基づく評価は、自己報告（作業に関する自己評価、興味チェックリスト、役割チェックリスト、作業質問紙）、観察（意志質問紙、AMPS、ACIS）、面接（OPHI-II）、情報収集（AOF-CV、MOHOST）に分かれる。測る対象は、興味チェックリストと意志質問紙は意志、役割チェックリストは意志と習慣、AMPSは技能、という表で整理されている。",
+     "reference": "竹原敦『作業療法モデルに基づく認知症の人がうまく生活するためのアプローチ』Monthly Book of Medical Rehabilitation 206 https://shonan-ums.repo.nii.ac.jp/record/70/files/206_1-8p.pdf（PDF本文の表2〜表5を確認）"
+    },
+    {
+     "topic": "AMPS（運動とプロセス技能の評価）",
+     "note": "本人が選んだ、慣れた生活関連のADLの課題（標準化された課題が100種類以上）を行う様子を観察し、努力、効率性、安全性、自立性の観点で評価する。ADLの運動技能は16項目（歩く、手を伸ばす、つかむ、持ち上げる、運ぶなど）、プロセス技能は20項目（探す、選ぶ、始める、力加減を調整する、片付けるなど）。",
+     "reference": "AMPS International『AMPS』https://www.ampsintl.com/assessments/amps/（ページ本文を確認）"
+    },
+    {
+     "topic": "COPM（カナダ作業遂行測定）の進め方と意志質問紙",
+     "note": "COPMは5つの手順で進める。（1）半構造化面接で、したい・必要・期待されているが困難な作業を挙げる、（2）それぞれの重要度を10点で評価する、（3）重要度の高いものから最大5つを選ぶ、（4）選んだ作業の遂行度と満足度を10点で自己評価し平均を出す、（5）再評価で変化量を見る。意志質問紙は、14項目を1〜4点（受身・躊躇・夢中・自発）で評価し、合計は14〜56点。",
+     "reference": "COPM公式サイト https://www.thecopm.ca/learn/（本文を確認）／Shirley Ryan AbilityLab『Volitional Questionnaire』https://www.sralab.org/rehabilitation-measures/volitional-questionnaire（本文を確認）／上記の竹原の論文（VQの項）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54sagyou26-30national-examanation-pm/",
+     "title": "第54回（H31）作業療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=729",
+     "title": "第54回作業療法士国家試験 午後29｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B029",
+     "title": "第54回 作業療法士国家試験 午後 第29問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://shonan-ums.repo.nii.ac.jp/record/70/files/206_1-8p.pdf",
+     "title": "作業療法モデルに基づく認知症の人がうまく生活するためのアプローチ（竹原敦、MBMR 206）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.ampsintl.com/assessments/amps/",
+     "title": "AMPS（AMPS International）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.thecopm.ca/learn/",
+     "title": "COPMについて（COPM公式サイト）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/volitional-questionnaire",
+     "title": "Volitional Questionnaire（Shirley Ryan AbilityLab）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の「満足度」「到達度」「認識度」「数」は、いずれもそれらしい言葉だが、その評価法が測るものではない。特にCOPMの3つ（重要度・遂行度・満足度）は、そのまま覚える。",
+   "memory_tip": "AMPSは「運動（からだ）の技能」と「プロセス（段取り・頭）の技能」。COPMは「重要・遂行・満足」。評価法を、観察・自己記入・面接のどれで行うかと、何を測るかをセットで整理する。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "評価学／脳卒中の上肢機能検査（MFT）",
+    "評価学／脳卒中の評価法の比較（MAL・MAS・SIAS・STEF）"
+   ],
+   "stem": "脳卒中片麻痺に用いる上肢機能検査のうち、32点満点でプログラム作成のための標準回復プロフィールが用意されているのはどれか。",
+   "choices": [
+    "MAL〈motor activity log〉",
+    "MAS",
+    "MFT",
+    "SIAS",
+    "STEF"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。MFT（脳卒中上肢機能検査）は、上肢と手指の動作を32点満点で採点し、回復の時期に応じた標準回復プロフィールと比べて、練習課題（プログラム）を考えるのに使う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MAL（motor activity log）は、面接で、日常生活での麻痺側上肢の使用頻度と動作の質を、本人に0〜5の6段階で答えてもらう方法。項目数は版により14〜30で、32点満点の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MASは略称が2つある。Motor Assessment Scaleは8項目を各0〜6点で採点し、合計48点。Modified Ashworth Scaleは、痙縮（筋緊張の高まり）の程度を段階で評価する。どちらも32点満点ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "MFTは、上肢の挙上や手指の操作などを32点満点で採点し、標準回復プロフィールを使って、回復の段階に合った練習課題を選ぶ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SIAS（脳卒中機能障害評価セット）は、運動、筋緊張、感覚、関節可動域、体幹、高次脳機能など、脳卒中の機能障害全体を評価する検査。上肢機能だけを見るものでも、32点満点でもない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "STEF（簡易上肢機能検査）は、大きさ・形・重さ・材質が違う10種類の物品を移す動作の所要時間を、ポイントに換算し、左右別に合計する。100点満点で、32点満点ではない。"
+     }
+    ],
+    "key_points": [
+     "32点満点で標準回復プロフィールがある上肢機能検査は、MFT。",
+     "STEFは10種類の物品の移動にかかった時間をポイントに換算する簡易検査（100点満点）。",
+     "MALは本人の自己評価（使用頻度と動作の質）、MASは略称が2つあるので、問題文の説明で見分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MAL（Motor Activity Log）",
+     "note": "麻痺側上肢を、日常生活でどのくらい使っているか（amount of use）と、どのくらいうまく動かせているか（quality of movement）を、半構造化面接で本人に答えてもらう。どちらも0〜5の6段階で、ペンやフォーク、くし、コップなどの課題を使う。課題数は、元の版が30、MAL 28が28、MAL 14が14。紙と鉛筆で、約20分とされている。",
+     "reference": "Shirley Ryan AbilityLab『Motor Activity Log』https://www.sralab.org/rehabilitation-measures/motor-activity-log（ページ本文を確認）"
+    },
+    {
+     "topic": "Motor Assessment Scale（MAS）とModified Ashworth Scale",
+     "note": "Motor Assessment Scaleは、脳卒中の日常の運動機能を観察で評価する。寝返り、仰臥位から座位、座位バランス、立ち上がり、歩行、上肢機能、手の動き、手の応用動作の8項目を各0〜6点で採点し、合計48点。筋緊張の項目は合計に入れない。Modified Ashworth Scaleは、痙縮を段階で評価する別の検査で、運動機能の検査ではない（こちらは解説サイトの記述のみで、公的資料は未確認）。",
+     "reference": "Shirley Ryan AbilityLab『Motor Assessment Scale』https://www.sralab.org/rehabilitation-measures/motor-assessment-scale（本文を確認）"
+    },
+    {
+     "topic": "STEF（簡易上肢機能検査）と、BBTとの違い",
+     "note": "STEFは10種類の物品（球、立方体、円板、布、ピンなど）を、つかむ・移す・離す一連の動作で左右別々に行い、所要時間をポイントに換算して、健常者の値と比べる。10のサブテストが約20分で終わるとされる。BBT（Box and Block Test）は、1分間に箱から箱へ移せたブロックの個数をポイントにする別の簡易検査。",
+     "reference": "酒井医療『上肢機能評価』https://www.sakaimed.co.jp/knowledge/hand-therapy/evaluation/evaluation03/（ページ本文を確認。製品の紹介ページで、教科書は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/54sagyou26-30national-examanation-pm/",
+     "title": "第54回（H31）作業療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=54&question_id=730",
+     "title": "第54回作業療法士国家試験 午後30｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/54-B030",
+     "title": "第54回 作業療法士国家試験 午後 第30問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-09seitou.pdf",
+     "title": "第54回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/motor-activity-log",
+     "title": "Motor Activity Log（Shirley Ryan AbilityLab）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/motor-assessment-scale",
+     "title": "Motor Assessment Scale（Shirley Ryan AbilityLab）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.sakaimed.co.jp/knowledge/hand-therapy/evaluation/evaluation03/",
+     "title": "上肢機能評価（酒井医療）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "MASは「Modified Ashworth Scale」と「Motor Assessment Scale」の2つの略称。点数と検査の目的（痙縮か運動機能か）を、問題文から確認する。SIASは名前に「脳卒中」が付くが、上肢機能だけの検査ではない。",
+   "memory_tip": "点数と検査を対応づける：32点＝MFT、100点＝STEF、MAL＝本人の自己評価（0〜5）。"
+  }
+ ]
+}

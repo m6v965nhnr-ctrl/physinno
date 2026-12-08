@@ -1,0 +1,522 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 61,
+   "topic_tags": [
+    "生理学／感覚（皮膚感覚の受容器）",
+    "神経生理学／痛覚"
+   ],
+   "stem": "皮膚の侵害受容器はどれか。",
+   "choices": [
+    "毛包受容体",
+    "Pacini小体",
+    "Ruffini終末",
+    "自由神経終末",
+    "Meissner小体"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "侵害受容器とは、組織を傷つけるおそれのある強い刺激（強い機械刺激・熱・化学物質など）を受け取る受容器である。皮膚では、被膜をもたない自由神経終末がその役目を担う。ほかの4つは、触・圧・振動・伸展を受け取る被膜つきの機械受容器なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "毛包受容体は、毛の根元に巻きついた神経終末で、毛が動くこと（ごく軽い触れ）を捉える機械受容器。痛みを専門に受け取る受容器ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Pacini小体は、皮下の深い所にある層板状の受容器で、速い振動や圧の変化に反応する（250Hz付近で感度が高い）。侵害受容器ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Ruffini終末は、皮膚や皮下組織が引き伸ばされる刺激や、持続する圧に反応する（ゆっくり順応する）受容器。侵害受容器ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "自由神経終末は、被膜をもたない細い神経の終わりで、痛みや温度（熱・冷）などの侵害刺激を受け取る。信号は、速く鋭い痛みを伝えるAδ線維と、遅く鈍い痛みを伝えるC線維で伝わる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Meissner小体は、指先などの浅い所にあり、軽い触れ方やゆっくりした振動（低周波）に反応する機械受容器。痛みの受容器ではない。"
+     }
+    ],
+    "key_points": [
+     "皮膚の侵害受容器＝自由神経終末（被膜をもたない）。痛みや温度の刺激を受け取る。",
+     "痛みの線維は2種類。Aδ線維（有髄・速い・鋭い痛み）とC線維（無髄または細い有髄・遅い・鈍い痛み）。",
+     "被膜をもつ受容器（Meissner・Pacini・Ruffini）や毛包受容体は、触・圧・振動・伸展を受け取る機械受容器。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "皮膚の機械受容器の整理（適応の速さと担当する刺激）",
+     "note": "Merkel盤（遅順応・持続する圧と形の識別）、Meissner小体（速順応・軽い触れと低周波の振動）、Pacini小体（速順応・速い振動や圧の変化、受容野が広い）、Ruffini終末（遅順応・皮膚の伸展や張力、受容野が広い）、毛包受容体（速順応・毛の動き）。『どの受容器が何を担当するか』『速順応か遅順応か』は国試で繰り返し問われる。",
+     "reference": "Wikipedia “Mechanoreceptor”（本文を確認）https://en.wikipedia.org/wiki/Mechanoreceptor"
+    },
+    {
+     "topic": "侵害受容器とAδ線維・C線維",
+     "note": "侵害受容器は、傷害をおこしうる強い刺激で興奮する高閾値の受容器で、皮膚・角膜・粘膜のほか、筋・関節・内臓にもある。Aδ線維は有髄で伝導速度がおよそ5〜30m/s、はじめの鋭い痛みを、C線維は無髄に近く0.4〜2m/s程度で、あとから来る鈍く長く続く痛みを担う。C線維の侵害受容器には、機械・熱・化学の複数の刺激に反応するポリモーダル型が多い。",
+     "reference": "Wikipedia “Nociceptor”（本文を確認）https://en.wikipedia.org/wiki/Nociceptor"
+    },
+    {
+     "topic": "自由神経終末は侵害受容器の形態上の実体",
+     "note": "総説では、自由神経終末は侵害受容器の形態的な対応物とされ、おもに無髄線維の束からなると述べられている。侵害受容器にはAδ線維とC線維が属し、皮膚の侵害受容器は、機械刺激や熱刺激に反応するタイプが多い。炎症があるときだけ反応する『サイレント』な侵害受容器もある。",
+     "reference": "Messlinger K. “Was ist ein Nozizeptor?” Anaesthesist 1997（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/9133176/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題61〜65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P061.html",
+     "title": "第54回 理学療法士国家試験 午後問61 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mechanoreceptor",
+     "title": "Mechanoreceptor（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nociceptor",
+     "title": "Nociceptor（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9133176/",
+     "title": "Messlinger K. What is a nociceptor? Anaesthesist 1997（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「痛み＝特別な形の受容器があるはず」と考えて、名前のついた小体（Meissner・Pacini・Ruffini）を選んでしまうひっかけ。痛みの受容器は、名前のついた小体ではなく、むき出しの自由神経終末である。",
+   "memory_tip": "「被膜（カバー）のあるものは触・圧・振動・伸展、カバーのない自由神経終末は痛み・温度」と、カバーの有無で分けて整理する。"
+  },
+  {
+   "no": 62,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "解剖学／自律神経（副交感神経）"
+   ],
+   "stem": "副交感神経線維を含むのはどれか。2つ選べ。",
+   "choices": [
+    "動眼神経",
+    "滑車神経",
+    "内耳神経",
+    "迷走神経",
+    "舌下神経"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "副交感神経線維を含む脳神経は、動眼神経（Ⅲ）・顔面神経（Ⅶ）・舌咽神経（Ⅸ）・迷走神経（Ⅹ）の4つ。選択肢のうち、これに当てはまるのは動眼神経と迷走神経なので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "動眼神経は、眼球を動かす運動線維のほかに副交感線維を含む。Edinger-Westphal核から出て毛様体神経節で中継し、瞳孔括約筋（縮瞳）と毛様体筋（遠近調節）を支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑車神経は、上斜筋だけを支配する運動神経で、副交感線維は含まない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内耳神経（前庭蝸牛神経）は、聴覚と平衡覚を伝える特殊感覚の神経で、副交感線維は含まない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "迷走神経は、副交感線維を多く含み、心臓・肺・消化管など胸腹部の臓器を広く支配する。頭部より下の副交感神経の大部分は、迷走神経による。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "舌下神経は、舌の筋を支配する体性運動神経で、副交感線維は含まない。"
+     }
+    ],
+    "key_points": [
+     "副交感線維を含む脳神経は、Ⅲ（動眼）・Ⅶ（顔面）・Ⅸ（舌咽）・Ⅹ（迷走）の4つ。",
+     "Ⅲは瞳孔を縮める・ピントを合わせる。Ⅶ・Ⅸは涙腺や唾液腺の分泌。Ⅹは胸腹部の臓器。",
+     "副交感神経は、脳神経（Ⅲ・Ⅶ・Ⅸ・Ⅹ）と仙髄（S2〜S4）から出る（頭仙系）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頭部の副交感神経（脳神経ごとの経路と標的）",
+     "note": "動眼神経はEdinger-Westphal核→毛様体神経節→毛様体筋・瞳孔括約筋。顔面神経は上唾液核から出て、大錐体神経（翼口蓋神経節→涙腺・鼻や口蓋の腺）と鼓索神経（顎下神経節→顎下腺・舌下腺）に分かれる。舌咽神経は小錐体神経→耳神経節→耳下腺。迷走神経は、脳神経の神経節は使わず、標的の臓器の近くの神経節で中継する。",
+     "reference": "Wikipedia “Parasympathetic nervous system”（本文の一部を確認）https://en.wikipedia.org/wiki/Parasympathetic_nervous_system"
+    },
+    {
+     "topic": "仙髄の副交感神経（骨盤内臓神経）",
+     "note": "副交感神経は、脳神経（頭側）と仙髄S2〜S4（尾側）から出ることから、頭仙系（craniosacral outflow）と呼ばれ、交感神経の胸腰系と対になる。仙髄からの線維は骨盤内臓神経となり、膀胱・直腸・肛門括約筋・生殖器などを支配する。排尿・排便の障害（脊髄損傷など）を考えるときに役立つ。",
+     "reference": "Wikipedia “Parasympathetic nervous system”（本文の一部を確認）https://en.wikipedia.org/wiki/Parasympathetic_nervous_system"
+    },
+    {
+     "topic": "脳神経の分類（運動・感覚・副交感）",
+     "note": "滑車神経（Ⅳ）は上斜筋、舌下神経（Ⅻ）は舌筋の運動神経、内耳神経（Ⅷ）は聴覚・平衡覚の感覚神経、と『何を伝えるか』で整理すると、副交感を含むかどうかの判断が早くなる。外転神経（Ⅵ）も外側直筋だけの運動神経。",
+     "reference": "第54回PT国試 午後問62 解説（ahq-study）（本文を確認）https://ahq-study.com/riyutoku/study/rigaku/P54P062.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題61〜65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P062.html",
+     "title": "第54回 理学療法士国家試験 午後問62 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parasympathetic_nervous_system",
+     "title": "Parasympathetic nervous system（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "『2つ選べ』の問題で、顔面神経（Ⅶ）と舌咽神経（Ⅸ）も副交感線維を含むが、この問題の選択肢には入っていない。『動眼』『迷走』のほかに、似た名前の滑車神経（運動のみ）や舌下神経（運動のみ）に引きずられないこと。",
+   "memory_tip": "副交感を含む脳神経は、番号で『3・7・9・10』と覚える。選択肢の中から番号が3と10の神経（動眼・迷走）を選ぶ、と整理する。"
+  },
+  {
+   "no": 63,
+   "topic_tags": [
+    "生理学／循環（刺激伝導系）",
+    "解剖学／心臓"
+   ],
+   "stem": "心臓の刺激伝導系でないのはどれか。",
+   "choices": [
+    "固有心筋",
+    "洞房結節",
+    "Purkinje線維",
+    "房室結節",
+    "房室束"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "刺激伝導系は、洞房結節→房室結節→房室束（His束）→左右の脚→Purkinje線維の順に、興奮をつくり・伝える特殊な心筋の集まり。固有心筋（作業心筋）は、その興奮を受けて実際に収縮してポンプの仕事をする筋で、刺激伝導系には入らない。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "固有心筋は、心房や心室の壁をつくる一般の心筋（作業心筋）で、収縮してポンプの働きをする。興奮を自分でつくったり、遠くへ送ったりする役目はなく、刺激伝導系ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "洞房結節は、右心房にあり、自動能で拍動のリズムをつくる正常のペースメーカー。刺激伝導系の出発点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Purkinje線維は、左右の脚の先から心室の筋の中へ広がる、刺激伝導系の終わりの部分。興奮を心室全体へ速く伝える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "房室結節は、心房からの興奮を一度ここで遅らせてから心室へ送る。これにより、心房が収縮し終えてから心室が収縮できる。刺激伝導系の一部。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "房室束（His束）は、房室結節から心室中隔へ興奮を伝え、左脚・右脚に分かれる経路。刺激伝導系の一部。"
+     }
+    ],
+    "key_points": [
+     "刺激伝導系の順番は、洞房結節→房室結節→房室束（His束）→右脚・左脚→Purkinje線維。",
+     "刺激伝導系＝興奮をつくる・伝える特殊心筋。固有心筋（作業心筋）＝収縮して仕事をする心筋。",
+     "房室結節は興奮を遅らせる場所（心房収縮のあとに心室が収縮するための時間かせぎ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "刺激伝導系の各部と自動能（ペースメーカーの序列）",
+     "note": "洞房結節は右心房にあり、通常の心拍数（およそ60〜100回/分）を決める。洞房結節が止まると、房室接合部（房室結節・His束とその周り）が代わりに40〜60回/分ほどで、さらに心室が20〜40回/分ほどで拍動する。上流ほど速く、下流ほど遅い。房室結節の遅れは心電図のPR部分を作る主要な要素。",
+     "reference": "Wikipedia “Cardiac conduction system”（本文を確認）https://en.wikipedia.org/wiki/Cardiac_conduction_system"
+    },
+    {
+     "topic": "特殊心筋と作業心筋の違い（解剖学的な見分け）",
+     "note": "刺激伝導系の細胞は、肉眼では作業心筋と見分けられず、組織学や免疫染色で区別される。総説では、洞房結節のまわり・房室弁輪・大動脈根のまわりにも伝導系の組織があると示されている。教科書の表現はこれらを簡略化していることがある。",
+     "reference": "Anderson RH et al. “The anatomy of the cardiac conduction system.” Clin Anat 2009（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/18773472/"
+    },
+    {
+     "topic": "ペースメーカー電流（If電流）",
+     "note": "心拍数は、洞房結節の細胞が拡張期にゆっくり脱分極する時間で決まり、その主役の1つが過分極活性化電流（If電流、HCN4チャネル）。この電流は洞房結節のほか、房室結節やPurkinje線維など、自発的に興奮する伝導系の細胞にもあり、作業心筋にはほとんどない。心拍数を下げる薬（イバブラジン）の標的でもある。",
+     "reference": "Baruscotti M et al. “The cardiac pacemaker current.” J Mol Cell Cardiol 2010（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/19591835/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題61〜65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P063.html",
+     "title": "第54回 理学療法士国家試験 午後問63 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cardiac_conduction_system",
+     "title": "Cardiac conduction system（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18773472/",
+     "title": "Anderson RH et al. The anatomy of the cardiac conduction system. Clin Anat 2009（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19591835/",
+     "title": "Baruscotti M et al. The cardiac pacemaker current. J Mol Cell Cardiol 2010（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "『心臓の筋だから心臓の伝導の仲間』と思って固有心筋を選ばない、というのが問題の狙い（今回は『でないもの』を選ぶ）。名前が似た『特殊心筋』と『固有心筋』を混同しないこと。",
+   "memory_tip": "『つくって運ぶのが刺激伝導系（特殊心筋）、運ばれて縮むのが固有心筋』と役割で分ける。順番は、洞→房室結節→His束→脚→Purkinjeと、上流から下流へなぞって、固有心筋は流れの外に置く。"
+  },
+  {
+   "no": 64,
+   "topic_tags": [
+    "生理学／血液（止血・線溶）",
+    "生化学／血液凝固と線維素溶解"
+   ],
+   "stem": "線維素溶解に働くのはどれか。",
+   "choices": [
+    "アルブミン",
+    "グロブリン",
+    "トロンビン",
+    "フィブリン",
+    "プラスミン"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "線維素溶解（線溶）とは、止血のあとにできた血栓を取り除く仕組み。血漿中のプラスミノゲンが活性化されてプラスミンになり、プラスミンが線維素（フィブリン）を分解する。したがって、線溶に働くのはプラスミンで、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アルブミンは、血漿に最も多いたんぱく質で、膠質浸透圧を保ち、物質を運ぶ。線溶には関わらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "グロブリンは、抗体（免疫）や物質の運搬などに関わる血漿たんぱく質の総称。線溶の酵素ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "トロンビンは、凝固の酵素で、フィブリノゲンをフィブリンに変える。血栓をつくる側であり、線溶ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "フィブリン（線維素）は、血栓の網目をつくる物質そのもの。線溶で分解される側であり、分解に働く物質ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "プラスミンは、プラスミノゲンが組織プラスミノゲン活性化因子（t-PA）などで活性化されたもので、フィブリンを分解する。分解産物はFDPやD-ダイマーとして血中に現れる。"
+     }
+    ],
+    "key_points": [
+     "凝固：トロンビンがフィブリノゲンをフィブリン（線維素）に変えて血栓をつくる。",
+     "線溶：プラスミンがフィブリンを分解して血栓を溶かす。プラスミンの前段階がプラスミノゲン。",
+     "線溶の分解産物はFDP、とくにD-ダイマー。深部静脈血栓症などの検査で使われる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "線溶の流れと調節（t-PA・阻害因子）",
+     "note": "肝臓でつくられたプラスミノゲンは、フィブリンに結合して血栓の中に取り込まれる。傷ついた血管内皮が組織型プラスミノゲン活性化因子（t-PA）をゆっくり出すと、プラスミンができて、フィブリンの網を切っていく。調節としては、PAI-1・PAI-2がt-PAなどを、α2プラスミンインヒビターがプラスミンを抑える。",
+     "reference": "Wikipedia “Fibrinolysis”（本文を確認）https://en.wikipedia.org/wiki/Fibrinolysis"
+    },
+    {
+     "topic": "FDPとD-ダイマー",
+     "note": "プラスミンがフィブリンを分解してできる断片をFDP（フィブリン分解産物）と呼ぶ。D-ダイマーは、安定化したフィブリンが分解されたときにできるFDPの一つで、血栓が作られて溶かされたことの目印になる。深部静脈血栓症・肺塞栓症・DIC（播種性血管内凝固症候群）の評価で用いられる。理学療法では、DVTのリスク管理（離床・運動前の確認）につながる知識。",
+     "reference": "Wikipedia “Fibrinolysis”（本文を確認）https://en.wikipedia.org/wiki/Fibrinolysis"
+    },
+    {
+     "topic": "血栓溶解療法（t-PA製剤）",
+     "note": "血栓を溶かす治療では、t-PAなどの外から入れる線溶促進薬が使われる。総説では、血栓が溶ける速さは、フィブリン線維の太さや血栓の構造にも左右されるとされている。治療の対象や条件は疾患ごとの診療ガイドラインで決められているため、ここでは『原理として線溶を強める薬』と理解しておく。",
+     "reference": "Risman RA et al. “Fibrinolysis: an illustrated review.” Res Pract Thromb Haemost 2023（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/36942151/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題61〜65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P064.html",
+     "title": "第54回 理学療法士国家試験 午後問64 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fibrinolysis",
+     "title": "Fibrinolysis（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36942151/",
+     "title": "Risman RA et al. Fibrinolysis: an illustrated review. Res Pract Thromb Haemost 2023（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "『線維素溶解』の『線維素』はフィブリンのこと。選択肢のフィブリンは、溶かされる側であって、溶かす側ではない。トロンビン（凝固）とプラスミン（線溶）が、逆の働きだと押さえる。",
+   "memory_tip": "『固めるのはトロンビン、溶かすのはプラスミン』。フィブリンは『固まった網』で、両者の間に立つ材料、と整理する。"
+  },
+  {
+   "no": 65,
+   "topic_tags": [
+    "解剖学／脳幹",
+    "生理学／嚥下（嚥下中枢）"
+   ],
+   "stem": "嚥下中枢が存在する部位はどれか。",
+   "choices": [
+    "赤核",
+    "中脳",
+    "小脳",
+    "橋",
+    "延髄"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "咽頭に食塊が入ってからの嚥下反射を組み立てる嚥下中枢は、延髄（孤束核・疑核と網様体のネットワーク）にある。延髄には、呼吸・循環・嘔吐などの生命維持に関わる中枢も集まっている。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "赤核は中脳にあり、筋緊張や運動の調節に関わる核。嚥下中枢ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中脳は、眼球運動や対光反射、視覚・聴覚の中継などに関わる。嚥下中枢ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小脳は、運動の協調や平衡の調節を担う。嚥下反射の中枢ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "橋は、呼吸の調節（呼吸調節中枢）や、顔面・三叉神経などの核を含む部位。資料によっては橋を含めて説明するものもあるが、嚥下反射の中心になる孤束核・疑核は延髄にあり、選択肢の中で嚥下中枢として答えるのは延髄。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "嚥下中枢は延髄にある。咽頭に入った食塊が刺激となって起こる咽頭期の嚥下は、延髄の孤束核・疑核とその周りの網様体が、順序よく筋を動かす反射である。延髄の障害（球麻痺）では嚥下障害が起こる。"
+     }
+    ],
+    "key_points": [
+     "嚥下中枢＝延髄（孤束核・疑核と網様体のネットワーク）。咽頭期の嚥下反射を組み立てる。",
+     "嚥下の3期：口腔期（随意）→咽頭期（反射・不随意）→食道期（不随意）。",
+     "延髄には、呼吸・循環・嘔吐などの中枢もある。延髄の障害（球麻痺）では、嚥下障害と誤嚥に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "嚥下の3期（口腔期・咽頭期・食道期）",
+     "note": "口腔期は随意運動で、舌で食塊を後方へ送る。食塊が咽頭に届くと嚥下反射が起こり、鼻咽腔の閉鎖、舌骨・喉頭の挙上、喉頭蓋による気管入口の閉鎖、一時的な呼吸停止、咽頭の収縮、食道入口部の開大が、およそ1秒の間に進む（咽頭期）。食道期は蠕動運動で食塊を胃へ送る。咽頭期・食道期は不随意。",
+     "reference": "Wikipedia（日本語）「嚥下」（本文を確認）https://ja.wikipedia.org/wiki/嚥下"
+    },
+    {
+     "topic": "脳幹の嚥下ネットワーク（孤束核・疑核）",
+     "note": "総説では、嚥下のためのパターン発生器（順序よく筋を動かす神経回路）が脳幹にあり、孤束核と疑核、網様体が、両側の脳神経運動核に連絡して筋を順に動かすと述べられている。大脳皮質は嚥下を開始させたり、脳幹の活動を調節したりする。一方、英語版の百科事典では『延髄と橋』が調整するという書き方もあり、資料により表現が少し違う。国試では『嚥下中枢＝延髄』が基本。",
+     "reference": "Ertekin C, Aydogdu I. “Neurophysiology of swallowing.” Clin Neurophysiol 2003（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/14652082/、Wikipedia “Swallowing”（本文を確認）https://en.wikipedia.org/wiki/Swallowing"
+    },
+    {
+     "topic": "球麻痺（延髄の障害）と嚥下障害",
+     "note": "延髄の舌咽神経・迷走神経・舌下神経の核やその経路が障害されると、嚥下に関わる筋がうまく動かず、嚥下障害と誤嚥のおそれが生じる。リハビリテーションでは、誤嚥の予防、食形態や姿勢の調整、栄養管理を、医師・言語聴覚士・看護師などと連携して進める。",
+     "reference": "第54回PT国試 午後問65 解説（ahq-study）（本文を確認）https://ahq-study.com/riyutoku/study/rigaku/P54P065.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku61-65national-examanation-pm/",
+     "title": "第54回理学療法士国家試験 解説【午後問題61〜65】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P54P065.html",
+     "title": "第54回 理学療法士国家試験 午後問65 解説（ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14652082/",
+     "title": "Ertekin C, Aydogdu I. Neurophysiology of swallowing. Clin Neurophysiol 2003（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/嚥下",
+     "title": "嚥下（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Swallowing",
+     "title": "Swallowing（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "『嚥下＝飲み込む＝口の動き＝橋や中脳』と連想しない。口腔期は随意運動で大脳の関与が大きいが、咽頭期からは反射で、その中枢は延髄。",
+   "memory_tip": "『ごっくんの反射は、生命維持の中枢が集まる延髄』と、呼吸・循環・嘔吐の中枢とセットで覚える。"
+  }
+ ]
+}

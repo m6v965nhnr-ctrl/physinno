@@ -1,0 +1,555 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／消化と吸収（脂質）",
+    "解剖学／膵臓の外分泌と内分泌"
+   ],
+   "stem": "脂質の消化と吸収で誤っているのはどれか。",
+   "choices": [
+    "Langerhans〈ランゲルハンス〉島からリパーゼが分泌される。",
+    "リパーゼは脂質を脂肪酸とグリセリンに消化する。",
+    "胆汁酸は脂肪酸を乳化しミセルを形成する。",
+    "ミセルは小腸粘膜で吸収される。",
+    "小腸で吸収された胆汁酸は門脈を介して肝臓へ運ばれる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤りは1。リパーゼなどの消化酵素は、膵臓の外分泌部（腺房細胞）から膵液として十二指腸へ出される。Langerhans島は内分泌部で、インスリン・グルカゴン・ソマトスタチンなどのホルモンを血液中に出す場所である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "この文が誤り（＝選ぶべき答え）。リパーゼを出すのは膵臓の腺房細胞（外分泌部）。Langerhans島はホルモンを出す内分泌部で、消化酵素は出さない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "文の内容は正しいので、答えではない。リパーゼは中性脂肪（トリグリセリド）を分解する酵素で、正しい文として扱われる。ただし膵リパーゼの主な産物は「脂肪酸2つ＋モノグリセリド」で、グリセリンまで完全に分かれるのは一部。資料により書き方が違う所なので、細かく問われたらモノグリセリドと覚えておく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "文の内容は正しいので、答えではない。胆汁酸（胆汁酸塩）は界面活性剤のように働いて脂肪の粒を細かくし（乳化）、分解された脂肪酸やモノグリセリドを包んでミセルをつくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "文の内容は正しいので、答えではない。ミセルは小腸の微絨毛のすき間まで脂質を運び、中身の脂肪酸・モノグリセリドが粘膜上皮に取り込まれる。厳密にはミセルが丸ごと入るのではなく中身が吸収されるが、ここでは正しい文として扱われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "文の内容は正しいので、答えではない。胆汁酸の大部分は回腸で再吸収され、門脈を通って肝臓に戻り、再び胆汁として使われる（腸肝循環）。"
+     }
+    ],
+    "key_points": [
+     "膵臓：外分泌部（腺房細胞）＝消化酵素（アミラーゼ・リパーゼ・トリプシンなど）、内分泌部（Langerhans島）＝インスリン・グルカゴン・ソマトスタチン。",
+     "膵リパーゼは中性脂肪を脂肪酸とモノグリセリドに分解する。",
+     "胆汁酸は乳化とミセル形成を担い、回腸で再吸収されて門脈から肝臓へ戻る（腸肝循環）。",
+     "吸収された脂質は上皮細胞で中性脂肪に組み直され、カイロミクロンとしてリンパ管（乳び管）へ入る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "膵臓の外分泌部と内分泌部",
+     "note": "膵臓の大部分は腺房と導管からなる外分泌部で、腺房細胞が消化酵素を、導管細胞が重炭酸に富む液を出し、胃から来た酸を中和する。その間に散らばるLangerhans島が内分泌部で、インスリン・グルカゴン・ソマトスタチン・膵ポリペプチドを出す。たんぱく質分解酵素は不活性型で出され、十二指腸で活性化されるため膵臓自身は消化されない。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    },
+    {
+     "topic": "脂質の吸収とカイロミクロン",
+     "note": "ミセルに運ばれた長鎖脂肪酸とモノグリセリドは上皮細胞に入って中性脂肪に組み直され、カイロミクロンとなる。カイロミクロンは大きすぎて毛細血管に入れず、乳び管（リンパ管）から胸管を通って鎖骨下静脈へ入る。短鎖脂肪酸はミセルを使わず直接吸収される。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.7 Chemical Digestion and Absorption https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    },
+    {
+     "topic": "腸肝循環",
+     "note": "胆汁の成分の多くは便に出るが、胆汁酸は回腸で再吸収され、門脈血で肝臓に戻って再び胆汁に分泌される。回腸の切除や病変があると胆汁酸が再利用されにくくなり、脂肪の吸収にも影響しうる。ビタミンB12も回腸末端で吸収される。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 23.6・23.7（上記URL）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM066/",
+     "title": "59PM066｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B066",
+     "title": "第59回PT国試 午後第66問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+     "title": "OpenStax Anatomy and Physiology 2e, 23.7 Chemical Digestion and Absorption",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「膵臓からリパーゼが出る」は正しいので、膵臓＝Langerhans島と混同すると1を正しいと読んでしまう。膵臓の中でも外分泌部と内分泌部の区別を問う問題。",
+   "memory_tip": "「島（Langerhans島）はホルモン、ぶどうの房（腺房）は酵素」と、場所と分泌物を対にして整理する。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／腎臓（尿細管の再吸収）",
+    "生理学／体液・電解質"
+   ],
+   "stem": "近位尿細管における再吸収率が最も高いのはどれか。",
+   "choices": [
+    "水",
+    "グルコース",
+    "水素イオン",
+    "クレアチニン",
+    "ナトリウムイオン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2のグルコース。血糖が正常なら、糸球体でろ過されたグルコースはほぼ全量（約100%）が近位尿細管でNa⁺との共輸送により再吸収される。水やNa⁺の近位尿細管での再吸収は約3分の2（65〜67%程度）にとどまる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "水は近位尿細管でろ過量の約3分の2（約67%）が再吸収される。残りはHenleループや集合管などで調節されながら再吸収される。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "グルコースは近位尿細管でほぼ100%再吸収されるので、健常人の尿にはほとんど出ない。血糖が高く再吸収の上限を超えると尿糖が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "水素イオンは近位尿細管で再吸収されるのではなく、Na⁺/H⁺交換で管腔側へ分泌される。重炭酸イオンの再吸収や尿の酸性化に関わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "クレアチニンは筋で作られる老廃物で、ほとんど再吸収されない（わずかに分泌される）。この性質から、クレアチニンクリアランスが糸球体ろ過量の目安に使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ナトリウムイオンは近位尿細管でろ過量の約3分の2（約65%）が再吸収される。腎臓全体では99%以上再吸収されるが、問われているのは近位尿細管での率。"
+     }
+    ],
+    "key_points": [
+     "近位尿細管での再吸収率：グルコース・アミノ酸≒100%、水・Na⁺≒3分の2（65〜67%）。",
+     "H⁺とクレアチニンは近位尿細管で分泌される側。",
+     "「近位尿細管での率」と「腎臓全体での率（Na⁺・水は約99%）」を取り違えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿細管の部位ごとの役割",
+     "note": "近位尿細管はろ過されたものを大量に取り戻す場所で、グルコース・アミノ酸はほぼ全量、Na⁺・水・K⁺は約3分の2を再吸収する。Henleループは尿の濃縮に必要な浸透圧の勾配をつくり、遠位尿細管・集合管ではアルドステロンや抗利尿ホルモン（ADH）でNa⁺や水の再吸収が細かく調整される。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+    },
+    {
+     "topic": "尿糖が出るしくみ",
+     "note": "グルコースはNa⁺との共輸送（二次性能動輸送）で再吸収されるため、運べる量に上限がある。血糖が高くなってろ過される量が上限を超えると、再吸収しきれない分が尿に出る（尿糖）。糖尿病で尿糖が出るのはこのため。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 25.6（上記URL）"
+    },
+    {
+     "topic": "クレアチニンと腎機能の指標",
+     "note": "クレアチニンはほとんど再吸収されず尿に出るので、血清クレアチニンや推算糸球体ろ過量（eGFR）が腎機能の目安に使われる。筋肉量が少ない人では血清クレアチニンが低めに出て、腎機能を高く見積もることがある点に注意する。",
+     "reference": "日本腎臓学会「CKD診療ガイド2012」https://jsn.or.jp/guideline/pdf/CKDguide2012.pdf（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM067/",
+     "title": "59PM067｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B067",
+     "title": "第59回PT国試 午後第67問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+     "title": "OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Na⁺や水は腎臓全体では99%前後が再吸収されるため、それを近位尿細管の数値と思うと迷う。近位尿細管だけで見るとほぼ100%なのはグルコース。水やNa⁺の割合は資料によって「約65%」「約67%」「60〜70%」などと書き方が違うが、どれもグルコースより低い点は同じ。",
+   "memory_tip": "「栄養（グルコース・アミノ酸）は近位で全部取り戻す、水と塩は近位で3分の2、残りは後ろで調整」と、役割分担で覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／体温調節",
+    "生理学／内分泌（甲状腺ホルモン）"
+   ],
+   "stem": "体温の調節機構で正しいのはどれか。",
+   "choices": [
+    "体温の調節中枢は間脳にある。",
+    "体温は午前より午後の方が低い。",
+    "精神性発汗によって体温は上昇する。",
+    "体温が上昇すると骨格筋は収縮する。",
+    "甲状腺ホルモンは熱生産を低下させる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。体温調節の中枢は間脳の視床下部にあり、暑いときは皮膚の血流増加や発汗で熱を逃がし、寒いときはふるえ（シバリング）などで熱を作る。ほかの選択肢は、日内変動・発汗・ふるえ・甲状腺ホルモンの向きが逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "体温調節中枢は間脳の視床下部にあり、サーモスタットのように体の芯の温度を一定に保つよう働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "体温には日内変動があり、早朝（明け方）が最も低く、午後から夕方にかけて高くなる。午前より午後の方が高い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "精神性発汗は緊張などで手のひら・足の裏・わきの下に出る汗で、体温調節にはほとんど関わらない。そもそも汗は蒸発するときに熱を奪うので、体温を下げる方向に働く。体温調節に働くのは全身に出る温熱性発汗。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨格筋がふるえる（シバリング）のは体温が下がったとき（寒いとき）の熱産生の反応。体温が上がったときは、発汗や皮膚血管の拡張で熱を逃がす。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "甲状腺ホルモンは全身の細胞の代謝を高め、熱産生を増やす。甲状腺機能亢進症で暑がり・発汗が増えるのはこのため。"
+     }
+    ],
+    "key_points": [
+     "体温調節中枢＝間脳の視床下部。",
+     "体温は早朝に最低、午後〜夕方に最高（差はおよそ0.5〜1℃程度）。",
+     "暑い：発汗（温熱性）・皮膚血管拡張。寒い：ふるえ（シバリング）・皮膚血管収縮。",
+     "甲状腺ホルモンは代謝と熱産生を上げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体温の日内変動",
+     "note": "体温は概日リズムに沿って変動し、睡眠の後半（起床の少し前）に最も低く、夕方ごろに最も高くなる。1日の変動幅はおよそ0.5℃前後とされ、年齢や活動量でも変わる。検温の時刻をそろえて比べるのはこのため。",
+     "reference": "Human body temperature（Wikipedia英語版）https://en.wikipedia.org/wiki/Human_body_temperature"
+    },
+    {
+     "topic": "温熱性発汗と精神性発汗",
+     "note": "温熱性発汗は体温が上がると全身のエクリン汗腺から出て、蒸発で熱を奪い体温を下げる。精神性発汗は不安や緊張などの感情で、手のひら・足の裏・わきの下など限られた部位に出る。発汗は視床下部が交感神経を通じて調節している。",
+     "reference": "Perspiration（Wikipedia英語版）https://en.wikipedia.org/wiki/Perspiration"
+    },
+    {
+     "topic": "熱の産生と放散",
+     "note": "視床下部は、体温が設定より高いと皮膚の血流を増やし発汗させて熱を逃がし、低いとふるえで熱を作る。甲状腺ホルモンは全身の細胞のエネルギー消費と熱産生を高める。発熱は視床下部の設定温度が上がった状態で、体温調節がうまくいかずに体温が上がる高体温（熱中症など）とは区別される。",
+     "reference": "OpenStax Anatomy and Physiology 2e, 24.6 Energy and Heat Balance https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM068/",
+     "title": "59PM068｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B068",
+     "title": "第59回PT国試 午後第68問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+     "title": "OpenStax Anatomy and Physiology 2e, 24.6 Energy and Heat Balance",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_body_temperature",
+     "title": "Human body temperature（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Perspiration",
+     "title": "Perspiration（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「発汗」と聞くと体温調節と結びつけがちだが、精神性発汗は手のひらなど局所の汗で、体温調節にはほとんど関わらない。温熱性発汗と精神性発汗の区別がよく問われる。",
+   "memory_tip": "選択肢2〜5はどれも向きが逆になっている。「早朝が最低、寒いとふるえ、甲状腺ホルモンは熱を上げる」と、向きで確認する。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／筋の長さ－張力関係",
+    "運動学／力－速度関係"
+   ],
+   "stem": "骨格筋の筋張力で正しいのはどれか。",
+   "choices": [
+    "全張力と静止張力の和が活動張力となる。",
+    "活動張力は筋長が長くなるほど大きくなる。",
+    "求心性運動では速度が速いほど最大筋張力が大きい。",
+    "筋張力が一定の場合、短縮速度は負荷が小さいほど速い。",
+    "求心性運動は遠心性運動より大きな筋張力を発揮することができる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。力－速度関係（Hillの式）では、負荷（必要な張力）が小さいほど筋は速く短縮でき、負荷が最大等尺性筋力に等しいと短縮速度は0になる。ほかの選択肢は、張力の足し算の向き、長さ－張力関係、速度と張力の関係、遠心性と求心性の大小が誤っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "足し算の向きが逆。全張力＝活動張力（筋が収縮して出す張力）＋静止張力（引き伸ばされたときの受動的な張力）である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "活動張力は、アクチンとミオシンの重なりが最も適した長さ（至適長、ほぼ安静時の長さ）で最大になり、それより長くても短くても小さくなる。筋長が長いほど大きくなるのは静止張力のほう。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "求心性（短縮性）収縮では、速度が速いほど発揮できる張力は小さくなる（双曲線の関係）。最大の張力が出るのは速度0の等尺性収縮のとき。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "力－速度関係から、負荷が小さいほど短縮速度は速く、負荷が大きいほど遅くなる。負荷が0なら最大短縮速度、最大等尺性筋力と等しければ速度0。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "逆で、遠心性（伸張性）収縮の方が大きな張力を発揮できる。発揮できる張力は、遠心性＞等尺性＞求心性の順。"
+     }
+    ],
+    "key_points": [
+     "全張力＝活動張力＋静止張力。",
+     "活動張力は至適長で最大、静止張力は筋が伸びるほど大きくなる。",
+     "求心性収縮は速いほど張力が小さい。負荷が小さいほど速く短縮できる（Hillの力－速度関係）。",
+     "発揮できる張力：遠心性＞等尺性＞求心性。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長さ－張力関係",
+     "note": "筋の活動張力は、サルコメア内のアクチンとミオシンの重なりが最適な長さで最大になる。伸ばしすぎると重なりが減り、縮みすぎるとフィラメント同士がぶつかって張力が落ちる。一方、伸ばしたときにはタイチンなどによる受動的な張力（静止張力）が増え、両者の和が全張力になる。",
+     "reference": "Muscle contraction（Wikipedia英語版）https://en.wikipedia.org/wiki/Muscle_contraction"
+    },
+    {
+     "topic": "Hillの力－速度関係",
+     "note": "Hillの式（F＋a）（v＋b）＝定数は、負荷（張力）と短縮速度が双曲線の関係にあることを表す。負荷が大きいほど短縮速度は遅く、最大等尺性張力では速度0、負荷0で最大速度になる。筋力トレーニングで、高負荷・低速と低負荷・高速の使い分けを考える基礎になる。",
+     "reference": "Hill's muscle model（Wikipedia英語版）https://en.wikipedia.org/wiki/Hill%27s_muscle_model"
+    },
+    {
+     "topic": "遠心性収縮の特徴",
+     "note": "筋が伸ばされながら力を出す遠心性収縮では、等尺性の最大を超える張力が出せる。そのぶん筋線維の損傷が起こりやすく、慣れない遠心性運動の後に遅発性筋痛が出やすい。階段を下りる、坂を下るなどの動作が代表例。",
+     "reference": "Muscle contraction（Wikipedia英語版）https://en.wikipedia.org/wiki/Muscle_contraction"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM069/",
+     "title": "59PM069｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B069",
+     "title": "第59回PT国試 午後第69問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscle_contraction",
+     "title": "Muscle contraction（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hill%27s_muscle_model",
+     "title": "Hill's muscle model（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢2は「静止張力」なら正しい文になる。活動張力と静止張力の入れ替え、全張力の足し算の向き、遠心性と求心性の大小と、言葉の入れ替えでひっかける問題。",
+   "memory_tip": "重い荷物はゆっくりしか持ち上げられず、軽い物はすばやく持ち上げられる、という日常の感覚が力－速度関係そのもの。下ろす（遠心性）ときは持ち上げられない重さでも支えられる、と合わせて覚える。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "運動学／肩関節の筋",
+    "解剖学／上肢の筋（作用）"
+   ],
+   "stem": "肩甲上腕関節の内旋作用をもつのはどれか。",
+   "choices": [
+    "棘下筋",
+    "広背筋",
+    "小円筋",
+    "三角筋後部線維",
+    "上腕二頭筋長頭"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2の広背筋。広背筋は上腕骨の結節間溝（小結節稜）に停止し、肩関節の伸展・内転・内旋に働く。棘下筋・小円筋は外旋筋、三角筋後部線維は伸展・水平外転（外旋の補助）、上腕二頭筋長頭は屈曲の補助などで、内旋には働かない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘下筋は回旋筋腱板の一つで、大結節に停止する主要な外旋筋。内旋とは逆の作用。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "広背筋は結節間溝（小結節稜）に停止し、肩関節を伸展・内転・内旋させる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小円筋も大結節に停止し、棘下筋とともに外旋に働く（伸展・内転の補助もある）。同じ「円筋」でも、大円筋は内旋筋なので取り違えに注意。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "三角筋後部線維は肩関節の伸展・水平外転に働き、外旋も補助する。内旋に働くのは三角筋前部線維。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上腕二頭筋長頭は、肘の屈曲・前腕の回外が主で、肩関節では屈曲を補助し、外旋位では外転にも関わる。上腕骨頭を関節窩に押さえる安定化の役割もあるが、内旋筋ではない。"
+     }
+    ],
+    "key_points": [
+     "肩関節の内旋筋：肩甲下筋・大胸筋・広背筋・大円筋・三角筋前部線維。",
+     "肩関節の外旋筋：棘下筋・小円筋（三角筋後部線維が補助）。",
+     "回旋筋腱板（棘上筋・棘下筋・小円筋・肩甲下筋）のうち、内旋筋は肩甲下筋だけ。",
+     "大結節に付く筋は外旋寄り、小結節・小結節稜側に付く筋は内旋寄りと、停止部で考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "回旋筋腱板（ローテーターカフ）",
+     "note": "棘上筋・棘下筋・小円筋・肩甲下筋の4つで、上腕骨頭を関節窩に引きつけて肩関節を安定させる。棘上筋は外転の始め、棘下筋・小円筋は外旋、肩甲下筋は内旋に働く。腱板断裂は棘上筋腱に多い。",
+     "reference": "Infraspinatus muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Infraspinatus_muscle、日本整形外科学会「肩腱板断裂」https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html（要約のみ確認）"
+    },
+    {
+     "topic": "広背筋の作用",
+     "note": "広背筋は胸腰部の棘突起や腸骨稜などの広い範囲から起こり、上腕骨の結節間溝に停止する。肩関節の伸展・内転・内旋のほか、懸垂のように体を腕へ引き上げる動きや、松葉杖・プッシュアップで体を持ち上げる動きにも使われる。神経支配は胸背神経。",
+     "reference": "Latissimus dorsi muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle"
+    },
+    {
+     "topic": "三角筋の部位ごとの作用",
+     "note": "三角筋は前部・中部・後部で作用が分かれる。前部は屈曲と内旋、中部は外転、後部は伸展と水平外転に働き、後部は棘下筋・小円筋と一緒に外旋も助ける。神経支配は腋窩神経で、上腕骨外科頸の骨折などで傷つくことがある。",
+     "reference": "Deltoid muscle（Wikipedia英語版）https://en.wikipedia.org/wiki/Deltoid_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士・作業療法士国家試験 解説【午後問題66～70】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM070/",
+     "title": "59PM070｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B070",
+     "title": "第59回PT国試 午後第70問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+     "title": "Latissimus dorsi muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
+     "title": "Infraspinatus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deltoid_muscle",
+     "title": "Deltoid muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps",
+     "title": "Biceps（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "大円筋（内旋）と小円筋（外旋）は名前が似ているのに作用が逆。また三角筋は部位で作用が分かれ、前部は内旋、後部は外旋の補助になる。",
+   "memory_tip": "上腕骨の前側（小結節・小結節稜）に付く筋は腕を内側へ回し、後ろ側（大結節）に付く筋は外側へ回す、と停止部の位置から作用を考える。"
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "am",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "画像診断／頭部CTとMRI",
+    "脳卒中／急性期の画像"
+   ],
+   "stem": "頭部MRIと比較したとき、頭部CTで正しいのはどれか。",
+   "choices": [
+    "被ばくしない。",
+    "短時間で撮影できる。",
+    "脳幹部の病巣がわかりやすい。",
+    "脳出血の診断には有効でない。",
+    "急性期の脳梗塞の診断に有用である。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "頭部CTはX線を使う検査で、MRIより短い時間で撮影できる。このため、急いで出血の有無を確かめたい救急の場面でまず使われやすい。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CTはX線を使うので被ばくがある。被ばくしないのはMRI（磁場と電波を使う）のほう。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "CTは短時間で頭部全体を撮影できる。MRIは信号を集めて画像を作るのに時間がかかり、撮影時間はCTより長い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脳幹のまわり（後頭蓋窩）は厚い頭蓋底の骨に囲まれ、CTでは骨による写りの乱れ（アーチファクト）が出やすい。脳幹の病巣はMRIのほうがよく分かる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "急性期の脳出血は、CTで白く（高吸収域として）はっきり写る。CTは脳出血の診断に有効で、脳卒中が疑われたときに出血を確かめるためにまず使われる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発症して間もない脳梗塞は、CTでは変化がはっきりしないことが多い（中〜大きな梗塞が低吸収域として見えてくるのは発症後数時間〜半日ほどたってから）。早い段階の梗塞をとらえるのはMRIの拡散強調画像（DWI）。"
+     }
+    ],
+    "key_points": [
+     "CTの長所：短時間で撮れる、急性期の出血が白く写る。短所：被ばくがある、後頭蓋窩（脳幹・小脳）は骨の影響で見にくい。",
+     "MRIの長所：被ばくがない、脳幹など軟らかい組織の違いがよく分かる、拡散強調画像で超急性期の脳梗塞が分かる。短所：撮影に時間がかかる、体内の金属などで受けられない人がいる。",
+     "脳出血＝CTで高吸収域（白）、発症早期の脳梗塞＝MRI拡散強調画像で高信号。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "急性期脳梗塞の画像所見",
+     "note": "大きな梗塞でも発症直後の数時間はCTの変化が乏しく、出始めの所見は脳溝や島皮質の不明瞭化、皮髄境界の消失、中大脳動脈が白く写る所見（dense MCA sign）などのわずかなもの。中〜大きな梗塞は発症後6〜12時間ほどで低吸収域として見えてくる。小さなラクナ梗塞はCTに写らずMRIでしか分からないことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「虚血性脳卒中」https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/虚血性脳卒中"
+    },
+    {
+     "topic": "CTと被ばく",
+     "note": "CTは診断で患者が受ける放射線のかなりの部分を占める検査で、できるだけ少ない線量で撮るのが原則。繰り返し撮るほど被ばく量が増える。単純CTは脳の急性出血を見つける目的で使われる。",
+     "reference": "MSD Manual Professional Version \"Computed Tomography (CT)\" https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/computed-tomography-ct"
+    },
+    {
+     "topic": "MRIの特徴",
+     "note": "MRIは軟部組織のコントラストが細かく分かるので、頭蓋内や脊髄の病変ではCTより好まれる。一方で撮影時間がCTより長く、費用も高く、どこでもすぐ使えるとは限らない。拡散強調画像は早期の脳虚血・梗塞を見つける目的で使われる。",
+     "reference": "MSD Manual Professional Version \"Magnetic Resonance Imaging (MRI)\" https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging-mri"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A086",
+     "title": "第61回PT国試 午前第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM086/",
+     "title": "61AM086｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/虚血性脳卒中",
+     "title": "MSDマニュアル プロフェッショナル版「虚血性脳卒中」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/computed-tomography-ct",
+     "title": "MSD Manual Professional \"Computed Tomography (CT)\"",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging-mri",
+     "title": "MSD Manual Professional \"Magnetic Resonance Imaging (MRI)\"",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Computed_tomography_of_the_head",
+     "title": "Computed tomography of the head（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「急性期の脳梗塞」と「脳出血」を入れ替えたひっかけに注意。急性期にCTを撮るのは、梗塞を見つけるためというより、出血がないかを確かめるため。",
+   "memory_tip": "CTは「速い・出血は白・被ばくあり」、MRIは「遅い・細かい・被ばくなし・早期梗塞はDWI」と、対にして整理する。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "薬理学／NSAIDs",
+    "薬理学／抗血小板薬"
+   ],
+   "stem": "アスピリンの主作用はどれか。",
+   "choices": [
+    "抗菌",
+    "催眠",
+    "止血",
+    "鎮咳",
+    "鎮痛"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "アスピリンは非ステロイド性抗炎症薬（NSAIDs）で、プロスタグランジンを作る酵素（COX）を止めて、痛み・熱・炎症を抑える。選択肢の中で主作用に当たるのは鎮痛なので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アスピリンに細菌を抑える作用はない。抗菌作用をもつのはペニシリン系などの抗菌薬。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "眠りを誘う作用はない。催眠作用はベンゾジアゼピン系などの睡眠薬がもつ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "逆。少ない量のアスピリンは血小板が固まるのを抑える（抗血小板作用）ので、血が止まりにくくなる。出血は注意すべき副作用で、この作用は脳梗塞や心筋梗塞の再発予防に使われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "咳を抑える作用はない。鎮咳薬にはコデインやデキストロメトルファンなどがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "COXを阻害してプロスタグランジンの合成を抑え、痛みをやわらげる。解熱・抗炎症とならぶ主な作用で、添付文書の効能にも頭痛・腰痛・関節痛などの鎮痛が並ぶ。"
+     }
+    ],
+    "key_points": [
+     "アスピリン＝NSAIDs。主作用は鎮痛・解熱・抗炎症（COX阻害でプロスタグランジン合成を抑える）。",
+     "少ない量では抗血小板薬として使う（COX-1を阻害しトロンボキサンA2を減らす）。止血ではなく、出血しやすくなる方向。",
+     "主な副作用：消化性潰瘍・消化管出血、出血傾向、アスピリン喘息。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低用量アスピリン（抗血小板薬）",
+     "note": "狭心症・心筋梗塞・脳梗塞やTIAなどで、血栓・塞栓ができるのを抑える目的で使う。血小板のCOX-1を不可逆的に止め、トロンボキサンA2の合成を減らして血小板凝集を抑える。手術や抜歯の前に休薬が検討されるのは、出血量が増えるおそれがあるため。リハビリ場面でも、内出血や鼻出血などに気をつける。",
+     "reference": "バイアスピリン錠100mg 添付文書（KEGG MEDICUS）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047330"
+    },
+    {
+     "topic": "アスピリンの副作用と禁忌",
+     "note": "消化性潰瘍、アスピリン喘息（またはその既往）、出産予定日12週以内の妊婦などには使わない。重い副作用に消化管出血・頭蓋内出血などの出血、消化性潰瘍、喘息発作、ショックなどがある。15歳未満の水痘・インフルエンザではライ症候群との関係から、原則として使わない。",
+     "reference": "アスピリン原末「マルイシ」添付文書（KEGG MEDICUS）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056379"
+    },
+    {
+     "topic": "NSAIDsの作用のしくみ",
+     "note": "NSAIDsはCOXを阻害し、炎症や痛覚過敏に関わるプロスタグランジンを減らす。解熱は、視床下部に働いて熱を逃がしやすくすることによる。一方で、消化性潰瘍や消化管出血などの胃腸の副作用に注意が必要で、消化性潰瘍のある人には使わない。",
+     "reference": "アスピリン原末「マルイシ」添付文書（KEGG MEDICUS）https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056379"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A087",
+     "title": "第61回PT国試 午前第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM087/",
+     "title": "61AM087｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056379",
+     "title": "アスピリン原末「マルイシ」添付文書（KEGG MEDICUS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047330",
+     "title": "バイアスピリン錠100mg 添付文書（KEGG MEDICUS）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血液に作用する」と覚えていると、止血と取り違えやすい。アスピリンの血液への作用は、血を固まりにくくする方向。",
+   "memory_tip": "量で役割が分かれると整理する：ふつうの量は痛み止め・熱さまし、少ない量は血栓予防（血を固まりにくくする）。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "救急医学／一次救命処置（BLS）",
+    "救急医学／心停止の判断"
+   ],
+   "stem": "一次救命処置で最初に確認するのはどれか。",
+   "choices": [
+    "意識",
+    "血圧",
+    "呼吸",
+    "脈拍",
+    "対光反射"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "一次救命処置では、周囲の安全を確かめたあと、まず肩をたたいて呼びかけ、反応（意識）があるかを確かめる。選択肢の中で最初に確認するのは意識なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "安全確認の次に、肩を軽くたたきながら大声で呼びかけ、反応の有無を見る。反応がない（または迷う）ときは、応援を呼んで119番通報とAEDを頼む。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一次救命処置では血圧は測らない。反応と、普段どおりの呼吸があるかで、胸骨圧迫を始めるかを決める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "呼吸の確認は大事だが、反応の確認と119番通報・AEDの依頼のあとに行う。胸と腹の動きを見て、10秒以内で判断する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "市民が行う一次救命処置では脈拍の確認は求められていない。医療従事者は頸動脈の脈を確かめることがあるが、脈の触知は医療従事者にも難しく、それで胸骨圧迫の開始を遅らせてはいけない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "対光反射は瞳孔の反射を見る神経の診察で、一次救命処置の手順には入っていない。"
+     }
+    ],
+    "key_points": [
+     "BLSの順番：安全確認 → 反応（意識）の確認 → 応援・119番通報・AED依頼 → 呼吸の確認（10秒以内）→ 普段どおりの呼吸がなければ胸骨圧迫 → AED。",
+     "心停止の判断は「反応がない」＋「普段どおりの呼吸がない（判断に迷う）」で行う。脈拍・血圧は使わない。",
+     "胸骨圧迫は胸骨の下半分を、約5cm（6cmを超えない）、1分間に100〜120回。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸の確認と死戦期呼吸",
+     "note": "反応がなければ、胸と腹の動きを見て呼吸を確かめる。呼吸がない、普段どおりでない、または判断に迷うときは心停止とみなし、すぐ胸骨圧迫を始める。10秒近く見ても分からないときも「迷う」として扱う。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020」第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "胸骨圧迫の質",
+     "note": "胸骨の下半分を、深さ約5cm（6cmを超えない）、1分間に100〜120回のテンポで押し、押すたびに胸を元の高さまで戻す。中断はできるだけ短くし、人が複数いれば1〜2分ごとを目安に交代する。人工呼吸の技術と意思があれば、30回の圧迫と2回の人工呼吸を組み合わせる。",
+     "reference": "日本蘇生協議会「JRC蘇生ガイドライン2020」第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "対光反射",
+     "note": "目に光を当てると瞳孔が縮む反射で、求心路は視神経、遠心路は動眼神経。脳幹の働きを見る診察で、救命処置の最初の判断には使わない。",
+     "reference": "第61回PT・OT国試 午前86～90の解説（明日へブログ）https://asitahe.com/61ptot86-90national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A088",
+     "title": "第61回PT国試 午前第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM088/",
+     "title": "61AM088｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "実際の手順の一番はじめは「周囲の安全確認」だが、選択肢にないので、傷病者について最初に確かめる「意識（反応）」を選ぶ。「呼吸」は2番目の確認項目なので迷いやすい。",
+   "memory_tip": "「安全 → 反応 → 通報・AED → 呼吸 → 圧迫」と、確かめる順に声に出して並べて覚える。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "整形外科学／骨端症・骨壊死",
+    "整形外科学／好発年齢と性別"
+   ],
+   "stem": "成人男性に好発するのはどれか。",
+   "choices": [
+    "Ferinberg病",
+    "Kienböck病",
+    "Osgood-Schlatter病",
+    "Perthes病",
+    "Sever病"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Kienböck病は手の月状骨が壊死してつぶれる病気で、手をよく使う青壮年の男性に多い。ほかの4つは子ども〜思春期に起こる病気なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "公式の問題文の表記は「Ferinberg病」で、Freiberg病（フライバーグ病）を指すと考えられる。中足骨頭（第2中足骨に多い）の骨壊死で、10〜20歳ごろの若い女性に多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "月状骨の血流が悪くなって壊死し、平たくつぶれていく病気。手を使う仕事をする青壮年の男性に多く、手首の痛み・腫れ、握力低下、動きの悪さが出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脛骨粗面の骨端症で、膝蓋腱に繰り返し引っぱられて起こる。走る・跳ぶスポーツをする成長期（10〜15歳ごろ）の男子に多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿骨頭の阻血性壊死（骨頭の骨端の血流障害）。幼児〜学童期（おおむね4〜8歳）の男児に多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "踵骨の骨端（成長軟骨）の骨端症で、かかとに繰り返しかかる負担で起こると考えられている。成長期（10歳前後）の、スポーツをする子どもに多い。"
+     }
+    ],
+    "key_points": [
+     "成人（青壮年男性）に多い：Kienböck病（月状骨）。",
+     "子ども〜思春期に多い：Perthes病（大腿骨頭・4〜8歳ごろの男児）、Osgood-Schlatter病（脛骨粗面・成長期の男子）、Sever病（踵骨・10歳前後）、Freiberg病（第2中足骨頭・思春期の女子）。",
+     "骨端症・骨壊死は「部位・年齢・性別」をセットで覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Kienböck病（月状骨軟化症）",
+     "note": "月状骨はまわりのほとんどが軟骨で覆われ、血流が乏しいため壊死しやすい。はじめはX線やMRIで月状骨の写り方が変わり、進むと平たくつぶれる。手を多く使う青壮年の男性に多いが、女性や高齢者にもみられる。",
+     "reference": "日本整形外科学会「キーンベック病」https://www.joa.or.jp/public/sick/condition/kienbock_disease.html"
+    },
+    {
+     "topic": "Perthes病",
+     "note": "大腿骨頭の骨端の血流が途絶えて骨が壊死し、その後に血管が入りこんで修復される過程で骨頭が弱くなる。4〜8歳ごろに多く、男児は女児の3〜5倍ほど多い（資料によって比率の書き方が違う）。",
+     "reference": "Wikipedia英語版「Legg–Calvé–Perthes disease」https://en.wikipedia.org/wiki/Legg%E2%80%93Calv%C3%A9%E2%80%93Perthes_disease"
+    },
+    {
+     "topic": "Osgood-Schlatter病とSever病（牽引型の骨端症）",
+     "note": "どちらも成長期の骨端に、繰り返し負担がかかって起こる。Osgood-Schlatter病は膝蓋腱がつく脛骨粗面の牽引による骨端症、Sever病は踵骨の成長軟骨の骨端症。Osgood-Schlatter病は男子に多い。Sever病は男児に多いとする解説が多いが、男女ともに起こると書く資料もある。",
+     "reference": "Wikipedia英語版「Osgood–Schlatter disease」https://en.wikipedia.org/wiki/Osgood%E2%80%93Schlatter_disease、「Sever's disease」https://en.wikipedia.org/wiki/Sever%27s_disease"
+    },
+    {
+     "topic": "Freiberg病",
+     "note": "中足骨頭の骨壊死で、第2中足骨に多い。10〜20歳ごろに多く、診断される人の約8割が女性とされる。中足骨の骨幹と成長板の境目に小さな骨折がくり返され、骨頭への血流が悪くなることが原因と考えられている。",
+     "reference": "Wikipedia英語版「Freiberg disease」https://en.wikipedia.org/wiki/Freiberg_disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-08a_01.pdf",
+     "title": "第61回理学療法士国家試験 午前問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A089",
+     "title": "第61回PT国試 午前第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM089/",
+     "title": "61AM089｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/kienbock_disease.html",
+     "title": "キーンベック病（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Freiberg_disease",
+     "title": "Freiberg disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Legg%E2%80%93Calv%C3%A9%E2%80%93Perthes_disease",
+     "title": "Legg–Calvé–Perthes disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Osgood%E2%80%93Schlatter_disease",
+     "title": "Osgood–Schlatter disease（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sever%27s_disease",
+     "title": "Sever's disease（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1の「Ferinberg病」は公式の問題文そのままの表記で、Freiberg病のことと読む。性別だけを見ると男子に多い病気が多いので、「成人」という年齢の条件で絞り込む。",
+   "memory_tip": "5つのうち手の骨はKienböck病だけ。「手をよく使う大人の手首」と結びつけると、残りの下肢の病気（股・膝・かかと・足先）は成長期と整理しやすい。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "脊髄損傷／疫学",
+    "リハビリテーション医学／高齢者の外傷"
+   ],
+   "stem": "外傷性脊髄損傷で正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "腰髄損傷が最も多い。",
+    "高齢者が増加している。",
+    "労働災害の受傷は増加している。",
+    "発生頻度は人口100万人当たり約100人/年である。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "日本の外傷性脊髄損傷は、高齢者が平らな所で転んで頸髄を傷める例が増え、受傷年齢の中心が高齢者に移っている。2018年の全国調査では受傷年齢の中央値が70歳で、70歳代が最も多かったので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "男性に多い。2018年の全国調査で男女比は3:1。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "最も多いのは頸髄損傷。2018年の全国調査では88.1%が頸髄損傷だった（1990〜92年の調査でも頸髄とそれより下の比は3:1）。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "1990年の調査では受傷時の平均年齢が48.5歳だったが、2018年の調査では中央値70歳・70歳代が最多になった。平らな所での転倒が最も多い原因（38.6%）で、年齢が上がるほどその割合が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "増えているのは高齢者の転倒による受傷で、労働災害による受傷が増えているわけではない（安全対策などにより減少傾向とされる）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "人口100万人当たり年間約49人（2018年の全国調査）。1990〜92年の調査では約40人で、どちらも100人よりずっと少ない。"
+     }
+    ],
+    "key_points": [
+     "2018年の全国調査：発生率は100万人当たり年間49人、受傷年齢の中央値70歳、男女比3:1、頸髄損傷88.1%。",
+     "原因の1位は平らな所での転倒（38.6%）、2位は交通事故（20.1%）。10代ではスポーツが最多。",
+     "かつて（1990年ごろ）は交通事故が最多で若い人にも多かったが、今は高齢者の転倒による不全損傷が中心。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2018年 外傷性脊髄損傷全国調査",
+     "note": "日本脊髄障害医学会が約30年ぶりに行った全国調査で、回収率は74.4%。Frankel分類ではD（46.3%）が最も多く、次がC（33.0%）で、不全損傷が多い。高齢化とともに、発生率・頸髄損傷の割合・転倒による不全損傷が増えているとまとめられている。",
+     "reference": "Miyakoshi N, et al. Spinal Cord 2021;59:626-634（要約のみ確認）https://doi.org/10.1038/s41393-020-00533-0、日本脊髄障害医学会「全国脊損発生調査について」https://www.jascol.jp/nationwide_survey/index.html"
+    },
+    {
+     "topic": "1990〜1992年の全国調査（比較の基準）",
+     "note": "3年間の調査で、発生率は100万人当たり年間40.2人、頸髄とそれより下の損傷の比は3:1。予防の重点は、若い人のスポーツとバイク事故、大人の交通事故、高齢者の転倒とされた。1990年単年では男女比4.3:1、受傷時の平均年齢48.5歳で、交通事故が最も多い原因だった。",
+     "reference": "Shingu H, et al. Paraplegia 1995;33:183-8（要約のみ確認）https://doi.org/10.1038/sc.1995.42、Shingu H, et al. Paraplegia 1994;32:3-8（要約のみ確認）https://doi.org/10.1038/sc.1994.2"
+    },
+    {
+     "topic": "年代による受傷原因の違い",
+     "note": "2018年の調査では、平らな所での転倒の割合は年齢が上がるほど高く、10代ではスポーツによる受傷が最も多かった（43.2%）。1990〜92年の調査でも、予防の重点は若い人のスポーツ・バイク事故、大人の交通事故、高齢者の転倒とされていた。年代ごとに予防の的が違うことを押さえておくと、疫学の選択肢を判断しやすい。",
+     "reference": "Miyakoshi N, et al. Spinal Cord 2021;59:626-634（要約のみ確認）https://doi.org/10.1038/s41393-020-00533-0、Shingu H, et al. Paraplegia 1995;33:183-8（要約のみ確認）https://doi.org/10.1038/sc.1995.42"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/61ptot86-90national-examanation-am/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 解説【午前問題86～90】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-A090",
+     "title": "第61回PT国試 午前第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61AM090/",
+     "title": "61AM090｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41393-020-00533-0",
+     "title": "A nationwide survey on the incidence and characteristics of traumatic spinal cord injury in Japan in 2018（Spinal Cord 2021、PubMed抄録で確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jascol.jp/nationwide_survey/index.html",
+     "title": "全国脊損発生調査について（日本脊髄障害医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1038/sc.1995.42",
+     "title": "A nationwide epidemiological survey of spinal cord injuries in Japan from January 1990 to December 1992（Paraplegia 1995、PubMed抄録で確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/sc.1994.2",
+     "title": "Spinal cord injuries in Japan: a nationwide epidemiological survey in 1990（Paraplegia 1994、PubMed抄録で確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "発生頻度の数字は、古い調査の約40人と新しい調査の約49人があり、資料によって書き方が違う。どちらでも「約100人」は誤り。",
+   "memory_tip": "「高齢の男性が、平らな所で転んで、首（頸髄）を傷める」という一つの人物像にまとめると、性別・部位・年齢・原因の選択肢をまとめて判断できる。"
+  }
+ ]
+}

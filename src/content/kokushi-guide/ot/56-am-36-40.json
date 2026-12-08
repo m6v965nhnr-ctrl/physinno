@@ -1,0 +1,613 @@
+{
+ "prof": "ot",
+ "exam": 56,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "臨床医学／腕神経叢損傷",
+    "解剖学／交感神経と脊髄神経"
+   ],
+   "stem": "腕神経叢損傷について正しいのはどれか。",
+   "choices": [
+    "上腕骨骨頭の下方偏位が出現する。",
+    "分娩麻痺は腕神経叢損傷ではない。",
+    "上位型は前腕の回外が可能である。",
+    "下位型の麻痺では手指の運動障害はない。",
+    "近位引き抜き損傷では交感神経機能障害がある。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。腕神経叢損傷で三角筋や棘上筋などの肩の筋が麻痺すると、腕の重みを支えられず、上腕骨頭が下にずれる（下方亜脱臼）。2〜5は、分娩麻痺・上位型・下位型・引き抜き損傷の基本的な特徴を逆に書いている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肩の外転筋や腱板（三角筋・棘上筋など）が働かなくなると、関節窩に骨頭を引きつけておけず、腕の重みで骨頭が下にずれる。肩周りの筋の麻痺で下方亜脱臼が起こり、肩の痛みの原因にもなると報告されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "分娩麻痺（分娩時の腕神経叢麻痺）は、出産のときに頭と肩が引き離される力で神経が伸ばされて起こる、腕神経叢損傷の代表例。上位型が多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上位型（C5・C6が中心、Erb型）では、上腕二頭筋や回外筋が弱くなり、肩の挙上・肘の屈曲とともに前腕の回外力が落ちる。腕を体の横で内側にひねり、前腕を回内した姿勢になりやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下位型（C8・T1、Klumpke型）では、手首・手指の屈筋と手の内在筋が麻痺するので、手指の運動障害が中心になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脊髄から根が引き抜かれる近位（節前）損傷でも、上肢へ行く交感神経の線維は、根より先の脊髄神経に合流するので、上肢の発汗などは保たれるとされる。交感神経の症状であるHorner徴候（まぶたが下がる・瞳が小さくなる）は、T1の根まで抜けたときに出るもので、近位引き抜き損傷に共通する特徴ではない。"
+     }
+    ],
+    "key_points": [
+     "肩の筋（三角筋・棘上筋）の麻痺 → 上腕骨頭の下方亜脱臼。",
+     "上位型（C5・6、Erb）＝肩の挙上・肘の屈曲・前腕の回外が障害。下位型（C8・T1、Klumpke）＝手指の運動障害。",
+     "分娩麻痺も腕神経叢損傷。上位型が多い。",
+     "Horner徴候はT1の引き抜きの目印。上肢の発汗は、節前（引き抜き）損傷では保たれるのが基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "節前損傷（引き抜き）と節後損傷の違い",
+     "note": "節前損傷は根が脊髄から抜けたもので、自然回復は期待できず、神経移行術などが検討される。節後損傷は末梢側の損傷で、程度によっては手術なしで機能が戻ることもある。画像では、根の欠損や外傷性髄膜瘤が節前損傷を示す所見になる。T1まで抜けた例ではHorner徴候が出る。",
+     "reference": "Szaro P, et al. Magnetic resonance imaging of the brachial plexus. Part 2: Traumatic injuries. Eur J Radiol Open 2022（PMC本文を確認）https://doi.org/10.1016/j.ejro.2022.100397"
+    },
+    {
+     "topic": "型ごとの症状と頻度（日本整形外科学会）",
+     "note": "上位型は肩の挙上と肘の屈曲ができず、回旋や回外の力も落ちる。下位型は手首・手指の屈筋と手の内在筋が麻痺する。成人では全型が最も多く、分娩麻痺では上位型が約8割。神経根の引き抜き損傷ではHorner徴候がみられることがある。",
+     "reference": "日本整形外科学会「腕神経叢損傷」https://www.joa.or.jp/public/sick/condition/brachial_plexus_injury.html（本文を確認）"
+    },
+    {
+     "topic": "麻痺した肩の下方亜脱臼",
+     "note": "肩周りの筋が麻痺すると、肩甲上腕関節が下にずれ（下方亜脱臼）、慢性の肩の痛みの原因になる。腕神経叢麻痺で三角筋・棘上筋が麻痺した例に、僧帽筋移行術などで安定させる手術が行われている。脳卒中後の肩の亜脱臼と同じく、腕の重みを支える工夫が大切になる。",
+     "reference": "Werthel JD, Elhassan B. Hand Surg Rehabil 2022 https://doi.org/10.1016/j.hansur.2018.06.006 ／ Rühmann O, et al. Oper Orthop Traumatol 2008 https://doi.org/10.1007/s00064-008-1225-y（どちらも要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou36-40national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A036",
+     "title": "OTカコモン 第56回午前36",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A036.html",
+     "title": "理由で解く 作業療法士 第56回午前36",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/brachial_plexus_injury.html",
+     "title": "腕神経叢損傷（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.ejro.2022.100397",
+     "title": "Szaro P, et al. Magnetic resonance imaging of the brachial plexus. Part 2: Traumatic injuries（Eur J Radiol Open 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3171/jns.2006.105.6.835",
+     "title": "Bertelli JA, Ghizoni MF. J Neurosurg 2006（全型麻痺の根の評価）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.hansur.2018.06.006",
+     "title": "Werthel JD, Elhassan B. Biomechanical bases for tendon transfers at the shoulder（Hand Surg Rehabil 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00064-008-1225-y",
+     "title": "Rühmann O, et al. 腕神経叢麻痺に対する僧帽筋移行術（Oper Orthop Traumatol 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gray_ramus_communicans",
+     "title": "Gray ramus communicans（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brachial_plexus_injury",
+     "title": "Brachial plexus injury（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「引き抜き損傷＝Horner徴候」という知識だけで○にしやすい。Horner徴候はT1まで抜けたときの顔・目の症状で、上肢の交感神経機能（発汗など）はむしろ保たれる、という2点を分けて考える。",
+   "memory_tip": "上位型は「肩と肘（と回外）」、下位型は「手」。Horner徴候は「T1が抜けた」サイン、と根の高さで整理する。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "保健医療福祉／障害者総合支援法",
+    "義肢装具学／補装具費支給制度"
+   ],
+   "stem": "障害者の日常生活及び社会生活を総合的に支援するための法律〈障害者総合支援法〉における補装具費支給制度で18歳未満のみが対象となるのはどれか。",
+   "choices": [
+    "座位保持椅子",
+    "側弯矯正装具",
+    "電動車椅子（リクライニング・ティルト式普通型）",
+    "歩行器（六輪型）",
+    "ロフストランドクラッチ"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。出題当時（2021年）の補装具の種目では、座位保持椅子・起立保持具・頭部保持具・排便補助具の4つが身体障害児（18歳未満）だけの種目だった。装具・電動車椅子・歩行器・歩行補助つえは、大人も子どもも対象。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "座位保持椅子は、発達期の子どもが座った姿勢を保って食事や学習をするための椅子で、出題当時は児のみの種目だった。なお、その後の制度改正で種目が整理され、現在の児のみの種目は起立保持具と排便補助具になっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "側弯矯正装具は「装具」の一つで、身体障害者・児の両方が対象。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "電動車椅子（リクライニング・ティルト式普通型を含む）は、身体障害者・児の両方が対象。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "歩行器（六輪型など）は、身体障害者・児の両方が対象。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ロフストランドクラッチは「歩行補助つえ」に入り、身体障害者・児の両方が対象（T字状・棒状のつえは補装具の対象外）。"
+     }
+    ],
+    "key_points": [
+     "出題当時の児のみの種目は4つ：座位保持椅子・起立保持具・頭部保持具・排便補助具。",
+     "「座位保持装置」は者・児共通、「座位保持椅子」は児のみ（当時）。名前が似ているので注意。",
+     "現在は種目が見直され、児のみは起立保持具と排便補助具（厚生労働省のページで確認）。古い問題は出題年の制度で考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "補装具費支給制度の種目（現在）",
+     "note": "厚生労働省のページでは、身体障害者・児共通の種目として、義肢、装具、姿勢保持装置、視覚障害者安全つえ、義眼、眼鏡、補聴器、車椅子、電動車椅子、歩行器、歩行補助つえ（T字状・棒状のものを除く）、重度障害者用意思伝達装置などを挙げ、児のみの種目は起立保持具と排便補助具としている。対象は補装具を必要とする障害者・障害児・難病患者等。",
+     "reference": "厚生労働省「補装具費支給制度の概要」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html（本文を確認）"
+    },
+    {
+     "topic": "歩行補助つえの範囲",
+     "note": "補装具の「歩行補助つえ」は、ロフストランドクラッチや多脚つえなどで、身体障害者・児の両方が対象。一方、T字状や棒状の一般的なつえは補装具の種目から除かれている。同じ「つえ」でも、補装具に入るものと入らないものがある。",
+     "reference": "厚生労働省「補装具費支給制度の概要」（「歩行補助つえ（T字状・棒状のものを除く）」の記載を確認）https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html ／ 多脚つえが歩行補助つえに入ることは、厚生労働省 補装具評価検討会 第64回 資料1-1（令和6年度基準額改定案）https://www.mhlw.go.jp/content/001212323.pdf で確認。ロフストランドクラッチが歩行補助つえに入ることは解説サイトの記載による。"
+    },
+    {
+     "topic": "改正で変わった種目（座位保持椅子→姿勢保持装置）",
+     "note": "出題当時の児のみの種目は4つだったが、その後の見直しで、座位を保つ装置は者・児共通の「姿勢保持装置」にまとめられ、児のみの種目は起立保持具と排便補助具になった。過去問を解くときは出題年の制度で考え、実務では最新の告示で確認する。",
+     "reference": "厚生労働省「補装具費支給制度の概要」（現在の種目を確認）https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html ／ 出題当時の4種目は解説サイト3つの記載で一致（告示の旧版は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou36-40national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A037",
+     "title": "OTカコモン 第56回午前37",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A037.html",
+     "title": "理由で解く 作業療法士 第56回午前37",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html",
+     "title": "補装具費支給制度の概要（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「座位保持装置」と「座位保持椅子」の取り違え。また、制度が改正されているので、最新の一覧だけを覚えていると、この問題の正答の理由が分からなくなる。",
+   "memory_tip": "児のみの種目は「子どもの発達を支える道具（座る・立つ・頭を支える・排便）」と考えると思い出しやすい。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "臨床医学／異常歩行",
+    "神経内科学／運動失調・パーキンソン病"
+   ],
+   "stem": "疾患または症候と異常歩行の組合せで正しいのはどれか。",
+   "choices": [
+    "運動失調―酩酊歩行",
+    "フレイル―すくみ足歩行",
+    "Parkinson病―はさみ脚歩行",
+    "脳卒中片麻痺―踵足歩行",
+    "総腓骨神経麻痺―分回し歩行"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。運動失調（小脳性など）では、足を広げ、体が左右に揺れて、酔っぱらったような歩き方（酩酊歩行）になる。2〜5は、歩き方と疾患の組合せが入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "運動失調では、歩幅やリズムが一定にならず、足幅を広くとって左右によろめく歩き方になる。これを酩酊歩行（失調性歩行）という。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "すくみ足はParkinson病の特徴で、歩き始めや方向転換、狭い出入り口などで足が床に張りついたように出なくなる。フレイルでは、歩く速さの低下が評価項目の一つになっている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "はさみ脚歩行は、股関節の内転筋の痙縮で両脚が交差する歩き方で、痙直型脳性麻痺や痙性対麻痺でみられる。Parkinson病は小刻み歩行・すくみ足・突進現象が特徴。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳卒中片麻痺では、麻痺した脚を外側へ弧を描くように振り出す分回し歩行がみられる。踵足歩行は、下腿三頭筋（底屈筋）の麻痺や弱さで起こり、脛骨神経麻痺や二分脊椎などでみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "総腓骨神経麻痺では、足首を背屈できず足先が垂れる（下垂足）ので、膝を高く上げて歩く鶏歩になる。分回し歩行は片麻痺の特徴。"
+     }
+    ],
+    "key_points": [
+     "酩酊歩行＝運動失調（小脳性など）。",
+     "すくみ足・小刻み歩行・突進現象＝Parkinson病。",
+     "はさみ脚歩行＝痙直型脳性麻痺・痙性対麻痺。分回し歩行＝脳卒中片麻痺。",
+     "鶏歩＝総腓骨神経麻痺（背屈筋が働かない）。踵足歩行＝下腿三頭筋の麻痺（底屈筋が働かない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Parkinson病の歩行",
+     "note": "小刻みにすり足で歩き、歩幅と速さが落ちる。病気が進むと、だんだん前のめりに速くなる歩き方（加速歩行）や、すくみ足が目立つ。すくみ足は歩き始めや方向転換、出入り口、緊張した場面で起こりやすく、多くは1分未満で終わる。",
+     "reference": "Parkinsonian gait（Wikipedia英語版）https://en.wikipedia.org/wiki/Parkinsonian_gait（本文を確認）"
+    },
+    {
+     "topic": "総腓骨神経麻痺と下垂足",
+     "note": "総腓骨神経が傷つくと、足首の背屈ができなくなり、歩くときに足先が垂れて引きずる（下垂足）。足の甲から下腿外側の感覚も鈍くなる。足先を床に引っかけないように膝を高く上げる歩き方が鶏歩で、短下肢装具で背屈を補う。",
+     "reference": "Common fibular nerve（Wikipedia英語版）https://en.wikipedia.org/wiki/Common_fibular_nerve ／ Steppage gait（同）https://en.wikipedia.org/wiki/Steppage_gait（どちらも本文を確認）"
+    },
+    {
+     "topic": "フレイルの評価（Friedの基準）",
+     "note": "Friedの基準は、意図しない体重減少、疲れやすさ、筋力低下、歩く速さの低下、活動量の低下の5項目。3項目以上でフレイル、1〜2項目でプレフレイルとされる。すくみ足のような特定の歩き方の型ではなく、歩行速度が指標になる。",
+     "reference": "Frailty syndrome（Wikipedia英語版）https://en.wikipedia.org/wiki/Frailty_syndrome（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou36-40national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A038",
+     "title": "OTカコモン 第56回午前38",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A038.html",
+     "title": "理由で解く 作業療法士 第56回午前38",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1097/BPO.0b013e3181d4117d",
+     "title": "Huh K, et al. Development of calcaneal gait without prior triceps surae lengthening（J Pediatr Orthop 2010）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parkinsonian_gait",
+     "title": "Parkinsonian gait（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gait_abnormality",
+     "title": "Gait abnormality（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve",
+     "title": "Common fibular nerve（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frailty_syndrome",
+     "title": "Frailty syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "鶏歩（背屈筋の麻痺）と踵足歩行（底屈筋の麻痺）は逆の筋の問題。「足首を上げられない」のが鶏歩、「足首を下に押せない」のが踵足歩行。",
+   "memory_tip": "異常歩行は「どの筋（どの神経）が働かないか」で考える。背屈できない→足先が引っかかる→膝を高く上げる（鶏歩）。底屈できない→蹴り出せず踵で歩く（踵足歩行）。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "作業療法評価学／研究法",
+    "根拠に基づく医療（EBM）／エビデンスレベル"
+   ],
+   "stem": "エビデンスレベルが最も高いのはどれか。",
+   "choices": [
+    "症例報告",
+    "コホート研究",
+    "症例対照研究",
+    "ランダム化比較試験",
+    "非ランダム化比較試験"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。ランダム化比較試験（RCT）は、対象者をくじ引きのように無作為に群へ分けるので、知られていない要因も含めて群の偏りを小さくでき、個々の研究の中では最もエビデンスレベルが高い。選択肢の中では、RCT＞非ランダム化比較試験＞コホート研究＞症例対照研究＞症例報告の順になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "症例報告は、比べる相手の群を持たない記述的な報告で、選択肢の中では最もエビデンスレベルが低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "コホート研究は、要因のある群とない群をその後の経過で追う観察研究。群分けが無作為でないので、RCTより低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "症例対照研究は、病気になった人とならなかった人を比べ、過去にさかのぼって要因を調べる観察研究。多くの分類でコホート研究より下に置かれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "RCTは無作為に割り付けるため、交絡（結果に影響する別の要因）や選び方の偏りを抑えられる。どの分類でも、個々の研究デザインとしては最上位（システマティックレビュー・メタアナリシスの次）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非ランダム化比較試験は、比べる群はあるが割り付けが無作為でないため、偏りが入りうる。RCTより1段低い。"
+     }
+    ],
+    "key_points": [
+     "上から：システマティックレビュー・メタアナリシス＞RCT＞非ランダム化比較試験＞コホート研究＞症例対照研究＞症例報告・症例集積＞専門家の意見。",
+     "RCTの強みは「無作為割付」で、未知の要因まで群の間でそろえられること。",
+     "観察研究（コホート・症例対照）は、介入研究（RCT・非ランダム化比較試験）より低い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エビデンスの階層（Oxford CEBMの分類）",
+     "note": "Oxford CEBMの分類では、1aがRCTのシステマティックレビュー、1bが個々のRCT、2a・2bがコホート研究、3a・3bが症例対照研究、4が症例集積、5が専門家の意見。数字が小さいほど高い。",
+     "reference": "Hierarchy of evidence（Wikipedia英語版）https://en.wikipedia.org/wiki/Hierarchy_of_evidence（本文を確認。CEBM原典はアクセスできず未確認）"
+    },
+    {
+     "topic": "USPSTFの分類（1989年）",
+     "note": "Ⅰ：適切なRCTが少なくとも1件、Ⅱ-1：無作為化のない比較試験、Ⅱ-2：コホート研究や症例対照研究、Ⅱ-3：時系列研究など、Ⅲ：専門家の意見・記述研究。非ランダム化比較試験がコホート研究より上に置かれている。",
+     "reference": "根拠に基づく医療（Wikipedia日本語版）https://ja.wikipedia.org/wiki/根拠に基づく医療 ／ Hierarchy of evidence（英語版）（どちらも本文を確認）"
+    },
+    {
+     "topic": "システマティックレビュー・メタアナリシスの位置づけ",
+     "note": "エビデンスの階層では、同じ問いについての複数の研究（特にRCT）をまとめたシステマティックレビュー・メタアナリシスが最上位に置かれることが多い。ただし、メタアナリシスを常に頂点に置くことには批判もある。この問題の選択肢には含まれないので、個々の研究デザインの中で最上位のRCTが正答になる。",
+     "reference": "Hierarchy of evidence（Wikipedia英語版）https://en.wikipedia.org/wiki/Hierarchy_of_evidence（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou36-40national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A039",
+     "title": "OTカコモン 第56回午前39",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A039.html",
+     "title": "理由で解く 作業療法士 第56回午前39",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hierarchy_of_evidence",
+     "title": "Hierarchy of evidence（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/根拠に基づく医療",
+     "title": "根拠に基づく医療（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "分類表によって番号の付け方が違う（Ⅰ〜Ⅵ、1a〜5、Ⅰ・Ⅱ-1〜Ⅲ など）。番号を丸暗記するより「無作為か」「比べる群があるか」「前向きか後ろ向きか」の順番で並べる方が確実。",
+   "memory_tip": "「まとめ（SR）→くじ引き（RCT）→くじなし比較→追いかける（コホート）→さかのぼる（症例対照）→1例（症例報告）」の順。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "精神障害作業療法学／認知機能評価",
+    "評価学／統合失調症の評価尺度"
+   ],
+   "stem": "ワーキング・メモリを測定する検査が含まれているのはどれか。",
+   "choices": [
+    "BACS〈The Brief Assessment of Cognition in Schizophrenia〉",
+    "LASMI〈Life Assessment Scale for the Mentally Ill〉",
+    "SCSQ〈Social Cognition Screening Questionnaire〉",
+    "SMSF〈Inventory Scale for Mood and Sense of Fatigue〉",
+    "WHO-DAS 2.0〈WHO disability assessment schedule 2.0〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1（公式）。BACS（統合失調症認知機能簡易評価尺度）は、言語性記憶・ワーキングメモリ・運動機能・言語流暢性・注意と情報処理速度・遂行機能を測る検査で、ワーキングメモリは数字を並べ替えて答える課題（数字順列課題）で測る。2・4・5は認知機能の検査ではなく、生活・気分・障害の評価尺度。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BACSは統合失調症の認知機能を短時間で測る検査で、ワーキングメモリの課題（数字を小さい順に並べ替えて答える）を含む。日本語版（BACS-J）も信頼性・妥当性が確かめられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "LASMI（精神障害者社会生活評価尺度）は、日常生活・対人関係・労働または課題の遂行・持続性と安定性・自己認識の5つの面から、地域での生活のしづらさを評価する尺度。認知機能の検査ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "SCSQ（社会認知スクリーニング質問紙）は、短い場面の話を聞いて答える形式で、心の理論・メタ認知・敵意バイアスなどの社会認知を測る。公式の正答は1のみで、SCSQは×とされている（ただし下の注意を参照）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SMSF（気分と疲労のチェックリスト）は、今の気分や疲れの感じ方を本人が記入する自記式の尺度で、認知機能の検査ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WHO-DAS 2.0は、ICFに基づいて、認知・可動性・セルフケア・人との交流・日常活動・社会参加の6領域で、生活上の困難（障害）の程度を評価する。認知の領域は「理解とコミュニケーション」を本人に聞く質問で、ワーキングメモリを測る検査課題ではない。"
+     }
+    ],
+    "key_points": [
+     "BACS＝統合失調症の認知機能検査。言語性記憶・ワーキングメモリ・運動機能・言語流暢性・注意と情報処理速度・遂行機能。",
+     "LASMI＝社会生活（5側面）、WHO-DAS 2.0＝ICFに基づく障害（6領域）、SMSF＝気分と疲労、SCSQ＝社会認知。",
+     "「検査（課題を解く）」か「評価尺度（生活や気分を評定する）」かで分けると選びやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BACS（日本語版 BACS-J）",
+     "note": "統合失調症の外来患者で、BACS-Jの合成得点は、言語性記憶・ワーキングメモリ・運動速度・言語流暢性・注意・遂行機能の全ての主要項目と相関し、信頼性も確かめられた。短時間で実施できる認知機能の評価として、臨床や研究で使われている。",
+     "reference": "Kaneda Y, et al. Psychiatry Clin Neurosci 2007 https://doi.org/10.1111/j.1440-1819.2007.01725.x（要約のみ確認）"
+    },
+    {
+     "topic": "BACSとLASMIを組み合わせた評価",
+     "note": "日本の統合失調症の外来患者を対象にした認知リハビリテーションのランダム化比較試験では、認知機能をBACS、社会生活機能をLASMIで評価した。介入群ではBACSの処理速度・遂行機能、LASMIの対人関係・労働の項目が改善した。認知機能と社会生活を、別々の尺度で測る例として押さえておく。",
+     "reference": "Iwata K, et al. Psychiatr Rehabil J 2017 https://doi.org/10.1037/prj0000232（要約のみ確認）"
+    },
+    {
+     "topic": "WHO-DAS 2.0",
+     "note": "WHOが作った、病気の種類を問わず使える健康と障害の評価で、ICFの「活動と参加」に直接対応する。認知（理解とコミュニケーション）、可動性、セルフケア、人との交流、生活活動（家事・余暇・仕事・学校）、社会参加の6領域からなる。臨床でも一般の人の調査でも使える。",
+     "reference": "WHO「WHO Disability Assessment Schedule 2.0」https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou36-40national-examanation-am/",
+     "title": "第56回（R3）作業療法士国家試験 解説【午前問題36～40】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A040",
+     "title": "OTカコモン 第56回午前40",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A040.html",
+     "title": "理由で解く 作業療法士 第56回午前40",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "国試プラス 第56回作業療法士国家試験 午前1〜50",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1440-1819.2007.01725.x",
+     "title": "Kaneda Y, et al. Brief assessment of cognition in schizophrenia: validation of the Japanese version（Psychiatry Clin Neurosci 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1111/pcn.12181",
+     "title": "Kanie A, et al. Construct validity of the Social Cognition Screening Questionnaire (Japanese version)（Psychiatry Clin Neurosci 2014）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/srep22500",
+     "title": "Pu S, et al. Social cognition and prefrontal hemodynamic responses during a working memory task in schizophrenia（Sci Rep 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1037/prj0000232",
+     "title": "Iwata K, et al. Efficacy of cognitive rehabilitation using computer software with individuals living with schizophrenia（Psychiatr Rehabil J 2017）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule",
+     "title": "WHO Disability Assessment Schedule 2.0（WHO）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "hold",
+   "trap": "WHO-DAS 2.0には「認知」の領域があるので○にしやすいが、これは生活上の理解・コミュニケーションの困難を尋ねる質問で、ワーキングメモリを測る課題ではない。",
+   "memory_tip": "BACSの「C」はCognition（認知）。認知の検査はBACS、社会生活はLASMI、と頭文字で区別する。"
+  }
+ ]
+}

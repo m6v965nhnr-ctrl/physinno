@@ -1,0 +1,525 @@
+{
+ "prof": "pt",
+ "exam": 57,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp220421-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "義肢装具学／下腿義足のアライメント",
+    "臨床医学／切断の理学療法"
+   ],
+   "stem": "75歳の男性。糖尿病により右下腿切断。義足歩行練習時に右膝の膝折れを起こしそうな不安定感を訴えた。考えられる原因はどれか。2つ選べ。",
+   "choices": [
+    "初期屈曲角が過大である。",
+    "初期内転角が不足している。",
+    "右股関節の屈曲可動域制限がある。",
+    "右膝関節の伸展筋力が低下している。",
+    "ソケットが足部に対し後方に位置しすぎている。"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "下腿義足で膝が折れそうになるのは、立脚初期に膝を曲げる力（屈曲モーメント）が大きくなりすぎるか、それに逆らう大腿四頭筋が弱いとき。ソケットの初期屈曲角が大きすぎること（1）と、膝伸展筋力の低下（4）が原因になるので、正答は1と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ソケットを前に傾ける角度（初期屈曲角）が大きすぎると、膝が床反力の作用線より前に出て、踵接地からの荷重で膝が曲がる方向へ強く押される。そのため膝折れしそうな不安定感が出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "初期内転角は前額面（左右方向）のアライメント。不足すると膝の左右の揺れ（ラテラルスラスト）や断端の圧迫感など、左右方向の問題につながる。前後方向の膝折れの原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "股関節の屈曲が制限されると、遊脚期に足を前に出しにくくなり、ぶん回しや骨盤の引き上げなどの代償が出る。立脚期の膝折れには直接つながらない。膝折れに関わりやすいのは、逆の股関節屈曲拘縮（伸展制限）のほう。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "下腿切断では膝関節が残っており、立脚初期に膝を支えるのは大腿四頭筋。伸展筋力が落ちていると、荷重で膝が曲がるのを止められず、膝折れ感が出る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ソケットが足部に対して後方にあると、膝は伸展方向に押され、反張膝ぎみになる。膝折れ感が出やすいのは、ソケットが足部に対して前方にありすぎるとき。"
+     }
+    ],
+    "key_points": [
+     "下腿義足の膝折れ感：初期屈曲角の過大、ソケットが足部に対して前方すぎる（＝足部が後方すぎる）、大腿四頭筋の筋力低下。",
+     "反対に、初期屈曲角の不足やソケットが後方すぎる（＝足部が前方すぎる）と、膝は伸展方向に押され反張膝ぎみになる。",
+     "初期内転角は前額面の調整で、膝折れ（矢状面）とは別の問題。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿義足の矢状面アライメントと膝の動き",
+     "note": "ソケットを前に傾ける（屈曲させる）と、膝の中心が床反力より前に出て、立脚初期の膝屈曲が起こりやすくなる。ソケットを伸展側にすると、立脚期を通して膝は伸びやすくなる。ソケットを前に移す（足部を後ろに移す）ことも同じく膝屈曲を促し、後ろに移す（足部を前に移す）と膝伸展を促す。適度な初期屈曲は、立脚初期の自然な膝屈曲と断端前面の荷重のために付ける。",
+     "reference": "University of Oklahoma Health Sciences Center 歩行解析教材「Prosthetic alignment changes」https://ouhsc.edu/bserdac/dthompso/web/gait/pobmk/CHANGES.HTM"
+    },
+    {
+     "topic": "前額面のアライメントとラテラルスラスト",
+     "note": "下腿義足では、荷重のたびに膝が外側へ揺れる（ラテラルスラスト）ことがある。ソケットの内転角や、足部に対するソケットの内外側の位置を変えると、この揺れや歩きやすさが変わったという報告がある。前額面の調整は、左右の安定性や断端の圧迫感に関わる。",
+     "reference": "松原裕幸ほか「前額面上および水平面上での歩容改善機能を有する義足パーツの開発」兵庫県立福祉のまちづくり工学研究所報告集 平成16年度 https://assistech.hwc.or.jp/pdf/research/2004/2004.4-2.pdf"
+    },
+    {
+     "topic": "大腿義足との違い",
+     "note": "大腿義足では膝関節そのものがないため、膝継手のアライメント（膝継手の位置や初期屈曲角）が立脚期の膝折れに直結する。大腿義足のアライメントを悪くした事例では、立脚期の膝の屈曲角度や関節モーメントが大きく変わった。下腿義足では自分の膝と大腿四頭筋が残るので、筋力も膝折れの要因に入る点が違う。",
+     "reference": "山本敬三ほか「大腿義足の継手のアライメント調整が歩行時の衝撃吸収メカニズムに及ぼす影響（ケース・スタディ）」北翔大学生涯スポーツ学部研究紀要 第7号 2016 https://hokusho.repo.nii.ac.jp/record/2229/files/%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%817-19-%E5%B1%B1%E6%9C%AC.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A011",
+     "title": "第57回PT国試 午前第11問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ouhsc.edu/bserdac/dthompso/web/gait/pobmk/CHANGES.HTM",
+     "title": "Prosthetic alignment changes（University of Oklahoma Health Sciences Center 歩行解析教材）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://assistech.hwc.or.jp/pdf/research/2004/2004.4-2.pdf",
+     "title": "前額面上および水平面上での歩容改善機能を有する義足パーツの開発（兵庫県立福祉のまちづくり工学研究所）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://hokusho.repo.nii.ac.jp/record/2229/files/%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%817-19-%E5%B1%B1%E6%9C%AC.pdf",
+     "title": "大腿義足の継手のアライメント調整が歩行時の衝撃吸収メカニズムに及ぼす影響（北翔大学 研究紀要, 2016）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢5は「前方」と「後方」の入れ替え。ソケットが後方にあるのは、膝が伸びる側（反張膝）の原因になる。前後を足部の位置で言い換えると、ソケット前方＝足部後方、と逆になる点にも注意。初期屈曲角の「不足」でも膝折れする、と説明している資料もあるが、力学的には不足は膝を伸ばす側に働くので、過大のほうが膝折れの原因と整理する。",
+   "memory_tip": "膝を曲げる側に働くもの（ソケットの前傾が強い・ソケットが前）と、膝を伸ばす力の不足（四頭筋の弱さ）が膝折れ、とペアで考える。逆向きは全部、反張膝側。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "運動学／てこと力のモーメント",
+    "運動学／肘関節屈筋"
+   ],
+   "stem": "図の前腕と手を支える肘関節屈筋の力Fはどれか。ただし、Cos 45°≒0.71とする。",
+   "choices": [
+    "約20 kgw",
+    "約25 kgw",
+    "約30 kgw",
+    "約35 kgw",
+    "約40 kgw"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "肘（支点）まわりの力のモーメントのつり合いで解く。荷重側は4 kgw×25 cm＝100 kgw・cm。筋力Fのうち前腕に直角な成分はF×cos45°なので、F×0.71×4 cm＝100 から F≒35.2 kgw。正答は4（約35 kgw）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "20 kgwでは、20×0.71×4≒57 kgw・cmにしかならず、荷重のモーメント100 kgw・cmに足りない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "25 kgwでは、25×0.71×4≒71 kgw・cmで足りない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "30 kgwでは、30×0.71×4≒85 kgw・cmで足りない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "35 kgwでは、35×0.71×4≒99 kgw・cmで、荷重のモーメント100 kgw・cmとほぼつり合う。計算値F≒35.2 kgwに最も近い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "40 kgwでは、40×0.71×4≒114 kgw・cmで、つり合いより大きくなる。"
+     }
+    ],
+    "key_points": [
+     "力のモーメント＝力×（支点から力の作用線までの垂直距離）。斜めの力は、腕に直角な成分だけがモーメントになる。",
+     "つり合いの式：F×cos45°×4 cm＝4 kgw×25 cm。",
+     "力点が支点に近いので、筋は荷重よりずっと大きな力を出す必要がある（第3のてこ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "力のモーメント（トルク）とつり合い",
+     "note": "トルクの大きさは τ＝rF sinθ（rは支点から力の作用点までの距離、θは力とその線がなす角）。止まっている物体では、支点まわりの時計回りと反時計回りのトルクの和が0になる（つり合いの第2条件）。この問題では、Fと前腕のなす角が45°なので、sin45°＝cos45°≒0.71を掛ける。",
+     "reference": "OpenStax College Physics 2e「9.2 The Second Condition for Equilibrium」https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium"
+    },
+    {
+     "topic": "てこの種類と身体",
+     "note": "支点・力点・荷重点の並びで、てこを3種に分ける。肘屈曲のように「支点―力点―荷重点」の順に並ぶのが第3のてこで、力では損をするが、動く距離と速さでは得をする。肘屈筋は付着部が肘関節に近いので、手に持つ重さの何倍もの筋力が必要になる。",
+     "reference": "OpenStax College Physics 2e「9.2 The Second Condition for Equilibrium」https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium（トルクの定義部分。てこの分類は一般的な運動学の内容）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A012",
+     "title": "第57回PT国試 午前第12問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium",
+     "title": "OpenStax College Physics 2e 9.2 The Second Condition for Equilibrium",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "cos45°を掛け忘れると F＝100÷4＝25 kgw となり、選択肢2を選んでしまう。距離は、支点から荷重点までの25 cmを使う（力点から荷重点までの長さではない）。",
+   "memory_tip": "「斜めの力は、腕に直角な成分だけが回す力になる」と覚え、まず荷重側のモーメント（力×距離）を出してから筋側の式を立てる。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "運動器障害理学療法／脛骨高原骨折の術後",
+    "物理療法／極超短波の禁忌"
+   ],
+   "stem": "76歳の女性。脛骨高原骨折。転倒して受傷し、人工骨を用いた手術を施行された。術後のエックス線写真（別冊No. 4）を別に示す。術後の理学療法で正しいのはどれか。",
+   "choices": [
+    "術後翌日から極超短波治療を行う。",
+    "術後翌日から足関節自動運動を行う。",
+    "術後翌日から膝関節伸展の等張性筋力増強練習を行う。",
+    "術後2週からCPMを行う。",
+    "術後2週から全荷重歩行を行う。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "術後早期は、骨折部に負担をかけずにできる運動から始める。足関節の自動運動は骨折部から離れた関節の運動で、ふくらはぎの筋ポンプで静脈の流れを助け、深部静脈血栓症の予防にもなる。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "エックス線写真でプレートとスクリューが入っている。極超短波などのジアテルミーは体内の金属を過度に温め、周りの組織にやけどを起こすおそれがあるので、金属のある部位には使わない。術後早期の炎症のある時期に温めるのも適さない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "足関節は骨折部・固定部から離れており、動かしても骨折部に負担がかからない。足関節の底背屈は下腿の筋ポンプを働かせ、深部静脈血栓症の予防に役立つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "術翌日から膝を動かしながら抵抗をかける等張性の運動は、関節面の骨折部に負担をかける。早期は、膝を動かさない等尺性の大腿四頭筋収縮（パテラセッティングなど）から始める。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "関節内骨折では、こわばりを防ぐため関節可動域練習はできるだけ早く始める。CPMを使う場合も術後早期から行うのが一般的で、2週まで待つ理由はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脛骨高原は体重を受ける関節面で、早すぎる荷重は整復した関節面の再陥没を招く。免荷から部分荷重へ進め、骨癒合を確かめてから全荷重にする。全荷重の時期は資料や施設で幅があるが、術後2週は早すぎる。"
+     }
+    ],
+    "key_points": [
+     "脛骨高原骨折の術後：早期から関節可動域練習と等尺性の大腿四頭筋練習。荷重は免荷→部分荷重→全荷重と段階的に。",
+     "足関節の自動運動は術翌日から行え、深部静脈血栓症の予防になる。",
+     "金属インプラントのある部位に、極超短波・超短波などのジアテルミーは使わない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脛骨高原骨折の術後理学療法",
+     "note": "術後の理学療法を調べた系統的レビューでは、関節可動域練習はできるだけ早く始めることが勧められている。荷重の時期はもっとも意見が分かれる点で、部分荷重を4〜6週ほど続けてから全荷重に進める方法が多いが、早期荷重を支持する報告も増えている。CPMはよく使われるが、成績が良くなるという裏づけははっきりしない。",
+     "reference": "Iliopoulos E, Galanis N. Physiotherapy after tibial plateau fracture fixation: A systematic review of the literature. SAGE Open Med. 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7576901/"
+    },
+    {
+     "topic": "深部静脈血栓症（DVT）の予防",
+     "note": "低リスクの患者では、歩行、または歩けなければ定期的に下肢を動かすことが勧められ、1時間に10回ほどの足関節背屈でおそらく十分とされる。人工関節置換術や股関節骨折の手術は高リスクに入り、間欠的空気圧迫法や薬による予防も検討される。下肢の手術後は、長く動かない状態を避けることが基本。",
+     "reference": "MSDマニュアル プロフェッショナル版「深部静脈血栓症（DVT）の予防」https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/末梢静脈疾患/深部静脈血栓症-dvt-の予防"
+    },
+    {
+     "topic": "ジアテルミー（極超短波・超短波）と金属",
+     "note": "ジアテルミーの電磁場は、体内の金属（骨のピン、埋め込み電極、歯の詰め物、金属の縫合糸など）に電流を生じて過度に温め、周りの組織にやけどを起こすおそれがある。骨折の術後で金属が入っている部位には使わない。ペースメーカーなどの埋め込み機器がある人にも注意が必要。",
+     "reference": "U.S. FDA Inspection Guides「Diathermy」https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/diathermy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A013",
+     "title": "第57回PT国試 午前第13問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7576901/",
+     "title": "Physiotherapy after tibial plateau fracture fixation: A systematic review of the literature（SAGE Open Medicine, 2020）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/diathermy",
+     "title": "Diathermy（U.S. FDA Inspection Guides）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/末梢静脈疾患/深部静脈血栓症-dvt-の予防",
+     "title": "深部静脈血栓症（DVT）の予防（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「CPM」「全荷重」に「術後2週から」という時期がついているのがひっかけ。CPM（可動域）は遅すぎ、全荷重は早すぎ、と逆向きにずれている。",
+   "memory_tip": "術後早期は「骨折部から遠い関節は動かす、骨折部の関節は荷重せず等尺性から、金属には温熱をかけない」と3つに分けて考える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q13-1.webp"
+   ]
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "スポーツ理学療法／野球肘（内側型）",
+    "運動学／投球動作の相"
+   ],
+   "stem": "13歳の男子。7歳から野球を始め、中学生から投手となった。投球動作中に右肘に痛みを感じるようになり、病院を受診した。理学療法評価時、肘関節の外反ストレステストを実施したところ、肘関節の内側に疼痛が誘発された。痛みが出現する動作はどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "成長期の投手で、外反ストレステストで肘の内側が痛むので、内側型の野球肘（内側上顆の障害など）を考える。肘の内側を引っぱる外反ストレスが最も大きくなるのは、肩が最大外旋して腕が後ろに残る後期コッキング期から加速期で、図の4にあたる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "両手を頭上に上げるワインドアップ期。ボールはまだグラブの中で、肘に外反の力はほとんどかからない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足を上げてバランスをとる時期（ワインドアップの終わり）。投球側の腕に外反の負荷はまだかからない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "踏み出しながら腕を下から後ろへ引く早期コッキング期。肩はまだ最大外旋に達しておらず、肘の外反ストレスはピーク前。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "踏み出し足が着地し、体幹が先に回って腕が後ろに残り、肩が最大外旋する後期コッキング期〜加速期。肩が外旋から内旋へ切り返す時に、肘には強い外反ストレスがかかり、内側の靱帯や内側上顆が引っぱられて痛む。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ボールを離した後のフォロースルー期。肘の外反ストレスは小さくなり、腕を減速させる負荷（肩の後方など）が中心になる。"
+     }
+    ],
+    "key_points": [
+     "内側型野球肘は外反ストレス（牽引）で起こり、外反ストレステストで内側に痛みが出る。",
+     "外反ストレスが最大になるのは、肩最大外旋（MER）前後の後期コッキング期〜加速期初期。",
+     "成長期の投球障害は、投球の中止と肘の安静が治療の基本。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "投球動作の相",
+     "note": "投球はワインドアップ期→早期コッキング期（踏み出し足の着地まで）→後期コッキング期（肩最大外旋まで）→加速期（ボールリリースまで）→減速期→フォロースルー期に分けて見る。後期コッキング期から加速期の肘外反ストレスは、内側の野球肘を起こした投手で高いと報告されている。肩が外旋から内旋へ高速で切り返す時に、肘の外反ストレスが最大になる。",
+     "reference": "戸川侑大ほか「大学野球選手における肩関節回旋筋力と投球時肘外反ストレスの関係」第19回新潟医療福祉学会学術集会抄録 https://nsg.repo.nii.ac.jp/record/4922/files/040_w1901.pdf"
+    },
+    {
+     "topic": "肩最大外旋角度と投球障害",
+     "note": "投球中の肩と肘にかかる力学的ストレスは、肩の最大外旋角度と関係すると考えられている。足部接地時の肩外旋角度や、肩外旋可動域が最大外旋角度と相関したという研究があり、過度な最大外旋を防ぐことが投球障害の予防で大切とされる。",
+     "reference": "宮下浩二ほか「投球動作の肩最大外旋角度に相関する要因」体力科学 57(1):141-150, 2008 https://www.jstage.jst.go.jp/article/jspfsm/57/1/57_1_141/_article/-char/ja（抄録のみ確認）"
+    },
+    {
+     "topic": "野球肘",
+     "note": "成長期にボールを投げすぎることで起こる肘の障害で、肘の外側（骨どうしがぶつかり、骨や軟骨がはがれる）、内側（靱帯・腱・軟骨の障害）、後方（骨・軟骨の障害）に分けられる。投球中や投球後の痛み、肘の動きの制限が出る。投球の中止と肘の安静が大切で、無理を続けると手術が必要になることもある。",
+     "reference": "日本整形外科学会「野球肘」https://www.joa.or.jp/public/sick/condition/baseball_elbow.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A014",
+     "title": "第57回PT国試 午前第14問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://nsg.repo.nii.ac.jp/record/4922/files/040_w1901.pdf",
+     "title": "大学野球選手における肩関節回旋筋力と投球時肘外反ストレスの関係（第19回新潟医療福祉学会学術集会抄録）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspfsm/57/1/57_1_141/_article/-char/ja",
+     "title": "投球動作の肩最大外旋角度に相関する要因（体力科学, 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/baseball_elbow.html",
+     "title": "野球肘（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図3（早期コッキング期）と図4（後期コッキング期）を見分ける。腕を後ろに引いているだけでなく、踏み出し足が着地して肩が最大外旋しているのが図4。",
+   "memory_tip": "「肩が一番後ろに倒れた（最大外旋した）瞬間に、肘の内側が一番引っぱられる」と、肩と肘をセットで考える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q14-1.webp"
+   ]
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "脊髄損傷／機能残存レベルと移乗",
+    "日常生活活動／トランスファーボード"
+   ],
+   "stem": "脊髄損傷患者のトランスファーボードを用いたベッドから車椅子への移乗動作を図に示す。この動作を獲得目標とする機能残存レベルはどれか。",
+   "choices": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "図は、上腕三頭筋が使えないため肘を伸ばした位置でロックして体を支え、トランスファーボードを使ってベッドから車椅子へ移っている。上腕三頭筋（C7）が働かず、手関節背屈筋（C6）は働くレベルで、ボードを使えば自力移乗が目標になるのはC6。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "C4では上肢の筋がほとんど働かず、移乗は全介助（リフトなど）。移動は顎などで操作する電動車椅子になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "C5では三角筋・上腕二頭筋で肩と肘の屈曲はできるが、手関節背屈と肘伸展ができず、上肢で体を支えきれない。ボードを使っても介助が必要。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "C6では手関節背屈筋（橈側手根伸筋）や大胸筋・広背筋などの肩まわりの筋が働く。上腕三頭筋は働かないが、肩の筋で肘を伸展位にロックして体を支え、ボードを使えば平らな面の移乗が自立しうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "C7では上腕三頭筋が働き、プッシュアップがしっかりできるので、ボードなしでの移乗自立が目標になる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "C8では指の屈筋も働き、上肢機能はC7よりさらに高い。ボードなしの移乗が自立し、条件によっては床からの移乗も目標になる。"
+     }
+    ],
+    "key_points": [
+     "C6：手関節背屈あり、肘伸展（上腕三頭筋）なし。トランスファーボードを使った平らな面の移乗が目標。",
+     "C7：上腕三頭筋が働き、プッシュアップでボードなしの移乗が自立。",
+     "C5以上：移乗は介助（C5はボードがあっても介助が必要）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄損傷の残存レベル別の機能目標",
+     "note": "国際的な臨床ガイドラインの表では、C6は平らな面の移乗が「自立〜一部介助」で、トランスファーボードが必要な道具に挙がっている。C5は「介助があればボードを使えることもある」、C7・C8は移乗自立（でこぼこの面では介助が要ることもある）とされる。実際にはC7・C8でも移乗が自立しているのは54〜64%という報告もあり、目標は個人差が大きい。",
+     "reference": "Consortium for Spinal Cord Medicine「Outcomes Following Traumatic Spinal Cord Injury」2nd edition（Paralyzed Veterans of America）https://pva.org/wp-content/uploads/2021/09/CPG_Outcomes_07.20.pdf"
+    },
+    {
+     "topic": "髄節と主な筋（キーマッスル）",
+     "note": "C5は肘屈曲（上腕二頭筋・上腕筋）、C6は手関節背屈（橈側手根伸筋）、C7は肘伸展（上腕三頭筋）、C8は指の屈曲（深指屈筋など）が目安。C6では手関節背屈を使ったテノデーシス（腱固定）作用で物をつまむこともできる。",
+     "reference": "Consortium for Spinal Cord Medicine「Outcomes Following Traumatic Spinal Cord Injury」2nd edition, Table 3 https://pva.org/wp-content/uploads/2021/09/CPG_Outcomes_07.20.pdf"
+    },
+    {
+     "topic": "C5〜C6の移乗を助ける代償",
+     "note": "C5〜C6レベルでは、大胸筋・広背筋・三角筋など他の筋での代償や、トランスファーボードの使用で自立度を上げる。肘伸展筋・手関節伸筋・指屈筋が弱いと、移乗時に手を安定させにくい。三頭筋が働かない人の中では、若い人や不全損傷の人ほど移乗の自立度が高いとされる。",
+     "reference": "Consortium for Spinal Cord Medicine「Outcomes Following Traumatic Spinal Cord Injury」2nd edition, 2.5 Seated Activities https://pva.org/wp-content/uploads/2021/09/CPG_Outcomes_07.20.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken08_09/dl/PT_seitou.pdf",
+     "title": "第57回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/57rigaku11-15national-examanation-am/",
+     "title": "第57回理学療法士国家試験 解説【午前問題11～15】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/57-A015",
+     "title": "第57回PT国試 午前第15問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/CPG_Outcomes_07.20.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury, 2nd edition（Consortium for Spinal Cord Medicine / PVA）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「肘が伸びているから上腕三頭筋が働く＝C7」と考えるのがひっかけ。C6では三頭筋が働かないので、肩の筋の力で肘を伸展位にロックしている。ボードを使っている点もC6の手がかり。",
+   "memory_tip": "移乗の道具で区切る：C5は介助、C6はボード、C7はボードなし。三頭筋＝C7、手関節背屈＝C6の対応とセットで覚える。",
+   "figures": [
+    "/kokushi-guide/pt/57/am-q15-1.webp"
+   ]
+  }
+ ]
+}

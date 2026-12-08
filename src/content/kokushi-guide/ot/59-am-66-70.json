@@ -1,0 +1,624 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／免疫グロブリン",
+    "生理学／免疫"
+   ],
+   "stem": "免疫グロブリンで正しいのはどれか。",
+   "choices": [
+    "IgGは胎盤を透過する。",
+    "IgMは唾液に含まれる。",
+    "IgDは肥満細胞を活性化する。",
+    "IgAは血漿中に占める割合が最も多い。",
+    "T細胞が抗原の刺激を受けて産生する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。母親の体から胎盤を通って胎児へ移る抗体は、IgGだけ。生まれた赤ちゃんは、自分で十分に抗体を作れるようになるまで、この母親由来のIgGに守られる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "IgGは、胎盤を通って胎児に移る唯一の抗体。胎盤にはIgGを運ぶ受け皿（受容体）があり、これでIgGが選ばれて運ばれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "唾液・涙・初乳などの分泌液に多く、粘膜の表面で病原体の侵入を防ぐのは、分泌型のIgA。IgMは、ある病原体に初めて出会ったときに最初に作られる、大きな五量体の抗体。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肥満細胞（や好塩基球）に結合して、ヒスタミンなどを出させ、即時型（I型）アレルギーを起こすのはIgE。IgDは主に未熟なB細胞の表面にあり、血液中での働きはよく分かっていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血液中で最も多い抗体はIgGで、血清中の抗体の約75%を占める。IgAは粘膜や分泌液で主役になる抗体。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抗体（免疫グロブリン）を作るのは、B細胞が抗原の刺激で変化した形質細胞。T細胞は、B細胞を助けたり、感染した細胞を直接攻撃したりするが、抗体は作らない。"
+     }
+    ],
+    "key_points": [
+     "胎盤を通るのはIgGだけ。血液中で最も多いのもIgG（約75%）。",
+     "唾液・涙・母乳などの分泌液はIgA、最初の反応はIgM、アレルギー（肥満細胞）はIgE、B細胞の表面はIgD。",
+     "抗体を作るのは、B細胞から変わった形質細胞（T細胞ではない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "母親からの移行抗体（受動免疫）",
+     "note": "妊娠中に母親のIgGが胎盤を通って胎児へ運ばれ、生まれた後もしばらく赤ちゃんを感染から守る。胎盤ではFcRnという受容体がIgGを運ぶ。母親由来の抗体は時間とともに分解されて減っていくので、守られる期間は抗体の種類や量で変わる。",
+     "reference": "Wikipedia（英語）『Neonatal Fc receptor』https://en.wikipedia.org/wiki/Neonatal_Fc_receptor ／ 『Immunoglobulin G』https://en.wikipedia.org/wiki/Immunoglobulin_G（どちらも本文を確認）"
+    },
+    {
+     "topic": "分泌型IgAと粘膜の防御",
+     "note": "IgAは、二つがつながった形に分泌成分が付くと分泌型IgAになり、涙・唾液・汗・初乳などの粘液に含まれる主な抗体になる。鼻・眼・肺・消化管などの粘膜の表面で、微生物が入り込むのを防ぐ。血液中にも少量ある。",
+     "reference": "MSDマニュアル家庭版『獲得免疫』https://www.msdmanuals.com/ja-jp/ホーム/免疫の病気/免疫系の生物学/獲得免疫 ／ Wikipedia（英語）『Immunoglobulin A』https://en.wikipedia.org/wiki/Immunoglobulin_A（どちらも本文を確認）"
+    },
+    {
+     "topic": "B細胞・形質細胞と、IgM→IgGの順番",
+     "note": "B細胞は骨髄でつくられ、抗原に反応すると、抗体をたくさん出す形質細胞か、記憶を残すメモリー細胞に変わる。ある抗原に初めて出会ったときはIgMが作られ、同じ抗原に再び出会ったときはIgGが多く作られる。",
+     "reference": "MSDマニュアル家庭版『獲得免疫』https://www.msdmanuals.com/ja-jp/ホーム/免疫の病気/免疫系の生物学/獲得免疫（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題66～70】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM066/",
+     "title": "59AM066｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A066",
+     "title": "免疫グロブリンで正しいのはどれか。｜第59回OT国試 午前第66問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/ホーム/免疫の病気/免疫系の生物学/獲得免疫",
+     "title": "獲得免疫（MSDマニュアル家庭版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Immunoglobulin_G",
+     "title": "Immunoglobulin G（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Neonatal_Fc_receptor",
+     "title": "Neonatal Fc receptor（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Immunoglobulin_A",
+     "title": "Immunoglobulin A（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "IgAは「体の中で2番目に多い」「分泌液では主役」なので、4の「最も多い」と取り違えやすい。血液中で一番多いのはIgG。また、IgGが胎盤を通る理由を「分子が小さいから」と説明する解説もあるが、胎盤ではIgGを運ぶ専用の受容体（FcRn）が働いている、と説明する資料がある。理由まで問われたら、受容体で運ばれる、と覚えておくと安全。",
+   "memory_tip": "5つを「場所」でまとめる。血液と胎盤＝G、粘膜と分泌液＝A、最初に出る＝M、アレルギー＝E、B細胞の表面＝D。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／肝臓の機能",
+    "生理学／消化器"
+   ],
+   "stem": "肝臓の機能で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "血球の産生",
+    "胆汁の貯蔵",
+    "尿素の生成",
+    "薬物の代謝",
+    "グルカゴンの分泌"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3と4。肝臓は、たんぱく質が分解されてできる有害なアンモニアを尿素に変え（尿素回路）、薬を化学的に変化させて排出しやすい形にする（薬物の代謝）。胆汁は肝臓で「作る」が「貯める」のは胆嚢、という区別も問われている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大人の血球は骨髄（骨盤・頭の骨・背骨・胸骨など）で作られる。肝臓が血をつくる中心になるのは、骨髄ができる前の胎児の時期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胆汁を作るのは肝臓だが、貯めて濃くするのは胆嚢。食事のときに胆嚢から小腸（十二指腸）へ出される。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肝臓は尿素回路で、アンモニアを毒性の低い尿素に変える。できた尿素は血液で腎臓へ運ばれ、尿として出される。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "肝臓は薬を化学的に変化させて（代謝して）、働きをなくしたり、体の外へ出しやすい形にしたりする。有害な物質の分解（解毒）も肝臓の大事な仕事。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "グルカゴンは、膵臓のランゲルハンス島のα細胞から出されるホルモン。肝臓は分泌する側ではなく、グルカゴンを受けてグリコーゲンを分解し、血糖を上げる側。"
+     }
+    ],
+    "key_points": [
+     "肝臓の仕事＝尿素を作る、薬や毒を代謝する、胆汁を作る、糖をためて出す、たんぱく質（アルブミンなど）を作る。",
+     "胆汁は「作るのは肝臓、貯めるのは胆嚢」。",
+     "大人の造血は骨髄、グルカゴン・インスリンは膵臓。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿素回路とアンモニア",
+     "note": "尿素回路は主に肝臓で行われ、4つの酵素反応のうち一部はミトコンドリア、残りは細胞質で進む。毒性の強いアンモニアを尿素に変え、尿素は腎臓から尿に出る。肝臓の働きが大きく落ちると、アンモニアが処理しきれなくなる。",
+     "reference": "Wikipedia（英語）『Urea cycle』https://en.wikipedia.org/wiki/Urea_cycle（本文を確認）"
+    },
+    {
+     "topic": "胆嚢の働き",
+     "note": "胆嚢は、肝臓で作られた胆汁を受け取って貯め、水分などを除いて濃くしてから小腸へ出す。資料では、貯めている間に3〜10倍に濃くなるとされる。",
+     "reference": "Wikipedia（英語）『Gallbladder』https://en.wikipedia.org/wiki/Gallbladder（本文を確認）"
+    },
+    {
+     "topic": "造血の場所の移り変わり",
+     "note": "胎児では、卵黄嚢の血島から始まり、肝臓・脾臓などへ移り、骨髄ができると骨髄が中心になる。大人では、骨盤・頭蓋骨・椎骨・胸骨などの骨髄で主に血がつくられる。",
+     "reference": "Wikipedia（英語）『Haematopoiesis』https://en.wikipedia.org/wiki/Haematopoiesis（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題66～70】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM067/",
+     "title": "59AM067｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A067",
+     "title": "肝臓の機能で正しいのはどれか。｜第59回OT国試 午前第67問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/ホーム/肝臓と胆嚢の病気/肝臓と胆嚢の生物学/肝臓",
+     "title": "肝臓（MSDマニュアル家庭版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urea_cycle",
+     "title": "Urea cycle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gallbladder",
+     "title": "Gallbladder（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Haematopoiesis",
+     "title": "Haematopoiesis（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glucagon",
+     "title": "Glucagon（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "2の「胆汁」は肝臓と深く関係するので、つい○にしやすい。肝臓がするのは胆汁の「生成」で、「貯蔵」は胆嚢。1も、胎児の時期なら肝臓で血がつくられるため迷いやすいが、問題は大人の通常の働きを聞いている。",
+   "memory_tip": "「作る・変える」は肝臓、「貯める」は胆嚢、「出す（ホルモン）」は膵臓、と動詞で分けて覚える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／内分泌",
+    "生理学／ホルモンの分泌臓器"
+   ],
+   "stem": "同一の臓器から分泌されるホルモンの組合せで正しいのはどれか。",
+   "choices": [
+    "アルドステロン　エリスロポエチン",
+    "グルカゴン　ガストリン",
+    "バソプレシン　オキシトシン",
+    "パラトルモン　カルシトニン",
+    "レニン　コルチゾール"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。バソプレシン（抗利尿ホルモン）とオキシトシンは、どちらも視床下部の神経細胞で作られ、下垂体後葉から血液中に出される。ほかの組合せは、それぞれ別の臓器のホルモン。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アルドステロンは副腎皮質（球状層）、エリスロポエチンは主に腎臓から出る。どちらも腎臓・体液と関係が深いが、出る臓器は違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "グルカゴンは膵臓のランゲルハンス島α細胞、ガストリンは主に胃の幽門前庭部（と十二指腸）のG細胞から出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "どちらも視床下部の視索上核・室傍核で作られ、神経の線維を通って運ばれ、下垂体後葉から出される。バソプレシンは腎臓で水を体に戻し、オキシトシンは子宮の収縮や母乳を出すのに働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "パラトルモン（副甲状腺ホルモン）は副甲状腺、カルシトニンは甲状腺の傍濾胞細胞（C細胞）から出る。どちらも血液中のカルシウムを調節するが、働きは逆向き（パラトルモンは上げ、カルシトニンは下げる）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "レニンは腎臓の傍糸球体細胞、コルチゾールは副腎皮質（束状層）から出る。"
+     }
+    ],
+    "key_points": [
+     "下垂体後葉＝バソプレシン・オキシトシン（作るのは視床下部）。",
+     "副腎皮質＝アルドステロン・コルチゾール、腎臓＝レニン・エリスロポエチン。",
+     "パラトルモン（副甲状腺）とカルシトニン（甲状腺）は、働きが逆で臓器も違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂体後葉ホルモンの通り道",
+     "note": "バソプレシンとオキシトシンは、視床下部の視索上核・室傍核にある神経細胞で作られ、その神経の線維の先（下垂体後葉）に運ばれて貯められ、そこから血液中へ出される。前葉のホルモンが前葉の細胞そのもので作られるのとは、仕組みが違う。",
+     "reference": "Wikipedia（英語）『Posterior pituitary』https://en.wikipedia.org/wiki/Posterior_pituitary（本文を確認）"
+    },
+    {
+     "topic": "カルシウムを調節する2つのホルモン",
+     "note": "パラトルモンは副甲状腺の主細胞から出て、骨からカルシウムを溶かし出すなどして血中カルシウムを上げる。カルシトニンは甲状腺の傍濾胞細胞（C細胞）から出て、骨を壊す細胞の働きを抑え、血中カルシウムを下げる。二つは逆向きに働く。",
+     "reference": "Wikipedia（英語）『Parathyroid hormone』https://en.wikipedia.org/wiki/Parathyroid_hormone ／『Calcitonin』https://en.wikipedia.org/wiki/Calcitonin（どちらも本文を確認）"
+    },
+    {
+     "topic": "腎臓と副腎皮質のホルモン",
+     "note": "腎臓の傍糸球体細胞からレニンが出され、血圧の調節にかかわる。エリスロポエチンは主に腎臓の皮質の深い部分の細胞で作られ、赤血球を増やす（胎児期は肝臓が中心）。副腎皮質では、外側の球状層でアルドステロン、その内側の束状層でコルチゾールが作られる。",
+     "reference": "Wikipedia（英語）『Renin』https://en.wikipedia.org/wiki/Renin ／『Erythropoietin』https://en.wikipedia.org/wiki/Erythropoietin ／『Adrenal cortex』https://en.wikipedia.org/wiki/Adrenal_cortex（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題66～70】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM068/",
+     "title": "59AM068｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A068",
+     "title": "同一の臓器から分泌されるホルモンの組合せ｜第59回OT国試 午前第68問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Posterior_pituitary",
+     "title": "Posterior pituitary（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adrenal_cortex",
+     "title": "Adrenal cortex（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Erythropoietin",
+     "title": "Erythropoietin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gastrin",
+     "title": "Gastrin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_hormone",
+     "title": "Parathyroid hormone（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcitonin",
+     "title": "Calcitonin（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Renin",
+     "title": "Renin（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4はどちらも「カルシウムの調節」で、副甲状腺と甲状腺は首で隣り合っているため、同じ臓器と思い込みやすい。1と5は、組み替えると「副腎皮質どうし（アルドステロン・コルチゾール）」「腎臓どうし（レニン・エリスロポエチン）」の正しいペアになる、という作りになっている。",
+   "memory_tip": "選択肢1と5を入れ替えると正しいペアができる、と気づくと整理しやすい。後葉の2つは「作るのは視床下部、出すのは後葉」とセットで覚える。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "生理学／エネルギー代謝",
+    "運動学／METs・RMR"
+   ],
+   "stem": "エネルギー代謝で正しいのはどれか。",
+   "choices": [
+    "基礎代謝量は安静時代謝量より大きい。",
+    "安静時代謝量は体重減少により低下する。",
+    "呼吸商は糖質の燃焼が多くなると低下する。",
+    "代謝当量〈METs〉は基礎代謝量を基準にしている。",
+    "エネルギー代謝率〈RMR〉は安静時代謝量を基準にしている。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。基礎代謝量や安静時代謝量は体の大きさ（とくに筋肉などの除脂肪量）に左右されるので、体重が減ると安静時代謝量も下がる。ほかの選択肢は、大小関係や「何を基準にしているか」が逆になっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "基礎代謝量は、早朝空腹時に寝た姿勢で、目が覚めている状態で測る、生きていくのに最低限のエネルギー。座って安静にしている安静時代謝量は、これより大きい（食事摂取基準では、絶食時の座位安静時代謝量は基礎代謝量よりおよそ10%大きいとされる）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "基礎代謝量は体格で決まり、体重、とくに除脂肪量（筋肉など）と強く関係する。体重が減ると、エネルギーを使う組織が減るので、安静時代謝量も下がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "呼吸商は「出したCO₂の量÷使ったO₂の量」。糖質は1.0、脂質は約0.7、たんぱく質は約0.8。糖質を多く燃やすほど1.0に近づき、呼吸商は上がる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "METsは、座って安静にしているときの代謝量（座位安静時代謝量）を1として、その何倍かで活動の強さを表す。基礎代謝量を基準にしているのではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "エネルギー代謝率（RMR）は、活動によって増えた代謝量を、基礎代謝量で割った比。式で書くと、（活動時代謝量−安静時代謝量）÷基礎代謝量。分母（基準）は基礎代謝量。"
+     }
+    ],
+    "key_points": [
+     "大きさは、基礎代謝量 ＜ 安静時代謝量（座位）。",
+     "METsの基準は座位安静時代謝量、RMRの基準（分母）は基礎代謝量。",
+     "呼吸商：糖質1.0、たんぱく質約0.8、脂質約0.7。糖質が増えると上がる。",
+     "基礎代謝量は体格、とくに除脂肪量に強く関係する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "基礎代謝量とMETs・Af（食事摂取基準）",
+     "note": "日本人の食事摂取基準（2020年版）では、基礎代謝量を、早朝空腹時に快適な室内で、仰向けに寝て目が覚めている状態で測る最小のエネルギーとしている。METsは座位安静時代謝量の倍数、Afは基礎代謝量の倍数で、座位安静時代謝量が基礎代謝量よりおよそ10%大きいため、メッツ値×1.1≒Afとなる。基礎代謝量は体重よりも除脂肪量と強く相関する、とも書かれている。",
+     "reference": "厚生労働省『日本人の食事摂取基準（2020年版）』エネルギー https://www.mhlw.go.jp/content/10904750/000586556.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "エネルギー代謝率（RMR）",
+     "note": "RMRは、日本で提案された独自の活動強度の単位で、活動によって増えた代謝量を基礎代謝量に対する比で表す。生活時間の調査と組み合わせて、1日のエネルギー消費量を見積もる方法（RMR法）に使われてきた。国際的には、RMRという略語が安静時代謝率の意味で使われることがある、とも書かれている。",
+     "reference": "臼谷三郎「エネルギー消費量推定法，最近の動向」日本衛生学雑誌 47(5), 1992 https://www.jstage.jst.go.jp/article/jjh1946/47/5/47_5_881/_pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "1日のエネルギー消費の内訳とMETsの目安",
+     "note": "1日の総エネルギー消費量は、基礎代謝量（約60%）、食事誘発性熱産生（約10%）、身体活動（約30%）からなる。METsは静かに座っている状態を1とし、たとえば歩く・掃除機がけは約3メッツ、ゆっくりしたジョギングは6メッツとされる。",
+     "reference": "e-ヘルスネット（厚生労働省）『身体活動とエネルギー代謝』https://kennet.mhlw.go.jp/information/information/exercise/s-02-003.html ／『メッツ / METs』https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題66～70】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM069/",
+     "title": "59AM069｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A069",
+     "title": "エネルギー代謝で正しいのはどれか。｜第59回OT国試 午前第69問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/10904750/000586556.pdf",
+     "title": "日本人の食事摂取基準（2020年版）各論 エネルギー（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjh1946/47/5/47_5_881/_pdf",
+     "title": "臼谷三郎「エネルギー消費量推定法，最近の動向」日本衛生学雑誌 47(5), 1992",
+     "kind": "論文"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-004.html",
+     "title": "メッツ / METs（e-ヘルスネット、厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kennet.mhlw.go.jp/information/information/exercise/s-02-003.html",
+     "title": "身体活動とエネルギー代謝（e-ヘルスネット、厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Respiratory_quotient",
+     "title": "Respiratory quotient（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、METsとRMRの基準を入れ替えたひっかけ。また「RMR」という略語は、英語ではresting metabolic rate（安静時代謝率）の意味でも使われるため、日本のエネルギー代謝率（relative metabolic rate）と混ざりやすい。この問題の〈RMR〉は、日本独自のエネルギー代謝率のこと。安静時代謝量が基礎代謝量の何倍かは、資料により「約1.1倍」「約1.2倍」と表現が違うが、どちらでも「安静時代謝量のほうが大きい」ことは同じ。",
+   "memory_tip": "「METsは座って1、RMRは基礎で割る」。基礎代謝は寝て測るので一番小さい、と姿勢で考えると大小を間違えにくい。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学・運動学／咀嚼筋",
+    "運動学／顎関節の運動"
+   ],
+   "stem": "筋と下顎の運動の組合せで正しいのはどれか。",
+   "choices": [
+    "咬筋　下制",
+    "顎二腹筋　挙上",
+    "外側翼突筋　前突",
+    "内側翼突筋　後退",
+    "オトガイ舌筋　側方移動"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3。外側翼突筋は、下顎頭を前へ引き出して下顎を前に出す（前突）。左右が一緒に働くと前突と開口を助け、片側だけが働くと下顎を反対側へ動かす。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "咬筋は下顎を引き上げて歯をかみ合わせる（挙上＝閉口）筋。下制（口を開ける）ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "顎二腹筋は舌骨上筋群の一つで、下顎を引き下げる（下制＝開口）。舌骨を引き上げる働きもあるが、下顎の挙上ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外側翼突筋の主な働きは、下顎頭を関節のくぼみから前へ引き出して、下顎を前に出すこと（前突）。咀嚼筋の4つのうち、開口を助けるのはこの筋だけ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内側翼突筋は、咬筋と並んで下顎を引き上げる（挙上＝閉口）筋で、前突や左右の動きも助ける。下顎を後ろへ引く（後退）のは、側頭筋の後ろ側の線維。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "オトガイ舌筋は舌の筋（外舌筋）で、舌を前に突き出す。下顎を動かす筋ではない。下顎の左右の動き（側方移動）は主に外側翼突筋が担い、内側翼突筋が助ける。"
+     }
+    ],
+    "key_points": [
+     "閉口（挙上）＝咬筋・側頭筋・内側翼突筋。",
+     "開口（下制）＝顎二腹筋などの舌骨上筋群、外側翼突筋。",
+     "前突＝外側翼突筋（内側翼突筋も助ける）、後退＝側頭筋の後部線維。",
+     "側方移動＝片側の外側翼突筋（反対側へ動く）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "咀嚼筋4つの作用と神経",
+     "note": "咬筋・側頭筋・内側翼突筋・外側翼突筋の4つで、どれも三叉神経の下顎神経（V3）が支配する。咬筋・内側翼突筋は挙上、側頭筋は挙上と後退、外側翼突筋は両側で前突と開口、片側で左右の動き。",
+     "reference": "TeachMeAnatomy『The Muscles of Mastication』https://teachmeanatomy.info/head/muscles/mastication/（本文を確認）"
+    },
+    {
+     "topic": "顎二腹筋と舌骨上筋群",
+     "note": "舌骨上筋群は、どれも舌骨を引き上げ、飲み込み（嚥下）にかかわる。顎二腹筋は前腹と後腹が中間腱でつながり、下顎を引き下げ、舌骨を引き上げる。前腹は三叉神経（下顎神経の枝）、後腹は顔面神経が支配する。",
+     "reference": "TeachMeAnatomy『The Suprahyoid Muscles』https://teachmeanatomy.info/neck/muscles/suprahyoid-muscles/（本文を確認）"
+    },
+    {
+     "topic": "オトガイ舌筋と舌下神経",
+     "note": "オトガイ舌筋は下顎のオトガイ棘から起こり、舌の下側と舌骨に付く。舌を前に突き出す主な筋で、舌下神経（第12脳神経）が支配する。片側だけが働くと、舌は反対側へ向く。",
+     "reference": "Wikipedia（英語）『Genioglossus』https://en.wikipedia.org/wiki/Genioglossus（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59ptot66-70national-examanation-am/",
+     "title": "第59回（R6）理学療法士/作業療法士 共通問題解説【午前問題66～70】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A070",
+     "title": "筋と下顎の運動の組合せ｜第59回OT国試 午前第70問（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM070/",
+     "title": "59AM070｜第59回 作業療法士国家試験 過去問・解説｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/muscles/mastication/",
+     "title": "The Muscles of Mastication（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/neck/muscles/suprahyoid-muscles/",
+     "title": "The Suprahyoid Muscles（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
+     "title": "Lateral pterygoid muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle",
+     "title": "Medial pterygoid muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Temporal_muscle",
+     "title": "Temporal muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Genioglossus",
+     "title": "Genioglossus（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「翼突筋」が2つあるので、内側と外側を取り違えやすい。内側翼突筋は咬筋と同じ閉口筋、外側翼突筋は前突・開口の筋。5は「オトガイ」と付くので下顎の筋に見えるが、舌の筋。なお、外側翼突筋の上頭を閉口筋に分類する教科書もあり、上頭・下頭の役割の書き方は資料によって違う。前突が外側翼突筋の働きであることは、どの資料でも同じ。",
+   "memory_tip": "咀嚼筋4つのうち、口を閉じないのは外側翼突筋だけ。「外は前へ（前突）、側頭の後ろは後ろへ（後退）」と、位置と向きをそろえて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学・生理学／骨代謝",
+    "解剖学／骨の細胞（骨芽細胞・骨細胞・破骨細胞）"
+   ],
+   "stem": "骨代謝で正しいのはどれか。",
+   "choices": [
+    "骨芽細胞が分化して骨細胞になる。",
+    "破骨細胞は間葉系幹細胞に由来する。",
+    "骨形成が優位になると骨粗鬆症になる。",
+    "副甲状腺ホルモンは骨形成を促進する。",
+    "骨に負荷がかかると骨吸収が促進される。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "骨芽細胞は骨の基質（類骨）をつくり、その中に埋まると骨細胞になる。骨をつくる系統（骨芽細胞→骨細胞）と、骨をこわす系統（破骨細胞＝血液の細胞の仲間）を分けて覚えていれば選べる。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "骨細胞は、間葉系幹細胞から分化した骨芽細胞が、自分のつくった基質に埋まって変化した細胞。成人の骨の細胞の大部分（9割以上）を骨細胞が占める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "間葉系幹細胞から生まれるのは骨芽細胞のほう。破骨細胞は造血幹細胞に由来し、単球・マクロファージと同じ系統の前駆細胞が融合してできる多核の細胞である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨粗鬆症は、骨吸収（こわす）が骨形成（つくる）を上回り、骨量が減った状態。骨形成が優位なら骨量はむしろ増える方向になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副甲状腺ホルモン（PTH）の生理的な主な役割は、血中カルシウムを上げることで、そのために破骨細胞の働きを間接的に高めて骨吸収を進める。ただし、注射で1日1回など間欠的に与えると骨形成が上回ることが知られており（骨粗鬆症の治療薬）、資料により表現が違う。本問は生理的な作用として×と判断する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨は力学的な負荷がかかると骨形成が進む。逆に、寝たきり・不動・無重力などで負荷が減ると骨吸収が進み、骨量が減る。"
+     }
+    ],
+    "key_points": [
+     "骨芽細胞（間葉系由来）が基質に埋まると骨細胞になる。破骨細胞は造血系（単球・マクロファージ系）由来。",
+     "骨粗鬆症＝骨吸収が骨形成を上回った状態。",
+     "PTHは生理的には骨吸収を進めて血中カルシウムを上げる。間欠的な投与では骨形成が上回る（治療薬として使われる）。",
+     "負荷で骨形成↑、不動・免荷で骨吸収↑。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨細胞のはたらき（ただ埋まっているだけではない）",
+     "note": "骨細胞は成人の骨の細胞の90〜95%を占め、数十年生きる長寿の細胞。細い突起で互いにつながり、骨にかかる力を感じとるセンサーの役をする。RANKLなどを出して破骨細胞を呼び、骨のつくり替え（リモデリング）の指揮もとる。",
+     "reference": "Bonewald LF. The amazing osteocyte. J Bone Miner Res 2011 https://doi.org/10.1002/jbmr.320（PMC3179345、本文確認）"
+    },
+    {
+     "topic": "PTHの二つの顔（持続と間欠）",
+     "note": "PTHは骨吸収と骨形成の両方を刺激し、どちらが上回るかは、さらされ方で変わる。持続的に多い状態（副甲状腺機能亢進症など）では骨量が減り、1日1回の間欠的な投与では骨形成が上回る。この性質が骨粗鬆症の骨形成促進薬に利用されている。",
+     "reference": "Silva BC, Bilezikian JP. Parathyroid hormone: anabolic and catabolic actions on the skeleton. Curr Opin Pharmacol 2015 https://doi.org/10.1016/j.coph.2015.03.005（要約のみ確認）、Wein MN, Kronenberg HM. Regulation of Bone Remodeling by Parathyroid Hormone. Cold Spring Harb Perspect Med 2018 https://doi.org/10.1101/cshperspect.a031237（要約のみ確認）"
+    },
+    {
+     "topic": "負荷と骨（スクレロスチン）",
+     "note": "骨細胞はスクレロスチンという、骨形成にブレーキをかける物質を出す。力学的な負荷がかかるとスクレロスチンが減って骨形成が進み、免荷ではスクレロスチンが増えることが骨量減少の一因と考えられている。廃用による骨萎縮を防ぐために、荷重や運動が勧められる理由の一つ。",
+     "reference": "Bonewald LF. The amazing osteocyte. J Bone Miner Res 2011 https://doi.org/10.1002/jbmr.320（本文確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B051",
+     "title": "第60回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM051/",
+     "title": "60PM051｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/jbmr.320",
+     "title": "Bonewald LF. The amazing osteocyte. J Bone Miner Res 2011（PMC3179345）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/jcb.21553",
+     "title": "Bar-Shavit Z. The osteoclast: a multinucleated, hematopoietic-origin, bone-resorbing osteoimmune cell. J Cell Biochem 2007",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.coph.2015.03.005",
+     "title": "Silva BC, Bilezikian JP. Parathyroid hormone: anabolic and catabolic actions on the skeleton. Curr Opin Pharmacol 2015",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1177/0004563218759371",
+     "title": "Kenkre JS, Bassett JHD. The bone remodelling cycle. Ann Clin Biochem 2018",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「骨＝間葉系」とまとめて覚えていると、破骨細胞も間葉系と思いこみやすい。破骨細胞だけは血液の細胞の仲間。PTHは「間欠投与なら骨形成」という知識があると4に迷うが、ホルモン本来の働き（骨からカルシウムを出す）で考える。",
+   "memory_tip": "「つくる側」は間葉系（骨芽細胞→骨細胞）、「こわす側」は血液系（破骨細胞）と、2つの系統に分けて整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／関節の分類（形状）",
+    "解剖学／上肢の関節"
+   ],
+   "stem": "関節と構造の組合せで正しいのはどれか。",
+   "choices": [
+    "腕尺関節らせん関節",
+    "手根間関節鞍関節",
+    "肩甲上腕関節楕円関節",
+    "橈骨手根関節平面関節",
+    "母指手根中手関節球関節"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "腕尺関節（上腕骨滑車と尺骨の滑車切痕）は蝶番関節だが、滑車の溝がらせん状にずれているため、蝶番関節の一種である「らせん関節」に分類される。ほかの4つは関節の形がすべて入れ替えてある。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "腕尺関節は上腕骨と尺骨の間の関節で、屈伸だけを行う蝶番関節。上腕骨滑車の溝がらせん状なので、曲げ伸ばしでわずかに内外反を伴い、らせん関節とも呼ばれる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "手根骨どうしの手根間関節は、平らな面が少しすべり合う平面関節。鞍関節の代表は母指の手根中手関節（CM関節）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲上腕関節は、上腕骨頭（球）と肩甲骨の関節窩でできる球関節。関節窩が小さく浅いので可動域が大きい。楕円関節の代表は橈骨手根関節。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "橈骨手根関節は楕円関節（顆状関節）で、掌屈・背屈と橈屈・尺屈の2軸の運動ができる。平面関節ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "母指の手根中手関節（大菱形骨と第1中手骨）は鞍関節。2軸性で、対立を含む広い動きができる。球関節の代表は肩関節・股関節。"
+     }
+    ],
+    "key_points": [
+     "腕尺関節＝蝶番関節の一種のらせん関節（上腕骨と尺骨）。",
+     "橈骨手根関節＝楕円関節、母指CM関節＝鞍関節、手根間関節＝平面関節。",
+     "肩甲上腕関節＝球関節。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肘関節の構成",
+     "note": "肘関節は、ひとつの関節包の中に、腕尺関節（上腕骨滑車と尺骨の滑車切痕）と腕橈関節（上腕骨小頭と橈骨頭）を含む関節で、主な運動は屈曲・伸展。名前のとおり「腕（上腕骨）と尺骨」の関節なので、「橈骨と尺骨の関節」と取り違えないようにする。",
+     "reference": "TeachMeAnatomy「The Elbow Joint」https://teachmeanatomy.info/upper-limb/joints/elbow-joint/"
+    },
+    {
+     "topic": "肘のらせん運動",
+     "note": "腕尺関節は昔から単純な1軸の蝶番関節として扱われてきたが、CT画像から骨の形の平均を作った研究では、上腕骨の滑車の溝がらせん状であり、肘は伸展で外反、深い屈曲で内反の位置になった。この「ねじ」のような動きが、らせん関節と呼ばれる理由に当たる。",
+     "reference": "Herregodts J et al. Anatomical explanation of the screw motion of the elbow joint. J Shoulder Elbow Surg 2026 https://doi.org/10.1016/j.jse.2025.08.018（要約のみ確認）"
+    },
+    {
+     "topic": "母指CM関節（鞍関節）と不安定性",
+     "note": "母指の手根中手関節は鞍の形の関節面で、母指の広い動き（対立など）を可能にする。その反面、構造的に不安定になりやすく、痛みを伴う不安定症や変形性関節症の起こりやすい関節でもある。",
+     "reference": "Kim SH et al. Dorsoradial ligament reconstruction versus imbrication for restoring trapeziometacarpal joint stability. Sci Rep 2024 https://doi.org/10.1038/s41598-024-82714-y（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B052",
+     "title": "第60回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM052/",
+     "title": "60PM052｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/elbow-joint/",
+     "title": "The Elbow Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/wrist-joint/",
+     "title": "The Wrist Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/joints/shoulder/",
+     "title": "The Shoulder Joint（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41598-024-82714-y",
+     "title": "Kim SH et al. Dorsoradial ligament reconstruction versus imbrication for restoring trapeziometacarpal joint stability. Sci Rep 2024",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jse.2025.08.018",
+     "title": "Herregodts J et al. Anatomical explanation of the screw motion of the elbow joint. J Shoulder Elbow Surg 2026",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は、正しい関節名と正しい形の名前を、別の組へずらして並べてある（鞍関節・楕円関節・平面関節・球関節がそれぞれ別の関節の答え）。単語だけ見て「見覚えがある」で選ばない。腕尺関節は「蝶番関節」で覚えている人が多いが、らせん関節は蝶番関節の一種なので矛盾しない。",
+   "memory_tip": "手首から指へ順に、橈骨手根関節（楕円）→手根間関節（平面）→母指CM関節（鞍）と並べて覚えると、入れ替えに気づきやすい。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "生理学／味覚の伝導路"
+   ],
+   "stem": "味覚を支配する脳神経はどれか。",
+   "choices": [
+    "三叉神経",
+    "舌咽神経",
+    "迷走神経",
+    "副神経",
+    "舌下神経"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式には、2（舌咽神経）と3（迷走神経）のどちらを選んでも正解として採点された。理由は「複数の正解があるため」で、舌咽神経は舌の後ろ1/3、迷走神経は喉頭蓋や舌根の付近の味覚を伝えるので、どちらも味覚を担う脳神経に当たる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "舌の感覚と運動の神経支配",
+     "note": "舌の前2/3は、味覚が顔面神経（鼓索神経）、一般感覚が三叉神経（舌神経）。後1/3は味覚・一般感覚とも舌咽神経。舌の運動（内舌筋・外舌筋の大部分）は舌下神経で、口蓋舌筋だけは迷走神経が支配する。国試では「味覚」と「一般感覚」と「運動」を入れ替えた選択肢がよく出る。",
+     "reference": "TeachMeAnatomy「The Vagus Nerve (CN X)」https://teachmeanatomy.info/head/cranial-nerves/vagus-nerve-cn-x/、PTカコモン 第60回午後第53問 https://st-toolbox.com/pt-kakomon/q/60-B053"
+    },
+    {
+     "topic": "迷走神経のはたらき",
+     "note": "迷走神経は味覚では脇役で、舌根と喉頭蓋の付近の味覚を伝える。運動では咽頭収縮筋など咽頭の筋の多く、反回神経を通して喉頭の筋の多くを支配し、嚥下と発声に関わる。嚥下障害・嗄声と結びつけて覚えると臨床にもつながる。",
+     "reference": "TeachMeAnatomy「The Vagus Nerve (CN X)」https://teachmeanatomy.info/head/cranial-nerves/vagus-nerve-cn-x/"
+    },
+    {
+     "topic": "副神経・舌下神経は運動神経",
+     "note": "副神経（第XI脳神経）は胸鎖乳突筋と僧帽筋を、舌下神経（第XII脳神経）は舌の筋を支配する運動神経で、感覚（味覚を含む）は伝えない。",
+     "reference": "PTカコモン 第60回午後第53問 https://st-toolbox.com/pt-kakomon/q/60-B053、コクシメイク 60PM053 https://kokushimake.com/physical-therapist/q/60PM053/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B053",
+     "title": "第60回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM053/",
+     "title": "60PM053｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/cranial-nerves/vagus-nerve-cn-x/",
+     "title": "The Vagus Nerve (CN X)（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の選択肢を正解として採点する。（理由：複数の正解があるため。） 認められる解答：2 または 3",
+   "trap": "味覚の代表として顔面神経（鼓索神経・舌の前2/3）を探すと、選択肢にないため迷う。三叉神経は舌の前2/3の一般感覚（触・痛・温度）で、味覚ではない。舌下神経は舌の運動。",
+   "memory_tip": "舌の前から奥へ、顔面神経（前2/3）→舌咽神経（後1/3）→迷走神経（喉頭蓋・舌根）と、口の奥に行くほど番号の大きい脳神経になる、と並べて整理する。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／消化器（胃）",
+    "解剖学／体表・椎体レベル"
+   ],
+   "stem": "胃で正しいのはどれか。",
+   "choices": [
+    "幽門には弁がある。",
+    "胃底は噴門より下部にある。",
+    "噴門は第1腰椎レベルにある。",
+    "幽門は第11胸椎レベルにある。",
+    "胃切痕は大彎の遠位1 / 3にある。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "胃の出口（幽門）には、輪走筋が厚くなった幽門括約筋があり、粘膜とともに幽門弁をつくって十二指腸へ送る量を調節している。噴門と幽門の椎体レベルは入れ替えてあり、胃底・胃切痕の位置も誤り。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "幽門括約筋は平滑筋でできた解剖学的な括約筋で、粘膜のひだとともに幽門弁をつくる。胃の内圧が幽門の抵抗を上回ったときに、内容物が少しずつ十二指腸へ送られる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃底は噴門より上（左上）にふくらんだ部分で、立位では空気がたまりやすい。噴門より下ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "噴門（胃の入口）の高さの目安は第11胸椎。第1腰椎は幽門の高さの目安で、入れ替えてある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "幽門の高さの目安は第1腰椎（幽門平面＝transpyloric plane）。第11胸椎は噴門の目安。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胃切痕（角切痕）は大彎ではなく小彎にあり、小彎のいちばん低い所で胃体と幽門部の境目の目印になる。"
+     }
+    ],
+    "key_points": [
+     "噴門＝第11胸椎の高さ（入口）、幽門＝第1腰椎の高さ（出口）が目安。",
+     "胃底は噴門より上（左上）。",
+     "胃切痕（角切痕）は小彎にあり、胃体と幽門部の境目。",
+     "幽門には平滑筋の幽門括約筋（幽門弁）がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃の区分",
+     "note": "胃は、噴門（入口）、胃底（噴門より左上のふくらみ）、胃体（いちばん大きな部分）、幽門部（幽門前庭と幽門管）に分けられる。右上の短いカーブが小彎、左下の長いカーブが大彎で、小彎の最も低い所に角切痕がある。",
+     "reference": "TeachMeAnatomy「The Stomach」https://teachmeanatomy.info/abdomen/gi-tract/stomach/"
+    },
+    {
+     "topic": "下部食道括約筋と幽門括約筋の違い",
+     "note": "噴門側の下部食道括約筋は、はっきりした筋の輪がない「生理的な」括約筋として説明される。これに対し、幽門括約筋は平滑筋の輪が厚くなった「解剖学的な」括約筋である。胃の入口と出口で括約筋の性質が違う点は、逆流や胃排出の話につながる。",
+     "reference": "TeachMeAnatomy「The Stomach」https://teachmeanatomy.info/abdomen/gi-tract/stomach/"
+    },
+    {
+     "topic": "幽門平面（transpyloric plane）",
+     "note": "幽門平面は、腹部の体表解剖で使われる水平面で、第1腰椎の高さを通り、幽門括約筋がこの高さの目安になる。椎体レベルは体格や姿勢で変わるので、あくまで目安として覚える。",
+     "reference": "TeachMeAnatomy「The Stomach」https://teachmeanatomy.info/abdomen/gi-tract/stomach/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B054",
+     "title": "第60回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM054/",
+     "title": "60PM054｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/abdomen/gi-tract/stomach/",
+     "title": "The Stomach（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "噴門（T11）と幽門（L1）の高さを入れ替えた選択肢が2つ並んでいる。また「胃底」は名前から胃のいちばん下と思いやすいが、実際は噴門より上にある。",
+   "memory_tip": "食べ物は上から入って下へ出る、と考えて、入口の噴門が高い（T11）、出口の幽門が低い（L1）と整理する。胃底は「底」でも上にある、とセットで覚える。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／感覚器（耳）",
+    "生理学／平衡聴覚"
+   ],
+   "stem": "平衡聴覚器で正しいのはどれか。",
+   "choices": [
+    "蝸牛は内耳にある。",
+    "内リンパと外リンパは交通している。",
+    "耳管により内耳と咽頭は交通している。",
+    "骨半規管は2つの半規管で構成される。",
+    "鼓膜に付着している耳小骨はキヌタ骨である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "内耳は、聴覚の蝸牛と、平衡覚の前庭・半規管でできている。蝸牛は内耳にあるので1が正しい。ほかは、耳管がつなぐ場所（中耳）、半規管の数（3つ）、鼓膜につく耳小骨（ツチ骨）などが誤り。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "蝸牛は側頭骨の中にある内耳の一部で、渦巻き状の管の中のコルチ器が音の振動を神経の信号に変える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外リンパは骨迷路の中で膜迷路のまわりを満たし、内リンパは膜迷路の中を満たす。両者は膜（ライスネル膜・基底板など）で隔てられていて交通しない。組成も違い、内リンパはカリウムが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "耳管がつなぐのは中耳（鼓室）と咽頭（鼻咽頭）。飲み込みやあくびで開き、鼓膜の内外の気圧をそろえる。内耳ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨半規管は前・後・外側の3つで、互いにほぼ直角に配置され、頭の回転を感じとる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "鼓膜に付着するのはツチ骨。耳小骨はツチ骨→キヌタ骨→アブミ骨の順につながり、アブミ骨が前庭窓（卵円窓）にはまって内耳へ振動を伝える。"
+     }
+    ],
+    "key_points": [
+     "内耳＝蝸牛（聴覚）＋前庭・半規管（平衡覚）。",
+     "耳管は中耳と咽頭をつなぐ。",
+     "半規管は3つ（前・後・外側）。",
+     "鼓膜→ツチ骨→キヌタ骨→アブミ骨→前庭窓。内リンパと外リンパは交通しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨迷路と膜迷路、外リンパと内リンパ",
+     "note": "内耳は、側頭骨の中の骨のトンネル（骨迷路）と、その中に入った膜の管（膜迷路）の二重構造。骨迷路と膜迷路のすき間を外リンパが、膜迷路の中を内リンパが満たす。内リンパは内リンパ管を通って内リンパ嚢へ流れ、そこで吸収される。",
+     "reference": "TeachMeAnatomy「The Inner Ear」https://teachmeanatomy.info/head/organs/ear/inner-ear/、Wangemann P. Supporting sensory transduction: cochlear fluid homeostasis and the endocochlear potential. J Physiol 2006 https://doi.org/10.1113/jphysiol.2006.112888（要約のみ確認）"
+    },
+    {
+     "topic": "外耳・中耳・内耳の区分",
+     "note": "外耳は耳介と外耳道、中耳は鼓膜と空気で満たされた鼓室（耳小骨を含む）、内耳は蝸牛と前庭系。ツチ骨は鼓膜の中耳側に付いている。どの構造がどの区分に入るかを問う選択肢が多い。",
+     "reference": "MSDマニュアル家庭版「耳」https://www.msdmanuals.com/ja-jp/home/耳、鼻、のどの病気/耳、鼻、のどの生物学/耳"
+    },
+    {
+     "topic": "前庭と半規管の役割の違い",
+     "note": "前庭には卵形嚢と球形嚢があり、半規管は前・後・外側の3本が互いに直角に並ぶ。半規管は頭の回転を感じ、体のバランスの維持に役立つ。前庭は中耳と前庭窓で接し、前方で蝸牛、後方で半規管とつながる。",
+     "reference": "TeachMeAnatomy「The Inner Ear」https://teachmeanatomy.info/head/organs/ear/inner-ear/、MSDマニュアル家庭版「耳」https://www.msdmanuals.com/ja-jp/home/耳、鼻、のどの病気/耳、鼻、のどの生物学/耳"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B055",
+     "title": "第60回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM055/",
+     "title": "60PM055｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/耳、鼻、のどの病気/耳、鼻、のどの生物学/耳",
+     "title": "耳（MSDマニュアル家庭版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/inner-ear/",
+     "title": "The Inner Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/head/organs/ear/middle-ear/",
+     "title": "The Middle Ear（TeachMeAnatomy）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "耳管の選択肢は「咽頭とつながる」までは正しく、つなぐ相手を内耳にすり替えてある。耳小骨も、3つの名前を知っていても順番があいまいだとキヌタ骨を選びやすい。",
+   "memory_tip": "音の通り道を外から順に、外耳道→鼓膜→ツチ→キヌタ→アブミ→前庭窓→蝸牛、とひと続きで言えるようにしておく。"
+  }
+ ]
+}

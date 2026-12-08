@@ -1,0 +1,536 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "評価学／GMFM",
+    "小児／脳性麻痺の評価"
+   ],
+   "stem": "GMFMで正しいのはどれか。",
+   "choices": [
+    "二分脊椎が対象である。",
+    "Item Mapを作成できる。",
+    "対象年齢は0 ～18歳である。",
+    "セルフケアの評価が含まれる。",
+    "重症度をレベルⅠ～Ⅴに分類する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "GMFMは脳性麻痺児の粗大運動能力（とその変化）を点数で測る評価。GMFM-66では、各項目の難しさを図にしたItem Map（項目マップ）を作れるので、正答は2。重症度のレベル分類（Ⅰ～Ⅴ）はGMFCSの役割で、GMFMとは別物。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "GMFMは脳性麻痺児の粗大運動機能を測るために作られた評価。Down症候群などで使われることもあるが、二分脊椎を対象として作られたものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "GMFM-66は項目を難しさの順に並べた尺度で、専用ソフト（GMAE）で点数を出すと、各項目の難易度を図で示すItem Mapを作れる。すでにできる項目と、これから伸びそうな項目が読み取れ、目標設定に使える。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "GMFMの妥当性が確かめられているのは、おおむね5か月～16歳の脳性麻痺児（項目は5歳児程度までの運動能力に合わせてある）。0～18歳という年齢帯は、GMFCS（拡張改訂版）の年齢区分（最上位が12～18歳）と混同しやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "GMFMは寝返り・座位・四つ這いと膝立ち・立位・歩行走行跳躍の5領域の粗大運動だけを評価する。セルフケアはPEDIやWeeFIMなど、別の評価で扱う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重症度をレベルⅠ～Ⅴに分けるのはGMFCS（粗大運動能力分類システム）。GMFMは各項目を0～3点で採点し、点数で表す。"
+     }
+    ],
+    "key_points": [
+     "GMFM＝脳性麻痺児の粗大運動を「点数」で測る（各項目0～3点）。GMFCS＝粗大運動の重症度を「レベルⅠ～Ⅴ」に分類する。",
+     "GMFM-88は5領域（A 臥位と寝返り、B 座位、C 四つ這いと膝立ち、D 立位、E 歩行・走行・跳躍）。GMFM-66は難易度順に並んだ1つの尺度で、Item Mapを作れる。",
+     "セルフケアは含まない（PEDI・WeeFIMの領域）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GMFM-88とGMFM-66の違い",
+     "note": "GMFM-88は88項目・5領域で、装具や補助具・靴を使ったときの評価にも使える順序尺度。GMFM-66は66項目を難しさの順に並べた間隔尺度で、裸足での測定が前提になり、点数は専用ソフトで計算する。短く済ませる方法（Item Set方式、Basal & Ceiling方式）も用意されている。",
+     "reference": "CanChild「Gross Motor Function Measure (GMFM)」https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm"
+    },
+    {
+     "topic": "GMFMの採点とItem Map",
+     "note": "各項目は0（始めない）、1（始める）、2（部分的にできる）、3（完了する）の4段階で採点し、できるのに拒否した項目などは「未検査」として扱う。GMFM-66では、各項目の難易度推定値を図示したItem Mapで、その子が次に習得しそうな運動を読み取れる。",
+     "reference": "CanChild「GMFM Scoring」https://canchild.ca/resources/321-gmfm-scoring"
+    },
+    {
+     "topic": "GMFCS（拡張改訂版、E&R）",
+     "note": "脳性麻痺児の粗大運動機能を、ふだんの移動の様子からレベルⅠ～Ⅴの5段階に分類する。拡張改訂版で6～12歳と12～18歳の年齢帯が加えられ、18歳までを扱う。GMFM（点数で変化を測る）と組み合わせて使われることが多い。",
+     "reference": "Palisano RJ, et al. Content validity of the expanded and revised Gross Motor Function Classification System. Dev Med Child Neurol 2008;50:744-50（PubMed、要約のみ確認）https://doi.org/10.1111/j.1469-8749.2008.03089.x"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM036/",
+     "title": "61PM036｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B036",
+     "title": "第61回PT国試 午後第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://canchild.ca/en/resources/44-gross-motor-function-measure-gmfm",
+     "title": "Gross Motor Function Measure (GMFM)（CanChild）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://canchild.ca/resources/321-gmfm-scoring",
+     "title": "GMFM Scoring（CanChild）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1111/j.1469-8749.2008.03089.x",
+     "title": "Content validity of the expanded and revised Gross Motor Function Classification System（Dev Med Child Neurol 2008、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "GMFMとGMFCSは名前が似ているため、「レベルⅠ～Ⅴ」「0～18歳」はGMFCSの話を混ぜたひっかけ。GMFMの数字は「0～3点の採点」「88項目・66項目」で覚える。",
+   "memory_tip": "最後の文字で区別する。M（Measure）は測って点数をつける、CS（Classification System）はレベルに分ける。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "評価学／脳卒中の評価尺度",
+    "神経内科学／NIHSS"
+   ],
+   "stem": "高次脳機能評価が含まれるのはどれか。",
+   "choices": [
+    "Barthel Index",
+    "FMA",
+    "MAS",
+    "Motricity Index",
+    "NIHSS"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "NIHSSは脳卒中の重症度を見る神経学的評価で、項目の中に「言語（失語）」と「消去／注意障害（無視）」がある。失語と半側空間無視は高次脳機能障害にあたるので、正答は5。ほかの4つは、ADL・運動機能・筋緊張・筋力の評価。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Barthel IndexはADLの評価で、食事・移乗・整容・トイレ動作・入浴・歩行・階段・更衣・排便・排尿の10項目（100点満点）。認知や高次脳機能の項目はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FMA（Fugl-Meyer Assessment）は脳卒中後の運動機能（上肢66点・下肢34点）、感覚、バランス、関節可動域、関節痛を評価する。言語や注意などの項目はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "MASは一般にModified Ashworth Scaleを指し、関節を他動的に動かしたときの抵抗（痙縮）を0～4（1+を含む6段階）で評価する。Motor Assessment Scaleの略として使われる場合も運動機能の評価で、高次脳機能は含まない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Motricity Indexは、つまみ・肘屈曲・肩外転・股屈曲・膝伸展・足背屈の6つの動作で、上下肢の筋力（麻痺の程度）を点数化する評価。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "NIHSSは意識、注視、視野、顔面麻痺、上下肢の運動、失調、感覚、言語（失語）、構音障害、消去／注意障害の項目からなる（0～42点、高いほど重い）。言語と消去／注意障害が高次脳機能の評価にあたる。"
+     }
+    ],
+    "key_points": [
+     "NIHSSには「言語（失語）」と「消去／注意障害（半側空間無視など）」の項目があり、高次脳機能の評価を含む。",
+     "Barthel Index＝ADL（10項目・100点）、FMA＝運動・感覚・バランス・可動域・痛み、MAS＝痙縮、Motricity Index＝筋力。",
+     "MASは略語が2つ（Modified Ashworth Scale／Motor Assessment Scale）あるが、どちらも高次脳機能の項目はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NIHSSの項目構成",
+     "note": "1a意識レベル、1b質問、1c指示、2注視、3視野、4顔面麻痺、5上肢・6下肢の運動（左右別）、7運動失調、8感覚、9言語、10構音障害、11消去／注意障害の順に並ぶ。合計0～42点で、点が高いほど重症。急性期の脳卒中の重症度を、短時間で共通の物差しで表すために使われる。",
+     "reference": "MDCalc「NIH Stroke Scale/Score (NIHSS)」https://www.mdcalc.com/calc/715/nih-stroke-scale-score-nihss、Shirley Ryan AbilityLab「National Institutes of Health Stroke Scale」https://www.sralab.org/rehabilitation-measures/national-institutes-health-stroke-scale"
+    },
+    {
+     "topic": "Fugl-Meyer Assessmentの領域と配点",
+     "note": "運動機能（上肢66点・下肢34点）、感覚24点、バランス14点、関節可動域44点、関節痛44点の5領域で、全部で226点。脳卒中後の運動の回復の段階をとらえる目的で使われ、上肢・下肢の運動項目だけを使うことも多い。",
+     "reference": "Shirley Ryan AbilityLab「Fugl-Meyer Assessment of Motor Recovery after Stroke」https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke"
+    },
+    {
+     "topic": "Modified Ashworth Scaleの段階",
+     "note": "0（筋緊張の増加なし）、1（可動域の終わりで引っかかりがある）、1+（引っかかりのあと可動域の半分未満で軽い抵抗が続く）、2（可動域の大部分で増加するが動かしやすい）、3（他動運動が難しい）、4（固まっている）。抵抗は痙縮だけでなく、軟部組織や関節の硬さの影響も受ける点に注意。",
+     "reference": "Shirley Ryan AbilityLab「Ashworth Scale / Modified Ashworth Scale」https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale"
+    },
+    {
+     "topic": "Motricity Indexの採点",
+     "note": "各動作を0・9・14・19・25・33点（つまみは0・11・19・22・26・33点）で採点し、1動作の最高は33点、上肢・下肢それぞれ最大99点になる。MMTに似た段階を、重みをつけた点数にした評価。",
+     "reference": "Shirley Ryan AbilityLab「Motricity Index」https://www.sralab.org/rehabilitation-measures/motricity-index"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM037/",
+     "title": "61PM037｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B037",
+     "title": "第61回PT国試 午後第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/715/nih-stroke-scale-score-nihss",
+     "title": "NIH Stroke Scale/Score (NIHSS)（MDCalc）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/national-institutes-health-stroke-scale",
+     "title": "National Institutes of Health Stroke Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/barthel-index",
+     "title": "Barthel Index（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke",
+     "title": "Fugl-Meyer Assessment of Motor Recovery after Stroke（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale",
+     "title": "Ashworth Scale / Modified Ashworth Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/motricity-index",
+     "title": "Motricity Index（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "FMAは項目が多く「総合的な評価」に見えるが、中身は運動・感覚・バランス・関節の評価だけで、言語や注意は入らない。",
+   "memory_tip": "それぞれの評価が「何を測るか」を一言で言えるようにしておく（ADL・運動・痙縮・筋力・脳卒中の神経症状全体）。神経症状を広く拾うNIHSSだけが、失語や無視まで含む。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "臨床医学／脳腫瘍",
+    "神経学／脳の局在と症状"
+   ],
+   "stem": "脳腫瘍の発生部位と症状の組合せで正しいのはどれか。",
+   "choices": [
+    "視床視力障害",
+    "小脳協調運動障害",
+    "視交叉失語",
+    "前頭葉聴力障害",
+    "脳幹部人格障害"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "脳腫瘍では、腫瘍のある場所の働きが障害されて症状（局所症状）が出る。小脳は運動の協調や平衡を調節しているので、小脳の腫瘍では協調運動障害（運動失調）が出る。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視床は感覚の中継点で、腫瘍では反対側のしびれ・感覚障害、片麻痺、意識障害などが出る。視力障害は、視神経や視交叉が圧迫されたとき（下垂体や視床下部付近の腫瘍など）に起こりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "小脳は平衡・姿勢・運動の調節を担う。小脳の腫瘍では、運動失調・測定障害・ふらつき・歩行障害などの協調運動障害が、腫瘍と同じ側に出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視交叉が圧迫されると、視力・視野障害（とくに両耳側半盲）が起こる。失語は優位半球の言語野の障害で起こり、前頭葉なら運動性失語、側頭葉なら感覚性失語になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前頭葉の腫瘍では、反対側の運動麻痺、運動性失語、性格変化や意欲低下、てんかん発作などが出る。腫瘍で聴力低下が出やすいのは、聴神経（聴神経鞘腫）や脳幹の腫瘍。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "脳幹の腫瘍では、脳神経の麻痺（複視・顔面神経麻痺・嚥下障害など）や手足の麻痺・感覚障害が出る。人格・性格の変化は前頭葉の障害で典型的に起こる。"
+     }
+    ],
+    "key_points": [
+     "小脳＝協調運動障害（運動失調・ふらつき）、腫瘍と同じ側に出る。",
+     "視交叉（下垂体腫瘍など）＝両耳側半盲などの視力・視野障害。",
+     "前頭葉＝性格変化・運動麻痺・運動性失語、脳幹・聴神経＝聴力低下や脳神経症状、視床＝感覚障害。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳の部位ごとの局所症状",
+     "note": "前頭葉は反対側の片麻痺・運動性失語・性格変化、側頭葉は感覚性失語・反対側の同名半盲、頭頂葉は感覚障害・失読失書や失算・半側空間失認、後頭葉は反対側の同名半盲が代表的。脳腫瘍では、これに頭痛・吐き気などの頭蓋内圧亢進症状やてんかん発作が加わることがある。",
+     "reference": "国立がん研究センター がん情報サービス「脳腫瘍〈成人〉について」https://ganjoho.jp/public/cancer/brain_adult/about.html"
+    },
+    {
+     "topic": "下垂体腫瘍と視交叉",
+     "note": "下垂体は視交叉のすぐ下にあるため、腫瘍が大きくなると視交叉が下から押されて、両目の外側の視野が欠ける両耳側半盲が起こりやすい。ホルモンの出すぎ・不足による症状も出る。頭蓋咽頭腫でも視力・視野障害や尿崩症が起こることがある。",
+     "reference": "国立がん研究センター がん情報サービス「脳腫瘍〈成人〉について」https://ganjoho.jp/public/cancer/brain_adult/about.html"
+    },
+    {
+     "topic": "聴神経鞘腫",
+     "note": "神経鞘腫は脳神経を包む細胞から出る腫瘍で、聴神経にできると聴力低下・耳鳴り・めまい・顔面麻痺などが起こることがある。脳幹の腫瘍でも聴力障害が出うる。国試で「腫瘍の部位と聴力障害」を問われたら、聴神経や脳幹の腫瘍を結びつけるとよい。",
+     "reference": "国立がん研究センター がん情報サービス「脳腫瘍〈成人〉について」https://ganjoho.jp/public/cancer/brain_adult/about.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM038/",
+     "title": "61PM038｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B038",
+     "title": "第61回PT国試 午後第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/brain_adult/about.html",
+     "title": "脳腫瘍〈成人〉について（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "前頭葉の「人格障害」と、脳幹・聴神経の「聴力障害」が入れ替えてある。部位と症状がそれぞれ別の選択肢にばらしてあるので、1つずつ正しい組合せに戻して確かめる。なお、聴力障害を「側頭葉（聴覚野）」と結びつけて説明する資料もあるが、腫瘍の症状として聴力低下が典型的に出るのは聴神経や脳幹の腫瘍である。",
+   "memory_tip": "脳の場所ごとの「担当」を先に言えるようにする（前頭葉＝考える・動かす・話す、側頭葉＝聞いて理解する、後頭葉＝見る、小脳＝バランスと協調、脳幹＝生命維持と脳神経）。担当が壊れたときの症状が、その場所の症状になる。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "内科学／心電図",
+    "生理学／刺激伝導系"
+   ],
+   "stem": "心電図波形で心室の興奮過程を表すのはどれか。",
+   "choices": [
+    "P波",
+    "PQ間隔",
+    "PR区間",
+    "QRS波群",
+    "T波"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "心室に興奮が広がっていく過程（心室の脱分極）を表すのはQRS波群なので、正答は4。T波は興奮からの回復（再分極）で、P波は心房の興奮を表す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "P波は心房の興奮（脱分極）を表す。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PQ間隔（PR間隔と同じもの）は、P波の始まりからQRS波の始まりまでの時間。心房の興奮が始まってから心室の興奮が始まるまでの、房室伝導の時間を表す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PR区間（PR部分）は、P波の終わりからQRS波の始まりまでの平らな部分。心房の興奮が終わってから、房室結節～ヒス束を通って心室に届くまでの時間にあたり、心室の興奮そのものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "QRS波群は、左右の心室の筋に興奮が広がる過程（心室の脱分極）を表す。成人の正常な幅はおよそ0.1秒以内で、0.12秒を超えると幅が広いと判断される。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "T波は心室の興奮からの回復（再分極）を表す。興奮が広がる過程ではない。"
+     }
+    ],
+    "key_points": [
+     "P波＝心房の脱分極、QRS波群＝心室の脱分極、T波＝心室の再分極。",
+     "PQ（PR）間隔＝房室伝導時間（P波の始まり～QRSの始まり）。PR区間＝P波の終わり～QRSの始まり。",
+     "ST部分＝心室全体が興奮し終わった状態。心房の再分極はQRS波群に隠れて、ふつうは見えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心電図の波形と正常値",
+     "note": "PR（PQ）間隔はおよそ0.12～0.20秒（下限を0.10秒とする資料もある）、QRS幅はおよそ0.07～0.10秒、QT間隔は心拍数で補正して見る（QTc）。PQ間隔が長すぎれば房室ブロック、QRSが広ければ脚ブロックや心室由来の興奮を考える。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electrocardiography」https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography、Wikipedia「Electrocardiography」https://en.wikipedia.org/wiki/Electrocardiography"
+    },
+    {
+     "topic": "ST部分の意味",
+     "note": "ST部分は、心室全体が脱分極し終わってから再分極が始まるまでの期間で、ふつうは基線とほぼ同じ高さになる。ここが上がったり下がったりすると、心筋虚血や心筋梗塞などを疑う手がかりになる。運動療法中のモニター心電図でも注目する部分。",
+     "reference": "MSDマニュアル プロフェッショナル版「Electrocardiography」https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography"
+    },
+    {
+     "topic": "刺激伝導系",
+     "note": "興奮は洞房結節→心房→房室結節→ヒス束→左右の脚→プルキンエ線維の順に伝わる。房室結節で伝わり方が遅くなることが、心房と心室が時間差で収縮するしくみであり、心電図ではPQ間隔として見える。",
+     "reference": "Wikipedia「Electrocardiography」https://en.wikipedia.org/wiki/Electrocardiography"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM039/",
+     "title": "61PM039｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B039",
+     "title": "第61回PT国試 午後第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography",
+     "title": "Electrocardiography（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Electrocardiography",
+     "title": "Electrocardiography（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「間隔（interval）」と「区間・部分（segment）」の違い。間隔は波の始まりを含む時間、区間は波と波の間の平らな部分。どちらも心室の興奮そのものではない。",
+   "memory_tip": "心電図は刺激伝導の順に読む。心房が興奮（P）→房室結節でひと休み（PQ）→心室が興奮（QRS）→心室が元に戻る（T）。「興奮」と「回復」を取り違えないようにする。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "評価学／バランス評価",
+    "評価学／BBS（Berg Balance Scale）"
+   ],
+   "stem": "BBSで正しいのはどれか。",
+   "choices": [
+    "16項目からなる。",
+    "1 ～4の4段階評価である。",
+    "評価項目には4 m歩行時間が含まれる。",
+    "評価項目にはタンデム立位保持が含まれる。",
+    "転倒リスクを示すカットオフ値は56点である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "BBSは14項目のバランス評価で、項目13に「片足を他方の足の前に置いた立位（タンデム立位）の保持」がある。正答は4。各項目0～4点の5段階で、満点は56点。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "BBSは14項目からなる。16項目ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "各項目は0～4点の5段階で採点する（0点がある）。14項目×4点で、満点は56点。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "BBSには歩行の項目はない。座位・立位の保持、立ち上がり・着座、移乗、リーチ、床から物を拾う、振り向き、360度回転、踏み台への足のせ、タンデム立位、片脚立ちなどで構成される。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "項目13は、片足をもう一方の足のすぐ前に置いて立つ課題。継ぎ足（タンデム）で30秒保持できれば4点、足を前に出せるが一直線でなければ3点、というように採点する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "56点は満点で、カットオフ値ではない。転倒リスクの目安としては45点がよく使われるが、対象（高齢者・脳卒中・パーキンソン病など）によって報告される値は違う。"
+     }
+    ],
+    "key_points": [
+     "BBS＝14項目・各0～4点・満点56点。",
+     "歩行の項目はない。タンデム立位（項目13）と片脚立ち（項目14）は含まれる。",
+     "転倒リスクの目安は45点がよく使われる（対象によって値は異なる）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BBSの14項目",
+     "note": "①座位からの立ち上がり ②支えなしの立位 ③支えなしの座位 ④着座 ⑤移乗 ⑥閉眼立位 ⑦閉脚立位 ⑧上肢を前方へ伸ばすリーチ ⑨床から物を拾う ⑩後ろを振り返る ⑪360度回転 ⑫踏み台に交互に足をのせる ⑬片足を前に出した立位（タンデム立位） ⑭片脚立ち。後半ほど支持基底面が狭く難しい課題になる。",
+     "reference": "Shirley Ryan AbilityLab「Berg Balance Scale」https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    },
+    {
+     "topic": "項目13（タンデム立位）の採点",
+     "note": "見本を示してから行い、継ぎ足で30秒保てれば4点、前足のかかとが後ろ足のつま先より前に出る位置で30秒保てれば3点、小さく一歩出して30秒なら2点、足を出すのに介助が要るが15秒保てれば1点、足を出す・立つときにバランスを崩せば0点。継ぎ足ができなくても、代わりの足の位置を示して続けてよいとされる。",
+     "reference": "Academy of Neurologic Physical Therapy「Core Measure: Berg Balance Scale (BBS)」https://www.sralab.org/sites/default/files/2024-03/core-measure-berg-balance-scale-%28bbs%29_final-2019.pdf"
+    },
+    {
+     "topic": "BBSのカットオフ値",
+     "note": "高齢者では45点未満で転倒リスクが高いとする報告がよく引用される。一方で、転倒歴のある高齢者では51点、施設入居高齢者では47点、パーキンソン病では52点以下など、対象によって違う値も報告されている。国試では「満点56点・目安45点」をまず押さえる。",
+     "reference": "Shirley Ryan AbilityLab「Berg Balance Scale」https://www.sralab.org/rehabilitation-measures/berg-balance-scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM040/",
+     "title": "61PM040｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B040",
+     "title": "第61回PT国試 午後第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/berg-balance-scale",
+     "title": "Berg Balance Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/sites/default/files/2024-03/core-measure-berg-balance-scale-%28bbs%29_final-2019.pdf",
+     "title": "Core Measure: Berg Balance Scale (BBS)（Academy of Neurologic Physical Therapy）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「56点」は満点、「4段階」ではなく0を含む5段階。歩行時間を測るのはTUGや10m歩行などで、BBSではない。",
+   "memory_tip": "14項目×4点＝56点、とかけ算で覚えると、項目数・段階・満点がまとめて確かめられる。"
+  }
+ ]
+}

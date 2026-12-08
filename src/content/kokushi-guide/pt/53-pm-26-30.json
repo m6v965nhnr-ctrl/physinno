@@ -1,0 +1,522 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-08",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "運動学／異常歩行",
+    "神経内科学／歩行障害の原因"
+   ],
+   "stem": "異常歩行と原因の組合せで正しいのはどれか。",
+   "choices": [
+    "鶏歩 ── 脛骨神経麻痺",
+    "踵足歩行 ── 脳卒中",
+    "動揺歩行 ── 小脳性運動失調症",
+    "大殿筋歩行 ── 筋ジストロフィー",
+    "はさみ脚歩行 ── 正常圧水頭症"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。筋ジストロフィーは体幹に近い筋（近位筋）から弱くなる病型が多く、股関節を伸ばす大殿筋が弱いと、体幹を後ろに反らせて支える大殿筋歩行になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "鶏歩は、足首を持ち上げる筋（前脛骨筋など）が弱く、つま先が下がるため膝を高く上げる歩き方。原因は腓骨神経麻痺で、脛骨神経麻痺は主に足首を下に蹴る力（底屈）が弱くなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "踵足歩行は、下腿三頭筋が弱くて蹴り出せず、踵に体重が乗る歩き方（末梢神経や下位の脊髄の障害、二分脊椎など）。脳卒中の片麻痺では、逆につま先が下がる尖足や分回し歩行が代表的。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "動揺歩行は、骨盤を支える中殿筋などが両側で弱く、体が左右に大きく揺れる歩き方で、筋ジストロフィーなどでみられる。小脳性運動失調では、足を広く開いて不規則にふらつく失調性歩行になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大殿筋が弱いと立脚期に股関節を伸ばして支えにくいため、体幹を後ろに反らせ、重心を股関節より後ろに置いて支える。近位筋が弱くなる筋ジストロフィーでみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "はさみ脚歩行は、股関節内転筋などの痙縮で両脚が交差する歩き方で、痙直型脳性麻痺や痙性対麻痺でみられる。正常圧水頭症では、歩き出しにくく、足が床に貼りついたような歩幅の小さい歩行になる。"
+     }
+    ],
+    "key_points": [
+     "鶏歩は腓骨神経麻痺、踵足歩行は下腿三頭筋の麻痺。",
+     "動揺歩行・大殿筋歩行は、骨盤まわりの筋が弱くなる病気（筋ジストロフィーなど）。",
+     "はさみ脚歩行は痙縮、失調性歩行は小脳障害、小刻みで足が上がりにくい歩行は正常圧水頭症やパーキンソン病で考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋ジストロフィーの病型と弱くなる部位",
+     "note": "ジストロフィン異常による型（デュシェンヌ型・ベッカー型）や肢帯型は近位筋が主に弱くなる。一方、筋強直性は遠位筋が主で、顔面肩甲上腕型は顔と肩まわりが主。デュシェンヌ型では、動揺性歩行、つま先歩き、腰椎前弯がよくみられる。",
+     "reference": "難病情報センター「筋ジストロフィー（指定難病113）」https://www.nanbyou.or.jp/entry/4522、MSD Manual Professional（Duchenne/Becker muscular dystrophy）https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/duchenne-muscular-dystrophy-and-becker-muscular-dystrophy"
+    },
+    {
+     "topic": "正常圧水頭症の歩行",
+     "note": "歩き出しが難しく、足が床に貼りついたようになり、歩幅が短くなる。歩く幅（左右の足の間隔）の異常もみられる。脳室の拡大が目立つときに検査を考える。",
+     "reference": "MSD Manual Professional「Gait Disorders in Older Adults」https://www.msdmanuals.com/professional/geriatrics/gait-disorders-in-older-adults/gait-disorders-in-older-adults"
+    },
+    {
+     "topic": "脳性麻痺の型と歩行・運動の特徴",
+     "note": "痙直型は上位運動ニューロンの障害で、はさみ脚歩行やつま先歩きが典型。アテトーゼ型（ジスキネジア型）は大脳基底核の障害で、ゆっくりねじるような不随意運動が体幹や近位部にみられる。",
+     "reference": "MSD Manual Professional「Cerebral Palsy (CP) Syndromes」https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp-syndromes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後26～30（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B026",
+     "title": "第53回PT国試 午後第26問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q126/",
+     "title": "第53回理学療法士国家試験 午後 問26（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/geriatrics/gait-disorders-in-older-adults/gait-disorders-in-older-adults",
+     "title": "Gait Disorders in Older Adults（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/duchenne-muscular-dystrophy-and-becker-muscular-dystrophy",
+     "title": "Duchenne and Becker Muscular Dystrophy（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp-syndromes",
+     "title": "Cerebral Palsy Syndromes（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー（指定難病113）難病情報センター",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "脛骨神経と腓骨神経の入れ替えに注意。つま先が上がらないのは腓骨神経、つま先立ちができないのは脛骨神経。",
+   "memory_tip": "歩き方は「どの筋が弱いか、突っ張るか、調整できないか」の3つに分けて考える。弱い（鶏歩・踵足・動揺・大殿筋）、突っ張る（はさみ脚）、調整できない（失調性）。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "小児理学療法／脳性麻痺",
+    "評価学／原始反射"
+   ],
+   "stem": "アテトーゼ型脳性麻痺で残存しやすい反射はどれか。",
+   "choices": [
+    "Galant反射",
+    "吸啜反射",
+    "自動歩行",
+    "手掌把握反射",
+    "探索反射"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1のGalant反射。脳性麻痺の型で残りやすい原始反射を調べた研究では、アテトーゼ型で、Galant反射・非対称性緊張性頸反射・足底把握反射が残りやすいと報告されている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "背骨の横をこすると、こすった側へ体幹が曲がる反射。通常は乳児期に消えるが、アテトーゼ型では残りやすく、体幹の左右非対称な姿勢につながる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "口に入ったものを吸う、哺乳のための反射。正常では乳児期に消えていくもので、アテトーゼ型で残りやすい反射としては挙げられない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体を支えて足の裏を床につけ、前に傾けると足が交互に出る反応。生後1～2か月ごろに目立たなくなり、アテトーゼ型に特徴的な残り方はしない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手のひらを押すと指が曲がる反射。上の研究で長く残る傾向があったのは痙直型で、アテトーゼ型で残りやすいとされたのは手ではなく足の裏の把握反射。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "口の周りに触れると、そちらへ顔を向けて口を開く哺乳の反射。乳児期に消えていくもので、アテトーゼ型で残りやすい反射としては挙げられない。"
+     }
+    ],
+    "key_points": [
+     "アテトーゼ型：Galant反射、非対称性緊張性頸反射（ATNR）、足底把握反射が残りやすい。",
+     "痙直型：手掌把握反射、交叉性伸展反射、恥骨上伸展反射などが残りやすい。",
+     "原始反射が本来の時期を過ぎても残ることは、脳性麻痺を疑う手がかりの一つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳性麻痺の型と原始反射の残り方",
+     "note": "高リスク児204人を追跡した研究では、8種類の原始反射の残り方が型ごとに違った。痙直型では手掌把握・恥骨上伸展・交叉性伸展・ロッソリーモ・踵の反射、アテトーゼ型では足底把握・Galant・ATNRが残りやすかった。吸啜・探索・自動歩行は、この研究の対象に含まれていない。",
+     "reference": "Zafeiriou DI et al. Pediatr Neurol 1995;13:148-152（要約のみ確認）https://doi.org/10.1016/0887-8994(95)00143-4"
+    },
+    {
+     "topic": "アテトーゼ型（ジスキネジア型）の特徴",
+     "note": "大脳基底核の障害が主で、体幹や近位部にゆっくりねじるような不随意運動が出る。動こうとする時や興奮時に強まり、睡眠中は消える。構音障害を伴いやすい。",
+     "reference": "MSD Manual Professional「Cerebral Palsy (CP) Syndromes」https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp-syndromes"
+    },
+    {
+     "topic": "原始反射と姿勢反応の評価",
+     "note": "原始反射の残存や消失の遅れ、姿勢反応の異常は、乳児の神経の状態をみる簡便な手がかりになる。一つの反射だけで決めず、組み合わせと運動発達の経過をあわせてみる。",
+     "reference": "Zafeiriou DI. Pediatr Neurol 2004;31:1-8（要約のみ確認）https://doi.org/10.1016/j.pediatrneurol.2004.01.012"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後26～30（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B027",
+     "title": "第53回PT国試 午後第27問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q127/",
+     "title": "第53回理学療法士国家試験 午後 問27（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/0887-8994(95)00143-4",
+     "title": "Prospective follow-up of primitive reflex profiles in high-risk infants（Pediatr Neurol 1995、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「把握反射」は手と足で分ける。手掌把握反射は痙直型、足底把握反射はアテトーゼ型で残りやすいと報告されている。",
+   "memory_tip": "アテトーゼ型は体幹・首の反射（Galant、ATNR）と足底把握、と整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "臨床心理学／認知行動療法",
+    "理学療法治療学／慢性腰痛"
+   ],
+   "stem": "慢性腰痛に対する認知行動療法でないのはどれか。",
+   "choices": [
+    "痛みの有無を頻回に尋ねる。",
+    "腰痛の不安を解消する映像を見せる。",
+    "腰を反らせても痛まない成功体験を繰り返させる。",
+    "痛みがあってもできる活動があることを認識させる。",
+    "適切な身体活動は痛みを増悪させないことを説明する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答（認知行動療法でないもの）は1。痛みの有無を何度も尋ねると、注意が痛みに向き続け、痛みの訴えを強めるおそれがある。ほかの4つは、不安や思い込みを修正し、活動を増やす働きかけである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "これが答え（認知行動療法ではない）。頻回の問いかけは痛みへの注目を強め、痛みに関する行動を強化しやすい。痛みの有無より、できた活動に目を向ける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "認知行動療法の内容に含まれるので、答えではない。腰痛への不安や誤解を、情報提供で和らげる働きかけ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "認知行動療法の内容に含まれるので、答えではない。怖くて避けていた動きを実際に行い、「動いても大丈夫」と体験して恐怖を減らす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "認知行動療法の内容に含まれるので、答えではない。「痛いから何もできない」という考え方を、できることに目を向けて修正する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "認知行動療法の内容に含まれるので、答えではない。「動くと悪くなる」という思い込みを正し、活動を増やすための説明。"
+     }
+    ],
+    "key_points": [
+     "慢性腰痛への認知行動療法は、考え方（認知）と行動の両方に働きかける。",
+     "痛みへの恐怖から動かなくなる悪循環（恐怖回避モデル）を断つ。",
+     "痛みへの注目を増やす関わりではなく、できる活動を増やす関わりを選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "恐怖回避モデル",
+     "note": "痛みを脅威と受け止めて恐れると、動作を避けるようになり、体の不活動や体への過度な注意を通じて、痛みと生活の障害が長引くと考えるモデル。反対に、恐れずに向き合うと、恐怖は時間とともに減るとされる。",
+     "reference": "Vlaeyen JWS, Linton SJ. Pain 2000;85:317-332（要約のみ確認）https://doi.org/10.1016/S0304-3959(99)00242-0"
+    },
+    {
+     "topic": "慢性腰痛の行動療法の3つの型",
+     "note": "痛みを強化する周囲の要因に働きかけるオペラント、考え・感情・信念に働きかける認知、筋の緊張をゆるめるレスポンデント（漸進的弛緩法やバイオフィードバック）に分けられ、組み合わせて使われることが多い。",
+     "reference": "Henschke N et al. Cochrane Database Syst Rev 2010（要約・平易な要約のみ確認）https://doi.org/10.1002/14651858.CD002014.pub3"
+    },
+    {
+     "topic": "行動療法の効果の限界",
+     "note": "上のレビューでは、通常の治療と比べて短期の痛みはやや軽くなったが、中長期の痛みや機能には差がみられなかった。長期では集団運動との差もほとんどなく、根拠の質が低い比較も多い。",
+     "reference": "Henschke N et al. Cochrane Database Syst Rev 2010（要約のみ確認）https://doi.org/10.1002/14651858.CD002014.pub3"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後26～30（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B028",
+     "title": "第53回PT国試 午後第28問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q128/",
+     "title": "第53回理学療法士国家試験 午後 問28（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD002014.pub3",
+     "title": "Behavioural treatment for chronic low-back pain（Cochrane 2010、PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/S0304-3959(99)00242-0",
+     "title": "Fear-avoidance and its consequences in chronic musculoskeletal pain（Pain 2000、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「でないのはどれか」を読み落とさない。また、丁寧に痛みを尋ねることは良さそうに見えるが、頻回に繰り返すことが問題。痛みの評価や記録そのものが禁止されるわけではない。",
+   "memory_tip": "「痛みを数える」より「できたことを増やす」。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "神経内科学／脳血管障害",
+    "解剖学／脳の血管支配"
+   ],
+   "stem": "内頸動脈系と比べて椎骨脳底動脈系の血流障害でみられやすいのはどれか。2つ選べ。",
+   "choices": [
+    "複視",
+    "運動失調",
+    "Broca失語",
+    "一過性黒内障",
+    "半側空間無視"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は1と2。椎骨脳底動脈系は脳幹・小脳・後頭葉などに血液を送るため、眼を動かす神経の障害による複視や、小脳・脳幹の障害による運動失調が出やすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "眼球運動に関わる脳神経の核とその連絡路は脳幹にある。脳幹の血流が悪くなると両眼の動きがそろわず、物が二重に見える。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "小脳と脳幹は椎骨脳底動脈系の枝が養う。ここが障害されると、体幹や手足の運動失調が出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Broca失語は、優位半球の前頭葉（下前頭回）の障害で起こる。中大脳動脈の領域で、内頸動脈系の症状。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "一過性黒内障は、片眼が一時的に見えなくなる症状。内頸動脈から分かれる眼動脈の虚血で起こるため、内頸動脈系の症状。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "半側空間無視は、主に非優位半球（多くは右）の障害で起こる。中大脳動脈の領域で、内頸動脈系の症状。"
+     }
+    ],
+    "key_points": [
+     "内頸動脈系：失語、半側空間無視、一過性黒内障（片眼）。",
+     "椎骨脳底動脈系：複視、めまい、運動失調、嚥下障害、交代性の麻痺や感覚障害、意識障害。",
+     "「大脳皮質の症状と片眼の症状は前方、脳幹と小脳の症状は後方」と分ける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "主な脳動脈と症状",
+     "note": "前大脳動脈は反対側の下肢に強い麻痺、中大脳動脈は反対側の顔と上肢に強い麻痺に、失語（優位半球）や無視（非優位半球）を伴う。後大脳動脈は反対側の同名半盲が代表的。",
+     "reference": "MSD Manual Professional「Overview of Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    },
+    {
+     "topic": "交代性の麻痺（脳幹の目印）",
+     "note": "脳幹の病変では、病巣と同じ側の脳神経の症状と、反対側の手足の麻痺や感覚障害が組み合わさることがある。このような交差した症状は、椎骨脳底動脈系を考える手がかりになる。",
+     "reference": "MSD Manual Professional「Overview of Stroke」https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    },
+    {
+     "topic": "一過性脳虚血発作（TIA）",
+     "note": "片麻痺、言葉の障害、見え方の異常などが突然出て、多くは1時間以内、長くても24時間以内に消える。症状が消えても脳梗塞の前触れのことがあるため、早い受診が必要とされる。",
+     "reference": "国立循環器病研究センター 病気の解説（脳卒中）https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後26～30（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-B029",
+     "title": "第53回PT国試 午後第29問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q129/",
+     "title": "第53回理学療法士国家試験 午後 問29（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke",
+     "title": "Overview of Stroke（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke-2/",
+     "title": "国立循環器病研究センター 病気の解説（脳卒中）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "片眼が見えない（一過性黒内障）は内頸動脈系。目の症状という理由で後ろの循環と考えない。構音障害や同名半盲は中大脳動脈の障害でも起こるので、系統の区別の決め手にしにくい。",
+   "memory_tip": "後ろの血管（椎骨脳底）は、脳幹で「目がずれる」、小脳で「動きがずれる」。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "義肢装具学／アームスリング",
+    "理学療法治療学／脳卒中片麻痺の肩"
+   ],
+   "stem": "脳卒中片麻痺の亜脱臼に対する肘屈曲型アームスリングのチェックアウトで正しいのはどれか。",
+   "choices": [
+    "頸部で上肢を支持する。",
+    "肩関節は内旋位とする。",
+    "前腕は回外位とする。",
+    "手関節は掌屈位とする。",
+    "手部は肘関節より低くする。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。肘を曲げて前腕を体の前で支えるスリングでは、肩は内旋位（内転・内旋）になる。ほかの選択肢は、首への負担、前腕・手首の肢位、手の高さが誤っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "首で腕の重さを受けると、首に負担がかかる。ベルトを肩や体幹にかけ、重さが一か所に集中しないようにする。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前腕を体の前に回して支える形なので、肩は内旋位になる。長時間続けると内旋方向に固まりやすい点には注意する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手のひらを上に向ける回外位にはしない。前腕は中間位から回内位で支える（どちらを基本とするかは資料により表現が違う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手首は掌屈して垂れないようにし、中間位で支える（軽い背屈位までとする資料もある）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手を肘より低くすると、むくみが出やすい。手は肘と同じか、やや高くする（資料により表現が違う）。"
+     }
+    ],
+    "key_points": [
+     "肘屈曲型は、肩が内旋位、肘が屈曲位になる。",
+     "首に重さをかけない。手首は垂らさない。手は肘より低くしない。",
+     "チェックでは、肩の亜脱臼が軽くなっているかと、痛み・むくみ・皮膚の状態もみる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "スリングの効果の根拠",
+     "note": "脳卒中後の肩の亜脱臼に対して、スリングや車椅子の支持具が亜脱臼や痛みを防ぐかどうかは、根拠が不十分とされている。肩のテーピングは痛みが出る時期を遅らせる可能性が示されたが、痛みの強さは減らさなかった。",
+     "reference": "Ada L et al. Cochrane Database Syst Rev 2005（要約のみ確認）https://doi.org/10.1002/14651858.CD003863.pub2"
+    },
+    {
+     "topic": "支持具の種類と合わせ方",
+     "note": "急性期から6週以内の20人でX線を比べた研究では、片側ストラップのヘミスリングは下方へのずれを群全体で解消したが、最もよく合う支持具は人によって違った。ボバースロールなどでは上腕骨頭の外側へのずれもみられた。",
+     "reference": "Zorowitz RD et al. Arch Phys Med Rehabil 1995;76:763-771（要約のみ確認）https://doi.org/10.1016/s0003-9993(95)80532-x"
+    },
+    {
+     "topic": "肘屈曲型と肘伸展型の違い",
+     "note": "肘屈曲型（三角巾など）は前腕まで支えるので腕を保護しやすいが、肩の内旋と肘の屈曲が続き、拘縮につながることがある。肘伸展型は腕を下ろしたまま使えるが、亜脱臼を戻す力は弱いとする報告がある。目的と使う場面に合わせて選ぶ。",
+     "reference": "埼玉県理学療法士会「アームスリングの選び方と活用方法」https://sougu.saitama-pt.or.jp/column/arm-sling/ ／遠藤正英ほか 日本義肢装具学会誌 2012;28(2) https://www.jstage.jst.go.jp/article/jspo/28/2/28_104/_pdf/-char/ja"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku26-30national-examanation-pm/",
+     "title": "第53回理学療法士国家試験 午後26～30（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q130/",
+     "title": "第53回理学療法士国家試験 午後 問30（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://sougu.saitama-pt.or.jp/column/arm-sling/",
+     "title": "アームスリングの選び方と活用方法（埼玉県理学療法士会）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jspo/28/2/28_104/_pdf/-char/ja",
+     "title": "脳卒中片麻痺における肩関節亜脱臼に対する新しい装具を試みた1症例（日本義肢装具学会誌）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.gloshospitals.nhs.uk/documents/20076/Using_a_sling_GHPI0941_02_24.pdf",
+     "title": "Using a sling（Gloucestershire Hospitals NHS）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.givmohrsling.com/checklist/",
+     "title": "Checklist for the Prescription of Slings for the Hemiplegic Patient（Smith & Okamoto 1981の項目を製品ページが転載）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "内旋位は拘縮予防の点では望ましくないように見えるが、この問題は「肘屈曲型スリングを正しく装着した形」を聞いている。",
+   "memory_tip": "三角巾で腕をお腹の前に置いた姿を思い浮かべる。肩は内側にねじれ、手は肘より下げない。"
+  }
+ ]
+}

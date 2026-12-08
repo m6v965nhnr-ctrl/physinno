@@ -1,0 +1,581 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "pm",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／足部の関節（Lisfranc関節・Chopart関節）",
+    "解剖学／足根骨と中足骨"
+   ],
+   "stem": "Lisfranc関節を構成するのはどれか。2つ選べ。",
+   "choices": [
+    "距骨",
+    "舟状骨",
+    "踵骨",
+    "内側楔状骨",
+    "立方骨"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "Lisfranc関節（足根中足関節）は、遠位の足根骨（内側・中間・外側の3つの楔状骨と立方骨）と、第1〜5中足骨の底がつくる関節。選択肢のうち、これに当たるのは内側楔状骨と立方骨なので、正答は4と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "距骨は、距腿関節・距骨下関節・距舟関節をつくる骨。Chopart関節（横足根関節）の内側部（距舟関節）には関わるが、中足骨とは関節せず、Lisfranc関節には入らない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "舟状骨は距骨と関節し、Chopart関節の内側部（距舟関節）をつくる。足根骨の中では遠位に並ぶが、中足骨底とは関節しないため、Lisfranc関節の構成骨ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "踵骨は立方骨と関節（踵立方関節）して、Chopart関節の外側部をつくる。中足骨とは関節せず、Lisfranc関節には入らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "内側楔状骨は第1中足骨底と関節し、Lisfranc関節の内側部をつくる（中間・外側楔状骨とあわせて、3つの楔状骨がそろって第1〜3中足骨と関節する）。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "立方骨は遠位で第4・第5中足骨底と関節し、Lisfranc関節の外側部をつくる。一方、近位では踵骨と関節して、Chopart関節にも関わる。"
+     }
+    ],
+    "key_points": [
+     "Lisfranc関節＝足根中足関節：近位は3つの楔状骨と立方骨、遠位は第1〜5中足骨底。",
+     "Chopart関節＝横足根関節：距舟関節と踵立方関節。距骨・踵骨・舟状骨・立方骨が関わる。",
+     "立方骨は、Chopart関節（踵立方関節）とLisfranc関節の両方に関わる。舟状骨・距骨・踵骨はChopart関節だけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Chopart関節（横足根関節）",
+     "note": "踵骨と立方骨でつくる踵立方関節と、距骨と舟状骨でつくる距舟関節（距踵舟関節の一部）をあわせた複合関節。フランスの外科医Chopartにちなむ名前で、足のわずかな屈曲・伸展と、足底を内がえし・外がえしする動きに関わる。国試では、Lisfranc関節と並べて構成骨を問われやすい。",
+     "reference": "Wikipedia “Transverse tarsal joint” https://en.wikipedia.org/wiki/Transverse_tarsal_joint"
+    },
+    {
+     "topic": "足根中足関節の組み合わせ",
+     "note": "第1中足骨は内側楔状骨、第2中足骨は中間楔状骨（第1・第3楔状骨の間に深くはまり込む）、第3中足骨は外側楔状骨と関節する。第4中足骨は外側楔状骨と立方骨、第5中足骨は立方骨と関節する。動きは、骨同士がわずかに滑る範囲に限られる。",
+     "reference": "Wikipedia “Tarsometatarsal joints” https://en.wikipedia.org/wiki/Tarsometatarsal_joints"
+    },
+    {
+     "topic": "Lisfranc損傷",
+     "note": "中足骨が足根骨から外れる脱臼や骨折脱臼で、内側楔状骨と第2・第3中足骨底の間の靭帯（Lisfranc靭帯）が傷む。高エネルギー外傷のほか、スポーツや落馬などでも起こる。X線の感度は非荷重で約50%、荷重で約85%と紹介されており、正常に見えても疑いが残ればCTやMRIを考える。解説の数値は一つの要約記事のもので、診断の判断には使わない。",
+     "reference": "Wikipedia “Lisfranc injury” https://en.wikipedia.org/wiki/Lisfranc_injury"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B051",
+     "title": "第54回PT国試 午後第51問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=751",
+     "title": "第54回OT国試 午後第51問（同一問題・フィジスタ作業療法士／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tarsometatarsal_joints",
+     "title": "Tarsometatarsal joints（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Transverse_tarsal_joint",
+     "title": "Transverse tarsal joint（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lisfranc_injury",
+     "title": "Lisfranc injury（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "Chopart関節とLisfranc関節の構成骨を取り違える形のひっかけ。立方骨が両方に出てくる点、舟状骨は足根骨でも中足骨とは関節しない点を押さえる。",
+   "memory_tip": "足の後ろから順に、「距・踵／舟・立方」でChopart、「楔状骨3つ・立方骨／中足骨」でLisfranc、と関節の境目を2本の線として整理する。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学／視覚伝導路",
+    "解剖学／間脳（視床・視床下部）"
+   ],
+   "stem": "視覚伝導路に含まれるのはどれか。",
+   "choices": [
+    "下垂体",
+    "松果体",
+    "乳頭体",
+    "扁桃体",
+    "外側膝状体"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "視覚伝導路は、網膜 → 視神経 → 視交叉 → 視索 → 外側膝状体 → 視放線 → 後頭葉の一次視覚野、の順に進む。外側膝状体は視床にある中継核で、ここだけが含まれる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下垂体は視交叉のすぐ下にある内分泌器官。位置は近いが、視覚の信号を伝える経路ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "松果体は第三脳室の後上方にある内分泌器官で、メラトニンを分泌して概日リズムに関わる。視覚伝導路の中継点ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "乳頭体は視床下部に属し、記憶や情動に関わるPapez回路の一部。視覚伝導路ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "扁桃体は側頭葉内側にある辺縁系の核で、恐怖などの情動や情動記憶に関わる。視覚の中継核ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "外側膝状体は視床の核。視索の線維（網膜神経節細胞の軸索）がここでシナプスを替え、視放線となって一次視覚野へ向かう。"
+     }
+    ],
+    "key_points": [
+     "視覚伝導路：網膜 → 視神経 → 視交叉 → 視索 → 外側膝状体 → 視放線 → 一次視覚野（後頭葉）。",
+     "外側膝状体は視覚の中継核（視床）。聴覚の中継核は内側膝状体。",
+     "下垂体は視交叉の下にあるが、視覚伝導路には含まれない。位置の近さでひっかける。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外側膝状体の構造",
+     "note": "ヒトでは6層構造で、1・2層が大細胞（magno）層、3〜6層が小細胞（parvo）層。同側の眼からの入力は2・3・5層、反対側の眼からは1・4・6層に入る。右の外側膝状体は左の視野、左は右の視野の情報を受け取る。出力は視放線を通って一次視覚野の第4層などに向かう。",
+     "reference": "Wikipedia “Lateral geniculate nucleus” https://en.wikipedia.org/wiki/Lateral_geniculate_nucleus"
+    },
+    {
+     "topic": "障害部位と視野欠損",
+     "note": "視索や視放線など、視交叉より後ろの障害では、両眼で同じ側の視野が欠ける同名半盲が出る。視交叉の障害では、両眼の耳側が欠ける両耳側半盲が代表的とされる。下垂体由来の腫瘍が視交叉を下から圧迫する場合、資料によっては、上半分の視野から障害される書き方もある。表現の違いはあるが、位置関係と視野の型を対応させて覚える。",
+     "reference": "Wikipedia “Hemianopsia” https://en.wikipedia.org/wiki/Hemianopsia、PTカコモン 第54回午後52問 https://st-toolbox.com/pt-kakomon/q/54-B052（解説サイトの関連知識欄）"
+    },
+    {
+     "topic": "乳頭体とPapez回路",
+     "note": "乳頭体は視床下部の後部にある一対の小さな核で、乳頭視床路を通って視床前核へ情報を送る。Papez回路は、乳頭体→視床前核→帯状回→海馬→脳弓→乳頭体と回り、記憶や情動に関わる。ビタミンB1欠乏によるWernicke–Korsakoff症候群で障害される部位としても知られる。",
+     "reference": "Wikipedia “Mammillary body” https://en.wikipedia.org/wiki/Mammillary_body"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B052",
+     "title": "第54回PT国試 午後第52問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=752",
+     "title": "第54回OT国試 午後第52問（同一問題・フィジスタ作業療法士／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lateral_geniculate_nucleus",
+     "title": "Lateral geniculate nucleus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mammillary_body",
+     "title": "Mammillary body（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemianopsia",
+     "title": "Hemianopsia（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "下垂体は視交叉のすぐ下にあるため、位置の近さから「視覚に関係がある」と思いやすい。経路上の構造物は、視神経・視交叉・視索・外側膝状体・視放線・視覚野の6つ。",
+   "memory_tip": "「外側（lateral）＝視覚、内側（medial）＝聴覚」と、膝状体の名前を方向の語で分けて覚える。"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／脳神経（動眼神経・滑車神経・外転神経）",
+    "解剖学／外眼筋"
+   ],
+   "stem": "外眼筋の中で動眼神経の支配でないのはどれか。",
+   "choices": [
+    "上斜筋",
+    "下斜筋",
+    "上直筋",
+    "下直筋",
+    "上眼瞼挙筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "外眼筋のうち、上斜筋は滑車神経（第IV脳神経）、外側直筋は外転神経（第VI脳神経）が支配し、残りは動眼神経（第III脳神経）が支配する。選択肢の中で動眼神経の支配でないのは上斜筋なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "上斜筋は滑車神経の支配で、動眼神経ではない。問われている「動眼神経の支配でないもの」に当たる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下斜筋は動眼神経（下枝）の支配。上斜筋と取り違えやすいが、こちらは動眼神経。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上直筋は動眼神経（上枝）の支配。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下直筋は動眼神経（下枝）の支配。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "上眼瞼挙筋は動眼神経（上枝）の支配。上まぶたを持ち上げる筋で、動眼神経麻痺では眼瞼下垂が出る。外眼筋に数える資料と、眼球運動に関わる6つに限る資料があるが、動眼神経支配である点は同じ。"
+     }
+    ],
+    "key_points": [
+     "上斜筋は滑車神経（IV）、外側直筋は外転神経（VI）。それ以外の外眼筋は動眼神経（III）。",
+     "上眼瞼挙筋も動眼神経支配。動眼神経麻痺では眼瞼下垂・散瞳・外下方への眼位偏位が出る。",
+     "上斜筋（滑車神経）と下斜筋（動眼神経）の取り違えが定番のひっかけ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外眼筋の作用と支配神経",
+     "note": "上直筋は挙上（次いで内旋・内転）、下直筋は下制（次いで外旋・内転）、内側直筋は内転、外側直筋は外転、上斜筋は内旋（次いで下制・外転）、下斜筋は外旋（次いで挙上・外転）を担う。外眼筋は6つの眼球運動筋と上眼瞼挙筋をあわせて7つに数える資料もある。",
+     "reference": "Wikipedia “Extraocular muscles” https://en.wikipedia.org/wiki/Extraocular_muscles"
+    },
+    {
+     "topic": "動眼神経麻痺の症状",
+     "note": "完全麻痺では、眼が外側（外斜視）と下方（下斜視）にずれ、眼瞼下垂、散瞳、複視が出る。外下方にずれるのは、動眼神経支配の筋が麻痺し、外側直筋と上斜筋の力だけが残るため。糖尿病などの虚血では瞳孔が保たれやすく、後交通動脈瘤などの圧迫では散瞳を伴いやすい、とされる。",
+     "reference": "Wikipedia “Oculomotor nerve palsy” https://en.wikipedia.org/wiki/Oculomotor_nerve_palsy"
+    },
+    {
+     "topic": "滑車神経麻痺と上斜筋",
+     "note": "滑車神経は上斜筋だけを支配する。上斜筋の障害では、眼を内側に向けた位置で下方へ動かしにくくなり、複視が出る。上斜筋の作用（内旋・下制）が失われる、と結びつけて覚える。",
+     "reference": "Wikipedia “Extraocular muscles” https://en.wikipedia.org/wiki/Extraocular_muscles（滑車神経麻痺の項）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B053",
+     "title": "第54回PT国試 午後第53問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=753",
+     "title": "第54回OT国試 午後第53問（同一問題・フィジスタ作業療法士／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extraocular_muscles",
+     "title": "Extraocular muscles（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oculomotor_nerve_palsy",
+     "title": "Oculomotor nerve palsy（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「斜筋」の名前が似ている上斜筋と下斜筋で、支配神経が違う点がひっかけ。上眼瞼挙筋は外眼筋ではないように見えるが、動眼神経の支配なので「動眼神経でないもの」には当たらない。",
+   "memory_tip": "「LR6・SO4・残りは3」。外側直筋（Lateral Rectus）は第6脳神経、上斜筋（Superior Oblique）は第4脳神経、残りは第3脳神経。"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／神経系の細胞（グリア細胞）",
+    "解剖学／髄鞘（中枢と末梢）"
+   ],
+   "stem": "中枢神経系の模式図を示す。矢印の部位はどれか。",
+   "choices": [
+    "小膠細胞",
+    "樹状突起",
+    "上衣細胞",
+    "星状膠細胞",
+    "希突起膠細胞"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "図の矢印の細胞は、突起の先が軸索を包む節のある鞘（髄鞘）につながっており、1つの細胞が複数の軸索に髄鞘をつくっている。これは中枢神経で髄鞘をつくる希突起膠細胞（オリゴデンドロサイト）の特徴。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小膠細胞（ミクログリア）は中枢神経の免疫・貪食を担う小型の細胞。髄鞘はつくらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "樹状突起は神経細胞が他の細胞からの入力を受ける突起。矢印が指しているのは、神経細胞の突起ではなく、グリア細胞（髄鞘をつくる細胞）の本体。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上衣細胞は、脳室や脊髄の中心管の内面を覆う細胞。髄鞘にはつながらない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "星状膠細胞（アストロサイト）は、血管や神経細胞に突起をのばし、支持や血液脳関門の形成、イオン環境の調節に関わる。図の上方で、毛細血管に突起をのばしている細胞がこれに当たる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "希突起膠細胞は、中枢神経で軸索を包んで髄鞘をつくる細胞。1つの細胞が複数の軸索に髄鞘を巻く。図では、矢印の細胞の突起の先が、神経細胞の軸索を包む節のある鞘になっている。"
+     }
+    ],
+    "key_points": [
+     "中枢の髄鞘をつくる細胞は希突起膠細胞。1細胞で複数の軸索を担当する。",
+     "末梢の髄鞘をつくる細胞はSchwann細胞。1細胞で1本の軸索の1区間（約1mm）を担当する。",
+     "図の見分け方：毛細血管に突起がつく細胞は星状膠細胞、軸索の鞘につながる細胞は希突起膠細胞。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "中枢神経のグリア細胞の役割",
+     "note": "星状膠細胞は血液脳関門の形成、細胞外のカリウム除去、神経伝達物質の回収を担う。希突起膠細胞は髄鞘をつくる。小膠細胞は貪食能をもつ免疫細胞で、損傷時に増える。上衣細胞は脳室と中心管の内面を覆い、脳脊髄液の循環に関わる。",
+     "reference": "Wikipedia “Glia” https://en.wikipedia.org/wiki/Glia"
+    },
+    {
+     "topic": "中枢と末梢の髄鞘（希突起膠細胞とSchwann細胞）",
+     "note": "希突起膠細胞は、複数の突起をのばして、最大40本ほどの軸索を覆うことがある。Schwann細胞は1本の軸索の約1mmを覆い、隣り合う細胞の間がランビエ絞輪になる。どちらの髄鞘も絶縁体として働き、活動電位が絞輪から絞輪へ跳ぶ跳躍伝導で、伝導が速くなる。損傷後は、Schwann細胞が貪食して再生の通り道（Büngner帯）をつくる。",
+     "reference": "Wikipedia “Oligodendrocyte” https://en.wikipedia.org/wiki/Oligodendrocyte、Wikipedia “Schwann cell” https://en.wikipedia.org/wiki/Schwann_cell"
+    },
+    {
+     "topic": "脱髄疾患の障害される細胞",
+     "note": "中枢の脱髄疾患である多発性硬化症では、希突起膠細胞が障害される。末梢では、Guillain-Barré症候群やCIDPなどがSchwann細胞・髄鞘の障害に関わる。どの細胞が髄鞘をつくるかを知っておくと、疾患の分類を整理しやすい（病気の詳しい仕組みは資料により説明の深さが違う）。",
+     "reference": "Wikipedia “Oligodendrocyte” https://en.wikipedia.org/wiki/Oligodendrocyte、Wikipedia “Schwann cell” https://en.wikipedia.org/wiki/Schwann_cell"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B054",
+     "title": "第54回PT国試 午後第54問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=754",
+     "title": "第54回OT国試 午後第54問（同一問題・フィジスタ作業療法士／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glia",
+     "title": "Glia（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oligodendrocyte",
+     "title": "Oligodendrocyte（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Schwann_cell",
+     "title": "Schwann cell（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "グリア細胞の絵は、どれも突起をもつ星のような形に見える。形ではなく、「何とつながっているか」（血管か、軸索の鞘か）で見分ける。",
+   "memory_tip": "「血管に足をのばす＝星状（支持・関門）」「軸索に鞘を巻く＝希突起（髄鞘）」と、つながり先で区別する。",
+   "figures": [
+    "/kokushi-guide/pt/54/pm-q54-1.webp"
+   ]
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "解剖学／下肢の筋と支配神経",
+    "解剖学／末梢神経（大腿神経・閉鎖神経・腓骨神経）"
+   ],
+   "stem": "筋と支配神経との組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "下双子筋 ── 閉鎖神経",
+    "短内転筋 ── 坐骨神経",
+    "縫工筋 ── 大腿神経",
+    "前脛骨筋 ── 深腓骨神経",
+    "後脛骨筋 ── 総腓骨神経"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "縫工筋は大腿神経、前脛骨筋は深腓骨神経の支配で、組み合わせが正しい。下肢の筋の支配神経は、筋が属する区画でほぼ決まる。正答は3と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下双子筋は股関節の深層外旋筋で、仙骨神経叢の枝（大腿方形筋への神経、L4〜S1）が支配する。閉鎖神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "短内転筋は大腿内側の内転筋で、閉鎖神経が支配する。坐骨神経ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "縫工筋は大腿前面の筋で、大腿神経が支配する（鵞足をつくる筋の一つ）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "前脛骨筋は下腿前面（伸筋区画）の筋で、深腓骨神経が支配する。足関節の背屈と内反に働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "後脛骨筋は下腿後面の深層の筋で、脛骨神経（L5〜S2）が支配する。総腓骨神経ではない。"
+     }
+    ],
+    "key_points": [
+     "大腿前面（縫工筋・大腿四頭筋）は大腿神経、大腿内側（内転筋群）は閉鎖神経、大腿後面（ハムストリングス）は坐骨神経。",
+     "下腿前面は深腓骨神経、下腿外側は浅腓骨神経、下腿後面は脛骨神経。",
+     "深層外旋筋（下双子筋など）は仙骨神経叢の枝が支配する。閉鎖神経と混同しない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "閉鎖神経が支配する筋",
+     "note": "閉鎖神経（L2〜L4）は、外閉鎖筋、長内転筋、短内転筋、大内転筋、薄筋を支配し、恥骨筋は個人差がある。短内転筋は、閉鎖神経の前枝と後枝の両方から支配されるとされる。大内転筋は、閉鎖神経のほかに坐骨神経（脛骨神経部）も関わる二重支配と説明する解説と、閉鎖神経とだけ書く資料があり、表現が違う。国試では二重支配を問われうる。",
+     "reference": "Wikipedia “Obturator nerve” https://en.wikipedia.org/wiki/Obturator_nerve、Wikipedia “Adductor brevis muscle” https://en.wikipedia.org/wiki/Adductor_brevis_muscle、PTカコモン 第54回午後55問 https://st-toolbox.com/pt-kakomon/q/54-B055（大内転筋の二重支配の記載）"
+    },
+    {
+     "topic": "総腓骨神経と深・浅腓骨神経",
+     "note": "総腓骨神経は坐骨神経の枝で、腓骨頸のまわりを回って、深腓骨神経（下腿前区画）と浅腓骨神経（下腿外側区画）に分かれる。腓骨頸は圧迫を受けやすく、足組みなどで麻痺すると足関節の背屈が障害され、歩行で足先が下がる（下垂足）。前脛骨筋は、深腓骨神経のほかに、総腓骨神経から出る反回膝神経も関わる、と書く資料もある。",
+     "reference": "Wikipedia “Common fibular nerve” https://en.wikipedia.org/wiki/Common_fibular_nerve、Wikipedia “Tibialis anterior muscle” https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
+    },
+    {
+     "topic": "縫工筋と後脛骨筋のはたらき",
+     "note": "縫工筋は上前腸骨棘から起こり、股関節の屈曲・外転・外旋と膝関節の屈曲に働く（あぐらの動作）。停止の腱は、薄筋・半腱様筋とともに鵞足をつくる。後脛骨筋は舟状骨などに付き、足の内反と底屈を助け、内側縦アーチを支える。この腱の機能不全は、成人の扁平足の原因になる。",
+     "reference": "Wikipedia “Sartorius muscle” https://en.wikipedia.org/wiki/Sartorius_muscle、Wikipedia “Tibialis posterior muscle” https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku51-55national-examanation-pm/",
+     "title": "第54回（H31）理学療法士国家試験 午後問題51〜55 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-B055",
+     "title": "第54回PT国試 午後第55問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?question_id=755",
+     "title": "第54回OT国試 午後第55問（同一問題・フィジスタ作業療法士／ot-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Inferior_gemellus_muscle",
+     "title": "Inferior gemellus muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+     "title": "Sartorius muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+     "title": "Tibialis posterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adductor_brevis_muscle",
+     "title": "Adductor brevis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Obturator_nerve",
+     "title": "Obturator nerve（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve",
+     "title": "Common fibular nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「閉鎖筋」という名前から閉鎖神経を連想させるひっかけ。内閉鎖筋・下双子筋などの深層外旋筋は仙骨神経叢の枝が支配する。また、後脛骨筋は名前に「脛骨」とあるのに総腓骨神経とする誤り（正しくは脛骨神経）にも注意。",
+   "memory_tip": "区画で整理する：大腿は前＝大腿神経、内側＝閉鎖神経、後ろ＝坐骨神経。下腿は前＝深腓骨神経、外側＝浅腓骨神経、後ろ＝脛骨神経。"
+  }
+ ]
+}

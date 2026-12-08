@@ -1,0 +1,587 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "内科学／心電図",
+    "内科学／不整脈"
+   ],
+   "stem": "心電図（別冊No. 4）を別に示す。\n考えられるのはどれか。",
+   "choices": [
+    "心房細動",
+    "心房粗動",
+    "房室ブロック",
+    "心室細動",
+    "心室期外収縮"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "幅の狭いふつうの波形（洞調律）の間に、予定より早く、幅が広くて形のくずれたQRS波がくり返し入っている。その前にP波が見えないことが決め手で、心室期外収縮（正答5）と考えられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心房細動では、はっきりしたP波がなく、基線が細かく揺れ（f波）、RR間隔がまったく不規則になる。この心電図は、ふつうの波形の間に幅の広い波形がまじる形で、心房細動の特徴とは違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心房粗動では、のこぎりの歯のような規則正しい粗動波（F波）が見える（心房のリズムはおよそ毎分300回）。この心電図には、のこぎり状の波は見られない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "房室ブロックは、P波とQRS波の関係で判断する（PR間隔が延びる、P波のあとのQRS波が抜ける、P波とQRS波がばらばらになる、など）。この心電図で目立つのは、早く出る幅の広いQRS波で、QRS波の脱落ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心室細動では、QRS波が区別できない不規則な波がずっと続き、すぐに意識を失う。この心電図では、ひとつひとつのQRS波がはっきり区別できる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "心室から早いタイミングで興奮が起きると、刺激伝導系を通らないため、QRS波の幅が広くゆがみ、前にP波がない波形になる。その形の波がふつうの波形の間にくり返し入っているので、心室期外収縮に当てはまる。"
+     }
+    ],
+    "key_points": [
+     "心電図はまず「QRS波の幅」と「QRS波の前にP波があるか」を見る。",
+     "心室期外収縮：早く出る・幅が広い・形がくずれる・前にP波がない。",
+     "心房細動はP波なし＋f波＋RR不規則、心房粗動はのこぎり状のF波、心室細動はQRS波が区別できない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心室期外収縮のパターン",
+     "note": "期外収縮が1拍おきに入るものを二段脈、2拍おきを三段脈、2つ続けて出るものを連発（ペア）という。期外収縮のあとは代償性の休止期が入り、本人は「脈が飛ぶ」と感じることがある。健康な人にもよく見られ、多くは問題にならないが、運動で増える場合は心筋虚血のサインのことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Ventricular Premature Beats (VPB)」 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-premature-beats-vpb"
+    },
+    {
+     "topic": "房室ブロックの分類",
+     "note": "1度はPR間隔が0.20秒を超えて延びるが、QRS波は抜けない。2度のWenckebach型（MobitzⅠ型）はPR間隔がだんだん延びてQRS波が抜け、MobitzⅡ型はPR間隔が一定のまま突然抜ける。3度（完全房室ブロック）はP波とQRS波が無関係に出る。MobitzⅡ型は完全房室ブロックに進むことがあり、危険度が高い。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrioventricular Block」 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block"
+    },
+    {
+     "topic": "心房細動・心房粗動・心室細動の見分け方",
+     "note": "心房細動は、P波がなく、毎分300回を超える細かい揺れ（f波）があり、RR間隔が不規則。心房粗動は、心房が毎分250〜350回（典型は300回）で興奮し、のこぎり状の波が出る。2：1で伝わると心拍数は毎分150回前後になる。心室細動は直ちに失神し、数分で死に至るため、すぐに心肺蘇生と除細動が必要。",
+     "reference": "MSDマニュアル プロフェッショナル版「Atrial Fibrillation」 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation-af 、「Atrial Flutter」 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-flutter 、「Ventricular Fibrillation」 https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-fibrillation-vf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-expmanation-pm/",
+     "title": "第59回（R6）PT午後問題16〜20 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B016",
+     "title": "第59回PT国試 午後第16問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM016/",
+     "title": "59PM016｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-premature-beats-vpb",
+     "title": "Ventricular Premature Beats（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-fibrillation-af",
+     "title": "Atrial Fibrillation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrial-flutter",
+     "title": "Atrial Flutter（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/atrioventricular-block",
+     "title": "Atrioventricular Block（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/ventricular-fibrillation-vf",
+     "title": "Ventricular Fibrillation（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "幅の広い波形が何回も出ていると「重い不整脈」に見えて心室細動を選びやすい。ひとつひとつのQRS波が区別でき、間にふつうの波形が残っているなら、心室細動ではない。",
+   "memory_tip": "「早い・広い・P波なし」の3つがそろえば心室期外収縮、と3点セットで確認する。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q16-1.webp"
+   ]
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "リスク管理／早期離床の開始基準",
+    "神経障害／脳梗塞急性期"
+   ],
+   "stem": "85歳の男性。急性発症2日目の脳梗塞に対して、積極的に離床を行ってもよいのはどの場合か。2つ選べ。",
+   "choices": [
+    "呼吸数40/分",
+    "心拍数80/分",
+    "神経症状の増悪",
+    "平均血圧65 mmHg以上",
+    "RASS〈Richmond Agitation Sedation Scale〉 －3"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "早期離床は、意識・呼吸・循環・神経症状が落ち着いていることを確かめてから始める。心拍数80/分は正常範囲、平均血圧65 mmHg以上はICUの早期離床の開始基準に合うので、正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "呼吸数40/分は明らかな頻呼吸で、呼吸が安定していない。ICUの早期離床の開始基準は「呼吸数35回/分未満が一定時間続く」こと。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "心拍数80/分は正常範囲。ICUの開始基準（心拍数50〜120/分が一定時間続く）にも入っており、離床を妨げる理由にならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "神経症状が悪くなっているのは、梗塞の拡大や再発の可能性を示す。症状が安定するまで、積極的な離床は控える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ICUの早期離床の開始基準に「平均血圧65 mmHg以上が一定時間続く」がある。脳の血流を保つのに必要な血圧が保たれている状態といえる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "RASS −3は「中等度の鎮静」。呼びかけに動きや開眼で反応しても、目を合わせることができない。開始基準は−2〜＋1で、−3以下は運動に協力できない重い覚醒障害として、原則行わない場合にあたる。"
+     }
+    ],
+    "key_points": [
+     "ICUの早期離床の開始基準（日本集中治療医学会）：RASS −2〜＋1、呼吸数35回/分未満、心拍数50〜120/分、平均血圧65 mmHg以上。",
+     "RASS ≦ −3（深すぎる鎮静）や RASS ≧ ＋2（強い興奮）は、原則として積極的な離床を行わない。",
+     "脳梗塞の急性期は、神経症状が悪化していないこと（症状の安定）を確かめてから離床を進める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "RASS（Richmond Agitation-Sedation Scale）",
+     "note": "＋4（好戦的）から−5（刺激しても反応しない）までの10段階で、鎮静と興奮の度合いを表す。0は意識清明で落ち着いた状態、−1は傾眠、−2は軽い鎮静、−3は中等度の鎮静、−4は深い鎮静。ICUでの離床や運動の判断、せん妄の評価の前提として使われる。",
+     "reference": "MDCalc「Richmond Agitation-Sedation Scale (RASS)」 https://www.mdcalc.com/calc/1872/richmond-agitation-sedation-scale-rass 、日本集中治療医学会「集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜」 https://www.jsicm.org/pdf/soki_riha_1805.pdf"
+    },
+    {
+     "topic": "ICUでの早期離床の中止基準",
+     "note": "同じコンセンサスでは、運動中の中止の目安として、呼吸数が5回/分未満または40回/分超、SpO2 88％未満、心拍数40回/分未満または130回/分超、収縮期血圧180 mmHg超、平均血圧65 mmHg未満または110 mmHg超などを挙げている。開始基準と中止基準は数字が違うので、どちらを聞かれているかを区別する。",
+     "reference": "日本集中治療医学会「集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜」表3 https://www.jsicm.org/pdf/soki_riha_1805.pdf"
+    },
+    {
+     "topic": "脳梗塞急性期の座位・頭位",
+     "note": "脳卒中治療ガイドラインでは、症状が安定している軽症の脳梗塞で頭蓋内血管に狭窄がなければ、発症翌日から座位をとることを考慮してもよいとしている（推奨度C）。体位を変えるときは、気道・酸素化・神経症状の変化を観察することが勧められている。",
+     "reference": "日本脳卒中学会「脳卒中治療ガイドライン2021〔改訂2025〕改訂項目」 https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-expmanation-pm/",
+     "title": "第59回（R6）PT午後問題16〜20 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B017",
+     "title": "第59回PT国試 午後第17問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM017/",
+     "title": "59PM017｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jsicm.org/pdf/soki_riha_1805.pdf",
+     "title": "集中治療における早期リハビリテーション〜根拠に基づくエキスパートコンセンサス〜（日本集中治療医学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/1872/richmond-agitation-sedation-scale-rass",
+     "title": "Richmond Agitation-Sedation Scale (RASS)（MDCalc）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jsts.gr.jp/img/guideline2021_kaitei2025_kaiteikoumoku.pdf",
+     "title": "脳卒中治療ガイドライン2021〔改訂2025〕改訂項目（日本脳卒中学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "呼吸数の目安は資料によって違う（ICUのコンセンサスの開始基準は35回/分未満、ほかの基準では30回/分以上を中止の目安にするものもある）。どちらの数字でも40/分は外れるので、細かい数字より「明らかな頻呼吸は離床しない」と押さえる。平均血圧を収縮期血圧の数値と混同しないこと。",
+   "memory_tip": "RASSは0が「意識清明で落ち着いている」。マイナスは鎮静（眠り）、プラスは興奮。離床してよいのは0の近く（−2〜＋1）、と数直線で覚える。"
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "老年学／サルコペニア",
+    "介護予防／スクリーニング"
+   ],
+   "stem": "介護予防事業にて、図のようなテストで確認可能なのはどれか。",
+   "choices": [
+    "フレイル",
+    "サルコペニア",
+    "ダイナペニア",
+    "ロコモティブ症候群",
+    "コンパートメント症候群"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "図は、両手の親指と人差し指で輪を作り、ふくらはぎの一番太い所を囲む「指輪っかテスト」。ふくらはぎの太さで筋肉量の目安を見る簡単な検査なので、確認できるのはサルコペニアの可能性（正答2）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "フレイルは、体重減少・筋力（握力）低下・疲労感・歩行速度の低下・身体活動の低下の5項目で判定する（日本版CHS基準で3項目以上がフレイル、1〜2項目がプレフレイル）。ふくらはぎの太さだけでは判定しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "指輪っかテストは、ふくらはぎが輪より太いか・ちょうど囲めるか・すき間ができるかを見る。囲めたりすき間ができたりする人ほど、サルコペニアがある割合が高いと報告されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ダイナペニアは、筋肉量は保たれているのに筋力が落ちている状態。握力などの筋力測定で見るもので、筋肉量の目安を見る指輪っかテストでは区別できない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ロコモティブ症候群は、立ち上がりテスト・2ステップテスト・ロコモ25の3つ（ロコモ度テスト）で判定する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "コンパートメント症候群は、骨折などのあとに筋膜で囲まれた区画の圧が上がり、血流や神経が障害される急性の病気。介護予防のスクリーニングで見つけるものではない。"
+     }
+    ],
+    "key_points": [
+     "指輪っかテスト＝両手の親指と人差し指の輪で、ふくらはぎの一番太い所を囲む。サルコペニアの簡易チェック。",
+     "サルコペニアは筋肉量の低下＋筋力または身体機能の低下。ダイナペニアは筋肉量が保たれたままの筋力低下。",
+     "AWGS2019の目安：握力 男性28 kg未満・女性18 kg未満、ふくらはぎ周囲長のスクリーニング 男性34 cm未満・女性33 cm未満。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "指輪っかテストの研究",
+     "note": "東京大学のグループが地域の高齢者1,904人を追跡した研究で考案・検証された。利き足でない側のふくらはぎの一番太い所と、自分の両手で作った輪を比べ、「囲めない（太い）」「ちょうど囲める」「すき間ができる」の3群に分けた。すき間ができる群は、サルコペニアの割合が高く、要介護認定や死亡のリスクも高かった。",
+     "reference": "Tanaka T, et al. Geriatr Gerontol Int 2018;18:224-232（PubMed要旨のみ確認） https://doi.org/10.1111/ggi.13163"
+    },
+    {
+     "topic": "AWGS2019のサルコペニア診断",
+     "note": "アジアの基準（AWGS2019）では、筋力低下は握力 男性28 kg未満・女性18 kg未満。身体機能の低下は6 m歩行速度1.0 m/秒未満、SPPB 9点以下、5回椅子立ち上がり12秒以上のいずれか。筋肉量はDXAやBIAで測る。地域ではまずふくらはぎ周囲長（男性34 cm未満、女性33 cm未満）やSARC-Fでスクリーニングし、筋力か身体機能の低下だけがある段階を「サルコペニアの可能性あり」とする。",
+     "reference": "Chen LK, et al. AWGS 2019 Consensus Update, J Am Med Dir Assoc 2020（PubMed要旨のみ確認） https://doi.org/10.1016/j.jamda.2019.12.012 、健康長寿ネット「サルコペニアの診断」 https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html"
+    },
+    {
+     "topic": "フレイルの判定（日本版CHS基準）",
+     "note": "体重減少（6か月で2 kg以上）、筋力低下（握力 男性28 kg未満・女性18 kg未満）、疲労感（ここ2週間わけもなく疲れた感じがする）、歩行速度の低下（1.0 m/秒未満）、身体活動の低下の5項目。3項目以上でフレイル、1〜2項目でプレフレイル。",
+     "reference": "健康長寿ネット「フレイルの診断」 https://www.tyojyu.or.jp/net/byouki/frailty/shindan.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-expmanation-pm/",
+     "title": "第59回（R6）PT午後問題16〜20 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B018",
+     "title": "第59回PT国試 午後第18問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM018/",
+     "title": "59PM018｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1111/ggi.13163",
+     "title": "\"Yubi-wakka\" (finger-ring) test（Geriatr Gerontol Int 2018、PubMed要旨のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jamda.2019.12.012",
+     "title": "AWGS 2019 Consensus Update on Sarcopenia Diagnosis and Treatment（PubMed要旨のみ確認）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1093/gerona/63.8.829",
+     "title": "Sarcopenia ≠ dynapenia（J Gerontol A 2008、PubMed要旨のみ確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/shindan.html",
+     "title": "フレイルの診断（健康長寿ネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/frailty/sarcopenia-shindan.html",
+     "title": "サルコペニアの診断（健康長寿ネット）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://locomo-joa.jp/check/judge",
+     "title": "ロコモ度テスト（日本整形外科学会 ロコモ チャレンジ！）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "フレイル・サルコペニア・ダイナペニアは名前が似ている。フレイルは心身全体の弱り（5項目）、サルコペニアは筋肉量の減少が必須、ダイナペニアは筋肉量の減少を伴わない筋力低下、と「何を測るか」で区別する。",
+   "memory_tip": "ふくらはぎの「太さ」＝筋肉の「量」＝サルコペニア。力（握力）だけを見るならダイナペニア、と測る対象で分ける。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q18-1.webp"
+   ]
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "高次脳機能障害／半側空間無視",
+    "評価学／神経心理学的検査"
+   ],
+   "stem": "理学療法の臨床実習に参加している学生。脳梗塞による左片麻痺患者の評価を臨床実習指導者と行った。患者は常に右側を向き、左側からの声かけへの反応が遅かった。\n担当作業療法士の診療記録から収集する検査結果で最も優先度が高いのはどれか。",
+   "choices": [
+    "BIT",
+    "FAST",
+    "Stroop test",
+    "WAIS-Ⅳ",
+    "WCST〈Wisconsin Card Sorting Test〉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "左片麻痺（右大脳半球の損傷）で、いつも右を向き、左からの声かけへの反応が遅いのは、左半側空間無視を疑う所見。半側空間無視を評価する検査はBITなので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "BIT（行動性無視検査）は、線分抹消・線分二等分・模写などの通常検査と、日常生活に近い行動検査からなる、半側空間無視の検査。この患者の様子に最も直接つながる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "FAST（Functional Assessment Staging）は、アルツハイマー型認知症の重症度を、生活機能の段階で表すもの。半側空間無視は評価しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Stroop testは、色の名前の文字と、その文字の色が食い違うときの反応を見て、選択的注意や抑制の働きを調べる。空間の左右の偏りは調べられない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "WAIS-Ⅳは成人の知能検査。全般的な知的能力を見るもので、半側空間無視の評価ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "WCSTは、色・数・形の分類ルールを手がかりから見つけ、ルールが変わったら切りかえられるかを見る、遂行機能（前頭葉機能）の検査。半側空間無視の評価ではない。"
+     }
+    ],
+    "key_points": [
+     "左片麻痺＋右ばかり向く＋左からの刺激への反応が遅い → 左半側空間無視を疑う。",
+     "半側空間無視の検査はBIT（通常検査と行動検査）。線分二等分では中点が右にずれ、線分抹消では左側を見落とす。",
+     "Stroop testとWCSTは前頭葉・遂行機能、WAISは知能、FASTは認知症の重症度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "BIT（Behavioural Inattention Test）",
+     "note": "通常検査（6項目、満点146点）と行動検査（9項目、満点81点）からなる。英語版の資料では、通常検査129点未満、行動検査67点未満を無視ありの目安としている。日本版ではカットオフ値が異なる数字で紹介されることがあるので、国試では版を確認して覚える。",
+     "reference": "Shirley Ryan AbilityLab「Behavioral Inattention Test」 https://www.sralab.org/rehabilitation-measures/behavioral-inattention-test"
+    },
+    {
+     "topic": "半側空間無視の特徴",
+     "note": "右大脳半球の損傷（脳卒中など）で起こることが多く、左側の空間に気づきにくくなる。左半球の損傷でも右側の無視が起こることはあるが、まれ。線分二等分では中点が右にずれ、線分抹消では左側の線を見落とし、模写では左側を描き落とす。",
+     "reference": "Wikipedia「Hemispatial neglect」 https://en.wikipedia.org/wiki/Hemispatial_neglect"
+    },
+    {
+     "topic": "前頭葉・遂行機能の検査（WCST・Stroop test）",
+     "note": "WCSTは、色・数・形が違うカードを、ルールを教えられずに正誤の手がかりだけで分類し、ルールの切りかえ（セットの転換）ができるかを見る。保続的な誤りが前頭葉機能障害の手がかりになる。Stroop testは、選択的注意や処理速度、反応の抑制を見る遂行機能の検査として使われる。",
+     "reference": "Wikipedia「Wisconsin Card Sorting Test」 https://en.wikipedia.org/wiki/Wisconsin_Card_Sorting_Test 、「Stroop effect」 https://en.wikipedia.org/wiki/Stroop_effect"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-expmanation-pm/",
+     "title": "第59回（R6）PT午後問題16〜20 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B019",
+     "title": "第59回PT国試 午後第19問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM019/",
+     "title": "59PM019｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/behavioral-inattention-test",
+     "title": "Behavioral Inattention Test（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hemispatial_neglect",
+     "title": "Hemispatial neglect（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wisconsin_Card_Sorting_Test",
+     "title": "Wisconsin Card Sorting Test（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Stroop_effect",
+     "title": "Stroop effect（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「右を向いている」「反応が遅い」から注意障害を考えてStroop testを選びやすい。左右の偏りがある（左側だけ反応が悪い）ときは、全般的な注意ではなく半側空間無視を考える。",
+   "memory_tip": "BITのIはInattention（不注意）。片側への不注意＝半側空間無視の検査、と名前から結びつける。"
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "物理療法／水治療法（浮力）",
+    "運動療法／免荷"
+   ],
+   "stem": "水中での立位姿勢を図に示す。\n体重の約50 %が免荷されるのはどれか。",
+   "choices": [
+    "（図の1）",
+    "（図の2）",
+    "（図の3）",
+    "（図の4）",
+    "（図の5）"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "水中では、水に沈んだ体の体積が大きいほど浮力が増え、足にかかる重さが減る。立った姿勢で水面がへそ（臍）の高さにある図4が、体重の約50％が免荷される状態なので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "膝を曲げて体を沈め、水面が首（肩）の高さにある。体のほとんどが水中にあるため、免荷はおよそ90％と、50％よりずっと大きい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "膝を曲げ、水面が胸（乳頭）の高さにある。へそより深く沈んでいるので、免荷は50％より大きい（胸の高さでおよそ60〜70％とされる）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "立った姿勢で、水面が胸の高さにある。図2と姿勢は違うが、水面と体の位置関係はほぼ同じなので、免荷は50％より大きい。浮力を決めるのは姿勢ではなく、沈んでいる体の量。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "立った姿勢で、水面がへその高さにある。この深さで体重の約50％が免荷される、というのが一般的な目安。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "水面が太もも（膝より上）の高さで、沈んでいる体の量が少ない。免荷は50％よりずっと小さい（およそ10〜20％程度）。"
+     }
+    ],
+    "key_points": [
+     "免荷の目安：首の高さで約90％、胸の高さで約60〜70％、へその高さで約50％。",
+     "浮力の大きさは、水に沈んだ体の体積で決まる。膝を曲げて沈めても、水面が体のどこにあるかで考える。",
+     "部分荷重の練習を水中で行うときは、水の深さ（水面の位置）で荷重量を調整する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "浮力とアルキメデスの原理",
+     "note": "水中の物体は、押しのけた水の重さと同じ大きさの浮力を受ける。人の体の比重は水に近いので、深く沈むほど足底にかかる力が小さくなる。体型（体脂肪の量）や腕を水から出すかどうかでも、実際の免荷量は変わる。",
+     "reference": "Becker BE. Aquatic therapy: scientific foundations and clinical rehabilitation applications. PM R 2009（PubMed要旨のみ確認） https://doi.org/10.1016/j.pmrj.2009.05.017"
+    },
+    {
+     "topic": "水中運動での荷重と動き方",
+     "note": "水深1.3 mでの水中歩行を床反力で測った研究では、垂直方向の力は体重の約20〜40％で、歩く速さや腕の位置によって変わった。同じ深さでも、動き方で関節にかかる負担が変わる。",
+     "reference": "Roesler H, et al. Gait Posture 2006;24:412-417（PubMed要旨のみ確認） https://doi.org/10.1016/j.gaitpost.2005.09.014"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku16-20national-expmanation-pm/",
+     "title": "第59回（R6）PT午後問題16〜20 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B020",
+     "title": "第59回PT国試 午後第20問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM020/",
+     "title": "59PM020｜第59回 理学療法士国家試験（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pmrj.2009.05.017",
+     "title": "Aquatic therapy: scientific foundations and clinical rehabilitation applications（PM R 2009、PubMed要旨のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "図1・2は膝を曲げているので、プールの深さだけを見ると浅く見える。床からの水深ではなく、水面が体のどこ（首・胸・へそ・太もも）にあるかで判断する。数値は目安で、資料によって幅がある。",
+   "memory_tip": "首 → 胸 → へそ と下がるごとに、免荷が 9割 → 6〜7割 → 5割 と減る、と体の上から順に並べて覚える。",
+   "figures": [
+    "/kokushi-guide/pt/59/pm-q20-1.webp"
+   ]
+  }
+ ]
+}

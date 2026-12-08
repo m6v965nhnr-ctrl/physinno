@@ -1,0 +1,581 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "義肢装具学／歩行補助具",
+    "理学療法／杖のチェックアウト"
+   ],
+   "stem": "杖のチェックアウトについて正しいのはどれか。",
+   "choices": [
+    "ロフストランド杖の前腕支え位置は前腕近位1/3とする。",
+    "T字杖の握りは肘関節が45度屈曲する位置とする。",
+    "松葉杖の脇当て位置は腋窩から15cm下方とする。",
+    "杖の長さは病態によらず同じ方法で決める。",
+    "杖先ゴムの状態確認は年に1回行う。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。ロフストランド杖の前腕支え（カフ）は、前腕の近位1/3の位置に合わせる。ほかの選択肢は、肘の角度、脇当ての位置、合わせ方の個別性、点検の頻度が誤っている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ロフストランド杖は、握りと前腕カフの2か所で支える杖。カフは前腕の近位1/3に当てる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "T字杖の握りは、肘が軽く曲がる位置にする。目安は約30度（資料により20～30度などの幅がある）で、45度は曲がりすぎ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脇当ては、腋窩の2～3横指（約5cm、資料により2.5～5cm）下にする。15cmも下げると、脇を締めて杖を支えにくい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "杖の長さは、姿勢や病態に合わせて調整する。たとえば円背が強い人は、標準の決め方では合わないことがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "杖先ゴムは、すり減ると滑って転びやすくなる。年1回では足りず、日常的に点検して、摩耗したら交換する（点検の目安の書き方は資料により違う）。"
+     }
+    ],
+    "key_points": [
+     "ロフストランド杖のカフは前腕の近位1/3。",
+     "T字杖・松葉杖の握りは、大転子の高さ・肘約30度屈曲が目安。",
+     "松葉杖の脇当ては腋窩の2～3横指下。体重は脇ではなく手で支える。",
+     "長さは個人に合わせ、杖先ゴムはこまめに点検する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "松葉杖と橈骨神経麻痺",
+     "note": "脇当てに体重をかけると、腋窩の近くを通る橈骨神経が圧迫され、麻痺を起こすことがある。脇当ては腋窩の下にすき間を空け、体重は手（握り）で支えるように指導する。",
+     "reference": "MSDマニュアル プロフェッショナル版「腋窩支持型杖の調整と腋窩支持型杖による歩行」 https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/ギプス固定/腋窩支持型杖の調整と腋窩支持型杖による歩行"
+    },
+    {
+     "topic": "杖の長さの測り方と肘の角度",
+     "note": "健常者52人の研究では、床から大転子までの長さに合わせると肘の屈曲は平均約45度、手首の皺（遠位手関節皮線）までに合わせると平均約25度だった。大転子の高さはあくまで目安で、合わせた後に肘の角度を確かめることが大切。",
+     "reference": "Kumar R et al. Arch Phys Med Rehabil 1995（要約のみ確認） https://doi.org/10.1016/s0003-9993(95)80129-4"
+    },
+    {
+     "topic": "杖の点検と使い方の指導",
+     "note": "リウマチ科の外来患者50人の調査では、38%が杖を誤って使い、44%は長さが合わず、54%は状態に不備があった（主な不備は先ゴムの摩耗）。処方して終わりにせず、使い方の指導と定期的な確認が必要。",
+     "reference": "Sheehan NJ, Millicheap P. Musculoskeletal Care 2008（要約のみ確認） https://doi.org/10.1002/msc.122"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku31-35national-examanation-am/",
+     "title": "第52回理学療法士国家試験 午前31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A031",
+     "title": "第52回PT国試 午前第31問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/ギプス固定/腋窩支持型杖の調整と腋窩支持型杖による歩行",
+     "title": "腋窩支持型杖の調整と腋窩支持型杖による歩行（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0003-9993(95)80129-4",
+     "title": "Methods for estimating the proper length of a cane（Arch Phys Med Rehabil 1995）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/msc.122",
+     "title": "Talk the walk（Musculoskeletal Care 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「15cm下」「45度」のように、数字だけを変えた選択肢が出る。数字は「何の位置か」とセットで覚える。",
+   "memory_tip": "ロフストランドは「前腕の上のほう（近位1/3）」、松葉杖は「脇の少し下（2～3横指）」と、支える場所を体で指して確認する。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "解剖学／下肢の筋",
+    "解剖学／鵞足"
+   ],
+   "stem": "鵞足をつくるのはどれか。",
+   "choices": [
+    "大腿二頭筋",
+    "内側広筋",
+    "半腱様筋",
+    "腓腹筋",
+    "ヒラメ筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の半腱様筋。鵞足は、縫工筋・薄筋・半腱様筋の腱が、脛骨の近位内側面に集まって付くところ。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大腿二頭筋は膝の外側を通り、主に腓骨頭に付く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内側広筋は大腿四頭筋の一部で、膝蓋骨と膝蓋靭帯を介して脛骨粗面に付く。鵞足はつくらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "半腱様筋は坐骨結節から起こり、縫工筋・薄筋とともに鵞足をつくる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腓腹筋は大腿骨の顆の付近から起こり、アキレス腱となって踵骨に付く。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ヒラメ筋は脛骨・腓骨の後面から起こり、アキレス腱となって踵骨に付く。"
+     }
+    ],
+    "key_points": [
+     "鵞足は縫工筋・薄筋・半腱様筋の3つ。",
+     "付く場所は脛骨の近位内側面。",
+     "3つの筋は支配神経が違う（大腿神経・閉鎖神経・脛骨神経）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足の3筋の起始・神経",
+     "note": "縫工筋は上前腸骨棘から起こり大腿神経支配、薄筋は恥骨から起こり閉鎖神経支配、半腱様筋は坐骨結節から起こり坐骨神経の脛骨神経部の支配。いずれも膝の屈曲に関わり、膝屈曲位では下腿の内旋にも働く。",
+     "reference": "Wikipedia英語版 Sartorius / Gracilis / Semitendinosus https://en.wikipedia.org/wiki/Sartorius_muscle https://en.wikipedia.org/wiki/Gracilis_muscle https://en.wikipedia.org/wiki/Semitendinosus_muscle"
+    },
+    {
+     "topic": "鵞足炎と靭帯再建",
+     "note": "鵞足の下にある滑液包や腱に刺激が続くと、膝の内側の痛みや圧痛が出る（鵞足炎）。スポーツでの使いすぎなどがきっかけになる。半腱様筋の腱は、前十字靭帯再建の移植腱として使われることがある。",
+     "reference": "Wikipedia英語版 Pes anserinus (leg) https://en.wikipedia.org/wiki/Pes_anserinus_(leg)"
+    },
+    {
+     "topic": "大腿二頭筋の2つの頭",
+     "note": "長頭は脛骨神経部、短頭は総腓骨神経部の支配で、どちらも坐骨神経の枝。停止は主に腓骨頭で、膝の外側にある。内側の鵞足と対にして覚えると混ざりにくい。",
+     "reference": "Wikipedia英語版 Biceps femoris muscle https://en.wikipedia.org/wiki/Biceps_femoris_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku31-35national-examanation-am/",
+     "title": "第52回理学療法士国家試験 午前31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A032",
+     "title": "第52回PT国試 午前第32問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pes_anserinus_(leg)",
+     "title": "Pes anserinus (leg)（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Semitendinosus_muscle",
+     "title": "Semitendinosus muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+     "title": "Biceps femoris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "名前の似た半膜様筋は、鵞足の3筋に入らない。ハムストリングスのうち鵞足をつくるのは半腱様筋。",
+   "memory_tip": "前の筋（縫工筋・大腿神経）、内側の筋（薄筋・閉鎖神経）、後ろの筋（半腱様筋・脛骨神経）が1本ずつ集まる、と整理する。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "評価学／脳血管障害の評価",
+    "評価学／評価尺度の項目"
+   ],
+   "stem": "脳血管障害の評価として用いられる評価法について正しいのはどれか。",
+   "choices": [
+    "mRSの評価項目に筋緊張がある。",
+    "SIASの評価項目に意識障害がある。",
+    "GCSの評価項目に関節可動域がある。",
+    "NIHSSの評価項目にバランスがある。",
+    "Fugl-Meyer Assessmentの評価項目に感覚機能がある。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。Fugl-Meyer Assessment（FMA）は、運動機能のほかに、感覚、バランス、関節可動域、関節痛も評価する。ほかの選択肢は、その尺度にない項目を組み合わせている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "mRSは、生活の自立の程度を全体として1つの段階（0～6。6は死亡）で判定する尺度。筋緊張という項目はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SIASは機能障害の評価で、運動、筋緊張、感覚、関節可動域、疼痛、体幹、視空間認知、言語、非麻痺側機能をみる。意識障害の項目はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "GCSは意識レベルの尺度で、開眼・言語反応・運動反応の3つをみる。関節可動域は含まない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "NIHSSは、意識、注視、視野、顔面麻痺、上下肢の運動、運動失調、感覚、言語、構音、消去・注意をみる。バランスの項目はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "FMAには感覚の項目があり、触覚と深部感覚（位置の感覚）を調べる。"
+     }
+    ],
+    "key_points": [
+     "FMA：運動・感覚・バランス・他動関節可動域・関節痛。",
+     "SIASに意識の項目はない。意識はGCSやNIHSSで扱う。",
+     "mRSは項目を足し合わせず、自立度を1段階で決める。",
+     "NIHSSの「運動失調」は、バランスの評価とは別。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FMAの点数の内訳",
+     "note": "満点は226点で、運動機能100点（上肢66・下肢34）、感覚24点、バランス14点、関節可動域44点、関節痛44点。研究や臨床では、上肢・下肢の運動項目だけを使うことも多い。",
+     "reference": "Shirley Ryan AbilityLab Fugl-Meyer Assessment https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke ／ヨーテボリ大学 日本語版プロトコル https://www.gu.se/sites/default/files/2024-08/fugl-meyer-assessment-japanese-2024-06-09.pdf"
+    },
+    {
+     "topic": "GCSの点数",
+     "note": "開眼（E）は1～4点、言語反応（V）は1～5点、運動反応（M）は1～6点で、合計3～15点。点が低いほど意識の障害が重い。3つの項目を別々に記録する（例：E3V4M5）と、どの反応が落ちているかが分かる。",
+     "reference": "Glasgow Coma Scale公式サイトの評価シート https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf"
+    },
+    {
+     "topic": "mRSの段階",
+     "note": "0は症状なし、1は症状があっても普段の活動は可能、2は軽い障害で身の回りは自分でできる、3は介助が必要だが歩行は可能、4は歩行や身の回りに介助が必要、5は寝たきりで常に介護が必要、6は死亡。",
+     "reference": "Wikipedia Modified Rankin Scale https://en.wikipedia.org/wiki/Modified_Rankin_Scale"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku31-35national-examanation-am/",
+     "title": "第52回理学療法士国家試験 午前31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A033",
+     "title": "第52回PT国試 午前第33問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/fugl-meyer-assessment-motor-recovery-after-stroke",
+     "title": "Fugl-Meyer Assessment（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.gu.se/sites/default/files/2024-08/fugl-meyer-assessment-japanese-2024-06-09.pdf",
+     "title": "FMA 日本語版プロトコル（ヨーテボリ大学）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrm1964/31/2/31_2_119/_article",
+     "title": "Chino N, et al. Stroke Impairment Assessment Set (SIAS)（リハビリテーション医学 1994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://okayama-gmc.or.jp/shimin/application/files/1215/5366/8042/board_nihss.pdf",
+     "title": "NIHSS 評価の手引き（岡山市立市民病院）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf",
+     "title": "Glasgow Coma Scale: Do it this way",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/modified-rankin-handicap-scale",
+     "title": "Modified Rankin Handicap Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "NIHSSの運動失調（指鼻指試験・踵膝試験）を、バランス評価と取り違えない。SIASは「体幹」はあるが「意識」はない。",
+   "memory_tip": "尺度ごとに「何を知りたいか」で整理する。意識＝GCS、急性期の神経症状＝NIHSS、片麻痺の機能障害＝SIAS・FMA、生活の自立＝mRS。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "神経内科学／錐体外路症状"
+   ],
+   "stem": "Parkinson病で主にみられる徴候はどれか。2つ選べ。",
+   "choices": [
+    "眼振",
+    "突進現象",
+    "動作時振戦",
+    "歯車様固縮",
+    "ミオクローヌス"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は2と4。Parkinson病の主な運動症状は、静止時振戦、筋固縮（筋強剛）、無動・動作緩慢、姿勢保持障害。突進現象は歩行・姿勢の障害として、歯車様固縮は固縮の現れとしてみられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼振はParkinson病の主な徴候ではない。小脳の障害などでみられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "突進現象は、歩くうちに歩幅が小さくなり足の運びが速くなって、止まりにくくなる現象。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Parkinson病で典型的なのは静止時振戦で、動かすと軽くなる。動作時の振戦は本態性振戦などで目立つ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "他人が関節を動かすと、歯車のようなガクガクした断続的な抵抗を感じる。固縮の代表的な現れ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ミオクローヌスは、瞬間的にピクッと起こる筋収縮。代謝の異常や薬の影響、Creutzfeldt-Jakob病などでみられ、Parkinson病の主な徴候ではない。"
+     }
+    ],
+    "key_points": [
+     "主徴候：静止時振戦・固縮・無動（動作緩慢）・姿勢保持障害。",
+     "固縮には歯車様と鉛管様がある。",
+     "歩行の特徴：小刻み歩行・すくみ足・突進現象。",
+     "振戦は「安静時」。「動作時・企図」とあれば別の病態を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "パーキンソニズムの診断の軸",
+     "note": "国際的な診断基準では、パーキンソニズムを「動作緩慢があり、加えて静止時振戦か筋強剛の少なくとも一方がある状態」と定義する。姿勢保持障害は、この中心の定義には含まれない。発症早期から転びやすい場合は、ほかの病気も考える。",
+     "reference": "Postuma RB et al. Mov Disord 2015（要約のみ確認） https://doi.org/10.1002/mds.26424 ／MSDマニュアル Parkinson Disease https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease"
+    },
+    {
+     "topic": "振戦の分け方",
+     "note": "静止時振戦はParkinson病が代表。姿勢を保つときの振戦は本態性振戦が代表で、目標に近づくほど大きくなる企図振戦は小脳の障害でみられる。いつふるえるかで分けると整理しやすい。",
+     "reference": "MSDマニュアル Tremor https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor"
+    },
+    {
+     "topic": "非運動症状",
+     "note": "Parkinson病では、便秘、頻尿、発汗、起立性低血圧、嗅覚の低下、抑うつ、意欲の低下なども起こる。理学療法では、起立性低血圧による立ちくらみや転倒に注意する。",
+     "reference": "難病情報センター パーキンソン病 https://www.nanbyou.or.jp/entry/169"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku31-35national-examanation-am/",
+     "title": "第52回理学療法士国家試験 午前31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A034",
+     "title": "第52回PT国試 午前第34問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+     "title": "Parkinson Disease（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor",
+     "title": "Tremor（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/cerebellar-disorders",
+     "title": "Cerebellar Disorders（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/myoclonus",
+     "title": "Myoclonus（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1002/mds.26424",
+     "title": "MDS clinical diagnostic criteria for Parkinson's disease（2015）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「振戦」という言葉だけで選ばない。問題は「動作時振戦」になっていて、Parkinson病で典型的な静止時振戦とは違う。",
+   "memory_tip": "「止まっているとふるえる、動かすと硬い、動き出しは遅い、歩き出すと止まりにくい」と場面で覚える。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "神経内科学／筋ジストロフィー",
+    "小児理学療法／Duchenne型"
+   ],
+   "stem": "Duchenne型筋ジストロフィーにみられる症状はどれか。",
+   "choices": [
+    "踵足変形",
+    "視力低下",
+    "深部感覚障害",
+    "Babinski反射陽性",
+    "下腿三頭筋仮性肥大"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5。Duchenne型筋ジストロフィーでは、ふくらはぎ（下腿三頭筋）が太く見える仮性肥大が代表的な所見。筋そのものの病気なので、感覚の障害や錐体路の徴候は主な症状ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腿三頭筋が縮みやすいため、起こりやすいのは尖足（内反尖足）。踵足は足が背屈した変形で、向きが逆。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視力低下は主な症状ではない。網膜の電気的な反応（網膜電図）には異常が出ることがあるが、多くの患者の視力は保たれる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "原因は筋のジストロフィン欠損で、感覚の神経が障害される病気ではない。深部感覚は保たれる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Babinski反射は錐体路（上位運動ニューロン）の障害でみられる。筋の病気であるDuchenne型の徴候ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "壊れた筋が脂肪や結合組織に置き換わり、力は弱いのに、ふくらはぎが太く硬く見える。"
+     }
+    ],
+    "key_points": [
+     "X連鎖潜性（劣性）遺伝で、主に男児。ジストロフィンが欠損する。",
+     "下腿三頭筋の仮性肥大、登はん性起立（Gowers徴候）、動揺性歩行。",
+     "近位筋から弱くなり、拘縮は尖足の方向に出やすい。",
+     "感覚は保たれ、Babinski反射は出ない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "経過と合併症",
+     "note": "3～5歳ごろに転びやすい、走れないことで気づかれ、5歳ごろに運動能力がピークになる。多くは10歳前後で歩けなくなり、その後は側弯、呼吸不全、心筋症への対応が大切になる。進み方には個人差がある。",
+     "reference": "デュシェンヌ型筋ジストロフィー診療ガイドライン2014 第1章（日本神経学会ほか） https://www.neurology-jp.org/guidelinem/pdf/dmd_01.pdf"
+    },
+    {
+     "topic": "早期からの関節可動域訓練",
+     "note": "下腿三頭筋、大腿筋膜張筋、膝の屈筋などの拘縮は早くから始まるため、診断がついた時点から可動域訓練を指導する。痛みが出るほど強く伸ばすと筋や腱を傷めやすいので、無理な力は加えない。夜間の短下肢装具も使われる。",
+     "reference": "同ガイドライン 第4章 リハビリテーション https://www.neurology-jp.org/guidelinem/pdf/dmd_04.pdf"
+    },
+    {
+     "topic": "血液検査と知的発達",
+     "note": "血清クレアチンキナーゼ（CK）は大きく上がる（正常の100倍に達することもある）ため、診断の手がかりになる。ジストロフィンは神経細胞にもあるので、知的障害や発達の特性を伴うことがある。",
+     "reference": "MSDマニュアル https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/duchenne-muscular-dystrophy-and-becker-muscular-dystrophy ／同ガイドライン第1章 https://www.neurology-jp.org/guidelinem/pdf/dmd_01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士・作業療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku31-35national-examanation-am/",
+     "title": "第52回理学療法士国家試験 午前31～35 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A035",
+     "title": "第52回PT国試 午前第35問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/duchenne-muscular-dystrophy-and-becker-muscular-dystrophy",
+     "title": "Duchenne and Becker Muscular Dystrophy（MSDマニュアル）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_01.pdf",
+     "title": "デュシェンヌ型筋ジストロフィー診療ガイドライン2014 第1章",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/pdf/dmd_04.pdf",
+     "title": "同ガイドライン 第4章 リハビリテーション",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0161-6420(13)31249-4",
+     "title": "Sigesmund DA et al. Ocular phenotype of Duchenne and Becker muscular dystrophy（Ophthalmology 1994）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/weakness",
+     "title": "Weakness（MSDマニュアル）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「踵足」と「尖足」を入れ替えた選択肢に注意。下腿三頭筋が短くなると、つま先が下がる。",
+   "memory_tip": "「筋の病気だから、感覚と錐体路の所見は選ばない。ふくらはぎは見かけだけ太い」と考える。"
+  }
+ ]
+}

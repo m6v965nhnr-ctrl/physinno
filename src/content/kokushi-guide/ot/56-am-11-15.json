@@ -1,0 +1,650 @@
+{
+ "prof": "ot",
+ "exam": 56,
+ "session": "am",
+ "from": 11,
+ "to": 15,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 11,
+   "topic_tags": [
+    "地域作業療法／介護保険と訪問時の評価",
+    "作業療法評価学／初回面接"
+   ],
+   "stem": "80歳の女性。2年前に夫と死別し、平屋の持ち家に1人暮らし。3か月前に屋内で転倒し、右大腿骨頸部骨折で入院した。人工骨頭置換術後のADLは杖歩行で、入浴のみ見守りでその他は自立し自宅退院となった。退院時のHDS－Rは28点であった。要支援1と認定され、通所リハビリテーションを利用するにあたり、担当作業療法士が自宅訪問することとなった。\n初回訪問時の対応で正しいのはどれか。",
+   "choices": [
+    "住宅改修を提案する。",
+    "年金受領額を聴取する。",
+    "訪問作業療法を勧める。",
+    "夫の死亡理由を聴取する。",
+    "生活の困りごとを聴取する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。初回訪問は、本人が今の生活で何に困っているかを聞き、信頼関係を作りながらニーズをつかむ場。住宅改修やサービスの提案、お金や死別といった立ち入った話は、ニーズと生活の様子をつかんでから必要に応じて扱う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "転倒の原因が住まいにあると決まったわけではない。家の中の動き方や環境を評価し、本人の困りごとを聞いてから、必要なら改修を提案する順番になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "経済状況は、サービスの利用に関わるときに確認することはあるが、初回にいきなり年金額を聞くと信頼関係を損ねやすい。お金の相談は、主にケアマネジャーと連携して扱う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "入浴の見守り以外はADLが自立しており、通所リハビリテーションで支える方針が決まっている。ニーズをつかむ前に別のサービスを勧める根拠はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "配偶者の死はつらい話題で、初回に理由まで聞く必要はない。今回の目的（通所リハの利用に向けた生活の把握）とも直接つながらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "独居で、困ったときにすぐ助けを得にくい。退院後の生活（家事などのIADLを含む）で本人が何に困っているかを聞くことが、評価と目標づくりの出発点になる。HDS-Rは28点で、本人から話を聞ける状態と考えられる。"
+     }
+    ],
+    "key_points": [
+     "初回訪問・初回面接は、信頼関係づくりと、本人の困りごと（ニーズ）の聴き取りが最優先。",
+     "住宅改修・サービス追加などの提案は、生活の様子と動作を評価してから。",
+     "お金・死別などの立ち入った話題は、必要なときに、関係ができてから慎重に扱う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "要支援者が使う介護予防通所リハビリテーション",
+     "note": "介護保険法では、要支援の人が施設に通って受けるリハビリを「介護予防通所リハビリテーション」と定め、介護予防を目的に理学療法・作業療法などを行う。要介護の人向けの「通所リハビリテーション」は、心身機能の維持回復と日常生活の自立を助けることが目的とされる。どちらも主治医が必要性を認めた人が対象。",
+     "reference": "介護保険法 第8条・第8条の2（e-Gov法令APIで条文を確認）https://laws.e-gov.go.jp/law/409AC0000000123"
+    },
+    {
+     "topic": "介護予防住宅改修費",
+     "note": "要支援の人が手すりの取り付けなどの住宅改修をしたとき、市町村が必要と認める場合に、費用の一部が介護保険から支給される。支給には上限額がある。本人の動作と生活の困りごとを評価したうえで、どこを直すかを考える。",
+     "reference": "介護保険法 第57条（e-Gov法令APIで条文を確認）https://laws.e-gov.go.jp/law/409AC0000000123"
+    },
+    {
+     "topic": "HDS-R（改訂長谷川式簡易知能評価スケール）",
+     "note": "認知機能をみる簡単な検査。20点以下で認知症の可能性が高まるとされる。この症例は28点で、本人から生活の困りごとを聞き取れると判断できる材料になる。点数だけで診断はしない。",
+     "reference": "Wikipedia日本語版「長谷川式認知症スケール」https://ja.wikipedia.org/wiki/長谷川式認知症スケール（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A011",
+     "title": "OTカコモン 第56回 午前11",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56sagyou11-15national-examanation-am/",
+     "title": "第56回作業療法士国家試験 解説【午前問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=211",
+     "title": "第56回作業療法士国家試験 午前11｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "第56回作業療法士国家試験 午前1〜50 解説（kokushiplus.net）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A011.html",
+     "title": "理由がわかる国試対策 第56回OT午前11（理由得 ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2021/siken08_09/about.html",
+     "title": "第56回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/409AC0000000123",
+     "title": "介護保険法（e-Gov法令検索）第8条・第8条の2・第57条",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "転倒・骨折のあとなので「住宅改修」に飛びつきやすい。改修そのものは悪くないが、「初回」に「まず」やることかどうかで判断する。",
+   "memory_tip": "初回は「提案より、まず聴く」。何を変えるか（改修・サービス）は、困りごとを聞いて生活を見てから決める。"
+  },
+  {
+   "no": 12,
+   "topic_tags": [
+    "整形外科学／脊椎椎体圧迫骨折",
+    "整形外科学／骨粗鬆症"
+   ],
+   "stem": "78歳の女性。布団を持ち上げようとした際、背部から腹部への強い帯状痛を生じ、寝返りも困難となったため入院となった。入院時のエックス線写真（別冊No. 3 A）とMRI T2強調像（別冊No. 3 B）とを別に示す。\nこの患者の病態で適切なのはどれか。2つ選べ。",
+   "choices": [
+    "骨粗鬆症",
+    "脊椎分離症",
+    "脊柱管狭窄症",
+    "椎間板ヘルニア",
+    "脊椎椎体圧迫骨折"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1と5。高齢の女性が、布団を持ち上げる程度の軽い負荷で急に強い背部痛を起こし、寝返りも難しくなっている。X線（A）では背骨の骨が全体に薄く見え、MRI（B）では胸椎のいくつかの椎体がつぶれて形が変わっている。骨粗鬆症を背景にした椎体の圧迫骨折と考える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "高齢女性で、軽い負荷で骨折が起きていること、X線で骨の陰影が全体に薄いことから、骨がもろくなる骨粗鬆症が背景にあると考えられる。骨粗鬆症は閉経後の女性に多く、背骨の圧迫骨折を起こしやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脊椎分離症は、椎弓の関節突起間部が切れる状態で、成長期にスポーツをする若い人に多い。この症例で変化があるのは椎体そのもので、合わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脊柱管狭窄症は、神経の通り道が狭くなり、歩くと足がしびれ、休むと楽になる間欠性跛行が典型。MRIで脊柱管や脊髄を強く圧迫する所見は目立たず、急な発症の経過とも合わない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椎間板ヘルニアは、椎間板の中身が飛び出して神経を圧迫する状態。この症例で形が変わっているのは椎間板ではなく椎体で、ヘルニアによる圧迫の所見は目立たない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "MRIで胸椎の椎体の上下の面がへこんだり、前が低くつぶれたりしている（魚椎変形・くさび状変形）。軽い負荷のあとの急な背部痛、体を動かすと強まる痛み（寝返り困難）とも合う。"
+     }
+    ],
+    "key_points": [
+     "高齢女性＋軽い負荷（持ち上げ・しりもち等）＋急な背部痛 → 骨粗鬆症による椎体圧迫骨折をまず考える。",
+     "骨粗鬆症で起こりやすい骨折は、脊椎椎体骨折・橈骨遠位端骨折・大腿骨頸部骨折。",
+     "椎体の圧迫骨折は、椎体の高さが低くなる・上下の面がへこむ（魚椎）・前がつぶれる（くさび状）といった形で見える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨粗鬆症で骨折しやすい部位",
+     "note": "骨をつくる働きと壊す働きのバランスが崩れて、骨の中がスカスカになる病気で、閉経後の女性に多い。骨粗鬆症そのものは普通は痛まないが、軽い衝撃で骨折しやすい。背骨の圧迫骨折、手首（橈骨遠位端）、太ももの付け根（大腿骨頸部）が代表的な部位。",
+     "reference": "日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html（本文を確認）"
+    },
+    {
+     "topic": "椎体圧迫骨折の症状と経過",
+     "note": "骨粗鬆症による椎体骨折は胸椎・腰椎に多く、中位胸椎が多い。症状のない骨折も多い一方、症状が出るときは急な痛みで、体重がかかると強まる。いくつもの胸椎が骨折すると、背中が丸くなり（後弯）、身長が縮むことがある。資料によっては、急な痛みは通常は放散しないとされるが、この症例のように背中から腹へ帯状に痛む例もある。",
+     "reference": "MSD Manual Professional Edition「Osteoporosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis（本文を確認）／日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html"
+    },
+    {
+     "topic": "画像での見え方",
+     "note": "X線では、骨粗鬆症の骨は全体に白さ（濃度）が薄く、骨梁が目立たなくなる。圧迫骨折は、椎体の高さが低くなる、上下の面のへこみが強くなる、胸椎では前がつぶれるくさび状変形として見える。単純X線は骨粗鬆症そのものの診断には十分でなく、骨密度の測定（デキサ法など）が使われる。",
+     "reference": "MSD Manual Professional Edition「Osteoporosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis ／日本整形外科学会「骨粗鬆症」https://www.joa.or.jp/public/sick/condition/osteoporosis.html（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A012",
+     "title": "OTカコモン 第56回 午前12",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56sagyou11-15national-examanation-am/",
+     "title": "第56回作業療法士国家試験 解説【午前問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=212",
+     "title": "第56回作業療法士国家試験 午前12｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "第56回作業療法士国家試験 午前1〜50 解説（kokushiplus.net）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A012.html",
+     "title": "理由がわかる国試対策 第56回OT午前12（理由得 ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2021/siken08_09/about.html",
+     "title": "第56回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/osteoporosis.html",
+     "title": "骨粗鬆症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/osteoporosis/osteoporosis",
+     "title": "Osteoporosis（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「2つ選べ」なので、骨折そのもの（5）と、その背景にある骨の病気（1）の両方を選ぶ。分離症・狭窄症・ヘルニアは、年齢層・症状の出方・画像で変化がある場所（椎弓・脊柱管・椎間板）が違う。なお、背骨のX線で骨が薄く見えることは手がかりになるが、骨粗鬆症の診断は骨密度の測定などと合わせて行う（X線の位置づけは資料により書き方が違う）。",
+   "memory_tip": "病変の場所で整理する。椎体がつぶれる＝圧迫骨折、椎弓の関節突起間部が切れる＝分離症、脊柱管が狭い＝狭窄症、椎間板が飛び出す＝ヘルニア。",
+   "figures": [
+    "/kokushi-guide/ot/56/am-q12-1.webp"
+   ]
+  },
+  {
+   "no": 13,
+   "topic_tags": [
+    "精神医学／認知症の行動・心理症状（BPSD）",
+    "評価学／精神症状の評価尺度"
+   ],
+   "stem": "76歳の女性。物忘れのために日常生活で失敗が目立った。最近、夫の浮気を疑うようになり、顔を合わせると興奮し物を投げるなどの行為がみられる。息子が誤りであることをいくら説明しても納得しない。\nこの患者の精神症状を評価する尺度として適切なのはどれか。",
+   "choices": [
+    "HRS-D",
+    "NPI",
+    "POMS",
+    "SANS",
+    "SDS"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2のNPI。物忘れによる生活の失敗（中核症状）に加え、夫の浮気を疑う妄想と、興奮して物を投げる行動がある。これは認知症の行動・心理症状（BPSD）で、それを介護者からの聞き取りで評価するのがNPI。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "HRS-D（ハミルトンうつ病評価尺度）は、うつ病の症状の重さを、臨床家が面接して評価する尺度。不安・不眠などの項目も含むが、目的はうつ病の重症度で、妄想や興奮などのBPSD全体はみられない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "NPI（Neuropsychiatric Inventory）は、妄想・幻覚・興奮・抑うつ・不安・易怒性などを、家族など介護者への面接で、頻度と重症度から評価する。本人に病識がなくても評価できる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "POMS（気分プロフィール検査）は、緊張・抑うつ・怒り・活気・疲労・混乱といった、その時期の気分の状態を本人が答える質問紙。妄想や興奮の評価には向かない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "SANSは、統合失調症の陰性症状（感情の平板化、思考の貧困、意欲の欠如など）を評価する尺度。この症例の妄想・興奮とは対象が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "SDS（Zungの自己評価式抑うつ尺度）は、うつの程度を本人が答える尺度。抑うつに限られ、妄想や興奮は評価できない。"
+     }
+    ],
+    "key_points": [
+     "認知症のBPSD（妄想・幻覚・興奮・抑うつ・不安など）の評価はNPI。介護者から聞き取り、頻度×重症度で点をつける。",
+     "HRS-DとSDSはうつ（HRS-Dは面接で評価、SDSは自己記入）、POMSは気分、SANSは統合失調症の陰性症状。",
+     "妄想があり訂正できない人には、本人が答える自己記入式の尺度は使いにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NPIの構成と採点",
+     "note": "元の10領域は、妄想・幻覚・興奮・抑うつ・不安・多幸・無関心・脱抑制・易怒性・異常な運動行動。のちに睡眠と食欲の変化を加えた12領域版ができた。各領域は頻度（1〜4）×重症度（1〜3）で点をつける。介護者の負担感を同時に聞く尺度や、施設用（NPI-NH）、簡易版（NPI-Q）もある。",
+     "reference": "Cummings JL. The Neuropsychiatric Inventory: Development and Applications. J Geriatr Psychiatry Neurol. 2020;33(2):73-84. https://pmc.ncbi.nlm.nih.gov/articles/PMC8505128/（本文を確認）"
+    },
+    {
+     "topic": "認知症の中核症状とBPSD",
+     "note": "中核症状は、記憶障害・見当識障害・理解力や判断力の低下など。行動・心理症状（BPSD）には、不安・抑うつ・易怒性・幻視・物盗られ妄想などがある。BPSDは本人の不安や環境の影響も受けるため、介護者からの情報が評価の手がかりになる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「認知症」https://kokoro.ncnp.go.jp/disease.php?@uid=WwE9LLpYbVZTIDMI（本文を確認）"
+    },
+    {
+     "topic": "うつと気分の評価尺度の違い",
+     "note": "HRS-D（HAM-D）は臨床家が面接で評価するうつ病の重症度尺度で、原版は17項目。SDSは本人が答える抑うつ尺度。POMSは初版65問の自己記入式で、緊張・抑うつ・怒り・活気・疲労・混乱の6尺度から一時的な気分をみる。誰が答えるか（本人か評価者か）と、何をみるか、の2点で区別する。",
+     "reference": "Wikipedia英語版「Hamilton Rating Scale for Depression」https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression ／「Zung Self-Rating Depression Scale」https://en.wikipedia.org/wiki/Zung_Self-Rating_Depression_Scale ／「Profile of Mood States」https://en.wikipedia.org/wiki/Profile_of_Mood_States（いずれも本文を確認）"
+    },
+    {
+     "topic": "SANS（陰性症状評価尺度）",
+     "note": "Andreasenが1984年に発表した、統合失調症の陰性症状を評価する尺度。感情の平板化、思考の貧困、意欲欠如、快感消失・非社交性、注意の5領域を、0〜5で評価する。",
+     "reference": "Wikipedia英語版「Scale for the Assessment of Negative Symptoms」https://en.wikipedia.org/wiki/Scale_for_the_Assessment_of_Negative_Symptoms（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A013",
+     "title": "OTカコモン 第56回 午前13",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56sagyou11-15national-examanation-am/",
+     "title": "第56回作業療法士国家試験 解説【午前問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=213",
+     "title": "第56回作業療法士国家試験 午前13｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "第56回作業療法士国家試験 午前1〜50 解説（kokushiplus.net）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A013.html",
+     "title": "理由がわかる国試対策 第56回OT午前13（理由得 ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2021/siken08_09/about.html",
+     "title": "第56回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505128/",
+     "title": "Cummings JL. The Neuropsychiatric Inventory: Development and Applications (2020)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hamilton_Rating_Scale_for_Depression",
+     "title": "Hamilton Rating Scale for Depression（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scale_for_the_Assessment_of_Negative_Symptoms",
+     "title": "Scale for the Assessment of Negative Symptoms（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Profile_of_Mood_States",
+     "title": "Profile of Mood States（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「夫の浮気を疑う」を統合失調症の陽性症状と結びつけて、統合失調症の尺度（SANS）を選ばないこと。SANSは陰性症状の尺度で、そもそも妄想を測らない。物忘れが土台にある点から、認知症のBPSDとして考える。NPIの項目数は、元の版が10項目、睡眠と食欲を加えた版が12項目で、資料により書き方が違う。",
+   "memory_tip": "名前で整理する。NPI＝Neuro-Psychiatric（神経精神症状）→認知症の精神症状。SANS＝Negative Symptoms（陰性症状）。SDS・HRS-Dの「D」＝Depression（うつ）。"
+  },
+  {
+   "no": 14,
+   "topic_tags": [
+    "精神医学／アルコール依存症",
+    "臨床心理学／両価性（アンビバレンス）"
+   ],
+   "stem": "50歳の男性。アルコール依存症。大学を卒業後、就職したころから飲酒が始まる。転勤で一人暮らしになってから飲酒量が増加し、仕事もやめ昼夜問わずに飲み続けるようになった。その後、精神科病院を受診し入退院を繰り返す。主治医には「酒はもうやめます」と言いながらも退院後に再飲酒していた。作業療法士には「酒をやめたいのは本当だが、退院しても仕事が見つからないのでつい飲んでしまう。何とかしてほしい」と話す。\nこの患者の心理状態として最も適切なのはどれか。",
+   "choices": [
+    "否認",
+    "共依存",
+    "両価性",
+    "自己中心",
+    "刹那主義"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の両価性。「酒をやめたいのは本当」という気持ちと、「つい飲んでしまう」という行動・気持ちが、同時に存在している。同じ対象（お酒）に、反対向きの気持ちを同時に持つ状態が両価性。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "否認は、問題そのものを認めない態度で、依存症ではよくみられる。しかしこの患者は、飲酒の問題も、飲んでしまう事実も認めているので、当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "共依存は、特定の相手との関係に過剰に依存し、とらわれている状態。アルコール依存症では、本人の世話を焼くことに自分の価値を見いだす家族の側の状態として語られることが多く、本人の心理状態を表す言葉ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "断酒したい気持ちと、飲み続けてしまう気持ちが同時にある。主治医に「やめます」と言いながら再飲酒していることも、この揺れを示している。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "自己中心は、他人をかえりみず自分の都合だけで行動する傾向。この患者の発言の中心は、やめたい気持ちと飲んでしまう行動の間の揺れで、相反する気持ちの共存は説明できない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "刹那主義は、過去も将来も考えず、目の前の楽しみを求める生き方。この患者は仕事が見つからないという将来の心配を語り、断酒も望んでいる。"
+     }
+    ],
+    "key_points": [
+     "両価性＝同じ対象に、反対の気持ち（やめたい／飲みたい）を同時に持つこと。",
+     "否認＝問題があること自体を認めない。依存症に多いが、問題を認めて「やめたい」と言っていれば否認ではない。",
+     "共依存＝相手との関係にとらわれた状態。主に家族側を表す言葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "依存症の特徴（コントロールの喪失と否認）",
+     "note": "依存症では、「今日だけはやめよう」と誓っても、ついやってしまう。家族や仕事より物質を優先するようになる。借金や家庭の問題などの現実を見ず、事態を小さく見積もる否認もみられ、事実を認めず攻撃的になることもある。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「依存症」https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5（本文を確認）"
+    },
+    {
+     "topic": "動機づけ面接と両価性",
+     "note": "アルコール問題のある人への面接研究から生まれた面接法。変わりたくない気持ちや迷いを、病的なものとせず自然なものとして受け止める。本人の中にある矛盾（理想と現実のずれ）を一緒に探り、変化に向かう本人自身の言葉（チェンジトーク）を引き出す。責めたり直面化したりしないのが特徴。",
+     "reference": "Wikipedia日本語版「動機づけ面接」https://ja.wikipedia.org/wiki/動機づけ面接（本文を確認）"
+    },
+    {
+     "topic": "共依存とイネイブリング",
+     "note": "共依存は、相手に頼られることで自分の価値を見いだし、その関係にとらわれた状態。かつてはアルコール依存症患者の家族を指す言葉から生まれた。家族が飲酒の後始末をし続けると、結果的に飲酒を続けやすくしてしまう（イネイブリング）。",
+     "reference": "Wikipedia日本語版「共依存」https://ja.wikipedia.org/wiki/共依存（本文を確認）"
+    },
+    {
+     "topic": "アンビバレンスという言葉",
+     "note": "ある対象に、相反する感情や態度を同時に持つこと。両価感情・愛憎併存とも言う。ブロイラーが名づけ、のちにフロイトが精神分析に取り入れたとされる。",
+     "reference": "Wikipedia日本語版「アンビバレンス」https://ja.wikipedia.org/wiki/アンビバレンス（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A014",
+     "title": "OTカコモン 第56回 午前14",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56sagyou11-15national-examanation-am/",
+     "title": "第56回作業療法士国家試験 解説【午前問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=214",
+     "title": "第56回作業療法士国家試験 午前14｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "第56回作業療法士国家試験 午前1〜50 解説（kokushiplus.net）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A014.html",
+     "title": "理由がわかる国試対策 第56回OT午前14（理由得 ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2021/siken08_09/about.html",
+     "title": "第56回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=819yAWLAzXBx5XZ5",
+     "title": "依存症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/アンビバレンス",
+     "title": "アンビバレンス（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/共依存",
+     "title": "共依存（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "アルコール依存症は「否認の病」と言われるほど否認が有名なので、1を選びやすい。この患者は「やめたいのは本当」と問題を認めている点に注目する。「何とかしてほしい」を他人任せ（自己中心）と読まないこと。",
+   "memory_tip": "「やめたい、でも飲んでしまう」のように、「〜したい、でも〜」と2つの気持ちが並んだら両価性。"
+  },
+  {
+   "no": 15,
+   "topic_tags": [
+    "精神医学／統合失調症",
+    "精神医学／思考の障害"
+   ],
+   "stem": "17歳の男子。子供の頃から内向的な性格だが、乳幼児健診等で異常を指摘されたことはない。高校1年時から周囲の物音に敏感となり、「学校で同級生に嫌がらせをされる」と不登校になった。自宅では「向かいの家の住人が自分の行動に合わせて悪口を言う」、家族と外出した街中では「自分の考えたことが知れわたっている」と言うようになり、精神科を受診し、通院治療で状態がある程度改善した後に外来作業療法が導入された。\nこの患者でみられやすい症状はどれか。",
+   "choices": [
+    "意識変容",
+    "観念奔逸",
+    "強迫観念",
+    "思考制止",
+    "連合弛緩"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の連合弛緩。思春期に、物音に敏感になり、「嫌がらせをされる」「向かいの住人が悪口を言う」（被害妄想・幻聴が疑われる）、「考えが知れわたっている」（思考伝播）と訴えており、統合失調症が疑われる。統合失調症に特徴的な思考の障害が連合弛緩。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "意識変容は、軽い意識の曇りに幻覚・興奮などが加わる状態で、せん妄が代表。脳の病気や薬などで急に起こり、注意や意識が揺れ動く。この症例は数か月以上かけて進み、意識の障害を思わせる記載はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "観念奔逸は、考えが次々にわいて話題がどんどん移っていく状態で、躁状態（双極性障害）でみられる。この症例に気分の高まりや多弁はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "強迫観念は、自分でもおかしいと分かっているのに頭から離れない考えで、強迫性障害でみられる。この症例は、被害的な内容を事実だと確信している（妄想）点が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "思考制止は、考えの進みが遅く止まりがちになる状態で、うつ病でみられる。この症例の中心は抑うつではなく、被害的な訴えと思考伝播。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "連合弛緩は、考えと考えのつながりがゆるみ、話のまとまりがなくなる思考の障害で、統合失調症に特徴的。進むと、話の筋がまったく追えない滅裂思考になる。"
+     }
+    ],
+    "key_points": [
+     "思春期〜青年期の発症、被害妄想・幻聴・思考伝播（考えが知れわたる）→ 統合失調症を考える。",
+     "思考の形の障害と疾患の組み合わせ：連合弛緩＝統合失調症、観念奔逸＝躁、思考制止＝うつ、強迫観念＝強迫性障害。",
+     "意識の障害（意識変容・せん妄）は、急に起こり、注意や意識が揺れ動くのが特徴で、統合失調症などの精神疾患では通常みられない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "統合失調症の症状",
+     "note": "陽性症状は、妄想（いやがらせを受けている、など）、幻覚（自分の悪口が聞こえる幻聴が多い）、まとまりのない思考や会話。陰性症状は、意欲の低下や感情の動きが少なくなること。理解力・記憶力などの認知機能の障害もみられる。発症は思春期後期から成人早期が多い。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「統合失調症」https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ ／MSDマニュアル プロフェッショナル版「統合失調症」https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症（どちらも本文を確認）"
+    },
+    {
+     "topic": "せん妄（意識の障害）との見分け",
+     "note": "せん妄は、注意・認知・意識レベルが急に障害され、時間とともに変動する状態で、多くは元に戻る。幻覚や妄想を伴うこともあるので、それだけでは精神疾患と区別できない。精神疾患では、注意の障害や意識の変動はほとんど起こらず、始まり方も比較的ゆっくり（亜急性）である点が手がかりになる。",
+     "reference": "MSD Manual Professional Edition「Delirium」https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium（本文を確認）"
+    },
+    {
+     "topic": "躁状態と強迫性障害の考え方の特徴",
+     "note": "躁状態では、考えが次々にわくがまとめきれず、根拠のない自信や「自分は偉大だ」という感覚がみられ、病気の自覚は乏しい。強迫性障害では、不合理だと分かっていても頭から離れない考え（強迫観念）と、不安を打ち消すための確認や手洗いなど（強迫行為）がみられる。",
+     "reference": "国立精神・神経医療研究センター こころの情報サイト「双極性障害」https://kokoro.ncnp.go.jp/disease.php?@uid=RM3UirqngPV6bFW0 ／「強迫性障害」https://kokoro.ncnp.go.jp/disease.php?@uid=MiyHEH6ZUZDxDeYX（どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-A015",
+     "title": "OTカコモン 第56回 午前15",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/56sagyou11-15national-examanation-am/",
+     "title": "第56回作業療法士国家試験 解説【午前問題11～15】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=215",
+     "title": "第56回作業療法士国家試験 午前15｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/ot56am1-50.html",
+     "title": "第56回作業療法士国家試験 午前1〜50 解説（kokushiplus.net）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/sagyo/O56A015.html",
+     "title": "理由がわかる国試対策 第56回OT午前15（理由得 ahq-study.com）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2021/siken08_09/about.html",
+     "title": "第56回PT・OT国家試験の合格発表（採点除外等の取扱いの一覧つき）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=tQtLd1xVUp1wHJMQ",
+     "title": "統合失調症（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/08-精神疾患/統合失調症および関連症群/統合失調症",
+     "title": "統合失調症（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/delirium",
+     "title": "Delirium（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=RM3UirqngPV6bFW0",
+     "title": "双極性障害（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://kokoro.ncnp.go.jp/disease.php?@uid=MiyHEH6ZUZDxDeYX",
+     "title": "強迫性障害（国立精神・神経医療研究センター こころの情報サイト）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「物音に敏感」「考えが知れわたる」から不安や強迫を連想しないこと。強迫観念は本人が「おかしい」と自覚している点が、確信している妄想と違う。また、問題文に話のまとまりのなさは書かれていないが、「みられやすい症状」を問うているので、疑われる病気（統合失調症）に典型的な症状を選ぶ。",
+   "memory_tip": "思考の障害は「病気とセット」で覚える。統合失調症＝つながりがゆるむ（連合弛緩）、躁＝飛ぶ（観念奔逸）、うつ＝止まる（思考制止）、強迫＝離れない（強迫観念）。"
+  }
+ ]
+}

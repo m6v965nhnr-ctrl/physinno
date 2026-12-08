@@ -1,0 +1,580 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 36,
+ "to": 40,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 36,
+   "topic_tags": [
+    "神経内科学／失語症",
+    "評価学／失語症の分類"
+   ],
+   "stem": "失語症の型と症状の組合せで正しいのはどれか。",
+   "choices": [
+    "Wernicke失語 ── 聴覚理解が保たれる。",
+    "超皮質性失語 ── 復唱が障害される。",
+    "Broca失語 ── 自発言語が障害される。",
+    "伝導失語 ── 復唱が保たれる。",
+    "健忘失語 ── 聴覚理解が障害される。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Broca失語は、言葉を話す（自発言語の）面が強く障害され、話し方がたどたどしく非流暢になる。聞いて理解する力は比較的保たれるので、組合せとして正しいのは3。ほかの選択肢は「保たれる」と「障害される」が入れ替えてある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Wernicke失語は、話し方は流暢だが、聞いた言葉の理解（聴覚理解）が強く障害される。言い間違い（錯語）が多く、話しても意味が通りにくい。復唱も障害される。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "超皮質性失語（運動性・感覚性・混合型）は、復唱が保たれることが最大の特徴。超皮質性運動失語はBroca失語に、超皮質性感覚失語はWernicke失語に似ているが、どちらも復唱はできる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Broca失語は、左前頭葉下部（Broca野を含む領域）の損傷で起こり、発話がゆっくりで努力を要し、短い文になる（非流暢）。理解は比較的よく、復唱や書字も障害されやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "伝導失語は、話し方は流暢で理解も比較的よいのに、復唱が強く障害されるのが特徴。復唱では音の言い間違い（音韻性錯語）が目立つ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "健忘失語（失名詞失語）は、物の名前が出てこない（喚語困難）のが主な症状で、聴覚理解と復唱はよく保たれる。話し方も流暢。"
+     }
+    ],
+    "key_points": [
+     "失語の型は「流暢性・聴覚理解・復唱」の3つで見分ける。",
+     "Broca失語＝非流暢・理解は比較的良好・復唱は障害。Wernicke失語＝流暢・理解は障害・復唱も障害。",
+     "復唱だけが目立って悪い＝伝導失語。復唱だけが保たれる＝超皮質性失語。",
+     "健忘失語＝喚語困難が中心で、理解と復唱は良好。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "失語の主な型と病巣",
+     "note": "Broca失語は左前頭葉（Broca野を含む）、Wernicke失語は左側頭頭頂部（Wernicke野を含む）の大きな病変で起こる。全失語はBroca野とWernicke野の両方を含む広い病変で、話す・理解する・復唱する・読む・書くのすべてが重く障害される。伝導失語は、左半球の上側頭回や下頭頂小葉の皮質下の病変で起こると説明されている。",
+     "reference": "MSD Manual Professional Edition「Aphasia」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "超皮質性失語の3つの型",
+     "note": "超皮質性運動失語はBroca失語に似るが復唱は正常で、Broca野とWernicke野を除く左前頭葉の病変で起こる。超皮質性感覚失語はWernicke失語に似るが復唱は正常。どちらも「言語野そのものは残っている」ため復唱ができる、と考えると覚えやすい。",
+     "reference": "MSD Manual Professional Edition「Aphasia」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    },
+    {
+     "topic": "Broca失語に伴いやすい症状",
+     "note": "前頭葉は随意運動にも関わるため、Broca失語では右上下肢の麻痺を伴うことがある。本人は自分の言いたいことを分かっているため、うまく話せないことにもどかしさを感じやすい。一方、Wernicke失語では、自分の言い誤りに気づきにくい。",
+     "reference": "NIDCD（米国国立聴覚・伝達障害研究所）「Aphasia」https://www.nidcd.nih.gov/health/aphasia 、MSD Manual Professional Edition「Aphasia」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku36-40national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A036",
+     "title": "第56回PT国試 午前第36問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A036.html",
+     "title": "第56回PT 午前36（理由で解く／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+     "title": "Aphasia（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.nidcd.nih.gov/health/aphasia",
+     "title": "Aphasia（NIDCD／米国国立衛生研究所）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢はどれも、その型の特徴を「逆」にしてある。とくに伝導失語と超皮質性失語は、復唱について正反対の型なので取り違えやすい。",
+   "memory_tip": "まず「復唱」で分ける。復唱だけ悪いのが伝導、復唱だけ良いのが超皮質性。残りは「流暢か」「理解できるか」でBroca（話せないが分かる）とWernicke（話せるが分からない）に分ける。"
+  },
+  {
+   "no": 37,
+   "topic_tags": [
+    "内科学／糖尿病",
+    "リスク管理／高血糖・低血糖"
+   ],
+   "stem": "高血糖症状はどれか。",
+   "choices": [
+    "多飲",
+    "動悸",
+    "頻脈",
+    "空腹感",
+    "手指振戦"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "血糖が高い状態が続くと、尿に糖が出て水分も一緒に失われ（浸透圧利尿）、尿量が増えて脱水になる。そのため、のどが渇いて水をたくさん飲む（多飲）。正答は1。動悸・頻脈・空腹感・手指振戦は、低血糖のときに交感神経が働いて出る症状である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "高血糖→尿糖→浸透圧利尿で多尿→脱水で口渇→多飲、という流れ。口渇・多飲・多尿・体重減少は高血糖の代表的な症状で、中でも口渇がもっとも多い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "動悸は、血糖が下がったときに血糖を上げようとして交感神経（アドレナリンなど）が働いて起こる低血糖症状。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "頻脈は、低血糖の交感神経症状の代表。なお、高血糖がひどく脱水が強いときにも頻脈がみられることはあるが、それは脱水の徴候で、高血糖の典型的な自覚症状として問われるのは口渇・多飲・多尿である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "急に強い空腹感をおぼえるのは、低血糖の症状。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "手指のふるえ（振戦）は、冷や汗・動悸とならぶ低血糖の交感神経症状。"
+     }
+    ],
+    "key_points": [
+     "高血糖の症状＝口渇・多飲・多尿・体重減少（もっとも多いのは口渇）。",
+     "低血糖の交感神経症状＝冷や汗（発汗）・動悸・頻脈・手指振戦・空腹感・顔面蒼白。",
+     "低血糖がさらに進むと、頭痛・集中力低下・異常行動・けいれん・昏睡などの中枢神経症状が出る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低血糖の段階と血糖値の目安",
+     "note": "通常、血糖がおよそ60〜70mg/dL未満になると交感神経症状が、50mg/dL未満になると中枢神経症状が出る、と説明されている。急に血糖が下がる場合は70mg/dL以上でも症状が出ることがあり、逆に低血糖をくり返す人や高齢者では自覚症状がないまま意識障害が出る（無自覚性低血糖）ことがある。",
+     "reference": "厚生労働省「重篤副作用疾患別対応マニュアル 低血糖」（令和5年12月改定）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d45.pdf 、糖尿病情報センター「低血糖」https://dmic.jihs.go.jp/content/040_050_05.pdf"
+    },
+    {
+     "topic": "高血糖が進んだときの状態",
+     "note": "高血糖による口渇・多飲・多尿・体重減少などの自覚症状は、高血糖がかなり進んでから出ることが多い。さらに進んで糖尿病性ケトアシドーシスや高浸透圧高血糖状態になると、脱水による皮膚・粘膜の乾燥や頻脈、意識レベルの低下がみられることがある。",
+     "reference": "厚生労働省「重篤副作用疾患別対応マニュアル 高血糖」（令和5年12月改定）https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d41.pdf"
+    },
+    {
+     "topic": "運動療法と低血糖",
+     "note": "インスリンや一部の飲み薬を使っている人は、運動中・運動後に低血糖を起こしやすい。空腹時の運動は控える、長い運動では途中で糖分をとる、といった注意が患者向けにも示されている。リハビリ中に動悸・冷や汗・ふるえが出たら、低血糖を疑って対応する。",
+     "reference": "糖尿病情報センター「低血糖」https://dmic.jihs.go.jp/content/040_050_05.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku36-40national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A037",
+     "title": "第56回PT国試 午前第37問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A037.html",
+     "title": "第56回PT 午前37（理由で解く／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d41.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 高血糖（厚生労働省、令和5年12月改定）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d45.pdf",
+     "title": "重篤副作用疾患別対応マニュアル 低血糖（厚生労働省、令和5年12月改定）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://dmic.jihs.go.jp/content/040_050_05.pdf",
+     "title": "低血糖（糖尿病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetes-mellitus-dm",
+     "title": "Diabetes Mellitus (DM)（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/hypoglycemia",
+     "title": "Hypoglycemia（MSD Manual Professional Edition）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "動悸・頻脈・振戦・空腹感は「低血糖」側。資料によっては、強い高血糖で脱水になったときの頻脈や、高血糖に伴う多食が書かれていることもあるが、国試で「高血糖症状」として問われる典型は口渇・多飲・多尿である。",
+   "memory_tip": "高血糖は「水」の症状（尿が増えて、のどが渇いて、たくさん飲む）。低血糖は「交感神経が慌てる」症状（ドキドキ・ふるえ・冷や汗・おなかがすく）と分けて考える。"
+  },
+  {
+   "no": 38,
+   "topic_tags": [
+    "運動学／起立動作の分析",
+    "理学療法評価学／動作観察"
+   ],
+   "stem": "椅子からの立ち上がり動作を観察したところ、両上肢で大腿前面を支持し、過度に体幹を前傾した状態から殿部離床し、その後体幹を前傾したまま早期に膝関節の伸展が見られた。最後に体幹を伸展し立ち上がりを終了した。この間、顕著な姿勢の動揺は認めなかった。この動作異常が生じている心身機能・身体構造の問題点として最も考えられるのはどれか。",
+   "choices": [
+    "無動",
+    "片麻痺",
+    "運動失調",
+    "両下肢筋力低下",
+    "両股関節伸展可動域制限"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "両手で大腿を押す、体幹を大きく前に倒す、体幹を倒したまま先に膝を伸ばす、という動きは、膝や股関節を伸ばす筋の力が足りないのを、上肢と体幹の前傾で補う動き（代償動作）である。左右差の記載がなく、姿勢の動揺もないので、両下肢筋力低下（4）がもっとも考えられる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "無動（Parkinson病など）では、動き出しが遅れたり、動きが小さく遅くなったりする。体幹の前傾が足りずに何度も殿部を浮かせ直すこともあり、上肢と体幹前傾で筋力を補う本例の動きとは合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "片麻痺では、非麻痺側に体重を寄せ、非麻痺側の上下肢に頼る左右非対称な立ち上がりになる。麻痺側の上肢で大腿を支えることも難しいことが多い。本例は両上肢で支持しており、左右差の記載もない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "運動失調では、殿部が離れてから立ち上がるまでに体幹や下肢の動揺（ふらつき）がみられ、足を広げて立つことも多い。問題文に「顕著な姿勢の動揺は認めなかった」とあるので否定できる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "体幹を前に倒すと重心が足部と膝の上に近づき、膝を伸ばすのに必要な力が小さくなる。両手で大腿を押すのも下肢の伸展を助ける動き。先に膝を伸ばしてから最後に体幹を起こすのは、膝を伸ばしきって支えてから体を起こす手順で、両下肢の伸展筋力の低下の代償と考えられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "両股関節の伸展可動域に制限があれば、立ち上がりの最後に股関節を伸ばしきれず、股関節が曲がったまま（体幹が前に倒れたまま、または骨盤前傾・腰椎前弯を強めた姿勢）で立つことになる。本例は最後に体幹を伸展して立ち上がりを終えているので合わない。"
+     }
+    ],
+    "key_points": [
+     "上肢で大腿を押す・体幹の過度な前傾・早期の膝伸展＝下肢伸展筋力低下の代償。",
+     "左右差なし→片麻痺は考えにくい。姿勢の動揺なし→運動失調は考えにくい。",
+     "最後に体幹を伸ばせている→股関節伸展の可動域制限は考えにくい。",
+     "動作分析の問題は、問題文の「〜は認めなかった」「最後に〜した」が除外の手がかりになる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "高齢者の立ち上がりと体幹前傾",
+     "note": "若年者と高齢者の立ち上がりを比べたシステマティックレビューでは、高齢者は立ち上がりに時間がかかり、体幹の前傾が大きく、立った直後の姿勢の揺れも大きかった。体幹を大きく速く前に倒して前方への勢いを作るのは、膝伸展筋の筋力低下を補うためと考察されている。",
+     "reference": "Sadeh S, et al. Biomechanical and neuromuscular control characteristics of sit-to-stand transfer in young and older adults: A systematic review. Clin Biomech 2023;109:106068 https://doi.org/10.1016/j.clinbiomech.2023.106068（Europe PMCで要約のみ確認）"
+    },
+    {
+     "topic": "肘掛け・座面の高さと立ち上がり",
+     "note": "立ち上がりの決定要因をまとめた総説では、肘掛けを使うと股関節に必要なモーメントがおよそ半分になり、座面を低くすると勢いをつけたり足を引いたりする必要が増えるとされる。筋力が弱い人の立ち上がり練習では、座面を高くする・手すりや肘掛けを使うなどで難易度を調整できる。",
+     "reference": "Janssen WG, Bussmann HB, Stam HJ. Determinants of the sit-to-stand movement: a review. Phys Ther 2002;82(9):866-879 https://doi.org/10.1093/ptj/82.9.866（要約のみ確認）"
+    },
+    {
+     "topic": "立ち上がりの異常パターンと原因の見分け方",
+     "note": "片麻痺では非麻痺側に頼る左右非対称な立ち上がり、運動失調では離殿から立位までの動揺や足幅の広い立ち上がり、Parkinson病の無動では動作開始の遅れや前傾不足による離殿のやり直しがみられやすい。筋力低下では上肢での押し上げと体幹前傾による代償が目立つ。問題文の観察所見を、この見分け方に当てはめて考える。",
+     "reference": "第56回午前38の国試解説サイト4つ（出典欄）の共通の説明をもとに整理。公的資料での確認は、筋力低下の代償（上の2つ）のみ。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku36-40national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A038",
+     "title": "第56回PT国試 午前第38問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A038.html",
+     "title": "第56回PT 午前38（理由で解く／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.clinbiomech.2023.106068",
+     "title": "Sadeh S, et al. Sit-to-stand transfer in young and older adults: a systematic review. Clin Biomech 2023（Europe PMCで要約を確認）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/ptj/82.9.866",
+     "title": "Janssen WG, et al. Determinants of the sit-to-stand movement: a review. Phys Ther 2002",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「過度な体幹前傾」だけを見ると股関節の問題に見えるが、最後に体幹を伸ばせているので股関節伸展の制限ではない。「顕著な姿勢の動揺は認めなかった」は運動失調を除くための一文。",
+   "memory_tip": "手で押す・体を倒す・先に膝を伸ばす、の3つがそろったら「脚の力が足りない分を、手と体の勢いで補っている」と考える。"
+  },
+  {
+   "no": 39,
+   "topic_tags": [
+    "義肢装具学／下腿義足",
+    "義肢装具学／ベンチ・静的アライメント"
+   ],
+   "stem": "静的立位で下腿義足の足部内側が床から浮き上がった。原因はどれか。",
+   "choices": [
+    "toe-out角が大きすぎる。",
+    "初期屈曲角が不足している。",
+    "初期内転角が不足している。",
+    "ソケットの外壁が高すぎる。",
+    "足部が外側に位置しすぎている。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "足部の内側（または外側）が床から浮くのは、左右方向（前額面）のアライメントの問題。ソケットの初期内転角が足りないと、ソケットが外転位に傾いて体重が足部の外側縁にかかり、内側が浮く。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "toe-out角はつま先の外向きの角度（水平面の設定）で、足底の片側を浮かせる原因ではない。通常は健側に合わせ、正常の5〜7度程度のつま先の外向きに近づける。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "初期屈曲角は前後方向（矢状面）の設定。不足すると膝が後ろに押され、反張膝の傾向になる。足底の内側・外側の浮きとは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "ソケットにはふつう軽い内転角をつける。これが足りない（外転ぎみになる）と、義足の遠位が内側にずれて体重が足部の外側縁にかかり、静的立位で足部の内側が浮く。逆に内転角が大きすぎると外側が浮く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ソケットの内外側の壁は、断端の軟部組織を収めて回旋を抑え、膝の左右の安定を助けるもの。壁の高さは適合の問題で、足部の接地のしかたを決める設定ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足部が外側に寄りすぎる（アウトセット）と、浮くのは足部の外側で、問題とは逆。通常は足部をソケットの中心よりやや内側に置き（インセット）、立脚中期に膝の軽い内反モーメントをつくる。"
+     }
+    ],
+    "key_points": [
+     "足部の内側・外側が浮く＝前額面のアライメント（ソケットの内外転角、足部の内外側の位置）の問題。",
+     "初期内転角の不足→足部内側が浮く。初期内転角が大きすぎる→足部外側が浮く。",
+     "初期屈曲角は矢状面：不足で反張膝傾向、大きすぎると膝折れ傾向。",
+     "toe-outは水平面の設定で、片側の浮きの原因ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下腿義足のアライメントの要素",
+     "note": "アライメントとは、ソケットと足部の位置・角度の関係。調整台では、足部の前後位置、ソケットの前後傾（初期屈曲）、足部の内外側位置、ソケットの内外側への傾き、高さ、足部の回旋を変えられる。初期屈曲は膝蓋腱など圧に強い部分で体重を受けやすくし、大腿四頭筋を働きやすくし、立脚中期以降の反張を抑える。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18B: Transtibial Amputation: Prosthetic Management（O&P Virtual Library）https://www.oandplibrary.org/alp/chap18-02.asp"
+    },
+    {
+     "topic": "足部のインセット（内側に置く）と断端にかかる力",
+     "note": "通常は足部をやや内側に置き、立位で断端の近位内側と遠位外側に荷重がかかるようにする。こうすると歩幅が狭く省エネルギーの歩行になるが、断端へのねじれの力は増える。足部を内側に置きすぎると立脚中期にソケット上縁が外へ押し出される（lateral thrust）が強くなり、膝の内側に痛みが出ることがある。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 18B https://www.oandplibrary.org/alp/chap18-02.asp 、Chapter 14: Analysis of Amputee Gait https://www.oandplibrary.org/alp/chap14-01.asp"
+    },
+    {
+     "topic": "ソケットが外転位のときの変化",
+     "note": "ソケットが外転しすぎた（上縁が内側に傾いた）状態で断端を垂直にして装着すると、義足の遠位が内側にずれ、体重が足部の外側縁にかかりやすくなる。この状態は立脚中期のlateral thrustも強める。初期内転角の不足は、これと同じ向きのずれと考えられる。",
+     "reference": "Atlas of Limb Prosthetics, Chapter 14: Analysis of Amputee Gait https://www.oandplibrary.org/alp/chap14-01.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku36-40national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A039",
+     "title": "第56回PT国試 午前第39問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A039.html",
+     "title": "第56回PT 午前39（理由で解く／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap18-02.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 18B: Transtibial Amputation: Prosthetic Management（O&P Virtual Library）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.oandplibrary.org/alp/chap14-01.asp",
+     "title": "Atlas of Limb Prosthetics, Chapter 14: Analysis of Amputee Gait（O&P Virtual Library）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内側が浮く」と「外側が浮く」で原因が逆になる。第58回には「足部外側が浮く→初期内転角が大きすぎる」という逆向きの問題も出ている。運動面（前額面・矢状面・水平面）で選択肢をまず絞ると迷いにくい。",
+   "memory_tip": "ソケットを外へ倒す（内転不足）と、義足の下は内へ逃げ、体重は足の外べりに乗る→内べりが浮く。「倒した向きと反対のへりが浮く」と、絵を描いて確かめる。"
+  },
+  {
+   "no": 40,
+   "topic_tags": [
+    "神経内科学／Wallenberg症候群",
+    "リハビリテーション医学／摂食嚥下障害"
+   ],
+   "stem": "Wallenberg症候群に関連する摂食嚥下障害はどれか。",
+   "choices": [
+    "半側空間無視による先行期障害",
+    "観念失行による準備期障害",
+    "顔面麻痺による口腔期障害",
+    "食道入口部開大不全による咽頭期障害",
+    "胃食道逆流による食道期障害"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Wallenberg症候群（延髄外側症候群）は延髄の外側の梗塞で、嚥下に関わる神経核（疑核など）が障害され、咽頭・喉頭が麻痺する。嚥下反射の起こりにくさや、食道の入り口（輪状咽頭筋の部分）が開きにくいことによる咽頭期の障害が中心になるので、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "半側空間無視は主に右頭頂葉など大脳の損傷で起こり、食べ物の見落としなど先行期の障害につながる。延髄の病変では起こらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "観念失行は主に左頭頂葉など大脳の損傷で起こる症状で、延髄の病変とは関係しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面神経核は橋にあり、顔面麻痺はWallenberg症候群の典型症状ではない。病巣が上方（吻側）に及ぶと顔面の麻痺や口腔期の障害がみられることもあるが、嚥下障害の中心は咽頭期で、「関連する障害」として最も適切なのは4。Wallenberg症候群の顔面症状で典型的なのは、同側顔面の温痛覚障害である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "疑核（舌咽神経・迷走神経の運動核）の障害で、病巣側の咽頭収縮不全・喉頭挙上不全・声帯麻痺が起こる。食道入口部が開きにくく、食べ物が咽頭に残りやすい。病巣と反対側の食道入口部にも通過障害が出ることがある。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "胃食道逆流は下部食道括約筋の働きの低下などで起こる食道期の問題で、Wallenberg症候群の典型的な嚥下障害ではない。"
+     }
+    ],
+    "key_points": [
+     "Wallenberg症候群＝延髄外側の梗塞（椎骨動脈や後下小脳動脈の病変）。",
+     "嚥下障害は咽頭期が中心：嚥下反射の惹起不全、咽頭収縮不全、喉頭挙上不全、食道入口部開大不全。",
+     "主な症状：同側の顔面温痛覚障害・Horner症候群・小脳性運動失調、反対側の頸部以下の温痛覚障害、めまい・眼振、嗄声・嚥下障害。",
+     "半側空間無視・失行は大脳の症状なので、脳幹の病変では選ばない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Wallenberg症候群の嚥下障害の特徴と対応",
+     "note": "延髄外側梗塞は嚥下障害を合併することが多く、嚥下の特徴は咽頭期の嚥下運動の惹起不全、嚥下パターンの出力異常、出力低下とされる。典型例では、病巣側の咽喉頭麻痺があり、病巣と反対側の食道入口部は開くため、病巣側へ頸部を回旋して健側を通す姿勢調整で飲み込める場合がある。改善しない場合は、ボツリヌス毒素注入療法や輪状咽頭筋切断術などの手術も検討される。",
+     "reference": "巨島文子「延髄外側梗塞（Wallenberg症候群）による嚥下障害」臨床神経学 2011;51:1069-1071 https://www.jstage.jst.go.jp/article/clinicalneurol/51/11/51_11_1069/_article/-char/ja"
+    },
+    {
+     "topic": "延髄外側梗塞の原因血管と症状の幅",
+     "note": "急性の延髄外側梗塞130例の研究では、血管造影で椎骨動脈の病変が67%、後下小脳動脈の病変が10%だった。病巣が上方（吻側）にある例では嚥下障害・顔面麻痺・構音障害が多く、病巣の位置や広がりで症状が変わる。",
+     "reference": "Kim JS. Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients. Brain 2003 https://doi.org/10.1093/brain/awg169（Europe PMCで要約のみ確認）"
+    },
+    {
+     "topic": "摂食嚥下の5期",
+     "note": "先行期（食べ物を認識する）、準備期（取り込んでかみ砕き、食塊をつくる）、口腔期（舌で咽頭へ送る）、咽頭期（嚥下反射で咽頭から食道へ送る）、食道期（食道から胃へ運ぶ）の5つ。咽頭期では喉頭が挙上して気道が閉じ、食道入口部が開く。どの期が障害されているかで、訓練や姿勢・食形態の工夫が変わる。",
+     "reference": "巨島文子「延髄外側梗塞（Wallenberg症候群）による嚥下障害」臨床神経学 2011 https://www.jstage.jst.go.jp/article/clinicalneurol/51/11/51_11_1069/_article/-char/ja（咽頭期の部分）。5期の区分は国試解説サイトの共通の説明をもとに整理。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku36-40national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題36～40】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A040",
+     "title": "第56回PT国試 午前第40問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A040.html",
+     "title": "第56回PT 午前40（理由で解く／ahq-study）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/clinicalneurol/51/11/51_11_1069/_article/-char/ja",
+     "title": "巨島文子「延髄外側梗塞（Wallenberg症候群）による嚥下障害」臨床神経学 2011;51:1069-1071",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/brain/awg169",
+     "title": "Kim JS. Pure lateral medullary infarction: 130 patients. Brain 2003（Europe PMCで要約を確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「顔面麻痺は絶対に起こらない」と覚えると、実際の症例と合わないことがある（病巣が上方に及ぶ例では起こりうる）。この問題は「最も関連するもの」を選ぶ問題で、主体は咽頭期の障害、と押さえる。",
+   "memory_tip": "病巣の場所と嚥下の5期を結びつける。大脳（認知・注意・行為）→先行期・準備期、延髄（嚥下の中枢・疑核）→咽頭期、食道そのもの→食道期。"
+  }
+ ]
+}

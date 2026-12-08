@@ -1,0 +1,614 @@
+{
+ "prof": "pt",
+ "exam": 56,
+ "session": "am",
+ "from": 16,
+ "to": 20,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 16,
+   "topic_tags": [
+    "整形外科／腰椎椎間板ヘルニア",
+    "義肢装具学／体幹装具（Williams型）"
+   ],
+   "stem": "発症から2か月が経過し、足背外側部の疼痛と安静時の腰痛は改善したが、労作時に軽度の腰痛が続いているため再度受診した。理学療法として適切でないのはどれか。",
+   "choices": [
+    "TENS",
+    "ホットパック",
+    "Williams型装具の装着",
+    "体幹筋群の筋力トレーニング",
+    "ハムストリングスのストレッチング"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "発症2か月で、足の痛みと安静時の腰痛はおさまり、動いたときの軽い腰痛だけが残っている時期。痛みを和らげる物理療法と、体幹の安定性・柔軟性を高める運動療法が中心になる。Williams型装具は腰を伸ばす動きを止めて前かがみを許す装具で、ヘルニアには向かず、この時期に装具で固める必要もないため、適切でないのは3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "TENS（経皮的電気神経刺激）は、皮膚の上から電気刺激を与えて痛みを和らげる物理療法。残っている労作時の腰痛への対症的な方法として、国試では適切な選択肢と扱う。ただし海外の腰痛ガイドライン（NICE）は腰痛へのTENSを勧めておらず、効果の評価は資料により違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "急性期を過ぎているので温熱が使える。ホットパックで血流を良くし、筋のこわばりと痛みを和らげる目的で用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Williams型（腰仙椎）装具は、腰椎の伸展（と側屈）を制限し、軽く前かがみの姿勢に保つ装具で、主に腰部脊柱管狭窄症や腰椎分離すべり症に使う。前かがみは椎間板の内圧を高めるため、ヘルニアには方向が合わない。さらに、症状が落ち着いたこの時期は装具で固めるより、運動療法で体幹を安定させる段階である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腹筋群や体幹の深部の筋を鍛えて腰椎を安定させることは、労作時の腰痛を減らし、再発を防ぐ中心的な方法で、適切。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ハムストリングスが硬いと骨盤が後ろに傾き、前かがみのときに腰椎がより大きく曲がって椎間板への負担が増える。柔軟性を保つことは再発予防に役立ち、適切。"
+     }
+    ],
+    "key_points": [
+     "椎間板ヘルニアの急性期を過ぎたら、痛みへの物理療法＋体幹筋トレーニング・ストレッチングで再発を防ぐ。",
+     "Williams型装具＝腰椎の伸展（・側屈）を制限し、屈曲を許す装具。適応は腰部脊柱管狭窄症・腰椎分離すべり症など。",
+     "腰椎を曲げる（前かがみ）と椎間板の内圧が上がる。ヘルニアでは前かがみを強める方向の装具・体操は向かない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "姿勢と椎間板の内圧",
+     "note": "健康な男性1人のL4/5椎間板に圧センサーを入れた研究では、立位で約0.5MPa、立って前かがみで約1.1MPa、背中を丸めて20kgを持ち上げると約2.3MPaと、前かがみと持ち上げ動作で内圧が大きく上がった。腹臥位は約0.1MPaと最も低い。1人だけの測定なので数値は目安だが、「前かがみ・丸めた背中での持ち上げは椎間板に負担が大きい」という指導の根拠になる。",
+     "reference": "Wilke HJ et al. New in vivo measurements of pressures in the intervertebral disc in daily life. Spine 1999;24(8):755-62（PubMedの要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/10222525/"
+    },
+    {
+     "topic": "腰痛・坐骨神経痛の保存療法（海外ガイドライン）",
+     "note": "英国NICEのガイドラインは、腰痛（坐骨神経痛の有無を問わず）に対して運動プログラムを考慮するよう勧め、ベルトやコルセット、TENSは勧めないとしている。日本の国試では、TENSや温熱は対症療法として使える選択肢と扱われることが多く、資料により位置づけが違う。運動療法が中心という点は共通している。",
+     "reference": "NICE guideline NG59「Low back pain and sciatica in over 16s: assessment and management」Recommendations https://www.nice.org.uk/guidance/ng59/chapter/Recommendations"
+    },
+    {
+     "topic": "体幹装具の種類と制限する方向",
+     "note": "Williams型装具は腰椎の伸展を制限し、軽い屈曲位に保つ装具で、腰部脊柱管狭窄症や腰椎分離すべり症に用いる。Taylor型などの胸腰仙椎装具は、支柱とストラップで胸腰椎を支える。装具ごとに「どの方向を止めるか」と「適応疾患」を組にして覚えると、選択肢の比較がしやすい。",
+     "reference": "理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/（作成者の記載なし）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku16-20national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A016",
+     "title": "PTカコモン 第56回午前16",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A016.html",
+     "title": "理由得 第56回PT午前16",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10222525/",
+     "title": "Wilke HJ et al. New in vivo measurements of pressures in the intervertebral disc in daily life. Spine 1999",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations",
+     "title": "NICE NG59 Low back pain and sciatica in over 16s: Recommendations",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/",
+     "title": "理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "intro": "次の文により15、16の問いに答えよ。45歳の女性。3日前、自宅で荷物を持ち上げた際に、腰部と左下腿の後面から足背外側部にかけての強い痛みがあった。安静にしていたが、疼痛が軽快しないため受診し、腰椎椎間板ヘルニアと診断された。",
+   "trap": "Williams型装具は「腰痛の装具」というだけで選ぶと誤る。止めるのは伸展（反らす動き）で、前かがみは許す。ヘルニアで避けたいのは前かがみの負担なので向きが逆。Williams体操（腰椎屈曲を中心とする腰痛体操）も同じ考え方で、ヘルニアより脊柱管狭窄症・分離すべり症と結びつけて覚える。",
+   "memory_tip": "「脊柱管狭窄症は反らすとつらい→反らさない装具（Williams型）」「ヘルニアは前かがみでつらい→前かがみを助ける装具は合わない」と、痛みが出る向きと装具が止める向きをそろえて考える。"
+  },
+  {
+   "no": 17,
+   "topic_tags": [
+    "神経内科学／前頭葉症状",
+    "画像診断／頭部MRI（脳腫瘍）"
+   ],
+   "stem": "52歳の女性。起床時の頭痛と嘔気を主訴に脳神経外科を受診した。頭部造影MRI T1強調像（別冊No.4）を別に示す。頭蓋内腫瘍摘出術が予定されており、術前より理学療法が依頼された。神経症候として認める可能性が最も低いのはどれか。",
+   "choices": [
+    "失語",
+    "拮抗失行",
+    "情緒障害",
+    "注意障害",
+    "遂行機能障害"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "造影MRIでは、左の前頭葉（画像の向かって右側）に、境界のはっきりした強く造影される腫瘤がある。前頭葉の障害では、失語（左＝言語の優位半球）、情緒・注意・遂行機能の障害が起こりうるが、拮抗失行は左右の大脳をつなぐ脳梁の損傷で起こる症状なので、最も可能性が低いのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左半球は多くの人で言語の優位半球。左前頭葉の下後部（Broca野）やその近くが圧迫されると、言葉をうまく出せない運動性失語が起こりうる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "拮抗失行は、一方の手（多くは右手）で目的の動作をしようとすると、もう一方の手（多くは左手）が反対の動作や邪魔をする症状。左右の半球をつなぐ脳梁の損傷（離断症状）で起こる。この腫瘍は左前頭葉にあり、脳梁を巻き込む所見は見えないため、最も考えにくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前頭葉（特に眼窩面・内側面）は感情や行動の抑制に関わる。障害されると感情の起伏が激しくなる、無関心になるなどの情緒の変化が起こりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前頭葉は注意を続けたり、配分したりする働きに関わる。障害されると注意が続かず、気がそれやすくなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前頭前野は計画を立て、順序立てて実行する働き（遂行機能）を担う。遂行機能障害は前頭葉病変の代表的な症状である。"
+     }
+    ],
+    "key_points": [
+     "画像は左右に注意：画面の向かって右が患者の左。この問題は左前頭葉の腫瘍。",
+     "前頭葉症状＝遂行機能障害・注意障害・情緒/人格の変化・（左なら）運動性失語。",
+     "拮抗失行は脳梁の損傷で起こる離断症状。前頭葉そのものの症状ではない。",
+     "起床時の頭痛と嘔気は、頭蓋内圧が高まったときにみられる症状。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前頭葉の働きと障害",
+     "note": "前頭葉は、計画を立てて目的のある行動を実行する働きと、行動を抑える働きを担う。外側（背外側）の障害では作業記憶や遂行機能が、内側の広い障害では意欲の低下（無為）が、眼窩面の障害では感情の不安定さや脱抑制が目立つ。左の下後部（Broca野）の障害では運動性失語が起こる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Overview of Cerebral Function」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/overview-of-cerebral-function"
+    },
+    {
+     "topic": "他人の手徴候（脳梁型と前頭型）",
+     "note": "脳梁型では、利き手でない側の手が、もう一方の手の動作と反対のことや邪魔をする（拮抗失行・手の間の葛藤）。脳梁離断術や前大脳動脈領域の梗塞などで起こる。前頭型は前頭葉内側の障害で、主に利き手が物をつかんで離さない。大脳皮質基底核変性症などの変性疾患でもみられる。",
+     "reference": "Wikipedia英語版「Alien hand syndrome」https://en.wikipedia.org/wiki/Alien_hand_syndrome"
+    },
+    {
+     "topic": "脳腫瘍と頭蓋内圧亢進・髄膜腫",
+     "note": "脳腫瘍では、頭蓋内圧が上がることで頭痛が起こり、朝に強い頭痛や、吐くと軽くなる頭痛が特徴とされる。前頭葉の腫瘍では判断力の低下、人格の変化、計画の苦手さなどが出うる。髄膜腫は硬膜から発生して脳を外から圧迫する腫瘍で、造影MRIで診断し、症状があれば摘出術や放射線治療を行う。",
+     "reference": "Wikipedia英語版「Brain tumor」https://en.wikipedia.org/wiki/Brain_tumor、MSDマニュアル プロフェッショナル版「Meningiomas」https://www.msdmanuals.com/professional/neurologic-disorders/intracranial-and-spinal-tumors/meningiomas"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku16-20national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A017",
+     "title": "PTカコモン 第56回午前17",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A017.html",
+     "title": "理由得 第56回PT午前17",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/overview-of-cerebral-function",
+     "title": "MSD Manual Professional: Overview of Cerebral Function",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Alien_hand_syndrome",
+     "title": "Alien hand syndrome（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brain_tumor",
+     "title": "Brain tumor（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/intracranial-and-spinal-tumors/meningiomas",
+     "title": "MSD Manual Professional: Meningiomas",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「失行」という言葉から前頭葉の症状と思い込みやすい。拮抗失行（他人の手徴候の脳梁型）は脳梁の症状。前頭葉の内側の障害でも、物を強くつかんで離せないなどの「他人の手徴候（前頭型）」があるので、名前の似た症状を区別する。",
+   "memory_tip": "拮抗＝左右の手がけんかする→左右をつなぐ脳梁が切れたとき、と「左右の連絡」で結びつける。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q17-1.webp"
+   ]
+  },
+  {
+   "no": 18,
+   "topic_tags": [
+    "義肢装具学／下肢装具の選択",
+    "神経筋疾患／遠位型ミオパチー"
+   ],
+   "stem": "45歳の女性。遠位型ミオパチー。下肢筋力低下が徐々に進行し両側の下垂足を認める。最近つまずいて転倒することや捻挫することが多くなり装具を検討し歩行の改善を目指すことになった。下肢筋力を表に示す。最も適切な装具はどれか。",
+   "choices": [
+    "PTB短下肢装具",
+    "足関節軟性装具",
+    "スウェーデン式膝装具",
+    "金属支柱付き長下肢装具",
+    "プラスチック短下肢装具"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "表では足関節の背屈・底屈がMMT1と強く低下し、膝伸展は3で自分で支えられる。つまずき（下垂足）と捻挫を防ぐには足関節だけを支える短下肢装具で足り、近位の筋も弱い進行性の筋疾患なので軽いプラスチック短下肢装具が最も適切。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "PTB短下肢装具は、膝蓋腱で体重を受けて下腿から足部への荷重を減らす免荷装具。下腿遠位から足部の骨折などに使い、下垂足の補正が目的の本例には合わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足関節軟性装具は軽い支持のための装具で、背屈筋力MMT1の下垂足を持ち上げて保つ力が足りない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "スウェーデン式膝装具は、膝が後ろに反る反張膝を抑える膝の装具。足関節には働かないので、下垂足によるつまずきは防げない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長下肢装具は膝を支えられない場合に使う。本例は膝伸展MMT3で膝の支持は保たれており、重い金属支柱付き長下肢装具は過剰で、歩行の負担も増える。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "足関節を背屈位に保って遊脚期のつま先の引っかかりを防ぎ、足関節の横ぶれも抑えるので捻挫の予防にもなる。金属支柱付きより軽く、股関節まわりの筋力も低い（MMT2）本例でも脚を振り出しやすい。"
+     }
+    ],
+    "key_points": [
+     "下垂足（背屈筋の筋力低下）には短下肢装具。膝が支えられない（膝伸展が弱い）ときに長下肢装具を考える。",
+     "全身の筋力が落ちる進行性の筋疾患では、軽いプラスチック短下肢装具を選ぶ。",
+     "PTB装具＝免荷、スウェーデン式膝装具＝反張膝、と目的を組にして覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "遠位型ミオパチー",
+     "note": "体幹から遠い筋（遠位筋）から弱くなる遺伝性の筋疾患の総称で、指定難病。GNEミオパチーでは足首を持ち上げる前脛骨筋から弱くなり、小さな段差でつまずきやすい。三好型ではふくらはぎの筋が弱くなり、つま先立ちが難しくなる。進むと近位の筋にも広がり、装具で歩ける期間をある程度のばせるとされる。激しい筋トレは効果がないと考えられ、転倒に注意する。",
+     "reference": "難病情報センター「遠位型ミオパチー（指定難病30）」https://www.nanbyou.or.jp/entry/4002"
+    },
+    {
+     "topic": "短下肢装具と長下肢装具の使い分け",
+     "note": "短下肢装具（AFO）は、主に足関節の背屈筋や底屈筋が弱いときに使う。長下肢装具（KAFO）は、膝や股関節の伸筋が弱く、立脚期に膝を支えられないときに使う。プラスチック製は軽いが、強い痙縮や大きな力がかかる場面では支える力が足りないことがある。",
+     "reference": "Wikipedia英語版「Orthotics」https://en.wikipedia.org/wiki/Orthotics、理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/（作成者の記載なし）"
+    },
+    {
+     "topic": "PTB免荷装具とスウェーデン式膝装具",
+     "note": "PTB式免荷装具は、膝蓋腱で体重を受けて下腿より先への荷重を減らす装具で、下腿遠位から足部の骨折などに使う。スウェーデン式膝装具は膝の反張（反張膝）を抑える装具で、膝折れ（大腿四頭筋の筋力低下など）には使わない。どちらも名前と目的を組で問われやすい。",
+     "reference": "理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/（作成者の記載なし）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku16-20national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A018",
+     "title": "PTカコモン 第56回午前18",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A018.html",
+     "title": "理由得 第56回PT午前18",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4002",
+     "title": "遠位型ミオパチー（指定難病30）病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Orthotics",
+     "title": "Orthotics（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ktwvai.sakura.ne.jp/app/ptkokushi/textbook/ch17/",
+     "title": "理学療法士国家試験 ウェブ教科書 第17章（義肢・装具）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "股関節も膝もMMT2〜3と弱いので「長下肢装具」を選びたくなるが、膝伸展3あれば立脚期の膝は保てる。重い装具は筋力の弱い人ほど歩きにくくする。",
+   "memory_tip": "装具は「困っている関節＋1つ上の関節が支えられるか」で長さを決める。足関節だけ困っていて膝が保てるなら短下肢、と考える。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q18-1.webp"
+   ]
+  },
+  {
+   "no": 19,
+   "topic_tags": [
+    "内科学／呼吸機能検査（換気障害の分類）",
+    "内科学／血液ガス・酸塩基平衡"
+   ],
+   "stem": "呼吸機能検査、血液ガス検査の結果を示す。この結果の解釈として正しいのはどれか。2つ選べ。",
+   "choices": [
+    "気道狭窄",
+    "肺胞低換気",
+    "呼吸性アルカローシス",
+    "拡散障害による高二酸化炭素血症",
+    "肺コンプライアンスの低下による拘束性換気障害"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "%VC 54%と低く、FEV1%は82%と保たれ、静肺コンプライアンスも基準より低いので、肺が硬くてふくらみにくい拘束性換気障害（5）。血液ガスはpH 7.48と高く、PaCO2 32 Torrと低く、HCO3⁻は正常なので呼吸性アルカローシス（3）。正答は3と5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気道狭窄なら息を速く吐き出せず、FEV1%（1秒率）が70%未満に下がる閉塞性換気障害の形になる。本例のFEV1%は82%と保たれている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺胞低換気では二酸化炭素を吐き出しきれずPaCO2が上がる（高二酸化炭素血症）。本例のPaCO2は32 Torrと低く、むしろ換気が多い状態。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "pH 7.48（基準の上限7.45を超える）でアルカリ側、PaCO2 32 Torrと低下、HCO3⁻ 23.0 mEq/Lは正常範囲。呼吸が多くてCO2が減ったことが主な原因の呼吸性アルカローシスで、腎臓による代償はまだ目立たない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PaCO2は低く、高二酸化炭素血症ではない。CO2は酸素より約20倍溶けやすく膜を通りやすいため、拡散障害では主に低酸素血症が起こり、PaCO2は上がりにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "%VC 80%未満で、FEV1% 70%以上なら拘束性換気障害の形。静肺コンプライアンス0.09 L/cmH2Oは基準（0.15〜0.30）より低く、肺が硬くなってふくらみにくいことを示す（肺線維症などでみられる）。"
+     }
+    ],
+    "key_points": [
+     "%VC＜80%＝拘束性、FEV1%＜70%＝閉塞性。両方なら混合性。",
+     "肺コンプライアンス低下＝肺が硬い（肺線維症など）。肺気腫では逆に弾性が失われる。",
+     "pH↑＋PaCO2↓＝呼吸性アルカローシス。HCO3⁻が正常なら代償はまだ少ない。",
+     "PaCO2が上がるのは主に肺胞低換気。拡散障害は主に低酸素血症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "酸塩基平衡の読み方",
+     "note": "pH 7.35未満が酸血症、7.45超がアルカリ血症。PaCO2の低下（低二酸化炭素血症）が主な原因なら呼吸性アルカローシスで、多くは呼吸が速く・深くなる過換気による。急性ではPaCO2が10 mmHg下がるごとにHCO3⁻が1〜2 mEq/L下がる程度の代償で、腎臓の代償が進むには2〜3日かかる。原因には低酸素、痛み・不安、肺塞栓などがある。",
+     "reference": "MSDマニュアル プロフェッショナル版「Acid-Base Disorders」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders、「Respiratory Alkalosis」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis"
+    },
+    {
+     "topic": "閉塞性と拘束性の換気障害",
+     "note": "閉塞性ではFEV1/FVCが下がり、全肺気量は正常か増える。拘束性では肺の容量（全肺気量）が減り、FEV1/FVCは正常か高くなる。拘束性の共通点は肺や胸郭のコンプライアンス（ふくらみやすさ）の低下で、肺線維症などの肺実質の病気が代表。肺気腫では弾性収縮力が落ちて閉塞性になる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Airflow, Lung Volumes, and Flow-Volume Loop」https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop"
+    },
+    {
+     "topic": "呼吸不全の定義とⅠ型・Ⅱ型",
+     "note": "動脈血の酸素分圧が60 mmHg（Torr）以下になる状態を呼吸不全と定義する。PaCO2が正常または低いものをⅠ型、高いものをⅡ型と分け、Ⅱ型は換気が足りない状態。高二酸化炭素血症の原因は肺胞低換気と同じで、拡散障害は低酸素血症の原因になるが、多くは換気血流比の不均等を伴う。",
+     "reference": "日本呼吸器学会「H-01 急性呼吸不全・ARDS」https://www.jrs.or.jp/citizen/disease/h/h-01.html、MSDマニュアル プロフェッショナル版「Measurement of Gas Exchange」https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/measurement-of-gas-exchange"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku16-20national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A019",
+     "title": "PTカコモン 第56回午前19",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A019.html",
+     "title": "理由得 第56回PT午前19",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+     "title": "MSD Manual Professional: Acid-Base Disorders",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/respiratory-alkalosis",
+     "title": "MSD Manual Professional: Respiratory Alkalosis",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow-lung-volumes-and-flow-volume-loop",
+     "title": "MSD Manual Professional: Airflow, Lung Volumes, and Flow-Volume Loop",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/measurement-of-gas-exchange",
+     "title": "MSD Manual Professional: Measurement of Gas Exchange",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+     "title": "OpenStax Anatomy and Physiology 2e, 22.4 Gas Exchange",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jrs.or.jp/citizen/disease/h/h-01.html",
+     "title": "H-01 急性呼吸不全・ARDS（日本呼吸器学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "PaO2 66 Torrと低いので「呼吸不全」「肺胞低換気」と考えやすいが、呼吸不全の定義はPaO2 60 Torr以下で、本例はそこまでは下がっていない。低酸素と換気の多さ（PaCO2低下）が同時にあることに注意。",
+   "memory_tip": "血液ガスは「pHで酸かアルカリか→PaCO2とHCO3⁻のどちらがpHと同じ向きに動いたか」の順に見る。pHが上がりPaCO2が下がっていれば、原因は呼吸の側。",
+   "figures": [
+    "/kokushi-guide/pt/56/am-q19-1.webp"
+   ]
+  },
+  {
+   "no": 20,
+   "topic_tags": [
+    "内科学／糖尿病の運動療法",
+    "運動療法／有酸素運動とレジスタンス運動"
+   ],
+   "stem": "68歳の男性。2型糖尿病、脂質異常症。身長160cm、体重85.0kg、体脂肪率38%。血液検査は、HbA1c8.2%、空腹時血糖145mg/dL。仕事は管理職、デスクワーク中心で一日の歩数は3,550歩（同年代歩数7,157歩）。筋力低下、感覚障害、関節可動域制限は認めない。運動療法で誤っているのはどれか。",
+   "choices": [
+    "食事の1時間後に実施する。",
+    "筋力増強運動は週2〜3回行う。",
+    "身体活動量増加のための生活指導を行う。",
+    "有酸素運動は1回10分、週に合計40分程度行う。",
+    "有酸素運動の運動強度は最大酸素摂取量の50％程度とする。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "2型糖尿病の有酸素運動は、中強度で週150分以上、週3回以上（運動しない日が2日以上続かない）が目安とされる。1回10分・週40分では量が大きく足りないので、誤っているのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "正しい。食後に運動すると、食後の血糖の上がりを抑えられる。食後1〜2時間ごろに行うのが一般的な指導で、薬物療法中は空腹時の運動で低血糖を起こしやすいので注意する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正しい。レジスタンス運動（筋力増強運動）は、連続しない日に週2〜3回、主要な筋群をまんべんなく行うことが勧められている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "正しい。歩数3,550歩は同年代の約半分で、デスクワーク中心。座っている時間を区切って軽く動く、歩数を増やすなど、日常の活動量を増やす生活指導は有効。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "誤り。有酸素運動は中強度で週150分以上、週3回以上が目安で、週40分では大きく不足する。古い資料では「1回20〜60分、週3〜5回」のような表し方もあるが、どの資料でも週40分は足りない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "正しい。有酸素運動の強さは中強度（最大酸素摂取量の40〜60%）が勧められ、50%程度はその範囲に入る。始めは「楽である」程度から、慣れたら「ややきつい」程度へ上げる。"
+     }
+    ],
+    "key_points": [
+     "有酸素運動：中強度（最大酸素摂取量の40〜60%）、週150分以上、週3回以上、休みを2日以上続けない。",
+     "レジスタンス運動：連続しない日に週2〜3回。禁忌がなければ有酸素運動と両方行う。",
+     "食後の運動は食後高血糖を抑える。座りっぱなしを避け、こまめに体を動かす。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病の運動療法の量・強さ・タイミング",
+     "note": "日本糖尿病学会のガイドライン（2024）では、有酸素運動は中強度で週150分以上・週3回以上、レジスタンス運動は連続しない日に週2〜3回が勧められている。強さは最大酸素摂取量の40〜60%で、始めは最大心拍数の50〜60%（「楽である」程度）から。食後の運動は食後高血糖の改善が期待できる。",
+     "reference": "日本糖尿病学会「糖尿病診療ガイドライン2024」4章 運動療法 https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf"
+    },
+    {
+     "topic": "歩数の目安と座りっぱなしの中断",
+     "note": "週150分の有酸素運動は約15,000歩の歩行に当たり、毎日平均して増やすなら1日に2,000歩あまり、最終的には1日8,000歩程度が目安とされる。また、座っている時間が長くならないよう、30分以上座り続けずに途中で軽く動くことが勧められている。",
+     "reference": "日本糖尿病学会「糖尿病診療ガイドライン2024」4章 運動療法 https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf"
+    },
+    {
+     "topic": "運動による低血糖と運動前の確認",
+     "note": "インスリンや経口血糖降下薬（特にスルホニル尿素薬）で治療中の人では、運動中・直後だけでなく当日から翌日まで低血糖の危険が高まる。心血管のリスクがある人は運動負荷心電図による評価が必要で、増殖網膜症や腎症のある人は中強度を超えないなどの制限がある。厚生労働省のプログラムでは有酸素運動を「中強度・1回20〜60分・週3〜5回」と示している。",
+     "reference": "厚生労働省「２型糖尿病の人を対象にした運動プログラム」https://www.mhlw.go.jp/content/000656462.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-08seitou.pdf",
+     "title": "第56回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/56rigaku16-20national-examanation-am/",
+     "title": "第56回（R3）理学療法士国家試験 解説【午前問題16～20】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.kokushiplus.net/2021/02/pt56am1-50.html",
+     "title": "第56回理学療法士国家試験 午前1〜50 解説（国試プラス）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/56-A020",
+     "title": "PTカコモン 第56回午前20",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ahq-study.com/riyutoku/study/rigaku/P56A020.html",
+     "title": "理由得 第56回PT午前20",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/04_1.pdf",
+     "title": "糖尿病診療ガイドライン2024 4章 運動療法（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/content/000656462.pdf",
+     "title": "２型糖尿病の人を対象にした運動プログラム（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「1回10分」という言葉だけを見ると、細切れの運動でもよいという話と混同しやすい。問われているのは合計量で、週40分は目安の週150分に大きく届かない。",
+   "memory_tip": "「中くらいの強さで、週150分、週3回以上、筋トレは週2〜3回」を一組で覚える。歩数なら1日あと2,000歩ほど増やすイメージ。"
+  }
+ ]
+}

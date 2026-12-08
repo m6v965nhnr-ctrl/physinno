@@ -1,0 +1,510 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "評価学／バランス評価（FBS）",
+    "評価学／検査値の読み方"
+   ],
+   "stem": "検査結果を表に示す。6か月前と比べてバランス機能の低下を示すのはどれか。",
+   "choices": [
+    "FBS",
+    "TUG",
+    "10m歩行時間 ── 45秒 ── 12秒",
+    "片脚立位時間 ── 10秒 ── 55秒",
+    "Functional Reach Test ── 6cm ── 20cm"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "FBS（Functional Balance Scale、Berg Balance Scaleと同じ）は14項目・各0〜4点・満点56点で、点数が高いほどバランスがよい。6か月前の47点から現在の33点へ14点下がっているので、バランス機能の低下を示す。ほかの4つは、時間が短くなる・時間や距離が伸びるなど、いずれも改善の向きである。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "FBSは点数が高いほど良い尺度。47点から33点への低下は、バランス機能が悪くなったことを表す。転倒リスクの目安として45点前後が使われるため、45点を下回ったことも意味がある（ただしカットオフは研究によって45〜51点とばらつきがある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "TUG（Timed Up and Go test）は、椅子から立ち上がり、3m先で折り返して再び座るまでの時間を測る。短いほど良いので、25秒から9秒への短縮は改善。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "10m歩行時間は、短いほど速く歩けていることを示す。45秒から12秒への短縮は改善。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "片脚立位時間は、長く立てるほどバランスがよい。10秒から55秒への延長は改善。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Functional Reach Testは、立位で足を動かさずに前方へ手を伸ばせる距離を測る。大きいほど良いので、6cmから20cmへの増加は改善。"
+     }
+    ],
+    "key_points": [
+     "検査ごとに「高い（長い・大きい）ほど良いのか、低い（短い）ほど良いのか」を先に決めてから、数値の変化を読む。",
+     "FBS：14項目×0〜4点＝56点満点。点数が高いほど良い。",
+     "TUG・10m歩行時間：短いほど良い。片脚立位時間・Functional Reach Test：長い・大きいほど良い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FBS（Berg Balance Scale）の見方",
+     "note": "日常の動作に近い14項目（立ち上がり、立位保持、座位保持、方向転換、片脚立位など）を、各0〜4点で採点し、合計56点満点で評価する。点数が低いほどバランスが悪い。転倒予測のカットオフとして45点前後がよく使われるが、系統的レビュー（8研究）では、カットオフは45〜51点とばらつき、BBS単独で転倒を予測するには根拠が不十分で、単独では判断に使わないよう結論づけている。",
+     "reference": "Lima CA et al. Physiotherapy 2018（要約のみ確認）https://doi.org/10.1016/j.physio.2018.02.002"
+    },
+    {
+     "topic": "転倒リスクの評価は複数の指標を組み合わせる",
+     "note": "地域在住高齢者125人（転倒者45人・非転倒者80人）の研究では、反応時間・Berg得点・ABC（Activities-specific Balance Confidence）得点を組み合わせると、転倒の判別が感度89%・特異度96%と報告された。1つの検査だけでなく、複数の指標を合わせて判断する考え方が大切（小規模な1研究の結果である）。",
+     "reference": "Lajoie Y, Gallagher SP. Arch Gerontol Geriatr 2004（要約のみ確認）https://doi.org/10.1016/s0167-4943(03)00082-7"
+    },
+    {
+     "topic": "バランス検査の「良い方向」を整理する",
+     "note": "FBS・FRT・片脚立位時間は、数値が大きいほど良い。TUG・10m歩行時間は、数値（時間）が小さいほど良い。国試では、表の数値の増減だけを見て改善・低下を決めさせる出題があるので、検査名と良い方向をセットで覚える。基準値は資料によって違うため、数値は丸暗記せず、変化の向きを読むことを優先する。",
+     "reference": "PTカコモン 第54回午前26問 https://st-toolbox.com/pt-kakomon/q/54-A026、明日へブログ https://asitahe.com/54rigaku26-30national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A026",
+     "title": "第54回PT国試 午前第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.physio.2018.02.002",
+     "title": "Lima CA et al. The Berg Balance Scale as a clinical screening tool to predict fall risk in older adults: a systematic review. Physiotherapy 2018",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0167-4943(03)00082-7",
+     "title": "Lajoie Y, Gallagher SP. Predicting falls within the elderly community. Arch Gerontol Geriatr 2004",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「数値が下がった＝悪くなった」と機械的に決めると、TUGや10m歩行時間（下がると改善）で間違える。表のFBSだけ、数値が下がることが悪化にあたる。",
+   "memory_tip": "「点数（FBS）・距離（FRT）・保持時間（片脚立位）は大きいほど良い、かかった時間（TUG・歩行時間）は短いほど良い」と、単位で分けて整理する。",
+   "figures": [
+    "/kokushi-guide/pt/54/am-q26-1.webp"
+   ]
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "内科学／認知症の鑑別（治療可能な認知症）",
+    "内科学／内分泌疾患"
+   ],
+   "stem": "認知症の原因になりにくい疾患はどれか。",
+   "choices": [
+    "葉酸欠乏症",
+    "正常圧水頭症",
+    "慢性硬膜下血腫",
+    "甲状腺機能亢進症",
+    "ビタミンB12欠乏症"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "葉酸欠乏、正常圧水頭症、慢性硬膜下血腫、ビタミンB12欠乏は、いずれも認知機能の低下をきたし、治療で改善しうる「治療可能な認知症」の原因として扱われる。甲状腺で認知機能低下の原因として挙がるのは、機能低下症のほう。機能亢進症は動悸・頻脈・体重減少・振戦・発汗などが目立ち、認知症の原因としては挙がりにくい。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "葉酸欠乏症は、ビタミンB12欠乏症と共通する精神・神経症状（記憶障害、気分障害など）をきたすとされる。補充で改善しうる。ただし、血中葉酸値と認知機能低下の関連は、見解が一定していないとガイドラインは記している。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "正常圧水頭症は、認知障害・歩行障害・尿失禁が3つの主な症状。髄液シャント術で改善することがあり、治療可能な認知症の代表。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "慢性硬膜下血腫は、軽い頭部外傷のあと、数週〜数か月かけて血腫が大きくなり、認知機能の低下や頭痛、歩行障害、片麻痺などが出る。血腫の除去で改善しうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "甲状腺機能亢進症（バセドウ病など）の症状は、発汗、動悸・頻脈、体重減少、振戦、眼球突出、甲状腺腫などが中心。認知機能の低下と結びつけて挙げられるのは、機能低下症のほうである。認知症疾患診療ガイドラインでも、甲状腺では機能低下症が取り上げられている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ビタミンB12欠乏症は、貧血がなくても、思考の鈍り、記憶障害、注意障害などの認知機能障害や、抑うつ・妄想などの精神症状をきたす。補充で改善しうる。"
+     }
+    ],
+    "key_points": [
+     "治療可能な認知症の代表：正常圧水頭症、慢性硬膜下血腫、甲状腺機能低下症、ビタミンB12・葉酸欠乏。",
+     "甲状腺は「低下症」が認知機能低下の原因として挙がる。「亢進」と「低下」の取り違えに注意。",
+     "正常圧水頭症の3徴は、認知障害・歩行障害・尿失禁。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "治療可能な認知症を見逃さないための検査",
+     "note": "認知症疾患診療ガイドライン2017は、認知症と診断したときは、頭部CTまたはMRIの形態画像検査を行うことが望ましいとし、血算、血液生化学、甲状腺ホルモン、電解質、空腹時血糖、ビタミンB12、葉酸の測定を推奨している。画像検査は、慢性硬膜下血腫・脳腫瘍・正常圧水頭症などの外科的疾患を除くために行う。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第2章 https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf（本文を確認）"
+    },
+    {
+     "topic": "甲状腺機能低下症と認知機能",
+     "note": "ガイドラインは、顕性甲状腺機能低下症では、注意・集中力、記憶、言語、遂行機能など認知機能が広く障害され、抑うつも伴いやすいとしている。潜在性甲状腺機能低下症は、認知機能に明らかな影響はないという報告が多いが、一定の見解はない。橋本脳症は、急性の意識障害・せん妄・幻覚などをきたす。",
+     "reference": "日本神経学会「認知症疾患診療ガイドライン2017」第16章 CQ16-2 https://www.neurology-jp.org/guidelinem/degl/degl_2017_16.pdf（本文を確認）"
+    },
+    {
+     "topic": "甲状腺機能亢進症と認知機能：資料により表現が違う",
+     "note": "国試の答えでは亢進症は「なりにくい」に入るが、文献では、高齢者の甲状腺機能亢進症で、無気力が前面に出る「apathetic hyperthyroidism」や、まれに「hyperthyroid dementia」が記されている。また、2019〜2023年の研究を集めた系統的レビューでは、9研究中6研究が甲状腺疾患と認知機能障害の関連を認めたが、特に低下症との関連が目立ち、関係は一定しないとされている。ここでの「なりにくい」は、低下症に比べて、という相対的な意味で捉える。",
+     "reference": "Lass P et al. Minerva Endocrinol 2008（要約のみ確認）PMID 18388853、Alšauskė SV et al. Medicina 2024（要約のみ確認）https://doi.org/10.3390/medicina60121917"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A027",
+     "title": "第54回PT国試 午前第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_16.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第16章 内科的疾患等（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+     "title": "認知症疾患診療ガイドライン2017 第2章 症候、評価尺度、診断、検査（日本神経学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18388853/",
+     "title": "Lass P et al. Neurological and psychiatric disorders in thyroid dysfunctions. Minerva Endocrinol 2008",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/medicina60121917",
+     "title": "Alšauskė SV et al. The Association of Thyroid Disease with Risk of Dementia and Cognitive Impairment: A Systematic Review. Medicina 2024",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「甲状腺と認知機能」と聞くと、亢進症・低下症のどちらも関係しそうに見えて迷う。国試では、認知機能低下の原因として挙がるのは機能低下症、という整理で答える。また、葉酸欠乏やビタミンB12欠乏は、貧血の病気という印象が強く、認知症の原因として挙げにくいが、実際には認知機能低下をきたす。",
+   "memory_tip": "治療できる認知症は「こころ（甲状腺は低下症）・血（B12・葉酸）・頭の中（水頭症・血腫）」の3方向で拾う、と整理する。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "運動学／歩行周期と筋活動",
+    "運動学／筋の収縮様式"
+   ],
+   "stem": "歩行周期で立脚相直前から活動し、踵接地時に大きな活動を示す下肢の筋はどれか。2つ選べ。",
+   "choices": [
+    "下腿三頭筋",
+    "前脛骨筋",
+    "大腿四頭筋",
+    "長母指屈筋",
+    "腸腰筋"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "踵接地の直前から活動し、接地の衝撃を受け止める筋は、足関節では前脛骨筋、膝関節では大腿四頭筋。前脛骨筋は足底が床に強く当たらないよう底屈をゆっくり制御し、大腿四頭筋は荷重応答期に膝が折れ込まないよう屈曲を制御する（どちらも遠心性の働き）。正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腿三頭筋は、立脚中期から終期にかけて働き、踵が離れて蹴り出すときに最も強く活動する。踵接地時の主役ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前脛骨筋は、遊脚期に足関節を背屈位に保ち、踵接地の直後にはフットスラップが起きないよう、底屈を遠心性収縮でゆっくり制御する。そのため、踵接地時に大きな活動を示す。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "大腿四頭筋は、遊脚終期から活動を始め、荷重応答期に膝が曲がりすぎないよう、屈曲を遠心性収縮で抑える。踵接地時に活動が大きい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長母趾屈筋（問題文の表記は長母指屈筋）は、立脚中期から終期に、前足部での体重支持と蹴り出しに関わる。踵接地時の活動は大きくない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "腸腰筋は、股関節屈曲の筋で、働く時期は立脚後期から遊脚初期にかけてとされる。踵接地時に大きく働く筋ではない。"
+     }
+    ],
+    "key_points": [
+     "踵接地から荷重応答期：前脛骨筋・大腿四頭筋（どちらも遠心性）。大殿筋・ハムストリングスなども活動する。",
+     "立脚中期〜終期（蹴り出し）：下腿三頭筋。",
+     "遊脚期の足関節背屈保持：前脛骨筋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期ごとに働く筋の整理",
+     "note": "踵接地〜荷重応答期は、前脛骨筋・大腿四頭筋（遠心性）、大殿筋が衝撃を受け止める。立脚中期〜終期は下腿三頭筋が体を支え、蹴り出しに働く。前遊脚期〜遊脚初期は腸腰筋が下肢を前方へ振り出すとされる。遊脚終期はハムストリングスが振り出しの勢いを抑える。時期と筋をセットで整理すると、選択肢を順に切れる。",
+     "reference": "PTカコモン 第54回午前28問 https://st-toolbox.com/pt-kakomon/q/54-A028、明日へブログ https://asitahe.com/54rigaku26-30national-examanation-am/"
+    },
+    {
+     "topic": "前脛骨筋の麻痺（下垂足）と歩行",
+     "note": "前脛骨筋が働かない下垂足では、踵から接地できず、遊脚期にはつま先が下がるので、股関節を余分に曲げて足を持ち上げる歩き方になる。足関節の背屈を保つ短下肢装具を使うと、接地の前に足関節が背屈位に保たれる。装具を使わないと、両側の膝関節にかかる力が増える可能性が指摘されている（学位論文の要約）。",
+     "reference": "Simonsen EB. Dan Med J 2014（要約のみ確認）PMID 24814597"
+    },
+    {
+     "topic": "腸腰筋のはたらき：資料により表現が違う",
+     "note": "教科書的には、腸腰筋は前遊脚期から遊脚初期に股関節を曲げて下肢を振り出す筋と説明される。一方、腸骨筋に針電極を入れた健常者の筋電図の研究では、遊脚期に腸骨筋の活動がみられず、伸ばされた靱帯の弾性が脚の振り出しを助けるという報告がある（要約のみ確認）。いずれにせよ、踵接地時に大きな活動を示す筋ではない点は、この問題の判断に影響しない。",
+     "reference": "Simonsen EB. Dan Med J 2014（要約のみ確認）PMID 24814597、PTカコモン https://st-toolbox.com/pt-kakomon/q/54-A028"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A028",
+     "title": "第54回PT国試 午前第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24814597/",
+     "title": "Simonsen EB. Contributions to the understanding of gait control. Dan Med J 2014",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「立脚相に入るから、下腿三頭筋（蹴り出しの筋）も働く」と考えがちだが、下腿三頭筋が強く働くのは立脚中期から終期。踵接地の瞬間は、ブレーキをかける側の筋（前脛骨筋・大腿四頭筋）が主役。",
+   "memory_tip": "「踵が着く瞬間は、ブレーキ役の遠心性収縮」と考える。足首は前脛骨筋、膝は大腿四頭筋が、着地の衝撃をゆっくり受け止める。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "義肢装具学／靴の補正",
+    "整形外科学／足部変形"
+   ],
+   "stem": "内反足に対する最も適切な靴の補正はどれか。",
+   "choices": [
+    "Thomasヒール",
+    "内側フレアヒール",
+    "クッションヒール",
+    "メタタルザルバー",
+    "外側ソールウェッジ"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "内反足は、足部の外側に荷重が偏りやすい。靴底の外側を高くして足を外反方向へ傾ける外側ソールウェッジ（や外側フレアヒール）が、内反足の補正になる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Thomasヒールは、踵の内側を前方へ延ばして内側縦アーチを支える補正で、外反扁平足に用いる。内反足には逆向きの補正が必要。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "内側フレアヒールは、踵の内側を広げる補正で、外反足向け。内反足には外側フレアヒールを用いる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "クッションヒールは、踵接地の衝撃をやわらげ、踵部の痛み（踵骨棘など）を軽くするための補正。内反・外反を直す作用はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "メタタルザルバーは、中足骨頭の後ろに入れるバーで、中足骨頭への荷重を減らす。中足骨頭部痛・開張足などに用いる補正で、内反の矯正ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "外側ソールウェッジは、靴底の外側を高くして、足部を外反方向へ傾け、外側に偏った荷重を内側へ移す。内反足に用いる補正。"
+     }
+    ],
+    "key_points": [
+     "内反足：外側ソールウェッジ・外側フレアヒール。外反足・扁平足：内側ソールウェッジ・内側フレアヒール・Thomasヒール。",
+     "メタタルザルバー：中足骨頭部の荷重を減らす（中足骨頭部痛、開張足）。",
+     "クッションヒール：踵接地の衝撃をやわらげる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "靴の補正と対象の対応表",
+     "note": "外側ソールウェッジ・外側フレアヒールは内反足、内側ソールウェッジ・内側フレアヒール・Thomasヒールは外反足や扁平足、メタタルザルバーは中足骨頭部痛、クッションヒールは踵接地の衝撃の緩和、と対応づけて覚える。補正の名前は、「外側か内側か」と「どこを変える（ソール＝靴底全体、ヒール＝踵）か」の2つで読み解く。",
+     "reference": "PTカコモン 第54回午前29問 https://st-toolbox.com/pt-kakomon/q/54-A029、明日へブログ https://asitahe.com/54rigaku26-30national-examanation-am/"
+    },
+    {
+     "topic": "内反・外反の言葉の整理",
+     "note": "内反は、足の裏が内側を向く方向の変形で、荷重が足の外側に偏りやすい。外反は、足の裏が外を向き、荷重が内側に偏りやすい。補正の基本は、偏った荷重を反対側へ戻す向きに靴底や踵を調整すること。",
+     "reference": "PTカコモン 第54回午前29問 https://st-toolbox.com/pt-kakomon/q/54-A029"
+    },
+    {
+     "topic": "足底の免荷：メタタルザルバーの使いどころ",
+     "note": "メタタルザルバーは、靴底の中足骨頭の後ろ側に付ける横向きのバー。歩行の蹴り出しのとき、中足骨頭にかかる荷重がバーに分散される。2つの解説では、適応を「中足骨頭部痛」「開張足」と書いており、表現は違うが、中足骨頭の免荷という点は同じ。",
+     "reference": "PTカコモン 第54回午前29問 https://st-toolbox.com/pt-kakomon/q/54-A029、明日へブログ https://asitahe.com/54rigaku26-30national-examanation-am/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A029",
+     "title": "第54回PT国試 午前第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "trap": "「内反足だから内側の補正」と、名前のまま内側（Thomasヒール、内側フレアヒール）を選びたくなる。補正は、偏りをなくす向きに行うので、内反足は外側を補正する。",
+   "memory_tip": "内反足は外側に体重が乗りやすい。だから外側を高くして、足を内側へ傾けて荷重を戻す、と考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "整形外科学／関節リウマチの評価",
+    "評価学／ADL・機能障害度の分類"
+   ],
+   "stem": "関節リウマチにおいて、余暇、仕事、身の回りのことの3つの要素から機能状態の程度を示す指標はどれか。",
+   "choices": [
+    "CMI",
+    "DAS28〈disease activity score 28〉",
+    "Larsen分類",
+    "Sharp score",
+    "Steinbrockerのclass分類"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "関節リウマチの機能状態（機能障害度）を、身の回りのこと・仕事・余暇がどこまでできるかで、クラスⅠ〜Ⅳの4段階に分けるのが、Steinbrockerのclass分類。ほかの選択肢は、疾患活動性（DAS28）、X線上の関節破壊（Larsen分類・Sharp score）、心身の自覚症状（CMI）をみるものである。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "CMI（Cornell Medical Index）は、身体と精神の自覚症状を質問紙で答えてもらう健康調査票で、関節リウマチの指標ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "DAS28は疾患活動性の指標。28関節の圧痛・腫脹の数、赤沈またはCRP、患者の全般評価から計算する。機能状態を示すものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Larsen分類は、単純X線像で関節破壊の程度をgrade 0〜Ⅴで評価する。機能状態は示さない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Sharp scoreは、手と足のX線像で、骨びらんと関節裂隙狭小化を点数にして関節破壊を評価する。機能状態は示さない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Steinbrockerのclass分類は、日常生活の自立度（身の回り・仕事・余暇）で機能障害度をⅠ〜Ⅳに分ける。Ⅰは不自由なくできる、Ⅳはほぼ寝たきりか車いすで身の回りのこともほとんどできない状態。"
+     }
+    ],
+    "key_points": [
+     "class分類＝機能障害度（日常生活の自立度）、stage分類＝病期（X線上の関節破壊の進行度）。名前が似ているので取り違えない。",
+     "疾患活動性はDAS28、関節破壊のX線評価はLarsen分類・Sharp score。",
+     "機能状態の見方：身の回りのこと・仕事・余暇の3つ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "機能障害度の分類の定義（ACR 1991改訂基準）",
+     "note": "Steinbrocker分類を改訂した米国リウマチ学会の1991年基準では、クラスⅠは身の回り・仕事・余暇の通常の活動がすべてできる、Ⅱは身の回りと仕事はできるが余暇に制限がある、Ⅲは身の回りはできるが仕事と余暇に制限がある、Ⅳは身の回り・仕事・余暇のいずれも制限される、と定義されている。身の回りの活動には、着替え・食事・入浴・整容・排泄が含まれる。",
+     "reference": "Hochberg MC et al. Arthritis Rheum 1992（要約のみ確認）https://doi.org/10.1002/art.1780350502"
+    },
+    {
+     "topic": "関節リウマチの「4つの物差し」",
+     "note": "病期（stage）はX線で関節破壊の進み具合をみる。機能障害度（class）は日常生活の自立度をみる。疾患活動性（DAS28など）は、いま炎症がどれだけ強いかをみる。関節破壊の細かい点数化にはLarsen分類（grade 0〜Ⅴ）やSharp scoreを使う。この4つがそれぞれ何を測るかを、表にして区別しておく。",
+     "reference": "明日へブログ https://asitahe.com/54rigaku26-30national-examanation-am/、PTカコモン https://st-toolbox.com/pt-kakomon/q/54-A030"
+    },
+    {
+     "topic": "DAS28の考え方",
+     "note": "DASは欧州リウマチ連盟（EULAR）が提唱した評価法で、本来は44関節を評価する。日常診療では煩雑なので、28関節を評価する簡易版のDAS28が広く使われている。28関節の圧痛・腫脹の数、赤沈またはCRP、患者の全般評価から計算する。",
+     "reference": "Wikipedia（日本語）「関節リウマチ」 https://ja.wikipedia.org/wiki/関節リウマチ（学習の補助としての確認）、PTカコモン https://st-toolbox.com/pt-kakomon/q/54-A030"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A030",
+     "title": "第54回PT国試 午前第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku26-30national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/art.1780350502",
+     "title": "Hochberg MC et al. The American College of Rheumatology 1991 revised criteria for the classification of global functional status in rheumatoid arthritis. Arthritis Rheum 1992",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/関節リウマチ",
+     "title": "関節リウマチ（Wikipedia 日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "stage分類とclass分類は名前が似ている。「機能状態」と問われたらclass、「病期・関節破壊の進行」と問われたらstage。また、DAS28やLarsen分類も関節リウマチの有名な指標だが、機能状態をみるものではない。",
+   "memory_tip": "「できること（生活・仕事・余暇）をみるのがclass、X線で見える関節の壊れ具合をみるのがstage」と、何を測るかで分けて整理する。"
+  }
+ ]
+}

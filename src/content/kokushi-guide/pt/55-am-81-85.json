@@ -1,0 +1,490 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "am",
+ "from": 81,
+ "to": 85,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 81,
+   "topic_tags": [
+    "精神医学／心理療法",
+    "精神医学／行動療法・バイオフィードバック"
+   ],
+   "stem": "治療者が指示や助言を与え、非適応的な行動をコントロールすることを目的とした治療法はどれか。",
+   "choices": [
+    "芸術療法",
+    "森田療法",
+    "精神分析療法",
+    "来談者中心療法",
+    "バイオフィードバック療法"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "「治療者が指示や助言を与え、非適応的な行動をコントロールする」のは、学習理論にもとづく行動療法の考え方である。バイオフィードバック療法は、心拍や筋電などの体の反応を音や数値で本人に返し、望ましい反応を強めて調節を学ばせる技法で、行動療法（オペラント技法）に含まれる。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "芸術療法は、絵画・音楽・箱庭などの表現活動を通して、内面の感情やイメージを表に出すことを助ける方法。行動を指示で統制することが目的ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "森田療法は、不安や症状を無理に消そうとせず「あるがまま」に受け入れ、そのうえでなすべき行動（目的本位の行動）を積み重ねる日本生まれの療法。症状を制御することを目指す方法ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "精神分析療法は、自由連想で出てきた内容を治療者が解釈し、抑圧された無意識の葛藤に気づかせて症状の解消を目指す。行動を直接コントロールする方法ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "来談者中心療法はRogersが提唱した非指示的な方法で、指示や助言はしない。自己一致・無条件の積極的関心・共感的理解という治療者の態度で、本人が成長する力を引き出す。問題文とは正反対の立場。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "バイオフィードバック療法は、本人が意識しにくい生体反応（心拍・筋電・皮膚温など）を測って知覚できる形で返し、よい反応を強めて自分で調節できるようにする。行動療法のオペラント技法に分類され、治療者が練習の進め方を指示・助言する点が問題の条件に合う。"
+     }
+    ],
+    "key_points": [
+     "行動療法は、学習理論にもとづく技法の総称で、望ましくない行動の強化・弱化などで行動を制御する。バイオフィードバックはその中のオペラント技法。",
+     "来談者中心療法は非指示的（指示・助言をしない）。この問題と逆の位置にある。",
+     "森田療法は「あるがまま」と目的本位の行動、精神分析は自由連想と解釈、芸術療法は表現活動、とキーワードで区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "バイオフィードバックと行動療法",
+     "note": "バイオフィードバックは、通常は自覚しにくい体の働き（心拍など）をセンサーで測り、音や光に変えて本人に知らせ、意識的な調節につなげる技法。疼痛やストレスの管理、頭痛、便失禁などに用いられる。行動療法の技法一覧では、オペラント技法（強化技法）の中にバイオフィードバック技法が挙げられている。",
+     "reference": "Wikipedia日本語版「バイオフィードバック」https://ja.wikipedia.org/wiki/バイオフィードバック、同「行動療法」https://ja.wikipedia.org/wiki/行動療法、同英語版 https://en.wikipedia.org/wiki/Biofeedback（要約のみ確認）"
+    },
+    {
+     "topic": "来談者中心療法（Rogers）",
+     "note": "旧称は非指示的療法。カウンセラーがクライアントを特定の方向へ導いたり助言したりすることを避け、治療者の三条件（自己一致、無条件の積極的関心、共感的理解）を満たす関わりで、本人の自己成長を支える。国試では「非指示的」「共感的理解」が決め手の語句になる。",
+     "reference": "Wikipedia日本語版「来談者中心療法」https://ja.wikipedia.org/wiki/来談者中心療法（要約のみ確認）"
+    },
+    {
+     "topic": "森田療法",
+     "note": "不安や緊張を「あってはならないもの」として取り除こうとすると、かえって注意がそこに向いて強まる悪循環（精神交互作用）が起こる、と考える。そのため症状はあるがままにして、気分に左右されず、なすべき行動を積み重ねる（目的本位）。神経症への日本独自の療法として問われやすい。",
+     "reference": "Wikipedia日本語版「森田療法」https://ja.wikipedia.org/wiki/森田療法（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A081",
+     "title": "第55回PT国試 午前第81問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説（午前問題81〜85）（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/行動療法",
+     "title": "行動療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/来談者中心療法",
+     "title": "来談者中心療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/森田療法",
+     "title": "森田療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/精神分析療法",
+     "title": "精神分析療法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/芸術療法",
+     "title": "芸術療法（アートセラピー）（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「指示や助言」という言葉から、カウンセリング系（来談者中心療法）を思い浮かべやすい。来談者中心療法はむしろ指示をしない方法。問題文の「コントロール」「非適応的な行動」は行動療法のキーワードと読む。",
+   "memory_tip": "「指示的か、非指示的か」と「無意識を扱うか、行動を扱うか」の2軸で、5つの療法を並べて整理する。"
+  },
+  {
+   "no": 82,
+   "topic_tags": [
+    "神経学／大脳基底核",
+    "神経学／脳の部位と症候"
+   ],
+   "stem": "脳の病変部位と出現しやすい症候との組合せで正しいのはどれか。",
+   "choices": [
+    "黒質 ── 感覚障害",
+    "視床 ── 嗅覚障害",
+    "赤核 ── 摂食嚥下障害",
+    "線条体 ── 不随意運動",
+    "扁桃体 ── 筋緊張異常"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "線条体（被殻と尾状核）は大脳基底核の入力部で、障害されると不要な運動を抑えられず、舞踏運動などの不随意運動が出る（Huntington病が代表）。ほかの組合せは、黒質はパーキンソニズム、視床は嗅覚以外の感覚障害、扁桃体は情動の異常、と対応が違う。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "黒質（緻密部）のドパミン神経が変性すると、線条体へのドパミン供給が減ってパーキンソン病（安静時振戦・筋強剛・無動など）が起こる。感覚障害は視床など感覚の経路の障害で起こる症状。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床は、嗅覚以外の感覚を大脳皮質へ中継する。障害で出やすいのは感覚障害や視床痛。嗅覚は視床を通らずに嗅皮質へ向かうので、嗅覚障害とは結びつかない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "赤核は中脳にあり、運動の調節に関わる。病変では振戦などの不随意運動がみられうる。摂食嚥下障害は、延髄の神経核（疑核など）の障害（球麻痺）や、その上位の皮質延髄路の障害（偽性球麻痺）で起こる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "線条体は被殻と尾状核からなる。尾状核などの神経細胞が変性・脱落するHuntington病では、舞踏様の不随意運動が主症状になる。基底核の異常は多くの場合、不随意運動を伴う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "扁桃体は大脳辺縁系に属し、恐怖などの情動反応や情動記憶に関わる。障害ではKlüver-Bucy症候群のような情動・行動の変化が出る。筋緊張異常を主な症候とする部位ではない。"
+     }
+    ],
+    "key_points": [
+     "線条体（被殻＋尾状核）の障害は不随意運動（舞踏運動など）、黒質の障害はパーキンソニズム。",
+     "視床は嗅覚以外の感覚の中継核。障害は感覚障害・視床痛。",
+     "摂食嚥下障害は延髄（球麻痺）や皮質延髄路（偽性球麻痺）の障害で考える。",
+     "扁桃体は情動（恐怖）の中枢。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大脳基底核の構成と症候",
+     "note": "大脳基底核は、線条体（被殻・尾状核）、淡蒼球、視床下核、黒質からなる。線条体は大脳皮質と視床からの入力部、黒質緻密部はドパミン神経で線条体へ投射する。基底核の異常は、パーキンソン病、Huntington病（舞踏運動）、ジストニアなどの運動障害を生む。",
+     "reference": "Wikipedia日本語版「大脳基底核」https://ja.wikipedia.org/wiki/大脳基底核（要約のみ確認）"
+    },
+    {
+     "topic": "パーキンソン病とHuntington病",
+     "note": "パーキンソン病は、黒質のドパミン神経細胞の障害で起こり、安静時振戦・筋強剛（筋固縮）・運動緩慢（無動）が三大症状。Huntington病は、線条体（尾状核など）の神経細胞が変性・脱落して、舞踏様運動、認知機能の低下、情動の障害が進行する。",
+     "reference": "難病情報センター「パーキンソン病」https://www.nanbyou.or.jp/entry/314（要約のみ確認）、Wikipedia日本語版「ハンチントン病」https://ja.wikipedia.org/wiki/ハンチントン病（要約のみ確認）"
+    },
+    {
+     "topic": "球麻痺と偽性球麻痺（嚥下障害の部位）",
+     "note": "球麻痺は、延髄にある舌咽・迷走・舌下神経の運動核（疑核など）の障害で起こる。延髄外側症候群（Wallenberg症候群）では、同側の嚥下障害・構音障害・嗄声、顔面の温痛覚障害、反対側の体幹・四肢の温痛覚障害などがみられる。偽性球麻痺は、運動核より上位の皮質延髄路の障害（皮質・皮質下、線条体、橋）で起こる。",
+     "reference": "Wikipedia日本語版「延髄外側症候群」https://ja.wikipedia.org/wiki/延髄外側症候群、同「嚥下障害」https://ja.wikipedia.org/wiki/嚥下障害（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A082",
+     "title": "第55回PT国試 午前第82問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説（午前問題81〜85）（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/視床",
+     "title": "視床（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ハンチントン病",
+     "title": "ハンチントン病（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/扁桃体",
+     "title": "扁桃体（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/嚥下障害",
+     "title": "嚥下障害（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/大脳基底核",
+     "title": "大脳基底核（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "黒質も基底核の一部なので「不随意運動」と結びつけたくなるが、問題の選択肢にある黒質の症候は「感覚障害」で、これは合わない。黒質と線条体の症候を入れ替えないこと。",
+   "memory_tip": "「線条体は不随意運動（舞踏）、黒質はパーキンソン、視床は感覚、扁桃体は情動」と、部位と症候を1対1で整理する。"
+  },
+  {
+   "no": 83,
+   "topic_tags": [
+    "評価学／徒手筋力テスト"
+   ],
+   "stem": "Danielsらの徒手筋力テストについて正しいのはどれか。",
+   "choices": [
+    "筋を最大伸張させた肢位で行う。",
+    "協働筋を個々に分離して評価できる。",
+    "関節可動域に制限があれば評価できない。",
+    "抑止テストでは徐々に徒手抵抗を強くする。",
+    "筋収縮が全く認められない筋の判定は段階1である。"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、公式に採点の対象から除外された（理由は、選択肢が不明確で、正解が得られないため）。選択肢5の「全く収縮がない筋は段階1」は誤り（収縮がなければ段階0）と資料で一致するが、選択肢4（抑止テストでの抵抗のかけ方）の説明が資料によって分かれており、これが不明確さの原因と考えられる。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "徒手筋力テストの段階（0〜5）",
+     "note": "5は最大の抵抗に抗して最終運動域を保持できる。4は中等度から強い抵抗、3は重力に抗して全可動域を動かせるが徒手抵抗には抗せない、2は重力を除いた肢位で動かせる。1は筋収縮が見える・触れるが関節は動かない状態、0は収縮が全くない状態。「収縮が全くなければ0、わずかな収縮があれば1」と覚える。",
+     "reference": "Wikipedia日本語版「徒手筋力検査」https://ja.wikipedia.org/wiki/徒手筋力検査（要約のみ確認）"
+    },
+    {
+     "topic": "抵抗のかけ方（抑止テスト）の説明が分かれる点",
+     "note": "検査肢位を保持させて抵抗を加える抑止テスト（break test）では、資料によって「抵抗を徐々に強める」と書くものと、「短時間に最大の抵抗を加える」と書くものがある。国試ではこの表現の違いが問題になり、本問は採点から除外された。学習では、全ての対象者に同一の最大徒手抵抗を加える、という原則とあわせて、教科書の記載を確認しておくとよい。",
+     "reference": "Wikipedia日本語版「徒手筋力検査」https://ja.wikipedia.org/wiki/徒手筋力検査（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A083",
+     "title": "第55回PT国試 午前第83問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説（午前問題81〜85）（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/徒手筋力検査",
+     "title": "徒手筋力検査（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：選択肢が不明確で、正解が得られないため。"
+  },
+  {
+   "no": 84,
+   "topic_tags": [
+    "内科学／感染症・感染経路",
+    "基礎／感染対策"
+   ],
+   "stem": "接触感染するのはどれか。",
+   "choices": [
+    "MRSA",
+    "結核菌",
+    "風疹ウイルス",
+    "麻疹ウイルス",
+    "インフルエンザウイルス"
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "公式の扱いは、選択肢1（MRSA）・3（風疹ウイルス）・4（麻疹ウイルス）の3つを、いずれも正解として採点する（理由は、3つの選択肢が正解であるため）。MRSAは接触感染の代表、麻疹は空気・飛沫・接触のすべて、風疹は飛沫と接触が経路になる。結核菌は空気感染で、インフルエンザも主な経路は飛沫だが、接触感染も経路に挙げられている点に注意。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "感染経路は「主な経路」と「ほかの経路」を分けて覚える",
+     "note": "厚生労働省の説明では、麻しんは空気感染・飛まつ感染・接触感染、風しんは飛まつ感染と接触感染、インフルエンザは飛まつ感染と接触感染が挙げられている。結核は、菌を含む飛沫（飛沫核）を吸い込む空気感染。一つの疾患に複数の経路がありうるため、「接触感染するのはどれか」と問われると正解が複数になりやすく、本問もそのために複数正解となった。感染対策は、主な経路にあわせた予防策（接触・飛沫・空気）を標準予防策に上乗せする。",
+     "reference": "厚生労働省「風しんについて」https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rubella/index.html、同「麻しんについて」https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html、同「インフルエンザ」https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html、同「結核」https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou03/index.html"
+    },
+    {
+     "topic": "MRSAと接触予防策",
+     "note": "MRSA（メチシリン耐性黄色ブドウ球菌）は、院内で手指や器具、環境表面を介して広がる接触感染の代表例。感染対策では標準予防策に加え、接触予防策が重要とされる。",
+     "reference": "Wikipedia日本語版「メチシリン耐性黄色ブドウ球菌」https://ja.wikipedia.org/wiki/メチシリン耐性黄色ブドウ球菌（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A084",
+     "title": "第55回PT国試 午前第84問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説（午前問題81〜85）（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rubella/index.html",
+     "title": "風しんについて（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/measles/index.html",
+     "title": "麻しんについて（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html",
+     "title": "インフルエンザ（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou03/index.html",
+     "title": "結核に関する基本的な情報（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/メチシリン耐性黄色ブドウ球菌",
+     "title": "メチシリン耐性黄色ブドウ球菌（Wikipedia日本語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "複数の解答を正解として採点（認められる組：[[1], [3], [4]]）。公式の扱い：３つの選択肢を正解として採点する。理由：３つの選択肢が正解であるため。"
+  },
+  {
+   "no": 85,
+   "topic_tags": [
+    "小児科学／原始反射",
+    "運動発達／反射の消失時期"
+   ],
+   "stem": "原始反射のうち消失する時期が最も遅いのはどれか。",
+   "choices": [
+    "Moro反射",
+    "足底把握反射",
+    "緊張性迷路反射",
+    "交叉性伸展反射",
+    "非対称性緊張性頸反射"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "足底把握反射（足の裏を刺激すると足指が曲がる反射）は、生後9か月前後（資料によっては12か月ごろ）まで残り、5つの中で最も遅く消える。Moro反射・緊張性迷路反射・非対称性緊張性頸反射は生後4〜6か月ごろまで、交叉性伸展反射はさらに早く消える。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Moro反射は、頭の位置が急に変わると両腕を広げ、抱きつくように戻す反射。生後3〜4か月ごろに消え、遅くても6か月ごろまで。足底把握反射より早い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "足底把握反射は、足の裏を刺激すると足指が曲がる反射。生後9か月前後（12か月ごろまでとする資料もある）まで残り、立位・歩行の準備が進むころに消える。5つの中で最も遅い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "緊張性迷路反射は、頭の位置で全身の筋緊張が変わる反射。生後4〜6か月ごろまでに消える。6か月を超えて残る場合は発達の遅れを示すことがある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "交叉性伸展反射は、片側の足裏を刺激すると反対側の脚が曲がってから伸びる反射。生後1〜2か月ごろに消え、5つの中では最も早い部類。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "非対称性緊張性頸反射は、顔を向けた側の手足が伸び、反対側が曲がる反射。生後1か月ごろに現れ、4か月ごろに統合されて消える（資料により4〜6か月）。"
+     }
+    ],
+    "key_points": [
+     "原始反射のうち、足底把握反射は最も遅くまで残る（9〜12か月ごろ）。",
+     "Moro反射・非対称性緊張性頸反射・緊張性迷路反射は生後4〜6か月ごろまで。",
+     "交叉性伸展反射は生後1〜2か月ごろで早く消える。",
+     "消失時期は資料によって1〜2か月の幅がある。数値より消える順番で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "原始反射の消失時期",
+     "note": "資料により数字に幅があるが、おおまかな目安は次のとおり。Moro反射は3〜4か月（遅くて6か月）、非対称性緊張性頸反射は約4か月（〜6か月）、手掌把握反射は5〜6か月、緊張性迷路反射は4〜6か月、足底把握反射は9〜12か月。決められた時期を過ぎても残る場合は、中枢神経系の発達の遅れや異常のサインになりうる。",
+     "reference": "Wikipedia日本語版「原始反射」https://ja.wikipedia.org/wiki/原始反射、同英語版「Primitive reflexes」https://en.wikipedia.org/wiki/Primitive_reflexes、同「Grasp reflex」https://en.wikipedia.org/wiki/Grasp_reflex（いずれも要約のみ確認）"
+    },
+    {
+     "topic": "足底把握反射が遅くまで残る研究",
+     "note": "健康な早産児を修正月齢で3・6・9・12か月に追跡した研究では、3か月では全ての原始反射が見られ、6か月では全員に足底把握が残り、9か月と12か月で唯一残っていた原始反射が足底把握だった。早産児では消失が遅れる傾向もあり、対象は早産児（修正月齢）に限られる点に注意。",
+     "reference": "Olhweiler L, et al. Arq Neuropsiquiatr 2005; 63(2A): 294-7. https://doi.org/10.1590/s0004-282x2005000200017（抄録のみ確認）"
+    },
+    {
+     "topic": "原始反射の評価が役立つ場面",
+     "note": "原始反射は、乳児の神経発達を見る指標になる。交叉性伸展反射、非対称性緊張性頸反射、足底把握反射などの月齢ごとの変化は、脳性麻痺や知的障害のある乳児では健常児と異なる経過をたどることが報告されている。",
+     "reference": "Futagi Y, et al. Brain Dev 1992; 14(5): 294-8. https://doi.org/10.1016/s0387-7604(12)80146-x（抄録のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-A085",
+     "title": "第55回PT国試 午前第85問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku81-85national-examanation-am/",
+     "title": "第55回（R2）理学療法士国家試験 解説（午前問題81〜85）（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/原始反射",
+     "title": "原始反射（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primitive_reflexes",
+     "title": "Primitive reflexes（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1590/s0004-282x2005000200017",
+     "title": "Primitive reflex in premature healthy newborns during the first year（Arq Neuropsiquiatr 2005）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「手のひらの把握反射（手掌把握反射）は5〜6か月で消える」ことと混同しやすい。足の把握反射のほうが遅くまで残る。",
+   "memory_tip": "手の把握は5〜6か月でなくなり、足の把握はそのあとの9か月以降まで残る、と手と足の順番で整理する。"
+  }
+ ]
+}

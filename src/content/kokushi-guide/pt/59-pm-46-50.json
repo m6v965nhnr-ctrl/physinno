@@ -1,0 +1,575 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 46,
+ "to": 50,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 46,
+   "topic_tags": [
+    "小児理学療法／NICU",
+    "小児理学療法／低緊張児（フロッピーインファント）"
+   ],
+   "stem": "NICU入室中の低緊張児に対する理学療法で優先順位が低いのはどれか。",
+   "choices": [
+    "装具療法",
+    "運動発達指導",
+    "呼吸理学療法",
+    "ポジショニング",
+    "保護者への育児指導"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "NICUにいる時期の理学療法は、呼吸を助けること、姿勢を整えること（ポジショニング）、発達を支えること、家族への支援が中心になる。装具は、立つ・歩く練習が始まる時期以降に検討するもので、NICU入室中に優先する介入ではない。したがって優先順位が低いのは1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "装具療法は、立位や歩行の練習に進んだ段階で、足部の支えなどの目的で検討することが多い。NICUの新生児は全身状態が不安定で運動機能も未成熟なため、優先度は低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "低緊張児は運動発達が遅れやすいため、NICUの段階から発達を促す関わりや、その方法の指導が必要になる。優先度は高い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "筋緊張が低いと、咳の力や換気が弱く、痰がたまりやすい。排痰や換気を助ける呼吸理学療法は、生命の維持に直結するため優先度が高い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "低緊張児は重力に負けて手足が広がった平らな姿勢になりやすい。子宮内に近い屈曲位に整えるポジショニングは、姿勢の崩れを防ぎ、呼吸や安静にも役立つため、優先度が高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抱き方・授乳時の姿勢など、退院後の生活に向けた保護者への指導は、NICUの時期から始める家族中心のケアの一部であり、優先度は高い。"
+     }
+    ],
+    "key_points": [
+     "NICUでの理学療法の柱は、呼吸の支援・ポジショニング・発達の支援・家族への指導。",
+     "低緊張児は、平らに広がった姿勢になりやすく、咳や換気も弱い。屈曲位へのポジショニングと呼吸理学療法が大切。",
+     "装具療法は、立位・歩行練習の段階で検討するもので、NICU期の優先度は低い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "低緊張児（フロッピーインファント）",
+     "note": "筋緊張が低く、体がぐにゃっとした乳児をこう呼ぶ。病名ではなく症状で、脳など中枢神経の原因が多く、ほかに脊髄・末梢神経・筋の病気もある。遺伝性の原因ではDown症候群が最も多く、Prader-Willi症候群がそれに続くとされる。運動発達の遅れ、哺乳や呼吸の弱さを伴うことがある。",
+     "reference": "Wikipedia「Hypotonia」https://en.wikipedia.org/wiki/Hypotonia"
+    },
+    {
+     "topic": "新生児理学療法の枠組み（家族中心のケア）",
+     "note": "米国理学療法士協会小児部門の実践ガイドラインでは、新生児理学療法の領域として、評価・発達を支えるケア（developmental care）・介入・保護者教育が挙げられ、理論の柱の一つに家族中心のケアが置かれている。NICUは専門的な訓練を受けた理学療法士が担当すべき領域とされる。",
+     "reference": "Sweeney JK ほか「Neonatal physical therapy. Part II」Pediatr Phys Ther 2010（要約のみ確認）https://doi.org/10.1097/PEP.0b013e3181cdba43、同 Part I 2009（要約のみ確認）https://doi.org/10.1097/PEP.0b013e3181bf75ee"
+    },
+    {
+     "topic": "NICUで新生児が受けるストレスと保護者の参加",
+     "note": "NICUでは、常時の照明・騒音・母親との分離が新生児のストレスになるとされる。近年は保護者ができるだけケアに参加するよう勧められ、カンガルーケア（肌と肌の触れ合い）は多くの児に有益とされる。理学療法士・作業療法士は、医療チームの一員として発達を見守る。",
+     "reference": "Wikipedia「Neonatal intensive care unit」https://en.wikipedia.org/wiki/Neonatal_intensive_care_unit"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題46〜50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM046/",
+     "title": "59PM046｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B046",
+     "title": "第59回PT国試 午後第46問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1097/PEP.0b013e3181cdba43",
+     "title": "Neonatal physical therapy. Part II: Practice frameworks and evidence-based practice guidelines（Pediatr Phys Ther 2010）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hypotonia",
+     "title": "Hypotonia（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "問われているのは「優先順位が低い」もの。呼吸理学療法やポジショニングを「新生児には負担が大きい」と考えて選ばないこと。NICUでも中心となる介入である。",
+   "memory_tip": "NICUの時期は「命（呼吸）→姿勢→発達→家族」。立って歩くための道具（装具）は、もっと先の段階と整理する。"
+  },
+  {
+   "no": 47,
+   "topic_tags": [
+    "公衆衛生／予防接種法",
+    "感染症／定期接種（A類・B類）"
+   ],
+   "stem": "予防接種法に基づく集団予防を目的とした定期接種に該当する疾患で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "A型肝炎",
+    "B型肝炎",
+    "日本脳炎",
+    "インフルエンザ",
+    "流行性耳下腺炎"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "予防接種法の定期接種は、集団予防を主な目的とするA類疾病と、個人の発病・重症化の予防を主な目的とするB類疾病に分かれる。B型肝炎と日本脳炎はA類疾病なので、正答は2と3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "A型肝炎は予防接種法のA類にもB類にも入っておらず、定期接種ではない（希望者が受ける任意接種）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B型肝炎は、予防接種法施行令でA類疾病に定められており、乳児期に定期接種が行われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "日本脳炎は、予防接種法の条文でA類疾病として挙げられており、幼児期から定期接種が行われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "インフルエンザは、予防接種法でB類疾病とされている。B類は個人の発病・重症化を防ぐことが主な目的で、高齢者などが定期接種の対象になる。集団予防を目的とするA類ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "流行性耳下腺炎（おたふくかぜ）は、A類にもB類にも入っておらず、定期接種ではない（任意接種）。"
+     }
+    ],
+    "key_points": [
+     "A類疾病＝集団予防が主な目的（ジフテリア・百日せき・ポリオ・麻しん・風しん・日本脳炎・破傷風・結核・Hib・小児の肺炎球菌・HPV、政令で水痘・B型肝炎・ロタウイルスなど）。",
+     "B類疾病＝個人の発病・重症化の予防が主な目的（インフルエンザ、政令で高齢者の肺炎球菌・新型コロナ・帯状疱疹）。",
+     "A型肝炎・おたふくかぜは定期接種ではない（任意接種）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "予防接種法のA類疾病とB類疾病",
+     "note": "予防接種法第2条で、A類疾病は条文に列挙された疾病（日本脳炎など）と政令で定める疾病、B類疾病はインフルエンザと政令で定める疾病とされる。B類の政令の定義には「個人の発病又はその重症化を防止」するという目的が書かれている。施行令では、A類にB型肝炎・水痘・ロタウイルス感染症などが、B類に高齢者の肺炎球菌感染症・帯状疱疹などが加えられている。対象疾病は改正で増えることがあるので、最新の条文で確認する。",
+     "reference": "予防接種法（e-Gov法令検索）https://laws.e-gov.go.jp/law/323AC0000000068、予防接種法施行令 https://laws.e-gov.go.jp/law/323CO0000000197"
+    },
+    {
+     "topic": "定期接種の標準的な接種年齢",
+     "note": "厚生労働省の一覧では、B型肝炎は生後2か月から、日本脳炎は3歳からと9歳、インフルエンザと高齢者の肺炎球菌・帯状疱疹は65歳以上が目安として示されている。子どもの定期接種は乳児期に集中しているので、時期とあわせて覚えると整理しやすい。",
+     "reference": "厚生労働省「予防接種情報」https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/index.html"
+    },
+    {
+     "topic": "日本脳炎とB型肝炎の感染経路",
+     "note": "日本脳炎は蚊が媒介するウイルス感染症で、発症すると高熱・頭痛・意識障害などを起こし、後遺症を残すことがある。B型肝炎は主に血液や体液を介して感染する。感染経路の違いもあわせて問われることがある。",
+     "reference": "感染経路は国試解説サイト（明日へブログ・コクシメイク）の記載で確認。公的資料の本文は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題46〜50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM047/",
+     "title": "59PM047｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B047",
+     "title": "第59回PT国試 午後第47問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/323AC0000000068",
+     "title": "予防接種法 第2条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/323CO0000000197",
+     "title": "予防接種法施行令 第1条・第2条（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/index.html",
+     "title": "予防接種情報（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "インフルエンザは、高齢者では定期接種（B類）にあたる。「任意接種だから×」と覚えると、高齢者の扱いで混乱する。この問題で×になる理由は「集団予防（A類）ではなく、個人予防（B類）だから」。資料によって「任意接種」とだけ説明しているものもあり、表現が違う点に注意。",
+   "memory_tip": "問題文の「集団予防」という言葉が、A類を指す合図。子どもの定期接種の大部分はA類、高齢者向けの接種はB類、と分けて整理する。"
+  },
+  {
+   "no": 48,
+   "topic_tags": [
+    "理学療法管理学／リスク管理",
+    "理学療法管理学／転倒時の対応"
+   ],
+   "stem": "歩行練習中に患者が転倒した場合、最も優先して行うのはどれか。",
+   "choices": [
+    "患者の安全確保",
+    "主治医への報告",
+    "診療録への記載",
+    "スタッフへの応援要請",
+    "バイタルサインの測定"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "転倒が起きたら、まず患者のそれ以上のけが（二次的な損傷）を防ぐため、周囲の危険を取り除き、むやみに動かさずに安全を確保する。報告・応援要請・バイタル測定・記録は、その後に続く手順なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "救急対応の最初の手順は、周囲の安全の確認と、患者をさらなる危険から守ること。慌てて立たせたりすると、骨折や頭部のけがを悪化させるおそれがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "主治医への報告は必ず必要だが、安全を確保し、意識や状態を確認したあとに行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "診療録への記載は、対応が落ち着いてから行う事後の業務。最初に行うことではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "けがが疑われるときなど、応援を呼ぶことは大切だが、まず目の前の患者の安全を確保してから行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "バイタルサインの測定は状態の評価として重要だが、安全の確保が先。意識・呼吸に異常があれば、一次救命処置の手順に進む。"
+     }
+    ],
+    "key_points": [
+     "転倒時の順番の目安：安全確保 → 意識・呼吸・けがの確認 → 応援要請・主治医への報告 → 記録。",
+     "一次救命処置（BLS）でも、最初は周囲の安全の確認。",
+     "「最も優先する」と問われたら、患者を直接守る行動を選ぶ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "一次救命処置（BLS）の流れ",
+     "note": "BLSの最初は、現場が安全かを確かめること（感電・溺水などの危険があれば取り除く）。次に反応の確認、助けを呼ぶ、気道確保と呼吸の確認、胸骨圧迫、AEDの使用と続く。頸椎の損傷が疑われるときは、首を大きく動かさない気道確保の方法をとる。",
+     "reference": "Wikipedia「Basic life support」https://en.wikipedia.org/wiki/Basic_life_support"
+    },
+    {
+     "topic": "転倒後に確認すること",
+     "note": "転倒のあとは、意識、呼吸、頭を打ったか、痛みや変形（骨折の疑い）、出血などを確認する。立たせる前に状態を確認し、必要に応じて応援を呼び、医師へ報告して記録に残す。頭を打った場合は、あとから症状が出ることもあるため、経過観察も大切になる。",
+     "reference": "国試解説サイト（コクシメイク https://kokushimake.com/physical-therapist/q/59PM048/、PTカコモン https://st-toolbox.com/pt-kakomon/q/59-B048）の記載で確認。公的な転倒対応マニュアルの本文は未確認。"
+    },
+    {
+     "topic": "インシデント・アクシデントの報告",
+     "note": "転倒のような事故は、患者への対応が済んだあと、事実を記録して報告する。報告は責任追及のためではなく、原因を分析して再発を防ぐためのもの。理学療法管理学では、この「対応→報告→分析→対策」の流れが問われる。",
+     "reference": "国試解説サイト（PTカコモン https://st-toolbox.com/pt-kakomon/q/59-B048）の手順の記載をもとに整理。公的資料の本文は未確認。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題46〜50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM048/",
+     "title": "59PM048｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B048",
+     "title": "第59回PT国試 午後第48問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Basic_life_support",
+     "title": "Basic life support（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「急変かもしれないから、まずバイタル測定」「すぐに医師へ報告」と考えやすい。どれも必要な行動だが、患者と周囲の安全が確保されていなければ、評価も報告もできない。",
+   "memory_tip": "救急対応はどの場面でも「まず安全」。安全→評価→連絡→記録の順に並べて考える。"
+  },
+  {
+   "no": 49,
+   "topic_tags": [
+    "整形外科学／人名のついた骨折",
+    "整形外科学／脊椎・骨盤・前腕の骨折"
+   ],
+   "stem": "骨折の名称と部位の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "Cotton骨折大腿骨",
+    "Dupuytren骨折第1中手骨",
+    "Galeazzi骨折橈骨",
+    "Jefferson骨折環椎",
+    "Straddle骨折上腕骨"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "Galeazzi骨折は橈骨骨幹部の骨折に遠位橈尺関節の脱臼を伴うもの、Jefferson骨折は環椎（第1頸椎）の破裂骨折なので、正答は3と4。Cotton骨折とDupuytren骨折は足関節、Straddle骨折は骨盤の骨折である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Cotton骨折は足関節の三果骨折（外果・内果・脛骨遠位の後果の骨折）の別名。大腿骨ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Dupuytren骨折は、足部が外へ向く力で起こる足関節の骨折で、腓骨の骨折（脛腓靱帯結合より高い位置が多い）に内側の損傷と脛腓間の離開を伴う。第1中手骨基部の関節内骨折はBennett骨折。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "Galeazzi骨折は、橈骨骨幹部（中央と遠位1/3の境界付近）の骨折に、遠位橈尺関節の脱臼・亜脱臼を伴う損傷。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "Jefferson骨折は、頭頂からの縦方向の圧迫（浅い水への飛び込みなど）で起こる環椎（C1）の破裂骨折で、前弓と後弓が折れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Straddle骨折は、両側の恥骨上枝・下枝が折れる骨盤の骨折。またがるような外力で起こる。上腕骨ではない。"
+     }
+    ],
+    "key_points": [
+     "前腕：Galeazzi＝橈骨骨幹部骨折＋遠位橈尺関節脱臼、Monteggia＝尺骨近位部骨折＋橈骨頭脱臼。",
+     "Jefferson骨折＝環椎（C1）の破裂骨折。骨片が外へ広がるため、神経症状が出ないことが多い。",
+     "足関節：Cotton＝三果骨折、Dupuytren（Pott）＝腓骨骨折を含む足関節の骨折。",
+     "Straddle骨折＝両側の恥骨枝の骨盤骨折。Bennett骨折＝第1中手骨基部の関節内脱臼骨折。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環椎（C1）骨折とJefferson骨折",
+     "note": "環椎骨折は頸椎損傷の2〜13%を占め、浅い水への飛び込みや交通事故など、頭への縦方向の力で起こる。環椎には椎体がなく、骨片は外側へ広がるため、神経症状を伴わないことが多く、レントゲンでも見つけにくい。一方で、椎骨動脈の損傷や環軸関節の不安定性を伴うことがあり、横靱帯の損傷の有無が治療方針に関わる。資料によっては「脊髄損傷を合併しやすい」とするものもあるが、総説では神経症状がないことが多いとされている。",
+     "reference": "Mead LB ほか「C1 fractures: a review of diagnoses, management options, and outcomes」Curr Rev Musculoskelet Med 2016（要約のみ確認）https://doi.org/10.1007/s12178-016-9356-5、Wikipedia「Jefferson fracture」https://en.wikipedia.org/wiki/Jefferson_fracture"
+    },
+    {
+     "topic": "前腕と手の人名骨折",
+     "note": "Colles骨折は橈骨遠位端骨折で遠位骨片が背側へずれるもの、Smith骨折は掌側へずれるもの。Monteggia骨折は尺骨近位部の骨折に橈骨頭の脱臼を伴う。Bennett骨折は第1中手骨基部の関節内脱臼骨折で、母指の骨折で最も多い。Galeazzi骨折は手をついて倒れたときに起こりやすく、前腕が回内位だと尺骨頭は背側へ脱臼しやすい。",
+     "reference": "Wikipedia「List of eponymous fractures」https://en.wikipedia.org/wiki/List_of_eponymous_fractures、「Galeazzi fracture」https://en.wikipedia.org/wiki/Galeazzi_fracture、「Bennett's fracture」https://en.wikipedia.org/wiki/Bennett%27s_fracture"
+    },
+    {
+     "topic": "足関節の骨折（三果骨折・Pott骨折）",
+     "note": "三果骨折は外果・内果・脛骨遠位の後方（後果）の3か所が折れるもので、Cotton骨折とも呼ばれる。Pott骨折は両果骨折を指す古い呼び名で、Dupuytren骨折もほぼ同じ意味で使われる。Dupuytrenの記載には脛腓靱帯の断裂が含まれ、腓骨は脛腓靱帯結合より高い位置で折れることが多いとされる。",
+     "reference": "Wikipedia「Trimalleolar fracture」https://en.wikipedia.org/wiki/Trimalleolar_fracture、「Dupuytren fracture」https://en.wikipedia.org/wiki/Dupuytren_fracture"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題46〜50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM049/",
+     "title": "59PM049｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B049",
+     "title": "第59回PT国試 午後第49問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1007/s12178-016-9356-5",
+     "title": "C1 fractures: a review of diagnoses, management options, and outcomes（Curr Rev Musculoskelet Med 2016）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jefferson_fracture",
+     "title": "Jefferson fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Galeazzi_fracture",
+     "title": "Galeazzi fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trimalleolar_fracture",
+     "title": "Trimalleolar fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dupuytren_fracture",
+     "title": "Dupuytren fracture（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_eponymous_fractures",
+     "title": "List of eponymous fractures（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Dupuytren」は手掌の拘縮（Dupuytren拘縮）を思い出して手の骨と結びつけやすいが、Dupuytren骨折は足関節の骨折。Dupuytren骨折の細かい定義（内果骨折か三角靱帯損傷か、腓骨の高さ）は資料により表現が違うが、「足関節の骨折」という点はどの資料も同じ。",
+   "memory_tip": "Galeazziは「G＝遠位（DRUJ）で橈骨」、Monteggiaは「M＝近位で尺骨」と、前腕の2つを対にして覚える。人名骨折は、まず「どの部位（手・前腕・足関節・脊椎・骨盤）か」を仕分けてから細部を覚える。"
+  },
+  {
+   "no": 50,
+   "topic_tags": [
+    "評価学／ADL評価（FIM・Barthel index）",
+    "小児理学療法／WeeFIM"
+   ],
+   "stem": "ADL評価で正しいのはどれか。",
+   "choices": [
+    "Barthel indexで自立の得点は7点である。",
+    "Barthel indexは食事の支度の項目を含む。",
+    "FIMでは時間をかけても一人でできれば完全自立である。",
+    "FIMはできるADLを評価する。",
+    "WeeFIMは小児のADLを評価する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "WeeFIMは、FIMをもとに作られた子ども用のADL評価で、主に生後6か月〜7歳ごろの子どもに使う。ほかの選択肢は、Barthel indexとFIMの採点のきまりを取り違えているので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Barthel indexは、項目ごとに15・10・5・0点などで採点し、合計0〜100点。「7点」という得点はない。各項目7点が最高（完全自立）なのはFIM。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Barthel indexの10項目は、食事・移乗・整容・トイレ動作・入浴・歩行（移動）・階段・更衣・排便・排尿で、食事の支度（調理）は含まない。食事の支度は手段的ADL（IADL）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "FIMの7点（完全自立）は、補助具なしで、通常の時間内に、安全に行える状態。時間がかかる、補助具が要る、安全への配慮が要る場合は6点（修正自立）になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "FIMは、日常生活で実際に行っている「しているADL」を評価する。訓練の場面でできても、ふだん行っていなければ点は低くなる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "WeeFIMはFIMの子ども版で、18項目・7段階で評価する。主に生後6か月〜7歳の子どもが対象で、発達障害のある子どもではもっと上の年齢まで使われる。"
+     }
+    ],
+    "key_points": [
+     "Barthel index：10項目、0〜100点、各項目は15・10・5点などの刻み。食事の支度は含まない。",
+     "FIM：18項目（運動13・認知5）、各1〜7点、合計18〜126点。「しているADL」を評価する。",
+     "FIM 7点＝完全自立、6点＝修正自立（補助具・時間がかかる・安全の配慮のどれかが必要）。",
+     "WeeFIM＝FIMの小児版（主に生後6か月〜7歳）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "FIM（機能的自立度評価法）",
+     "note": "運動13項目と認知5項目の計18項目を、1（全介助）〜7（完全自立）の7段階で採点し、合計は18〜126点。介助者がいらない6・7点と、介助が要る1〜5点に分かれる。実際に行っている動作を評価するため、訓練でできることと病棟でしていることの差（できるADLとしているADLの差）を見つける手がかりになる。",
+     "reference": "Shirley Ryan AbilityLab「Functional Independence Measure」https://www.sralab.org/rehabilitation-measures/functional-independence-measure、Wikipedia「機能的自立度評価法」https://ja.wikipedia.org/wiki/機能的自立度評価法"
+    },
+    {
+     "topic": "Barthel indexの配点",
+     "note": "移乗と歩行（平地の移動）は自立で15点、食事・更衣・トイレ動作・階段・排便・排尿は自立で10点、整容と入浴は自立で5点。合計は0〜100点で、点が低いほど介助の必要が大きい。項目によって満点が違う点が、FIMとの大きな違い。",
+     "reference": "MDCalc「Barthel Index for Activities of Daily Living (ADL)」https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl、Wikipedia「Barthel scale」https://en.wikipedia.org/wiki/Barthel_scale"
+    },
+    {
+     "topic": "WeeFIM（子どものための機能的自立度評価法）",
+     "note": "FIMをもとに作られ、主に生後6か月〜7歳の子どもに使う。発達障害のある子どもでは21歳ごろまで使えるとされる。セルフケア・移動・認知の3領域、18項目・7段階で採点する。日本の健常児でも信頼性・妥当性が確認され、点数は5〜6歳ごろで頭打ちになる。対象年齢の書き方は資料によって少し違う（「7歳未満」「6か月〜7歳」など）。",
+     "reference": "Liu M ほか「Functional Independence Measure for Children (WeeFIM): a preliminary study in nondisabled Japanese children」Am J Phys Med Rehabil 1998（要約のみ確認）https://doi.org/10.1097/00002060-199801000-00006、Wong V ほか Pediatrics 2002（要約のみ確認）https://doi.org/10.1542/peds.109.2.e36"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku46-50national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題46〜50】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM050/",
+     "title": "59PM050｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B050",
+     "title": "第59回PT国試 午後第50問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1542/peds.109.2.e36",
+     "title": "Functional Independence Measure (WeeFIM) for Chinese children: Hong Kong Cohort（Pediatrics 2002）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1097/00002060-199801000-00006",
+     "title": "Functional Independence Measure for Children (WeeFIM): a preliminary study in nondisabled Japanese children（Am J Phys Med Rehabil 1998）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/functional-independence-measure",
+     "title": "Functional Independence Measure（Shirley Ryan AbilityLab, Rehabilitation Measures Database）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/機能的自立度評価法",
+     "title": "機能的自立度評価法（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mdcalc.com/calc/3912/barthel-index-activities-daily-living-adl",
+     "title": "Barthel Index for Activities of Daily Living（MDCalc）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「一人でできれば完全自立」と考えると誤る。時間がかかる・補助具を使う・安全への配慮が要る場合は、介助がなくても6点（修正自立）。また「7点」はFIMの最高点で、Barthel indexの点数ではない。",
+   "memory_tip": "FIMの6と7の違いは「時間・道具・安全」の3つ。どれか1つでも必要なら6点、と覚える。"
+  }
+ ]
+}

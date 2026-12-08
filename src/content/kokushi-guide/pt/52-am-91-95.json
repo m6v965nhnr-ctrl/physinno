@@ -1,0 +1,581 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "小児科学／中枢神経の先天奇形",
+    "神経内科学／二分脊椎・水頭症"
+   ],
+   "stem": "中枢神経の先天奇形とその特徴の組合せで正しいのはどれか。",
+   "choices": [
+    "小頭症 ── 脳圧亢進",
+    "滑脳症 ── 脳溝増加",
+    "二分脊椎 ── 水頭症合併",
+    "Dandy-Walker症候群 ── 後頭蓋縮小",
+    "Arnold-Chiari奇形 ── 脊髄の頭蓋内嵌入"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。二分脊椎のうち脊髄髄膜瘤では、小脳や脳幹が下へ落ち込むキアリII型奇形を伴いやすく、髄液の流れが妨げられて水頭症をよく合併する。ほかの4つは、特徴の中身や向きが違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小頭症は、脳の発育が不十分などの理由で頭が標準よりかなり小さい状態。脳圧亢進は特徴ではなく、脳圧が高くなって頭が大きくなりうるのは水頭症である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑脳症は、神経細胞の移動がうまくいかず、脳の表面が滑らかになる奇形。脳回や脳溝は「増加」ではなく、減るか、なくなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "脊髄髄膜瘤を伴う二分脊椎では、キアリII型奇形を合併しやすく、そのため水頭症がよくみられる。シャント手術が必要になることもある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Dandy-Walker症候群は、小脳虫部の低形成と第四脳室の嚢胞状の拡大が特徴で、後頭蓋は「縮小」ではなく拡大する。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Arnold-Chiari奇形は、小脳や脳幹などが大後頭孔から脊柱管の中へ下がる奇形。脊髄が頭蓋内へ入り込むのではなく、向きが逆である。"
+     }
+    ],
+    "key_points": [
+     "二分脊椎（脊髄髄膜瘤）：キアリII型奇形と水頭症を合併しやすい。",
+     "滑脳症は脳溝が減る。小頭症は脳圧亢進ではなく、脳の発育の問題。",
+     "Dandy-Walkerは後頭蓋が拡大。キアリは「下へ」落ち込む。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "二分脊椎の分け方と症状",
+     "note": "皮膚に覆われず神経組織が外に出る型の代表が脊髄髄膜瘤で、障害される高さに応じて下肢の麻痺、感覚障害、膀胱直腸障害が出る。皮膚に覆われた潜在性の型は、症状が目立たないこともある。水頭症が問題になるのは主に脊髄髄膜瘤である。",
+     "reference": "MSD Manual Professional「Spina Bifida」https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida"
+    },
+    {
+     "topic": "キアリII型奇形",
+     "note": "脊髄髄膜瘤の患者にみられる後脳（小脳・脳幹）の下垂。乳幼児では呼吸や飲み込みの障害が出ることがあり、緊急の対応が必要になる場合がある。2歳未満の脊髄髄膜瘤の子どもでは主な死亡原因とされる。",
+     "reference": "Stevenson KL. Chiari Type II malformation. Neurosurg Focus 2004（要約のみ確認）https://doi.org/10.3171/foc.2004.16.2.6"
+    },
+    {
+     "topic": "Dandy-Walker奇形の3つの特徴",
+     "note": "小脳虫部の低形成、第四脳室の嚢胞状の拡大、後頭蓋の拡大が基本の3つ。脳梁欠損など、ほかの中枢神経の異常を伴うこともある。",
+     "reference": "Reith W, Haussmann A. Radiologe 2018（要約のみ確認）https://doi.org/10.1007/s00117-018-0403-7"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku91-95national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A091",
+     "title": "第52回PT国試 午前第91問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/spina-bifida",
+     "title": "Spina Bifida（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.3171/foc.2004.16.2.6",
+     "title": "Chiari Type II malformation: past, present, and future（Neurosurg Focus 2004）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00117-018-0403-7",
+     "title": "Dandy-Walker malformation（Radiologe 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://medlineplus.gov/genetics/condition/isolated-lissencephaly-sequence/",
+     "title": "Isolated lissencephaly sequence（MedlinePlus Genetics）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/ency/article/003272.htm",
+     "title": "Microcephaly（MedlinePlus）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://medlineplus.gov/chiarimalformation.html",
+     "title": "Chiari Malformation（MedlinePlus）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "4と5は、病名と部位は合っているのに「拡大か縮小か」「上か下か」が逆になっている。最後の言葉まで読む。なお、Dandy-Walker症候群でも水頭症を伴うことはあるが、この問題の組合せ4は「後頭蓋縮小」なので誤り。",
+   "memory_tip": "向きで整理する。Dandy-Walkerは後ろの部屋（後頭蓋）が広がる、Chiariは頭の中身が下へ落ちる、滑脳症はしわが減る。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／高齢者の肺炎",
+    "老年医学／誤嚥性肺炎"
+   ],
+   "stem": "高齢者の肺炎の特徴として正しいのはどれか。",
+   "choices": [
+    "高熱がみられる。",
+    "誤嚥性肺炎が多い。",
+    "肺尖部の病巣が多い。",
+    "咳反射の亢進がみられる。",
+    "死因となる例は減少している。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正答は2。高齢者は飲み込みや咳で気道を守る力が落ち、唾液や食べ物を気づかないうちに誤嚥しやすいため、誤嚥性肺炎が多い。熱や咳などの症状がはっきりしないことも多い。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "高齢者の肺炎では、熱が出ないことがよくある。ぼんやりする、反応が鈍いといった変化で気づかれることもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "嚥下の障害や咳の反射の低下があると、口の中の細菌を含むものが気道に入りやすく、誤嚥性肺炎が多くなる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "誤嚥性肺炎の影は、重力で物が流れ込みやすい場所（下葉の背側や上葉の後方など）に出やすい。肺尖部の病巣は肺結核を思い浮かべる所見である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "咳反射は「亢進」ではなく低下する。咳で異物を出せないことが肺炎につながる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "肺炎は高齢者の主な死因で、出題当時（平成28年の統計）は日本人の死因第3位だった。長い目では高齢化とともに増えてきた。現在は統計の分類が変わり、2024年は肺炎が第5位、誤嚥性肺炎が第6位で、どちらも前年より死亡数が増えている。"
+     }
+    ],
+    "key_points": [
+     "高齢者は誤嚥性肺炎が多い。",
+     "熱や咳が目立たないことがある。元気がない、意識の変化にも注意する。",
+     "嚥下反射・咳反射は低下する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "誤嚥しやすい場所",
+     "note": "誤嚥した物は重力で下になる側へ流れる。画像の影は下葉の上区や後肺底区、上葉の後区に出ることが多いが、必ずそこだけとは限らない。寝ている姿勢が多い人では背中側を意識して聴診や体位を考える。",
+     "reference": "MSD Manual Professional「Aspiration Pneumonitis and Pneumonia」https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/aspiration-pneumonitis-and-pneumonia"
+    },
+    {
+     "topic": "高齢者の肺炎は気づきにくい",
+     "note": "高齢の患者では発熱がないことがよくあり、混乱や反応の低下が手がかりになることがある。リハビリの場面では、いつもと違う様子に気づくことが大切になる。",
+     "reference": "MSD Manual Professional「Community-Acquired Pneumonia」https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia"
+    },
+    {
+     "topic": "死因統計の読み方",
+     "note": "2024年の死因は、1位が悪性新生物、2位が心疾患、3位が老衰、4位が脳血管疾患、5位が肺炎、6位が誤嚥性肺炎。平成29年の肺炎の低下は、主にICD-10の原死因選択ルールの明確化によると説明されている。",
+     "reference": "厚生労働省「令和6年（2024）人口動態統計（確定数）の概況」https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai24/dl/gaikyouR6.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku91-95national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A092",
+     "title": "第52回PT国試 午前第92問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia",
+     "title": "Community-Acquired Pneumonia（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/aspiration-pneumonitis-and-pneumonia",
+     "title": "Aspiration Pneumonitis and Pneumonia（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/0140-6736(90)92758-a",
+     "title": "Lack of cough reflex in aspiration pneumonia（Lancet 1990）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei16/dl/10_h6.pdf",
+     "title": "平成28年人口動態統計（確定数）第6表 死因順位（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai24/dl/gaikyouR6.pdf",
+     "title": "令和6年人口動態統計（確定数）の概況（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "死因の順位は年と分類で変わる。平成29年からは原因の選び方のルールが明確になって「肺炎」の数が下がり、誤嚥性肺炎は別に集計されている。順位の数字だけを覚えると、古い資料と食い違う。",
+   "memory_tip": "高齢者の肺炎は「守る反射が弱い、だから誤嚥、でも症状は静か」と流れで覚える。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "内科学／心筋梗塞",
+    "理学療法／心臓リハビリテーション"
+   ],
+   "stem": "急性心筋梗塞後の運動療法の効果として正しいのはどれか。",
+   "choices": [
+    "梗塞範囲の減少",
+    "心室破裂の減少",
+    "心囊液貯留の減少",
+    "左室駆出率の増加",
+    "急性期心臓死の減少"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は5。心筋梗塞後の運動療法を含む心臓リハビリは、心血管死を減らすことが示されている。ただし、その根拠は主に長い期間の追跡によるもので、「急性期」の心臓死を減らすとまでは確認できなかった。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "壊死した心筋は運動で元に戻らず、梗塞範囲を小さくする効果は期待できない。梗塞の大きさに関わるのは主に早い再灌流治療である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心破裂は急性期の重い合併症で、運動療法で減らすものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "心嚢液の貯留は心膜炎や心破裂などで起こるもので、運動療法の効果として扱われない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "公式の扱いでは誤り。ただし、早い時期に運動療法を始めると左室駆出率が改善したというメタ解析もあり、資料により表現が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "公式の正答。心臓リハビリは心血管死を減らすとされる。ただし、6〜12か月の追跡でははっきりした差がなく、減少が示されるのはより長い追跡である。"
+     }
+    ],
+    "key_points": [
+     "心臓リハビリの効果：運動耐容能・冠危険因子・生活の質の改善、再発や心血管死の減少。",
+     "壊死した心筋は戻らない。",
+     "左室駆出率への効果は、研究によって結果の出方が違う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓リハビリの時期区分",
+     "note": "急性期（第I相）、回復期（第II相：前期と後期）、維持期（第III相）に分ける。運動だけでなく、教育、食事や服薬の指導、禁煙、心理面の支援などを合わせた包括的なプログラムとして行う。",
+     "reference": "日本循環器学会・日本心臓リハビリテーション学会「2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf"
+    },
+    {
+     "topic": "予後への効果の数値の見方",
+     "note": "冠動脈疾患の運動を含む心臓リハビリをまとめた解析では、心筋梗塞の再発は6〜12か月で減り、心血管死は1〜3年や3年超の追跡で減った。総死亡は差が小さいか、はっきりしない。対象には狭心症や冠動脈治療後の人も含まれる。",
+     "reference": "Dibben G, et al. Cochrane Database Syst Rev 2021（要約のみ確認）https://doi.org/10.1002/14651858.CD001800.pub4"
+    },
+    {
+     "topic": "心筋梗塞の機械的合併症",
+     "note": "自由壁破裂は心タンポナーデを起こし、きわめて死亡率が高い。心室中隔穿孔では急に大きな収縮期雑音と血圧低下が出る。乳頭筋断裂では急性の重い僧帽弁逆流が起こる。",
+     "reference": "MSD Manual Professional「Complications of Acute Coronary Syndromes」https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/complications-of-acute-coronary-syndromes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku91-95national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A093",
+     "title": "第52回PT国試 午前第93問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン（日本循環器学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD001800.pub4",
+     "title": "Exercise-based cardiac rehabilitation for coronary heart disease（Cochrane 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1186/1745-6215-12-92",
+     "title": "Effects of exercise training on LV remodeling following MI（Trials 2011）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3390/healthcare9060774",
+     "title": "Exercise-based CR on LV function after AMI and PCI（Healthcare 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/complications-of-acute-coronary-syndromes",
+     "title": "Complications of Acute Coronary Syndromes（MSD Manual Professional）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "hold",
+   "trap": "「運動すれば心臓のポンプが強くなる」と考えて4を選びやすい。国試では、予後（心臓死）の改善を選ぶ形で出ている。",
+   "memory_tip": "壊れた心筋は戻せないが、これからの危険は減らせる、と分けて考える。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "内科学／内分泌疾患",
+    "生理学／ホルモンの働き"
+   ],
+   "stem": "内分泌異常と病態の組合せで正しいのはどれか。",
+   "choices": [
+    "下垂体前葉ホルモン欠損 ── 先端巨大症",
+    "甲状腺機能低下 ── Basedow病",
+    "抗利尿ホルモン分泌亢進 ── 尿崩症",
+    "副甲状腺機能低下 ── テタニー",
+    "副腎皮質機能低下 ── Cushing症候群"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。副甲状腺ホルモンが足りないと血液のカルシウムが下がり、神経や筋が興奮しやすくなってテタニーが起こる。ほかは、ホルモンの「多い・少ない」が逆である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "先端巨大症は成長ホルモンの過剰（多くは下垂体の腺腫）で起こる。下垂体前葉ホルモンの欠損では、欠けたホルモンに応じた機能低下が出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Basedow病は甲状腺機能亢進症の代表的な原因。甲状腺機能低下の代表には橋本病がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尿崩症は抗利尿ホルモンの不足（中枢性）や、腎臓で効かないこと（腎性）で多尿になる。ホルモンが出すぎる状態はSIADHで、低ナトリウム血症が問題になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "副甲状腺機能低下症では低カルシウム血症になり、テタニーが起こる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Cushing症候群はコルチゾールなど糖質コルチコイドの過剰で起こる。副腎皮質機能低下の代表はAddison病である。"
+     }
+    ],
+    "key_points": [
+     "副甲状腺ホルモン低下 → 低カルシウム血症 → テタニー。",
+     "亢進：先端巨大症、Basedow病、SIADH、Cushing症候群。",
+     "低下：尿崩症（抗利尿ホルモン）、Addison病（副腎皮質）、橋本病による甲状腺機能低下。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "テタニーを確かめる徴候",
+     "note": "Chvostek徴候は顔面神経を軽くたたくと顔の筋がぴくつくもの、Trousseau徴候は血圧計のカフで腕を締めると手がけいれんの形になるもの。どちらも、それだけで低カルシウム血症と決められるわけではない。",
+     "reference": "MSD Manual Professional「Hypocalcemia」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypocalcemia"
+    },
+    {
+     "topic": "原発性と続発性の副腎皮質機能低下",
+     "note": "原発性（Addison病）では副腎皮質刺激ホルモンが高くなり、皮膚の色素沈着、低ナトリウム、高カリウムが出やすい。続発性では刺激ホルモンが低く、色素沈着はみられない。",
+     "reference": "MSD Manual Professional「Addison Disease」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/addison-disease"
+    },
+    {
+     "topic": "Basedow病",
+     "note": "甲状腺刺激ホルモンの受容体を刺激する自己抗体によって、甲状腺ホルモンが出すぎる病気。甲状腺腫や眼球突出がみられることがある。",
+     "reference": "MSD Manual Professional「Hyperthyroidism」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku91-95national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A094",
+     "title": "第52回PT国試 午前第94問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/gigantism-and-acromegaly",
+     "title": "Gigantism and Acromegaly（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism",
+     "title": "Hyperthyroidism（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/arginine-vasopressin-deficiency-central-diabetes-insipidus",
+     "title": "Central Diabetes Insipidus（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypocalcemia",
+     "title": "Hypocalcemia（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/addison-disease",
+     "title": "Addison Disease（MSD Manual Professional）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/cushing-syndrome",
+     "title": "Cushing Syndrome（MSD Manual Professional）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "Addison病は副腎そのものが原因の機能低下（原発性）をいう。下垂体の副腎皮質刺激ホルモンが足りない場合は、続発性副腎皮質機能低下症と呼んで区別する。",
+   "memory_tip": "病名ごとに「多すぎる病気か、足りない病気か」を表にして覚える。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "保健医療福祉／医療法",
+    "関係法規／診療報酬"
+   ],
+   "stem": "医療法で規定されていないのはどれか。",
+   "choices": [
+    "医療提供の理念",
+    "医療従事者の責務",
+    "病院開設者の資格",
+    "医療行為に対する診療報酬",
+    "都道府県における医療計画の策定"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。医療法は医療を提供する体制（理念、担い手の責務、病院などの開設と管理、医療計画など）を定める法律である。診療報酬の額は、健康保険法などの医療保険の法律にもとづき、厚生労働大臣が定める。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "医療法で規定されている。第1条の2に医療提供の理念がある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "医療法で規定されている。第1条の4に、医師や看護師などの医療の担い手の責務がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "医療法で規定されている。第7条で病院の開設には都道府県知事の許可が必要とされ、営利目的の開設には許可を与えないことができる。「資格」という名前の条文ではなく、開設できる条件の決まりである。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "医療法の規定ではない。保険診療の費用の算定は、健康保険法（第76条）などにもとづき厚生労働大臣が定める。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "医療法で規定されている。第30条の4で、都道府県は医療計画を定めるとされる。"
+     }
+    ],
+    "key_points": [
+     "医療法：理念、担い手の責務、病院等の開設・管理、医療計画。",
+     "診療報酬：健康保険法など医療保険の法律。",
+     "「規定されていないもの」を選ぶ問題。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "医療計画",
+     "note": "都道府県が定める医療提供体制の計画。生活習慣病などの疾病、救急、災害、へき地、周産期、小児などの医療、在宅医療、地域医療構想などを扱う。",
+     "reference": "医療法 第30条の4（e-Gov法令検索）https://laws.e-gov.go.jp/law/323AC0000000205"
+    },
+    {
+     "topic": "病院の管理者",
+     "note": "病院や診療所の開設者は、医業を行う施設なら臨床研修を修了した医師に、歯科医業なら臨床研修を修了した歯科医師に管理させる必要がある。開設する人と管理する人は分けて考える。",
+     "reference": "医療法 第10条（e-Gov法令検索）https://laws.e-gov.go.jp/law/323AC0000000205"
+    },
+    {
+     "topic": "保険診療の費用の流れ",
+     "note": "患者は窓口で一部負担金を払い、残りは医療機関が保険者に請求する。費用の額は厚生労働大臣が定めるところにより算定し、審査と支払の事務は専門の機関に委託できる。",
+     "reference": "健康保険法 第76条（e-Gov法令検索）https://laws.e-gov.go.jp/law/211AC0000000070"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-08seitou.pdf",
+     "title": "第52回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/52rigaku91-95national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題91～95】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A095",
+     "title": "第52回PT国試 午前第95問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/323AC0000000205",
+     "title": "医療法（e-Gov法令検索）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/211AC0000000070",
+     "title": "健康保険法（e-Gov法令検索）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "選ぶのは「規定されていない」もの。また、病院の開設は医師でなくても申請できる仕組みなので、3を「医療法にはない」と考えないようにする。",
+   "memory_tip": "医療法は「どんな体制で提供するか」、医療保険の法律は「いくら支払うか」と分ける。"
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "prof": "ot",
+ "exam": 61,
+ "session": "pm",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 91,
+   "topic_tags": [
+    "小児科学／脳性麻痺の病型",
+    "神経学／錐体外路症状"
+   ],
+   "stem": "痙直型よりアテトーゼ型の脳性麻痺で特徴的なのはどれか。",
+   "choices": [
+    "視覚障害",
+    "知的障害",
+    "てんかん",
+    "歩行障害",
+    "不随意運動"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の不随意運動。アテトーゼ型（ジスキネジア型）は大脳基底核の障害で起こり、自分の意思と関係なく、ゆっくりくねるような動きが出るのが最大の特徴。痙直型は錐体路（上位運動ニューロン）の障害で、筋緊張の高さ（痙縮）が目立ち、不随意運動は目立たない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "斜視などの視覚の問題は、脳性麻痺の型を問わず起こりうる。どちらかといえば痙直型（特に両麻痺）で問題になりやすく、アテトーゼ型を特徴づける所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "知的障害はどちらの型にも合併しうる。痙直型四肢麻痺で重いことが多く、アテトーゼ型は知的機能が比較的保たれやすいと説明されることが多い。ただ、重いアテトーゼ型でも合併は少なくないという報告もあり、資料により表現が違う。いずれにしても、アテトーゼ型を見分ける特徴ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "てんかんは、大脳皮質の傷みが広い痙直型（片麻痺・四肢麻痺）で多く、アテトーゼ型では比較的少ないと報告されている。アテトーゼ型の特徴とは逆。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "歩行の障害は、痙直型（はさみ脚歩行など）でもアテトーゼ型（不随意運動による不安定さ）でも起こる。型を見分ける特徴にはならない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "アテトーゼ型は大脳基底核（錐体外路）の障害によるもので、体幹や手足の付け根に近い部分に、ゆっくりくねる不随意運動が出る。動こうとしたときや緊張したときに強まり、筋緊張も変動しやすい。"
+     }
+    ],
+    "key_points": [
+     "痙直型＝錐体路（上位運動ニューロン）の障害。筋緊張が高く、腱反射が亢進する。",
+     "アテトーゼ型（ジスキネジア型）＝大脳基底核の障害。不随意運動と筋緊張の変動が特徴で、構音障害が強く出やすい。",
+     "失調型＝小脳系の障害。協調運動の障害、企図振戦、足を広げた不安定な歩き方。",
+     "知的障害・てんかん・視覚の問題は、どちらかといえば痙直型（特に四肢麻痺）で目立つ合併症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳性麻痺の主な病型と障害部位",
+     "note": "痙直型は上位運動ニューロンの障害で、腱反射亢進と筋緊張の高さが出る。ジスキネジア型（アテトーゼ型・ジストニア型）は大脳基底核の障害で、体幹や手足の付け根側に、ゆっくりくねる不随意運動が出て、構音障害が強いことが多い。失調型は小脳とその経路の障害で、協調運動の障害と企図振戦、足を広げた歩き方が出る。混合型では痙縮とアテトーゼの組み合わせが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版『Cerebral Palsy (CP)』https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp（本文を確認）"
+    },
+    {
+     "topic": "病型ごとの合併症（てんかん・知的障害）",
+     "note": "インドの小児300人の調査では、てんかんがある割合は痙直型片麻痺30.4％、四肢麻痺28.7％、両麻痺26.3％に対し、ジスキネジア型は6.3％と低かった。一方、カナダの登録研究では、合併症の多さは痙直型四肢麻痺・ジスキネジア型・失調型や、歩けない重症度（GMFCSレベルⅣ・Ⅴ）と結びついていた。合併症は病型だけでなく、重症度にも左右される。",
+     "reference": "Archana K ほか『The Profile of Epilepsy and its characteristics in Children with Cerebral Palsy』Seizure 2022; https://doi.org/10.1016/j.seizure.2022.08.009（PubMedの要約のみ確認）／Shevell MI ほか『Comorbidities in cerebral palsy and their relationship to neurologic subtype and GMFCS level』Neurology 2009; https://doi.org/10.1212/WNL.0b013e3181aa537b（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "脳性麻痺全体での合併症",
+     "note": "脳性麻痺の子どものおよそ半数に、てんかんの特徴がみられるとされる。斜視などの視覚の問題も起こりうる。痙直型四肢麻痺や混合型では、重い知的障害を伴うことがある。",
+     "reference": "MSDマニュアル プロフェッショナル版『Cerebral Palsy (CP)』https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot91-95national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題91～95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B091",
+     "title": "第61回 作業療法士国家試験 午後91｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM091/",
+     "title": "61PM091｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/cerebral-palsy-cp",
+     "title": "Cerebral Palsy (CP)（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.seizure.2022.08.009",
+     "title": "The Profile of Epilepsy and its characteristics in Children with Cerebral Palsy（Seizure 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1212/WNL.0b013e3181aa537b",
+     "title": "Comorbidities in cerebral palsy and their relationship to neurologic subtype and GMFCS level（Neurology 2009）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜より特徴的なのは」という比べる問い方。歩行障害や知的障害のように、どちらの型にも起こりうるものは選ばない。てんかんは痙直型のほうに多いので、逆にしないこと。",
+   "memory_tip": "障害された場所で整理する。錐体路→痙直（硬い）、大脳基底核→アテトーゼ（くねる・揺れる）、小脳→失調（ふらつく）。"
+  },
+  {
+   "no": 92,
+   "topic_tags": [
+    "内科学／糖尿病の合併症",
+    "評価学／糖尿病性神経障害"
+   ],
+   "stem": "糖尿病の合併症に対する検査で優先度が低いのはどれか。",
+   "choices": [
+    "眼底",
+    "聴力",
+    "尿蛋白",
+    "足部感覚",
+    "アキレス腱反射"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の聴力。糖尿病の合併症の検査で中心になるのは、細い血管の障害による三大合併症（網膜症・腎症・神経障害）で、眼底・尿蛋白（尿アルブミン）・足の感覚・アキレス腱反射は、どれもこの評価に使う。聴力は、糖尿病との関連を指摘する報告はあるが、定期的に行う標準的な合併症検査には入っていない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼底検査は糖尿病網膜症を見つけるための検査で、優先度は高い。日本では、網膜症がなく血糖が良好でも、少なくとも年1回は眼科で眼底検査を受けるのが一般的とされている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "聴力は、糖尿病の合併症として定期的に調べる標準の項目には挙げられていない。三大合併症の検査と比べて優先度は低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尿蛋白（特に尿中アルブミン）は糖尿病性腎症を見つけるための検査で、優先度は高い。尿中アルブミンが増えることは、腎機能が落ちていく危険の目印になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足部の感覚（痛覚・振動覚・モノフィラメントによる圧触覚）は、糖尿病性神経障害の評価に使う。感覚が落ちると足のけがに気づきにくく、潰瘍・壊疽につながるので優先度は高い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "アキレス腱反射の低下・消失は、糖尿病性神経障害の代表的な所見で、簡易診断基準にも入っている。足の先から左右対称に障害が出るのが特徴。"
+     }
+    ],
+    "key_points": [
+     "糖尿病の三大合併症（細い血管の障害）は、網膜症・腎症・神経障害。",
+     "網膜症→眼底検査、腎症→尿中アルブミン（尿蛋白）、神経障害→アキレス腱反射・振動覚・足の感覚。",
+     "糖尿病性神経障害は、足の先から左右対称に始まるのが特徴。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "糖尿病性神経障害の簡易診断",
+     "note": "日本のガイドラインでは、自覚症状を聞き、痛覚・振動覚（音叉）・モノフィラメントによる圧触覚などの感覚と、アキレス腱反射を調べて簡易診断する。異常は足の先が中心で、左右対称であることが条件。確定診断には神経伝導検査が必要とされる。評価の間隔は、軽い人で半年〜1年ごとが目安。",
+     "reference": "日本糖尿病学会『糖尿病診療ガイドライン2024』10章 糖尿病性神経障害 https://www.jds.or.jp/uploads/files/publications/gl2024/10.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "網膜症と腎症のチェック",
+     "note": "網膜症は、定期的な眼科受診で発症・進行を抑えることが勧められている（推奨グレードA）。腎症では、尿中アルブミンが増えることが腎機能低下の危険の目印になり、減れば低下の抑制につながるとされる。米国の資料では、尿アルブミン/クレアチニン比とeGFRを年1回、眼の詳しい検査を1〜2年ごと、と書いており、日本の『眼底は少なくとも年1回』と間隔の書き方が違う。",
+     "reference": "日本糖尿病学会『糖尿病診療ガイドライン2024』8章 https://www.jds.or.jp/uploads/files/publications/gl2024/08.pdf ・9章 https://www.jds.or.jp/uploads/files/publications/gl2024/09.pdf（PDF本文を確認）／MSDマニュアル プロフェッショナル版『Complications of Diabetes Mellitus』https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus（本文を確認）"
+    },
+    {
+     "topic": "足のケア（フットケア）",
+     "note": "感覚が落ちた人は、小さなけがを見落とさないよう、毎日自分の足を見て確認することが勧められている。足の診察では、脈・反射・温度覚や痛覚・振動覚・モノフィラメントを、少なくとも年1回調べる。リハビリの場面でも、靴ずれや傷の確認は大切。",
+     "reference": "MSDマニュアル プロフェッショナル版『Complications of Diabetes Mellitus』https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot91-95national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題91～95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B092",
+     "title": "第61回 作業療法士国家試験 午後92｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM092/",
+     "title": "61PM092｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/10.pdf",
+     "title": "糖尿病診療ガイドライン2024 10章 糖尿病性神経障害（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/08.pdf",
+     "title": "糖尿病診療ガイドライン2024 8章 糖尿病網膜症（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/09.pdf",
+     "title": "糖尿病診療ガイドライン2024 9章 糖尿病性腎症（日本糖尿病学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/complications-of-diabetes-mellitus",
+     "title": "Complications of Diabetes Mellitus（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「優先度が低い」を選ぶ問題。4つが三大合併症の検査で、1つだけ仲間外れ、という形。聴力と糖尿病の関連が全くないわけではないが、「定期的に必ず行う検査か」で判断する。",
+   "memory_tip": "三大合併症は「目・腎臓・神経」。それぞれ1つずつ検査を結びつけ、そこに入らないものを外す。"
+  },
+  {
+   "no": 93,
+   "topic_tags": [
+    "臨床医学／転移性脊椎腫瘍",
+    "評価学／SINS（脊椎不安定性の評価）"
+   ],
+   "stem": "転移性脊椎腫瘍の部位で、最も安定性が高いのはどれか。",
+   "choices": [
+    "C7～T2",
+    "T11～L1",
+    "L2・L3",
+    "L5・S1",
+    "S2～S5"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のS2〜S5。転移性脊椎腫瘍の不安定性を点数で表すSINSでは、部位の点数が、動く所と動かない所の境目（移行部）で最も高く（3点）、骨盤と一体で動かない仙骨下部（S2〜S5）が最も低い（0点）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "C7〜T2は頸椎と胸椎の境目（頸胸移行部）。SINSでは移行部として3点で、最も不安定になりやすい部位の1つ。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "T11〜L1は胸椎と腰椎の境目（胸腰移行部）。SINSでは移行部として3点。肋骨・胸郭で支えられた胸椎から、よく動く腰椎へ切り替わる所で、力が集中しやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "L2・L3はよく動く腰椎の部分（可動部、L2〜L4）で、SINSでは2点。移行部よりは低いが、仙骨下部より不安定。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "L5・S1は腰椎と仙骨の境目（腰仙移行部）。SINSでは移行部として3点。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "S2〜S5は骨盤に組み込まれて動かない部分（固定部）で、SINSの部位の点数は0点。仙骨の転移は大きな不安定性を起こしにくく、手術が必要になることは少ないとされる。"
+     }
+    ],
+    "key_points": [
+     "SINSの部位の点数：移行部（後頭骨〜C2、C7〜T2、T11〜L1、L5〜S1）3点、可動部（C3〜C6、L2〜L4）2点、半固定部（T3〜T10）1点、固定部（S2〜S5）0点。",
+     "SINSは6項目（部位・痛み・骨の壊れ方・並び・椎体のつぶれ・後側方の侵され方）の合計0〜18点。",
+     "合計0〜6点は安定、7〜12点は不安定の可能性あり、13〜18点は不安定。7点以上で手術の相談が勧められる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SINS（Spinal Instability Neoplastic Score）",
+     "note": "脊椎腫瘍研究グループが、文献の系統的なレビューと専門家の合意で作った、腫瘍による脊椎の不安定性の分類。部位、動くと強まる痛み（機械的な痛み）、骨の壊れ方（溶骨性・造骨性）、並びの乱れ、椎体のつぶれ、椎弓根などの後側方の侵され方、の6項目を点数にし、合計で安定・不安定の可能性・不安定に分ける。",
+     "reference": "Fisher CG ほか『A novel classification system for spinal instability in neoplastic disease』Spine 2010; https://doi.org/10.1097/BRS.0b013e3181e16ae2（PubMedの要約のみ確認）／Ivanishvili Z, Fourney DR『Incorporating the Spine Instability Neoplastic Score into a Treatment Strategy for Spinal Metastasis: LMNOP』Global Spine J 2014; https://doi.org/10.1055/s-0034-1375560（PMCの本文を確認）"
+    },
+    {
+     "topic": "脊椎転移の起こりやすい場所と痛みの種類",
+     "note": "脊椎転移は胸椎に最も多く、腰椎、頸椎、仙骨の順に続く。痛みは、動いても変わらない局所の痛み、神経の走行に沿って広がる根性痛、動いたり立ったりで強まり横になると楽になる機械的な痛みの3つに分けられ、機械的な痛みは不安定性のサインとされる。リハビリで動作を指導するときも、この痛みの性質に注意する。",
+     "reference": "Ivanishvili Z, Fourney DR, Global Spine J 2014; https://doi.org/10.1055/s-0034-1375560（PMCの本文を確認）"
+    },
+    {
+     "topic": "仙骨転移が不安定になりにくい理由",
+     "note": "仙骨の管は広く、腫瘍がかなり大きくなるまで神経症状が出にくい。また、不安定性を起こすには大きな骨破壊が必要で、仙骨転移は大きな不安定性を起こさないことが多く、症状を和らげる放射線治療が選ばれることが多いとされる。",
+     "reference": "Ivanishvili Z, Fourney DR, Global Spine J 2014; https://doi.org/10.1055/s-0034-1375560（PMCの本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot91-95national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題91～95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B093",
+     "title": "第61回 作業療法士国家試験 午後93｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM093/",
+     "title": "61PM093｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1097/BRS.0b013e3181e16ae2",
+     "title": "A novel classification system for spinal instability in neoplastic disease（Spine 2010, Fisher ほか）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1055/s-0034-1375560",
+     "title": "Incorporating the Spine Instability Neoplastic Score into a Treatment Strategy for Spinal Metastasis: LMNOP（Global Spine J 2014）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "L5・S1は仙骨（S1）を含むので安定そうに見えるが、腰椎との境目なので移行部（3点）。「仙骨なら安定」ではなく、S2より下が固定部。",
+   "memory_tip": "「境目は危ない、胸は肋骨で守られる、骨盤の中は動かない」。移行部3点→可動部2点→胸椎1点→仙骨下部0点の順。"
+  },
+  {
+   "no": 94,
+   "topic_tags": [
+    "臨床医学／がんの放射線療法",
+    "リハビリテーション医学／がんのリハビリテーション"
+   ],
+   "stem": "がんの放射線療法の晩期に出現する副作用はどれか。",
+   "choices": [
+    "結膜炎",
+    "骨壊死",
+    "脱毛",
+    "脳浮腫",
+    "放射線宿酔"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2の骨壊死。放射線の副作用は、治療中〜終了直後に出る急性期（早期）と、終了から半年〜数年たって出る晩期に分けられる。晩期の副作用は、血管の障害や組織の線維化などがゆっくり進んで起こり、骨壊死（下あごの骨など）はその代表。結膜炎・脱毛・脳浮腫・放射線宿酔は、どれも早い時期に出る反応。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "結膜炎は、照射の範囲に目が入ったときに早い時期に起こる炎症。目の晩期の副作用としては、白内障や角膜炎、網膜の障害が挙げられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "骨壊死は、照射した骨の血流が落ちて起こる晩期の副作用。頭頸部の治療後の下顎骨壊死がよく知られ、治療が終わってから数か月〜数年たって出ることが多い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脱毛は、頭部の照射で早い時期に出る局所の副作用。毛をつくる細胞は分裂がさかんで、放射線の影響を受けやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳浮腫は、頭部照射の早い時期に、血液脳関門がゆるむなどして起こり、頭痛や吐き気の原因になる。急性期の反応で、多くは回復する。なお、晩期の放射線脳壊死のまわりに浮腫が出ることもあるが、問題の文脈では早期の副作用と考える。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "放射線宿酔は、治療を始めて間もなく出る、だるさ・吐き気・食欲低下などの全身の症状。照射の部位と関係なく起こり、通常は一時的。"
+     }
+    ],
+    "key_points": [
+     "急性期（早期）＝治療中〜終了直後。分裂がさかんな組織の炎症が中心（皮膚炎、粘膜炎、脱毛、結膜炎、放射線宿酔、脳浮腫）。",
+     "晩期＝終了から半年〜数年後。血管障害・線維化・壊死が中心（骨壊死、放射線脳壊死、白内障、口の渇き、二次がんなど）。",
+     "急性期の多くは回復するが、晩期の副作用は元に戻りにくい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "放射線治療の副作用の時期の分け方",
+     "note": "副作用は、治療中または終了直後に起こる急性期と、終了から半年〜数年たって起こる晩期に分けられる。また、全身に出るもの（だるさ、食欲不振、骨髄抑制による貧血・感染しやすさ・出血しやすさ）と、照射した部位に出るもの（皮膚炎、頭部の脱毛、口の渇き、咳、下痢など）にも分けられる。晩期の副作用には二次がんや、生殖器への照射による不妊がある。",
+     "reference": "国立がん研究センター がん情報サービス『放射線治療の実際』https://ganjoho.jp/public/dia_tre/treatment/radiotherapy/rt_02.html（本文を確認）"
+    },
+    {
+     "topic": "頭部・頭頸部の照射でみられる副作用",
+     "note": "脳腫瘍の照射では、早い段階で皮膚炎・脱毛・中耳炎や、だるさ・吐き気・頭痛などが出て、多くは照射後約1か月で消える。数か月〜数年後には、脳の萎縮や放射線脳壊死で、認知機能の低下や運動の障害が出ることがある。上咽頭がんの治療後半年〜数年では、聴力障害・白内障・飲み込みの障害・口が開きにくい・下顎骨壊死などが起こりうる。",
+     "reference": "国立がん研究センター がん情報サービス『脳腫瘍〈成人〉 治療』https://ganjoho.jp/public/cancer/brain_adult/treatment.html ・『上咽頭がん 治療』https://ganjoho.jp/public/cancer/nasopharynx/treatment.html（どちらも本文を確認）"
+    },
+    {
+     "topic": "放射線による脳の障害の3つの時期",
+     "note": "放射線による脳の障害は、照射後数日〜数週の急性、1〜6か月の早期遅発性、6か月以降の晩期遅発性に分けて説明される。前の2つは多くが自然に回復するが、晩期遅発性の障害は血管の異常・脱髄・白質の壊死が特徴で、元に戻りにくく進行するとされる。",
+     "reference": "Greene-Schloesser D ほか『Radiation-induced brain injury: A review』Front Oncol 2012; https://doi.org/10.3389/fonc.2012.00073（PMCの本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot91-95national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題91～95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B094",
+     "title": "第61回 作業療法士国家試験 午後94｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM094/",
+     "title": "61PM094｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/dia_tre/treatment/radiotherapy/rt_02.html",
+     "title": "放射線治療の実際（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/brain_adult/treatment.html",
+     "title": "脳腫瘍〈成人〉 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/nasopharynx/treatment.html",
+     "title": "上咽頭がん 治療（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/principles-of-cancer-therapy/radiation-therapy-for-cancer",
+     "title": "Radiation Therapy for Cancer（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://doi.org/10.3389/fonc.2012.00073",
+     "title": "Radiation-induced brain injury: A review（Front Oncol 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jcms.2015.03.006",
+     "title": "Outcomes of microvascular free flap reconstruction for mandibular osteoradionecrosis: A systematic review（J Craniomaxillofac Surg 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "脳浮腫は「脳」なので晩期の脳壊死と混同しやすい。浮腫（むくみ）は早い時期、壊死は晩期、と言葉で分ける。",
+   "memory_tip": "「炎・毛・むくみ・だるさは早い、壊死・線維化・白内障は遅い」。早期は炎症、晩期は血管と組織の傷みが固まったもの、と考える。"
+  },
+  {
+   "no": 95,
+   "topic_tags": [
+    "社会福祉／地域包括ケアシステム",
+    "制度／自助・互助・共助・公助"
+   ],
+   "stem": "地域包括ケアシステムにおける互助はどれか。",
+   "choices": [
+    "生活保護の制度",
+    "介護保険による給付",
+    "市場サービスの購入",
+    "住民ボランティアの支援",
+    "自身による健康への取り組み"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の住民ボランティアの支援。地域包括ケアシステムでは、支え方を「誰が費用を負担するか」で自助・互助・共助・公助に分ける。互助は、費用の負担が制度で裏付けられていない、住民やボランティアによる自発的な支え合いを指す。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "生活保護は、税金で行う公の支援なので「公助」。厚生労働省の資料でも、公助の例に生活保護が挙がっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "介護保険の給付は、保険料を出し合ってリスクを分け合う社会保険の仕組みなので「共助」。費用は自己負担・保険料・税が組み合わさっているが、全体としては共助と整理されている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "市場サービスの購入は、自分の費用で買うので「自助」。たとえばお弁当を買うことも、作ったのは他人でも自分で対価を払っているので自助と考える。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "住民ボランティアの支援は、費用の負担が制度で裏付けられていない自発的な支え合いなので「互助」。住民組織の活動や近所の見守りもここに入る。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "自分で健康づくりに取り組むこと（セルフケア）は「自助」。自分のことを自分でする、自分で健康を管理することが自助の基本。"
+     }
+    ],
+    "key_points": [
+     "自助＝自分のことは自分で（セルフケア）＋自費での市場サービスの購入。",
+     "互助＝費用の負担が制度で裏付けられていない、住民・ボランティアの自発的な支え合い。",
+     "共助＝介護保険・医療保険などの社会保険（被保険者どうしで負担）。",
+     "公助＝税による公の負担（生活保護、一般財源の高齢者福祉事業、虐待対策など）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "地域包括ケアシステムの5つの構成要素",
+     "note": "「介護」「医療」「予防」という専門的なサービスと、その前提になる「住まい」と「生活支援・福祉サービス」が、互いに連携して在宅の生活を支える、と整理されている。住まいと生活支援を植木鉢と土、医療・介護・予防を植物にたとえる図でも説明される。",
+     "reference": "厚生労働省『地域包括ケアシステムの５つの構成要素と「自助・互助・共助・公助」』（平成25年3月 地域包括ケア研究会報告書より）https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "重なり合う「助」：有償ボランティアや補助金",
+     "note": "利用者からお金を受け取っても、市場価格に届かない一部の報酬だけの有償ボランティアは、互助と自助の両方の要素を持つとされる。ボランティア組織に市町村が一部補助金を出している場合は、互助と共助・公助が重なる。4つの助は、きっちり1つに分かれるものではない。",
+     "reference": "地域包括ケア研究会『地域包括ケアシステムの構築における今後の検討のための論点』（平成25年3月）https://www.murc.jp/uploads/2013/04/koukai130423_01.pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "地域によって違う自助・互助の役割",
+     "note": "住民のつながりが薄い都市部では強い互助を期待しにくい一方、民間サービスが多く自助で買える部分が大きい。民間の市場が少ない都市部以外では、互助の役割が大きい。少子高齢化と財政の状況から、共助・公助を大きく広げるのは難しく、自助・互助の役割を意識した取り組みが必要とされている。",
+     "reference": "厚生労働省『地域包括ケアシステムの５つの構成要素と「自助・互助・共助・公助」』https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/61ptot91-95national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士・作業療法士国家試験 共通問題 解説【午後問題91～95】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/61-B095",
+     "title": "第61回 作業療法士国家試験 午後95｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/61PM095/",
+     "title": "61PM095｜コクシメイク（作業療法士）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-09seitou.pdf",
+     "title": "第61回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf",
+     "title": "地域包括ケアシステムの５つの構成要素と「自助・互助・共助・公助」（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.murc.jp/uploads/2013/04/koukai130423_01.pdf",
+     "title": "地域包括ケアシステムの構築における今後の検討のための論点（地域包括ケア研究会、平成25年3月）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「互いに助け合う」という言葉の感じで、介護保険（共助）を選ばないこと。社会保険のように制度で費用が裏付けられているものは共助、裏付けのない自発的なものが互助。",
+   "memory_tip": "「お金はどこから？」で分ける。自分の財布＝自助、財布なし（善意・手間）＝互助、保険料＝共助、税金＝公助。"
+  }
+ ]
+}

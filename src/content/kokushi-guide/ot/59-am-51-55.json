@@ -1,0 +1,490 @@
+{
+ "prof": "ot",
+ "exam": 59,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 51,
+   "topic_tags": [
+    "解剖学／発生（三胚葉）",
+    "解剖学／内分泌器官"
+   ],
+   "stem": "外胚葉から発生するのはどれか。",
+   "choices": [
+    "筋",
+    "子宮",
+    "甲状腺",
+    "消化管",
+    "松果体"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5の松果体。外胚葉からは、神経管を通して脳・脊髄などの中枢神経ができる。松果体は間脳の一部が伸び出してできる器官なので、外胚葉の仲間になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨格筋は体節（中胚葉）から、心臓も中胚葉からできる。筋は基本的に中胚葉由来と覚える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "子宮は、ミュラー管（中腎傍管）からできる。ミュラー管は中間中胚葉の仲間なので、子宮は中胚葉由来。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "甲状腺は、のどの奥（原始咽頭）の底の上皮が落ち込んでできる。内胚葉由来。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "消化管の内側を覆う上皮は、原腸（内胚葉）からできる。まわりの筋層や結合組織は中胚葉由来。どちらにしても外胚葉ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "松果体は、間脳の天井の部分から伸び出してできる。脳は神経管（外胚葉）からできるので、松果体も外胚葉由来。メラトニンを分泌する。"
+     }
+    ],
+    "key_points": [
+     "外胚葉：神経系（脳・脊髄・末梢神経）と、皮膚の表皮・毛・爪・汗腺など。",
+     "中胚葉：筋・骨・心臓・血管・血液・腎臓・生殖器（子宮など）。",
+     "内胚葉：消化管の上皮・肝臓・膵臓・肺・甲状腺など、腸の内側の仲間。",
+     "松果体は脳（間脳）の一部なので外胚葉。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外胚葉からできるもの",
+     "note": "神経管から中枢神経系（脳・脊髄）ができ、神経堤細胞から末梢神経系やメラノサイトなどができる。表皮・毛・爪・皮脂腺も外胚葉の仲間。国試では「脳の中にある器官（松果体など）は外胚葉」として問われやすい。",
+     "reference": "Wikipedia『外胚葉』https://ja.wikipedia.org/wiki/外胚葉 （本文を確認）"
+    },
+    {
+     "topic": "内胚葉からできるもの",
+     "note": "消化管（食道から大腸まで。口腔・咽頭や直腸の末端部を除く）、肝臓、膵臓、肺、気管・気管支、甲状腺、膀胱や尿道の大部分などが内胚葉由来とされる。腸の管と、そこから芽を出してできた臓器、と考えると整理しやすい。",
+     "reference": "Wikipedia『内胚葉』https://ja.wikipedia.org/wiki/内胚葉 （本文を確認）"
+    },
+    {
+     "topic": "松果体とミュラー管",
+     "note": "松果体は左右の大脳半球の間にある小さな器官で、間脳胞から伸び上がった部分からできる。分泌するホルモンはメラトニンで、体内時計（概日リズム）に関わる。一方、女性の子宮・卵管・子宮頸部・腟の上部はミュラー管（中腎傍管）からでき、もとは中間中胚葉。",
+     "reference": "Wikipedia『松果体』https://ja.wikipedia.org/wiki/松果体 ／ Wikipedia『Paramesonephric duct』https://en.wikipedia.org/wiki/Paramesonephric_duct （どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM051/",
+     "title": "第59回 作業療法士国家試験 午前51｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A051",
+     "title": "第59回 作業療法士国家試験 午前 第51問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/外胚葉",
+     "title": "外胚葉（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/内胚葉",
+     "title": "内胚葉（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/中胚葉",
+     "title": "中胚葉（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/松果体",
+     "title": "松果体（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Paramesonephric_duct",
+     "title": "Paramesonephric duct（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "甲状腺は「ホルモンを出す器官」という点で松果体と同じに見えるが、発生はのどの上皮（内胚葉）。内分泌器官かどうかではなく、どこから伸び出したかで考える。また、口の中や肛門の入り口の粘膜は外胚葉由来なので、「消化管はすべて内胚葉」と言い切りすぎないこと（問題の選択肢としての消化管は、内胚葉と考えてよい）。",
+   "memory_tip": "外胚葉は「外側（皮膚）と、そこから内側に落ち込んだ神経」。内胚葉は「腸の管とそこから芽を出した臓器（肝臓・膵臓・肺・甲状腺）」。中胚葉は「その間をうめる筋・骨・血液・腎臓・生殖器」。"
+  },
+  {
+   "no": 52,
+   "topic_tags": [
+    "解剖学・生理学／筋の微細構造（サルコメア）",
+    "採点除外等の問題"
+   ],
+   "stem": "ミオシンフィラメントが存在するのはどれか。2つ選べ。",
+   "choices": [
+    "A帯",
+    "H帯",
+    "I帯",
+    "Z帯",
+    "筋節"
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": {
+    "conclusion": "厚生労働省は、この問題を「3つの選択肢が正解である」として、1・2、1・5、2・5の3通りの解答をすべて正解として採点した。ミオシン（太いフィラメント）は、A帯の全長にあり、H帯はA帯の中でミオシンだけがある部分、筋節（Z帯からZ帯まで）は中央にA帯を含むので、A帯・H帯・筋節の3つにミオシンがある。I帯とZ帯にはミオシンはない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "サルコメア（筋節）の帯の名前",
+     "note": "筋節はZ帯（Z線）からZ帯までの単位。A帯は太いフィラメント（ミオシン）の長さに当たる暗い帯で、両端ではアクチンと重なる。H帯はA帯の中央でミオシンだけの部分、I帯はアクチンだけの明るい部分で、Z帯をはさんで両側にある。",
+     "reference": "Wikipedia『Sarcomere』https://en.wikipedia.org/wiki/Sarcomere （本文を確認）"
+    },
+    {
+     "topic": "筋が縮むときに長さが変わる帯",
+     "note": "収縮すると、アクチンがミオシンの間に滑り込むので、I帯とH帯が短くなり、Z帯どうしが近づいて筋節も短くなる。A帯（ミオシンの長さ）は変わらない。「A帯は変わらない」は国試でよく問われる。",
+     "reference": "Wikipedia『Sarcomere』https://en.wikipedia.org/wiki/Sarcomere （本文を確認）"
+    },
+    {
+     "topic": "採点上の取り扱い",
+     "note": "第59回PT・OT国家試験の共通問題・午前第52問は、厚生労働省の別紙で「3通りの解答を正解として採点する」とされた。正答値表でも、AM52の正答は12・15・25の3つの組になっている。",
+     "reference": "厚生労働省 別紙（午前第52問）https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/kyoutu_AM52.pdf ／ 正答値表 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf （どちらもPDFを確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/kyoutu_AM52.pdf",
+     "title": "第59回PT・OT国家試験における採点除外等の取扱いをした問題について（午前第52問）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A052",
+     "title": "第59回 作業療法士国家試験 午前 第52問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM052/",
+     "title": "第59回 作業療法士国家試験 午前52｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sarcomere",
+     "title": "Sarcomere（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（12 / 15 / 25）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「3通りの解答を正解として採点する。」理由「3つの選択肢が正解であるため、3通りの解答を正解として採点する。」"
+  },
+  {
+   "no": 53,
+   "topic_tags": [
+    "解剖学／末梢神経（腕神経叢）",
+    "採点除外等の問題"
+   ],
+   "stem": "肩甲背神経に支配される筋はどれか。",
+   "choices": [
+    "肩甲挙筋",
+    "鎖骨下筋",
+    "前鋸筋",
+    "僧帽筋",
+    "菱形筋"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": {
+    "conclusion": "厚生労働省は、この問題を「複数の正解があるため」として、1（肩甲挙筋）と5（菱形筋）のどちらを選んでも正解として採点した。肩甲背神経（主にC5から出る腕神経叢の枝）は、大・小菱形筋と肩甲挙筋の両方を支配するので、1つ選ぶ問題なのに正解が2つあった。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲背神経",
+     "note": "腕神経叢の根（主にC5の前枝）から出る枝で、大菱形筋・小菱形筋・肩甲挙筋を支配する。肩甲挙筋は頸神経の枝からも支配を受けるため、教科書によっては肩甲挙筋の支配を「頸神経と肩甲背神経」と書くことがある。",
+     "reference": "Wikipedia『Dorsal scapular nerve』https://en.wikipedia.org/wiki/Dorsal_scapular_nerve （本文を確認）／ 肩甲挙筋に頸神経の枝も加わる点は OTカコモン 第59回午前第53問 https://st-toolbox.com/ot-kakomon/q/59-A053 （本文を確認）"
+    },
+    {
+     "topic": "肩甲骨まわりの筋と支配神経（ほかの選択肢）",
+     "note": "前鋸筋は長胸神経で、麻痺すると翼状肩甲になる。僧帽筋は副神経（頸神経叢の枝も加わる）、鎖骨下筋は鎖骨下筋神経。肩甲骨を動かす筋は、支配神経とセットで覚えると取りやすい。",
+     "reference": "OTカコモン 第59回午前第53問 https://st-toolbox.com/ot-kakomon/q/59-A053 ／ コクシメイク 59AM053 https://kokushimake.com/occupational-therapist/q/59AM053/ （どちらも本文を確認。2サイトで内容一致）"
+    },
+    {
+     "topic": "採点上の取り扱い",
+     "note": "第59回PT・OT国家試験の共通問題・午前第53問は、厚生労働省の別紙で「複数の選択肢を正解として採点する」とされた。正答値表では、AM53の正答は1と5。",
+     "reference": "厚生労働省 別紙（午前第53問）https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/kyoutu_AM53.pdf ／ 正答値表 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf （どちらもPDFを確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09/dl/kyoutu_AM53.pdf",
+     "title": "第59回PT・OT国家試験における採点除外等の取扱いをした問題について（午前第53問）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A053",
+     "title": "第59回 作業療法士国家試験 午前 第53問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM053/",
+     "title": "第59回 作業療法士国家試験 午前53｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_scapular_nerve",
+     "title": "Dorsal scapular nerve（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式の正答表に正答の組が複数ある（1 / 5）：そのどれを選んでも正解として採点。厚労省の別紙：採点上の取り扱い「複数の選択肢を正解として採点する。」理由「複数の正解があるため。」"
+  },
+  {
+   "no": 54,
+   "topic_tags": [
+    "解剖学／脳神経",
+    "解剖学／咀嚼筋・表情筋"
+   ],
+   "stem": "脳神経と支配筋の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "動眼神経　眼輪筋",
+    "三叉神経　咬筋",
+    "顔面神経　広頸筋",
+    "舌咽神経　舌筋",
+    "副神経　側頭筋"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2と3。咬筋は咀嚼筋なので三叉神経（下顎神経）、広頸筋は首にあるが表情筋の仲間なので顔面神経（頸枝）が支配する。「咀嚼筋は三叉神経、表情筋は顔面神経」が決め手。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "眼輪筋はまぶたを閉じる表情筋で、顔面神経が支配する。動眼神経が支配するのは、まぶたを上げる上眼瞼挙筋と、眼球を動かす外眼筋の多く（上斜筋と外側直筋以外）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "咬筋は咀嚼筋の一つで、三叉神経の第3枝（下顎神経）が支配する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "広頸筋は首の表面にある薄い筋で、口角を下に引く。顔面神経の頸枝が支配し、表情筋の仲間として扱われる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌を動かす舌筋は舌下神経が支配する。舌咽神経が運動で支配するのは茎突咽頭筋。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "側頭筋は咀嚼筋なので、三叉神経（下顎神経）が支配する。副神経が支配するのは胸鎖乳突筋と僧帽筋。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋（咬筋・側頭筋・内側翼突筋・外側翼突筋）は三叉神経（下顎神経）。",
+     "表情筋（眼輪筋・口輪筋・広頸筋など）は顔面神経。",
+     "舌の筋は舌下神経、胸鎖乳突筋と僧帽筋は副神経。",
+     "動眼神経は上眼瞼挙筋（まぶたを開ける）で、眼輪筋（まぶたを閉じる）ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳神経の運動支配の整理",
+     "note": "動眼神経は上斜筋（滑車神経）と外側直筋（外転神経）を除く外眼筋と上眼瞼挙筋。三叉神経は咀嚼筋、顔面神経は表情筋とアブミ骨筋、舌咽神経は茎突咽頭筋、副神経は胸鎖乳突筋と僧帽筋、舌下神経は舌の筋を支配する。",
+     "reference": "Wikipedia『Cranial nerves』https://en.wikipedia.org/wiki/Cranial_nerves （本文を確認）"
+    },
+    {
+     "topic": "広頸筋",
+     "note": "首の前面の皮膚のすぐ下にある薄い筋で、顔面神経の頸枝が支配する。口角を下げて口を横に広げ、驚きや悲しみの表情に関わる。顔面神経麻痺では、この筋の動きも弱くなることがある。",
+     "reference": "Wikipedia『Platysma muscle』https://en.wikipedia.org/wiki/Platysma_muscle （本文を確認）"
+    },
+    {
+     "topic": "眼輪筋",
+     "note": "目のまわりを囲む表情筋で、まぶたを閉じる。顔面神経の側頭枝と頬骨枝が支配する。まぶたを開ける上眼瞼挙筋（動眼神経）とは、働きも支配神経も逆になる。",
+     "reference": "Wikipedia『Orbicularis oculi muscle』https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle ／ Wikipedia『Cranial nerves』https://en.wikipedia.org/wiki/Cranial_nerves （どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM054/",
+     "title": "第59回 作業療法士国家試験 午前54｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A054",
+     "title": "第59回 作業療法士国家試験 午前 第54問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cranial_nerves",
+     "title": "Cranial nerves（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Platysma_muscle",
+     "title": "Platysma muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
+     "title": "Orbicularis oculi muscle（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「眼」の字につられて動眼神経と眼輪筋を結びつけやすい。まぶたを開けるのは動眼神経（上眼瞼挙筋）、閉じるのは顔面神経（眼輪筋）と、開ける・閉じるで分けて覚える。広頸筋は首にあるので「顔の筋ではない」と思いがちだが、顔面神経支配。",
+   "memory_tip": "「噛む筋は三叉、顔の表情は顔面、舌は舌下、首を回し肩をすくめるのは副神経」と、動きと神経をセットにする。"
+  },
+  {
+   "no": 55,
+   "topic_tags": [
+    "神経生理学／神経伝達物質",
+    "神経内科学／パーキンソン病"
+   ],
+   "stem": "ドーパミンが主に神経伝達物質となっている部位はどれか。",
+   "choices": [
+    "黒質",
+    "視床",
+    "小脳",
+    "脳梁",
+    "前頭葉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1の黒質。中脳の黒質（緻密部）にはドーパミンを伝達物質とする神経細胞が集まり、線条体へ線維を送る（黒質線条体路）。パーキンソン病は、この細胞が減ることで起こる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "黒質緻密部のドーパミン神経細胞は、線条体にドーパミンを送り、運動の調節に関わる。パーキンソン病では、この細胞が変性して減る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視床は感覚などを大脳皮質へ中継する場所で、中継する神経細胞はグルタミン酸を使う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小脳皮質から出る唯一の出力細胞であるプルキンエ細胞は、抑制性のGABAを使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳梁は左右の大脳半球を結ぶ神経線維の束（交連線維）で、神経細胞の集まりではない。特定の伝達物質を出す部位とはいえない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前頭葉（前頭前野）は、中脳の腹側被蓋野からドーパミン線維を受け取る側（中脳皮質路）。ドーパミン神経細胞が集まっている場所ではない。"
+     }
+    ],
+    "key_points": [
+     "ドーパミン神経の細胞体は中脳（黒質緻密部・腹側被蓋野）にある。",
+     "黒質→線条体（黒質線条体路）は運動の調節。ここが障害されるとパーキンソン病。",
+     "小脳プルキンエ細胞はGABA、視床の中継細胞はグルタミン酸。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "黒質とパーキンソン病",
+     "note": "黒質緻密部は、線条体にドーパミンを送るのが主な役割。パーキンソン病では、黒質緻密部のドーパミン神経細胞が死んでいく。細胞の一部が失われても、ある程度までは症状が出にくいとされる。",
+     "reference": "Wikipedia『Substantia nigra』https://en.wikipedia.org/wiki/Substantia_nigra （本文を確認）"
+    },
+    {
+     "topic": "中脳皮質路（腹側被蓋野→前頭前野）",
+     "note": "中脳の腹側被蓋野から前頭前野へ向かうドーパミン経路で、意欲や認知のコントロールに関わる。黒質線条体路と並んで、ドーパミン経路の代表。",
+     "reference": "Wikipedia『Mesocortical pathway』https://en.wikipedia.org/wiki/Mesocortical_pathway （本文を確認）"
+    },
+    {
+     "topic": "小脳プルキンエ細胞と視床の伝達物質",
+     "note": "プルキンエ細胞は小脳皮質の唯一の出力細胞で、抑制性のGABAを放出し、小脳核へ線維を送る。視床から大脳皮質へ情報を送る中継細胞は、興奮性のグルタミン酸を使う。",
+     "reference": "Wikipedia『Purkinje cell』https://en.wikipedia.org/wiki/Purkinje_cell ／ Wikipedia『Thalamus』https://en.wikipedia.org/wiki/Thalamus （どちらも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/59-A055",
+     "title": "第59回 作業療法士国家試験 午前 第55問｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/occupational-therapist/q/59AM055/",
+     "title": "第59回 作業療法士国家試験 午前55｜コクシメイク",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-09seitou.pdf",
+     "title": "第59回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Substantia_nigra",
+     "title": "Substantia nigra（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Purkinje_cell",
+     "title": "Purkinje cell（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thalamus",
+     "title": "Thalamus（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Corpus_callosum",
+     "title": "Corpus callosum（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mesocortical_pathway",
+     "title": "Mesocortical pathway（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前頭葉もドーパミンと関係が深い（中脳皮質路）ので迷いやすい。問われているのは「ドーパミンを主に伝達物質として使う神経細胞がいる部位」で、前頭葉は受け取る側。送り出す側の中脳（黒質）を選ぶ。",
+   "memory_tip": "「ドーパミンは中脳から出て、黒質から線条体へ」。パーキンソン病（黒質）とセットで覚える。"
+  }
+ ]
+}

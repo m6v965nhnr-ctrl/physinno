@@ -1,0 +1,569 @@
+{
+ "prof": "pt",
+ "exam": 54,
+ "session": "am",
+ "from": 41,
+ "to": 45,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-08_09.html",
+ "questions": [
+  {
+   "no": 41,
+   "topic_tags": [
+    "義肢装具学／大腿義足の異常歩行",
+    "運動学／義足歩行"
+   ],
+   "stem": "大腿義足装着者の異常歩行と原因の組合せで正しいのはどれか。",
+   "choices": [
+    "過度の腰椎前弯 ── 股関節伸展拘縮",
+    "外転歩行 ── 股関節屈曲拘縮",
+    "義足膝の不安定 ── 股関節伸展筋力低下",
+    "伸び上がり歩行 ── 股関節内転筋力低下",
+    "分回し歩行 ── 股関節内転拘縮"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。大腿義足の膝継手は、立脚の初めに、断端の股関節を伸ばす力でソケットを後ろへ押すことで伸びて安定する。股関節伸展筋の力が弱いとこの力が足りず、膝折れ（義足膝の不安定）が起こる。ほかの4つは、異常歩行と原因の組合せがすり替えられている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "過度の腰椎前弯は、立脚後期に股関節が十分に伸びない分を、腰椎を反らせて補うときに出る。原因は、股関節の屈曲拘縮、ソケットの初期屈曲角の不足、股関節伸展筋力の低下などである。「伸展拘縮」は原因として挙げられない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外転歩行は、義足を外へ広げて歩く異常歩行。原因は、義足が長すぎる、ソケット内壁が会陰部に当たる、股関節の外転拘縮などである。屈曲拘縮が原因になるのは、腰椎前弯のほうである。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "股関節伸展筋（大殿筋など）が弱いと、ソケットを後方へ押して膝継手を伸ばす力が出ず、立脚期に膝が折れる。膝継手が荷重線に対して前方にありすぎる（荷重線が膝継手の後ろを通る）場合も、膝が不安定になる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "伸び上がり歩行は、義足を振り出すとき、反対側の足で伸び上がって（つま先立ちになって）逃がす歩き方。原因は、義足が長い、膝継手の摩擦（屈曲抵抗）が強すぎて遊脚期に膝が曲がりにくい、などである。股関節内転筋力の低下は原因として挙げられない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "分回し歩行は、遊脚期に義足を外側へ大きく回して振り出す歩き方。原因は、義足が長くて足先が床に引っかかる、膝が曲がりにくい、膝を曲げることへの不安などである。外転拘縮を原因に挙げる説明もあるが、内転拘縮を原因とする説明はない。（資料により、原因の挙げ方に幅がある。）"
+     }
+    ],
+    "key_points": [
+     "膝折れ（義足膝の不安定）の原因は、股関節伸展筋力の低下と、膝継手の位置（荷重線が膝継手の後ろを通る）。",
+     "「義足が長い」は、外転歩行・分回し歩行・伸び上がり歩行に共通する原因。",
+     "過度の腰椎前弯は股関節屈曲拘縮（や伸展筋力の低下、初期屈曲角の不足）。外転歩行は外転拘縮。拘縮の方向を取り違えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿義足の膝継手と立脚期の安定",
+     "note": "立脚の初めは、荷重線が膝継手の前（または軸の近く）を通り、さらに股関節伸展筋がソケットを後方へ押すことで、膝が伸びて安定する。荷重線が膝継手の後ろを通る配置や、股関節伸展筋の弱さがあると、膝折れにつながる。義足の調整（アライメント）と、断端の筋力の両面から原因を考える。",
+     "reference": "国試解説サイト2件の記載を本文で確認（https://st-toolbox.com/pt-kakomon/q/54-A041 、https://asitahe.com/54rigaku41-45national-examanation-am/）。公的資料・教科書は未確認。"
+    },
+    {
+     "topic": "「義足が長い」ときの代償動作",
+     "note": "義足が長すぎると、遊脚期に足先が床に引っかかるため、外へ回す（分回し）、広げる（外転歩行）、反対側で伸び上がる（伸び上がり歩行）といった代償が出る。膝継手の摩擦が強すぎて膝が曲がりにくい場合も、分回しや伸び上がりが出やすい。義足の長さと膝継手の調整を、まず確認する。",
+     "reference": "国試解説サイト2件の記載を本文で確認（同上）。"
+    },
+    {
+     "topic": "断端の拘縮・筋力と義足歩行",
+     "note": "股関節屈曲拘縮があると、立ったときに骨盤が前傾して腰椎が反りやすい（腰椎前弯）。股関節外転拘縮があると、義足を外へ広げて歩く外転歩行につながる。義足を使う前から、拘縮予防（股関節の伸展・内転方向の可動域維持）と、股関節伸展筋の強化が、理学療法の大事な課題になる。",
+     "reference": "国試解説サイト2件の記載を本文で確認（同上）。義足の歩行の逸脱と処方の総説として Arch Phys Med Rehabil 2006;87(3 Suppl 1):S3-9（要約のみ確認）https://doi.org/10.1016/j.apmr.2005.11.022"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A041",
+     "title": "第54回PT国試 午前第41問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.apmr.2005.11.022",
+     "title": "Limb deficiency and prosthetic management. 1. Decision making in prosthetic prescription and management（Arch Phys Med Rehabil 2006）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢は、異常歩行と「拘縮・筋力低下」の方向だけをすり替えている（屈曲↔伸展、外転↔内転）。「伸展拘縮」「内転拘縮」「内転筋力低下」など、一般的な原因に出てこない言葉が混ざっていたら疑う。",
+   "memory_tip": "膝折れは「後ろへ蹴り出す力（伸展筋）」が足りないとき。長い義足は、外へ回す（外転・分回し）か、上へ逃げる（伸び上がり）で足先をかわす、と整理する。"
+  },
+  {
+   "no": 42,
+   "topic_tags": [
+    "運動生理学／運動時の循環応答",
+    "生理学／心拍出量・動静脈酸素較差"
+   ],
+   "stem": "軽い運動から激しい運動へと運動強度を徐々に増加させるときの正常な循環応答で正しいのはどれか。",
+   "choices": [
+    "運動中の心拍数変化は主に副交感神経活動の亢進によって生じる。",
+    "運動強度の増加に伴い心筋への血流配分率が大幅に増加する。",
+    "運動強度が増加しても動脈血酸素含量はほぼ一定である。",
+    "運動開始から軽い運動中の心拍出量増加は主に心拍数の増加によって生じる。",
+    "中等度から激しい運動中の一回拍出量は直線的に増加する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。健常者では、運動強度が上がっても、肺でのガス交換が保たれ、血液もやや濃縮されるため、動脈血の酸素含量はほぼ一定に保たれる。酸素の需要が増えると、変わるのは静脈血側で、組織が酸素を多く取り込むため、動静脈酸素較差が広がる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "運動中の心拍数の上昇は、副交感神経の抑制と、交感神経の亢進による。副交感神経の活動が高まれば、心拍数は下がる方向に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動で心筋への血流量は増える（激しい運動で、左室の冠血流は約5倍になるとされる）が、心拍出量そのものも大きく増えるため、心拍出量に占める心筋の割合は大きくは変わらない。配分の割合が大きく増えるのは、活動している骨格筋で、腎臓や内臓への配分割合は下がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "動脈血の酸素含量は、運動強度が増えてもほぼ一定。最大に近い運動でも、ヘモグロビン濃度の上昇（血液の濃縮）が、酸素飽和度のわずかな低下を補うとする報告がある。酸素の需要が増えると、静脈血の酸素含量が下がり、動静脈酸素較差が拡大する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "運動開始から軽い運動では、一回拍出量が（特に立位で）増えるうえ、心拍数も上がる。一回拍出量と心拍数の両方が心拍出量を増やしており、「主に心拍数」と言い切れる段階ではない。一回拍出量が頭打ちになったあと（中等度以上の強度）に、心拍数の増加が主役になる。（資料により、軽い運動では「主に一回拍出量」とする説明と「両方」とする説明があるが、「主に心拍数」が誤りという点は同じ。）"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "一回拍出量は、中等度の運動強度（最大酸素摂取量の約40〜60%。資料により幅がある）でほぼ頭打ち（プラトー）になる。それより強い運動での心拍出量の増加は、主に心拍数の増加による。直線的には増えない。"
+     }
+    ],
+    "key_points": [
+     "心拍数は、運動強度にほぼ比例して増える（副交感神経の抑制＋交感神経の亢進）。",
+     "一回拍出量は、中等度の強度で頭打ち。それより上の強度では、心拍数の増加が心拍出量を増やす。",
+     "動脈血酸素含量はほぼ一定。変わるのは静脈血で、動静脈酸素較差が拡大する（Fickの式：酸素摂取量＝心拍出量×動静脈酸素較差）。",
+     "血流は、活動筋へ大きく再配分される（心筋への配分「割合」は大きくは変わらない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Fickの式と動静脈酸素較差",
+     "note": "酸素摂取量（VO2）は、心拍出量と、動脈血と静脈血の酸素含量の差（動静脈酸素較差）の積で決まる。運動で酸素の需要が増えると、心拍出量が増えるのに加え、末梢組織が酸素をより多く取り出す（動静脈酸素較差が広がる）ことでまかなわれる。",
+     "reference": "J Clin Med 2026 “Exercise Stress Testing in Clinical Cardiology: A Practical Guide to Performance and Interpretation” の生理学の節（本文の前半を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC12942606/"
+    },
+    {
+     "topic": "一回拍出量の頭打ち（プラトー）",
+     "note": "立位の漸増運動では、一回拍出量は早い段階で増え、その後は頭打ちになる。最初の増加は、立位で下肢にたまった血液が心臓に戻ってくる影響が大きいとされる。頭打ちになる強度は、資料により最大酸素摂取量の40〜50%や50〜60%と幅がある。これ以降は、心拍数の増加で酸素需要をまかなう。",
+     "reference": "Rowland T. Sports Med 2008;38(7):541-51（要約のみ確認）https://doi.org/10.2165/00007256-200838070-00002、上記 PMC12942606（本文の前半を確認）"
+    },
+    {
+     "topic": "最大運動での動脈血酸素含量とヘモグロビン",
+     "note": "健常な男性24人（運動習慣に幅あり）の漸増運動の研究では、最大運動までに血液量が約8%減り、ヘモグロビン濃度が約1.3 g/dL上がり、末梢の酸素飽和度が約6%下がったが、血液の濃縮が動脈血の酸素含量を保ち、動静脈酸素較差を高く保った。つまり、酸素飽和度が少し下がっても、含量は保たれる。",
+     "reference": "Schierbauer J ほか. Front Physiol 2021（要約のみ確認）https://doi.org/10.3389/fphys.2021.679232"
+    },
+    {
+     "topic": "運動中の冠血流",
+     "note": "運動で心拍数・収縮力・心臓の仕事量が増え、左室の酸素需要は激しい運動で約6倍になる。酸素の取り出しは安静時からすでに70〜80%と高いため、需要の増加は主に冠血流の増加（約5倍）でまかなわれる。",
+     "reference": "Duncker DJ, Bache RJ. Physiol Rev 2008;88(3):1009-86（要約のみ確認。動物実験を含む総説）https://doi.org/10.1152/physrev.00045.2006"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A042",
+     "title": "第54回PT国試 午前第42問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12942606/",
+     "title": "Exercise Stress Testing in Clinical Cardiology: A Practical Guide to Performance and Interpretation（J Clin Med 2026）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2165/00007256-200838070-00002",
+     "title": "Echocardiography and circulatory response to progressive endurance exercise（Rowland, Sports Med 2008）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fphys.2021.679232",
+     "title": "Effect of Exercise-Induced Reductions in Blood Volume on Cardiac Output and Oxygen Transport Capacity（Front Physiol 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1152/physrev.00045.2006",
+     "title": "Regulation of coronary blood flow during exercise（Duncker & Bache, Physiol Rev 2008）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「心筋への血流が増える」（血流量）と、「心筋への配分率が大幅に増える」（割合）は別。量は増えても、心拍出量全体も増えるので、割合は大きくは変わらない。また、「主に心拍数」「直線的に増加」のように、言い切りの強い選択肢は疑う。",
+   "memory_tip": "動脈血は一定、変わるのは静脈血（動静脈酸素較差が広がる）。一回拍出量は早めに頭打ち、あとは心拍数でかせぐ、と流れで覚える。"
+  },
+  {
+   "no": 43,
+   "topic_tags": [
+    "運動療法／骨盤底筋訓練",
+    "泌尿器科学／腹圧性尿失禁"
+   ],
+   "stem": "腹圧性尿失禁に対する筋力増強練習の対象で最も優先すべき筋群はどれか。",
+   "choices": [
+    "腹筋群",
+    "殿筋群",
+    "骨盤底筋群",
+    "脊柱起立筋群",
+    "股関節外旋筋群"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。腹圧性尿失禁は、咳・くしゃみ・重い物を持つときなど、腹圧が上がった瞬間に、尿道を閉じる力が追いつかず漏れる状態。尿道と膀胱頸部を下から支え、収縮して尿道を閉じる骨盤底筋群を鍛える（骨盤底筋訓練）のが、運動療法の中心になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腹筋群は、収縮すると腹圧を高める側の筋で、尿道を直接閉じる筋ではない。腹圧が上がったときに、尿道を閉じる側（骨盤底筋）が間に合うように鍛えるのがねらいなので、腹筋群は優先対象ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "殿筋群は、股関節の伸展・外転や骨盤の安定に働く筋。尿道の閉鎖には直接かかわらない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨盤底筋群（肛門挙筋など）は、尿道・膀胱頸部を支え、収縮で尿道を閉じる。ここを強くすると、腹圧が上がっても尿道を閉じていられるようになる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脊柱起立筋群は、体幹の伸展と姿勢の保持に働く筋で、尿道の閉鎖には関与しない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "股関節外旋筋群は、股関節を外へ回す筋で、尿道を閉じる主な筋ではない。"
+     }
+    ],
+    "key_points": [
+     "腹圧性尿失禁は、腹圧が上がったときに漏れるタイプ（出産後や中高年の女性に多い）。運動療法の中心は骨盤底筋訓練。",
+     "骨盤底筋訓練は、腹圧性尿失禁の第一選択の保存療法とされる（Cochraneの総説、米国内科学会の診療ガイドライン）。",
+     "切迫性尿失禁（急な強い尿意で間に合わない）は、膀胱訓練や薬物療法が中心。混合型は両方を組み合わせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨盤底筋訓練（PFMT）の効果",
+     "note": "女性の尿失禁に対する骨盤底筋訓練を、無治療・不活性な対照と比べた Cochrane の総説（31試験、1817人）では、腹圧性尿失禁の女性で、治療終了時に「治った」と自己申告した割合が56%（対照6%）だった（4試験、165人、質の高い根拠）。著者らは、第一選択の保存療法に含めてよいと結論した。ただし、試験は小〜中規模で、追跡は多くが12か月未満で、長期の効果は今後の課題とされる。",
+     "reference": "Dumoulin C ほか. Cochrane Database Syst Rev 2018;10:CD005654（要約のみ確認）https://doi.org/10.1002/14651858.CD005654.pub4 、PMC版 https://pmc.ncbi.nlm.nih.gov/articles/PMC6516955/"
+    },
+    {
+     "topic": "尿失禁のタイプと、それぞれの保存療法",
+     "note": "米国内科学会（ACP）の診療ガイドライン（2014）は、腹圧性尿失禁には骨盤底筋訓練を第一選択に、切迫性尿失禁には膀胱訓練を、混合型には骨盤底筋訓練と膀胱訓練の併用を推奨している。腹圧性尿失禁に、全身投与の薬物療法は勧めていない。外国のガイドラインなので、日本の診療ガイドラインも合わせて確認するとよい。",
+     "reference": "Qaseem A ほか. Ann Intern Med 2014;161(6):429-40（要約のみ確認）https://doi.org/10.7326/M13-2410"
+    },
+    {
+     "topic": "妊娠中・産後の骨盤底筋訓練",
+     "note": "妊娠・出産は腹圧性尿失禁の大きな危険因子で、産後12か月以内の有病率は30〜47%とされる。ランダム化比較試験7件（妊婦1401人）の系統的レビューは、妊娠の早い時期からの骨盤底筋訓練が、産後の尿禁制によい影響を与えると報告している。",
+     "reference": "Mantilla Toloza SC ほか. Actas Urol Esp 2024;48(4):319-327（要約のみ確認）https://doi.org/10.1016/j.acuroe.2024.01.007"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A043",
+     "title": "第54回PT国試 午前第43問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1002/14651858.CD005654.pub4",
+     "title": "Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women（Cochrane 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.7326/M13-2410",
+     "title": "Nonsurgical management of urinary incontinence in women: a clinical practice guideline from the American College of Physicians（2014）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.acuroe.2024.01.007",
+     "title": "Pelvic floor training to prevent stress urinary incontinence: A systematic review（Actas Urol Esp 2024）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「腹圧がかかって漏れる」から、腹筋を鍛える、と連想しがち。必要なのは、腹圧という「押す力」に負けないよう、尿道を「締める力」（骨盤底筋）を鍛えること。",
+   "memory_tip": "「腹圧性＝骨盤底」。腹圧は押す力、骨盤底筋は締める力。押す力に負けない、締める力をつける、と整理する。"
+  },
+  {
+   "no": 44,
+   "topic_tags": [
+    "整形外科学／小児の骨折（肘周辺）",
+    "整形外科学／Volkmann拘縮（コンパートメント症候群）"
+   ],
+   "stem": "小児でVolkmann拘縮を起こしやすいのはどれか。",
+   "choices": [
+    "上腕骨顆上骨折",
+    "上腕骨外顆骨折",
+    "上腕骨近位部骨折",
+    "上腕骨骨幹部骨折",
+    "上腕骨内側上顆骨折"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正答は1。小児の上腕骨顆上骨折は、肘のすぐ上で骨折し、腫れが強く、転位した骨片で上腕動脈などの血流や神経が障害されやすい。前腕に血液が届かない状態（阻血・コンパートメント症候群）が続くと、前腕の屈筋群が壊死・線維化してVolkmann拘縮になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "顆上骨折は、肘のすぐ上の骨折で、近くを通る上腕動脈や神経を傷つけやすい。合併症として、Volkmann拘縮・内反肘・神経麻痺が代表的。重い転位（Gartland III型）では、橈骨動脈の脈が触れないことが最大20%にあるとされ、年長児、男児、浮遊肘（floating elbow）、神経血管損傷がコンパートメント症候群の危険因子とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外顆骨折の代表的な問題は、癒合しない（偽関節）こと、それにともなう外反肘、のちに起こる遅発性尺骨神経麻痺。阻血性拘縮の典型的な原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "近位部骨折は、肩に近い部位の骨折で、肘より先の前腕の阻血を起こす典型例ではない。保存療法で治療されることが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨幹部骨折の代表的な合併症は橈骨神経麻痺（下垂手）。小児では、成人より頻度が低いとされる（ある施設の報告では、小児の上腕骨骨幹部骨折の約5%）。Volkmann拘縮の典型的な原因ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "内側上顆骨折は、肘関節の脱臼を伴うことがあり、後方を通る尺骨神経の障害に注意する骨折。Volkmann拘縮の代表的な原因ではない。"
+     }
+    ],
+    "key_points": [
+     "小児の上腕骨顆上骨折：Volkmann拘縮（阻血）・内反肘・神経麻痺に注意。",
+     "上腕骨外顆骨折：偽関節・外反肘・遅発性尺骨神経麻痺。内側上顆骨折：肘関節脱臼・尺骨神経障害。骨幹部骨折：橈骨神経麻痺。",
+     "阻血の初期のサイン：強い痛み・蒼白・脈拍の消失・感覚異常・運動麻痺。気づいたら、すぐ医師へ（血管損傷は早急な手術が必要）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Volkmann拘縮のなりたち",
+     "note": "骨折後の腫れや血管損傷でコンパートメント内の圧が上がると、前腕の筋肉が阻血になり、見逃されると壊死・線維化して、手指が使えない拘縮が残る。症例報告（7歳、顆上骨折の手術後）では、徴候の見逃しが重い拘縮につながり、集中的なリハビリと手術で機能の多くが戻ったが、細かい動きの障害が残った。典型的な肢位は、前腕回内・手関節屈曲・MP関節伸展・IP関節屈曲などと説明される。",
+     "reference": "Schulze A ほか. Eur J Pediatr Surg Rep 2022;10(1):e68-e72（要約のみ確認）https://doi.org/10.1055/s-0042-1749210 、肢位は国試解説サイトの記載を本文で確認（https://asitahe.com/54rigaku41-45national-examanation-am/）"
+    },
+    {
+     "topic": "小児の上腕骨顆上骨折の診療",
+     "note": "小児骨折の約3〜15%を占め、小児で手術が最も必要になる骨折とされる。転位した骨折は、徒手整復と経皮的ピンニングで治療するのが標準。内側が砕けると、軽い転位でも内反肘になることがある。日本整形外科学会の一般向け解説でも、合併症として神経麻痺・血行障害（早急な手術が必要）・内反肘があげられている。",
+     "reference": "Poggiali P ほか. Rev Bras Ortop 2022;57(1):23-32（要約のみ確認）https://doi.org/10.1055/s-0040-1709734 、日本整形外科学会「上腕骨顆上骨折」（本文を確認）https://www.joa.or.jp/public/sick/condition/supracondylar_fracture.html"
+    },
+    {
+     "topic": "上腕骨外顆骨折の偽関節と遅発性尺骨神経麻痺",
+     "note": "小児の外顆骨折が癒合せずに長く放置されると、肘の痛みや不安定性、徐々に進む外反肘、遅発性尺骨神経麻痺が出る。外反肘が30°を超えるときは矯正骨切り術、尺骨神経症状があるときは神経の前方移行術を行った報告がある。放置期間が28か月を超えると、成績が下がるとされる。",
+     "reference": "Eamsobhana P, Kaewpornsawan K. Int Orthop 2015;39(8):1579-85（要約のみ確認）https://doi.org/10.1007/s00264-015-2805-8 、Abed Y ほか. Int Orthop 2018;42(2):375-384（要約のみ確認）https://doi.org/10.1007/s00264-017-3709-6"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A044",
+     "title": "第54回PT国試 午前第44問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/supracondylar_fracture.html",
+     "title": "上腕骨顆上骨折（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1055/s-0040-1709734",
+     "title": "Management of Supracondylar Humeral Fracture in Children（Rev Bras Ortop 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1055/s-0042-1749210",
+     "title": "Diagnostics and Treatment of Volkmann Ischemic Contracture in a Seven-Year-Old Child（Eur J Pediatr Surg Rep 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00264-017-3709-6",
+     "title": "Triple management of cubitus valgus deformity complicating neglected nonunion of fractures of lateral humeral condyle in children（Int Orthop 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.5604/01.3001.0015.9063",
+     "title": "Radial Nerve Palsy in Paediatric Humeral Shaft Fractures: Incidence and Management（Ortop Traumatol Rehabil 2022）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1093/jscr/rjv133",
+     "title": "Paediatric medial epicondyle fracture without elbow dislocation associated with intra-articular ulnar nerve entrapment（J Surg Case Rep 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「Volkmann拘縮＝肘の骨折全部」ではなく、血管（上腕動脈）が近くを通る顆上骨折が代表。外顆骨折（偽関節・外反肘）や内側上顆骨折（尺骨神経）は、別の合併症とセットで覚える。",
+   "memory_tip": "骨折の位置と、近くを通る構造物で考える。顆上骨折＝上腕動脈（阻血→Volkmann）、骨幹部＝橈骨神経、内側上顆＝尺骨神経、外顆＝癒合しにくい（偽関節）。"
+  },
+  {
+   "no": 45,
+   "topic_tags": [
+    "整形外科学／骨折の合併症（偽関節）",
+    "整形外科学／舟状骨骨折・大腿骨頸部骨折"
+   ],
+   "stem": "偽関節を生じやすいのはどれか。2つ選べ。",
+   "choices": [
+    "手の舟状骨骨折",
+    "鎖骨骨折",
+    "肋骨骨折",
+    "大腿骨頸部骨折",
+    "踵骨骨折"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は1と4。偽関節は、骨折部が癒合せず、動きが残った状態。骨がつながるには血流が必要で、血流が乏しい部位の骨折で起こりやすい。手の舟状骨は、血管が指先側から入るため、腰部（中央部）の骨折で近位側の血行が悪くなる。大腿骨頸部（特に内側骨折）も血流が乏しく、骨がつながりにくい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "舟状骨は、血流が指先側から手首側へ向かう。最も多い腰部の骨折では、骨折部より近位側の血流が途絶えやすく、偽関節になりやすい。放置すると手首全体の状態が悪化しやすく、偽関節になれば手術が必要になる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "鎖骨は血流が豊富で、多くの骨折は保存療法で癒合する。偽関節の好発部位として、国試で問われるのは、血流が乏しい舟状骨や大腿骨頸部など。ただし、転位した鎖骨中央部の骨折では、保存療法での偽関節が従来の報告より多いとする研究もあり、「絶対に起こらない」わけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肋骨は血流がよく、固定しなくても自然に癒合することが多い骨折で、偽関節の好発部位ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大腿骨頸部の内側骨折（関節内の骨折）は、血液循環が悪く、骨がつながりにくい。骨折そのものが骨頭への血流を傷つけ、偽関節と骨頭壊死が、固定後の代表的な合併症である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "踵骨は海綿骨が多く、癒合しやすい骨。踵骨骨折で問題になるのは、関節面の変形（距骨下関節症）や痛みで、偽関節は非常にまれ（文献上の報告が少ない）。"
+     }
+    ],
+    "key_points": [
+     "偽関節は、骨折部が癒合せず動きが残った状態。血流が乏しい部位で起こりやすい。",
+     "偽関節の代表は、手の舟状骨（腰部）と大腿骨頸部（内側骨折）。どちらも骨壊死（血行障害）と関係が深い。",
+     "大腿骨頸部骨折の代表的な合併症は、偽関節と骨頭壊死。",
+     "鎖骨・肋骨・踵骨は、血流がよく癒合しやすい（国試では、偽関節の好発部位として扱わない）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "舟状骨骨折",
+     "note": "最も多いのは腰部の骨折で、血流が指先側から入るため、近位側の骨片が血行不全になりやすい。早期に見つかればギプス固定で治療することもあるが、固定が長くなるため、特殊なスクリューで固定して期間を短くする方法が、最近は積極的に行われている。近位極の骨折では、診断や治療の遅れが、骨壊死の危険を高める。偽関節は、手術（血行のある骨移植など）で治療する。",
+     "reference": "日本整形外科学会「舟状骨骨折」（本文を確認）https://www.joa.or.jp/public/sick/condition/scaphoid_fracture.html 、Large TM ほか. J Am Acad Orthop Surg 2019;27(21):794-805（要約のみ確認）https://doi.org/10.5435/JAAOS-D-18-00225 、Borges CS ほか. Orthop Clin North Am 2020（要約のみ確認）https://doi.org/10.1016/j.ocl.2019.08.010"
+    },
+    {
+     "topic": "大腿骨頸部骨折の内側骨折と外側骨折",
+     "note": "内側骨折（関節内）は血液循環が悪く、骨がつながりにくく、骨頭壊死の合併症に注意する。外側骨折（関節外）は骨がつながりやすいが、出血が多く、全身への影響が出やすい。転位した骨折では、偽関節と骨頭壊死のリスクが、昔から今まで大きく変わっていないとされ、活動的な高齢者では人工関節が確実な選択肢のひとつとされる。",
+     "reference": "日本整形外科学会「大腿骨頚部骨折」（本文を確認）https://www.joa.or.jp/public/sick/condition/femoral_neck_fracture.html 、Schmidt AH ほか. Instr Course Lect 2005;54:417-45（要約のみ確認）、Kregor PJ. Orthopedics 1996;19(12):1031-6（要約のみ確認）https://doi.org/10.3928/0147-7447-19961201-11"
+    },
+    {
+     "topic": "鎖骨骨折の保存療法と偽関節",
+     "note": "転位した鎖骨中央部の骨折に対する保存療法と、プレート固定を比べたランダム化比較試験（132人）では、1年後に偽関節が、プレート群で2例、保存群で7例だった。近年の総説も、保存療法後の偽関節の割合は、従来の報告より高い可能性があるとしている。国試では「血流が豊富で癒合しやすい」と整理するが、実際の臨床では、転位が大きい例に注意が必要である。",
+     "reference": "Canadian Orthopaedic Trauma Society. J Bone Joint Surg Am 2007;89(1):1-10（要約のみ確認）https://doi.org/10.2106/JBJS.F.00020 、von Rüden C ほか. Injury 2023;54 Suppl 5:110818（要約のみ確認）https://doi.org/10.1016/j.injury.2023.05.049"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-08seitou.pdf",
+     "title": "第54回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/54-A045",
+     "title": "第54回PT国試 午前第45問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/54rigaku41-45national-examanation-am/",
+     "title": "第54回（H31）理学療法士国家試験 解説【午前問題41～45】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/scaphoid_fracture.html",
+     "title": "舟状骨骨折（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/femoral_neck_fracture.html",
+     "title": "大腿骨頚部骨折（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.3928/0147-7447-19961201-11",
+     "title": "The effect of femoral neck fractures on femoral head blood flow（Kregor, Orthopedics 1996）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.5435/JAAOS-D-18-00225",
+     "title": "Posttraumatic Avascular Necrosis After Proximal Femur, Proximal Humerus, Talar Neck, and Scaphoid Fractures（JAAOS 2019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2106/JBJS.F.00020",
+     "title": "Nonoperative treatment compared with plate fixation of displaced midshaft clavicular fractures（JBJS Am 2007）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.jcot.2015.02.005",
+     "title": "Non-union of calcaneum - A rare complication of calcaneal fracture（J Clin Orthop Trauma 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「2つ選べ」の問題。迷ったら、「血流が乏しい（骨折部への血管が細い・途絶えやすい）か」で絞る。鎖骨は、転位が大きい場合などで偽関節が起こりうるが、国試が問う典型は舟状骨と大腿骨頸部。",
+   "memory_tip": "偽関節は「血流が細い骨」：手首の舟状骨と、股関節の大腿骨頸部（骨頭へ向かう血管が細い）。"
+  }
+ ]
+}

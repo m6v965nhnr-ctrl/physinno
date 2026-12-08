@@ -1,0 +1,562 @@
+{
+ "prof": "pt",
+ "exam": 55,
+ "session": "pm",
+ "from": 86,
+ "to": 90,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp200414-08_09.html",
+ "questions": [
+  {
+   "no": 86,
+   "topic_tags": [
+    "整形外科学／肩腱板断裂",
+    "評価学／整形外科的テスト"
+   ],
+   "stem": "肩腱板断裂で陽性となるのはどれか。",
+   "choices": [
+    "Adsonテスト",
+    "drop armテスト",
+    "Finkelsteinテスト",
+    "Phalenテスト",
+    "Thomsenテスト"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "肩腱板断裂で陽性になるのはdrop armテスト。肩を外転位まで挙げて手を離したとき、腱板（特に棘上筋）が切れていると腕を支えきれず、ゆっくり下ろせずに落ちてしまう。ほかの4つは、別の部位・疾患を調べる検査なので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Adsonテストは胸郭出口症候群を調べる検査。頸部を伸展して患側へ回旋し、深く息を吸ったときに橈骨動脈の脈が弱くなるかをみる。腱板断裂の検査ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "drop armテストは腱板断裂（とくに棘上筋）を疑う検査。他動的に外転位まで挙げて手を離し、腕を保持できずに急に落ちたり、ゆっくり下ろせなかったりすれば陽性。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Finkelsteinテストは、親指を中に握り込んで手首を小指側（尺屈）に曲げ、橈側の痛みをみる検査。狭窄性腱鞘炎（de Quervain病）の検査で、肩の検査ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Phalenテストは、手首を掌屈した姿勢を保ち、正中神経の領域にしびれが出るかをみる検査。手根管症候群の検査である。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Thomsenテストは、手首を背屈した状態で抵抗を加え、肘の外側（上腕骨外側上顆）の痛みをみる検査。テニス肘（上腕骨外側上顆炎）の検査である。"
+     }
+    ],
+    "key_points": [
+     "drop armテスト＝肩腱板断裂（棘上筋を中心とした腱板）。外転位を保てず、腕が落ちる。",
+     "Adson＝胸郭出口症候群、Finkelstein＝de Quervain病、Phalen＝手根管症候群、Thomsen＝上腕骨外側上顆炎、と検査名と疾患を対で覚える。",
+     "腱板断裂では、夜間痛・運動時痛・挙上時の軋轢音・棘下筋の萎縮などが手がかりになる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腱板断裂の症状と診察のポイント",
+     "note": "40歳以上の男性に多く、右肩に起こりやすい。主な訴えは、肩の運動障害、運動時の痛み、夜間痛で、夜間痛で眠れないことが受診の理由として最も多いとされる。五十肩と違って関節が固くなる拘縮は少なく、挙上自体は可能なことが多い。診察では、挙上時に肩峰の下で音がする軋轢音や、棘下筋の萎縮があれば腱板断裂を疑う。",
+     "reference": "日本整形外科学会 症状・病気をしらべる『腱板断裂』（本文を確認。drop arm徴候の記載はなかった）https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html"
+    },
+    {
+     "topic": "drop armテストの診断精度（感度は低く、特異度が高い）",
+     "note": "後上方の腱板断裂に使う臨床検査を比較したメタ解析では、感度が最も高かったのはJobeテスト（約0.77）で、drop arm徴候は感度が最も低かった（約0.38）が、特異度は最も高かった。一つの検査だけでは診断できず、複数の検査や画像を組み合わせるのが勧められている。別の系統的レビューでも、drop armテストが陽性なら腱板断裂の疑いが強まる程度とされる。",
+     "reference": "Lädermann A, et al. Knee Surg Sports Traumatol Arthrosc 2021 https://doi.org/10.1007/s00167-020-06136-9（要約のみ確認）、Hughes PC, et al. Aust J Physiother 2008 https://doi.org/10.1016/s0004-9514(08)70022-9（要約のみ確認）"
+    },
+    {
+     "topic": "ラグサイン（lag sign）など、ほかの腱板の検査",
+     "note": "腱板の検査はdrop armのほかにも多い。系統的レビューでは、外旋ラグサインや内旋ラグサインが全層断裂の診断でとくに有用とされ、drop armテストの陽性も腱板疾患を見つける助けになる（陽性尤度比は約3.3）と報告されている。ただし、対象は専門医が診た患者に限られ、一般の外来にそのまま当てはまるかは分かっていない。",
+     "reference": "Hermans J, et al. JAMA 2013 https://doi.org/10.1001/jama.2013.276187（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題86〜90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B086",
+     "title": "第55回 理学療法士国家試験 午後 第86問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/rotator_cuff_tear.html",
+     "title": "腱板断裂（日本整形外科学会 症状・病気をしらべる）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00167-020-06136-9",
+     "title": "Reliable diagnosis of posterosuperior rotator cuff tears requires a combination of clinical tests（Knee Surg Sports Traumatol Arthrosc 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1001/jama.2013.276187",
+     "title": "Does this patient with shoulder pain have rotator cuff disease?（JAMA 2013）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "上肢の検査名が並ぶ問題では、肩・肘・手首のどこの検査かが混ざりやすい。Finkelstein・Phalen・Thomsenは手首から肘の検査で、肩の検査はdrop armだけ。",
+   "memory_tip": "肩＝drop arm（腕がドロップ＝落ちる）、胸郭出口＝Adson、手首の親指側＝Finkelstein、手根管＝Phalen、肘外側＝Thomsen、と部位で整理する。"
+  },
+  {
+   "no": 87,
+   "topic_tags": [
+    "神経内科学／不随意運動と症候",
+    "神経内科学／多系統萎縮症"
+   ],
+   "stem": "疾患と頻度の多い症候との組合せで正しいのはどれか。",
+   "choices": [
+    "Alzheimer型認知症 ── 羽ばたき振戦",
+    "Huntington病 ── 線維束性収縮",
+    "多発性硬化症 ── 舞踏運動",
+    "筋萎縮性側索硬化症 ── 静止時振戦",
+    "多系統萎縮症 ── 起立性低血圧"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "多系統萎縮症では、自律神経が障害されるため、立ち上がったときに血圧が保てない起立性低血圧が多い。ほかの4つの組合せは、症候が別の疾患のものなので誤り。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "羽ばたき振戦は、肝性脳症などの代謝性の脳症でみられる不随意運動。Alzheimer型認知症の中心は記憶障害や見当識障害で、羽ばたき振戦は頻度の多い症候ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Huntington病で特徴的なのは舞踏運動（顔や手足の素早い不規則な動き）。線維束性収縮は下位運動ニューロンの障害でみられ、筋萎縮性側索硬化症（ALS）の症候である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "多発性硬化症は中枢神経の白質に脱髄の病変が多発する病気で、視力障害・感覚障害・運動麻痺などが主な症状。舞踏運動はHuntington病の症候である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ALSでは筋萎縮・筋力低下・線維束性収縮が中心。静止時振戦（力を入れていないときに出るふるえ）はParkinson病の代表的な症候である。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "多系統萎縮症は、自律神経障害・パーキンソニズム・小脳症状が組み合わさる病気。自律神経が障害されるため、起立性低血圧や排尿障害が多い。"
+     }
+    ],
+    "key_points": [
+     "多系統萎縮症＝自律神経障害（起立性低血圧・排尿障害）＋パーキンソニズム＋小脳性運動失調。",
+     "羽ばたき振戦＝肝性脳症、線維束性収縮＝ALS、舞踏運動＝Huntington病、静止時振戦＝Parkinson病、と症候と疾患を対で覚える。",
+     "多発性硬化症は視力障害・感覚障害・運動麻痺。不随意運動が主役の病気ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多系統萎縮症の症状（Shy-Drager型）",
+     "note": "自律神経障害が前面に出る型（Shy-Drager症候群）では、発症初期は尿失禁や失神などの自律神経障害が主な症状で、病気が進むと小脳障害やパーキンソン病に似た症状、ふらつきが加わる。代表的な症状は立ちくらみと尿失禁で、汗をかかない、いびき、睡眠時無呼吸などもみられる。進行を止める治療は確立しておらず、症状ごとに対応する。",
+     "reference": "難病情報センター『多系統萎縮症(3)シャイ・ドレーガー症候群（指定難病17）』（本文を確認）https://www.nanbyou.or.jp/entry/61"
+    },
+    {
+     "topic": "多系統萎縮症の診断の考え方",
+     "note": "国際的な診断基準では、心血管系または泌尿器系の自律神経障害、パーキンソニズム、小脳症候群を中心的な臨床所見とし、MRIの所見なども組み合わせて診断する。最も早い時期には、自律神経障害やREM睡眠行動異常と軽い運動症状だけのこともあり、研究用の『前駆期の可能性』という区分が作られている。",
+     "reference": "Stankovic I, et al. Cerebellum 2023 https://doi.org/10.1007/s12311-022-01453-w（要約のみ確認）"
+    },
+    {
+     "topic": "ALS・Parkinson病・Huntington病の症状の違い",
+     "note": "ALSは、全身の筋の萎縮と筋力低下が進み、筋のぴくつき（線維束性収縮）やけいれんがみられる。感覚・視力・聴力は通常保たれる。Parkinson病の振戦は力を入れていないときに出る静止時の振戦で、動かすと小さくなる。Huntington病は、顔や四肢の速く不規則な動き（舞踏運動）が特徴で、常染色体優性遺伝（4番染色体のIT15遺伝子のCAG反復の異常な伸長）。",
+     "reference": "難病情報センター『筋萎縮性側索硬化症（指定難病2）』https://www.nanbyou.or.jp/entry/52、『パーキンソン病（指定難病6）』https://www.nanbyou.or.jp/entry/169、『ハンチントン病（指定難病8）』https://www.nanbyou.or.jp/entry/175（いずれも本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題86〜90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B087",
+     "title": "第55回 理学療法士国家試験 午後 第87問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/61",
+     "title": "多系統萎縮症(3)シャイ・ドレーガー症候群（指定難病17）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/52",
+     "title": "筋萎縮性側索硬化症（ALS）（指定難病2）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/169",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/175",
+     "title": "ハンチントン病（指定難病8）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1007/s12311-022-01453-w",
+     "title": "A Review on the Clinical Diagnosis of Multiple System Atrophy（Cerebellum 2023）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.aohep.2022.100757",
+     "title": "Current approaches to hepatic encephalopathy（Ann Hepatol 2022）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "どの選択肢も、実在する疾患と実在する症候の組合せに見えるため、つい迷う。症候を先に決めて（舞踏運動なら誰か、静止時振戦なら誰か）、疾患とつなぎ直すと間違えにくい。",
+   "memory_tip": "「症候→疾患」を一つずつ決めてから、問題の組合せと照らす。例：舞踏運動→Huntington、静止時振戦→Parkinson、線維束性収縮→ALS、羽ばたき振戦→肝性脳症。"
+  },
+  {
+   "no": 88,
+   "topic_tags": [
+    "神経内科学／視神経脊髄炎",
+    "神経内科学／脱髄・自己免疫疾患"
+   ],
+   "stem": "視神経脊髄炎で正しいのはどれか。",
+   "choices": [
+    "再発と寛解を繰り返す。",
+    "レム睡眠行動異常を生じる。",
+    "免疫不全状態で罹患しやすい。",
+    "JCウイルス感染により発症する。",
+    "抗コリンエステラーゼ薬で症状が改善する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "視神経脊髄炎（NMOSD）は、抗アクアポリン4（AQP4）抗体などが関わる自己免疫性の病気で、視神経炎と脊髄炎を再発と寛解を繰り返しながら起こす。再発のたびに症状が重くなりやすく、再発予防が大切。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ほとんどが再発型で、進行型はほとんどない。再発では視力障害や脊髄障害が重くなりやすいので、生涯にわたって再発を防ぐ治療が必要とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "レム睡眠行動異常は、夢の内容に合わせて体が動いてしまう睡眠障害。Parkinson病、Lewy小体型認知症、多系統萎縮症などのα-シヌクレイン病でよくみられ、視神経脊髄炎の症状ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視神経脊髄炎は、自分の抗体が中枢神経を攻撃する自己免疫の病気で、免疫不全が原因ではない。免疫が低下したときに起こりやすいのは、進行性多巣性白質脳症などの日和見感染である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "JCウイルスは、免疫が弱ったときに再活性化して脳の白質を侵し、進行性多巣性白質脳症（PML）を起こす。視神経脊髄炎の原因ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "抗コリンエステラーゼ薬は、神経筋接合部のアセチルコリンを増やす薬で、重症筋無力症の症状を改善する。視神経脊髄炎の急性期はステロイドパルス療法や血漿浄化療法、再発予防には免疫を調整する薬を使う。"
+     }
+    ],
+    "key_points": [
+     "視神経脊髄炎＝抗AQP4抗体が関わる自己免疫性疾患。重い視神経炎と脊髄炎を、再発と寛解を繰り返して起こす。",
+     "脊髄の病変は、MRIで3椎体以上にわたる長い病変が出やすい。",
+     "急性期はステロイドパルス療法（効かなければ血漿浄化療法）、再発予防は免疫抑制薬や抗体製剤。",
+     "選択肢2〜5は別の病気の話：RBD＝Parkinson病など、JCウイルス＝PML、抗コリンエステラーゼ薬＝重症筋無力症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "視神経脊髄炎（NMOSD）の特徴と治療",
+     "note": "AQP4抗体の発見で、従来『視神経脊髄型MS』とされていた病態の多くがNMOSDに含まれることが分かった。国内の患者は約6,500人で、MSよりも発症年齢が高めで、女性の割合が非常に高い。MSに比べて再発時の症状が重く、MSではほとんどみられない吃逆・嘔吐・傾眠が出ることもある。急性期はステロイドパルス療法が基本で、再発予防には経口ステロイド、免疫抑制薬、モノクローナル抗体製剤などが使われる。",
+     "reference": "難病情報センター『多発性硬化症／視神経脊髄炎（指定難病13）』（本文を確認）https://www.nanbyou.or.jp/entry/3806"
+    },
+    {
+     "topic": "NMOSDの治療（国際的な推奨）",
+     "note": "治療の柱は、急性の発作の治療と、再発予防の治療の二つ。AQP4抗体陽性のNMOSDに対しては、エクリズマブ、ラブリズマブ、イネビリズマブ、サトラリズマブの4つの予防的な免疫療法が、多くの地域で承認されている。",
+     "reference": "Kümpfel T, et al. J Neurol 2024（NEMOS推奨）https://doi.org/10.1007/s00415-023-11910-z（要約のみ確認）"
+    },
+    {
+     "topic": "進行性多巣性白質脳症（PML）とJCウイルス",
+     "note": "PMLは、多くの人が無症状で持っているJCウイルスが、細胞性免疫の低下したときに再活性化して起こる脳の感染症。抗ウイルス薬はなく、原因となっている免疫抑制を元に戻すことが生存の鍵になる。多発性硬化症に使うナタリズマブなどの治療で医原性のPMLが増えたことが知られている。",
+     "reference": "Cortese I, et al. Nat Rev Neurol 2021 https://doi.org/10.1038/s41582-020-00427-y（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題86〜90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B088",
+     "title": "第55回 理学療法士国家試験 午後 第88問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/3806",
+     "title": "多発性硬化症／視神経脊髄炎（指定難病13）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1007/s00415-023-11910-z",
+     "title": "Update on the diagnosis and treatment of NMOSD - Part II（J Neurol 2024）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41582-020-00427-y",
+     "title": "Progressive multifocal leukoencephalopathy and the spectrum of JC virus-related disease（Nat Rev Neurol 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41572-018-0016-5",
+     "title": "REM sleep behaviour disorder（Nat Rev Dis Primers 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2165/11593300-000000000-00000",
+     "title": "Treatment of myasthenia gravis: focus on pyridostigmine（Clin Drug Investig 2011）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "2・4・5は、それぞれ別の疾患（シヌクレイン病、PML、重症筋無力症）の特徴をそのまま並べたもの。視神経脊髄炎は「自己免疫」「再発と寛解」「視神経と脊髄」の3点を軸にすると、迷わない。",
+   "memory_tip": "視神経＋脊髄の2か所が、自己免疫で、再発を繰り返す、と覚える。免疫が弱って起こるPML（JCウイルス）とは正反対の仕組み。"
+  },
+  {
+   "no": 89,
+   "topic_tags": [
+    "神経内科学／筋ジストロフィー",
+    "神経内科学／筋強直性ジストロフィー"
+   ],
+   "stem": "筋強直性ジストロフィーで正しいのはどれか。",
+   "choices": [
+    "5歳までに発症する。",
+    "伴性劣性遺伝である。",
+    "顔面筋は侵されにくい。",
+    "ミオトニアがみられる。",
+    "認知機能は障害されない。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "筋強直性ジストロフィーの名前のとおり、筋が収縮したあとにゆるみにくいミオトニア（筋強直）がみられる。常染色体優性遺伝で、多くは成人期に発症し、顔面の筋も侵され、認知機能の障害も伴いうる。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "新生児期から症状が出る先天型や小児期に発症する型もあるが、多くは成人期の発症。5歳までに発症する、という言い方は典型ではない（幼児期発症の代表はDuchenne型）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "伴性（X連鎖）劣性遺伝は、Duchenne型・Becker型の遺伝形式。筋強直性ジストロフィーは常染色体優性遺伝で、世代を重ねるごとに発症が早く重くなる現象（表現促進）がある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面筋、側頭筋、咬筋が萎縮して、頬がこけた面長の顔つき（斧様顔貌）になる。顔面筋は侵されやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "筋が収縮したあとにゆるみにくくなるのが特徴。握った手をすぐ開けない（把握ミオトニア）、母指球を叩くと収縮が続く（叩打ミオトニア）がみられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "筋以外の多くの臓器も侵され、認知機能障害や知的な問題、日中の過眠などが出ることがある。『認知機能は障害されない』は誤り。"
+     }
+    ],
+    "key_points": [
+     "筋強直性ジストロフィーは常染色体優性遺伝（DMPK遺伝子のCTG反復の伸長）で、ミオトニアが特徴。",
+     "顔面筋・側頭筋・咬筋の萎縮（斧様顔貌）、遠位筋優位の筋力低下、白内障、心伝導障害、耐糖能異常など、全身の合併症が多い。",
+     "伴性劣性遺伝・幼児期発症・登攀性起立はDuchenne型。混ぜない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋ジストロフィーの病型と遺伝形式",
+     "note": "筋強直性ジストロフィーの遺伝形式は常染色体顕性（優性）遺伝で、臨床症状に筋強直現象がある。遠位筋、咀嚼筋、胸鎖乳突筋が優位に侵される。心伝導障害や不整脈が高頻度で、突然死の原因として大切。嚥下障害は病初期から出ることが多く、呼吸不全は肺活量が保たれていても起こりうるため、睡眠時の呼吸評価が大切とされる。",
+     "reference": "難病情報センター『筋ジストロフィー（指定難病113）』病気の解説（本文を確認）https://www.nanbyou.or.jp/entry/4522"
+    },
+    {
+     "topic": "DM1の発症年齢のちがい（先天型・小児型・成人型）",
+     "note": "1型（DM1）は、DMPK遺伝子の3'非翻訳領域のCTG反復の伸長によって起こり、世代を経るごとに重症化・若年発症する表現促進がある。先天型は最も重く、重い筋緊張低下や呼吸障害など、成人型とは全く違う症状で始まる。小児期に発症する型では、筋症状より発達の障害や学習の困難が問題になる。",
+     "reference": "石垣景子ほか 臨床神経学 2012 https://doi.org/10.5692/clinicalneurol.52.1264（要約のみ確認）"
+    },
+    {
+     "topic": "DM1は筋だけの病気ではない",
+     "note": "DM1は、ミオトニア、進行する筋力低下と筋萎縮のほか、認知機能の障害や心臓の異常を伴う多臓器の病気。異常に伸びたCUG反復を含むRNAが核に残り、RNA結合タンパク質の働きを乱すことが病態の中心と考えられている。DM1では遠位筋が主に侵され、2型では近位筋が主に侵される。",
+     "reference": "Matloka M, et al. Front Neurol 2018 https://doi.org/10.3389/fneur.2018.00361（要約のみ確認）、André LM, et al. Front Neurol 2018 https://doi.org/10.3389/fneur.2018.00368（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題86〜90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B089",
+     "title": "第55回 理学療法士国家試験 午後 第89問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/4522",
+     "title": "筋ジストロフィー（指定難病113）病気の解説（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.5692/clinicalneurol.52.1264",
+     "title": "先天型・小児期発症型の筋強直性ジストロフィーの臨床像とケア（臨床神経学 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fneur.2018.00368",
+     "title": "Abnormalities in Skeletal Muscle Myogenesis, Growth, and Regeneration in Myotonic Dystrophy（Front Neurol 2018）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.3389/fneur.2018.00361",
+     "title": "Cells of Matter - In Vitro Models for Myotonic Dystrophy（Front Neurol 2018）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "『筋ジストロフィー』と聞くと、Duchenne型（伴性劣性・幼児期発症）の特徴を当てはめたくなる。筋強直性ジストロフィーは遺伝形式も発症年齢も別で、全身の病気（認知機能・心臓・眼・内分泌）として覚える。",
+   "memory_tip": "筋強直（ミオトニア）＝握ったら手が開けない、顔は斧のように細長い、遺伝は常染色体優性、と3点セットで覚える。"
+  },
+  {
+   "no": 90,
+   "topic_tags": [
+    "内科学／先天性心疾患",
+    "循環器／心室中隔欠損症"
+   ],
+   "stem": "心室中隔欠損症で正しいのはどれか。",
+   "choices": [
+    "チアノーゼを生じる。",
+    "動脈管が開存している。",
+    "卵円孔の閉鎖不全である。",
+    "肺血流量は正常時よりも多くなる。",
+    "大動脈から肺動脈に直接血液が流れる。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "心室中隔欠損症は、左右の心室の壁（心室中隔）に穴があり、圧の高い左室から右室へ血液が流れ込む（左→右短絡）。この血液が再び肺へ送られるので、肺血流量は正常より増える。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "左→右短絡では、酸素の多い血液が右側へ流れるだけで、静脈血が全身に回ることはないので、基本的にチアノーゼは出ない（非チアノーゼ性）。肺高血圧が進んで右→左短絡に逆転したとき（Eisenmenger症候群）にチアノーゼが出る。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "動脈管が閉じずに残る病気は動脈管開存症で、別の疾患。心室中隔欠損症は心室の壁の欠損である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "卵円孔は胎児期に左右の心房の間にある孔。その閉鎖不全は心房レベルの短絡の話で、心室中隔欠損症とは別。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "左室から右室へ流れた血液は肺動脈へ送られ、肺に余分に血液が流れる。肺血流量が増えるため、肺静脈から血液を受ける左房・左室にも容量の負荷がかかる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "大動脈から肺動脈へ直接血液が流れるのは、動脈管が残った場合（動脈管開存症）。心室中隔欠損症では、左室から右室・肺動脈へ流れる。"
+     }
+    ],
+    "key_points": [
+     "心室中隔欠損症＝心室の壁の穴。左室→右室の左→右短絡で、肺血流量が増える。",
+     "初めはチアノーゼがない（非チアノーゼ性）。肺高血圧が進んで右→左短絡に逆転するとEisenmenger症候群となりチアノーゼが出る。",
+     "心房中隔欠損は心房の間、動脈管開存は大動脈と肺動脈の間、と欠損の場所で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "左→右短絡の心疾患（ASD・VSD・PDA）の共通点",
+     "note": "ASD（心房中隔欠損）・VSD（心室中隔欠損）・PDA（動脈管開存）・心内膜床欠損は、いずれも左→右短絡を起こす代表的な先天性心疾患。共通する要点は、肺への血流が増えること。肺血管抵抗と肺動脈圧が上がると、短絡の向きが逆になり（Eisenmenger症候群）、心不全につながる。",
+     "reference": "Kaye AD, et al. Middle East J Anaesthesiol 2012 https://pubmed.ncbi.nlm.nih.gov/23634560/（要約のみ確認）"
+    },
+    {
+     "topic": "左→右短絡の経過とフォロー",
+     "note": "左→右短絡は、先天性心疾患の中で最も多い。肺血流量が増えると、心腔の拡大、うっ血性心不全、肺高血圧、そして最終的にEisenmenger症候群に至りうる。紹介が遅れると、手術の危険が高くなったり、手術ができなくなったりするため、適切な時期の評価が大切とされる。",
+     "reference": "Vijayalakshmi IB. Indian J Pediatr 2015 https://doi.org/10.1007/s12098-015-1861-9（要約のみ確認）"
+    },
+    {
+     "topic": "Eisenmenger症候群とは",
+     "note": "もともと左→右短絡があった心疾患で、肺血流の増加が長く続くと肺血管の抵抗が高くなり、肺高血圧が進む。ある段階で短絡の向きが右→左に逆転し、静脈血が全身に回ってチアノーゼが出る。この状態をEisenmenger症候群という。国試では、『チアノーゼが出るのは逆転後』という点がよく問われる。",
+     "reference": "Kaye AD, et al. Middle East J Anaesthesiol 2012 https://pubmed.ncbi.nlm.nih.gov/23634560/（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200414-08seitou.pdf",
+     "title": "第55回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/55rigaku86-90national-examanation-pm/",
+     "title": "第55回（R2）理学療法士国家試験 午後問題86〜90（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/55-B090",
+     "title": "第55回 理学療法士国家試験 午後 第90問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23634560/",
+     "title": "Left-to-right cardiac shunt: perioperative anesthetic considerations（Middle East J Anaesthesiol 2012）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1007/s12098-015-1861-9",
+     "title": "Evaluation of Left to Right Shunts by the Pediatrician（Indian J Pediatr 2015）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "『先天性心疾患＝チアノーゼ』と思い込みやすいが、左→右短絡の心疾患（心室中隔欠損・心房中隔欠損・動脈管開存）は、初めはチアノーゼがない。また、心室・心房・動脈管の場所を取り違えた選択肢（2・3・5）に注意。",
+   "memory_tip": "穴の場所で名前が決まる：心室の穴＝心室中隔欠損、心房の穴＝心房中隔欠損、大動脈と肺動脈の間の管＝動脈管開存。左→右短絡なら肺への血流は増える。"
+  }
+ ]
+}

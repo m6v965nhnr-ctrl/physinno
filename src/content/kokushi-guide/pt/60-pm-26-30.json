@@ -1,0 +1,544 @@
+{
+ "prof": "pt",
+ "exam": 60,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "リハビリテーション医学／褥瘡",
+    "臨床医学総論／危険因子"
+   ],
+   "stem": "褥瘡の危険因子でないのはどれか。",
+   "choices": [
+    "低栄養",
+    "血圧の上昇",
+    "体動の減少",
+    "局所的な圧迫",
+    "骨の突出部位"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "褥瘡は、体重による圧迫で皮膚や皮下組織の血流が途絶え、酸素や栄養が届かなくなって起こる。低栄養・動けないこと・圧迫・骨の出っ張りはどれも危険因子だが、血圧の上昇は危険因子として挙げられていない。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "低栄養は危険因子。皮膚や皮下組織がもろくなり、できた傷も治りにくくなる。予防の基本は低栄養を避けることとされている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "血圧の上昇は、褥瘡の危険因子の一覧に入っていない。褥瘡の原因は、圧迫による局所の血流の低下である。（「血圧が高いと予防になる」とまで書く解説もあるが、それを示す公的な資料は確認できなかったので、ここでは「危険因子ではない」とだけ覚える。）"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体動の減少は危険因子。自分で寝返りなどの体位変換ができないと、同じ場所が長く圧迫され続ける。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "局所的な圧迫は、褥瘡のいちばん直接の原因。圧迫に加えて、摩擦やずれもくり返し加わると危険が高まる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "骨の突出部位は危険因子。仙骨部・踵部・大転子部など、骨が出ている所に圧が集中しやすい。"
+     }
+    ],
+    "key_points": [
+     "褥瘡の本体は「圧迫（＋摩擦・ずれ）による局所の血流低下」。",
+     "全身の危険因子：動けない（寝たきり・体動の減少）、低栄養、皮膚のもろさ（高齢・失禁や汗による湿潤・浮腫）。",
+     "局所の危険因子：圧迫、摩擦・ずれ、骨の突出。",
+     "血圧の上昇は危険因子として扱われない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "褥瘡の好発部位",
+     "note": "骨が突き出した部位は強く圧迫されるため、褥瘡ができやすい。仙骨部・踵部・大転子部などが代表。寝ている向きや姿勢によって、できやすい部位は変わるので、体位ごとに当たる骨を確認する。",
+     "reference": "日本褥瘡学会「褥瘡について」https://www.jspu.org/general/about/、PTカコモン 第60回午後第26問 https://st-toolbox.com/pt-kakomon/q/60-B026（解説サイト。部位名の例）"
+    },
+    {
+     "topic": "褥瘡予防の体位変換と体圧分散",
+     "note": "体位変換の間隔は、基本は2時間を超えない範囲とされ、粘弾性フォームマットレスや二層式エアマットレスなどを使う場合は4時間以内が目安とされる。骨の出っ張りがなく接触面の広い殿筋で体重を受ける「30度側臥位」も一つの方法（30度は目安）。自分で体位変換できない人には圧切替型のエアマットレスが勧められている。",
+     "reference": "日本褥瘡学会「褥瘡の予防について」https://www.jspu.org/general/prevention/"
+    },
+    {
+     "topic": "褥瘡と栄養の評価",
+     "note": "低栄養を避けることが予防の基本。評価には血清アルブミン値・体重減少率・食事摂取量（炎症や脱水がない場合）が使われ、SGA・MNA・CONUTなどの評価ツールもある。低栄養の人には、高エネルギー・高タンパク質の補給が勧められている。",
+     "reference": "日本褥瘡学会「褥瘡の予防について」https://www.jspu.org/general/prevention/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B026",
+     "title": "第60回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM026/",
+     "title": "60PM026｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jspu.org/general/about/",
+     "title": "褥瘡について（日本褥瘡学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jspu.org/general/prevention/",
+     "title": "褥瘡の予防について（日本褥瘡学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「血圧の変化は体に悪い」というイメージで2を危険因子と思い込まないこと。危険因子は「局所の血流が減る」方向のもので、血圧の上昇は一覧に入らない。",
+   "memory_tip": "褥瘡の危険因子は「動けない・栄養がない・皮膚が弱い・圧がかかる・骨が出ている」の5つの方向で整理する。どれにも当てはまらない選択肢が答え。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／整形外科テスト",
+    "整形外科学／腰椎椎間板ヘルニア"
+   ],
+   "stem": "腰椎椎間板ヘルニアの疼痛誘発テストはどれか。",
+   "choices": [
+    "Adsonテスト",
+    "Bragardテスト",
+    "Eichhoffテスト",
+    "Thomsenテスト",
+    "Yergasonテスト"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Bragardテストは、SLR（下肢伸展挙上）で痛みが出た角度から脚を少し下ろし、そこで足関節を背屈させて坐骨神経をもう一度引き伸ばす検査。同じ下肢痛が再現されれば、腰椎椎間板ヘルニアなどによる神経根の刺激を疑う。正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Adsonテストは胸郭出口症候群の検査。首を反らせて患側へ向け、深呼吸したときに橈骨動脈の脈が弱くなる・触れなくなれば陽性。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "SLRの変法。痛みが出た角度から少し下げて痛みを消し、足関節を背屈して坐骨神経を再び伸ばす。下肢痛が再現されれば陽性で、腰椎椎間板ヘルニアの疼痛誘発テストとして使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Eichhoffテストはde Quervain病（短母指伸筋・長母指外転筋の狭窄性腱鞘炎）の検査。母指を握り込んで手関節を尺屈し、手首の母指側（橈骨茎状突起部）の痛みが強くなれば陽性。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Thomsenテストは上腕骨外側上顆炎（テニス肘）の検査。肘を伸ばしたまま、検者の抵抗に逆らって手関節を背屈させ、肘の外側から前腕に痛みが出れば陽性。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Yergasonテストは上腕二頭筋長頭腱炎の検査。肘を90度曲げた位置で前腕の回外に抵抗を加え、結節間溝のあたりに痛みが出れば陽性。"
+     }
+    ],
+    "key_points": [
+     "腰椎椎間板ヘルニア（下位腰椎）の疼痛誘発：SLRテスト、Bragardテスト（SLR＋足関節背屈）。",
+     "Adson＝胸郭出口症候群、Eichhoff＝de Quervain病、Thomsen＝テニス肘、Yergason＝上腕二頭筋長頭腱炎。",
+     "検査名は「どの部位・どの疾患」とセットで覚える。上肢の検査が4つ、腰の検査が1つという構図を見抜く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸郭出口症候群の誘発テスト",
+     "note": "Adsonテストのほか、Wrightテスト（肩90度外転・外旋、肘90度屈曲で橈骨動脈の脈をみる）、Roosテスト（同じ肢位で手指の屈伸を3分続ける）、Edenテスト（胸を張り肩を後下方へ引く）がある。どれも腕神経叢や鎖骨下動脈の圧迫を再現する考え方。",
+     "reference": "日本整形外科学会「胸郭出口症候群」https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html"
+    },
+    {
+     "topic": "上腕骨外側上顆炎（テニス肘）のテスト",
+     "note": "Thomsenテスト、Chairテスト（肘伸展位で椅子を持ち上げる）、中指伸展テスト（肘伸展位で中指の伸展に抵抗）の3つが代表。どれも肘を伸ばした位置で手関節・手指の伸筋に負荷をかけ、肘の外側の痛みをみる。",
+     "reference": "日本整形外科学会「テニス肘（上腕骨外側上顆炎）」https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html"
+    },
+    {
+     "topic": "SLRとBragardの関係",
+     "note": "SLRは膝を伸ばしたまま下肢を挙げて、主にL4〜S1の神経根を引き伸ばす検査。Bragardは、SLRで出た痛みが本当に神経の伸張によるものかを、足関節背屈を加えて確かめる追加の手技として位置づけられる。痛みをいったん消してから再現させるのがポイント。",
+     "reference": "PTカコモン 第60回午後第27問 https://st-toolbox.com/pt-kakomon/q/60-B027（解説サイト。SLR・Bragardの方法の記載を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B027",
+     "title": "第60回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM027/",
+     "title": "60PM027｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/thoracic_outlet_syndrome.html",
+     "title": "胸郭出口症候群（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html",
+     "title": "テニス肘（上腕骨外側上顆炎）（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "Thomsen（テニス肘）とThomas（股関節屈曲拘縮）は名前が似ている。Eichhoffと似た検査にFinkelsteinもある。名前の響きだけで選ばない。",
+   "memory_tip": "Bragardは「SLRの続き」と考える。脚を挙げて痛い所から少し下げ、足首を反らせて痛みが戻るかを見る、という流れで覚える。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "評価学／参考可動域"
+   ],
+   "stem": "関節可動域測定（日本整形外科学会、日本リハビリテーション医学会基準1995年）に基づく関節角度測定の運動方向と参考可動域角度の組合せで正しいのはどれか。",
+   "choices": [
+    "頸部屈曲80度",
+    "胸腰部屈曲45度",
+    "肩伸展30度",
+    "股外転25度",
+    "足屈曲（底屈）60度"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "参考可動域角度は、胸腰部屈曲が45度で、選択肢2が正しい。頸部屈曲は60度、肩伸展は50度、股外転は45度、足関節底屈は45度である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸部屈曲（前屈）の参考可動域は60度。伸展（後屈）は50度。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "胸腰部屈曲（前屈）の参考可動域は45度で正しい。伸展（後屈）は30度、回旋は左右40度、側屈は左右50度。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩伸展（後方挙上）の参考可動域は50度。屈曲・外転は180度。30度は肩の水平伸展の値。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "股外転の参考可動域は45度。内転は20度。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節の底屈の参考可動域は45度。背屈は20度。"
+     }
+    ],
+    "key_points": [
+     "頸部：屈曲60・伸展50・回旋60・側屈50。",
+     "胸腰部：屈曲45・伸展30・回旋40・側屈50。",
+     "肩：屈曲180・伸展50・外転180・外旋60・内旋80。股：屈曲125・伸展15・外転45・内転20。足：背屈20・底屈45。",
+     "2022年の改訂で、足関節は「屈曲・伸展」を使わず「底屈・背屈」と呼ぶことになった（数値は1995年版と同じ）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸部・胸腰部の測定のきまり",
+     "note": "頸部の屈曲・伸展は、基本軸が肩峰を通る床への垂直線、移動軸が外耳孔と頭頂を結ぶ線で、原則として腰かけ座位で測る。胸腰部の屈曲・伸展は、基本軸が仙骨後面、移動軸が第1胸椎棘突起と第5腰椎棘突起を結ぶ線で、股関節の動きが入らないように行う。",
+     "reference": "日本リハビリテーション医学会・日本整形外科学会・日本足の外科学会「関節可動域表示ならびに測定法」（2022年4月改訂）体幹測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "肩関節の測定のきまり",
+     "note": "屈曲・伸展・外転の基本軸は肩峰を通る床への垂直線、移動軸は上腕骨。体幹や脊柱が動かないように固定し、外転は90度を超えたら前腕を回外するのが原則。水平屈曲135度・水平伸展30度は肩90度外転位で測る。",
+     "reference": "同（2022年4月改訂）上肢測定 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "足関節・足部の用語の改訂",
+     "note": "2022年4月の改訂で、足関節・足部の矢状面の運動は背屈・底屈と呼び、屈曲・伸展は使わないことになった。また内がえし・外がえしを前額面の運動、回外・回内を3平面の複合運動と定義し直した。この問題は1995年基準を指定しているので「足屈曲（底屈）」と書かれている。",
+     "reference": "同 改訂についての説明文（2021年10月）https://www.jarm.or.jp/member/document/kadou/01.pdf、総論 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B028",
+     "title": "第60回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM028/",
+     "title": "60PM028｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（2022年4月改訂）上肢・下肢・体幹測定表（日本リハビリテーション医学会ほか）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/01.pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂の説明文）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩の「伸展50度」と「水平伸展30度」を混同しやすい。また、頸部屈曲60度と胸腰部屈曲45度は、首と腰を取り違えると逆になる。",
+   "memory_tip": "体幹は「頸が大きく、胸腰は小さめ」と整理する。屈曲は頸60＞胸腰45、伸展は頸50＞胸腰30。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "神経内科学／Parkinson病",
+    "神経内科学／錐体路徴候と錐体外路徴候"
+   ],
+   "stem": "Parkinson病でみられるのはどれか。",
+   "choices": [
+    "痙縮",
+    "分回し歩行",
+    "姿勢反射障害",
+    "膝蓋腱反射亢進",
+    "Babinski反射陽性"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "Parkinson病は錐体外路（大脳基底核）の病気で、姿勢反射障害（姿勢保持障害）は主な運動症状の一つ。ほかの4つは錐体路（皮質脊髄路）の障害でみられる所見なので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "痙縮は錐体路障害の所見で、速く伸ばすほど抵抗が強くなり、急に抜ける（折りたたみナイフ現象）。Parkinson病でみられるのは筋強剛（固縮）で、速さによらず抵抗が続き、歯車様になることがある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "分回し歩行は、脳卒中後の片麻痺などで、膝が曲がりにくい痙性の脚を外側に弧を描くように振り出す歩き方。Parkinson病では、すり足・小刻み歩行、加速歩行、すくみ足がみられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "姿勢反射障害（姿勢保持障害）はParkinson病の主な運動症状の一つ。体の重心がずれたときに立て直せず、前や後ろへ倒れやすくなる。Hoehn-Yahr重症度分類ではⅢ度から現れる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "腱反射の亢進は錐体路障害の所見。Parkinson病では腱反射はふつう正常（振戦や強剛で出しにくいことはある）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "Babinski反射陽性（足底の伸展反応）は錐体路障害の所見。Parkinson病ではふつうみられない。"
+     }
+    ],
+    "key_points": [
+     "Parkinson病の主な運動症状：静止時振戦・筋強剛・無動（運動緩慢）・姿勢反射障害（姿勢保持障害）。",
+     "痙縮・腱反射亢進・Babinski反射陽性・分回し歩行は、錐体路（皮質脊髄路）障害側の所見。",
+     "姿勢反射障害はHoehn-Yahr Ⅲ度から。発症の初期から目立つときは、ほかの病気を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Hoehn-Yahr重症度分類と医療費助成",
+     "note": "Ⅰ度は一側性、Ⅱ度は両側性、Ⅲ度で姿勢反射障害が加わるが日常生活は介助なし、Ⅳ度は高度障害だが介助なしでどうにか歩ける、Ⅴ度は介助なしではベッドか車椅子。指定難病の医療費助成は、Hoehn-Yahr Ⅲ度以上かつ生活機能障害度2度以上が対象とされている。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/314"
+    },
+    {
+     "topic": "Parkinson病の歩行の特徴",
+     "note": "歩幅が小さくなり（小刻み歩行）、腕の振りが減る。歩くうちに歩みが速くなり歩幅がさらに縮む加速歩行（festination）は、突然足が出なくなるすくみ足の前ぶれとされる。重心が前後にずれると、前方突進や後方突進が起こる。",
+     "reference": "MSDマニュアル プロフェッショナル版「Parkinson Disease」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease、「Gait Disorders in Older Adults」https://www.msdmanuals.com/professional/geriatrics/gait-disorders-in-older-adults/gait-disorders-in-older-adults"
+    },
+    {
+     "topic": "Parkinson病の診断の考え方（指定難病）",
+     "note": "パーキンソニズム（典型的な左右差のある4〜6Hzの安静時振戦、または歯車様強剛・動作緩慢・姿勢反射障害のうち2つ以上）があり、脳のCT・MRIに特異的な異常がなく、原因となる薬物・毒物にさらされておらず、抗パーキンソン病薬で改善がみられることの4項目を満たすと確定とされる。",
+     "reference": "難病情報センター「パーキンソン病（指定難病6）」https://www.nanbyou.or.jp/entry/314"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B029",
+     "title": "第60回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM029/",
+     "title": "60PM029｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.nanbyou.or.jp/entry/314",
+     "title": "パーキンソン病（指定難病6）（難病情報センター）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+     "title": "Parkinson Disease（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/geriatrics/gait-disorders-in-older-adults/gait-disorders-in-older-adults",
+     "title": "Gait Disorders in Older Adults（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「筋緊張が高い」というだけで痙縮を選ばない。Parkinson病の筋緊張の亢進は筋強剛（固縮）で、痙縮とは別物。",
+   "memory_tip": "錐体路障害の4点セット（痙縮・腱反射亢進・Babinski陽性・分回し歩行）を一つのグループにまとめ、残った所見を錐体外路（Parkinson病）側と考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "評価学／健康関連QOL",
+    "評価学／SF-36"
+   ],
+   "stem": "SF-36の下位尺度に含まれないのはどれか。",
+   "choices": [
+    "活力",
+    "栄養状態",
+    "体の痛み",
+    "社会生活機能",
+    "全体的健康観"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "SF-36は健康関連QOLを測る36項目の質問票で、下位尺度は8つ（身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康）。栄養状態は含まれないので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "活力は8つの下位尺度の一つ（元気さ・疲れにくさを問う）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "栄養状態はSF-36の下位尺度にない。栄養は、体重やBMI、食事摂取量などの別の方法で評価する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体の痛みは8つの下位尺度の一つ（痛みの強さと、それによる生活への支障を問う）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "社会生活機能は8つの下位尺度の一つ（家族や友人とのつきあいなどが、体や心の問題でどれだけ妨げられたかを問う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "全体的健康観は8つの下位尺度の一つ。日本語版の正式名は「全体的健康感」で、問題文は「観」と書かれているが、同じ尺度を指す。"
+     }
+    ],
+    "key_points": [
+     "SF-36の下位尺度は8つ：身体機能、日常役割機能（身体）、体の痛み、全体的健康感、活力、社会生活機能、日常役割機能（精神）、心の健康。",
+     "各尺度は0〜100点で、点数が高いほど健康状態がよい。",
+     "身体的側面（PCS）と精神的側面（MCS）のサマリースコアにまとめられる（日本語版では役割／社会的側面（RCS）を加えた3つの方法もある）。",
+     "栄養・睡眠・経済状態などの尺度はない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "SF-36の点数の付け方",
+     "note": "各項目の回答を0〜100点に置き換え、尺度ごとにまとめて尺度の得点にする。どの尺度も点数が高いほど良い状態を表す。日本語版の採点には、標準化された計算方法（Web版の採点システム）を使う。",
+     "reference": "RAND「Scoring Instructions for 36-Item Short Form Survey」https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html（RAND-36版の説明）、iHope International「SF-36v2」https://www.qualitest.jp/qol/sf36.html"
+    },
+    {
+     "topic": "SF-36の8つの下位尺度の項目数",
+     "note": "RAND-36（SF-36と同じ36項目を使う版）では、身体機能10項目、日常役割機能（身体）4項目、日常役割機能（精神）3項目、活力4項目、心の健康5項目、社会生活機能2項目、体の痛み2項目、全体的健康感5項目。残る1項目は「1年前と比べた健康状態の変化」で、8尺度には入らない。",
+     "reference": "RAND「Scoring Instructions for 36-Item Short Form Survey」https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html"
+    },
+    {
+     "topic": "SF-36のサマリースコア",
+     "note": "8つの下位尺度は、身体的側面のサマリースコア（PCS）と精神的側面のサマリースコア（MCS）にまとめられる。日本語版では2011年に、役割／社会的側面のサマリースコア（RCS）を加えた3コンポーネントの方法も作られた。下位尺度の得点を出すには、その尺度の項目すべてを使う必要がある。",
+     "reference": "iHope International「SF-36v2」https://www.qualitest.jp/qol/sf36.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken08_09/dl/PT_seitou.pdf",
+     "title": "第60回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/60rigaku26-30national-expmanation-pm/",
+     "title": "第60回（R7）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/60-B030",
+     "title": "第60回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/60PM030/",
+     "title": "60PM030｜第60回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.qualitest.jp/qol/sf36.html",
+     "title": "SF-36v2（iHope International：日本語版の管理団体）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form/scoring.html",
+     "title": "Scoring Instructions for 36-Item Short Form Survey（RAND）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「活力」や「全体的健康観」はQOLの尺度らしくない言葉に見えるが、どちらも正式な下位尺度。栄養状態のように、それらしく聞こえる「健康の要素」でも尺度にないものがある。",
+   "memory_tip": "8尺度は「身体の4つ（身体機能・役割（身体）・痛み・全体的健康感）」と「心の4つ（活力・社会生活機能・役割（精神）・心の健康）」に分けて覚える。"
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "prof": "pt",
+ "exam": 58,
+ "session": "pm",
+ "from": 26,
+ "to": 30,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230524-08_09.html",
+ "questions": [
+  {
+   "no": 26,
+   "topic_tags": [
+    "救急医学／一次救命処置（BLS）",
+    "臨床医学総論／胸骨圧迫"
+   ],
+   "stem": "救急措置で正しいのはどれか。",
+   "choices": [
+    "傷病者を発見した場合は一目散に駆け寄る。",
+    "傷病者の体をゆすって反応の有無を確認する。",
+    "応援者への最初の依頼はAEDの手配である。",
+    "気道異物を探してから胸骨圧迫を開始する。",
+    "胸骨圧迫は100～120回/分を目安に行う。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "胸骨圧迫は1分間に100～120回のテンポで行う。JRC蘇生ガイドライン2020のBLSの基本数値そのものなので、正答は5。ほかの選択肢は、手順の順番や方法がガイドラインと違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "最初にするのは周囲の安全の確認。車の往来や煙などがあれば、救助者自身の安全を優先し、近づかずに消防・警察を待つこともある。救助者が新たな傷病者にならないことが大切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "反応は、肩を軽くたたきながら大声で呼びかけて確かめる。体をゆすると、首や背骨のけがを悪化させるおそれがある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大声で応援を呼び、周りの人に「119番通報」と「AEDの手配（近くにあれば）」の両方を頼む。AEDだけを頼むのでは救急隊が呼ばれない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "反応がなく、普段どおりの呼吸がない（または判断に迷う）なら、すぐに胸骨圧迫を始める。異物を探していると圧迫の開始が遅れる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "胸骨圧迫のテンポは100～120回/分。成人では深さは約5cm（6cmを超えない）、圧迫の後は胸を元の高さまで戻す。"
+     }
+    ],
+    "key_points": [
+     "市民のBLSの順番：安全確認 → 肩をたたいて呼びかけ（反応の確認） → 119番通報とAEDの手配 → 呼吸の確認（10秒以内） → 胸骨圧迫。",
+     "胸骨圧迫：胸骨の下半分を、深さ約5cm（6cmを超えない）、100～120回/分、毎回胸を元に戻す。",
+     "普段どおりの呼吸がない、または迷うときは、ためらわずに胸骨圧迫を始める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "呼吸の確認と心停止の判断",
+     "note": "呼吸の確認は胸と腹の動きを見て10秒以内に行う。しゃくりあげるような途切れ途切れの呼吸は「普段どおりの呼吸」ではなく、心停止のサインとして扱う。判断に迷うときも胸骨圧迫を始めてよい。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "119番通報と通信指令員の口頭指導",
+     "note": "119番通報をすると、通信指令員から心停止の判断とCPRのやり方の口頭指導を受けられる。電話のスピーカー機能を使えば、指導を聞きながら圧迫を続けられる。反応の有無に迷った場合も通報してよい。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    },
+    {
+     "topic": "胸骨圧迫の質",
+     "note": "質の高い胸骨圧迫とは、正しい部位（胸骨の下半分）・深さ（約5cm、6cmを超えない）・テンポ（100～120回/分）・圧迫解除（胸を完全に戻す）・中断を最小にすること。救助者が複数いれば、互いに質を確かめ合い、疲れる前に交代する。",
+     "reference": "JRC蘇生ガイドライン2020 第1章 一次救命処置 https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B026",
+     "title": "第58回PT国試 午後第26問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+     "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（日本蘇生協議会）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "「AEDの手配」も正しい行動の一部なので○に見えるが、応援者に頼むのは119番通報とAEDの両方。「最初の依頼はAED」という言い切りが誤り。",
+   "memory_tip": "テンポは「100から120」。少なすぎても速すぎても質が落ちる、と幅で覚える。順番は「安全 → 反応 → 通報とAED → 呼吸 → 圧迫」。"
+  },
+  {
+   "no": 27,
+   "topic_tags": [
+    "評価学／徒手筋力テスト（MMT）",
+    "評価学／膝関節の検査肢位"
+   ],
+   "stem": "Danielsらの徒手筋力テストの検査肢位において、膝関節の伸展と屈曲が同じになる段階はどれか。",
+   "choices": [
+    "段階1",
+    "段階2",
+    "段階3",
+    "段階4",
+    "段階5"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "Danielsらの方法では、段階2は重力の影響を除くため、膝の伸展も屈曲も側臥位で、ベッド面と平行に動かして検査する。両方の肢位が同じになるのは段階2だけなので、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "段階1（と0）は収縮を触って確かめる段階。膝伸展は背臥位で大腿四頭筋を、膝屈曲は腹臥位でハムストリングスを触れるため、肢位が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "段階2は重力を除いた運動を見る段階。伸展・屈曲とも側臥位で、検査する脚を下にして水平面で膝を動かすため、肢位が同じになる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "段階3は重力に逆らって動かす段階。膝伸展は座位（端座位）、膝屈曲は腹臥位で行うので、肢位が違う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "段階4は段階3と同じ肢位（伸展は座位、屈曲は腹臥位）で抵抗を加える。肢位は違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "段階5も段階3・4と同じ肢位で最大の抵抗を加える。伸展は座位、屈曲は腹臥位で、肢位は違う。"
+     }
+    ],
+    "key_points": [
+     "段階3以上は「重力に逆らう向き」に動かせる肢位を選ぶ：膝伸展＝座位、膝屈曲＝腹臥位。",
+     "段階2は重力を除いた水平面の運動：膝の伸展・屈曲はどちらも側臥位。",
+     "段階1・0は触診：膝伸展は背臥位、膝屈曲は腹臥位。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MMTの段階の意味",
+     "note": "段階5・4は抵抗に打ち勝てる強さ、段階3は重力に逆らって全可動域を動かせる、段階2は重力を除けば全可動域を動かせる、段階1は収縮が触れるが関節は動かない、段階0は収縮もない。段階3が「抵抗を加えるかどうか」の分かれ目になる。",
+     "reference": "PTカコモン 第58回午後第27問の解説 https://st-toolbox.com/pt-kakomon/q/58-B027（国試解説サイト。公的資料では未確認）"
+    },
+    {
+     "topic": "膝関節の主な筋と神経",
+     "note": "膝の伸展は大腿四頭筋（大腿神経）、屈曲はハムストリングス（主に坐骨神経）。ISNCSCIでは膝伸筋がL3の主要筋とされ、脊髄損傷の運動レベル判定にも使う。",
+     "reference": "Myotome（Wikipedia英語版）https://en.wikipedia.org/wiki/Myotome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B027",
+     "title": "第58回PT国試 午後第27問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Myotome",
+     "title": "Myotome（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "段階3〜5は「同じ肢位で抵抗だけ変える」ので、伸展どうし・屈曲どうしは同じ肢位になる。問われているのは「伸展と屈曲の間で」肢位が同じになる段階である点を読み違えない。",
+   "memory_tip": "重力に逆らう段階（3〜5）は、運動の向きごとに肢位が変わる。重力を除く段階2は、どちらも横向き（側臥位）でそろう、と重力の向きで考える。"
+  },
+  {
+   "no": 28,
+   "topic_tags": [
+    "評価学／意識障害（GCS）",
+    "神経内科学／意識レベルの評価"
+   ],
+   "stem": "GCSの評定で正しいのはどれか。",
+   "choices": [
+    "E2は痛み刺激で眼を開ける。",
+    "E3は自発的に眼を開けている。",
+    "V4は日時や場所を言うことができる。",
+    "M4は痛み刺激に対して手を払いのける。",
+    "M5は指示に従って手を動かせる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "GCSのE2は「痛み（圧迫）刺激で開眼する」なので、1が正しい。ほかの選択肢は、どれも一段上の点数の内容を書いたひっかけになっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "E2は、呼びかけでは開かず、痛み（圧迫）刺激を加えると眼を開ける状態。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "自発的に眼を開けているのはE4。E3は呼びかけ（音・声）で眼を開ける状態。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "日時や場所を正しく言える（見当識がある）のはV5。V4は会話はできるが見当識が混乱している状態（混乱した会話）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "痛みの場所に手をもっていき払いのけるのはM5（疼痛部位の認識）。M4は痛み刺激から手足を引っ込める逃避的な屈曲。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "指示に従って手を動かせるのはM6。M5は痛み刺激の場所に手をもっていく反応。"
+     }
+    ],
+    "key_points": [
+     "E（開眼）は4段階：4自発、3呼びかけ、2痛み（圧迫）、1なし。",
+     "V（言語）は5段階：5見当識あり、4混乱した会話、3不適当な言葉、2理解できない音声、1なし。",
+     "M（運動）は6段階：6命令に従う、5疼痛部位に手をもっていく、4逃避屈曲、3異常屈曲（除皮質）、2伸展（除脳）、1なし。合計3〜15点。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "GCSの英語表記の変化",
+     "note": "現在の公式な表記では、開眼は Spontaneous／To sound／To pressure／None、運動は Obey commands／Localising／Normal flexion／Abnormal flexion／Extension／None。日本語の教科書では「呼びかけで開眼」「痛み刺激で開眼」「逃避屈曲」などと訳されることが多い。",
+     "reference": "Glasgow Coma Scale 公式サイト https://www.glasgowcomascale.org/"
+    },
+    {
+     "topic": "異常屈曲と伸展（姿勢）",
+     "note": "M3の異常屈曲は除皮質硬直に、M2の伸展は除脳硬直にあたる。除脳硬直は脳幹の障害を示し、より重い状態と考える。",
+     "reference": "Glasgow Coma Scale（Wikipedia英語版）https://en.wikipedia.org/wiki/Glasgow_Coma_Scale"
+    },
+    {
+     "topic": "JCSとの違い",
+     "note": "日本では、覚醒の程度で3群（I・II・III）に分け、それぞれ3段階にするJCS（Japan Coma Scale）もよく使う。GCSは点数が大きいほど意識がよく、JCSは数字が大きいほど意識が悪い、と向きが逆になる。",
+     "reference": "Glasgow Coma Scale（Wikipedia英語版）https://en.wikipedia.org/wiki/Glasgow_Coma_Scale（GCS部分のみ確認。JCSの定義は教科書で確認すること）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B028",
+     "title": "第58回PT国試 午後第28問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glasgow_Coma_Scale",
+     "title": "Glasgow Coma Scale（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.glasgowcomascale.org/",
+     "title": "Glasgow Coma Scale 公式サイト",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "誤りの選択肢2〜5は、すべて「一段上の点数」の内容を当てはめている。E3・V4・M4・M5の正しい内容を言えるようにしておく。",
+   "memory_tip": "どの項目も「いちばん上が正常」。E4・V5・M6がそれぞれの満点で、そこから一つずつ下がっていく、と上から順に並べて覚える。"
+  },
+  {
+   "no": 29,
+   "topic_tags": [
+    "運動療法学／脊髄損傷の歩行",
+    "装具学／短下肢装具・長下肢装具"
+   ],
+   "stem": "脊髄損傷者（完全麻痺）が両側の短下肢装具と杖によって安全に屋外歩行が可能となる最も上位の機能残存レベルはどれか。",
+   "choices": [
+    "Th6",
+    "Th10",
+    "L2",
+    "L4",
+    "S1"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "短下肢装具は足首しか支えないので、膝は自分の大腿四頭筋で伸ばして支える必要がある。膝伸筋（L3）が働くL4残存なら、両側短下肢装具と杖で屋外歩行ができ、選択肢の中で最も上位のレベルなので正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Th6では腹筋の多くと下肢の筋が働かない。歩くなら長下肢装具などが必要で、訓練としての歩行にとどまり、移動の主な手段は車椅子。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Th10では腹筋は働くが下肢の筋は働かない。長下肢装具と松葉杖（ロフストランド杖など）での歩行が目標で、短下肢装具だけでは膝を支えられない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "L2では股関節の屈曲はできるが、膝伸展（L3）が十分でなく膝折れする。歩くには膝を固定する長下肢装具が必要。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "L4では大腿四頭筋が働き、膝を伸ばして支えられる。足関節の底屈筋（S1）などは働かず足部が不安定なので、両側の短下肢装具で足部を支え、杖を併用すれば屋外歩行ができる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "S1はL4より下のレベルで、歩行能力はさらに高い。問題は条件を満たす「最も上位」のレベルを問うているので、L4がより適切。"
+     }
+    ],
+    "key_points": [
+     "短下肢装具で歩くには、膝を自分で伸ばして支えられること（大腿四頭筋、L3の主要筋）が必要。",
+     "胸髄〜L2レベルは、膝を固定する長下肢装具と杖（松葉杖）が必要で、実用的な屋外移動は車椅子が中心。",
+     "主要筋：L2股関節屈曲、L3膝伸展、L4足関節背屈、L5母趾伸展、S1足関節底屈。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脊髄損傷のレベル別の歩行の目安",
+     "note": "米国の脊髄損傷の臨床ガイドラインでは、T10〜L1は長下肢装具（KAFO）とロフストランド杖や歩行器で「一部介助〜自立」の歩行、L2〜S5は長下肢装具または短下肢装具と杖で「自立〜一部介助」の歩行が見込まれるとしている。L2〜S5をひとまとめにしているので、どのレベルで短下肢装具になるかは、膝の筋が働くかで判断する。",
+     "reference": "Consortium for Spinal Cord Medicine「Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals」（PVA）https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf"
+    },
+    {
+     "topic": "ISNCSCIの主要筋（下肢）",
+     "note": "脊髄損傷の運動レベルは主要筋で決める。下肢はL2股関節屈曲、L3膝伸展、L4足関節背屈、L5長趾伸筋（母趾伸展）、S1足関節底屈。運動レベルは、筋力3以上の最も下の主要筋で、その上がすべて5であるレベルとする。",
+     "reference": "ISNCSCI Worksheet 2019（ASIA／ISCoS）https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf（L3膝伸筋・L5長趾伸筋を確認）、Myotome（Wikipedia英語版）https://en.wikipedia.org/wiki/Myotome（L2股関節屈曲・L4足関節背屈・S1底屈を確認）"
+    },
+    {
+     "topic": "二分脊椎のSharrard分類との関係",
+     "note": "二分脊椎（脊髄髄膜瘤）では、Sharrard分類で麻痺レベルと移動能力を対応させる。L3〜L4の群で長下肢装具または短下肢装具と杖の歩行、L5で短下肢装具での自立歩行、などとされる。外傷性の脊髄損傷とは別の分類だが、「膝が使えるかで装具が変わる」という考え方は共通している。",
+     "reference": "明日へブログ 第58回午後26〜30の解説 https://asitahe.com/58rigaku26-30national-expmanation-pm/（国試解説サイト。公的資料では未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B029",
+     "title": "第58回PT国試 午後第29問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pva.org/wp-content/uploads/2021/09/cpg_outcomes-following-traumatic-sci.pdf",
+     "title": "Outcomes Following Traumatic Spinal Cord Injury: Clinical Practice Guidelines for Health-Care Professionals（Consortium for Spinal Cord Medicine／PVA）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://asia-spinalinjury.org/wp-content/uploads/2019/10/ASIA-ISCOS-Worksheet_10.2019_PRINT-Page-1-2.pdf",
+     "title": "ISNCSCI Worksheet 2019（ASIA／ISCoS）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Myotome",
+     "title": "Myotome（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「最も上位」は、損傷レベルが一番高い（頭側）という意味。S1でも短下肢装具と杖で歩けるが、条件を満たす中でいちばん上のレベルを選ぶ。",
+   "memory_tip": "膝が止まるか（大腿四頭筋が働くか）で装具の長さが決まる。膝が止まらない→長下肢装具、膝が止まる→短下肢装具、と考える。"
+  },
+  {
+   "no": 30,
+   "topic_tags": [
+    "生理学／血圧",
+    "内科学／足関節上腕血圧比（ABI）"
+   ],
+   "stem": "健常成人の血圧で正しいのはどれか。",
+   "choices": [
+    "Korotkoff音が聞こえなくなった時点での圧を収縮期血圧とする。",
+    "触診法では聴診法に比べて収縮期血圧が高く測定される。",
+    "平均血圧は拡張期血圧に脈圧の1/3を加えて求める。",
+    "足関節上腕血圧比の基準値は0.75～0.9である。",
+    "収縮期血圧は朝より夕方の方が低くなる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "平均血圧は「拡張期血圧＋脈圧の1/3」で求めるので、3が正しい。心臓の1拍のうち拡張期のほうが長いため、平均血圧は拡張期血圧に近い値になる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "カフの圧を下げていき、Korotkoff音が聞こえ始めた時点の圧が収縮期血圧。音が聞こえなくなった時点は拡張期血圧。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "触診法は、脈が触れ始めた圧を読むので、聴診法より収縮期血圧がやや低く出るとされる。触診法では拡張期血圧は測れない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "平均血圧＝拡張期血圧＋（収縮期血圧−拡張期血圧）÷3。例えば120/80mmHgなら、80＋40÷3で約93mmHg。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ABIの基準値（正常）は1.00〜1.40。0.91〜0.99は境界、0.90以下は異常低値で末梢動脈疾患を疑う。0.75〜0.9は低い範囲で、基準値ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "公式の正答では誤り。血圧には日内変動があり、睡眠中に最も低く、起床とともに上がる。ただし朝と夕方のどちらが高いかは、資料によって説明が違う（下の注意を参照）。"
+     }
+    ],
+    "key_points": [
+     "平均血圧＝拡張期血圧＋脈圧/3（脈圧＝収縮期血圧−拡張期血圧）。",
+     "聴診法：音が聞こえ始めた圧＝収縮期、聞こえなくなった圧＝拡張期。触診法は収縮期だけ、やや低めに出る。",
+     "ABIの正常値は1.00〜1.40、0.90以下で末梢動脈疾患を疑う。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ABI（足関節上腕血圧比）の判定",
+     "note": "ABIは足首の収縮期血圧を上腕の収縮期血圧で割った値。日本のガイドラインでは、1.00〜1.40が正常、0.91〜0.99が境界、0.90以下が異常低値（主幹動脈の狭窄・閉塞を疑う）、1.40より高い値は動脈の強い石灰化を疑う。",
+     "reference": "日本循環器学会／日本血管外科学会「2022年改訂版 末梢動脈疾患ガイドライン」https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf"
+    },
+    {
+     "topic": "血圧の日内変動",
+     "note": "血圧は24時間のリズムで変動し、夜の睡眠中に最も低い。英語版の百科事典では「早朝と夕方に高く、夜に低い」と説明されており、朝と夕方の比べ方は資料によって違う。国試では「睡眠中が最も低い」を確実に押さえる。",
+     "reference": "Blood pressure（Wikipedia英語版）https://en.wikipedia.org/wiki/Blood_pressure"
+    },
+    {
+     "topic": "Korotkoff音と測定法",
+     "note": "Korotkoff音は、カフで圧迫された動脈に血液が流れ始めるときの乱流の音。最初に聞こえた圧が収縮期、音が消えた圧（第5点）が拡張期。触診法は収縮期の目安を得る方法で、拡張期は測れない。",
+     "reference": "Blood pressure measurement（Wikipedia英語版）https://en.wikipedia.org/wiki/Blood_pressure_measurement"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2023/siken08_09/dl/PT_seitou.pdf",
+     "title": "第58回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/58rigaku26-30national-expmanation-pm/",
+     "title": "第58回（R5）理学療法士国家試験 解説【午後問題26～30】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/58-B030",
+     "title": "第58回PT国試 午後第30問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+     "title": "2022年改訂版 末梢動脈疾患ガイドライン（日本循環器学会／日本血管外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Blood_pressure",
+     "title": "Blood pressure（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Blood_pressure_measurement",
+     "title": "Blood pressure measurement（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "hold",
+   "trap": "選択肢5は「朝より夕方が低い」かどうかについて、解説資料によって説明が食い違っている。この問題は、平均血圧の式（選択肢3）を確実に○と言えるかで解くのが安全。ABIの正常値も、古い資料では「1.0〜1.29」などと書かれていることがあるが、現在の日本のガイドラインは1.00〜1.40。",
+   "memory_tip": "平均血圧は「下（拡張期）に、差（脈圧）の3分の1を足す」。拡張期が長いので、平均は下寄りになる、と理由とセットで覚える。"
+  }
+ ]
+}

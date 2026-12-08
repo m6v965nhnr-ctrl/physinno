@@ -1,0 +1,539 @@
+{
+ "prof": "pt",
+ "exam": 53,
+ "session": "am",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "理学療法評価学／変形性股関節症の術前評価",
+    "運動学／跛行（Duchenne歩行）"
+   ],
+   "stem": "68歳の女性。変形性股関節症。発症して10年が経過し、右人工股関節全置換術を施行することとなった。術前評価として歩行分析を行ったところ、右立脚期にDuchenne歩行が観察された。この患者に行う検査として重要度が低いのはどれか。",
+   "choices": [
+    "筋力検査",
+    "形態計測",
+    "疼痛検査",
+    "反射検査",
+    "関節可動域検査"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "Duchenne歩行は、立脚している側へ体幹を傾ける跛行で、股関節外転筋の弱さ、痛み、可動域制限、脚長差など股関節まわりの問題で起こる。神経の障害を疑う情報はないので、重要度が低いのは4の反射検査。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "重要度は高い。Duchenne歩行では、まず立脚側（右）の股関節外転筋（中殿筋など）の筋力低下を確かめる。術後の目標を立てる基準にもなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "重要度は高い。変形性股関節症が進むと骨の変形で脚の長さに左右差が出ることがあり、跛行に関わる。脚長や周径は術前に測っておく。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "重要度は高い。痛みは変形性股関節症の中心となる症状で、体幹を傾けて股関節の負担を減らす原因にもなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "重要度が低い（これが答え）。腱反射などの反射検査は、主に神経系の障害を調べる検査。この症例には神経の障害を疑う情報がなく、跛行の原因は股関節にあると考えられる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "重要度は高い。股関節の可動域制限は歩き方や日常生活（靴下の着脱、足の爪切りなど）に影響する。内転できる角度が小さいことも、体幹を傾ける跛行に関係する。"
+     }
+    ],
+    "key_points": [
+     "Duchenne歩行＝立脚側へ体幹を傾ける。体の重心を股関節に近づけて、外転筋の負担を減らす。",
+     "原因は筋力低下だけではない。痛み、股関節の内転制限、脚長差、骨の変形なども関わる。",
+     "変形性股関節症の術前評価は、痛み・可動域・筋力・脚長が柱。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Duchenne徴候とTrendelenburg徴候",
+     "note": "どちらも中殿筋の筋力低下でみられる。Duchenne徴候は体幹を立脚側へ傾け、遊脚側の骨盤が上がる姿勢。Trendelenburg徴候は遊脚側の骨盤が下がる。体幹を股関節に近づけるとてこの腕（モーメントアーム）が短くなり、外転筋に必要な力が小さくなる。",
+     "reference": "佐藤久友ほか「バイオメカニクスで考える理学療法」Jpn J Rehabil Med 2021 https://www.jstage.jst.go.jp/article/jjrmc/58/8/58_58.919/_pdf"
+    },
+    {
+     "topic": "内転制限でも体幹は傾く",
+     "note": "股関節の手術後で杖なし歩行ができる21名を調べた報告では、Duchenne跛行のある群は股関節の内転角度が小さく、外転筋力には有意な差がなかった。見た目が同じ跛行でも原因は違うことがある。少人数の学会抄録なので、参考として覚える。",
+     "reference": "股関節内転制限および外転筋力が跛行に及ぼす影響について（理学療法学Supplement 2011、抄録） https://www.jstage.jst.go.jp/article/cjpt/2011/0/2011_Cd0839/_article/-char/ja/"
+    },
+    {
+     "topic": "変形性股関節症の症状と診断",
+     "note": "初めは立ち上がりや歩き始めに脚の付け根が痛み、進むと持続する痛みや夜間の痛みが出ることがある。足の爪切りや靴下をはく動作が難しくなる。診断は診察と単純X線で、関節の隙間の狭まり、軟骨下骨の硬化、骨棘などをみる。",
+     "reference": "日本整形外科学会「変形性股関節症」 https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A001",
+     "title": "第53回PT国試 午前第1問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=801",
+     "title": "第53回理学療法士国家試験 午前1（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrmc/58/8/58_58.919/_pdf",
+     "title": "バイオメカニクスで考える理学療法（Jpn J Rehabil Med 2021;58:919-）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/cjpt/2011/0/2011_Cd0839/_article/-char/ja/",
+     "title": "股関節内転制限および外転筋力が跛行に及ぼす影響について（抄録）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html",
+     "title": "変形性股関節症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/25492583",
+     "title": "Relationship between physical impairments and movement patterns during gait in patients with end-stage hip osteoarthritis（J Orthop Res 2015、要約のみ確認）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「重要度が低い」を選ぶ問題。反射検査が不要という意味ではなく、この症例の情報からは優先度が低い、という判断。しびれや筋力低下の分布など、神経の障害を疑う所見があれば話は変わる。",
+   "memory_tip": "跛行の原因を股関節まわりで順に考える。力（筋力）、痛み、動く範囲（可動域）、長さ（脚長）。どれにも当てはまらないのが反射。"
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "内科学／心電図（不整脈）",
+    "理学療法評価学／モニター心電図の読み方"
+   ],
+   "stem": "心電図（別冊No.1 ①～⑤）を別に示す。心電図と所見の組合せで正しいのはどれか。2つ選べ。",
+   "choices": [
+    "① ── 心房細動",
+    "② ── 洞性徐脈",
+    "③ ── 心室性期外収縮",
+    "④ ── 心房性期外収縮",
+    "⑤ ── 発作性上室性頻拍"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（③心室性期外収縮）と4（④心房性期外収縮）。早く出た拍のQRSが幅広く変形していれば心室性、ふだんと同じ形で幅が狭ければ心房性（上室性）と考える。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心房細動ではない。①は幅の広いQRSが毎分130回前後で6拍続いて自然に止まり、そのあと約60回/分の規則的な調律になっている。形としては非持続性心室頻拍にあたる（資料により上室性の頻拍とする説明もあるが、幅の広いQRSの頻拍は、否定できるまで心室頻拍として扱う）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "洞性徐脈ではなく心房細動の所見。はっきりしたP波がなく基線が細かく揺れ、RR間隔がばらばら。脈も遅くなく、毎分100回を超える速さ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "正しい。P波が先行しない、幅が広く変形したQRSが予定より早く出ている（図で下向きに深く振れている2つの拍）。そのあとに休止期がある。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "正しい。ふだんと同じ形の幅の狭いQRSが、予定より早く1拍出ている。心房（心室より上）で早く興奮が起き、いつもの道を通って心室に伝わった形。早く出たP波は、この図では見分けにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "発作性上室性頻拍ではない。⑤は毎分50回前後の遅い脈。P波はQRSより速い間隔で規則的に出て、QRSとの間隔が毎回違う。P波とQRSが無関係に出る第3度（完全）房室ブロックの所見。"
+     }
+    ],
+    "key_points": [
+     "心房細動：P波がない、基線が細かく揺れる（f波）、RR間隔が全く不規則。",
+     "心室性期外収縮：P波なしで幅の広いQRSが早く出る。心房性期外収縮：幅の狭い同じ形のQRSが早く出る。",
+     "発作性上室性頻拍：突然始まり突然止まる、規則的で速い（120〜250回/分）、原則として幅の狭いQRS。",
+     "第3度房室ブロック：P波とQRSがそれぞれのリズムで出て、脈は遅い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "期外収縮のあとの休止期",
+     "note": "心室性期外収縮のあとは、典型的には完全代償性休止期になる（期外収縮をはさむ前後の拍の間隔が、ふだんのRR間隔の約2倍）。心房性期外収縮は洞結節のリズムがリセットされるため、休止期は完全代償性より短いのが基本。",
+     "reference": "MSDマニュアル プロフェッショナル版「心室性期外収縮」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%8A%E3%82%88%E3%81%B3%E4%BC%9D%E5%B0%8E%E9%9A%9C%E5%AE%B3/%E5%BF%83%E5%AE%A4%E6%80%A7%E6%9C%9F%E5%A4%96%E5%8F%8E%E7%B8%AE%EF%BC%88vpb%EF%BC%89 、「異所性上室調律」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%AE%E5%90%84%E8%AB%96/%E7%95%B0%E6%89%80%E6%80%A7%E4%B8%8A%E5%AE%A4%E8%AA%BF%E5%BE%8B"
+    },
+    {
+     "topic": "心室頻拍の分類",
+     "note": "心室の拍が3拍以上続き、速いもの（毎分120回以上。100回以上とする考えもある）が心室頻拍。30秒未満で止まれば非持続性、30秒以上続くか、血行動態が破綻して止める必要があれば持続性。QRSが0.12秒以上の頻拍は、否定できるまで心室頻拍として扱う。",
+     "reference": "MSDマニュアル プロフェッショナル版「心室頻拍」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%AE%E5%90%84%E8%AB%96/%E5%BF%83%E5%AE%A4%E9%A0%BB%E6%8B%8D-vt"
+    },
+    {
+     "topic": "房室ブロックの第3度",
+     "note": "心房の興奮が心室に全く伝わらず、心室は下位の補充調律で動く。補充調律がヒス束の分岐部より上なら、QRSは狭く35〜50回/分ほど。下ならQRSは広く20〜40回/分ほどで不安定になり、失神などが起こりやすい。",
+     "reference": "MSDマニュアル プロフェッショナル版「房室ブロック」 https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%88%BF%E5%AE%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A002",
+     "title": "第53回PT国試 午前第2問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=802",
+     "title": "第53回理学療法士国家試験 午前2（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%AE%E5%90%84%E8%AB%96/%E5%BF%83%E5%AE%A4%E9%A0%BB%E6%8B%8D-vt",
+     "title": "心室頻拍（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E5%BF%83%E6%88%BF%E7%B4%B0%E5%8B%95",
+     "title": "心房細動（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%8A%E3%82%88%E3%81%B3%E4%BC%9D%E5%B0%8E%E9%9A%9C%E5%AE%B3/%E5%BF%83%E5%AE%A4%E6%80%A7%E6%9C%9F%E5%A4%96%E5%8F%8E%E7%B8%AE%EF%BC%88vpb%EF%BC%89",
+     "title": "心室性期外収縮（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%AE%E5%90%84%E8%AB%96/%E7%95%B0%E6%89%80%E6%80%A7%E4%B8%8A%E5%AE%A4%E8%AA%BF%E5%BE%8B",
+     "title": "異所性上室調律（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E4%B8%8D%E6%95%B4%E8%84%88%E3%81%AE%E5%90%84%E8%AB%96/%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E6%80%A7-%E7%99%BA%E4%BD%9C%E6%80%A7-%E4%B8%8A%E5%AE%A4%E9%A0%BB%E6%8B%8D-psvt",
+     "title": "リエントリー性（発作性）上室頻拍（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%88%BF%E5%AE%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+     "title": "房室ブロック（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "①は「速い部分がある」だけで心房細動や上室性頻拍に飛びつかない。QRSの幅を、あとに続く拍と見比べる。⑤はP波を1つずつ追わないと、洞性徐脈と見間違えやすい。",
+   "memory_tip": "順番を決めて読む。1.脈は速いか遅いか、2.RR間隔はそろうか、3.QRSの幅は狭いか広いか、4.P波はあるか、QRSとつながっているか。25mm/秒の記録では、心拍数は「300÷RR間隔の大きいマス（5mm）の数」で概算できる。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "理学療法評価学／関節可動域測定",
+    "運動学／基本軸と移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。2つ選べ。",
+   "choices": [
+    "手伸展",
+    "手橈屈",
+    "母指掌側外転",
+    "股伸展",
+    "肩外旋"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3（母指掌側外転）と5（肩外旋）。図ごとに、基本軸・移動軸の当て方と、測る肢位（前腕の向きや隣の関節の角度）が基準どおりかを確かめる。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "誤り。手の伸展は、基本軸が橈骨、移動軸が第2中手骨で、前腕は中間位で測る。図は手掌を下にして小指側から見た形に描かれており、基準の当て方と違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "誤り。手の橈屈は、基本軸が前腕の中央線、移動軸が第3中手骨で、前腕回内位で測る。図は基本軸が橈側に寄り、示指の方向に軸をとっている。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "正しい。母指掌側外転は、基本軸が示指（橈骨の延長上）、移動軸が母指で、手掌面に直角な面で母指を動かす。参考可動域は0〜90度。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "誤り。股の伸展は腹臥位・膝伸展位で測る。図は膝を曲げている。膝を曲げると二関節筋の大腿直筋が引き伸ばされ、股関節の伸展が制限されやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "正しい。基本軸は肘を通る前額面への垂直線、移動軸は尺骨。図は肩を90度外転し、肘を90度曲げた肢位で、基準の「その他の検査法」に載る測り方（参考可動域0〜90度）。"
+     }
+    ],
+    "key_points": [
+     "手の屈曲・伸展：橈骨と第2中手骨、前腕中間位。",
+     "手の橈屈・尺屈：前腕の中央線と第3中手骨、前腕回内位。",
+     "股の伸展：腹臥位・膝伸展位（参考可動域0〜15度）。",
+     "肩の外旋・内旋：上腕を体幹につけて測る方法のほかに、肩90度外転位で測る方法もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多関節筋と測定肢位",
+     "note": "関節可動域は、原則として多関節筋の影響を除いた肢位で測る。股関節の屈曲では膝を曲げてハムストリングをゆるめる。筋の短縮を調べる目的で、わざと多関節筋を緊張させて測ることもあり、そのときは値を＜ ＞で囲み肢位を書く。",
+     "reference": "日本整形外科学会・日本リハビリテーション医学会「関節可動域表示ならびに測定法」原則 https://www.jarm.or.jp/member/document/kadou/02.pdf"
+    },
+    {
+     "topic": "母指の外転は2種類",
+     "note": "橈側外転は手掌面の中の動き（参考可動域0〜60度）、掌側外転は手掌面に直角な面の動き（0〜90度）。基本軸と移動軸の組は同じでも、動かす面が違う。",
+     "reference": "同「手指測定」 https://www.jarm.or.jp/member/document/kadou/03.pdf"
+    },
+    {
+     "topic": "2022年4月の改訂",
+     "note": "現在の基準は2022年4月改訂版。主な変更は足関節・足部の用語（外がえし・内がえし、回外・回内、背屈・底屈）と、足部の内転・外転の基本軸。この問題で扱う手・母指・股・肩の覚え方は、改訂版の表で確認できる。",
+     "reference": "関節可動域表示ならびに測定法改訂について https://www.jarm.or.jp/member/document/kadou/01.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A003",
+     "title": "第53回PT国試 午前第3問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=803",
+     "title": "第53回理学療法士国家試験 午前3（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/03.pdf",
+     "title": "関節可動域表示ならびに測定法（上肢・手指・下肢・その他の検査法）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/02.pdf",
+     "title": "関節可動域表示ならびに測定法（原則）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.jarm.or.jp/member/document/kadou/01.pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月）",
+     "kind": "学会・ガイドライン"
+    }
+   ],
+   "status": "verified",
+   "trap": "肩外旋は「上腕を体幹につける」肢位だけを覚えていると、5を誤りにしてしまう。肩90度外転位も基準に載っている。参考可動域は、体幹につける方法が0〜60度、90度外転位が0〜90度。",
+   "memory_tip": "手首は「曲げ伸ばしは2番（橈骨と第2中手骨）、左右は3番（中央線と第3中手骨）」と対で覚える。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "理学療法評価学／徒手筋力テスト",
+    "採点除外"
+   ],
+   "stem": "Danielsらの徒手筋力テストにおける段階2の検査の開始肢位で正しいのはどれか。",
+   "choices": [
+    "頸部伸展",
+    "左肩関節内旋",
+    "左股関節内転",
+    "左股関節外旋",
+    "左股関節伸展"
+   ],
+   "answer": [],
+   "explanation": {
+    "conclusion": "この問題は、厚生労働省が採点対象から除外した。理由は「設問が不十分で正解が得られないため」と公表されている。正答はないため、選択肢ごとの○×は示さない。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "筋力の段階づけの基本",
+     "note": "段階3は重力に逆らって可動域全体を動かせる、段階2は重力を除けば可動域全体を動かせる、段階1は筋の収縮はあるが関節は動かない、段階0は収縮がない。実際の検査肢位は運動ごとに違い、教科書の版でも変わることがあるので、使っている版で確認する。",
+     "reference": "MSDマニュアル プロフェッショナル版「筋力等級」 https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E7%AD%8B%E5%8A%9B%E7%AD%89%E7%B4%9A"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken08_09/dl/amrigaku04.pdf",
+     "title": "第53回理学療法士国家試験における採点除外等の取扱いをした問題について 午前第4問（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E7%AD%8B%E5%8A%9B%E7%AD%89%E7%B4%9A",
+     "title": "筋力等級（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A004",
+     "title": "第53回PT国試 午前第4問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=804",
+     "title": "第53回理学療法士国家試験 午前4（フィジスタ）",
+     "kind": "国試解説サイト"
+    }
+   ],
+   "status": "verified",
+   "excluded": "採点除外。公式の扱い：採点対象から除外する。理由：設問が不十分で正解が得られないため。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q4-1.webp"
+   ]
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "解剖学・生理学／大脳皮質の体部位局在",
+    "神経系／体性感覚野"
+   ],
+   "stem": "脳皮質の感覚野の片側前額断の模式図を示す。Penfieldの感覚神経の脳地図における足の局在はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "体性感覚野（中心後回）の脳地図では、足は大脳半球の内側面（大脳縦裂に面した側）にある。図で内側面を指しているのは①。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "正しい。足や下腿の領域は、中心後回の内側面（大脳縦裂の中）にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足ではない。②は上端の内側寄りで、足より体の中心に近い部位（大腿〜股・体幹の側）にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "足ではない。③は上外側面で、体幹より先の上肢（肩・腕・手）の側にあたる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足ではない。④は外側面の中ほどで、手指から顔にかけての側にあたる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足ではない。⑤は外側溝に近い下部で、顔・口（舌など）の領域にあたる。"
+     }
+    ],
+    "key_points": [
+     "内側面から外側へ、足・下腿 → 大腿・股・体幹 → 肩・腕・手 → 顔・口の順。",
+     "足は内側面、顔は外側溝の近く。上下が逆さまに並んでいる。",
+     "手指や口まわりは感覚が細かいので、地図の上で広い面積を占める。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "体部位局在の面積",
+     "note": "脳地図の面積は体の大きさに比例しない。指や顔の下部のように感覚が鋭い部位は広く、肩や背中のように鈍い部位は狭く表される。",
+     "reference": "OpenStax Anatomy and Physiology 2e 14.2 Central Processing https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+     "topic": "血管支配と症状",
+     "note": "内側面は主に前大脳動脈の領域で、この動脈の脳卒中では、反対側の不全片麻痺が下肢で最も強く出る。外側面を広く受け持つ中大脳動脈では、反対側の上肢と顔の麻痺が下肢より重く、感覚消失もみられる。",
+     "reference": "MSDマニュアル プロフェッショナル版「主な脳卒中症候群」 https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E4%B8%BB%E3%81%AA%E8%84%B3%E5%8D%92%E4%B8%AD%E7%97%87%E5%80%99%E7%BE%A4"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-08seitou.pdf",
+     "title": "第53回理学療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/53-A005",
+     "title": "第53回PT国試 午前第5問（PTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku1-5national-examanation-am/",
+     "title": "第53回理学療法士国家試験解説【午前問題1~5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pt-study.com/kokushi/question_detail/?kai=53&question_id=805",
+     "title": "第53回理学療法士国家試験 午前5（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "title": "14.2 Central Processing（OpenStax Anatomy and Physiology 2e）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/%E4%B8%BB%E3%81%AA%E8%84%B3%E5%8D%92%E4%B8%AD%E7%97%87%E5%80%99%E7%BE%A4",
+     "title": "主な脳卒中症候群（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    }
+   ],
+   "status": "verified",
+   "trap": "「足は体の下だから脳でも下」と考えない。脳地図はほぼ逆さまで、足が上（内側面）、顔が下。③〜⑤の境目は図の描き方で幅があるので、順番で覚える。",
+   "memory_tip": "頭のてっぺんから内側へ足を垂らし、外側へ向かって胴、手、顔と並ぶ小人（ホムンクルス）を思い浮かべる。",
+   "figures": [
+    "/kokushi-guide/pt/53/am-q5-1.webp"
+   ]
+  }
+ ]
+}

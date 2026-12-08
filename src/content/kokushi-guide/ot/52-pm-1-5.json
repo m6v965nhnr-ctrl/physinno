@@ -1,0 +1,570 @@
+{
+ "prof": "ot",
+ "exam": 52,
+ "session": "pm",
+ "from": 1,
+ "to": 5,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 1,
+   "topic_tags": [
+    "評価学／関節可動域測定",
+    "運動学／基本軸と移動軸"
+   ],
+   "stem": "関節可動域測定法（日本整形外科学会、日本リハビリテーション医学会基準による）で正しいのはどれか。",
+   "choices": [
+    "（図の1）肩甲帯屈曲",
+    "（図の2）肩関節水平伸展",
+    "（図の3）手関節伸展",
+    "（図の4）股関節屈曲",
+    "（図の5）足部内転"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4の股関節屈曲。基本軸は体幹と平行な線、移動軸は大腿骨で、背臥位で膝を曲げて測る。ほかの図は、基本軸の位置、開始の姿勢、軸を当てる骨のどれかが基準と違う。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩甲帯の屈曲は、基本軸が「両側の肩峰を結ぶ線」、移動軸が「頭頂と肩峰を結ぶ線」。図の実線は体の後ろ側に引かれていて、両肩峰を結んでいない。破線も頭頂と肩峰を結ぶ線になっていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肩の水平屈曲・水平伸展は、肩を90°外転した位置（腕を真横に出した位置）から測る。基本軸は肩峰を通る矢状面への垂直線、移動軸は上腕骨。図は腕を体の前に出した位置を出発点にして角度を測っているので違う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手関節の伸展は、前腕を中間位にして、基本軸は橈骨、移動軸は第2中手骨（親指側）。図は親指が手のひら側にのぞく向きで、小指側から軸を当てていると読めるので違う（図の何が違うかの説明は、資料により分かれる）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "股関節の屈曲は、基本軸が体幹と平行な線、移動軸が大腿骨（大転子と大腿骨外顆の中心を結ぶ線）。背臥位で膝を曲げて行う。図はこの通り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "図の実線は第2趾と第3趾の間あたりを通っていて、基準の軸に合わない。試験当時の基準（1995年版）の軸は第1・第2中足骨の間の中央線とされ、2022年4月の改訂からは第2中足骨長軸になった。膝を曲げ、足関節0°で測る。"
+     }
+    ],
+    "key_points": [
+     "股関節屈曲：基本軸は体幹と平行な線、移動軸は大腿骨。膝を曲げてハムストリングスをゆるめて測る。",
+     "肩の水平屈曲・伸展は、肩90°外転位がスタート。",
+     "手関節の掌屈・背屈は、橈骨と第2中手骨（親指側）。",
+     "足部の内転・外転の軸は、2022年の改訂で第2中足骨長軸になった。古い解説の記述と違うことがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "多関節筋の影響を除いて測る",
+     "note": "2つ以上の関節をまたぐ筋があるときは、原則としてその影響を除いた姿勢で測る。股関節屈曲で膝を曲げるのは、ハムストリングスをゆるめるため。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法改訂について（2022年4月改訂）」https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "2022年4月改訂の足関節・足部の用語",
+     "note": "内がえし・外がえしは前額面の運動、回外・回内は3つの面の複合運動という定義に変わった。回外は底屈・内転・内がえし、回内は背屈・外転・外がえしの組み合わせ。足部の内転・外転の基本軸は第2中足骨長軸になった。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法改訂について（2022年4月改訂）」https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf（PDF本文を確認）"
+    },
+    {
+     "topic": "測定値の表し方と参考可動域",
+     "note": "基本肢位を0°として表す。示されている角度は「正常値」ではなく参考可動域で、年齢・性・姿勢・個人差を考えて判定する。股関節屈曲の参考可動域は0〜125°。",
+     "reference": "日本リハビリテーション医学会ほか「関節可動域表示ならびに測定法改訂について（2022年4月改訂）」https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf（PDF本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午後問題1〜5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1101",
+     "title": "第52回作業療法士国家試験 午後1（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B001",
+     "title": "第52回OT国試 午後第1問の解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/jjrmc/58/10/58_58.1188/_pdf",
+     "title": "関節可動域表示ならびに測定法改訂について（2022年4月改訂）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "choices_in_image": true,
+   "trap": "動きの名前と矢印の向きが合っていても、軸の当て方や開始の姿勢が違えば誤り。軸の場所（どの骨か、どちら側か）まで確かめる。",
+   "memory_tip": "図の問題は「出発の姿勢→基本軸→移動軸」の順に1つずつ点検する。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q1-1.webp"
+   ]
+  },
+  {
+   "no": 2,
+   "topic_tags": [
+    "内科学／心電図",
+    "臨床医学／不整脈"
+   ],
+   "stem": "72歳の男性。以前から心電図異常を指摘されていた。心電図（別冊No. 1）を別に示す。\n正しいのはどれか。",
+   "choices": [
+    "心房細動",
+    "心房粗動",
+    "WPW症候群",
+    "洞不全症候群",
+    "Ⅰ度房室ブロック"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5のⅠ度房室ブロック。P波のあとに必ずQRS波が続き、リズムはそろっているが、PR（PQ）間隔が0.20秒を大きく超えて一定に延びている。25mm/秒の記録では、太いマス1つ（5mm）が0.2秒。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心房細動はP波が消えて細かいf波になり、RR間隔がまったく不規則になる。この記録はP波があり、RR間隔はそろっている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心房粗動は、のこぎりの歯のような粗動波（心房は250〜350回/分）が続く。この記録はQRS波1つにP波が1つで、のこぎり波はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "WPW症候群は、副伝導路のためにPR間隔が短くなり（0.12秒未満）、デルタ波と幅の広いQRS波が出る。この記録はPR間隔が逆に長い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "洞不全症候群は洞結節の働きの異常で、洞停止（P波が抜ける）、洞房ブロック、徐脈と頻脈の繰り返しなどを示す。この記録はP波が規則的に出ていて、抜けや強い徐脈はない。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "PR間隔が0.20秒を超えて延び、すべてのP波のあとにQRS波が続く（脱落がない）のがⅠ度房室ブロック。図はこれに当たる。"
+     }
+    ],
+    "key_points": [
+     "Ⅰ度房室ブロック＝PR間隔が0.20秒超、QRSの脱落なし。",
+     "PR間隔の正常はおよそ0.12〜0.20秒。短くてデルタ波があればWPW症候群を考える。",
+     "読む順番は、RRは規則的か→P波はあるか→PとQRSは1対1か→PR間隔の長さ。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "房室ブロックの分類",
+     "note": "Ⅱ度のWenckebach型はPR間隔がだんだん延びてQRSが抜ける。MobitzⅡ型はPR間隔が一定のまま突然抜ける。Ⅲ度はP波とQRS波が無関係に出る。MobitzⅡ型とⅢ度は、原因が一時的でなければペースメーカーの対象になることが多い。",
+     "reference": "MSDマニュアル プロフェッショナル版「房室ブロック」https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%88%BF%E5%AE%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF"
+    },
+    {
+     "topic": "Ⅰ度房室ブロックの症状と扱い",
+     "note": "症状はまれで、治療は通常いらない。PR間隔が0.3秒以上と非常に長いと、運動耐容能の低下や息切れ、疲れが出ることがある。若い人や鍛えた選手では生理的なこともある。",
+     "reference": "MSDマニュアル プロフェッショナル版「房室ブロック」https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%88%BF%E5%AE%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF"
+    },
+    {
+     "topic": "心房細動と脳塞栓",
+     "note": "心房細動では心房がまとまって縮まないため血栓ができやすく、脳塞栓などの原因になる。リハビリの場面で脈がばらばらに触れたら、心電図の確認につなげる。",
+     "reference": "MSDマニュアル プロフェッショナル版「心房細動」https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E5%BF%83%E6%88%BF%E7%B4%B0%E5%8B%95"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午後問題1〜5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1102",
+     "title": "第52回作業療法士国家試験 午後2（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B002",
+     "title": "第52回OT国試 午後第2問の解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%88%BF%E5%AE%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+     "title": "房室ブロック（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E6%B4%9E%E4%B8%8D%E5%85%A8%E7%97%87%E5%80%99%E7%BE%A4",
+     "title": "洞不全症候群（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E5%BF%83%E6%88%BF%E7%B4%B0%E5%8B%95",
+     "title": "心房細動（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E7%89%B9%E5%AE%9A%E3%81%AE%E4%B8%8D%E6%95%B4%E8%84%88/%E5%BF%83%E6%88%BF%E7%B2%97%E5%8B%95",
+     "title": "心房粗動（MSDマニュアル プロフェッショナル版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/wolff-parkinson-white-wpw-syndrome",
+     "title": "Wolff-Parkinson-White syndrome（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "PR間隔が長いと、P波が前の拍のT波に近づき、見落としたりT波と取り違えたりしやすい。T波のあとの小さな山を探し、それが次のQRSにつながるかを見る。",
+   "memory_tip": "「脱落なしで、PRが長いだけ」ならⅠ度。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q2-1.webp"
+   ]
+  },
+  {
+   "no": 3,
+   "topic_tags": [
+    "画像診断／頸部MRI",
+    "整形外科学／頚椎症性脊髄症"
+   ],
+   "stem": "70歳の男性。1年前から誘因なく四肢末梢の感覚障害と筋力低下が出現している。次第に脱力は進行し、手指の巧緻性低下と歩行障害をきたしている。頸部MRIのT2強調像（別冊No. 2）を別に示す。\n頸髄の変化が最も大きい部位はどれか。",
+   "choices": [
+    "第2頸椎・第3頸椎間",
+    "第3頸椎・第4頸椎間",
+    "第4頸椎・第5頸椎間",
+    "第5頸椎・第6頸椎間",
+    "第6頸椎・第7頸椎間"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "頸髄の変化が最も大きいのは、3の第4・第5頸椎の間。この高さで脊髄が強く押されてくびれ、まわりの白い脳脊髄液の帯がほとんど消えている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "第2・第3頸椎の間は、脊髄の前にも後ろにも白い脳脊髄液の帯があり、圧迫は目立たない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第3・第4頸椎の間は、脳脊髄液の帯が前後に残っていて、脊髄の強い変形はない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "第4・第5頸椎の間は、椎間板の出っ張りなどで脊髄が強く押され、前後の白い帯がほぼ消えている。脊髄の中もうっすら明るく見える。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "第5・第6頸椎の間にも軽い出っ張りはあるが、脊髄の後ろ側には白い帯が見え、第4・第5頸椎の間より軽い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "第6・第7頸椎の間は、脊髄の後ろ側に白い帯がはっきり残り、第4・第5頸椎の間より軽い（5/6・6/7の圧迫の書き方は資料により差がある）。"
+     }
+    ],
+    "key_points": [
+     "T2強調像では脳脊髄液が白い。白い帯が消えて脊髄がくびれる高さを探す。",
+     "椎体は、歯突起のある第2頸椎を目印に上から数える。「第4・第5頸椎間」は第4と第5の椎体の間。",
+     "手指の細かい動きの低下と歩行障害がゆっくり進むときは、頸髄の圧迫（頚椎症性脊髄症）を考える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頚椎症性脊髄症の症状",
+     "note": "ボタンの掛け外し、箸、書字などがぎこちなくなる。歩くと脚がもつれ、階段で手すりが必要になる。手足のしびれも出る。作業療法では手指の巧緻動作と生活動作の評価につながる。",
+     "reference": "日本整形外科学会「頚椎症性脊髄症」https://www.joa.or.jp/public/sick/condition/cervical_spondylotic_myelopathy.html（本文を確認）"
+    },
+    {
+     "topic": "診断は画像だけでは決めない",
+     "note": "症状と、腱反射の亢進などの診察所見、X線やMRIを合わせて判断する。中高年では、症状がなくても画像に変化があることがある。神経の病気で似た症状が出ることもある。",
+     "reference": "日本整形外科学会「頚椎症性脊髄症」https://www.joa.or.jp/public/sick/condition/cervical_spondylotic_myelopathy.html（本文を確認）"
+    },
+    {
+     "topic": "生活上の注意と手術の目安",
+     "note": "転倒などの軽いけがでも四肢麻痺を起こすおそれがあるので、転ばないようにする。手指の動作で生活に支障がある、階段で手すりが必要、といった場合は手術が選ばれる。",
+     "reference": "日本整形外科学会「頚椎症性脊髄症」https://www.joa.or.jp/public/sick/condition/cervical_spondylotic_myelopathy.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午後問題1〜5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1103",
+     "title": "第52回作業療法士国家試験 午後3（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B003",
+     "title": "第52回OT国試 午後第3問の解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.joa.or.jp/public/sick/condition/cervical_spondylotic_myelopathy.html",
+     "title": "頚椎症性脊髄症（日本整形外科学会）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "数え始めを1つ間違えると、隣の選択肢を選んでしまう。いちばん上の大きな椎体（歯突起つき）が第2頸椎。",
+   "memory_tip": "「第2頸椎を見つける→下へ数える→白い帯が消える所」の順。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q3-1.webp"
+   ]
+  },
+  {
+   "no": 4,
+   "topic_tags": [
+    "精神医学・作業療法治療学／Lewy小体型認知症",
+    "老年期障害／転倒予防"
+   ],
+   "stem": "67歳の男性。Lewy小体型認知症。退職しているにもかかわらず時々会社に行こうとするが、説明をすると納得する。「子供が部屋の中にいる」と訴えることが増えた。日常の動作は緩慢となり、歩行も困難になったため入院した。\nこの患者に対する作業療法の際に適切なのはどれか。",
+   "choices": [
+    "幻視の訴えを正す。",
+    "身体の活動量を減らす。",
+    "リズムのある反復動作は避ける。",
+    "転倒しやすいことを本人に伝える。",
+    "過覚醒を防ぐために照明を暗くする。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "適切なのは4。この人は動作が遅く歩行も難しくなっていて、転びやすい。説明すると納得できる様子があるので、転びやすいことを本人に伝えて、一緒に注意する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "幻視は本人には実際に見えている。否定して正そうとすると、不安や混乱が強まりやすい。落ち着いて聞き、安心させ、場所や活動を変える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "活動を減らすと、体力や歩く力がさらに落ちやすい。安全に配慮しながら体を動かす機会を保つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "パーキンソニズムでは、音やリズムの合図が歩行の助けになることがある（根拠の多くはパーキンソン病の研究）。リズムのある反復動作を避ける理由はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "パーキンソニズムなどで転倒の危険が高い。説明を理解できる段階なので、伝えて注意を促し、環境の調整も合わせて行う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "部屋を暗くすると足元や物が見えにくく、転倒や見間違いにつながりやすい。適度に明るい環境にする。"
+     }
+    ],
+    "key_points": [
+     "Lewy小体型認知症の中核的な特徴は、認知機能の変動、くり返す具体的な幻視、レム睡眠行動異常症、パーキンソニズム。",
+     "幻視は否定しない。部屋は適度に明るく。",
+     "活動は保ち、転倒予防を組み合わせる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "抗精神病薬への過敏性",
+     "note": "Lewy小体型認知症では抗精神病薬に強い副作用が出る危険があり、可能なかぎり避けるとされる。服薬が変わったあとの様子の変化は、チームで共有する。",
+     "reference": "McKeith IG, et al. Neurology 2017（DLBの診断と管理の合意報告）https://doi.org/10.1212/WNL.0000000000004058（PubMed Centralで本文を確認）"
+    },
+    {
+     "topic": "非薬物的な関わり",
+     "note": "薬の効果と危険の両面から、薬を使わない方法も重視される。運動（動きと認知の両方）や、介護者への教育・支援に期待できる結果があるが、DLBに限った研究はまだ少ない。",
+     "reference": "McKeith IG, et al. Neurology 2017（DLBの診断と管理の合意報告）https://doi.org/10.1212/WNL.0000000000004058（PubMed Centralで本文を確認）"
+    },
+    {
+     "topic": "リズム音の合図と歩行",
+     "note": "パーキンソン病では、リズムのある音の合図で歩行速度や歩幅が改善したとするメタ分析がある。DLBそのものを対象にした結果ではない点に注意する。",
+     "reference": "Ghai S, et al. Sci Rep 2018 https://doi.org/10.1038/s41598-017-16232-5（要約のみ確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午後問題1〜5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1104",
+     "title": "第52回作業療法士国家試験 午後4（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B004",
+     "title": "第52回OT国試 午後第4問の解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1212/WNL.0000000000004058",
+     "title": "Diagnosis and management of dementia with Lewy bodies (Neurology 2017)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.alzheimers.org.uk/about-dementia/symptoms-and-diagnosis/hallucinations",
+     "title": "Hallucinations（Alzheimer's Society）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia",
+     "title": "Dementia（MSD Manual Professional）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41598-017-16232-5",
+     "title": "Effect of rhythmic auditory cueing on parkinsonian gait (Sci Rep 2018)",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「過覚醒を防ぐ」というもっともらしい理由があっても、暗くするのは不適切。「本人に伝える」は、この問題文の「説明をすると納得する」が手がかりで、どの患者にも伝え方が同じとは限らない。",
+   "memory_tip": "問題文の症状ごとに対応を考える。幻視→否定しない、動作緩慢→動きを保つ・合図を使う、歩行困難→転倒予防。"
+  },
+  {
+   "no": 5,
+   "topic_tags": [
+    "義肢装具学／筋電義手",
+    "解剖学／前腕の横断面"
+   ],
+   "stem": "25歳の男性。右前腕切断。筋電義手の作製にあたり、ハンドを開くために長短橈側手根伸筋の筋電位を検出した。近位から見た右前腕横断面の模式図を示す。\nハンドを閉じるために検出する筋はどれか。",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正答は5（⑤＝尺側手根屈筋）。開く信号を手関節の伸筋から取るので、閉じる信号は反対の働きをする屈筋から取る。⑤は尺側の皮膚のすぐ下にあり、表面電極で拾いやすい。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "①は尺骨の掌側にある大きな深い筋（深指屈筋）。屈筋ではあるが深いところにあり、皮膚の上の電極では拾いにくい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "②は背側の伸筋。図の位置からは小指伸筋と読める（総指伸筋とする解説もある）。どちらでも伸筋なので、閉じる信号には使わない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "③は橈側の筋で、開く信号に使う橈側手根伸筋の仲間（長橈側手根伸筋とする解説がある）。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "④は掌側の浅いところの細い筋（長掌筋）。もともと無い人もいて、安定した信号源として選びにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "⑤は尺側手根屈筋。手関節を掌屈・尺屈する浅い筋で、橈側背側の電極から離れていて、2つの信号を分けやすい。"
+     }
+    ],
+    "key_points": [
+     "前腕の筋電義手は、手関節の伸筋群で「開く」、屈筋群で「閉じる」が基本。",
+     "電極の場所は、皮膚に近い筋で、反対の働きの2つを離して選ぶ。",
+     "横断面図は、まず背側・掌側と、橈骨・尺骨の位置を確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尺側手根屈筋",
+     "note": "前腕の前面の浅層で、尺側（小指側）にある。手関節の掌屈と尺屈に働き、尺骨神経（C8・T1）に支配される。豆状骨につき、靱帯を介して有鉤骨と第5中手骨底にも続く。",
+     "reference": "Wikipedia（英語版）Flexor carpi ulnaris muscle https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle（本文を確認）"
+    },
+    {
+     "topic": "小指伸筋",
+     "note": "総指伸筋の尺側にある細い筋で、小指と手関節を伸ばす。後骨間神経（C7・C8）に支配される。横断面では総指伸筋と尺側手根伸筋のあたりを区別する手がかりになる。",
+     "reference": "Wikipedia（英語版）Extensor digiti minimi muscle https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle（本文を確認）"
+    },
+    {
+     "topic": "筋電義手のしくみ",
+     "note": "残った部分の筋の活動を皮膚の上の電極で検出し、モーターで手を動かす。体の大きな動きで引くタイプの義手と違い、肩や体幹の動きに頼らずに操作でき、握る力も出しやすい。",
+     "reference": "MSD Manual Professional（義肢の選択肢）https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/options-for-limb-prostheses（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52sagyou1-5national-examanation-pm/",
+     "title": "第52回（H29）作業療法士国家試験 解説【午後問題1〜5】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=52&question_id=1105",
+     "title": "第52回作業療法士国家試験 午後5（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/52-B005",
+     "title": "第52回OT国試 午後第5問の解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%8B%E9%9B%BB%E7%BE%A9%E6%89%8B",
+     "title": "筋電義手（Wikipedia日本語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+     "title": "Flexor carpi ulnaris muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle",
+     "title": "Extensor digiti minimi muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-09seitou.pdf",
+     "title": "第52回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "①も屈筋だが深層。「屈筋かどうか」だけでなく「表面から拾えるか」も考える。図は近位から見た右前腕なので、向きを取り違えない。",
+   "memory_tip": "開く＝反らす筋、閉じる＝曲げる筋。表面にある方を選ぶ。",
+   "figures": [
+    "/kokushi-guide/ot/52/pm-q5-1.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "prof": "ot",
+ "exam": 53,
+ "session": "am",
+ "from": 66,
+ "to": 70,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp180511-08_09.html",
+ "questions": [
+  {
+   "no": 66,
+   "topic_tags": [
+    "生理学／排尿機構",
+    "解剖学／自律神経と膀胱"
+   ],
+   "stem": "排尿機構について正しいのはどれか。",
+   "choices": [
+    "排尿時には内尿道括約筋が収縮する。",
+    "膀胱に尿が溜まり始めるとすぐに尿意を感じる。",
+    "尿道を尿が通る知覚は排尿筋の収縮を抑制する。",
+    "膀胱括約筋はノルアドレナリンの作用で収縮する。",
+    "排尿を我慢するときには大脳皮質から抑制がかかる。"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": {
+    "conclusion": "この問題は、公式に「複数の選択肢を正解として採点する」扱いになった（理由は、複数の正解があるため）。正答値表では4と5が挙げられ、どちらか一方を選べば正解とされる。4は交感神経による蓄尿の働き、5は大脳皮質による排尿の抑制を述べている。",
+    "choices": [],
+    "key_points": []
+   },
+   "related_knowledge": [
+    {
+     "topic": "蓄尿と排尿の自律神経",
+     "note": "蓄尿のときは、交感神経（下腹神経）が膀胱の出口の平滑筋（内尿道括約筋）をα1受容体を介して締め、排尿筋はゆるむ。排尿のときは副交感神経が排尿筋を縮め、内尿道括約筋はゆるむ。",
+     "reference": "Wikipedia『Internal urethral sphincter』https://en.wikipedia.org/wiki/Internal_urethral_sphincter ／『Urination』https://en.wikipedia.org/wiki/Urination（本文を確認。Urinationは前半部分のみ）"
+    },
+    {
+     "topic": "脳からの調節と、尿道の刺激",
+     "note": "橋の排尿中枢からの信号で、内尿道括約筋を締める交感神経の活動が抑えられ、排尿が起こる。大脳の高位中枢は排尿を促すことも抑えることもできる。尿が尿道を流れる刺激は、排尿を続けて膀胱を空にする方向に働く。",
+     "reference": "同上（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken08_09/dl/amkyoutuu66.pdf",
+     "title": "第53回PT・OT国家試験の採点除外等の取扱い（午前第66問）（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回 午前66 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=866",
+     "title": "第53回 午前66 解説（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A066",
+     "title": "第53回 午前66 解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q66/",
+     "title": "第53回 午前66 解説（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Internal_urethral_sphincter",
+     "title": "Internal urethral sphincter（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Urination",
+     "title": "Urination（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "excluded": "公式: 複数の選択肢を正解として採点（複数の正解があるため）",
+   "trap": "1問1答の形でも、4と5はどちらも正しい内容。蓄尿は「交感神経で膀胱の出口を締める」、排尿は「副交感神経で排尿筋を縮め、出口はゆるめる」と、場面を分けて覚える。"
+  },
+  {
+   "no": 67,
+   "topic_tags": [
+    "生理学／内分泌（副甲状腺ホルモン）",
+    "生理学／カルシウム・リン代謝"
+   ],
+   "stem": "副甲状腺ホルモンで正しいのはどれか。",
+   "choices": [
+    "骨吸収を促進する。",
+    "好酸性細胞で分泌される。",
+    "リンの再吸収を促進する。",
+    "重炭酸イオンの再吸収を促進する。",
+    "遠位尿細管でのカルシウム再吸収を抑制する。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "正しいのは1。副甲状腺ホルモン（PTH）は血液中のカルシウムを上げるホルモンで、骨を壊して溶かす働き（骨吸収）を促し、カルシウムを血液へ出させる。腎臓では、カルシウムは取り戻し、リンと重炭酸イオンは尿へ出やすくする。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "PTHは破骨細胞の働きを高めて、骨吸収を促す。破骨細胞に直接ではなく、骨芽細胞を介して働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "PTHを主に分泌するのは、副甲状腺の主細胞。好酸性細胞も副甲状腺にあるが、はっきりした役割は分かっていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "PTHは、近位尿細管でのリンの再吸収を抑え、尿へのリンの排泄を増やす。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "PTHは、近位尿細管での重炭酸イオンの再吸収を抑える（Na+/H+交換輸送体の働きを抑える）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "遠位尿細管では、カルシウムの再吸収を抑えるのではなく、促進する。"
+     }
+    ],
+    "key_points": [
+     "PTHは「血中カルシウムを上げ、リンを下げる」ホルモン。",
+     "骨：骨吸収を促進。腎臓：Caの再吸収は促進、リンと重炭酸イオンの再吸収は抑制。",
+     "活性型ビタミンDの産生を高め、腸からのカルシウム吸収も間接的に増やす。分泌するのは主細胞。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PTHの骨への働き方",
+     "note": "破骨細胞にはPTHの受け皿（受容体）がなく、PTHは骨芽細胞に働いて、破骨細胞を増やす合図（RANKL）を強める。その結果、骨からカルシウムとリンが血液へ出る。",
+     "reference": "Wikipedia『Parathyroid hormone』https://en.wikipedia.org/wiki/Parathyroid_hormone（本文を確認。末尾の一部は未読）"
+    },
+    {
+     "topic": "ビタミンDとの関係",
+     "note": "PTHは腎臓で活性型ビタミンDの産生を高める。活性型ビタミンDは腸からのカルシウム吸収を増やすので、PTHは腸にも間接的に影響する。",
+     "reference": "同上 https://en.wikipedia.org/wiki/Parathyroid_hormone"
+    },
+    {
+     "topic": "副甲状腺の細胞",
+     "note": "副甲状腺には、PTHを主に作る主細胞と、好酸性細胞がある。好酸性細胞はミトコンドリアが多い一方、役割はまだ十分に分かっていない。",
+     "reference": "Wikipedia『Oxyphil cell (parathyroid)』https://en.wikipedia.org/wiki/Oxyphil_cell_(parathyroid)（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回 午前67 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=867",
+     "title": "第53回 午前67 解説（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A067",
+     "title": "第53回 午前67 解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Parathyroid_hormone",
+     "title": "Parathyroid hormone（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oxyphil_cell_(parathyroid)",
+     "title": "Oxyphil cell (parathyroid)（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.bbrc.2015.04.049",
+     "title": "Neri EA, et al. Parathyroid hormone inhibition of Na+/H+ exchanger 3 transcription. Biochem Biophys Res Commun. 2015（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1046/j.1523-1755.2000.00323.x",
+     "title": "Girardi AC, et al. Chronic effect of parathyroid hormone on NHE3 expression in rat renal proximal tubules. Kidney Int. 2000（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "3・4・5は、どれも「促進」と「抑制」を入れ替えた形。腎臓でPTHが取り戻すのはカルシウムで、リンと重炭酸イオンは逃がす側と整理する。",
+   "memory_tip": "目的は「血中のCaを増やす」こと。骨から出す、腎臓で捨てない、腸から吸わせる（ビタミンD経由）の3方向で考える。"
+  },
+  {
+   "no": 68,
+   "topic_tags": [
+    "生理学／摂食嚥下",
+    "解剖学・運動学／嚥下に関わる筋"
+   ],
+   "stem": "摂食嚥下の際の運動で正しいのはどれか。",
+   "choices": [
+    "嚥下後の呼吸は吸気から再開される。",
+    "口腔内の食塊は反射運動で咽頭へ送られる。",
+    "嚥下反射が起こると舌骨は下方に移動する。",
+    "食塊の咽頭への送り込み時に口蓋帆張筋が緊張する。",
+    "食塊の食道への送り込み時に輪状咽頭筋が収縮する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正しいのは4。食塊を咽頭へ送るとき、軟口蓋が持ち上がって鼻への通り道（鼻咽腔）をふさぐ。口蓋帆張筋は軟口蓋をぴんと張る筋で、持ち上げる主役の口蓋帆挙筋を助ける。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "嚥下の間は呼吸が止まり、嚥下後はふつう呼気（はく息）から再開する。残った食べ物を吸い込みにくくする仕組み。続けて何口も飲むときは、吸気から再開することもある。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "口の中の食塊を舌で咽頭へ送るのは、主に自分の意思で行う運動（随意運動）。反射が中心になるのは咽頭期から。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "嚥下反射が起こると、舌骨と喉頭は舌骨上筋群などに引かれて、下ではなく前上方へ動く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "口蓋帆張筋は緊張して軟口蓋を張り、口蓋帆挙筋が軟口蓋を持ち上げるのを助けて、食塊が鼻へ逆流するのを防ぐ。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "食塊が食道へ入るとき、輪状咽頭筋は収縮ではなく弛緩して、食道の入口が開く。舌骨と喉頭が前上方へ引かれることも、開くのを助ける。"
+     }
+    ],
+    "key_points": [
+     "口腔期は随意運動、咽頭期・食道期は反射。",
+     "嚥下中は呼吸が止まり、嚥下後はふつう呼気から再開。",
+     "舌骨・喉頭は前上方へ、輪状咽頭筋は弛緩、軟口蓋は挙上して鼻咽腔を閉じる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "口蓋帆張筋と口蓋帆挙筋",
+     "note": "口蓋帆張筋は三叉神経（下顎神経）の支配で、軟口蓋を張るほか、嚥下やあくびのときに耳管を開くのを助ける。口蓋帆挙筋は迷走神経（咽頭神経叢）の支配で、軟口蓋を持ち上げる。支配神経の違いは問われやすい。",
+     "reference": "Wikipedia『Tensor veli palatini muscle』https://en.wikipedia.org/wiki/Tensor_veli_palatini_muscle ／『Levator veli palatini』https://en.wikipedia.org/wiki/Levator_veli_palatini（本文を確認）"
+    },
+    {
+     "topic": "食道の入口（上部食道括約筋）が開く仕組み",
+     "note": "輪状咽頭筋の弛緩、舌骨上筋群と甲状舌骨筋が舌骨・喉頭を前へ引く力、下りてくる食塊の圧力の3つがかかわる。舌骨上筋群が弱いと、入口が十分に開きにくくなる。",
+     "reference": "Matsuo K, Palmer JB. Phys Med Rehabil Clin N Am. 2008（PubMed、本文を確認）https://doi.org/10.1016/j.pmr.2008.06.001"
+    },
+    {
+     "topic": "誤嚥を防ぐ喉頭の働き",
+     "note": "咽頭期には声帯が閉じ、喉頭が前上方へ動いて舌の付け根の下に入り、喉頭蓋が後ろへ倒れて気道の入口をおおう。誤嚥は嚥下の前・途中・後のどこでも起こりうる。",
+     "reference": "同上 https://doi.org/10.1016/j.pmr.2008.06.001"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回 午前68 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=868",
+     "title": "第53回 午前68 解説（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A068",
+     "title": "第53回 午前68 解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q68/",
+     "title": "第53回 午前68 解説（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.pmr.2008.06.001",
+     "title": "Matsuo K, Palmer JB. Anatomy and physiology of feeding and swallowing: normal and abnormal. 2008（PubMed/PMC）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tensor_veli_palatini_muscle",
+     "title": "Tensor veli palatini muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Levator_veli_palatini",
+     "title": "Levator veli palatini（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "輪状咽頭筋はふだん収縮して食道の入口を閉じていて、飲み込むときにゆるむ。「送り込むときに収縮する」と逆に覚えないこと。",
+   "memory_tip": "「鼻はふさぐ（軟口蓋が上がる）、のど仏は上がる、食道の入口は開く、息は止めてはく」の流れで整理する。"
+  },
+  {
+   "no": 69,
+   "topic_tags": [
+    "運動学／筋収縮の様式",
+    "運動生理学／運動時の循環応答"
+   ],
+   "stem": "等張性運動について正しいのはどれか。",
+   "choices": [
+    "角速度は一定である。",
+    "等尺性運動に比べ血圧が上昇しやすい。",
+    "等尺性運動に比べ収縮時の筋血流が増加しやすい。",
+    "等尺性運動に比べ心拍数が増加しやすい。",
+    "負荷に抗して姿勢を維持するときに起こる。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "公式の正答は3。等張性運動は筋が縮んだり伸びたりを繰り返すので、筋のポンプ作用が働き、力を入れ続ける等尺性運動より筋の血流が保たれやすい。ただし、血圧や心拍数の比較は、運動の条件によって結果が違うという報告がある。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "角速度（関節が動く速さ）が一定なのは、専用の機器を使う等速性運動。等張性運動は、負荷（重さ）が一定とされる運動で、速さは一定ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "国試では、血圧が上がりやすいのは等尺性運動とされる（力を入れ続けて血管が押され、息こらえも起こりやすい）。ただし、同じ相対的な強さで比べて、等張性の方が血圧が高くなった研究もある。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "収縮と弛緩を繰り返すと、弛緩のたびに血液が流れ込む。等尺性の持続した収縮では、筋の中の血管が押されて血流が妨げられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "公式の扱いでは誤り。ただし、資料により扱いが違う。同じ相対的な強さの膝の運動で、等張性の方が心拍数が大きく増えたという研究があり、はっきり誤りとは言いにくい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "負荷に抗して姿勢を保つのは、関節が動かず筋の長さがほぼ変わらない等尺性収縮。"
+     }
+    ],
+    "key_points": [
+     "等張性＝負荷が一定、等尺性＝筋の長さが一定、等速性＝角速度が一定。",
+     "収縮と弛緩を繰り返す運動は筋ポンプが働き、持続する収縮は血流を妨げる。",
+     "姿勢を保つ収縮は等尺性。血圧・心拍数の比較は、運動の強さ・量・使う筋で変わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓のリハビリでの筋力トレーニング",
+     "note": "心臓の病気がある人に処方する筋力トレーニングは、関節を動かす収縮が基本とされる。関節を動かさない等尺性収縮は、息こらえ（バルサルバ効果）が起こりやすいため推奨されていない。運動中は息を止めず、ゆっくり吐きながら行う。",
+     "reference": "日本循環器学会／日本心臓リハビリテーション学会『2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン』https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf（該当箇所の本文を確認）"
+    },
+    {
+     "topic": "同じ相対的な強さで比べた研究",
+     "note": "健常者10人の膝の運動で、40％の強さの等張性運動30回と、60秒の等尺性運動を比べた研究では、心拍数も血圧の最高値も等張性の方が大きかった。回数や時間などの条件が違えば、結果は変わりうる。",
+     "reference": "Iellamo F, et al. Eur J Appl Physiol Occup Physiol. 1997（PubMed、要約のみ確認）https://doi.org/10.1007/s004210050131"
+    },
+    {
+     "topic": "筋ポンプと筋血流",
+     "note": "走るようなリズミカルな収縮では、収縮で血管が押され、弛緩で血液が流れ込むことを繰り返し、筋の血流は増える。強い収縮を持続すると、血管が圧迫されて血流が大きく妨げられることがある。",
+     "reference": "CV Physiology『Skeletal Muscle Blood Flow』https://cvphysiology.com/blood-flow/bf015（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回 午前69 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=869",
+     "title": "第53回 午前69 解説（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A069",
+     "title": "第53回 午前69 解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kakomon-note.com/rigaku-ryohoshi/53/q69/",
+     "title": "第53回 午前69 解説（過去問ノート）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1007/s004210050131",
+     "title": "Iellamo F, et al. Effects of isokinetic, isotonic and isometric submaximal exercise on heart rate and blood pressure. 1997（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+     "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://cvphysiology.com/blood-flow/bf015",
+     "title": "Skeletal Muscle Blood Flow（CV Physiology）",
+     "kind": "その他"
+    }
+   ],
+   "status": "hold",
+   "trap": "4の心拍数は、資料によって見方が分かれる。まず、筋の血流という確かな違いを述べた3を選ぶ。",
+   "memory_tip": "「何が一定か」で3つを分ける。重さなら等張性、長さなら等尺性、速さ（角速度）なら等速性。"
+  },
+  {
+   "no": 70,
+   "topic_tags": [
+    "解剖学・運動学／頸部の筋"
+   ],
+   "stem": "頸椎の伸展に作用する筋はどれか。",
+   "choices": [
+    "頸長筋",
+    "頭長筋",
+    "頸板状筋",
+    "後斜角筋",
+    "前頭直筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正しいのは3の頸板状筋。胸椎の棘突起から上位頸椎の横突起へ走る首の後ろの筋で、左右が一緒に働くと頭と首を伸展させる。ほかの選択肢は首の前や横にあり、伸展には働かない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "頸長筋は頸椎の前面にある筋で、首を屈曲させる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "頭長筋は首の前面から後頭骨の底へ付く筋で、両側が働くと頭と首を屈曲させる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "頸板状筋は、両側が働くと頭頸部を伸展させ、片側だけなら同じ側への側屈と回旋に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "後斜角筋は首の横にあり、第2肋骨を引き上げ（息を吸う補助）、首を同じ側へ側屈させる。伸展筋には数えない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "前頭直筋は環椎の前から後頭骨の底へ付く小さな筋で、頭を前に曲げる（屈曲）。"
+     }
+    ],
+    "key_points": [
+     "背骨の後ろを通る筋は伸展、前を通る筋は屈曲。",
+     "頸板状筋：両側で伸展、片側で同側の側屈・回旋。",
+     "頸長筋・頭長筋・前頭直筋は前面の屈筋、斜角筋は側面の側屈と肋骨挙上。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "斜角筋と斜角筋隙",
+     "note": "前斜角筋と中斜角筋は第1肋骨、後斜角筋は第2肋骨に付く。前斜角筋と中斜角筋の間（斜角筋隙）を腕神経叢と鎖骨下動脈が通るため、胸郭出口症候群の理解につながる。",
+     "reference": "Wikipedia『Scalene muscles』https://en.wikipedia.org/wiki/Scalene_muscles（本文を確認。胸郭出口症候群との関連づけは学習上の補足）"
+    },
+    {
+     "topic": "頸板状筋の起始・停止と神経",
+     "note": "起始は胸椎の棘突起（第3胸椎から下の数個）、停止は上位頸椎の横突起。脊髄神経の後枝に支配される。背中側の固有の筋が後枝支配である点は、まとめて覚えやすい。",
+     "reference": "Wikipedia『Splenius cervicis muscle』https://en.wikipedia.org/wiki/Splenius_cervicis_muscle（本文を確認）"
+    },
+    {
+     "topic": "首の前の深い屈筋",
+     "note": "頸長筋、頭長筋、前頭直筋は椎体の前にあり、頸神経（前枝）に支配される。頭長筋は片側が働くと側屈と同側への回旋、両側で屈曲に働く。",
+     "reference": "Wikipedia『Longus colli muscle』https://en.wikipedia.org/wiki/Longus_colli_muscle ／『Longus capitis muscle』https://en.wikipedia.org/wiki/Longus_capitis_muscle ／『Rectus capitis anterior muscle』https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/53rigaku66-70national-examanation-am/",
+     "title": "第53回 午前70 解説（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=53&question_id=870",
+     "title": "第53回 午前70 解説（フィジスタ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/53-A070",
+     "title": "第53回 午前70 解説（OTカコモン）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-09seitou.pdf",
+     "title": "第53回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
+     "title": "Splenius cervicis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Longus_colli_muscle",
+     "title": "Longus colli muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Longus_capitis_muscle",
+     "title": "Longus capitis muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
+     "title": "Rectus capitis anterior muscle（Wikipedia）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+     "title": "Scalene muscles（Wikipedia）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「後」斜角筋の名前につられて伸展筋と考えない。この「後」は、斜角筋3本の中で後ろ側という意味で、主な働きは側屈と第2肋骨の挙上。",
+   "memory_tip": "名前の「長筋」（頸長筋・頭長筋）と「前」頭直筋は首の前側、「板状筋」は首の後ろ側、と位置で整理する。"
+  }
+ ]
+}

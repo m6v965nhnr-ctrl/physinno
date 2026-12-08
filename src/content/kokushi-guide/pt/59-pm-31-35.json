@@ -1,0 +1,521 @@
+{
+ "prof": "pt",
+ "exam": 59,
+ "session": "pm",
+ "from": 31,
+ "to": 35,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-08_09.html",
+ "questions": [
+  {
+   "no": 31,
+   "topic_tags": [
+    "理学療法管理学／自己効力感",
+    "心理学／Banduraの社会的学習理論"
+   ],
+   "stem": "運動療法を受ける患者の自己効力感が低下する可能性が高いのはどれか。",
+   "choices": [
+    "運動療法時に医療者が励ます。",
+    "運動後の疲労は問題ないことを説明する。",
+    "既に退院した患者の成功した治療例を伝える。",
+    "類似した事柄に対して過去に成功体験がある。",
+    "達成が困難な高い目標の運動課題を初めに設定する。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "自己効力感（自分はできるという見込み）は、成功体験・代理体験・言語的説得・生理的情緒的状態の4つの情報から高まる。最初から達成が難しい課題を出すと失敗体験が重なり、自己効力感が下がりやすい。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "医療者の励ましは「言語的説得」にあたり、自己効力感を高める方向に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "運動後の疲労を「問題ない反応」と説明すると、体の反応を「自分にはできないサイン」と受け取りにくくなる。「生理的・情緒的状態」への働きかけで、自己効力感を高める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "似た立場の人の成功を知ることは「代理体験（モデリング）」にあたり、「自分にもできそう」と感じやすくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "似た事柄での過去の成功体験は、4つの中で最も強く自己効力感を支えるとされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "初めから達成困難な目標を置くと失敗しやすく、失敗体験は自己効力感を下げる。達成できる課題から始め、少しずつ難しくするのが基本。"
+     }
+    ],
+    "key_points": [
+     "自己効力感を高める4つの源：成功体験・代理体験・言語的説得・生理的情緒的状態。",
+     "最も影響が大きいのは成功体験。失敗体験は自己効力感を下げる。",
+     "目標は「少し頑張れば達成できる」水準から段階的に上げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "自己効力感（self-efficacy）とは",
+     "note": "Banduraが提唱した、ある行動を自分がうまく行えるという見込みのこと。結果への期待（その行動でよい結果が出るか）とは区別される。自己効力感が高いと、困難な課題にも取り組み続けやすいとされる。",
+     "reference": "Wikipedia英語版「Self-efficacy」https://en.wikipedia.org/wiki/Self-efficacy（本文の前半を確認）"
+    },
+    {
+     "topic": "代理体験と社会的学習",
+     "note": "他者の行動とその結果を見て学ぶことをモデリング（観察学習）という。自分と似ていると感じる人の成功ほど影響が大きく、逆に他者の失敗を見ると自己効力感が下がることもある。リハビリでは同じ病気の先輩患者の経験談がこれにあたる。",
+     "reference": "Wikipedia英語版「Self-efficacy」https://en.wikipedia.org/wiki/Self-efficacy"
+    },
+    {
+     "topic": "言語的説得の限界",
+     "note": "励ましは自己効力感を高めうるが、成功の見込みがない状況に早すぎる段階で置くと、かえって自己効力感を損なうとされる。励ましと、達成できる課題設定はセットで考える。",
+     "reference": "Wikipedia英語版「Self-efficacy」https://en.wikipedia.org/wiki/Self-efficacy（本文の前半を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B031",
+     "title": "第59回PT国試 午後第31問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM031/",
+     "title": "59PM031｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Self-efficacy",
+     "title": "Self-efficacy（Wikipedia英語版）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1〜4はすべて4つの源のどれかに当てはまる「高める」働きかけ。「低下する」を問われていることを読み落とさない。",
+   "memory_tip": "4つの源を「自分の成功・他人の成功・人からの言葉・体と気分」と、身近な順に並べて覚える。"
+  },
+  {
+   "no": 32,
+   "topic_tags": [
+    "運動器／変形性膝関節症",
+    "運動学／歩行分析"
+   ],
+   "stem": "内側型変形性膝関節症における歩行の特徴で正しいのはどれか。",
+   "choices": [
+    "歩隔は狭くなる。",
+    "両脚支持期は短くなる。",
+    "骨盤の回旋は大きくなる。",
+    "股関節伸展角度は増加する。",
+    "床反力前後成分は小さくなる。"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "内側型変形性膝関節症では、痛みと膝の伸びにくさのため歩行速度が落ち、歩幅も小さくなる。前に進むためのブレーキと蹴り出しの力（床反力の前後成分）も小さくなるので、正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "歩隔が狭くなるとはいえない。安定を得るために広くなる傾向がある、とする説明が多い（変わらないとする報告もあり、資料により表現が違う）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "歩行速度が落ちると、歩行周期に占める両脚支持期の割合は長くなる。短くはならない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "歩幅が小さく、ゆっくり歩くため、骨盤の回旋は小さくなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "歩幅の減少や膝の伸展制限（膝が伸びきらない）のため、立脚後期の股関節伸展は減る。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "床反力の前後成分は、立脚初期は後ろ向き（ブレーキ）、立脚後期は前向き（推進）に働く。歩行速度と歩幅が小さくなると、どちらも小さくなる。"
+     }
+    ],
+    "key_points": [
+     "膝OAの歩行は「ゆっくり・小さく」：歩行速度↓、歩幅↓、歩行率↓、両脚支持期↑。",
+     "関節の動きも小さい：骨盤回旋↓、股関節伸展↓、膝は伸びきらない。",
+     "床反力前後成分は、ブレーキ（立脚初期）も推進（立脚後期）も小さくなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "内側型膝OAと外部膝内反（内転）モーメント",
+     "note": "膝の内側に荷重が偏る指標として、外部膝内反モーメント（KAM）がよく研究される。立脚中期のピークが大きいほど内側への負担が大きく、進行と関連したという縦断研究がある。一方、系統的レビューでは群間差が一貫しないとする結果もあり、研究によって結論が分かれる。",
+     "reference": "Favre J, Jolles BM. EFORT Open Rev 2016;1:368-374 https://doi.org/10.1302/2058-5241.1.000051（PMCで本文を確認）／ Mills K et al. Arthritis Care Res 2013;65:1643-65 https://doi.org/10.1002/acr.22015（PubMedの要約のみ確認）"
+    },
+    {
+     "topic": "膝OAの歩行で一貫して見られる変化",
+     "note": "膝OAでは歩行速度が遅いという報告が多く、重症例ほど遅い。重症例では1歩行周期の時間が長く、歩行率が低い（メタ解析）。関節角度の変化は報告によってばらつきがあるが、膝が伸びきらない（初期接地・立脚後期の膝屈曲角が大きい）ことは比較的一貫している。",
+     "reference": "Mills K, Hunt MA, Ferber R. Arthritis Care Res 2013 https://doi.org/10.1002/acr.22015（PubMedの要約のみ確認）／ Favre J, Jolles BM. EFORT Open Rev 2016 https://doi.org/10.1302/2058-5241.1.000051（本文を確認）"
+    },
+    {
+     "topic": "変形性膝関節症の基本",
+     "note": "主な症状は膝の痛みと関節水腫で、女性に多く（男女比は約1:4）、年齢とともに増える。初期は立ち上がりや歩き始めだけが痛み、中期は正座や階段がつらくなり、末期は安静時も痛んで膝が伸びにくくなり、歩行が難しくなる。診察ではO脚変形や膝内側の圧痛を確かめる。",
+     "reference": "日本整形外科学会「変形性膝関節症」https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B032",
+     "title": "第59回PT国試 午後第32問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM032/",
+     "title": "59PM032｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.1302/2058-5241.1.000051",
+     "title": "Favre J, Jolles BM. Gait analysis of patients with knee osteoarthritis...（EFORT Open Rev 2016、PubMed/PMC）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1002/acr.22015",
+     "title": "Mills K, Hunt MA, Ferber R. Biomechanical deviations during level walking associated with knee osteoarthritis（Arthritis Care Res 2013、PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「〜は大きくなる」「〜は増加する」と、動きが増える方向の選択肢は疑う。増えるのは両脚支持期（時間の割合）と、内側型での膝内反方向の負担（外側スラスト）。",
+   "memory_tip": "痛い膝をかばう人は、ゆっくり・小さく・両足で長く支えて歩く、と1つの姿でまとめて考える。"
+  },
+  {
+   "no": 33,
+   "topic_tags": [
+    "神経系／Brunnstrom法ステージ",
+    "評価学／脳卒中の運動麻痺"
+   ],
+   "stem": "Brunnstrom法ステージⅣの判定基準で正しいのはどれか。",
+   "choices": [
+    "座位で肩関節90度外転が可能",
+    "肘関節伸展位で肩関節90度屈曲し前腕の回内外が可能",
+    "手指で対向つまみが可能",
+    "座位で下腿部の内外旋が可能",
+    "座位で踵接地での足関節背屈が可能"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "下肢のステージⅣの判定課題は、座位での「足を床に滑らせての膝90度以上の屈曲」と「踵を床につけたままの足関節背屈」。選択肢5がこれにあたる。ほかの選択肢はステージⅤ・Ⅵの課題。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肘を伸ばしたまま腕を横水平まで上げる（肩関節90度外転）のは、上肢ステージⅤの課題。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘を伸ばして肩90度屈曲した位置での前腕回内外は、上肢ステージⅤの課題。ステージⅣの回内外は、肘90度屈曲位で行う。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "対向つまみ（指腹つまみ）は、手指ステージⅤ。ステージⅣは横つまみと、わずかな半随意的な指伸展。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "座位で内外側ハムストリングスを交互に収縮させる下腿の内外旋は、下肢ステージⅥの課題。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "座位で踵を床につけたままの足関節背屈は、下肢ステージⅣの課題。同じ背屈を立位（膝伸展位で足を少し前に出して）でできればステージⅤ。"
+     }
+    ],
+    "key_points": [
+     "上肢Ⅳ：手を腰の後ろへ／肘伸展で前方水平挙上／肘90度屈曲位で回内外。",
+     "上肢Ⅴ：肘伸展で横水平挙上／前方から頭上へ挙上／肘伸展位で回内外。",
+     "下肢Ⅳは座位（膝90度以上屈曲・踵接地で背屈）、Ⅴは立位（股伸展位で膝屈曲・膝伸展位で背屈）、Ⅵは股外転と座位での下腿内外旋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Brunnstrom法ステージの全体像",
+     "note": "Ⅰ：弛緩性麻痺、Ⅱ：連合反応やわずかな共同運動、Ⅲ：随意的な共同運動（痙縮が最も強い時期）、Ⅳ：共同運動から一部分離、Ⅴ：分離運動がさらに可能、Ⅵ：分離運動がほぼ自由で協調性もほぼ正常、という6段階。上肢・手指・下肢を別々に判定する。",
+     "reference": "理学療法士向け解説「ブルンストロームステージ」https://physioapproach.com/brunnstrom-stage.html（本文を確認）"
+    },
+    {
+     "topic": "手指のステージⅣ〜Ⅵ",
+     "note": "Ⅳ：横つまみができ、母指の動きで離せる。指伸展はわずかに半随意的。Ⅴ：対向つまみ、筒にぎり・球にぎりができ、指の集団伸展ができる（範囲はまちまち）。Ⅵ：すべてのつまみができ、指の分離運動・全可動域の随意伸展ができる（健側よりやや拙劣）。",
+     "reference": "理学療法士向け解説「ブルンストロームステージ」https://physioapproach.com/brunnstrom-stage.html（本文を確認）"
+    },
+    {
+     "topic": "ステージⅥの判定",
+     "note": "上肢ではⅤの3課題がすべて完全にできればⅥとする説明がある。下肢Ⅵは、立位で骨盤挙上による範囲を超えた股関節外転、座位での下腿内外旋（足の内がえし・外がえしを伴う）。可動域制限があるときは、その範囲の最終域まで動けば「できる」とみなす。",
+     "reference": "理学療法士向け解説「ブルンストロームステージ」https://physioapproach.com/brunnstrom-stage.html（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B033",
+     "title": "第59回PT国試 午後第33問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM033/",
+     "title": "59PM033｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://physioapproach.com/brunnstrom-stage.html",
+     "title": "ブルンストロームステージ（脳卒中片麻痺の回復過程）と評価方法まとめ",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "同じ「足関節背屈」でも、座位ならⅣ、立位ならⅤ。同じ「前腕回内外」でも、肘90度屈曲位ならⅣ、肘伸展位ならⅤ。肢位の条件で段階が変わる。",
+   "memory_tip": "共同運動から抜け出しやすい楽な肢位（座位・肘屈曲）でできればⅣ、抜け出しにくい肢位（立位・肘伸展）でできればⅤ、と考える。"
+  },
+  {
+   "no": 34,
+   "topic_tags": [
+    "評価学／MAS（筋緊張）",
+    "神経系／痙縮"
+   ],
+   "stem": "脳卒中片麻痺患者の足関節を底屈位から背屈位に他動的に動かし、最終域に若干の抵抗感を感じた。\nMAS〈modified Ashworth scale〉における筋緊張のレベルはどれか。",
+   "choices": [
+    "0",
+    "1",
+    "1＋",
+    "2",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "MASの1は「わずかな筋緊張の亢進があり、引っかかってすぐ抜けるか、可動域の最終域でわずかな抵抗がある」状態。最終域に若干の抵抗感、という本症例に当てはまるので、正答は2（MAS 1）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "0は筋緊張の亢進がない状態。本症例は最終域に抵抗があるので当てはまらない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "1は、引っかかりとその解放、または可動域の最終域でのわずかな抵抗がある状態。本症例そのもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "1＋は、引っかかりがあり、そのあと残りの可動域（半分未満）にわずかな抵抗が続く状態。抵抗が最終域だけの本症例より強い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "2は、可動域のほぼ全体で明らかな筋緊張の亢進があるが、他動的には容易に動かせる状態。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "3は、かなりの筋緊張の亢進があり、他動運動が困難な状態。"
+     }
+    ],
+    "key_points": [
+     "MAS：0（亢進なし）→1（最終域でわずかな抵抗／引っかかってすぐ抜ける）→1＋（引っかかり＋残り半分未満に抵抗が続く）→2（ほぼ全域・容易に動く）→3（他動運動が困難）→4（固まって動かない）。",
+     "1と1＋の違いは、抵抗が最終域だけか、引っかかったあと続くか。",
+     "2と3の違いは、他動的に容易に動かせるかどうか。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MAS（modified Ashworth scale）の成り立ち",
+     "note": "Ashworthの5段階の尺度に、1と2の間の「1＋」を加えて6段階にしたもの（Bohannon & Smith, 1987）。原典では、中枢神経病変のある30人の肘屈筋で、検者間信頼性が高いと報告された。他動的に関節を動かしたときの抵抗で判定する。",
+     "reference": "Shirley Ryan AbilityLab「Ashworth Scale / Modified Ashworth Scale」https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale（本文を確認）"
+    },
+    {
+     "topic": "MASの1と1＋の見分け方",
+     "note": "原文では、1は「引っかかってすぐ抜ける（catch and release）、または可動域の最終域でのわずかな抵抗」、1＋は「引っかかり（catch）のあと、残りの可動域（半分未満）を通してわずかな抵抗が続く」。抵抗が最終域にとどまるか、引っかかったあと続くかで分ける。",
+     "reference": "Shirley Ryan AbilityLab「Ashworth Scale / Modified Ashworth Scale」https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale（本文を確認）"
+    },
+    {
+     "topic": "脳卒中の足関節底屈筋の痙縮",
+     "note": "脳卒中後は下腿三頭筋の痙縮で背屈方向に抵抗が出やすい。評価では、底屈位から背屈位へ一定の速さで他動的に動かし、抵抗が出る位置と強さをみる。MASは簡便だが、段階の境目（1と1＋など）で検者により判定がぶれやすい点に注意する。",
+     "reference": "Shirley Ryan AbilityLab「Ashworth Scale / Modified Ashworth Scale」https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale（本文を確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B034",
+     "title": "第59回PT国試 午後第34問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM034/",
+     "title": "59PM034｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/ashworth-scale-modified-ashworth-scale",
+     "title": "Ashworth Scale / Modified Ashworth Scale（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢の番号（1〜5）とMASの段階（0〜3）がずれている。正答の選択肢番号は2だが、MASの段階は「1」。",
+   "memory_tip": "抵抗が出る範囲で考える：最後だけ＝1、途中から残り半分未満＝1＋、ほぼ全部＝2、そして動かしにくい＝3、動かない＝4。"
+  },
+  {
+   "no": 35,
+   "topic_tags": [
+    "運動学／歩行時の筋活動",
+    "運動学／歩行周期"
+   ],
+   "stem": "正常歩行の立脚相で筋活動が最大となるのが最も遅いのはどれか。",
+   "choices": [
+    "大殿筋",
+    "大腿四頭筋",
+    "大腿二頭筋",
+    "前脛骨筋",
+    "下腿三頭筋"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "大殿筋・大腿四頭筋・ハムストリングス・前脛骨筋は、いずれも立脚初期（初期接地〜荷重応答期）に活動のピークがある。下腿三頭筋だけは立脚中期から活動が高まり、立脚終期（踵離地のころ）に最大となって蹴り出しに働く。正答は5。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "大殿筋は遊脚終期から立脚初期に働き、接地の衝撃を受けて股関節と体幹が前に倒れないよう支える。ピークは立脚初期。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腿四頭筋は荷重応答期に、膝が曲がりすぎないよう遠心性に働く（膝折れ防止・衝撃吸収）。ピークは立脚初期。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大腿二頭筋（ハムストリングス）は遊脚終期に振り出した下腿を減速し、初期接地ころまで働く。ピークは立脚相より前〜立脚初期。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前脛骨筋は初期接地〜荷重応答期に、足が床にパタンと落ちないよう底屈を遠心性に制御する。ピークは立脚初期。遊脚期にもつま先を上げるために働く。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "下腿三頭筋は立脚中期から下腿の前傾を制御し、立脚終期に最大となって踵を持ち上げ、前への推進を生む。5つの中で最も遅い。"
+     }
+    ],
+    "key_points": [
+     "立脚初期にピーク：大殿筋・大腿四頭筋・前脛骨筋（ハムストリングスは遊脚終期〜初期接地）。",
+     "立脚終期にピーク：下腿三頭筋（蹴り出し）。",
+     "前脛骨筋は、接地直後（底屈の制動）と遊脚期（背屈でつま先を上げる）の2回働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "前脛骨筋の歩行での2つの役割",
+     "note": "接地のときは遠心性収縮で足関節を安定させ、足底がゆっくり床につくよう制御する。遊脚期は求心性収縮で足を背屈させ、つま先が床に引っかからないようにする。立脚中期以降の活動については、資料により「ほとんど働かない」「立脚期を通じて働く」と表現が違うが、ピークが立脚初期という点は一致する。",
+     "reference": "Wikipedia英語版「Tibialis anterior muscle」https://en.wikipedia.org/wiki/Tibialis_anterior_muscle（本文を確認）／ Kenhub「Gait cycle」https://www.kenhub.com/en/library/anatomy/gait-cycle（本文を確認）"
+    },
+    {
+     "topic": "下腿三頭筋と蹴り出し",
+     "note": "腓腹筋とヒラメ筋は、踵離地から足趾離地にかけて強く足関節を底屈させ、体を前へ進める推進力を作る。ヒラメ筋は遅筋線維が多く、立位姿勢の保持にも重要。遊脚期にはほとんど働かない。",
+     "reference": "Kenhub「Gait cycle」https://www.kenhub.com/en/library/anatomy/gait-cycle（本文を確認）／ Wikipedia英語版「Soleus muscle」https://en.wikipedia.org/wiki/Soleus_muscle（本文を確認）"
+    },
+    {
+     "topic": "筋力低下と異常歩行",
+     "note": "前脛骨筋が弱いと、遊脚期につま先が下がる下垂足となり、鶏歩（膝を高く上げる歩き方）がみられる。大殿筋が弱いと、接地後に体幹を後ろへ反らす歩き方（大殿筋歩行）、中殿筋が弱いとTrendelenburg歩行がみられる。正常歩行で各筋がいつ働くかを知ると、異常歩行の理由が分かる。",
+     "reference": "Wikipedia英語版「Tibialis anterior muscle」https://en.wikipedia.org/wiki/Tibialis_anterior_muscle、「Gait (human)」https://en.wikipedia.org/wiki/Gait_(human)（中殿筋とTrendelenburg歩行の記載を確認。下垂足・鶏歩・大殿筋歩行は一般的な教科書の知識で、原典は未確認）"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2024/siken08_09-2/dl/PT_seitou.pdf",
+     "title": "第59回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://asitahe.com/59rigaku31-35national-expmanation-pm/",
+     "title": "第59回（R6）理学療法士国家試験 解説【午後問題31～35】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/59-B035",
+     "title": "第59回PT国試 午後第35問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/59PM035/",
+     "title": "59PM035｜第59回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+     "title": "Tibialis anterior muscle（Wikipedia英語版）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/gait-cycle",
+     "title": "Gait cycle（Kenhub）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "前脛骨筋は接地直後と遊脚期の両方で働くため「遅い」と迷いやすいが、立脚相の中でのピークは初期。問われているのは「立脚相でピークが最も遅い筋」。",
+   "memory_tip": "接地のときは「受け止める筋」（大殿筋・大腿四頭筋・前脛骨筋）、離地のときは「押し出す筋」（下腿三頭筋）と、役割で時期を整理する。"
+  }
+ ]
+}

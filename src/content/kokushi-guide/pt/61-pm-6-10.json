@@ -1,0 +1,566 @@
+{
+ "prof": "pt",
+ "exam": 61,
+ "session": "pm",
+ "from": 6,
+ "to": 10,
+ "checked_on": "2026-12-03",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
+ "questions": [
+  {
+   "no": 6,
+   "topic_tags": [
+    "評価学／形態測定（下肢長）",
+    "運動器／変形性股関節症"
+   ],
+   "stem": "下肢長の計測結果を示す。\n左右差の原因で最も考えられるのはどれか。なお、右下肢に関節可動域制限や変形はない。",
+   "choices": [
+    "左股関節裂隙の狭小化",
+    "左膝関節裂隙の狭小化",
+    "左足関節裂隙の狭小化",
+    "左膝関節屈曲位拘縮",
+    "左足関節底屈位拘縮"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "左右差があるのは棘果長（上前腸骨棘〜内果）だけで、転子果長（大転子〜外果）・大腿長・下腿長は左右同じ。つまり短くなっているのは上前腸骨棘と大転子の間、股関節の部分なので、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "股関節の関節裂隙が狭くなると、大腿骨頭が骨盤側へ寄り、上前腸骨棘から下の距離（棘果長）だけが短くなる。大転子から下は変わらないので、転子果長に差が出ないこととも合う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "膝関節は大転子と外果の間にあるため、膝で短くなれば転子果長も短くなるはず。転子果長・大腿長・下腿長は左右同じなので、膝が原因とは考えにくい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下肢長は内果・外果（すねの骨の下端）までを測るので、その先の足関節の隙間が狭くなっても計測値は変わらない。下腿長も左右同じ。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝が曲がったまま固まると、まっすぐの距離が短く測られ、棘果長と転子果長の両方が短くなる。転子果長に差がないので当てはまらない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足関節の底屈拘縮で動くのは距骨より先の足部で、計測点の内果・外果の位置は変わらない。棘果長だけの差は説明できない。"
+     }
+    ],
+    "key_points": [
+     "棘果長＝上前腸骨棘〜内果、転子果長＝大転子〜外果。",
+     "棘果長だけ短く、転子果長が同じなら、原因は股関節のレベル（上前腸骨棘と大転子の間）。",
+     "棘果長も転子果長も短いなら、大転子より下（大腿骨・膝・下腿）に原因がある。",
+     "大腿長＋下腿長＝転子果長（44.5＋36.0＝80.5）で、データに矛盾がないかも確かめる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下肢長の計測と左右差の読み方",
+     "note": "棘果長は骨盤から足までを含む長さ、転子果長は大腿骨から下の長さをみる。二つを比べると、短縮が股関節のレベルか、それより下かを分けられる。股関節の短縮の原因には、関節裂隙の狭小化のほか、股関節の脱臼や内反股などもある。",
+     "reference": "第61回PT国試 午後第6問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/61-B006、第61回 午後問題6〜10解説（明日へブログ）https://asitahe.com/61rigaku6-10national-expmanation-pm/"
+    },
+    {
+     "topic": "巻尺による下肢長計測の信頼性",
+     "note": "巻尺で上前腸骨棘から果まで測る方法は、検者間・検者内の信頼性が高い（ICC 0.7〜0.9）と報告されている。ただし、肥満の人や運動器の障害がある人では妥当性が下がるとされ、正確な評価にはX線の全下肢撮影などが使われる。",
+     "reference": "Farahmand B et al. Med J Islam Repub Iran 2019（系統的レビュー、要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/31456970/ 、Sabharwal S, Kumar A. Clin Orthop Relat Res 2008（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/18836788/"
+    },
+    {
+     "topic": "膝の屈曲拘縮と見かけの短縮",
+     "note": "膝や股関節が曲がったまま固まると、骨の長さは同じでも直線距離が短く測られる（見かけの短縮）。膝の屈曲変形がある人では、X線でも正面像だけでは長さを正しく測りにくく、横からの撮影が勧められている。",
+     "reference": "Sabharwal S, Kumar A. Methods for assessing leg length discrepancy. Clin Orthop Relat Res 2008（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/18836788/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B006",
+     "title": "第61回PT国試 午後第6問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM006/",
+     "title": "61PM006｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku6-10national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31456970/",
+     "title": "Farahmand B et al. A systematic review on the validity and reliability of tape measurement method in leg length discrepancy. Med J Islam Repub Iran 2019（doi:10.34171/mjiri.33.46）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18836788/",
+     "title": "Sabharwal S, Kumar A. Methods for assessing leg length discrepancy. Clin Orthop Relat Res 2008（doi:10.1007/s11999-008-0524-9）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "棘果長は「内果」まで、転子果長は「外果」までと終点が違うため、「内果側（足関節）に原因がある」と考えてしまいやすい。内果・外果はどちらもすねの骨の下端で、足関節の隙間や底屈ではその位置は変わらない。",
+   "memory_tip": "上から順に区切って考える：棘果長だけ差→股関節、転子果長も差→大腿か膝か下腿（大腿長・下腿長で絞る）。",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q6-1.webp"
+   ]
+  },
+  {
+   "no": 7,
+   "topic_tags": [
+    "運動器／人工股関節置換術（THA）",
+    "理学療法治療学／術後早期リハビリテーション"
+   ],
+   "stem": "65歳の女性。左変形性股関節症。3年前からの左股関節痛に対して、後方進入法で人工股関節置換術を受けた。術後のX線写真（別冊No. 1）を別に示す。\n手術後3週までの患側下肢に対する理学療法で正しいのはどれか。",
+   "choices": [
+    "術後3週は免荷とする。",
+    "術後3日はベッド上安静とする。",
+    "術後翌日から筋力増強運動を開始する。",
+    "立ち上がり動作は股関節内旋位で行う。",
+    "術後2週は股関節を45度以上屈曲しない。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "THA後は、脱臼しやすい肢位を避けながら、早く離床し、早く筋力運動を始めるのが基本。術後翌日から大腿四頭筋や殿筋の等尺性収縮などの筋力増強運動を始めるので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "3週間の免荷は筋力低下などの廃用を招く。通常は医師の指示のもと、術後早期から荷重して歩行練習を進める。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "3日間のベッド上安静は、深部静脈血栓症・肺炎・筋力低下の危険を高める。術後翌日ごろから離床を始めるのが一般的。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "脱臼肢位を避ければ、大腿四頭筋のセッティングや殿筋の等尺性収縮、足関節の運動などは術後翌日から行える。筋萎縮の予防や血流の改善につながる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "後方進入法では、股関節の屈曲・内転・内旋が脱臼しやすい肢位。立ち上がりで内旋位をとるのは避ける（中間位〜軽い外旋・外転位で行う）。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "後方進入法で一般に指導される制限は「90度を超える深い屈曲」を避けること。45度以上を禁止すると座位や移乗もできなくなり、制限として厳しすぎる。"
+     }
+    ],
+    "key_points": [
+     "THAの脱臼肢位：後方進入法＝屈曲・内転・内旋、前方進入法＝伸展・内転・外旋。",
+     "後方進入法の生活指導は「90度を超える屈曲」「脚を組む（内転）」「内股（内旋）」を避ける。",
+     "術後は早期離床・早期荷重・翌日からの筋力運動が原則。長い安静や免荷は誤り。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後方進入法THAの脱臼予防の指導（hip precautions）",
+     "note": "従来の指導では、術後6週ほど「90度を超える屈曲」「正中線を越える内転」「内旋」を避けるよう伝える。ランダム化比較試験では、この制限をした群（約290股）と制限しない群（約290股）で、早期の脱臼率に差がなかった（1.03%と0.68%）。国試では「後方進入法＝屈曲・内転・内旋を避ける」を基本として覚える。",
+     "reference": "Tetreault MW et al. J Arthroplasty 2020（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/32146109/"
+    },
+    {
+     "topic": "脱臼予防の制限はどこまで必要か（最近の研究）",
+     "note": "後方進入法THA後の脱臼予防の制限について、4つのランダム化比較試験と5つの観察研究（合計8,835人）をまとめた系統的レビューでは、制限の有無で早期の脱臼率にほとんど差がない可能性が示された。ただし根拠の確実さは低く、施設や術者により方針が違う。臨床では主治医の指示に従う。",
+     "reference": "Korfitsen CB et al. Acta Orthop 2023（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/37039064/"
+    },
+    {
+     "topic": "進入法による脱臼方向の違い",
+     "note": "後方進入法は股関節の後ろ側（短外旋筋群や後方の関節包）を切るため、後方へ外れやすく、屈曲・内転・内旋で脱臼しやすい。前方進入法は前方の組織を切るため、伸展・内転・外旋で前方へ外れやすい。進入法を見て、避ける肢位を逆にして考える。",
+     "reference": "第61回PT国試 午後第7問（PTカコモン／st-toolbox）https://st-toolbox.com/pt-kakomon/q/61-B007"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B007",
+     "title": "第61回PT国試 午後第7問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM007/",
+     "title": "61PM007｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku6-10national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32146109/",
+     "title": "Tetreault MW et al. Are Postoperative Hip Precautions Necessary After Primary THA Using a Posterior Approach? J Arthroplasty 2020（doi:10.1016/j.arth.2020.02.019）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37039064/",
+     "title": "Korfitsen CB et al. Hip precautions after posterior-approach THA ... systematic review and meta-analysis. Acta Orthop 2023（doi:10.2340/17453674.2023.11958）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「脱臼が怖いから安静・免荷・強い屈曲制限」と、制限を強くするほど安全だと考えると誤る。現在の術後理学療法は早期離床が基本で、避けるべきなのは脱臼肢位だけ。",
+   "memory_tip": "後方から切ったら、後ろへ外れる動き（深く曲げる＋内股＋脚を組む）を避ける、と手術の入り口から考える。",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q7-1.webp"
+   ]
+  },
+  {
+   "no": 8,
+   "topic_tags": [
+    "内部障害／COPDのADL指導",
+    "呼吸理学療法／息切れを減らす動作"
+   ],
+   "stem": "70歳の女性。COPD。自宅療養中でADLは自立しているが、自宅内の動作でたびたび息切れが生じている。\n呼吸困難感を減少させる生活指導で正しいのはどれか。",
+   "choices": [
+    "寝具は布団にする。",
+    "階段では吸気時に昇段する。",
+    "洗濯物は肩よりも低い位置に干す。",
+    "荷物は前かがみの姿勢で持ち上げる。",
+    "浴室に低いシャワーチェアを設置する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "COPDでは、腕を肩より上に上げる動作で胸郭の動きが制限され、肩まわりの呼吸補助筋も腕を支えるのに使われるため、息切れが強くなる。洗濯物を肩より低い位置に干せば腕を高く上げずに済むので、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "布団から起き上がる・床から立ち上がる動作は、前かがみや力み（息こらえ）を伴い、息切れが起きやすい。ベッドのほうが負担が少ない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "階段は息を吐きながら上り、吸うときは止まって休む。吸気に合わせて上ると息こらえや呼吸の乱れが起きやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "腕を肩より上げる動作は胸の動きを制限し息苦しさを強める。物干しを低くすれば、この動作を避けられる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前かがみはお腹を圧迫して横隔膜の動きを妨げ、重い物を持つときは息こらえも起きる。片膝をついて荷物を体に引き寄せ、息を吐きながら持ち上げる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "低い椅子は、深く前かがみになってお腹を圧迫し、立ち座りにも力みが要る。シャワーチェアは立ち座りしやすい、やや高めのものがよい。"
+     }
+    ],
+    "key_points": [
+     "息切れしやすい動作：腕を肩より上げる、腕をくり返し動かす、お腹を圧迫する（前かがみ）、息を止める。",
+     "動作は呼吸に合わせ、口すぼめ呼吸で息を吐きながら行う（吸うときは止まる）。",
+     "階段は吐きながら上る。荷物は体に近づけ、吐きながら持ち上げる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "COPDで息苦しくなりやすい4つの動作",
+     "note": "公的な患者向け資料では、息苦しくなりやすい動作を4つに分けている。①腕を肩より上げる（洗濯物干し、かぶりの服の着替え、洗髪）、②腕のくり返し動作（掃除機、歯みがき）、③お腹を圧迫する動作（靴下をはく、低い所の物を取る）、④息を止める動作（洗顔、排便、重い物を持つ）。国試の生活指導の問題は、この4つに当てはめると解きやすい。",
+     "reference": "環境再生保全機構（ERCA）「COPD（慢性閉塞性肺疾患）―息苦しくなりやすい動作」https://www.erca.go.jp/yobou/zensoku/copd/life/05.html"
+    },
+    {
+     "topic": "階段の上り方（呼吸との合わせ方）",
+     "note": "手すりを持ち、まず息を吸ってから、息を吐きながら数段（資料では4段）上り、息を吸う間は止まって休む。下りるときは吸う間に2段下りる例が示されている。息切れが強いときは休んで呼吸を整える。",
+     "reference": "環境再生保全機構（ERCA）「効果的な呼吸方法―階段を上るとき」https://www.erca.go.jp/yobou/zensoku/copd/effective/06.html"
+    },
+    {
+     "topic": "入浴・家事・荷物の持ち上げの工夫",
+     "note": "物干し台を低くする、座って洗濯物をハンガーにかける、体は椅子に座って洗う、湯船はみぞおち程度の湯の高さにする（首までつかると胸が圧迫される）などの工夫がある。荷物は片膝をついて体に引き寄せ、息を吐きながらゆっくり立つ。腰を曲げる前かがみは避ける。",
+     "reference": "環境再生保全機構（ERCA）「息苦しさを和らげる日常の動作」https://www.erca.go.jp/yobou/zensoku/copd/life/07.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B008",
+     "title": "第61回PT国試 午後第8問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM008/",
+     "title": "61PM008｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku6-10national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/05.html",
+     "title": "COPD 息苦しくなりやすい動作（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/life/07.html",
+     "title": "COPD 息苦しさを和らげる日常の動作（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/effective/06.html",
+     "title": "COPD 効果的な呼吸方法―階段を上るとき（環境再生保全機構）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「低いシャワーチェア＝転ばないので安全」と考えやすいが、COPDでは低い椅子は前かがみでお腹を圧迫し、立ち座りでも力むため不利。高さの問題は、前かがみになるかどうかで判断する。",
+   "memory_tip": "「腕を上げない・お腹を押さない・息を止めない、動くのは吐くとき」の4点で選択肢を見ていく。"
+  },
+  {
+   "no": 9,
+   "topic_tags": [
+    "内部障害／術後呼吸器合併症の予防",
+    "呼吸理学療法／口すぼめ呼吸・早期離床"
+   ],
+   "stem": "78歳の男性。肝癌に対する開腹術後2日。術前評価でBMI 17.0、% 1秒量70 %、%肺活量75 %、喫煙歴はBrinkman指数1,000であった。\n呼吸器合併症を予防するための理学療法で最も適切なのはどれか。",
+   "choices": [
+    "口すぼめ呼吸を指導する。",
+    "ベッドの頭側を10度起こす。",
+    "満腹時に運動するように指導する。",
+    "創痛のため咳嗽をしないように指導する。",
+    "術後1週まではベッド上での体位排痰法に努める。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "高齢・低体重・重い喫煙歴・上腹部の開腹術と、術後の呼吸器合併症（無気肺・肺炎）の危険が高い症例。ほかの選択肢は、臥位を続ける・咳を控える・満腹時に動くなど合併症を増やす指導なので、呼気をゆっくり長くして気道を広げる口すぼめ呼吸の指導が最も適切。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "口をすぼめて息を吐くと、気道の内側に圧がかかって細い気道がつぶれにくくなり、ゆっくり深い呼吸になる。重い喫煙歴があり呼吸機能が低めのこの症例で、術後の換気を助ける指導として適切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "10度ではほぼ寝ているのと同じで、お腹の内臓が横隔膜を押し上げたままになる。肺がふくらみやすいように、上体はもっと起こす（セミファウラー位〜座位）。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "満腹時は胃がふくらんで横隔膜の動きを妨げ、息切れが強くなる。運動は食後すぐを避けて行う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "咳を控えると痰がたまり、無気肺や肺炎の原因になる。傷口を手や枕で押さえて痛みを和らげながら、咳やハフィングで痰を出す。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "1週間もベッド上で過ごすと、無気肺や廃用が進む。術後は座位・立位・歩行へと早く離床を進めることが合併症予防の基本。"
+     }
+    ],
+    "key_points": [
+     "術後呼吸器合併症の予防の柱：早期離床、上体を起こす、深呼吸・咳（傷を押さえて）、痛みのコントロール。",
+     "咳を止める・長く寝かせる・満腹で運動する、はいずれも合併症を増やす方向。",
+     "閉塞性換気障害は1秒率（FEV1/FVC）70%未満で判断する。%1秒量は重症度をみる値で、%1秒量70%だけでは閉塞性とは言えない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "1秒率と%1秒量の違い",
+     "note": "COPDの診断の基準は、気管支拡張薬を使った後の1秒率（努力肺活量のうち最初の1秒で吐ける割合）が70%未満であること。%1秒量（予測値に対する1秒量の割合）は、閉塞があるときの重症度の目安に使う。この問題の%1秒量70%・%肺活量75%は、1秒率が示されていないので、閉塞性かどうかは断定できない（資料により解説の言い方が違うので注意）。",
+     "reference": "環境再生保全機構（ERCA）「COPDかも…。どうしたらわかりますか？」https://www.erca.go.jp/yobou/zensoku/copd/about/04.html"
+    },
+    {
+     "topic": "術後呼吸器合併症を防ぐ介入の根拠",
+     "note": "腹部手術後の呼吸器合併症の予防策をまとめた大規模なメタ解析（255試験・約5万5千人）では、理学療法、鎮痛、栄養、肺を守る人工呼吸の設定などに効果がみられ、早期離床も一部の分析で効果があった。予防のための複数の対策を組み合わせたプログラム（深呼吸・咳、1日3回以上の離床、ベッドの頭側挙上など）も報告されている。",
+     "reference": "Huang C et al. BMJ 2026（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/41956522/ 、Dhillon G et al. Open Respir Med J 2023（本文確認）https://pubmed.ncbi.nlm.nih.gov/38655075/"
+    },
+    {
+     "topic": "口すぼめ呼吸",
+     "note": "鼻から吸って、すぼめた口からゆっくり吐く呼吸法。公的な患者向け資料では、すぼめた口から吐くことで気管支を広げられ、腹式呼吸と組み合わせると多くの空気を肺に入れられると説明されている。動作のときは、吐きながら体を動かすのが基本。",
+     "reference": "環境再生保全機構（ERCA）「効率の良い呼吸方法」https://www.erca.go.jp/yobou/zensoku/copd/effective/02.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B009",
+     "title": "第61回PT国試 午後第9問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM009/",
+     "title": "61PM009｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku6-10national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/about/04.html",
+     "title": "COPDかも…。どうしたらわかりますか？（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.erca.go.jp/yobou/zensoku/copd/effective/02.html",
+     "title": "COPD 効率の良い呼吸方法（環境再生保全機構）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38655075/",
+     "title": "Dhillon G et al. Evidence-based Practice Interventions for Reducing Postoperative Pulmonary Complications: A Narrative Review. Open Respir Med J 2023（doi:10.2174/012210299X247199231128100613）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41956522/",
+     "title": "Huang C et al. Non-drug perioperative interventions to reduce postoperative pulmonary complications after abdominal surgery. BMJ 2026（doi:10.1136/bmj-2025-089001）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「%1秒量70%＝閉塞性換気障害」と読み違えやすいが、閉塞性の判定に使うのは1秒率。また、口すぼめ呼吸は「COPDの患者向け」と覚えていると選びにくいが、ほかの4つが明らかに誤りなので、消去法でも1が残る。",
+   "memory_tip": "術後の肺は「起こす・動かす・吐かせる・出させる」。寝かせる・止める（咳を）はすべて逆。"
+  },
+  {
+   "no": 10,
+   "topic_tags": [
+    "運動器／思春期特発性側弯症",
+    "装具学／体幹装具"
+   ],
+   "stem": "14歳の女子。運動器学校検診で側弯が指摘され、整形外科を受診。画像検査で胸椎カーブ35度の思春期特発性側弯症と診断された。画像（別冊No. 2）を別に示す。医師より装具療法の適応が示された。\nこの症例に対する装具療法の選択で最も適切なのはどれか。",
+   "choices": [
+    "Jewett装具",
+    "SOMIブレース",
+    "胸腰仙椎装具（軟性）",
+    "ボストンブレース",
+    "ミルウォーキーブレース"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "成長期でCobb角35度の胸椎カーブは、装具療法の対象。X線では胸椎の中〜下部に頂点がある右凸のカーブで、首まで覆う必要がないため、腋の下から骨盤までを覆う硬性のアンダーアーム型装具であるボストンブレースを選ぶ。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Jewett装具は胸骨・恥骨・背中の3点で体幹を伸展位に保ち、前屈を制限する装具。胸腰椎の圧迫骨折などに使い、側弯の矯正には使わない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "SOMIブレースは胸骨・後頭骨・下顎で支える頸椎の装具。頸椎の固定に使い、胸椎の側弯には効かない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "軟性の体幹装具には側弯を押し戻す矯正力がない。側弯症の装具療法には硬性装具を使う。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ボストンブレースは腋の下より下を覆う硬性の胸腰仙椎装具（アンダーアーム型）。中位〜下位胸椎や腰椎のカーブに使い、首が出るので服の下に着けやすい。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "ミルウォーキーブレースは首のリング（あご・後頭部の支え）を持つ頸胸腰仙椎装具。頂点が上位胸椎にある高いカーブに使う。この症例はアンダーアーム型で届く高さなので、まず選ぶ装具ではない。"
+     }
+    ],
+    "key_points": [
+     "装具療法の目安：成長期で、Cobb角がおおむね20〜25度から40〜45度のカーブ（資料により数値の幅が少し違う）。",
+     "ボストンブレース＝アンダーアーム型の硬性TLSO（中位胸椎より下のカーブ）。ミルウォーキーブレース＝首のリング付きCTLSO（上位胸椎のカーブ）。",
+     "Jewett・SOMI・軟性装具は側弯の矯正用ではない。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "思春期特発性側弯症の治療方針（経過観察・装具・手術）",
+     "note": "日本側彎症学会の患者向け資料では、成長期でCobb角25度未満は経過観察、20〜45度程度の中等度は装具治療、高度の側弯は手術とされる。米国側弯症学会（SRS）の資料では、成長中で25度を超え45〜50度未満のカーブに装具を勧めている。装具は進行を防ぐためのもので、着ける時間が長いほど効果が高い。",
+     "reference": "日本側彎症学会「治療について」https://www.sokuwan.jp/patient/disease/treatment.html 、Scoliosis Research Society「Bracing」https://www.srs.org/Patients/Diagnosis-And-Treatment/Bracing"
+    },
+    {
+     "topic": "装具の種類とカーブの高さ",
+     "note": "SRSの資料では、腋の下まで覆う成形した胸腰仙椎装具（TLSO）が中位〜下位の背中のカーブに最も効果的とされ、首のリングとあご・後頭部の支えを持つ全体幹型の装具は高い位置のカーブに使うとされる。国試では「上位胸椎（おおむねT7より上）の頂点＝ミルウォーキー、それより下＝ボストン」と覚える（境界の椎体は資料によりT6〜T8と表現が違う）。",
+     "reference": "Scoliosis Research Society「Bracing」https://www.srs.org/Patients/Diagnosis-And-Treatment/Bracing"
+    },
+    {
+     "topic": "装具療法の効果（BrAIST試験）",
+     "note": "進行の危険が高い思春期特発性側弯症の患者を対象にした多施設研究で、装具群（1日18時間以上の装着指示）は経過観察群より、50度以上への進行を防げた割合が高かった（ランダム化群で75%と42%）。装着時間が長いほど成功率が高かった。",
+     "reference": "Weinstein SL et al. Effects of bracing in adolescents with idiopathic scoliosis. N Engl J Med 2013（要約のみ確認）https://pubmed.ncbi.nlm.nih.gov/24047455/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/dl/PT_seitou.pdf",
+     "title": "第61回理学療法士国家試験 正答（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/61-B010",
+     "title": "第61回PT国試 午後第10問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://kokushimake.com/physical-therapist/q/61PM010/",
+     "title": "61PM010｜第61回 理学療法士国家試験 過去問・解説（コクシメイク）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://asitahe.com/61rigaku6-10national-expmanation-pm/",
+     "title": "第61回（R8）理学療法士国家試験 解説【午後問題6～10】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.sokuwan.jp/patient/disease/treatment.html",
+     "title": "治療について（日本側彎症学会 患者向けサイト）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.srs.org/Patients/Diagnosis-And-Treatment/Bracing",
+     "title": "Bracing（Scoliosis Research Society）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24047455/",
+     "title": "Weinstein SL et al. Effects of bracing in adolescents with idiopathic scoliosis. N Engl J Med 2013（doi:10.1056/NEJMoa1307337）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「胸椎カーブ」と聞いて、胸の高い所まで支えるミルウォーキーを選びやすい。ミルウォーキーは首のリングが必要な上位胸椎のカーブ用で、中〜下位の胸椎カーブはアンダーアーム型のボストンで対応する。",
+   "memory_tip": "装具の名前ではなく「どこまで覆うか」で考える：首まで（ミルウォーキー）＝高いカーブ、腋の下まで（ボストン）＝それより下のカーブ。",
+   "figures": [
+    "/kokushi-guide/pt/61/pm-q10-1.webp"
+   ]
+  }
+ ]
+}

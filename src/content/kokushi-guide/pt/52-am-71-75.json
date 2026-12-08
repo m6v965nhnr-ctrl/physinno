@@ -1,0 +1,538 @@
+{
+ "prof": "pt",
+ "exam": 52,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-07",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp170425-08_09.html",
+ "questions": [
+  {
+   "no": 71,
+   "topic_tags": [
+    "解剖学／上肢の筋",
+    "運動学／前腕の回内・回外"
+   ],
+   "stem": "前腕回外に作用する筋はどれか。",
+   "choices": [
+    "長掌筋",
+    "小指伸筋",
+    "上腕二頭筋",
+    "長母指屈筋",
+    "橈側手根屈筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の上腕二頭筋。橈骨粗面に停止するため、収縮すると橈骨が回って前腕が回外する。ほかの4つは、手関節や指を動かす筋で、回外の筋ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "長掌筋は手掌腱膜などに付き、主な働きは手関節の掌屈。回外の筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "小指伸筋は小指を伸ばし、手関節の背屈も補助する。回外の筋ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "上腕二頭筋は橈骨粗面に停止し、肘の屈曲に加えて前腕の回外に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "長母指屈筋は母指のIP関節（とMP関節）を曲げる筋。回外の筋ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "橈側手根屈筋は手関節の掌屈と橈屈に働く。回内の補助とされることはあるが、回外ではない。"
+     }
+    ],
+    "key_points": [
+     "回外の主な筋は、上腕二頭筋と回外筋。",
+     "回内の主な筋は、円回内筋と方形回内筋。",
+     "上腕二頭筋は橈骨粗面に停止するので、肘屈曲と回外の両方に働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "回内・回外の筋と支配神経",
+     "note": "回外筋は橈骨神経深枝、上腕二頭筋は筋皮神経の支配。回内に働く円回内筋と方形回内筋は正中神経（方形回内筋は前骨間神経）の支配。同じ前腕の回旋でも、神経が分かれている。",
+     "reference": "TeachMeAnatomy（上腕・前腕の筋）https://teachmeanatomy.info/upper-limb/muscles/upper-arm/ 、https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/ 、https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/"
+    },
+    {
+     "topic": "腕橈骨筋の特徴",
+     "note": "腕橈骨筋は橈骨神経支配だが、働きは肘の屈曲。前腕の回外にも補助的に関わるとされる。「橈骨神経＝伸筋」の例外としてよく問われる。",
+     "reference": "TeachMeAnatomy（前腕後面の筋）https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/"
+    },
+    {
+     "topic": "上腕二頭筋の起始と停止",
+     "note": "上腕二頭筋の長頭は肩甲骨の関節上結節、短頭は烏口突起から起こる。停止は橈骨粗面で、上腕二頭筋腱膜を介して前腕の筋膜にもつながる。肩・肘・前腕にまたがるため、肩の屈曲の補助、肘の屈曲、回外と複数の作用をもつ。",
+     "reference": "TeachMeAnatomy（上腕の筋）https://teachmeanatomy.info/upper-arm/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A071",
+     "title": "第52回PT国試 午前第71問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/upper-arm/",
+     "title": "Muscles of the Upper Arm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/",
+     "title": "Muscles of the Anterior Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/",
+     "title": "Muscles of the Posterior Forearm（TeachMeAnatomy）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "上腕二頭筋を「肘を曲げる筋」とだけ覚えていると選びにくい。停止が橈骨にあることから、回旋の作用も考える。",
+   "memory_tip": "停止が橈骨にあるか、前腕の回旋軸をまたぐかを考える。手首や指に向かう筋は、まず手首・指の作用で整理する。"
+  },
+  {
+   "no": 72,
+   "topic_tags": [
+    "解剖学／下肢の筋",
+    "運動学／股関節"
+   ],
+   "stem": "股関節の運動とそれに作用する筋の組合せで正しいのはどれか。",
+   "choices": [
+    "屈曲 ── 梨状筋",
+    "伸展 ── 大腰筋",
+    "内転 ── 薄筋",
+    "内旋 ── 上双子筋",
+    "外旋 ── 半腱様筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の「内転 ── 薄筋」。薄筋は恥骨から脛骨の内側に付く二関節筋で、股関節の内転と膝関節の屈曲に働く。ほかの組合せは、作用の向きが合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "梨状筋の主な働きは股関節の外旋と外転で、屈曲の筋ではない。屈曲の主力は腸腰筋。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大腰筋は腸骨筋とともに腸腰筋をつくり、股関節を屈曲する。伸展ではなく逆。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "薄筋は内転筋群の一つで、股関節を内転し、膝関節も曲げる。閉鎖神経支配。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上双子筋は深層の外旋筋で、股関節の外旋（と外転）に働く。内旋ではない。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "半腱様筋は内側ハムストリングスで、股関節の伸展と膝の屈曲に働き、回旋は内旋方向。外旋ではない。"
+     }
+    ],
+    "key_points": [
+     "内転筋群：長内転筋・短内転筋・大内転筋・薄筋・恥骨筋など。",
+     "深層の外旋筋：梨状筋・上双子筋・下双子筋・内閉鎖筋・外閉鎖筋・大腿方形筋。",
+     "内側ハムストリングス（半腱様筋・半膜様筋）は内旋、外側（大腿二頭筋）は外旋。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "薄筋と鵞足",
+     "note": "薄筋は脛骨の内側面に停止し、股関節と膝関節の2つをまたぐ。縫工筋・半腱様筋の腱とともに鵞足をつくる。3つの支配神経は、順に閉鎖神経・大腿神経・脛骨神経と異なる点がまとめて問われやすい。",
+     "reference": "TeachMeAnatomy（大腿内側の筋）https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/、前面 https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/ 、後面 https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/ 、鵞足はPTカコモン午前第72問 https://st-toolbox.com/pt-kakomon/q/52-A072"
+    },
+    {
+     "topic": "股関節の角度で回旋作用が変わる",
+     "note": "遺体とモデルを使った研究では、股関節を曲げていくと、殿部の筋の多くで内旋方向の成分が増え、一部は外旋から内旋へ入れ替わった。梨状筋が屈曲位で内旋に働くと説明されるのは、この考え方による。国試で単に作用を問う場合は、解剖学的肢位の作用（外旋）で考える。",
+     "reference": "Delp SL et al. J Biomech 1999（要約のみ確認）https://doi.org/10.1016/s0021-9290(99)00032-9"
+    },
+    {
+     "topic": "深層の外旋筋の支配神経",
+     "note": "梨状筋は梨状筋への神経、内閉鎖筋と上双子筋は内閉鎖筋神経、下双子筋と大腿方形筋は大腿方形筋神経の支配。上下の双子筋で神経が違う点に注意する。",
+     "reference": "TeachMeAnatomy（殿部の筋）https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A072",
+     "title": "第52回PT国試 午前第72問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/",
+     "title": "Muscles of the Medial Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/",
+     "title": "Muscles of the Gluteal Region（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/",
+     "title": "Muscles of the Posterior Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/",
+     "title": "Muscles of the Anterior Thigh（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1016/s0021-9290(99)00032-9",
+     "title": "Delp SL et al. Variation of rotation moment arms with hip flexion. J Biomech 1999（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "半腱様筋と大腿二頭筋の回旋の向きを取り違えやすい。内側にある半腱様筋は内旋。",
+   "memory_tip": "筋が骨のどちら側を通るかで考える。前なら屈曲、後ろなら伸展、内側なら内転。"
+  },
+  {
+   "no": 73,
+   "topic_tags": [
+    "運動学／足部アーチ",
+    "解剖学／足の骨"
+   ],
+   "stem": "足部アーチについて正しいのはどれか。",
+   "choices": [
+    "外側縦アーチの要石は外側楔状骨である。",
+    "外側縦アーチは内側縦アーチよりも長い。",
+    "内側縦アーチは外がえしで高くなる。",
+    "内側縦アーチは中足指節関節の伸展時に高くなる。",
+    "足根骨部の横アーチで高い位置にあるのは立方骨である。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "正答は4。中足指節関節（MTP関節）を伸展（背屈）すると、足底腱膜が巻き取られるように緊張し、踵と前足部が近づいて内側縦アーチが高くなる（巻き上げ機構）。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外側縦アーチは踵骨・立方骨・外側の中足骨でできる。要石は立方骨とされ、外側楔状骨はこのアーチの骨ではない（要を踵立方関節とする見方もある）。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "逆である。内側縦アーチのほうが長くて高く、外側縦アーチは短くて低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外がえし（回内の方向）では内側縦アーチは低くなる。高くなるのは内がえし（回外の方向）。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "MTP関節の伸展で足底腱膜の緊張が高まり、内側縦アーチが持ち上がる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "足根骨部の横アーチで高い位置にあるのは中間楔状骨とされる。立方骨は外側の端にあり、低い位置にある。"
+     }
+    ],
+    "key_points": [
+     "内側縦アーチは長くて高い。要石は舟状骨。",
+     "外側縦アーチは短くて低い。要石は立方骨。",
+     "MTP関節の伸展で内側縦アーチは高くなる（巻き上げ機構）。",
+     "足根骨部の横アーチの頂点は中間楔状骨。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "巻き上げ機構（windlass mechanism）",
+     "note": "足底腱膜は踵骨から足趾の付け根へ張っていて、MTP関節の背屈で引き伸ばされ、アーチが上がる。座位や立位では足趾の背屈ですぐにアーチが上がる一方、歩行中はこの単純な関係だけでは説明できず、足の筋なども関わるという報告がある。",
+     "reference": "Sichting F, Ebrecht F. PLoS One 2021（要約のみ確認）https://doi.org/10.1371/journal.pone.0249965"
+    },
+    {
+     "topic": "足の姿勢と巻き上げ機構",
+     "note": "47人を調べた研究では、巻き上げ機構がうまく働かない人は、足が回内ぎみで、足の甲の高さが低く、中足部の幅が広かった。扁平足の評価で足趾の背屈をみる理由につながる。",
+     "reference": "Lucas R, Cornwall M. Foot 2017（要約のみ確認）https://doi.org/10.1016/j.foot.2017.01.005"
+    },
+    {
+     "topic": "歩行とアーチの変化",
+     "note": "立脚期に前足部が回内するとアーチはつぶれて衝撃を和らげ、後足部が回外するとアーチが上がって、蹴り出しのための硬いてこになる、と説明される。柔らかさと硬さの切り替えが足部の役割。",
+     "reference": "Kenhub「Arches of the foot」https://www.kenhub.com/en/library/anatomy/arches-of-the-foot"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A073",
+     "title": "第52回PT国試 午前第73問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/misc/foot-arches/",
+     "title": "Arches of the Foot（TeachMeAnatomy）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/arches-of-the-foot",
+     "title": "Arches of the foot（Kenhub）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://doi.org/10.1371/journal.pone.0249965",
+     "title": "Sichting F, Ebrecht F. The rise of the longitudinal arch when sitting, standing, and walking. PLoS One 2021（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.foot.2017.01.005",
+     "title": "Lucas R, Cornwall M. Influence of foot posture on the functioning of the windlass mechanism. Foot 2017（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "「伸展」は足趾の背屈のこと。足趾を反らすとアーチは下がると勘違いしない。内側縦アーチの構成骨は、第1中足骨までとする教科書と、第1〜3中足骨を含める資料があり、表現が違う。",
+   "memory_tip": "つま先を反らすと土踏まずが深くなる。自分の足で母趾を反らして確かめると覚えやすい。"
+  },
+  {
+   "no": 74,
+   "topic_tags": [
+    "運動学／運動学習",
+    "理学療法／フィードバックの与え方"
+   ],
+   "stem": "フィードバックの説明で正しいのはどれか。",
+   "choices": [
+    "平均フィードバックは試行ごとに与える。",
+    "帯域幅フィードバックは何回分かをまとめて一度に与える。",
+    "同時フィードバックは運動課題を実行している最中に与える。",
+    "漸減的フィードバックは誤差が一定の幅を外れた場合に与える。",
+    "要約フィードバックは学習の進行に伴い頻度を減らして与える。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3。同時フィードバックは、運動をしている最中に与えるもの。ほかの選択肢は、フィードバックの名前と与え方の組合せが入れ替わっている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "平均フィードバックは毎回ではなく、何回かの試行が終わった後に、その平均の値を与える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "帯域幅フィードバックは、誤差が決めた許容範囲を外れたときだけ与える。何回分かをまとめるのは要約フィードバック。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "同時フィードバックは運動の実行中に与える。運動後に与えるのは最終（終末）フィードバック。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "漸減的フィードバックは、学習の進みに合わせて与える頻度を減らす。誤差の幅で決めるのは帯域幅フィードバック。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "要約フィードバックは、何回かの試行の後に、その回ぶんの結果をまとめて与える。頻度を徐々に減らすのは漸減的フィードバック。"
+     }
+    ],
+    "key_points": [
+     "同時＝運動中、最終（終末）＝運動後。",
+     "帯域幅＝許容範囲を外れたときだけ。",
+     "漸減＝だんだん減らす。",
+     "要約＝各回の結果をまとめて、平均＝平均値を示す。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ガイダンス仮説と同時フィードバック",
+     "note": "同時フィードバックは練習中の成績を上げやすいが、なくすと成績が落ちやすい。いつも与えると、学習者がそれに頼ってしまうという考え（ガイダンス仮説）で説明される。ただし、難しい課題の学習初期には役立つ場合もあるとされる。",
+     "reference": "Sigrist R et al. Psychon Bull Rev 2013（本文の該当箇所を確認）https://doi.org/10.3758/s13423-012-0333-8"
+    },
+    {
+     "topic": "要約フィードバックの回数",
+     "note": "弾道的なタイミング課題では、まとめる回数を増やすと練習中の成績は下がったが、時間をおいた保持テストでは成績が良くなった。練習中の出来と、身についたかどうか（保持）は分けて考える。最適な回数は課題によって違う。",
+     "reference": "Schmidt RA et al. J Exp Psychol Learn Mem Cogn 1989（要約のみ確認）https://doi.org/10.1037//0278-7393.15.2.352"
+    },
+    {
+     "topic": "結果の知識（KR）と理学療法",
+     "note": "KRは、目標にどれだけ近づけたかを外から伝える情報。与える頻度、許容幅、与えるタイミングの遅らせ方などで効果が変わる。研究で得られた原則は、臨床では厳密な処方ではなく目安として使うのがよいとされる。",
+     "reference": "Winstein CJ. Phys Ther 1991（要約のみ確認）https://doi.org/10.1093/ptj/71.2.140"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A074",
+     "title": "第52回PT国試 午前第74問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://doi.org/10.3758/s13423-012-0333-8",
+     "title": "Sigrist R et al. Augmented visual, auditory, haptic, and multimodal feedback in motor learning: a review. Psychon Bull Rev 2013",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.2466/pms.1988.66.2.535",
+     "title": "Sherwood DE. Effect of bandwidth knowledge of results on movement consistency. Percept Mot Skills 1988（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1080/02701367.1994.10607608",
+     "title": "Weeks DL, Sherwood DE. A comparison of knowledge of results scheduling methods. Res Q Exerc Sport 1994（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1037//0278-7393.15.2.352",
+     "title": "Schmidt RA et al. Summary knowledge of results for skill acquisition. J Exp Psychol Learn Mem Cogn 1989（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "要約と平均はどちらも「何回か分をまとめて後で」与える。違いは、各回の結果を示すか、平均値を示すか。",
+   "memory_tip": "名前の言葉どおりに結ぶ。同時＝そのとき、帯域幅＝幅、漸減＝少しずつ減る、要約＝まとめ、平均＝平均値。"
+  },
+  {
+   "no": 75,
+   "topic_tags": [
+    "病理学／腫瘍",
+    "神経系／脳腫瘍"
+   ],
+   "stem": "病理学的な悪性度が最も高いのはどれか。",
+   "choices": [
+    "海綿状血管腫",
+    "下垂体腺腫",
+    "神経膠芽腫",
+    "神経鞘腫",
+    "髄膜腫"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正答は3の神経膠芽腫。脳の中に浸み込むように広がる悪性腫瘍で、WHO分類で最も高いグレード4（Ⅳ）に分類される。ほかは基本的に良性の腫瘍や血管の病変である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "海綿状血管腫は、脳では海綿状血管奇形とも呼ばれる血管の異常。出血やてんかんの原因になるが、悪性腫瘍ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "下垂体腺腫は下垂体前葉から出る腫瘍で、大部分は良性。ただし周囲に浸潤するものもあり、近年は「下垂体神経内分泌腫瘍（PitNET）」という名称も使われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "神経膠芽腫は神経膠細胞の系統の腫瘍で、グレード4。浸潤性が強く、予後が悪い。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "神経鞘腫はシュワン細胞から出る腫瘍で、グレード1の良性腫瘍。頭の中では聴神経（前庭神経）に多い。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "髄膜腫は多くがグレード1の良性腫瘍。一部にグレード2・3があるが、問題の中で最も悪性度が高いのは神経膠芽腫。"
+     }
+    ],
+    "key_points": [
+     "神経膠芽腫はグレード4の悪性腫瘍。",
+     "髄膜腫・神経鞘腫・下垂体腺腫は、基本的に良性。",
+     "髄膜腫には異型・悪性のタイプ（グレード2・3）もある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳腫瘍のWHOグレード",
+     "note": "グレードは顕微鏡所見などから見た悪性の度合い。グレード1は増え方がゆっくりで手術だけで治ることがあり、3・4は悪性の所見があって、手術に加えた治療が一般に行われる。現在の分類（2021年の第5版）は、遺伝子などの分子の情報も診断に使う。",
+     "reference": "NCI PDQ Adult Central Nervous System Tumors Treatment https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq ／ Louis DN et al. Neuro Oncol 2021（要約のみ確認）https://doi.org/10.1093/neuonc/noab106"
+    },
+    {
+     "topic": "下垂体の腫瘍の呼び方",
+     "note": "2022年のWHO分類では、下垂体腺腫は「下垂体神経内分泌腫瘍（PitNET）」と呼び直された。大部分はゆっくり育つ良性の経過だが、周囲へ浸潤するものや、まれに転移するものがある。視交叉を圧迫すると両耳側半盲が起こることがある。",
+     "reference": "Casar-Borota O et al. Brain Pathol 2025（要約のみ確認）https://doi.org/10.1111/bpa.13302 ／ 両耳側半盲はPTカコモン午前第75問 https://st-toolbox.com/pt-kakomon/q/52-A075"
+    },
+    {
+     "topic": "脳の海綿状血管奇形",
+     "note": "脳の血管奇形の一つで、症状がなく画像で偶然見つかることもある。出血、てんかん発作、局所の神経症状で見つかることがある。症状がないものは経過をみることが多いとされる。",
+     "reference": "Idiculla PS et al. Eur Neurol 2020（要約のみ確認）https://doi.org/10.1159/000508748"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/52rigaku71-75national-examanation-am/",
+     "title": "第52回（H29）理学療法士国家試験 解説【午前問題71～75】（明日へブログ）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/pt-kakomon/q/52-A075",
+     "title": "第52回PT国試 午前第75問（PTカコモン／st-toolbox）",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq",
+     "title": "Adult Central Nervous System Tumors Treatment (PDQ)（米国国立がん研究所）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ganjoho.jp/public/cancer/glioma/index.html",
+     "title": "神経膠腫（グリオーマ）（国立がん研究センター がん情報サービス）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://doi.org/10.1111/bpa.13302",
+     "title": "Casar-Borota O et al. The 2022 WHO classification of tumors of the pituitary gland. Brain Pathol（PubMed）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://doi.org/10.1159/000508748",
+     "title": "Idiculla PS et al. Cerebral Cavernous Malformations, Developmental Venous Anomaly. Eur Neurol 2020（PubMed）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "良性の脳腫瘍でも、できる場所によっては重い症状が出る。「症状が重い」と「病理学的な悪性度が高い」は別。下垂体の腫瘍の呼び方と分類上の扱いは、資料により表現が違う。",
+   "memory_tip": "名前に「膠芽腫」とあれば最も悪性、と整理する。脳の中に浸み込む腫瘍か、外から押す腫瘍かでも考える。"
+  }
+ ]
+}

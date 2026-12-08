@@ -1,0 +1,606 @@
+{
+ "prof": "ot",
+ "exam": 56,
+ "session": "pm",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-06",
+ "source_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp210416-08_09.html",
+ "questions": [
+  {
+   "no": 21,
+   "topic_tags": [
+    "医学統計・検査学／感度・特異度・的中率",
+    "臨床医学／スクリーニング検査"
+   ],
+   "stem": "感染症のスクリーニング検査の特異度で正しいのはどれか。",
+   "choices": [
+    "感染していない人で検査陽性と判定される割合",
+    "感染していない人で検査陰性と判定される割合",
+    "感染している人で検査陰性と判定される割合",
+    "検査が陰性で感染していない人の割合",
+    "検査が陽性で感染している人の割合"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。特異度は「本当は感染していない人」を分母にして、そのうち検査で正しく陰性と出た人の割合（真陰性÷（真陰性＋偽陽性））。決め手は、分母が「本当の状態（感染の有無）」か「検査の結果」かを見分けること。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "感染していない人で検査が陽性になる割合は「偽陽性率」で、1－特異度にあたる。特異度とは逆向きの数字。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "感染していない人のうち、検査で陰性と判定される割合が特異度。分母が「感染していない人全体」なので、定義そのもの。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感染している人で検査が陰性になる割合は「偽陰性率」で、1－感度にあたる。感度は、感染している人で陽性になる割合。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "「検査が陰性の人」を分母に、そのうち感染していない人の割合をみているので「陰性的中率」。特異度とは分母が違う。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "「検査が陽性の人」を分母に、そのうち感染している人の割合をみているので「陽性的中率」。特異度とは分母が違う。"
+     }
+    ],
+    "key_points": [
+     "感度は「病気がある人のうち、検査が陽性になる割合」、特異度は「病気がない人のうち、検査が陰性になる割合」。どちらも分母は本当の状態。",
+     "的中率（陽性・陰性）は、検査の結果を分母にする。感度・特異度は検査そのものの特性とされるが、的中率は病気の割合（有病率）で変わる。",
+     "偽陽性率＝1－特異度、偽陰性率＝1－感度。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "2×2表と各指標の式",
+     "note": "検査の結果（陽性・陰性）と、病気の有無を2×2の表にする。病気あり・陽性をA（真陽性）、病気なし・陽性をB（偽陽性）、病気あり・陰性をC（偽陰性）、病気なし・陰性をD（真陰性）とすると、感度＝A/(A+C)、特異度＝D/(B+D)、陽性的中率＝A/(A+B)、陰性的中率＝D/(C+D)。式を暗記するより、表を書いて分母の列・行を確認すると間違えにくい。",
+     "reference": "名古屋市立大学 柿崎真沙子『感度・特異度・ROC曲線』（2021）https://www.jsph.jp/covid/files/5BAA6E3.pdf（PDFを確認）／MSDマニュアル プロフェッショナル版『医学的検査および検査結果の理解』（本文を確認）https://www.msdmanuals.com/ja-jp/professional/24-%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF/%E8%87%A8%E5%BA%8A%E7%9A%84%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A/%E5%8C%BB%E5%AD%A6%E7%9A%84%E6%A4%9C%E6%9F%BB%E3%81%8A%E3%82%88%E3%81%B3%E6%A4%9C%E6%9F%BB%E7%B5%90%E6%9E%9C%E3%81%AE%E7%90%86%E8%A7%A3"
+    },
+    {
+     "topic": "カットオフ値と、感度・特異度のトレードオフ",
+     "note": "連続した数値の検査では、陽性とするカットオフ値を動かすと、感度と特異度は逆の方向に変わる。病気の人をより多く拾おうとして感度を上げると、偽陽性が増えて特異度は下がる。逆に偽陽性を減らそうとすると、偽陰性が増える。ROC曲線は、カットオフ値ごとの「感度」と「偽陽性の割合（1－特異度）」をグラフにしたもの。",
+     "reference": "MSDマニュアル プロフェッショナル版『医学的検査および検査結果の理解』（本文を確認）上記のURL"
+    },
+    {
+     "topic": "有病率と的中率、スクリーニングで重視される指標",
+     "note": "感度と特異度は検査自体の特性とされ、集団が違っても変わらないとみなされる。一方、的中率は有病率で変わる。例として、感度71％・特異度85％の検査では、有病率30％で陽性的中率が67％、有病率5％だと20％まで下がる。リスクの高い集団のスクリーニングでは、病気を見逃さないよう感度の高い検査が好まれ、リスクの低い集団や稀な病気では特異度の高い検査が選ばれる、と説明されている。",
+     "reference": "MSDマニュアル プロフェッショナル版『医学的検査および検査結果の理解』（本文を確認）上記のURL"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou21-25national-expmanation-pm/",
+     "title": "第56回（R3）作業療法士国家試験　解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B021",
+     "title": "第56回OT国試 午後第21問【正答・解説】｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=321",
+     "title": "第56回作業療法士国家試験 午後21｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09b_01.pdf",
+     "title": "第56回作業療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/24-%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%88%E3%83%94%E3%83%83%E3%82%AF/%E8%87%A8%E5%BA%8A%E7%9A%84%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A/%E5%8C%BB%E5%AD%A6%E7%9A%84%E6%A4%9C%E6%9F%BB%E3%81%8A%E3%82%88%E3%81%B3%E6%A4%9C%E6%9F%BB%E7%B5%90%E6%9E%9C%E3%81%AE%E7%90%86%E8%A7%A3",
+     "title": "医学的検査および検査結果の理解（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.jsph.jp/covid/files/5BAA6E3.pdf",
+     "title": "感度・特異度・ROC曲線（名古屋市立大学 柿崎真沙子、2021）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "1と2は「陽性」と「陰性」の1語だけが違う。4と5は「検査が〜で」と、検査の結果から始まっているので、分母が検査結果＝的中率の文。文の出だしで見分ける。",
+   "memory_tip": "「〜な人で」で始まる文は、分母が本当の状態なので感度・特異度。「検査が〜で」で始まる文は、分母が検査結果なので的中率。"
+  },
+  {
+   "no": 22,
+   "topic_tags": [
+    "臨床医学（整形外科）／橈骨遠位端骨折",
+    "作業療法治療学／骨折後の作業療法"
+   ],
+   "stem": "橈骨遠位端骨折におけるリハビリテーション治療について正しいのはどれか。",
+   "choices": [
+    "ギプス除去後から開始する。",
+    "就寝時には高挙するように指導する。",
+    "骨癒合後早期にスポーツに復帰させる。",
+    "変形治癒は機能回復に影響を及ぼさない。",
+    "加齢は機能回復を遅らせる要因とはならない。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "正しいのは2。橈骨遠位端骨折のあとは、手や前腕がむくみやすく、むくみが長引くと指のこわばりや可動域制限につながる。眠るときも手を心臓より高く保つよう指導するのは、むくみ対策として理にかなう。1・3・4・5は、リハビリの開始時期・スポーツ復帰・変形治癒の影響・加齢の影響のどれも、ガイドラインなどの内容と合わない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ギプス除去まで待つのではなく、固定中から始める。診療ガイドラインは、固定中に手関節以外（肩・肘・手指）の運動を行うことが、拘縮予防に有用だとしている（推奨の強さは「弱い」）。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "受傷や手術のあとは、手を心臓より高く保つ挙上がむくみ対策として指導される。就寝中も手が下がると、むくみが増えやすい。なお、「就寝時」と限った記載は、確認した公的資料では見つからず、挙上の一般的な指導（病院資料・教科書）から、また解説サイトの記述から判断した。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨がついた直後は、可動域や握力がまだ戻りきっていない時期で、いきなり負荷の高いスポーツに戻すのは適切でない。ガイドラインによれば、機能の回復は6か月までに大きく進み、その後も1年以上ゆるやかに続く。握力は可動域より回復が遅れやすい。段階的に負荷を上げていく。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "変形治癒は機能に影響しうる。ガイドラインは、変形治癒の例では握力・可動域が正常まで回復しにくい場合があるとしている。ただし、高齢者や長期の経過では、変形と機能の明確な関係は示されておらず、青壮年・活動性の高い人・短中期の経過では影響すると考えられている。資料により表現に幅があるが、「影響を及ぼさない」と言い切る点が誤り。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "加齢は回復を遅らせる要因の一つ。ガイドラインに「加齢は回復を遅らせる要因である」と明記されている。"
+     }
+    ],
+    "key_points": [
+     "固定中でも、固定されていない肩・肘・手指は動かし、挙上でむくみを抑える。拘縮・むくみを残さないことがリハビリの出発点。",
+     "回復は受傷後6か月までに大きく進み、1年以上かけてゆるやかに続く。握力は可動域より遅れやすく、加齢は回復を遅らせる。",
+     "変形治癒の影響は、年齢・活動性・経過の長さで変わる。「影響しない」と言い切る選択肢は誤り。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外固定の肢位と、むくみ・拘縮・CRPS",
+     "note": "背側に転位するタイプ（Colles骨折）は、徒手整復後に軽い掌屈位〜中間位で固定するのが一般的とされる。手関節を最大に掌屈・尺屈し前腕を回内する固定（Cotton-Loder肢位）は、指の自動屈曲が制限され、指のむくみの増強・手関節の拘縮・CRPS（複合性局所疼痛症候群）が起こりやすいため、行うべきでないとされている。むくみや拘縮の管理が大切な理由がここにもある。",
+     "reference": "日本整形外科学会・日本手外科学会『橈骨遠位端骨折診療ガイドライン2017（改訂第2版）』第3章 保存療法CQ5（PDF本文を確認）https://minds.jcqhc.or.jp/common/summary/pdf/c00393.pdf"
+    },
+    {
+     "topic": "合併症とその頻度（文献ごとに幅がある）",
+     "note": "ガイドラインは、過去の報告をまとめて、神経障害（0〜17％）、腱障害（0〜5％）、変形治癒（5％）、RSDなどの疼痛症候群（0.3〜8％）などを合併症として挙げている。後ろ向き研究のまとめで、報告ごとに幅が大きい。リハビリでは、むくみ・指のこわばり・しびれ・強い痛みの変化に気づくことが大切で、気づいたら医師に伝える。",
+     "reference": "同ガイドライン 第3章 3.1 治療総論 CQ5（PDF本文を確認）https://minds.jcqhc.or.jp/common/summary/pdf/c00393.pdf"
+    },
+    {
+     "topic": "リハビリの進め方：自宅練習の指導と、固定除去後の流れ",
+     "note": "患者にリハビリの内容を教えて自宅で練習してもらうと、通院して作業療法士が行うものと比べて、優るとも劣らない成績が得られるとされる（推奨の強さは「弱い」）。ただし、拘縮が強い例には通院リハビリが有用で、満足度も高い。ギプスが外れたあとは、手関節の曲げ伸ばしを少しずつ行い、柔軟性が戻ってから筋力訓練で握力を戻す。機能の回復に3〜6か月かかる人が多い、という解説もある。",
+     "reference": "同ガイドライン 第4章 リハビリテーションCQ2（PDF本文を確認）https://minds.jcqhc.or.jp/common/summary/pdf/c00393.pdf ／ 長寿科学振興財団『健康長寿ネット 上肢の骨折のリハビリテーション』（本文を確認）https://www.tyojyu.or.jp/net/byouki/rehabilitation/jousi-reha.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou21-25national-expmanation-pm/",
+     "title": "第56回（R3）作業療法士国家試験　解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B022",
+     "title": "第56回OT国試 午後第22問【正答・解説】｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=322",
+     "title": "第56回作業療法士国家試験 午後22｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09b_01.pdf",
+     "title": "第56回作業療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00393.pdf",
+     "title": "橈骨遠位端骨折診療ガイドライン2017（改訂第2版）（日本整形外科学会・日本手外科学会、Minds掲載PDF）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://hospital.city.chiba.jp/aoba/wp-content/uploads/2022/11/1526953f188e1f9199b2d82d151d4a85.pdf",
+     "title": "橈骨遠位端骨折術後のリハビリテーション（千葉市立青葉病院 作業療法室）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/骨折/橈骨遠位端骨折",
+     "title": "橈骨遠位端骨折（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.tyojyu.or.jp/net/byouki/rehabilitation/jousi-reha.html",
+     "title": "上肢の骨折のリハビリテーション（長寿科学振興財団 健康長寿ネット）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "「ギプス除去後から」「〜に影響を及ぼさない」「〜とはならない」のように、開始時期を遅らせたり、言い切ったりする選択肢は要注意。スポーツ復帰は「骨がついたら」ではなく、機能の回復を確かめながら段階的に進める。",
+   "memory_tip": "固定中は「動かせるところは動かす、むくみは挙上」。回復には半年〜1年以上かかり、年齢が高いほどゆっくり。"
+  },
+  {
+   "no": 23,
+   "topic_tags": [
+    "作業療法概論／作業療法の理論・モデル（CMOP）",
+    "作業療法評価学／COPM"
+   ],
+   "stem": "CMOP〈Canadian Model of Occupational Performance〉で誤っているのはどれか。",
+   "choices": [
+    "人を身体面と認知面の2側面で捉える。",
+    "COPMを実践するときに必要な基本的な考え方である。",
+    "個人と作業と環境が相互に関わりあった結果を説明できる。",
+    "作業ニーズを満たすという作業療法の方向性を示している。",
+    "環境の要素には物理的、制度的、社会的、文化的に関する要素が含まれる。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは1。CMOP（カナダ作業遂行モデル）は、「人」を身体的・認知的・情緒的の3つの遂行要素でとらえ、その中心にスピリチュアリティを置く。「身体面と認知面の2側面」では、情緒面（とスピリチュアリティ）が抜けているので誤り。※この問題は「誤っているもの」を選ぶので、選ぶべき選択肢の1に○をつけている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "【記述が誤り＝選ぶ】人は、身体的・認知的・情緒的の3つの遂行要素で表され、中心にスピリチュアリティがある。2側面とする点が違う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "【記述は正しい＝選ばない】COPM（カナダ作業遂行測定）は、このモデルと一緒に使うために作られた評価。モデルの考え方（クライエント中心）が土台になっている。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "【記述は正しい＝選ばない】CMOPは、人・作業・環境の3つが相互に関わり合った結果として作業遂行を説明する。どれか1つが変われば、遂行も変わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "【記述は正しい＝選ばない】モデルはクライエント中心の実践を促し、作業を作業療法が扱う中心の領域に置く。クライエント自身にとって意味のある作業のニーズを満たす、という方向性を示す、とされる。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "【記述は正しい＝選ばない】環境は、物理的・制度的・社会的・文化的の4つに分けられる。"
+     }
+    ],
+    "key_points": [
+     "CMOPの3つの柱は、人・作業・環境。作業遂行は、この3つの相互作用の結果。",
+     "人は、身体的・認知的・情緒的の遂行要素と、その中心のスピリチュアリティ。作業は、セルフケア・生産活動・レジャーの3つ。環境は、物理的・制度的・社会的・文化的の4つ。",
+     "COPMは、CMOPの考えに基づく評価法（Model＝モデル、Measure＝測定、の違い）。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "CMOPとCMOP-E（エンゲージメントの追加）",
+     "note": "CMOPは1997年にカナダ作業療法士協会（CAOT）が発表したモデルで、作業遂行を中心に据えた。2007年に、作業への関与（エンゲージメント）を加えたCMOP-Eに拡張された。作業遂行も、エンゲージメントも、人・作業・環境の相互の関係から生まれる結果とされる。",
+     "reference": "UCT（ケープタウン大学）の授業資料『The Canadian Model of Occupational Performance and Engagement』（Polatajkoら2007の要約。PDFを確認）https://vula.uct.ac.za/access/content/group/9c29ba04-b1ee-49b9-8c85-9a468b556ce2/framework_2/pdf/The%20Canadian%20Model%20of%20Occupational%20Performance%20and%20Engagement.pdf ／ OT Theory『CMOP-E』（本文を確認）https://ottheory.com/node/10"
+    },
+    {
+     "topic": "COPM（カナダ作業遂行測定）",
+     "note": "クライエント本人が、日常で困っている作業（セルフケア・生産活動・レジャー）を挙げ、遂行度と満足度を自分で採点する面接式の評価。作業療法士が行うことが多く、半構造化面接に組み込まれた5段階の手順で進める。評価した点数の2点以上の変化が、臨床的に意味のある変化と解説する資料がある。",
+     "reference": "Shirley Ryan AbilityLab『Canadian Occupational Performance Measure』（本文を確認）https://www.sralab.org/rehabilitation-measures/canadian-occupational-performance-measure ／ OT Theory（上記）。重要度の採点の扱いは、確認した資料で書き方が違った。"
+    },
+    {
+     "topic": "CMOP-EとICF",
+     "note": "CMOP-Eは、WHOの国際生活機能分類（ICF）と、考え方が比べやすく、よく合うと説明されている。作業を中心にしたモデルを、健康のモデルへと発展させられる可能性が指摘されている。",
+     "reference": "UCTの授業資料（上記・PDFを確認）。教科書での確認は未了。"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou21-25national-expmanation-pm/",
+     "title": "第56回（R3）作業療法士国家試験　解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B023",
+     "title": "第56回OT国試 午後第23問【正答・解説】｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=323",
+     "title": "第56回作業療法士国家試験 午後23｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09b_01.pdf",
+     "title": "第56回作業療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://vula.uct.ac.za/access/content/group/9c29ba04-b1ee-49b9-8c85-9a468b556ce2/framework_2/pdf/The%20Canadian%20Model%20of%20Occupational%20Performance%20and%20Engagement.pdf",
+     "title": "The Canadian Model of Occupational Performance and Engagement（UCT授業資料。Polatajko, Townsend & Craik 2007の要約）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ottheory.com/node/10",
+     "title": "Canadian Model of Occupational Performance and Engagement（CMOP-E）｜OT Theory",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.sralab.org/rehabilitation-measures/canadian-occupational-performance-measure",
+     "title": "Canadian Occupational Performance Measure（Shirley Ryan AbilityLab）",
+     "kind": "その他"
+    }
+   ],
+   "status": "verified",
+   "trap": "選択肢1は、「人の側面の数」だけがすり替えられている。人は「身体・認知・情緒」の3つで、2つではない。ほかの選択肢は、どれも教科書的な正しい記述なので、「誤り」を選ぶ設問であることを忘れずに。",
+   "memory_tip": "人は「身体・認知・情緒（3つ）＋真ん中にスピリチュアリティ」、環境は「物理・制度・社会・文化（4つ）」、作業は「セルフケア・生産活動・レジャー（3つ）」と、数で整理する。"
+  },
+  {
+   "no": 24,
+   "topic_tags": [
+    "内科学／深部静脈血栓症・肺塞栓症",
+    "リハビリテーション医学／リスク管理"
+   ],
+   "stem": "深部静脈血栓予防について誤っているのはどれか。",
+   "choices": [
+    "水分補給",
+    "離床の促進",
+    "足関節の自動運動",
+    "長時間の座位保持",
+    "弾性ストッキングの着用"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "誤っているのは4。長い時間、座ったまま足を動かさないと、下肢の静脈の血流がよどんで、血栓ができやすくなる。予防ではなく、むしろ危険を高める行動。1・2・3・5は、予防の方法として公的な資料にも挙がっている。※「誤っているもの」を選ぶ設問なので、選ぶべき4に○をつけている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "【予防になる＝選ばない】適度な水分補給は、血液が濃くなって固まりやすくなるのを防ぐ。ただし、病気によっては水分を制限されることもあり、その場合は医師の指示が優先。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "【予防になる＝選ばない】早く起きて歩くこと（早期離床）は、足の筋肉が動いて血流が保たれる。入院中の安静や長期臥床は、血栓ができやすくなる状況。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "【予防になる＝選ばない】足首や足の指の運動（寝たままでも可）は、ふくらはぎの筋肉がポンプとして働き、血流のよどみを防ぐ。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "【予防にならない＝選ぶ】長時間、同じ姿勢で足を動かさないことは、血栓の原因になる。長時間座るときは、足を動かし、ときどき歩くよう勧められている。"
+     },
+     {
+      "n": 5,
+      "verdict": "×",
+      "why": "【予防になる＝選ばない】弾性ストッキングは、足を外から圧迫して深部の静脈の血流を速め、血栓の予防を狙うもの。医師の指示で使う。効果の評価は資料により書き方が違うが（他の予防法との併用で効果が高まる可能性、とする資料もある）、予防法の一つとして挙げられる点は一致している。"
+     }
+    ],
+    "key_points": [
+     "血栓ができる主な要因は、血流のうっ滞と、血液の固まりやすさ（凝固能の亢進）。古典的には、これに血管壁の障害を加えたVirchowの3要因で説明される。予防は、うっ滞と凝固亢進への対策が中心。",
+     "予防の基本は、早期離床・足の運動・適度な水分補給。必要に応じて、弾性ストッキング、間欠的空気圧迫装置、抗凝固薬が医師の指示で使われる。",
+     "長時間の同じ姿勢（座位・臥位）は、危険因子。手術後・骨折・長期臥床・高齢・肥満などはリスクが高い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "深部静脈血栓症と肺塞栓症（いわゆるエコノミークラス症候群）",
+     "note": "長時間足を動かさないと、足の深い静脈に血のかたまり（血栓）ができる。その一部が血流にのって肺の血管をふさぐのが肺塞栓症。片方のふくらはぎの発赤・腫れ・痛みが、深部静脈血栓症の症状。血栓が肺に詰まると、胸痛・呼吸困難・失神などが起こり、命にかかわる。手術後の初回歩行や安静解除後の立位・歩行のときに発症しやすい、とされる。",
+     "reference": "厚生労働省『深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q&A』（PDFを確認）https://www.mhlw.go.jp/bunya/kenkou/hoken-sidou/dl/disaster-02.pdf ／ 京都大学医学部附属病院 医療安全管理室『肺血栓塞栓症』資料（PDFを確認）https://safety.kuhp.kyoto-u.ac.jp/wp-content/uploads/2024/04/iryoanzen_vte.pdf"
+    },
+    {
+     "topic": "起こりやすい人（危険因子）",
+     "note": "高齢者、肥満、妊娠中・出産直後、外傷や骨折の治療中、最近の手術後、下肢に麻痺がある人、がん、慢性の心肺疾患や自己免疫疾患、経口避妊薬（ピル）の服用中、過去に血栓症になったことがある人、血栓性素因のある人など。作業療法の対象となる人には当てはまる人が多く、リハビリの現場でも注意する。",
+     "reference": "厚生労働省『深部静脈血栓症/肺塞栓症の予防Q&A』Q4（PDFを確認）https://www.mhlw.go.jp/bunya/kenkou/hoken-sidou/dl/disaster-02.pdf"
+    },
+    {
+     "topic": "予防の実際：運動の例と医療機器・薬",
+     "note": "足の運動の例として、足や足の指をこまめに動かす、1時間に1度かかとの上下運動を20〜30回する、3〜5分歩く、などが示されている。病院では、医師の指示で、弾性ストッキング、下肢の間欠的圧迫装置、抗凝固薬の注射・内服が行われることがある。ストッキングや圧迫装置は、圧迫による下肢の麻痺が起こる場合があるため、しびれや痛みがあれば看護師に伝える。",
+     "reference": "厚生労働省『深部静脈血栓症と肺塞栓症予防のための説明書』（医療機関向け・多言語。日本語版PDFを確認）https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000057066.pdf ／ MSDマニュアル『深部静脈血栓症（DVT）の予防』（本文を確認。弾性ストッキングの有益性は疑問視されているが、他法との併用で効果が高まる可能性があるとの記載）https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/末梢静脈疾患/深部静脈血栓症-dvt-の予防"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou21-25national-expmanation-pm/",
+     "title": "第56回（R3）作業療法士国家試験　解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B024",
+     "title": "第56回OT国試 午後第24問【正答・解説】｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=324",
+     "title": "第56回作業療法士国家試験 午後24｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09b_01.pdf",
+     "title": "第56回作業療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000057066.pdf",
+     "title": "深部静脈血栓症と肺塞栓症予防のための説明書（厚生労働省 医療機関向け多言語資料、日本語版）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/bunya/kenkou/hoken-sidou/dl/disaster-02.pdf",
+     "title": "深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q&A（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/末梢静脈疾患/深部静脈血栓症-dvt-の予防",
+     "title": "深部静脈血栓症（DVT）の予防（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://safety.kuhp.kyoto-u.ac.jp/wp-content/uploads/2024/04/iryoanzen_vte.pdf",
+     "title": "肺血栓塞栓症（京都大学医学部附属病院 医療安全管理室）",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "trap": "「誤っているもの」を選ぶ設問。1〜3・5は日常的な予防策で、4だけが「悪化させる行動」。水分補給は病状によっては制限されることがあるが、この設問では予防策として扱われている点も押さえる。",
+   "memory_tip": "予防は「動かす（離床・足首の運動）、飲む（水分）、押さえる（弾性ストッキング）」。座りっぱなし・寝たきりは血のめぐりが悪くなる行動。"
+  },
+  {
+   "no": 25,
+   "topic_tags": [
+    "作業療法評価学／感覚検査（知覚）",
+    "神経内科学・高次脳機能／各種検査の対象"
+   ],
+   "stem": "知覚機能を評価する検査法はどれか。",
+   "choices": [
+    "Romberg test",
+    "Trail making test",
+    "Jobsen-Taylor hand function test",
+    "Rey auditory verbal learning test",
+    "Semmes-Weinstein monofilament test"
+   ],
+   "answer": [
+    5
+   ],
+   "explanation": {
+    "conclusion": "正しいのは5。Semmes-Weinstein monofilament testは、太さの違う細い糸（フィラメント）を皮膚に当てて、触れたと感じられる最小の圧（触圧覚の閾値）を調べる検査で、知覚機能の評価。1〜4は、立位バランス（失調）、注意、手の運動機能、言語性記憶と、見ているものが別。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Romberg testは、両足をそろえて立ち、目を閉じたときに身体が揺れて不安定になるかをみる。下肢の位置覚（深部感覚）の障害を疑う手がかりにはなるが、知覚の程度を測る検査ではなく、立位の姿勢保持（失調）をみる検査。資料により「深部感覚の検査」「立位バランスの検査」と書き方が違うが、公式の正答は5だけで、知覚機能を評価する検査には数えられていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "Trail making test（TMT）は、数字や文字を順に線で結ぶ課題で、注意の持続と選択、視覚探索・視覚運動協調性などを調べる検査。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "Jebsen-Taylor hand function test（問題文は「Jobsen」と表記）は、書字・カードめくり・小物の拾い上げ・食事動作の模倣・駒積み・缶の持ち上げの7つの課題の所要時間で、手の機能（巧緻動作と、重さのある動作）を評価する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Rey auditory verbal learning testは、単語のリスト（15語）を聞いて再生する課題で、聴覚的な言語性の記憶・学習をみる検査。"
+     },
+     {
+      "n": 5,
+      "verdict": "○",
+      "why": "Semmes-Weinstein monofilament testは、触圧覚の閾値をフィラメントの太さで段階的に調べる知覚の検査。糖尿病や手根管症候群などの末梢神経の感覚障害や、脳卒中後の感覚障害の評価に使われる。"
+     }
+    ],
+    "key_points": [
+     "知覚検査の代表は、モノフィラメント（触圧覚）。ほかに、2点識別覚、振動覚（音叉）、位置覚などがある。",
+     "Romberg testは、閉眼での立位の揺れをみる検査。感覚性失調（深部感覚障害）の手がかりになるが、閾値を測る知覚検査ではない。",
+     "TMT＝注意、Jebsen-Taylor＝手の機能、Rey聴覚性言語学習検査＝言語性記憶。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "Semmes-Weinsteinモノフィラメント検査の実施例",
+     "note": "ある研究では、被検者は閉眼で座り、検者はフィラメントを皮膚に垂直に、しなるまでゆっくり押し当て、約1.5秒保持してゆっくり離した。使ったフィラメントは太さ1.65〜6.65の20本で、2.83を正常の境目として始め、感じられる最も細いものを記録した。押し当てる時間や進め方は資料ごとに違うので、実際の検査では、使用する検査セットの手順書に従う。",
+     "reference": "Suda M, et al. Front Neurol 2021;11:625917『Validity and Reliability of the Semmes-Weinstein Monofilament Test and the Thumb Localizing Test in Patients With Stroke』（Europe PMCで全文を確認）https://pmc.ncbi.nlm.nih.gov/articles/PMC7873561"
+    },
+    {
+     "topic": "臨床での使いどころ：末梢神経障害と脳卒中",
+     "note": "モノフィラメント検査は、簡便で安価な触覚の閾値検査として、糖尿病や手根管症候群などの神経障害による感覚障害の評価に広く使われる、とされる。糖尿病性神経障害の判定に、足底でSemmes-Weinsteinモノフィラメントによる圧覚閾値を使う研究や、高齢者の手指のしびれと触・圧覚を調べた研究もある（この2つは要約のみ確認）。",
+     "reference": "Suda M, et al.（上記）／日本糖尿病学会『糖尿病』47(3):239『Semmes-Weinstein monofilamentを用いた糖尿病性神経障害の評価と有用性』（要約のみ確認）https://www.jstage.jst.go.jp/article/tonyobyo1958/47/3/47_3_239/_article/-char/ja ／日本看護技術学会誌13(2):108（要約のみ確認）https://www.jstage.jst.go.jp/article/jsnas/13/2/13_108/_article/-char/ja"
+    },
+    {
+     "topic": "Romberg徴候の意味と限界",
+     "note": "Romberg徴候の陽性は、もともと、下肢の深部感覚（固有感覚）の障害を示唆するとされてきた（脊髄後索の病変や、糖尿病などの末梢神経障害による）。閉眼で視覚の助けがなくなって、感覚の要素が足りない分、立位を保てなくなると解釈される。ただし、深部感覚障害がはっきりしない場合に陽性になる例や、前庭系の関与も指摘されている。小脳の病気では、通常、陽性にならない（開眼でも不安定）とされ、小脳疾患が疑われるときは、足を開いて立たせてから足を近づけて閉眼する、という手順が示されている。",
+     "reference": "福武敏夫『非小脳性運動失調：後索型運動失調と小脳型運動失調』臨床神経学63:201（2023、PDF本文を確認）https://neurology-jp.org/Journal/public_pdf/063040201.pdf ／ MSDマニュアル『感覚の評価』（本文を確認）https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/感覚の評価"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://asitahe.com/56sagyou21-25national-expmanation-pm/",
+     "title": "第56回（R3）作業療法士国家試験　解説【午後問題21～25】 - 明日へブログ",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://st-toolbox.com/ot-kakomon/q/56-B025",
+     "title": "第56回OT国試 午後第25問【正答・解説】｜OTカコモン",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://ot-study.com/kokushi/question_detail/?kai=56&question_id=325",
+     "title": "第56回作業療法士国家試験 午後25｜フィジスタ【作業療法士】",
+     "kind": "国試解説サイト"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09seitou.pdf",
+     "title": "第56回作業療法士国家試験 正答値表（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-09b_01.pdf",
+     "title": "第56回作業療法士国家試験 午後問題（厚生労働省）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873561",
+     "title": "Validity and Reliability of the Semmes-Weinstein Monofilament Test and the Thumb Localizing Test in Patients With Stroke（Suda ら、Front Neurol 2021）",
+     "kind": "論文"
+    },
+    {
+     "url": "https://neurology-jp.org/Journal/public_pdf/063040201.pdf",
+     "title": "非小脳性運動失調：後索型運動失調と小脳型運動失調（福武敏夫、臨床神経学 2023）",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/神経学的診察/感覚の評価",
+     "title": "感覚の評価（MSDマニュアル プロフェッショナル版）",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.pref.miyagi.jp/documents/20056/koujinouhyoukaitiran.pdf",
+     "title": "高次脳機能障害の評価（宮城県）",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://strokengine.ca/en/assessments/jebsen-hand-function-test-jhft",
+     "title": "Jebsen Hand Function Test（StrokEngine）",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.jstage.jst.go.jp/article/hbfr/26/4/26_4_385/_article/-char/en",
+     "title": "Development of auditory verbal memory in pre-school children: Modified Rey's AVLT for Japanese children（Shibaら、高次脳機能研究 2006）",
+     "kind": "論文"
+    }
+   ],
+   "status": "verified",
+   "trap": "Romberg testは「深部感覚」という言葉と一緒に覚えられることが多く、知覚検査に見えやすい。「感覚の閾値（感じられる最小の刺激）を測る検査」か、「感覚障害の結果としての立位バランスをみる検査」かで区別する。",
+   "memory_tip": "検査名と「何を測るか」をセットで整理する。モノフィラメント＝触圧覚、Romberg＝立位バランス（感覚性失調）、TMT＝注意、Jebsen-Taylor＝手の巧緻性、Rey聴覚性言語学習検査＝言語性記憶。"
+  }
+ ]
+}
