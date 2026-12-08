@@ -81,10 +81,10 @@ export default function OtSoudanPage() {
       <main className="flex-1">
         <div className="mx-auto max-w-2xl px-5 pt-6">
           <Image
-            src="/ot-soudan/hero.jpg"
-            alt="でぐちのOT相談室。評価や目標設定、介入のアイデア、記録や申し送りの言い回しなどを相談できます"
+            src="/ot-soudan/banner.jpg"
+            alt="現役OT・OT学生のための でぐちのOT相談室。LINEチャットで気軽に相談、1週間の無料モニターあり"
             width={1080}
-            height={372}
+            height={608}
             priority
             className="h-auto w-full rounded-2xl"
           />
