@@ -29,7 +29,7 @@ export default function ReferralCard({ userId }: { userId: string }) {
       try {
         await navigator.share({
           title: "Re:light",
-          text: "理学療法士のためのコミュニティアプリ Re:light に登録しませんか？",
+          text: "PT・OT・STのためのコミュニティアプリ Re:light に登録しませんか？",
           url: link,
         });
         return;

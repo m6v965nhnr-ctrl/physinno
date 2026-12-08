@@ -93,7 +93,7 @@ export default async function PtOpengraphImage({
 
         <div style={{ display: "flex", fontSize: 26, opacity: 0.85 }}>
           {pt?.review_count ? `レビュー${pt.review_count}件・` : ""}
-          理学療法士のためのコミュニティ Re:light
+          PT・OT・STのためのコミュニティ Re:light
         </div>
       </div>
     ),

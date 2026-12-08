@@ -143,15 +143,15 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
         <div className="mx-auto max-w-3xl">
           <h2 className="text-xl font-bold text-[var(--lp-g900)]">Re:light（リライト）とは</h2>
           <p className="mt-3 text-sm leading-7 text-gray-700">
-            Re:light（リライト）は、理学療法士のための無料Webアプリです。
+            Re:light（リライト）は、PT（理学療法士）・OT（作業療法士）・ST（言語聴覚士）のための無料Webアプリです。
             論文を8サイトまとめて検索し、認定・専門PTの進捗、研修・学会、職場の口コミや求人まで、ひとつで調べられます。
-            PTをめざす学生には、国家試験の過去問が約4,100問（第41〜61回・解説つき）。先生はクラスにテストを配って、誰がどの単元でつまずいているかを見られます。
+            PT・OT・STをめざす学生には、国家試験の過去問が約4,100問（第41〜61回・解説つき）。先生はクラスにテストを配って、誰がどの単元でつまずいているかを見られます。
           </p>
           <p className="mt-3 text-sm leading-7 text-gray-700">
-            登録に必要なのはメールアドレスだけで、1分あれば終わります。病院・施設・法人の採用担当の方は、組織として登録すると求人の掲載やPTへのスカウトができます。
+            登録に必要なのはメールアドレスだけで、1分あれば終わります。病院・施設・法人の採用担当の方は、組織として登録すると求人の掲載やPT・OT・STへのスカウトができます。
           </p>
           <p className="mt-3 text-sm leading-7 text-gray-700">
-            1年目の理学療法士の方には
+            1年目のPT・OT・STの方には
             <Link href="/columns/first-year-rehab-basics" className="font-bold text-[var(--lp-g700)] underline underline-offset-4">
               リハの前に知っておくこと総まとめ（安全管理・疾患と手術・評価・制度）
             </Link>

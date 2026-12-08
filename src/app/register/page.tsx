@@ -39,8 +39,8 @@ const ACCOUNT_TYPE_OPTIONS: {
   },
   {
     value: "general",
-    label: "一般",
-    description: "PTを探す・レビューを書く",
+    label: "一般（OT・ST・その他）",
+    description: "PTを探す・レビューを書く。OT・STの方もこちら",
   },
 ];
 

@@ -6,7 +6,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const TITLE = "エビデンスレベル早見表（I〜VI）｜論文の強さの見分け方";
 const DESCRIPTION =
-  "システマティックレビュー、ランダム化比較試験、コホート研究、症例報告。論文の研究デザインごとの「エビデンスレベル」を、理学療法士向けに1枚で。論文を読む順番のコツつき。";
+  "システマティックレビュー、ランダム化比較試験、コホート研究、症例報告。論文の研究デザインごとの「エビデンスレベル」を、PT・OT・ST向けに1枚で。論文を読む順番のコツつき。";
 
 export const metadata: Metadata = {
   title: TITLE,

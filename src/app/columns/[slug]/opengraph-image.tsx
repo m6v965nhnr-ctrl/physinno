@@ -26,7 +26,7 @@ async function loadJapaneseFont(text: string) {
 export default async function OpengraphImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const meta = getColumnMeta(slug);
-  const title = meta?.title ?? "理学療法士のためのガイド";
+  const title = meta?.title ?? "PT・OT・STのためのガイド";
   const category = meta?.category ?? "ガイド";
   const font = await loadJapaneseFont(title + category + "Re:light 出典つき");
 
@@ -62,7 +62,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ slu
           {title.length > 70 ? `${title.slice(0, 70)}…` : title}
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 32, fontWeight: 700 }}>
-          <div style={{ display: "flex" }}>Re:light｜出典つきのPT向けガイド</div>
+          <div style={{ display: "flex" }}>Re:light｜出典つきのPT・OT・ST向けガイド</div>
           <div style={{ display: "flex", opacity: 0.9 }}>relight-1wet.vercel.app</div>
         </div>
       </div>
