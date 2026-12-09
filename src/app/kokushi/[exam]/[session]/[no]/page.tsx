@@ -15,6 +15,7 @@ import {
 } from "@/lib/kokushi";
 import KokushiCta from "../../../KokushiCta";
 import AnswerReveal from "./AnswerReveal";
+import QuestionActions from "./QuestionActions";
 import QuizSource from "@/components/student/QuizSource";
 import AdUnit from "@/components/AdUnit";
 import MuscleLookup from "@/components/student/MuscleLookup";
@@ -132,6 +133,8 @@ export default async function KokushiQuestionPage({ params }: Props) {
               className="mt-5 w-full rounded-xl border border-gray-100"
             />
           ))}
+
+          <QuestionActions examNo={q.exam_no} session={q.session} no={q.no} />
 
           <div className="mt-6">
             <AnswerReveal
