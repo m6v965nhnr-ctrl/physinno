@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { PREFECTURES } from "@/lib/prefectures";
 import { HOSPITAL_DATA_NOTE, listHospitalsInPrefecture } from "@/lib/hospitalAreas";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import AdUnit from "@/components/AdUnit";
 
 export const revalidate = 604800;
 export const dynamicParams = false;
@@ -80,9 +81,13 @@ export default async function HospitalAreaPage({ params }: Props) {
           </p>
         )}
         {hospitals.length === 0 && <p className="mt-6 text-sm text-gray-500">この県の病院は、まだ登録されていません。</p>}
-        {[...byCity.entries()].map(([city, list]) => (
-          <section key={city} id={city} className="mt-8">
-            <h2 className="text-base font-bold text-gray-900">{city}（{list.length}）</h2>
+        {(() => {
+          const entries = [...byCity.entries()];
+          const midAt = entries.length >= 6 ? Math.floor(entries.length / 2) : -1;
+          return entries.map(([city, list], i) => (
+            <section key={city} id={city} className="mt-8">
+              {i === midAt && <AdUnit extra className="mb-8" />}
+              <h2 className="text-base font-bold text-gray-900">{city}（{list.length}）</h2>
             <ul className="mt-2 divide-y divide-gray-100 rounded-2xl border border-gray-200 bg-white">
               {list.map((h) => (
                 <li key={h.id}>
@@ -94,7 +99,8 @@ export default async function HospitalAreaPage({ params }: Props) {
               ))}
             </ul>
           </section>
-        ))}
+          ));
+        })()}
         <p className="mt-8 text-sm text-gray-700">
           <Link href="/hospital-areas" className="font-semibold underline">ほかの都道府県の病院</Link>・
           <Link href="/certified-pt" className="font-semibold underline">認定理学療法士の取り方</Link>・

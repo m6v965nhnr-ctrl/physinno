@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { SESSIONS, SESSION_LABEL, examYear, getPublicList, questionPath } from "@/lib/kokushi";
 import KokushiCta from "../KokushiCta";
+import AdUnit from "@/components/AdUnit";
 
 export const revalidate = 604800;
 
@@ -67,11 +68,12 @@ export default async function KokushiExamPage({ params }: Props) {
           問題をタップすると、1問ずつ解いて正答を確認できます。
         </p>
 
-        {SESSIONS.map((session) => {
+        {SESSIONS.map((session, idx) => {
           const list = items.filter((i) => i.session === session);
           if (list.length === 0) return null;
           return (
             <section key={session} className="mt-10">
+              {idx > 0 && <AdUnit extra className="mb-10" />}
               <h2 className="text-lg font-bold text-gray-900">
                 {SESSION_LABEL[session]}（{list.length}問）
               </h2>
