@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description =
     n > 0
       ? `${place ? `${place}の` : ""}${h.name}の職場口コミ${n}件（平均${(stats?.avg_overall ?? 0).toFixed(1)}/10）。教育体制・残業・給与・人間関係など、PT・OT・STの職場選びに。`
-      : `${place ? `${place}の` : ""}${h.name}の口コミ・評判。リハビリ職（PT・OT・ST）の職場の声を集めるサイトです。まだ口コミはありません。働いたことのある方は、匿名で最初の1件を。`;
+      : `${place ? `${place}の` : ""}${h.name}の職場情報。残業・人間関係など、働く前に気になることをPT・OT・STへ匿名で質問できます。口コミはまだ0件、投稿の第1号になりませんか。`;
   return {
     title: { absolute: title },
     description,
@@ -159,9 +159,20 @@ export default async function KuchikomiHospitalPage({ params }: Props) {
           </section>
         )}
         {total === 0 && (
-          <section className="sr-only" aria-label={`${h.name}の口コミ`}>
+          <section className="sr-only" aria-label={`${h.name}の施設情報・口コミ`}>
+            <h2>{h.name}の施設情報</h2>
+            <p>
+              {place}にある{h.facility_type ? `${h.facility_type}。` : ""}
+              {h.address ? `住所: ${h.address}。` : ""}
+              {h.phone ? `電話: ${h.phone}。` : ""}
+              {h.departments && h.departments.length > 0 ? `診療科: ${h.departments.join("・")}。` : ""}
+              {h.beds_total ? `病床数: ${h.beds_total}床。` : ""}
+            </p>
+            {h.recruitment_info && <p>募集情報: {h.recruitment_info}</p>}
             <h2>{h.name}の口コミ</h2>
-            <p>{place}の{h.name}の、リハビリ職（理学療法士・作業療法士・言語聴覚士）向けの職場口コミのページです。まだ口コミは投稿されていません。働いたことのある方は、無料登録（約1分）のあと、匿名で口コミを書けます。</p>
+            <p>
+              リハビリ職（理学療法士・作業療法士・言語聴覚士）向けの職場口コミのページです。まだ口コミは投稿されていません。働いたことのある方は、無料登録（約1分）のあと、匿名で口コミを書けます。残業・人間関係などは、ログインなしでも質問できます。
+            </p>
           </section>
         )}
         <HospitalDetail variant="kuchikomi" />
