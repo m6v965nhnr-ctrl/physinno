@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import type { ColumnMeta } from "@/lib/columns";
+import AdUnit from "@/components/AdUnit";
 
 // コラムの一覧。分野で絞り込み・言葉で検索できる
 export default function ColumnList({ columns }: { columns: ColumnMeta[] }) {
@@ -40,6 +41,8 @@ export default function ColumnList({ columns }: { columns: ColumnMeta[] }) {
           <span className="mt-1 block text-xs font-normal text-gray-500">参考可動域・基本軸・移動軸・検査の肢位</span>
         </Link>
       </div>
+
+      <AdUnit extra className="mt-6" />
 
       <input
         type="search"
