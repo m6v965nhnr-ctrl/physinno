@@ -3,6 +3,7 @@
 import { getLocalUser } from "@/lib/authUser";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import AdUnit from "@/components/AdUnit";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import {
@@ -489,12 +490,13 @@ export default function HospitalSearch() {
             <p className="text-sm text-gray-400">見つかりませんでした</p>
           )}
 
-          {hospitals.map((h) => (
-            <Link
-              key={h.id}
-              href={`/hospitals/${h.id}`}
-              className="block rounded-2xl border border-gray-100 p-4 hover:border-gray-300"
-            >
+          {hospitals.map((h, i) => (
+            <div key={h.id}>
+              {i > 0 && i === Math.floor(hospitals.length / 2) && hospitals.length >= 6 && <AdUnit extra className="mb-3" />}
+              <Link
+                href={`/hospitals/${h.id}`}
+                className="block rounded-2xl border border-gray-100 p-4 hover:border-gray-300"
+              >
               <p className="text-sm font-semibold text-gray-900">{h.name}</p>
               <p className="mt-1 text-xs text-gray-500">
                 {h.facility_type && <span className="mr-1 rounded-full bg-gray-100 px-2 py-0.5 text-[11px] text-gray-600">{h.facility_type}</span>}
@@ -526,6 +528,7 @@ export default function HospitalSearch() {
                 </p>
               )}
             </Link>
+            </div>
           ))}
         </div>
       )}
