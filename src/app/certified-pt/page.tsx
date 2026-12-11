@@ -305,6 +305,14 @@ export default function CertifiedPtGuide() {
         </div>
       </section>
 
+      <section className="px-5 pt-8">
+        <div className="mx-auto max-w-3xl text-xs text-gray-600">
+          <Link href="/schools" className="underline">養成校（大学）の国試合格状況</Link>
+          {" ・ "}
+          <Link href="/kokushi" className="underline">理学療法士国家試験の過去問</Link>
+        </div>
+      </section>
+
       <section className="px-5 py-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-sm font-bold">出典（{CHECKED}に確認）</h2>

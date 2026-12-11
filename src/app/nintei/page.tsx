@@ -143,6 +143,11 @@ export default function NinteiTop() {
           <h2 className="text-xl font-bold text-gray-900">よくある質問</h2>
           <FaqList faqs={FAQS} className="mt-3" />
           <Link href={register} className="mt-4 block rounded-full bg-relight-gradient py-3 text-center text-sm font-bold text-gray-900">無料で登録して管理する</Link>
+          <p className="mt-6 text-xs text-gray-600">
+            <Link href="/certified-pt" className="underline">認定理学療法士の分野・費用の解説</Link>
+            {" ・ "}
+            <Link href="/kokushi" className="underline">理学療法士国家試験の過去問</Link>
+          </p>
         </div>
       </section>
     </NinteiFrame>
