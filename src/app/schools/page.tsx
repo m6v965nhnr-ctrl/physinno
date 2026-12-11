@@ -2,6 +2,7 @@ import { ldJson } from "@/lib/jsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import AdUnit from "@/components/AdUnit";
 import {
   PT_EXAM_LABEL,
   PT_SCHOOL_SOURCE,
@@ -58,10 +59,11 @@ export default function SchoolsIndexPage() {
           （{PT_SCHOOL_SOURCE.published}）
         </p>
 
-        {KINDS.map((kind) => {
+        {KINDS.map((kind, idx) => {
           const list = PT_UNIVERSITIES.filter((u) => u.kind === kind);
           return (
             <section key={kind} className="mt-10" aria-labelledby={`k-${kind}`}>
+              {idx > 0 && <AdUnit extra className="mb-6" />}
               <h2 id={`k-${kind}`} className="text-lg font-bold text-gray-900">
                 {kind}大学（{list.length}）
               </h2>

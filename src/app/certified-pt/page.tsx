@@ -5,6 +5,7 @@ import PaperSiteFrame, { type GuideSite } from "@/components/paper-search/PaperS
 import { CERT_FIELDS } from "@/content/certifiedFields";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import FaqList from "@/components/FaqList";
+import AdUnit from "@/components/AdUnit";
 
 // 内容は、日本理学療法士協会の公式ページ（下の「出典」）を、2026-10-18に確認したもの。制度は変わるので、申請前に必ず公式で確かめる
 const CHECKED = "2026年10月18日";
@@ -215,6 +216,8 @@ export default function CertifiedPtGuide() {
           </p>
         </div>
       </section>
+
+      <AdUnit extra className="px-5" />
 
       <section className="px-5 pb-8">
         <div className="mx-auto max-w-3xl">

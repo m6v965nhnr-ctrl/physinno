@@ -7,6 +7,7 @@ import { SITES, siteRegisterHref } from "@/lib/standaloneSites";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import FaqList from "@/components/FaqList";
 import OtSoudanBanner from "@/components/OtSoudanBanner";
+import AdUnit from "@/components/AdUnit";
 
 // 段階と制度の変更は、各協会の公式ページを 2026年11月30日に確認したもの（理学療法士の条件は 2026年10月確認）
 const CHECKED = "2026年11月30日";
@@ -105,6 +106,8 @@ export default function NinteiTop() {
           <Link href={register} className="mt-6 block rounded-full bg-relight-gradient py-3 text-center text-sm font-bold text-gray-900">無料で登録して管理する</Link>
         </div>
       </section>
+
+      <AdUnit extra className="px-5" />
 
       <section className="px-5 pt-8">
         <div className="mx-auto max-w-3xl">
