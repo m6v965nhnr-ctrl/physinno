@@ -25,6 +25,13 @@ export default function ColumnsPage() {
         <p className="mt-2 text-sm text-gray-500">
           理学療法士のキャリア・臨床・働き方に役立つ読み物です。
         </p>
+        <p className="mt-2 text-xs text-gray-500">
+          <Link href="/kokushi" className="underline">国家試験の過去問</Link>
+          {" ・ "}
+          <Link href="/kuchikomi" className="underline">職場の口コミ</Link>
+          {" ・ "}
+          <Link href="/hospital-areas" className="underline">病院を都道府県から探す</Link>
+        </p>
 
         <ColumnList columns={COLUMNS} />
       </div>

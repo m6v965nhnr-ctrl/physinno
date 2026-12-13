@@ -345,6 +345,9 @@ export default async function KuchikomiTop() {
           <p className="mt-3 text-sm leading-7 text-gray-700">
             見学の聞き方や、応募の流れは、<Link href="/job-hunting" className="font-semibold underline">リハビリ職の就活ガイド</Link>にまとめています。
           </p>
+          <p className="mt-2 text-sm leading-7 text-gray-700">
+            国試が近い方は<Link href="/kokushi" className="font-semibold underline">過去問</Link>、キャリアの読み物は<Link href="/columns" className="font-semibold underline">コラム</Link>もどうぞ。
+          </p>
         </div>
       </section>
 

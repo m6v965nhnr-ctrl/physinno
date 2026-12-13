@@ -133,6 +133,16 @@ export default async function KokushiIndexPage() {
               実習先・就職先の病院を、都道府県から探す
             </Link>
           </li>
+          <li>
+            <Link href="/certified-pt" className="block rounded-xl border border-gray-200 bg-white px-4 py-3 text-gray-800 transition hover:border-gray-400">
+              国試のあとの認定理学療法士（分野・費用・流れ）
+            </Link>
+          </li>
+          <li>
+            <Link href="/nintei" className="block rounded-xl border border-gray-200 bg-white px-4 py-3 text-gray-800 transition hover:border-gray-400">
+              認定・専門資格の条件を、チェックリストで管理する
+            </Link>
+          </li>
         </ul>
 
         <p className="mt-10 text-xs leading-6 text-gray-500">
