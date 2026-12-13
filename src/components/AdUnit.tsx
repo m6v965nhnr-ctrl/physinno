@@ -32,7 +32,14 @@ export default function AdUnit({ className = "", extra = false }: { className?: 
   return (
     <aside aria-label="広告" className={`w-full text-center ${className}`}>
       <p className="text-[10px] text-gray-400">広告</p>
-      <ins className="adsbygoogle mx-auto" style={{ display: "inline-block", width: 320, height: 50 }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} />
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block" }}
+        data-ad-client={ADSENSE_CLIENT}
+        data-ad-slot={ADSENSE_SLOT}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
     </aside>
   );
 }
