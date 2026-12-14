@@ -592,6 +592,22 @@ html[data-shell] #main-content {
   }
 }
 
+/* 広告の枠（AdSlot #ad-bar）は、画面の下に固定。下のメニューがある画面では、メニューと重ならないよう、メニューのすぐ上に出す。
+   shortcut: 文字入力でメニューが隠れている間（nav[hidden]）も、この広告バーの位置はそのまま（下に少しすき間ができる）。気になるようなら .above-nav と同じ仕組みに揃える */
+#ad-bar {
+  bottom: env(safe-area-inset-bottom);
+}
+html[data-shell] #ad-bar {
+  bottom: calc(3.25rem + env(safe-area-inset-bottom));
+}
+/* 広告バーの分、本文の最後が隠れないよう、下の余白をさらに広げる */
+html[data-ad-bar]:not([data-shell]) body {
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+}
+html[data-shell][data-ad-bar] #main-content {
+  padding-bottom: calc(3.25rem + 4.5rem + env(safe-area-inset-bottom));
+}
+
 /* ホームの四角の細い枠線の色（「勉強」ボタンの、青緑のグラデーションの真ん中の色） */
 :root { --relight-line: #45cfc3; }
 
