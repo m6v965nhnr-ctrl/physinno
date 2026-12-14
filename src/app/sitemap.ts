@@ -1,5 +1,4 @@
 import { NINTEI_GUIDES } from "@/lib/ninteiGuides";
-import { PREFER_KUCHIKOMI } from "@/lib/canonicalPilot";
 import { PREFECTURES } from "@/lib/prefectures";
 import { FACILITY_AREA_TYPES } from "@/lib/hospitalAreas";
 import { CERT_FIELDS } from "@/content/certifiedFields";
@@ -25,7 +24,6 @@ const NINTEI_GUIDES_UPDATED = "2026-11-30"; // 条件を協会の公開資料で
 export const revalidate = 86400;
 
 const MAX_PROFILES = 5000;
-const MAX_HOSPITALS = 20000;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
@@ -99,42 +97,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  // 病院ページ（厚労省オープンデータ由来を含む約7,700件）も検索から見つけてもらえるようにする
-  // APIの1回あたりの取得上限(1,000件)を超えるため、ページを分けて取得する
-  // OFFSET（range）は深いページほど遅く、本番で statement timeout になって黙って空になったため、idで読み進める（facilities/sitemap.ts と同じ）
-  const hospitals: { id: string; created_at: string | null }[] = [];
-  let afterId: string | null = null;
-  while (hospitals.length < MAX_HOSPITALS) {
-    let page: { id: string; created_at: string | null }[] | null = null;
-    for (let attempt = 1; attempt <= 3 && !page; attempt++) {
-      let q = supabasePublic
-        .from("hospitals")
-        .select("id, created_at")
-        // 介護施設などを取り込んで件数が多いため、サイトマップは病院だけ（5万URLの上限と重さを避ける）
-        .eq("facility_category", "病院・医療機関")
-        .order("id")
-        .limit(1000);
-      if (afterId) q = q.gt("id", afterId);
-      const { data, error } = await q;
-      if (!error && data) page = data;
-      else {
-        console.error(`sitemap: hospitals fetch failed (attempt ${attempt}): ${error?.message}`);
-        await new Promise((r) => setTimeout(r, attempt * 500));
-      }
-    }
-    if (!page || page.length === 0) break;
-    hospitals.push(...page);
-    afterId = page[page.length - 1].id;
-    if (page.length < 1000) break;
-  }
-
-  // 本音のページを本命にした施設は、アプリ側のページを載せない（本音側は kuchikomi/sitemap にある）
-  const hospitalEntries: MetadataRoute.Sitemap = hospitals.filter((h) => !PREFER_KUCHIKOMI(h.id)).map((h) => ({
-    url: `${SITE_URL}/hospitals/${h.id}`,
-    lastModified: h.created_at ? new Date(h.created_at) : now,
-    changeFrequency: "monthly",
-    priority: 0.5,
-  }));
+  // 病院ページ（/hospitals/[id]）は、正規URLを常に /kuchikomi/[id] に向けている（hospitals/[id]/page.tsx）ため、
+  // ここには載せない。載せても「自分で正規ページじゃないと言っているページ」をGoogleに提出するだけで、
+  // クロールの無駄・インデックス未登録の山を増やすだけになる（本音側は kuchikomi/sitemap.ts にある）
 
   // 国家試験の過去問の1問ずつのページは、別のサイトマップ（kokushi/sitemap.ts → /kokushi/sitemap.xml）
 
@@ -158,5 +123,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...jobEntries, ...staticEntries, ...columnEntries, ...anatomyEntries, ...schoolEntries, ...ptEntries, ...hospitalEntries];
+  return [...jobEntries, ...staticEntries, ...columnEntries, ...anatomyEntries, ...schoolEntries, ...ptEntries];
 }

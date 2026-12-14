@@ -5,8 +5,10 @@ import { listReviewedHospitals } from "@/lib/kuchikomi";
 import { KUCHIKOMI_SITEMAP_CHUNKS } from "@/lib/kuchikomiSitemap";
 
 // 職場口コミサイト（/kuchikomi）の施設ページのサイトマップ（/kuchikomi/sitemap/0.xml 〜）。
-// 施設ページは、全施設（約14.9万件）が検索の対象（noindex にしない）。1ファイルは5万件までなので、種類ごとに4つに分ける。
-// 口コミのある施設は、0番に入れる（更新が新しいことを伝える）。種類を足すときは、1ファイルが5万件を超えないように CHUNKS に足す。
+// 施設ページは、全施設（約14.9万件）を検索の対象にはするが（noindex にしない）、サイトマップで薄い施設まで
+// 大量に提出すると、Googleに「クロールしたが価値が低い」と判断されやすくなる（Search Consoleの「クロール済み-インデックス未登録」）。
+// 0番は、口コミ・求人情報・診療科・病床数など、施設ごとに違いのある情報(中身)がある施設だけを優先して案内する（listSignaledHospitals）。
+// 1番以降は、種類ごとに広げる分(今は未使用。中身を厚くする目処が立ってから使う)。
 // 注意: robots.ts の kuchikomi のサイトマップ一覧は、CHUNKS の数に合わせて書いている。
 export const revalidate = 86400;
 export const maxDuration = 60;
@@ -70,18 +72,62 @@ async function listType([category, type]: Kind): Promise<Row[]> {
   return out;
 }
 
+// 求人情報がある施設のid（hospital_recruitは1施設1行、件数も少ないので軽い）
+async function listRecruitHospitalIds(): Promise<string[]> {
+  const out: string[] = [];
+  let last: string | null = null;
+  for (let n = 0; n < 20; n++) {
+    let q = supabasePublic.from("hospital_recruit").select("hospital_id").order("hospital_id").limit(1000);
+    if (last) q = q.gt("hospital_id", last);
+    const { data, error } = await q;
+    if (error || !data || data.length === 0) break;
+    out.push(...(data as { hospital_id: string }[]).map((r) => r.hospital_id));
+    if (data.length < 1000) break;
+    last = (data[data.length - 1] as { hospital_id: string }).hospital_id;
+  }
+  return out;
+}
+
+// 診療科・病床数など、施設ごとに違いが出る情報がある施設（オープンデータに、名前・住所しか無い施設と区別する）
+async function listThickHospitals(): Promise<Row[]> {
+  const out: Row[] = [];
+  let last: string | null = null;
+  for (let n = 0; n < 160; n++) {
+    const page = () => {
+      let q = supabasePublic.from("hospitals").select("id, created_at").or("beds_total.gt.0,departments.not.is.null").order("id").limit(1000);
+      if (last) q = q.gt("id", last);
+      return q;
+    };
+    let { data, error } = await page();
+    for (let retry = 1; error && retry <= 3; retry++) {
+      await new Promise((r) => setTimeout(r, retry * 2000));
+      ({ data, error } = await page());
+    }
+    if (error) throw new Error(`sitemap thick: ${error.message}`);
+    if (!data || data.length === 0) break;
+    out.push(...(data as Row[]));
+    if (data.length < 1000) break;
+    last = (data[data.length - 1] as Row).id;
+  }
+  return out;
+}
+
 export default async function sitemap(props: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {
   const id = Number(await props.id);
-  const kinds = CHUNKS[id];
-  if (!kinds) return [];
   const ids = new Map<string, Date>();
 
-  // 口コミのある施設は、0番に入れる
-  if (id === 0) for (const h of await listReviewedHospitals(1000)) ids.set(h.id, h.last_at ? new Date(h.last_at) : new Date());
-
-  // 種類ごとに、同時に取る（時間を短くする）
-  const lists = await Promise.all(kinds.map(listType));
-  for (const rows of lists) for (const r of rows) if (!ids.has(r.id)) ids.set(r.id, r.created_at ? new Date(r.created_at) : new Date());
+  if (id === 0) {
+    // 0番は、中身がある施設を優先する。口コミ → 求人情報 → 診療科・病床数の順
+    for (const h of await listReviewedHospitals(1000)) ids.set(h.id, h.last_at ? new Date(h.last_at) : new Date());
+    for (const hid of await listRecruitHospitalIds()) if (!ids.has(hid)) ids.set(hid, new Date());
+    for (const r of await listThickHospitals()) if (!ids.has(r.id)) ids.set(r.id, r.created_at ? new Date(r.created_at) : new Date());
+  } else {
+    const kinds = CHUNKS[id];
+    if (!kinds) return [];
+    // 種類ごとに、同時に取る（時間を短くする）
+    const lists = await Promise.all(kinds.map(listType));
+    for (const rows of lists) for (const r of rows) if (!ids.has(r.id)) ids.set(r.id, r.created_at ? new Date(r.created_at) : new Date());
+  }
 
   return [...ids].map(([hid, last]) => ({
     url: `${SITE_URL}/kuchikomi/${hid}`,

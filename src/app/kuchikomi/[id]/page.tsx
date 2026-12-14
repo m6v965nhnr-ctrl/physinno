@@ -49,11 +49,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const place = [h.prefecture, h.city].filter(Boolean).join("");
   // 検索される言葉（口コミ・評判・レビュー）を題名に入れる。Search Console で、「◯◯ レビュー」「◯◯ 評判」の表示が多いのに、クリックが少なかったため
   const title = n > 0 ? `${h.name}の口コミ・評判・レビュー（${n}件）｜リハ職の本音` : `${h.name}の口コミ・評判・レビュー｜リハ職（PT・OT・ST）の本音`;
+  // 口コミが無い施設は、せめて診療科・病床数など、施設ごとに違う情報を足す（同じ文面のページが大量に並び、Googleに「薄い」と判断されるのを減らすため）
+  const facts = [
+    h.departments && h.departments.length > 0 ? `診療科は${h.departments.slice(0, 3).join("・")}等` : null,
+    h.beds_total ? `病床数${h.beds_total}床` : null,
+  ].filter((x): x is string => !!x);
   // 説明文は、検索結果で切れないよう、約110字までに収める
   const description =
     n > 0
       ? `${place ? `${place}の` : ""}${h.name}の職場口コミ${n}件（平均${(stats?.avg_overall ?? 0).toFixed(1)}/10）。教育体制・残業・給与・人間関係など、PT・OT・STの職場選びに。`
-      : `${place ? `${place}の` : ""}${h.name}の職場情報。残業・人間関係など、働く前に気になることをPT・OT・STへ匿名で質問できます。口コミはまだ0件、投稿の第1号になりませんか。`;
+      : `${place ? `${place}の` : ""}${h.name}の職場情報${facts.length ? `（${facts.join("・")}）` : ""}。残業・人間関係など、働く前に気になることをPT・OT・STへ匿名で質問できます。口コミはまだ0件、投稿の第1号になりませんか。`;
   return {
     title: { absolute: title },
     description,
