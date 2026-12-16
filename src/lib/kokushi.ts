@@ -35,6 +35,16 @@ export const SESSION_LABEL = { am: "午前", pm: "午後" } as const;
 export const SESSIONS = ["am", "pm"] as const;
 export const QUESTIONS_PER_SESSION = 100;
 
+// 公開ページは、1問ずつではなく5問をまとめて1ページで見せる（サイトとして読みやすくするため）。
+// URL（/kokushi/[exam]/[session]/[no]）は、既存のものをそのまま使う（すでに検索に大量に登録されているため、変えない）。
+// 同じグループの5つのURLは、どれを開いても同じ内容を表示し、canonical は先頭の番号に揃える（重複ページの扱いを避ける）
+export const GROUP_SIZE = 5;
+
+export function groupBounds(no: number) {
+  const start = Math.floor((no - 1) / GROUP_SIZE) * GROUP_SIZE + 1;
+  return { start, end: Math.min(start + GROUP_SIZE - 1, QUESTIONS_PER_SESSION) };
+}
+
 // 第N回の試験が行われた年（第59回=2024年2月）
 export function examYear(examNo: number) {
   return examNo + 1965;

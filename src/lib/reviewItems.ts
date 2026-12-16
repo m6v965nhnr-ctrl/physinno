@@ -92,10 +92,20 @@ export type ReviewExtras = {
   tenure_start_year: number | null;
   tenure_end_year: number | null;
   recommend_tags: string[];
+  age_mix_tags: string[];
 };
 
 // 「どんな人におすすめか」の複数選択（任意）
 export const RECOMMEND_TAGS = ["仕事内容重視", "給与重視", "ワークライフバランス重視", "安定重視", "人間関係重視", "成長・スキルアップ重視"] as const;
+
+// 「この職場でよく見る年代」の複数選択（任意）。子育て世代（30〜40代）が少ない職場が分かるように、専用の選択肢も用意
+export const AGE_MIX_TAGS = ["20代が多い", "30代が多い", "40代が多い", "50代以上が多い", "幅広い年齢層", "子育て世代（30〜40代）が少ないと感じる"] as const;
+
+export type AgeMixCount = { tag: string; n: number };
+export async function getAgeMixSummary(hospitalId: string): Promise<AgeMixCount[]> {
+  const { data } = await supabase.rpc("get_hospital_age_mix_summary", { p_hospital: hospitalId });
+  return ((data ?? []) as AgeMixCount[]).map((r) => ({ ...r, n: Number(r.n) }));
+}
 
 export type RehabCount = { kind: "units" | "record"; value: number; n: number };
 export async function getRehabSummary(hospitalId: string): Promise<RehabCount[]> {
