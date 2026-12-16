@@ -1,0 +1,361 @@
+{
+ "prof": "harikyu",
+ "exam": 31,
+ "session": "am",
+ "from": 21,
+ "to": 25,
+ "checked_on": "2026-12-14",
+ "source_url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+ "questions": [
+  {
+   "no": 21,
+   "stem": "胃について正しいのはどれか。",
+   "choices": [
+    "胃底部で幽門につながる。",
+    "幽門では括約筋が発達している。",
+    "主細胞から塩酸が分泌される。",
+    "大弯に小網が付着する。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "胃の幽門部では輪走筋が肥厚して幽門括約筋を形成し、胃内容物の十二指腸への排出を調節する。胃底部は噴門の上方に位置し幽門にはつながらず、塩酸(胃酸)を分泌するのは主細胞ではなく壁細胞、小網が付着するのは大弯ではなく小弯であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃底部は噴門の上方に位置する丸天井状の部分で、幽門(胃の出口)にはつながらない。幽門につながるのは幽門部(幽門前庭・幽門管)。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "幽門部では輪走筋(内輪筋層)が肥厚して幽門括約筋を形成し、胃から十二指腸への内容物の排出を調節する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "塩酸(胃酸)を分泌するのは壁細胞で、壁細胞は内因子も分泌する。主細胞が分泌するのはペプシノーゲン。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "小網が付着するのは小弯側で、大弯側に付着するのは大網。"
+     }
+    ],
+    "key_points": [
+     "胃は噴門部・胃底部・胃体部・幽門部(幽門前庭+幽門管)に区分され、幽門部の輪走筋の肥厚が幽門括約筋を形成する。",
+     "胃腺の細胞: 壁細胞(塩酸・内因子)、主細胞(ペプシノーゲン)、副細胞(粘液)。",
+     "小弯に小網、大弯に大網が付着する(弯曲と大網・小網の対応を取り違えやすい)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃の区分と胃腺の細胞",
+     "note": "胃は入口側から噴門部・胃底部(噴門上方の丸天井部分)・胃体部・幽門部に区分される。幽門部の内輪筋層が肥厚して幽門括約筋を形成し、胃内容物の十二指腸への排出を調節する。胃底腺には壁細胞(塩酸・内因子を分泌)、主細胞(ペプシノーゲンを分泌)、副細胞(粘液を分泌)がある。",
+     "reference": "StatPearls \"Anatomy, Abdomen and Pelvis: Stomach\" https://www.statpearls.com/articlelibrary/viewarticle/17013/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/17013/",
+     "title": "StatPearls \"Anatomy, Abdomen and Pelvis: Stomach\"(幽門括約筋・壁細胞・主細胞の記載)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／消化器(胃)の構造"
+   ]
+  },
+  {
+   "no": 22,
+   "stem": "脳神経と神経節の組合せで正しいのはどれか。",
+   "choices": [
+    "眼神経――毛様体神経節",
+    "下顎神経――翼口蓋神経節",
+    "舌咽神経――耳神経節",
+    "迷走神経――らせん神経節"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "頭部の副交感神経節は、動眼神経(Ⅲ)―毛様体神経節、顔面神経(Ⅶ)―翼口蓋神経節・顎下神経節、舌咽神経(Ⅸ)―耳神経節という組合せで対応する。らせん神経節は内耳神経(Ⅷ)の感覚神経節であり副交感神経節ではない。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "毛様体神経節に節前線維を送るのは動眼神経(Ⅲ)であり、眼神経(三叉神経第1枝)は感覚線維として神経節を経由するのみで、節前線維の由来ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "翼口蓋神経節に節前線維を送るのは顔面神経(Ⅶ、大錐体神経経由)であり、下顎神経(三叉神経第3枝)ではない。下顎神経と関連が深い副交感神経節は耳神経節。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "耳神経節には舌咽神経(Ⅸ)由来の副交感性節前線維(小錐体神経)が入り、節後線維が耳下腺を支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "らせん神経節は内耳神経(Ⅷ)の蝸牛神経部分に属する感覚神経節で、迷走神経(Ⅹ)には対応する名前のついた副交感神経節はない。"
+     }
+    ],
+    "key_points": [
+     "頭部の4大副交感神経節: 毛様体神経節(動眼神経Ⅲ)、翼口蓋神経節・顎下神経節(顔面神経Ⅶ)、耳神経節(舌咽神経Ⅸ)。",
+     "らせん神経節(蝸牛神経節)は聴覚の感覚神経節であり、副交感神経節(自律神経節)とは性質が異なる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頭部の副交感神経節と脳神経の対応",
+     "note": "動眼神経(Ⅲ)は毛様体神経節を介して瞳孔括約筋・毛様体筋を支配し、顔面神経(Ⅶ)は翼口蓋神経節(涙腺・鼻腺)と顎下神経節(顎下腺・舌下腺)を介して腺を支配し、舌咽神経(Ⅸ)は耳神経節を介して耳下腺を支配する。迷走神経(Ⅹ)は頭頸部に名前のついた副交感神経節を持たず、支配臓器の壁内神経節で節後ニューロンに乗り換える。",
+     "reference": "Texas Tech University Health Sciences Center, Gross Anatomy \"Cranial Autonomics\" https://anatomy.ttuhscep.edu/modules/head_autonomics_module/autonomics_04.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://anatomy.ttuhscep.edu/modules/head_autonomics_module/autonomics_04.html",
+     "title": "Texas Tech University Health Sciences Center \"Cranial Autonomics\"(頭部副交感神経節と脳神経の対応表)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脳神経と副交感神経節"
+   ]
+  },
+  {
+   "no": 23,
+   "stem": "眼球について正しいのはどれか。",
+   "choices": [
+    "視神経乳頭では視覚の感度が高い。",
+    "錐体細胞は主に明暗の識別に働く。",
+    "眼房水はシュレム管に吸収される。",
+    "副交感神経は瞳孔散大筋を支配する。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "毛様体で産生された眼房水は前房から隅角の線維柱帯を経てシュレム管に吸収され、強膜静脈系へ排出される。視神経乳頭には視細胞が存在せず生理的盲点となり、明暗の識別(暗所視)に働くのは錐体細胞ではなく桿体細胞、瞳孔散大筋を支配するのは副交感神経ではなく交感神経であるため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視神経乳頭(視神経円板)は網膜神経節細胞の軸索が眼球を出る部位で視細胞が存在せず、視覚の感度はなく生理的盲点となる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "明暗の識別(暗所視)に主に働くのは桿体細胞であり、錐体細胞は主に色覚と高い視力(明所視)に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "眼房水は毛様体で産生され、後房→前房→隅角の線維柱帯を経てシュレム管に吸収され、強膜静脈系へ流出する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "瞳孔散大筋(散瞳)を支配するのは交感神経であり、副交感神経(動眼神経・毛様体神経節経由)が支配するのは瞳孔括約筋(縮瞳)。"
+     }
+    ],
+    "key_points": [
+     "眼房水の循環経路: 毛様体で産生→後房→瞳孔→前房→隅角の線維柱帯→シュレム管→強膜静脈系。",
+     "桿体細胞=暗所視(明暗識別)、錐体細胞=明所視・色覚、という役割分担を取り違えやすい。",
+     "瞳孔括約筋=副交感神経(縮瞳)、瞳孔散大筋=交感神経(散瞳)という自律神経支配の対応。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "眼房水の産生と循環",
+     "note": "眼房水は毛様体突起の上皮から1分間に約2~3μL産生され、後房から瞳孔を通って前房に入り、隅角の線維柱帯を経てシュレム管に吸収され、集合管を経て強膜上静脈系に排出される(主流出路)。この流出路の抵抗が高まると眼圧が上昇し緑内障の一因となる。",
+     "reference": "StatPearls \"Physiology, Aqueous Humor Circulation\" https://www.ncbi.nlm.nih.gov/books/NBK553209/"
+    },
+    {
+     "topic": "瞳孔の自律神経支配",
+     "note": "瞳孔括約筋(輪走筋)は動眼神経(Ⅲ)の副交感神経(Edinger-Westphal核起始、毛様体神経節で節後ニューロンに交代)に支配され縮瞳を、瞳孔散大筋(放射状筋)は上頸神経節からの交感神経に支配され散瞳を起こす。",
+     "reference": "StatPearls/NCBI Bookshelf \"Anatomy, Head and Neck: Eye Iris Sphincter Muscle\" https://www.ncbi.nlm.nih.gov/books/NBK532252/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK553209/",
+     "title": "StatPearls \"Physiology, Aqueous Humor Circulation\"(眼房水の産生とシュレム管への吸収)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK532252/",
+     "title": "StatPearls/NCBI Bookshelf \"Anatomy, Head and Neck: Eye Iris Sphincter Muscle\"(瞳孔括約筋・散大筋の自律神経支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学・生理学／眼球の構造と眼房水循環"
+   ]
+  },
+  {
+   "no": 24,
+   "stem": "心臓の刺激伝導系について正しいのはどれか。",
+   "choices": [
+    "固有心筋からなる。",
+    "刺激は房室結節からヒス束へと伝わる。",
+    "房室結節は自動能をもたない。",
+    "プルキンエ線維の活動が心房を収縮させる。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "刺激伝導系は洞房結節で発生した興奮を房室結節・ヒス束・左右脚・プルキンエ線維へと伝える特殊心筋からなる。洞房結節で発生した興奮は房室結節で伝導が遅延した後ヒス束へ伝わり、房室結節自体も洞房結節より遅いながら固有の自動能をもち、プルキンエ線維は心室筋の興奮伝導を担う(心房の収縮には関与しない)ため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "刺激伝導系は収縮を主目的とする固有心筋ではなく、興奮の発生・伝導に特化した特殊心筋からなる。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "洞房結節で発生した興奮は心房筋を伝わった後、房室結節で伝導が遅延しつつヒス束へ伝わり、左右脚・プルキンエ線維を経て心室全体へ広がる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "房室結節も洞房結節より遅い固有の自動能(歩調取り能)をもち、洞房結節が機能しない場合の補助的なペースメーカーとなりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プルキンエ線維は心室内に広く分布し心室筋の興奮伝導・収縮を担うもので、心房の収縮には関与しない。"
+     }
+    ],
+    "key_points": [
+     "刺激伝導系の興奮伝導順序: 洞房結節→心房筋→房室結節(伝導遅延)→ヒス束→左右脚→プルキンエ線維→心室筋。",
+     "洞房結節・房室結節・プルキンエ線維はいずれも固有の自動能をもつが、その頻度は洞房結節が最も高く、下位になるほど低い(オーバードライブ抑制により通常は洞房結節が歩調取りとなる)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "刺激伝導系の自動能と伝導順序",
+     "note": "洞房結節(正常の歩調取り、固有周期約60~100/分)・房室結節(約40~60/分)・プルキンエ線維(約20~40/分)はいずれも自発的に興奮を発生する自動能をもつが、上位の結節ほど発火頻度が高く、下位のペースメーカーはオーバードライブ抑制によって普段は表に出ない。房室結節での伝導遅延により心房の収縮が完了してから心室が興奮する。",
+     "reference": "OpenStax \"Pharmacology\" 16.3 Conduction of Electrical Impulses https://openstax.org/books/pharmacology/pages/16-3-conduction-of-electrical-impulses"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/pharmacology/pages/16-3-conduction-of-electrical-impulses",
+     "title": "OpenStax \"Pharmacology\" 16.3 Conduction of Electrical Impulses(刺激伝導系の自動能・伝導順序)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706568",
+     "title": "PMC掲載レビュー論文(洞房結節・房室結節の伝導速度の違い)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／心臓の刺激伝導系"
+   ]
+  },
+  {
+   "no": 25,
+   "stem": "消化管からの吸収について正しいのはどれか。",
+   "choices": [
+    "グルコースは胃で吸収される。",
+    "モノグリセリドは小腸で吸収される。",
+    "アミノ酸は結腸で吸収される。",
+    "水分の約50％は直腸で吸収される。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "栄養素の消化・吸収は大部分が小腸で行われる。糖質は単糖に分解された後、胃ではなく小腸で吸収され、脂質の消化産物であるモノグリセリドと脂肪酸は胆汁酸とミセルを形成して小腸粘膜から吸収される。アミノ酸も結腸ではなく主に小腸で吸収され、消化管内水分の約90%は小腸で吸収されるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "グルコースなどの単糖は胃では吸収されず、主に小腸粘膜上皮から吸収される。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "脂質の消化で生じたモノグリセリドと脂肪酸は胆汁酸とともに混合ミセルを形成し、小腸粘膜上皮細胞に取り込まれて吸収される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アミノ酸はタンパク質分解産物として主に小腸で吸収され、結腸ではほとんど吸収されない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "消化管内に入る水分の大部分(StatPearlsによれば約90%)は小腸で吸収され、残りの多くは大腸(結腸)で吸収される。直腸は水分吸収の主要部位ではない。"
+     }
+    ],
+    "key_points": [
+     "糖質・タンパク質(アミノ酸)・水分のいずれも吸収の主体は小腸であり、小腸で約95%の糖質・タンパク質、約90%の水分が吸収される。",
+     "脂質はモノグリセリドと脂肪酸に分解され、胆汁酸とミセルを形成して小腸から吸収された後、腸管上皮内で中性脂肪に再合成されキロミクロンとしてリンパ管に入る。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "小腸における吸収",
+     "note": "小腸は消化管内に入る糖質・タンパク質の約95%、水分の約90%を吸収する主要な部位であり、残りは大腸(結腸)で吸収される。脂質はリパーゼにより脂肪酸とモノグリセリドに分解され、胆汁酸とミセルを形成して腸上皮の刷子縁に達した後、上皮細胞に取り込まれて吸収される。",
+     "reference": "StatPearls/NCBI Bookshelf \"Physiology, Small Bowel\" https://www.ncbi.nlm.nih.gov/books/NBK544242/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK544242/",
+     "title": "StatPearls/NCBI Bookshelf \"Physiology, Small Bowel\"(小腸での糖質・タンパク質・水分吸収の割合)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/smallgut/absorb_lipids.html",
+     "title": "Colorado State University \"Absorption of Lipids\"(モノグリセリド・脂肪酸のミセル形成と小腸での吸収)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／消化管における吸収"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_31_harikyu_am.pdf"
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 112,
+ "to": 116,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 112,
+   "stem": "頸椎の回旋運動の大部分を担うのはどれか。",
+   "choices": [
+    "第1頸椎〜第2頸椎",
+    "第3頸椎〜第4頸椎",
+    "第4頸椎〜第5頸椎",
+    "第5頸椎〜第6頸椎"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "第1頸椎(環椎)と第2頸椎(軸椎)の間の環軸関節は、関節面がほぼ平坦で軸回旋可動域を最大化する形状をもち、頸椎全体の軸回旋可動域のうちおよそ40〜70%程度(報告により幅があるが、いずれの単一分節よりも圧倒的に大きい割合)を担うとされるため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "環軸関節(正中環軸関節+左右の外側環軸関節)は、椎間板を持たない特殊な滑膜関節で、関節面がほぼ平坦なため軸回旋可動域が大きく、頸椎全体の回旋可動域のうち約40〜70%程度を担うとされる(他のどの単一頸椎分節よりも大きな割合)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第3〜4頸椎間(中位頸椎の椎間関節)は椎間板を持つ関節で、回旋への関与は環軸関節に比べてはるかに小さい。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第4〜5頸椎間も同様に、回旋運動の主な担い手ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "第5〜6頸椎間も同様に、回旋運動の主な担い手ではない。"
+     }
+    ],
+    "key_points": [
+     "上位頸椎(後頭骨・環椎・軸椎)は椎間板を欠く特殊な滑膜関節で、中下位頸椎(椎間板をもつ椎間関節)とは構造・機能が大きく異なる。",
+     "「頸部回旋の大部分=環軸関節(第1〜第2頸椎)」という対応を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "環軸関節が担う頸椎回旋可動域の割合",
+     "note": "環軸関節(C1-C2)は、頭頸部の軸回旋可動域のうち大きな割合(報告により40〜70%程度)を担うとされ、他のどの単一頸椎分節よりも回旋への寄与が大きい。中下位頸椎(C3以下)の椎間関節は、回旋よりも屈曲・伸展・側屈への関与が相対的に大きい。",
+     "reference": "Wikipedia「Atlanto-axial joint」https://en.wikipedia.org/wiki/Atlanto-axial_joint"
+    },
+    {
+     "topic": "環軸関節の回旋安定性を担う靭帯構造と環軸椎回旋位固定",
+     "note": "環軸関節の安定性は、歯突起後面を横走し前方脱臼を防ぐ環椎横靭帯と、歯突起上端から後頭骨・環椎へ斜走して過度な回旋を制動する翼状靭帯など複数の靭帯によって保たれている。これらの靭帯機能が外傷や、小児では上気道炎・耳鼻咽喉科手術後の炎症(Grisel症候群)などで障害されると、環軸関節が正常可動域を超えた回旋位のまま固定される環軸椎回旋位固定(atlantoaxial rotatory fixation/subluxation)を生じることがある。",
+     "reference": "NCBI Bookshelf(StatPearls)「Atlantoaxial Instability」https://www.ncbi.nlm.nih.gov/books/NBK519563/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Atlanto-axial_joint",
+     "title": "Wikipedia「Atlanto-axial joint」(頭頸部回旋に占める環軸関節の割合)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／頸椎の運動"
+   ]
+  },
+  {
+   "no": 113,
+   "stem": "人体の重心で正しいのはどれか。",
+   "choices": [
+    "新生児では臍よりも高い。",
+    "成人では仙骨のやや後方にある。",
+    "成人では女性よりも男性の方が低い。",
+    "大腿の重心は中央よりも遠位側にある。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "成人の静止立位における身体重心は、仙骨の後方ではなく第2仙椎(仙骨岬角)のやや前方・骨盤腔内(身長のおよそ55%の高さ、L5-S1付近)に位置する。新生児・乳児は頭部が体幹に対して相対的に大きいため、身体重心は成人のL5-S1付近よりも高位のおよそ第12胸椎(T12)の高さにあるとされ、これは臍の高さの目安(おおよそL3-L4付近)よりも明らかに高い位置にあたるため、選択肢1は正しい。身長に対する重心高の比率は複数の計測研究で男性の方が女性よりも高い(女性の方が低い)ことが確認されており選択肢3は誤り、大腿部の質量中心は近位端(大転子・股関節中心)からおよそ36〜41%の位置(de Leva, 1996による身体部分慣性係数)にあり中央(50%)よりも近位側に位置するため選択肢4も誤りである。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "新生児・乳児は頭部が体幹・四肢に対して相対的に大きいため、身体重心は成人のL5-S1付近(身長の約55%)よりも高位の、おおよそ第12胸椎(T12)の高さにあるとされる。臍の高さの目安はおおよそ第3〜4腰椎(L3-L4)付近であり、T12はこれより明らかに上方に位置するため、新生児の重心は臍よりも高い位置にあるといえる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "成人の静止立位での身体重心は、仙骨の後方ではなく、仙骨岬角(第2仙椎)のやや前方・骨盤腔内(身長のおよそ55%の高さ)に位置する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "身長に対する重心高の比率は、複数の計測研究(学生実験的な計測を含む)で男性がおよそ56%前後、女性がおよそ54%前後となり、男性の方が女性より高い(女性の方が低い)ことが確認されている。「男性の方が低い」はこれと逆である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "de Leva(1996、Zatsiorsky-Seluyanovの身体部分慣性係数の調整値)によれば、大腿部(股関節中心〜膝関節中心)の質量中心は近位端からおよそ36.1%(女性)〜41.0%(男性)の位置にあり、中央(50%)よりも近位側に位置する。「遠位側にある」は誤り。"
+     }
+    ],
+    "key_points": [
+     "成人立位の身体重心はおよそ第2仙椎前方(骨盤内)、身長の約55%の高さ(L5-S1付近)。新生児・乳児は頭部の比率が大きいため重心がより高位(おおよそT12の高さ)にあり、これは臍よりも高い位置に相当する。",
+     "身体部分慣性係数(de Leva/Zatsiorsky-Seluyanov)では、大腿部の質量中心は近位端から約36〜41%の位置(中央よりやや近位)にあることも合わせて押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "新生児・乳児の身体重心が臍より高い位置にあること",
+     "note": "新生児・乳児は頭部が体幹に対して相対的に大きいため、身体重心は成人の仙骨部(おおよそ第5腰椎〜第1仙椎、L5-S1付近)よりも高位の、おおよそ第12胸椎(T12)の高さに位置するとされる。臍はおおよそ第3〜4腰椎(L3-L4)付近の高さにあるため、T12はこれより明らかに高い位置にあたり、新生児の重心は臍よりも高い位置にあるといえる。",
+     "reference": "Rutgers大学オープン教科書『Development Across the Lifespan』「Posture and Balance」https://openpub.libraries.rutgers.edu/developmentacrossthelifespan/chapter/posture-and-balance/"
+    },
+    {
+     "topic": "大腿部の質量中心の位置(身体部分慣性係数)",
+     "note": "de Leva(1996, Journal of Biomechanics)によるZatsiorsky-Seluyanovの身体部分慣性係数の調整値では、大腿部(股関節中心〜膝関節中心)の質量中心(長軸方向の位置)は、股関節中心(近位端)からそれぞれ女性36.12%・男性40.95%の位置にあるとされ、いずれも中央(50%)よりも近位側に位置する。",
+     "reference": "de Leva P. Adjustments to Zatsiorsky-Seluyanov's segment inertia parameters. Journal of Biomechanics 1996;29(9):1223-1230."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ouhsc.edu/bserdac/dthompso/web/namics/mass.htm",
+     "title": "OUHSC「Body segments and masses」(成人立位重心が第2仙椎前方・身長55%の高さにあること)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://openpub.libraries.rutgers.edu/developmentacrossthelifespan/chapter/posture-and-balance/",
+     "title": "Rutgers大学オープン教科書『Development Across the Lifespan』「Posture and Balance」(乳児の重心はT12、成人はL5-S1の高さにあること)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ebm.ufabc.edu.br/wp-content/uploads/2013/12/Leva-1996.pdf",
+     "title": "de Leva「Adjustments to Zatsiorsky-Seluyanov's segment inertia parameters」(Journal of Biomechanics, 1996)(大腿部の質量中心が近位端から約36〜41%の位置にあること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://hypertextbook.com/facts/2006/centerofmass.shtml",
+     "title": "The Physics Factbook「Center of Mass of a Human」(成人の身長に対する重心高の比率は女性よりも男性の方が高いこと)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "運動学／身体重心"
+   ],
+   "trap": "重心の位置は姿勢・個人差で変動するため、暗記する際は「成人立位でおよそ第2仙椎の前方」という代表値を基準にしつつ、年齢・性差・部位による相対的な違いとして理解すること。"
+  },
+  {
+   "no": 114,
+   "stem": "自然歩行の歩行周期で立脚相が占める比率はどれか。",
+   "choices": [
+    "20%",
+    "40%",
+    "60%",
+    "80%"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "健常成人の自然歩行(通常速度)では、1歩行周期のうち立脚相(踵接地から爪先離地まで)がおよそ60%、遊脚相がおよそ40%を占めるというのが標準的な比率であるため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "立脚相の比率としては低すぎる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "立脚相の比率としては低すぎる(これは遊脚相の標準的な比率に近い)。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "健常成人の通常速度での歩行では、立脚相がおよそ60%、遊脚相がおよそ40%を占めるというのが標準的な比率とされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "立脚相の比率としては高すぎる(通常の歩行でこの比率になることはない)。"
+     }
+    ],
+    "key_points": [
+     "歩行周期=立脚相60%+遊脚相40%(健常成人・通常速度)。両脚支持期(両足が同時に接地している時間)は歩行周期全体のおよそ20〜24%で、立脚相の一部として含まれる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "歩行周期の基本構成比率",
+     "note": "健常成人が通常速度で歩く場合、1歩行周期(片脚の踵接地から次の同側踵接地まで)のうち、立脚相(接地期)がおよそ60%、遊脚相(振り出し期)がおよそ40%を占める。歩行速度が上がるほど両脚支持期は短くなり、走行ではゼロになる。",
+     "reference": "Wikipedia「Gait cycle」https://en.wikipedia.org/wiki/Gait_cycle"
+    },
+    {
+     "topic": "観察的歩行分析におけるランチョ・ロス・アミーゴス方式の8相区分",
+     "note": "臨床の観察的歩行分析では、1歩行周期を立脚相60%・遊脚相40%という単純な2分割ではなく、立脚相を荷重応答期・立脚中期・立脚終期・前遊脚期の4相に、遊脚相を遊脚初期・遊脚中期・遊脚終期の3相に細分し、これに初期接地を加えた計8相で評価するランチョ・ロス・アミーゴス(Rancho Los Amigos)方式が広く用いられる。この方式はJacquelin Perryにより考案され、病的歩行の異常を相ごとに評価する臨床的枠組みを提供する。",
+     "reference": "AAPM&R「Biomechanics of Normal Gait」https://now.aapmr.org/biomechanics-normal-gait/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gait_cycle",
+     "title": "Wikipedia「Gait cycle」(立脚相60%・遊脚相40%)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "運動学／歩行周期"
+   ]
+  },
+  {
+   "no": 115,
+   "stem": "踵打ち歩行が特徴的なのはどれか。",
+   "choices": [
+    "痙直型脳性麻痺",
+    "両側性小脳性障害",
+    "パーキンソン(Parkinson)症候群",
+    "脊髄性運動失調"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "深部感覚(固有感覚)の障害による脊髄性(後索性/感覚性)運動失調では、足がどこに接地しているかを感知できないため、足を高く上げてから強く踏み下ろす踵打ち歩行(stamping gait)を呈し、視覚で足元を確認できない暗所・閉眼で症状が増悪する(Romberg徴候陽性)のが特徴であるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "痙直型脳性麻痺では、下肢の痙縮により狭い基底面で両脚を交差させるように引きずって歩く痙性(はさみ脚)歩行を呈し、踵打ち歩行とは異なる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "両側性小脳性障害では、動揺・よろめきを伴う開脚歩行(wide-based gait)を呈し、直線上を継ぎ足(heel-to-toe)で歩くことが困難になるが、踵打ちが特徴とされるものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "パーキンソン症候群では、前傾姿勢・小刻み歩行(すり足)に加え、歩行開始困難や加速してしまう突進現象(festination)を特徴とし、踵打ちとは異なる歩行パターンである。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "脊髄性運動失調(後索性/感覚性運動失調)は、固有感覚の障害により足の接地位置を感知できないため、代償的に足を高く上げてから強く踏み下ろす踵打ち歩行(stamping gait)を呈する。暗所・閉眼で症状が増悪するのが特徴。"
+     }
+    ],
+    "key_points": [
+     "踵打ち歩行(stamping gait)=固有感覚障害による脊髄性(後索性)運動失調の典型的な歩行パターン。",
+     "痙性歩行(脳性麻痺)=はさみ脚、小脳性運動失調=開脚・動揺性、パーキンソン症候群=小刻み・前傾・突進現象、という対比で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "感覚性(後索性)運動失調と踵打ち歩行",
+     "note": "脊髄後索の障害により固有感覚(位置覚・振動覚)が失われると、患者は足の接地位置を視覚以外で感知できなくなるため、足を高く上げてから強く踏み下ろす踵打ち(stamping)歩行を呈する。この歩行は暗所や閉眼で著明に増悪し、Romberg徴候が陽性となる。原因疾患には脊髄癆(梅毒による後索障害)、ビタミンB12欠乏、糖尿病性末梢神経障害などがある。",
+     "reference": "Stanford Medicine 25「Gait Abnormalities」https://stanfordmedicine25.stanford.edu/the25/gait.html"
+    },
+    {
+     "topic": "下肢深部感覚を伝える後索-内側毛帯路(薄束)の走行",
+     "note": "下肢の位置覚・振動覚は、脊髄後索の内側部を上行する薄束(fasciculus gracilis、第7胸髄レベル以下からの線維を含む)を通り、延髄の薄束核で二次ニューロンに交代したのち対側の内側毛帯を経由して視床に至る(後索-内側毛帯路)。この経路が脊髄癆、ビタミンB12欠乏による亜急性連合性脊髄変性症、後脊髄動脈症候群などで障害されると、下肢の深部感覚が選択的に失われ脊髄性(後索性)運動失調を生じる。",
+     "reference": "NCBI Bookshelf(StatPearls)「Neuroanatomy, Dorsal Column (Posterior Column)」https://www.ncbi.nlm.nih.gov/books/NBK507888/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://stanfordmedicine25.stanford.edu/the25/gait.html",
+     "title": "Stanford Medicine 25「Gait Abnormalities」(感覚性運動失調・痙性歩行・小脳性運動失調・パーキンソン歩行の鑑別)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "神経学／歩行パターン"
+   ]
+  },
+  {
+   "no": 116,
+   "stem": "病理検体の採取時に用いる固定液はどれか。",
+   "choices": [
+    "キシレン",
+    "ホルマリン",
+    "パラフィン",
+    "エオジン"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "病理組織検体は、採取後ただちに自己融解・腐敗を防ぎ組織構造を保存するために固定液へ浸漬する必要があり、組織学・病理学で最も標準的に用いられる固定液はホルマリン(ホルムアルデヒドの水溶液、通常10%中性緩衝ホルマリン)であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "キシレンは、パラフィン包埋の前処理(アルコール脱水後の透徹)や、染色前の脱パラフィンに用いられる有機溶媒であり、固定液ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ホルマリン(ホルムアルデヒド水溶液)は組織学・病理学で最も一般的に用いられる固定液で、通常10%中性緩衝ホルマリンとして使用される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "パラフィンは組織切片を薄切するための包埋剤であり、固定液ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "エオジンはヘマトキシリン・エオジン(HE)染色に用いる酸性色素であり、固定液ではない。"
+     }
+    ],
+    "key_points": [
+     "病理検体の処理の流れ: 固定(ホルマリン)→脱水・透徹(アルコール・キシレン)→包埋(パラフィン)→薄切→染色(ヘマトキシリン・エオジン等)、という各段階に用いる試薬名を混同しないこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "組織固定の標準的な方法",
+     "note": "ホルムアルデヒドは組織学で最も一般的に用いられる固定液で、通常は10%中性緩衝ホルマリン(リン酸緩衝液中に約3.7〜4.0%のホルムアルデヒドを含む)として使用される。固定後、アルコール脱水・キシレンによる透徹を経てパラフィンに包埋し、薄切・染色へと進む。",
+     "reference": "Wikipedia「Fixation (histology)」https://en.wikipedia.org/wiki/Fixation_(histology)"
+    },
+    {
+     "topic": "術中迅速診断(凍結切片)とホルマリン固定パラフィン包埋標本の違い",
+     "note": "手術中に迅速な病理診断が必要な場合は、ホルマリン固定を行わず組織を急速凍結してそのまま薄切する迅速凍結切片(frozen section)を作製する。作製時間は約10分程度と、通常のホルマリン固定・パラフィン包埋(完成までに1日程度を要する)に比べて大幅に短いが、組織の保存状態や染色の鮮明さは劣り、脂肪組織を多く含む検体では評価が困難になりやすい。そのため凍結切片診断はあくまで手術方針決定のための暫定的評価であり、最終診断は通常のホルマリン固定パラフィン包埋標本で確定される。",
+     "reference": "MyPathologyReport.ca「Frozen Section」https://www.mypathologyreport.ca/frozen-section/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fixation_(histology)",
+     "title": "Wikipedia「Fixation (histology)」(ホルムアルデヒドが最も一般的な固定液であること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／病理検体の取り扱い"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

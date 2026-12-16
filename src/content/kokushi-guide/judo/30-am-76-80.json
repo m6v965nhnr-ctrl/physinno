@@ -1,0 +1,391 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 76,
+   "stem": "外肛門括約筋の支配神経はどれか。",
+   "choices": [
+    "骨盤内臓神経",
+    "上直腸神経",
+    "下直腸神経",
+    "会陰神経"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "外肛門括約筋は随意筋(横紋筋)であり、陰部神経(S2〜S4)の枝である下直腸神経(下肛門神経)の体性運動線維によって支配される。これに対し内肛門括約筋(不随意筋、平滑筋)は自律神経(骨盤内臓神経=副交感神経、下腹神経=交感神経)によって支配される。会陰神経も陰部神経の枝だが、主に外陰部の皮膚・球海綿体筋等を支配し、外肛門括約筋の支配神経ではない。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨盤内臓神経は副交感神経であり、内肛門括約筋(平滑筋)を支配する。外肛門括約筋(横紋筋)は支配しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "直腸の運動・分泌を調節する自律神経系の枝であり、外肛門括約筋を支配する体性運動神経ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "下直腸神経(下肛門神経)は陰部神経の枝で、外肛門括約筋の体性運動支配を担う。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "会陰神経は陰部神経の枝だが、主に外陰部の皮膚・球海綿体筋・坐骨海綿体筋等を支配し、外肛門括約筋の支配神経ではない。"
+     }
+    ],
+    "key_points": [
+     "外肛門括約筋(随意筋)=陰部神経の枝である下直腸神経支配。内肛門括約筋(不随意筋)=自律神経(骨盤内臓神経・下腹神経)支配。随意筋/不随意筋と体性神経/自律神経の対応を区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "陰部神経の3枝",
+     "note": "陰部神経(S2〜S4)は下直腸神経(下肛門神経)・会陰神経・陰茎(陰核)背神経の3枝に分かれ、肛門周囲・外陰部の体性運動と知覚を支配する。",
+     "reference": "Elsevier「Inferior anal nerve」 https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/inferior-anal-nerve/24309"
+    },
+    {
+     "topic": "恥骨直腸筋は陰部神経ではなく仙骨神経の直接枝が支配",
+     "note": "肛門挙筋の一部である恥骨直腸筋(直腸肛門角を形成し便禁制に重要)は、陰部神経ではなく仙骨神経叢に合流する前の仙骨神経(主にS3)から直接分かれる枝によって支配されるとする報告が有力である。両側陰部神経ブロックを行っても恥骨直腸筋による直腸肛門角の保持機能(肛門内圧)が保たれるという生理学的知見が、この別経路の裏付けとなっている。",
+     "reference": "Springer論文(生理学的研究、Parks AGら)https://link.springer.com/article/10.1007/BF02150742"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.elsevier.com/resources/anatomy/nervous-system/peripheral-nervous-system/inferior-anal-nerve/24309",
+     "title": "Elsevier「Inferior anal nerve」(外肛門括約筋の運動支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://link.springer.com/article/10.1007/BF02150742",
+     "title": "Springer論文(恥骨直腸筋=仙骨神経直接枝支配の生理学的根拠)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／会陰・骨盤内臓神経"
+   ]
+  },
+  {
+   "no": 77,
+   "stem": "皮脂腺はどれか。",
+   "choices": [
+    "耳下腺",
+    "顎下腺",
+    "乳腺",
+    "前立腺"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "耳下腺・顎下腺はいずれも消化器系に属する唾液腺(耳下腺=漿液腺、顎下腺=混合腺)であり、前立腺は男性生殖器系の管状胞状腺である。これに対し乳腺は、胎生期に表皮が真皮内へ陥入して生じる皮膚付属器官であり、発生学・比較解剖学的には毛包・皮脂腺とひとつの複合体(乳腺-毛包-皮脂腺複合体、単孔類で典型的にみられる)に由来すると位置づけられる皮膚腺である。現在の組織学では乳腺の分泌様式を厳密にはアポクリン型(離出分泌)とすることが多いが、乳腺は皮脂腺と同じ「皮膚に付属する腺」というグループに属し、唾液腺や前立腺のような内臓器官の腺とは成り立ちが異なる。選択肢の中で皮膚付属器官(皮脂腺の仲間)に分類されるのは乳腺であり、これが正答として扱われている。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "耳下腺は消化器系に属する漿液腺(大唾液腺)であり、皮膚付属器官である皮脂腺の仲間ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "顎下腺は消化器系に属する混合腺(漿液・粘液の混合、大唾液腺)であり、皮膚付属器官である皮脂腺の仲間ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "乳腺は表皮の陥入によって生じる皮膚付属器官であり、発生学的・比較解剖学的に毛包・皮脂腺と一体の複合体に由来する皮膚腺である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前立腺は男性生殖器系の管状胞状腺であり、皮膚付属器官である皮脂腺の仲間ではない。"
+     }
+    ],
+    "key_points": [
+     "皮膚付属器官(皮膚腺)には汗腺・皮脂腺・乳腺が含まれ、いずれも表皮由来。乳腺は発生学的・比較解剖学的に毛包・皮脂腺と関連の深い皮膚腺として位置づけられる。耳下腺・顎下腺(唾液腺)や前立腺のような内臓器官の外分泌腺とは系統が異なる点に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "乳腺の発生学的位置づけ",
+     "note": "乳腺は、祖先的には毛包・皮脂腺とともに「乳腺-毛包-皮脂腺複合体(MPSU)」を形成していたと考えられている(単孔類で典型的)。有袋類・真獣類では進化の過程でこの複合体の構成が変化し、乳腺単独の構造に近づいたが、皮膚付属器官としての位置づけ自体は変わらない。現在の組織学では乳腺の分泌様式はアポクリン型(離出分泌)に分類されることが多く、皮脂腺(ホロクリン型・全分泌)とは分泌機序が異なる点には注意を要する。",
+     "reference": "Oftedal OT, Dhouailly D. \"Evo-devo of the mammary gland.\" J Mammary Gland Biol Neoplasia. 2013. https://link.springer.com/article/10.1007/s10911-013-9290-8"
+    },
+    {
+     "topic": "乳線(milk line)と副乳の発生学",
+     "note": "乳腺は胎生6週頃に腋窩から鼠径部にかけて帯状に生じる外胚葉の肥厚(乳線、乳堤)に由来する。ヒトでは通常この帯のうち胸部の1対だけが発達し、残りは退縮するが、退縮が不完全だと乳線に沿って副乳頭(多乳頭症)や副乳房(多乳房症)が生じることがあり、頻度は副乳頭で人口の2〜5%程度とされる。",
+     "reference": "Radiopaedia「Milk line」https://radiopaedia.org/articles/25689"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://link.springer.com/article/10.1007/s10911-013-9290-8",
+     "title": "Oftedal & Dhouailly「Evo-devo of the mammary gland」(乳腺-毛包-皮脂腺複合体)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "http://www.iryokagaku.co.jp/frame/03-honwosagasu/359/359_029-33.pdf",
+     "title": "医療科学社「乳腺の基本構造」(表皮の陥入による皮膚付属器官)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/25689",
+     "title": "Radiopaedia「Milk line」(乳線に沿う副乳の発生)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "組織学／皮膚付属器官"
+   ],
+   "memory_tip": "単孔類(カモノハシ等)の乳腺は、毛包の中に開口する皮脂腺が変化したものとされる(乳腺-毛包-皮脂腺複合体)。ヒトを含む真獣類では発生の過程でこの関係は見えにくくなるが、乳腺が皮膚付属器官(皮脂腺・汗腺の仲間)に分類される理由はこの発生学的な成り立ちにある。"
+  },
+  {
+   "no": 78,
+   "stem": "網膜の浅層から深層の順で正しいのはどれか。",
+   "choices": [
+    "視細胞層→双極細胞層→視神経細胞層",
+    "視細胞層→視神経細胞層→双極細胞層",
+    "視神経細胞層→視細胞層→双極細胞層",
+    "視神経細胞層→双極細胞層→視細胞層"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "脊椎動物の網膜は「逆転網膜」と呼ばれる特殊な構造をとり、光は硝子体側(浅層)から入って視神経細胞層(神経節細胞層)→双極細胞層→視細胞層(錐体・杆体)の順に通過し、最深層(脈絡膜側)にある視細胞でようやく受容される。したがって浅層から深層への正しい順序は視神経細胞層→双極細胞層→視細胞層であり、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "視細胞層は網膜の最深層(脈絡膜側)にあり、浅層ではない。この順序は逆である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視細胞層が浅層に来ている点、双極細胞層と視神経細胞層の順序も誤りである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "視神経細胞層は浅層で正しいが、視細胞層と双極細胞層の順序が逆である(双極細胞層の方が視細胞層より浅層にある)。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "浅層(硝子体側)の視神経細胞層(神経節細胞層)から、双極細胞層を経て、最深層(脈絡膜側)の視細胞層に至る順序が正しい。"
+     }
+    ],
+    "key_points": [
+     "網膜は「逆転網膜」構造をとり、光は視神経細胞層(神経節細胞層)→双極細胞層→視細胞層(錐体・杆体)の順に通過し、最深層の視細胞でようやく受容される(その後の信号は逆方向、視細胞→双極細胞→神経節細胞→視神経、へ伝わる)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "逆転網膜の意義",
+     "note": "網膜が逆転構造をとる理由として、視細胞の外節(視物質を含む部分)が脈絡膜側の網膜色素上皮に接することで、視物質の再生(ビタミンAの代謝)や外節の貪食・更新が効率的に行われる点が挙げられている。",
+     "reference": "StatPearls「Neuroanatomy, Retina」 https://www.ncbi.nlm.nih.gov/books/NBK545310/"
+    },
+    {
+     "topic": "脊椎動物の逆転網膜と頭足類の正立網膜の対比",
+     "note": "ヒトを含む脊椎動物の網膜は視細胞が最深層にある「逆転網膜」であるのに対し、イカ・タコなど頭足類の眼は視細胞が光を受ける表層側にある「正立(非逆転)網膜」を持つ。頭足類の眼は表皮の陥入(プラコード)から発生するのに対し、脊椎動物の眼は神経管(神経板)から発生するという発生起源の違いも、両者が収斂進化的に類似したカメラ眼でありながら網膜の向きが逆になっている一因とされる。",
+     "reference": "Wikipedia「Cephalopod eye」https://en.wikipedia.org/wiki/Cephalopod_eye"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK545310/",
+     "title": "StatPearls「Neuroanatomy, Retina」(逆転網膜の層構造)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cephalopod_eye",
+     "title": "Wikipedia「Cephalopod eye」(頭足類は正立網膜、脊椎動物は逆転網膜)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "組織学／網膜の層構造"
+   ],
+   "trap": "「浅層から深層」という問いを、光刺激の受容順(視細胞が最初)と取り違えないこと。網膜は逆転構造のため、解剖学的な浅層(硝子体側)は視神経細胞層であり、視細胞層は最深層(脈絡膜側)にある。"
+  },
+  {
+   "no": 79,
+   "stem": "肺尖の高さはどこか。",
+   "choices": [
+    "鎖骨の頭側",
+    "胸鎖関節",
+    "胸鎖関節と胸骨角の間",
+    "胸骨角"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "肺尖(および胸膜頂)は、鎖骨内側1/3の上方約2〜3cm、すなわち鎖骨よりも頭側(上方)に位置し、胸郭上口を通って頸部に突出する。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肺尖は鎖骨内側1/3の上方約2〜3cmの高さまで達し、鎖骨よりも頭側に突出する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸鎖関節は鎖骨の内側端と胸骨柄の関節であり、肺尖の高さを示す指標ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "胸鎖関節と胸骨角の間という高さは肺尖の位置ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "胸骨角の高さは気管分岐部(第4〜5胸椎位)に対応する指標であり、肺尖の高さではない。"
+     }
+    ],
+    "key_points": [
+     "肺尖(胸膜頂)は鎖骨内側1/3の上方2〜3cm、鎖骨よりも頭側に位置し、頸部に突出する。胸郭上口を通る血管・神経(鎖骨下動静脈・腕神経叢)と近接するため、肺尖部の病変(肺尖部胸膜炎、パンコースト腫瘍等)がこれらを圧迫することがある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肺尖部の臨床的意義",
+     "note": "肺尖部の腫瘍(パンコースト腫瘍)は、近接する腕神経叢や交感神経幹(星状神経節)を圧迫し、上肢の痛み・筋力低下やホルネル症候群(縮瞳・眼瞼下垂・眼球陥没)を引き起こすことがある。",
+     "reference": "Elsevier「Cervical pleura」 https://www.elsevier.com/resources/anatomy/respiratory-system/lower-respiratory-system/cervical-pleura-left-lung/17303"
+    },
+    {
+     "topic": "鎖骨下静脈穿刺と肺尖損傷のリスク",
+     "note": "中心静脈カテーテル留置で鎖骨下静脈を穿刺する際、鎖骨の直下を通る肺尖・胸膜頂に近接しているため、針が深すぎたり角度を誤ると臓側胸膜・肺実質を貫いて気胸を生じるリスクがある。鎖骨に覆われ圧迫止血ができない部位であるため、他の穿刺部位より合併症が重篤化しやすいとされる。",
+     "reference": "MSDマニュアル「鎖骨下静脈カテーテル留置」https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-central-vascular-procedures/how-to-do-infraclavicular-subclavian-vein-cannulation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.elsevier.com/resources/anatomy/respiratory-system/lower-respiratory-system/cervical-pleura-left-lung/17303",
+     "title": "Elsevier「Cervical pleura」(肺尖=鎖骨内側1/3の上方2〜3cm)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-central-vascular-procedures/how-to-do-infraclavicular-subclavian-vein-cannulation",
+     "title": "MSDマニュアル「鎖骨下静脈カテーテル留置」(肺尖損傷による気胸リスク)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／肺の体表指標"
+   ]
+  },
+  {
+   "no": 80,
+   "stem": "エックス線CT値が最も高いのはどれか。",
+   "choices": [
+    "血液",
+    "脂肪",
+    "緻密質",
+    "脳髄質"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "エックス線CT値(ハウンズフィールド単位、HU)は組織の密度(エックス線吸収の程度)を反映する値であり、水を0HU、空気を-1000HUとして標準化される。骨の緻密質(皮質骨)は非常に高密度であるため、CT値は選択肢の中で最も高い(文献によれば概ね+500〜+1900HU程度、緻密な部位ではさらに高値)。これに対し脂肪は低密度で負の値(概ね-120〜-90HU程度)、脳髄質(白質)は水に近いがやや高い値(概ね+20〜+30HU程度)、血液は凝固の有無等により変動するが概ね+13〜+75HU程度である。よって最も高いのは緻密質(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "血液のCT値は凝固の有無等で変動するが、概ね+13〜+75HU程度であり、骨の緻密質ほど高くない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脂肪は低密度組織であり、CT値は負の値(概ね-120〜-90HU程度)をとる。選択肢の中で最も低い。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨の緻密質(皮質骨)は高密度であり、CT値は選択肢の中で最も高い(概ね+500HU以上)。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "脳髄質(白質)のCT値は概ね+20〜+30HU程度であり、灰白質よりもやや低く、骨の緻密質よりはるかに低い。"
+     }
+    ],
+    "key_points": [
+     "CT値(HU)の目安:空気(-1000)<脂肪(-120〜-90)<水(0)<脳白質(+20〜+30)<脳灰白質(+37〜+45)<血液(+13〜+75、凝固で上昇)<骨緻密質(+500以上)。骨が圧倒的に高いCT値を示す点を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ハウンズフィールド単位(HU)の基準",
+     "note": "HUは水を0、空気を-1000と定義した相対的なエックス線吸収値の尺度であり、CT画像の濃淡(骨は白く、空気は黒く見える等)の基礎となる。骨折の評価や石灰化病変の検出において、高CT値を示す骨皮質との対比が重要となる。",
+     "reference": "Radiopaedia「Hounsfield unit」 https://radiopaedia.org/articles/hounsfield-unit"
+    },
+    {
+     "topic": "ヨード造影剤がCT値を上げる理由",
+     "note": "ヨード造影剤を用いると、造影された血管・組織のCT値は骨に迫るほど大きく上昇する。これはヨードのK吸収端(約33.2keV)が診断用X線の実効エネルギーに近いため、光電効果による吸収が強く起こることに起因する。管電圧(kVp)を下げるほどヨードのCT値上昇効果は大きくなる。",
+     "reference": "Radiopaedia「Iodinated contrast media」https://radiopaedia.org/articles/iodinated-contrast-media-1"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/hounsfield-unit",
+     "title": "Radiopaedia「Hounsfield unit」(骨緻密質のCT値が最も高い)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/iodinated-contrast-media-1",
+     "title": "Radiopaedia「Iodinated contrast media」(ヨード造影剤のK吸収端とCT値上昇)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "画像検査／エックス線CT"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

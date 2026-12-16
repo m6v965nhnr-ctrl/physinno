@@ -13,7 +13,7 @@ const GuideLookups = dynamic(() => import("@/components/kokushi/GuideLookups"), 
 // 広告は、問題3のあと（追加の1つ）。ページ下の共通の枠と合わせて、2つまで
 const KEY = (slug: string) => `kokushi-guide:${slug}`;
 
-export default function GuideQuestions({ slug, questions, registerHref }: { slug: string; questions: GuideQuestionData[]; registerHref: string }) {
+export default function GuideQuestions({ slug, hasDrill, questions, registerHref }: { slug: string; hasDrill: boolean; questions: GuideQuestionData[]; registerHref: string }) {
   const [saved, setSaved] = useState<Record<number, boolean>>({});
   const [opened, setOpened] = useState<Record<number, boolean>>({}); // 「答えと解説」を、一度でも開いた問題
   useEffect(() => {
@@ -147,8 +147,13 @@ export default function GuideQuestions({ slug, questions, registerHref }: { slug
       <section aria-live="polite" className="rounded-3xl bg-relight-gradient p-5 text-gray-900">
         <h2 className="text-base font-black">保存した問題</h2>
         <p className="mt-1 text-sm leading-7">{savedNos.length === 0 ? "見直したい問題は、「保存」を押してください。ここにまとまります。" : `保存：${savedNos.map((n) => `問${n}`).join("・")}`}</p>
-        <Link href={registerHref} rel="nofollow" className="mt-3 inline-block rounded-full bg-white px-5 py-2.5 text-sm font-bold shadow-sm">無料で登録して、一問一答で復習する</Link>
-        <p className="mt-1.5 text-[11px] leading-5 text-gray-900/70">保存は、登録しなくても使えます。登録すると、間違えた問題を、一問一答で繰り返せます（理学療法士の過去問）。</p>
+        {hasDrill && (
+          <>
+            <Link href={registerHref} rel="nofollow" className="mt-3 inline-block rounded-full bg-white px-5 py-2.5 text-sm font-bold shadow-sm">無料で登録して、一問一答で復習する</Link>
+            <p className="mt-1.5 text-[11px] leading-5 text-gray-900/70">保存は、登録しなくても使えます。登録すると、間違えた問題を、一問一答で繰り返せます（理学療法士の過去問）。</p>
+          </>
+        )}
+        {!hasDrill && <p className="mt-1.5 text-[11px] leading-5 text-gray-900/70">保存は、登録しなくても使えます（この端末だけに記録）。</p>}
       </section>
     </div>
   );

@@ -1,0 +1,380 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 111,
+ "to": 115,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 111,
+   "stem": "縫工筋の股関節に対する作用で誤っているのはどれか。",
+   "choices": [
+    "屈曲",
+    "外転",
+    "内転",
+    "外旋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "縫工筋は、股関節に対して屈曲・外転・外旋の作用をもつ筋であり(いわゆる「あぐら」の肢位をとる際に働く)、内転の作用はもたない。したがって、股関節に対する作用として「内転」を挙げるのは誤りであり、これが正答(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "縫工筋は股関節の屈曲に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "縫工筋は股関節の外転(弱い作用ではあるが)に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "縫工筋は股関節の内転には働かない。むしろ屈曲・外転・外旋という、内転とは異なる組合せの作用をもつ筋である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "縫工筋は股関節の外旋に働く。"
+     }
+    ],
+    "key_points": [
+     "縫工筋の股関節作用=屈曲・外転・外旋(内転ではない)。この3作用の組合せは、しゃがんで足裏を合わせる・あぐらをかく等の肢位をとる際の動きに対応する。縫工筋はヒトの体で最も長い筋としても知られる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "縫工筋の起始・停止と膝関節への作用",
+     "note": "縫工筋は上前腸骨棘から起始し、下行しながら大腿内側を通って脛骨粗面内側(鵞足)に停止する。股関節だけでなく膝関節の屈曲・内旋にも関与し、半腱様筋・薄筋とともに鵞足を形成する。",
+     "reference": "Kenhub「The Sartorius Muscle」 https://www.kenhub.com/en/library/anatomy/the-sartorius-muscle"
+    },
+    {
+     "topic": "縫工筋は人体最長の筋であり二関節筋(股関節・膝関節)である",
+     "note": "縫工筋は人体の中で最も長い筋肉として知られ、大腿神経(L2〜L4)に支配される。股関節と膝関節の両方をまたいで作用する二関節筋であり、両関節における作用はいずれも単独では比較的弱く、他の筋と協調して働く補助筋(シナジスト)としての性格が強いとされる。",
+     "reference": "StatPearls「Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle」https://www.statpearls.com/point-of-care/28724"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/the-sartorius-muscle",
+     "title": "Kenhub「The Sartorius Muscle」(股関節:屈曲・外転・外旋、内転は含まれない)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.statpearls.com/point-of-care/28724",
+     "title": "StatPearls「Thigh Sartorius Muscle」(人体最長の二関節筋、大腿神経支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学・運動学／縫工筋の作用"
+   ],
+   "trap": "縫工筋の作用(屈曲・外転・外旋)に「内転」を紛れ込ませた誤りの選択肢に注意する。"
+  },
+  {
+   "no": 112,
+   "stem": "重心動揺面積が最小となるのはどれか。",
+   "choices": [
+    "10歳",
+    "25歳",
+    "50歳",
+    "75歳"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "重心動揺(立位姿勢の安定性を表す指標)は、加齢との関係でU字型(あるいはJ字型)の変化を示すことが知られており、姿勢制御機能が未発達な小児期(10歳頃)や、加齢に伴い姿勢制御機能が低下する高齢期(75歳頃)では重心動揺面積が大きくなる一方、姿勢制御機能が最も安定する青年期〜成人前期(20歳代、本問では25歳)で重心動揺面積が最小となる。50歳はこの中間的な時期に位置づけられる。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "10歳頃は姿勢制御機能がまだ発達途上であり、成人と比べて重心動揺面積は大きい傾向にある。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "25歳頃は姿勢制御機能が最も安定する成人前期にあたり、重心動揺面積が最小となる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "50歳は青年期ほど安定しているわけではなく、重心動揺面積の最小値を示す年代ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "75歳頃は加齢に伴う姿勢制御機能の低下により、重心動揺面積が大きくなる傾向にある。"
+     }
+    ],
+    "key_points": [
+     "重心動揺面積と年齢の関係はU字型を示す:小児期・高齢期で大きく、青年期〜成人前期(20歳代)で最小となる。姿勢制御(バランス能力)は20歳代でピークに達し、60歳代以降に加速度的に低下するとされる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "姿勢制御のライフスパン変化",
+     "note": "姿勢制御機能は成人前期(20歳代)でおおむね最適な状態に達し、健常成人では60歳代前半まで比較的安定するが、その後は加速度的に低下していくことが、生涯にわたる姿勢制御研究のレビューで報告されている。",
+     "reference": "PMC「Lifespan changes in postural control」(総説) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9834247/"
+    },
+    {
+     "topic": "開眼・閉眼条件の比較による視覚の寄与の評価(ロンベルグ試験)",
+     "note": "重心動揺(姿勢安定性)を評価する代表的な臨床検査にロンベルグ試験があり、開眼時と閉眼時の重心動揺を比較することで、立位バランスに対する視覚情報の寄与を評価する(視覚を遮断すると、固有感覚・前庭感覚への依存度が高まる)。閉眼時の動揺が開眼時に比べて著しく増大する場合を陽性と判定し、主に深部感覚(固有受容感覚)障害の評価に用いられる。",
+     "reference": "StatPearls「Romberg Test」https://www.ncbi.nlm.nih.gov/books/NBK563187/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9834247/",
+     "title": "PMC「Lifespan changes in postural control」(姿勢制御は20歳代で最適、小児・高齢者で動揺大)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK563187/",
+     "title": "StatPearls「Romberg Test」(開眼・閉眼比較による視覚寄与の評価)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "運動生理学・姿勢制御／重心動揺と加齢変化"
+   ]
+  },
+  {
+   "no": 113,
+   "stem": "正常歩行時に重心の位置が最も高くなる時期はどれか。",
+   "choices": [
+    "踵接地",
+    "足底接地",
+    "立脚中期",
+    "踵離地"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "正常歩行における身体重心(COM)の上下動は、両脚支持期(踵接地〜足底接地の頃)で最も低くなり、単脚支持となる立脚中期で最も高くなる、という周期的な変動を示す。これは、立脚中期には支持脚が体幹の真下で伸展し、体全体が最も伸び上がった姿勢をとるためである。踵接地・足底接地は両脚支持期に近く重心が低い時期、踵離地は次の両脚支持期に向けて重心が下がり始める時期にあたる。よって重心が最も高くなるのは立脚中期(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "踵接地は両脚支持期の開始にあたり、重心の位置は歩行周期の中で低い時期にあたる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足底接地も両脚支持期に近く、重心の位置はまだ低い時期にあたる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "立脚中期は単脚支持で支持脚が最も伸展した状態となり、身体重心の位置が歩行周期の中で最も高くなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "踵離地は次の両脚支持期に向かう過程であり、重心は立脚中期に比べて低下し始めている時期にあたる。"
+     }
+    ],
+    "key_points": [
+     "歩行周期における重心の上下動:両脚支持期(踵接地〜足底接地付近)で最も低く、単脚支持の立脚中期で最も高くなる、という正弦波状の変動を示す(1歩行周期で上下動の幅は数cm程度とされる)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "重心上下動と歩行エネルギー効率",
+     "note": "かつては重心の上下動を最小化することが歩行のエネルギー効率を高めるとする「歩行の6つの決定要因」説が提唱されていたが、近年の研究では、重心の上下動を人為的に抑制した歩行がかえってエネルギー消費を増加させるとの報告もあり、この関係は単純ではないことが指摘されている。",
+     "reference": "SFU Locomotion Lab「Physical Therapy Review」(総説) https://www.sfu.ca/locomotionlab/assets/physicaltherapyreview2010.pdf"
+    },
+    {
+     "topic": "重心の左右方向(側方)の動揺",
+     "note": "歩行周期における身体重心は上下方向だけでなく左右方向にも正弦波状に動揺しており、その振幅はおよそ6cm程度とされる。この側方動揺の大きさは、大腿骨が内側に傾斜する構造(外反膝、genu valgum)によって制限されていると考えられている。重心の上下動(立脚中期で最高)と側方動揺は、歩行の決定要因として提唱された複数の運動学的要素の一部である。",
+     "reference": "SFU Locomotion Lab「Physical Therapy Review」(総説、歩行の決定要因)https://www.sfu.ca/locomotionlab/assets/physicaltherapyreview2010.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sfu.ca/locomotionlab/assets/physicaltherapyreview2010.pdf",
+     "title": "SFU Locomotion Lab「Physical Therapy Review」(重心は立脚中期で最高、両脚支持期で最低、側方動揺の制限機構)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "運動学／歩行周期と重心の上下動"
+   ]
+  },
+  {
+   "no": 114,
+   "stem": "パーキンソン(Parkinson)病でみられるのはどれか。",
+   "choices": [
+    "すくみ足",
+    "酩酊歩行",
+    "片麻痺歩行",
+    "間欠性跛行"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "すくみ足(すくみ現象、freezing of gait)は、歩き始めや方向転換、狭い場所の通過時などに足が地面に貼り付いたように動かなくなる現象で、パーキンソン病に特徴的な歩行障害の一つである(小刻み歩行・前傾姿勢・加速歩行などとあわせてパーキンソン病の代表的な歩行パターンを構成する)。酩酊歩行(酔っ払ったような広い歩隔の不安定な歩行)は小脳性運動失調でみられ、片麻痺歩行(ぶん回し歩行)は脳卒中後の片麻痺患者でみられ、間欠性跛行(歩行時に下肢の痛み・しびれが出て休息が必要になる歩行)は閉塞性動脈硬化症や腰部脊柱管狭窄症でみられる。よってパーキンソン病でみられるのはすくみ足(1)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "すくみ足はパーキンソン病に特徴的な歩行障害であり、歩行開始時や方向転換時等に足が動かなくなる現象である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "酩酊歩行は小脳性運動失調でみられる、広い歩隔の不安定な歩行パターンである。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "片麻痺歩行(ぶん回し歩行)は脳卒中後の片麻痺患者にみられる歩行パターンである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "間欠性跛行は閉塞性動脈硬化症や腰部脊柱管狭窄症等でみられる、歩行時の痛み・しびれにより休息を要する歩行パターンである。"
+     }
+    ],
+    "key_points": [
+     "歩行パターンと原因疾患の対応:すくみ足・小刻み歩行→パーキンソン病。酩酊歩行(失調性歩行)→小脳性運動失調。片麻痺歩行(ぶん回し歩行)→脳卒中後片麻痺。間欠性跛行→閉塞性動脈硬化症・腰部脊柱管狭窄症。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "すくみ足の誘発因子",
+     "note": "すくみ足は、方向転換時・狭い戸口の通過時・二重課題(歩行中に別の作業を行う状況)などで誘発されやすいことが報告されている。",
+     "reference": "Wikipedia「Gait freezing」(査読を経た神経学の総説を引用) https://www.wikipedia.org/wiki/Gait_freezing"
+    },
+    {
+     "topic": "パーキンソン病の4大運動症候と診断基準",
+     "note": "パーキンソン病の中核的な運動症候は、無動(動作緩慢、bradykinesia)・静止時振戦・筋強剛(固縮)・姿勢反射障害の4つとされる(すくみ足は主に歩行障害・姿勢反射障害の文脈で現れる症候)。国際運動障害学会(MDS)の2015年診断基準では、無動に静止時振戦または筋強剛のいずれかを伴うことを「パーキンソニズム」の必須条件とし、そのうえで除外基準・支持的基準などを組み合わせて診断する枠組みが採用されている。",
+     "reference": "MDS Clinical Diagnostic Criteria for Parkinson's Disease(2015)https://pubmed.ncbi.nlm.nih.gov/26474316/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.wikipedia.org/wiki/Gait_freezing",
+     "title": "Wikipedia「Gait freezing」(すくみ足=パーキンソン病の特徴的歩行障害)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26474316/",
+     "title": "MDS診断基準(2015年)「パーキンソン病の4大運動症候と診断の枠組み」",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "神経学／歩行障害のパターン"
+   ]
+  },
+  {
+   "no": 115,
+   "stem": "ニューロンの髄鞘化が最も早く終了するのはどれか。",
+   "choices": [
+    "小脳",
+    "網様体",
+    "感覚神経根",
+    "運動神経根"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ヒトの神経系における髄鞘化(ミエリン形成)は、系統発生的に古く機能的に早期から必要とされる経路から先行して進むことが、ヤコブレフとルクール(Yakovlev & Lecours)らの古典的な髄鞘化研究で示されている。脊髄の腹側根(運動神経根)は、背側根(感覚神経根)よりも早期に髄鞘化が始まり完了するとされ、小脳や、より複雑な統合機能に関わる網様体は、これらの脊髄神経根よりも髄鞘化の完了が遅い。よって、選択肢の中で最も早く髄鞘化が終了するのは運動神経根(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小脳の髄鞘化は、脊髄の運動神経根に比べて完了が遅い。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "網様体の髄鞘化は、脊髄の運動神経根に比べて完了が遅い。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "感覚神経根(背側根)は、運動神経根(腹側根)よりも髄鞘化の開始・完了が遅いとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "運動神経根(腹側根)は、胎生期から最も早期に髄鞘化が始まり完了する部位の一つとされる。"
+     }
+    ],
+    "key_points": [
+     "髄鞘化は機能的・系統発生的に早期から必要な経路ほど早く完了するという一般原則がある(Yakovlev & Lecoursの髄鞘化周期)。脊髄の運動神経根(腹側根)は、感覚神経根(背側根)・小脳・網様体などに比べて早期に髄鞘化を完了する代表例として知られる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "髄鞘化の一般的進行順序",
+     "note": "ヒトの中枢神経系の髄鞘化は、一般に脊髄(特に運動路)→脳幹(網様体等)→小脳→大脳皮質(感覚野→運動野→高次連合野)という順序で進行するとされ、この順序は各部位が担う機能が発達の中でいつ必要とされるかとおおむね対応している。",
+     "reference": "Lancaster University心理学用語集「Myelination」(Yakovlev & Lecoursの髄鞘化周期を解説) https://www.lancaster.ac.uk/fas/psych/glossary/myelination/"
+    },
+    {
+     "topic": "中枢神経と末梢神経で髄鞘を形成する細胞の違い",
+     "note": "末梢神経系では1個のシュワン細胞が1本の軸索の1区画(1つの髄鞘節)のみを形成する「1対1」の関係にあるのに対し、中枢神経系では1個のオリゴデンドロサイトが複数本(報告により最大50〜60本程度)の軸索の髄鞘を同時に形成する「1対多」の関係にある。運動神経根・感覚神経根は末梢神経系(シュワン細胞)、小脳・網様体は中枢神経系(オリゴデンドロサイト)という、髄鞘化を担う細胞の違いにも対応している。",
+     "reference": "Kenhub「Oligodendrocytes」https://www.kenhub.com/en/library/physiology/oligodendrocytes"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.lancaster.ac.uk/fas/psych/glossary/myelination/",
+     "title": "Lancaster University「Myelination」(髄鞘化の順序、脊髄腹側根が最早期)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.kenhub.com/en/library/physiology/oligodendrocytes",
+     "title": "Kenhub「Oligodendrocytes」(オリゴデンドロサイト=1対多、シュワン細胞=1対1)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "神経発生学／髄鞘化の順序"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

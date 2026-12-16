@@ -1,0 +1,385 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 91,
+ "to": 95,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 91,
+   "stem": "線維素溶解現象で分解されるのはどれか。",
+   "choices": [
+    "グロブリン",
+    "トロンビン",
+    "フィブリン",
+    "プラスミン"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "線維素溶解(線溶)現象とは、血栓を構成するフィブリン(線維素)の網目構造を、プラスミンという分解酵素が多数の部位で切断して可溶性の分解産物にする過程を指す。プラスミンは分解を行う側の酵素であり、分解される対象(基質)はフィブリンである。グロブリン・トロンビンは線溶系で分解される基質ではない。よって分解されるのはフィブリン(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "グロブリンは免疫グロブリン(抗体)等を含む血漿蛋白の一群であり、線溶系で分解される基質ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "トロンビンはフィブリノゲンをフィブリンに変換する凝固系の酵素であり、線溶系で分解される対象ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "フィブリン(線維素)が、線溶系の中心酵素であるプラスミンによって分解される基質である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "プラスミンはフィブリンを分解する側の酵素(プラスミノゲンが活性化されて生じる)であり、分解される対象ではない。"
+     }
+    ],
+    "key_points": [
+     "線溶系の構図:プラスミノゲン→(組織プラスミノゲン活性化因子tPA等により活性化)→プラスミン→フィブリンを分解。フィブリンが基質、プラスミンが酵素という関係を取り違えないこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "線溶系の調節因子",
+     "note": "プラスミノゲン活性化因子(tPA・ウロキナーゼ型)がプラスミノゲンをプラスミンに変換する一方、プラスミノゲン活性化因子阻害因子(PAI-1・PAI-2)やα2-アンチプラスミンがこの系を抑制的に調節する。血栓溶解薬(tPA製剤等)はこの機序を利用して病的血栓を溶解させる。",
+     "reference": "LibreTexts「Fibrinolysis」 https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_(Boundless)/16%3A_Cardiovascular_System_-_Blood/16.5%3A_Hemostasis/16.5G%3A_Fibrinolysis"
+    },
+    {
+     "topic": "フィブリン分解産物Dダイマーの臨床的意義",
+     "note": "プラスミンがフィブリン(架橋されたもの)を分解する際に生じる特徴的な断片がDダイマーであり、血栓が実際に形成され線溶系が働いたことを示すマーカーとして、深部静脈血栓症・肺塞栓症の除外診断や播種性血管内凝固症候群(DIC)の評価に広く用いられる。感度は高いが特異度は低く、陰性であれば血栓症の可能性を強く低下させる(陰性的中率が高い)という使われ方が中心である。",
+     "reference": "NCBI StatPearls「D-Dimer」https://www.ncbi.nlm.nih.gov/books/NBK431064/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_(Boundless)/16%3A_Cardiovascular_System_-_Blood/16.5%3A_Hemostasis/16.5G%3A_Fibrinolysis",
+     "title": "LibreTexts「Fibrinolysis」(プラスミンがフィブリンを分解)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK431064/",
+     "title": "NCBI StatPearls「D-Dimer」(フィブリン分解産物の臨床応用)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／止血・線溶系"
+   ],
+   "trap": "「プラスミン」を分解される対象と誤認しないこと。プラスミンは分解する側(酵素)であり、分解されるのはフィブリンである。"
+  },
+  {
+   "no": 92,
+   "stem": "液性免疫を担うのはどれか。",
+   "choices": [
+    "抗体",
+    "好中球",
+    "インターフェロン",
+    "細胞傷害性Tリンパ球"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "液性免疫は、B細胞(形質細胞)が産生する抗体(免疫グロブリン)によって細胞外の病原体(細菌・血中のウイルス等)を標的とする獲得免疫の一様式である。これに対し好中球やインターフェロンは自然免疫系の構成要素であり、細胞傷害性Tリンパ球(CTL)は感染細胞・異常細胞を直接攻撃する細胞性免疫を担う。よって液性免疫を担うのは抗体(1)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "抗体(免疫グロブリン)はB細胞由来の形質細胞が産生する液性因子であり、液性免疫の中心を担う。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "好中球は自然免疫系の食細胞であり、液性免疫(抗体による獲得免疫)を担う細胞ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "インターフェロンは主に自然免疫系で働く抗ウイルス性サイトカインであり、液性免疫(抗体)とは異なる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "細胞傷害性Tリンパ球(CTL)は感染細胞・腫瘍細胞を直接攻撃する細胞性免疫を担う細胞であり、液性免疫ではない。"
+     }
+    ],
+    "key_points": [
+     "獲得免疫は液性免疫(B細胞・抗体、細胞外病原体への対応)と細胞性免疫(T細胞、特に細胞傷害性Tリンパ球、感染細胞・腫瘍細胞への対応)に大別される。好中球・インターフェロンは自然免疫系に分類される。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "液性免疫と細胞性免疫の連携",
+     "note": "ヘルパーT細胞は、B細胞の抗体産生を補助する(液性免疫を支援する)とともに、細胞傷害性T細胞やマクロファージを活性化するサイトカイン(インターフェロンγ等)を分泌し、液性免疫と細胞性免疫の橋渡し役となる。",
+     "reference": "OpenStax Biology「The Adaptive Immune Response」 https://openstax.org/books/biology/pages/42-2-adaptive-immune-response"
+    },
+    {
+     "topic": "補体系(古典経路)と抗体の連携",
+     "note": "抗体(IgG・IgM)が抗原に結合すると、そのFc部分にC1q(補体成分)が結合して補体の古典経路が活性化される。これにより病原体表面にC3bが沈着してオプソニン化(貪食の促進)が進み、最終的に膜侵襲複合体(C5b-9)による溶菌も起こる。このように補体系は、抗体を介した液性免疫のエフェクター機構(自然免疫と獲得免疫をつなぐ)としても働く。",
+     "reference": "Wikipedia「Classical complement pathway」https://en.wikipedia.org/wiki/Classical_pathway"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/biology/pages/42-2-adaptive-immune-response",
+     "title": "OpenStax Biology「The Adaptive Immune Response」(液性免疫=抗体・B細胞)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Classical_pathway",
+     "title": "Wikipedia「Classical complement pathway」(抗体による補体活性化)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学・免疫学／免疫系の分類"
+   ]
+  },
+  {
+   "no": 93,
+   "stem": "成人のカルシウムで正しいのはどれか。",
+   "choices": [
+    "総量は約100gである。",
+    "99%は骨組織に含まれる。",
+    "血中レベルは肝機能不全で増大する。",
+    "血中では大部分が蛋白質に結合している。"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "成人の体内カルシウム総量は約1kg(約1000〜1200g)であり、そのうち約99%が骨組織(主にヒドロキシアパタイトに近い組成のリン酸カルシウムの結晶として)に含まれる。残り約1%が軟部組織・細胞外液中に存在する。血中(血漿)カルシウムは、イオン化型(遊離型、生理活性をもつ、約半分)・蛋白質(主にアルブミン)結合型(約4割程度)・陰イオンとの複合体型(リン酸・クエン酸等、約1割程度)に分かれ、「大部分が蛋白質結合」とは言えない。また血中カルシウム濃度は副甲状腺ホルモン・ビタミンD・カルシトニン等によって調節されており、肝機能不全で直接増大するという一般的な記述は正しくない(むしろ肝臓でのビタミンD活性化障害等により低下傾向を示しうる)。よって正しいのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "成人の体内カルシウム総量は約1kg(約1000〜1200g)であり、約100gではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "体内カルシウムの約99%は骨組織(リン酸カルシウムの結晶)に含まれ、残り約1%が軟部組織・細胞外液中に存在する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "血中カルシウム濃度は副甲状腺ホルモン・ビタミンD・カルシトニン等によって調節されており、肝機能不全によって直接増大するものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "血中カルシウムは、イオン化型(約半分)・蛋白質結合型(約4割程度)・複合体型(約1割程度)に分かれ、「大部分が蛋白質結合」とまでは言えない。"
+     }
+    ],
+    "key_points": [
+     "体内カルシウム総量は約1kg、その約99%が骨組織に存在する。血中カルシウムはイオン化型が約半分を占め、蛋白質結合型はそれよりやや少ない割合である点に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "血中カルシウムの3つの形態",
+     "note": "血漿カルシウムは、イオン化カルシウム(生理活性をもつ遊離型、約50%)・蛋白質結合型(主にアルブミンに結合、約35〜50%)・陰イオンとの複合体型(リン酸・クエン酸・重炭酸等と結合、約5〜10%)の3形態に分けられる。",
+     "reference": "NCBI Bookshelf「Physiology, Calcium」 https://www.ncbi.nlm.nih.gov/books/NBK482128/"
+    },
+    {
+     "topic": "骨のカルシウム貯蔵庫としての代謝回転",
+     "note": "骨格は体内カルシウムの約99%を貯蔵する器官であると同時に、常に破骨細胞による吸収と骨芽細胞による形成が繰り返される動的な組織(骨リモデリング)でもある。成人では全身の骨の約10%が1年間で入れ替わるとされ(皮質骨は年約4%、海綿骨は年約28%とされ、両者の加重平均が約10%となる)、乳児期には1年でほぼ全身の骨格が置き換わる。",
+     "reference": "Wikipedia「Bone remodeling」https://en.wikipedia.org/wiki/Bone_remodeling"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK482128/",
+     "title": "NCBI Bookshelf「Physiology, Calcium」(体内カルシウムの99%は骨、血中の形態比率)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone_remodeling",
+     "title": "Wikipedia「Bone remodeling」(骨の年間代謝回転率)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／カルシウム代謝"
+   ]
+  },
+  {
+   "no": 94,
+   "stem": "血中のリン酸濃度を低下させるのはどれか。",
+   "choices": [
+    "インスリン減少",
+    "カルシトニン減少",
+    "ビタミンD過剰",
+    "副甲状腺ホルモン(上皮小体ホルモン)過剰"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "副甲状腺ホルモン(PTH)は、腎臓の近位尿細管でナトリウム-リン酸共輸送体(NaPi-IIa・NaPi-IIc)の発現を低下させることでリン酸の再吸収を抑制し、尿中へのリン酸排泄を促進する。この作用により、PTH過剰では血中リン酸濃度が低下する(一方、血中カルシウム濃度は上昇させる)。インスリン減少は細胞内へのリン酸取り込みを低下させ血中リン酸濃度をむしろ上昇させる方向に働き、カルシトニン減少はカルシトニンの骨吸収抑制作用が弱まり血中リン酸濃度を上昇させる方向に働き、ビタミンD過剰は腸管・骨からのリン酸動員を促進し血中リン酸濃度を上昇させる。よって血中リン酸濃度を低下させるのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "インスリンは細胞内へのリン酸取り込みを促進するホルモンであり、インスリンの減少はむしろ血中リン酸濃度を上昇させる方向に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "カルシトニンは骨吸収を抑制し血中Ca・リン酸濃度を低下させる方向に働くホルモンであり、その減少は血中リン酸濃度を上昇させる方向に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ビタミンDは腸管でのリン酸吸収と骨からのリン酸動員を促進するため、過剰では血中リン酸濃度が上昇する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "副甲状腺ホルモン(PTH)は腎尿細管でのリン酸再吸収を抑制し尿中排泄を促進するため、過剰では血中リン酸濃度が低下する。"
+     }
+    ],
+    "key_points": [
+     "副甲状腺ホルモン(PTH)は、血中カルシウム濃度を上昇させる一方で、腎でのリン酸再吸収抑制(排泄促進)を介して血中リン酸濃度を低下させる、という逆向きの作用をカルシウムとリン酸に及ぼす点を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "PTHによるリン酸再吸収抑制の機序",
+     "note": "PTHは近位尿細管でNaPi-IIa・NaPi-IIc(ナトリウム-リン酸共輸送体)を細胞内に取り込ませ、管腔膜での発現量を低下させることでリン酸再吸収を抑制する。線維芽細胞増殖因子23(FGF23)もPTHと協調してこれらの輸送体の発現を低下させ、リン酸排泄を促進する。",
+     "reference": "PMC「Renal regulation of phosphate excretion」(総説) https://pmc.ncbi.nlm.nih.gov/articles/PMC3433861"
+    },
+    {
+     "topic": "FGF23過剰による遺伝性のリン酸喪失疾患",
+     "note": "PTHと同様にリン酸の腎再吸収を抑制するホルモンに線維芽細胞増殖因子23(FGF23)があり、代表的な遺伝性疾患としてX連鎖性低リン血症性くる病(PHEX遺伝子の機能喪失変異によりFGF23が過剰になる)が知られる。FGF23過剰は腎でのリン酸再吸収抑制に加え、活性型ビタミンDの産生も抑制するため、低リン血症性のくる病・骨軟化症を引き起こす。",
+     "reference": "PMC総説「Physiology of FGF23」https://pmc.ncbi.nlm.nih.gov/articles/PMC7040960"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3433861",
+     "title": "PMC「Renal regulation of phosphate excretion」(PTH過剰=血中リン酸濃度低下)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7040960",
+     "title": "PMC総説「Physiology of FGF23」(FGF23過剰による低リン血症性疾患)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／リン酸代謝"
+   ]
+  },
+  {
+   "no": 95,
+   "stem": "心拍出量を増やすのはどれか。",
+   "choices": [
+    "心拍数の低下",
+    "心室収縮力の低下",
+    "全身末梢血管抵抗の低下",
+    "心室拡張末期容量の低下"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "心拍出量は、心拍数と1回拍出量の積で決まる。1回拍出量は、前負荷(心室拡張末期容量)の増加・心収縮力の増加・後負荷(全身末梢血管抵抗)の減少によって増加する。全身末梢血管抵抗が低下すると、左心室が血液を駆出する際の抵抗(後負荷)が減少して1回拍出量が増加するため、心拍出量は増加する。心拍数の低下・心室収縮力の低下・心室拡張末期容量(前負荷)の低下は、いずれも心拍出量を減少させる方向に働く。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "心拍数の低下は、1回拍出量が一定であれば心拍出量(心拍数×1回拍出量)を減少させる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心室収縮力の低下は1回拍出量を減少させ、結果として心拍出量を減少させる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "全身末梢血管抵抗(後負荷)の低下は、心室が血液を駆出しやすくなることで1回拍出量を増加させ、心拍出量を増加させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "心室拡張末期容量(前負荷)の低下は、フランク・スターリングの法則により1回拍出量を減少させ、心拍出量を減少させる。"
+     }
+    ],
+    "key_points": [
+     "心拍出量=心拍数×1回拍出量。1回拍出量を規定する3要素:前負荷(心室拡張末期容量、増加で拍出量増加)・心収縮力(増加で拍出量増加)・後負荷(末梢血管抵抗、低下で拍出量増加)。後負荷低下による心拍出量増加は、血管拡張薬による心不全治療の根拠ともなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後負荷軽減による心拍出量増加の臨床応用",
+     "note": "収縮力が低下した心不全患者では、血管拡張薬によって後負荷(全身末梢血管抵抗)を軽減することで、心拍出量を増加させ症状を改善できることが知られている。この効果は心収縮力を直接高める強心薬よりも予後改善に優れるとする報告もある。",
+     "reference": "Critical Care「Afterload reduction in heart failure」(総説) https://ccforum.biomedcentral.com/track/pdf/10.1186/cc6975"
+    },
+    {
+     "topic": "大動脈弁狭窄症における後負荷増大と心拍出量の対比",
+     "note": "末梢血管抵抗の低下が心拍出量を増加させるのとは対照的に、大動脈弁狭窄症では弁口という固定された狭窄(固定後負荷)により、末梢血管が拡張しても心臓がそれに応じて心拍出量を増やすことができない。この「心拍出量がほぼ固定される」状態が、労作時の失神や心不全症状の一因となる。",
+     "reference": "Wikipedia「Aortic stenosis」https://en.wikipedia.org/wiki/Aortic_stenosis"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK470455/",
+     "title": "NCBI Bookshelf「Physiology, Cardiac Output」(前負荷・後負荷・収縮力と心拍出量)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aortic_stenosis",
+     "title": "Wikipedia「Aortic stenosis」(固定後負荷による心拍出量制限)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／循環・心拍出量"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

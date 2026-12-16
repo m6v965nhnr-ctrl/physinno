@@ -3,9 +3,24 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Prof = "pt" | "ot" | "st";
-export const PROFS: Prof[] = ["pt", "ot", "st"];
-export const PROF_LABEL: Record<Prof, string> = { pt: "理学療法士", ot: "作業療法士", st: "言語聴覚士" };
+export type Prof = "pt" | "ot" | "st" | "judo" | "anma" | "harikyu";
+export const PROFS: Prof[] = ["pt", "ot", "st", "judo", "anma", "harikyu"];
+export const PROF_LABEL: Record<Prof, string> = {
+  pt: "理学療法士",
+  ot: "作業療法士",
+  st: "言語聴覚士",
+  judo: "柔道整復師",
+  anma: "あん摩マッサージ指圧師",
+  harikyu: "はり師、きゅう師",
+};
+
+// pt/ot/st は「第N回＝N+1965年」の計算式が確認済みだが、judo/anma/harikyu は未確認のため年を出さない。
+// 正答の出典団体も、pt/ot/st（厚生労働省）とは異なる（別リポジトリ kokushi-sanshikaku で確認済み）
+export const PROF_BODY: Partial<Record<Prof, string>> = {
+  judo: "柔道整復研修試験財団",
+  anma: "東洋療法研修試験財団",
+  harikyu: "東洋療法研修試験財団",
+};
 export const SESSION_LABEL = { am: "午前", pm: "午後" } as const;
 
 export type RelatedKnowledge = {
@@ -40,7 +55,8 @@ export type GuidePageData = {
   from: number;
   to: number;
   checked_on: string; // 2026-12-03
-  source_url: string; // 厚生労働省の、問題・正答のページ
+  source_url: string; // 正答のページ（pt/ot/stは厚生労働省）
+  source_question_urls?: string[]; // 問題冊子（judo/anma/harikyuは、正答ページと別URL）
   questions: GuideQuestionData[];
 };
 
