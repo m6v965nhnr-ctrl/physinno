@@ -38,7 +38,7 @@ export default function TestReviewPage() {
           list.map((t) => (
             <section key={t.id} className="rounded-2xl bg-white p-4 shadow-sm">
               <p className="text-sm font-semibold">{t.title}</p>
-              <p className="mt-0.5 text-[11px] text-gray-500">{t.class_name} ・ {new Date(t.created_at).toLocaleDateString("ja-JP")} ・ {t.n}問</p>
+              <p className="mt-0.5 text-[11px] text-gray-500">{t.class_name} ・ {new Date(t.created_at).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" })} ・ {t.n}問</p>
               <div className="mt-3 grid grid-cols-3 gap-2 text-center">
                 {[
                   ["あなたの点数", `${pt(t.my_correct, t.n)}点`, `${t.my_correct}/${t.n}問正解`],
