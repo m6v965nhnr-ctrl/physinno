@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 };
 
 const TOPICS = [
-  { icon: "🔍", t: "評価で何を見たらいいか" },
-  { icon: "🌱", t: "次のリハで何を試すか" },
-  { icon: "📝", t: "記録や症例報告を、どうまとめるか" },
+  { icon: "🔍", t: "評価で何を見たらいいか", bg: "bg-sky-50", ring: "ring-sky-100" },
+  { icon: "🌱", t: "次のリハで何を試すか", bg: "bg-emerald-50", ring: "ring-emerald-100" },
+  { icon: "📝", t: "記録や症例報告を、どうまとめるか", bg: "bg-amber-50", ring: "ring-amber-100" },
 ];
 
 const PAGE_URL = `${SITE_URL}/ot-soudan`;
@@ -66,7 +66,7 @@ const jsonLd = [
 // このページ専用の配色（淡いベージュ・濃いグレー・落ち着いた緑）
 export default function OtSoudanPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#faf5ea] text-[#3b3b3b]">
+    <div className="flex min-h-screen flex-col bg-gradient-to-b from-[#fdf8ee] via-[#faf5ea] to-[#f5efdf] text-[#3b3b3b]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
       <OtSoudanTracker />
       <header className="relative border-b border-[#eadfc8] bg-[#faf5ea]">
@@ -86,7 +86,7 @@ export default function OtSoudanPage() {
             width={1080}
             height={608}
             priority
-            className="h-auto w-full rounded-2xl"
+            className="h-auto w-full rounded-2xl shadow-[0_12px_30px_-10px_rgba(90,70,30,0.25)]"
           />
         </div>
 
@@ -105,8 +105,8 @@ export default function OtSoudanPage() {
         <section className="mx-auto max-w-2xl px-5 pb-10">
           <ul className="space-y-3" aria-label="こんなことを相談できます">
             {TOPICS.map((x) => (
-              <li key={x.t} className="flex items-center gap-3 rounded-2xl border border-[#eadfc8] bg-[#fffdf7] px-4 py-3.5">
-                <span aria-hidden="true" className="text-xl">{x.icon}</span>
+              <li key={x.t} className="flex items-center gap-3 rounded-2xl border border-[#eadfc8] bg-[#fffdf7] px-4 py-3.5 shadow-[0_4px_14px_-8px_rgba(90,70,30,0.25)]">
+                <span aria-hidden="true" className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-lg ring-4 ${x.bg} ${x.ring}`}>{x.icon}</span>
                 <span className="text-[15px] font-bold leading-6">{x.t}</span>
               </li>
             ))}
@@ -120,14 +120,17 @@ export default function OtSoudanPage() {
         </section>
 
         <section className="mx-auto max-w-2xl px-5 pb-12">
-          <div className="rounded-2xl border border-[#d7e6da] bg-[#f1f7f2] p-5">
-            <p className="text-xs font-bold text-[#4a7c59]">はじめての方へ</p>
-            <h2 className="mt-1 text-lg font-bold leading-7">1週間・1テーマの無料モニター</h2>
-            <p className="mt-2 text-sm leading-7">初めての方は、1週間・1テーマの無料モニターからお試しいただけます。</p>
+          <div className="relative overflow-hidden rounded-2xl border border-[#d7e6da] bg-[#f1f7f2] p-5 shadow-[0_8px_24px_-12px_rgba(74,124,89,0.35)]">
+            <span aria-hidden="true" className="pointer-events-none absolute -right-6 -top-6 h-24 w-24 rounded-full bg-[#4a7c59]/10" />
+            <p className="relative inline-flex items-center gap-1.5 text-xs font-bold text-[#4a7c59]">
+              <span aria-hidden="true">✨</span>はじめての方へ
+            </p>
+            <h2 className="relative mt-1 text-lg font-bold leading-7">1週間・1テーマの無料モニター</h2>
+            <p className="relative mt-2 text-sm leading-7">初めての方は、1週間・1テーマの無料モニターからお試しいただけます。</p>
           </div>
         </section>
 
-        <section className="border-t border-[#eadfc8] bg-[#f4ecda] px-5 py-12">
+        <section className="rounded-t-[2.5rem] border-t border-[#eadfc8] bg-gradient-to-b from-[#f6ecd6] to-[#f0e4c6] px-5 py-14 shadow-[0_-12px_30px_-20px_rgba(90,70,30,0.3)]">
           <div className="mx-auto max-w-2xl">
             <h2 className="mb-6 text-center text-lg font-bold leading-8">まずは、気軽にのぞいてみてください。</h2>
             <OtSoudanLineButton place="bottom" />
