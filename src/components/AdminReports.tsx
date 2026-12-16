@@ -112,7 +112,7 @@ export default function AdminReports() {
                   {REPORT_REASON_LABEL[r.reason]}
                 </span>
                 <span className="text-gray-400">
-                  {new Date(r.created_at).toLocaleString("ja-JP")}
+                  {new Date(r.created_at).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}
                 </span>
               </div>
 

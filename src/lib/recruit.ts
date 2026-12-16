@@ -68,7 +68,7 @@ export const SCOUT_ERROR: Record<string, string> = {
   not_found: "見つかりませんでした",
 };
 
-export const fmtDate = (s: string | null) => (s ? new Date(s).toLocaleDateString("ja-JP", { year: "numeric", month: "numeric", day: "numeric" }) : "未掲載");
+export const fmtDate = (s: string | null) => (s ? new Date(s).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric" }) : "未掲載");
 
 export async function myOrganization(): Promise<Org | null> {
   const { data } = await supabase.rpc("my_organization");

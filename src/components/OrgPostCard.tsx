@@ -4,7 +4,7 @@ import OrgPostLike from "@/components/OrgPostLike";
 import { ORG_POST_KIND_LABEL, mediaUrl, type OrgPost } from "@/lib/orgPosts";
 import Hideable from "@/components/Hideable";
 
-const day = (s: string) => new Date(s).toLocaleDateString("ja-JP");
+const day = (s: string) => new Date(s).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" });
 
 // 施設の投稿1件。写真は拡大せずに並べ、動画は再生ボタンつき（読み込みは、再生するときだけ）
 export default function OrgPostCard({ post, showOrg = true, reportable = false }: { post: OrgPost; showOrg?: boolean; reportable?: boolean }) {

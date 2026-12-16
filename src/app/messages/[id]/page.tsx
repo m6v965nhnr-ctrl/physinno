@@ -209,6 +209,7 @@ export default function MessagePage() {
 
   function formatTime(dateString: string) {
     return new Date(dateString).toLocaleTimeString("ja-JP", {
+      timeZone: "Asia/Tokyo",
       hour: "2-digit",
       minute: "2-digit",
     });

@@ -260,7 +260,7 @@ export default function ClassDashboardView({ classId }: { classId: string }) {
                     <span className="shrink-0 text-xs text-gray-500">提出 {subs.length}/{data.members}人 ▾</span>
                   </div>
                   <p className="mt-1 text-[11px] text-gray-500">
-                    {new Date(t.created_at).toLocaleDateString("ja-JP")} ・ {t.n}問 ・ {dueText(t.due_at)}
+                    {new Date(t.created_at).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" })} ・ {t.n}問 ・ {dueText(t.due_at)}
                     {avg !== null ? ` ・ 平均点 ${avg}点` : ""}
                   </p>
                 </summary>

@@ -63,7 +63,7 @@ export default function KuchikomiMyPage() {
             {rows.map((r) => (
               <li key={r.id} className="rounded-2xl border border-gray-200 bg-white px-4 py-3">
                 <p className="text-sm font-bold text-gray-900">{r.hospital?.name ?? "施設"}</p>
-                <p className="mt-0.5 text-xs text-gray-500">総合 {r.overall_score} / 10 ・ {new Date(r.created_at).toLocaleDateString("ja-JP")}</p>
+                <p className="mt-0.5 text-xs text-gray-500">総合 {r.overall_score} / 10 ・ {new Date(r.created_at).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" })}</p>
                 <p className="mt-1 text-xs font-semibold text-gray-800">読まれた {stats[r.id]?.views ?? 0}回 ・ 参考になった {stats[r.id]?.helpful ?? 0}人</p>
                 <div className="mt-2 flex gap-4 text-xs font-semibold">
                   <Link href={`/kuchikomi/${r.hospital_id}`} className="underline">見る</Link>

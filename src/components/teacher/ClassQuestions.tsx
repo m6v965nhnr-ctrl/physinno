@@ -7,7 +7,7 @@ import { notify } from "@/lib/notify";
 import { ClassMessage, deleteClassMessage, listClassMessages, postClassMessage } from "@/lib/quizClass";
 import Hideable from "@/components/Hideable";
 
-const time = (iso: string) => new Date(iso).toLocaleString("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+const time = (iso: string) => new Date(iso).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
 
 // 先生用: 学生からの質問と、回答。回答は、クラスのチャットに流れる（クラスのみんなが読める）
 export default function ClassQuestions({ classId, onCount }: { classId: string; onCount?: (open: number) => void }) {

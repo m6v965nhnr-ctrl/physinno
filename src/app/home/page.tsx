@@ -407,6 +407,7 @@ export default function HomePage() {
     const date = new Date(dateString);
 
     return date.toLocaleDateString("ja-JP", {
+      timeZone: "Asia/Tokyo",
       year: "numeric",
       month: "numeric",
       day: "numeric",

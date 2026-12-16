@@ -2,7 +2,7 @@
 
 import Script from "next/script";
 import { usePathname } from "next/navigation";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ADS_ENABLED, ADSENSE_CLIENT, ADSENSE_SLOT, NO_AD_PATH, inlineAds } from "@/lib/ads";
 import { isNativeApp } from "@/lib/biometric";
 
@@ -23,9 +23,12 @@ export default function AdSlot() {
   // 画面の中に、広告を直接置いた画面（一問一答・検索）では、この共通の枠は出さない。一問一答は、先生のテストなども、ここでは出さない
   const hasInline = useSyncExternalStore(inlineAds.subscribe, () => inlineAds.get() > 0, () => false);
   const show = allowed && !!ADSENSE_SLOT && !hasInline && !/^\/student\/quiz\/play(\/|$)/.test(pathname);
+  const insRef = useRef<HTMLModElement>(null);
 
   useEffect(() => {
     if (!show) return;
+    // すでに処理済みのins（data-adsbygoogle-status）に再度pushすると、「already have ads」のエラーになるため
+    if (insRef.current?.getAttribute("data-adsbygoogle-status")) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
     } catch {
@@ -60,7 +63,7 @@ export default function AdSlot() {
           className="pointer-events-auto fixed inset-x-0 z-40 border-t border-gray-100 bg-white/95 px-4 py-1.5 text-center backdrop-blur print:hidden"
         >
           <p className="text-[10px] text-gray-400">広告</p>
-          <ins className="adsbygoogle mx-auto" style={{ display: "inline-block", width: 320, height: 50 }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} />
+          <ins ref={insRef} className="adsbygoogle mx-auto" style={{ display: "inline-block", width: 320, height: 50 }} data-ad-client={ADSENSE_CLIENT} data-ad-slot={ADSENSE_SLOT} />
         </aside>
       )}
     </>

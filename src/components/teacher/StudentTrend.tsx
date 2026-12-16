@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { ClassScores } from "@/lib/quizClass";
 import PdfButton from "@/components/teacher/PdfButton";
 
-const date = (iso: string) => new Date(iso).toLocaleDateString("ja-JP", { month: "numeric", day: "numeric" });
+const date = (iso: string) => new Date(iso).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric" });
 
 // 先生用: 学生ひとりの、テストごとの得点の推移（棒グラフ。縦＝点数、横＝日付とテスト名）。テストは、チェックで選ぶ
 export default function StudentTrend({ scores, name, onClose }: { scores: ClassScores; name: string; onClose: () => void }) {

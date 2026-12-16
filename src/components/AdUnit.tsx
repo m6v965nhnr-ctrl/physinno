@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ADS_ENABLED, ADSENSE_CLIENT, ADSENSE_SLOT, NO_AD_PATH, inlineAds } from "@/lib/ads";
 import { isNativeApp } from "@/lib/biometric";
 
@@ -13,15 +13,19 @@ export default function AdUnit({ className = "", extra = false }: { className?: 
   const [inApp, setInApp] = useState<boolean | null>(null);
   useEffect(() => setInApp(isNativeApp()), []);
   const show = ADS_ENABLED && !!ADSENSE_SLOT && inApp === false && !NO_AD_PATH.test(pathname);
+  const insRef = useRef<HTMLModElement>(null);
 
   useEffect(() => {
     if (!show) return;
     // extra（記事の途中の追加の1つ）は、ページ下の共通の枠を消さない
     if (!extra) inlineAds.add();
-    try {
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
-    } catch {
-      // 広告の読み込みの失敗で、画面を壊さない
+    // すでに処理済みのins（data-adsbygoogle-status）に再度pushすると、「already have ads」のエラーになるため
+    if (!insRef.current?.getAttribute("data-adsbygoogle-status")) {
+      try {
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      } catch {
+        // 広告の読み込みの失敗で、画面を壊さない
+      }
     }
     return () => {
       if (!extra) inlineAds.remove();
@@ -33,6 +37,7 @@ export default function AdUnit({ className = "", extra = false }: { className?: 
     <aside aria-label="広告" className={`w-full text-center ${className}`}>
       <p className="text-[10px] text-gray-400">広告</p>
       <ins
+        ref={insRef}
         className="adsbygoogle"
         style={{ display: "block" }}
         data-ad-client={ADSENSE_CLIENT}

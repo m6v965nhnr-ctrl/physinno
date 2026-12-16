@@ -148,7 +148,7 @@ export default function ProfileSocial({ ptUserId, loggedIn, isSelf, appealQuote 
           {comments.map((c) => (
             <Hideable key={c.id} type="profile_comment" id={c.id}>
               <li className="border-t border-gray-100 pt-3 text-sm">
-                <p className="text-xs text-gray-500">{c.author}{c.author_type ? `（${c.author_type}）` : ""}・{new Date(c.created_at).toLocaleDateString("ja-JP")}</p>
+                <p className="text-xs text-gray-500">{c.author}{c.author_type ? `（${c.author_type}）` : ""}・{new Date(c.created_at).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" })}</p>
                 <p className="mt-1 whitespace-pre-wrap text-gray-800">{c.body}</p>
                 <div className="mt-1 flex items-center gap-3 text-xs">
                   {c.can_delete && <button type="button" onClick={() => remove(c)} className="text-gray-500 underline">削除</button>}

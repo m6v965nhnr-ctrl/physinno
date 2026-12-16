@@ -67,7 +67,7 @@ export default function ScoutThreadPage({ params }: { params: Promise<{ id: stri
           {msgs.map((m) => (
             <li key={m.id} className={`max-w-[85%] whitespace-pre-wrap rounded-2xl px-4 py-2.5 text-sm ${m.sender_id === userId ? "ml-auto bg-black text-white" : "bg-white shadow-sm"}`}>
               {m.body}
-              <span className={`mt-1 block text-[10px] ${m.sender_id === userId ? "text-white/60" : "text-gray-400"}`}>{new Date(m.created_at).toLocaleString("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}</span>
+              <span className={`mt-1 block text-[10px] ${m.sender_id === userId ? "text-white/60" : "text-gray-400"}`}>{new Date(m.created_at).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}</span>
             </li>
           ))}
         </ul>

@@ -283,6 +283,7 @@ export default function PostDetailPage() {
 
   function formatDate(dateString: string) {
     return new Date(dateString).toLocaleDateString("ja-JP", {
+      timeZone: "Asia/Tokyo",
       year: "numeric",
       month: "numeric",
       day: "numeric",

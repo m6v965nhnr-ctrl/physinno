@@ -902,7 +902,7 @@ export default function HospitalDetail({ variant = "app" }: { variant?: Hospital
                     {items.map((x) => (
                       <Hideable key={x.id} type={topicCat === REVIEW_TOPIC_OTHER ? "hospital_review" : "hospital_review_topic"} id={x.id}>
                         <div className="rounded-2xl border border-gray-100 p-4">
-                          <p className="text-[11px] text-gray-400">{topicCat}　{new Date(x.created_at).toLocaleDateString("ja-JP")}</p>
+                          <p className="text-[11px] text-gray-400">{topicCat}　{new Date(x.created_at).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" })}</p>
                           <p className="mt-1 whitespace-pre-wrap text-sm leading-6 text-gray-700">{x.body}</p>
                           {userId && topicCat !== REVIEW_TOPIC_OTHER && !(x as ReviewTopic).is_mine && (
                             <div className="mt-2 text-right"><ReportButton targetType="hospital_review_topic" targetId={x.id} /></div>

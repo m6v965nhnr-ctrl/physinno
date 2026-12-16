@@ -21,7 +21,7 @@ const EXAMPLES: [string, string][] = [
   ["休み", "希望の休みや有休は、取りやすいですか？"],
 ];
 
-const day = (s: string) => new Date(s).toLocaleDateString("ja-JP");
+const day = (s: string) => new Date(s).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" });
 
 // 職場ページの「質問」タブ。その職場について知りたいことを聞き、働いている人が答える。
 // 働いているかの確認はしない（回答者の自己申告）。読み書きできるのは、ログインしたPT・OT・STと学生
