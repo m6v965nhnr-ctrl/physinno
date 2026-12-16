@@ -36,14 +36,17 @@ const JOBS = [
   {
     name: "理学療法士（PT）",
     points: ["担当する患者層（急性期・回復期・生活期）", "1日の単位数と記録の量", "新人教育・勉強会・学会参加の支援", "リハ室の広さ・機器・歩行訓練の設備"],
+    tone: { bg: "bg-sky-50", border: "border-sky-100", title: "text-sky-800", dot: "text-sky-500" },
   },
   {
     name: "作業療法士（OT）",
     points: ["リハ科の中での役割分担・担当領域", "ADL・手の機能・高次脳機能など、関われる範囲", "作業療法室の設備と、使える物品", "他職種との連携と、相談しやすさ"],
+    tone: { bg: "bg-teal-50", border: "border-teal-100", title: "text-teal-800", dot: "text-teal-500" },
   },
   {
     name: "言語聴覚士（ST）",
     points: ["STが何人いるか（1人職場かどうか）", "相談できる先輩・学べる環境", "摂食嚥下・失語症・小児など、担当できる領域", "検査・訓練の道具と、他職種との連携"],
+    tone: { bg: "bg-emerald-50", border: "border-emerald-100", title: "text-emerald-800", dot: "text-emerald-500" },
   },
 ];
 
@@ -101,7 +104,7 @@ export default async function KuchikomiTop() {
   // shortcut: 1回に取れるのは1,000施設まで。超えたら、ページ分けか都道府県別への案内にする
   const reviewed = await listReviewedHospitals(1000);
   // 「増えている」と言えるときだけ言う。数字はすべてDBの実数（ページは1日ごとに作り直す）
-  const { reviews: totalReviews, facilities: totalFacilities, recentFacilities } = await getReviewTotals().catch(() => ({ reviews: 0, facilities: 0, recentFacilities: 0 }));
+  const { reviews: totalReviews, recentFacilities } = await getReviewTotals().catch(() => ({ reviews: 0, facilities: 0, recentFacilities: 0 }));
   const growing = recentFacilities >= 3;
   const jsonLd = [
     {
@@ -137,17 +140,15 @@ export default async function KuchikomiTop() {
         <div className="mx-auto max-w-4xl rounded-3xl bg-relight-gradient shadow-sm md:grid md:grid-cols-[1fr_300px] md:items-center">
           <div className="p-4 sm:p-8">
           <p className="text-[11px] font-bold tracking-[0.14em] text-gray-900/70">PT・OT・STの職場口コミ</p>
-          <h1 className="mt-1 text-3xl font-black leading-tight tracking-tight text-gray-900 sm:text-5xl">リハ職の本音</h1>
-          <p className="mt-1 text-base font-black leading-snug text-gray-900 sm:text-xl">職場の本当のところが、分かる。</p>
+          <h1 className="mt-1 text-4xl font-black leading-tight tracking-tight text-gray-900 sm:text-6xl">リハ職の本音</h1>
+          <p className="mt-1 text-lg font-black leading-snug text-gray-900 sm:text-2xl">職場の本当のところが、分かる。</p>
           <p className="mt-1.5 text-xs font-bold leading-6 text-gray-900 sm:text-sm">
-            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。職種ごとの比較と、項目ごとのランキングも。
+            理学療法士・作業療法士・言語聴覚士のための、病院・施設の口コミ。
           </p>
           {totalReviews > 0 && (
-            <a href="#reviewed" className="mt-2.5 flex w-fit max-w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded-2xl bg-white px-3 py-2 text-gray-900 shadow-sm transition hover:shadow">
+            <a href="#reviewed" className="mt-2.5 flex w-fit max-w-full flex-nowrap items-center gap-x-2 whitespace-nowrap rounded-2xl bg-white px-3 py-2 text-gray-900 shadow-sm transition hover:shadow">
               <span className="text-xs font-black sm:text-sm">{growing ? "口コミが、続々と増えています" : "口コミが集まっています"}</span>
-              <span className="text-[11px] font-bold text-gray-700 sm:text-xs">
-                現在 {totalReviews}件・{totalFacilities}施設{growing ? `（直近7日で、${recentFacilities}施設に新しい口コミ）` : ""}
-              </span>
+              <span className="text-[11px] font-bold text-gray-700 sm:text-xs">現在 {totalReviews}件</span>
             </a>
           )}
           <ul className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-bold text-gray-900">
@@ -216,33 +217,19 @@ export default async function KuchikomiTop() {
       <section className="px-5 pt-12">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-xl font-bold text-gray-900">リハ職の本音で、できること</h2>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          <div className="mt-3 grid gap-2 sm:grid-cols-2">
             {FEATURES.map((f) => (
-              <li key={f.t} className="rounded-2xl border border-gray-200 bg-white px-4 py-3">
-                <h3 className="text-sm font-bold text-gray-900">{f.t}</h3>
-                <p className="mt-1 text-xs leading-5 text-gray-700">{f.d}</p>
-                {f.href && <Link href={f.href} className="mt-1 inline-block py-1 text-xs font-bold text-gray-900 underline">{f.link}</Link>}
-              </li>
+              <details key={f.t} className="group rounded-2xl border border-gray-200 bg-white">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center gap-3 px-4 py-3 text-sm font-bold text-gray-900 [&::-webkit-details-marker]:hidden">
+                  <span className="flex-1">{f.t}</span>
+                  <span aria-hidden="true" className="shrink-0 text-xs text-gray-500 transition group-open:rotate-180">▼</span>
+                </summary>
+                <div className="px-4 pb-4">
+                  <p className="text-xs leading-5 text-gray-700">{f.d}</p>
+                  {f.href && <Link href={f.href} className="mt-1 inline-block py-1 text-xs font-bold text-gray-900 underline">{f.link}</Link>}
+                </div>
+              </details>
             ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* 施設をタップしたあとの画面の見本 */}
-      <section className="px-5 pt-12">
-        <div className="mx-auto max-w-4xl">
-          <div>
-            <h2 className="text-xl font-bold text-gray-900">施設をタップすると、こんな画面</h2>
-            <p className="mt-2 text-sm leading-7 text-gray-700">
-              口コミの平均が、レーダーチャートと項目ごとのバーで分かります。タブを切り替えて、口コミ・投稿・質問・採用情報も見られます。
-            </p>
-            <ul className="mt-3 space-y-2 text-sm leading-6 text-gray-700">
-              <li className="flex gap-2"><span aria-hidden="true" className="text-brand-600">●</span><span><strong className="text-gray-900">TOP</strong>: 総合評価・レーダーチャート・年収や残業の平均</span></li>
-              <li className="flex gap-2"><span aria-hidden="true" className="text-brand-600">●</span><span><strong className="text-gray-900">口コミ</strong>: 教育・残業・人間関係などの分類ごとに読める</span></li>
-              <li className="flex gap-2"><span aria-hidden="true" className="text-brand-600">●</span><span><strong className="text-gray-900">投稿・質問</strong>: 施設からのお知らせと、働く人への質問</span></li>
-              <li className="flex gap-2"><span aria-hidden="true" className="text-brand-600">●</span><span><strong className="text-gray-900">採用情報</strong>: 給与・休日などの募集の情報</span></li>
-            </ul>
-            <p className="mt-3 text-xs leading-5 text-gray-500">画面のイメージです。施設名と点数は、サンプルで、実在の施設の評価ではありません。</p>
           </div>
         </div>
       </section>
@@ -262,7 +249,6 @@ export default async function KuchikomiTop() {
                   <li key={a} className="rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-800">{REVIEW_SCORE_LABEL[a]}</li>
                 ))}
               </ul>
-              <p className="mt-3 text-xs leading-6 text-gray-600">口コミの平均を、レーダーチャートと項目ごとのバーで確認できます。年収・月の残業・年間休日は、回答があるものの平均を出します。</p>
             </div>
             <div className="rounded-3xl border border-gray-100 bg-white p-5">
               <h3 className="text-base font-bold text-gray-900">{REVIEW_TOPICS.length}分類のコメント</h3>
@@ -271,7 +257,6 @@ export default async function KuchikomiTop() {
                   <li key={t.key} className="rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-800">{t.key}</li>
                 ))}
               </ul>
-              <p className="mt-3 text-xs leading-6 text-gray-600">「残業・休暇」「教育・研修」など、気になる分類だけを、選んで読めます。</p>
             </div>
           </div>
         </div>
@@ -284,11 +269,11 @@ export default async function KuchikomiTop() {
           <p className="mt-2 text-sm leading-7 text-gray-700">理学療法士・作業療法士・言語聴覚士は、同じリハビリ職でも、職場選びで気になる点が少しずつ違います。口コミを読むときの、目安にしてください。</p>
           <div className="mt-4 grid gap-4 md:grid-cols-3">
             {JOBS.map((j) => (
-              <div key={j.name} className="rounded-3xl border border-gray-100 bg-white p-5">
-                <h3 className="text-base font-bold text-gray-900">{j.name}</h3>
+              <div key={j.name} className={`rounded-3xl border ${j.tone.border} ${j.tone.bg} p-5`}>
+                <h3 className={`text-base font-bold ${j.tone.title}`}>{j.name}</h3>
                 <ul className="mt-3 space-y-2 text-sm leading-6 text-gray-700">
                   {j.points.map((p) => (
-                    <li key={p} className="flex gap-2"><span aria-hidden="true" className="text-brand-600">●</span><span>{p}</span></li>
+                    <li key={p} className="flex gap-2"><span aria-hidden="true" className={j.tone.dot}>●</span><span>{p}</span></li>
                   ))}
                 </ul>
               </div>
@@ -355,14 +340,32 @@ export default async function KuchikomiTop() {
       <section className="px-5 pt-12">
         <div className="mx-auto max-w-4xl rounded-3xl border border-gray-100 bg-white p-6 sm:p-8">
           <h2 className="text-xl font-bold text-gray-900">使い方</h2>
-          <ol className="mt-4 grid gap-4 md:grid-cols-3">
-            <li><p className="text-sm font-bold text-gray-900">① 探す</p><p className="mt-1 text-sm leading-6 text-gray-700">施設名や都道府県で検索。各施設の新しい口コミ{FREE_REVIEW_LIMIT}件までは、登録なしで読めます。</p></li>
-            <li><p className="text-sm font-bold text-gray-900">② もっと読む</p><p className="mt-1 text-sm leading-6 text-gray-700">無料登録（ログイン）で、すべての口コミと、分類ごとのコメントを読めます。</p></li>
-            <li><p className="text-sm font-bold text-gray-900">③ 書く</p><p className="mt-1 text-sm leading-6 text-gray-700">登録のとき、職種（PT・OT・ST）を選べます。口コミを投稿できます。匿名にもできます。</p></li>
+          <ol className="mt-6 grid gap-6 md:grid-cols-3">
+            <li className="flex gap-3">
+              <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-100 text-sm font-black text-brand-700">1</span>
+              <div>
+                <p className="text-base font-bold text-gray-900">探す</p>
+                <p className="mt-1.5 text-sm leading-7 text-gray-700">施設名や都道府県で検索。各施設の新しい口コミ{FREE_REVIEW_LIMIT}件までは、登録なしで読めます。</p>
+              </div>
+            </li>
+            <li className="flex gap-3">
+              <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-100 text-sm font-black text-brand-700">2</span>
+              <div>
+                <p className="text-base font-bold text-gray-900">もっと読む</p>
+                <p className="mt-1.5 text-sm leading-7 text-gray-700">無料登録（ログイン）で、すべての口コミと、分類ごとのコメントを読めます。</p>
+              </div>
+            </li>
+            <li className="flex gap-3">
+              <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-100 text-sm font-black text-brand-700">3</span>
+              <div>
+                <p className="text-base font-bold text-gray-900">書く</p>
+                <p className="mt-1.5 text-sm leading-7 text-gray-700">登録のとき、職種（PT・OT・ST）を選べます。口コミを投稿できます。匿名にもできます。</p>
+              </div>
+            </li>
           </ol>
-          <div className="mt-5 flex flex-wrap gap-2">
-            <Link href={KUCHIKOMI_REGISTER} className="rounded-full bg-relight-gradient px-5 py-2.5 text-sm font-bold">無料で登録する（PT・OT・ST）</Link>
-            <Link href="/kuchikomi/login" className="rounded-full border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-800">ログイン</Link>
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link href={KUCHIKOMI_REGISTER} className="rounded-full bg-relight-gradient px-5 py-3 text-center text-sm font-bold">無料で登録する（PT・OT・ST）</Link>
+            <Link href="/kuchikomi/login" className="rounded-full border border-gray-300 bg-white px-5 py-3 text-center text-sm font-semibold text-gray-800">ログイン</Link>
           </div>
         </div>
       </section>
