@@ -1,0 +1,387 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 52,
+ "to": 56,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 52,
+   "stem": "上皮に線毛がみられるのはどれか。",
+   "choices": [
+    "口腔",
+    "食道",
+    "気管",
+    "尿管"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "気管の粘膜は線毛を持つ偽重層線毛円柱上皮(杯細胞を含む)で覆われ、線毛運動により粘液や異物を上咽頭側へ輸送する。口腔・食道の粘膜は重層扁平上皮、尿管の粘膜は移行上皮(尿路上皮)で覆われ、いずれも線毛を持たないため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "口腔粘膜は機械的刺激に強い重層扁平上皮(多くは非角化、歯肉や硬口蓋などの咀嚼粘膜は角化)で覆われ、線毛はみられない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "食道の粘膜は重層扁平上皮(ヒトでは非角化)で覆われ、線毛はみられない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "気管の内腔は線毛を持つ偽重層線毛円柱上皮で覆われ、杯細胞が分泌する粘液と線毛運動によって吸入された異物や粉塵を咽頭側へ輸送する(粘液線毛輸送)。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尿管の内腔は伸縮性のある移行上皮(尿路上皮)で覆われ、線毛はみられない。"
+     }
+    ],
+    "key_points": [
+     "気道(鼻腔〜気管支)の上皮は線毛上皮が基本で、気道防御(粘液線毛輸送)を担う。",
+     "消化管入口部(口腔・食道)は機械的刺激に強い重層扁平上皮、尿路(尿管・膀胱)は伸縮性の移行上皮、という上皮の使い分けを対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "気道粘膜の線毛上皮と粘液線毛輸送",
+     "note": "気管の粘膜は偽重層線毛円柱上皮で覆われ、杯細胞が分泌する粘液と線毛運動によって吸入された異物やほこりを捕捉し咽頭側へ排出する(粘液線毛輸送、mucociliary clearance)という防御機構を担う。",
+     "reference": "Wikipedia「Trachea」https://en.wikipedia.org/wiki/Trachea"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Trachea",
+     "title": "Wikipedia「Trachea」(偽重層線毛円柱上皮)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Esophagus",
+     "title": "Wikipedia「Esophagus」(ヒトの食道は重層扁平上皮)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ureter",
+     "title": "Wikipedia「Ureter」(移行上皮)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oral_mucosa",
+     "title": "Wikipedia「Oral mucosa」(重層扁平上皮)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "組織学／上皮組織"
+   ]
+  },
+  {
+   "no": 53,
+   "stem": "骨で正しいのはどれか。",
+   "choices": [
+    "関節面は滑膜で覆われている。",
+    "長さの成長は骨幹部で行われる。",
+    "骨質は緻密質と海綿質からなる。",
+    "フォルクマン管は骨層板の中心を通る。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "骨質(骨組織)は緻密質(皮質骨)と海綿質(海綿骨)の2種類からなる。関節面は滑膜ではなく関節軟骨(硝子軟骨)で覆われ、長さの成長は骨幹部ではなく骨端軟骨板(成長板)で起こり、骨層板が同心円状に取り囲む中心を通るのはハバース管であってフォルクマン管ではないため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "関節面を覆うのは関節軟骨(硝子軟骨)であり、滑膜は関節包の内側(関節腔の壁)を覆う組織であって関節面そのものを覆うものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "骨の長さの成長は骨幹部ではなく、骨幹と骨端の間にある骨端軟骨板(成長板)の軟骨細胞の増殖・骨化によって行われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "骨質(骨組織)は、表層の緻密質(皮質骨)と内部の海綿質(海綿骨)の2種類の骨組織からなる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "骨層板が同心円状に取り囲む中心の管はハバース管(骨単位の中心管)であり、フォルクマン管(穿通管)は骨単位同士や骨膜を連結する、ハバース管に対して斜め・直角方向に走る別の管である。"
+     }
+    ],
+    "key_points": [
+     "骨質=緻密質+海綿質、という基本構成を押さえる。",
+     "ハバース管(骨単位の中心、同心円状層板に囲まれる)とフォルクマン管(骨単位同士を連結する穿通管)の違いを対比して覚える。",
+     "関節面=関節軟骨、関節包内面=滑膜、という組み合わせも対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "骨単位(オステオン)の構造",
+     "note": "骨単位(オステオン)は、中心のハバース管を5〜20層の同心円状の骨層板が取り囲む構造をとる。フォルクマン管(穿通管)は、隣接する骨単位同士やハバース管と骨膜を連結する管で、ハバース管に対して斜め・直角方向に走る。",
+     "reference": "Wikipedia「Osteon」https://en.wikipedia.org/wiki/Osteon"
+    },
+    {
+     "topic": "ウォルフの法則(骨のリモデリング)",
+     "note": "骨は加わる力学的負荷に応じて構造を適応させる(ウォルフの法則)。荷重が増えると骨形成が促進されて緻密質が厚くなり、逆に長期臥床や無重力環境のように荷重が減ると骨吸収が優位になり骨量が減少する。股関節全置換術後のインプラントによる応力遮蔽(ストレスシールディング)で周囲骨の骨密度が低下する現象も、この原理の臨床的な一例として知られる。",
+     "reference": "Radiopaedia「Wolff's law」https://www.radiopaedia.org/articles/wolffs-law"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Osteon",
+     "title": "Wikipedia「Osteon」(ハバース管とフォルクマン管)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Articular_cartilage",
+     "title": "Wikipedia「Articular cartilage」(関節面を覆う組織)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bone",
+     "title": "Wikipedia「Bone」(緻密質・海綿質、成長板)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／骨の構造"
+   ]
+  },
+  {
+   "no": 54,
+   "stem": "関節と分類の組合せで正しいのはどれか。",
+   "choices": [
+    "肩関節 ── 蝶番関節",
+    "股関節 ── 臼状(球)関節",
+    "膝関節 ── 平面関節",
+    "椎間関節 ── 楕円関節"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "股関節は寛骨臼と大腿骨頭からなる臼状(球)関節に分類される。肩関節も臼状(球)関節(蝶番関節ではない)、膝関節は蝶番関節(平面関節ではない)、椎間関節は平面関節(楕円関節ではない)であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肩関節(肩甲上腕関節)は蝶番関節ではなく、肩甲骨関節窩と上腕骨頭からなる臼状(球)関節に分類される。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "股関節は寛骨臼と大腿骨頭からなる臼状(球)関節に分類される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "膝関節は平面関節ではなく、主に屈曲・伸展を行う蝶番関節に分類される。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "椎間関節(椎骨の関節突起間の関節)は楕円関節ではなく平面関節に分類される。"
+     }
+    ],
+    "key_points": [
+     "肩関節・股関節=臼状(球)関節、膝関節=蝶番関節、椎間関節=平面関節、という代表的な関節の分類の組合せを押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "代表的な滑膜関節の分類",
+     "note": "肩関節・股関節は多軸性の臼状(球)関節、膝関節は主に一軸性の蝶番関節(hinge joint)、椎間関節(椎骨間の関節突起間関節)は平面関節(plane joint)に分類される。",
+     "reference": "TeachMeAnatomy「Hip Joint」https://teachmeanatomy.info/lower-limb/joints/hip-joint/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+     "title": "Wikipedia「Shoulder joint」(肩関節は臼状(球)関節)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/joints/hip-joint/",
+     "title": "TeachMeAnatomy「Hip Joint」(股関節は臼状(球)関節)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/",
+     "title": "TeachMeAnatomy「Knee Joint」(膝関節は蝶番関節)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Facet_joint",
+     "title": "Wikipedia「Facet joint」(椎間関節は平面関節)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／関節の分類"
+   ]
+  },
+  {
+   "no": 55,
+   "stem": "下顎骨の挙上に作用しないのはどれか。",
+   "choices": [
+    "咬筋",
+    "側頭筋",
+    "外側翼突筋",
+    "内側翼突筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "下顎骨を挙上(口を閉じる)作用を持つ咀嚼筋は咬筋・側頭筋・内側翼突筋の3つで、外側翼突筋は両側が同時に働くと下顎を前方に突出させるとともに下制させ(開口に関与)、片側が働くと下顎を対側へ動かす筋であり下顎挙上には作用しないため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "咬筋は下顎骨を挙上する(口を閉じる)代表的な咀嚼筋である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "側頭筋は下顎骨を挙上するほか、後部線維は下顎を後退させる作用も持つ。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外側翼突筋は、両側が同時に働くと下顎を前方に突出させるとともに下制させる(口を開ける動作に関与)。下顎挙上には作用しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内側翼突筋は咬筋と協調して下顎骨を挙上する作用を持つ。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋4つのうち、咬筋・側頭筋・内側翼突筋は下顎挙上(閉口)、外側翼突筋のみ下顎突出・下制(開口に関与)という役割分担を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "咀嚼筋の作用のまとめ",
+     "note": "咬筋・側頭筋・内側翼突筋は下顎骨を挙上し口を閉じる。外側翼突筋は両側性収縮で下顎を前方に突出させるとともに下制させ(開口の補助)、片側性収縮では下顎を対側へ偏位させる。",
+     "reference": "TeachMeAnatomy「Muscles of Mastication」https://teachmeanatomy.info/head/muscles/mastication/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://teachmeanatomy.info/head/muscles/mastication/",
+     "title": "TeachMeAnatomy「Muscles of Mastication」(外側翼突筋の作用)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／咀嚼筋"
+   ]
+  },
+  {
+   "no": 56,
+   "stem": "第1中手骨と関節するのはどれか。",
+   "choices": [
+    "舟状骨",
+    "三角骨",
+    "有頭骨",
+    "大菱形骨"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "第1中手骨(母指中手骨)は大菱形骨と手根中手関節(第1CM関節、trapeziometacarpal joint)を形成するため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "舟状骨は近位手根骨列に属し、橈骨・大菱形骨・小菱形骨・有頭骨等と関節するが、第1中手骨と直接関節しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "三角骨は近位手根骨列に属し、月状骨・豆状骨・有鉤骨等と関節するが、第1中手骨とは関節しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "有頭骨は遠位手根骨列に属し、主に第3中手骨(一部第2・第4中手骨)と関節するが、第1中手骨とは関節しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大菱形骨(遠位手根骨列)は第1中手骨と手根中手関節(鞍関節)を形成し、母指の対立運動に重要な役割を持つ。"
+     }
+    ],
+    "key_points": [
+     "第1中手骨-大菱形骨(鞍関節)、第2中手骨-主に小菱形骨、第3中手骨-主に有頭骨、第4・5中手骨-有鉤骨、という遠位手根骨列と中手骨の対応を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "母指CM関節(手根中手関節)",
+     "note": "第1手根中手関節は大菱形骨と第1中手骨の間に形成される鞍関節(sellar joint)で、母指の対立運動を可能にする重要な関節である。",
+     "reference": "Wikipedia「Carpometacarpal joint」https://en.wikipedia.org/wiki/Carpometacarpal_joint"
+    },
+    {
+     "topic": "母指CM関節に関わるベネット骨折",
+     "note": "ベネット骨折は第1中手骨基部の関節内骨折で、母指を屈曲した状態での軸圧により生じる。大菱形骨側に残る掌尺側の小骨片は前斜靱帯で固定されたままとなる一方、中手骨本体は長母指外転筋の牽引により橈側・近位へ亜脱臼するため、母指CM関節の不安定性を伴う代表的な骨折として知られる。",
+     "reference": "StatPearls「Bennett Fracture」https://www.statpearls.com/point-of-care/18216"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Carpometacarpal_joint",
+     "title": "Wikipedia「Carpometacarpal joint」(大菱形骨と第1中手骨)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／手の骨と関節"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 116,
+ "to": 120,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 116,
+   "stem": "疾病の経過で自覚症状が認められない時期はどれか。",
+   "choices": [
+    "急性期",
+    "最盛期",
+    "慢性期",
+    "潜伏期"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "潜伏期は、病原体への曝露(感染)や原因への曝露から、自覚症状が出現するまでの期間を指し、この間は臨床的に自覚症状が認められない(無症候性の)時期である。これに対し、急性期・最盛期・慢性期は、いずれも何らかの自覚症状が出現している(あるいはかつて出現した)時期区分であり、無症候の時期ではない。よって自覚症状が認められない時期は潜伏期(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "急性期は症状が急激に出現・進行する時期であり、自覚症状が認められないわけではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "最盛期は症状が最も強く現れる時期であり、自覚症状が認められないわけではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "慢性期は症状が持続的・緩徐に経過する時期であり、自覚症状が認められないわけではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "潜伏期は曝露から症状出現までの期間であり、この間は自覚症状が認められない(無症候性の)時期である。"
+     }
+    ],
+    "key_points": [
+     "疾病の自然史(natural history of disease)における時期区分:潜伏期(曝露〜症状出現、無症候)→急性期(症状急激に出現)→最盛期(症状最強)→(回復期または)慢性期、という経過をたどる。潜伏期は感染症では「潜伏期」、非感染性の慢性疾患では「潜伏期(latency period)」として扱われる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "潜伏期と感染性の関係",
+     "note": "潜伏期であっても、疾患によっては既に他者への感染性(伝播性)を有する場合がある(麻疹やA型肝炎等、症状出現の数日前から感染性を示す疾患が知られる)。潜伏期=無症候であることと、潜伏期=非感染性であることは必ずしも一致しない点に注意する。",
+     "reference": "CDC「Lesson 1: Introduction to Epidemiology」 https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section9.html"
+    },
+    {
+     "topic": "氷山現象(無症候性感染が顕性感染より多いこと)",
+     "note": "感染症の集団における感染者の広がりを氷山にたとえ、臨床的に診断・把握される顕性の症例(水面上に見える部分)は、実際には自覚症状のない不顕性感染者を含む感染者全体(水面下の大部分)のごく一部にすぎないとする考え方を「氷山現象」と呼ぶ。英国でのインフルエンザの血清疫学調査では、実際に感染した人のうち症状が出たのは約23%、医師の受診に至ったのはわずか約17%にとどまり、確定感染数はサーベイランスで報告された症例数の平均約22倍に上ったと報告されている。",
+     "reference": "UCL研究発表(インフルエンザの氷山現象)https://www.ucl.ac.uk/news/2014/mar/three-quarters-people-seasonal-and-pandemic-flu-have-no-symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section9.html",
+     "title": "CDC「Introduction to Epidemiology」(潜伏期=無症候の時期)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.ucl.ac.uk/news/2014/mar/three-quarters-people-seasonal-and-pandemic-flu-have-no-symptoms",
+     "title": "UCL研究発表「インフルエンザの氷山現象」(不顕性感染が顕性感染を大きく上回る)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／疾病の経過"
+   ]
+  },
+  {
+   "no": 117,
+   "stem": "奇形の原因となるのはどれか。",
+   "choices": [
+    "結核菌",
+    "カンジダ",
+    "風疹ウイルス",
+    "B型肝炎ウイルス"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "風疹ウイルスは、妊娠初期(特に妊娠8週頃まで)の母体感染によって胎児に感染し、先天性風疹症候群(感音難聴・白内障等の眼異常・先天性心疾患を三徴とする)を引き起こす代表的な催奇形性病原体として知られている。この知見は、オーストラリアの眼科医グレッグが1941年に報告したことに始まり、ウイルスが催奇形因子となりうることを示した歴史的に重要な発見でもある。結核菌・カンジダ・B型肝炎ウイルスは、母子感染を起こしうるものの、奇形(先天異常)の主要な原因としては知られていない。よって奇形の原因となるのは風疹ウイルス(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "結核菌は母子感染を起こしうるが、奇形(先天異常)の主要な原因としては知られていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "カンジダは母子感染(産道感染等)を起こしうるが、奇形の主要な原因としては知られていない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "風疹ウイルスは、妊娠初期の母体感染により先天性風疹症候群(難聴・眼異常・先天性心疾患)を引き起こす代表的な催奇形性ウイルスである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "B型肝炎ウイルスは母子感染(主に分娩時)を起こしうるが、奇形の主要な原因としては知られていない。"
+     }
+    ],
+    "key_points": [
+     "先天性風疹症候群の三徴:感音難聴・眼異常(白内障等)・先天性心疾患(動脈管開存・肺動脈狭窄等)。妊娠第1三半期(特に8週頃まで)の母体感染でリスクが最も高く、時期が進むにつれてリスクは低下する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "先天性風疹症候群の発見の経緯",
+     "note": "1941年、オーストラリアの眼科医グレッグ(Norman McAlister Gregg)が、妊娠中に風疹に罹患した母親から生まれた児に白内障が多発することを報告し、これが環境因子(ウイルス)が先天異常の原因となりうることを示した最初の報告の一つとされる。",
+     "reference": "ASU Embryo Project「Congenital Rubella Syndrome (CRS)」 https://embryo.asu.edu/pages/congenital-rubella-syndrome-crs"
+    },
+    {
+     "topic": "母子感染による先天異常の総称「TORCH症候群」",
+     "note": "風疹ウイルスのように胎盤を通じて胎児に感染し先天異常を引き起こす一群の病原体は、頭文字をとってTORCH(Toxoplasma、Other、Rubella、Cytomegalovirus、Herpes simplex)と総称される。Other(その他)には梅毒トレポネーマ・水痘帯状疱疹ウイルス・B19パルボウイルス・ジカウイルスなどが含まれるとされ、巨細胞ウイルス(CMV)は先天性ウイルス感染の中で最も頻度が高いとされる。",
+     "reference": "StatPearls「TORCH Complex」https://www.ncbi.nlm.nih.gov/books/NBK545148"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://embryo.asu.edu/pages/congenital-rubella-syndrome-crs",
+     "title": "ASU Embryo Project「Congenital Rubella Syndrome」(風疹ウイルス=催奇形性の代表)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK545148",
+     "title": "StatPearls「TORCH Complex」(母子感染による先天異常の総称)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／先天異常の原因"
+   ]
+  },
+  {
+   "no": 118,
+   "stem": "疾患の外因と悪性新生物の組合せで誤っているのはどれか。",
+   "choices": [
+    "紫外線―皮膚癌",
+    "ヒトパピローマウイルス―子宮体癌",
+    "タバコ―肺癌",
+    "アスベスト―中皮腫"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ヒトパピローマウイルス(HPV)は、ほぼ全ての子宮頸癌の原因となる発癌性ウイルスとして確立されているが、子宮体癌(子宮内膜癌)の主な原因としては位置づけられておらず、子宮体癌は主にエストロゲンの持続的刺激等のホルモン・代謝的要因やリンチ症候群等の遺伝的要因が主な発症要因とされる。したがって「ヒトパピローマウイルス―子宮体癌」という組合せは誤りであり、これが正答(2)。紫外線―皮膚癌、タバコ―肺癌、アスベスト―中皮腫は、いずれも医学的に確立された外因と悪性新生物の組合せである。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "紫外線は皮膚癌(有棘細胞癌・基底細胞癌・悪性黒色腫等)の確立された外因である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ヒトパピローマウイルスは子宮頸癌の主要な原因であり、子宮体癌の主要な原因ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "タバコ(喫煙)は肺癌の確立された外因である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "アスベスト(石綿)は中皮腫の確立された外因である。"
+     }
+    ],
+    "key_points": [
+     "ヒトパピローマウイルス(HPV)が原因となる悪性新生物は子宮頸癌(ほぼ全例がHPV関連)であり、子宮体癌ではない点に注意。代表的な外因と悪性新生物の組合せ:紫外線→皮膚癌、タバコ→肺癌、アスベスト→中皮腫・肺癌、HPV→子宮頸癌、B型・C型肝炎ウイルス→肝細胞癌、ピロリ菌→胃癌。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "子宮体癌の主な危険因子",
+     "note": "子宮体癌(子宮内膜癌)の主な危険因子には、肥満・エストロゲン単独補充療法・多嚢胞性卵巣症候群等によるエストロゲンの持続的刺激、妊娠・出産歴の少なさ、リンチ症候群(遺伝性非ポリポーシス大腸癌)などが挙げられ、HPV感染は主要な危険因子としては位置づけられていない。",
+     "reference": "National Cancer Institute「HPV and Cancer」 https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer"
+    },
+    {
+     "topic": "HPVは子宮頸癌以外にも中咽頭癌等の原因となる",
+     "note": "HPVが原因となる悪性新生物は子宮頸癌だけでなく、中咽頭癌(口腔・咽頭の扁平上皮癌)を含む一部の頭頸部癌の原因としても確立されている(中咽頭癌の約70%が高リスク型HPV感染によるとされる)。HPVワクチンは臨床試験で子宮頸部の前癌病変・持続感染を89〜98%予防する効果が示されており、観察研究では頭頸部癌のリスクも低下させる可能性が報告されている。",
+     "reference": "National Cancer Institute「HPV and Cancer」https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer",
+     "title": "National Cancer Institute「HPV and Cancer」(HPV=子宮頸癌の主因、中咽頭癌にも関連、子宮体癌とは別)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／悪性新生物の外因"
+   ],
+   "trap": "HPVが関連する婦人科癌を「子宮体癌」と誤認しないこと。HPVが原因となるのは子宮頸癌であり、子宮体癌はホルモン・代謝要因が主体である。"
+  },
+  {
+   "no": 119,
+   "stem": "脂肪肝の原因であてはまらないのはどれか。",
+   "choices": [
+    "肥満",
+    "アルコール",
+    "ウイルス感染",
+    "薬物"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "脂肪肝の代表的な原因には、肥満・インスリン抵抗性等の代謝性要因、アルコールの過剰摂取(アルコール性脂肪肝)、副腎皮質ステロイドやタモキシフェン等の薬剤性のもの(薬剤性脂肪肝)が挙げられる。一方、肝炎ウイルス感染は、肝臓に炎症や線維化を引き起こすものであって、脂肪肝(肝細胞への脂肪蓄積)の主要な原因としては位置づけられておらず、臨床的にはむしろ脂肪肝の鑑別診断においてウイルス性肝炎の有無を確認(除外)する対象とされる。よって脂肪肝の原因としてあてはまらないのはウイルス感染(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肥満(インスリン抵抗性等の代謝異常を伴う)は、脂肪肝(非アルコール性脂肪性肝疾患)の代表的な原因である。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "アルコールの過剰摂取は、アルコール性脂肪肝の直接の原因である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ウイルス感染(肝炎ウイルス)は肝臓に炎症・線維化を引き起こすものであり、脂肪肝の主要な原因としては位置づけられていない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "副腎皮質ステロイド・タモキシフェン等の薬剤は、薬剤性脂肪肝の原因として知られている。"
+     }
+    ],
+    "key_points": [
+     "脂肪肝の主な原因:肥満・糖尿病等の代謝性要因(非アルコール性脂肪性肝疾患、NAFLD/MASLD)、アルコール(アルコール性脂肪肝)、薬剤(ステロイド・タモキシフェン等)。肝炎ウイルス感染は脂肪肝の原因というより、脂肪肝の診断時に除外すべき別の肝疾患として位置づけられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "NAFLD/MASLDという呼称の変化",
+     "note": "近年、非アルコール性脂肪性肝疾患(NAFLD)は、代謝異常関連脂肪性肝疾患(MASLD: metabolic dysfunction-associated steatotic liver disease)という呼称に改められつつあり、肥満・糖尿病・脂質異常症等の代謝要因との関連がより明確に強調されるようになっている。",
+     "reference": "NIDDK「Symptoms & Causes of NAFLD & NASH」 https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/symptoms-causes"
+    },
+    {
+     "topic": "例外的にウイルス自体が脂肪蓄積を起こすC型肝炎ウイルス(遺伝子型3)",
+     "note": "肝炎ウイルス感染一般は脂肪肝の主要な原因ではないが、唯一の例外として、C型肝炎ウイルスの遺伝子型3では、コア蛋白質自体が肝細胞内の脂質代謝(スフィンゴ脂質・コレステロールエステル合成等)に直接作用し、肝細胞に脂肪を蓄積させる「ウイルス性脂肪沈着(viral steatosis)」という特殊な機序が報告されている。これは代謝性脂肪肝とは異なる、ウイルス自体による直接的な脂肪蓄積機序である点で例外的である。",
+     "reference": "PMC研究(HCV遺伝子型3コア蛋白質による脂質蓄積機序)https://pmc.ncbi.nlm.nih.gov/articles/PMC4270764/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/symptoms-causes",
+     "title": "NIDDK「Symptoms & Causes of NAFLD & NASH」(脂肪肝の原因、ウイルス性肝炎は別の原因として除外対象)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270764/",
+     "title": "PMC研究「HCV genotype 3 core protein and lipid droplets」(例外的なウイルス性脂肪蓄積)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論／脂肪肝の原因"
+   ],
+   "trap": "「ウイルス感染で肝障害が起こる」という一般論から、脂肪肝の原因にもウイルス感染を含めてしまわないよう注意する。脂肪肝は脂肪蓄積が本態であり、ウイルス性肝炎とは異なる病態である。"
+  },
+  {
+   "no": 120,
+   "stem": "間接ビリルビンが増加する疾患はどれか。",
+   "choices": [
+    "胆管炎",
+    "新生児黄疸",
+    "ファーター(Vater)乳頭部癌",
+    "デュビン・ジョンソン(Dubin-Johnson)症候群"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "新生児黄疸(生理的黄疸)は、新生児の肝臓におけるビリルビンのグルクロン酸抱合能(UGT1A1酵素活性)が未熟であるために、非抱合型(間接)ビリルビンの処理が追いつかず、間接ビリルビンが増加して生じる代表的な病態である。これに対し、胆管炎・ファーター乳頭部癌はいずれも胆汁うっ滞(閉塞性黄疸)を来す疾患であり、抱合型(直接)ビリルビンが優位に増加する。デュビン・ジョンソン症候群は、抱合型ビリルビンを胆汁中へ排泄する輸送体(MRP2)の先天的な機能異常により、抱合型(直接)ビリルビンが優位に増加する体質性黄疸である。よって間接ビリルビンが増加するのは新生児黄疸(2)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胆管炎は胆汁うっ滞(閉塞性黄疸)を来す疾患であり、直接(抱合型)ビリルビンが優位に増加する。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "新生児黄疸は肝のグルクロン酸抱合能の未熟性により、間接(非抱合型)ビリルビンが増加する代表的な病態である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ファーター乳頭部癌は胆道の閉塞(閉塞性黄疸)を来す疾患であり、直接(抱合型)ビリルビンが優位に増加する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "デュビン・ジョンソン症候群は、抱合型ビリルビンの胆汁への排泄障害(MRP2の機能異常)による体質性黄疸であり、直接(抱合型)ビリルビンが優位に増加する。"
+     }
+    ],
+    "key_points": [
+     "間接(非抱合型)ビリルビンが増加する病態:溶血性貧血、新生児黄疸(肝の抱合能未熟)、体質性黄疸のうちジルベール症候群・クリグラー・ナジャー症候群(抱合酵素の異常)。直接(抱合型)ビリルビンが増加する病態:閉塞性黄疸(胆管炎・胆道癌等)、デュビン・ジョンソン症候群・ローター症候群(抱合型ビリルビンの排泄障害)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ビリルビン分画による鑑別",
+     "note": "総ビリルビンに占める抱合型(直接)ビリルビンの割合が20%未満であれば非抱合型優位(間接ビリルビン増加型)、50%を超えれば抱合型優位(直接ビリルビン増加型)の病態を考えるという、ビリルビン分画に基づく鑑別の目安が臨床で用いられる。",
+     "reference": "LITFL「Bilirubin and Jaundice」 https://litfl.com/bilirubin-and-jaundice/"
+    },
+    {
+     "topic": "間接ビリルビンが高度に上昇した際の核黄疸(ビリルビン脳症)リスク",
+     "note": "間接(非抱合型)ビリルビンは脂溶性でアルブミンとの結合が外れると血液脳関門を通過できるため、新生児で高度に上昇すると大脳基底核等に沈着して核黄疸(慢性ビリルビン脳症)という重篤な神経障害を起こしうる。一方、直接(抱合型)ビリルビンは水溶性で血液脳関門を通過しないため、同様の脳障害は起こさない。この脂溶性の違いが、間接ビリルビン上昇(新生児黄疸等)を特に注意深く管理すべき臨床的理由となっている。",
+     "reference": "StatPearls関連資料「Kernicterus」https://www.ncbi.nlm.nih.gov/books/NBK559120/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/23803",
+     "title": "StatPearls「Neonatal Jaundice」(新生児黄疸=間接ビリルビン増加)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK559120/",
+     "title": "StatPearls「Kernicterus」(間接ビリルビンの脂溶性と血液脳関門通過)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://litfl.com/bilirubin-and-jaundice/",
+     "title": "LITFL「Bilirubin and Jaundice」(デュビン・ジョンソン症候群=直接ビリルビン増加の体質性黄疸)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論・生化学／ビリルビン代謝"
+   ],
+   "trap": "デュビン・ジョンソン症候群を「ビリルビン代謝異常」という共通点から間接ビリルビン増加の疾患と混同しないこと。デュビン・ジョンソン症候群は抱合後の排泄障害であり、増加するのは直接ビリルビンである。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

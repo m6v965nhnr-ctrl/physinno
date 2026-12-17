@@ -1,0 +1,395 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 106,
+ "to": 110,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 106,
+   "stem": "内耳で回転加速度を感知するのはどれか。",
+   "choices": [
+    "三半規管",
+    "卵形嚢",
+    "球形嚢",
+    "蝸牛"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "三半規管(半規管)は、互いにほぼ直交する3つの管からなり、頭部の回転運動(角加速度)によって管内のリンパ液が流れ、膨大部にあるクプラとその中の有毛細胞が変位することで回転加速度を感知する。これに対し、卵形嚢・球形嚢は耳石器官であり、直線加速度と重力(頭部の傾き)を感知する。蝸牛は聴覚(音の受容)を担う器官であり、平衡感覚とは別の機能をもつ。よって回転加速度を感知するのは三半規管(1)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "三半規管は、頭部の回転運動(角加速度)に伴うリンパ液の流れをクプラの変位として感知する、回転加速度の感覚器である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "卵形嚢は耳石器官であり、直線加速度と重力(頭部の傾き)を感知する器官であって、回転加速度を感知するものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "球形嚢も耳石器官であり、直線加速度(特に垂直方向)を感知する器官であって、回転加速度を感知するものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "蝸牛は聴覚を担う器官であり、平衡感覚(回転加速度・直線加速度)を感知するものではない。"
+     }
+    ],
+    "key_points": [
+     "内耳の感覚器の対応:三半規管→回転加速度(角加速度)。卵形嚢・球形嚢(耳石器官)→直線加速度・重力。蝸牛→聴覚。いずれも膜迷路の一部であり、有毛細胞による感覚受容という共通の仕組みをもつ点も押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "三半規管の構造と機能",
+     "note": "三半規管は前半規管・後半規管・外側半規管の3つからなり、互いにほぼ直交する平面に配置されることで、あらゆる方向の回転加速度を検出できる。各半規管の膨大部にあるクプラは、内リンパの流れによって偏位し、その中の有毛細胞の興奮を変化させることで回転運動の情報を脳に伝える。",
+     "reference": "Open.lib.umn.edu「Proprioception: Balance and Phantom Limbs」(前庭系の総説) https://open.lib.umn.edu/sensationandperception/chapter/vestibular-transduction-draft/"
+    },
+    {
+     "topic": "前庭動眼反射(VOR)による視線の安定化",
+     "note": "三半規管が検出した頭部の回転情報は、前庭動眼反射(VOR)と呼ばれる3ニューロン性の反射弓を介して外眼筋に伝えられ、頭部の回転方向と逆方向に眼球を動かすことで、頭が動いても網膜上の像を安定させる(歩行中などに視界がぶれないようにする)働きをもつ。この反射の遅延は10ミリ秒未満ときわめて速い。",
+     "reference": "StatPearls関連資料(前庭動眼反射の経路)https://www.ncbi.nlm.nih.gov/books/NBK542281/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://open.lib.umn.edu/sensationandperception/chapter/vestibular-transduction-draft/",
+     "title": "University of Minnesota Pressbooks「Vestibular Transduction」(三半規管=回転加速度、耳石器官=直線加速度・重力)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK542281/",
+     "title": "StatPearls関連資料「前庭動眼反射」(三半規管による視線安定化)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学・生理学／内耳の平衡感覚器"
+   ]
+  },
+  {
+   "no": 107,
+   "stem": "肩甲骨の上方回旋に関わるのはどれか。",
+   "choices": [
+    "小胸筋",
+    "前鋸筋",
+    "肩甲挙筋",
+    "菱形筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "肩甲骨の上方回旋(肩関節の外転・屈曲に伴い肩甲骨下角が外側・上方へ回転する運動)は、前鋸筋(特に下部線維)と僧帽筋(上部・下部線維)が力の対(フォースカップル)を形成して引き起こす。これに対し、小胸筋・肩甲挙筋・菱形筋はいずれも肩甲骨の下方回旋に関与する筋として分類される(小胸筋は肩甲骨を前下方に引き、肩甲挙筋・菱形筋は内転・下方回旋に働く)。よって上方回旋に関わるのは前鋸筋(2)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "小胸筋は肩甲骨を前下方に引く筋であり、肩甲骨の下方回旋に関与する(上方回旋には関与しない)。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "前鋸筋(特に下部線維)は僧帽筋とともにフォースカップルを形成し、肩甲骨の上方回旋を引き起こす主要な筋である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲挙筋は肩甲骨の挙上に加え下方回旋に関与する筋であり、上方回旋には関与しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "菱形筋は肩甲骨の内転に加え下方回旋に関与する筋であり、上方回旋には関与しない。"
+     }
+    ],
+    "key_points": [
+     "肩甲骨の上方回旋筋=前鋸筋(下部線維)+僧帽筋(上部・下部線維)のフォースカップル。下方回旋筋=小胸筋・肩甲挙筋・菱形筋。上肢挙上動作(外転・屈曲)における肩甲上腕リズムの理解にもつながる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩甲骨上方回旋のフォースカップル機構",
+     "note": "肩関節の外転・屈曲時には、前鋸筋が肩甲骨の内側縁を胸郭に引き付けつつ下角を外側へ回転させ、同時に僧帽筋上部線維が肩甲骨を挙上・外側へ引き、下部線維が下角を引き下げることで、全体として肩甲骨を円滑に上方回旋させるフォースカップルが形成される。",
+     "reference": "PMC「Scapular force couples in normal and abnormal shoulder function」(総説) https://pmc.ncbi.nlm.nih.gov/articles/PMC9350558"
+    },
+    {
+     "topic": "前鋸筋麻痺による翼状肩甲(winging scapula)",
+     "note": "前鋸筋は長胸神経(C5-C7)のみに支配される筋であり、長胸神経の走行が長く機械的損傷を受けやすいことから、外傷やスポーツ動作(アーチェリー・テニス等)、神経痛性筋萎縮症などにより長胸神経麻痺が生じると前鋸筋が機能しなくなり、肩甲骨内側縁が胸郭から浮き上がる翼状肩甲(内側型)を呈する。これは前鋸筋が肩甲骨の上方回旋・胸郭への固定に重要な役割を果たすことの裏づけとなる臨床所見である。",
+     "reference": "PMC総説「Winged Scapula」https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5802755/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9350558",
+     "title": "PMC「Scapular force couples」(前鋸筋・僧帽筋=肩甲骨上方回旋)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5802755/",
+     "title": "PMC「Winged Scapula」(長胸神経麻痺による翼状肩甲)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://hper-server.its.txstate.edu/hper/faculty/pankey/3320/Ch4Outline.htm",
+     "title": "Texas State大学運動学講義資料(小胸筋・肩甲挙筋・菱形筋=肩甲骨下方回旋)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "運動学・解剖学／肩甲骨の運動"
+   ]
+  },
+  {
+   "no": 108,
+   "stem": "示指の運動と筋の組合せで正しいのはどれか。",
+   "choices": [
+    "MP関節伸展―虫様筋",
+    "DIP関節屈曲―浅指屈筋",
+    "PIP関節屈曲―掌側骨間筋",
+    "MP関節外転―背側骨間筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "背側骨間筋は、中手指節(MP)関節における手指の外転(正中線から離す動き)を担う筋であり、示指・中指・環指に作用する4つの背側骨間筋のうち、示指には橈側に付着するものが外転に働く。よってこの組合せは正しい。虫様筋はMP関節の屈曲とIP関節の伸展に働く筋であり、MP関節伸展には関与しない。DIP関節の屈曲は深指屈筋が担い、浅指屈筋はPIP関節の屈曲を担う。PIP関節の屈曲は主に浅指屈筋(および深指屈筋)が担い、掌側骨間筋はMP関節の内転(正中線に近づける動き)を担う筋であってPIP関節屈曲の主力ではない。よって正しい組合せはMP関節外転―背側骨間筋(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "虫様筋はMP関節の屈曲とIP関節の伸展に働く筋であり、MP関節の伸展そのものを担う筋ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "DIP関節の屈曲を担うのは深指屈筋であり、浅指屈筋はPIP関節の屈曲を担う筋である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "掌側骨間筋はMP関節の内転(指を正中線に近づける動き)を担う筋であり、PIP関節の屈曲の主力ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "背側骨間筋はMP関節における手指の外転(正中線から離す動き)を担う筋である。"
+     }
+    ],
+    "key_points": [
+     "手指内在筋の作用:背側骨間筋=MP関節外転(DAB=Dorsal ABduction)、掌側骨間筋=MP関節内転(PAD=Palmar ADduction)、虫様筋=MP関節屈曲+IP関節伸展。外来筋:浅指屈筋=PIP関節屈曲、深指屈筋=DIP関節屈曲(PIP関節屈曲にも関与)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "虫様筋の特殊な作用",
+     "note": "虫様筋は深指屈筋腱から起始し、MP関節の掌側を通過してIP関節の背側(伸筋腱膜)に停止するという特異な走行をもつため、MP関節では屈曲、IP関節では伸展という、通常の屈筋・伸筋とは異なる複合的な作用を示す。",
+     "reference": "NCBI Bookshelf「Anatomy, Shoulder and Upper Limb, Hand Lumbrical Muscles」 https://www.ncbi.nlm.nih.gov/books/NBK536922/"
+    },
+    {
+     "topic": "背側骨間筋・掌側骨間筋はいずれも尺骨神経支配",
+     "note": "背側骨間筋(MP関節外転)と掌側骨間筋(MP関節内転)は、ともに尺骨神経の深枝(C8・T1由来)によって支配される。尺骨神経麻痺では、この両方の骨間筋が機能しなくなるため、手指の外転・内転(指を開く・閉じる動作)がともに障害され、虫様筋の一部障害とあわせて鉤爪手(claw hand)を呈することがある。",
+     "reference": "Wikipedia「Deep branch of ulnar nerve」https://en.wikipedia.org/wiki/Deep_branch_of_ulnar_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK536922/",
+     "title": "NCBI Bookshelf「Hand Lumbrical Muscles」(虫様筋=MP屈曲・IP伸展)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Deep_branch_of_ulnar_nerve",
+     "title": "Wikipedia「Deep branch of ulnar nerve」(背側・掌側骨間筋ともに尺骨神経支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+     "title": "Wikipedia「Dorsal interossei of the hand」(背側骨間筋=MP関節外転)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学・運動学／手指の運動と筋"
+   ],
+   "trap": "「PAD-DAB」の語呂合わせ(Palmar ADduction・Dorsal ABduction)で掌側骨間筋=内転、背側骨間筋=外転の対応を取り違えないこと。"
+  },
+  {
+   "no": 109,
+   "stem": "脛骨の後方への逸脱を防ぐのはどれか。",
+   "choices": [
+    "前十字靱帯",
+    "後十字靱帯",
+    "内側側副靱帯",
+    "外側側副靱帯"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "後十字靱帯(PCL)は、大腿骨に対して脛骨が後方へ偏位(逸脱)するのを防ぐ、膝関節の主要な制動靱帯である。前十字靱帯(ACL)はこれと対をなし、脛骨の前方への逸脱を防ぐ。内側側副靱帯(MCL)は外反(膝が内側に入る)ストレスに対する制動、外側側副靱帯(LCL)は内反ストレスに対する制動を主に担う靱帯であり、いずれも脛骨の前後方向の逸脱を防ぐ主たる靱帯ではない。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "前十字靱帯(ACL)は脛骨の前方への逸脱を防ぐ靱帯であり、後方への逸脱を防ぐものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "後十字靱帯(PCL)は、脛骨が大腿骨に対して後方へ偏位するのを防ぐ主要な制動靱帯である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "内側側副靱帯(MCL)は主に外反ストレスに対する制動を担う靱帯であり、脛骨の前後方向の逸脱を防ぐ主たる靱帯ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外側側副靱帯(LCL)は主に内反ストレスに対する制動を担う靱帯であり、脛骨の前後方向の逸脱を防ぐ主たる靱帯ではない。"
+     }
+    ],
+    "key_points": [
+     "膝関節の四大靱帯の機能:前十字靱帯(ACL)=脛骨前方逸脱の制動。後十字靱帯(PCL)=脛骨後方逸脱の制動。内側側副靱帯(MCL)=外反ストレスの制動。外側側副靱帯(LCL)=内反ストレスの制動。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後十字靱帯の二つの線維束",
+     "note": "後十字靱帯は、屈曲位で緊張する前外側線維束と、伸展位で緊張する後内側線維束の二つの線維束からなり、膝関節の屈伸角度全体を通じて脛骨の後方逸脱を制動する構造になっている。",
+     "reference": "Frontline Sports Medicine「Cruciate Ligament Disorders」 https://pressbooks.pub/frontlinesportsmed/?p=172"
+    },
+    {
+     "topic": "後十字靱帯損傷の代表的な受傷機転(ダッシュボード損傷)",
+     "note": "後十字靱帯損傷の典型的な受傷機転として、自動車の正面衝突時に膝関節が屈曲した状態でダッシュボードに脛骨近位部が衝突し、脛骨に後方への外力が加わる「ダッシュボード損傷」が知られる。膝関節90度屈曲位は後十字靱帯が後方移動に対して最も大きな制動力を発揮する肢位であり、このことが受傷機転と靱帯の機能を結びつけて理解する手がかりとなる。",
+     "reference": "StatPearls「Posterior Cruciate Ligament Injury」https://www.ncbi.nlm.nih.gov/books/NBK430726"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.wikipedia.org/wiki/Posterior_cruciate_ligament",
+     "title": "Wikipedia「Posterior cruciate ligament」(PCL=脛骨後方逸脱の制動)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK430726",
+     "title": "StatPearls「Posterior Cruciate Ligament Injury」(ダッシュボード損傷の機序)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／膝関節靱帯"
+   ]
+  },
+  {
+   "no": 110,
+   "stem": "足の横アーチを構成するのはどれか。",
+   "choices": [
+    "踵骨",
+    "距骨",
+    "末節骨",
+    "中足骨"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "足の横アーチは、主に中足骨(特にその骨幹・骨頭部)が足幅方向に弓状に配列することで形成される構造である。踵骨・距骨は内側縦アーチ(踵骨・距骨・舟状骨・楔状骨・中足骨で構成)の後方部分を構成する骨であり、末節骨は指先の骨でありアーチの構成に直接関与しない。よって横アーチを構成するのは中足骨(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "踵骨は内側・外側縦アーチの後方部分を構成する骨であり、横アーチそのものを構成する骨ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "距骨は内側縦アーチを構成する骨であり、横アーチそのものを構成する骨ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "末節骨は手指・足指の末端の骨であり、足のアーチ構造の構成には関与しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "横アーチは主に中足骨(特にその骨頭部を結ぶライン)が足幅方向に弓状に配列することで形成される。"
+     }
+    ],
+    "key_points": [
+     "足のアーチ構造:内側縦アーチ(踵骨・距骨・舟状骨・内側/中間/外側楔状骨・第1〜3中足骨)、外側縦アーチ(踵骨・立方骨・第4〜5中足骨)、横アーチ(中足骨を中心に足幅方向に形成)。縦アーチが横アーチを支える柱として機能する点も押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "横アーチの構成部位",
+     "note": "横アーチは足根中足関節(リスフラン関節)レベルの後方横アーチと、中足骨頭レベルの前方横アーチに分けて説明されることもあり、いずれも中足骨(および足根骨の一部)が足幅方向に弓状に並ぶことで形成される。",
+     "reference": "Wikipedia「Arches of the foot」 https://wikipedia.com/wiki/Transverse_arches"
+    },
+    {
+     "topic": "第1中足骨頭下の種子骨による荷重分散",
+     "note": "第1中足骨頭の底側には内側・外側の2つの種子骨(種子骨)が存在し、歩行の立脚期に第1中足骨にかかる体重(歩行周期中で体重の約30〜50%ともされる)の一部を分散して受け止めるとともに、その間を通る長母指屈筋腱を保護する役割をもつ。前方横アーチの機能を補助する構造として理解できる。",
+     "reference": "PMC総説(母指種子骨の機能)https://pmc.ncbi.nlm.nih.gov/articles/PMC9520144"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://wikipedia.com/wiki/Transverse_arches",
+     "title": "Wikipedia「Arches of the foot」(横アーチ=中足骨で構成)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9520144",
+     "title": "PMC総説(第1中足骨頭下の種子骨による荷重分散)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／足部のアーチ構造"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 126,
+ "to": 128,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 126,
+   "stem": "薬剤注射直後に起こり得る副反応の機序はどれか。",
+   "choices": [
+    "IgEが抗原と結合して誘導される即時型反応",
+    "細胞膜抗原に結合する抗体に誘導される細胞傷害反応",
+    "免疫複合体に誘導される組織傷害反応",
+    "Tリンパ球に誘導される遅延型反応"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "薬剤の注射直後(数分〜数十分以内)に起こりうる代表的な副反応はアナフィラキシー(即時型アレルギー反応)であり、これは肥満細胞・好塩基球の表面に結合したIgE抗体が薬剤(抗原)と結合することで肥満細胞が活性化され、ヒスタミン等のケミカルメディエーターが放出されることで即座に生じる(ゲル・クームス分類のI型アレルギー反応)。細胞膜抗原に結合する抗体による細胞傷害反応(II型)や免疫複合体による組織傷害反応(III型)は数時間〜数日かけて生じ、Tリンパ球による遅延型反応(IV型)は48〜72時間程度かけて出現するもので、いずれも「注射直後」に起こる反応としては該当しない。よって薬剤注射直後に起こりうる副反応の機序は、IgEが抗原と結合して誘導される即時型反応(1)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "IgEが抗原(薬剤)と結合して肥満細胞を活性化する即時型(I型)アレルギー反応は、数分〜数十分という短時間で発現しうる、注射直後の副反応の代表的機序である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "細胞膜抗原に結合する抗体による細胞傷害反応(II型アレルギー)は、注射直後ではなく一定の時間経過を経て生じる反応である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "免疫複合体による組織傷害反応(III型アレルギー)は、注射直後ではなく数時間〜数日かけて生じる反応である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "Tリンパ球による遅延型反応(IV型アレルギー)は、その名のとおり48〜72時間程度の時間をかけて出現する反応であり、注射直後には該当しない。"
+     }
+    ],
+    "key_points": [
+     "ゲル・クームス分類による過敏反応の発現時期:I型(即時型、IgE)=数分以内。II型(細胞傷害型、IgG/IgM)・III型(免疫複合体型)=数時間〜数日。IV型(遅延型、Tリンパ球)=48〜72時間。薬剤注射直後に起こる副反応(アナフィラキシー等)はI型が典型である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アナフィラキシーの臨床像",
+     "note": "薬剤・造影剤・ハチ毒・食物等の抗原に対するI型アレルギー反応として、じんましん・血管浮腫・気道狭窄・血圧低下等を伴うアナフィラキシーショックが起こりうる。発症が極めて急速であるため、注射・点滴等の医療行為の直後には特に注意深い観察が必要とされる。",
+     "reference": "PubMed「Type I Hypersensitivity Reaction」(総説) https://pubmed.ncbi.nlm.nih.gov/32809396/"
+    },
+    {
+     "topic": "二相性アナフィラキシー(biphasic anaphylaxis)",
+     "note": "I型アレルギー反応であるアナフィラキシーは、初回の症状が治療によっていったん改善した後、再曝露がないにもかかわらず1〜72時間後(報告により中央値は数時間〜11時間程度)に症状が再燃することがあり、これを二相性アナフィラキシーと呼ぶ。再燃時の症状は初回と同程度か、それ以上に重症化することもあるため、初回治療後も一定時間(目安として数時間以上)の経過観察が推奨されている。",
+     "reference": "PMC総説(二相性アナフィラキシーの発症時期に関するメタ解析)https://pmc.ncbi.nlm.nih.gov/articles/PMC8302470"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32809396/",
+     "title": "PubMed「Type I Hypersensitivity Reaction」(I型=IgE介在、即時型)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8302470",
+     "title": "PMC総説(二相性アナフィラキシーの発症時期)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "免疫学／アレルギー反応の分類"
+   ]
+  },
+  {
+   "no": 127,
+   "stem": "前癌病変でないのはどれか。",
+   "choices": [
+    "食道異形成",
+    "大腸腺腫",
+    "子宮頸部異形成",
+    "前立腺肥大"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "食道異形成(食道粘膜の異形成、バレット食道に伴うものを含む)、大腸腺腫(腺腫性ポリープ)、子宮頸部異形成(子宮頸部上皮内腫瘍、CIN)は、いずれも組織学的に異型性を示し、放置すると悪性腫瘍(それぞれ食道癌・大腸癌・子宮頸癌)へ進展しうる前癌病変として確立されている。これに対し前立腺肥大(良性前立腺過形成、BPH)は、前立腺の間質・腺組織が良性に過形成する疾患であり、組織学的な異型性を伴う前癌病変とは位置づけられておらず、前立腺癌とは異なる独立した良性疾患として扱われる。よって前癌病変でないのは前立腺肥大(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "食道異形成は、放置すると食道癌へ進展しうる前癌病変として確立されている。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "大腸腺腫(腺腫性ポリープ)は、放置すると大腸癌へ進展しうる前癌病変として確立されている(腺腫-癌連関)。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "子宮頸部異形成(子宮頸部上皮内腫瘍、CIN)は、放置すると子宮頸癌へ進展しうる前癌病変として確立されている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "前立腺肥大(良性前立腺過形成)は、組織学的異型性を伴わない良性疾患であり、前癌病変とは位置づけられていない。"
+     }
+    ],
+    "key_points": [
+     "前癌病変の代表例:食道異形成(バレット食道由来を含む)、大腸腺腫(腺腫-癌連関)、子宮頸部異形成(CIN)、胃の異形成等。前立腺における前癌病変に相当するのは前立腺上皮内腫瘍(PIN)であり、前立腺肥大(BPH)はこれとは異なる良性過形成性疾患である点に注意する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腸の腺腫-癌連関(adenoma-carcinoma sequence)",
+     "note": "大腸腺腫は、APC遺伝子の変異を初期段階として、KRAS・TP53等の遺伝子変異が段階的に蓄積することで癌化すると考えられており、この過程は「腺腫-癌連関」として大腸癌発生の代表的なモデルとされる。",
+     "reference": "American Cancer Society「What Are Precancers and Precancerous Cells?」 https://www.cancer.org/cancer/understanding-cancer/what-is-cancer/precancer.html"
+    },
+    {
+     "topic": "バレット食道と食道異形成・食道腺癌への進展",
+     "note": "食道下部の慢性的な胃酸逆流(逆流性食道炎)により、本来の重層扁平上皮が円柱上皮(特に杯細胞を伴う腸上皮化生)に置き換わる状態をバレット食道と呼ぶ。バレット食道は食道腺癌の唯一確立された前駆病変とされ、化生→異形成(低異型度→高異型度)→癌という段階的な進展経路(metaplasia-dysplasia-carcinoma sequence)をたどることが知られている。",
+     "reference": "PMC総説(バレット食道から食道腺癌への進展経路)https://pmc.ncbi.nlm.nih.gov/articles/PMC4833583"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cancer.org/cancer/understanding-cancer/what-is-cancer/precancer.html",
+     "title": "American Cancer Society「Precancers and Precancerous Cells」(食道・大腸・子宮頸部の前癌病変)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4833583",
+     "title": "PMC総説(バレット食道=食道腺癌の確立された前駆病変)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論／前癌病変"
+   ],
+   "trap": "「前立腺の病気だから前立腺癌の前段階だろう」と安易に考えないこと。前立腺肥大(BPH)は良性の過形成であり、組織学的な前癌病変(前立腺上皮内腫瘍、PIN)とは区別される。"
+  },
+  {
+   "no": 128,
+   "stem": "扁平上皮癌の好発部位はどれか。",
+   "choices": [
+    "口腔",
+    "胃",
+    "大腸",
+    "子宮体部"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "口腔粘膜は重層扁平上皮で覆われているため、口腔にできる癌の多くは扁平上皮癌である(皮膚や食道・子宮頸部など、重層扁平上皮で覆われた部位にも扁平上皮癌が好発する)。これに対し、胃・大腸・子宮体部(子宮内膜)はいずれも腺上皮で覆われた臓器であり、これらの部位にできる癌の大部分は腺癌である。よって扁平上皮癌の好発部位は口腔(1)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "口腔粘膜は重層扁平上皮で覆われており、口腔癌の多くは扁平上皮癌である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胃は腺上皮で覆われた臓器であり、胃癌の大部分は扁平上皮癌ではなく腺癌である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "大腸は腺上皮で覆われた臓器であり、大腸癌の大部分は扁平上皮癌ではなく腺癌である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "子宮体部(子宮内膜)は腺上皮で覆われた組織であり、子宮体癌(子宮内膜癌)の大部分は扁平上皮癌ではなく腺癌である。"
+     }
+    ],
+    "key_points": [
+     "扁平上皮癌は重層扁平上皮(皮膚・口腔・食道・肛門管・子宮頸部等)に好発し、腺癌は腺上皮(胃・大腸・子宮体部・膵臓・肺の一部等)に好発する、という被覆上皮の組織型と癌の組織型の対応関係を押さえる。子宮では、頸部(扁平上皮)と体部(腺上皮)とで好発する癌の組織型が異なる点が紛らわしいポイントである。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "食道癌における組織型の地域差",
+     "note": "食道の上〜中部に好発する食道癌は扁平上皮癌が多いのに対し、胃に近い下部食道(バレット食道を背景とすることが多い)に生じる食道癌は腺癌であることが多く、欧米では腺癌の割合が増加傾向にあることが知られている。",
+     "reference": "MD Anderson Cancer Center「Squamous cell carcinomas: 8 things to know」 https://www.mdanderson.org/cancerwise/2022/11/squamous-cell-carcinomas--8-things-to-know-about-the--cancer-of-the-surfaces.html"
+    },
+    {
+     "topic": "肺癌における組織型と好発部位・喫煙との関連の違い",
+     "note": "肺の扁平上皮癌は伝統的に中枢側の気道(太い気管支)に好発し、喫煙との関連が強いとされる代表的な組織型である。これに対し肺腺癌は末梢側の肺野に生じることが多く、非喫煙者にも比較的多くみられる組織型であり、両者で好発部位と喫煙との関連の強さが異なる点が特徴である。",
+     "reference": "AAFP「Lung Cancer: Diagnosis and Management」https://www.aafp.org/pubs/afp/issues/2007/0101/p56.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mdanderson.org/cancerwise/2022/11/squamous-cell-carcinomas--8-things-to-know-about-the--cancer-of-the-surfaces.html",
+     "title": "MD Anderson「Squamous cell carcinomas」(扁平上皮癌は皮膚・口腔等の重層扁平上皮に好発)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.aafp.org/pubs/afp/issues/2007/0101/p56.html",
+     "title": "AAFP「Lung Cancer: Diagnosis and Management」(肺の扁平上皮癌=中枢気道・喫煙関連、腺癌=末梢・非喫煙者にも多い)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論／悪性腫瘍の組織型と好発部位"
+   ],
+   "trap": "子宮の扁平上皮癌(子宮頸癌)と腺癌(子宮体癌)を取り違えないこと。本問の選択肢は「子宮体部」であり、子宮体部に好発するのは腺癌である。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

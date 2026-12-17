@@ -1,0 +1,378 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 117,
+ "to": 121,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 117,
+   "stem": "循環障害はどれか。",
+   "choices": [
+    "壊死",
+    "梗塞",
+    "肉芽",
+    "転移"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "梗塞(infarction)は、動脈または静脈の閉塞により臓器・組織への血流が途絶して生じる虚血性壊死であり、病理学総論では充血・うっ血・出血・血栓症・塞栓症とともに循環障害(血行動態の異常)の中心的な病態として分類される。壊死は細胞死一般を表す病理学的な現象、肉芽(肉芽組織)は炎症後の修復過程、転移は腫瘍の進展様式であり、いずれも循環障害そのものの分類項目ではないため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "壊死は、細胞が不可逆的に死に至る現象を表す病理学的な用語(細胞傷害・細胞死の範疇)であり、梗塞(循環障害の結果として生じる壊死の一型)とは異なり、それ自体が循環障害の分類項目として扱われるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "梗塞は、動脈性または静脈性の血流閉塞により生じる虚血性壊死で、病理学総論の循環障害(血行動態異常)の主要な項目の一つとして、充血・うっ血・血栓症・塞栓症などとともに扱われる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肉芽(肉芽組織)は、炎症後の創傷治癒・修復過程で形成される新生血管と線維芽細胞に富む組織であり、炎症と修復の範疇に属する病態で、循環障害の分類項目ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "転移は、悪性腫瘍が原発巣から離れた部位に広がる現象であり、腫瘍学(新生物)の範疇に属する病態で、循環障害の分類項目ではない。"
+     }
+    ],
+    "key_points": [
+     "病理学総論の大分類: 細胞傷害・変性・壊死/循環障害(充血・うっ血・出血・血栓症・塞栓症・梗塞・浮腫・ショック)/炎症と修復(肉芽組織を含む)/腫瘍(転移を含む)、という枠組みで各用語がどの大分類に属するかを整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "循環障害(血行動態異常)の分類",
+     "note": "病理学総論における循環障害(hemodynamic/circulatory disorders)は、浮腫、充血・うっ血、止血・出血、血栓症、塞栓症、梗塞、ショックといった項目で構成される。梗塞は、動脈閉塞(血栓・塞栓・血管攣縮・外からの圧迫など)または静脈閉塞により生じる虚血性壊死で、この循環障害の章の主要テーマの一つとして扱われる。",
+     "reference": "National University of Singapore Pathweb「Haemodynamic Disorders」study notes https://medicine.nus.edu.sg/pathweb/wp-content/uploads/2022/11/Study-notes_Hemodynamic-disorders_final.pdf"
+    },
+    {
+     "topic": "梗塞の肉眼的分類: 貧血性梗塞(白色梗塞)と出血性梗塞(赤色梗塞)",
+     "note": "梗塞は肉眼的に、単一の動脈支配を受け組織が密な臓器(心臓・腎臓・脾臓など)に生じ、血液の滲出が乏しく蒼白を呈する貧血性梗塞(白色梗塞)と、二重血行支配や豊富な側副血行をもつ臓器(肺・小腸など)あるいは静脈性閉塞で生じる、出血を伴う出血性梗塞(赤色梗塞)に大別される。心筋梗塞のように通常は白色梗塞を呈する臓器でも、閉塞後に血流が再開通(再灌流)すると障害された微小血管から出血し、二次的に出血性梗塞へ移行することがある。",
+     "reference": "Wikipedia「Anemic infarct」https://en.wikipedia.org/wiki/Anemic_infarct、Wikipedia「Hemorrhagic infarct」https://en.wikipedia.org/wiki/Hemorrhagic_infarct"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://medicine.nus.edu.sg/pathweb/wp-content/uploads/2022/11/Study-notes_Hemodynamic-disorders_final.pdf",
+     "title": "NUS Pathweb「Haemodynamic Disorders」(梗塞が循環障害の章に分類されること)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／循環障害"
+   ]
+  },
+  {
+   "no": 118,
+   "stem": "女性に多いのはどれか。",
+   "choices": [
+    "胆嚢癌",
+    "胆管癌",
+    "肝細胞癌",
+    "肝内胆管癌"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "米国NIDDK(国立糖尿病・消化器・腎疾病研究所)の統計によれば、胆嚢癌は消化器系の悪性腫瘍の中で唯一女性に多く発生する腫瘍とされ、年齢調整罹患率は女性が男性のおよそ2倍である。これに対し、胆管癌・肝細胞癌・肝内胆管癌はいずれも男性に多いとされるため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "胆嚢癌は、消化器系の悪性腫瘍の中で唯一女性に多く発生する腫瘍で、年齢調整罹患率は女性が男性のおよそ2倍(米国の統計で女性1.4/10万、男性0.8/10万)とされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胆管癌(肝外胆管癌)は、胆嚢癌とは対照的に男性に多いとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肝細胞癌は、ウイルス性肝炎・アルコール性肝疾患などを背景とすることが多く、一般に男性に多いとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肝内胆管癌も、肝細胞癌と同様に男性に多いとされる。"
+     }
+    ],
+    "key_points": [
+     "消化器系悪性腫瘍の中で「女性に多い」のは胆嚢癌のみ、という例外的な位置づけを覚える。胆管癌・肝細胞癌・肝内胆管癌はいずれも男性優位。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胆嚢癌の疫学的特徴(性差)",
+     "note": "米国の統計(2004年)では、胆嚢癌は消化器系の悪性腫瘍の中で唯一女性に多く発生する腫瘍とされ、年齢調整罹患率は女性1.4/10万、男性0.8/10万と、女性が男性のおよそ2倍であった。日本を含むアジア圏でも胆嚢癌は女性に多い傾向が報告されている。",
+     "reference": "NIDDK「Cancer of the Gallbladder」https://www.niddk.nih.gov/about-niddk/strategic-plans-reports/burden-of-digestive-diseases-in-united-states/cancer-gallbladder"
+    },
+    {
+     "topic": "胆嚢癌の主要な危険因子としての胆石(胆嚢結石)",
+     "note": "胆嚢癌の最も確立された危険因子は胆石(胆嚢結石)であり、診断時に胆嚢癌患者のおよそ4/5(約80%)が胆石を合併しているとされる。ただし胆石を有する人全体における胆嚢癌の発生率はおよそ0.3〜3%にとどまり、大型結石(3cm超)や胆石が多数充満した胆嚢ではリスクがより高いとされる。発癌機序としては、胆石による慢性的な炎症刺激と二次胆汁酸などの発癌物質の局所産生が関与すると考えられている。",
+     "reference": "American Cancer Society「Risk Factors for Gallbladder Cancer」https://www.cancer.org/cancer/types/gallbladder-cancer/causes-risks-prevention/risk-factors.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.niddk.nih.gov/about-niddk/strategic-plans-reports/burden-of-digestive-diseases-in-united-states/cancer-gallbladder",
+     "title": "NIDDK「Cancer of the Gallbladder」(消化器癌の中で唯一女性に多いという記述)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論／胆道系腫瘍"
+   ]
+  },
+  {
+   "no": 119,
+   "stem": "疾患・症状と原因の組合せで正しいのはどれか。",
+   "choices": [
+    "ウィルソン(Wilson)病 ── 鉄過剰",
+    "ヘモクロマトーシス ── 銅過剰",
+    "高血圧 ── ナトリウム不足",
+    "テタニー ── カルシウム不足"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "テタニー(手足のしびれ・筋の攣縮など)は、血中カルシウム濃度の低下(低カルシウム血症)により神経細胞膜の興奮性が高まって生じる症状であるため、正答は4。ウィルソン病は銅の過剰蓄積、ヘモクロマトーシスは鉄の過剰蓄積による疾患であり、選択肢1・2は原因となる金属が入れ替わっている。高血圧は一般にナトリウム(食塩)の過剰摂取が関連するとされ、「不足」が原因ではない。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ウィルソン病は、ATP7B遺伝子の異常により胆汁への銅排泄が障害され、銅が肝臓・脳などに過剰蓄積する疾患であり、「鉄過剰」ではない(鉄が過剰蓄積するのはヘモクロマトーシス)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ヘモクロマトーシスは、腸管からの鉄吸収が過剰になり、鉄が肝臓・心臓・膵臓など全身臓器に蓄積する疾患であり、「銅過剰」ではない(銅が過剰蓄積するのはウィルソン病)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "高血圧は、一般にナトリウム(食塩)の過剰摂取が血圧上昇に関連するとされており、「ナトリウム不足」が原因とされるものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "テタニーは、血中カルシウム濃度の低下(低カルシウム血症)により神経細胞膜のナトリウム透過性が高まって興奮性が亢進し、自発的な神経発火・筋収縮(手足のしびれ・攣縮など)が生じる病態である。"
+     }
+    ],
+    "key_points": [
+     "ウィルソン病=銅過剰、ヘモクロマトーシス=鉄過剰、という対応を正しく覚える(選択肢1・2は金属を入れ替えたひっかけ)。",
+     "テタニー=低カルシウム血症、という対応は頻出事項。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ウィルソン病とヘモクロマトーシスの対比",
+     "note": "ウィルソン病はATP7B遺伝子変異による銅代謝異常で銅が肝臓・脳(特に被殻・淡蒼球)・角膜(カイザー・フライシャー輪)などに蓄積する。ヘモクロマトーシスは腸管での鉄吸収過剰により鉄が肝臓・心臓・膵臓・関節・内分泌腺などに蓄積する。原因金属(銅/鉄)を対にして覚える。",
+     "reference": "Wikipedia「Wilson's disease」https://en.wikipedia.org/wiki/Wilson%27s_disease、Wikipedia「Hereditary hemochromatosis」https://en.wikipedia.org/wiki/Hereditary_hemochromatosis"
+    },
+    {
+     "topic": "低カルシウム血症(テタニー)の身体診察所見: トルーソー徴候とクボステック徴候",
+     "note": "低カルシウム血症による神経筋興奮性亢進(テタニー)を誘発する代表的な身体診察所見として、上腕にマンシェットを巻き収縮期血圧以上に加圧し手根攣縮(助産師の手)を誘発するトルーソー(Trousseau)徴候と、耳前部で顔面神経を叩打し同側の顔面筋攣縮を誘発するクボステック(Chvostek)徴候がある。クボステック徴候は健常者の約10〜25%でも陽性となり特異度が低いのに対し、トルーソー徴候の方が低カルシウム血症に対する的中率が高いとされる。",
+     "reference": "Wikipedia「Trousseau sign of latent tetany」https://en.wikipedia.org/wiki/Trousseau_sign_of_latent_tetany、Wikipedia「Chvostek sign」https://en.wikipedia.org/wiki/Chvostek_sign"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wilson%27s_disease",
+     "title": "Wikipedia「Wilson's disease」(銅の過剰蓄積による疾患であること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hereditary_hemochromatosis",
+     "title": "Wikipedia「Hereditary hemochromatosis」(鉄の過剰蓄積による疾患であること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tetany",
+     "title": "Wikipedia「Tetany」(低カルシウム血症がテタニーの主因であること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学・病理学／代謝疾患"
+   ],
+   "trap": "ウィルソン病(銅)とヘモクロマトーシス(鉄)は原因金属を取り違えやすい代表的なひっかけ。「ウィルソン=銅」「ヘモクロマトーシス=鉄」とセットで覚えること。"
+  },
+  {
+   "no": 120,
+   "stem": "1型糖尿病で障害される膵臓の細胞はどれか。",
+   "choices": [
+    "A(α)細胞",
+    "B(β)細胞",
+    "腺房細胞",
+    "膵管上皮細胞"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "1型糖尿病は、多くの例で自己抗体の出現を伴う自己免疫機序により、膵島のインスリン産生細胞であるB(β)細胞が破壊され、インスリンの絶対的欠乏に至る疾患であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "A(α)細胞はグルカゴンを分泌する膵島の細胞であり、1型糖尿病で主に破壊される標的細胞ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "B(β)細胞はインスリンを分泌する膵島の細胞で、1型糖尿病ではおよそ7〜9割の例で自己免疫(自己抗体の出現を伴う)によりこの細胞が破壊され、インスリン分泌が枯渇する(残りは自己免疫の証拠を伴わない特発性)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腺房細胞は膵外分泌部を構成し消化酵素を分泌する細胞であり、1型糖尿病の標的細胞ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膵管上皮細胞は膵液を導管内へ導く細胞であり、1型糖尿病の標的細胞ではない。"
+     }
+    ],
+    "key_points": [
+     "1型糖尿病=自己免疫(主体)によるB(β)細胞破壊→インスリン絶対的欠乏。インスリン抵抗性と相対的分泌不足を主体とする2型糖尿病と病態が異なる点を対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "1型糖尿病の病態(β細胞破壊)",
+     "note": "1型糖尿病は、免疫系が膵島のインスリン産生細胞であるβ細胞を破壊する自己免疫疾患で、インスリンが欠乏することで血糖値が上昇する。免疫系がβ細胞を破壊する機序は約7〜9割の例でみられ、自己抗体が症状出現の数ヶ月〜数年前から検出されることが多い。残りの1〜3割は自己免疫の証拠を伴わない特発性とされる。",
+     "reference": "Wikipedia「Type 1 diabetes」https://en.wikipedia.org/wiki/Type_1_diabetes"
+    },
+    {
+     "topic": "1型糖尿病の遺伝的素因(HLAクラスII領域)",
+     "note": "1型糖尿病の遺伝的リスクのうち最大の寄与を占めるのは第6染色体短腕(6p21)のHLAクラスII領域(HLA-DRB1・HLA-DQB1)であり、全遺伝的リスクのおよそ30〜50%を説明するとされる。中でもHLA-DR3とHLA-DR4のハプロタイプはそれぞれ単独でもリスクを高めるが、両方をヘテロ接合でもつ場合はさらにリスクが上昇し、1型糖尿病患者のおよそ95%がDR3かDR4のいずれかを有するとされる。",
+     "reference": "PMC「The Genetics of Type 1 Diabetes」https://pmc.ncbi.nlm.nih.gov/articles/PMC3253030"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Type_1_diabetes",
+     "title": "Wikipedia「Type 1 diabetes」(自己免疫によるβ細胞破壊)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学各論／糖尿病"
+   ]
+  },
+  {
+   "no": 121,
+   "stem": "充血の原因とならないのはどれか。",
+   "choices": [
+    "細菌感染",
+    "温熱",
+    "アルコール摂取",
+    "ギプス固定"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "充血(active hyperemia)は、細動脈の拡張により動脈側からの血流・血液量が増加する能動的な現象で、炎症(細菌感染など)、温熱による皮膚血管拡張、アルコール摂取による血管拡張はいずれも充血を生じさせる原因となる。一方、ギプス固定のような不動化は、筋ポンプ作用の低下等により静脈還流を妨げ、静脈側に血液が滞留する受動的な状態であるうっ血(congestion)を生じさせる機序であり、充血の原因ではないため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "細菌感染による炎症は、炎症性メディエーターにより細動脈が拡張し血流が増加する病的充血(炎症性充血)の代表的な原因である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "温熱は、体熱放散のため皮膚表在の細動脈が拡張して血流が増加する生理的な充血を生じさせる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アルコール摂取は血管拡張作用をもち、皮膚の充血(顔面紅潮など)を生じさせる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ギプス固定による不動化は、下肢の筋ポンプ作用の低下などにより静脈還流が妨げられ、血液が静脈側に滞留するうっ血(受動性のcongestion)を生じさせる機序であり、動脈側からの血流増加である充血の原因ではない。"
+     }
+    ],
+    "key_points": [
+     "充血(能動的・動脈側の血流増加)とうっ血(受動的・静脈側の血液貯留)の違いを区別する。",
+     "炎症・温熱・血管拡張物質(アルコールなど)→充血、静脈還流障害・不動化(ギプス固定、長期臥床など)→うっ血、という対応で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "充血とうっ血の鑑別",
+     "note": "充血(hyperaemia)は細動脈の拡張による血流増加で、生理的には運動時の骨格筋、病的には炎症部位などでみられる能動的な現象。うっ血(congestion)は静脈からの血液流出が妨げられることによる受動的な血液貯留で、全身性(心不全など)または局所性(静脈閉塞・圧迫、不動化による静脈還流低下を含む)に生じる。",
+     "reference": "National University of Singapore Pathweb「Haemodynamic Disorders」study notes https://medicine.nus.edu.sg/pathweb/wp-content/uploads/2022/11/Study-notes_Hemodynamic-disorders_final.pdf"
+    },
+    {
+     "topic": "慢性うっ血の代表的な病理所見: 肝うっ血における『ニクズク肝』",
+     "note": "うっ血が慢性的に持続すると、臓器に特徴的な肉眼的変化を生じることがある。代表例が右心不全などによる慢性肝うっ血で、中心静脈周囲(肝小葉中心帯)が暗赤色に、その周囲の肝実質が淡色に見えるまだら状の割面を呈し、ニクズクの断面に似ることから『ニクズク肝(nutmeg liver)』と呼ばれる。高度・長期化すると中心帯の線維化が進行し、心臓性肝硬変(cardiac cirrhosis)に至ることがある。",
+     "reference": "Wikipedia「Congestive hepatopathy」https://en.wikipedia.org/wiki/Congestive_hepatopathy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://medicine.nus.edu.sg/pathweb/wp-content/uploads/2022/11/Study-notes_Hemodynamic-disorders_final.pdf",
+     "title": "NUS Pathweb「Haemodynamic Disorders」(充血とうっ血の定義の違い)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Vasodilation",
+     "title": "Wikipedia「Vasodilation」(温熱・アルコールによる血管拡張)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "病理学総論／充血とうっ血"
+   ],
+   "trap": "「血流・血液量が増える」という結果だけを見ると充血とうっ血を混同しやすいが、動脈側の能動的な流入増加(充血)か、静脈側の受動的な停滞(うっ血)かという機序の違いで区別すること。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

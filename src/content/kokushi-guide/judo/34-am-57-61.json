@@ -1,0 +1,390 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 57,
+ "to": 61,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 57,
+   "stem": "肩関節を内旋させるのはどれか。",
+   "choices": [
+    "棘上筋",
+    "棘下筋",
+    "小円筋",
+    "肩甲下筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "肩甲下筋は回旋筋腱板(ローテーターカフ)を構成する筋の一つで、肩関節を内旋させる主動作筋であるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "棘上筋は肩関節の外転(特に外転初期)を補助する筋で、内旋・外旋いずれの主動作筋でもない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘下筋は肩関節の外旋筋であり、内旋筋ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小円筋は棘下筋とともに肩関節の外旋筋であり、内旋筋ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "肩甲下筋は肩甲骨前面(肩甲下窩)から起こり上腕骨小結節に停止し、肩関節を内旋させる主動作筋である。"
+     }
+    ],
+    "key_points": [
+     "回旋筋腱板4筋(棘上筋・棘下筋・小円筋・肩甲下筋)のうち、肩甲下筋のみが内旋筋、棘上筋は外転補助、棘下筋・小円筋は外旋筋という役割分担を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "回旋筋腱板(ローテーターカフ)4筋の作用",
+     "note": "回旋筋腱板は棘上筋・棘下筋・小円筋・肩甲下筋の4筋からなり、肩甲下筋のみが肩関節内旋の主動作筋で、他の3筋のうち棘下筋・小円筋は外旋に、棘上筋は外転初期の補助に働く。",
+     "reference": "Wikipedia「Subscapularis muscle」https://en.wikipedia.org/wiki/Subscapularis_muscle"
+    },
+    {
+     "topic": "肩甲下筋腱断裂の診察(リフトオフテスト)",
+     "note": "肩甲下筋腱の機能評価にはGerberが考案したリフトオフテスト(手背を腰部に当てた状態から手を背中から離せるかをみる)が用いられる。本テストは特異度が高い(完全断裂の検出において特異度100%との報告がある)一方で感度は低く、陽性となるのは腱の75%以上が断裂した場合とされるため、陰性であっても断裂を否定できない点に注意が必要である。",
+     "reference": "PubMed「Diagnostic value of four clinical tests for the evaluation of subscapularis integrity」https://pubmed.ncbi.nlm.nih.gov/23434234/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Subscapularis_muscle",
+     "title": "Wikipedia「Subscapularis muscle」(内旋作用)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／回旋筋腱板"
+   ]
+  },
+  {
+   "no": 58,
+   "stem": "上腕骨体に停止するのはどれか。",
+   "choices": [
+    "上腕筋",
+    "烏口腕筋",
+    "上腕二頭筋",
+    "上腕三頭筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "烏口腕筋は肩甲骨の烏口突起から起こり、上腕骨体(骨幹)の内側縁中央付近に停止する筋であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "上腕筋は上腕骨体の遠位前面から起始し尺骨粗面に停止する筋で、上腕骨体に起始はするが停止はしない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "烏口腕筋は肩甲骨烏口突起から起こり、上腕骨体(骨幹)内側縁中央付近に停止する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上腕二頭筋は肩甲骨(烏口突起・関節上結節)から起こり、橈骨粗面に停止する筋で、上腕骨体には停止しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "上腕三頭筋は肩甲骨・上腕骨後面から起こり、尺骨肘頭に停止する筋で、上腕骨体には停止しない。"
+     }
+    ],
+    "key_points": [
+     "烏口腕筋=烏口突起起始・上腕骨体停止、という上腕の筋の中で「上腕骨体に停止する」数少ない筋である点を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "烏口腕筋の起始・停止",
+     "note": "烏口腕筋は肩甲骨烏口突起先端(上腕二頭筋短頭と共通の起始)から起こり、上腕骨体内側縁中央付近(上腕三頭筋内側頭と上腕筋の間)に停止する。肩関節の屈曲・内転を補助する。",
+     "reference": "Wikipedia「Coracobrachialis muscle」https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
+    },
+    {
+     "topic": "烏口腕筋を貫く筋皮神経",
+     "note": "筋皮神経は腋窩で外側神経束から分岐した後、多くの例で烏口腕筋を貫いて上腕前面に至り(烏口突起起始部から平均約5.6cmの位置で筋内に進入)、その後上腕二頭筋と上腕筋の間を下行してこれらを支配する。烏口腕筋内での筋皮神経の絞扼は上腕二頭筋・上腕筋の筋力低下と前腕外側の感覚障害を来しうることが知られている。",
+     "reference": "StatPearls「Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve」https://www.statpearls.com/point-of-care/25404"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+     "title": "Wikipedia「Coracobrachialis muscle」(上腕骨体への停止)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／上腕の筋"
+   ]
+  },
+  {
+   "no": 59,
+   "stem": "心臓で正しいのはどれか。",
+   "choices": [
+    "僧帽弁は3尖である。",
+    "上大静脈は左心房に入る。",
+    "卵円窩は心室中隔にある。",
+    "肺動脈幹は右心室から出る。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "肺動脈幹は右心室の流出路から起始する。僧帽弁は前尖・後尖の2尖、上大静脈は右心房に入り、卵円窩は心室中隔ではなく心房中隔にあるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "僧帽弁(左房室弁)は前尖・後尖の2尖からなる弁であり、3尖ではない(3尖からなるのは右房室弁である三尖弁)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上大静脈は右心房に入る(左心房ではない)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "卵円窩は心室中隔ではなく、右心房と左心房を隔てる心房中隔にある、胎生期の卵円孔の遺残である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "肺動脈幹は右心室の流出路から起始し、左右の肺動脈に分かれて肺へ向かう。"
+     }
+    ],
+    "key_points": [
+     "僧帽弁(左)=2尖、三尖弁(右)=3尖、という左右の房室弁の尖数の対比を押さえる。",
+     "卵円窩は心房中隔にある点、肺動脈幹は右心室から、大動脈は左心室から出る点を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "心臓の弁・中隔の基本構造",
+     "note": "僧帽弁(左房室弁)は前尖・後尖の2尖、三尖弁(右房室弁)は3尖からなる。卵円窩は心房中隔にある胎生期卵円孔の遺残で、心室中隔とは異なる構造物である。肺動脈幹は右心室から、大動脈は左心室から起始する。",
+     "reference": "Wikipedia「Pulmonary trunk」https://en.wikipedia.org/wiki/Pulmonary_trunk"
+    },
+    {
+     "topic": "卵円孔開存(PFO)と奇異性塞栓症",
+     "note": "卵円窩の部位で心房中隔一次中隔が弁状に残り、房室間に交通が残存した状態を卵円孔開存(PFO)という。通常は左房圧が右房圧を上回るため弁は閉じているが、咳嗽や努責などで右房圧が上昇すると右左シャントが生じ、下肢静脈等由来の血栓が直接左房・体循環へ流入する奇異性塞栓症を来しうる。特に60歳以下の潜因性脳梗塞患者の約半数にPFOを認めるとの報告があり、その臨床的意義が注目されている。",
+     "reference": "Radiopaedia「Patent foramen ovale」https://radiopaedia.org/articles/31984"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mitral_valve",
+     "title": "Wikipedia「Mitral valve」(僧帽弁は2尖)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Fossa_ovalis_(heart)",
+     "title": "Wikipedia「Fossa ovalis (heart)」(卵円窩は心房中隔)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pulmonary_trunk",
+     "title": "Wikipedia「Pulmonary trunk」(右心室から起始)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Superior_vena_cava",
+     "title": "Wikipedia「Superior vena cava」(右心房に入る)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／心臓"
+   ]
+  },
+  {
+   "no": 60,
+   "stem": "血管が直接つながるのはどれか。",
+   "choices": [
+    "肝静脈 → 門脈",
+    "脾静脈 → 下大静脈",
+    "橈側皮静脈 → 橈骨静脈",
+    "大伏在静脈 → 大腿静脈"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "大伏在静脈は鼠径靱帯のすぐ下(伏在大腿静脈接合部)で大腿静脈に直接合流する。肝静脈は門脈ではなく下大静脈に、脾静脈は下大静脈ではなく門脈(上腸間膜静脈と合流して形成)に、橈側皮静脈は橈骨静脈ではなく腋窩静脈に合流するため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肝静脈は門脈ではなく下大静脈に直接流入する。門脈は消化管・脾臓からの血液を肝臓へ運ぶ血管で、肝臓で処理された後の血液を下大静脈へ排出する肝静脈とは逆方向・別系統の血管である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "脾静脈は下大静脈に直接入るのではなく、上腸間膜静脈と合流して門脈を形成する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "橈側皮静脈(表在静脈)は橈骨静脈(深部静脈)にではなく、三角筋胸筋三角を経て腋窩静脈に合流して終わる。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "大伏在静脈は下肢の表在静脈で、鼠径靱帯のすぐ下(伏在大腿静脈接合部)で大腿静脈に直接合流する。"
+     }
+    ],
+    "key_points": [
+     "大伏在静脈→大腿静脈(伏在大腿静脈接合部)、脾静脈+上腸間膜静脈→門脈、肝静脈→下大静脈、橈側皮静脈→腋窩静脈、という主要静脈の合流関係を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "門脈系と肝静脈の違い",
+     "note": "門脈は脾静脈と上腸間膜静脈が合流して形成され、消化管・脾臓からの血液を肝臓へ運ぶ。一方、肝静脈は肝臓で処理された後の血液を下大静脈へ排出する、門脈とは逆方向・別系統の血管である。",
+     "reference": "Wikipedia「Hepatic veins」https://en.wikipedia.org/wiki/Hepatic_veins"
+    },
+    {
+     "topic": "大伏在静脈の冠動脈バイパス移植片としての利用",
+     "note": "大伏在静脈は表在静脈でありながら比較的長く採取しやすいため、冠動脈バイパス術(CABG)における血行再建用の自家グラフトとして広く用いられてきた。ただし長期開存率は内胸動脈グラフト(10年で90%超)に比べて劣り、大伏在静脈グラフトは10年で40〜50%が閉塞するとされる。",
+     "reference": "StatPearls「Saphenous Vein Grafts」https://www.statpearls.com/articlelibrary/viewarticle/28718"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hepatic_veins",
+     "title": "Wikipedia「Hepatic veins」(下大静脈への流入)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Splenic_vein",
+     "title": "Wikipedia「Splenic vein」(門脈の形成)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cephalic_vein",
+     "title": "Wikipedia「Cephalic vein」(腋窩静脈への合流)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://teachmeanatomy.info/lower-limb/vasculature/venous-drainage/",
+     "title": "TeachMeAnatomy「Venous Drainage of the Lower Limb」(大伏在静脈→大腿静脈)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／血管系"
+   ]
+  },
+  {
+   "no": 61,
+   "stem": "胃の頭側端に位置するのはどれか。",
+   "choices": [
+    "胃体部",
+    "胃底部",
+    "噴門部",
+    "幽門部"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "胃底部は噴門部の上方かつ左側にドーム状に広がる部分で、胃の4区分(噴門部・胃底部・胃体部・幽門部)の中で最も頭側(上方)に位置するため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "胃体部は胃底部の下方に位置する胃の主要な中央部分で、最も頭側ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "胃底部は噴門部の上方かつ左側にドーム状に広がる部分で、胃の中で最も頭側(上方)に位置する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "噴門部は食道と胃の接合部にあたる部分で、胃底部よりも低い位置にある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "幽門部は胃の最も尾側(下方)にあり、十二指腸と接続する部分である。"
+     }
+    ],
+    "key_points": [
+     "胃の区分は、最も頭側(上方)に位置する胃底部(噴門部の上方かつ左側に広がるドーム状の部分)、噴門部、胃体部、最も尾側の幽門部、という位置関係で押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胃の4区分の位置関係",
+     "note": "胃は噴門部(食道との接合部)、胃底部(噴門部の上方かつ左側に広がるドーム状の部分)、胃体部(中央の主要部分)、幽門部(十二指腸との接合部)の4つに区分され、胃底部が最も頭側(横隔膜に接する最上部)に位置する。",
+     "reference": "Wikipedia「Stomach」https://en.wikipedia.org/wiki/Stomach"
+    },
+    {
+     "topic": "胃癌の好発部位",
+     "note": "胃癌(腺癌)は胃角部付近を含む小弯側に好発することが知られ、早期胃癌の症例集積でも幽門部(57.5%)かつ小弯(37.8%)に多いとする報告がある。胃底部・噴門部・胃体部・幽門部という胃の区分と対応させて、好発部位を解剖学的に把握しておくことが臨床上重要である。",
+     "reference": "PMC「Clinicopathologic characteristics of early gastric cancer」https://pmc.ncbi.nlm.nih.gov/articles/PMC11580611"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Stomach",
+     "title": "Wikipedia「Stomach」(胃底部の位置)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／胃"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

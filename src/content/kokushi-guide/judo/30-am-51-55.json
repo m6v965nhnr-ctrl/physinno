@@ -1,0 +1,385 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 51,
+ "to": 55,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 51,
+   "stem": "単層扁平上皮を有するのはどれか。",
+   "choices": [
+    "気管",
+    "血管",
+    "尿管",
+    "肛門管"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "血管の内面を覆う内皮(血管内皮)は単層扁平上皮である。気管は多列線毛上皮(杯細胞を含む)、尿管は移行上皮、肛門管は重層扁平上皮であり、いずれも単層扁平上皮ではない。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気管の粘膜上皮は、杯細胞を含む多列線毛円柱上皮であり、単層扁平上皮ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "血管の内腔を覆う内皮は単層扁平上皮であり、心臓の内膜から全身の血管内面まで連続している。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "尿管の粘膜上皮は移行上皮(尿路上皮)であり、膀胱の充満状態に応じて厚さが変化する特殊な上皮である。単層扁平上皮ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肛門管の上皮は重層扁平上皮(肛門皮膚線より上部は非角化、下部は角化)であり、単層扁平上皮ではない。"
+     }
+    ],
+    "key_points": [
+     "単層扁平上皮の代表例は血管内皮・心内膜・肺胞上皮など、物質交換や血液の円滑な流れに適した部位にみられる。気管=多列線毛上皮、尿管=移行上皮、肛門管=重層扁平上皮と、それぞれ異なる上皮が分布する点を区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上皮組織の分布",
+     "note": "単層扁平上皮は血管内皮・心内膜・肺胞上皮・体腔(漿膜)の中皮など、拡散・濾過に適した薄い部位に分布する。これに対し尿管から膀胱にかけては伸展性に優れた移行上皮が、気道粘膜には異物除去に適した線毛を持つ多列線毛上皮が、摩擦の多い肛門管・口腔・食道などには保護に優れた重層扁平上皮が分布する。",
+     "reference": "Leeds Histology Guide「Epithelium: Types of simple epithelium」https://www.histology.leeds.ac.uk/tissue_types/epithelia/epi_simple.php"
+    },
+    {
+     "topic": "血管内皮と中皮の違い",
+     "note": "同じ単層扁平上皮でも、血管・心臓の内腔を覆うものは「内皮(endothelium)」、胸膜腔・腹膜腔・心膜腔など体腔の表面を覆うものは「中皮(mesothelium)」と呼び分けられる。いずれも単層扁平上皮だが、発生学的起源・分布部位が異なる別概念として扱われる。",
+     "reference": "Wikipedia「Mesothelium」https://en.wikipedia.org/wiki/Mesothelium"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.histology.leeds.ac.uk/tissue_types/epithelia/epi_simple.php",
+     "title": "University of Leeds Histology Guide「Simple epithelium」(各上皮の分布)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mesothelium",
+     "title": "Wikipedia「Mesothelium」(体腔を覆う単層扁平上皮=中皮)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／上皮組織"
+   ]
+  },
+  {
+   "no": 52,
+   "stem": "滑車が関与するのはどれか。",
+   "choices": [
+    "上斜筋",
+    "上直筋",
+    "下斜筋",
+    "下直筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "上斜筋(上斜筋)は眼窩の前上内側にある滑車(線維軟骨性の滑車)を通ってから眼球に向かい、その作用方向を変える唯一の外眼筋である。上直筋・下直筋・下斜筋は滑車を経由しない。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "上斜筋の腱は、眼窩の上内側(前頭骨の滑車棘・滑車窩)にある線維軟骨性の滑車(trochlea)を通過したのち向きを変えて眼球に付着する。これにより筋腹は後方にありながら、腱は前方から眼球に進入する特殊な走行をとる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "上直筋は滑車を経由せず、総腱輪から直接眼球上面に向かう直筋である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "下斜筋は上顎骨眼窩面から起こり直接眼球下外側に向かう筋で、滑車を経由しない(「斜筋」だが上斜筋とは異なり滑車を通らない)。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "下直筋は滑車を経由せず、総腱輪から直接眼球下面に向かう直筋である。"
+     }
+    ],
+    "key_points": [
+     "外眼筋のうち滑車(trochlea)を介して走行するのは上斜筋のみ。滑車は前頭骨内側の線維軟骨性構造で、上斜筋の腱の向きを変える滑車(プーリー)として働く。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "上斜筋と滑車の機能",
+     "note": "上斜筋の筋腹は眼窩後方の総腱輪付近から起こるが、腱は眼窩前上内側の滑車を通過して向きを変え、眼球の後上面(上直筋の下)に付着する。この走行により、上斜筋は眼球の内方視位で下転(抑制)、外方視位で内方回旋を主に生じさせる。",
+     "reference": "Radiopaedia「Superior oblique muscle」https://radiopaedia.org/articles/superior-oblique-muscle"
+    },
+    {
+     "topic": "上斜筋の支配神経=滑車神経",
+     "note": "上斜筋を支配するのは第4脳神経(滑車神経、trochlear nerve)で、その名称は支配する上斜筋が滑車(trochlea)を介して走行することに由来する。滑車神経は12対の脳神経のうち唯一、脳幹の背側(中脳の下丘下方)から出る神経であり、脳幹内で左右が交叉してから対側の上斜筋を支配する点でも特異である。",
+     "reference": "Wikipedia「Trochlear nerve」https://en.wikipedia.org/wiki/Trochlear_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/superior-oblique-muscle",
+     "title": "Radiopaedia「Superior oblique muscle」(滑車の構造と上斜筋の走行)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trochlear_nerve",
+     "title": "Wikipedia「Trochlear nerve」(脳幹背側から出る唯一の脳神経)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／眼筋"
+   ]
+  },
+  {
+   "no": 53,
+   "stem": "下顎頸に停止するのはどれか。",
+   "choices": [
+    "咬筋",
+    "側頭筋",
+    "外側翼突筋",
+    "内側翼突筋"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "外側翼突筋(下頭)は、下顎頭の前内側にある翼突筋窩(下顎頸の部分)に停止する。咬筋は下顎角の外側面(咬筋粗面)、側頭筋は筋突起、内側翼突筋は下顎角の内側面(翼突筋粗面)にそれぞれ停止し、下顎頸には付着しない。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "咬筋は下顎角の外側面(咬筋粗面)に停止し、下顎頸ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "側頭筋は下顎骨の筋突起に停止し、下顎頸ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "外側翼突筋の下頭は、下顎頭の前方・内側にある翼突筋窩(下顎頸の部分)に停止する(上頭は関節包・関節円板にも一部付着する)。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内側翼突筋は下顎角の内側面(翼突筋粗面)に停止し、咬筋と対をなす形で下顎角を挟むが、下顎頸には付着しない。"
+     }
+    ],
+    "key_points": [
+     "咀嚼筋4つの停止部位:咬筋=下顎角外側面、側頭筋=筋突起、外側翼突筋=下顎頸(翼突筋窩)、内側翼突筋=下顎角内側面。外側翼突筋だけが下顎頭・下顎頸に直接作用し、開口や下顎の側方運動に関わる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外側翼突筋の停止部位",
+     "note": "外側翼突筋の下頭は翼突筋窩(下顎頸の前内側にあるくぼみ)に停止する。上頭は蝶形骨大翼から起こり、関節包・関節円板の一部にも停止するとされ、顎関節円板の位置異常(特に復位を伴わない円板前方転位)との関連が報告されている。",
+     "reference": "Wikipedia「Pterygoid fovea」/Radiopaedia「Lateral pterygoid muscle」https://en.wikipedia.org/wiki/Pterygoid_fovea"
+    },
+    {
+     "topic": "咀嚼筋4筋の機能的な対比",
+     "note": "咬筋・側頭筋・内側翼突筋は下顎を挙上して閉口させる「閉口筋」であるのに対し、外側翼突筋だけは下顎頭を関節結節前方へ引き出して開口の補助及び下顎の前方突出・側方運動に働く。4つの咀嚼筋のうち開口に関与できるのは外側翼突筋のみという機能的な対比が、本問の下顎頸(外側翼突筋)という解剖学的特徴と対応している。",
+     "reference": "USC Ostrow School of Dentistry「Muscles for protrusion」https://wiki.ostrowonline.usc.edu/en/muscles-for-protrusion"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pterygoid_fovea",
+     "title": "Pterygoid fovea(外側翼突筋下頭の停止部=下顎頸)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://wiki.ostrowonline.usc.edu/en/muscles-for-protrusion",
+     "title": "USC Ostrow「Muscles for protrusion」(外側翼突筋のみが開口・前方運動に関与)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／咀嚼筋"
+   ]
+  },
+  {
+   "no": 54,
+   "stem": "椎弓間を連結するのはどれか。",
+   "choices": [
+    "項靱帯",
+    "棘上靱帯",
+    "棘間靱帯",
+    "黄色靱帯"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "黄色靱帯(ligamentum flavum)は、隣接する椎骨の椎弓(椎弓板)どうしを連結する弾性線維に富んだ靱帯である。項靱帯・棘上靱帯は棘突起の先端を連結し、棘間靱帯は隣接する棘突起の間を連結するもので、いずれも椎弓間ではなく棘突起に関わる靱帯である。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "項靱帯は頸部における棘上靱帯の延長で、外後頭隆起から第7頸椎棘突起までの棘突起先端を連結する靱帯であり、椎弓間を連結するものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘上靱帯は第7頸椎から仙骨までの棘突起先端どうしを連結する靱帯であり、椎弓間ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "棘間靱帯は隣接する棘突起の間(棘突起どうし)を連結する靱帯であり、椎弓間を連結するものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "黄色靱帯は弾性線維に富み黄色を呈する靱帯で、隣接する椎骨の椎弓(椎弓板)間を連結し、脊柱管の後壁の一部を構成する。"
+     }
+    ],
+    "key_points": [
+     "脊柱の靱帯の連結部位の違い:黄色靱帯=椎弓(椎弓板)間、棘間靱帯=棘突起間、棘上靱帯・項靱帯=棘突起先端の連続(C7以下が棘上靱帯、それより上位頸部が項靱帯)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "黄色靱帯の構造",
+     "note": "黄色靱帯は弾性線維を多く含むため黄色を呈し、左右一対で隣接する椎弓間を連結する。C2付近からS1付近まで分布するとされ、脊柱管狭窄症などで肥厚・骨化が問題となる構造でもある。",
+     "reference": "Radiopaedia「Ligamentum flavum」https://radiopaedia.org/articles/ligamentum-flavum"
+    },
+    {
+     "topic": "黄色靱帯と硬膜外麻酔の抵抗消失法",
+     "note": "硬膜外麻酔では、穿刺針を棘間靱帯から黄色靱帯へと進める際にシリンジへの抵抗が強く感じられ、黄色靱帯を貫いて硬膜外腔に入った瞬間に抵抗が急に消失することを目印とする「抵抗消失法(loss of resistance法)」が用いられる。ただし黄色靱帯の正中部には生理的な裂隙(欠損)がみられることがあり、特に頸部ではこの指標が必ずしも信頼できないことが剖検研究で報告されている。",
+     "reference": "PMC「Loss of resistance and ligamentum flavum」https://pmc.ncbi.nlm.nih.gov/articles/PMC3324748/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/ligamentum-flavum",
+     "title": "Radiopaedia「Ligamentum flavum」(椎弓間を連結する黄色靱帯)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324748/",
+     "title": "PMC論文「黄色靱帯と硬膜外麻酔の抵抗消失法」",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脊柱の靱帯"
+   ]
+  },
+  {
+   "no": 55,
+   "stem": "矢印の部位に付く筋の支配神経はどれか。",
+   "choices": [
+    "長胸神経",
+    "胸背神経",
+    "肩甲上神経",
+    "肩甲下神経"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "別冊の写真は肩甲骨標本で、矢印は肩甲骨内側縁(脊柱縁)全体を指している。肩甲骨内側縁(前鋸筋面)には前鋸筋が付着し、前鋸筋は腕神経叢(C5〜C7)から出る長胸神経によって単独支配される。胸背神経は広背筋、肩甲上神経は棘上筋・棘下筋、肩甲下神経は肩甲下筋・大円筋を支配するため、いずれも肩甲骨内側縁に付着する筋の支配神経ではない。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "前鋸筋は肩甲骨内側縁(前鋸筋面)の全長に付着し、腕神経叢C5〜C7由来の長胸神経によって単独支配される。長胸神経の損傷は前鋸筋麻痺による翼状肩甲を生じる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "胸背神経は広背筋を支配する神経であり、肩甲骨内側縁に付着する前鋸筋の支配神経ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "肩甲上神経は棘上筋・棘下筋を支配する神経であり、肩甲骨内側縁に付着する前鋸筋の支配神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肩甲下神経は肩甲下筋・大円筋を支配する神経であり、肩甲骨内側縁に付着する前鋸筋の支配神経ではない。"
+     }
+    ],
+    "key_points": [
+     "肩甲骨内側縁(脊柱縁)の全長に付着するのは前鋸筋。前鋸筋は長胸神経(C5〜C7)の単独支配を受け、損傷すると翼状肩甲(winging scapula)を呈する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "長胸神経と翼状肩甲",
+     "note": "長胸神経は前鋸筋の筋膜上を下行し、腋窩リンパ節郭清などの手術で損傷されやすい神経として知られる。損傷により前鋸筋が麻痺すると、肩甲骨内側縁が体幹から浮き上がる翼状肩甲(medial winging)を呈する。",
+     "reference": "NCBI StatPearls「Anatomy, Thorax, Serratus Anterior Muscles」https://www.ncbi.nlm.nih.gov/books/NBK531457/"
+    },
+    {
+     "topic": "肩甲骨内側縁周囲の他の神経支配との対比",
+     "note": "肩甲骨内側縁の全長に付着する前鋸筋は長胸神経(C5〜C7)の単独支配を受けるのに対し、同じく肩甲骨(内側縁下部〜肩甲棘基部)に付着する菱形筋(大・小)は、腕神経叢の枝である肩甲背神経(主にC5)の支配を受ける。両神経とも腕神経叢の根(ルーツ)レベルから早期に分岐する純粋な運動神経である点が共通する。",
+     "reference": "Wikipedia「Dorsal scapular nerve」https://en.wikipedia.org/wiki/Dorsal_scapular_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK531457/",
+     "title": "NCBI StatPearls「Serratus Anterior Muscle」(長胸神経による単独支配・翼状肩甲)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_scapular_nerve",
+     "title": "Wikipedia「Dorsal scapular nerve」(菱形筋・肩甲挙筋を支配するC5由来の運動神経)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／肩甲骨周囲筋の支配神経"
+   ],
+   "intro": "写真(別冊No.1)を別に示す。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

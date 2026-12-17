@@ -1,0 +1,365 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 27,
+ "to": 31,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 27,
+   "stem": "大腿四頭筋肉離れが生じやすい肢位はどれか。",
+   "choices": [
+    "股関節屈曲位、膝関節屈曲位",
+    "股関節屈曲位、膝関節伸展位",
+    "股関節伸展位、膝関節屈曲位",
+    "股関節伸展位、膝関節伸展位"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "大腿四頭筋の中で肉離れを最も起こしやすい大腿直筋は、股関節と膝関節の両方をまたぐ二関節筋であり、股関節を伸展させながら同時に膝関節を屈曲させる肢位は筋が両関節で同時に引き伸ばされる最大伸張位にあたる。この肢位で素早い遠心性収縮(ブレーキ)が働くと肉離れが生じやすいため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "股関節屈曲・膝関節屈曲は大腿直筋が短縮する向きの肢位であり、筋が伸張される肢位ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節屈曲・膝関節伸展も大腿直筋にとっては短縮〜中間的な肢位で、最大伸張位ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "大腿直筋は股関節屈曲・膝関節伸展方向に働く二関節筋のため、逆方向の股関節伸展・膝関節屈曲肢位で筋全体が最大限に伸張される。この状態での急激な遠心性収縮(スプリントのキック動作などで膝の屈曲と股関節の伸展を制動する場面)で損傷が生じやすい。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "股関節伸展・膝関節伸展は大腿直筋にとって中間的な長さの肢位で、両関節同時の最大伸張位ではない。"
+     }
+    ],
+    "key_points": [
+     "大腿直筋は大腿四頭筋の中で唯一股関節もまたぐ二関節筋。そのため股関節伸展+膝関節屈曲という、他の広筋群(中間広筋・内側広筋・外側広筋)にはない「両関節同時伸張」の肢位で損傷リスクが高まる。",
+     "スプリントのスイング後期やキック動作で、大腿直筋が遠心性に強い力を発揮する瞬間に損傷しやすいという臨床像と対応している。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿直筋肉離れの発生機序",
+     "note": "大腿直筋は唯一の二関節筋(股関節屈曲・膝関節伸展作用)であり、スプリントやキック動作中に股関節伸展・膝関節屈曲方向への急激な遠心性収縮を強いられることで、近位腱移行部付近に損傷が生じやすい。",
+     "reference": "Radiopaedia「Rectus femoris muscle injury」https://radiopaedia.org/articles/rectus-femoris-muscle-injury"
+    },
+    {
+     "topic": "筋損傷の国際的な用語・分類(ミュンヘン・コンセンサス)",
+     "note": "肉離れなどの筋損傷については、従来「筋挫傷」「肉離れ」といった用語の使われ方が研究者・施設間でばらついていたため、2013年にスポーツ医学の専門家による国際会議(ミュンヘン・コンセンサス)が開催され、機能的障害(筋攣縮・筋痛など構造的な断裂を伴わないもの)と構造的損傷(部分断裂・完全断裂)に大別する統一的な用語・分類体系が提唱された。大腿直筋の肉離れもこの分類体系に基づいて重症度評価が行われる。",
+     "reference": "Mueller-Wohlfahrt et al. Terminology and classification of muscle injuries in sport: the Munich consensus statement. Br J Sports Med. 2013;47(6):342-350. https://bjsm.bmj.com/content/47/6/340.abstract"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/rectus-femoris-muscle-injury",
+     "title": "Radiopaedia「Rectus femoris muscle injury」(二関節筋としての受傷機転)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932115",
+     "title": "PMC論文(大腿四頭筋損傷のレビュー、遠心性収縮による受傷機転)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "軟部組織損傷論／大腿四頭筋肉離れ"
+   ]
+  },
+  {
+   "no": 28,
+   "stem": "膝関節内側側副靱帯損傷で正しいのはどれか。",
+   "choices": [
+    "非接触型損傷が多い。",
+    "膝部に内反力が強制されて生じる。",
+    "単独損傷では膝くずれ現象が著明である。",
+    "嵌頓症状があれば半月板損傷の合併を疑う。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "内側側副靱帯(MCL)損傷はスポーツなどで他者・他物との接触による外反(内反ではなく外反)強制で生じる接触型損傷が多く、単独損傷では前十字靱帯損傷のような明らかな膝くずれ(giving way)は目立たない。一方、ロッキング(嵌頓症状)は半月板損傷に特徴的な所見であり、MCL損傷にロッキングを伴う場合は半月板損傷の合併を疑う根拠になるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "MCL損傷の典型的な受傷機転は、他選手との接触等により膝の外側から力が加わる外反強制損傷(接触型)であることが多く、非接触型が多いとはいえない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "MCL損傷を生じさせる力は膝を外側に開かせる外反(valgus)力であり、内反力ではない。内反力は主に外側側副靱帯(LCL)損傷の機序。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "明らかな膝くずれ(giving way)は前十字靱帯(ACL)損傷に特徴的な不安定性所見で、MCL単独損傷ではここまで著明な膝くずれは目立たないことが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ロッキング(嵌頓症状)は半月板損傷、特にバケツ柄断裂のような大きな断裂で生じやすい所見。MCL損傷にロッキングを伴う場合は半月板損傷の合併を疑う根拠となる。"
+     }
+    ],
+    "key_points": [
+     "外反力→MCL損傷、内反力→LCL損傷、という対応を押さえる。",
+     "ロッキング(嵌頓)は半月板損傷のサイン。ACL・MCL・内側半月板の3つが同時に傷むO'Donoghueの三徴(unhappy triad)も合わせて覚えておくと関連問題に対応しやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "O'Donoghueの三徴(unhappy triad)",
+     "note": "外反力により前十字靱帯(ACL)・内側側副靱帯(MCL)・内側半月板が同時に損傷することがあり、これをO'Donoghueの三徴と呼ぶ。外反力はまずMCL、次いでACL、そして内側半月板の順で損傷させるとされる。",
+     "reference": "MSD Manuals Professional「Knee Sprains and Meniscal Injuries」https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries"
+    },
+    {
+     "topic": "MCL損傷の重症度分類(外反ストレステスト)",
+     "note": "内側側副靱帯損傷は、膝軽度屈曲位(約30°)での外反ストレステストにより関節裂隙の開大度で重症度を分類するのが一般的で、おおむねグレードI(開大なし、靱帯の圧痛のみ)、グレードII(部分断裂、5〜10mm程度の開大)、グレードIII(完全断裂、10mmを超える開大・エンドポイントの消失)に分けられる。完全伸展位でも開大がみられる場合は、MCL単独ではなく十字靱帯など他の支持機構の合併損傷を疑う。",
+     "reference": "AAPM&R「Medial and Lateral Collateral Ligament Injuries」https://now.aapmr.org/medial-and-lateral-collateral-ligament-injuries/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries",
+     "title": "MSD Manuals Professional「Knee Sprains and Meniscal Injuries」(外反力とMCL、ロッキングと半月板)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "靱帯損傷論／膝内側側副靱帯損傷"
+   ]
+  },
+  {
+   "no": 29,
+   "stem": "膝関節内側側副靱帯損傷の徒手検査法はどれか。",
+   "choices": [
+    "Nテスト",
+    "シモンズテスト",
+    "グラスピングテスト",
+    "アプライテスト"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "一般的な整形外科・理学療法の資料で確認できる限り、内側側副靱帯(MCL)の標準的な徒手検査は外反ストレステスト(バルガス・ストレステスト)であり、選択肢に挙がっている4つの検査名のうち、Nテスト(中島式N-テスト、前十字靱帯の回旋不安定性の検査)やアプライ(アプレー)テスト(半月板の検査)は一次資料で確認できたが、いずれもMCL損傷の検査として一般的に説明されているものではなかった。選択肢2・3についても一次資料を確認できなかった。正答として示されている4(アプライテスト)がMCL損傷の検査法であることを裏付ける一次資料を確認できなかったため、この設問は保留とする。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "Nテスト(中島式N-テスト、ジョルトテストとも呼ばれる)は前十字靱帯(ACL)欠損膝の回旋不安定性を評価する検査であり、MCLの検査ではないことが一次資料で確認できた。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "「シモンズテスト」という名称の検査について、MCLとの関連を示す一次資料を確認できなかった(アキレス腱断裂の診察で用いられるSimmonds-Thompsonテスト〔下腿三頭筋の握り込みテスト〕と同名の可能性があるが、MCL検査としての用法は確認できていない)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "「グラスピングテスト」という名称がMCL損傷の検査であることを示す一次資料を確認できなかった。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "正答として示されている内容だが、「アプライ(アプレー/Apley)テスト」は一次資料では膝半月板損傷の検査(腹臥位・膝90°屈曲での牽引・圧迫+回旋)として説明されており、MCL損傷の検査としての用法を一次資料で確認できなかった。"
+     }
+    ],
+    "key_points": [
+     "一般的な整形外科学で広く確認できるMCL損傷の標準検査は外反ストレステスト(バルガス・ストレステスト、30°屈曲位で外反force)であり、今回の選択肢には含まれていない。",
+     "この設問は、柔道整復学の教科書で使われている検査名の用法(アプライテスト=MCL検査という扱い)を確認できるまで保留とする。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "未確認事項(今後の課題)",
+     "note": "柔道整復学の教科書(各論)で「アプライテスト」がMCL損傷の徒手検査としてどのように定義・説明されているか確認が必要。一般整形外科学でのApley testは半月板検査であり、用語の使われ方が柔道整復学独自である可能性がある。",
+     "reference": null
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.physiotutors.com/ja/wiki/apleys-test/",
+     "title": "Physiotutors「Apley's Test」(半月板検査としての説明)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "hold",
+   "topic_tags": [
+    "靱帯損傷論／膝内側側副靱帯損傷の徒手検査"
+   ],
+   "trap": "アプライ(アプレー)テストは一般に膝半月板の検査として知られているため、「MCL検査である」とする今回の正答の根拠を安易に一般整形外科学の知識で裏付けようとしないこと。"
+  },
+  {
+   "no": 30,
+   "stem": "前十字靱帯損傷で正しいのはどれか。",
+   "choices": [
+    "非接触型は若年女性に多い。",
+    "急性期では関節水症による腫脹が著明である。",
+    "骨挫傷の結果生じる。",
+    "確定診断には単純エックス線写真が必要である。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "前十字靱帯(ACL)の非接触型損傷(ジャンプの着地や急な方向転換など、相手との接触を伴わない受傷)は、解剖学的・神経筋学的要因などから若年女性アスリートに多いことが広く報告されているため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "ACL非接触型損傷は、思春期以降の若年女性アスリートで男性よりも高頻度に発生することが複数の研究で示されている(ホルモン、顆間窩の形状、着地動作のパターンなど複合的な要因が指摘される)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ACL損傷の急性期にみられる腫脹は、関節水症(滑液の増加)ではなく関節内出血(血関節症/hemarthrosis)によるものが典型的で、受傷直後から急速に腫脹することが特徴。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "骨挫傷(bone bruise)はACL損傷の結果ではなく、受傷と同時に脛骨外側プラトーと大腿骨外顆に生じる随伴所見(受傷機転を反映する画像所見)であり、両者は結果と原因の関係ではなく同時に生じる損傷である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ACL損傷の確定診断は身体診察(ラックマンテスト等)とMRIが中心であり、単純エックス線写真は骨折の除外や骨挫傷の評価の補助にはなるが、靱帯そのものの確定診断には用いられない。"
+     }
+    ],
+    "key_points": [
+     "ACL非接触型損傷の高リスク群=若年女性アスリート、という疫学は頻出。",
+     "受傷直後の急速な腫脹は血関節症(関節内出血)が原因で、関節水症(滑液貯留、変性疾患などで緩徐に生じる)とは区別する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ACL非接触型損傷の性差",
+     "note": "前十字靱帯の非接触型損傷は、同じスポーツ内で比較した場合、女性アスリートが男性アスリートより高い発生率を示すことが疫学研究で繰り返し報告されている。要因として、ホルモン的要因、大腿骨顆間窩の形状、着地時の膝外反アライメント、神経筋制御パターンの違いなどが挙げられる。",
+     "reference": "StatPearls「Anterior Cruciate Ligament Knee Injuries」https://www.ncbi.nlm.nih.gov/books/NBK499848/"
+    },
+    {
+     "topic": "ACL非接触型損傷の予防(ニューロマスキュラートレーニング)",
+     "note": "ACL非接触型損傷のリスクが若年女性アスリートで高いことを踏まえ、着地動作やカッティング動作を改善するニューロマスキュラートレーニング(神経筋トレーニング)プログラムの導入が予防策として広く研究されている。メタ回帰分析では、年齢・トレーニングの用量(頻度・期間)・運動のバリエーション・言語的フィードバックの活用などがACL損傷リスク低減効果の大きさに関連する要因として示されている。",
+     "reference": "Sugimoto D et al. Critical components of neuromuscular training to reduce ACL injury risk in female athletes: meta-regression analysis. Br J Sports Med. 2016 https://pubmed.ncbi.nlm.nih.gov/27251898/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK499848/",
+     "title": "StatPearls「Anterior Cruciate Ligament Knee Injuries」(非接触型損傷の性差、血関節症)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "靱帯損傷論／前十字靱帯損傷"
+   ]
+  },
+  {
+   "no": 31,
+   "stem": "膝関節半月板損傷で正しいのはどれか。",
+   "choices": [
+    "外側半月板損傷が多い。",
+    "外側側副靱帯損傷を合併することが多い。",
+    "高齢者では円板状半月が背景にある。",
+    "膝関節屈曲時に下腿回旋が加わり発生する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "半月板損傷は、膝関節を屈曲させた状態で下腿が回旋する(ひねる)ことで半月板が大腿骨と脛骨の間に挟み込まれて生じる、という受傷機転が典型的であるため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "単独の半月板損傷としては、可動性が小さく大腿骨との適合性が低い内側半月板の方が外側半月板より損傷頻度が高いとされる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "半月板損傷が合併しやすい靱帯損傷は、外反力による内側側副靱帯(MCL)・前十字靱帯(ACL)損傷(O'Donoghueの三徴)であり、外側側副靱帯(LCL)損傷ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "円板状半月は先天的な半月板の形態異常で、小児〜若年者の外側半月板損傷の背景因子として知られる。高齢者の半月板損傷は、円板状半月よりも加齢による変性(変性断裂)が背景にあることが多い。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "半月板損傷の典型的な受傷機転は、膝関節を屈曲させた状態で下腿が回旋する動き(しゃがみ込みからの捻りなど)により、大腿骨と脛骨の間で半月板が挟まれて損傷するというもの。"
+     }
+    ],
+    "key_points": [
+     "半月板損傷の機序=膝屈曲位+下腿回旋(捻り)。",
+     "円板状半月=小児・若年の外側半月板損傷の背景。高齢者の半月板損傷=加齢による変性断裂が中心、と年代で原因を対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "半月板損傷の受傷機転と加齢性変化",
+     "note": "半月板損傷は、膝屈曲位での下腿回旋強制によって生じる外傷性のものと、加齢に伴う変性によって軽微な外力でも生じる変性断裂とに大別される。円板状半月(先天性の形態異常)は主に外側半月板にみられ、小児・若年者の損傷の背景因子となる。",
+     "reference": "MSD Manuals Professional「Knee Sprains and Meniscal Injuries」https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries"
+    },
+    {
+     "topic": "半月板の血流分布と治癒能力(ゾーン分類)",
+     "note": "半月板は外周部ほど血流が豊富で、辺縁部(red-redゾーン)・中間部(red-whiteゾーン)・内側部(white-whiteゾーン)に分けて治癒能力を評価する。血流の豊富な辺縁部の断裂は縫合により治癒が期待しやすい一方、無血行野にあたる内側部(white-whiteゾーン)の断裂は自然治癒・縫合治癒いずれも難しく、切除術の適応になりやすい。この血流分布の違いは、半月板損傷の治療方針(縫合か切除か)を左右する重要な要素である。",
+     "reference": "Zone-dependent vascularity and healing potential of the meniscus https://pmc.ncbi.nlm.nih.gov/articles/PMC8581462"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries",
+     "title": "MSD Manuals Professional「Knee Sprains and Meniscal Injuries」(受傷機転、変性断裂)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "半月板損傷論"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

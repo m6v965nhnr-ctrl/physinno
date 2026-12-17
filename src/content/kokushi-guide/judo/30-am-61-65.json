@@ -1,0 +1,384 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 61,
+ "to": 65,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 61,
+   "stem": "導管が口腔前庭に開口するのはどれか。",
+   "choices": [
+    "顎下腺",
+    "口蓋腺",
+    "耳下腺",
+    "舌下腺"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "耳下腺の導管(耳下腺管、ステノン管)は咬筋表面を通り頬筋を貫いて、上顎第二大臼歯に相対する頬粘膜(口腔前庭)に開口する。これに対し顎下腺管(ワルトン管)・舌下腺の大舌下腺管はいずれも舌下小丘に開口し、固有口腔(歯列より内側)に該当する。口蓋腺は口蓋粘膜に多数の小さな導管で直接開口する小唾液腺である。よって口腔前庭に開口するのは耳下腺(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "顎下腺管(ワルトン管)は舌下小丘に開口し、固有口腔に属する(口腔前庭ではない)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "口蓋腺は口蓋粘膜に直接開口する小唾液腺であり、口腔前庭ではなく固有口腔(口蓋)に属する。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "耳下腺管(ステノン管)は頬筋を貫いて上顎第二大臼歯に相対する頬粘膜、すなわち口腔前庭に開口する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "舌下腺の大舌下腺管は顎下腺管とともに舌下小丘に開口し、固有口腔に属する(口腔前庭ではない)。"
+     }
+    ],
+    "key_points": [
+     "口腔は歯列を境に口腔前庭(唇・頬と歯列の間)と固有口腔に分けられる。大唾液腺のうち耳下腺の導管だけが頬粘膜(口腔前庭)に開口し、顎下腺・舌下腺の導管は舌下小丘(固有口腔)に開口する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "耳下腺管の走行",
+     "note": "耳下腺管は腺の前縁から出て咬筋の表面を前方に走り、頬筋を貫いて口腔前庭の頬粘膜(上顎第二大臼歯の高さ)にある耳下腺乳頭に開口する。",
+     "reference": "Kenhub「Parotid duct」 https://www.kenhub.com/en/library/anatomy/parotid-duct"
+    },
+    {
+     "topic": "顔面神経による耳下腺の区分",
+     "note": "顔面神経(本幹)は茎乳突孔を出たのち耳下腺の実質内を貫いて走行し、その位置を境に耳下腺を浅葉(腺実質の約2/3を占める)と深葉に分ける。これは明確な組織学的境界ではなく外科的な便宜上の区分であり、耳下腺腫瘍の手術では顔面神経の温存が最大の課題となる。",
+     "reference": "StatPearls「Parotid Gland Anatomy」https://www.statpearls.com/point-of-care/73061"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/parotid-duct",
+     "title": "Kenhub「Parotid duct」(口腔前庭・第二大臼歯部への開口)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.statpearls.com/point-of-care/73061",
+     "title": "StatPearls「Parotid Gland Anatomy」(顔面神経による浅葉・深葉の区分)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／唾液腺"
+   ]
+  },
+  {
+   "no": 62,
+   "stem": "十二指腸で胆汁が分泌されるのはどこか。",
+   "choices": [
+    "上部",
+    "下行部",
+    "水平部",
+    "上行部"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "十二指腸下行部の後内側壁には大十二指腸乳頭(ファーター乳頭)があり、総胆管と主膵管が合流して開口する(オッディ括約筋がこの開口を取り囲み分泌を調節する)。したがって胆汁(および膵液)が十二指腸内腔に分泌されるのは下行部である。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "十二指腸上部(球部)には胆汁・膵液の開口部はない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "十二指腸下行部の大十二指腸乳頭(ファーター乳頭)に総胆管・主膵管が開口し、胆汁・膵液が分泌される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "十二指腸水平部には胆汁・膵液の開口部はない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "十二指腸上行部には胆汁・膵液の開口部はない。"
+     }
+    ],
+    "key_points": [
+     "大十二指腸乳頭(ファーター乳頭)は十二指腸下行部にあり、総胆管と主膵管が合流して開口する。約2cm口側には副膵管が開口する小十二指腸乳頭がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ファーター乳頭とオッディ括約筋",
+     "note": "総胆管と主膵管は多くの場合合流して膨大部(ファーター膨大部)を形成し、オッディ括約筋に囲まれて大十二指腸乳頭から十二指腸下行部に開口する。",
+     "reference": "Radiopaedia「Ampulla of Vater」 https://radiopaedia.org/articles/ampulla-of-vater-1"
+    },
+    {
+     "topic": "小十二指腸乳頭と副膵管",
+     "note": "大十二指腸乳頭(ファーター乳頭)のやや口側(近位、約2cm上方)には小十二指腸乳頭があり、副膵管(サントリーニ管)が単独で開口する。副膵管と主膵管との交通の有無には個人差があり、ファーター乳頭部にできる腫瘍(乳頭部癌)は胆道と膵管の両方の通路をふさぐため、閉塞性黄疸と膵炎症状をあわせて来しうる。",
+     "reference": "Wikipedia「Minor duodenal papilla」https://en.wikipedia.org/wiki/Minor_duodenal_papilla"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/ampulla-of-vater-1",
+     "title": "Radiopaedia「Ampulla of Vater」(十二指腸下行部への開口)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Minor_duodenal_papilla",
+     "title": "Wikipedia「Minor duodenal papilla」(副膵管の開口部、大十二指腸乳頭の2cm近位)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／十二指腸"
+   ]
+  },
+  {
+   "no": 63,
+   "stem": "喉頭で複数あるのはどれか。",
+   "choices": [
+    "甲状軟骨",
+    "喉頭蓋軟骨",
+    "披裂軟骨",
+    "輪状軟骨"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "喉頭軟骨は、正中に1個ずつある不対の軟骨(甲状軟骨・輪状軟骨・喉頭蓋軟骨)と、左右に対をなす軟骨(披裂軟骨・小角軟骨・楔状軟骨)に分けられる。選択肢の中で対をなし複数存在するのは披裂軟骨であり、声帯の運動(内転・外転、緊張の調節)に重要な役割を果たす。よって正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "甲状軟骨は正中に1個のみ存在する不対の軟骨である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "喉頭蓋軟骨は正中に1個のみ存在する不対の軟骨である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "披裂軟骨は輪状軟骨板の上に左右一対で存在する軟骨であり、声帯靱帯の後端が付着し声帯の運動に関与する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "輪状軟骨は正中に1個のみ存在する不対の軟骨である。"
+     }
+    ],
+    "key_points": [
+     "喉頭の9個の軟骨:不対(1個ずつ)=甲状軟骨・輪状軟骨・喉頭蓋軟骨、対(左右2個ずつ)=披裂軟骨・小角軟骨・楔状軟骨。披裂軟骨は声帯運動の要となる軟骨である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "喉頭軟骨の構成",
+     "note": "喉頭軟骨は計9個(不対3個+対3対)からなる。対をなす披裂軟骨・小角軟骨・楔状軟骨のうち、披裂軟骨が最も重要で声帯靱帯・声帯筋の付着部となり声門の開閉・声帯の緊張調節に関わる。",
+     "reference": "TeachMeAnatomy「The Laryngeal Cartilages」 https://teachmeanatomy.info/neck/viscera/larynx/laryngealcartilages/"
+    },
+    {
+     "topic": "披裂軟骨の2つの突起",
+     "note": "披裂軟骨の底部の前角は声帯突起(vocal process)と呼ばれ、声帯靱帯が付着し声帯の内側縁を支える。外側角は筋突起(muscular process)と呼ばれ、後方に後輪状披裂筋、前方に外側輪状披裂筋が付着し、この2筋の収縮方向の違いにより披裂軟骨が回旋・傾斜して声門の開大・狭小が生じる。",
+     "reference": "Wikipedia「Muscular process of arytenoid cartilage」https://en.wikipedia.org/wiki/Muscular_process_of_arytenoid_cartilage"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://teachmeanatomy.info/neck/viscera/larynx/laryngealcartilages/",
+     "title": "TeachMeAnatomy「The Laryngeal Cartilages」(不対3個・対3対)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Muscular_process_of_arytenoid_cartilage",
+     "title": "Wikipedia「Muscular process of arytenoid cartilage」(声帯突起・筋突起の機能)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／喉頭軟骨"
+   ]
+  },
+  {
+   "no": 64,
+   "stem": "気管が左右の気管支に分岐するのはどこか。",
+   "choices": [
+    "第1〜2胸椎位",
+    "第4〜5胸椎位",
+    "第7〜8胸椎位",
+    "第10〜11胸椎位"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "気管は、体表の指標である胸骨角(第2肋軟骨付着部の高さ)とほぼ同じ高さ、脊柱では第4〜5胸椎の高さで左右の主気管支に分岐する(この分岐部を気管分岐部・気管隆起という)。呼吸相により1〜2椎体分前後することがあるが、基準となる高さは第4〜5胸椎位である。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "第1〜2胸椎位は気管の起始部(輪状軟骨の下端、第6頸椎の高さ)に近い高さであり、気管分岐部ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "気管分岐部(気管隆起)は胸骨角の高さ、脊柱では第4〜5胸椎位にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第7〜8胸椎位は気管分岐部より下方であり、食道裂孔(第10胸椎)よりは上だが気管分岐部の高さではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "第10〜11胸椎位は食道裂孔(横隔膜を貫く高さ、第10胸椎)に近い高さであり、気管分岐部ではない。"
+     }
+    ],
+    "key_points": [
+     "気管分岐部(気管隆起)は胸骨角の高さ=第4〜5胸椎位にある。体表指標(胸骨角)と脊柱レベルの対応を押さえておく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸骨角と臓器の高さの対応",
+     "note": "胸骨角(第2肋軟骨)の高さは、気管分岐部・大動脈弓の起始/終止・上大静脈への奇静脈の合流等、複数の重要な解剖学的指標と一致する体表指標として知られる。",
+     "reference": "Radiopaedia「Carina」 https://radiopaedia.org/articles/carina"
+    },
+    {
+     "topic": "右主気管支への異物迷入・誤挿管のしやすさ",
+     "note": "右主気管支は左主気管支より太く短く、気管からの分岐角度がより垂直に近い(気管の走行の延長線に近い)。このため誤嚥された異物や、挿入が深すぎた気管チューブは左よりも右主気管支に入りやすい(特に成人で顕著な右側優位の傾向が報告されている)。",
+     "reference": "Wikipedia「Foreign body aspiration」https://en.wikipedia.org/wiki/Foreign_body_aspiration"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/carina",
+     "title": "Radiopaedia「Carina」(胸骨角・第4〜5胸椎位)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Foreign_body_aspiration",
+     "title": "Wikipedia「Foreign body aspiration」(右主気管支の解剖学的な迷入しやすさ)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／気管・気管支"
+   ]
+  },
+  {
+   "no": 65,
+   "stem": "腎臓を包む最内側の膜はどれか。",
+   "choices": [
+    "腹膜",
+    "腎筋膜",
+    "脂肪被膜",
+    "線維被膜"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "腎臓は、内側から外側に向かって、線維被膜(腎実質に直接密着する強靱な結合組織性の膜)→脂肪被膜(腎周囲脂肪)→腎筋膜(Gerota筋膜、脂肪被膜を包む)→傍腎脂肪(腎筋膜の外側)の順に包まれる。腹膜は腎臓の前面のみを覆う(腎臓は後腹膜器官)。したがって最内側の膜は線維被膜である。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "腹膜は腎臓の前面のみを覆っており(腎臓は後腹膜器官)、腎臓を直接包む最内側の膜ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腎筋膜(Gerota筋膜)は脂肪被膜のさらに外側を包む膜であり、最内側ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "脂肪被膜は線維被膜の外側を取り巻く脂肪組織であり、最内側ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "線維被膜は腎実質の表面に直接密着する強靱な結合組織性の膜で、腎臓を包む最も内側の層である。"
+     }
+    ],
+    "key_points": [
+     "腎臓の被膜は内側から線維被膜→脂肪被膜→腎筋膜(Gerota筋膜)→傍腎脂肪の順。腹膜は前面のみを覆う後腹膜器官であることに注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "腎臓の被膜構造",
+     "note": "線維被膜は腎実質の膨張(急性腎盂腎炎等での腫大)を制限する役割を持つとされる。脂肪被膜・腎筋膜は腎臓を外傷から保護し、位置を固定する役割を持つ。",
+     "reference": "Cleveland Clinic「Gerota's Fascia」 https://my.clevelandclinic.org/health/body/23554-gerotas-fascia"
+    },
+    {
+     "topic": "副腎と腎筋膜の関係",
+     "note": "副腎は腎臓と共通の腎筋膜(Gerota筋膜)に包まれるが、副腎自体は線維性の被膜と薄い隔壁によって腎臓とは別の区画(副腎腔)に分けられている。このため腎摘出術では、腫瘍の同側への浸潤・転移が少ない場合に副腎を温存する副腎温存腎摘除術が広く行われている。",
+     "reference": "PMC論文「Adrenal-sparing nephrectomy」https://pmc.ncbi.nlm.nih.gov/articles/PMC4062894"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://my.clevelandclinic.org/health/body/23554-gerotas-fascia",
+     "title": "Cleveland Clinic「Gerota's Fascia」(腎臓の被膜の層構造)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4062894",
+     "title": "PMC論文「副腎温存腎摘除術」(腎筋膜内での副腎の区画)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／腎臓の被膜"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

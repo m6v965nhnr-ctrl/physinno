@@ -1,0 +1,379 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "pm",
+ "from": 169,
+ "to": 173,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 169,
+   "stem": "疾患と症状の組合せで正しいのはどれか。",
+   "choices": [
+    "ベーチェット(Behçet)病 ─── 筋痛",
+    "関節リウマチ ─── 外陰部潰瘍",
+    "多発性筋炎 ─── 皮膚硬化",
+    "強皮症 ─── 嚥下障害"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "強皮症(全身性強皮症)では食道平滑筋の線維化・運動異常により食道蠕動が低下し、嚥下障害が高頻度にみられる内臓病変として知られている。ベーチェット病の主症状は口腔内アフタ性潰瘍・外陰部潰瘍・眼病変・皮膚病変であり筋痛は主要症状ではなく、外陰部潰瘍はベーチェット病に特徴的で関節リウマチの症状ではなく、皮膚硬化は強皮症の特徴であって多発性筋炎(筋力低下・筋痛が主体で皮膚病変を伴わない)の症状ではない。したがって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ベーチェット病の主要症状は口腔内アフタ性潰瘍・外陰部潰瘍・眼病変(ぶどう膜炎)・皮膚病変であり、関節痛・関節炎はみられることがあるが、筋痛は本症を特徴づける主要症状として位置づけられていない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外陰部潰瘍はベーチェット病に特徴的な症状であり、関節リウマチの症状ではない(関節リウマチの関節外症状はリウマトイド結節・血管炎など)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "皮膚硬化は強皮症に特徴的な症状であり、多発性筋炎は主に筋力低下・筋痛を主体とし、皮膚病変を伴わない点で皮膚筋炎と区別される(皮膚硬化は多発性筋炎の症状ではない)。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "強皮症では消化管(特に食道)の線維化・運動異常が高頻度にみられ、食道蠕動低下による嚥下障害は強皮症の内臓病変として代表的な症状である。"
+     }
+    ],
+    "key_points": [
+     "ベーチェット病=口腔内アフタ性潰瘍・外陰部潰瘍・眼病変・皮膚病変(4主症状)、という組合せを軸に覚える。",
+     "強皮症=皮膚硬化+消化管病変(食道蠕動低下による嚥下障害)。多発性筋炎は皮膚病変を伴わない筋力低下・筋痛が主体で、皮膚病変を伴う皮膚筋炎と対比して整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "強皮症の消化管病変",
+     "note": "全身性強皮症では食道を中心に消化管平滑筋の線維化・運動障害が生じ、食道蠕動低下による嚥下障害や逆流性食道炎が高頻度にみられる。全身性強皮症の内臓病変の中でも消化管病変は最も頻度が高いとされる。",
+     "reference": "MSD Manuals Professional「Systemic Sclerosis」https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/systemic-sclerosis"
+    },
+    {
+     "topic": "ベーチェット病の主要症状",
+     "note": "ベーチェット病は、再発性の口腔内アフタ性潰瘍を必須症状とし、外陰部潰瘍・眼病変(ぶどう膜炎)・皮膚病変(結節性紅斑様皮疹など)のうち2つ以上を伴うことで診断される。関節炎・関節痛を伴うことはあるが、筋痛は主要症状に含まれない。",
+     "reference": "Wikipedia「Behçet's disease」https://en.wikipedia.org/wiki/Beh%C3%A7et%27s_disease"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/systemic-sclerosis",
+     "title": "MSD Manuals Professional「Systemic Sclerosis」(食道蠕動低下による嚥下障害)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/polymyositis-and-dermatomyositis",
+     "title": "MSD Manuals Professional「Polymyositis and Dermatomyositis」(多発性筋炎は皮膚病変を伴わない)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beh%C3%A7et%27s_disease",
+     "title": "Wikipedia「Behçet's disease」(4主症状、筋痛は主要症状でない)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "リウマチ膠原病学／膠原病の症状"
+   ],
+   "trap": "多発性筋炎と皮膚筋炎を混同しないこと。皮膚病変(ヘリオトロープ疹、ゴットロン徴候など)を伴うのは皮膚筋炎であり、多発性筋炎は原則として皮膚病変を伴わない。"
+  },
+  {
+   "no": 170,
+   "stem": "尿路結石で最も多いのはどれか。",
+   "choices": [
+    "アンモニウム結石",
+    "カルシウム結石",
+    "シスチン結石",
+    "尿酸結石"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "尿路結石(腎・尿管結石)の組成として最も頻度が高いのはカルシウム結石(シュウ酸カルシウム・リン酸カルシウムを主体とする)であり、全体の約8割以上を占める。したがって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アンモニウム結石(リン酸マグネシウムアンモニウム結石、いわゆるストルバイト結石)は尿路感染症に関連して生じるが、頻度はカルシウム結石より低い。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "カルシウム結石(シュウ酸カルシウム・リン酸カルシウム)は尿路結石の中で最も頻度が高く、全体の約8割以上を占める。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "シスチン結石は遺伝性のシスチン尿症に関連する結石で、頻度は低い(全体の数%程度)。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "尿酸結石は高尿酸血症・痛風などに関連して生じるが、カルシウム結石に比べると頻度は低い。"
+     }
+    ],
+    "key_points": [
+     "尿路結石の組成別頻度=カルシウム結石(最多、約8割以上)>尿酸結石・ストルバイト(感染)結石>シスチン結石、という序列を押さえる。",
+     "ストルバイト(リン酸マグネシウムアンモニウム)結石は尿路感染症と関連が深い、という点も合わせて覚えておく。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "尿路結石の組成別頻度",
+     "note": "尿路結石(腎結石・尿管結石)の組成は、カルシウム結石(シュウ酸カルシウム・リン酸カルシウム)が約85%と最も多く、次いでストルバイト(リン酸マグネシウムアンモニウム)結石が約5〜15%、尿酸結石が約5〜10%、シスチン結石が約1〜2%とされる。",
+     "reference": "MSD Manuals Professional「Urinary Calculi」https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    },
+    {
+     "topic": "感染結石(ストルバイト結石)",
+     "note": "尿路結石のうちストルバイト(リン酸マグネシウムアンモニウム)結石は約5〜15%を占め、ウレアーゼ産生菌による尿のアルカリ化を背景に形成される感染結石である点で、カルシウム結石など他の結石と成因が異なる。",
+     "reference": "MSDマニュアル プロフェッショナル版「尿路結石の成分」https://www.msdmanuals.com/ja-jp/professional/multimedia/table/尿路結石の成分"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi",
+     "title": "MSD Manuals Professional「Urinary Calculi」(結石組成別の頻度)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "泌尿器科学／尿路結石"
+   ]
+  },
+  {
+   "no": 171,
+   "stem": "パーキンソン(Parkinson)病に特徴的なのはどれか。",
+   "choices": [
+    "安静時振戦",
+    "姿勢時振戦",
+    "睡眠時振戦",
+    "動作時振戦"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "パーキンソン病の振戦は、安静にしている時に最も目立ち、随意運動を行うと軽減し、睡眠中には消失するという特徴を持つ安静時振戦であり、パーキンソン病を特徴づける中核症状(四大徴候)の一つである。したがって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "パーキンソン病の振戦は、安静時に最も強く現れ、運動により軽減し、睡眠中には消失するという特徴を持つ安静時振戦であり、本疾患の中核的な症状である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "姿勢時振戦(一定の姿勢保持時に目立つ振戦)は本態性振戦に特徴的な振戦のタイプであり、パーキンソン病の安静時振戦とは性質が異なる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "パーキンソン病の振戦は睡眠中には消失するとされ、「睡眠時振戦」という病態はパーキンソン病の特徴ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "動作時振戦(運動時に増強する振戦)は小脳性運動失調などでみられる企図振戦に近く、パーキンソン病の振戦(安静時に目立ち運動で軽減する)とは逆の特徴を持つ。"
+     }
+    ],
+    "key_points": [
+     "パーキンソン病の四大徴候=安静時振戦・筋強剛(固縮)・無動(寡動)・姿勢反射障害、をセットで覚える。",
+     "振戦の種類と代表疾患=安静時振戦→パーキンソン病、姿勢時振戦→本態性振戦、企図振戦(動作時に増強)→小脳性運動失調、という対応で整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "パーキンソン病の安静時振戦",
+     "note": "パーキンソン病の振戦は、安静時に最大となり、随意運動の開始とともに軽減し、睡眠中には消失するという特徴を持つ。筋強剛・無動・姿勢反射障害とあわせてパーキンソン病の四大徴候とされる。",
+     "reference": "MSD Manuals Professional「Parkinson Disease」https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease"
+    },
+    {
+     "topic": "パーキンソン病の重症度分類と非運動症状",
+     "note": "パーキンソン病はホーン・ヤール重症度分類で運動症状の進行度を評価するが、近年は意欲低下・認知機能障害・幻覚などの精神症状や、睡眠障害・自律神経障害・嗅覚低下・痛みといった非運動症状も重視され、「パーキンソン病複合病態」として捉える考え方が提唱されている。",
+     "reference": "日本神経学会「パーキンソン病診療ガイドライン2018」https://www.neurology-jp.org/guidelinem/pdgl/parkinson_2018_07.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+     "title": "MSD Manuals Professional「Parkinson Disease」(安静時振戦が中核症状)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "神経内科学／パーキンソン病"
+   ]
+  },
+  {
+   "no": 172,
+   "stem": "考えられるのはどれか。",
+   "choices": [
+    "うつ病",
+    "心不全",
+    "橋本病",
+    "バセドウ(Basedow)病"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "意欲低下、皮膚乾燥、便秘、寒がり(寒冷不耐性)、徐脈、指圧痕の残らない浮腫(粘液水腫)、前頸部腫脹(甲状腺腫)という症候の組合せは、甲状腺機能低下症に一致する。甲状腺機能低下症の原因として最も頻度が高いのは橋本病(慢性甲状腺炎)であり、前頸部腫脹(甲状腺腫)を伴う点も矛盾しないため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "うつ病でも意欲低下はみられうるが、皮膚乾燥・便秘・寒がり・徐脈・粘液水腫・甲状腺腫といった身体所見は説明できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "心不全による浮腫は、重力の影響を受ける下腿に生じやすいが、圧迫により圧痕が残る(pitting edema)のが典型的であり、本症例の指圧痕の残らない浮腫(非圧痕性浮腫)とは性質が異なる。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "橋本病(慢性甲状腺炎)は甲状腺機能低下症の最も頻度の高い原因であり、意欲低下・皮膚乾燥・便秘・寒がり・徐脈・粘液水腫(非圧痕性浮腫)・甲状腺腫という本症例の所見をすべて矛盾なく説明できる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バセドウ病は甲状腺機能亢進症であり、頻脈・体重減少・暑がり(暑熱不耐性)・発汗増加など本症例とは逆の症候を呈する。"
+     }
+    ],
+    "key_points": [
+     "甲状腺機能低下症の症候=意欲低下・皮膚乾燥・便秘・寒がり・徐脈・非圧痕性浮腫(粘液水腫)、という組合せをセットで覚える。",
+     "甲状腺機能低下症(橋本病)と甲状腺機能亢進症(バセドウ病)は、徐脈/頻脈、寒がり/暑がり、便秘/下痢など症候が対照的である点を対比して整理する。",
+     "心不全による浮腫は圧痕性(pitting)であるのに対し、甲状腺機能低下症による浮腫は非圧痕性(non-pitting)である、という鑑別点を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "甲状腺機能低下症(橋本病)の症候",
+     "note": "甲状腺機能低下症は、倦怠感・意欲低下・抑うつ気分、皮膚乾燥、便秘、寒冷不耐性、徐脈、粘液水腫(ヒアルロン酸などの沈着による非圧痕性浮腫)などを特徴とする。橋本病(慢性甲状腺炎)は甲状腺機能低下症の最も頻度の高い原因であり、甲状腺腫を伴うことが多い。",
+     "reference": "MSD Manuals Professional「Hypothyroidism」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism"
+    },
+    {
+     "topic": "橋本病とバセドウ病の自己抗体の違い",
+     "note": "抗TPO抗体(抗甲状腺ペルオキシダーゼ抗体)は橋本病でほぼ100%、バセドウ病でも高率に陽性となるため単独では両者を鑑別できない。バセドウ病に特異的なのはTSH受容体に対する自己抗体(TRAb/TSAb)であり、これが甲状腺を刺激することで甲状腺機能亢進を来す。",
+     "reference": "日本赤十字社 学術機関リポジトリ「甲状腺疾患の臨床」https://redcross.repo.nii.ac.jp/record/7486/files/04%E7%94%B2%E7%8A%B6%E8%85%BA%E7%96%BE%E6%82%A3%E3%81%AE%E8%87%A8%E5%BA%8A.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism",
+     "title": "MSD Manuals Professional「Hypothyroidism」(甲状腺機能低下症の症候、橋本病が最多原因)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "内分泌代謝学／甲状腺機能低下症(橋本病)"
+   ],
+   "intro": "40歳の女性。頸椎捻挫の施術中に前頸部の腫れに気が付いた。本人から話を聞いたところ、半年ほど前から仕事をする気力がなくなり、3か月ほど前から皮膚の乾燥と便秘が続いており、寒がりになっているとのことであった。脈拍は46/分・整。下腿前面に指圧痕の残らない浮腫がみられる。",
+   "trap": "前頸部の腫れから甲状腺機能亢進症(バセドウ病)を連想しやすいが、徐脈・寒がり・便秘・非圧痕性浮腫という症候は機能低下症(橋本病)に合致する。甲状腺腫自体は機能低下・機能亢進のどちらでも生じうる点に注意する。"
+  },
+  {
+   "no": 173,
+   "stem": "この患者でみられるのはどれか。",
+   "choices": [
+    "振戦",
+    "反復運動での症状の増悪",
+    "ロンベルグ徴候",
+    "バビンスキー反射"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "夕方に増悪する眼瞼下垂、疲労時の複視、咀嚼を続けると顎が疲れて動かなくなるという経過は、神経筋接合部の伝達障害により筋力が易疲労性に低下する重症筋無力症に典型的である。重症筋無力症では、同じ筋を繰り返し使う(反復運動を行う)ことで症状が増悪するという特徴があり、感覚障害や錐体路徴候は本来伴わないため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "振戦は錐体外路系の異常(パーキンソン病など)でみられる不随意運動であり、神経筋接合部の伝達障害を本態とする重症筋無力症の所見ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "重症筋無力症は神経筋接合部でのアセチルコリン伝達障害により、同じ筋を反復して使用する(あるいは一日の後半など)と筋力低下・易疲労性が増悪するという特徴的な所見(易疲労性)を示す。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ロンベルグ徴候(閉眼により立位バランスが崩れる)は深部感覚(固有感覚)の障害でみられる所見であり、重症筋無力症では感覚障害を伴わないため陰性である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "バビンスキー反射は錐体路障害でみられる病的反射であり、神経筋接合部の障害である重症筋無力症ではみられない。"
+     }
+    ],
+    "key_points": [
+     "重症筋無力症の中核症状=眼瞼下垂・複視(眼症状)、咀嚼筋疲労、反復運動・時間経過(夕方)による症状増悪(易疲労性)、という組合せを押さえる。",
+     "重症筋無力症は神経筋接合部の障害であり、感覚障害(ロンベルグ徴候)や錐体路徴候(バビンスキー反射)、不随意運動(振戦)を伴わない点が鑑別のポイントになる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "重症筋無力症の易疲労性",
+     "note": "重症筋無力症は、神経筋接合部のアセチルコリン受容体に対する自己抗体などにより神経筋伝達が障害される疾患で、眼瞼下垂・複視などの眼症状から始まることが多く、同一筋の反復使用や一日の活動の後半で症状が増悪する易疲労性を特徴とする。感覚系や腱反射、錐体路徴候は正常である。",
+     "reference": "MSD Manuals Professional「Myasthenia Gravis」https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis"
+    },
+    {
+     "topic": "重症筋無力症の自己抗体と胸腺異常",
+     "note": "重症筋無力症患者の約85%で血清中の抗アセチルコリン受容体(AChR)抗体が陽性となり、これが神経筋接合部の伝達障害を引き起こす主な自己抗体とされる。また胸腺腫や胸腺過形成などの胸腺異常を合併することが知られ、抗AChR抗体陽性例や胸腺腫合併例では拡大胸腺全摘術が治療選択肢となる。",
+     "reference": "厚生労働省 難病情報「重症筋無力症」https://www.mhlw.go.jp/content/10905000/001173447.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+     "title": "MSD Manuals Professional「Myasthenia Gravis」(易疲労性、感覚・腱反射は正常)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "神経内科学／重症筋無力症"
+   ],
+   "intro": "28歳の女性。3か月前から夕方になると瞼が重く、開けづらく感じた。1か月前から疲れると物が二重に見えるようになった。硬いものを噛んでいると顎が疲れて動かなくなるので、休みながら食事をしている。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gogo.pdf"
+ ]
+}

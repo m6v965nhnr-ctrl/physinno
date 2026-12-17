@@ -1,0 +1,389 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 72,
+ "to": 76,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 72,
+   "stem": "大脳皮質と機能局在の組合せで正しいのはどれか。",
+   "choices": [
+    "運動野 ── 前頭葉",
+    "視覚野 ── 頭頂葉",
+    "体性感覚野 ── 側頭葉",
+    "感覚性言語野 ── 後頭葉"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "一次運動野(運動野)は前頭葉の中心前回に位置するため、組合せとして正しいのは1。視覚野は頭頂葉ではなく後頭葉、体性感覚野は側頭葉ではなく頭頂葉の中心後回、感覚性言語野(ウェルニッケ野)は後頭葉ではなく側頭葉に位置するため、2〜4はいずれも誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "一次運動野は前頭葉の中心前回(中心溝の前方)に位置し、身体の反対側の随意運動を支配する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "視覚野(一次視覚野)は後頭葉に位置し、頭頂葉ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "体性感覚野(一次体性感覚野)は頭頂葉の中心後回(中心溝の後方)に位置し、側頭葉ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "感覚性言語野(ウェルニッケ野)は側頭葉(多くは優位半球)に位置し、後頭葉ではない。"
+     }
+    ],
+    "key_points": [
+     "中心溝を境に、前方(前頭葉)が運動野、後方(頭頂葉)が体性感覚野という位置関係を押さえる。",
+     "視覚野=後頭葉、感覚性言語野(ウェルニッケ野)=側頭葉、運動性言語野(ブローカ野)=前頭葉、という各野と脳葉の対応を整理して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大脳皮質の機能局在のまとめ",
+     "note": "運動野(中心前回・前頭葉)と体性感覚野(中心後回・頭頂葉)は中心溝を挟んで隣接する。視覚野は後頭葉、聴覚野・感覚性言語野(ウェルニッケ野)は側頭葉、運動性言語野(ブローカ野)は前頭葉(多くは優位半球の下前頭回)に位置する。",
+     "reference": "Kenhub「Precentral gyrus」https://www.kenhub.com/en/library/anatomy/precentral-gyrus"
+    },
+    {
+     "topic": "ブローカ野・ウェルニッケ野の障害と失語症の対比",
+     "note": "運動性言語野(ブローカ野、前頭葉下前頭回)の障害では、理解は比較的保たれるが発語が非流暢・努力性となる運動性(ブローカ)失語を来す。一方、感覚性言語野(ウェルニッケ野、側頭葉上側頭回後部)の障害では、発語は流暢だが言語理解が障害され錯語を伴う感覚性(ウェルニッケ)失語を来す。両者は病巣部位だけでなく、流暢性と理解の障害パターンの違いによっても鑑別される。",
+     "reference": "MSDマニュアル「失語症」https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/precentral-gyrus",
+     "title": "Kenhub「Precentral gyrus」(一次運動野の位置)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/45277",
+     "title": "Radiopaedia「Precentral gyrus」(運動野=前頭葉)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／大脳皮質の機能局在"
+   ]
+  },
+  {
+   "no": 73,
+   "stem": "中脳の背側面から出るのはどれか。",
+   "choices": [
+    "動眼神経",
+    "滑車神経",
+    "三叉神経",
+    "外転神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "滑車神経(第IV脳神経)は、12対の脳神経の中で唯一、脳幹の背側面(下丘のすぐ下方)から出る神経であるため、正答は2。動眼神経は中脳の腹側(脚間窩)、三叉神経は橋の腹側、外転神経は橋延髄境界の腹側から出る。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "動眼神経(第III脳神経)は中脳から出るが、その出口は腹側面の脚間窩であり、背側面ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "滑車神経(第IV脳神経)は、中脳の下丘のすぐ下方の背側面から出る、12対の脳神経の中で唯一背側から出る神経である。核から出た線維は正中で交叉してから対側の背側面に出る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "三叉神経(第V脳神経)は橋の腹外側面から出る神経であり、中脳の背側から出るものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外転神経(第VI脳神経)は橋延髄境界部の腹側(錐体の上方)から出る神経であり、中脳の背側から出るものではない。"
+     }
+    ],
+    "key_points": [
+     "滑車神経=脳幹の背側面から出る唯一の脳神経、という特徴を最優先で覚える。",
+     "動眼神経は中脳腹側(脚間窩)、三叉神経は橋腹側、外転神経は橋延髄境界腹側から出る、という他の選択肢の出口もあわせて整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "滑車神経の背側起始という特徴",
+     "note": "滑車神経の神経核は中脳の中心灰白質の腹側(動眼神経核の尾側)にあり、線維は背側に向かい正中で交叉した後、下丘のすぐ下方の脳幹背側面から対側性に出る。これは12対の脳神経の中で唯一の背側からの出口であり、上斜筋のみを支配する純運動性の神経である。",
+     "reference": "StatPearls「Neuroanatomy, Cranial Nerve 4 (Trochlear)」https://www.statpearls.com/point-of-care/30628"
+    },
+    {
+     "topic": "滑車神経麻痺の臨床像",
+     "note": "滑車神経は上斜筋のみを支配するため、その麻痺では下方視時に悪化する垂直性・回旋性複視を生じる。患側と反対側への頭部の傾斜(代償性頭位)により複視が軽減することが特徴的な所見で、パークス・ビルショウスキー三段階試験(頭部傾斜で患側眼の上斜視が増強)により病側の同定が可能である。",
+     "reference": "EyeWiki「Cranial Nerve 4 Palsy」https://eyewiki.aao.org/Cranial_Nerve_4_Palsy"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/point-of-care/30628",
+     "title": "StatPearls「Neuroanatomy, Cranial Nerve 4 (Trochlear)」(背側起始・交叉)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/2213",
+     "title": "Radiopaedia「Trochlear nerve」(唯一の背側から出る脳神経)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脳神経(中脳)"
+   ]
+  },
+  {
+   "no": 74,
+   "stem": "陰部神経を構成するのはどれか。",
+   "choices": [
+    "第1~2腰神経",
+    "第2~4腰神経",
+    "第1~2仙骨神経",
+    "第2~4仙骨神経"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "陰部神経は仙骨神経叢に属し、第2〜4仙骨神経(S2〜S4)の前枝を起源とする(主な寄与はS4)ため、正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "第1・2腰神経は腸骨鼠径神経・陰部大腿神経などの起源であり、陰部神経の起源ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "第2〜4腰神経は大腿神経・閉鎖神経など腰神経叢の神経の起源であり、陰部神経(仙骨神経叢由来)の起源ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "第1・2仙骨神経は坐骨神経などの起源の一部ではあるが、陰部神経の起源としてはS2〜S4のうちS1を含まずS4までを含む組合せが正しく、この選択肢の範囲とは一致しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "陰部神経は仙骨神経叢に属し、第2〜4仙骨神経(S2〜S4)の前枝が合流して形成される。会陰部・外性器の感覚と、外尿道括約筋・外肛門括約筋などの運動を支配する。"
+     }
+    ],
+    "key_points": [
+     "陰部神経=S2〜S4の前枝(主にS4)。仙骨神経叢に属する神経として覚える。",
+     "陰部神経は小坐骨孔を通り陰部神経管(アルコック管)を経て会陰部に至り、外尿道括約筋・外肛門括約筋などを支配する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "陰部神経の起始と走行",
+     "note": "陰部神経は仙骨神経叢の枝で、S2〜S4の前枝から起こり(主な寄与はS4)、梨状筋下孔(小坐骨孔)を内陰部動静脈とともに通過し、陰部神経管(アルコック管)を経て会陰部に分布する。会陰・外性器の皮膚感覚、外尿道括約筋・外肛門括約筋の運動を支配する。",
+     "reference": "StatPearls「Anatomy, Abdomen and Pelvis, Pudendal Nerve」https://www.statpearls.com/point-of-care/27997"
+    },
+    {
+     "topic": "分娩時の陰部神経ブロック",
+     "note": "陰部神経は坐骨棘付近を通過するため、経腟的に坐骨棘を触知し仙棘靱帯沿いに局所麻酔薬を浸潤させる陰部神経ブロックが、吸引分娩・鉗子分娩や会陰裂傷縫合の際の除痛法として用いられる。この方法は腟下部・会陰・外陰部後方の除痛には有効だが、外陰部前方や子宮収縮に伴う痛みには効果が及ばない。",
+     "reference": "MSDマニュアルプロフェッショナル版「分娩における鎮痛・麻酔」https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/analgesia-and-anesthesia-for-labor-and-delivery"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/point-of-care/27997",
+     "title": "StatPearls「Anatomy, Abdomen and Pelvis, Pudendal Nerve」(S2〜S4起源)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://teachmeanatomy.info/pelvis/other/pudendal-nerve/",
+     "title": "TeachMeAnatomy「Pudendal nerve」(起始と走行)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／末梢神経(仙骨神経叢)"
+   ]
+  },
+  {
+   "no": 75,
+   "stem": "副交感神経はどれか。",
+   "choices": [
+    "下腹神経",
+    "大内臓神経",
+    "小内臓神経",
+    "骨盤内臓神経"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "骨盤内臓神経(勃起神経)はS2〜S4の前枝から起こる仙骨部副交感神経であり、骨盤内臓(下行結腸・直腸・膀胱・内性器など)を支配するため、正答は4。下腹神経・大内臓神経・小内臓神経はいずれも交感神経系の神経である。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "下腹神経は上下腹神経叢から骨盤内臓に向かう交感神経性の神経であり、副交感神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "大内臓神経は胸部交感神経幹(おおむねTh5〜Th9)から起こり腹腔神経節に至る交感神経節前線維であり、副交感神経ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小内臓神経は胸部交感神経幹(おおむねTh10〜Th11)から起こる交感神経節前線維であり、副交感神経ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "骨盤内臓神経は仙骨神経(S2〜S4)の前枝から起こる副交感神経節前線維で、下行結腸・直腸・膀胱・内性器などの骨盤内臓を支配する、仙骨部副交感神経の代表である。"
+     }
+    ],
+    "key_points": [
+     "副交感神経の出口は脳神経(動眼・顔面・舌咽・迷走)と仙骨神経(S2〜S4、骨盤内臓神経)の2系統のみ、という「頭仙系」の原則を押さえる。",
+     "下腹神経・大内臓神経・小内臓神経はいずれも交感神経(胸腰系)であり、骨盤内臓神経(仙骨部副交感神経)と対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "副交感神経の頭仙系と骨盤内臓神経",
+     "note": "副交感神経は脳神経(動眼神経・顔面神経・舌咽神経・迷走神経)と仙骨神経(S2〜S4)からのみ起こり(頭仙系)、胸腰髄からは起こらない。骨盤内臓神経はこの仙骨部副交感神経にあたり、下行結腸より肛門側の消化管・膀胱・内性器の副交感性支配を担う。一方、大内臓神経・小内臓神経・下腹神経はいずれも胸腰系の交感神経に属する。",
+     "reference": "Radiopaedia「Parasympathetic pelvic splanchnic nerves」https://radiopaedia.org/articles/parasympathetic-pelvic-splanchnic-nerves"
+    },
+    {
+     "topic": "骨盤内臓神経(勃起神経)と勃起機能",
+     "note": "骨盤内臓神経(S2〜S4由来の仙骨部副交感神経)は下腹神経叢を経て陰茎海綿体神経に至り、陰茎海綿体の平滑筋を弛緩させ、らせん動脈を拡張させることで勃起を引き起こす経路に関与する。この神経は骨盤内手術(前立腺全摘除術など)で損傷されやすく、術後勃起障害の原因となりうることが知られている。",
+     "reference": "Radiopaedia「Parasympathetic pelvic splanchnic nerves」https://radiopaedia.org/articles/parasympathetic-pelvic-splanchnic-nerves"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/parasympathetic-pelvic-splanchnic-nerves",
+     "title": "Radiopaedia「Parasympathetic pelvic splanchnic nerves」(S2〜S4起源の仙骨部副交感神経)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thoracic_splanchnic_nerves",
+     "title": "Wikipedia「Thoracic splanchnic nerves」(大内臓神経・小内臓神経は交感神経節前線維)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／自律神経系"
+   ]
+  },
+  {
+   "no": 76,
+   "stem": "涙腺が位置するのはどれか。",
+   "choices": [
+    "眼球の上外側",
+    "眼球の上内側",
+    "眼球の下外側",
+    "眼球の下内側"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "涙腺は前頭骨の涙腺窩に収まる眼窩上外側部(眼球の上外側)に位置し、眼瞼挙筋腱膜によって大きな眼窩部と小さな眼瞼部に分けられるため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "涙腺は眼窩の上外側、前頭骨の涙腺窩に位置する。眼瞼挙筋の腱膜により、外側上方の眼窩部と、下方に続くより小さな眼瞼部に分けられる。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "眼球の上内側には上斜筋の滑車があり、涙腺の位置ではない。涙液の排出路である涙丘・涙点は内側(下内側)にある。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "眼球の下外側は涙腺の位置ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "眼球の下内側には涙液を排出する涙丘・涙点・鼻涙管の経路があるが、涙液を産生する涙腺はこの位置にはない。"
+     }
+    ],
+    "key_points": [
+     "涙腺=眼窩の上外側(前頭骨の涙腺窩)で涙液を産生する。涙液は内側(下内側)の涙点・涙小管・鼻涙管を通って鼻腔に排出される、という産生部位と排出経路の左右関係を対比して覚える。",
+     "涙腺は眼瞼挙筋腱膜により眼窩部(大)と眼瞼部(小)に分けられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "涙腺の位置と涙液の排出経路",
+     "note": "涙腺は眼窩上外側の前頭骨涙腺窩に位置し、眼瞼挙筋腱膜によって眼窩部と眼瞼部に分けられる。涙腺で産生された涙液は眼球表面を覆った後、内側(下内側)にある涙点から涙小管・涙嚢・鼻涙管を経て下鼻道に排出される。涙液の産生部位(上外側)と排出経路の起点(下内側)が逆方向にある点を対比して覚えるとよい。",
+     "reference": "TeachMeAnatomy「The Lacrimal Gland」https://teachmeanatomy.info/head/organs/eye/lacrimal-gland/"
+    },
+    {
+     "topic": "涙腺機能低下によるドライアイ(乾性角結膜炎)",
+     "note": "涙腺は涙液の水層(液性成分)の大部分を産生するため、シェーグレン症候群による自己免疫性の涙腺破壊や加齢、頭頸部放射線照射などにより涙腺の分泌機能が低下すると、涙液の水分不足(涙液減少型ドライアイ)を来す。ドライアイにはこのほかマイボーム腺機能不全による蒸発亢進型もあり、臨床的には両者が合併する混合型も多い。",
+     "reference": "PMC「Dry Eye Syndrome」(Journal of Ophthalmology) https://pmc.ncbi.nlm.nih.gov/articles/4793137"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://teachmeanatomy.info/head/organs/eye/lacrimal-gland/",
+     "title": "TeachMeAnatomy「The Lacrimal Gland」(眼窩上外側・涙腺窩)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/29360",
+     "title": "Radiopaedia「Lacrimal gland」(上外側の位置)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／感覚器(涙器)"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}
