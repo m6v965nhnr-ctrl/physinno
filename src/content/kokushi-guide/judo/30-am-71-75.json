@@ -1,0 +1,386 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 71,
+ "to": 75,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 71,
+   "stem": "意識にのぼる深部感覚の伝導路はどれか。",
+   "choices": [
+    "後索",
+    "中心管",
+    "前索",
+    "外側索"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "関節位置覚・振動覚などの意識にのぼる深部感覚(固有感覚)と識別性触覚は、後索-内側毛帯路によって伝えられる。この伝導路は、後根神経節細胞(一次ニューロン)の中枢突起が脊髄後索を同側性に上行し、延髄の後索核(薄束核・楔状束核)で二次ニューロンに交代した後、正中で交叉して内側毛帯となり視床に至る。したがって脊髄の断面で該当するのは後索である。中心管は脳脊髄液が流れる管腔で伝導路ではなく、前索・外側索には脊髄視床路(痛覚・温度覚など、意識にのぼるが深部感覚ではない)や錐体路(運動性)など別の伝導路が通る。よって正答は1(後索)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "後索は後索-内側毛帯路が上行する部位であり、意識にのぼる深部感覚(関節位置覚・振動覚)と識別性触覚を伝える。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中心管は脳脊髄液の通る管腔であり、感覚伝導路ではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前索には前脊髄視床路(粗大触覚・圧覚)などが通るが、意識にのぼる深部感覚(後索-内側毛帯路)はここを通らない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "外側索には外側脊髄視床路(痛覚・温度覚)や皮質脊髄路(運動性)などが通るが、意識にのぼる深部感覚(後索-内側毛帯路)はここを通らない。"
+     }
+    ],
+    "key_points": [
+     "意識にのぼる深部感覚(関節位置覚・振動覚)・識別性触覚=後索-内側毛帯路(脊髄後索を上行)。痛覚・温度覚=脊髄視床路(前索・外側索を上行)。両者は伝わる感覚の種類も交叉する高さ(後索系は延髄で交叉、脊髄視床路系は脊髄内の高さで交叉)も異なる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後索-内側毛帯路と脊髄視床路の違い",
+     "note": "後索-内側毛帯路は同側性に後索を上行し延髄で交叉する(3ニューロン性)のに対し、脊髄視床路は脊髄内で速やかに対側に交叉してから上行する。この交叉高位の違いが、脊髄片側損傷時の感覚解離(同側の深部感覚・識別性触覚障害+対側の痛覚・温度覚障害=ブラウン・セカール症候群)の病態生理学的根拠となる。",
+     "reference": "StatPearls「Neuroanatomy, Dorsal Column (Posterior Column)」 https://www.ncbi.nlm.nih.gov/books/NBK507888/"
+    },
+    {
+     "topic": "後索内の体部位局在(薄束・楔状束)",
+     "note": "後索は内側の薄束(下半身・下肢由来の線維)と外側の楔状束(上半身・上肢由来の線維)に分かれる。薄束核は楔状束核より内側に位置し、この体部位局在は延髄の内側毛帯・視床の腹後外側核に至るまで保たれる。",
+     "reference": "Wikipedia「Dorsal column–medial lemniscus pathway」https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK507888/",
+     "title": "StatPearls「Neuroanatomy, Dorsal Column (Posterior Column)」(後索=意識にのぼる深部感覚・識別性触覚)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorsal_column%E2%80%93medial_lemniscus_pathway",
+     "title": "Wikipedia「Dorsal column-medial lemniscus pathway」(薄束・楔状束の体部位局在)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脊髄伝導路"
+   ],
+   "intro": "問題文の下に脊髄横断面の模式図が示され、4本の矢印でそれぞれ異なる部位が指し示されている(原本の図版は試験問題冊子の著作物のため、ここでは矢印が指す部位を文章で示す)。矢印1=後索、矢印2=中心管、矢印3=前索、矢印4=外側索。",
+   "trap": "「意識にのぼる感覚」という表現から短絡的に脊髄視床路(痛覚・温度覚も意識にのぼる)を選ばないこと。設問は「深部感覚」を特定しており、意識にのぼる深部感覚は後索-内側毛帯路が担う。"
+  },
+  {
+   "no": 72,
+   "stem": "中脳の上丘レベルで脳神経核群をもつのはどれか。",
+   "choices": [
+    "外転神経",
+    "滑車神経",
+    "顔面神経",
+    "動眼神経"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "動眼神経核(およびエディンガー・ウェストファル核)は中脳の上丘レベル(中脳水道の腹側、中脳被蓋)に位置する。滑車神経核は動眼神経核よりやや尾側、下丘レベルに位置する。外転神経核・顔面神経核はいずれも橋に位置し、中脳ではない。よって中脳の上丘レベルに核をもつのは動眼神経(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "外転神経核は橋の下部(顔面神経丘の深部)に位置し、中脳ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "滑車神経核は中脳の下丘レベルに位置し、上丘レベルではない(動眼神経核よりやや尾側)。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "顔面神経核は橋に位置し、中脳ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "動眼神経核は中脳の上丘レベルに位置し、エディンガー・ウェストファル核(副交感性)も隣接する。"
+     }
+    ],
+    "key_points": [
+     "脳神経核の高さ:中脳上丘レベル=動眼神経核、中脳下丘レベル=滑車神経核、橋=三叉神経核・外転神経核・顔面神経核・前庭蝸牛神経核、延髄=舌咽神経核・迷走神経核・副神経核・舌下神経核。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "動眼神経核と滑車神経核の位置関係",
+     "note": "動眼神経核は中脳被蓋の上丘レベルに、滑車神経核はそれよりやや尾側の下丘レベルに位置する。滑車神経は脳神経の中で唯一、脳幹の背側から出る神経である。",
+     "reference": "Radiopaedia「Trochlear nucleus」 https://radiopaedia.org/articles/80958"
+    },
+    {
+     "topic": "動眼神経核の例外的な対側支配(上直筋)",
+     "note": "動眼神経核が支配する外眼筋は基本的にすべて同側性だが、上直筋亜核だけは例外で、起始した線維が核内ですぐに正中を交叉し対側の上直筋を支配する。この性質のため、動眼神経核そのものの病変(核性動眼神経麻痺)では、同側の障害に加えて対側の上直筋麻痺も伴うという特徴的な所見がみられる。",
+     "reference": "Wikipedia「Oculomotor nerve」https://en.wikipedia.org/wiki/CN_III"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/80958",
+     "title": "Radiopaedia「Trochlear nucleus」(動眼神経核=上丘レベル、滑車神経核=下丘レベル)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/CN_III",
+     "title": "Wikipedia「Oculomotor nerve」(上直筋亜核の対側支配という例外)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脳神経核"
+   ]
+  },
+  {
+   "no": 73,
+   "stem": "副交感性線維を含む脳神経はいくつか。",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "副交感性(節前)線維を含む脳神経は、動眼神経(III、瞳孔括約筋・毛様体筋を支配)、顔面神経(VII、涙腺・鼻腺・口蓋腺・顎下腺・舌下腺を支配)、舌咽神経(IX、耳下腺を支配)、迷走神経(X、頸部・胸部・腹部の内臓を広く支配)の4つである。よって正答は2(4つ)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "副交感性線維を含む脳神経は3つではなく4つである。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "動眼神経・顔面神経・舌咽神経・迷走神経の4つの脳神経が副交感性線維を含む。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "副交感性線維を含む脳神経は5つではなく4つである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副交感性線維を含む脳神経は6つではなく4つである。"
+     }
+    ],
+    "key_points": [
+     "副交感性線維を含む脳神経は4つ(動眼神経III・顔面神経VII・舌咽神経IX・迷走神経X)。それぞれ毛様体神経節・翼口蓋/顎下神経節・耳神経節・(迷走神経は神経節を介さず壁内神経節で)節後ニューロンに交代する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳神経の副交感性節前線維と対応する神経節",
+     "note": "動眼神経→毛様体神経節(瞳孔括約筋・毛様体筋)。顔面神経→翼口蓋神経節(涙腺・鼻腺・口蓋腺)・顎下神経節(顎下腺・舌下腺)。舌咽神経→耳神経節(耳下腺)。迷走神経は頸部・胸部・腹部(横行結腸まで)の内臓近傍・壁内の神経節で節後ニューロンに交代する。",
+     "reference": "JoVE「Cranial Part of Parasympathetic Division」 https://www.jove.com/science-education/14954/cranial-part-of-parasympathetic-division"
+    },
+    {
+     "topic": "迷走神経が占める副交感神経線維の割合",
+     "note": "全身の副交感神経(節前)線維のうち、約75%は迷走神経(第X脳神経)一本に含まれるとされる。これは動眼神経・顔面神経・舌咽神経の副交感成分が頭頸部の限られた腺・筋に分布するのに対し、迷走神経が頸部から腹部(横行結腸まで)の広大な範囲の内臓機能を単独で調節していることに由来する。",
+     "reference": "NCBI StatPearls「Physiology, Vagus Nerve」https://www.ncbi.nlm.nih.gov/books/NBK553141/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.jove.com/science-education/14954/cranial-part-of-parasympathetic-division",
+     "title": "JoVE「Cranial Part of Parasympathetic Division」(副交感性線維を含む4つの脳神経)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK553141/",
+     "title": "NCBI StatPearls「Physiology, Vagus Nerve」(迷走神経=副交感神経線維の約75%)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／脳神経と副交感神経"
+   ]
+  },
+  {
+   "no": 74,
+   "stem": "右の反回神経が反回する動脈はどれか。",
+   "choices": [
+    "肋頸動脈",
+    "鎖骨下動脈",
+    "腕頭動脈",
+    "大動脈"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "反回神経(迷走神経の枝)は左右で反回する部位が異なる。右反回神経は右鎖骨下動脈の前面を通過した後、その下面を回って上行し喉頭に至る。これに対し左反回神経は大動脈弓の下面(動脈管索の近傍)を回って上行する。この左右差は、胎生期の鰓弓動脈の非対称な退縮(右側では第6鰓弓動脈が消失し右鎖骨下動脈の形成に関与するのに対し、左側では第6鰓弓動脈の遠位部が動脈管として残る)に由来する。よって右の反回神経が反回するのは鎖骨下動脈(2)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肋頸動脈は鎖骨下動脈の枝であるが、反回神経が反回する動脈ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "右反回神経は右鎖骨下動脈の下面を回って上行する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "腕頭動脈(右鎖骨下動脈の起始部にあたる)自体を反回神経が直接回るのではなく、右鎖骨下動脈を回る。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大動脈(弓)を回るのは左反回神経であり、右反回神経ではない。"
+     }
+    ],
+    "key_points": [
+     "右反回神経=右鎖骨下動脈を反回。左反回神経=大動脈弓(動脈管索の近傍)を反回。この左右差は胎生期の鰓弓動脈の非対称な退縮に由来し、左反回神経の方が走行が長く、肺癌や大動脈瘤等による左反回神経麻痺(嗄声)の方が臨床的に遭遇しやすい。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "反回神経麻痺の臨床的意義",
+     "note": "左反回神経は右反回神経より走行が長く、大動脈弓周囲の病変(大動脈瘤、肺癌の縦隔リンパ節転移等)の影響を受けやすいため、臨床的には左反回神経麻痺による嗄声の方が遭遇頻度が高いとされる。",
+     "reference": "StatPearls「Anatomy, Head and Neck: Laryngeal Nerves」 https://www.statpearls.com/articlelibrary/viewarticle/21480/"
+    },
+    {
+     "topic": "反回神経と上喉頭神経の支配筋の分担",
+     "note": "反回神経は輪状甲状筋を除く喉頭内在筋のすべて(声門を開く唯一の筋である後輪状披裂筋を含む)を支配する。輪状甲状筋だけは上喉頭神経外枝(第4鰓弓由来)が支配する。甲状腺手術等で両側反回神経が麻痺すると両側声帯が正中位で固定され、気道閉塞をきたす危険な病態となる。",
+     "reference": "Wikipedia「Recurrent laryngeal nerve」https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/21480/",
+     "title": "StatPearls「Anatomy, Head and Neck: Laryngeal Nerves」(右=鎖骨下動脈、左=大動脈弓)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Recurrent_laryngeal_nerve",
+     "title": "Wikipedia「Recurrent laryngeal nerve」(輪状甲状筋を除く喉頭内在筋を支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／反回神経"
+   ]
+  },
+  {
+   "no": 75,
+   "stem": "仙骨神経由来はどれか。",
+   "choices": [
+    "陰部大腿神経",
+    "外側大腿皮神経",
+    "後大腿皮神経",
+    "大腿神経"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "後大腿皮神経は仙骨神経叢(S1〜S3)に由来し、大坐骨孔を通って骨盤を出た後、大腿後面から膝窩にかけての皮膚感覚を支配する。これに対し陰部大腿神経(L1〜L2)・外側大腿皮神経(L2〜L3)・大腿神経(L2〜L4)はいずれも腰神経叢に由来する。よって仙骨神経叢由来は後大腿皮神経(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "陰部大腿神経は腰神経叢(L1〜L2)由来である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "外側大腿皮神経は腰神経叢(L2〜L3)由来である。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "後大腿皮神経は仙骨神経叢(S1〜S3)由来であり、大腿後面・膝窩・殿部下半分の皮膚感覚を支配する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大腿神経は腰神経叢(L2〜L4)由来である。"
+     }
+    ],
+    "key_points": [
+     "腰神経叢(L1〜L4)由来:腸骨鼠径神経・腸骨下腹神経・陰部大腿神経・外側大腿皮神経・大腿神経・閉鎖神経。仙骨神経叢(L4〜S4)由来:坐骨神経(脛骨神経・総腓骨神経)・上殿神経・下殿神経・後大腿皮神経・陰部神経。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "後大腿皮神経の走行と支配域",
+     "note": "後大腿皮神経は梨状筋下孔を通って骨盤を出て、大殿筋の深層を下行し大腿後面の皮膚、膝窩部、殿部下半分、陰嚢(陰唇)後部の感覚を支配する。",
+     "reference": "Kenhub「Sacral plexus」 https://www.kenhub.com/en/library/anatomy/sacral-plexus"
+    },
+    {
+     "topic": "後大腿皮神経の枝の構成",
+     "note": "後大腿皮神経は大腿後面・膝窩部に加え、下殿皮神経(殿部下半分の皮膚、3〜4本に分かれ大殿筋下縁を回り込む)と会陰枝(会陰外側部の皮膚)という枝も出す。これらは坐骨神経とは独立した神経であるため、坐骨神経ブロックだけでは後大腿皮神経の支配域の感覚が温存されることがある。",
+     "reference": "PMC論文「Origin, course, and distribution of the posterior femoral cutaneous nerve」https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10366308/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/sacral-plexus",
+     "title": "Kenhub「Sacral plexus」(後大腿皮神経=S1〜S3由来)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10366308/",
+     "title": "PMC論文「後大腿皮神経の走行・分布」(下殿皮神経・会陰枝)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／神経叢"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

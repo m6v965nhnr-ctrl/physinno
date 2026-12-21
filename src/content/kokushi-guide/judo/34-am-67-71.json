@@ -1,0 +1,392 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "am",
+ "from": 67,
+ "to": 71,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 67,
+   "stem": "男性生殖器で正しいのはどれか。(2つ選べ)",
+   "choices": [
+    "精嚢は精子を貯留する。",
+    "精子は精細管で作られる。",
+    "前立腺はホルモンを分泌する。",
+    "セルトリ細胞は精上皮の一部である。"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": {
+    "conclusion": "精子は精巣内の精細管(精上皮)で作られ、精上皮はセルトリ細胞と各段階の生殖細胞からなるため、選択肢2・4は正しい。精嚢は精子を貯留せず分泌液を作る腺であり(精子を貯留するのは精巣上体)、前立腺はホルモンを分泌する内分泌器官ではなく分泌液を導管から排出する外分泌腺であるため、1・3は誤り。正答は2と4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "精子を貯留し成熟させる場所は精巣上体(特にその尾部)であり、精嚢は精液の液体成分(果糖を含む分泌液)を産生する分泌腺で、精子の貯留部位ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "精子(精細胞)は精巣内の精細管(精上皮)で、精祖細胞から精母細胞・精子細胞を経て精子に分化する過程(精子形成)によって作られる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "前立腺は導管を通じて分泌液を精液中に放出する外分泌腺であり、血液中にホルモンを放出する内分泌器官ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "精上皮(精細管の上皮)は、生殖細胞(精祖細胞〜精子)と、それらを支持するセルトリ細胞の2種類の細胞から構成され、セルトリ細胞は精上皮の構成要素の一つである。"
+     }
+    ],
+    "key_points": [
+     "精子の貯留部位=精巣上体(特に尾部)。精嚢は分泌腺であり貯留部位ではない、という対比を押さえる。",
+     "精上皮=生殖細胞+セルトリ細胞。セルトリ細胞は血液精巣関門の形成や生殖細胞への栄養供給を担う支持細胞。",
+     "前立腺は外分泌腺(分泌液を導管から排出)であり、ホルモンを血中に分泌する内分泌腺ではない点に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "精子の貯留部位と精嚢の役割",
+     "note": "精巣上体は精子の輸送・成熟・貯留を担う器官で、特に尾部に成熟した精子が貯留される。一方、精嚢は精液の液体成分の約7割を占める果糖を含む分泌液を産生する腺で、精子そのものを貯留する場所ではない(ただし逆流により精嚢内に精子がみられることはある)。",
+     "reference": "Kenhub「Seminal vesicles」https://www.kenhub.com/en/library/anatomy/seminal-vesicles"
+    },
+    {
+     "topic": "精上皮とセルトリ細胞",
+     "note": "精細管の内面を覆う精上皮は、精祖細胞から精子に至る各段階の生殖細胞と、それらを支持するセルトリ細胞からなる重層上皮である。セルトリ細胞同士の密着結合が血液精巣関門を形成し、生殖細胞への栄養供給やFSHへの応答を担う。",
+     "reference": "University of Leeds Histology Guide「Sertoli cells」https://www.histology.leeds.ac.uk/male/sertoli_cells.php"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/seminal-vesicles",
+     "title": "Kenhub「Seminal vesicles」(精嚢は精子を貯留しない)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.histology.leeds.ac.uk/male/sertoli_cells.php",
+     "title": "University of Leeds Histology Guide「Sertoli cells」(精上皮の構成)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Prostate",
+     "title": "Wikipedia「Prostate」(前立腺は外分泌腺)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／男性生殖器"
+   ]
+  },
+  {
+   "no": 68,
+   "stem": "卵管で受精が行われる部位はどれか。",
+   "choices": [
+    "漏　斗",
+    "膨大部",
+    "峡　部",
+    "子宮部"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "受精は通常、排卵後に卵管の膨大部(漏斗と峡部の間に位置する、卵管で最も長く太い部分)で行われるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "漏斗は卵管の卵巣側の端にあるラッパ状の部分で、卵管采により排卵された卵子を取り込む(ピックアップ)役割を担うが、受精そのものが起こる部位ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "膨大部は卵管の中で最も長く拡張した部分で、排卵後の卵子はここで精子と出会い、通常受精が成立する部位である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "峡部は膨大部と子宮部の間にある細く狭い部分で、受精卵(接合子)が子宮に向けて運ばれる通過経路にあたる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "子宮部(間質部)は卵管が子宮壁を貫いて子宮腔に開口する部分であり、受精の場ではない。"
+     }
+    ],
+    "key_points": [
+     "卵管は卵巣側から漏斗(卵管采)→膨大部→峡部→子宮部(間質部)の順に並ぶ。",
+     "受精の場=膨大部、という頻出知識を部位の順番とあわせて覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "卵管の4部位と受精の場",
+     "note": "卵管は卵巣側から順に、卵子を取り込む漏斗(卵管采を含む)、受精が行われる膨大部、細い峡部、子宮壁を貫く子宮部(間質部)に分けられる。受精後の接合子は卵管の繊毛運動と分節運動により数日かけて子宮腔へ運ばれる。",
+     "reference": "Lumen Learning「Uterine Tubes」https://courses.lumenlearning.com/suny-contemporaryhealthissues/chapter/uterine-tubes/"
+    },
+    {
+     "topic": "卵管膨大部に好発する子宮外妊娠(異所性妊娠)",
+     "note": "受精が正常に行われる卵管膨大部は、子宮外妊娠(異所性妊娠)の中でも最も頻度の高い着床部位でもある。卵管妊娠全体のうち約70〜73%が膨大部に生じるとされ、峡部(約12%)や采部(約12%)がこれに続く。卵管妊娠は進行すると卵管破裂による腹腔内出血を来しうるため、産婦人科救急における重要な鑑別疾患である。",
+     "reference": "StatPearls「Ectopic Pregnancy」https://www.statpearls.com/point-of-care/27633"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://courses.lumenlearning.com/suny-contemporaryhealthissues/chapter/uterine-tubes/",
+     "title": "Lumen Learning「Uterine Tubes」(膨大部での受精)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Human_fertilization",
+     "title": "Wikipedia「Human fertilization」(受精が膨大部で起こること)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／女性生殖器(卵管)"
+   ]
+  },
+  {
+   "no": 69,
+   "stem": "内分泌器官とホルモンの組合せで正しいのはどれか。",
+   "choices": [
+    "下垂体前葉 ── オキシトシン",
+    "下垂体後葉 ── バゾプレッシン",
+    "甲状腺 ── プロラクチン",
+    "上皮小体(副甲状腺) ── 糖質コルチコイド"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "バゾプレッシン(抗利尿ホルモン、ADH)は視床下部で合成され、下垂体後葉(神経性下垂体)から血中に放出されるホルモンであり、正答は2。オキシトシンも同様に下垂体後葉から放出されるため1は誤り、プロラクチンは下垂体前葉のホルモンであり甲状腺ホルモンではないため3は誤り、糖質コルチコイドは副腎皮質のホルモンであり上皮小体(副甲状腺)が分泌するのは副甲状腺ホルモン(PTH)であるため4は誤り。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "オキシトシンは視床下部で合成され下垂体後葉から放出されるホルモンであり、下垂体前葉のホルモン(成長ホルモン・プロラクチン・ACTH・TSH・LH・FSHなど)には含まれない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "バゾプレッシン(抗利尿ホルモン)は視床下部の神経分泌細胞で合成され、神経軸索を通って下垂体後葉に運ばれここから血中に放出される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "プロラクチンは下垂体前葉から分泌されるホルモンであり、甲状腺が分泌するのは甲状腺ホルモン(T3・T4)とカルシトニンである。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "糖質コルチコイド(コルチゾールなど)は副腎皮質(束状層)から分泌されるホルモンであり、上皮小体(副甲状腺)が分泌するのはカルシウム代謝を調節する副甲状腺ホルモン(PTH)である。"
+     }
+    ],
+    "key_points": [
+     "下垂体後葉ホルモン=バゾプレッシン(抗利尿ホルモン)・オキシトシン。いずれも視床下部で合成され後葉から放出される点を押さえる。",
+     "下垂体前葉ホルモン=成長ホルモン・プロラクチン・ACTH・TSH・LH・FSHなど。プロラクチンを甲状腺のホルモンと混同しない。",
+     "副甲状腺(上皮小体)=PTH(カルシウム代謝)、副腎皮質=糖質コルチコイド、という内分泌器官とホルモンの対応を整理する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "下垂体前葉・後葉ホルモンの整理",
+     "note": "下垂体前葉は成長ホルモン・プロラクチン・ACTH・TSH・LH・FSHなど複数のホルモンを自ら産生して分泌する。これに対し下垂体後葉はホルモンを自ら産生せず、視床下部で合成されたオキシトシンとバゾプレッシン(抗利尿ホルモン)を貯蔵・放出するのみである。",
+     "reference": "UEN Pressbooks「Hormones of the Posterior Pituitary」https://uen.pressbooks.pub/anatomyphysiology/chapter/neurohypophyseal-hormones/"
+    },
+    {
+     "topic": "バゾプレッシン分泌不全による中枢性尿崩症",
+     "note": "下垂体後葉から分泌されるバゾプレッシン(抗利尿ホルモン)が視床下部-下垂体系の障害により不足すると、腎集合管での水再吸収が低下し、大量の低張尿(多尿)と口渇・多飲を来す中枢性尿崩症(近年はArginine Vasopressin Deficiencyとも呼ばれる)が生じる。診断には水制限試験が用いられ、治療にはデスモプレシンによるホルモン補充が行われる。",
+     "reference": "MSDマニュアルプロフェッショナル版「中枢性尿崩症」https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/central-diabetes-insipidus"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://uen.pressbooks.pub/anatomyphysiology/chapter/neurohypophyseal-hormones/",
+     "title": "UEN Pressbooks「Hormones of the Posterior Pituitary」(後葉ホルモンの由来)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.statpearls.com/point-of-care/26662",
+     "title": "StatPearls「Physiology, Parathyroid Hormone」(PTHの機能)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／内分泌系"
+   ]
+  },
+  {
+   "no": 70,
+   "stem": "カルシトニンを分泌するのはどれか。",
+   "choices": [
+    "松果体",
+    "甲状腺",
+    "上皮小体(副甲状腺)",
+    "副腎皮質"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "カルシトニンは甲状腺の濾胞傍細胞(C細胞)から分泌され、血中カルシウム濃度が上昇した際に破骨細胞の活動を抑制して骨吸収を抑え、血中カルシウム濃度を低下させる方向に働くため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "松果体が分泌する主要なホルモンはメラトニンであり、カルシトニンではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "甲状腺濾胞の間に散在する濾胞傍細胞(C細胞)がカルシトニンを分泌する。血中カルシウム濃度の上昇を感知して分泌が促進される。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上皮小体(副甲状腺)が分泌するのは副甲状腺ホルモン(PTH)であり、PTHはカルシトニンとは逆に血中カルシウム濃度を上昇させる方向に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "副腎皮質が分泌するのは糖質コルチコイド・鉱質コルチコイド・アンドロゲンであり、カルシトニンではない。"
+     }
+    ],
+    "key_points": [
+     "カルシトニン=甲状腺のC細胞(濾胞傍細胞)から分泌され、血中カルシウムを下げる方向に働く。",
+     "PTH(上皮小体)とカルシトニン(甲状腺)は、血中カルシウム濃度に対して逆方向(PTHは上げる、カルシトニンは下げる)に作用する点を対比して覚える。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "カルシトニンとPTHの拮抗作用",
+     "note": "甲状腺のC細胞(濾胞傍細胞)から分泌されるカルシトニンは、破骨細胞の活動を抑制することで血中カルシウム濃度を低下させる。これに対し上皮小体(副甲状腺)から分泌されるPTHは、骨吸収の促進・腎臓でのカルシウム再吸収促進・ビタミンD活性化を介して血中カルシウム濃度を上昇させ、両ホルモンは拮抗的に血中カルシウムを調節する。",
+     "reference": "Cleveland Clinic「Calcitonin」https://my.clevelandclinic.org/health/articles/22330-calcitonin"
+    },
+    {
+     "topic": "カルシトニン製剤の臨床応用",
+     "note": "カルシトニン(サケカルシトニン製剤)は破骨細胞の活動を抑制する作用を利用して、閉経後骨粗鬆症やPaget病(変形性骨炎)の治療薬としても用いられてきた。ただしビスホスホネート製剤など、より強力な骨吸収抑制薬の登場により、骨折抑制効果が限定的なカルシトニンの臨床使用は近年減少している。",
+     "reference": "StatPearls「Calcitonin」https://www.statpearls.com/point-of-care/18770"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://my.clevelandclinic.org/health/articles/22330-calcitonin",
+     "title": "Cleveland Clinic「Calcitonin」(甲状腺C細胞からの分泌)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.statpearls.com/point-of-care/26662",
+     "title": "StatPearls「Physiology, Parathyroid Hormone」(PTHとの対比)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／内分泌系(カルシトニン)"
+   ]
+  },
+  {
+   "no": 71,
+   "stem": "脳幹に含まれるのはどれか。",
+   "choices": [
+    "脊　髄",
+    "延　髄",
+    "小　脳",
+    "大　脳"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "脳幹は中脳・橋・延髄の3部からなる構造であり、選択肢の中では延髄のみが脳幹の構成要素にあたる。脊髄は脳幹の下方に続く別の構造、小脳・大脳も脳幹とは別個の構造であるため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "脊髄は延髄の下端(大後頭孔付近)に続く構造で、脳幹そのものには含まれない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "延髄は脳幹を構成する3部(中脳・橋・延髄)のうち最も尾側に位置し、脊髄に移行する部分である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小脳は小脳脚(上小脳脚・中小脳脚・下小脳脚)を介して脳幹(中脳・橋・延髄)と連絡するが、脳幹の構成要素そのものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大脳(終脳)は脳幹の上方に位置する別個の構造であり、脳幹には含まれない。"
+     }
+    ],
+    "key_points": [
+     "脳幹=中脳・橋・延髄の3部。小脳・大脳・脊髄はいずれも脳幹とは別の構造として区別する。",
+     "小脳は小脳脚で脳幹とつながるが、脳幹そのものの構成要素ではない、という区別を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳幹の構成と小脳・脊髄との関係",
+     "note": "脳幹は頭側から中脳・橋・延髄の順に並ぶ3つの部分からなる。小脳は上小脳脚(中脳と連絡)・中小脳脚(橋と連絡)・下小脳脚(延髄と連絡)によって脳幹と連結されるが、脳幹自体の構成要素ではない。延髄の尾側は大後頭孔のレベルで脊髄に移行する。",
+     "reference": "AMBOSS「Brainstem」https://www.amboss.com/us/knowledge/brainstem"
+    },
+    {
+     "topic": "脳幹(橋)病変によるロックトイン症候群",
+     "note": "脳幹のうち橋腹側の両側性障害(脳底動脈閉塞による梗塞が代表的)により、意識・認知機能は保たれたまま、垂直性眼球運動と瞬目以外のほぼすべての随意運動が麻痺するロックトイン症候群(閉じ込め症候群)が生じうる。運動麻痺のため意識消失と誤認されやすく、注意深い診察が必要とされる。",
+     "reference": "MSDマニュアルプロフェッショナル版「閉じ込め症候群」https://www.msdmanuals.com/professional/neurologic-disorders/coma-and-impaired-consciousness/locked-in-syndrome"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.amboss.com/us/knowledge/brainstem",
+     "title": "AMBOSS「Brainstem」(脳幹の3部構成)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／中枢神経系(脳幹)"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gozen.pdf"
+ ]
+}

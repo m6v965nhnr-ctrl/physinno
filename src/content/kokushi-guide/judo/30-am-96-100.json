@@ -1,0 +1,387 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 96,
+ "to": 100,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 96,
+   "stem": "細動脈を収縮させるのはどれか。",
+   "choices": [
+    "乳酸",
+    "一酸化窒素",
+    "アデノシン",
+    "エンドセリン"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "エンドセリン(エンドセリン-1)は血管内皮細胞から分泌される生体内で最も強力な血管収縮因子の一つであり、血管平滑筋のエンドセリンA受容体を介して細動脈を収縮させる。これに対し乳酸・一酸化窒素(NO)・アデノシンはいずれも局所の血管拡張に働く物質である(乳酸は組織の代謝活性亢進に伴う局所血管拡張因子、NOは血管内皮由来弛緩因子の代表、アデノシンは特に心筋・骨格筋で運動時に血管拡張に働く)。よって細動脈を収縮させるのはエンドセリン(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "乳酸は組織の代謝活性が高まった際に蓄積する局所の血管拡張因子であり、血管を収縮させるものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "一酸化窒素(NO)は血管内皮由来弛緩因子の代表であり、血管平滑筋を弛緩させて血管を拡張させる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "アデノシンは心筋・骨格筋等で代謝活性の亢進時に産生され、血管を拡張させる局所性の調節因子である。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "エンドセリンは血管内皮細胞から分泌される強力な血管収縮因子であり、細動脈を収縮させる。"
+     }
+    ],
+    "key_points": [
+     "血管内皮が分泌する調節因子には、収縮性(エンドセリン)と弛緩性(一酸化窒素、プロスタサイクリン)の両方がある。乳酸・アデノシンは局所代謝に伴う血管拡張因子の代表例として押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "エンドセリンの受容体による作用の違い",
+     "note": "エンドセリンは血管平滑筋のエンドセリンA(ETA)受容体を介して収縮に働く一方、血管内皮細胞のエンドセリンB(ETB)受容体を介してはNO・プロスタサイクリンの産生を促し、収縮作用を自己制限する機構をもつ。",
+     "reference": "Frontiers in Pharmacology「Endothelin-1 in Health and Disease」(総説) https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2017.00517/pdf"
+    },
+    {
+     "topic": "エンドセリン受容体拮抗薬の臨床応用(肺動脈性肺高血圧症)",
+     "note": "エンドセリンによる血管収縮作用を標的とした薬剤として、エンドセリンA・B受容体の両方を遮断するボセンタン(エンドセリン受容体拮抗薬)が肺動脈性肺高血圧症(PAH)の治療薬として用いられており、肺動脈圧の低下・運動耐容能の改善効果が臨床試験で示されている。",
+     "reference": "FDA添付文書(TRACLEER/ボセンタン)https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021290s044%2C209279s010lbl.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2017.00517/pdf",
+     "title": "Frontiers in Pharmacology「Endothelin-1 in Health and Disease」(エンドセリン=強力な血管収縮因子)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021290s044%2C209279s010lbl.pdf",
+     "title": "FDA添付文書「TRACLEER(ボセンタン)」(エンドセリン受容体拮抗薬の肺高血圧症治療)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／血管調節因子"
+   ]
+  },
+  {
+   "no": 97,
+   "stem": "呼吸筋の仕事量を増大させる因子の組合せはどれか。",
+   "choices": [
+    "肺コンプライアンスの増加―気道抵抗の増加",
+    "肺コンプライアンスの増加―気道抵抗の低下",
+    "肺コンプライアンスの低下―気道抵抗の増加",
+    "肺コンプライアンスの低下―気道抵抗の低下"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "呼吸筋の仕事量は、肺が拡張しにくくなる(肺コンプライアンスの低下、肺線維症等でみられる)ほど、また気道の流れに対する抵抗が増す(気道抵抗の増加、気管支喘息やCOPD等でみられる)ほど増大する。肺コンプライアンスの増加や気道抵抗の低下は、いずれも呼吸筋の仕事量を減少させる方向に働く。よって呼吸筋の仕事量を増大させる組合せは「肺コンプライアンスの低下―気道抵抗の増加」(3)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "肺コンプライアンスの増加は肺が拡張しやすくなることを意味し、呼吸筋の仕事量を減少させる方向に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肺コンプライアンスの増加・気道抵抗の低下はいずれも呼吸筋の仕事量を減少させる方向に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "肺コンプライアンスの低下(肺が拡張しにくい)と気道抵抗の増加(気流に対する抵抗が大きい)はいずれも呼吸筋の仕事量を増大させる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "気道抵抗の低下は呼吸筋の仕事量を減少させる方向に働く。"
+     }
+    ],
+    "key_points": [
+     "呼吸仕事量=弾性仕事(肺コンプライアンスに規定される、吸気時に肺を拡張させる仕事)+気道抵抗に打ち勝つ仕事(主に吸気時)+組織の粘性抵抗。肺線維症・ARDS等(コンプライアンス低下)と気管支喘息・COPD等(気道抵抗増加)は、いずれも呼吸仕事量を増大させる代表的な病態である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "拘束性疾患と閉塞性疾患における呼吸仕事量増大の機序の違い",
+     "note": "拘束性肺疾患(肺線維症等)では肺コンプライアンスの低下により吸気時の弾性仕事が増大し、閉塞性肺疾患(COPD・気管支喘息)では気道抵抗の増大により気流に打ち勝つ仕事が増大する、という異なる機序で呼吸仕事量が増える。",
+     "reference": "eCampusOntario「Work of Breathing and the Need for Mechanical Ventilation」 https://ecampusontario.pressbooks.pub/mcvresource/chapter/7-3-work-of-breathing-and-the-need-for-mechanical-ventilation/"
+    },
+    {
+     "topic": "新生児呼吸窮迫症候群(サーファクタント欠乏による肺コンプライアンス低下の代表例)",
+     "note": "肺サーファクタントは肺胞の表面張力を低下させ、肺を拡張しやすく保つ(コンプライアンスを高く保つ)物質である。早産児ではサーファクタント産生が不十分なため肺胞虚脱(無気肺)が進み、肺コンプライアンスが著しく低下して呼吸仕事量が増大する(新生児呼吸窮迫症候群)。外因性サーファクタントの補充投与により肺コンプライアンスが速やかに改善することが示されている。",
+     "reference": "StatPearls「Neonatal Respiratory Distress Syndrome」https://www.statpearls.com/articlelibrary/viewarticle/37547"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ecampusontario.pressbooks.pub/mcvresource/chapter/7-3-work-of-breathing-and-the-need-for-mechanical-ventilation/",
+     "title": "eCampusOntario「Work of Breathing」(コンプライアンス低下・気道抵抗増加=呼吸仕事量増大)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/37547",
+     "title": "StatPearls「Neonatal Respiratory Distress Syndrome」(サーファクタント欠乏とコンプライアンス低下)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／呼吸仕事量"
+   ]
+  },
+  {
+   "no": 98,
+   "stem": "頸動脈小体からの求心性神経はどれか。",
+   "choices": [
+    "横隔神経",
+    "舌咽神経",
+    "迷走神経",
+    "肋間神経"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "頸動脈小体(総頸動脈分岐部にある化学受容器、低酸素血症等を感知する)からの求心性線維は、舌咽神経(IX)の枝である頸動脈洞神経を介して延髄の孤束核に伝えられる。これに対し、同様の化学受容器である大動脈小体からの求心性線維は迷走神経(X)を介する。横隔神経は横隔膜を支配する運動神経、肋間神経は体幹の知覚・運動を担う神経であり、いずれも頸動脈小体の求心性神経ではない。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "横隔神経は横隔膜を支配する運動神経(一部知覚線維を含む)であり、頸動脈小体からの求心性神経ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "頸動脈小体からの求心性線維は、舌咽神経の枝である頸動脈洞神経を介して延髄に伝えられる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "迷走神経は、頸動脈小体ではなく大動脈小体からの求心性線維を伝える神経である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "肋間神経は体幹(胸郭)の知覚・筋(肋間筋)の運動を担う神経であり、頸動脈小体の求心性神経ではない。"
+     }
+    ],
+    "key_points": [
+     "末梢化学受容器:頸動脈小体(総頸動脈分岐部)→舌咽神経(頸動脈洞神経)。大動脈小体(大動脈弓周囲)→迷走神経。頸動脈洞の圧受容器も舌咽神経が求心路を担う点とあわせて押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸動脈小体の役割",
+     "note": "頸動脈小体のグロムス細胞(I型細胞)は低酸素・高二酸化炭素・低pHを感知し、神経伝達物質を放出して隣接する求心性神経終末を興奮させる。これにより換気量を増大させる呼吸調節反射が働く。",
+     "reference": "Wikipedia「Carotid body」(学術総説を引用) https://www.wikipedia.org/wiki/Carotid_body"
+    },
+    {
+     "topic": "末梢化学受容器と中枢化学受容器の役割分担",
+     "note": "頸動脈小体(末梢化学受容器)は主に動脈血酸素分圧(PaO2)の低下に鋭敏に応答する一方、延髄腹側表面付近にある中枢化学受容器は、血液脳関門を通過したCO2が脳脊髄液中で水素イオンに変換されることでpH低下を感知する、という役割分担がある。換気のCO2応答全体のうち、約2/3が中枢性、約1/3が末梢性(頸動脈小体)によるものとする推計もある。",
+     "reference": "大学講義資料(Pulmonary Physiology, Chemical control of breathing)https://med.libretexts.org/Courses/Virginia_Tech_Carilion_School_of_Medicine/Pulmonary_Physiology_for_Pre-Clinical_Students_(Binks)/17%3A_Control_of_Breathing/17.02%3A_Chemical_control_of_breathing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.wikipedia.org/wiki/Carotid_body",
+     "title": "Wikipedia「Carotid body」(頸動脈小体の求心路=舌咽神経)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://med.libretexts.org/Courses/Virginia_Tech_Carilion_School_of_Medicine/Pulmonary_Physiology_for_Pre-Clinical_Students_(Binks)/17%3A_Control_of_Breathing/17.02%3A_Chemical_control_of_breathing",
+     "title": "大学講義資料「Chemical control of breathing」(末梢/中枢化学受容器の役割分担)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学・生理学／化学受容器"
+   ],
+   "trap": "頸動脈小体(舌咽神経)と大動脈小体(迷走神経)の求心路を取り違えないこと。"
+  },
+  {
+   "no": 99,
+   "stem": "バゾプレッシンによって水の透過性が増すのはどれか。",
+   "choices": [
+    "近位尿細管",
+    "ヘンレのループの下行脚",
+    "ヘンレのループの上行脚",
+    "集合管"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "バゾプレッシン(抗利尿ホルモン、ADH)は、集合管の主細胞に作用してアクアポリン2(AQP2)という水チャネルを細胞内の小胞から管腔側(アピカル)の細胞膜へ移動させ、これにより集合管の水透過性を増大させて水の再吸収を促進する。これに対し、近位尿細管とヘンレのループ下行脚は、恒常的に発現しているアクアポリン1(AQP1)により常に高い水透過性をもち、ADHの有無にかかわらず水を透過させる。ヘンレのループ上行脚は水チャネルを発現せず、ADHの有無にかかわらず水をほとんど透過させない。よってADHによって水透過性が増すのは集合管(4)。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "近位尿細管はアクアポリン1により恒常的に高い水透過性をもち、ADHによる調節を受けない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "ヘンレのループ下行脚もアクアポリン1により恒常的に高い水透過性をもち、ADHによる調節を受けない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ヘンレのループ上行脚は水チャネルを欠き、ADHの有無にかかわらず水をほとんど透過させない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "集合管はADHの作用によりアクアポリン2が管腔側膜に移行することで水透過性が増大する、ADH依存的な水再吸収の主要部位である。"
+     }
+    ],
+    "key_points": [
+     "ADH(バゾプレッシン)は集合管(主細胞)のアクアポリン2を介して水透過性を調節する、腎におけるADH依存的な水再吸収の中心部位である。近位尿細管・ヘンレループ下行脚は恒常的に水透過性が高く(AQP1、ADH非依存)、ヘンレループ上行脚は水に対して不透過という対比を押さえる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アクアポリン2の移動機構",
+     "note": "ADHが集合管主細胞のバゾプレッシンV2受容体に結合するとcAMPを介してアクアポリン2を含む小胞が管腔側膜へ移動・融合し、水透過性が増大する。ADHが低下するとこの小胞内取り込み(エンドサイトーシス)が進み、水透過性は元の低い状態に戻る。",
+     "reference": "PMC「Aquaporin-2 regulation in collecting duct」(総説) https://pmc.ncbi.nlm.nih.gov/articles/PMC5243240"
+    },
+    {
+     "topic": "中枢性尿崩症と腎性尿崩症の違い",
+     "note": "ADH-アクアポリン2経路の障害は尿崩症として現れるが、障害部位により2つに大別される。中枢性尿崩症は下垂体後葉からのADH分泌そのものが不足する病態であり、腎性尿崩症はADHは十分に分泌されているのに腎集合管(V2受容体・アクアポリン2)がそれに反応しない病態である(代表的な薬剤性の原因はリチウム)。両者はデスモプレシン(合成ADH)投与試験で鑑別でき、中枢性では尿量が減少するが、腎性では反応しない。",
+     "reference": "PMC総説「Diabetes Insipidus: Pathogenesis, Diagnosis, and Clinical Management」https://pmc.ncbi.nlm.nih.gov/articles/PMC7996474/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5243240",
+     "title": "PMC「Aquaporin-2 regulation in collecting duct」(ADH=集合管の水透過性を増大)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7996474/",
+     "title": "PMC総説「Diabetes Insipidus」(中枢性/腎性尿崩症の鑑別)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学／腎臓・水分調節"
+   ],
+   "trap": "近位尿細管やヘンレループ下行脚も水透過性は高いが、これはADHとは無関係な恒常的な透過性である点に注意。ADH依存的に透過性が「増す」のは集合管である。"
+  },
+  {
+   "no": 100,
+   "stem": "消化酵素で正しいのはどれか。",
+   "choices": [
+    "アミラーゼは脂質を分解する。",
+    "リパーゼは炭水化物を分解する。",
+    "トリプシンは炭水化物を分解する。",
+    "ペプチダーゼはタンパク質を分解する。"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "ペプチダーゼは、タンパク質(ポリペプチド)のペプチド結合を加水分解してアミノ酸やより短いペプチドに分解する酵素の総称であり、正しい。アミラーゼは炭水化物(デンプン)を分解する酵素であり「脂質を分解する」という記述は誤り。リパーゼは脂質(トリグリセリド)を分解する酵素であり「炭水化物を分解する」という記述は誤り。トリプシンは膵臓から分泌されるタンパク質分解酵素(エキソペプチダーゼに対するエンドペプチダーゼ)であり「炭水化物を分解する」という記述は誤り。よって正しいのは4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "アミラーゼは炭水化物(デンプン)を分解する酵素であり、脂質を分解するものではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "リパーゼは脂質(トリグリセリド)を分解する酵素であり、炭水化物を分解するものではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "トリプシンは膵臓から分泌されるタンパク質分解酵素(エンドペプチダーゼ)であり、炭水化物を分解するものではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "ペプチダーゼはタンパク質(ペプチド結合)を加水分解してアミノ酸等に分解する酵素の総称である。"
+     }
+    ],
+    "key_points": [
+     "三大栄養素と消化酵素の対応:炭水化物→アミラーゼ(唾液腺・膵臓)。脂質→リパーゼ(舌・胃・膵臓・腸)。タンパク質→ペプシン(胃)・トリプシン/キモトリプシン(膵臓、エンドペプチダーゼ)・各種ペプチダーゼ(エキソペプチダーゼを含む、腸管等)。酵素名と基質の組合せを取り違えないこと。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "トリプシンの活性化機構",
+     "note": "トリプシンは膵臓から不活性型のトリプシノゲンとして分泌され、十二指腸粘膜のエンテロキナーゼ(エンテロペプチダーゼ)によって活性型トリプシンに変換される。活性化したトリプシンはさらに他の膵消化酵素前駆体(キモトリプシノゲン等)を活性化する役割も担う。",
+     "reference": "LibreTexts「Chemical Digestion of Carbohydrates, Proteins, Lipids」 https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/18%3A_Digestive_System/18.11%3A_Chemical_Digestion/18.11B%3A_Chemical_Digestion_of_Carbohydrates_Proteins_Lipids_and_Nucleic_Acids"
+    },
+    {
+     "topic": "膵臓の自己消化を防ぐトリプシン阻害機構",
+     "note": "膵臓自身がタンパク質分解酵素トリプシンによって消化されてしまわないよう、膵腺房細胞はSPINK1(膵分泌性トリプシンインヒビター)というトリプシン阻害蛋白を産生し、膵内で誤って早期活性化したトリプシンを中和する防御機構を備えている。SPINK1遺伝子の機能喪失変異はこの防御機構を弱め、慢性膵炎の強いリスク因子となることがヒトの研究で示されている。",
+     "reference": "PMC総説(SPINK1とトリプシン活性化の制御)https://pmc.ncbi.nlm.nih.gov/articles/PMC11292374"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/18%3A_Digestive_System/18.11%3A_Chemical_Digestion/18.11B%3A_Chemical_Digestion_of_Carbohydrates_Proteins_Lipids_and_Nucleic_Acids",
+     "title": "LibreTexts「Chemical Digestion」(アミラーゼ=炭水化物、リパーゼ=脂質、トリプシン・ペプチダーゼ=タンパク質)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292374",
+     "title": "PMC総説「SPINK1」(膵臓の自己消化を防ぐトリプシン阻害機構)",
+     "kind": "学会・ガイドライン"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "生理学・生化学／消化酵素"
+   ],
+   "trap": "アミラーゼ・リパーゼ・トリプシンのそれぞれが分解する基質(炭水化物/脂質/タンパク質)を入れ替えた誤った組合せに注意する。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "prof": "judo",
+ "exam": 30,
+ "session": "am",
+ "from": 56,
+ "to": 60,
+ "checked_on": "2026-12-15",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 56,
+   "stem": "鼠径管の構成要素でないのはどれか。",
+   "choices": [
+    "外腹斜筋腱膜",
+    "腹直筋鞘後葉",
+    "鼠径靱帯",
+    "腹横筋"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "鼠径管は、前壁=外腹斜筋腱膜(外側部は内腹斜筋の一部も加わる)、後壁=腹横筋膜(内側部は結合腱(腹横筋・内腹斜筋の腱膜)が加わる)、上壁(天井)=内腹斜筋・腹横筋の弓状線維、下壁(底)=鼠径靱帯(内側部は陥凹靱帯が加わる)から構成される。腹直筋鞘後葉は、臍下部(弓状線より下方)で腹直筋鞘の後葉が消失する領域に関わる構造であり、鼠径管の壁を構成するものではない。よって鼠径管の構成要素でないのは2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "外腹斜筋腱膜は鼠径管の前壁を構成する主要な要素である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腹直筋鞘後葉は鼠径管の壁を構成する要素ではない(腹直筋鞘に関わる別の構造)。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "鼠径靱帯は鼠径管の下壁(底)を構成する(外腹斜筋腱膜の下縁が肥厚したもの)。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "腹横筋は、内腹斜筋とともに弓状の線維をなして鼠径管の上壁(天井)を構成する。"
+     }
+    ],
+    "key_points": [
+     "鼠径管の4壁:前壁=外腹斜筋腱膜、後壁=腹横筋膜(内側は結合腱)、天井=内腹斜筋・腹横筋の弓状線維、底=鼠径靱帯(内側は陥凹靱帯)。腹直筋鞘後葉は無関係。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鼠径管の臨床的意義",
+     "note": "鼠径管の後壁(腹横筋膜)が脆弱な部分はヘッセルバッハ三角と呼ばれ、直接鼠径ヘルニアの好発部位となる。間接鼠径ヘルニアは深鼠径輪(内側鼠径窩の外側)から鼠径管に入る。",
+     "reference": "TeachMeAnatomy「The Inguinal Canal」 https://teachmeanatomy.info/abdomen/areas/inguinal-canal/"
+    },
+    {
+     "topic": "鼠径管の内容物と精巣挙筋",
+     "note": "男性では鼠径管を精索(精管・精巣動静脈・神経等を含む)が、女性では子宮円索が通過する。精索を包む精巣挙筋(cremaster muscle)は内腹斜筋(一部は腹横筋)から分かれて精索に巻きつき、精巣温度の調節(精巣挙筋反射)に働く筋で、鼠径管壁そのものを構成する4つの筋・靱帯とは別の構造である。",
+     "reference": "Wikipedia「Cremaster muscle」https://en.wikipedia.org/wiki/Cremaster_muscle"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://teachmeanatomy.info/abdomen/areas/inguinal-canal/",
+     "title": "TeachMeAnatomy「The Inguinal Canal」(4壁の構成)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cremaster_muscle",
+     "title": "Wikipedia「Cremaster muscle」(内腹斜筋由来・鼠径管内で精索を包む)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/inguinal-canal",
+     "title": "Radiopaedia「Inguinal canal」",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／腹壁・鼠径部"
+   ]
+  },
+  {
+   "no": 57,
+   "stem": "三角筋下包が接する腱を持つのはどれか。",
+   "choices": [
+    "棘上筋",
+    "棘下筋",
+    "小円筋",
+    "大円筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "三角筋下包(肩峰下包と連続することが多く、肩峰下三角筋下包とも呼ばれる)は、上方で肩峰・烏口肩峰靱帯・三角筋と接し、下方(底)で棘上筋腱および上腕骨大結節と癒合する。回旋筋腱板を構成する他の筋(棘下筋・小円筋・大円筋)の腱は、この滑液包とは直接接しない。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "三角筋下包の底は棘上筋腱と上腕骨大結節に癒合しており、棘上筋腱と直接接する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "棘下筋腱は肩関節後方に位置し、三角筋下包とは直接接しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "小円筋腱は肩関節後方に位置し、三角筋下包とは直接接しない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "大円筋は回旋筋腱板を構成する筋ではなく、肩甲下角から起始し肩関節の下方を通るため、三角筋下包とは直接接しない。"
+     }
+    ],
+    "key_points": [
+     "三角筋下包(肩峰下包)の底は棘上筋腱・上腕骨大結節に癒合し、天井は肩峰・烏口肩峰靱帯・三角筋に接する。棘上筋腱断裂や石灰沈着性腱炎の際にこの滑液包にも炎症が波及しやすい(肩峰下滑液包炎)。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "肩峰下三角筋下包の臨床的意義",
+     "note": "三角筋下包は棘上筋腱の上面(滑液包側)を覆っており、棘上筋腱炎・腱板断裂・石灰沈着性腱炎に伴う肩峰下滑液包炎の病態と密接に関連する。",
+     "reference": "Radiopaedia「Subacromial-subdeltoid bursa」 https://radiopaedia.org/articles/subacromial-subdeltoid-bursa"
+    },
+    {
+     "topic": "肩峰下三角筋下包と関節腔の関係",
+     "note": "正常な肩関節では、肩峰下三角筋下包は肩甲上腕関節の関節腔とは独立しており、両者は交通しない。腱板(特に棘上筋腱)の全層断裂が生じると、関節腔と滑液包腔が交通するようになり、関節造影やMRIで滑液包側への造影剤・関節液の漏出として観察される。",
+     "reference": "NCBI StatPearls「Anatomy, Shoulder and Upper Limb, Shoulder」https://www.ncbi.nlm.nih.gov/books/NBK537018/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/subacromial-subdeltoid-bursa",
+     "title": "Radiopaedia「Subacromial-subdeltoid bursa」(棘上筋腱との関係)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK537018/",
+     "title": "NCBI StatPearls「Shoulder anatomy」(滑液包は正常では関節腔と非交通)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／肩関節周囲の滑液包"
+   ]
+  },
+  {
+   "no": 58,
+   "stem": "足関節を背屈させるのはどれか。",
+   "choices": [
+    "後脛骨筋",
+    "長腓骨筋",
+    "短腓骨筋",
+    "第三腓骨筋"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "第三腓骨筋(長指伸筋の一部として下腿前方区画に位置し、第5中足骨底に停止する)は、前脛骨筋・長指伸筋とともに足関節の背屈に働く(作用は弱いながら背屈および足の外反を補助する)。後脛骨筋・長腓骨筋・短腓骨筋はいずれも下腿後方・外側区画の筋で足関節の底屈に働く(長腓骨筋・短腓骨筋はあわせて外反にも働く)。よって正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "後脛骨筋は下腿後方区画(深層)の筋で、足関節の底屈および足の内反に働く。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "長腓骨筋は下腿外側区画の筋で、足関節の底屈および足の外反に働く。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "短腓骨筋は下腿外側区画の筋で、足関節の底屈および足の外反に働く。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "第三腓骨筋は下腿前方区画に位置し、前脛骨筋・長指伸筋とともに足関節の背屈に働く(作用は弱い)。深腓骨神経支配。"
+     }
+    ],
+    "key_points": [
+     "足関節の背屈筋は下腿前方区画の筋(前脛骨筋・長指伸筋・長母指伸筋・第三腓骨筋)。後脛骨筋・長腓骨筋・短腓骨筋はいずれも底屈に働く下腿後方・外側区画の筋である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "第三腓骨筋の特徴",
+     "note": "第三腓骨筋は長指伸筋から分かれた筋とされ、ヒトでは欠如することがある(変異が多い筋)。深腓骨神経支配で、第5中足骨底背側に停止し、足関節の背屈と足の外反を補助する。",
+     "reference": "Kenhub「Fibularis tertius muscle」 https://www.kenhub.com/en/library/anatomy/fibularis-tertius-muscle"
+    },
+    {
+     "topic": "足関節の背屈筋・底屈筋と支配神経の対応",
+     "note": "下腿前方区画(背屈筋:前脛骨筋・長指伸筋・長母指伸筋・第三腓骨筋)はすべて深腓骨神経の支配を受ける。これに対し下腿後方区画(底屈筋:下腿三頭筋・後脛骨筋など)は脛骨神経、外側区画(長・短腓骨筋)は浅腓骨神経の支配を受けており、区画(前方・後方・外側)と支配神経、作用(背屈・底屈・外反)がおおむね対応している。",
+     "reference": "NCBI StatPearls「Deep Peroneal (Fibular) Nerve」https://www.ncbi.nlm.nih.gov/books/NBK539705/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/fibularis-tertius-muscle",
+     "title": "Kenhub「Fibularis tertius muscle」(作用・支配神経)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+     "title": "NCBI StatPearls「Deep Peroneal Nerve」(前方区画=深腓骨神経支配)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／下腿筋の作用"
+   ]
+  },
+  {
+   "no": 59,
+   "stem": "外腸骨動脈の枝はどれか。",
+   "choices": [
+    "下腹壁動脈",
+    "臍動脈",
+    "上殿動脈",
+    "閉鎖動脈"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "外腸骨動脈は、鼠径靱帯の直前で下腹壁動脈と深腸骨回旋動脈の2枝を分枝し、鼠径靱帯を越えて大腿動脈となる。一方、臍動脈・上殿動脈・閉鎖動脈はいずれも内腸骨動脈の枝(臍動脈は内腸骨動脈前幹の枝で胎児期の名残、上殿動脈は内腸骨動脈後幹の枝、閉鎖動脈は内腸骨動脈前幹の枝)である。よって正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "下腹壁動脈は外腸骨動脈の枝で、鼠径靱帯の直前で分枝し腹直筋を栄養する(上腹壁動脈と吻合する)。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "臍動脈は内腸骨動脈(前幹)の枝であり、出生後に多くは索状の臍動脈索(内側臍ヒダ)となる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "上殿動脈は内腸骨動脈後幹の枝である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "閉鎖動脈は内腸骨動脈前幹の枝である。"
+     }
+    ],
+    "key_points": [
+     "外腸骨動脈の枝は下腹壁動脈・深腸骨回旋動脈の2つのみ。臍動脈・上殿動脈・閉鎖動脈はすべて内腸骨動脈の枝である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "外腸骨動脈の分枝",
+     "note": "外腸骨動脈は鼠径靱帯に達するまで枝を出さず、鼠径靱帯の直前で下腹壁動脈(腹直筋を栄養、上腹壁動脈と吻合)と深腸骨回旋動脈(腸骨稜に沿って外側へ走行)を分枝する。",
+     "reference": "Kenhub「External iliac artery」 https://www.kenhub.com/en/library/anatomy/external-iliac-artery"
+    },
+    {
+     "topic": "下腹壁動脈と鼠径ヘルニアの分類",
+     "note": "下腹壁動脈は、鼠径ヘルニアを分類する際の解剖学的な境界線として用いられる。間接(外)鼠径ヘルニアは下腹壁動脈の外側にある深鼠径輪から脱出するのに対し、直接(内)鼠径ヘルニアは下腹壁動脈の内側にあるヘッセルバッハ三角から脱出する。",
+     "reference": "Radiopaedia「Inguinal hernia」https://radiopaedia.org/articles/6236"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kenhub.com/en/library/anatomy/external-iliac-artery",
+     "title": "Kenhub「External iliac artery」(分枝:下腹壁動脈・深腸骨回旋動脈)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/6236",
+     "title": "Radiopaedia「Inguinal hernia」(下腹壁動脈を境界とする間接・直接ヘルニアの分類)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／骨盤・下肢の血管"
+   ]
+  },
+  {
+   "no": 60,
+   "stem": "胸管と連絡しないのはどれか。",
+   "choices": [
+    "左浅頸リンパ節",
+    "右腋窩リンパ節",
+    "左膝窩リンパ節",
+    "右深鼠径リンパ節"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "胸管は、下肢・骨盤・腹部、左上肢、左胸部、左頭頸部(=全身から右上半身四分の一を除いた部分)のリンパを集めて左静脈角に注ぐ。右上半身四分の一(右上肢・右胸部・右頭頸部)のリンパは右リンパ本幹に集まり、右静脈角に注ぐため胸管とは連絡しない。右腋窩リンパ節は右上肢のリンパ節であり右リンパ本幹系に属する。一方、左浅頸リンパ節(左頭頸部)、左膝窩リンパ節・右深鼠径リンパ節(いずれも下肢で、下肢のリンパは左右とも胸管に合流する)は胸管系に属する。よって正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "左浅頸リンパ節は左頭頸部のリンパ節であり、胸管系(左頭頸部は胸管に注ぐ)に属する。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "右腋窩リンパ節は右上肢のリンパ節で、右リンパ本幹を経て右静脈角に注ぐため、胸管とは連絡しない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "左膝窩リンパ節は下肢のリンパ節であり、下肢のリンパは左右とも乳び槽を経て胸管に合流する。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "右深鼠径リンパ節は下肢のリンパ節であり、下肢のリンパは左右とも乳び槽を経て胸管に合流する(右半身でも下肢は胸管系に属する)。"
+     }
+    ],
+    "key_points": [
+     "胸管は右上半身四分の一(右上肢・右胸部・右頭頸部)を除く全身のリンパを集める。右上半身四分の一のリンパは右リンパ本幹に集まり、胸管とは別系統で右静脈角に注ぐ。下肢は左右とも胸管系に属する点に注意。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "胸管と右リンパ本幹の支配領域",
+     "note": "右リンパ本幹(右リンパ管)は右上肢・右胸部・右頭頸部(体の右上1/4)のリンパを集めて右静脈角(右内頸静脈と右鎖骨下静脈の合流部)に注ぐ。それ以外の全身のリンパは胸管に集まり左静脈角に注ぐ。",
+     "reference": "StatPearls「Anatomy, Lymphatic System」 https://www.ncbi.nlm.nih.gov/books/NBK513247/"
+    },
+    {
+     "topic": "胸管の起始と走行",
+     "note": "胸管は腹大動脈の後方、第1〜第2腰椎前面付近にある乳び槽(cisterna chyli、約半数の人にのみ明瞭に存在)に始まり、横隔膜の大動脈裂孔を通って胸腔に入る。後縦隔を大動脈と奇静脈の間を上行し食道の後方を通ったのち、第4〜第6胸椎付近で正中線を右から左へ横切り、胸郭上口を経て左静脈角に注ぐ。",
+     "reference": "Radiopaedia「Thoracic duct」https://radiopaedia.org/articles/thoracic-duct"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK513247/",
+     "title": "StatPearls「Anatomy, Lymphatic System」(胸管・右リンパ本幹の支配領域)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://radiopaedia.org/articles/thoracic-duct",
+     "title": "Radiopaedia「Thoracic duct」(乳び槽からの起始・走行)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2022/siken16/dl/seitou.pdf",
+     "title": "第30回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "解剖学／リンパ系"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2022_30_gozen.pdf"
+ ]
+}

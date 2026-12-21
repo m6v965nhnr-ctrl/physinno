@@ -1,0 +1,350 @@
+{
+ "prof": "harikyu",
+ "exam": 31,
+ "session": "am",
+ "from": 76,
+ "to": 80,
+ "checked_on": "2026-12-14",
+ "source_url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+ "questions": [
+  {
+   "no": 76,
+   "stem": "脳卒中に対するブルンストロームステージで「共同運動がわずかに出現し、痙縮が出始める段階」はどれか。",
+   "choices": [
+    "ステージⅠ",
+    "ステージⅡ",
+    "ステージⅣ",
+    "ステージⅥ"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "ブルンストロームステージはⅠ〜Ⅵの6段階からなり、ステージⅡは痙縮・反射の亢進と共同運動パターンが出現し始める段階とされているため、正答は2。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "ステージⅠは発症直後の弛緩期で、麻痺側に随意運動がみられない段階であり、共同運動も痙縮もまだ出現しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "ステージⅡは、痙縮の発現・反射亢進とともに、刺激に対する反応や最小限の随意運動として共同運動パターン(連合反応)がわずかに出現し始める段階である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "ステージⅣは、痙縮・共同運動の影響が減少し始め、共同運動パターンから外れた運動(分離運動)が徐々に可能になる段階であり、共同運動が「わずかに出現」する段階よりも進んだ回復段階である。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "ステージⅥは痙縮が消失し、ほぼ正常に近い協調運動が可能となる、最も回復が進んだ段階である。"
+     }
+    ],
+    "key_points": [
+     "ブルンストロームステージⅠ(弛緩)→Ⅱ(痙縮・共同運動の出現)→Ⅲ(痙縮最大・共同運動の随意的遂行)→Ⅳ(痙縮減弱・分離運動の開始)→Ⅴ(複雑な運動の獲得)→Ⅵ(痙縮消失・正常に近い協調運動)という順に回復が進む。",
+     "痙縮がピークに達するのはステージⅢで、ステージⅡはその前段階として痙縮・共同運動が「出始める」段階にあたる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "ブルンストロームステージの6段階",
+     "note": "Brunnstrom(1970)の提唱した脳卒中片麻痺の回復段階分類で、Fugl-Meyer Assessment等の標準化評価法の基礎にもなっている。ステージⅡの定義は「Recovery begins with developing spasticity, increased reflexes and synergic movement patterns termed obligatory synergies」とされる。",
+     "reference": "Wikipedia \"Brunnstrom Approach\"(Brunnstrom 1970; O'Sullivan 2007 Physical Rehabilitationを典拠として引用) https://en.wikipedia.org/wiki/Brunnstrom_Approach"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brunnstrom_Approach",
+     "title": "Wikipedia \"Brunnstrom Approach\"(6段階の定義、Brunnstrom 1970/O'Sullivan 2007を出典として記載)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "リハビリテーション医学／ブルンストロームステージ"
+   ]
+  },
+  {
+   "no": 77,
+   "stem": "第 5 頸髄節残存の頸髄損傷患者に可能な動作はどれか。",
+   "choices": [
+    "肩関節外転",
+    "肘関節伸展",
+    "手関節背屈",
+    "手指屈曲"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "C5髄節残存(C5までの機能が保たれている)頸髄損傷では、C5・C6が支配する三角筋による肩関節外転や上腕二頭筋による肘関節屈曲は可能だが、肘関節伸展(C7の上腕三頭筋)・手関節背屈(C6〜C7の手関節伸筋群のうちC6分は一部可能なこともあるが代表的にはC6機能として扱われ、設問の選択肢比較では外転が最も確実)・手指屈曲(C8の指屈筋)はまだ困難であり、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "肩関節外転を担う三角筋はC5・C6支配であり、C5髄節残存の患者でも肩関節外転が可能である。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "肘関節伸展を担う上腕三頭筋は主にC7支配であり、C5残存の段階ではまだ困難である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "手関節背屈を担う手関節伸筋群は主にC6(橈側手根伸筋)〜C7支配であり、C5残存の段階では十分な筋力は期待できない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "手指屈曲を担う指屈筋群はC8支配であり、C5残存の段階ではまだ困難である。"
+     }
+    ],
+    "key_points": [
+     "頸髄損傷の残存髄節による機能評価では、C5=肩関節外転・肘関節屈曲(三角筋・上腕二頭筋)、C6=手関節背屈、C7=肘関節伸展・手指伸展、C8=手指屈曲が代表的な指標となる。",
+     "残存髄節が上位であるほど可能な動作の範囲は狭く、C5残存では肩関節外転・肘関節屈曲までが中心となる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "頸髄損傷の髄節別運動機能(ASIA分類の指標筋)",
+     "note": "MSDマニュアル(Merck Manual)の脊髄損傷の髄節別運動・反射効果の一覧では、C5〜C6レベルの病変で肩関節外転・肘関節屈曲の筋力低下がみられるとされ、より尾側のC7で肘関節伸展、C8で手指屈曲が対応する。",
+     "reference": "MSD Manual Professional \"Motor and Reflex Effects of Spinal Cord Dysfunction by Segmental Level\" https://www.msdmanuals.com/professional/multimedia/table/motor-and-reflex-effects-of-spinal-cord-dysfunction-by-segmental-level"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/multimedia/table/motor-and-reflex-effects-of-spinal-cord-dysfunction-by-segmental-level",
+     "title": "MSD Manual Professional \"Motor and Reflex Effects of Spinal Cord Dysfunction by Segmental Level\"",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "リハビリテーション医学／頸髄損傷の残存機能"
+   ]
+  },
+  {
+   "no": 78,
+   "stem": "幻肢について正しいのはどれか。",
+   "choices": [
+    "幻肢痛は心理的な要因も関連している。",
+    "幻肢痛は消炎鎮痛剤の投与で改善する。",
+    "幻肢は時間経過とともにその範囲が広がる。",
+    "幻肢の頻度は上肢切断に比べて下肢切断で高い。"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "幻肢痛は中枢神経系(大脳皮質を含む神経軸の複数階層)の可塑的変化によって生じると考えられており、心理的要因も関与する複合的な病態であるため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "幻肢痛(求心路遮断痛)は、中枢神経系の可塑的変化(中枢性感作・大脳皮質の再構築)に加え、不安・抑うつなどの心理的要因も関与する複合的な慢性疼痛と考えられている。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "幻肢痛は神経障害性疼痛としての性質が強く、MSDマニュアルでも治療法として心理学的治療・理学療法・抗うつ薬・抗てんかん薬などが挙げられており、消炎鎮痛剤(NSAIDs)による改善は一般的でない。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "幻肢は時間経過とともに範囲が広がるのではなく、むしろ遠位部から断端側へ縮んでいくように感じられる「テレスコーピング現象(telescoping)」が知られている。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "幻肢感覚(切断された部位がまだ存在するように感じる感覚)は、上肢切断の方が下肢切断よりも身体部位の大脳皮質感覚野における representation が大きいこと等から、頻度・明瞭さの面で上肢切断側で目立つとされ、「下肢切断で高い」とは言えない。"
+     }
+    ],
+    "key_points": [
+     "幻肢感覚そのものはほとんどの切断患者にみられるが、幻肢痛は別個の慢性疼痛状態として扱われる。",
+     "テレスコーピング現象(幻肢が徐々に断端側へ縮んで感じられる現象)は、幻肢が時間とともに拡大するという理解とは逆の現象である。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "幻肢痛・幻肢感覚の病態",
+     "note": "MSDマニュアル日本語版の「残存肢の痛み」の項目では、幻肢感覚は幻肢痛とは別物として扱われ、幻肢痛・求心路遮断痛の治療には心理学的治療・理学療法・抗うつ薬・抗てんかん薬が挙げられている。東京大学病院の研究グループは、求心路遮断痛が大脳皮質を含む神経軸の複数階層での可塑的変化と関連する中枢神経系の現象であるとしている。",
+     "reference": "MSDマニュアル日本語版「残存肢の痛み」https://www.msdmanuals.com/ja-jp/home/26-その他の話題/義肢/残存肢の痛み"
+    },
+    {
+     "topic": "テレスコーピング現象(limb telescoping)",
+     "note": "切断後、幻肢が時間経過とともに短縮し、断端側へ引き寄せられるように感じられる現象。上肢切断・若年者でより報告されやすいとする研究がある。",
+     "reference": "Wikipedia \"Limb telescoping\" https://en.wikipedia.org/wiki/Limb_telescoping"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/ja-jp/home/26-その他の話題/義肢/残存肢の痛み",
+     "title": "MSDマニュアル日本語版「残存肢の痛み」(幻肢痛の治療法)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Limb_telescoping",
+     "title": "Wikipedia \"Limb telescoping\"(テレスコーピング現象)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "リハビリテーション医学／切断と幻肢"
+   ],
+   "trap": "選択肢3・4は、幻肢に関する一般的なイメージ(「幻肢は広がる」「下肢切断で幻肢が多い」)に引きずられやすいが、実際にはテレスコーピング現象(縮小)や上肢切断側での幻肢感覚の目立ちやすさが知られており、安易な思い込みに注意が必要。"
+  },
+  {
+   "no": 79,
+   "stem": "痙直型脳性麻痺児の特徴的な下肢変形はどれか。",
+   "choices": [
+    "股関節外転",
+    "股関節伸展",
+    "足関節底屈",
+    "足関節背屈"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "痙直型脳性麻痺では下腿三頭筋(腓腹筋・ヒラメ筋)の痙縮により足関節が底屈位で拘縮する尖足(足関節底屈変形)が特徴的にみられるため、正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "痙直型脳性麻痺では、内転筋群の痙縮により股関節は外転ではなくむしろ内転位(はさみ脚肢位)をとりやすい。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "股関節は伸展位ではなく、股関節屈筋群の痙縮により屈曲位をとりやすい。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "下腿三頭筋(腓腹筋・ヒラメ筋)の痙縮による足関節底屈拘縮(尖足、equinus)は、痙直型脳性麻痺で最も特徴的な下肢変形であり、足部変形の7〜9割程度を占めるとする報告もある。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "足関節は背屈位ではなく底屈位(尖足)をとりやすい。"
+     }
+    ],
+    "key_points": [
+     "痙直型脳性麻痺の下肢には、股関節内転・屈曲、膝関節屈曲、足関節底屈(尖足)という定型的な痙縮パターンがみられる。",
+     "足関節底屈拘縮(尖足)は腓腹筋・ヒラメ筋(下腿三頭筋)の痙縮によるもので、脳性麻痺の下肢変形の中でも頻度が高い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "脳性麻痺における尖足(ankle equinus)",
+     "note": "StatPearlsの「Ankle Equinus」の項目では、小児において脳性麻痺が尖足の主要な原因の一つであり、腓腹筋・ヒラメ筋(下腿三頭筋)の過剰な痙縮による拘縮が最も頻度の高い機能障害とされている。別のレビューでは脳性麻痺患者の罹患足の71〜99%に尖足がみられるとする報告もある。",
+     "reference": "StatPearls \"Ankle Equinus\" https://www.statpearls.com/articlelibrary/viewarticle/162464"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/162464",
+     "title": "StatPearls \"Ankle Equinus\"(脳性麻痺における下腿三頭筋痙縮と尖足)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "リハビリテーション医学／脳性麻痺の下肢変形"
+   ]
+  },
+  {
+   "no": 80,
+   "stem": "疾患と換気障害の組合せで正しいのはどれか。",
+   "choices": [
+    "気管支喘息――拘束性換気障害",
+    "肺線維症――拘束性換気障害",
+    "高位頸髄損傷――閉塞性換気障害",
+    "筋ジストロフィー――閉塞性換気障害"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "肺線維症(間質性肺疾患)は肺の線維化・コンプライアンス低下により拘束性換気障害を呈する代表的疾患であり、正答は2。気管支喘息は閉塞性、高位頸髄損傷・筋ジストロフィーはいずれも呼吸筋の筋力低下による拘束性換気障害を呈する。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "気管支喘息は気道狭窄(可逆性の気流制限)を特徴とする代表的な閉塞性換気障害であり、拘束性ではない。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "肺線維症は肺実質の炎症・線維化によりコンプライアンスが低下し、肺活量(FVC)が低下する拘束性換気障害の代表的疾患である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "高位頸髄損傷は呼吸筋(横隔神経・肋間筋等)の麻痺により肺活量が低下する拘束性換気障害を呈し、閉塞性ではない。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "筋ジストロフィーも呼吸筋力低下により拘束性換気障害を呈する神経筋疾患であり、閉塞性ではない。"
+     }
+    ],
+    "key_points": [
+     "拘束性換気障害は、肺実質の病変(肺線維症等)や胸郭・呼吸筋の障害(高位頸髄損傷・筋ジストロフィー・側弯症等)によりFVC(努力性肺活量)が低下し、%VC<80%となる病態。",
+     "閉塞性換気障害は気道狭窄により気流が制限される病態で、気管支喘息・COPDが代表例であり、FEV1/FVC(1秒率)が低下する。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "拘束性換気障害と閉塞性換気障害の鑑別",
+     "note": "StatPearlsの「Restrictive Lung Disease」では、拘束性肺疾患は肺容量低下とコンプライアンス低下を特徴とする疾患群で、肺実質の炎症後に膠原線維が間質に沈着し最終的に肺線維症に至る過程がPFT上はFVC低下・拡散能(DLCO)低下として現れるとされる。高位頸髄損傷・筋ジストロフィー等の神経筋疾患も、呼吸筋力低下により同様に拘束性パターンを呈する。",
+     "reference": "StatPearls \"Restrictive Lung Disease\" https://www.ncbi.nlm.nih.gov/books/NBK482339/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK482339/",
+     "title": "StatPearls \"Restrictive Lung Disease\"(肺線維症・神経筋疾患の拘束性換気障害)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+     "title": "第31回はり師、きゅう師国家試験 正答肢表(東洋療法研修試験財団)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "臨床医学総論／換気障害の分類"
+   ]
+  }
+ ],
+ "source_question_urls": [
+  "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_31_harikyu_am.pdf"
+ ]
+}

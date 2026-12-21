@@ -1,0 +1,385 @@
+{
+ "prof": "judo",
+ "exam": 34,
+ "session": "pm",
+ "from": 244,
+ "to": 248,
+ "checked_on": "2026-12-14",
+ "source_url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+ "questions": [
+  {
+   "no": 244,
+   "stem": "損傷の可能性が高いのはどれか。",
+   "choices": [
+    "大腿直筋",
+    "中間広筋",
+    "外側広筋",
+    "内側広筋"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "大腿四頭筋のうち大腿直筋は、股関節と膝関節の両方をまたぐ唯一の二関節筋であり、他の広筋群(中間広筋・内側広筋・外側広筋)に比べて走行中に強い伸張・牽引ストレスを受けやすく、スポーツ活動中の損傷(肉離れ・打撲後の筋損傷)の好発部位として知られる。本症例のような大腿前面の急性疼痛・限局性腫脹・皮下出血・疼痛による膝関節自動屈曲困難という所見は、大腿直筋損傷に典型的であるため、正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "大腿直筋は股関節屈曲・膝関節伸展の両方に働く二関節筋であり、大腿四頭筋の中で最も損傷(肉離れ・筋挫傷)を受けやすい部位とされる。「膝関節の自動屈曲困難」は、拮抗筋として働く大腿直筋(膝伸展作用)の損傷があると、疼痛により膝屈曲時の protective な制限が生じやすいことと矛盾しない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "中間広筋は単関節筋で大腿骨に接して深層に位置し、他の広筋群に比べて臨床的な損傷頻度は大腿直筋より低いとされる。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "外側広筋も単関節筋であり、大腿直筋に比べて損傷頻度は低いとされる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "内側広筋も単関節筋であり、大腿直筋に比べて損傷頻度は低いとされる。"
+     }
+    ],
+    "key_points": [
+     "大腿直筋は大腿四頭筋の中で唯一の二関節筋(股関節屈曲・膝関節伸展)であり、スポーツ外傷における大腿前面の損傷の好発部位。",
+     "他の広筋群(中間広筋・内側広筋・外側広筋)は単関節筋であり、大腿直筋に比べて損傷頻度は低い。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "大腿直筋損傷の好発機序",
+     "note": "大腿直筋は唯一の二関節筋(股関節屈曲・膝関節伸展作用)であり、スプリントやキック動作、あるいはコンタクトスポーツでの打撲後の筋内出血・損傷が生じやすい部位として知られる。",
+     "reference": "Radiopaedia「Rectus femoris muscle injury」(二関節筋としての損傷の好発性)https://radiopaedia.org/articles/rectus-femoris-muscle-injury"
+    },
+    {
+     "topic": "大腿四頭筋打撲後の骨化性筋炎(myositis ossificans)のリスク",
+     "note": "大腿四頭筋の強い打撲・損傷(本設問のような損傷を含む)では、血腫が大きい場合に骨化性筋炎を合併することがあり、報告によっては大腿四頭筋打撲後の発生率が5〜20%程度とされる。受傷後の治療開始が遅れるほどリスクが高まるとされ、急性期は患側膝を疼痛のない範囲で屈曲位に保つ固定が骨化性筋炎の予防に有用とする報告がある。",
+     "reference": "University of Maryland School of Medicine「UMEM Educational Pearls」https://em.umaryland.edu/educational_pearls/3342/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://radiopaedia.org/articles/rectus-femoris-muscle-injury",
+     "title": "Radiopaedia「Rectus femoris muscle injury」(二関節筋としての受傷しやすさ)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932115",
+     "title": "PMC論文(大腿四頭筋損傷のレビュー、大腿直筋の損傷頻度)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "筋腱損傷論／大腿四頭筋損傷(大腿直筋)"
+   ],
+   "intro": "18歳の男子。ハンドボールの試合中、大腿前面に激しい痛みを自覚した。大腿前面に限局性の腫脹と圧痛、皮下出血がみられる。歩行時に痛みを訴え、膝関節の自動屈曲が困難である。"
+  },
+  {
+   "no": 245,
+   "stem": "画像所見でみられるのはどれか。",
+   "choices": [
+    "骨皮質の不整像",
+    "内側側副靱帯の肥厚",
+    "関節内遊離体",
+    "半月板の石灰化"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": {
+    "conclusion": "別冊No.4の膝内側長軸超音波画像を実際に確認したところ、患側(左)では健側(右)と比較して、同一部位の靱帯様構造がはっきりと肥厚し、内部エコーが不均一(低エコー域を伴う)に描出されていた。一方、健側は薄く均一な線維状の構造として描出されており、左右差が明瞭であった。この患側における限局的な肥厚・エコー輝度の変化という所見は、内側側副靱帯(MCL)損傷における靱帯の肥厚・エコー輝度低下という超音波上の特徴的所見と一致する。受傷機転(膝外側からのタックルによる外反強制)もMCL損傷の典型的機序であり、所見と機序の両面から正答は2(内側側副靱帯の肥厚)。骨皮質の不整像・関節内遊離体・半月板の石灰化を示唆する所見は、この画像上ではみられなかった。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "骨皮質の不整像(骨折・骨びらん等を示唆する所見)は、別冊の超音波画像上ではみられなかった。"
+     },
+     {
+      "n": 2,
+      "verdict": "○",
+      "why": "患側では健側と比べて同部位の靱帯様構造が明瞭に肥厚し、内部エコーも不均一であった。この肥厚・エコー輝度変化という所見は、外反強制による内側側副靱帯損傷の超音波所見(靱帯の肥厚・低エコー化)と一致する。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "関節内遊離体を示唆する高エコーの遊離構造物は、別冊の画像上ではみられなかった。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "半月板の石灰化を示唆する所見は、別冊の画像上(半月板に相当する部位)ではみられなかった。"
+     }
+    ],
+    "key_points": [
+     "内側側副靱帯(MCL)損傷の超音波所見は、健側との左右差としての靱帯の肥厚・エコー輝度低下(低エコー化)・線維構造の不整が代表的である。",
+     "受傷機転(膝外側からの外力による外反強制)はMCL損傷の典型的な機序であり、画像所見と機序の両方が一致することで診断の裏付けとなる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "MCL損傷の超音波所見",
+     "note": "内側側副靱帯(MCL)損傷の超音波診断基準は、靱帯の肥厚・正常な線維パターンの消失・靱帯前方の液体貯留(preligamentous fluid)を中心に評価される。健側との比較(左右差)が所見の判定に有用とされる。",
+     "reference": "International Journal of Sports Physical Therapy「Diagnostic Musculoskeletal Ultrasound for Medial Collateral Ligament Injuries」https://ijspt.scholasticahq.com/article/122931"
+    },
+    {
+     "topic": "内側側副靱帯損傷の重症度分類(外反ストレステストによるグレード分類)",
+     "note": "内側側副靱帯(MCL)損傷は、膝軽度屈曲位(約30度)で外反ストレスを加えた際の関節裂隙の開大度とエンドポイントの性状により、グレード1(開大なし〜軽度、エンドポイント硬い)、グレード2(中等度の開大、エンドポイントは硬い)、グレード3(著明な開大、エンドポイント消失=完全断裂)に分類される。本設問の超音波所見(靱帯の肥厚・エコー輝度変化)に加えて、徒手による外反ストレステストでの開大度の評価も重症度判定に有用である。",
+     "reference": "NCBI Books「Collateral Ligament Knee Injuries」https://www.ncbi.nlm.nih.gov/books/NBK431095/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.zaijusei.com/doc/2026_34_gogo_bessatsu.pdf",
+     "title": "第34回柔道整復師国家試験 午後 別冊No.4(膝内側長軸超音波画像:患側の靱帯肥厚・エコー輝度変化を健側と比較して実際に確認)",
+     "kind": "公的機関"
+    },
+    {
+     "url": "https://ijspt.scholasticahq.com/article/122931",
+     "title": "International Journal of Sports Physical Therapy「Diagnostic Musculoskeletal Ultrasound for Medial Collateral Ligament Injuries」(MCL損傷の超音波所見:肥厚・低エコー化)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "膝関節靱帯損傷論／内側側副靱帯損傷の画像所見"
+   ],
+   "intro": "20歳の男性。ラグビーの試合中、右膝外側からタックルを受けた。直後から右膝内側に強い痛みがあり、プレーを続行できなかった。来所時に撮影した膝内側の長軸超音波画像(別冊No.4)を別に示す。",
+   "trap": "受傷機転からMCL損傷を推定するだけでなく、実際の画像(患側と健側の比較)で肥厚・エコー輝度変化という所見そのものを確認した上で判断する必要がある設問。"
+  },
+  {
+   "no": 246,
+   "stem": "考えられないのはどれか。",
+   "choices": [
+    "鵞足炎",
+    "ランナー膝",
+    "円板状半月",
+    "滑膜ヒダ障害"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": {
+    "conclusion": "本症例は、腫脹を伴わない慢性的な膝「外側」部痛を呈する若年サッカー選手である。ランナー膝(腸脛靱帯炎)は大腿骨外側上顆部との摩擦により生じる膝外側部痛の代表的な原因であり、円板状半月は先天的に外側半月板に多い形態異常で若年者の外側膝痛・ひっかかり感の原因となり、滑膜ヒダ障害も膝痛の原因となりうる。一方、鵞足(鵞足包)は縫工筋・薄筋・半腱様筋の停止部にあたる脛骨近位「内側」に位置しており、鵞足炎(鵞足包炎)は膝の「内側」に疼痛を生じるものであるため、本症例のような膝「外側」部痛の原因としては考えられない。正答は1。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "○",
+      "why": "鵞足(縫工筋・薄筋・半腱様筋の停止部)は脛骨近位の内側に位置し、鵞足炎は膝内側の痛みを生じるため、膝外側部痛の原因としては説明できない。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "腸脛靱帯炎(ランナー膝)は、腸脛靱帯と大腿骨外側上顆との摩擦により生じる膝外側部の痛みで、ランニング・ジャンプを繰り返す競技者に多い代表的な外側膝痛の原因である。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "円板状半月は主に外側半月板にみられる先天的な形態異常で、若年者の外側膝痛やひっかかり感の原因となりうる。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "膝関節の滑膜ヒダ(プリカ)の炎症(滑膜ヒダ障害)は膝痛の原因となりうる。"
+     }
+    ],
+    "key_points": [
+     "鵞足(鵞足包)は脛骨近位内側に位置し、鵞足炎は膝内側部の痛みを生じる点を押さえておくと、外側膝痛の原因から除外できる。",
+     "若年スポーツ選手の膝外側部痛の鑑別には、腸脛靱帯炎(ランナー膝)、円板状半月、滑膜ヒダ障害などが挙げられる。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "鵞足の位置と鵞足炎",
+     "note": "鵞足(pes anserinus)は縫工筋・薄筋・半腱様筋の腱が合流して脛骨近位前内側に付着する部分で、内側側副靱帯の脛骨付着部よりも表層にある。鵞足包炎は膝内側部の慢性疼痛・腫脹・圧痛を特徴とし、オーバーユースにより生じやすい。",
+     "reference": "Wikipedia「Pes anserinus (leg)」(脛骨近位内側への付着、鵞足包炎は膝内側の炎症であることの確認)https://en.wikipedia.org/wiki/Pes_anserinus_(leg)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pes_anserinus_(leg)",
+     "title": "Wikipedia「Pes anserinus (leg)」(鵞足は脛骨近位内側に位置し、鵞足炎は膝内側の炎症であることの確認)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iliotibial_band_syndrome",
+     "title": "Wikipedia「Iliotibial band syndrome」(ランナー膝は膝外側部痛であることの確認)",
+     "kind": "その他"
+    },
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries",
+     "title": "MSD Manuals Professional「Knee Sprains and Meniscal Injuries」(円板状半月は外側半月板に多い形態異常であることの確認)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "膝関節障害論／若年者の膝外側部痛の鑑別"
+   ],
+   "intro": "16歳の男子。6歳からサッカーをしている。1か月前から右膝外側の疼痛を自覚するようになった。しばらく様子をみていたが、症状が継続するため来所した。膝関節の腫れはみられない。"
+  },
+  {
+   "no": 247,
+   "stem": "初期の固定肢位で正しいのはどれか。",
+   "choices": [
+    "膝関節伸展位・足関節背屈位",
+    "膝関節伸展位・足関節底屈位",
+    "膝関節軽度屈曲位・足関節背屈位",
+    "膝関節軽度屈曲位・足関節底屈位"
+   ],
+   "answer": [
+    4
+   ],
+   "explanation": {
+    "conclusion": "「棒で殴られたような衝撃を感じた」という自覚症状は、アキレス腱断裂の受傷時に典型的に語られる表現である。アキレス腱断裂の初期固定は、二関節筋である腓腹筋の緊張を緩めて断裂した腱断端を近づけるため、足関節を底屈位とすることが基本とされ(MSDマニュアルでも初期は足関節底屈位でのスプリント固定が示されている)、さらに膝関節も軽度屈曲位とすることで、膝関節の上方(大腿骨)から起始する腓腹筋をより弛緩させるのが合理的である。正答は4。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "足関節背屈はアキレス腱を伸張し断端を離開させる方向の肢位であり、初期固定としては不適切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "足関節底屈位は適切だが、膝関節伸展位では二関節筋である腓腹筋の近位(大腿骨)側の緊張が緩まないため、断端の近接という点では軽度屈曲位に劣る。"
+     },
+     {
+      "n": 3,
+      "verdict": "×",
+      "why": "足関節背屈が腱を伸張させる方向であり不適切。"
+     },
+     {
+      "n": 4,
+      "verdict": "○",
+      "why": "膝関節軽度屈曲位・足関節底屈位は、腓腹筋(二関節筋)を膝・足関節の両方で弛緩させ、断裂したアキレス腱の断端を近接させやすい肢位である。"
+     }
+    ],
+    "key_points": [
+     "アキレス腱断裂の初期固定は足関節底屈位が基本(MSDマニュアルでも確認できる)。",
+     "腓腹筋は膝関節をまたぐ二関節筋であるため、足関節底屈だけでなく膝関節を軽度屈曲させることで、より腱断端を近づけやすくなるという解剖学的根拠がある。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "アキレス腱断裂の初期固定の考え方",
+     "note": "アキレス腱断裂では、足関節を底屈位としたスプリント固定が初期治療として用いられる。腓腹筋は大腿骨内外側顆から起始し膝関節をまたぐ二関節筋であるため、膝関節を軽度屈曲させることでより筋全体を弛緩させ、腱断端の近接に有利にはたらく。",
+     "reference": "MSD Manuals Professional「Achilles Tendon Tears」(初期は足関節底屈位でのスプリント固定)https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/achilles-tendon-tears"
+    },
+    {
+     "topic": "アキレス腱断裂の診察法(トンプソンテスト)",
+     "note": "アキレス腱断裂が疑われる場合、腹臥位で下腿三頭筋を把持・圧迫し、足関節の底屈反応の有無をみるトンプソン(Thompson/Simmonds-Thompson)テストが代表的な徒手検査として用いられる。健側との比較で底屈反応が消失または減弱していれば断裂を強く示唆するが、部分断裂では陰性となることがあり、確定診断には画像検査(超音波・MRI等)を要する。",
+     "reference": "Cleveland Clinic「Thompson Test for Achilles Tendon Rupture」https://my.clevelandclinic.org/health/diagnostics/thompson-test-for-achilles-tendon-rupture"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/achilles-tendon-tears",
+     "title": "MSD Manuals Professional「Achilles Tendon Tears」(足関節底屈位でのスプリント固定、Thompsonテスト)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "腱損傷論／アキレス腱断裂の初期固定肢位"
+   ],
+   "intro": "40歳の男性。バドミントンでジャンプして着地した際、右下腿部に棒で殴られたような衝撃を感じプレー続行不能となった。術者が左手で下腿部を把持した状態の写真(別冊No.5)を別に示す。"
+  },
+  {
+   "no": 248,
+   "stem": "来所時の対応で正しいのはどれか。",
+   "choices": [
+    "温熱モードの超音波療法を行う。",
+    "他動的に軽度足関節を動かす。",
+    "患部を冷却し、圧迫と挙上を行う。",
+    "患部に低周波通電療法を行う。"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": {
+    "conclusion": "「ブチッ」という断裂音とともに生じた強い疼痛、つま先立ち不能という所見はアキレス腱断裂に典型的である。受傷直後の軟部組織損傷に対する応急処置の基本はRICE処置(Rest安静・Icing冷却・Compression圧迫・Elevation挙上)であり、急性期の温熱刺激・他動的な関節運動・電気刺激療法は、出血や腫脹を助長したり断裂部にストレスを加えたりするおそれがあるため、いずれも適応ではない。正答は3。",
+    "choices": [
+     {
+      "n": 1,
+      "verdict": "×",
+      "why": "急性期の温熱刺激(温熱モードの超音波療法)は、局所の血流を増加させ出血・腫脹を助長するおそれがあるため、受傷直後の対応としては不適切。"
+     },
+     {
+      "n": 2,
+      "verdict": "×",
+      "why": "他動的に関節を動かすことは、断裂部に不要なストレスを加え損傷を悪化させるおそれがあるため、受傷直後には行うべきではない。"
+     },
+     {
+      "n": 3,
+      "verdict": "○",
+      "why": "患部の冷却・圧迫・挙上は、急性軟部組織損傷に対する標準的な応急処置(RICE処置)の原則に合致する。"
+     },
+     {
+      "n": 4,
+      "verdict": "×",
+      "why": "急性期の電気刺激療法(低周波通電療法)は、受傷直後の対応としては適応ではない。"
+     }
+    ],
+    "key_points": [
+     "急性軟部組織損傷(腱断裂を含む)の応急処置の基本はRICE処置(安静・冷却・圧迫・挙上)。",
+     "受傷直後の温熱刺激・他動運動・電気刺激はいずれも出血・腫脹や損傷の悪化を招くおそれがあり、急性期には避けるべきである。"
+    ]
+   },
+   "related_knowledge": [
+    {
+     "topic": "急性軟部組織損傷の応急処置(RICE/PRICE)",
+     "note": "急性の靱帯・腱損傷に対する応急処置では、安静(Rest)・冷却(Icing)・圧迫(Compression)・挙上(Elevation)からなるRICE処置(保護を加えたPRICE処置)が標準とされ、受傷後24〜48時間はこれを基本とする。",
+     "reference": "MSD Manuals Professional「Ankle Sprains」(PRICE処置の原則)https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+    },
+    {
+     "topic": "アキレス腱断裂の治療法選択(手術療法と保存療法の再断裂率の比較)",
+     "note": "RICE処置等の応急処置の後、アキレス腱断裂の確定的な治療法としては手術療法と保存療法(ギプス・装具固定)のいずれも選択肢となる。ランダム化比較試験のメタ解析では、手術療法の方が保存療法より再断裂率が低い(手術群3.7%前後 vs 保存療法群9.8%前後とする報告)とされる一方、手術療法は創部感染等の合併症が多くなる傾向があり、早期からの機能的なリハビリテーションを行う場合は両者の再断裂率の差が縮小するとの報告もある。",
+     "reference": "システマティックレビュー(PubMed 29079238等)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains",
+     "title": "MSD Manuals Professional「Ankle Sprains」(急性期のPRICE処置)",
+     "kind": "教科書"
+    },
+    {
+     "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken16/dl/seitou.pdf",
+     "title": "第34回柔道整復師国家試験 正答(厚生労働省)",
+     "kind": "公的機関"
+    }
+   ],
+   "status": "verified",
+   "topic_tags": [
+    "腱損傷論／アキレス腱断裂の来所時対応(RICE処置)"
+   ],
+   "intro": "25歳の男性。サッカーの練習中、ダッシュした際に左下腿内側に「ブチッ」という音とともに強い痛みを自覚したため直ちに来所した。患部に腫脹と圧痛がみられ、疼痛のためつま先立ちが不能である。"
+  }
+ ],
+ "source_question_urls": [
+  "https://www.zaijusei.com/doc/2026_34_gogo.pdf"
+ ]
+}
